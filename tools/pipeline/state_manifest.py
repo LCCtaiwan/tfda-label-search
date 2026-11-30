@@ -24,7 +24,7 @@ from tools.pipeline.static_release import (
     load_documents,
     validated_source_snapshot,
 )
-from tools.pipeline.fetch_updates import closed_through_date
+from tools.pipeline.fetch_updates import closed_through_date, validate_unretrievable_days
 TERMINAL_STATUSES = {"downloaded", "no_document", "unqueryable"}
 MAX_GIT_FILE_BYTES = 95 * 1024 * 1024
 
@@ -71,6 +71,9 @@ def summarize_state(state: dict, active: dict[str, dict], document_files: list[P
         "checked_licenses": terminal,
         "downloaded_licenses": downloaded,
         "pending_licenses": pending,
+        "pending_per_license_licenses": sum(
+            items.get(number, {}).get("status") == "pending_per_license" for number in active
+        ),
         "document_files": len(document_files),
         "retired_state_items": len(retired),
         "checked_coverage": terminal / len(active),
@@ -156,24 +159,28 @@ def summarize_backfill(path: Path, build_state: dict, checkpoint_error: dict | N
     if not path.is_file():
         if build_state.get("backfill_complete"):
             raise StaticReleaseError("已完成的日期回補游標遺失")
-        return {"backfill_initialized": False, "backfill_complete": False}
+        return {"backfill_initialized": False, "backfill_complete": False, "unretrievable_day_count": 0}
     state = json.loads(path.read_text(encoding="utf-8"))
     try:
         start = datetime.strptime(state["start_date"], "%Y-%m-%d").date()
         through = datetime.strptime(state["closed_through_date"], "%Y-%m-%d").date()
         cursor = datetime.strptime(state["next_date"], "%Y-%m-%d").date()
+        failed_days = validate_unretrievable_days(state)
     except (KeyError, TypeError, ValueError) as error:
         raise StaticReleaseError("日期回補狀態日期錯誤") from error
     complete = state.get("complete")
     if (state.get("schema_version") != 1 or not isinstance(complete, bool)
-        or start > through or cursor < start or complete != (cursor > through)
+        or start > through or cursor < start or cursor > through + timedelta(days=1)
+        or (complete != (cursor > through) and not (checkpoint_error and not complete))
+        or (complete and not state.get("completed_at"))
         or (state.get("last_error") and state["last_error"] != checkpoint_error)):
         raise StaticReleaseError("日期回補狀態不一致或仍有未解決錯誤")
     if bool(build_state.get("backfill_complete")) != complete:
         raise StaticReleaseError("日期回補與建庫完成狀態不一致")
     return {"backfill_initialized": True, "backfill_complete": complete,
             "backfill_start_date": start.isoformat(), "backfill_next_date": cursor.isoformat(),
-            "backfill_closed_through_date": through.isoformat()}
+            "backfill_closed_through_date": through.isoformat(),
+            "unretrievable_day_count": len(failed_days)}
 
 
 def validate_checkpoint_report(path: Path, structured_dir: Path) -> tuple[bool, dict]:
@@ -192,22 +199,37 @@ def validate_checkpoint_report(path: Path, structured_dir: Path) -> tuple[bool, 
         error = progress["failed_window"]
         cursor = date.fromisoformat(state["next_date"])
         failed_end = date.fromisoformat(error["window_end"])
+        failed_start = date.fromisoformat(error["window_start"])
+        recorded = progress.get("unretrievable_days", [])
         if (state.get("last_error") != error or progress["next_date"] != cursor.isoformat()
-            or error["window_start"] != cursor.isoformat() or failed_end != cursor):
+            or failed_end != failed_start):
             raise ValueError("failed window differs from cursor")
+        for item in recorded:
+            if not backfill or item not in validate_unretrievable_days(state):
+                raise ValueError("unproven unretrievable day")
+        if failed_start != cursor:
+            if (not backfill or failed_start + timedelta(days=1) != cursor
+                or state.get("consecutive_server_failures", 0) < 5
+                or not any(item["date"] == failed_start.isoformat() for item in recorded)):
+                raise ValueError("failure did not stop at the checkpoint")
         results = progress["window_results"]
         if progress["windows"] != len(results):
             raise ValueError("window count differs")
-        previous_end = None
+        completed_dates = []
         for result in results:
             start, end = date.fromisoformat(result["start"]), date.fromisoformat(result["end"])
-            if end != start or (previous_end and start != previous_end + timedelta(days=1)):
-                raise ValueError("non-contiguous completed windows")
-            previous_end = end
+            if end != start:
+                raise ValueError("non-daily completed window")
+            completed_dates.append(start)
         if results:
             last = state["last_completed_window"]
-            if previous_end + timedelta(days=1) != cursor or any(last.get(key) != value for key, value in results[-1].items()):
+            if any(last.get(key) != value for key, value in results[-1].items()):
                 raise ValueError("completed window differs from checkpoint")
+        dates = sorted(completed_dates + [date.fromisoformat(item["date"]) for item in recorded])
+        if dates:
+            if (dates[-1] + timedelta(days=1) != cursor
+                or any(b != a + timedelta(days=1) for a, b in zip(dates, dates[1:]))):
+                raise ValueError("non-contiguous saved days")
         else:
             skip = progress["cursor_skip"]
             if (not backfill or state["cursor_skips"][-1] != skip or skip["to_date"] != cursor.isoformat()
@@ -267,7 +289,8 @@ def build_manifest(
     summary["structured_text_licenses"] = text_count
     summary["structured_coverage"] = text_count / len(active)
     if allow_initial_building and any(
-        item.get("status") not in TERMINAL_STATUSES for item in state["items"].values()
+        item.get("status") not in (TERMINAL_STATUSES | {"pending_per_license"})
+        for item in state["items"].values()
     ):
         raise StaticReleaseError("續傳狀態仍有失敗或未知狀態，不能發布")
     incremental = summarize_incremental(

@@ -32,6 +32,16 @@ class UpdateBatchError(RuntimeError):
         self.progress = progress
 
 
+class UnretrievableDayError(RuntimeError):
+    """All attempts failed with an official server error, rather than bad XML."""
+
+    def __init__(self, error: Exception, attempts: int):
+        super().__init__(str(error))
+        self.error = error
+        self.attempts = attempts
+
+
+MAX_CONSECUTIVE_FAILED_DAYS = 5
 TERMINAL_INITIAL_STATUSES = {"downloaded", "no_document", "unqueryable"}
 
 
@@ -49,13 +59,34 @@ def initial_state(output_dir: Path, catalog_hash: str, active: dict[str, dict]) 
         raise UpdateBatchError("初次逐藥證建庫狀態格式錯誤")
     if state.get("catalog_hash") != catalog_hash:
         raise UpdateBatchError("初次建庫與目前藥證清單版本不同")
-    pending = [
-        number for number in active
-        if state["items"].get(number, {}).get("status") not in TERMINAL_INITIAL_STATUSES
-    ]
+    allowed = TERMINAL_INITIAL_STATUSES | ({"pending_per_license"} if state.get("backfill_complete") else set())
+    pending = [number for number in active if state["items"].get(number, {}).get("status") not in allowed]
     if pending:
         raise UpdateBatchError(f"初次逐藥證建庫尚有 {len(pending)} 張未完成")
     return state
+
+
+def validate_unretrievable_days(state: dict) -> list[dict]:
+    days = state.get("unretrievable_days", [])
+    if not isinstance(days, list):
+        raise ValueError("unretrievable_days must be a list")
+    consecutive = state.get("consecutive_server_failures", 0)
+    if type(consecutive) is not int or consecutive < 0:
+        raise ValueError("invalid consecutive failure count")
+    seen = set()
+    for item in days:
+        if not isinstance(item, dict):
+            raise ValueError("invalid unretrievable day")
+        day = date.fromisoformat(item["date"])
+        tried = datetime.fromisoformat(item["last_tried_at"])
+        if (day.isoformat() != item["date"] or day < date.fromisoformat(state["start_date"])
+            or day > date.fromisoformat(state["closed_through_date"])
+            or day >= date.fromisoformat(state["next_date"])
+            or item["date"] in seen or not isinstance(item["error"], str) or not item["error"]
+            or type(item["attempts"]) is not int or item["attempts"] < 1 or tried.tzinfo is None):
+            raise ValueError("invalid unretrievable day")
+        seen.add(item["date"])
+    return days
 
 
 def read_backfill_state(path: Path) -> dict | None:
@@ -69,6 +100,7 @@ def read_backfill_state(path: Path) -> dict | None:
             or start > through or cursor < start or cursor > through + timedelta(days=1)
             or (state["complete"] and (cursor <= through or not state.get("completed_at") or state.get("last_error")))):
             raise ValueError("inconsistent backfill state")
+        validate_unretrievable_days(state)
     except (OSError, KeyError, TypeError, ValueError) as error:
         raise UpdateBatchError("日期回補狀態格式或游標錯誤，停止呼叫 API") from error
     return state
@@ -117,8 +149,9 @@ def is_timeout(error: Exception) -> bool:
     )
 
 
-def fetch_window(query: Query, fetch: Callable[[Query], bytes], limiter: RateLimiter) -> tuple[dict, int, float]:
-    for attempt in range(3):
+def fetch_window(query: Query, fetch: Callable[[Query], bytes], limiter: RateLimiter,
+                 attempts: int = 3) -> tuple[dict, int, float]:
+    for attempt in range(attempts):
         limiter.wait()
         started = time.monotonic()
         response_bytes = 0
@@ -136,7 +169,10 @@ def fetch_window(query: Query, fetch: Callable[[Query], bytes], limiter: RateLim
                 "documents": None, "response_bytes": response_bytes, "elapsed_seconds": elapsed,
                 "error": type(error).__name__, "message": str(error)[:500],
             }}, ensure_ascii=False), flush=True)
-            if not retryable or attempt == 2:
+            if not retryable or attempt == attempts - 1:
+                if (is_timeout(error) or isinstance(error, TFDAServerError)
+                    or (isinstance(error, HTTPError) and 500 <= error.code <= 599)):
+                    raise UnretrievableDayError(error, attempt + 1) from error
                 raise
             delay = retry_delay(error, attempt + 1) if isinstance(error, HTTPError) else float(2 ** (attempt + 1))
             time.sleep(max(2.0, delay))
@@ -161,7 +197,11 @@ def fetch_updates(
     fetch: Callable[[Query], bytes] = fetch_date_xml,
     backfill: bool = False,
     skip_to_date: date | None = None,
+    retry_failed_days: bool = False,
+    limiter: RateLimiter | None = None,
 ) -> dict:
+    if retry_failed_days and (not backfill or skip_to_date):
+        raise ValueError("重查失敗日只允許手動回補記錄，不可跳日")
     maximum = 600 if backfill else 3
     if not 1 <= max_windows <= maximum:
         raise ValueError(f"每批日期查詢天數必須是 1 到 {maximum}")
@@ -184,8 +224,10 @@ def fetch_updates(
             if start_date and start_date.isoformat() != state.get("start_date"):
                 raise UpdateBatchError("回補起始日與既有游標不同；請沿用原起始日或留白續跑")
             through_date = date.fromisoformat(state["closed_through_date"])
-            if state.get("complete") is True:
+            if state.get("complete") is True and not retry_failed_days:
                 raise UpdateBatchError("日期回補已完成，請執行既有日期增量")
+    elif retry_failed_days:
+        raise UpdateBatchError("沒有日期回補狀態可重查")
     elif start_date:
         if backfill and start_date > through_date:
             raise ValueError("回補起始日不可晚於上一個完整日")
@@ -203,6 +245,7 @@ def fetch_updates(
                 "recorded_at": datetime.now(timezone.utc).isoformat()}
         state.setdefault("cursor_skips", []).append(skip)
         state["next_date"] = skip_to_date.isoformat()
+        state["consecutive_server_failures"] = 0
         state.pop("last_error", None)
         cursor = skip_to_date
         print(json.dumps({"backfill_cursor_skip": skip}, ensure_ascii=False), flush=True)
@@ -212,18 +255,20 @@ def fetch_updates(
         build_state["incremental_initialized"] = True
     atomic_json(output_dir / "state.json", build_state)
 
-    limiter = RateLimiter(request_delay)
+    limiter = limiter or RateLimiter(request_delay)
     report = {"windows": 0, "documents": 0, "updated_licenses": 0, "ignored_inactive": 0,
-              "response_bytes": 0, "window_results": []}
+              "response_bytes": 0, "window_results": [], "unretrievable_days": []}
     if skip:
         report["cursor_skip"] = skip
-    pending = windows(cursor, through_date, max_windows)
+    pending = ([(date.fromisoformat(item["date"]), date.fromisoformat(item["date"]))
+                for item in state.get("unretrievable_days", [])] if retry_failed_days
+               else windows(cursor, through_date, max_windows))
     while pending:
         window_start, window_end = pending.pop(0)
         query = Query(start_date=window_start.isoformat(), end_date=window_end.isoformat())
         writing = False
         try:
-            parsed, response_bytes, elapsed = fetch_window(query, fetch, limiter)
+            parsed, response_bytes, elapsed = fetch_window(query, fetch, limiter, attempts=1 if retry_failed_days else 3)
             by_license: dict[str, list[dict]] = defaultdict(list)
             for document in parsed["documents"]:
                 number = document["license_no"]
@@ -260,11 +305,26 @@ def fetch_updates(
                 "documents": parsed["document_count"], "response_bytes": response_bytes,
                 "elapsed_seconds": elapsed,
             }
-            state.pop("last_error", None)
-            state["next_date"] = (window_end + timedelta(days=1)).isoformat()
-            state["last_completed_window"] = {
-                **window_result, "completed_at": datetime.now(timezone.utc).isoformat(),
-            }
+            if retry_failed_days:
+                state["unretrievable_days"] = [item for item in state["unretrievable_days"]
+                                               if item["date"] != window_start.isoformat()]
+                # A recovered circuit-breaker day resolves its saved server error.
+                if (state.get("last_error") or {}).get("window_start") == window_start.isoformat():
+                    state.pop("last_error", None)
+                failed_dates = {item["date"] for item in state["unretrievable_days"]}
+                trailing = date.fromisoformat(state["next_date"]) - timedelta(days=1)
+                consecutive = 0
+                while trailing.isoformat() in failed_dates:
+                    consecutive += 1
+                    trailing -= timedelta(days=1)
+                state["consecutive_server_failures"] = consecutive
+            else:
+                state.pop("last_error", None)
+                state["consecutive_server_failures"] = 0
+                state["next_date"] = (window_end + timedelta(days=1)).isoformat()
+                state["last_completed_window"] = {
+                    **window_result, "completed_at": datetime.now(timezone.utc).isoformat(),
+                }
             atomic_json(state_path, state)
             report["window_results"].append(window_result)
             report["response_bytes"] += response_bytes
@@ -273,6 +333,28 @@ def fetch_updates(
             # parsed documents while the next response is downloaded/parsed.
             parsed = by_license = prepared = document = documents = latest = output = None
         except Exception as exc:
+            if backfill and not writing and isinstance(exc, UnretrievableDayError):
+                failed_day = {
+                    "date": window_start.isoformat(),
+                    "error": f"{type(exc.error).__name__}: {exc.error}"[:500],
+                    "attempts": exc.attempts,
+                    "last_tried_at": datetime.now(timezone.utc).isoformat(),
+                }
+                state["unretrievable_days"] = [item for item in state.get("unretrievable_days", [])
+                                               if item["date"] != failed_day["date"]] + [failed_day]
+                report["unretrievable_days"].append(failed_day)
+                if not retry_failed_days:
+                    state["next_date"] = (window_end + timedelta(days=1)).isoformat()
+                    state["consecutive_server_failures"] = state.get("consecutive_server_failures", 0) + 1
+                if retry_failed_days or state["consecutive_server_failures"] < MAX_CONSECUTIVE_FAILED_DAYS:
+                    if not retry_failed_days:
+                        state.pop("last_error", None)
+                    atomic_json(state_path, state)
+                    continue
+            if isinstance(exc, UnretrievableDayError):
+                exc = exc.error
+            if retry_failed_days:
+                raise UpdateBatchError(f"{window_start} 重查失敗：{exc}") from exc
             state["last_error"] = {
                 "window_start": window_start.isoformat(),
                 "window_end": window_end.isoformat(),
@@ -282,7 +364,7 @@ def fetch_updates(
             }
             atomic_json(state_path, state)
             progress = None
-            if not writing and (report["windows"] or skip):
+            if not writing and (report["windows"] or report["unretrievable_days"] or skip):
                 progress = {**report, "next_date": state["next_date"],
                             "failed_window": state["last_error"], "backfill": backfill}
             raise UpdateBatchError(
@@ -294,12 +376,14 @@ def fetch_updates(
     report["next_date"] = next_date.isoformat()
     report["complete"] = next_date > through_date
     report["remaining_days"] = max(0, (through_date - next_date).days + 1)
-    if backfill and report["complete"]:
+    report["unretrievable_day_count"] = len(state.get("unretrievable_days", []))
+    if backfill and report["complete"] and not retry_failed_days:
         # Preserve known downloaded labels even if outside this historical range.
         for number, item in active.items():
             if build_state["items"].get(number, {}).get("status") != "downloaded":
                 build_state["items"][number] = {
-                    "status": "no_document", "license_code": item["license_code"],
+                    "status": "pending_per_license" if state.get("unretrievable_days") else "no_document",
+                    "license_code": item["license_code"],
                     "checked_at": datetime.now(timezone.utc).isoformat(),
                 }
         updates_path = output_dir / "updates-state.json"
@@ -314,9 +398,13 @@ def fetch_updates(
         build_state["backfill_complete"] = True
         atomic_json(output_dir / "state.json", build_state)
         atomic_json(updates_path, updates)
+        state.pop("last_error", None)
         state["complete"] = True
         state["completed_at"] = datetime.now(timezone.utc).isoformat()
         atomic_json(state_path, state)
+    report["pending_per_license_licenses"] = sum(
+        build_state["items"].get(number, {}).get("status") == "pending_per_license" for number in active
+    )
     return report
 
 

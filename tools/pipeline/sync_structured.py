@@ -17,7 +17,7 @@ if str(PROJECT_ROOT) not in sys.path:
     sys.path.insert(0, str(PROJECT_ROOT))
 
 from tools.inserts.tfda_structured import Query, fetch_xml
-from tools.pipeline.fetch_structured import fetch_batch, state_value
+from tools.pipeline.fetch_structured import RateLimiter, fetch_batch, state_value
 from tools.pipeline.fetch_updates import UpdateBatchError, closed_through_date, fetch_date_xml, fetch_updates, read_backfill_state
 from tools.pipeline.static_release import active_catalog, atomic_json
 from tools.sources import official
@@ -44,8 +44,8 @@ def sync_structured(
     max_backfill_windows: int = 1,
     scheduled: bool = False,
 ) -> dict:
-    if fetch_mode not in ("per_license", "date_backfill"):
-        raise ValueError("fetch_mode 必須是 per_license 或 date_backfill")
+    if fetch_mode not in ("per_license", "date_backfill", "retry_failed_days"):
+        raise ValueError("fetch_mode 必須是 per_license、date_backfill 或 retry_failed_days")
     backfill_path = output_dir / "backfill-state.json"
     backfill = read_backfill_state(backfill_path)
     if backfill_skip_to_date and (scheduled or fetch_mode != "date_backfill" or (backfill and backfill["complete"])):
@@ -56,6 +56,15 @@ def sync_structured(
         raise ValueError("已完成的日期回補游標遺失或不一致")
     if backfill and backfill["complete"] and not (output_dir / "updates-state.json").is_file():
         raise ValueError("日期回補完成後的增量游標遺失")
+    if fetch_mode == "retry_failed_days":
+        if scheduled:
+            raise ValueError("retry_failed_days 只允許手動執行")
+        if not allow_incremental:
+            raise IncrementalAuthorizationError("重查失敗日須另行明確授權日期查詢")
+        return {"schema_version": 1, "phase": "retry_failed_days", "backfill": fetch_updates(
+            license_source, output_dir, start_date=None, through_date=through_date,
+            request_delay=request_delay, fetch=fetch_incremental, backfill=True, retry_failed_days=True,
+        )}
     if backfill and backfill["complete"] and (scheduled or fetch_mode == "date_backfill"):
         if not allow_incremental:
             raise IncrementalAuthorizationError("日期回補已完成，接續增量仍須另行明確授權")
@@ -63,14 +72,24 @@ def sync_structured(
         state = state_value(state_path, bundle["content_hash"])
         for number, item in active_catalog(bundle).items():
             state["items"].setdefault(number, {
-                "status": "no_document", "license_code": item["license_code"],
+                "status": "pending_per_license" if backfill.get("unretrievable_days") else "no_document",
+                "license_code": item["license_code"],
                 "checked_at": backfill["completed_at"],
             })
         atomic_json(state_path, state)
-        return {"schema_version": 1, "phase": "incremental", "incremental": fetch_updates(
+        limiter = RateLimiter(request_delay)
+        report = {"schema_version": 1, "phase": "incremental", "incremental": fetch_updates(
             license_source, output_dir, start_date=None, through_date=through_date,
-            max_windows=max_update_windows, request_delay=request_delay, fetch=fetch_incremental,
+            max_windows=3 if scheduled else max_update_windows,
+            request_delay=request_delay, fetch=fetch_incremental, limiter=limiter,
         )}
+        current = json.loads(state_path.read_text())
+        if scheduled and any(item.get("status") == "pending_per_license" for item in current["items"].values()):
+            report["per_license"] = fetch_batch(
+                license_source, output_dir, max_items=500, request_delay=request_delay,
+                recheck_no_document_days=None, fetch=fetch_initial, limiter=limiter,
+            )
+        return report
     if fetch_mode == "date_backfill":
         if not allow_incremental:
             raise IncrementalAuthorizationError("日期回補須另行明確授權；每窗回傳份數由 TFDA 決定")
@@ -147,7 +166,7 @@ def main() -> None:
     parser.add_argument("--license-source", type=Path, required=True)
     parser.add_argument("--output-dir", type=Path, required=True)
     parser.add_argument("--scheduled", choices=("true", "false"), default="false")
-    parser.add_argument("--fetch-mode", choices=("per_license", "date_backfill"), default="per_license")
+    parser.add_argument("--fetch-mode", choices=("per_license", "date_backfill", "retry_failed_days"), default="per_license")
     parser.add_argument("--backfill-start-date", type=backfill_date, default=None)
     parser.add_argument("--backfill-skip-to-date", type=backfill_date, default=None)
     parser.add_argument("--max-backfill-windows", type=int, choices=(1, 30, 100, 300, 600), default=1)

@@ -179,7 +179,7 @@ def fetch_xml(
             if attempt + 1 == attempts:
                 raise
             delay = float(2 ** (attempt + 1 if query.start_date else attempt))
-        sleep(max(2.0, delay) if query.start_date else delay)
+        sleep(max(2.0, delay))
     raise APIResponseError("TFDA API 下載失敗")
 
 

@@ -444,6 +444,22 @@ def build_release(args: argparse.Namespace) -> dict:
         active = active_catalog(bundles["licenses"])
         structured = load_documents(args.structured)
         documents, coverage = make_release_documents(active, structured, bundles)
+        # The regular CLI supplies documents/, including when no labels exist.
+        # Carry validated coverage gaps into both the public data and banner.
+        structured_dir = getattr(args, "structured_dir", None)
+        roots = ({Path(structured_dir).parent} if structured_dir else
+                 {parent.parent for path in args.structured for parent in path.parents if parent.name == "documents"})
+        gaps = {"unretrievable_day_count": 0, "pending_per_license_licenses": 0}
+        if len(roots) == 1:
+            structured_root = roots.pop()
+            if (structured_root / "state.json").is_file():
+                from tools.pipeline.state_manifest import summarize_backfill, summarize_state
+                build_state = json.loads((structured_root / "state.json").read_text(encoding="utf-8"))
+                state_summary = summarize_state(build_state, active, args.structured)
+                backfill_summary = summarize_backfill(structured_root / "backfill-state.json", build_state)
+                gaps = {"unretrievable_day_count": backfill_summary["unretrievable_day_count"],
+                        "pending_per_license_licenses": state_summary["pending_per_license_licenses"]}
+        coverage.update(gaps)
         if coverage["structured_coverage"] < args.min_structured_coverage:
             raise StaticReleaseError(
                 f"結構化仿單涵蓋率 {coverage['structured_coverage']:.2%} "
@@ -472,6 +488,20 @@ def build_release(args: argparse.Namespace) -> dict:
         )
         if completed.returncode:
             raise StaticReleaseError(f"查詢網站建置失敗：{completed.stderr.strip()}")
+
+        public_coverage_path = temporary / "site/data/coverage.json"
+        public_coverage = json.loads(public_coverage_path.read_text(encoding="utf-8"))
+        atomic_json(public_coverage_path, {**public_coverage, **gaps})
+        index_path = temporary / "site/index.html"
+        html = index_path.read_text(encoding="utf-8")
+        banner = (f'<p class="coverage-banner" id="backfill-coverage">'
+                  f'日期查詢失敗 {gaps["unretrievable_day_count"]} 天｜'
+                  f'待逐張查詢 {gaps["pending_per_license_licenses"]} 張藥證</p>')
+        html, replacements = re.subn(r'(<p\b[^>]*id="coverage-summary"[^>]*>.*?</p>)',
+                                     lambda match: match[0] + "\n      " + banner, html, count=1, flags=re.S)
+        if replacements != 1:
+            raise StaticReleaseError("涵蓋摘要位置遺失，無法顯示日期查詢缺口")
+        index_path.write_text(html, encoding="utf-8")
 
         created_at = now_iso()
         identity = {

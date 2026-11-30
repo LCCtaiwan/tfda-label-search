@@ -78,6 +78,7 @@ class WorkflowGuardTests(unittest.TestCase):
         workflow = (ROOT / ".github/workflows/refresh-data.yml").read_text()
         self.assertIn('default: "per_license"', workflow)
         self.assertIn('          - "date_backfill"', workflow)
+        self.assertIn('          - "retry_failed_days"', workflow)
         block = workflow.split('      max_backfill_windows:', 1)[1].split('      max_items:', 1)[0]
         self.assertEqual(re.findall(r'          - "(\d+)"', block), ["1", "30", "100", "300", "600"])
         self.assertIn('backfill_start_date:', workflow)

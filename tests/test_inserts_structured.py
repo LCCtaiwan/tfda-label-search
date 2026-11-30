@@ -90,6 +90,19 @@ class StructuredInsertTests(unittest.TestCase):
         self.assertEqual(opener.open.call_count, 3)
         self.assertEqual([call.args[0] for call in sleep.call_args_list], [2, 4])
 
+    def test_per_license_transport_retries_keep_two_second_spacing(self):
+        for error in (TimeoutError("slow"),
+                      HTTPError("https://mcp.fda.gov.tw", 429, "busy", {"Retry-After": "1"}, None)):
+            with self.subTest(error=error):
+                opener = MagicMock()
+                opener.open.side_effect = error
+                sleep = MagicMock()
+                with patch("tools.inserts.tfda_structured.build_opener", return_value=opener):
+                    with self.assertRaises(type(error)):
+                        fetch_xml(Query(license_code="01016162"), sleep=sleep)
+                self.assertEqual(opener.open.call_count, 3)
+                self.assertEqual([call.args[0] for call in sleep.call_args_list], [2, 2])
+
     def test_retry_after_is_honored_and_bounded(self):
         delayed = HTTPError("https://mcp.fda.gov.tw", 429, "busy", {"Retry-After": "15"}, None)
         excessive = HTTPError("https://mcp.fda.gov.tw", 503, "busy", {"Retry-After": "600"}, None)

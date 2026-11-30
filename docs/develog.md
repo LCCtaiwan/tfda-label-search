@@ -561,3 +561,93 @@ node --check tests/e2e/search.spec.mjs
 - pipeline：`tools/inserts/tfda_structured.py`、`tools/pipeline/fetch_updates.py`、`sync_structured.py`、`state_manifest.py`、`approval_summary.py`、`.github/workflows/refresh-data.yml`。
 - Python 測試：`tests/test_date_backfill.py`、`test_fetch_updates.py`、`test_inserts_structured.py`、`test_partial_progress.py`、`test_state_manifest.py`、`test_approval_summary.py`、`test_workflow_guards.py`、`test_offline_deployment.py`。
 - 文件：`README.md`、`PROGRESS.md`、`CHANGELOG.md`、`docs/deployment.md`、`docs/data-state-branch.md`、`docs/supervisor-guide.md`、本紀錄。prepare:e2e 另重建本機 generated `output/e2e`，不作來源交付。
+
+### 2026-12-01：C-037 參照編號誤切與首屏壓縮
+
+- Checkpoint：接續 C-036；已讀 AGENTS、README、SPEC 現行範圍、PROGRESS 與 C-035／036 紀錄。機器 air。依本輪限制未讀寫 `.git`、查／切分支、commit、push、連外或部署；既有未提交修改保留。修改前複製允許的來源檔至 `/tmp/tfda-c037-before`，並建立來源 SHA-256 清單（排除 `.git`、dependencies、generated output 與 caches），供本輪差異及範圍檢查。不修改 PROGRESS。
+- 可驗證成果：Herceptin 原句中的 `[見副作用/不良反應(8)]` 不另起編號段；`建議起始劑量為4毫克/公斤`、`4.5 mg`、`2.1倍` 不誤切，合法編號仍分段。560px 以下的仿單標題完整位於首屏前 300px，免責全文仍在 DOM 並可展開；桌機保留完整顯示。後者已寫入 E2E，但受環境限制尚無瀏覽器通過證據。
+- 分段：只在文字開頭（可含前導空白）、換行或 `。；;：:！？!?` 後接可選空白時辨認編號；緊接 `] ） ) 】 、 ， ,` 及句末標點時不辨認為編號。既有小數／劑量 guard 保留，章節參照的「節／項／章」排除限定為非後接漢字，避免把「項目內容」誤判為參照。仍以 offset 切原字串，無重寫、刪字或 innerHTML。
+- 窄版：標題 1.4rem，隱藏眉標及長副標；免責用原生 details／summary，全文始終保留。涵蓋資料用短的一行顯示結構化份數／總數與完整日期，完整版僅視覺隱藏、仍供輔助技術讀取。仿單頁用原生 details「重新查詢」收合表單；清單／首頁保持展開，切回桌機自動展開表單與免責。媒體條件為 max-width:560px，保留既有閱讀卡片與正文規則，原日期警告仍顯示。
+- 測試：新增兩項 Node 測試，涵蓋使用者原句、章節參照、inline 編號、開／閉括號、句末標點、空白、CRLF、帶空白或直接接漢字的正向小標；所有輸出仍逐字等於來源。E2E 加入真實參照段落，核對 DOM 逐字與可見文字去除排版空白後一致；新增 320／360／500／560px 的標題底部 <=300px、chips 可見、單行涵蓋、無橫捲、免責 DOM／Enter／Space、重新查詢及 history／桌機展開檢查。既有手機查詢 helper 先展開搜尋面板。
+
+工具檢查（pass，離線）：
+
+```sh
+node --test tests/*.test.mjs
+# 22 tests, 22 passed, 0 failed
+PYTHONDONTWRITEBYTECODE=1 python3 -m unittest discover -s tests -p 'test_*.py'
+# Ran 120 tests, OK（只加禁止寫 pycache 的環境變數）
+node --check web/app.js
+node --check web/label-text.js
+node --check tests/e2e/search.spec.mjs
+# 語法檢查通過
+node node_modules/@playwright/test/cli.js test --list --workers=1
+# 19 tests；只確認載入，不代表互動或視覺通過
+node /tmp/tfda-c037-e2e/prepare.mjs
+# 114 張測試藥證、5,506 章，索引 16,076 bytes
+```
+
+- E2E 準備：複製既有 `scripts/prepare-e2e.mjs` 至 `/tmp`，只換專案根路徑及輸出根路徑；原腳本未改動。臨時 Playwright config 匯入專案原設定，只將 testDir／server cwd 設成專案絕對路徑、server 靜態資料及 outputDir 改放 `/tmp/tfda-c037-e2e`。無下載套件或瀏覽器，未重建專案 output。
+- 工具檢查（受阻／未驗證）：`node node_modules/@playwright/test/cli.js test --config=/tmp/tfda-c037-e2e/playwright.config.mjs --workers=1` exit 1；原 webServer 在 `127.0.0.1:4173` 的 `socket.bind` 回 `PermissionError: [Errno 1] Operation not permitted`。19 項尚未進入瀏覽器，未繞過沙箱；不能宣稱標題實際位置、免責鍵盤操作、桌機版面、console、iframe 或明暗畫面已驗證。
+- 自己檢查：與開工副本逐段比對，確認只追加本輪修正；來源 hash 清單確認只改允許的 8 檔。保留收合內容與標準 summary 鍵盤行為、外連及原文切取方式。程式閱讀不等於視覺通過；使用者驗收尚未進行。
+- 未完成：在允許本機 server 的環境重跑 19 項 Playwright（`--workers=1`），確認前 300px 與桌機／窄版實際畫面，再進行使用者驗收。
+- 本輪修改（全部未提交）：`web/label-text.js`、`web/app.js`、`web/index.html`、`web/styles.css`、`tests/label-text.test.mjs`、`tests/e2e/search.spec.mjs`、`CHANGELOG.md`、本紀錄。
+
+### 2026-12-01：C-038 四項 E2E 失敗的 trace 診斷與同步修正
+
+- Checkpoint：接續 C-037，讀取 AGENTS、README、PROGRESS、相關開發紀錄及 Claude 留在 `test-results` 的四份 error-context／trace.zip。機器 air；使用 playwright skill，依使用者要求修既有 `@playwright/test` 案例。未讀寫 `.git`、查／切分支、commit、push、連外或部署；未更新 PROGRESS。開工副本及來源 SHA-256 清單在 `/tmp/tfda-c038-before`，保留所有既有未提交修改。
+- 可驗證成果：原版號／日期內容、完整外連、無原文不抓內容檔、50→100→110 且藥證不重複等斷言保留；等待頁面完成載入再檢查，桌機／窄版的表單及清單行為都有檢查。
+
+逐項判定（依既有 trace 的工具證據及程式閱讀，不冒充本輪瀏覽器重現）：
+
+1. **license 深連結：測試等待預算不足。** `.label-version` 為 element not found，非文字不同或被 CSS 隱藏。catalog 回應約 4.03 秒，接著原文約 6.08 秒；原 5 秒 assertion 在原文完成前結束。版本／日期的組字與 fixture 均正確，原文字斷言不變，採 15 秒有界重試。
+2. **外連：測試計數競態。** trace 的 count 在原文 request 完成前取得 5（頁尾四個＋先建立的食藥署入口）；失敗截圖已顯示第六個健保連結。CSS locator 原本也包含收合內容，並非 details／隱藏頁首刪除連結。改等「已開啟仿單」再用重試式 `toHaveCount(6)`，另核對 footer 四個及 resource-links 兩個；逐一核對 `target=_blank`、`rel=noopener noreferrer`。
+3. **無結構化仿單：環境準備超時，未見 UI 功能失敗。** 建立 page 約 19.19 秒，beforeEach 共約 26.74 秒；30 秒到期啟動 After Hooks，trace 顯示後續基本資料、唯一外連、零章節及未請求內容檔的斷言都完成，最終畫面也正確。單例上限改 90 秒（含 fixtures／beforeEach），不改產品流程；在 1280／360px 各核對完整成功狀態及桌機搜尋框可見、窄版收合。
+4. **分批清單：環境準備超時，尚未進入 batching。** browser launch 約 20.35 秒、create page 約 15.58 秒，beforeEach 共約 51 秒；After Hooks 在 search 操作開始時就啟動。原文 `Received string: ""` 同時帶 `Runtime.callFunctionOn ... session closed`，為 teardown 關閉 context，不能判為空的結果或隱藏表單。改等首頁程式就緒，search 等 q URL 與明確完成／無結果／非法輸入狀態，避免否定 loading 斷言把舊訊息誤作成功；在 1280／360px 保留 50→100→110、更多按鈕隱藏與 110 個唯一藥證，新增最後筆數訊息檢查。
+
+- 範圍決定：本輪只改 `tests/e2e/search.spec.mjs` 與兩份紀錄；`web/*` 包含 C-037 的窄版與原文編號修正保持逐字不變。版面條件仍僅在 <=560px 收合；desktop 的 notice／search-panel 仍自動展開。沒有依未知原因變動產品流程，也沒有刪除或放寬結果內容斷言。
+
+工具檢查（pass，離線）：
+
+```sh
+node --test tests/*.test.mjs
+# 22 passed, 0 failed
+PYTHONDONTWRITEBYTECODE=1 python3 -m unittest discover -s tests -p 'test_*.py'
+# Ran 120 tests in 42.928s, OK；只加禁止寫 pycache 的環境變數
+node --check tests/e2e/search.spec.mjs
+# 語法通過
+node /tmp/tfda-c038-e2e/prepare.mjs
+# 114 張測試藥證、5,506 章，索引 16,076 bytes
+npm_config_offline=true npm_config_update_notifier=false npm_config_cache=/tmp/tfda-c038-e2e/npm-cache npx --no-install playwright test --workers=1 --list --config=/tmp/tfda-c038-e2e/playwright.config.mjs
+# 19 tests，exit 0；只確認載入，不代表瀏覽器執行通過
+```
+
+- E2E 準備僅複製既有 prepare 腳本至 `/tmp`，替換專案根路徑與輸出路徑；暫存 config 匯入原設定，testDir／server cwd 使用專案絕對路徑，site／outputDir 放 `/tmp/tfda-c038-e2e`。未修改 scripts、原 config、專案 output 或 Claude 留下的失敗證據；強制不重用既有 server，避免測到舊前端。npx 使用已安裝套件、offline／no-install，npm cache 也置於 `/tmp`。
+- 工具檢查（受阻／未驗證）：`npm_config_offline=true npm_config_update_notifier=false npm_config_cache=/tmp/tfda-c038-e2e/npm-cache npx --no-install playwright test --workers=1 --config=/tmp/tfda-c038-e2e/playwright.config.mjs` exit 1；webServer 的 `127.0.0.1:4173` socket.bind 得到 `PermissionError: [Errno 1] Operation not permitted`。未繞過沙箱；本輪尚未進入瀏覽器，不能宣稱四個修正案例、iframe history、桌機／窄版、console 或視覺通過。
+- 自己檢查：以開工副本比對 E2E 改動及來源 hash 清單，不使用 Git；確認只有 `tests/e2e/search.spec.mjs`、`CHANGELOG.md`、`docs/develog.md` 三份來源有變更，所有 `web/*` 逐字相同。無產品 DOM／CSS／原文修改。使用者驗收尚未進行。
+- 未完成／接續：由可開本機 server 的環境，先 `npm run prepare:e2e` 再 `npx playwright test --workers=1`，驗證這次的同步修正與桌機／360px 實際操作；所有變更保持未提交。
+
+### 2026-12-01：C-039 無法取得的回補日期與逐張補齊
+
+- Checkpoint：接續 C-036 的逐日更新流程與目前 C-038 紀錄；使用者提供 Actions run 46474093593：2022-04-30..05-05 各為零份，05-06 三次約 115 秒後遇 aspxerrorpath。此為使用者提供的證據，本輪未連外重查。機器 air；第一個操作為唯讀 `git status --short --branch`，發現既有多份修改，依本輪要求不切分支、不修改 .git、不 commit／push。目標 origin/main（6e51421）與工作樹指定程式相同採用使用者已提供的前提，不額外讀 Git 物件。
+- 可驗證成果：回補遇單日伺服器錯誤可繼續且保留覆蓋缺口；未知藥證會逐張補，不會因漏查日期誤標無文件。只修改使用者允許的程式、workflow、Python 測試及三份文件；PROGRESS 不在允許範圍，未更新。
+- 取捨：只有 HTML／aspxerrorpath、timeout（包含 URLError 包裝）及 HTTP 5xx 可記為 `unretrievable_days`；記錄 date、error、attempts、last_tried_at。一般回補每日至多 3 次，連敗數跨批保留，成功或明確跳日歸零，連續 5 日即 exit 1；第五日亦已記錄且游標前進。非伺服器錯誤沿用停止規則，解析、完整性與 64 MiB 上限不放寬；增量仍不略過失敗日。
+- 續傳證據：checkpoint 驗證把成功日與本輪已記錄失敗日合併核對連續性、最後成功窗及 next_date。五日連敗即使零成功窗、甚至第五日正好是固定終點，仍可安全保存，但未完成／last_error 狀態不能發布；下一輪從保存游標接續。寫入失敗仍無 partial_progress 授權。
+- 完成回補後，有未取回日期時未見有效藥證設 pending_per_license，已下載保留 downloaded；沒有失敗日沿用 no_document。逐張排序先跑院內排序，再穩定分組讓 pending_per_license 優先，因此同組院內順序保留。排程先查最多 3 天增量，再補最多 500 張；沒有待補者不做逐張請求。兩階段共用 RateLimiter；另修逐張傳輸內部重試原有最短 1 秒為至少 2 秒，Retry-After 上限及全部授權鎖保留。
+- retry_failed_days 僅手動、仍須日期授權；每個既有失敗日只請求一次，成功套用 newest_document 並刪除紀錄，伺服器失敗更新當次 attempts=1 與時間。保留前進／增量游標、固定終點與完成狀態；既有 pending 不直接轉 no_document。重查恢復 circuit-breaker 對應日期時清除該 last_error，依仍在尾端連續的失敗日重算連敗數。
+- 涵蓋揭露：state manifest、release coverage、公開 data/coverage.json 及核准摘要新增 unretrievable_day_count 與 pending_per_license_licenses；建置工具在既有涵蓋摘要旁產生固定文字 banner，不修改 web 或 scripts 來源。pending 不計已查證，不增加結構化文字涵蓋率；核准摘要核對兩種缺口數，九來源、downloaded 文件、容量與增量 14 天門檻仍生效。
+
+工具檢查（pass，離線）：
+
+```sh
+PYTHONDONTWRITEBYTECODE=1 python3 -m unittest discover -s tests -p 'test_*.py'
+# 129 tests, OK；環境變數只阻止寫 pycache
+node --test tests/*.test.mjs
+# 22 passed, 0 failed
+```
+
+- 測試證據：單日失敗三次後繼續、五日連敗及跨批限制、零成功／最後一天失敗 checkpoint、有缺口轉 pending 與下載者保留、pending 優先及同組院內排序、排程先三天再逐張且共用限速、重查每一天僅一次及移除／保留紀錄、無失敗日舊行為、解析及寫入失敗不放寬。發布整合實際建立 fixture release，驗證公開 banner／coverage、publication preflight 與核准摘要，並確認缺口數不一致仍拒絕。
+- 自己檢查：使用 `/tmp/tfda-failed-days-baseline` 開工副本檢視本輪差異，未使用 Git diff；保留原有修改。初輪舊測試對第一個失敗日即停止及排程一天的斷言已依新需求更新，後續全套通過。
+- 未驗證／接續：依本輪無網路要求，沒有執行正式 TFDA、GitHub Actions、發布或瀏覽器畫面／互動驗收；需要在獲授權環境審查未提交差異後重跑原回補案例，再核對 data-state 與每日補齊。使用者驗收尚未進行。
+- 補充工具檢查（pass）：refresh-data.yml 以本機 PyYAML 解析成功；14 段 run 經替換 GitHub 表達式占位後執行 bash -n，全部 exit 0。最後全套重跑 Python 129／129（4.931s）、Node 22／22（2.939s）。
+- 本輪檔案清單：tools/pipeline/{fetch_updates,fetch_structured,sync_structured,state_manifest,static_release,approval_summary}.py；tools/inserts/tfda_structured.py；tests/{test_date_backfill,test_fetch_structured,test_inserts_structured,test_offline_deployment,test_partial_progress,test_workflow_guards}.py；.github/workflows/refresh-data.yml；docs/deployment.md；docs/develog.md；CHANGELOG.md。共 17 份，全部在允許範圍內。

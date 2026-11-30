@@ -70,6 +70,7 @@ def fetch_batch(
     request_delay: float = 2.0,
     recheck_no_document_days: int | None = 30,
     fetch: Callable[[Query], bytes] = fetch_xml,
+    limiter: RateLimiter | None = None,
 ) -> dict:
     if not 1 <= max_items <= 1000:
         raise ValueError("每批數量必須是 1 到 1000")
@@ -83,7 +84,7 @@ def fetch_batch(
     if (output_dir / "updates-state.json").is_file():
         state["incremental_initialized"] = True
     atomic_json(state_path, state)
-    limiter = RateLimiter(request_delay)
+    limiter = limiter or RateLimiter(request_delay)
     report = {"attempted": 0, "downloaded": 0, "no_document": 0, "unqueryable": 0}
 
     recheck_before = (
@@ -108,6 +109,8 @@ def fetch_batch(
     pending = [number for number in sorted(active) if number not in completed]
     if pending:
         pending = optional_priority(pending, active, license_source.parent)
+        # Stable grouping keeps formulary priority within each status group.
+        pending.sort(key=lambda number: state["items"].get(number, {}).get("status") != "pending_per_license")
     for number in pending[:max_items]:
         report["attempted"] += 1
         code = active[number].get("license_code") or license_code(number)

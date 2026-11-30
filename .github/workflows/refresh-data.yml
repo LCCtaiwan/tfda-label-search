@@ -6,13 +6,14 @@ on:
   workflow_dispatch:
     inputs:
       fetch_mode:
-        description: "逐張備案或日期回補；回補完成後自動只做增量"
+        description: "逐張、日期回補或重查失敗日；排程完成回補後先增量再逐張補齊"
         required: true
         default: "per_license"
         type: choice
         options:
           - "per_license"
           - "date_backfill"
+          - "retry_failed_days"
       backfill_start_date:
         description: "首次日期回補的起始日 YYYY-MM-DD；續跑留白或沿用原日"
         required: false
@@ -35,7 +36,7 @@ on:
           - "300"
           - "600"
       max_items:
-        description: "初次建庫本輪最多逐張查幾張仿單；不限制日期增量回傳筆數"
+        description: "逐張模式本輪最多查幾張仿單（待補優先）；不限制日期增量回傳筆數"
         required: true
         default: "25"
         type: choice
@@ -68,7 +69,7 @@ on:
         default: false
         type: boolean
       incremental_authorization_ack:
-        description: "日期回補或增量：我另行獲准執行日期窗，且了解回傳可能超過 25 份"
+        description: "日期回補、重查失敗日或增量：我另行獲准執行日期窗，且了解回傳可能超過 25 份"
         required: true
         default: false
         type: boolean

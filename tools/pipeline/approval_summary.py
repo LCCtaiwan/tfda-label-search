@@ -150,6 +150,11 @@ def build_approval_summary(
         raise ApprovalSummaryError("結構化涵蓋率與藥證數不一致")
     if structured_coverage < min_structured_coverage:
         raise ApprovalSummaryError("結構化涵蓋率低於主管核准門檻")
+    gap_counts = {}
+    for key in ("unretrievable_day_count", "pending_per_license_licenses"):
+        gap_counts[key] = integer(data_state.get(key, 0), key)
+        if integer(coverage.get(key, 0), key) != gap_counts[key]:
+            raise ApprovalSummaryError("日期缺口與 data-state 不一致")
     state_coverage = number(data_state.get("structured_coverage"), "data-state 結構化涵蓋率")
     if (
         data_state.get("active_licenses") != active
@@ -238,6 +243,8 @@ def build_approval_summary(
 | 網站容量 | {site_bytes:,} bytes／900 MB 上限 |
 | 查詢索引 | {index_bytes:,} bytes／10 MB 上限 |
 | 每份結構化仿單平均 | {size.get('mean_structured_label_bytes', 0):,.0f} bytes（僅本批樣本） |
+| 日期查詢失敗 | {gap_counts['unretrievable_day_count']} 天（仍保留重查紀錄） |
+| 待逐張查詢 | {gap_counts['pending_per_license_licenses']} 張藥證 |
 | 有效藥證 | {active} |
 | 有結構化仿單文字 | {structured}（{structured_coverage:.2%}，涵蓋率僅供揭露，不設發布下限） |
 | 尚無結構化仿單（連食藥署仿單頁） | {metadata_only} |

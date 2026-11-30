@@ -54,14 +54,15 @@ class PartialProgressTests(unittest.TestCase):
             report, marker, report_path = self.run_failed_cli(root, official_dir, fetch)
             self.assertEqual(marker, "partial_progress=true\n")
             self.assertEqual(report["progress"]["windows"], 2)
-            self.assertEqual(report["progress"]["next_date"], "2026-09-03")
+            self.assertEqual(report["progress"]["next_date"], "2026-09-08")
+            self.assertEqual(len(report["progress"]["unretrievable_days"]), 5)
             structured = root / "structured"
             with self.assertRaisesRegex(StaticReleaseError, "未解決錯誤"):
                 build_manifest(official_dir, structured, allow_small_fixtures=True)
             manifest = build_manifest(official_dir, structured, allow_small_fixtures=True,
                                       checkpoint_report=report_path)
             self.assertTrue(manifest["partial_progress"])
-            self.assertEqual(manifest["backfill_next_date"], "2026-09-03")
+            self.assertEqual(manifest["backfill_next_date"], "2026-09-08")
             self.assertEqual(manifest["downloaded_licenses"], 1)
             # Even otherwise consistent evidence may only describe single days.
             forged = json.loads(json.dumps(report))
@@ -118,7 +119,7 @@ class PartialProgressTests(unittest.TestCase):
 
     def test_first_window_failure_has_no_commit_marker_but_explicit_skip_is_saved(self):
         def fail(query):
-            raise TimeoutError("read timed out")
+            raise ValueError("read timed out")
         for skip in (False, True):
             with self.subTest(skip=skip), tempfile.TemporaryDirectory() as directory:
                 root = Path(directory)
@@ -132,6 +133,31 @@ class PartialProgressTests(unittest.TestCase):
                     manifest = build_manifest(official_dir, root / "structured", allow_small_fixtures=True,
                                               checkpoint_report=report_path)
                     self.assertEqual(manifest["backfill_next_date"], "2026-09-11")
+
+    def test_five_failed_days_without_success_save_checkpoint_even_on_final_day(self):
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            official_dir = official_fixture(root)
+            def fail(query):
+                raise TimeoutError("read timed out")
+            report, marker, path = self.run_failed_cli(root, official_dir, fail,
+                                                      "--backfill-start-date", "2026-09-27")
+            self.assertEqual(marker, "partial_progress=true\n")
+            self.assertEqual(report["progress"]["windows"], 0)
+            self.assertEqual(report["progress"]["next_date"], "2026-10-02")
+            self.assertEqual(len(report["progress"]["unretrievable_days"]), 5)
+            structured = root / "structured"
+            state = build_manifest(official_dir, structured, allow_small_fixtures=True, checkpoint_report=path)
+            self.assertEqual(state["unretrievable_day_count"], 5)
+            self.assertFalse(state["backfill_complete"])
+            with redirect_stdout(io.StringIO()):
+                sync_structured(official_dir / "raw/licenses.raw", structured,
+                                fetch_mode="date_backfill", through_date=date(2026, 10, 1),
+                                allow_incremental=True, request_delay=0,
+                                fetch_incremental=lambda _: self.fail("Cursor is past the last day"))
+            state = build_manifest(official_dir, structured, allow_small_fixtures=True, allow_initial_building=True)
+            self.assertTrue(state["backfill_complete"])
+            self.assertEqual(state["pending_per_license_licenses"], 2)
 
     def test_write_failure_after_success_cannot_authorize_partial_commit(self):
         with tempfile.TemporaryDirectory() as directory, redirect_stdout(io.StringIO()):

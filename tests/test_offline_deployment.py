@@ -13,6 +13,7 @@ from tools.pipeline.release_preflight import run_preflight
 from tools.pipeline.sync_structured import sync_structured
 from tools.pipeline.state_manifest import build_manifest
 from tools.pipeline.static_release import SOURCE_ORDER, build_release, parse_args
+from tests.test_state_manifest import official_fixture
 from tools.sources import official
 
 
@@ -117,6 +118,55 @@ class OfflineDeploymentTests(unittest.TestCase):
                 root / "state.json", root / "preflight.json", release / "site/data/synonyms.json")
             self.assertIn("網站容量", summary)
             self.assertEqual(len(list((release / "site/data/documents").glob("*.json"))), 1)
+
+    @patch("tools.pipeline.fetch_updates.time.sleep")
+    def test_failed_day_coverage_publishes_pending_counts_and_visible_banner(self, sleep):
+        from datetime import timedelta
+        from tools.pipeline.fetch_updates import closed_through_date
+        from tools.pipeline.approval_summary import ApprovalSummaryError
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            current = official_fixture(root)
+            structured = root / "structured"
+            start = closed_through_date() - timedelta(days=1)
+            sync_structured(
+                current / "raw/licenses.raw", structured, fetch_mode="date_backfill",
+                backfill_start_date=start, through_date=closed_through_date(), max_backfill_windows=30,
+                allow_incremental=True, request_delay=0,
+                fetch_incremental=lambda q: b"<html>server error</html>" if q.start_date == start.isoformat()
+                else (FIXTURES / "structured-51123456.xml").read_bytes(),
+            )
+            state = build_manifest(current, structured, allow_small_fixtures=True,
+                                   allow_initial_building=True, require_incremental=True, max_incremental_lag_days=0)
+            self.assertFalse(state["complete"])
+            self.assertEqual(state["unretrievable_day_count"], 1)
+            self.assertEqual(state["pending_per_license_licenses"], 1)
+            result = build_release(Namespace(
+                release_id="gaps", release_root=root / "candidate", source_dir=current / "raw",
+                source_manifest=current / "manifest.json", structured_dir=structured / "documents",
+                structured=list((structured / "documents").rglob("*.json")), min_structured_coverage=0,
+                app_revision="a" * 40, data_revision="b" * 40, allow_small_fixtures=True, activate=False,
+            ))
+            release = root / "candidate/releases/gaps"
+            public = json.loads((release / "site/data/coverage.json").read_text())
+            for key in ("unretrievable_day_count", "pending_per_license_licenses"):
+                self.assertEqual(public[key], 1)
+                self.assertEqual(result["coverage"][key], 1)
+            html = (release / "site/index.html").read_text()
+            self.assertIn('id="backfill-coverage"', html)
+            self.assertIn("日期查詢失敗 1 天｜待逐張查詢 1 張藥證", html)
+            preflight = run_preflight(ROOT / "config/publication-policy.json", release / "site", ROOT)
+            (root / "state.json").write_text(json.dumps(state))
+            (root / "preflight.json").write_text(json.dumps(preflight))
+            args = (release / "manifest.json", release / "coverage.json", root / "state.json",
+                    root / "preflight.json", release / "site/data/synonyms.json")
+            summary = build_approval_summary(*args)
+            self.assertIn("| 日期查詢失敗 | 1 天", summary)
+            self.assertIn("| 待逐張查詢 | 1 張藥證", summary)
+            state["unretrievable_day_count"] = 0
+            (root / "state.json").write_text(json.dumps(state))
+            with self.assertRaisesRegex(ApprovalSummaryError, "日期缺口"):
+                build_approval_summary(*args)
 
     def test_data_state_to_validated_pages_candidate(self):
         specs = official.load_sources()

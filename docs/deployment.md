@@ -11,15 +11,21 @@
 1. 保留既有 TFDA 變數授權、九來源 snapshot 驗證與 14 天限制。第一次仍須 `refresh_all_nine`，之後可用已驗證 snapshot；本輪沒有正式 API 實測。
 2. 選 `fetch_mode=date_backfill`；首次填 `backfill_start_date=YYYY-MM-DD`，不預設或猜官方最早日期。先選 `max_backfill_windows=1`，再依量測決定 30／100／300／600 天。參數名稱沿用 windows，但現在一天就是一窗，`startdate=enddate`；`window_results` 逐筆列出已完成日期。`max_items` 只管逐張模式，不限制每日回傳文件份數。
 3. 必須同時勾 `authorization_ack` 與 `incremental_authorization_ack`。仍需 `TFDA_API_CALLS_AUTHORIZED=true`；沒有完整授權就停止，不呼叫日期 API。日期窗可以一次回傳很多份，不能把「一窗」當「一張」。
-4. 日期回補與每日增量都只查一天（起訖日相同），逐日下載、解析與保存，不累積多日原始回應。日期 read timeout **240 秒**，逐張 **45 秒**。逾時、連線錯誤、429／5xx、HTML 錯誤頁（回應開頭 `<!DOCTYPE html` 或 `<html`）與 `aspxerrorpath` 轉址最多再試兩次，退避 2／4 秒；429／5xx 尊重 Retry-After（最多 60 秒）。所有請求含重試維持至少 2 秒間隔。重試耗盡就明確失敗該日，不拆窗、不當成空資料；其他 XML 格式錯誤與超限直接失敗。每次 log 保留起訖日、attempt、documents、response_bytes、elapsed_seconds 及錯誤；summary 保留成功日的 `window_results`。每個回應仍有 **64 MiB** 硬上限，超限不跳日、不提高上限。refresh job 時限 **330 分鐘**；600 天以每次約 2 秒間隔加 15 秒回應估計約 170 分鐘，保留驗證與保存餘裕；不是保證所有請求都逾時重試仍能完成。
+4. 日期回補與每日增量都只查一天（起訖日相同），逐日下載、解析與保存，不累積多日原始回應。日期 read timeout **240 秒**，逐張 **45 秒**。逾時、連線錯誤、429／5xx、HTML 錯誤頁（回應開頭 `<!DOCTYPE html` 或 `<html`）與 `aspxerrorpath` 轉址最多再試兩次，退避 2／4 秒；429／5xx 尊重 Retry-After（最多 60 秒）。所有請求含重試維持至少 2 秒間隔。日期回補重試耗盡時，只有 HTML 錯誤頁／aspxerrorpath、timeout 或 HTTP 5xx 會記入 `unretrievable_days`（date、error、attempts、last_tried_at），游標前進一天並繼續。連續 **5 天**失敗才停止整輪，五天均留下紀錄及前進後的游標；連敗數跨批保留，成功日歸零。HTTP 429、其他連線／授權錯誤在既有重試耗盡後仍停止；XML 解析、完整性及 64 MiB 超限立即停止，不記作空資料或可略過日。增量維持原規則：重試耗盡仍停在該日。每次 log 保留起訖日、attempt、documents、response_bytes、elapsed_seconds 及錯誤；summary 保留成功日的 `window_results`。每個回應仍有 **64 MiB** 硬上限，超限不跳日、不提高上限。refresh job 時限 **330 分鐘**；600 天以每次約 2 秒間隔加 15 秒回應估計約 170 分鐘，保留驗證與保存餘裕；不是保證所有請求都逾時重試仍能完成。
 5. 游標存在 `structured/backfill-state.json`：`start_date`、`closed_through_date`、`next_date`、`complete`、最後完成窗／bytes。終點固定為第一次啟動時的臺灣上一個完整日；續跑起始日留白或與原值一致，不可悄悄改日跳過歷史。重抓官方 snapshot 會更新 catalog hash，不重設日期游標。若明確決定略過一段歷史，只在手動 date_backfill 填 backfill_skip_to_date=YYYY-MM-DD；必須尚未完成、嚴格晚於 next_date 且不超過固定終點。留白不跳過；同日、倒退、完成後、排程或逐張模式皆拒絕。狀態 cursor_skips 與 log／report 會記錄 from_date、to_date、recorded_at，略過的日期不能視為已查證無文件。
 6. 用既有 `newest_document` 選每張有效藥證最新仿單，舊窗不覆蓋較新版本；非有效藥證只記合計、不發布。回補過程不提早把未看到的藥證標成無仿單，也不讀取院內 Secret 或清單。
-7. 游標跨過固定終點後標 `complete=true`。無已知下載文件的有效藥證設 `no_document`；保留先前已下載的較新文件。同步建立／銜接 `updates-state.json`，不倒退既有增量游標。下一輪日期模式與排程走既有增量，追到當時最新的完整日；發布仍受既有增量 14 天限制；落後天數是 next_date 至臺灣上一個完整日的未完成日數，不乘以窗長。
-8. 成功日先完整解析並選好各藥證版本，再寫文件、建庫狀態與游標。若後續請求失敗，CLI 仍 exit 1 並留下清楚錯誤；只有本輪已有成功窗或明確跳日、且失敗窗尚未寫入文件時，才輸出 partial_progress=true。workflow 據此繼續驗證及一次原子 commit／push 已完成進度，游標停在失敗日期；structured-sync.json 留下本輪完成窗及錯誤，狀態保留 last_error，下一輪從該日續跑。沒有進度、文件寫入失敗或完整性驗證失敗時不提交。
+7. 游標跨過固定終點後標 `complete=true`。沒有失敗日紀錄時，無已知下載文件的有效藥證沿用 `no_document`；只要仍有 `unretrievable_days`，這些藥證一律改為 `pending_per_license`，等待逐張查證。已下載者保留 `downloaded` 及較新文件。同步建立／銜接 `updates-state.json`，不倒退既有增量游標。下一輪日期模式走既有增量；排程先跑最多 3 天增量，再逐張補待查藥證（500 張／輪），直到沒有待補；發布仍受既有增量 14 天限制；落後天數是 next_date 至臺灣上一個完整日的未完成日數，不乘以窗長。
+8. 成功日先完整解析並選好各藥證版本，再寫文件、建庫狀態與游標。若後續請求失敗，CLI 仍 exit 1 並留下清楚錯誤；只有本輪已有成功窗、已記錄的伺服器失敗日或明確跳日，且失敗窗尚未寫入文件時，才輸出 partial_progress=true。workflow 據此繼續驗證及一次原子 commit／push 已完成進度，一般錯誤游標停在失敗日期；五日連敗則停在已記錄第五日的下一天。structured-sync.json 留下本輪完成窗及錯誤，狀態保留 last_error，下一輪從已保存游標續跑。沒有進度、文件寫入失敗或完整性驗證失敗時不提交。
 
-部分進度只可用 --checkpoint-report 配合本輪報告驗證：必須核對每窗起訖同日、連續完成日、最後完成窗、失敗起日及 next_date；只有明確跳日但零成功窗時，另核對 cursor_skips。九來源、SHA／筆數、文件／downloaded 對應與 95 MiB 保護仍全部執行。這個選項只供保存進度，不能搭配發布預檢；一般發布仍拒絕 last_error。失敗的 refresh 不產生成功排程 provenance，也不觸發自動發布。人工取消或 job 被強制終止不保證執行保存步驟。
+部分進度只可用 --checkpoint-report 配合本輪報告驗證：必須核對每窗起訖同日、成功日與已記錄失敗日合起來連續、最後完成窗、失敗日期及 next_date；五日連敗另核對已記錄第五日及前進游標；只有明確跳日但零成功窗時，另核對 cursor_skips。九來源、SHA／筆數、文件／downloaded 對應與 95 MiB 保護仍全部執行。這個選項只供保存進度，不能搭配發布預檢；一般發布仍拒絕 last_error。失敗的 refresh 不產生成功排程 provenance，也不觸發自動發布。人工取消或 job 被強制終止不保證執行保存步驟。
 
-排程不自動開始歷史回補：若回補尚未完成，保持既有 500 張逐張／最多 3 天增量行為；已完成則只做增量，不走逐張或院內排序。手動 `fetch_mode=per_license` 仍是備案，可處理 pending 藥證；其他授權與首次／同版自動發布政策不變。若游標錯誤、遺失或不一致，停止檢查，不手改資料假裝完成。
+排程不自動開始歷史回補：若回補尚未完成，保持既有 500 張逐張／最多 3 天增量行為；已完成則先做最多 3 天增量，再逐張查待補藥證，最多 500 張／輪。手動 `fetch_mode=per_license` 仍可選 5／25／50／100／500 張。逐張模式將 `pending_per_license` 排最前，同組內仍照院內優先順序；沒有待查項目就不讀取院內清單、不呼叫逐張 API。其他授權與首次／同版自動發布政策不變。若游標錯誤、遺失或不一致，停止檢查，不手改資料假裝完成。
+
+### 手動重查失敗日期與涵蓋揭露
+
+選 `fetch_mode=retry_failed_days`，同時勾選兩項下載／日期授權。只讀取既有 `backfill-state.json` 的失敗日，每個記錄日**只請求一次**，沒有當日重試；不以 max_backfill_windows 或 max_items 截斷。成功日會照既有最新版本規則寫入文件，並移除失敗紀錄；仍為伺服器錯誤者更新 attempts=1、error 與 last_tried_at 並保留。其他錯誤立即停止。此模式不改前進游標、固定終點、完成狀態或增量游標，也不把原有待補藥證自動改成 no_document；它們仍由逐張查證。回補未完成或完成後都可執行，排程不能使用此模式。
+
+`data-state-manifest.json`、release 涵蓋報告、公開 `data/coverage.json` 與核准摘要新增 `unretrievable_day_count`、`pending_per_license_licenses`。公開頁首另顯示「日期查詢失敗 N 天｜待逐張查詢 M 張藥證」，這是建置時固定的實際計數。待補狀態不計入已查證張數，也不增加結構化文字涵蓋率；允許在揭露缺口下發布，九來源、文件對應、容量、未解決 last_error 與 14 天增量限制仍全部保留。五日連敗的部分進度只能保存，不能拿來發布；先續跑成功或重查恢復對應失敗日。
 
 瀏覽器離線驗證：`node scripts/prepare-e2e.mjs` 後執行 `node node_modules/@playwright/test/cli.js test`，需本機可 bind 127.0.0.1 且已有 Chromium。本輪沙箱拒絕伺服器 bind，尚未執行 18 項 Chromium，需 Claude 在可用環境重跑；Node／Python 通過不等同視覺驗收。發布 smoke 也先點「全部章節」，再核對可見目錄、頁內連結及章節展開；`q` 與 `license` 都必須直開同一張藥證。
 
@@ -70,7 +76,7 @@ Required reviewer 的可用性取決於 repository 可見度與 GitHub 方案；
 
 明確授權日更後，同時設 `TFDA_API_CALLS_AUTHORIZED=true`、`TFDA_SCHEDULE_AUTHORIZED=true`。每天 UTC `23 2 * * *`，即臺灣 **10:23** 執行（GitHub 排程可能延後）。排程取代手動勾選；缺任一授權都會在官方下載前停止。
 
-排程固定初次建庫上限 500 張、間隔 2 秒、日期增量最多追補 3 天，每天獨立一窗。沿用九來源 snapshot，只有缺少或年齡超過既有 14 天限制時自動重抓全部九來源；重抓失敗不提交半套資料。其他損壞或格式錯誤照樣停止。逐張與日期增量仍分兩階段：初次完成的那輪先存 checkpoint，下一輪才開始增量；一天回傳的文件份數由 TFDA 決定，不受 500 張限制。保留 Retry-After、限速及續傳狀態。
+排程固定初次建庫上限 500 張、間隔 2 秒、日期增量最多追補 3 天，每天獨立一窗。沿用九來源 snapshot，只有缺少或年齡超過既有 14 天限制時自動重抓全部九來源；重抓失敗不提交半套資料。其他損壞或格式錯誤照樣停止。未使用日期回補時，初次逐張與日期增量仍分兩階段：初次完成的那輪先存 checkpoint，下一輪才開始增量。日期回補完成後的排程則每輪先做增量、再逐張補 pending_per_license（最多 500 張），兩階段共用限速器，交界仍至少間隔 2 秒；一天回傳的文件份數由 TFDA 決定，不受 500 張限制。保留 Retry-After、限速及續傳狀態。
 
 只有成功的 **scheduled** refresh 會觸發發布。refresh 保存小型 `scheduled-refresh-revisions` artifact（只有 run ID、event、app/data SHA），部署核對同 repository、預設分支、成功 schedule run、不可變 SHA，並讀取當前 `data-state` 的最後人工核准紀錄。**同一個已核准 app SHA** 且所有檢查通過，才走無 reviewer 的 **`github-pages-auto`**。首次、SHA 改變或核准紀錄缺少／損壞，改走 reviewer；來源證據不符則直接停止。手動 refresh 不會觸發自動發布；自動部署不改寫核准紀錄。
 

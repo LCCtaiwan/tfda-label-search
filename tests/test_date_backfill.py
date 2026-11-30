@@ -1,5 +1,5 @@
 from contextlib import redirect_stdout
-from datetime import date, timedelta
+from datetime import date, datetime, timedelta
 import io
 import json
 from pathlib import Path
@@ -56,8 +56,145 @@ class DateBackfillTests(unittest.TestCase):
                 validate_downloaded_documents(output, state, active)
                 third = self.run_sync(output, fetch_mode="per_license", scheduled=True, through_date=date(2026, 9, 20), fetch_incremental=fetch)
             self.assertEqual(third["phase"], "incremental")
-            self.assertEqual(calls, [(f"2026-09-{day:02}", f"2026-09-{day:02}") for day in range(1, 17)])
+            self.assertEqual(calls, [(f"2026-09-{day:02}", f"2026-09-{day:02}") for day in range(1, 19)])
             self.assertEqual(first["backfill"]["window_results"][0]["response_bytes"], len(XML))
+
+
+    @patch("tools.pipeline.fetch_updates.time.sleep")
+    def test_failed_day_is_recorded_and_next_day_completes_with_pending_licenses(self, sleep):
+        for error in (TimeoutError("slow"), URLError(TimeoutError("slow")),
+                      HTTPError("https://mcp.fda.gov.tw", 503, "busy", {}, None),
+                      b"<html>server error</html>"):
+            with self.subTest(error=error), tempfile.TemporaryDirectory() as directory:
+                output = Path(directory)
+                calls = []
+                def fetch(query):
+                    calls.append(query.start_date)
+                    if query.start_date == "2026-09-02":
+                        if isinstance(error, bytes):
+                            return error
+                        raise error
+                    return XML if query.start_date == "2026-09-01" else EMPTY
+                result = self.run_sync(output, max_backfill_windows=30,
+                                       through_date=date(2026, 9, 3), fetch_incremental=fetch)["backfill"]
+                state = json.loads((output / "backfill-state.json").read_text())
+                self.assertEqual(calls, ["2026-09-01"] + ["2026-09-02"] * 3 + ["2026-09-03"])
+                self.assertEqual(state["next_date"], "2026-09-04")
+                self.assertNotIn("last_error", state)
+                failed = state["unretrievable_days"][0]
+                self.assertEqual(failed["date"], "2026-09-02")
+                self.assertEqual(failed["attempts"], 3)
+                self.assertTrue(failed["error"])
+                self.assertIsNotNone(datetime.fromisoformat(failed["last_tried_at"]).tzinfo)
+                self.assertEqual(result["unretrievable_day_count"], 1)
+                self.assertEqual(result["pending_per_license_licenses"], 1)
+                items = json.loads((output / "state.json").read_text())["items"]
+                self.assertEqual(items[NUMBER]["status"], "downloaded")
+                self.assertEqual(items["衛署藥製字第016162號"]["status"], "pending_per_license")
+                self.assertNotIn("no_document", {item["status"] for item in items.values()})
+
+    @patch("tools.pipeline.fetch_updates.time.sleep")
+    def test_scheduled_run_updates_then_checks_pending_and_stops_when_none_remain(self, sleep):
+        with tempfile.TemporaryDirectory() as directory:
+            output = Path(directory)
+            self.run_sync(output, through_date=date(2026, 9, 1),
+                          fetch_incremental=lambda _: b"<html>busy</html>")
+            calls = []
+            def targeted(query):
+                calls.append(("license", query.license_code))
+                return EMPTY
+            def daily(query):
+                calls.append(("date", query.start_date))
+                return EMPTY
+            with patch("tools.pipeline.sync_structured.RateLimiter") as limiter, \
+                 patch("tools.pipeline.fetch_structured.optional_priority", side_effect=lambda pending, *_: pending):
+                result = self.run_sync(output, scheduled=True, fetch_mode="per_license",
+                                      max_initial_items=1, max_update_windows=1,
+                                      through_date=date(2026, 9, 10), fetch_incremental=daily,
+                                      fetch_initial=targeted)
+                self.assertEqual(result["incremental"]["windows"], 3)
+                self.assertEqual(result["per_license"]["attempted"], 2)  # Scheduled limit is 500, not manual 1.
+                self.assertEqual(limiter.return_value.wait.call_count, 5)  # Shared across phase boundary.
+            self.assertEqual([kind for kind, _ in calls], ["date"] * 3 + ["license"] * 2)
+            self.assertEqual(calls[:3], [("date", f"2026-09-{day:02}") for day in (2, 3, 4)])
+            result = self.run_sync(output, scheduled=True, fetch_mode="per_license",
+                                  through_date=date(2026, 9, 10), fetch_incremental=daily,
+                                  fetch_initial=lambda _: self.fail("No pending licenses remain"))
+            self.assertNotIn("per_license", result)
+
+    @patch("tools.pipeline.fetch_updates.time.sleep")
+    def test_retry_failed_days_queries_once_removes_success_and_preserves_cursors(self, sleep):
+        with tempfile.TemporaryDirectory() as directory:
+            output = Path(directory)
+            self.run_sync(output, max_backfill_windows=30, through_date=date(2026, 9, 3),
+                          fetch_incremental=lambda q: EMPTY if q.start_date == "2026-09-02" else b"<html>busy</html>")
+            before = json.loads((output / "backfill-state.json").read_text())
+            updates = (output / "updates-state.json").read_bytes()
+            calls = []
+            def retry(query):
+                calls.append(query.start_date)
+                return XML if query.start_date == "2026-09-01" else b"<html>still busy</html>"
+            sleep.reset_mock()
+            result = self.run_sync(output, fetch_mode="retry_failed_days", fetch_incremental=retry)
+            sleep.assert_not_called()
+            self.assertEqual(result["phase"], "retry_failed_days")
+            self.assertEqual(calls, ["2026-09-01", "2026-09-03"])
+            after = json.loads((output / "backfill-state.json").read_text())
+            self.assertEqual(after["next_date"], before["next_date"])
+            self.assertEqual(after["last_completed_window"], before["last_completed_window"])
+            self.assertEqual((output / "updates-state.json").read_bytes(), updates)
+            self.assertEqual([item["date"] for item in after["unretrievable_days"]], ["2026-09-03"])
+            self.assertEqual(after["unretrievable_days"][0]["attempts"], 1)
+            self.assertEqual(json.loads((output / "state.json").read_text())["items"][NUMBER]["status"], "downloaded")
+            self.run_sync(output, fetch_mode="retry_failed_days", fetch_incremental=lambda _: EMPTY)
+            after = json.loads((output / "backfill-state.json").read_text())
+            self.assertEqual(after["unretrievable_days"], [])
+            # Retried empty dates do not silently classify pending licenses as absent.
+            self.assertEqual(json.loads((output / "state.json").read_text())["items"]["衛署藥製字第016162號"]["status"], "pending_per_license")
+            self.run_sync(output, fetch_mode="retry_failed_days", fetch_incremental=lambda _: self.fail("no failed days"))
+            for options in ({"allow_incremental": False}, {"scheduled": True}):
+                with self.assertRaises((IncrementalAuthorizationError, ValueError)):
+                    self.run_sync(output, fetch_mode="retry_failed_days", **options)
+
+    @patch("tools.pipeline.fetch_updates.time.sleep")
+    def test_consecutive_failure_limit_survives_batches_and_retry_can_resolve_it(self, sleep):
+        with tempfile.TemporaryDirectory() as directory:
+            output = Path(directory)
+            for _ in range(4):
+                self.run_sync(output, fetch_incremental=lambda _: b"<html>busy</html>")
+            with self.assertRaises(UpdateBatchError) as caught:
+                self.run_sync(output, fetch_incremental=lambda _: b"<html>busy</html>")
+            self.assertEqual(caught.exception.progress["windows"], 0)
+            state = json.loads((output / "backfill-state.json").read_text())
+            self.assertEqual(state["consecutive_server_failures"], 5)
+            self.assertEqual(state["next_date"], "2026-09-06")
+            self.assertEqual(len(state["unretrievable_days"]), 5)
+            self.run_sync(output, fetch_mode="retry_failed_days", fetch_incremental=lambda _: EMPTY)
+            state = json.loads((output / "backfill-state.json").read_text())
+            self.assertEqual(state["unretrievable_days"], [])
+            self.assertEqual(state["consecutive_server_failures"], 0)
+            self.assertNotIn("last_error", state)
+            self.assertFalse(state["complete"])
+            self.run_sync(output, fetch_incremental=lambda _: EMPTY)
+            self.assertEqual(json.loads((output / "backfill-state.json").read_text())["next_date"], "2026-09-07")
+
+    @patch("tools.pipeline.fetch_updates.time.sleep")
+    def test_non_server_failure_still_stops_without_skipping_day(self, sleep):
+        for error in (ValueError("bad parse"), HTTPError("https://mcp.fda.gov.tw", 403, "denied", {}, None)):
+            with self.subTest(error=error), tempfile.TemporaryDirectory() as directory:
+                output = Path(directory)
+                calls = []
+                def fetch(query):
+                    calls.append(query.start_date)
+                    if len(calls) == 1:
+                        return EMPTY
+                    raise error
+                with self.assertRaises(UpdateBatchError):
+                    self.run_sync(output, max_backfill_windows=30, fetch_incremental=fetch)
+                state = json.loads((output / "backfill-state.json").read_text())
+                self.assertEqual(calls, ["2026-09-01", "2026-09-02"])
+                self.assertEqual(state["next_date"], "2026-09-02")
+                self.assertFalse(state.get("unretrievable_days"))
 
     def test_authorization_start_and_batch_limits_fail_before_requests(self):
         with tempfile.TemporaryDirectory() as directory:
@@ -86,7 +223,8 @@ class DateBackfillTests(unittest.TestCase):
                 self.run_sync(output, max_backfill_windows=30, fetch_incremental=failing)
             self.assertEqual(caught.exception.progress["windows"], 1)
             state = json.loads((output / "backfill-state.json").read_text())
-            self.assertEqual(state["next_date"], "2026-09-02")
+            self.assertEqual(state["next_date"], "2026-09-07")
+            self.assertEqual(len(state["unretrievable_days"]), 5)
             self.assertEqual(state["last_error"]["category"], "TimeoutError")
             self.assertFalse((output / "updates-state.json").exists())
             self.run_sync(output, backfill_start_date=None, fetch_incremental=lambda _: EMPTY)
@@ -129,13 +267,14 @@ class DateBackfillTests(unittest.TestCase):
                                   through_date=date(2022, 5, 31), fetch_incremental=fetch)
                 state = json.loads((output / "backfill-state.json").read_text())
                 self.assertEqual(caught.exception.progress["windows"], 157)
-                self.assertEqual(state["next_date"], "2022-04-30")
+                self.assertEqual(state["next_date"], "2022-05-05")
                 self.assertEqual(state["last_completed_window"]["end"], "2022-04-29")
                 self.assertEqual(state["last_error"]["category"], "TFDAServerError")
-                self.assertEqual(len(calls), 160)
+                self.assertEqual(len(calls), 172)
+                self.assertEqual(len(state["unretrievable_days"]), 5)
                 self.assertTrue(all(a == b for a, b in calls))
-                self.assertEqual(calls[-3:], [("2022-04-30", "2022-04-30")] * 3)
-                self.assertEqual([c.args[0] for c in sleep.call_args_list], [2, 4])
+                self.assertEqual(calls[-3:], [("2022-05-04", "2022-05-04")] * 3)
+                self.assertEqual([c.args[0] for c in sleep.call_args_list], [2, 4] * 5)
 
     @patch("tools.pipeline.fetch_updates.time.sleep")
     def test_html_page_can_recover_without_duplicate_saves(self, sleep):
