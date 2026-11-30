@@ -1,0 +1,998 @@
+{
+  "schema_version": 1,
+  "retrieved_at": "2026-11-30T21:42:08.634063+00:00",
+  "source": {
+    "provider": "衛生福利部食品藥物管理署",
+    "endpoint": "https://mcp.fda.gov.tw/Serv/Query.asmx/GetDrugDoc",
+    "query": {
+      "license": "",
+      "s_code": "",
+      "startdate": "2026/04/01",
+      "enddate": "2026/04/01"
+    }
+  },
+  "document_count": 1,
+  "invalid_xml_chars_removed": 0,
+  "documents": [
+    {
+      "id": "衛署藥製字第043366號:2",
+      "source_kind": "tfda_structured_insert",
+      "license_no": "衛署藥製字第043366號",
+      "matched_license_code": "",
+      "matched_nhi_code": "",
+      "drug_name_zh": "\"瑞士\"優利膽錠100毫克",
+      "drug_name_en": "ULIDEN TABLETS 100MG \"SWISS\"",
+      "drug_category": "須由醫師處方使用",
+      "display_category": "",
+      "version": "2",
+      "approved_at": "2026-04-01",
+      "characteristics": {
+        "html": "",
+        "text": ""
+      },
+      "warning": {
+        "html": "",
+        "text": ""
+      },
+      "sections": [
+        {
+          "id": "1",
+          "parent_id": null,
+          "level": 1,
+          "number": "1",
+          "title": "性狀",
+          "title_html": "性狀",
+          "path": [
+            "性狀"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "1\n性狀",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.1",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.1",
+          "title": "有效成分及含量",
+          "title_html": "有效成分及含量",
+          "path": [
+            "性狀",
+            "有效成分及含量"
+          ],
+          "content_text": "Each Tablet contains： Ursodeoxycholic acid ................................................. 100 mg",
+          "content_html": "<p style=\"margin-left:1.0cm;text-align:justify;\"><span style=\"color:blue;\">Each Tablet contains</span><span style=\"color:blue;font-family:細明體;\">：</span></p><p style=\"margin-left:1.0cm;text-align:justify;\"><span style=\"color:blue;\">Ursodeoxycholic acid ................................................. 100 mg</span></p>",
+          "search_text": "1.1\n有效成分及含量\nEach Tablet contains： Ursodeoxycholic acid ................................................. 100 mg",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.2",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.2",
+          "title": "賦形劑",
+          "title_html": "賦形劑",
+          "path": [
+            "性狀",
+            "賦形劑"
+          ],
+          "content_text": "Lactose、Sodium Croscarmellose、P.V.P.、Magnesium Stearate",
+          "content_html": "<p style=\"margin-left:1.0cm;text-align:justify;\"><span style=\"color:blue;\">Lactose</span><span style=\"color:blue;font-family:細明體;\">、</span><span style=\"color:blue;\">Sodium Croscarmellose</span><span style=\"color:blue;font-family:細明體;\">、</span><span style=\"color:blue;\">P.V.P.</span><span style=\"color:blue;font-family:細明體;\">、</span><span style=\"color:blue;\">Magnesium Stearate</span></p>",
+          "search_text": "1.2\n賦形劑\nLactose、Sodium Croscarmellose、P.V.P.、Magnesium Stearate",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.3",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.3",
+          "title": "劑型",
+          "title_html": "劑型",
+          "path": [
+            "性狀",
+            "劑型"
+          ],
+          "content_text": "錠劑",
+          "content_html": "<p style=\"margin-left:1.0cm;text-align:justify;\"><span style=\"color:blue;font-family:細明體;\">錠劑</span></p>",
+          "search_text": "1.3\n劑型\n錠劑",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.4",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.4",
+          "title": "藥品外觀",
+          "title_html": "藥品外觀",
+          "path": [
+            "性狀",
+            "藥品外觀"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "1.4\n藥品外觀",
+          "images": [
+            {
+              "filename": "",
+              "encoding": "base64",
+              "encoded_characters": 20968
+            }
+          ],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "2",
+          "parent_id": null,
+          "level": 1,
+          "number": "2",
+          "title": "適應症",
+          "title_html": "適應症",
+          "path": [
+            "適應症"
+          ],
+          "content_text": "膽固醇系膽結石之溶解、原發性膽道肝硬化（primary biliary cirrhosis, PBC）之肝功能改善。",
+          "content_html": "<p style=\"margin-left:14.2pt;text-align:justify;\"><span style=\"color:blue;font-family:細明體;\">膽固醇系膽結石之溶解、原發性膽道肝硬化（</span><span style=\"color:blue;\">primary biliary cirrhosis, PBC</span><span style=\"color:blue;font-family:細明體;\">）之肝功能改善。</span></p>",
+          "search_text": "2\n適應症\n膽固醇系膽結石之溶解、原發性膽道肝硬化（primary biliary cirrhosis, PBC）之肝功能改善。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3",
+          "parent_id": null,
+          "level": 1,
+          "number": "3",
+          "title": "用法及用量",
+          "title_html": "用法及用量",
+          "path": [
+            "用法及用量"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3\n用法及用量",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.1",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.1",
+          "title": "用法用量",
+          "title_html": "用法用量",
+          "path": [
+            "用法及用量",
+            "用法用量"
+          ],
+          "content_text": "成人每天劑量為13-15mg/kg，分2-4次服用。",
+          "content_html": "<p style=\"margin-left:1.0cm;text-align:justify;\"><span style=\"color:blue;font-family:細明體;\">成人每天劑量為</span><span style=\"color:blue;\">13-15mg/kg</span><span style=\"color:blue;font-family:細明體;\">，分</span><span style=\"color:blue;\">2-4</span><span style=\"color:blue;font-family:細明體;\">次服用。</span></p>",
+          "search_text": "3.1\n用法用量\n成人每天劑量為13-15mg/kg，分2-4次服用。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.2",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.2",
+          "title": "調製方式",
+          "title_html": "調製方式",
+          "path": [
+            "用法及用量",
+            "調製方式"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.2\n調製方式",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.3",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.3",
+          "title": "特殊族群用法用量",
+          "title_html": "特殊族群用法用量",
+          "path": [
+            "用法及用量",
+            "特殊族群用法用量"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.3\n特殊族群用法用量",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "4",
+          "parent_id": null,
+          "level": 1,
+          "number": "4",
+          "title": "禁忌",
+          "title_html": "禁忌",
+          "path": [
+            "禁忌"
+          ],
+          "content_text": "完全膽道閉塞患者。 對ursodeoxycholic acid (ursodiol) 成分或本品任一賦形劑過敏，或無法耐受者。",
+          "content_html": "<ul><li style=\"text-align:justify;\"><span style=\"color:blue;\"><strong>完全膽道閉塞患者。</strong></span></li><li style=\"text-align:justify;\"><span style=\"color:blue;\"><strong>對ursodeoxycholic acid (ursodiol)&nbsp;成分或本品任一賦形劑過敏，或無法耐受者。</strong></span></li></ul>",
+          "search_text": "4\n禁忌\n完全膽道閉塞患者。 對ursodeoxycholic acid (ursodiol) 成分或本品任一賦形劑過敏，或無法耐受者。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": true
+          }
+        },
+        {
+          "id": "5",
+          "parent_id": null,
+          "level": 1,
+          "number": "5",
+          "title": "警語及注意事項",
+          "title_html": "警語及注意事項",
+          "path": [
+            "警語及注意事項"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "5\n警語及注意事項",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": true
+          }
+        },
+        {
+          "id": "5.1",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.1",
+          "title": "警語/注意事項",
+          "title_html": "警語/注意事項",
+          "path": [
+            "警語及注意事項",
+            "警語/注意事項"
+          ],
+          "content_text": "慎重投予：嚴重胰臟疾病患者，消化性潰瘍患者，膽管中有膽結石的患者，請謹慎投予本品。",
+          "content_html": "<p style=\"margin-left:1.0cm;text-align:justify;\"><span style=\"color:blue;\"><strong>慎重投予：嚴重胰臟疾病患者，消化性潰瘍患者，膽管中有膽結石的患者，請謹慎投予本品。</strong></span></p>",
+          "search_text": "5.1\n警語/注意事項\n慎重投予：嚴重胰臟疾病患者，消化性潰瘍患者，膽管中有膽結石的患者，請謹慎投予本品。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.2",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.2",
+          "title": "藥物濫用及依賴性",
+          "title_html": "藥物濫用及依賴性",
+          "path": [
+            "警語及注意事項",
+            "藥物濫用及依賴性"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "5.2\n藥物濫用及依賴性",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.3",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.3",
+          "title": "操作機械能力",
+          "title_html": "操作機械能力",
+          "path": [
+            "警語及注意事項",
+            "操作機械能力"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "5.3\n操作機械能力",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.4",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.4",
+          "title": "實驗室檢測",
+          "title_html": "實驗室檢測",
+          "path": [
+            "警語及注意事項",
+            "實驗室檢測"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "5.4\n實驗室檢測",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.5",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.5",
+          "title": "其他注意事項",
+          "title_html": "其他注意事項",
+          "path": [
+            "警語及注意事項",
+            "其他注意事項"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "5.5\n其他注意事項",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6",
+          "parent_id": null,
+          "level": 1,
+          "number": "6",
+          "title": "特殊族群注意事項",
+          "title_html": "特殊族群注意事項",
+          "path": [
+            "特殊族群注意事項"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "6\n特殊族群注意事項",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": true
+          }
+        },
+        {
+          "id": "6.1",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.1",
+          "title": "懷孕",
+          "title_html": "懷孕",
+          "path": [
+            "特殊族群注意事項",
+            "懷孕"
+          ],
+          "content_text": "動物實驗有胎兒毒性（胎兒吸收）報告，所以孕婦請勿使用本品為宜。",
+          "content_html": "<p style=\"margin-left:1.0cm;text-align:justify;\"><span style=\"color:blue;\"><strong>動物實驗有胎兒毒性（胎兒吸收）報告，所以孕婦請勿使用本品為宜。</strong></span></p>",
+          "search_text": "6.1\n懷孕\n動物實驗有胎兒毒性（胎兒吸收）報告，所以孕婦請勿使用本品為宜。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.2",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.2",
+          "title": "哺乳",
+          "title_html": "哺乳",
+          "path": [
+            "特殊族群注意事項",
+            "哺乳"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "6.2\n哺乳",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.3",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.3",
+          "title": "有生育能力的女性與男性",
+          "title_html": "有生育能力的女性與男性",
+          "path": [
+            "特殊族群注意事項",
+            "有生育能力的女性與男性"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "6.3\n有生育能力的女性與男性",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.4",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.4",
+          "title": "小兒",
+          "title_html": "小兒",
+          "path": [
+            "特殊族群注意事項",
+            "小兒"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "6.4\n小兒",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.5",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.5",
+          "title": "老年人",
+          "title_html": "老年人",
+          "path": [
+            "特殊族群注意事項",
+            "老年人"
+          ],
+          "content_text": "老年病患因其各種生理機能降低，所以須注意劑量減量。",
+          "content_html": "<p><span style=\"color:blue;\"><strong>老年病患因其各種生理機能降低，所以須注意劑量減量。</strong></span></p>",
+          "search_text": "6.5\n老年人\n老年病患因其各種生理機能降低，所以須注意劑量減量。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.6",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.6",
+          "title": "肝功能不全",
+          "title_html": "肝功能不全",
+          "path": [
+            "特殊族群注意事項",
+            "肝功能不全"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "6.6\n肝功能不全",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.7",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.7",
+          "title": "腎功能不全",
+          "title_html": "腎功能不全",
+          "path": [
+            "特殊族群注意事項",
+            "腎功能不全"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "6.7\n腎功能不全",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.8",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.8",
+          "title": "其他族群",
+          "title_html": "其他族群",
+          "path": [
+            "特殊族群注意事項",
+            "其他族群"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "6.8\n其他族群",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "7",
+          "parent_id": null,
+          "level": 1,
+          "number": "7",
+          "title": "交互作用",
+          "title_html": "交互作用",
+          "path": [
+            "交互作用"
+          ],
+          "content_text": "與口服降血糖藥物併用，會增加降血糖藥物在血中的濃度，並使降血糖的作用增強。",
+          "content_html": "<p style=\"margin-left:14.2pt;text-align:justify;\"><span style=\"color:blue;\"><strong>與口服降血糖藥物併用，會增加降血糖藥物在血中的濃度，並使降血糖的作用增強。</strong></span></p>",
+          "search_text": "7\n交互作用\n與口服降血糖藥物併用，會增加降血糖藥物在血中的濃度，並使降血糖的作用增強。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": true
+          }
+        },
+        {
+          "id": "8",
+          "parent_id": null,
+          "level": 1,
+          "number": "8",
+          "title": "副作用/不良反應",
+          "title_html": "副作用/不良反應",
+          "path": [
+            "副作用/不良反應"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "8\n副作用/不良反應",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": true
+          }
+        },
+        {
+          "id": "8.1",
+          "parent_id": "8",
+          "level": 2,
+          "number": "8.1",
+          "title": "臨床重要副作用/不良反應",
+          "title_html": "臨床重要副作用/不良反應",
+          "path": [
+            "副作用/不良反應",
+            "臨床重要副作用/不良反應"
+          ],
+          "content_text": "(1) 消化系統：間有下痢、噁心、嘔吐、偶有腹痛、便祕、心灼感、胃部不適感。 (2) 過敏症：間有搔癢、偶有發疹。 (3) 其它：偶有全身倦怠感、眩暈。",
+          "content_html": "<p style=\"text-align:justify;\"><span style=\"color:blue;\"><strong>(1) 消化系統：間有下痢、噁心、嘔吐、偶有腹痛、便祕、心灼感、胃部不適感。</strong></span></p><p style=\"text-align:justify;\"><span style=\"color:blue;\"><strong>(2) 過敏症：間有搔癢、偶有發疹。</strong></span></p><p style=\"text-align:justify;\"><span style=\"color:blue;\"><strong>(3) 其它：偶有全身倦怠感、眩暈。</strong></span></p>",
+          "search_text": "8.1\n臨床重要副作用/不良反應\n(1) 消化系統：間有下痢、噁心、嘔吐、偶有腹痛、便祕、心灼感、胃部不適感。 (2) 過敏症：間有搔癢、偶有發疹。 (3) 其它：偶有全身倦怠感、眩暈。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "8.2",
+          "parent_id": "8",
+          "level": 2,
+          "number": "8.2",
+          "title": "臨床試驗經驗",
+          "title_html": "臨床試驗經驗",
+          "path": [
+            "副作用/不良反應",
+            "臨床試驗經驗"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "8.2\n臨床試驗經驗",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "8.3",
+          "parent_id": "8",
+          "level": 2,
+          "number": "8.3",
+          "title": "上市後經驗",
+          "title_html": "上市後經驗",
+          "path": [
+            "副作用/不良反應",
+            "上市後經驗"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "8.3\n上市後經驗",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "9",
+          "parent_id": null,
+          "level": 1,
+          "number": "9",
+          "title": "過量",
+          "title_html": "過量",
+          "path": [
+            "過量"
+          ],
+          "content_text": "目前尚無資訊。",
+          "content_html": "<p style=\"margin-left:14.2pt;text-align:justify;\"><span style=\"color:blue;\"><strong>目前尚無資訊。</strong></span></p>",
+          "search_text": "9\n過量\n目前尚無資訊。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": true
+          }
+        },
+        {
+          "id": "10",
+          "parent_id": null,
+          "level": 1,
+          "number": "10",
+          "title": "藥理特性",
+          "title_html": "藥理特性",
+          "path": [
+            "藥理特性"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "10\n藥理特性",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "10.1",
+          "parent_id": "10",
+          "level": 2,
+          "number": "10.1",
+          "title": "作用機轉",
+          "title_html": "作用機轉",
+          "path": [
+            "藥理特性",
+            "作用機轉"
+          ],
+          "content_text": "本品是一種肝膽消化機能改善劑，具有利膽、膽色素排泄促進作用，並能增加Vit B1、B2之吸收及酯化反應，肝糖生成促進作用，活化脂肪分解酵素，可應用於各種肝疾，膽汁分泌不全之治療。",
+          "content_html": "<p style=\"margin-left:1.0cm;text-align:justify;\"><span style=\"color:blue;font-family:細明體;\">本品是一種肝膽消化機能改善劑，具有利膽、膽色素排泄促進作用，並能增加</span><span style=\"color:blue;\">Vit B<sub>1</sub></span><span style=\"color:blue;font-family:細明體;\">、</span><span style=\"color:blue;\">B<sub>2</sub></span><span style=\"color:blue;font-family:細明體;\">之吸收及酯化反應，肝糖生成促進作用，活化脂肪分解酵素，可應用於各種肝疾，膽汁分泌不全之治療。</span></p>",
+          "search_text": "10.1\n作用機轉\n本品是一種肝膽消化機能改善劑，具有利膽、膽色素排泄促進作用，並能增加Vit B1、B2之吸收及酯化反應，肝糖生成促進作用，活化脂肪分解酵素，可應用於各種肝疾，膽汁分泌不全之治療。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "10.2",
+          "parent_id": "10",
+          "level": 2,
+          "number": "10.2",
+          "title": "藥效藥理特性",
+          "title_html": "藥效藥理特性",
+          "path": [
+            "藥理特性",
+            "藥效藥理特性"
+          ],
+          "content_text": "(1) 利膽作用：對經T型插管膽結石患者，每日口服投與100 ~ 600 mg兩週，膽汁流量和bilirubin的排泄量有顯著增加。 (2) 肝臟血流量增加作用：慢性肝病患者每日以靜脈注射方式投與50 mg，並於注射前後以198 Au膠體作靜脈注射，以放射線法測定之，則肝臟血流量將比投藥之前有顯著增加。 (3) 促進脂肪吸收作用：以131 I Triolein試驗確認為脂肪吸收低下的膽管系統疾病患者，經過每日100mg由口服投與之後，發現131I在血中的濃度上升且自糞便排泄的量下降；迴腸切除的病患，以每日150mg經口服投藥一個月，測定投藥前後血中的高級脂肪酸，脂溶性維它命濃度和膽汁的Lithogenic Index (L.I.)值，如血液中Linoleic acid，Vitamin D, E的濃度上升顯示L.I. 值有所改善。 (4) 膽汁的Cholesterol不飽和化作用： Cholesterol系膽結石症患者每日口服300~600mg，6~12個月後膽汁中的Cholesterol降低，L.I.值有所改善。 (5) 液晶形成作用： Cholesterol系膽結石症患者每日口服600mg一個禮拜後，取其膽汁在一定條件下作遠心分離，以偏光顯微鏡觀察上層的白膜部分，在全體的膽汁中有各種成分的液晶可供確認，在富有Ursodeoxycholic acid膽汁中，過量的Cholesterol皆被溶化於液晶中。",
+          "content_html": "<p style=\"text-align:justify;\"><span style=\"color:blue;font-family:細明體;\">(1) 利膽作用：對經</span><span style=\"color:blue;\">T</span><span style=\"color:blue;font-family:細明體;\">型插管膽結石患者，每日口服投與</span><span style=\"color:blue;\">100 ~ 600 mg</span><span style=\"color:blue;font-family:細明體;\">兩週，膽汁流量和</span><span style=\"color:blue;\">bilirubin</span><span style=\"color:blue;font-family:細明體;\">的排泄量有顯著增加。</span></p><p style=\"text-align:justify;\"><span style=\"color:blue;font-family:細明體;\">(2) 肝臟血流量增加作用：慢性肝病患者每日以靜脈注射方式投與</span><span style=\"color:blue;\">50 mg</span><span style=\"color:blue;font-family:細明體;\">，並於注射前後以</span><span style=\"color:blue;\"><sup>198</sup> Au</span><span style=\"color:blue;font-family:細明體;\">膠體作靜脈注射，以放射線法測定之，則肝臟血流量將比投藥之前有顯著增加。</span></p><p style=\"text-align:justify;\"><span style=\"color:blue;font-family:細明體;\">(3) 促進脂肪吸收作用：以</span><span style=\"color:blue;\"><sup>131</sup> I Triolein</span><span style=\"color:blue;font-family:細明體;\">試驗確認為脂肪吸收低下的膽管系統疾病患者，經過每日</span><span style=\"color:blue;\">100mg</span><span style=\"color:blue;font-family:細明體;\">由口服投與之後，發現</span><span style=\"color:blue;\"><sup>131</sup>I</span><span style=\"color:blue;font-family:細明體;\">在血中的濃度上升且自糞便排泄的量下降；迴腸切除的病患，以每日</span><span style=\"color:blue;\">150mg</span><span style=\"color:blue;font-family:細明體;\">經口服投藥一個月，測定投藥前後血中的高級脂肪酸，脂溶性維它命濃度和膽汁的</span><span style=\"color:blue;\">Lithogenic Index (L.I.)</span><span style=\"color:blue;font-family:細明體;\">值，如血液中</span><span style=\"color:blue;\">Linoleic acid</span><span style=\"color:blue;font-family:細明體;\">，</span><span style=\"color:blue;\">Vitamin D, E</span><span style=\"color:blue;font-family:細明體;\">的濃度上升顯示</span><span style=\"color:blue;\">L.I.&nbsp;</span><span style=\"color:blue;font-family:細明體;\">值有所改善。</span></p><p style=\"text-align:justify;\"><span style=\"color:blue;font-family:細明體;\">(4) 膽汁的</span><span style=\"color:blue;\">Cholesterol</span><span style=\"color:blue;font-family:細明體;\">不飽和化作用：</span></p><p style=\"text-align:justify;\"><span style=\"color:blue;\">Cholesterol</span><span style=\"color:blue;font-family:細明體;\">系膽結石症患者每日口服</span><span style=\"color:blue;\">300~600mg</span><span style=\"color:blue;font-family:細明體;\">，</span><span style=\"color:blue;\">6~12</span><span style=\"color:blue;font-family:細明體;\">個月後膽汁中的</span><span style=\"color:blue;\">Cholesterol</span><span style=\"color:blue;font-family:細明體;\">降低，</span><span style=\"color:blue;\">L.I.</span><span style=\"color:blue;font-family:細明體;\">值有所改善。</span></p><p style=\"text-align:justify;\"><span style=\"color:blue;font-family:細明體;\">(5) 液晶形成作用：</span></p><p style=\"text-align:justify;\"><span style=\"color:blue;\">Cholesterol</span><span style=\"color:blue;font-family:細明體;\">系膽結石症患者每日口服</span><span style=\"color:blue;\">600mg</span><span style=\"color:blue;font-family:細明體;\">一個禮拜後，取其膽汁在一定條件下作遠心分離，以偏光顯微鏡觀察上層的白膜部分，在全體的膽汁中有各種成分的液晶可供確認，在富有</span><span style=\"color:blue;\">Ursodeoxycholic acid</span><span style=\"color:blue;font-family:細明體;\">膽汁中，過量的</span><span style=\"color:blue;\">Cholesterol</span><span style=\"color:blue;font-family:細明體;\">皆被溶化於液晶中。</span></p>",
+          "search_text": "10.2\n藥效藥理特性\n(1) 利膽作用：對經T型插管膽結石患者，每日口服投與100 ~ 600 mg兩週，膽汁流量和bilirubin的排泄量有顯著增加。 (2) 肝臟血流量增加作用：慢性肝病患者每日以靜脈注射方式投與50 mg，並於注射前後以198 Au膠體作靜脈注射，以放射線法測定之，則肝臟血流量將比投藥之前有顯著增加。 (3) 促進脂肪吸收作用：以131 I Triolein試驗確認為脂肪吸收低下的膽管系統疾病患者，經過每日100mg由口服投與之後，發現131I在血中的濃度上升且自糞便排泄的量下降；迴腸切除的病患，以每日150mg經口服投藥一個月，測定投藥前後血中的高級脂肪酸，脂溶性維它命濃度和膽汁的Lithogenic Index (L.I.)值，如血液中Linoleic acid，Vitamin D, E的濃度上升顯示L.I. 值有所改善。 (4) 膽汁的Cholesterol不飽和化作用： Cholesterol系膽結石症患者每日口服300~600mg，6~12個月後膽汁中的Cholesterol降低，L.I.值有所改善。 (5) 液晶形成作用： Cholesterol系膽結石症患者每日口服600mg一個禮拜後，取其膽汁在一定條件下作遠心分離，以偏光顯微鏡觀察上層的白膜部分，在全體的膽汁中有各種成分的液晶可供確認，在富有Ursodeoxycholic acid膽汁中，過量的Cholesterol皆被溶化於液晶中。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "10.3",
+          "parent_id": "10",
+          "level": 2,
+          "number": "10.3",
+          "title": "臨床前安全性資料",
+          "title_html": "臨床前安全性資料",
+          "path": [
+            "藥理特性",
+            "臨床前安全性資料"
+          ],
+          "content_text": "依據一項5年隨機雙盲之臨床研究顯示，ursodeoxycholic acid以建議治療劑量 （13-15 mg/kg/d）的2倍（28-30 mg/kg/d）治療原發性硬化膽道炎（primary sclerosing cholangitis）之病人(共納入150位)，結果顯示，用藥組發生臨床事件(死亡、肝臟移植或minimal listing criteria)的風險為對照組的2.1 倍(p<0.05)，也有較高發生嚴重不良事件的風險（包含靜脈曲張、肝硬化及膽道癌，63% vs. 37%，p<0.01），此臨床試驗顯示，使用本品肝功能指數雖降低，但反而增加臨床事件風險。",
+          "content_html": "<p style=\"margin-left:1.0cm;text-align:justify;\"><span style=\"color:blue;font-family:細明體;\">依據一項</span><span style=\"color:blue;\">5</span><span style=\"color:blue;font-family:細明體;\">年隨機雙盲之臨床研究顯示，</span><span style=\"color:blue;\">ursodeoxycholic acid</span><span style=\"color:blue;font-family:細明體;\">以建議治療劑量</span><span style=\"color:blue;\">&nbsp;</span><span style=\"color:blue;font-family:細明體;\">（</span><span style=\"color:blue;\">13-15 mg/kg/d</span><span style=\"color:blue;font-family:細明體;\">）的</span><span style=\"color:blue;\">2</span><span style=\"color:blue;font-family:細明體;\">倍（</span><span style=\"color:blue;\">28-30 mg/kg/d</span><span style=\"color:blue;font-family:細明體;\">）治療原發性硬化膽道炎（</span><span style=\"color:blue;\">primary sclerosing cholangitis</span><span style=\"color:blue;font-family:細明體;\">）之病人</span><span style=\"color:blue;\">(</span><span style=\"color:blue;font-family:細明體;\">共納入</span><span style=\"color:blue;\">150</span><span style=\"color:blue;font-family:細明體;\">位</span><span style=\"color:blue;\">)</span><span style=\"color:blue;font-family:細明體;\">，結果顯示，用藥組發生臨床事件</span><span style=\"color:blue;\">(</span><span style=\"color:blue;font-family:細明體;\">死亡、肝臟移植或</span><span style=\"color:blue;\">minimal listing criteria)</span><span style=\"color:blue;font-family:細明體;\">的風險為對照組的</span><span style=\"color:blue;\">2.1&nbsp;</span><span style=\"color:blue;font-family:細明體;\">倍</span><span style=\"color:blue;\">(p&lt;0.05)</span><span style=\"color:blue;font-family:細明體;\">，也有較高發生嚴重不良事件的風險（包含靜脈曲張、肝硬化及膽道癌，</span><span style=\"color:blue;\">63% vs. 37%</span><span style=\"color:blue;font-family:細明體;\">，</span><span style=\"color:blue;\">p&lt;0.01</span><span style=\"color:blue;font-family:細明體;\">），此臨床試驗顯示，使用本品肝功能指數雖降低，但反而增加臨床事件風險。</span></p>",
+          "search_text": "10.3\n臨床前安全性資料\n依據一項5年隨機雙盲之臨床研究顯示，ursodeoxycholic acid以建議治療劑量 （13-15 mg/kg/d）的2倍（28-30 mg/kg/d）治療原發性硬化膽道炎（primary sclerosing cholangitis）之病人(共納入150位)，結果顯示，用藥組發生臨床事件(死亡、肝臟移植或minimal listing criteria)的風險為對照組的2.1 倍(p<0.05)，也有較高發生嚴重不良事件的風險（包含靜脈曲張、肝硬化及膽道癌，63% vs. 37%，p<0.01），此臨床試驗顯示，使用本品肝功能指數雖降低，但反而增加臨床事件風險。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "11",
+          "parent_id": null,
+          "level": 1,
+          "number": "11",
+          "title": "藥物動力學特性",
+          "title_html": "藥物動力學特性",
+          "path": [
+            "藥物動力學特性"
+          ],
+          "content_text": "【體內藥物動態】 [吸收．代謝] 健康人(美國)用urso 1 g / 日經口服用2週後，14 C-urso靜脈注射，用同位體稀釋分析法測定吸收量，膽汁中放射能指數關數衰減，證明urso在腸肝循環中以Single pool 存在，其pool sige約940 mg，膽汁中膽汁酸之比例以urso 56 % 最大，Chenodesoxycholic Acid (CDCA)及Cholic Acid (CA)之比率均減少，又urso投與中的Fractional Turnover rate為0.91，即一天urso pool之91%轉換，依照上面說明，服用之urso大部被吸收至腸肝循環中，又一些urso是轉換成CDCA。",
+          "content_html": "<p style=\"margin-left:-.1pt;text-align:justify;\"><span style=\"color:blue;\"><strong>【</strong></span><span style=\"color:blue;font-family:細明體;\">體內藥物動態</span><span style=\"color:blue;\"><strong>】</strong> [</span><span style=\"color:blue;font-family:細明體;\">吸收．代謝</span><span style=\"color:blue;\">]</span></p><p style=\"margin-left:14.2pt;text-align:justify;\"><span style=\"color:blue;font-family:細明體;\">健康人</span><span style=\"color:blue;\">(</span><span style=\"color:blue;font-family:細明體;\">美國</span><span style=\"color:blue;\">)</span><span style=\"color:blue;font-family:細明體;\">用</span><span style=\"color:blue;\">urso 1 g /&nbsp;</span><span style=\"color:blue;font-family:細明體;\">日經口服用</span><span style=\"color:blue;\">2</span><span style=\"color:blue;font-family:細明體;\">週後，</span><span style=\"color:blue;\"><sup>14&nbsp;</sup>C-urso</span><span style=\"color:blue;font-family:細明體;\">靜脈注射，用同位體稀釋分析法測定吸收量，膽汁中放射能指數關數衰減，證明</span><span style=\"color:blue;\">urso</span><span style=\"color:blue;font-family:細明體;\">在腸肝循環中以</span><span style=\"color:blue;\">Single pool&nbsp;</span><span style=\"color:blue;font-family:細明體;\">存在，其</span><span style=\"color:blue;\">pool sige</span><span style=\"color:blue;font-family:細明體;\">約</span><span style=\"color:blue;\">940 mg</span><span style=\"color:blue;font-family:細明體;\">，膽汁中膽汁酸之比例以</span><span style=\"color:blue;\">urso 56 %&nbsp;</span><span style=\"color:blue;font-family:細明體;\">最大，</span><span style=\"color:blue;\">Chenodesoxycholic Acid (CDCA)</span><span style=\"color:blue;font-family:細明體;\">及</span><span style=\"color:blue;\">Cholic Acid (CA)</span><span style=\"color:blue;font-family:細明體;\">之比率均減少，又</span><span style=\"color:blue;\">urso</span><span style=\"color:blue;font-family:細明體;\">投與中的</span><span style=\"color:blue;\">Fractional Turnover rate</span><span style=\"color:blue;font-family:細明體;\">為</span><span style=\"color:blue;\">0.91</span><span style=\"color:blue;font-family:細明體;\">，即一天</span><span style=\"color:blue;\">urso pool</span><span style=\"color:blue;font-family:細明體;\">之</span><span style=\"color:blue;\">91%</span><span style=\"color:blue;font-family:細明體;\">轉換，依照上面說明，服用之</span><span style=\"color:blue;\">urso</span><span style=\"color:blue;font-family:細明體;\">大部被吸收至腸肝循環中，又一些</span><span style=\"color:blue;\">urso</span><span style=\"color:blue;font-family:細明體;\">是轉換成</span><span style=\"color:blue;\">CDCA</span><span style=\"color:blue;font-family:細明體;\">。</span></p>",
+          "search_text": "11\n藥物動力學特性\n【體內藥物動態】 [吸收．代謝] 健康人(美國)用urso 1 g / 日經口服用2週後，14 C-urso靜脈注射，用同位體稀釋分析法測定吸收量，膽汁中放射能指數關數衰減，證明urso在腸肝循環中以Single pool 存在，其pool sige約940 mg，膽汁中膽汁酸之比例以urso 56 % 最大，Chenodesoxycholic Acid (CDCA)及Cholic Acid (CA)之比率均減少，又urso投與中的Fractional Turnover rate為0.91，即一天urso pool之91%轉換，依照上面說明，服用之urso大部被吸收至腸肝循環中，又一些urso是轉換成CDCA。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "12",
+          "parent_id": null,
+          "level": 1,
+          "number": "12",
+          "title": "臨床試驗資料",
+          "title_html": "臨床試驗資料",
+          "path": [
+            "臨床試驗資料"
+          ],
+          "content_text": "臨床效果（雙盲試驗） 膽囊、膽管系統病患（膽結石症、膽囊、膽管發炎、膽道膽道不全，膽囊切除症候群）等所造成之消化吸收不良症候群：每日口服150 mg，3 週後糞便中脂肪排泄量減少，比安慰藥投與群有明顯改善。 膽囊、膽管系統病患（膽結石症，膽囊、膽管發炎、膽道滯閉，膽囊切除症候群）：每日口服150mg，2 週後，右季肋部疼痛等症狀明顯改善。 慢性肝炎病患（慢性肝炎、肝硬化）：每日口服150mg，4 週，比起安慰藥群transaminase值有明顯改善。 高膽固醇血症：每日口服150mg，16 週，比安慰藥群其血清膽固醇有顯下降。 膽固醇系膽結石症： 口服6-12個月，以X光照射檢視其膽結石消失、縮小、減少之有效率如下： ◎150mg/日：17.4% (4/23)；◎600mg/日：34.5%(10/29)； ◎安慰藥：5%(1/20)；600mg/日比安慰藥組其膽結石有明顯溶解效果。 〔副作用〕：集6139例結果副作用為2.6 % (157例) 種類類別之發現率為軟便、下痢、噁心、嘔吐等之消化器系為2.26 % (135例) 搔癢、發疹等之過敏症狀為0.22 % (13例)，其他為0.1 % (9例)。",
+          "content_html": "<p style=\"margin-left:14.2pt;text-align:justify;\"><span style=\"color:blue;font-family:細明體;\">臨床效果（雙盲試驗）</span></p><ul><li style=\"text-align:justify;\"><span style=\"color:blue;font-family:細明體;\">膽囊、膽管系統病患（膽結石症、膽囊、膽管發炎、膽道膽道不全，膽囊切除症候群）等所造成之消化吸收不良症候群：每日口服</span><span style=\"color:blue;\">150 mg</span><span style=\"color:blue;font-family:細明體;\">，</span><span style=\"color:blue;\">3&nbsp;</span><span style=\"color:blue;font-family:細明體;\">週後糞便中脂肪排泄量減少，比安慰藥投與群有明顯改善。</span></li><li style=\"text-align:justify;\"><span style=\"color:blue;font-family:細明體;\">膽囊、膽管系統病患（膽結石症，膽囊、膽管發炎、膽道滯閉，膽囊切除症候群）：每日口服</span><span style=\"color:blue;\">150mg</span><span style=\"color:blue;font-family:細明體;\">，</span><span style=\"color:blue;\">2&nbsp;</span><span style=\"color:blue;font-family:細明體;\">週後，右季肋部疼痛等症狀明顯改善。</span></li><li style=\"text-align:justify;\"><span style=\"color:blue;font-family:細明體;\">慢性肝炎病患（慢性肝炎、肝硬化）：每日口服</span><span style=\"color:blue;\">150mg</span><span style=\"color:blue;font-family:細明體;\">，</span><span style=\"color:blue;\">4&nbsp;</span><span style=\"color:blue;font-family:細明體;\">週，比起安慰藥群</span><span style=\"color:blue;\">transaminase</span><span style=\"color:blue;font-family:細明體;\">值有明顯改善。</span></li><li style=\"text-align:justify;\"><span style=\"color:blue;font-family:細明體;\">高膽固醇血症：每日口服</span><span style=\"color:blue;\">150mg</span><span style=\"color:blue;font-family:細明體;\">，</span><span style=\"color:blue;\">16&nbsp;</span><span style=\"color:blue;font-family:細明體;\">週，比安慰藥群其血清膽固醇有顯下降。</span></li><li style=\"text-align:justify;\"><span style=\"color:blue;font-family:細明體;\">膽固醇系膽結石症：</span></li></ul><p style=\"margin-left:1.0cm;text-align:justify;\"><span style=\"color:blue;font-family:細明體;\">口服</span><span style=\"color:blue;\">6-12</span><span style=\"color:blue;font-family:細明體;\">個月，以</span><span style=\"color:blue;\">X</span><span style=\"color:blue;font-family:細明體;\">光照射檢視其膽結石消失、縮小、減少之有效率如下：</span></p><p style=\"margin-left:38.2pt;text-align:justify;\"><span style=\"color:blue;\">◎150mg/</span><span style=\"color:blue;font-family:細明體;\">日：</span><span style=\"color:blue;\">17.4% (4/23)</span><span style=\"color:blue;font-family:細明體;\">；</span><span style=\"color:blue;\">◎600mg/</span><span style=\"color:blue;font-family:細明體;\">日：</span><span style=\"color:blue;\">34.5%(10/29)</span><span style=\"color:blue;font-family:細明體;\">；</span></p><p style=\"margin-left:38.2pt;text-align:justify;\"><span style=\"color:blue;\">◎</span><span style=\"color:blue;font-family:細明體;\">安慰藥：</span><span style=\"color:blue;\">5%(1/20)</span><span style=\"color:blue;font-family:細明體;\">；</span><span style=\"color:blue;\">600mg/</span><span style=\"color:blue;font-family:細明體;\">日比安慰藥組其膽結石有明顯溶解效果。</span></p><p style=\"margin-left:38.2pt;text-align:justify;\"><span style=\"color:blue;font-family:細明體;\">〔副作用〕：集</span><span style=\"color:blue;\">6139</span><span style=\"color:blue;font-family:細明體;\">例結果副作用為</span><span style=\"color:blue;\">2.6 % (157</span><span style=\"color:blue;font-family:細明體;\">例</span><span style=\"color:blue;\">)&nbsp;</span><span style=\"color:blue;font-family:細明體;\">種類類別之發現率為軟便、下痢、噁心、嘔吐等之消化器系為</span><span style=\"color:blue;\">2.26 % (135</span><span style=\"color:blue;font-family:細明體;\">例</span><span style=\"color:blue;\">)&nbsp;</span><span style=\"color:blue;font-family:細明體;\">搔癢、發疹等之過敏症狀為</span><span style=\"color:blue;\">0.22 % (13</span><span style=\"color:blue;font-family:細明體;\">例</span><span style=\"color:blue;\">)</span><span style=\"color:blue;font-family:細明體;\">，其他為</span><span style=\"color:blue;\">0.1 % (9</span><span style=\"color:blue;font-family:細明體;\">例</span><span style=\"color:blue;\">)</span><span style=\"color:blue;font-family:細明體;\">。</span></p>",
+          "search_text": "12\n臨床試驗資料\n臨床效果（雙盲試驗） 膽囊、膽管系統病患（膽結石症、膽囊、膽管發炎、膽道膽道不全，膽囊切除症候群）等所造成之消化吸收不良症候群：每日口服150 mg，3 週後糞便中脂肪排泄量減少，比安慰藥投與群有明顯改善。 膽囊、膽管系統病患（膽結石症，膽囊、膽管發炎、膽道滯閉，膽囊切除症候群）：每日口服150mg，2 週後，右季肋部疼痛等症狀明顯改善。 慢性肝炎病患（慢性肝炎、肝硬化）：每日口服150mg，4 週，比起安慰藥群transaminase值有明顯改善。 高膽固醇血症：每日口服150mg，16 週，比安慰藥群其血清膽固醇有顯下降。 膽固醇系膽結石症： 口服6-12個月，以X光照射檢視其膽結石消失、縮小、減少之有效率如下： ◎150mg/日：17.4% (4/23)；◎600mg/日：34.5%(10/29)； ◎安慰藥：5%(1/20)；600mg/日比安慰藥組其膽結石有明顯溶解效果。 〔副作用〕：集6139例結果副作用為2.6 % (157例) 種類類別之發現率為軟便、下痢、噁心、嘔吐等之消化器系為2.26 % (135例) 搔癢、發疹等之過敏症狀為0.22 % (13例)，其他為0.1 % (9例)。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "13",
+          "parent_id": null,
+          "level": 1,
+          "number": "13",
+          "title": "包裝及儲存",
+          "title_html": "包裝及儲存",
+          "path": [
+            "包裝及儲存"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "13\n包裝及儲存",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "13.1",
+          "parent_id": "13",
+          "level": 2,
+          "number": "13.1",
+          "title": "包裝",
+          "title_html": "包裝",
+          "path": [
+            "包裝及儲存",
+            "包裝"
+          ],
+          "content_text": "12 – 1000錠鋁箔盒裝、塑膠罐裝。",
+          "content_html": "<p style=\"margin-left:1.0cm;text-align:justify;\"><span style=\"color:blue;\">12 – 1000</span><span style=\"color:blue;font-family:細明體;\">錠鋁箔盒裝、塑膠罐裝。</span></p>",
+          "search_text": "13.1\n包裝\n12 – 1000錠鋁箔盒裝、塑膠罐裝。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "13.2",
+          "parent_id": "13",
+          "level": 2,
+          "number": "13.2",
+          "title": "效期",
+          "title_html": "效期",
+          "path": [
+            "包裝及儲存",
+            "效期"
+          ],
+          "content_text": "如外包裝所示。",
+          "content_html": "<p style=\"margin-left:1.0cm;text-align:justify;\"><span style=\"color:blue;font-family:細明體;\">如外包裝所示。</span></p>",
+          "search_text": "13.2\n效期\n如外包裝所示。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "13.3",
+          "parent_id": "13",
+          "level": 2,
+          "number": "13.3",
+          "title": "儲存條件",
+          "title_html": "儲存條件",
+          "path": [
+            "包裝及儲存",
+            "儲存條件"
+          ],
+          "content_text": "室溫。",
+          "content_html": "<p style=\"margin-left:1.0cm;text-align:justify;\"><span style=\"color:blue;font-family:細明體;\">室溫。</span></p>",
+          "search_text": "13.3\n儲存條件\n室溫。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "13.4",
+          "parent_id": "13",
+          "level": 2,
+          "number": "13.4",
+          "title": "儲存注意事項",
+          "title_html": "儲存注意事項",
+          "path": [
+            "包裝及儲存",
+            "儲存注意事項"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "13.4\n儲存注意事項",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "14",
+          "parent_id": null,
+          "level": 1,
+          "number": "14",
+          "title": "病人使用須知",
+          "title_html": "病人使用須知",
+          "path": [
+            "病人使用須知"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "14\n病人使用須知",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "15",
+          "parent_id": null,
+          "level": 1,
+          "number": "15",
+          "title": "其他",
+          "title_html": "其他",
+          "path": [
+            "其他"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "15\n其他",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        }
+      ],
+      "full_text": "1\n性狀\n1.1\n有效成分及含量\nEach Tablet contains： Ursodeoxycholic acid ................................................. 100 mg\n1.2\n賦形劑\nLactose、Sodium Croscarmellose、P.V.P.、Magnesium Stearate\n1.3\n劑型\n錠劑\n1.4\n藥品外觀\n2\n適應症\n膽固醇系膽結石之溶解、原發性膽道肝硬化（primary biliary cirrhosis, PBC）之肝功能改善。\n3\n用法及用量\n3.1\n用法用量\n成人每天劑量為13-15mg/kg，分2-4次服用。\n3.2\n調製方式\n3.3\n特殊族群用法用量\n4\n禁忌\n完全膽道閉塞患者。 對ursodeoxycholic acid (ursodiol) 成分或本品任一賦形劑過敏，或無法耐受者。\n5\n警語及注意事項\n5.1\n警語/注意事項\n慎重投予：嚴重胰臟疾病患者，消化性潰瘍患者，膽管中有膽結石的患者，請謹慎投予本品。\n5.2\n藥物濫用及依賴性\n5.3\n操作機械能力\n5.4\n實驗室檢測\n5.5\n其他注意事項\n6\n特殊族群注意事項\n6.1\n懷孕\n動物實驗有胎兒毒性（胎兒吸收）報告，所以孕婦請勿使用本品為宜。\n6.2\n哺乳\n6.3\n有生育能力的女性與男性\n6.4\n小兒\n6.5\n老年人\n老年病患因其各種生理機能降低，所以須注意劑量減量。\n6.6\n肝功能不全\n6.7\n腎功能不全\n6.8\n其他族群\n7\n交互作用\n與口服降血糖藥物併用，會增加降血糖藥物在血中的濃度，並使降血糖的作用增強。\n8\n副作用/不良反應\n8.1\n臨床重要副作用/不良反應\n(1) 消化系統：間有下痢、噁心、嘔吐、偶有腹痛、便祕、心灼感、胃部不適感。 (2) 過敏症：間有搔癢、偶有發疹。 (3) 其它：偶有全身倦怠感、眩暈。\n8.2\n臨床試驗經驗\n8.3\n上市後經驗\n9\n過量\n目前尚無資訊。\n10\n藥理特性\n10.1\n作用機轉\n本品是一種肝膽消化機能改善劑，具有利膽、膽色素排泄促進作用，並能增加Vit B1、B2之吸收及酯化反應，肝糖生成促進作用，活化脂肪分解酵素，可應用於各種肝疾，膽汁分泌不全之治療。\n10.2\n藥效藥理特性\n(1) 利膽作用：對經T型插管膽結石患者，每日口服投與100 ~ 600 mg兩週，膽汁流量和bilirubin的排泄量有顯著增加。 (2) 肝臟血流量增加作用：慢性肝病患者每日以靜脈注射方式投與50 mg，並於注射前後以198 Au膠體作靜脈注射，以放射線法測定之，則肝臟血流量將比投藥之前有顯著增加。 (3) 促進脂肪吸收作用：以131 I Triolein試驗確認為脂肪吸收低下的膽管系統疾病患者，經過每日100mg由口服投與之後，發現131I在血中的濃度上升且自糞便排泄的量下降；迴腸切除的病患，以每日150mg經口服投藥一個月，測定投藥前後血中的高級脂肪酸，脂溶性維它命濃度和膽汁的Lithogenic Index (L.I.)值，如血液中Linoleic acid，Vitamin D, E的濃度上升顯示L.I. 值有所改善。 (4) 膽汁的Cholesterol不飽和化作用： Cholesterol系膽結石症患者每日口服300~600mg，6~12個月後膽汁中的Cholesterol降低，L.I.值有所改善。 (5) 液晶形成作用： Cholesterol系膽結石症患者每日口服600mg一個禮拜後，取其膽汁在一定條件下作遠心分離，以偏光顯微鏡觀察上層的白膜部分，在全體的膽汁中有各種成分的液晶可供確認，在富有Ursodeoxycholic acid膽汁中，過量的Cholesterol皆被溶化於液晶中。\n10.3\n臨床前安全性資料\n依據一項5年隨機雙盲之臨床研究顯示，ursodeoxycholic acid以建議治療劑量 （13-15 mg/kg/d）的2倍（28-30 mg/kg/d）治療原發性硬化膽道炎（primary sclerosing cholangitis）之病人(共納入150位)，結果顯示，用藥組發生臨床事件(死亡、肝臟移植或minimal listing criteria)的風險為對照組的2.1 倍(p<0.05)，也有較高發生嚴重不良事件的風險（包含靜脈曲張、肝硬化及膽道癌，63% vs. 37%，p<0.01），此臨床試驗顯示，使用本品肝功能指數雖降低，但反而增加臨床事件風險。\n11\n藥物動力學特性\n【體內藥物動態】 [吸收．代謝] 健康人(美國)用urso 1 g / 日經口服用2週後，14 C-urso靜脈注射，用同位體稀釋分析法測定吸收量，膽汁中放射能指數關數衰減，證明urso在腸肝循環中以Single pool 存在，其pool sige約940 mg，膽汁中膽汁酸之比例以urso 56 % 最大，Chenodesoxycholic Acid (CDCA)及Cholic Acid (CA)之比率均減少，又urso投與中的Fractional Turnover rate為0.91，即一天urso pool之91%轉換，依照上面說明，服用之urso大部被吸收至腸肝循環中，又一些urso是轉換成CDCA。\n12\n臨床試驗資料\n臨床效果（雙盲試驗） 膽囊、膽管系統病患（膽結石症、膽囊、膽管發炎、膽道膽道不全，膽囊切除症候群）等所造成之消化吸收不良症候群：每日口服150 mg，3 週後糞便中脂肪排泄量減少，比安慰藥投與群有明顯改善。 膽囊、膽管系統病患（膽結石症，膽囊、膽管發炎、膽道滯閉，膽囊切除症候群）：每日口服150mg，2 週後，右季肋部疼痛等症狀明顯改善。 慢性肝炎病患（慢性肝炎、肝硬化）：每日口服150mg，4 週，比起安慰藥群transaminase值有明顯改善。 高膽固醇血症：每日口服150mg，16 週，比安慰藥群其血清膽固醇有顯下降。 膽固醇系膽結石症： 口服6-12個月，以X光照射檢視其膽結石消失、縮小、減少之有效率如下： ◎150mg/日：17.4% (4/23)；◎600mg/日：34.5%(10/29)； ◎安慰藥：5%(1/20)；600mg/日比安慰藥組其膽結石有明顯溶解效果。 〔副作用〕：集6139例結果副作用為2.6 % (157例) 種類類別之發現率為軟便、下痢、噁心、嘔吐等之消化器系為2.26 % (135例) 搔癢、發疹等之過敏症狀為0.22 % (13例)，其他為0.1 % (9例)。\n13\n包裝及儲存\n13.1\n包裝\n12 – 1000錠鋁箔盒裝、塑膠罐裝。\n13.2\n效期\n如外包裝所示。\n13.3\n儲存條件\n室溫。\n13.4\n儲存注意事項\n14\n病人使用須知\n15\n其他",
+      "main_factories": [
+        {
+          "number": "1",
+          "name": "瑞士藥廠股份有限公司新市廠",
+          "address": "台南市新市區中山路182號"
+        }
+      ],
+      "sub_factories": [],
+      "companies": [
+        {
+          "number": "1",
+          "name": "SWISS PHARMACEUTICAL CO., LTD.",
+          "address": ""
+        },
+        {
+          "number": "2",
+          "name": "瑞士藥廠股份有限公司",
+          "address": "台南市新市區中山路182號"
+        }
+      ]
+    }
+  ]
+}

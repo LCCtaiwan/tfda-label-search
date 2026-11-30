@@ -1,0 +1,405 @@
+{
+  "schema_version": 1,
+  "retrieved_at": "2026-11-30T20:46:41.728764+00:00",
+  "source": {
+    "provider": "衛生福利部食品藥物管理署",
+    "endpoint": "https://mcp.fda.gov.tw/Serv/Query.asmx/GetDrugDoc",
+    "query": {
+      "license": "",
+      "s_code": "",
+      "startdate": "2025/11/21",
+      "enddate": "2025/11/21"
+    }
+  },
+  "document_count": 1,
+  "invalid_xml_chars_removed": 0,
+  "documents": [
+    {
+      "id": "衛署藥製字第052557號:3",
+      "source_kind": "tfda_structured_insert",
+      "license_no": "衛署藥製字第052557號",
+      "matched_license_code": "",
+      "matched_nhi_code": "",
+      "drug_name_zh": "旅暈錠",
+      "drug_name_en": "Luyun Tablets",
+      "drug_category": "醫師藥師藥劑生指示藥品",
+      "display_category": "",
+      "version": "3",
+      "approved_at": "2025-11-21",
+      "characteristics": {
+        "html": "<p style=\"margin-left:49.65pt;\"><span style=\"color:#0C0E0D;font-family:標楷體;\"><strong>【作</strong></span><span style=\"font-family:標楷體;\">　</span><span style=\"color:#0C0E0D;font-family:標楷體;\"><strong>用】:</strong></span><span style=\"font-family:標楷體;\"><strong>&nbsp;</strong></span><span style=\"color:#0C0E0D;font-family:標楷體;\">本藥屬於抗組織胺類藥品</span><span style=\"color:black;font-family:標楷體;\">，</span><span style=\"color:#0C0E0D;font-family:標楷體;\">可以抑制腦部中樞的內耳迷走神經</span><span style=\"color:black;font-family:標楷體;\">，</span><span style=\"color:#0C0E0D;font-family:標楷體;\">進而緩解因動暈症（暈車、暈船、暈機）引起的不舒服症狀。</span></p>",
+        "text": "【作 用】: 本藥屬於抗組織胺類藥品，可以抑制腦部中樞的內耳迷走神經，進而緩解因動暈症（暈車、暈船、暈機）引起的不舒服症狀。"
+      },
+      "warning": {
+        "html": "",
+        "text": ""
+      },
+      "sections": [
+        {
+          "id": "1",
+          "parent_id": null,
+          "level": 1,
+          "number": "1",
+          "title": "成分",
+          "title_html": "成分",
+          "path": [
+            "成分"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "1\n成分",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.1",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.1",
+          "title": "有效成分及含量",
+          "title_html": "有效成分及含量",
+          "path": [
+            "成分",
+            "有效成分及含量"
+          ],
+          "content_text": "每錠中含（Each TabletContains）： Meclizine Hydrochloride...........................................50mg",
+          "content_html": "<p style=\"margin-left:7.1pt;\"><span style=\"color:black;font-family:標楷體;\"><strong>每錠中含（Each</strong></span><span style=\"font-family:標楷體;\"><strong> </strong></span><span style=\"color:black;font-family:標楷體;\"><strong>TabletContains）：</strong></span></p><p style=\"margin-left:7.1pt;\"><span style=\"color:black;font-family:標楷體;\"><strong>Meclizine</strong></span><span style=\"font-family:標楷體;\"><strong> </strong></span><span style=\"color:black;font-family:標楷體;\"><strong>Hydrochloride...........................................50mg</strong></span></p>",
+          "search_text": "1.1\n有效成分及含量\n每錠中含（Each TabletContains）： Meclizine Hydrochloride...........................................50mg",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.2",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.2",
+          "title": "其他成分(賦形劑)",
+          "title_html": "其他成分(賦形劑)",
+          "path": [
+            "成分",
+            "其他成分(賦形劑)"
+          ],
+          "content_text": "Microcrystalline Cellulose 102、Mannitol、Calcium Carboxymethylcellulose、Colloidal Silicon Dioxide、HPMC 606、Grape Flavour、Magnesium Stearate、Sucralose.",
+          "content_html": "<p><span style=\"color:black;font-family:標楷體;\">Microcrystalline</span><span style=\"font-family:標楷體;\"> </span><span style=\"color:black;font-family:標楷體;\">Cellulose</span><span style=\"font-family:標楷體;\"> </span><span style=\"color:black;font-family:標楷體;\">102、Mannitol、Calcium Carboxymethylcellulose、Colloidal</span><span style=\"font-family:標楷體;\"> </span><span style=\"color:black;font-family:標楷體;\">Silicon</span><span style=\"font-family:標楷體;\"> </span><span style=\"color:black;font-family:標楷體;\">Dioxide、HPMC 606、Grape</span><span style=\"font-family:標楷體;\"> </span><span style=\"color:black;font-family:標楷體;\">Flavour、Magnesium Stearate、Sucralose.</span></p>",
+          "search_text": "1.2\n其他成分(賦形劑)\nMicrocrystalline Cellulose 102、Mannitol、Calcium Carboxymethylcellulose、Colloidal Silicon Dioxide、HPMC 606、Grape Flavour、Magnesium Stearate、Sucralose.",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "2",
+          "parent_id": null,
+          "level": 1,
+          "number": "2",
+          "title": "用途(適應症)",
+          "title_html": "用途(適應症)",
+          "path": [
+            "用途(適應症)"
+          ],
+          "content_text": "預防或緩解動暈症（暈車、暈船、暈機）引起之頭暈、噁心、嘔吐、頭痛等症狀。",
+          "content_html": "<p><span style=\"color:black;font-family:標楷體;\">預防或緩解動暈症（暈車、暈船、暈機）引起之頭暈、噁心、嘔吐、頭痛等症狀。</span></p>",
+          "search_text": "2\n用途(適應症)\n預防或緩解動暈症（暈車、暈船、暈機）引起之頭暈、噁心、嘔吐、頭痛等症狀。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3",
+          "parent_id": null,
+          "level": 1,
+          "number": "3",
+          "title": "使用上注意事項",
+          "title_html": "使用上注意事項",
+          "path": [
+            "使用上注意事項"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3\n使用上注意事項",
+          "images": [],
+          "style": {
+            "border": true,
+            "redfont": false,
+            "strong": true
+          }
+        },
+        {
+          "id": "3.1",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.1",
+          "title": "有下列情形者，請勿使用",
+          "title_html": "有下列情形者，請勿使用",
+          "path": [
+            "使用上注意事項",
+            "有下列情形者，請勿使用"
+          ],
+          "content_text": "曾因本藥成分引起過敏的人。 苯酮尿症的人。",
+          "content_html": "<ol><li>曾因本藥成分引起過敏的人。</li><li>苯酮尿症的人。</li></ol>",
+          "search_text": "3.1\n有下列情形者，請勿使用\n曾因本藥成分引起過敏的人。 苯酮尿症的人。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.2",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.2",
+          "title": "有下列情形者，使用前請洽醫師診治",
+          "title_html": "有下列情形者，使用前請洽醫師診治",
+          "path": [
+            "使用上注意事項",
+            "有下列情形者，使用前請洽醫師診治"
+          ],
+          "content_text": "12歲以下。 嚴重代謝性肝腎疾病的人。 曾診斷有下列疾病的人：心臟病、高血壓、糖尿病、甲狀腺機能亢進、腎臟病。 有呼吸疾病的人：如慢性支氣管炎、肺氣腫、慢性肺疾病、呼吸急促、呼吸困難；及青光眼的人，因前列腺腫大引起排尿困難的人。",
+          "content_html": "<ol><li>12歲以下。</li><li>嚴重代謝性肝腎疾病的人。</li><li>曾診斷有下列疾病的人：心臟病、高血壓、糖尿病、甲狀腺機能亢進、腎臟病。</li><li>有呼吸疾病的人：如慢性支氣管炎、肺氣腫、慢性肺疾病、呼吸急促、呼吸困難；及青光眼的人，因前列腺腫大引起排尿困難的人。</li></ol>",
+          "search_text": "3.2\n有下列情形者，使用前請洽醫師診治\n12歲以下。 嚴重代謝性肝腎疾病的人。 曾診斷有下列疾病的人：心臟病、高血壓、糖尿病、甲狀腺機能亢進、腎臟病。 有呼吸疾病的人：如慢性支氣管炎、肺氣腫、慢性肺疾病、呼吸急促、呼吸困難；及青光眼的人，因前列腺腫大引起排尿困難的人。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.3",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.3",
+          "title": "有下列情形者，使用前請先諮詢醫師藥師藥劑生",
+          "title_html": "有下列情形者，使用前請先諮詢醫師藥師藥劑生",
+          "path": [
+            "使用上注意事項",
+            "有下列情形者，使用前請先諮詢醫師藥師藥劑生"
+          ],
+          "content_text": "孕婦、可能懷孕婦女及哺乳婦。 65歲以上。 接受醫師治療並服用藥品的人。 服用鎮靜藥或安眠藥的人。 服用其他鎮暈藥、綜合感冒藥、鎮咳袪痰藥、鼻炎藥或抗過敏藥等的人。 服用本藥若有不了解之處",
+          "content_html": "<ol><li>孕婦、可能懷孕婦女及哺乳婦。</li><li>65歲以上。</li><li>接受醫師治療並服用藥品的人。</li><li>服用鎮靜藥或安眠藥的人。</li><li>服用其他鎮暈藥、綜合感冒藥、鎮咳袪痰藥、鼻炎藥或抗過敏藥等的人。</li><li>服用本藥若有不了解之處</li></ol>",
+          "search_text": "3.3\n有下列情形者，使用前請先諮詢醫師藥師藥劑生\n孕婦、可能懷孕婦女及哺乳婦。 65歲以上。 接受醫師治療並服用藥品的人。 服用鎮靜藥或安眠藥的人。 服用其他鎮暈藥、綜合感冒藥、鎮咳袪痰藥、鼻炎藥或抗過敏藥等的人。 服用本藥若有不了解之處",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.4",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.4",
+          "title": "其他使用上注意事項",
+          "title_html": "其他使用上注意事項",
+          "path": [
+            "使用上注意事項",
+            "其他使用上注意事項"
+          ],
+          "content_text": "為防止兒童誤食，本藥請妥善保管。 避免陽光直射。 勿超過建議使用量。 不得與酒精性飲料併用。 可能引起嗜睡，勿駕車或操作危險性機械。",
+          "content_html": "<ol><li>為防止兒童誤食，本藥請妥善保管。</li><li>避免陽光直射。</li><li>勿超過建議使用量。</li><li>不得與酒精性飲料併用。</li><li>可能引起嗜睡，勿駕車或操作危險性機械。</li></ol>",
+          "search_text": "3.4\n其他使用上注意事項\n為防止兒童誤食，本藥請妥善保管。 避免陽光直射。 勿超過建議使用量。 不得與酒精性飲料併用。 可能引起嗜睡，勿駕車或操作危險性機械。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "4",
+          "parent_id": null,
+          "level": 1,
+          "number": "4",
+          "title": "用法用量",
+          "title_html": "用法用量",
+          "path": [
+            "用法用量"
+          ],
+          "content_text": "成人及 12歲以上 預防暈車、暈船、暈機時，於搭乘前30 分鐘（30～60分鐘）服用之，１次 1 錠，一天服用一次。 12 歲以下 請洽醫師診治。",
+          "content_html": "<figure class=\"table\"><table><tbody><tr><td style=\"border:1.0pt solid black;height:11.35pt;padding:0cm;width:125px;\"><p style=\"margin-left:7.1pt;text-align:justify;\"><span style=\"color:black;font-family:標楷體;\"><strong>成人及</strong></span><span style=\"font-family:標楷體;\"><strong> </strong></span><span style=\"color:black;font-family:標楷體;\"><strong>12歲以上</strong></span></p></td><td style=\"border-bottom-style:solid;border-left-style:none;border-right-style:solid;border-top-style:solid;height:11.35pt;padding:0cm;width:233.9pt;\"><p style=\"margin-left:7.1pt;text-align:justify;\"><span style=\"color:black;font-family:標楷體;\"><strong>預防暈車、暈船、暈機時，於搭乘前30</strong></span><span style=\"font-family:標楷體;\"><strong>&nbsp;</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>分鐘（30～60分鐘）服用之，１次</strong></span><span style=\"font-family:標楷體;\"><strong> </strong></span><span style=\"color:black;font-family:標楷體;\"><strong>1</strong></span><span style=\"font-family:標楷體;\"><strong>&nbsp;</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>錠，一天服用一次。</strong></span></p></td></tr><tr><td style=\"border-bottom-style:solid;border-color:black;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;height:11.35pt;padding:0cm;width:125px;\"><p style=\"margin-left:7.1pt;text-align:justify;\"><span style=\"color:black;font-family:標楷體;\"><strong>12</strong></span><span style=\"font-family:標楷體;\"><strong> </strong></span><span style=\"color:black;font-family:標楷體;\"><strong>歲以下</strong></span></p></td><td style=\"border-bottom-style:solid;border-left-style:none;border-right-style:solid;border-top-style:none;height:11.35pt;padding:0cm;width:233.9pt;\"><p style=\"margin-left:7.1pt;text-align:justify;\"><span style=\"color:black;font-family:標楷體;\"><strong>請洽醫師診治。</strong></span></p></td></tr></tbody></table></figure>",
+          "search_text": "4\n用法用量\n成人及 12歲以上 預防暈車、暈船、暈機時，於搭乘前30 分鐘（30～60分鐘）服用之，１次 1 錠，一天服用一次。 12 歲以下 請洽醫師診治。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5",
+          "parent_id": null,
+          "level": 1,
+          "number": "5",
+          "title": "警語",
+          "title_html": "警語",
+          "path": [
+            "警語"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "5\n警語",
+          "images": [],
+          "style": {
+            "border": true,
+            "redfont": false,
+            "strong": true
+          }
+        },
+        {
+          "id": "5.1",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.1",
+          "title": "服用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生",
+          "title_html": "服用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生",
+          "path": [
+            "警語",
+            "服用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生"
+          ],
+          "content_text": "身體部位 副作用 神經系統 思睡、倦怠感、興奮。 皮膚 發疹、發紅、癢疹。 其他 頭痛、臉紅、心悸、排尿困難、暈眩、浮動、不安定感、口乾、便祕及下痢、視覺上之困擾。",
+          "content_html": "<figure class=\"table\"><table><tbody><tr><td style=\"border-style:solid;height:12.0pt;padding:0cm;\"><p style=\"margin-left:7.1pt;text-align:justify;\"><span style=\"color:black;font-family:標楷體;\"><strong>身體部位</strong></span></p></td><td style=\"border-bottom-style:solid;border-left-style:none;border-right-style:solid;border-top-style:solid;height:12.0pt;padding:0cm;width:300px;\"><p style=\"margin-left:7.1pt;text-align:justify;\"><span style=\"color:black;font-family:標楷體;\"><strong>副作用</strong></span></p></td></tr><tr><td style=\"border-bottom-style:solid;border-left-style:solid;border-right-style:solid;border-top-style:none;height:12.7pt;padding:0cm;\"><p style=\"margin-left:7.1pt;text-align:justify;\"><span style=\"color:black;font-family:標楷體;\"><strong>神經系統</strong></span></p></td><td style=\"border-bottom-style:solid;border-left-style:none;border-right-style:solid;border-top-style:none;height:12.7pt;padding:0cm;width:300px;\"><p style=\"margin-left:7.1pt;text-align:justify;\"><span style=\"color:black;font-family:標楷體;\"><strong>思睡、倦怠感、興奮。</strong></span></p></td></tr><tr><td style=\"border-bottom-style:solid;border-left-style:solid;border-right-style:solid;border-top-style:none;height:12.0pt;padding:0cm;\"><p style=\"margin-left:7.1pt;text-align:justify;\"><span style=\"color:black;font-family:標楷體;\"><strong>皮膚</strong></span></p></td><td style=\"border-bottom-style:solid;border-left-style:none;border-right-style:solid;border-top-style:none;height:12.0pt;padding:0cm;width:300px;\"><p style=\"margin-left:7.1pt;text-align:justify;\"><span style=\"color:black;font-family:標楷體;\"><strong>發疹、發紅、癢疹。</strong></span></p></td></tr><tr><td style=\"border-bottom-style:solid;border-left-style:solid;border-right-style:solid;border-top-style:none;height:25.4pt;padding:0cm;\"><p style=\"margin-left:7.1pt;text-align:justify;\"><span style=\"color:black;font-family:標楷體;\"><strong>其他</strong></span></p></td><td style=\"border-bottom-style:solid;border-left-style:none;border-right-style:solid;border-top-style:none;height:25.4pt;padding:0cm;width:300px;\"><p style=\"margin-left:7.1pt;text-align:justify;\"><span style=\"color:black;font-family:標楷體;\"><strong>頭痛、臉紅、心悸、排尿困難、暈眩、浮動、不安定感、口乾、便祕及下痢、視覺上之困擾。</strong></span></p></td></tr></tbody></table></figure>",
+          "search_text": "5.1\n服用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生\n身體部位 副作用 神經系統 思睡、倦怠感、興奮。 皮膚 發疹、發紅、癢疹。 其他 頭痛、臉紅、心悸、排尿困難、暈眩、浮動、不安定感、口乾、便祕及下痢、視覺上之困擾。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.2",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.2",
+          "title": "服用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治",
+          "title_html": "服用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治",
+          "path": [
+            "警語",
+            "服用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治"
+          ],
+          "content_text": "若有任何不適情況產生。 連續服用本藥數日後，若症狀沒有改善。",
+          "content_html": "<ol><li>若有任何不適情況產生。</li><li>連續服用本藥數日後，若症狀沒有改善。</li></ol>",
+          "search_text": "5.2\n服用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治\n若有任何不適情況產生。 連續服用本藥數日後，若症狀沒有改善。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6",
+          "parent_id": null,
+          "level": 1,
+          "number": "6",
+          "title": "包裝",
+          "title_html": "包裝",
+          "path": [
+            "包裝"
+          ],
+          "content_text": "1~1000錠塑膠瓶裝、PTP鋁箔盒裝。",
+          "content_html": "<p><span style=\"color:black;font-family:標楷體;\">1~1000錠塑膠瓶裝、PTP鋁箔盒裝。</span></p>",
+          "search_text": "6\n包裝\n1~1000錠塑膠瓶裝、PTP鋁箔盒裝。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "7",
+          "parent_id": null,
+          "level": 1,
+          "number": "7",
+          "title": "儲存方式",
+          "title_html": "儲存方式",
+          "path": [
+            "儲存方式"
+          ],
+          "content_text": "25℃以下避光存放。",
+          "content_html": "<p><span style=\"color:black;font-family:標楷體;\">25℃以下避光存放。</span></p>",
+          "search_text": "7\n儲存方式\n25℃以下避光存放。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "8",
+          "parent_id": null,
+          "level": 1,
+          "number": "8",
+          "title": "類別",
+          "title_html": "類別",
+          "path": [
+            "類別"
+          ],
+          "content_text": "醫師藥師藥劑生指示藥品。",
+          "content_html": "<p><span style=\"color:black;font-family:標楷體;\">醫師藥師藥劑生指示藥品。</span></p>",
+          "search_text": "8\n類別\n醫師藥師藥劑生指示藥品。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "9",
+          "parent_id": null,
+          "level": 1,
+          "number": "9",
+          "title": "給動暈症患者的建議",
+          "title_html": "給動暈症患者的建議",
+          "path": [
+            "給動暈症患者的建議"
+          ],
+          "content_text": "搭機或乘坐車船會產生動暈的人，應該在每次旅行前備妥預防藥品。 服藥時間宜在上車前至少半小時。 暈車藥可能會引起嗜睡，故應避免駕駛車輛。 應避免同酒精性飲料併服。 若長途旅程，可以請教醫師或藥師。",
+          "content_html": "<ol><li>搭機或乘坐車船會產生動暈的人，應該在每次旅行前備妥預防藥品。</li><li>服藥時間宜在上車前至少半小時。</li><li>暈車藥可能會引起嗜睡，故應避免駕駛車輛。</li><li>應避免同酒精性飲料併服。</li><li>若長途旅程，可以請教醫師或藥師。</li></ol>",
+          "search_text": "9\n給動暈症患者的建議\n搭機或乘坐車船會產生動暈的人，應該在每次旅行前備妥預防藥品。 服藥時間宜在上車前至少半小時。 暈車藥可能會引起嗜睡，故應避免駕駛車輛。 應避免同酒精性飲料併服。 若長途旅程，可以請教醫師或藥師。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": true
+          }
+        }
+      ],
+      "full_text": "【作 用】: 本藥屬於抗組織胺類藥品，可以抑制腦部中樞的內耳迷走神經，進而緩解因動暈症（暈車、暈船、暈機）引起的不舒服症狀。\n1\n成分\n1.1\n有效成分及含量\n每錠中含（Each TabletContains）： Meclizine Hydrochloride...........................................50mg\n1.2\n其他成分(賦形劑)\nMicrocrystalline Cellulose 102、Mannitol、Calcium Carboxymethylcellulose、Colloidal Silicon Dioxide、HPMC 606、Grape Flavour、Magnesium Stearate、Sucralose.\n2\n用途(適應症)\n預防或緩解動暈症（暈車、暈船、暈機）引起之頭暈、噁心、嘔吐、頭痛等症狀。\n3\n使用上注意事項\n3.1\n有下列情形者，請勿使用\n曾因本藥成分引起過敏的人。 苯酮尿症的人。\n3.2\n有下列情形者，使用前請洽醫師診治\n12歲以下。 嚴重代謝性肝腎疾病的人。 曾診斷有下列疾病的人：心臟病、高血壓、糖尿病、甲狀腺機能亢進、腎臟病。 有呼吸疾病的人：如慢性支氣管炎、肺氣腫、慢性肺疾病、呼吸急促、呼吸困難；及青光眼的人，因前列腺腫大引起排尿困難的人。\n3.3\n有下列情形者，使用前請先諮詢醫師藥師藥劑生\n孕婦、可能懷孕婦女及哺乳婦。 65歲以上。 接受醫師治療並服用藥品的人。 服用鎮靜藥或安眠藥的人。 服用其他鎮暈藥、綜合感冒藥、鎮咳袪痰藥、鼻炎藥或抗過敏藥等的人。 服用本藥若有不了解之處\n3.4\n其他使用上注意事項\n為防止兒童誤食，本藥請妥善保管。 避免陽光直射。 勿超過建議使用量。 不得與酒精性飲料併用。 可能引起嗜睡，勿駕車或操作危險性機械。\n4\n用法用量\n成人及 12歲以上 預防暈車、暈船、暈機時，於搭乘前30 分鐘（30～60分鐘）服用之，１次 1 錠，一天服用一次。 12 歲以下 請洽醫師診治。\n5\n警語\n5.1\n服用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生\n身體部位 副作用 神經系統 思睡、倦怠感、興奮。 皮膚 發疹、發紅、癢疹。 其他 頭痛、臉紅、心悸、排尿困難、暈眩、浮動、不安定感、口乾、便祕及下痢、視覺上之困擾。\n5.2\n服用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治\n若有任何不適情況產生。 連續服用本藥數日後，若症狀沒有改善。\n6\n包裝\n1~1000錠塑膠瓶裝、PTP鋁箔盒裝。\n7\n儲存方式\n25℃以下避光存放。\n8\n類別\n醫師藥師藥劑生指示藥品。\n9\n給動暈症患者的建議\n搭機或乘坐車船會產生動暈的人，應該在每次旅行前備妥預防藥品。 服藥時間宜在上車前至少半小時。 暈車藥可能會引起嗜睡，故應避免駕駛車輛。 應避免同酒精性飲料併服。 若長途旅程，可以請教醫師或藥師。",
+      "main_factories": [
+        {
+          "number": "1",
+          "name": "井田國際醫藥廠股份有限公司",
+          "address": "台中市大甲區幼獅路32號"
+        }
+      ],
+      "sub_factories": [],
+      "companies": [
+        {
+          "number": "1",
+          "name": "井田國際醫藥廠股份有限公司",
+          "address": "台中市大甲區幼獅路32號"
+        }
+      ]
+    }
+  ]
+}

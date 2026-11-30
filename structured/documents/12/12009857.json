@@ -1,23 +1,24 @@
 {
   "schema_version": 1,
-  "retrieved_at": "2026-11-25T18:53:46.748221+00:00",
+  "retrieved_at": "2026-11-30T21:21:34.822682+00:00",
   "source": {
     "provider": "衛生福利部食品藥物管理署",
     "endpoint": "https://mcp.fda.gov.tw/Serv/Query.asmx/GetDrugDoc",
     "query": {
-      "license": "12009857",
+      "license": "",
       "s_code": "",
-      "startdate": "",
-      "enddate": ""
+      "startdate": "2026/03/02",
+      "enddate": "2026/03/02"
     }
   },
   "document_count": 1,
+  "invalid_xml_chars_removed": 0,
   "documents": [
     {
       "id": "內衛藥製字第009857號:2",
       "source_kind": "tfda_structured_insert",
       "license_no": "內衛藥製字第009857號",
-      "matched_license_code": "12009857",
+      "matched_license_code": "",
       "matched_nhi_code": "",
       "drug_name_zh": "\"紐約\"乙酸可體松片",
       "drug_name_en": "CORTISONE TABLETS \"N.Y.\"",

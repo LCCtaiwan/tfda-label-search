@@ -1,0 +1,993 @@
+{
+  "schema_version": 1,
+  "retrieved_at": "2026-11-30T21:29:48.301021+00:00",
+  "source": {
+    "provider": "衛生福利部食品藥物管理署",
+    "endpoint": "https://mcp.fda.gov.tw/Serv/Query.asmx/GetDrugDoc",
+    "query": {
+      "license": "",
+      "s_code": "",
+      "startdate": "2026/03/24",
+      "enddate": "2026/03/24"
+    }
+  },
+  "document_count": 1,
+  "invalid_xml_chars_removed": 0,
+  "documents": [
+    {
+      "id": "衛署藥輸字第R00064號:2",
+      "source_kind": "tfda_structured_insert",
+      "license_no": "衛署藥輸字第R00064號",
+      "matched_license_code": "",
+      "matched_nhi_code": "",
+      "drug_name_zh": "ＴＬ－２０１氯化鉈靜脈注射溶液",
+      "drug_name_en": "THALLIUM CHLORIDE INJECTABLE SOLUTION TL-201-S-1",
+      "drug_category": "限由醫師使用",
+      "display_category": "",
+      "version": "2",
+      "approved_at": "2026-03-24",
+      "characteristics": {
+        "html": "",
+        "text": ""
+      },
+      "warning": {
+        "html": "",
+        "text": ""
+      },
+      "sections": [
+        {
+          "id": "1",
+          "parent_id": null,
+          "level": 1,
+          "number": "1",
+          "title": "性狀",
+          "title_html": "性狀",
+          "path": [
+            "性狀"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "1\n性狀",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.1",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.1",
+          "title": "有效成分及含量",
+          "title_html": "有效成分及含量",
+          "path": [
+            "性狀",
+            "有效成分及含量"
+          ],
+          "content_text": "在校正日1 毫升的溶液包含 37 MBq 的氯化鉈 (201 Tl)。 在校正日每瓶的活性變化從 37 MBq 到 555 MBq。 鉈[201Tl]經由電子捕獲以3.04 ± 0.04天的半衰期衰減成汞[201Hg]，鉈-201大多數顯著的伽瑪光子有167keV(10%)及135keV(2.6%)的能量.69keV到71keV(73.7%)的X射線能量。",
+          "content_html": "<p>在校正日1 毫升的溶液包含 37 MBq 的氯化鉈 (<sup>201</sup> Tl)。<br>在校正日每瓶的活性變化從 37 MBq 到 555 MBq。<br>鉈[<sup>201</sup>Tl]經由電子捕獲以3.04 ± 0.04天的半衰期衰減成汞[<sup>201</sup>Hg]，鉈-201大多數顯著的伽瑪光子有167keV(10%)及135keV(2.6%)的能量.69keV到71keV(73.7%)的X射線能量。</p>",
+          "search_text": "1.1\n有效成分及含量\n在校正日1 毫升的溶液包含 37 MBq 的氯化鉈 (201 Tl)。 在校正日每瓶的活性變化從 37 MBq 到 555 MBq。 鉈[201Tl]經由電子捕獲以3.04 ± 0.04天的半衰期衰減成汞[201Hg]，鉈-201大多數顯著的伽瑪光子有167keV(10%)及135keV(2.6%)的能量.69keV到71keV(73.7%)的X射線能量。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.2",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.2",
+          "title": "賦形劑",
+          "title_html": "賦形劑",
+          "path": [
+            "性狀",
+            "賦形劑"
+          ],
+          "content_text": "已知有效的賦形劑 : 鈉(3.3 mg/mL) 完整的賦形劑列表 -氯化鈉 -注射用水",
+          "content_html": "<p>已知有效的賦形劑 : 鈉(3.3 mg/mL)<br>&nbsp;</p><p>完整的賦形劑列表</p><p>-氯化鈉<br>-注射用水</p>",
+          "search_text": "1.2\n賦形劑\n已知有效的賦形劑 : 鈉(3.3 mg/mL) 完整的賦形劑列表 -氯化鈉 -注射用水",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.3",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.3",
+          "title": "劑型",
+          "title_html": "劑型",
+          "path": [
+            "性狀",
+            "劑型"
+          ],
+          "content_text": "注射溶液 清澈無色溶液其pH範圍在4.0 及7.0 之間。",
+          "content_html": "<p>注射溶液<br>清澈無色溶液其pH範圍在4.0 及7.0 之間。</p>",
+          "search_text": "1.3\n劑型\n注射溶液 清澈無色溶液其pH範圍在4.0 及7.0 之間。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.4",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.4",
+          "title": "藥品外觀",
+          "title_html": "藥品外觀",
+          "path": [
+            "性狀",
+            "藥品外觀"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "1.4\n藥品外觀",
+          "images": [
+            {
+              "filename": "",
+              "encoding": "base64",
+              "encoded_characters": 20128
+            }
+          ],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "2",
+          "parent_id": null,
+          "level": 1,
+          "number": "2",
+          "title": "適應症",
+          "title_html": "適應症",
+          "path": [
+            "適應症"
+          ],
+          "content_text": "治療適應症 該藥物僅供診斷使用 希艾斯氯化鉈[201Tl]在成人的適應症用於 : -在冠狀動脈灌注及細胞活力心肌閃爍造影術的評估 : 缺血性心臟病，心肌症,心肌炎,心肌挫傷及繼發性心臟損傷。 -肌肉的閃爍造影術 : 在血管疾病周圍的肌肉灌注。 -副甲狀腺閃爍造影術。 -鉈-在不同器官渴望腫瘤形象化，特別是針對腦腫瘤和甲狀腺腫瘤及轉移。",
+          "content_html": "<p><strong>治療適應症</strong><br>該藥物僅供診斷使用<br>希艾斯氯化鉈[<sup>201</sup>Tl]在成人的適應症用於 :<br>-在冠狀動脈灌注及細胞活力心肌閃爍造影術的評估 :<br>&nbsp; 缺血性心臟病，心肌症,心肌炎,心肌挫傷及繼發性心臟損傷。<br>-肌肉的閃爍造影術 : 在血管疾病周圍的肌肉灌注。<br>-副甲狀腺閃爍造影術。<br>-鉈-在不同器官渴望腫瘤形象化，特別是針對腦腫瘤和甲狀腺腫瘤及轉移。</p>",
+          "search_text": "2\n適應症\n治療適應症 該藥物僅供診斷使用 希艾斯氯化鉈[201Tl]在成人的適應症用於 : -在冠狀動脈灌注及細胞活力心肌閃爍造影術的評估 : 缺血性心臟病，心肌症,心肌炎,心肌挫傷及繼發性心臟損傷。 -肌肉的閃爍造影術 : 在血管疾病周圍的肌肉灌注。 -副甲狀腺閃爍造影術。 -鉈-在不同器官渴望腫瘤形象化，特別是針對腦腫瘤和甲狀腺腫瘤及轉移。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3",
+          "parent_id": null,
+          "level": 1,
+          "number": "3",
+          "title": "用法及用量",
+          "title_html": "用法及用量",
+          "path": [
+            "用法及用量"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3\n用法及用量",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.1",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.1",
+          "title": "用法用量",
+          "title_html": "用法用量",
+          "path": [
+            "用法及用量",
+            "用法用量"
+          ],
+          "content_text": "該藥品應於指定的核子醫學設備下使用，並應只能由授權人員進行操作。 藥量學 Adults and elderly population 成年和老年人口 注射0.74 到1.11 MBq/kg的鉈[201Tl]氯化物溶液，如果SPECT-影像是被考慮的,此活性可以增加百分之五十至最大活性110 MBq。 注射方法 此藥品僅用於靜脈注射使用 用於心肌閃爍造影術，鉈(201 Tl)氯化鈉注射液可以在靜止或是干預試驗間完成 : 常規壓力測試或類似的測試如電刺激法或藥物測試。",
+          "content_html": "<p>該藥品應於指定的核子醫學設備下使用，並應只能由授權人員進行操作。</p><p>&nbsp;</p><p><strong>藥量學</strong><br>Adults and elderly population<br>成年和老年人口<br>注射0.74 到1.11 MBq/kg的鉈[<sup>201</sup>Tl]氯化物溶液，如果SPECT-影像是被考慮的,此活性可以增加百分之五十至最大活性110 MBq。</p><p><br>注射方法<br>此藥品僅用於靜脈注射使用<br>用於心肌閃爍造影術，鉈(<sup>201</sup> Tl)氯化鈉注射液可以在靜止或是干預試驗間完成 :<br>常規壓力測試或類似的測試如電刺激法或藥物測試。</p>",
+          "search_text": "3.1\n用法用量\n該藥品應於指定的核子醫學設備下使用，並應只能由授權人員進行操作。 藥量學 Adults and elderly population 成年和老年人口 注射0.74 到1.11 MBq/kg的鉈[201Tl]氯化物溶液，如果SPECT-影像是被考慮的,此活性可以增加百分之五十至最大活性110 MBq。 注射方法 此藥品僅用於靜脈注射使用 用於心肌閃爍造影術，鉈(201 Tl)氯化鈉注射液可以在靜止或是干預試驗間完成 : 常規壓力測試或類似的測試如電刺激法或藥物測試。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.2",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.2",
+          "title": "調製方式",
+          "title_html": "調製方式",
+          "path": [
+            "用法及用量",
+            "調製方式"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.2\n調製方式",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.3",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.3",
+          "title": "特殊族群用法用量",
+          "title_html": "特殊族群用法用量",
+          "path": [
+            "用法及用量",
+            "特殊族群用法用量"
+          ],
+          "content_text": "影像取得 a) 心肌閃爍造影術 在壓力測試期間第一組的影像可以在注射後數分鐘取得。 鉈的再分配使其在注射後3 到24 小時可取得一組新的影像研究。 在某些情況下，代替的再分配研究(或之後)，重複注射37 MBq 的鉈可以完成心肌活力的評估，在注射後10 分鐘開始取得影 像。 b) 非心肌性適應症 影像可在注射中或注射後幾分鐘取得(\"流動中影像”和” /或”細胞攝取影像) 病患準備,請參照5.1",
+          "content_html": "<p><strong>影像取得</strong><br>a) 心肌閃爍造影術<br>&nbsp; &nbsp; 在壓力測試期間第一組的影像可以在注射後數分鐘取得。<br>&nbsp; &nbsp; 鉈的再分配使其在注射後3 到24 小時可取得一組新的影像研究。<br>&nbsp; &nbsp; 在某些情況下，代替的再分配研究(或之後)，重複注射37 MBq 的鉈可以完成心肌活力的評估，在注射後10 分鐘開始取得影 &nbsp; &nbsp; &nbsp; 像。</p><p><br>b) 非心肌性適應症<br>&nbsp; &nbsp; 影像可在注射中或注射後幾分鐘取得(\"流動中影像”和” /或”細胞攝取影像)</p><p><br>&nbsp; &nbsp; 病患準備,請參照5.1</p>",
+          "search_text": "3.3\n特殊族群用法用量\n影像取得 a) 心肌閃爍造影術 在壓力測試期間第一組的影像可以在注射後數分鐘取得。 鉈的再分配使其在注射後3 到24 小時可取得一組新的影像研究。 在某些情況下，代替的再分配研究(或之後)，重複注射37 MBq 的鉈可以完成心肌活力的評估，在注射後10 分鐘開始取得影 像。 b) 非心肌性適應症 影像可在注射中或注射後幾分鐘取得(\"流動中影像”和” /或”細胞攝取影像) 病患準備,請參照5.1",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "4",
+          "parent_id": null,
+          "level": 1,
+          "number": "4",
+          "title": "禁忌",
+          "title_html": "禁忌",
+          "path": [
+            "禁忌"
+          ],
+          "content_text": "- 對活性物質，和任何列在1.2 的賦形劑引起的過敏。 - 懷孕 - 哺乳 - 18 歲以下的兒童。幼童對輻射負擔承載性較低需使用99mTc標記的心肌灌注劑。 - 當有壓力或刺激性測試的計劃時，會有特殊相關侵入性的禁忌症產生。",
+          "content_html": "<p>- 對活性物質，和任何列在1.2 的賦形劑引起的過敏。<br>- 懷孕<br>- 哺乳<br>- 18 歲以下的兒童。幼童對輻射負擔承載性較低需使用99mTc標記的心肌灌注劑。<br>- 當有壓力或刺激性測試的計劃時，會有特殊相關侵入性的禁忌症產生。</p>",
+          "search_text": "4\n禁忌\n- 對活性物質，和任何列在1.2 的賦形劑引起的過敏。 - 懷孕 - 哺乳 - 18 歲以下的兒童。幼童對輻射負擔承載性較低需使用99mTc標記的心肌灌注劑。 - 當有壓力或刺激性測試的計劃時，會有特殊相關侵入性的禁忌症產生。",
+          "images": [],
+          "style": {
+            "border": true,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5",
+          "parent_id": null,
+          "level": 1,
+          "number": "5",
+          "title": "警語及注意事項",
+          "title_html": "警語及注意事項",
+          "path": [
+            "警語及注意事項"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "5\n警語及注意事項",
+          "images": [],
+          "style": {
+            "border": true,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.1",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.1",
+          "title": "警語/注意事項",
+          "title_html": "警語/注意事項",
+          "path": [
+            "警語及注意事項",
+            "警語/注意事項"
+          ],
+          "content_text": "潛在的過敏或過敏性反應 當過敏或過敏性反應發生，若有必要應立即停止及靜脈注射藥品。為能及時在緊急情況下採取行動，必要的藥品和設備，如氣管插管和呼吸器必須隨時備用。 個人的效益/風險評估 每一病人，必須在應有的效益下接受合理的輻射暴露。每一活性劑量的注射應以能獲得需要的診斷資訊的最低劑量施打之。 一般不可能去區分是原發型的心肌梗塞或準確區分是後發型的心肌梗塞還是心肌缺血。 病患準備 心肌閃爍照影，建議在檢查前4 小時禁食。 檢查前病患應補充充足的水分，在檢查後的一小時內應盡可能的排空水分以減低放射線。 當進行侵入性測試時，須嚴格監測心臟病學以及緊急處理所需的材料準備是被要求的:如運動或藥物性刺激。 建議在檢查期間彈性的置入留置式導管。 為降低局部性的組織壞死應避免靜脈旁的注射。為避免鉈(201 Tl)氯化物的局部堆積和輻射應嚴格執行在靜脈內注射。當發生靜脈旁注射時，應立即停止注射，冷卻並舉高傷部休息。當發生輻射壞死，採取必要的侵入性手術是必須的。 特殊警語 此產品一個單一劑量含有低於1 mmol 的鈉 (23mg)。 即基本 \"無鈉\"。對環境危害的預防措施請參照13.4。",
+          "content_html": "<p><u>潛在的過敏或過敏性反應</u><br>當過敏或過敏性反應發生，若有必要應立即停止及靜脈注射藥品。為能及時在緊急情況下採取行動，必要的藥品和設備，如氣管插管和呼吸器必須隨時備用。</p><p><br><u>個人的效益/風險評估</u><br>每一病人，必須在應有的效益下接受合理的輻射暴露。每一活性劑量的注射應以能獲得需要的診斷資訊的最低劑量施打之。</p><p><br>一般不可能去區分是原發型的心肌梗塞或準確區分是後發型的心肌梗塞還是心肌缺血。</p><p><br><u>病患準備</u><br>心肌閃爍照影，建議在檢查前4 小時禁食。<br>檢查前病患應補充充足的水分，在檢查後的一小時內應盡可能的排空水分以減低放射線。</p><p><br>當進行侵入性測試時，須嚴格監測心臟病學以及緊急處理所需的材料準備是被要求的:如運動或藥物性刺激。</p><p><br>建議在檢查期間彈性的置入留置式導管。<br>為降低局部性的組織壞死應避免靜脈旁的注射。為避免鉈(<sup>201</sup> Tl)氯化物的局部堆積和輻射應嚴格執行在靜脈內注射。當發生靜脈旁注射時，應立即停止注射，冷卻並舉高傷部休息。當發生輻射壞死，採取必要的侵入性手術是必須的。</p><p><br><u>特殊警語</u><br>此產品一個單一劑量含有低於1 mmol 的鈉 (23mg)。 即基本 \"無鈉\"。對環境危害的預防措施請參照13.4。</p>",
+          "search_text": "5.1\n警語/注意事項\n潛在的過敏或過敏性反應 當過敏或過敏性反應發生，若有必要應立即停止及靜脈注射藥品。為能及時在緊急情況下採取行動，必要的藥品和設備，如氣管插管和呼吸器必須隨時備用。 個人的效益/風險評估 每一病人，必須在應有的效益下接受合理的輻射暴露。每一活性劑量的注射應以能獲得需要的診斷資訊的最低劑量施打之。 一般不可能去區分是原發型的心肌梗塞或準確區分是後發型的心肌梗塞還是心肌缺血。 病患準備 心肌閃爍照影，建議在檢查前4 小時禁食。 檢查前病患應補充充足的水分，在檢查後的一小時內應盡可能的排空水分以減低放射線。 當進行侵入性測試時，須嚴格監測心臟病學以及緊急處理所需的材料準備是被要求的:如運動或藥物性刺激。 建議在檢查期間彈性的置入留置式導管。 為降低局部性的組織壞死應避免靜脈旁的注射。為避免鉈(201 Tl)氯化物的局部堆積和輻射應嚴格執行在靜脈內注射。當發生靜脈旁注射時，應立即停止注射，冷卻並舉高傷部休息。當發生輻射壞死，採取必要的侵入性手術是必須的。 特殊警語 此產品一個單一劑量含有低於1 mmol 的鈉 (23mg)。 即基本 \"無鈉\"。對環境危害的預防措施請參照13.4。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.2",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.2",
+          "title": "藥物濫用及依賴性",
+          "title_html": "藥物濫用及依賴性",
+          "path": [
+            "警語及注意事項",
+            "藥物濫用及依賴性"
+          ],
+          "content_text": "目前尚無資訊。",
+          "content_html": "<p>目前尚無資訊。</p>",
+          "search_text": "5.2\n藥物濫用及依賴性\n目前尚無資訊。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.3",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.3",
+          "title": "操作機械能力",
+          "title_html": "操作機械能力",
+          "path": [
+            "警語及注意事項",
+            "操作機械能力"
+          ],
+          "content_text": "沒有相關研究證明氯化鉈 (201 Tl)會影響駕駛或機器的使用能力。",
+          "content_html": "<p>沒有相關研究證明氯化鉈 (<sup>201</sup> Tl)會影響駕駛或機器的使用能力。</p>",
+          "search_text": "5.3\n操作機械能力\n沒有相關研究證明氯化鉈 (201 Tl)會影響駕駛或機器的使用能力。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.4",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.4",
+          "title": "實驗室檢測",
+          "title_html": "實驗室檢測",
+          "path": [
+            "警語及注意事項",
+            "實驗室檢測"
+          ],
+          "content_text": "目前尚無資訊。",
+          "content_html": "<p>目前尚無資訊。</p>",
+          "search_text": "5.4\n實驗室檢測\n目前尚無資訊。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.5",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.5",
+          "title": "其他注意事項",
+          "title_html": "其他注意事項",
+          "path": [
+            "警語及注意事項",
+            "其他注意事項"
+          ],
+          "content_text": "目前尚無資訊。",
+          "content_html": "<p>目前尚無資訊。</p>",
+          "search_text": "5.5\n其他注意事項\n目前尚無資訊。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6",
+          "parent_id": null,
+          "level": 1,
+          "number": "6",
+          "title": "特殊族群注意事項",
+          "title_html": "特殊族群注意事項",
+          "path": [
+            "特殊族群注意事項"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "6\n特殊族群注意事項",
+          "images": [],
+          "style": {
+            "border": true,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.1",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.1",
+          "title": "懷孕",
+          "title_html": "懷孕",
+          "path": [
+            "特殊族群注意事項",
+            "懷孕"
+          ],
+          "content_text": "並無懷孕婦女施打鉈氯化物(201Tl)的有效資料。根據子宮的可承受的高劑量輻射，於懷孕期間施打鉈氯化物(201Tl)是禁忌的 (參考4.禁忌)。",
+          "content_html": "<p>並無懷孕婦女施打鉈氯化物(<sup>201</sup>Tl)的有效資料。根據子宮的可承受的高劑量輻射，於懷孕期間施打鉈氯化物(<sup>201</sup>Tl)是禁忌的 (參考4.禁忌)。</p>",
+          "search_text": "6.1\n懷孕\n並無懷孕婦女施打鉈氯化物(201Tl)的有效資料。根據子宮的可承受的高劑量輻射，於懷孕期間施打鉈氯化物(201Tl)是禁忌的 (參考4.禁忌)。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.2",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.2",
+          "title": "哺乳",
+          "title_html": "哺乳",
+          "path": [
+            "特殊族群注意事項",
+            "哺乳"
+          ],
+          "content_text": "哺乳期間施打鉈氯化物(201Tl)是禁忌的。 在施打放射性藥品到哺乳媽媽身上前須考慮將放射性核素注射延遲至媽媽停止哺乳的可能性，及選擇最適合注射的放射性藥物，必須切記母乳會含有多少的鉈氯化物(201Tl)的相關資料是缺乏的。若接受注射是必須的，在注射後需中斷哺乳並將擠出的母乳丟棄。",
+          "content_html": "<p>哺乳期間施打鉈氯化物(<sup>201</sup>Tl)是禁忌的。<br>在施打放射性藥品到哺乳媽媽身上前須考慮將放射性核素注射延遲至媽媽停止哺乳的可能性，及選擇最適合注射的放射性藥物，必須切記母乳會含有多少的鉈氯化物(<sup>201</sup>Tl)的相關資料是缺乏的。若接受注射是必須的，在注射後需中斷哺乳並將擠出的母乳丟棄。</p>",
+          "search_text": "6.2\n哺乳\n哺乳期間施打鉈氯化物(201Tl)是禁忌的。 在施打放射性藥品到哺乳媽媽身上前須考慮將放射性核素注射延遲至媽媽停止哺乳的可能性，及選擇最適合注射的放射性藥物，必須切記母乳會含有多少的鉈氯化物(201Tl)的相關資料是缺乏的。若接受注射是必須的，在注射後需中斷哺乳並將擠出的母乳丟棄。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.3",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.3",
+          "title": "有生育能力的女性與男性",
+          "title_html": "有生育能力的女性與男性",
+          "path": [
+            "特殊族群注意事項",
+            "有生育能力的女性與男性"
+          ],
+          "content_text": "具生育能力的女性 當預期注射放射性藥劑到具生育能力的女性身上時，確定是否懷孕是極重要的。 任何女性在錯過一次經期時都必須假設其有孕，直到證明未懷孕。如果懷疑其懷孕的可能性(若錯過一次經期，若其經期紊亂…等)應提供不具游離輻射(如果有)的替代技術給病患。",
+          "content_html": "<p><strong>具生育能力的女性</strong><br>當預期注射放射性藥劑到具生育能力的女性身上時，確定是否懷孕是極重要的。<br>任何女性在錯過一次經期時都必須假設其有孕，直到證明未懷孕。如果懷疑其懷孕的可能性(若錯過一次經期，若其經期紊亂…等)應提供不具游離輻射(如果有)的替代技術給病患。</p>",
+          "search_text": "6.3\n有生育能力的女性與男性\n具生育能力的女性 當預期注射放射性藥劑到具生育能力的女性身上時，確定是否懷孕是極重要的。 任何女性在錯過一次經期時都必須假設其有孕，直到證明未懷孕。如果懷疑其懷孕的可能性(若錯過一次經期，若其經期紊亂…等)應提供不具游離輻射(如果有)的替代技術給病患。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.4",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.4",
+          "title": "小兒",
+          "title_html": "小兒",
+          "path": [
+            "特殊族群注意事項",
+            "小兒"
+          ],
+          "content_text": "目前尚無資訊。",
+          "content_html": "<p>目前尚無資訊。</p>",
+          "search_text": "6.4\n小兒\n目前尚無資訊。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.5",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.5",
+          "title": "老年人",
+          "title_html": "老年人",
+          "path": [
+            "特殊族群注意事項",
+            "老年人"
+          ],
+          "content_text": "目前尚無資訊。",
+          "content_html": "<p>目前尚無資訊。</p>",
+          "search_text": "6.5\n老年人\n目前尚無資訊。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.6",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.6",
+          "title": "肝功能不全",
+          "title_html": "肝功能不全",
+          "path": [
+            "特殊族群注意事項",
+            "肝功能不全"
+          ],
+          "content_text": "目前尚無資訊。",
+          "content_html": "<p>目前尚無資訊。</p>",
+          "search_text": "6.6\n肝功能不全\n目前尚無資訊。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.7",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.7",
+          "title": "腎功能不全",
+          "title_html": "腎功能不全",
+          "path": [
+            "特殊族群注意事項",
+            "腎功能不全"
+          ],
+          "content_text": "目前尚無資訊。",
+          "content_html": "<p>目前尚無資訊。</p>",
+          "search_text": "6.7\n腎功能不全\n目前尚無資訊。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.8",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.8",
+          "title": "其他族群",
+          "title_html": "其他族群",
+          "path": [
+            "特殊族群注意事項",
+            "其他族群"
+          ],
+          "content_text": "目前尚無資訊。",
+          "content_html": "<p>目前尚無資訊。</p>",
+          "search_text": "6.8\n其他族群\n目前尚無資訊。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "7",
+          "parent_id": null,
+          "level": 1,
+          "number": "7",
+          "title": "交互作用",
+          "title_html": "交互作用",
+          "path": [
+            "交互作用"
+          ],
+          "content_text": "與其他藥品的交互作用和形式 有些藥物會影響鉈(201 Tl)的心肌攝取。 如以下3 項: - 直接或間接的讓冠狀動脈血流量變化 (dipyridamole, adenosine, isoprenaline,dobutamine, nitrates ) - 侵入測試干擾 (β阻滯劑和壓力測試，methylxanthines（如茶鹼）和dipyridamole…) - 修改鉈對細胞的攝取量，儘管沒有確切有效的數據 (透過相似的影像、已被提為實例的胰島素運用。)",
+          "content_html": "<p><strong>與其他藥品的交互作用和形式</strong><br>有些藥物會影響鉈(<sup>201</sup> Tl)的心肌攝取。<br>如以下3 項:<br>- 直接或間接的讓冠狀動脈血流量變化 (dipyridamole, adenosine, isoprenaline,dobutamine, nitrates )<br>- 侵入測試干擾 (β阻滯劑和壓力測試，methylxanthines（如茶鹼）和dipyridamole…)<br>- 修改鉈對細胞的攝取量，儘管沒有確切有效的數據 (透過相似的影像、已被提為實例的胰島素運用。)</p><p>&nbsp;</p>",
+          "search_text": "7\n交互作用\n與其他藥品的交互作用和形式 有些藥物會影響鉈(201 Tl)的心肌攝取。 如以下3 項: - 直接或間接的讓冠狀動脈血流量變化 (dipyridamole, adenosine, isoprenaline,dobutamine, nitrates ) - 侵入測試干擾 (β阻滯劑和壓力測試，methylxanthines（如茶鹼）和dipyridamole…) - 修改鉈對細胞的攝取量，儘管沒有確切有效的數據 (透過相似的影像、已被提為實例的胰島素運用。)",
+          "images": [],
+          "style": {
+            "border": true,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "8",
+          "parent_id": null,
+          "level": 1,
+          "number": "8",
+          "title": "副作用/不良反應",
+          "title_html": "副作用/不良反應",
+          "path": [
+            "副作用/不良反應"
+          ],
+          "content_text": "不良反應資訊可自自發性報告中取得。報告中所記載的過敏性反應與注射部位的反應多是由輕度到溫和的，大多無治療症候群。 不良反應根據 MedDRA系統器官分級，並無已知統計頻率(無法從有效資料中預估)。",
+          "content_html": "<p>不良反應資訊可自自發性報告中取得。報告中所記載的過敏性反應與注射部位的反應多是由輕度到溫和的，大多無治療症候群。<br>不良反應根據 MedDRA系統器官分級，並無已知統計頻率(無法從有效資料中預估)。</p>",
+          "search_text": "8\n副作用/不良反應\n不良反應資訊可自自發性報告中取得。報告中所記載的過敏性反應與注射部位的反應多是由輕度到溫和的，大多無治療症候群。 不良反應根據 MedDRA系統器官分級，並無已知統計頻率(無法從有效資料中預估)。",
+          "images": [],
+          "style": {
+            "border": true,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "8.1",
+          "parent_id": "8",
+          "level": 2,
+          "number": "8.1",
+          "title": "臨床重要副作用/不良反應",
+          "title_html": "臨床重要副作用/不良反應",
+          "path": [
+            "副作用/不良反應",
+            "臨床重要副作用/不良反應"
+          ],
+          "content_text": "受傷、中毒和手術併發症: 頻率未知：靜脈旁注射後的局部放射性壞死。 針對心肌照影，心肌壓力會因為跑步機運動或使用適當藥物而誘發。病人或會有如同心肌壓力的感覺。依照不同的方法所誘發的壓力反應，心血管症狀反應包括，心悸，心電圖異常，心律失常，胸痛，氣短，最終心肌梗死。相關引起的應力等症狀是高血壓或低血壓，寒顫，味覺障礙，噁心，嘔吐和全身疲勞或不適。 免疫系統失調 : 頻率未知：過敏性反應（如喉痙攣，咽炎，喉水腫，呼吸困難，皮疹紅斑，過敏，皮膚，面部疼痛，舌水腫，面部浮腫，水腫，結膜炎，淚道疾病，紅斑，瘙癢，皮疹，蕁麻疹，面色潮紅，多汗症，咳嗽） 神經系統失調： 頻率未知：前兆（如暈厥，頭暈，心跳過緩，低血壓，震顫，頭痛，臉色蒼白）。 疾病與給藥條件: 頻率未知: 注射部位反應 暴露在離子輻射會誘導癌症的發生以及具有發展成遺傳性缺陷的可能性。 以15.4 mSv 做為有效劑量，並投予最大建議活性110MBq，預期的不良反應出現機率是低的。 疑似不良反應報告 醫療藥品經授權後，不良反應報告是重要的。報告將持續監控藥物產品的利弊權衡。醫護專業人員被要求將上傳任何可疑的不良反應報告至國家報告系統。",
+          "content_html": "<p><strong>受傷、中毒和手術併發症:</strong><br>頻率未知：靜脈旁注射後的局部放射性壞死。<br>針對心肌照影，心肌壓力會因為跑步機運動或使用適當藥物而誘發。病人或會有如同心肌壓力的感覺。依照不同的方法所誘發的壓力反應，心血管症狀反應包括，心悸，心電圖異常，心律失常，胸痛，氣短，最終心肌梗死。相關引起的應力等症狀是高血壓或低血壓，寒顫，味覺障礙，噁心，嘔吐和全身疲勞或不適。</p><p><br><strong><u>免疫系統失調 :</u></strong><br>頻率未知：過敏性反應（如喉痙攣，咽炎，喉水腫，呼吸困難，皮疹紅斑，過敏，皮膚，面部疼痛，舌水腫，面部浮腫，水腫，結膜炎，淚道疾病，紅斑，瘙癢，皮疹，蕁麻疹，面色潮紅，多汗症，咳嗽）</p><p><br><strong><u>神經系統失調：</u></strong><br>頻率未知：前兆（如暈厥，頭暈，心跳過緩，低血壓，震顫，頭痛，臉色蒼白）。</p><p><br><strong><u>疾病與給藥條件:</u></strong><br>頻率未知: 注射部位反應</p><p><br>暴露在離子輻射會誘導癌症的發生以及具有發展成遺傳性缺陷的可能性。<br>以15.4 mSv 做為有效劑量，並投予最大建議活性110MBq，預期的不良反應出現機率是低的。</p><p><br><strong><u>疑似不良反應報告</u></strong><br>醫療藥品經授權後，不良反應報告是重要的。報告將持續監控藥物產品的利弊權衡。醫護專業人員被要求將上傳任何可疑的不良反應報告至國家報告系統。</p>",
+          "search_text": "8.1\n臨床重要副作用/不良反應\n受傷、中毒和手術併發症: 頻率未知：靜脈旁注射後的局部放射性壞死。 針對心肌照影，心肌壓力會因為跑步機運動或使用適當藥物而誘發。病人或會有如同心肌壓力的感覺。依照不同的方法所誘發的壓力反應，心血管症狀反應包括，心悸，心電圖異常，心律失常，胸痛，氣短，最終心肌梗死。相關引起的應力等症狀是高血壓或低血壓，寒顫，味覺障礙，噁心，嘔吐和全身疲勞或不適。 免疫系統失調 : 頻率未知：過敏性反應（如喉痙攣，咽炎，喉水腫，呼吸困難，皮疹紅斑，過敏，皮膚，面部疼痛，舌水腫，面部浮腫，水腫，結膜炎，淚道疾病，紅斑，瘙癢，皮疹，蕁麻疹，面色潮紅，多汗症，咳嗽） 神經系統失調： 頻率未知：前兆（如暈厥，頭暈，心跳過緩，低血壓，震顫，頭痛，臉色蒼白）。 疾病與給藥條件: 頻率未知: 注射部位反應 暴露在離子輻射會誘導癌症的發生以及具有發展成遺傳性缺陷的可能性。 以15.4 mSv 做為有效劑量，並投予最大建議活性110MBq，預期的不良反應出現機率是低的。 疑似不良反應報告 醫療藥品經授權後，不良反應報告是重要的。報告將持續監控藥物產品的利弊權衡。醫護專業人員被要求將上傳任何可疑的不良反應報告至國家報告系統。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "8.2",
+          "parent_id": "8",
+          "level": 2,
+          "number": "8.2",
+          "title": "臨床試驗經驗",
+          "title_html": "臨床試驗經驗",
+          "path": [
+            "副作用/不良反應",
+            "臨床試驗經驗"
+          ],
+          "content_text": "目前尚無資訊。",
+          "content_html": "<p>目前尚無資訊。</p>",
+          "search_text": "8.2\n臨床試驗經驗\n目前尚無資訊。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "8.3",
+          "parent_id": "8",
+          "level": 2,
+          "number": "8.3",
+          "title": "上市後經驗",
+          "title_html": "上市後經驗",
+          "path": [
+            "副作用/不良反應",
+            "上市後經驗"
+          ],
+          "content_text": "目前尚無資訊。",
+          "content_html": "<p>目前尚無資訊。</p>",
+          "search_text": "8.3\n上市後經驗\n目前尚無資訊。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "9",
+          "parent_id": null,
+          "level": 1,
+          "number": "9",
+          "title": "過量",
+          "title_html": "過量",
+          "path": [
+            "過量"
+          ],
+          "content_text": "無意的暴露於高離子輻射是造成輻射過量的風險。當病人暴露於過量的氯化鉈(201TI)，必須透過強制利尿以及刺激腸胃道的方式來增加排除放射性核種的可能性。氯化鉈(201TI)的腸道吸收可經由給予antidote ferric hexacyanoferrate(II)的注射管理來預防。",
+          "content_html": "<p>無意的暴露於高離子輻射是造成輻射過量的風險。當病人暴露於過量的氯化鉈(<sup>201</sup>TI)，必須透過強制利尿以及刺激腸胃道的方式來增加排除放射性核種的可能性。氯化鉈(<sup>201</sup>TI)的腸道吸收可經由給予antidote ferric hexacyanoferrate(II)的注射管理來預防。</p>",
+          "search_text": "9\n過量\n無意的暴露於高離子輻射是造成輻射過量的風險。當病人暴露於過量的氯化鉈(201TI)，必須透過強制利尿以及刺激腸胃道的方式來增加排除放射性核種的可能性。氯化鉈(201TI)的腸道吸收可經由給予antidote ferric hexacyanoferrate(II)的注射管理來預防。",
+          "images": [],
+          "style": {
+            "border": true,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "10",
+          "parent_id": null,
+          "level": 1,
+          "number": "10",
+          "title": "藥理特性",
+          "title_html": "藥理特性",
+          "path": [
+            "藥理特性"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "10\n藥理特性",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "10.1",
+          "parent_id": "10",
+          "level": 2,
+          "number": "10.1",
+          "title": "作用機轉",
+          "title_html": "作用機轉",
+          "path": [
+            "藥理特性",
+            "作用機轉"
+          ],
+          "content_text": "藥物治療組:此放射性藥物產品僅用於診斷使用 藥品編碼(ATC code): V09GX01",
+          "content_html": "<p>藥物治療組:此放射性藥物產品僅用於診斷使用<br>藥品編碼(ATC code): V09GX01</p>",
+          "search_text": "10.1\n作用機轉\n藥物治療組:此放射性藥物產品僅用於診斷使用 藥品編碼(ATC code): V09GX01",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "10.2",
+          "parent_id": "10",
+          "level": 2,
+          "number": "10.2",
+          "title": "藥效藥理特性",
+          "title_html": "藥效藥理特性",
+          "path": [
+            "藥理特性",
+            "藥效藥理特性"
+          ],
+          "content_text": "用於診斷程序的化學濃度，氯化鉈(201TI)不具有藥效活性。",
+          "content_html": "<p>用於診斷程序的化學濃度，氯化鉈(<sup>201</sup>TI)不具有藥效活性。</p>",
+          "search_text": "10.2\n藥效藥理特性\n用於診斷程序的化學濃度，氯化鉈(201TI)不具有藥效活性。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "10.3",
+          "parent_id": "10",
+          "level": 2,
+          "number": "10.3",
+          "title": "臨床前安全性資料",
+          "title_html": "臨床前安全性資料",
+          "path": [
+            "藥理特性",
+            "臨床前安全性資料"
+          ],
+          "content_text": "鉈是最具有毒性的化學元素之一，500 毫克為成人男性致死劑量。毒理學研究中，將鉈鹽以靜脈注射於動物體，顯示致死劑量的範圍約8 至45 毫克/公斤，若用於成年男性顯像其致死劑量則小於一萬倍。在小鼠以及大鼠的研究顯示，鉈會大量透過胎盤傳遞。 該藥品不適用於定期或連續性注射。 尚未開始對突變性和長期致癌性的研究。",
+          "content_html": "<p>鉈是最具有毒性的化學元素之一，500 毫克為成人男性致死劑量。毒理學研究中，將鉈鹽以靜脈注射於動物體，顯示致死劑量的範圍約8 至45 毫克/公斤，若用於成年男性顯像其致死劑量則小於一萬倍。在小鼠以及大鼠的研究顯示，鉈會大量透過胎盤傳遞。</p><p><br>該藥品不適用於定期或連續性注射。</p><p><br>尚未開始對突變性和長期致癌性的研究。</p>",
+          "search_text": "10.3\n臨床前安全性資料\n鉈是最具有毒性的化學元素之一，500 毫克為成人男性致死劑量。毒理學研究中，將鉈鹽以靜脈注射於動物體，顯示致死劑量的範圍約8 至45 毫克/公斤，若用於成年男性顯像其致死劑量則小於一萬倍。在小鼠以及大鼠的研究顯示，鉈會大量透過胎盤傳遞。 該藥品不適用於定期或連續性注射。 尚未開始對突變性和長期致癌性的研究。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "11",
+          "parent_id": null,
+          "level": 1,
+          "number": "11",
+          "title": "藥物動力學特性",
+          "title_html": "藥物動力學特性",
+          "path": [
+            "藥物動力學特性"
+          ],
+          "content_text": "藥物代謝動力學 分佈 靜脈注射氯化鉈(201TI)後，血液中大約有90%的鉈在第一次注射後被快速代謝。 器官攝取 不同器官的攝取量取決於器官的不同以及該器官細胞吸收效率。鉈在首次注射中，鉈在心肌成分的提取量約為85%，在心肌活性的峰值是注射劑量的4-5%，約有20-25 分鐘的時間是相對穩定的。確切的細胞攝取過程尚有存疑之處，但少部分的攝取與鈉鉀幫浦可能有關係。肌肉的攝取與負載以及靜止狀態有關。運動期間，骨骼肌與心肌的攝取量增加2-3 倍，並減少在其他器官的含量。 排除 鉈主要透過糞便(80%)以及尿液(20%)排出體外。 半衰期 有效半衰期為60 小時，生物半衰期約為10 天。",
+          "content_html": "<p><strong>藥物代謝動力學</strong><br><strong>分佈</strong><br>靜脈注射氯化鉈(<sup>201</sup>TI)後，血液中大約有90%的鉈在第一次注射後被快速代謝。</p><p><br><strong>器官攝取</strong><br>不同器官的攝取量取決於器官的不同以及該器官細胞吸收效率。鉈在首次注射中，鉈在心肌成分的提取量約為85%，在心肌活性的峰值是注射劑量的4-5%，約有20-25 分鐘的時間是相對穩定的。確切的細胞攝取過程尚有存疑之處，但少部分的攝取與鈉鉀幫浦可能有關係。肌肉的攝取與負載以及靜止狀態有關。運動期間，骨骼肌與心肌的攝取量增加2-3 倍，並減少在其他器官的含量。</p><p><br><strong>排除</strong><br>鉈主要透過糞便(80%)以及尿液(20%)排出體外。</p><p><br><strong>半衰期</strong><br>有效半衰期為60 小時，生物半衰期約為10 天。</p><p>&nbsp;</p>",
+          "search_text": "11\n藥物動力學特性\n藥物代謝動力學 分佈 靜脈注射氯化鉈(201TI)後，血液中大約有90%的鉈在第一次注射後被快速代謝。 器官攝取 不同器官的攝取量取決於器官的不同以及該器官細胞吸收效率。鉈在首次注射中，鉈在心肌成分的提取量約為85%，在心肌活性的峰值是注射劑量的4-5%，約有20-25 分鐘的時間是相對穩定的。確切的細胞攝取過程尚有存疑之處，但少部分的攝取與鈉鉀幫浦可能有關係。肌肉的攝取與負載以及靜止狀態有關。運動期間，骨骼肌與心肌的攝取量增加2-3 倍，並減少在其他器官的含量。 排除 鉈主要透過糞便(80%)以及尿液(20%)排出體外。 半衰期 有效半衰期為60 小時，生物半衰期約為10 天。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "12",
+          "parent_id": null,
+          "level": 1,
+          "number": "12",
+          "title": "臨床試驗資料",
+          "title_html": "臨床試驗資料",
+          "path": [
+            "臨床試驗資料"
+          ],
+          "content_text": "目前尚無資訊。",
+          "content_html": "<p>目前尚無資訊。</p>",
+          "search_text": "12\n臨床試驗資料\n目前尚無資訊。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "13",
+          "parent_id": null,
+          "level": 1,
+          "number": "13",
+          "title": "包裝及儲存",
+          "title_html": "包裝及儲存",
+          "path": [
+            "包裝及儲存"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "13\n包裝及儲存",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "13.1",
+          "parent_id": "13",
+          "level": 2,
+          "number": "13.1",
+          "title": "包裝",
+          "title_html": "包裝",
+          "path": [
+            "包裝及儲存",
+            "包裝"
+          ],
+          "content_text": "15 毫升，無色，歐洲藥典規範第一型，玻璃瓶裝，橡膠瓶塞，鋁合金瓶蓋。 包裝規格: 含1 到15 毫升多劑量瓶，對應校正日期約含有37-555 MBq 劑量。",
+          "content_html": "<p>15 毫升，無色，歐洲藥典規範第一型，玻璃瓶裝，橡膠瓶塞，鋁合金瓶蓋。<br>包裝規格: 含1 到15 毫升多劑量瓶，對應校正日期約含有37-555 MBq 劑量。</p>",
+          "search_text": "13.1\n包裝\n15 毫升，無色，歐洲藥典規範第一型，玻璃瓶裝，橡膠瓶塞，鋁合金瓶蓋。 包裝規格: 含1 到15 毫升多劑量瓶，對應校正日期約含有37-555 MBq 劑量。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "13.2",
+          "parent_id": "13",
+          "level": 2,
+          "number": "13.2",
+          "title": "效期",
+          "title_html": "效期",
+          "path": [
+            "包裝及儲存",
+            "效期"
+          ],
+          "content_text": "生產日期後14 天。",
+          "content_html": "<p>生產日期後14 天。<br>&nbsp;</p>",
+          "search_text": "13.2\n效期\n生產日期後14 天。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "13.3",
+          "parent_id": "13",
+          "level": 2,
+          "number": "13.3",
+          "title": "儲存條件",
+          "title_html": "儲存條件",
+          "path": [
+            "包裝及儲存",
+            "儲存條件"
+          ],
+          "content_text": "於抽藥後，存放於冰箱中(2°C-8°C)，並在當天內使用完畢。",
+          "content_html": "<p>於抽藥後，存放於冰箱中(2°C-8°C)，並在當天內使用完畢。</p>",
+          "search_text": "13.3\n儲存條件\n於抽藥後，存放於冰箱中(2°C-8°C)，並在當天內使用完畢。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "13.4",
+          "parent_id": "13",
+          "level": 2,
+          "number": "13.4",
+          "title": "儲存注意事項",
+          "title_html": "儲存注意事項",
+          "path": [
+            "包裝及儲存",
+            "儲存注意事項"
+          ],
+          "content_text": "請勿存放於25°C 以上，並存放於原包裝盒。 第一次使用後的儲存條件，請參見13.3。 儲存放射性藥物必須遵照國際放射性材料法規規定。 一般警語 放射性藥物的接收，使用，和執行只能經由授權人在指定的臨床環境下進行。其接收，儲存，使用，移轉和處置，須受法規和/或適當的許可證及合格的官方組織管制。 放射性藥物的準備方法要符合放射性安全及藥品品質的要求。需採取適當的無菌預防措施。 若瓶子完整性受到損壞時，此產品則不應被使用。 執行程序應使藥品及操作者的輻射線的汙染風險降至最小。強制要求足夠的屏蔽保護。 瓶子必須在鉛屏蔽內。 瓶子不能被打開。塞子消毒後，透過配有合適的保護性屏蔽單劑量注射器和一次性無菌針頭將溶液抽出。 放射性藥物的執行會使他人經由外部輻射或溢出的尿液、嘔吐物等，接收到輻射汙染的風險。因此輻射防護的預防需符合國際法規的規範。 任何未使用的藥品或廢棄物質應按照當地要求進行處置。",
+          "content_html": "<p>請勿存放於25°C 以上，並存放於原包裝盒。<br>第一次使用後的儲存條件，請參見13.3。<br>儲存放射性藥物必須遵照國際放射性材料法規規定。</p><p>&nbsp;</p><p><strong>一般警語</strong><br>放射性藥物的接收，使用，和執行只能經由授權人在指定的臨床環境下進行。其接收，儲存，使用，移轉和處置，須受法規和/或適當的許可證及合格的官方組織管制。</p><p><br>放射性藥物的準備方法要符合放射性安全及藥品品質的要求。需採取適當的無菌預防措施。</p><p><br>若瓶子完整性受到損壞時，此產品則不應被使用。</p><p><br>執行程序應使藥品及操作者的輻射線的汙染風險降至最小。強制要求足夠的屏蔽保護。</p><p><br>瓶子必須在鉛屏蔽內。</p><p><br>瓶子不能被打開。塞子消毒後，透過配有合適的保護性屏蔽單劑量注射器和一次性無菌針頭將溶液抽出。</p><p><br>放射性藥物的執行會使他人經由外部輻射或溢出的尿液、嘔吐物等，接收到輻射汙染的風險。因此輻射防護的預防需符合國際法規的規範。</p><p><br>任何未使用的藥品或廢棄物質應按照當地要求進行處置。</p>",
+          "search_text": "13.4\n儲存注意事項\n請勿存放於25°C 以上，並存放於原包裝盒。 第一次使用後的儲存條件，請參見13.3。 儲存放射性藥物必須遵照國際放射性材料法規規定。 一般警語 放射性藥物的接收，使用，和執行只能經由授權人在指定的臨床環境下進行。其接收，儲存，使用，移轉和處置，須受法規和/或適當的許可證及合格的官方組織管制。 放射性藥物的準備方法要符合放射性安全及藥品品質的要求。需採取適當的無菌預防措施。 若瓶子完整性受到損壞時，此產品則不應被使用。 執行程序應使藥品及操作者的輻射線的汙染風險降至最小。強制要求足夠的屏蔽保護。 瓶子必須在鉛屏蔽內。 瓶子不能被打開。塞子消毒後，透過配有合適的保護性屏蔽單劑量注射器和一次性無菌針頭將溶液抽出。 放射性藥物的執行會使他人經由外部輻射或溢出的尿液、嘔吐物等，接收到輻射汙染的風險。因此輻射防護的預防需符合國際法規的規範。 任何未使用的藥品或廢棄物質應按照當地要求進行處置。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "14",
+          "parent_id": null,
+          "level": 1,
+          "number": "14",
+          "title": "病人使用須知",
+          "title_html": "病人使用須知",
+          "path": [
+            "病人使用須知"
+          ],
+          "content_text": "目前尚無資訊。",
+          "content_html": "<p>目前尚無資訊。</p>",
+          "search_text": "14\n病人使用須知\n目前尚無資訊。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "15",
+          "parent_id": null,
+          "level": 1,
+          "number": "15",
+          "title": "其他",
+          "title_html": "其他",
+          "path": [
+            "其他"
+          ],
+          "content_text": "不相容性 在沒有兼容性研究之前，此醫療產品不能與其他醫療產品相混。 劑量 根據ICRP 106 版 (國際放射防護委員會)公佈，病人對輻射劑量的吸收情況如下： 每單一劑的吸收劑量活性 (靜止)(mGy/MBq) 器官 成人 腎上腺 0.057 膀胱 0.039 骨表面 0.38 腦 0.022 乳房 0.024 膽囊 0.065 腸胃道 胃壁 0.11 小腸 0.14 結腸 0.25 升結腸壁 0.18 降結腸壁 0.34 心臟 0.19 腎臟 0.48 肝臟 0.15 肺臟 0.11 肌肉 0.052 食道 0.0.36 卵巢 0.12 胰臟 0.057 紅骨髓 0.11 皮膚 0.021 脾臟 0.12 睪丸 0.18 胸腺 0.036 甲狀腺 0.22 子宮 0.050 其餘器官 0.054 有效劑量(mSv/MBq) 0.14 注射110 MBq 活性的氯化鉈（201 Tl）其產生的有效劑量通常為15.4 mSv.（70 公斤的個體） 注射活性110 MBq，在標靶器官（心肌）的典型輻射劑量通常是20.9 mGy和在關鍵器官（腎和下大腸）的典型輻射劑量通常分別是52.8 mGy和37.4 mGy。 根據ICRP 53 版 (國際放射防護委員會) 有效劑量與雜質量的關聯 (mSv/MBq 雜質) 200TI ( 26.1h ) 0.31 202TI ( 12.23d ) 0.81",
+          "content_html": "<p><strong>不相容性</strong><br>在沒有兼容性研究之前，此醫療產品不能與其他醫療產品相混。</p><p>&nbsp;</p><p><strong>劑量</strong><br>根據ICRP 106 版 (國際放射防護委員會)公佈，病人對輻射劑量的吸收情況如下：</p><p>&nbsp;</p><p style=\"text-align:center;\">每單一劑的吸收劑量活性</p><p style=\"text-align:center;\">(靜止)(mGy/MBq)</p><figure class=\"table\"><table style=\"border-style:solid;\"><tbody><tr><td style=\"border-style:solid;\"><strong>器官</strong></td><td style=\"border-style:solid;\"><p style=\"text-align:center;\"><strong>成人</strong></p></td></tr><tr><td style=\"border-style:solid;\">腎上腺</td><td style=\"border-style:solid;\"><p style=\"text-align:center;\">0.057</p></td></tr><tr><td style=\"border-style:solid;\">膀胱</td><td style=\"border-style:solid;\"><p style=\"text-align:center;\">0.039</p></td></tr><tr><td style=\"border-style:solid;\">骨表面</td><td style=\"border-style:solid;\"><p style=\"text-align:center;\">0.38</p></td></tr><tr><td style=\"border-style:solid;\">腦</td><td style=\"border-style:solid;\"><p style=\"text-align:center;\">0.022</p></td></tr><tr><td style=\"border-style:solid;\">乳房</td><td style=\"border-style:solid;\"><p style=\"text-align:center;\">0.024</p></td></tr><tr><td style=\"border-style:solid;\">膽囊</td><td style=\"border-style:solid;\"><p style=\"text-align:center;\">0.065</p></td></tr><tr><td style=\"border-style:solid;\">腸胃道</td><td style=\"border-style:solid;\"><p style=\"text-align:center;\">&nbsp;</p></td></tr><tr><td style=\"border-style:solid;\">&nbsp; &nbsp;胃壁</td><td style=\"border-style:solid;\"><p style=\"text-align:center;\">0.11</p></td></tr><tr><td style=\"border-style:solid;\">&nbsp; &nbsp;小腸</td><td style=\"border-style:solid;\"><p style=\"text-align:center;\">0.14</p></td></tr><tr><td style=\"border-style:solid;\">&nbsp; &nbsp;結腸</td><td style=\"border-style:solid;\"><p style=\"text-align:center;\">0.25</p></td></tr><tr><td style=\"border-style:solid;\">&nbsp; &nbsp;升結腸壁</td><td style=\"border-style:solid;\"><p style=\"text-align:center;\">0.18</p></td></tr><tr><td style=\"border-style:solid;\">&nbsp; &nbsp; 降結腸壁</td><td style=\"border-style:solid;\"><p style=\"text-align:center;\">0.34</p></td></tr><tr><td style=\"border-style:solid;\">&nbsp;</td><td style=\"border-style:solid;\"><p style=\"text-align:center;\">&nbsp;</p></td></tr><tr><td style=\"border-style:solid;\">心臟</td><td style=\"border-style:solid;\"><p style=\"text-align:center;\">0.19</p></td></tr><tr><td style=\"border-style:solid;\">腎臟</td><td style=\"border-style:solid;\"><p style=\"text-align:center;\">0.48</p></td></tr><tr><td style=\"border-style:solid;\">肝臟</td><td style=\"border-style:solid;\"><p style=\"text-align:center;\">0.15</p></td></tr><tr><td style=\"border-style:solid;\">肺臟</td><td style=\"border-style:solid;\"><p style=\"text-align:center;\">0.11</p></td></tr><tr><td style=\"border-style:solid;\">肌肉</td><td style=\"border-style:solid;\"><p style=\"text-align:center;\">0.052</p></td></tr><tr><td style=\"border-style:solid;\">&nbsp;</td><td style=\"border-style:solid;\"><p style=\"text-align:center;\">&nbsp;</p></td></tr><tr><td style=\"border-style:solid;\">食道</td><td style=\"border-style:solid;\"><p style=\"text-align:center;\">0.0.36</p></td></tr><tr><td style=\"border-style:solid;\">卵巢</td><td style=\"border-style:solid;\"><p style=\"text-align:center;\">0.12</p></td></tr><tr><td style=\"border-style:solid;\">胰臟</td><td style=\"border-style:solid;\"><p style=\"text-align:center;\">0.057</p></td></tr><tr><td style=\"border-style:solid;\">紅骨髓</td><td style=\"border-style:solid;\"><p style=\"text-align:center;\">0.11</p></td></tr><tr><td style=\"border-style:solid;\">皮膚</td><td style=\"border-style:solid;\"><p style=\"text-align:center;\">0.021</p></td></tr><tr><td style=\"border-style:solid;\">&nbsp;</td><td style=\"border-style:solid;\"><p style=\"text-align:center;\">&nbsp;</p></td></tr><tr><td style=\"border-style:solid;\">脾臟</td><td style=\"border-style:solid;\"><p style=\"text-align:center;\">0.12</p></td></tr><tr><td style=\"border-style:solid;\">睪丸</td><td style=\"border-style:solid;\"><p style=\"text-align:center;\">0.18</p></td></tr><tr><td style=\"border-style:solid;\">胸腺</td><td style=\"border-style:solid;\"><p style=\"text-align:center;\">0.036</p></td></tr><tr><td style=\"border-style:solid;\">甲狀腺</td><td style=\"border-style:solid;\"><p style=\"text-align:center;\">0.22</p></td></tr><tr><td style=\"border-style:solid;\">子宮</td><td style=\"border-style:solid;\"><p style=\"text-align:center;\">0.050</p></td></tr><tr><td style=\"border-style:solid;\">&nbsp;</td><td style=\"border-style:solid;\"><p style=\"text-align:center;\">&nbsp;</p></td></tr><tr><td style=\"border-style:solid;\">其餘器官</td><td style=\"border-style:solid;\"><p style=\"text-align:center;\">0.054</p></td></tr><tr><td style=\"border-style:solid;\">&nbsp;</td><td style=\"border-style:solid;\"><p style=\"text-align:center;\">&nbsp;</p></td></tr><tr><td style=\"border-style:solid;\"><strong>有效劑量(mSv/MBq)</strong></td><td style=\"border-style:solid;\"><p style=\"text-align:center;\">0.14</p></td></tr></tbody></table></figure><p>&nbsp;</p><p>注射110 MBq 活性的氯化鉈（<sup>201</sup> Tl）其產生的有效劑量通常為15.4 mSv.（70 公斤的個體）</p><p><br>注射活性110 MBq，在標靶器官（心肌）的典型輻射劑量通常是20.9 mGy和在關鍵器官（腎和下大腸）的典型輻射劑量通常分別是52.8 mGy和37.4 mGy。</p><p><br>根據ICRP 53 版 (國際放射防護委員會)</p><p>&nbsp;</p><p style=\"text-align:center;\">有效劑量與雜質量的關聯</p><p style=\"text-align:center;\"><strong>(mSv/MBq 雜質)</strong></p><figure class=\"table\"><table style=\"border-style:solid;\"><tbody><tr><td style=\"border-style:solid;\"><p style=\"text-align:center;\"><sup>200</sup>TI ( 26.1h )</p></td><td style=\"border-style:solid;\"><p style=\"text-align:center;\">0.31</p></td></tr><tr><td style=\"border-style:solid;\"><p style=\"text-align:center;\"><sup>202</sup>TI ( 12.23d )</p></td><td style=\"border-style:solid;\"><p style=\"text-align:center;\">0.81</p></td></tr></tbody></table></figure>",
+          "search_text": "15\n其他\n不相容性 在沒有兼容性研究之前，此醫療產品不能與其他醫療產品相混。 劑量 根據ICRP 106 版 (國際放射防護委員會)公佈，病人對輻射劑量的吸收情況如下： 每單一劑的吸收劑量活性 (靜止)(mGy/MBq) 器官 成人 腎上腺 0.057 膀胱 0.039 骨表面 0.38 腦 0.022 乳房 0.024 膽囊 0.065 腸胃道 胃壁 0.11 小腸 0.14 結腸 0.25 升結腸壁 0.18 降結腸壁 0.34 心臟 0.19 腎臟 0.48 肝臟 0.15 肺臟 0.11 肌肉 0.052 食道 0.0.36 卵巢 0.12 胰臟 0.057 紅骨髓 0.11 皮膚 0.021 脾臟 0.12 睪丸 0.18 胸腺 0.036 甲狀腺 0.22 子宮 0.050 其餘器官 0.054 有效劑量(mSv/MBq) 0.14 注射110 MBq 活性的氯化鉈（201 Tl）其產生的有效劑量通常為15.4 mSv.（70 公斤的個體） 注射活性110 MBq，在標靶器官（心肌）的典型輻射劑量通常是20.9 mGy和在關鍵器官（腎和下大腸）的典型輻射劑量通常分別是52.8 mGy和37.4 mGy。 根據ICRP 53 版 (國際放射防護委員會) 有效劑量與雜質量的關聯 (mSv/MBq 雜質) 200TI ( 26.1h ) 0.31 202TI ( 12.23d ) 0.81",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        }
+      ],
+      "full_text": "1\n性狀\n1.1\n有效成分及含量\n在校正日1 毫升的溶液包含 37 MBq 的氯化鉈 (201 Tl)。 在校正日每瓶的活性變化從 37 MBq 到 555 MBq。 鉈[201Tl]經由電子捕獲以3.04 ± 0.04天的半衰期衰減成汞[201Hg]，鉈-201大多數顯著的伽瑪光子有167keV(10%)及135keV(2.6%)的能量.69keV到71keV(73.7%)的X射線能量。\n1.2\n賦形劑\n已知有效的賦形劑 : 鈉(3.3 mg/mL) 完整的賦形劑列表 -氯化鈉 -注射用水\n1.3\n劑型\n注射溶液 清澈無色溶液其pH範圍在4.0 及7.0 之間。\n1.4\n藥品外觀\n2\n適應症\n治療適應症 該藥物僅供診斷使用 希艾斯氯化鉈[201Tl]在成人的適應症用於 : -在冠狀動脈灌注及細胞活力心肌閃爍造影術的評估 : 缺血性心臟病，心肌症,心肌炎,心肌挫傷及繼發性心臟損傷。 -肌肉的閃爍造影術 : 在血管疾病周圍的肌肉灌注。 -副甲狀腺閃爍造影術。 -鉈-在不同器官渴望腫瘤形象化，特別是針對腦腫瘤和甲狀腺腫瘤及轉移。\n3\n用法及用量\n3.1\n用法用量\n該藥品應於指定的核子醫學設備下使用，並應只能由授權人員進行操作。 藥量學 Adults and elderly population 成年和老年人口 注射0.74 到1.11 MBq/kg的鉈[201Tl]氯化物溶液，如果SPECT-影像是被考慮的,此活性可以增加百分之五十至最大活性110 MBq。 注射方法 此藥品僅用於靜脈注射使用 用於心肌閃爍造影術，鉈(201 Tl)氯化鈉注射液可以在靜止或是干預試驗間完成 : 常規壓力測試或類似的測試如電刺激法或藥物測試。\n3.2\n調製方式\n3.3\n特殊族群用法用量\n影像取得 a) 心肌閃爍造影術 在壓力測試期間第一組的影像可以在注射後數分鐘取得。 鉈的再分配使其在注射後3 到24 小時可取得一組新的影像研究。 在某些情況下，代替的再分配研究(或之後)，重複注射37 MBq 的鉈可以完成心肌活力的評估，在注射後10 分鐘開始取得影 像。 b) 非心肌性適應症 影像可在注射中或注射後幾分鐘取得(\"流動中影像”和” /或”細胞攝取影像) 病患準備,請參照5.1\n4\n禁忌\n- 對活性物質，和任何列在1.2 的賦形劑引起的過敏。 - 懷孕 - 哺乳 - 18 歲以下的兒童。幼童對輻射負擔承載性較低需使用99mTc標記的心肌灌注劑。 - 當有壓力或刺激性測試的計劃時，會有特殊相關侵入性的禁忌症產生。\n5\n警語及注意事項\n5.1\n警語/注意事項\n潛在的過敏或過敏性反應 當過敏或過敏性反應發生，若有必要應立即停止及靜脈注射藥品。為能及時在緊急情況下採取行動，必要的藥品和設備，如氣管插管和呼吸器必須隨時備用。 個人的效益/風險評估 每一病人，必須在應有的效益下接受合理的輻射暴露。每一活性劑量的注射應以能獲得需要的診斷資訊的最低劑量施打之。 一般不可能去區分是原發型的心肌梗塞或準確區分是後發型的心肌梗塞還是心肌缺血。 病患準備 心肌閃爍照影，建議在檢查前4 小時禁食。 檢查前病患應補充充足的水分，在檢查後的一小時內應盡可能的排空水分以減低放射線。 當進行侵入性測試時，須嚴格監測心臟病學以及緊急處理所需的材料準備是被要求的:如運動或藥物性刺激。 建議在檢查期間彈性的置入留置式導管。 為降低局部性的組織壞死應避免靜脈旁的注射。為避免鉈(201 Tl)氯化物的局部堆積和輻射應嚴格執行在靜脈內注射。當發生靜脈旁注射時，應立即停止注射，冷卻並舉高傷部休息。當發生輻射壞死，採取必要的侵入性手術是必須的。 特殊警語 此產品一個單一劑量含有低於1 mmol 的鈉 (23mg)。 即基本 \"無鈉\"。對環境危害的預防措施請參照13.4。\n5.2\n藥物濫用及依賴性\n目前尚無資訊。\n5.3\n操作機械能力\n沒有相關研究證明氯化鉈 (201 Tl)會影響駕駛或機器的使用能力。\n5.4\n實驗室檢測\n目前尚無資訊。\n5.5\n其他注意事項\n目前尚無資訊。\n6\n特殊族群注意事項\n6.1\n懷孕\n並無懷孕婦女施打鉈氯化物(201Tl)的有效資料。根據子宮的可承受的高劑量輻射，於懷孕期間施打鉈氯化物(201Tl)是禁忌的 (參考4.禁忌)。\n6.2\n哺乳\n哺乳期間施打鉈氯化物(201Tl)是禁忌的。 在施打放射性藥品到哺乳媽媽身上前須考慮將放射性核素注射延遲至媽媽停止哺乳的可能性，及選擇最適合注射的放射性藥物，必須切記母乳會含有多少的鉈氯化物(201Tl)的相關資料是缺乏的。若接受注射是必須的，在注射後需中斷哺乳並將擠出的母乳丟棄。\n6.3\n有生育能力的女性與男性\n具生育能力的女性 當預期注射放射性藥劑到具生育能力的女性身上時，確定是否懷孕是極重要的。 任何女性在錯過一次經期時都必須假設其有孕，直到證明未懷孕。如果懷疑其懷孕的可能性(若錯過一次經期，若其經期紊亂…等)應提供不具游離輻射(如果有)的替代技術給病患。\n6.4\n小兒\n目前尚無資訊。\n6.5\n老年人\n目前尚無資訊。\n6.6\n肝功能不全\n目前尚無資訊。\n6.7\n腎功能不全\n目前尚無資訊。\n6.8\n其他族群\n目前尚無資訊。\n7\n交互作用\n與其他藥品的交互作用和形式 有些藥物會影響鉈(201 Tl)的心肌攝取。 如以下3 項: - 直接或間接的讓冠狀動脈血流量變化 (dipyridamole, adenosine, isoprenaline,dobutamine, nitrates ) - 侵入測試干擾 (β阻滯劑和壓力測試，methylxanthines（如茶鹼）和dipyridamole…) - 修改鉈對細胞的攝取量，儘管沒有確切有效的數據 (透過相似的影像、已被提為實例的胰島素運用。)\n8\n副作用/不良反應\n不良反應資訊可自自發性報告中取得。報告中所記載的過敏性反應與注射部位的反應多是由輕度到溫和的，大多無治療症候群。 不良反應根據 MedDRA系統器官分級，並無已知統計頻率(無法從有效資料中預估)。\n8.1\n臨床重要副作用/不良反應\n受傷、中毒和手術併發症: 頻率未知：靜脈旁注射後的局部放射性壞死。 針對心肌照影，心肌壓力會因為跑步機運動或使用適當藥物而誘發。病人或會有如同心肌壓力的感覺。依照不同的方法所誘發的壓力反應，心血管症狀反應包括，心悸，心電圖異常，心律失常，胸痛，氣短，最終心肌梗死。相關引起的應力等症狀是高血壓或低血壓，寒顫，味覺障礙，噁心，嘔吐和全身疲勞或不適。 免疫系統失調 : 頻率未知：過敏性反應（如喉痙攣，咽炎，喉水腫，呼吸困難，皮疹紅斑，過敏，皮膚，面部疼痛，舌水腫，面部浮腫，水腫，結膜炎，淚道疾病，紅斑，瘙癢，皮疹，蕁麻疹，面色潮紅，多汗症，咳嗽） 神經系統失調： 頻率未知：前兆（如暈厥，頭暈，心跳過緩，低血壓，震顫，頭痛，臉色蒼白）。 疾病與給藥條件: 頻率未知: 注射部位反應 暴露在離子輻射會誘導癌症的發生以及具有發展成遺傳性缺陷的可能性。 以15.4 mSv 做為有效劑量，並投予最大建議活性110MBq，預期的不良反應出現機率是低的。 疑似不良反應報告 醫療藥品經授權後，不良反應報告是重要的。報告將持續監控藥物產品的利弊權衡。醫護專業人員被要求將上傳任何可疑的不良反應報告至國家報告系統。\n8.2\n臨床試驗經驗\n目前尚無資訊。\n8.3\n上市後經驗\n目前尚無資訊。\n9\n過量\n無意的暴露於高離子輻射是造成輻射過量的風險。當病人暴露於過量的氯化鉈(201TI)，必須透過強制利尿以及刺激腸胃道的方式來增加排除放射性核種的可能性。氯化鉈(201TI)的腸道吸收可經由給予antidote ferric hexacyanoferrate(II)的注射管理來預防。\n10\n藥理特性\n10.1\n作用機轉\n藥物治療組:此放射性藥物產品僅用於診斷使用 藥品編碼(ATC code): V09GX01\n10.2\n藥效藥理特性\n用於診斷程序的化學濃度，氯化鉈(201TI)不具有藥效活性。\n10.3\n臨床前安全性資料\n鉈是最具有毒性的化學元素之一，500 毫克為成人男性致死劑量。毒理學研究中，將鉈鹽以靜脈注射於動物體，顯示致死劑量的範圍約8 至45 毫克/公斤，若用於成年男性顯像其致死劑量則小於一萬倍。在小鼠以及大鼠的研究顯示，鉈會大量透過胎盤傳遞。 該藥品不適用於定期或連續性注射。 尚未開始對突變性和長期致癌性的研究。\n11\n藥物動力學特性\n藥物代謝動力學 分佈 靜脈注射氯化鉈(201TI)後，血液中大約有90%的鉈在第一次注射後被快速代謝。 器官攝取 不同器官的攝取量取決於器官的不同以及該器官細胞吸收效率。鉈在首次注射中，鉈在心肌成分的提取量約為85%，在心肌活性的峰值是注射劑量的4-5%，約有20-25 分鐘的時間是相對穩定的。確切的細胞攝取過程尚有存疑之處，但少部分的攝取與鈉鉀幫浦可能有關係。肌肉的攝取與負載以及靜止狀態有關。運動期間，骨骼肌與心肌的攝取量增加2-3 倍，並減少在其他器官的含量。 排除 鉈主要透過糞便(80%)以及尿液(20%)排出體外。 半衰期 有效半衰期為60 小時，生物半衰期約為10 天。\n12\n臨床試驗資料\n目前尚無資訊。\n13\n包裝及儲存\n13.1\n包裝\n15 毫升，無色，歐洲藥典規範第一型，玻璃瓶裝，橡膠瓶塞，鋁合金瓶蓋。 包裝規格: 含1 到15 毫升多劑量瓶，對應校正日期約含有37-555 MBq 劑量。\n13.2\n效期\n生產日期後14 天。\n13.3\n儲存條件\n於抽藥後，存放於冰箱中(2°C-8°C)，並在當天內使用完畢。\n13.4\n儲存注意事項\n請勿存放於25°C 以上，並存放於原包裝盒。 第一次使用後的儲存條件，請參見13.3。 儲存放射性藥物必須遵照國際放射性材料法規規定。 一般警語 放射性藥物的接收，使用，和執行只能經由授權人在指定的臨床環境下進行。其接收，儲存，使用，移轉和處置，須受法規和/或適當的許可證及合格的官方組織管制。 放射性藥物的準備方法要符合放射性安全及藥品品質的要求。需採取適當的無菌預防措施。 若瓶子完整性受到損壞時，此產品則不應被使用。 執行程序應使藥品及操作者的輻射線的汙染風險降至最小。強制要求足夠的屏蔽保護。 瓶子必須在鉛屏蔽內。 瓶子不能被打開。塞子消毒後，透過配有合適的保護性屏蔽單劑量注射器和一次性無菌針頭將溶液抽出。 放射性藥物的執行會使他人經由外部輻射或溢出的尿液、嘔吐物等，接收到輻射汙染的風險。因此輻射防護的預防需符合國際法規的規範。 任何未使用的藥品或廢棄物質應按照當地要求進行處置。\n14\n病人使用須知\n目前尚無資訊。\n15\n其他\n不相容性 在沒有兼容性研究之前，此醫療產品不能與其他醫療產品相混。 劑量 根據ICRP 106 版 (國際放射防護委員會)公佈，病人對輻射劑量的吸收情況如下： 每單一劑的吸收劑量活性 (靜止)(mGy/MBq) 器官 成人 腎上腺 0.057 膀胱 0.039 骨表面 0.38 腦 0.022 乳房 0.024 膽囊 0.065 腸胃道 胃壁 0.11 小腸 0.14 結腸 0.25 升結腸壁 0.18 降結腸壁 0.34 心臟 0.19 腎臟 0.48 肝臟 0.15 肺臟 0.11 肌肉 0.052 食道 0.0.36 卵巢 0.12 胰臟 0.057 紅骨髓 0.11 皮膚 0.021 脾臟 0.12 睪丸 0.18 胸腺 0.036 甲狀腺 0.22 子宮 0.050 其餘器官 0.054 有效劑量(mSv/MBq) 0.14 注射110 MBq 活性的氯化鉈（201 Tl）其產生的有效劑量通常為15.4 mSv.（70 公斤的個體） 注射活性110 MBq，在標靶器官（心肌）的典型輻射劑量通常是20.9 mGy和在關鍵器官（腎和下大腸）的典型輻射劑量通常分別是52.8 mGy和37.4 mGy。 根據ICRP 53 版 (國際放射防護委員會) 有效劑量與雜質量的關聯 (mSv/MBq 雜質) 200TI ( 26.1h ) 0.31 202TI ( 12.23d ) 0.81",
+      "main_factories": [
+        {
+          "number": "1",
+          "name": "CIS BIO INTERNATIONAL",
+          "address": "ROUTE NATIONALE 306, SACLAY, BP 32, 91192 GIF-SUR-YVETTE CEDEX,FRANCE"
+        }
+      ],
+      "sub_factories": [],
+      "companies": [
+        {
+          "number": "1",
+          "name": "昶洋貿易股份有限公司",
+          "address": "台北市大安區光復南路568號11樓"
+        }
+      ]
+    }
+  ]
+}

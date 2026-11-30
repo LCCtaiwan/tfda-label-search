@@ -1,0 +1,385 @@
+{
+  "schema_version": 1,
+  "retrieved_at": "2026-11-30T20:50:01.867587+00:00",
+  "source": {
+    "provider": "衛生福利部食品藥物管理署",
+    "endpoint": "https://mcp.fda.gov.tw/Serv/Query.asmx/GetDrugDoc",
+    "query": {
+      "license": "",
+      "s_code": "",
+      "startdate": "2025/12/02",
+      "enddate": "2025/12/02"
+    }
+  },
+  "document_count": 1,
+  "invalid_xml_chars_removed": 0,
+  "documents": [
+    {
+      "id": "衛署藥製字第011786號:2",
+      "source_kind": "tfda_structured_insert",
+      "license_no": "衛署藥製字第011786號",
+      "matched_license_code": "",
+      "matched_nhi_code": "",
+      "drug_name_zh": "可扶康錠１５毫克",
+      "drug_name_en": "COFCON TABLETS 15MG",
+      "drug_category": "醫師藥師藥劑生指示藥品",
+      "display_category": "",
+      "version": "2",
+      "approved_at": "2025-12-02",
+      "characteristics": {
+        "html": "<p><span style=\"color:black;font-family:標楷體;\">【作&nbsp; &nbsp; &nbsp;用】可扶康錠中所含之Dextromethorphan Hydrobromide為鎮咳劑，能直接作用於咳嗽中樞。</span></p>",
+        "text": "【作 用】可扶康錠中所含之Dextromethorphan Hydrobromide為鎮咳劑，能直接作用於咳嗽中樞。"
+      },
+      "warning": {
+        "html": "",
+        "text": ""
+      },
+      "sections": [
+        {
+          "id": "1",
+          "parent_id": null,
+          "level": 1,
+          "number": "1",
+          "title": "成分",
+          "title_html": "成分",
+          "path": [
+            "成分"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "1\n成分",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.1",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.1",
+          "title": "有效成分及含量",
+          "title_html": "有效成分及含量",
+          "path": [
+            "成分",
+            "有效成分及含量"
+          ],
+          "content_text": "每錠含 Dextromethorphan Hydrobromide……………15 mg",
+          "content_html": "<p style=\"text-align:justify;\"><span style=\"color:black;font-family:標楷體;\"><strong>每錠含 Dextromethorphan Hydrobromide……………15 mg</strong></span></p>",
+          "search_text": "1.1\n有效成分及含量\n每錠含 Dextromethorphan Hydrobromide……………15 mg",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.2",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.2",
+          "title": "其他成分(賦形劑)",
+          "title_html": "其他成分(賦形劑)",
+          "path": [
+            "成分",
+            "其他成分(賦形劑)"
+          ],
+          "content_text": "Corn Starch、Gelatin、Lactose、Potato Starch、Magnesium Stearate、Microcrystalline Cellulose",
+          "content_html": "<p>Corn Starch、Gelatin、Lactose、Potato Starch、Magnesium Stearate、Microcrystalline Cellulose</p>",
+          "search_text": "1.2\n其他成分(賦形劑)\nCorn Starch、Gelatin、Lactose、Potato Starch、Magnesium Stearate、Microcrystalline Cellulose",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "2",
+          "parent_id": null,
+          "level": 1,
+          "number": "2",
+          "title": "用途(適應症)",
+          "title_html": "用途(適應症)",
+          "path": [
+            "用途(適應症)"
+          ],
+          "content_text": "鎮咳。",
+          "content_html": "<p>鎮咳。</p>",
+          "search_text": "2\n用途(適應症)\n鎮咳。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3",
+          "parent_id": null,
+          "level": 1,
+          "number": "3",
+          "title": "使用上注意事項",
+          "title_html": "使用上注意事項",
+          "path": [
+            "使用上注意事項"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3\n使用上注意事項",
+          "images": [],
+          "style": {
+            "border": true,
+            "redfont": false,
+            "strong": true
+          }
+        },
+        {
+          "id": "3.1",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.1",
+          "title": "有下列情形者，請勿使用",
+          "title_html": "有下列情形者，請勿使用",
+          "path": [
+            "使用上注意事項",
+            "有下列情形者，請勿使用"
+          ],
+          "content_text": "曾因本藥成分引起過敏的人。 服用單胺氧化酶抑制劑(MAOI)或血清素回收抑制劑型的抗憂鬱劑(SSRI)的人。",
+          "content_html": "<ol><li><strong>曾因本藥成分引起過敏的人。</strong></li><li><strong>服用單胺氧化酶抑制劑(MAOI)或血清素回收抑制劑型的抗憂鬱劑(SSRI)的人。</strong></li></ol>",
+          "search_text": "3.1\n有下列情形者，請勿使用\n曾因本藥成分引起過敏的人。 服用單胺氧化酶抑制劑(MAOI)或血清素回收抑制劑型的抗憂鬱劑(SSRI)的人。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.2",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.2",
+          "title": "有下列情形者，使用前請洽醫師診治",
+          "title_html": "有下列情形者，使用前請洽醫師診治",
+          "path": [
+            "使用上注意事項",
+            "有下列情形者，使用前請洽醫師診治"
+          ],
+          "content_text": "吸菸、氣喘、慢性阻塞性肺疾(慢性支氣管炎、肺氣腫)所引起的咳嗽及咳嗽有濃痰的人。 3歲以下。",
+          "content_html": "<ol><li><strong>吸菸、氣喘、慢性阻塞性肺疾(慢性支氣管炎、肺氣腫)所引起的咳嗽及咳嗽有濃痰的人。</strong></li><li><strong>3歲以下。</strong></li></ol>",
+          "search_text": "3.2\n有下列情形者，使用前請洽醫師診治\n吸菸、氣喘、慢性阻塞性肺疾(慢性支氣管炎、肺氣腫)所引起的咳嗽及咳嗽有濃痰的人。 3歲以下。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.3",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.3",
+          "title": "有下列情形者，使用前請先諮詢醫師藥師藥劑生",
+          "title_html": "有下列情形者，使用前請先諮詢醫師藥師藥劑生",
+          "path": [
+            "使用上注意事項",
+            "有下列情形者，使用前請先諮詢醫師藥師藥劑生"
+          ],
+          "content_text": "孕婦、可能懷孕婦女及哺乳婦。",
+          "content_html": "<ol><li><strong>孕婦、可能懷孕婦女及哺乳婦。</strong></li></ol>",
+          "search_text": "3.3\n有下列情形者，使用前請先諮詢醫師藥師藥劑生\n孕婦、可能懷孕婦女及哺乳婦。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.4",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.4",
+          "title": "其他使用上注意事項",
+          "title_html": "其他使用上注意事項",
+          "path": [
+            "使用上注意事項",
+            "其他使用上注意事項"
+          ],
+          "content_text": "為防止兒童誤食，本藥請妥善保管。 避免陽光直射。 勿超過建議使用量。 不得與含酒精飲料併用。",
+          "content_html": "<ol><li><strong>為防止兒童誤食，本藥請妥善保管。</strong></li><li><strong>避免陽光直射。</strong></li><li><strong>勿超過建議使用量。</strong></li><li><strong>不得與含酒精飲料併用。</strong></li></ol>",
+          "search_text": "3.4\n其他使用上注意事項\n為防止兒童誤食，本藥請妥善保管。 避免陽光直射。 勿超過建議使用量。 不得與含酒精飲料併用。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "4",
+          "parent_id": null,
+          "level": 1,
+          "number": "4",
+          "title": "用法用量",
+          "title_html": "用法用量",
+          "path": [
+            "用法用量"
+          ],
+          "content_text": "年 齡 每 日 用 量 成人及12歲以上 每次一錠，一天3至4次 6歲以上未滿12歲 適用成人劑量之1/2 3歲以上未滿6歲 適用成人劑量之1/4 3歲以下 請洽醫師診治",
+          "content_html": "<figure class=\"table\"><table><tbody><tr><td style=\"border:1.0pt solid black;padding:0cm 5.4pt;vertical-align:top;width:99.2pt;\"><p style=\"text-align:center;\"><span style=\"color:black;font-family:標楷體;\">年&nbsp; 齡</span></p></td><td style=\"border-bottom-style:solid;border-color:black;border-left-style:none;border-right-style:solid;border-top-style:solid;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:106.35pt;\"><p style=\"text-align:center;\"><span style=\"color:black;font-family:標楷體;\">每&nbsp; 日&nbsp; 用&nbsp; 量</span></p></td></tr><tr><td style=\"border-bottom-style:solid;border-color:black;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:99.2pt;\"><p style=\"text-align:center;\"><span style=\"color:black;font-family:標楷體;\">成人及12歲以上</span></p></td><td style=\"border-bottom:1.0pt solid black;border-left-style:none;border-right:1.0pt solid black;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:106.35pt;\"><span style=\"color:black;font-family:標楷體;\">每次一錠，一天3至4次</span></td></tr><tr><td style=\"border-bottom-style:solid;border-color:black;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:99.2pt;\"><p style=\"text-align:center;\"><span style=\"color:black;font-family:標楷體;\">6歲以上未滿12歲</span></p></td><td style=\"border-bottom:1.0pt solid black;border-left-style:none;border-right:1.0pt solid black;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:106.35pt;\"><span style=\"color:black;font-family:標楷體;\">適用成人劑量之1/2&nbsp;</span></td></tr><tr><td style=\"border-bottom-style:solid;border-color:black;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:99.2pt;\"><p style=\"text-align:center;\"><span style=\"color:black;font-family:標楷體;\">3歲以上未滿6歲</span></p></td><td style=\"border-bottom:1.0pt solid black;border-left-style:none;border-right:1.0pt solid black;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:106.35pt;\"><span style=\"color:black;font-family:標楷體;\">適用成人劑量之1/4</span></td></tr><tr><td style=\"border-bottom-style:solid;border-color:black;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:99.2pt;\"><p style=\"text-align:center;\"><span style=\"color:black;font-family:標楷體;\">3歲以下</span></p></td><td style=\"border-bottom:1.0pt solid black;border-left-style:none;border-right:1.0pt solid black;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:106.35pt;\"><span style=\"color:black;font-family:標楷體;\">請洽醫師診治</span></td></tr></tbody></table></figure>",
+          "search_text": "4\n用法用量\n年 齡 每 日 用 量 成人及12歲以上 每次一錠，一天3至4次 6歲以上未滿12歲 適用成人劑量之1/2 3歲以上未滿6歲 適用成人劑量之1/4 3歲以下 請洽醫師診治",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5",
+          "parent_id": null,
+          "level": 1,
+          "number": "5",
+          "title": "警語",
+          "title_html": "警語",
+          "path": [
+            "警語"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "5\n警語",
+          "images": [],
+          "style": {
+            "border": true,
+            "redfont": false,
+            "strong": true
+          }
+        },
+        {
+          "id": "5.1",
+          "parent_id": "5",
+          "level": 2,
+          "number": "",
+          "title": "服用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生",
+          "title_html": "服用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生",
+          "path": [
+            "警語",
+            "服用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "服用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.2",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.1",
+          "title": "服用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治",
+          "title_html": "服用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治",
+          "path": [
+            "警語",
+            "服用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治"
+          ],
+          "content_text": "若有任何不適情形產生。 有高燒、出疹、持續性頭痛，及持續達一星期以上的咳嗽，或有復發情形。",
+          "content_html": "<ol><li><strong>若有任何不適情形產生。</strong></li><li><strong>有高燒、出疹、持續性頭痛，及持續達一星期以上的咳嗽，或有復發情形。</strong></li></ol>",
+          "search_text": "5.1\n服用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治\n若有任何不適情形產生。 有高燒、出疹、持續性頭痛，及持續達一星期以上的咳嗽，或有復發情形。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6",
+          "parent_id": null,
+          "level": 1,
+          "number": "6",
+          "title": "包裝",
+          "title_html": "包裝",
+          "path": [
+            "包裝"
+          ],
+          "content_text": "6-1,000錠塑膠瓶裝。",
+          "content_html": "<p>6-1,000錠塑膠瓶裝。</p>",
+          "search_text": "6\n包裝\n6-1,000錠塑膠瓶裝。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "7",
+          "parent_id": null,
+          "level": 1,
+          "number": "7",
+          "title": "儲存方式",
+          "title_html": "儲存方式",
+          "path": [
+            "儲存方式"
+          ],
+          "content_text": "25℃以下，避光儲存。",
+          "content_html": "<p><span style=\"color:black;font-family:標楷體;\">25℃以下，避光儲存。</span></p>",
+          "search_text": "7\n儲存方式\n25℃以下，避光儲存。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "8",
+          "parent_id": null,
+          "level": 1,
+          "number": "8",
+          "title": "類別",
+          "title_html": "類別",
+          "path": [
+            "類別"
+          ],
+          "content_text": "醫師藥師藥劑生指示藥品",
+          "content_html": "<p>醫師藥師藥劑生指示藥品</p>",
+          "search_text": "8\n類別\n醫師藥師藥劑生指示藥品",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        }
+      ],
+      "full_text": "【作 用】可扶康錠中所含之Dextromethorphan Hydrobromide為鎮咳劑，能直接作用於咳嗽中樞。\n1\n成分\n1.1\n有效成分及含量\n每錠含 Dextromethorphan Hydrobromide……………15 mg\n1.2\n其他成分(賦形劑)\nCorn Starch、Gelatin、Lactose、Potato Starch、Magnesium Stearate、Microcrystalline Cellulose\n2\n用途(適應症)\n鎮咳。\n3\n使用上注意事項\n3.1\n有下列情形者，請勿使用\n曾因本藥成分引起過敏的人。 服用單胺氧化酶抑制劑(MAOI)或血清素回收抑制劑型的抗憂鬱劑(SSRI)的人。\n3.2\n有下列情形者，使用前請洽醫師診治\n吸菸、氣喘、慢性阻塞性肺疾(慢性支氣管炎、肺氣腫)所引起的咳嗽及咳嗽有濃痰的人。 3歲以下。\n3.3\n有下列情形者，使用前請先諮詢醫師藥師藥劑生\n孕婦、可能懷孕婦女及哺乳婦。\n3.4\n其他使用上注意事項\n為防止兒童誤食，本藥請妥善保管。 避免陽光直射。 勿超過建議使用量。 不得與含酒精飲料併用。\n4\n用法用量\n年 齡 每 日 用 量 成人及12歲以上 每次一錠，一天3至4次 6歲以上未滿12歲 適用成人劑量之1/2 3歲以上未滿6歲 適用成人劑量之1/4 3歲以下 請洽醫師診治\n5\n警語\n服用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生\n5.1\n服用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治\n若有任何不適情形產生。 有高燒、出疹、持續性頭痛，及持續達一星期以上的咳嗽，或有復發情形。\n6\n包裝\n6-1,000錠塑膠瓶裝。\n7\n儲存方式\n25℃以下，避光儲存。\n8\n類別\n醫師藥師藥劑生指示藥品",
+      "main_factories": [
+        {
+          "number": "1",
+          "name": "信隆藥品工業股份有限公司",
+          "address": "台南市仁德區中正路三段２６９號"
+        }
+      ],
+      "sub_factories": [],
+      "companies": [
+        {
+          "number": "1",
+          "name": "信隆藥品工業股份有限公司",
+          "address": "台南市仁德區中正路三段２６９號"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,993 @@
+{
+  "schema_version": 1,
+  "retrieved_at": "2026-11-30T21:42:08.634063+00:00",
+  "source": {
+    "provider": "衛生福利部食品藥物管理署",
+    "endpoint": "https://mcp.fda.gov.tw/Serv/Query.asmx/GetDrugDoc",
+    "query": {
+      "license": "",
+      "s_code": "",
+      "startdate": "2026/04/01",
+      "enddate": "2026/04/01"
+    }
+  },
+  "document_count": 1,
+  "invalid_xml_chars_removed": 0,
+  "documents": [
+    {
+      "id": "衛部菌疫輸字第001317號:2",
+      "source_kind": "tfda_structured_insert",
+      "license_no": "衛部菌疫輸字第001317號",
+      "matched_license_code": "",
+      "matched_nhi_code": "",
+      "drug_name_zh": "栓體溶凍晶乾燥注射劑25毫克",
+      "drug_name_en": "Metalyse powder for solution for injection 25 mg",
+      "drug_category": "限由醫師使用",
+      "display_category": "",
+      "version": "2",
+      "approved_at": "2026-04-01",
+      "characteristics": {
+        "html": "",
+        "text": ""
+      },
+      "warning": {
+        "html": "",
+        "text": ""
+      },
+      "sections": [
+        {
+          "id": "1",
+          "parent_id": null,
+          "level": 1,
+          "number": "1",
+          "title": "性狀",
+          "title_html": "性狀",
+          "path": [
+            "性狀"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "1\n性狀",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.1",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.1",
+          "title": "有效成分及含量",
+          "title_html": "有效成分及含量",
+          "path": [
+            "性狀",
+            "有效成分及含量"
+          ],
+          "content_text": "Metalyse 5,000 單位 (units)： 每1 小瓶內含 5,000 單位 (25 mg) tenecteplase。 配製後的溶液每 ml 含有 1,000 單位 (5 mg) tenecteplase。 Tenecteplase之效價是以單位(units, U) 表示，係採用tenecteplase特有的參考標準而訂定，與其他血栓溶解劑使用的單位不可比。",
+          "content_html": "<p><span style=\"color:black;\">Metalyse 5,000&nbsp;單位 (units)：</span></p><p><span style=\"color:black;\">每1&nbsp;小瓶內含 5,000&nbsp;單位 (25 mg) tenecteplase。</span></p><p><span style=\"color:black;\">配製後的溶液每 ml&nbsp;含有 1,000&nbsp;單位 (5 mg) tenecteplase。</span></p><p><span style=\"color:black;\">Tenecteplase之效價是以單位(units, U)&nbsp;表示，係採用tenecteplase特有的參考標準而訂定，與其他血栓溶解劑使用的單位不可比。</span></p>",
+          "search_text": "1.1\n有效成分及含量\nMetalyse 5,000 單位 (units)： 每1 小瓶內含 5,000 單位 (25 mg) tenecteplase。 配製後的溶液每 ml 含有 1,000 單位 (5 mg) tenecteplase。 Tenecteplase之效價是以單位(units, U) 表示，係採用tenecteplase特有的參考標準而訂定，與其他血栓溶解劑使用的單位不可比。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.2",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.2",
+          "title": "賦形劑",
+          "title_html": "賦形劑",
+          "path": [
+            "性狀",
+            "賦形劑"
+          ],
+          "content_text": "Arginine, phosphoric acid, polysorbate 20",
+          "content_html": "<p><span style=\"color:black;\">Arginine, phosphoric acid, polysorbate 20</span></p>",
+          "search_text": "1.2\n賦形劑\nArginine, phosphoric acid, polysorbate 20",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.3",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.3",
+          "title": "劑型",
+          "title_html": "劑型",
+          "path": [
+            "性狀",
+            "劑型"
+          ],
+          "content_text": "凍晶乾燥注射劑",
+          "content_html": "<p><span style=\"color:black;\">凍晶乾燥注射劑</span></p>",
+          "search_text": "1.3\n劑型\n凍晶乾燥注射劑",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.4",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.4",
+          "title": "藥品外觀",
+          "title_html": "藥品外觀",
+          "path": [
+            "性狀",
+            "藥品外觀"
+          ],
+          "content_text": "白色至淡黃色凍晶",
+          "content_html": "<p><span style=\"color:black;\">白色至淡黃色凍晶</span></p>",
+          "search_text": "1.4\n藥品外觀\n白色至淡黃色凍晶",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "2",
+          "parent_id": null,
+          "level": 1,
+          "number": "2",
+          "title": "適應症",
+          "title_html": "適應症",
+          "path": [
+            "適應症"
+          ],
+          "content_text": "Metalyse適用於急性缺血性中風（AIS）成人病人，在排除顱內出血後作為血栓溶解治療。",
+          "content_html": "<p><span style=\"color:black;\">Metalyse適用於急性缺血性中風（AIS）成人病人，在排除顱內出血後作為血栓溶解治療。</span></p>",
+          "search_text": "2\n適應症\nMetalyse適用於急性缺血性中風（AIS）成人病人，在排除顱內出血後作為血栓溶解治療。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3",
+          "parent_id": null,
+          "level": 1,
+          "number": "3",
+          "title": "用法及用量",
+          "title_html": "用法及用量",
+          "path": [
+            "用法及用量"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3\n用法及用量",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.1",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.1",
+          "title": "用法用量",
+          "title_html": "用法用量",
+          "path": [
+            "用法及用量",
+            "用法用量"
+          ],
+          "content_text": "用量 應於中風發作3小時內盡早開始治療，並且以適當造影技術排除顱內出血後施用。治療效果與時間有關；因此，盡早治療會增加有利結果的可能性。 應根據體重施用 Metalyse，最大單一劑量為 5,000 單位 (25 mg) tenecteplase。對於體重低於50公斤之病人，由於資料有限，應審慎評估Metalyse治療之風險效益。\n可依下表 (表1) 計算施用正確總劑量所需的溶液量：\n表1: 病人的體重類別 （公斤） Tenecteplase (U) Tenecteplase (mg) 對應體積的配製溶液 (ml) < 60 3,000 15.0 3.0 ≥ 60 to < 70 3,500 17.5 3.5 ≥ 70 to < 80 4,000 20.0 4.0 ≥ 80 to < 90 4,500 22.5 4.5 ≥ 90 5,000 25.0 5.0\n輔助治療 (Adjunctive therapy) 影響凝血/血小板功能之藥物 經Metalyse治療後最初 24 小時內併用肝素或血小板凝集抑制劑（例如:乙醯水楊酸）的安全性和療效尚未被充分研究。因此，由於出血風險會增加，在接受 Metalyse 治療後 24 小時內應避免靜脈注射肝素或血小板凝集抑制劑(例如:乙醯水楊酸)。 若因其他適應症需要使用肝素，則須考量每位病人的利益風險並參考現有治療準則。\n用法 完成配製的溶液應立即以靜脈給藥方式使用。 所需劑量應以單次靜脈推注 (Intravenous bolus)方式於 5 至10 秒鐘注射完畢。",
+          "content_html": "<p><span style=\"color:black;\"><strong><u>用量</u></strong></span></p><p><span style=\"color:black;\">應於中風發作3小時內盡早開始治療，並且以適當造影技術排除顱內出血後施用。治療效果與時間有關；因此，盡早治療會增加有利結果的可能性。</span></p><p><span style=\"color:black;\">應根據體重施用 Metalyse，最大單一劑量為 5,000&nbsp;單位 (25 mg) tenecteplase。對於體重低於50公斤之病人，由於資料有限，應審慎評估Metalyse治療之風險效益。</span></p>\n<p><span style=\"color:black;\">可依下表 (表1)&nbsp;計算施用正確總劑量所需的溶液量：</span></p>\n<p><span style=\"color:black;\">表1:</span></p><figure class=\"table\"><table><tbody><tr><td style=\"border:1.0pt solid black;padding:0cm 5.4pt;vertical-align:top;width:25.0%;\"><p style=\"text-align:center;\"><span style=\"color:black;\">病人的體重類別</span></p><p style=\"text-align:center;\"><span style=\"color:black;\">（公斤）</span></p></td><td style=\"border-bottom-style:solid;border-color:black;border-left-style:none;border-right-style:solid;border-top-style:solid;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:25.0%;\"><p style=\"text-align:center;\"><span style=\"color:black;\">Tenecteplase</span></p><p style=\"text-align:center;\"><span style=\"color:black;\">(U)</span></p></td><td style=\"border-bottom-style:solid;border-color:black;border-left-style:none;border-right-style:solid;border-top-style:solid;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:25.0%;\"><p style=\"text-align:center;\"><span style=\"color:black;\">Tenecteplase</span></p><p style=\"text-align:center;\"><span style=\"color:black;\">(mg)</span></p></td><td style=\"border-bottom-style:solid;border-color:black;border-left-style:none;border-right-style:solid;border-top-style:solid;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:25.0%;\"><p style=\"text-align:center;\"><span style=\"color:black;\">對應體積的配製溶液</span></p><p style=\"text-align:center;\"><span style=\"color:black;\">(ml)</span></p></td></tr><tr><td style=\"border-bottom-style:solid;border-color:black;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:25.0%;\"><p style=\"text-align:center;\"><span style=\"color:black;\">&lt; 60</span></p></td><td style=\"border-bottom:1.0pt solid black;border-left-style:none;border-right:1.0pt solid black;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:25.0%;\"><p style=\"text-align:center;\"><span style=\"color:black;\">3,000</span></p></td><td style=\"border-bottom:1.0pt solid black;border-left-style:none;border-right:1.0pt solid black;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:25.0%;\"><p style=\"text-align:center;\"><span style=\"color:black;\">15.0</span></p></td><td style=\"border-bottom:1.0pt solid black;border-left-style:none;border-right:1.0pt solid black;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:25.0%;\"><p style=\"text-align:center;\"><span style=\"color:black;\">3.0</span></p></td></tr><tr><td style=\"border-bottom-style:solid;border-color:black;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:25.0%;\"><p style=\"text-align:center;\"><span style=\"color:black;\">≥ 60 to &lt; 70</span></p></td><td style=\"border-bottom:1.0pt solid black;border-left-style:none;border-right:1.0pt solid black;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:25.0%;\"><p style=\"text-align:center;\"><span style=\"color:black;\">3,500</span></p></td><td style=\"border-bottom:1.0pt solid black;border-left-style:none;border-right:1.0pt solid black;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:25.0%;\"><p style=\"text-align:center;\"><span style=\"color:black;\">17.5</span></p></td><td style=\"border-bottom:1.0pt solid black;border-left-style:none;border-right:1.0pt solid black;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:25.0%;\"><p style=\"text-align:center;\"><span style=\"color:black;\">3.5</span></p></td></tr><tr><td style=\"border-bottom-style:solid;border-color:black;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:25.0%;\"><p style=\"text-align:center;\"><span style=\"color:black;\">≥ 70 to &lt; 80</span></p></td><td style=\"border-bottom:1.0pt solid black;border-left-style:none;border-right:1.0pt solid black;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:25.0%;\"><p style=\"text-align:center;\"><span style=\"color:black;\">4,000</span></p></td><td style=\"border-bottom:1.0pt solid black;border-left-style:none;border-right:1.0pt solid black;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:25.0%;\"><p style=\"text-align:center;\"><span style=\"color:black;\">20.0</span></p></td><td style=\"border-bottom:1.0pt solid black;border-left-style:none;border-right:1.0pt solid black;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:25.0%;\"><p style=\"text-align:center;\"><span style=\"color:black;\">4.0</span></p></td></tr><tr><td style=\"border-bottom-style:solid;border-color:black;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:25.0%;\"><p style=\"text-align:center;\"><span style=\"color:black;\">≥ 80 to &lt; 90</span></p></td><td style=\"border-bottom:1.0pt solid black;border-left-style:none;border-right:1.0pt solid black;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:25.0%;\"><p style=\"text-align:center;\"><span style=\"color:black;\">4,500</span></p></td><td style=\"border-bottom:1.0pt solid black;border-left-style:none;border-right:1.0pt solid black;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:25.0%;\"><p style=\"text-align:center;\"><span style=\"color:black;\">22.5</span></p></td><td style=\"border-bottom:1.0pt solid black;border-left-style:none;border-right:1.0pt solid black;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:25.0%;\"><p style=\"text-align:center;\"><span style=\"color:black;\">4.5</span></p></td></tr><tr><td style=\"border-bottom-style:solid;border-color:black;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:25.0%;\"><p style=\"text-align:center;\"><span style=\"color:black;\">≥ 90</span></p></td><td style=\"border-bottom:1.0pt solid black;border-left-style:none;border-right:1.0pt solid black;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:25.0%;\"><p style=\"text-align:center;\"><span style=\"color:black;\">5,000</span></p></td><td style=\"border-bottom:1.0pt solid black;border-left-style:none;border-right:1.0pt solid black;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:25.0%;\"><p style=\"text-align:center;\"><span style=\"color:black;\">25.0</span></p></td><td style=\"border-bottom:1.0pt solid black;border-left-style:none;border-right:1.0pt solid black;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:25.0%;\"><p style=\"text-align:center;\"><span style=\"color:black;\">5.0</span></p></td></tr></tbody></table></figure><p>&nbsp;</p>\n<p style=\"margin-left:0cm;\"><span style=\"color:black;\"><strong><u>輔助治療 (Adjunctive therapy)</u></strong></span></p><p><span style=\"color:black;\"><i><u>影響凝血/血小板功能之藥物</u></i></span></p><p><span style=\"color:black;\">經Metalyse治療後最初 24&nbsp;小時內併用肝素或血小板凝集抑制劑（例如:乙醯水楊酸）的安全性和療效尚未被充分研究。因此，由於出血風險會增加，在接受 Metalyse&nbsp;治療後 24&nbsp;小時內應避免靜脈注射肝素或血小板凝集抑制劑(例如:乙醯水楊酸)。</span></p><p><span style=\"color:black;\">若因其他適應症需要使用肝素，則須考量每位病人的利益風險並參考現有治療準則。</span></p>\n<p style=\"margin-left:0cm;\"><span style=\"color:black;\"><strong><u>用法</u></strong></span></p><p><span style=\"color:black;\">完成配製的溶液應立即以靜脈給藥方式使用。</span></p><p><span style=\"color:black;\">所需劑量應以單次靜脈推注 (Intravenous bolus)方式於 5&nbsp;至10&nbsp;秒鐘注射完畢。</span></p>",
+          "search_text": "3.1\n用法用量\n用量 應於中風發作3小時內盡早開始治療，並且以適當造影技術排除顱內出血後施用。治療效果與時間有關；因此，盡早治療會增加有利結果的可能性。 應根據體重施用 Metalyse，最大單一劑量為 5,000 單位 (25 mg) tenecteplase。對於體重低於50公斤之病人，由於資料有限，應審慎評估Metalyse治療之風險效益。\n可依下表 (表1) 計算施用正確總劑量所需的溶液量：\n表1: 病人的體重類別 （公斤） Tenecteplase (U) Tenecteplase (mg) 對應體積的配製溶液 (ml) < 60 3,000 15.0 3.0 ≥ 60 to < 70 3,500 17.5 3.5 ≥ 70 to < 80 4,000 20.0 4.0 ≥ 80 to < 90 4,500 22.5 4.5 ≥ 90 5,000 25.0 5.0\n輔助治療 (Adjunctive therapy) 影響凝血/血小板功能之藥物 經Metalyse治療後最初 24 小時內併用肝素或血小板凝集抑制劑（例如:乙醯水楊酸）的安全性和療效尚未被充分研究。因此，由於出血風險會增加，在接受 Metalyse 治療後 24 小時內應避免靜脈注射肝素或血小板凝集抑制劑(例如:乙醯水楊酸)。 若因其他適應症需要使用肝素，則須考量每位病人的利益風險並參考現有治療準則。\n用法 完成配製的溶液應立即以靜脈給藥方式使用。 所需劑量應以單次靜脈推注 (Intravenous bolus)方式於 5 至10 秒鐘注射完畢。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.2",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.2",
+          "title": "調製方式",
+          "title_html": "調製方式",
+          "path": [
+            "用法及用量",
+            "調製方式"
+          ],
+          "content_text": "應使用針頭和注射器（包裝中未提供），將適當容量的無菌注射用水加入裝有注射液用粉末的小瓶中，以配置 Metalyse。 1. 取下小瓶的翻蓋 (crimp cap)。 2. 將 5 ml 無菌注射用水注入注射器，並以針頭刺穿小瓶瓶塞中央。 3. 為避免產生泡沫，緩慢地將注射器柱塞向下推，把所有無菌注射用水加入小瓶中。 4. 保持注射器與小瓶相接連，輕輕地旋轉使溶液混合。 5. 配妥的溶液呈無色至淡黃色、澄清的溶液。只有清澈無顆粒之溶液方可使用。 6. 施用配妥溶液前，在注射器仍接合的狀況下倒轉小瓶，使注射器位於小瓶下方。 7. 依病人體重所需，用注射器抽取適量已配妥的Metalyse溶液（請參閱表 1）。 8. 已預先放置的靜脈管路可用於投與Metalyse，但此靜脈管路只限曾給予 0.9% 氯化鈉溶液者。Metalyse 不應與其他藥物混合，不論是在相同小瓶或相同靜脈管路中（即使是與肝素也不可以）。 9. Metalyse 應以單一劑量靜脈注射方式施用，於 5 至 10 秒鐘注射完畢。由於 Metalyse 與葡萄糖溶液 (dextrose solution) 不相容，因此不應將其施用於含有葡萄糖的管路中。 10. 應在 Metalyse 注射後沖洗管路，以確保正確輸送。 11. 任何未使用的溶液都應該丟棄。",
+          "content_html": "<p><span style=\"color:black;\">應使用針頭和注射器（包裝中未提供），將適當容量的無菌注射用水加入裝有注射液用粉末的小瓶中，以配置 Metalyse。</span></p><p style=\"margin-left:21.6pt;\"><span style=\"color:black;\">1.&nbsp;取下小瓶的翻蓋 (crimp cap)。</span></p><p style=\"margin-left:21.6pt;\"><span style=\"color:black;\">2.&nbsp;將 5 ml&nbsp;無菌注射用水注入注射器，並以針頭刺穿小瓶瓶塞中央。</span></p><p style=\"margin-left:21.6pt;\"><span style=\"color:black;\">3.&nbsp;為避免產生泡沫，緩慢地將注射器柱塞向下推，把所有無菌注射用水加入小瓶中。</span></p><p style=\"margin-left:21.6pt;\"><span style=\"color:black;\">4.&nbsp;保持注射器與小瓶相接連，輕輕地旋轉使溶液混合。</span></p><p style=\"margin-left:21.6pt;\"><span style=\"color:black;\">5.&nbsp;配妥的溶液呈無色至淡黃色、澄清的溶液。只有清澈無顆粒之溶液方可使用。</span></p><p style=\"margin-left:21.6pt;\"><span style=\"color:black;\">6.&nbsp;施用配妥溶液前，在注射器仍接合的狀況下倒轉小瓶，使注射器位於小瓶下方。</span></p><p style=\"margin-left:21.6pt;\"><span style=\"color:black;\">7.&nbsp;依病人體重所需，用注射器抽取適量已配妥的Metalyse溶液（請參閱表 1）。</span></p><p style=\"margin-left:21.6pt;\"><span style=\"color:black;\">8.&nbsp;已預先放置的靜脈管路可用於投與Metalyse，但此靜脈管路只限曾給予 0.9%&nbsp;氯化鈉溶液者。Metalyse&nbsp;不應與其他藥物混合，不論是在相同小瓶或相同靜脈管路中（即使是與肝素也不可以）。</span></p><p style=\"margin-left:21.6pt;\"><span style=\"color:black;\">9. Metalyse&nbsp;應以單一劑量靜脈注射方式施用，於 5&nbsp;至 10&nbsp;秒鐘注射完畢。由於 Metalyse&nbsp;與葡萄糖溶液 (dextrose solution)&nbsp;不相容，因此不應將其施用於含有葡萄糖的管路中。</span></p><p style=\"margin-left:21.6pt;\"><span style=\"color:black;\">10.&nbsp;應在 Metalyse&nbsp;注射後沖洗管路，以確保正確輸送。</span></p><p style=\"margin-left:21.6pt;\"><span style=\"color:black;\">11.&nbsp;任何未使用的溶液都應該丟棄。</span></p>",
+          "search_text": "3.2\n調製方式\n應使用針頭和注射器（包裝中未提供），將適當容量的無菌注射用水加入裝有注射液用粉末的小瓶中，以配置 Metalyse。 1. 取下小瓶的翻蓋 (crimp cap)。 2. 將 5 ml 無菌注射用水注入注射器，並以針頭刺穿小瓶瓶塞中央。 3. 為避免產生泡沫，緩慢地將注射器柱塞向下推，把所有無菌注射用水加入小瓶中。 4. 保持注射器與小瓶相接連，輕輕地旋轉使溶液混合。 5. 配妥的溶液呈無色至淡黃色、澄清的溶液。只有清澈無顆粒之溶液方可使用。 6. 施用配妥溶液前，在注射器仍接合的狀況下倒轉小瓶，使注射器位於小瓶下方。 7. 依病人體重所需，用注射器抽取適量已配妥的Metalyse溶液（請參閱表 1）。 8. 已預先放置的靜脈管路可用於投與Metalyse，但此靜脈管路只限曾給予 0.9% 氯化鈉溶液者。Metalyse 不應與其他藥物混合，不論是在相同小瓶或相同靜脈管路中（即使是與肝素也不可以）。 9. Metalyse 應以單一劑量靜脈注射方式施用，於 5 至 10 秒鐘注射完畢。由於 Metalyse 與葡萄糖溶液 (dextrose solution) 不相容，因此不應將其施用於含有葡萄糖的管路中。 10. 應在 Metalyse 注射後沖洗管路，以確保正確輸送。 11. 任何未使用的溶液都應該丟棄。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.3",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.3",
+          "title": "特殊族群用法用量",
+          "title_html": "特殊族群用法用量",
+          "path": [
+            "用法及用量",
+            "特殊族群用法用量"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.3\n特殊族群用法用量",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "4",
+          "parent_id": null,
+          "level": 1,
+          "number": "4",
+          "title": "禁忌",
+          "title_html": "禁忌",
+          "path": [
+            "禁忌"
+          ],
+          "content_text": "對主成分、任何在第1.2節中列出的賦形劑，或對gentamicin（製造過程中的微量殘留物）過敏者禁用。 此外，由於溶栓治療與出血風險增加有關，Metalyse 禁用於以下情況： 目前或過去6個月內曾有重大出血性疾病 接受有效抗凝血劑的病人（例如：維生素K拮抗劑，且INR >1.7）（見第5節「出血」） 已知有顱內出血病史或懷疑有顱內出血 有蛛網膜下腔出血的症狀，即使電腦斷層掃描（CT）結果正常 臨床(例如NIHSS＞25)及⁄或適當之影像術評估為嚴重之中風 急性缺血性中風但無致殘性神經功能缺損，或在注射前症狀迅速改善 有任何中樞神經系統損傷的病史（即腫瘤 (neoplasm)、動脈瘤 (aneurysm)、顱內或脊椎手術） 已知的出血傾向(hemorrhagic diathesis) 嚴重且未受控制的動脈高血壓（見第5節） 過去2個月內接受重大手術、實質器官活檢或重大創傷 最近頭部或顱部曾發生創傷 細菌性心內膜炎、心包炎 急性胰臟炎 嚴重肝功能障礙，包括肝衰竭、肝硬化、肝門脈高壓（食道靜脈曲張）和活動性肝炎 正患有胃腸道潰瘍，且合併活動性出血 已知的動脈瘤，及/或動脈／靜脈畸形 伴隨出血風險增加的腫瘤 過去48小時內使用heparin，且凝血酶原時間超出實驗室檢測值正常上限 最近三個月內有中風病史 血小板少於 100,000/mm³ 經處置後持續維持收縮壓> 185 mmHg 或舒張壓> 110 mmHg 經處置後持續維持血糖< 50 mg/dL 或血糖> 400 mg/dL",
+          "content_html": "<p><span style=\"color:black;\">對主成分、任何在第1.2節中列出的賦形劑，或對gentamicin（製造過程中的微量殘留物）過敏者禁用。</span></p><p style=\"margin-left:1.0cm;\"><span style=\"color:black;\">此外，由於溶栓治療與出血風險增加有關，Metalyse&nbsp;禁用於以下情況：</span></p><ul><li><span style=\"color:black;\">目前或過去6個月內曾有重大出血性疾病</span></li><li><span style=\"color:black;\">接受有效抗凝血劑的病人（例如：維生素K拮抗劑，且INR &gt;1.7）（見第5節「出血」）</span></li><li><span style=\"color:black;\">已知有顱內出血病史或懷疑有顱內出血</span></li><li><span style=\"color:black;\">有蛛網膜下腔出血的症狀，即使電腦斷層掃描（CT）結果正常</span></li><li><span style=\"color:black;\">臨床(例如NIHSS＞25)及⁄或適當之影像術評估為嚴重之中風</span></li><li><span style=\"color:black;\">急性缺血性中風但無致殘性神經功能缺損，或在注射前症狀迅速改善</span></li><li><span style=\"color:black;\">有任何中樞神經系統損傷的病史（即腫瘤 (neoplasm)、動脈瘤 (aneurysm)、顱內或脊椎手術）</span></li><li><span style=\"color:black;\">已知的出血傾向(hemorrhagic diathesis)</span></li><li><span style=\"color:black;\">嚴重且未受控制的動脈高血壓（見第5節）</span></li><li><span style=\"color:black;\">過去2個月內接受重大手術、實質器官活檢或重大創傷</span></li><li><span style=\"color:black;\">最近頭部或顱部曾發生創傷</span></li><li><span style=\"color:black;\">細菌性心內膜炎、心包炎</span></li><li><span style=\"color:black;\">急性胰臟炎</span></li><li><span style=\"color:black;\">嚴重肝功能障礙，包括肝衰竭、肝硬化、肝門脈高壓（食道靜脈曲張）和活動性肝炎</span></li><li><span style=\"color:black;\">正患有胃腸道潰瘍，且合併活動性出血</span></li><li><span style=\"color:black;\">已知的動脈瘤，及/或動脈／靜脈畸形</span></li><li><span style=\"color:black;\">伴隨出血風險增加的腫瘤</span></li><li><span style=\"color:black;\">過去48小時內使用heparin，且凝血酶原時間超出實驗室檢測值正常上限</span></li><li><span style=\"color:black;\">最近三個月內有中風病史</span></li><li><span style=\"color:black;\">血小板少於 100,000/mm³</span></li><li><span style=\"color:black;\">經處置後持續維持收縮壓&gt; 185 mmHg&nbsp;或舒張壓&gt; 110 mmHg</span></li><li><span style=\"color:black;\">經處置後持續維持血糖&lt; 50 mg/dL&nbsp;或血糖&gt; 400 mg/dL</span></li></ul>",
+          "search_text": "4\n禁忌\n對主成分、任何在第1.2節中列出的賦形劑，或對gentamicin（製造過程中的微量殘留物）過敏者禁用。 此外，由於溶栓治療與出血風險增加有關，Metalyse 禁用於以下情況： 目前或過去6個月內曾有重大出血性疾病 接受有效抗凝血劑的病人（例如：維生素K拮抗劑，且INR >1.7）（見第5節「出血」） 已知有顱內出血病史或懷疑有顱內出血 有蛛網膜下腔出血的症狀，即使電腦斷層掃描（CT）結果正常 臨床(例如NIHSS＞25)及⁄或適當之影像術評估為嚴重之中風 急性缺血性中風但無致殘性神經功能缺損，或在注射前症狀迅速改善 有任何中樞神經系統損傷的病史（即腫瘤 (neoplasm)、動脈瘤 (aneurysm)、顱內或脊椎手術） 已知的出血傾向(hemorrhagic diathesis) 嚴重且未受控制的動脈高血壓（見第5節） 過去2個月內接受重大手術、實質器官活檢或重大創傷 最近頭部或顱部曾發生創傷 細菌性心內膜炎、心包炎 急性胰臟炎 嚴重肝功能障礙，包括肝衰竭、肝硬化、肝門脈高壓（食道靜脈曲張）和活動性肝炎 正患有胃腸道潰瘍，且合併活動性出血 已知的動脈瘤，及/或動脈／靜脈畸形 伴隨出血風險增加的腫瘤 過去48小時內使用heparin，且凝血酶原時間超出實驗室檢測值正常上限 最近三個月內有中風病史 血小板少於 100,000/mm³ 經處置後持續維持收縮壓> 185 mmHg 或舒張壓> 110 mmHg 經處置後持續維持血糖< 50 mg/dL 或血糖> 400 mg/dL",
+          "images": [],
+          "style": {
+            "border": true,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5",
+          "parent_id": null,
+          "level": 1,
+          "number": "5",
+          "title": "警語及注意事項",
+          "title_html": "警語及注意事項",
+          "path": [
+            "警語及注意事項"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "5\n警語及注意事項",
+          "images": [],
+          "style": {
+            "border": true,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.1",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.1",
+          "title": "警語/注意事項",
+          "title_html": "警語/注意事項",
+          "path": [
+            "警語及注意事項",
+            "警語/注意事項"
+          ],
+          "content_text": "5.1.1可追溯性 為了提高生物藥品的可追溯性，應清楚記錄所使用產品的商品名稱與批號。 溶栓治療需進行適當監測。治療必須由接受過神經血管照護與溶栓治療訓練且具經驗的醫師負責與追蹤，並配備有監測設施。\n5.1.2出血 Tenecteplase 治療中最常見的併發症為出血。同時使用其他會影響凝血或血小板功能的活性物質（例如：肝素）可能導致出血，詳見第3與4節。由於治療期間纖維蛋白會被溶解，近期的穿刺部位可能出血。因此，溶栓治療時應謹慎注意所有可能的出血部位（包括導管插入處、動脈和靜脈穿刺處、切開處與針刺處）。治療期間應避免使用硬導管、肌肉注射及非必要的處置。 如發生嚴重的出血，尤其是腦部出血，應立即停止併用之heparin。若出血前四小時內曾給予heparin，應考慮給予protamine。至於對這些保守處置無反應之少數病人，經判斷後可輸注適當的血液製品。應於每次輸注冷凍沉澱品(cryoprecipitate)、新鮮之冷凍血漿和血小板後，進行臨床及檢驗方面的再評估。在輸注冷凍沉澱品(cryoprecipitate)後，纖維蛋白原(fibrinogen)之理想目標值為1 g/L。抗纖維蛋白溶解劑是為最後的替代選項。 以下情況可能增加 tenecteplase 治療風險，應與預期效益權衡考量： 近期肌肉注射、小型創傷(例如切片檢查)或大血管穿刺 接受口服抗凝血劑治療的病人：經適當的檢測顯示沒有臨床相關的抗凝血劑活性時（如維生素K拮抗劑 INR ≤ 1.7 或其他口服抗凝劑的檢測值在正常上限內），可考慮使用 Metalyse，詳見第4節 長時間（>2分鐘）或創傷性心肺復甦術或心臟按摩 顱內出血是急性缺血性中風治療中最常見的不良事件。急性缺血性中風病人發生顱內出血的風險，可能會隨著使用 Metalyse 而增加。 尤其是以下情況： 從最後已知正常狀態至治療時間延遲，因此，不應延遲 Metalyse 的給藥。 預先接受乙醯水楊酸 (acetylsalicylic acid, ASA) 治療的病人可能有較高的顱內出血和/或死亡風險，特別是若 延遲Metalyse 治療時。 相較於較年輕的病人，80 歲以上之病人當血栓溶解時發生顱內出血的風險可能會升高，治療淨效益也可能較低。急性缺血性中風病人必須依據個別狀況評估其血栓溶解的效益風險。\n5.1.3血栓栓塞症(Thrombo-embolism) 已有血栓的病人，例如左心血栓 (僧帽瓣狹窄或心房纖維顫動等)，使用Metalyse會增加血栓性栓塞事件的風險。\n5.1.4血壓監測 在給予治療的最初24 小時內需要進行血壓監測。若收縮壓 >180 mmHg 或舒張壓 >105 mmHg，建議採用靜脈輸注降血壓療法。\n5.1.5效益/風險較低的特殊族群 曾中風或存在無法控制的糖尿病的病人，其溶栓治療的效益/風險比被認為較低，但仍為正向效益。 有下列情況的 AIS 病人應充分考慮施用 Metalyse 的效益／風險比： 中風發作時癲癇發作（在未懷疑為中風假象（stroke mimic）或無重大頭部創傷的前提下，方可考慮對此類病人進行溶栓治療） 初始血糖 < 50 mg/dL 者，經矯正至正常範圍後仍符合 AIS 診斷，可考慮溶栓治療（詳見第4節） 在中風病人中，從症狀發作到接受溶栓治療的時間越長、年齡越大、中風嚴重程度越高，以及入院時血糖值越高，皆會降低其獲得良好預後的可能性；而無論是否接受治療，嚴重失能、死亡或症狀性顱內出血的可能性亦會隨之提高。\n5.1.6腦水腫 缺血區域的再灌流(reperfusion)可能在梗塞區域誘發腦水腫。\n5.1.7過敏反應/再次給藥 與施用 Metalyse 相關的免疫媒介性過敏反應，可能由主成分 tenecteplase、gentamicin（製造過程中的微量殘留物質）或本藥之任何賦形劑引起，詳見第4與1.2節。 治療後未觀察到對 tenecteplase 的抗體持續形成。然而目前並無再次施用 tenecteplase 的詳盡經驗。 也有透過非免疫機制介導過敏反應的風險。 血管性水腫是 Metalyse 最常通報的過敏反應。急性缺血性中風適應症和／或併用 ACE 抑制劑治療可能會增加此風險。 接受 Metalyse 治療的病人應在施用期間和施用後 24 小時內監測血管性水腫情況。 若發生嚴重過敏反應（例如：血管性水腫），應立即開始適當治療措施，可能包括插管。\n5.1.8兒童族群 Metalyse 尚無未滿 18 歲兒童的安全性和療效資料。因此不建議用於未滿 18 歲的兒童。\n5.1.9 Metalyse 含有Polysorbate 20 本藥每瓶25 毫克，含 2.0 毫克polysorbate 20。polysorbate 20可能會引起過敏反應。",
+          "content_html": "<p><span style=\"color:black;\"><strong>5.1.1可追溯性</strong></span></p><p style=\"text-align:justify;\"><span style=\"color:black;\">為了提高生物藥品的可追溯性，應清楚記錄所使用產品的商品名稱與批號。</span></p><p style=\"text-align:justify;\"><span style=\"color:black;\">溶栓治療需進行適當監測。治療必須由接受過神經血管照護與溶栓治療訓練且具經驗的醫師負責與追蹤，並配備有監測設施。</span></p>\n<p style=\"text-align:justify;\"><span style=\"color:black;\"><strong>5.1.2出血</strong></span></p><p style=\"text-align:justify;\"><span style=\"color:black;\">Tenecteplase&nbsp;治療中最常見的併發症為出血。同時使用其他會影響凝血或血小板功能的活性物質（例如：肝素）可能導致出血，詳見第3與4節。由於治療期間纖維蛋白會被溶解，近期的穿刺部位可能出血。因此，溶栓治療時應謹慎注意所有可能的出血部位（包括導管插入處、動脈和靜脈穿刺處、切開處與針刺處）。治療期間應避免使用硬導管、肌肉注射及非必要的處置。</span></p><p style=\"text-align:justify;\"><span style=\"color:black;\">如發生嚴重的出血，尤其是腦部出血，應立即停止併用之heparin。若出血前四小時內曾給予heparin，應考慮給予protamine。至於對這些保守處置無反應之少數病人，經判斷後可輸注適當的血液製品。應於每次輸注冷凍沉澱品(cryoprecipitate)、新鮮之冷凍血漿和血小板後，進行臨床及檢驗方面的再評估。在輸注冷凍沉澱品(cryoprecipitate)後，纖維蛋白原(fibrinogen)之理想目標值為1 g/L。抗纖維蛋白溶解劑是為最後的替代選項。</span></p><p style=\"text-align:justify;\"><span style=\"color:black;\">以下情況可能增加 tenecteplase&nbsp;治療風險，應與預期效益權衡考量：</span></p><ul style=\"list-style-type:disc;\"><li><span style=\"color:black;\">近期肌肉注射、小型創傷(例如切片檢查)或大血管穿刺</span></li><li><span style=\"color:black;\">接受口服抗凝血劑治療的病人：經適當的檢測顯示沒有臨床相關的抗凝血劑活性時（如維生素K拮抗劑 INR ≤ 1.7&nbsp;或其他口服抗凝劑的檢測值在正常上限內），可考慮使用 Metalyse，詳見第4節</span></li><li><span style=\"color:black;\">長時間（&gt;2分鐘）或創傷性心肺復甦術或心臟按摩</span></li></ul><p style=\"margin-left:0cm;text-align:justify;\"><span style=\"color:black;\">顱內出血是急性缺血性中風治療中最常見的不良事件。急性缺血性中風病人發生顱內出血的風險，可能會隨著使用 Metalyse&nbsp;而增加。</span></p><p style=\"text-align:justify;\"><span style=\"color:black;\">尤其是以下情況：</span></p><ul style=\"list-style-type:disc;\"><li><span style=\"color:black;\">從最後已知正常狀態至治療時間延遲，因此，不應延遲 Metalyse&nbsp;的給藥。</span></li><li><span style=\"color:black;\">預先接受乙醯水楊酸 (acetylsalicylic acid, ASA)&nbsp;治療的病人可能有較高的顱內出血和/或死亡風險，特別是若&nbsp;延遲Metalyse&nbsp;治療時。</span></li><li><span style=\"color:black;\">相較於較年輕的病人，80&nbsp;歲以上之病人當血栓溶解時發生顱內出血的風險可能會升高，治療淨效益也可能較低。急性缺血性中風病人必須依據個別狀況評估其血栓溶解的效益風險。</span></li></ul>\n<p style=\"margin-left:0cm;text-align:justify;\"><span style=\"color:black;\"><strong>5.1.3血栓栓塞症(Thrombo-embolism)</strong></span></p><p style=\"text-align:justify;\"><span style=\"color:black;\">已有血栓的病人，例如左心血栓 (僧帽瓣狹窄或心房纖維顫動等)，使用Metalyse會增加血栓性栓塞事件的風險。</span></p>\n<p style=\"text-align:justify;\"><span style=\"color:black;\"><strong>5.1.4血壓監測</strong></span></p><p style=\"text-align:justify;\"><span style=\"color:black;\">在給予治療的最初24&nbsp;小時內需要進行血壓監測。若收縮壓 &gt;180 mmHg&nbsp;或舒張壓 &gt;105 mmHg，建議採用靜脈輸注降血壓療法。</span></p>\n<p style=\"text-align:justify;\"><span style=\"color:black;\"><strong>5.1.5效益/風險較低的特殊族群</strong></span></p><p style=\"text-align:justify;\"><span style=\"color:black;\">曾中風或存在無法控制的糖尿病的病人，其溶栓治療的效益/風險比被認為較低，但仍為正向效益。</span></p><p style=\"text-align:justify;\"><span style=\"color:black;\">有下列情況的 AIS&nbsp;病人應充分考慮施用 Metalyse&nbsp;的效益／風險比：</span></p><ul style=\"list-style-type:disc;\"><li><span style=\"color:black;\">中風發作時癲癇發作（在未懷疑為中風假象（stroke mimic）或無重大頭部創傷的前提下，方可考慮對此類病人進行溶栓治療）</span></li><li><span style=\"color:black;\">初始血糖 &lt; 50 mg/dL&nbsp;者，經矯正至正常範圍後仍符合 AIS&nbsp;診斷，可考慮溶栓治療（詳見第4節）</span></li></ul><p style=\"margin-left:0cm;text-align:justify;\"><span style=\"color:black;\">在中風病人中，從症狀發作到接受溶栓治療的時間越長、年齡越大、中風嚴重程度越高，以及入院時血糖值越高，皆會降低其獲得良好預後的可能性；而無論是否接受治療，嚴重失能、死亡或症狀性顱內出血的可能性</span><span style=\"background-color:rgb(255,255,255);color:rgb(51,51,51);\">亦會隨之提高。</span></p>\n<p style=\"text-align:justify;\"><span style=\"color:black;\"><strong>5.1.6腦水腫</strong></span></p><p style=\"text-align:justify;\"><span style=\"color:black;\">缺血區域的再灌流(reperfusion)可能在梗塞區域誘發腦水腫。</span></p>\n<p style=\"text-align:justify;\"><span style=\"color:black;\"><strong>5.1.7過敏反應/再次給藥</strong></span></p><p style=\"text-align:justify;\"><span style=\"color:black;\">與施用 Metalyse&nbsp;相關的免疫媒介性過敏反應，可能由主成分 tenecteplase、gentamicin（製造過程中的微量殘留物質）或本藥之任何賦形劑引起，詳見第4與1.2節。</span></p><p style=\"text-align:justify;\"><span style=\"color:black;\">治療後未觀察到對 tenecteplase&nbsp;的抗體持續形成。然而目前並無再次施用 tenecteplase&nbsp;的詳盡經驗。</span></p><p style=\"text-align:justify;\"><span style=\"color:black;\">也有透過非免疫機制介導過敏反應的風險。</span></p><p style=\"text-align:justify;\"><span style=\"color:black;\">血管性水腫是 Metalyse&nbsp;最常通報的過敏反應。急性缺血性中風適應症和／或併用 ACE&nbsp;抑制劑治療可能會增加此風險。</span></p><p style=\"text-align:justify;\"><span style=\"color:black;\">接受 Metalyse&nbsp;治療的病人應在施用期間和施用後 24&nbsp;小時內監測血管性水腫情況。</span></p><p style=\"text-align:justify;\"><span style=\"color:black;\">若發生嚴重過敏反應（例如：血管性水腫），應立即開始適當治療措施，可能包括插管。</span></p>\n<p style=\"text-align:justify;\"><span style=\"color:black;\"><strong>5.1.8兒童族群</strong></span></p><p style=\"text-align:justify;\"><span style=\"color:black;\">Metalyse&nbsp;尚無未滿 18&nbsp;歲兒童的安全性和療效資料。因此不建議用於未滿 18&nbsp;歲的兒童。</span></p>\n<p style=\"text-align:justify;\"><span style=\"color:black;\"><strong>5.1.9 Metalyse&nbsp;含有Polysorbate 20</strong></span></p><p style=\"text-align:justify;\"><span style=\"color:black;\">本藥每瓶25&nbsp;毫克，含 2.0&nbsp;毫克polysorbate 20。polysorbate 20可能會引起過敏反應。</span></p>",
+          "search_text": "5.1\n警語/注意事項\n5.1.1可追溯性 為了提高生物藥品的可追溯性，應清楚記錄所使用產品的商品名稱與批號。 溶栓治療需進行適當監測。治療必須由接受過神經血管照護與溶栓治療訓練且具經驗的醫師負責與追蹤，並配備有監測設施。\n5.1.2出血 Tenecteplase 治療中最常見的併發症為出血。同時使用其他會影響凝血或血小板功能的活性物質（例如：肝素）可能導致出血，詳見第3與4節。由於治療期間纖維蛋白會被溶解，近期的穿刺部位可能出血。因此，溶栓治療時應謹慎注意所有可能的出血部位（包括導管插入處、動脈和靜脈穿刺處、切開處與針刺處）。治療期間應避免使用硬導管、肌肉注射及非必要的處置。 如發生嚴重的出血，尤其是腦部出血，應立即停止併用之heparin。若出血前四小時內曾給予heparin，應考慮給予protamine。至於對這些保守處置無反應之少數病人，經判斷後可輸注適當的血液製品。應於每次輸注冷凍沉澱品(cryoprecipitate)、新鮮之冷凍血漿和血小板後，進行臨床及檢驗方面的再評估。在輸注冷凍沉澱品(cryoprecipitate)後，纖維蛋白原(fibrinogen)之理想目標值為1 g/L。抗纖維蛋白溶解劑是為最後的替代選項。 以下情況可能增加 tenecteplase 治療風險，應與預期效益權衡考量： 近期肌肉注射、小型創傷(例如切片檢查)或大血管穿刺 接受口服抗凝血劑治療的病人：經適當的檢測顯示沒有臨床相關的抗凝血劑活性時（如維生素K拮抗劑 INR ≤ 1.7 或其他口服抗凝劑的檢測值在正常上限內），可考慮使用 Metalyse，詳見第4節 長時間（>2分鐘）或創傷性心肺復甦術或心臟按摩 顱內出血是急性缺血性中風治療中最常見的不良事件。急性缺血性中風病人發生顱內出血的風險，可能會隨著使用 Metalyse 而增加。 尤其是以下情況： 從最後已知正常狀態至治療時間延遲，因此，不應延遲 Metalyse 的給藥。 預先接受乙醯水楊酸 (acetylsalicylic acid, ASA) 治療的病人可能有較高的顱內出血和/或死亡風險，特別是若 延遲Metalyse 治療時。 相較於較年輕的病人，80 歲以上之病人當血栓溶解時發生顱內出血的風險可能會升高，治療淨效益也可能較低。急性缺血性中風病人必須依據個別狀況評估其血栓溶解的效益風險。\n5.1.3血栓栓塞症(Thrombo-embolism) 已有血栓的病人，例如左心血栓 (僧帽瓣狹窄或心房纖維顫動等)，使用Metalyse會增加血栓性栓塞事件的風險。\n5.1.4血壓監測 在給予治療的最初24 小時內需要進行血壓監測。若收縮壓 >180 mmHg 或舒張壓 >105 mmHg，建議採用靜脈輸注降血壓療法。\n5.1.5效益/風險較低的特殊族群 曾中風或存在無法控制的糖尿病的病人，其溶栓治療的效益/風險比被認為較低，但仍為正向效益。 有下列情況的 AIS 病人應充分考慮施用 Metalyse 的效益／風險比： 中風發作時癲癇發作（在未懷疑為中風假象（stroke mimic）或無重大頭部創傷的前提下，方可考慮對此類病人進行溶栓治療） 初始血糖 < 50 mg/dL 者，經矯正至正常範圍後仍符合 AIS 診斷，可考慮溶栓治療（詳見第4節） 在中風病人中，從症狀發作到接受溶栓治療的時間越長、年齡越大、中風嚴重程度越高，以及入院時血糖值越高，皆會降低其獲得良好預後的可能性；而無論是否接受治療，嚴重失能、死亡或症狀性顱內出血的可能性亦會隨之提高。\n5.1.6腦水腫 缺血區域的再灌流(reperfusion)可能在梗塞區域誘發腦水腫。\n5.1.7過敏反應/再次給藥 與施用 Metalyse 相關的免疫媒介性過敏反應，可能由主成分 tenecteplase、gentamicin（製造過程中的微量殘留物質）或本藥之任何賦形劑引起，詳見第4與1.2節。 治療後未觀察到對 tenecteplase 的抗體持續形成。然而目前並無再次施用 tenecteplase 的詳盡經驗。 也有透過非免疫機制介導過敏反應的風險。 血管性水腫是 Metalyse 最常通報的過敏反應。急性缺血性中風適應症和／或併用 ACE 抑制劑治療可能會增加此風險。 接受 Metalyse 治療的病人應在施用期間和施用後 24 小時內監測血管性水腫情況。 若發生嚴重過敏反應（例如：血管性水腫），應立即開始適當治療措施，可能包括插管。\n5.1.8兒童族群 Metalyse 尚無未滿 18 歲兒童的安全性和療效資料。因此不建議用於未滿 18 歲的兒童。\n5.1.9 Metalyse 含有Polysorbate 20 本藥每瓶25 毫克，含 2.0 毫克polysorbate 20。polysorbate 20可能會引起過敏反應。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.2",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.2",
+          "title": "藥物濫用及依賴性",
+          "title_html": "藥物濫用及依賴性",
+          "path": [
+            "警語及注意事項",
+            "藥物濫用及依賴性"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "5.2\n藥物濫用及依賴性",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.3",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.3",
+          "title": "操作機械能力",
+          "title_html": "操作機械能力",
+          "path": [
+            "警語及注意事項",
+            "操作機械能力"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "5.3\n操作機械能力",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.4",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.4",
+          "title": "實驗室檢測",
+          "title_html": "實驗室檢測",
+          "path": [
+            "警語及注意事項",
+            "實驗室檢測"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "5.4\n實驗室檢測",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.5",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.5",
+          "title": "其他注意事項",
+          "title_html": "其他注意事項",
+          "path": [
+            "警語及注意事項",
+            "其他注意事項"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "5.5\n其他注意事項",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6",
+          "parent_id": null,
+          "level": 1,
+          "number": "6",
+          "title": "特殊族群注意事項",
+          "title_html": "特殊族群注意事項",
+          "path": [
+            "特殊族群注意事項"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "6\n特殊族群注意事項",
+          "images": [],
+          "style": {
+            "border": true,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.1",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.1",
+          "title": "懷孕",
+          "title_html": "懷孕",
+          "path": [
+            "特殊族群注意事項",
+            "懷孕"
+          ],
+          "content_text": "使用Metalyse於孕婦之資料有限。 從已知的藥物藥理特性，以tenecteplase進行的非臨床研究顯示母體出血會導致繼發性死亡且在少數情況下會發生流產和胎兒再吸收(僅在重複給藥時觀察到此現象)。tenecteplase不被認為具致畸性(請參閱臨床前安全性資料)。 如懷孕應先評估潛在之危險性與治療之利益。",
+          "content_html": "<p><span style=\"color:black;\">使用Metalyse於孕婦之資料有限。</span></p><p><span style=\"color:black;\">從已知的藥物藥理特性，以tenecteplase進行的非臨床研究顯示母體出血會導致繼發性死亡且在少數情況下會發生流產和胎兒再吸收(僅在重複給藥時觀察到此現象)。tenecteplase不被認為具致畸性(請參閱臨床前安全性資料)。</span></p><p><span style=\"color:black;\">如懷孕應先評估潛在之危險性與治療之利益。</span></p>",
+          "search_text": "6.1\n懷孕\n使用Metalyse於孕婦之資料有限。 從已知的藥物藥理特性，以tenecteplase進行的非臨床研究顯示母體出血會導致繼發性死亡且在少數情況下會發生流產和胎兒再吸收(僅在重複給藥時觀察到此現象)。tenecteplase不被認為具致畸性(請參閱臨床前安全性資料)。 如懷孕應先評估潛在之危險性與治療之利益。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.2",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.2",
+          "title": "哺乳",
+          "title_html": "哺乳",
+          "path": [
+            "特殊族群注意事項",
+            "哺乳"
+          ],
+          "content_text": "尚未知tenecteplase是否會分泌至人類乳汁中。 應謹慎使用Metalyse於哺乳期婦女，並且必須決定是否應在使用Metalyse後的24小時內停止哺乳。",
+          "content_html": "<p><span style=\"color:black;\">尚未知tenecteplase是否會分泌至人類乳汁中。</span></p><p><span style=\"color:black;\">應謹慎使用Metalyse於哺乳期婦女，並且必須決定是否應在使用Metalyse後的24小時內停止哺乳。</span></p>",
+          "search_text": "6.2\n哺乳\n尚未知tenecteplase是否會分泌至人類乳汁中。 應謹慎使用Metalyse於哺乳期婦女，並且必須決定是否應在使用Metalyse後的24小時內停止哺乳。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.3",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.3",
+          "title": "有生育能力的女性與男性",
+          "title_html": "有生育能力的女性與男性",
+          "path": [
+            "特殊族群注意事項",
+            "有生育能力的女性與男性"
+          ],
+          "content_text": "尚未有關於tenecteplase (Metalyse)的臨床數據和非臨床生育力研究。",
+          "content_html": "<p><span style=\"color:black;\">尚未有關於tenecteplase (Metalyse)的臨床數據和非臨床生育力研究。</span></p>",
+          "search_text": "6.3\n有生育能力的女性與男性\n尚未有關於tenecteplase (Metalyse)的臨床數據和非臨床生育力研究。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.4",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.4",
+          "title": "小兒",
+          "title_html": "小兒",
+          "path": [
+            "特殊族群注意事項",
+            "小兒"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "6.4\n小兒",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.5",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.5",
+          "title": "老年人",
+          "title_html": "老年人",
+          "path": [
+            "特殊族群注意事項",
+            "老年人"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "6.5\n老年人",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.6",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.6",
+          "title": "肝功能不全",
+          "title_html": "肝功能不全",
+          "path": [
+            "特殊族群注意事項",
+            "肝功能不全"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "6.6\n肝功能不全",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.7",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.7",
+          "title": "腎功能不全",
+          "title_html": "腎功能不全",
+          "path": [
+            "特殊族群注意事項",
+            "腎功能不全"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "6.7\n腎功能不全",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.8",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.8",
+          "title": "其他族群",
+          "title_html": "其他族群",
+          "path": [
+            "特殊族群注意事項",
+            "其他族群"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "6.8\n其他族群",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "7",
+          "parent_id": null,
+          "level": 1,
+          "number": "7",
+          "title": "交互作用",
+          "title_html": "交互作用",
+          "path": [
+            "交互作用"
+          ],
+          "content_text": "尚無有關Metalyse與其他常用於治療急性缺血性中風病人之藥物交互作用的正式研究。 影響凝血／血小板功能的藥物 影響凝血或改變血小板功能的藥物可能會增加出血風險。因此，應避免在Metalyse治療急性缺血性中風後的最初24 小時內使用，請參閱「用法用量」、「禁忌」與「警語及注意事項」章節。 ACE 抑制劑 併用 ACE 抑制劑治療可能提高發生過敏反應的風險（請參閱警語及注意事項章節）。",
+          "content_html": "<p style=\"margin-left:0cm;\"><span style=\"color:black;\">尚無有關Metalyse與其他常用於治療急性缺血性中風病人之藥物交互作用的正式研究。</span></p><p style=\"margin-left:0cm;\"><span style=\"color:black;\"><strong><u>影響凝血／血小板功能的藥物</u></strong></span></p><p><span style=\"color:black;\">影響凝血或改變血小板功能的藥物可能會增加出血風險。因此，應避免在Metalyse治療急性缺血性中風後的最初24&nbsp;小時內使用，請參閱「用法用量」、「禁忌」與「警語及注意事項」章節。</span></p><p style=\"margin-left:0cm;\"><span style=\"color:black;\"><strong><u>ACE&nbsp;抑制劑</u></strong></span></p><p><span style=\"color:black;\">併用 ACE&nbsp;抑制劑治療可能提高發生過敏反應的風險（請參閱警語及注意事項章節）。</span></p>",
+          "search_text": "7\n交互作用\n尚無有關Metalyse與其他常用於治療急性缺血性中風病人之藥物交互作用的正式研究。 影響凝血／血小板功能的藥物 影響凝血或改變血小板功能的藥物可能會增加出血風險。因此，應避免在Metalyse治療急性缺血性中風後的最初24 小時內使用，請參閱「用法用量」、「禁忌」與「警語及注意事項」章節。 ACE 抑制劑 併用 ACE 抑制劑治療可能提高發生過敏反應的風險（請參閱警語及注意事項章節）。",
+          "images": [],
+          "style": {
+            "border": true,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "8",
+          "parent_id": null,
+          "level": 1,
+          "number": "8",
+          "title": "副作用/不良反應",
+          "title_html": "副作用/不良反應",
+          "path": [
+            "副作用/不良反應"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "8\n副作用/不良反應",
+          "images": [],
+          "style": {
+            "border": true,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "8.1",
+          "parent_id": "8",
+          "level": 2,
+          "number": "8.1",
+          "title": "臨床重要副作用/不良反應",
+          "title_html": "臨床重要副作用/不良反應",
+          "path": [
+            "副作用/不良反應",
+            "臨床重要副作用/不良反應"
+          ],
+          "content_text": "安全性概況摘要 出血是使用 tenecteplase 最常見的不良反應。出血類型可能是注射部位的表淺性出血，也可能是任何部位或體腔的內部出血。 曾有報告指出，出血事件可能導致死亡或永久性殘疾。\n不良反應列表 下列不良反應依照發生頻率及系統器官分類進行分類。頻率定義如下： 非常常見（≥ 1/10） 常見（≥ 1/100 至 < 1/10） 不常見（≥ 1/1,000 至 < 1/100） 罕見（≥ 1/10,000 至 < 1/1,000） 非常罕見（< 1/10,000） 未知（無法從現有資料估算）\n表2. 不良反應的發生頻率: 系統器官分類不良反應 免疫系統疾病 罕見 類過敏反應 (包括皮疹、蕁麻疹、支氣管痙攣、喉部水腫) 神經系統疾病 非常常見 顱內出血 (如腦部出血、腦血腫、出血性中風、出血性轉化中風、顱內血腫、蛛網膜下出血) ，包括相關症狀，如嗜睡、失語、偏癱、抽搐 眼部疾病 不常見 眼睛出血 心臟疾病 罕見 心包出血 (pericardial haemorrhage) 血管疾病 非常常見 出血 罕見 栓塞 (血栓栓塞) 呼吸道，胸腔及縱膈疾病 常見 鼻衂血(epistaxis) 罕見 肺部出血 腸胃道疾病 常見 腸胃道出血(如胃出血、胃潰瘍出血、直腸出血、嘔血、黑糞、口腔出血) 不常見 後腹腔出血(如後腹腔血腫) 未知 噁心、嘔吐 皮膚及皮下組織疾病 常見 瘀斑 (ecchymosis) 腎臟及泌尿道疾病 常見 泌尿生殖器出血 (如血尿、泌尿道出血) 一般及給藥部位 常見 注射部位出血、穿刺部位出血 研究調查 罕見 血壓下降 未知 體溫上升 受傷、中毒及操作之合併症 未知 脂肪栓塞，可能對相關器官造成影響。 手術或醫學處理 未知 輸血\n疑似不良反應通報 在藥品獲准上市後通報疑似不良反應是非常重要的，這有助於持續監測藥品的效益/風險。 醫療專業人員應通報任何疑似不良反應。",
+          "content_html": "<p style=\"text-align:justify;\"><span style=\"color:black;\"><u>安全性概況摘要</u></span></p><p><span style=\"color:black;\">出血是使用 tenecteplase&nbsp;最常見的不良反應。出血類型可能是注射部位的表淺性出血，也可能是任何部位或體腔的內部出血。</span></p><p><span style=\"color:black;\">曾有報告指出，出血事件可能導致死亡或永久性殘疾。</span></p>\n<p style=\"text-align:justify;\"><span style=\"color:black;\"><u>不良反應列表</u></span></p><p style=\"text-align:justify;\"><span style=\"color:black;\">下列不良反應依照發生頻率及系統器官分類進行分類。頻率定義如下：</span></p><ul><li style=\"text-align:justify;\">非常常見（≥ 1/10）</li><li style=\"text-align:justify;\">常見（≥ 1/100&nbsp;至 &lt; 1/10）</li><li style=\"text-align:justify;\">不常見（≥ 1/1,000&nbsp;至 &lt; 1/100）</li><li style=\"text-align:justify;\">罕見（≥ 1/10,000&nbsp;至 &lt; 1/1,000）</li><li style=\"text-align:justify;\">非常罕見（&lt; 1/10,000）</li><li style=\"text-align:justify;\">未知（無法從現有資料估算）</li></ul>\n<p style=\"margin-left:0cm;text-align:justify;\"><span style=\"color:black;\">表2.&nbsp;不良反應的發生頻率:</span></p><figure class=\"table\" style=\"width:503.75pt;\"><table><tbody><tr><td style=\"border:1.0pt solid windowtext;padding:0cm 5.4pt;vertical-align:top;width:94.25pt;\"><span style=\"color:black;\"><strong>系統器官分類</strong></span></td><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:none;border-right-style:solid;border-top-style:solid;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:409.5pt;\"><span style=\"color:black;\"><strong>不良反應</strong></span></td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:503.75pt;\" colspan=\"2\"><span style=\"color:black;\"><strong>免疫系統疾病</strong></span></td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;height:16.6pt;padding:0cm 5.4pt;vertical-align:top;width:94.25pt;\"><p style=\"margin-left:1.0cm;text-align:right;\"><span style=\"color:black;\">罕見</span></p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;height:16.6pt;padding:0cm 5.4pt;vertical-align:top;width:409.5pt;\"><span style=\"color:black;\">類過敏反應 (包括皮疹、蕁麻疹、支氣管痙攣、喉部水腫)</span></td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:503.75pt;\" colspan=\"2\"><span style=\"color:black;\"><strong>神經系統疾病</strong></span></td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:94.25pt;\"><p style=\"margin-left:1.0cm;text-align:right;\"><span style=\"color:black;\">非常常見</span></p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:409.5pt;\"><span style=\"color:black;\">顱內出血 (如腦部出血、腦血腫、出血性中風、出血性轉化中風、顱內血腫、蛛網膜下出血)&nbsp;，包括相關症狀，如嗜睡、失語、偏癱、抽搐</span></td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:503.75pt;\" colspan=\"2\"><span style=\"color:black;\"><strong>眼部疾病</strong></span></td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:94.25pt;\"><p style=\"margin-left:1.0cm;text-align:right;\"><span style=\"color:black;\">不常見</span></p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:409.5pt;\"><span style=\"color:black;\">眼睛出血</span></td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:503.75pt;\" colspan=\"2\"><span style=\"color:black;\"><strong>心臟疾病</strong></span></td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:94.25pt;\"><p style=\"margin-left:1.0cm;text-align:right;\"><span style=\"color:black;\">罕見</span></p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:409.5pt;\"><span style=\"color:black;\">心包出血 (pericardial haemorrhage)</span></td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:503.75pt;\" colspan=\"2\"><span style=\"color:black;\"><strong>血管疾病</strong></span></td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:94.25pt;\"><p style=\"margin-left:1.0cm;text-align:right;\"><span style=\"color:black;\">非常常見</span></p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:409.5pt;\"><span style=\"color:black;\">出血</span></td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:94.25pt;\"><p style=\"margin-left:1.0cm;text-align:right;\"><span style=\"color:black;\">罕見</span></p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:409.5pt;\"><span style=\"color:black;\">栓塞 (血栓栓塞)&nbsp;</span></td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:503.75pt;\" colspan=\"2\"><span style=\"color:black;\"><strong>呼吸道，胸腔及縱膈疾病</strong></span></td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:94.25pt;\"><p style=\"margin-left:1.0cm;text-align:right;\"><span style=\"color:black;\">常見</span></p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:409.5pt;\"><span style=\"color:black;\">鼻衂血(epistaxis)</span></td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:94.25pt;\"><p style=\"margin-left:1.0cm;text-align:right;\"><span style=\"color:black;\">罕見</span></p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:409.5pt;\"><span style=\"color:black;\">肺部出血</span></td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:503.75pt;\" colspan=\"2\"><span style=\"color:black;\"><strong>腸胃道疾病</strong></span></td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:94.25pt;\"><p style=\"margin-left:1.0cm;text-align:right;\"><span style=\"color:black;\">常見</span></p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:409.5pt;\"><span style=\"color:black;\">腸胃道出血(如胃出血、胃潰瘍出血、直腸出血、嘔血、黑糞、口腔出血)&nbsp;</span></td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:94.25pt;\"><p style=\"margin-left:1.0cm;text-align:right;\"><span style=\"color:black;\">不常見</span></p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:409.5pt;\"><span style=\"color:black;\">後腹腔出血(如後腹腔血腫)</span></td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:94.25pt;\"><p style=\"margin-left:1.0cm;text-align:right;\"><span style=\"color:black;\">未知</span></p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:409.5pt;\"><span style=\"color:black;\">噁心、嘔吐</span></td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:503.75pt;\" colspan=\"2\"><span style=\"color:black;\"><strong>皮膚及皮下組織疾病</strong></span></td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:94.25pt;\"><p style=\"margin-left:1.0cm;text-align:right;\"><span style=\"color:black;\">常見</span></p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:409.5pt;\"><span style=\"color:black;\">瘀斑 (ecchymosis)</span></td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:503.75pt;\" colspan=\"2\"><span style=\"color:black;\"><strong>腎臟及泌尿道疾病&nbsp;</strong></span></td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:94.25pt;\"><p style=\"margin-left:1.0cm;text-align:right;\"><span style=\"color:black;\">常見</span></p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:409.5pt;\"><span style=\"color:black;\">泌尿生殖器出血 (如血尿、泌尿道出血)</span></td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:503.75pt;\" colspan=\"2\"><span style=\"color:black;\"><strong>一般及給藥部位</strong></span></td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:94.25pt;\"><p style=\"margin-left:1.0cm;text-align:right;\"><span style=\"color:black;\">常見</span></p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:409.5pt;\"><span style=\"color:black;\">注射部位出血、穿刺部位出血</span></td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:503.75pt;\" colspan=\"2\"><span style=\"color:black;\"><strong>研究調查</strong></span></td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:94.25pt;\"><p style=\"margin-left:1.0cm;text-align:right;\"><span style=\"color:black;\">罕見</span></p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:409.5pt;\"><span style=\"color:black;\">血壓下降</span></td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:94.25pt;\"><p style=\"margin-left:1.0cm;text-align:right;\"><span style=\"color:black;\">未知</span></p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:409.5pt;\"><span style=\"color:black;\">體溫上升</span></td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:503.75pt;\" colspan=\"2\"><span style=\"color:black;\"><strong>受傷、中毒及操作之合併症</strong></span></td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:94.25pt;\"><p style=\"margin-left:1.0cm;text-align:right;\"><span style=\"color:black;\">未知</span></p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:409.5pt;\"><span style=\"color:black;\">脂肪栓塞，可能對相關器官造成影響。</span></td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:503.75pt;\" colspan=\"2\"><span style=\"color:black;\"><strong>手術或醫學處理</strong></span></td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:94.25pt;\"><p style=\"margin-left:1.0cm;text-align:right;\"><span style=\"color:black;\">未知</span></p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:409.5pt;\"><span style=\"color:black;\">輸血</span></td></tr></tbody></table></figure><p>&nbsp;</p>\n<p style=\"margin-left:0cm;text-align:justify;\"><span style=\"color:black;\"><u>疑似不良反應通報</u></span></p><p style=\"text-align:justify;\"><span style=\"color:black;\">在藥品獲准上市後通報疑似不良反應是非常重要的，這有助於持續監測藥品的效益/風險。</span></p><p style=\"text-align:justify;\"><span style=\"color:black;\">醫療專業人員應通報任何疑似不良反應。</span></p>",
+          "search_text": "8.1\n臨床重要副作用/不良反應\n安全性概況摘要 出血是使用 tenecteplase 最常見的不良反應。出血類型可能是注射部位的表淺性出血，也可能是任何部位或體腔的內部出血。 曾有報告指出，出血事件可能導致死亡或永久性殘疾。\n不良反應列表 下列不良反應依照發生頻率及系統器官分類進行分類。頻率定義如下： 非常常見（≥ 1/10） 常見（≥ 1/100 至 < 1/10） 不常見（≥ 1/1,000 至 < 1/100） 罕見（≥ 1/10,000 至 < 1/1,000） 非常罕見（< 1/10,000） 未知（無法從現有資料估算）\n表2. 不良反應的發生頻率: 系統器官分類不良反應 免疫系統疾病 罕見 類過敏反應 (包括皮疹、蕁麻疹、支氣管痙攣、喉部水腫) 神經系統疾病 非常常見 顱內出血 (如腦部出血、腦血腫、出血性中風、出血性轉化中風、顱內血腫、蛛網膜下出血) ，包括相關症狀，如嗜睡、失語、偏癱、抽搐 眼部疾病 不常見 眼睛出血 心臟疾病 罕見 心包出血 (pericardial haemorrhage) 血管疾病 非常常見 出血 罕見 栓塞 (血栓栓塞) 呼吸道，胸腔及縱膈疾病 常見 鼻衂血(epistaxis) 罕見 肺部出血 腸胃道疾病 常見 腸胃道出血(如胃出血、胃潰瘍出血、直腸出血、嘔血、黑糞、口腔出血) 不常見 後腹腔出血(如後腹腔血腫) 未知 噁心、嘔吐 皮膚及皮下組織疾病 常見 瘀斑 (ecchymosis) 腎臟及泌尿道疾病 常見 泌尿生殖器出血 (如血尿、泌尿道出血) 一般及給藥部位 常見 注射部位出血、穿刺部位出血 研究調查 罕見 血壓下降 未知 體溫上升 受傷、中毒及操作之合併症 未知 脂肪栓塞，可能對相關器官造成影響。 手術或醫學處理 未知 輸血\n疑似不良反應通報 在藥品獲准上市後通報疑似不良反應是非常重要的，這有助於持續監測藥品的效益/風險。 醫療專業人員應通報任何疑似不良反應。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "8.2",
+          "parent_id": "8",
+          "level": 2,
+          "number": "8.2",
+          "title": "臨床試驗經驗",
+          "title_html": "臨床試驗經驗",
+          "path": [
+            "副作用/不良反應",
+            "臨床試驗經驗"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "8.2\n臨床試驗經驗",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "8.3",
+          "parent_id": "8",
+          "level": 2,
+          "number": "8.3",
+          "title": "上市後經驗",
+          "title_html": "上市後經驗",
+          "path": [
+            "副作用/不良反應",
+            "上市後經驗"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "8.3\n上市後經驗",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "9",
+          "parent_id": null,
+          "level": 1,
+          "number": "9",
+          "title": "過量",
+          "title_html": "過量",
+          "path": [
+            "過量"
+          ],
+          "content_text": "症狀 過量時，可能會增加出血的危險。 治療 如發生嚴重而持久的出血，可考慮替代治療(substitution therapy)。",
+          "content_html": "<p><span style=\"color:black;\"><strong><u>症狀</u></strong></span></p><p><span style=\"color:black;\">過量時，可能會增加出血的危險。</span></p><p><span style=\"color:black;\"><strong><u>治療</u></strong></span></p><p><span style=\"color:black;\">如發生嚴重而持久的出血，可考慮替代治療(substitution therapy)。</span></p>",
+          "search_text": "9\n過量\n症狀 過量時，可能會增加出血的危險。 治療 如發生嚴重而持久的出血，可考慮替代治療(substitution therapy)。",
+          "images": [],
+          "style": {
+            "border": true,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "10",
+          "parent_id": null,
+          "level": 1,
+          "number": "10",
+          "title": "藥理特性",
+          "title_html": "藥理特性",
+          "path": [
+            "藥理特性"
+          ],
+          "content_text": "藥理分類：抗血栓製劑 ATC代碼：B01AD11",
+          "content_html": "<p><span style=\"color:black;\">藥理分類：抗血栓製劑</span></p><p><span style=\"color:black;\">ATC代碼：B01AD11</span></p>",
+          "search_text": "10\n藥理特性\n藥理分類：抗血栓製劑 ATC代碼：B01AD11",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "10.1",
+          "parent_id": "10",
+          "level": 2,
+          "number": "10.1",
+          "title": "作用機轉",
+          "title_html": "作用機轉",
+          "path": [
+            "藥理特性",
+            "作用機轉"
+          ],
+          "content_text": "Tenecteplase是藉基因重組技術將天然之t-PA蛋白質構造的三個部位加以改進，成為對纖維蛋白具專一性的胞漿素原活化劑。Tenecteplase會和血栓 (血塊) 的纖維蛋白結合，選擇性地把與血栓結合之胞漿素原轉化為胞漿素，胞漿素會分解血栓的纖維蛋白基質(fibrin matrix)。與天然之t-PA相較，tenecteplase具有較高的纖維蛋白專一性，且較能抵抗內生性之抑制劑(PAI-1)之不活化作用。",
+          "content_html": "<p><span style=\"color:black;\">Tenecteplase是藉基因重組技術將天然之t-PA蛋白質構造的三個部位加以改進，成為對纖維蛋白具專一性的胞漿素原活化劑。Tenecteplase會和血栓 (血塊)&nbsp;的纖維蛋白結合，選擇性地把與血栓結合之胞漿素原轉化為胞漿素，胞漿素會分解血栓的纖維蛋白基質(fibrin matrix)。與天然之t-PA相較，tenecteplase具有較高的纖維蛋白專一性，且較能抵抗內生性之抑制劑(PAI-1)之不活化作用。</span></p>",
+          "search_text": "10.1\n作用機轉\nTenecteplase是藉基因重組技術將天然之t-PA蛋白質構造的三個部位加以改進，成為對纖維蛋白具專一性的胞漿素原活化劑。Tenecteplase會和血栓 (血塊) 的纖維蛋白結合，選擇性地把與血栓結合之胞漿素原轉化為胞漿素，胞漿素會分解血栓的纖維蛋白基質(fibrin matrix)。與天然之t-PA相較，tenecteplase具有較高的纖維蛋白專一性，且較能抵抗內生性之抑制劑(PAI-1)之不活化作用。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "10.2",
+          "parent_id": "10",
+          "level": 2,
+          "number": "10.2",
+          "title": "藥效藥理特性",
+          "title_html": "藥效藥理特性",
+          "path": [
+            "藥理特性",
+            "藥效藥理特性"
+          ],
+          "content_text": "給予tenecteplase後，可觀察到α2-antiplasmin (plasmin之液態抑制劑)之消耗量與tenecteplase的劑量大小有關，因而增加全身性胞漿素(plasmin)產生的濃度。此與影響胞漿素原活化之結果一致。在比較性研究觀察到，給與tenecteplase最高劑量(10,000 U，相當於50毫克)，纖維蛋白原降低少於15%，胞漿素原降低少於25%；而alteplase卻會使纖維蛋白原和胞漿素原的濃度降低約50%。使用後第30天時，並未偵測出與臨床有關之抗體的生成。",
+          "content_html": "<p><span style=\"color:black;\">給予tenecteplase後，可觀察到α2-antiplasmin (plasmin之液態抑制劑)之消耗量與tenecteplase的劑量大小有關，因而增加全身性胞漿素(plasmin)產生的濃度。此與影響胞漿素原活化之結果一致。在比較性研究觀察到，給與tenecteplase最高劑量(10,000 U，相當於50毫克)，纖維蛋白原降低少於15%，胞漿素原降低少於25%；而alteplase卻會使纖維蛋白原和胞漿素原的濃度降低約50%。使用後第30天時，並未偵測出與臨床有關之抗體的生成。</span></p>",
+          "search_text": "10.2\n藥效藥理特性\n給予tenecteplase後，可觀察到α2-antiplasmin (plasmin之液態抑制劑)之消耗量與tenecteplase的劑量大小有關，因而增加全身性胞漿素(plasmin)產生的濃度。此與影響胞漿素原活化之結果一致。在比較性研究觀察到，給與tenecteplase最高劑量(10,000 U，相當於50毫克)，纖維蛋白原降低少於15%，胞漿素原降低少於25%；而alteplase卻會使纖維蛋白原和胞漿素原的濃度降低約50%。使用後第30天時，並未偵測出與臨床有關之抗體的生成。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "10.3",
+          "parent_id": "10",
+          "level": 2,
+          "number": "10.3",
+          "title": "臨床前安全性資料",
+          "title_html": "臨床前安全性資料",
+          "path": [
+            "藥理特性",
+            "臨床前安全性資料"
+          ],
+          "content_text": "對大鼠、兔子、狗給予靜脈注射單一劑量之本藥後，會導致與劑量相關且可逆之凝血數據改變，伴隨注射部位出之局部出血，此被認為是由於tenecteplase之藥效學作用所致。在大鼠和狗所進行之多劑量毒性研究亦證實前述之觀察，但因對人類tenecteplase蛋白質產生抗體而導致過敏，所以研究期間僅為期二週。 由對獼猴所進行之藥理學安全性研究的資料，顯示會使血壓降低，伴隨短暫的心電圖變化，但這些現象是發生在暴露於比臨床劑量高出許多的劑量下。 有關本藥在人類之適應症及給予單次劑量之影響，本藥之生殖毒性的研究僅限於作為敏感性物種的兔子。Tenecteplase不會誘發致畸胎性。給予重複劑量會導致母兔出血及續發性死亡(secondary mortality)。在少數例子曾發生流產和胚胎吸收的情形。在給予單一劑量之tenecteplase時並未發現有這些影響。 以基因重組技術製成的蛋白質未被預期有致突變性和致癌性，故不需進行有關致基因毒性(genotoxicity)和致癌性(carcinogenicity)的試驗。 靜脈注射、動脈內注射、靜脈旁(paravenous)注射本藥後，都未觀察到對血管有局部刺激的情形。",
+          "content_html": "<p><span style=\"color:black;\">對大鼠、兔子、狗給予靜脈注射單一劑量之本藥後，會導致與劑量相關且可逆之凝血數據改變，伴隨注射部位出之局部出血，此被認為是由於tenecteplase之藥效學作用所致。在大鼠和狗所進行之多劑量毒性研究亦證實前述之觀察，但因對人類tenecteplase蛋白質產生抗體而導致過敏，所以研究期間僅為期二週。&nbsp;</span></p><p style=\"margin-left:0cm;\"><span style=\"color:black;\">由對獼猴所進行之藥理學安全性研究的資料，顯示會使血壓降低，伴隨短暫的心電圖變化，但這些現象是發生在暴露於比臨床劑量高出許多的劑量下。&nbsp;</span></p><p style=\"margin-left:0cm;\"><span style=\"color:black;\">有關本藥在人類之適應症及給予單次劑量之影響，本藥之生殖毒性的研究僅限於作為敏感性物種的兔子。Tenecteplase不會誘發致畸胎性。給予重複劑量會導致母兔出血及續發性死亡(secondary mortality)。在少數例子曾發生流產和胚胎吸收的情形。在給予單一劑量之tenecteplase時並未發現有這些影響。&nbsp;</span></p><p style=\"margin-left:0cm;\"><span style=\"color:black;\">以基因重組技術製成的蛋白質未被預期有致突變性和致癌性，故不需進行有關致基因毒性(genotoxicity)和致癌性(carcinogenicity)的試驗。&nbsp;</span></p><p style=\"margin-left:0cm;\"><span style=\"color:black;\">靜脈注射、動脈內注射、靜脈旁(paravenous)注射本藥後，都未觀察到對血管有局部刺激的情形。</span></p>",
+          "search_text": "10.3\n臨床前安全性資料\n對大鼠、兔子、狗給予靜脈注射單一劑量之本藥後，會導致與劑量相關且可逆之凝血數據改變，伴隨注射部位出之局部出血，此被認為是由於tenecteplase之藥效學作用所致。在大鼠和狗所進行之多劑量毒性研究亦證實前述之觀察，但因對人類tenecteplase蛋白質產生抗體而導致過敏，所以研究期間僅為期二週。 由對獼猴所進行之藥理學安全性研究的資料，顯示會使血壓降低，伴隨短暫的心電圖變化，但這些現象是發生在暴露於比臨床劑量高出許多的劑量下。 有關本藥在人類之適應症及給予單次劑量之影響，本藥之生殖毒性的研究僅限於作為敏感性物種的兔子。Tenecteplase不會誘發致畸胎性。給予重複劑量會導致母兔出血及續發性死亡(secondary mortality)。在少數例子曾發生流產和胚胎吸收的情形。在給予單一劑量之tenecteplase時並未發現有這些影響。 以基因重組技術製成的蛋白質未被預期有致突變性和致癌性，故不需進行有關致基因毒性(genotoxicity)和致癌性(carcinogenicity)的試驗。 靜脈注射、動脈內注射、靜脈旁(paravenous)注射本藥後，都未觀察到對血管有局部刺激的情形。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "11",
+          "parent_id": null,
+          "level": 1,
+          "number": "11",
+          "title": "藥物動力學特性",
+          "title_html": "藥物動力學特性",
+          "path": [
+            "藥物動力學特性"
+          ],
+          "content_text": "吸收及分布 Tenecteplase以靜脈注射給藥，為基因重組技術製造的蛋白質，能活化胞漿素原。 為急性心肌梗塞病人靜脈注射Tenecteplase 30毫克，最初估計Tenecteplase血漿濃度為6.45 ± 3.60 μg/mL (平均值± SD)。在劑量範圍為5至50毫克給藥後，其分布為給藥後總AUC的31% ± 22%至69% ± 15% (平均值± SD) 有關本藥的組織分布的資料是來自對大鼠所進行放射活性標示之tenecteplase的研究。Tenecteplase的主要分布器官為肝臟。目前仍未知tenecteplase是否會與人類血漿蛋白結合及其結合程度。在體內的平均停留時間(MRT) 約為1小時，穩態(Vss) 的平均(± SD) 分布容積範圍為6.3 ± 2 L至15 ± 7 L。 代謝 Tenecteplase會與肝臟之特殊接受體結合而被代謝成較小的胜肽分子，而從循環系統清除至體外。其與肝臟接受體的結合程度比天然之t-PA低，故其具有較長的半衰期。 排除 對急性心肌梗塞的病人，給與tenecteplase單一劑量靜脈注射後，tenecteplase抗原是呈雙相性(biphasic) 從血漿排除。在治療劑量範圍內，tenecteplase之排除與劑量不相關。初期主要半衰期為24 ± 5.5分鐘(mean ± SD)，比天然t-PA長5倍；末相半衰期為129 ± 87分鐘，血漿清除率為119 ± 49毫升/分鐘。 體重之增加會導致tenecteplase之清除率呈中度上升。年齡之增加會使清除率略微降低。女性之清除率通常較男性為低，此可能由於女性的體重一般比男性為輕。 線性/非線性 基於AUC的劑量線性分析顯示，tenecteplase在其研究的劑量範圍(即5至50 mg)內表現出非線性藥物動力學。 特殊族群 腎臟及肝臟功能不全 由於tenecteplase是經肝臟排泄，腎功能低下應不致影響Metalyse之藥動學，動物研究的資料也支持此觀點。然而，有關肝腎功能低下對tenecteplase之人體藥動學的影響，尚未被特別研究。",
+          "content_html": "<p><span style=\"color:black;\"><strong><u>吸收及分布</u></strong></span></p><p><span style=\"color:black;\">Tenecteplase以靜脈注射給藥，為基因重組技術製造的蛋白質，能活化胞漿素原。&nbsp;</span></p><p><span style=\"color:black;\">為急性心肌梗塞病人靜脈注射Tenecteplase 30毫克，最初估計Tenecteplase血漿濃度為6.45&nbsp;± 3.60 μg/mL (平均值± SD)。在劑量範圍為5至50毫克給藥後，其分布為給藥後總AUC的31%&nbsp;± 22%至69%&nbsp;± 15% (平均值± SD)&nbsp;</span></p><p><span style=\"color:black;\">有關本藥的組織分布的資料是來自對大鼠所進行放射活性標示之tenecteplase的研究。Tenecteplase的主要分布器官為肝臟。目前仍未知tenecteplase是否會與人類血漿蛋白結合及其結合程度。在體內的平均停留時間(MRT)&nbsp;約為1小時，穩態(Vss)&nbsp;的平均(± SD)&nbsp;分布容積範圍為6.3&nbsp;±&nbsp;2 L至15&nbsp;±&nbsp;7 L。&nbsp;</span></p><p><span style=\"color:black;\"><strong><u>代謝</u></strong></span></p><p><span style=\"color:black;\">Tenecteplase會與肝臟之特殊接受體結合而被代謝成較小的胜肽分子，而從循環系統清除至體外。其與肝臟接受體的結合程度比天然之t-PA低，故其具有較長的半衰期。&nbsp;</span></p><p><span style=\"color:black;\"><strong><u>排除</u></strong></span></p><p><span style=\"color:black;\">對急性心肌梗塞的病人，給與tenecteplase單一劑量靜脈注射後，tenecteplase抗原是呈雙相性(biphasic)&nbsp;從血漿排除。在治療劑量範圍內，tenecteplase之排除與劑量不相關。初期主要半衰期為24&nbsp;±&nbsp;5.5分鐘(mean&nbsp;± SD)，比天然t-PA長5倍；末相半衰期為129&nbsp;±&nbsp;87分鐘，血漿清除率為119&nbsp;±&nbsp;49毫升/分鐘。&nbsp;</span></p><p><span style=\"color:black;\">體重之增加會導致tenecteplase之清除率呈中度上升。年齡之增加會使清除率略微降低。女性之清除率通常較男性為低，此可能由於女性的體重一般比男性為輕。&nbsp;</span></p><p><span style=\"color:black;\"><strong><u>線性/非線性</u></strong></span></p><p><span style=\"color:black;\">基於AUC的劑量線性分析顯示，tenecteplase在其研究的劑量範圍(即5至50 mg)內表現出非線性藥物動力學。&nbsp;</span></p><p><span style=\"color:black;\"><strong><u>特殊族群</u></strong></span></p><p><span style=\"color:black;\"><i><strong><u>腎臟及肝臟功能不全</u></strong></i></span></p><p><span style=\"color:black;\">由於tenecteplase是經肝臟排泄，腎功能低下應不致影響Metalyse之藥動學，動物研究的資料也支持此觀點。然而，有關肝腎功能低下對tenecteplase之人體藥動學的影響，尚未被特別研究。</span></p>",
+          "search_text": "11\n藥物動力學特性\n吸收及分布 Tenecteplase以靜脈注射給藥，為基因重組技術製造的蛋白質，能活化胞漿素原。 為急性心肌梗塞病人靜脈注射Tenecteplase 30毫克，最初估計Tenecteplase血漿濃度為6.45 ± 3.60 μg/mL (平均值± SD)。在劑量範圍為5至50毫克給藥後，其分布為給藥後總AUC的31% ± 22%至69% ± 15% (平均值± SD) 有關本藥的組織分布的資料是來自對大鼠所進行放射活性標示之tenecteplase的研究。Tenecteplase的主要分布器官為肝臟。目前仍未知tenecteplase是否會與人類血漿蛋白結合及其結合程度。在體內的平均停留時間(MRT) 約為1小時，穩態(Vss) 的平均(± SD) 分布容積範圍為6.3 ± 2 L至15 ± 7 L。 代謝 Tenecteplase會與肝臟之特殊接受體結合而被代謝成較小的胜肽分子，而從循環系統清除至體外。其與肝臟接受體的結合程度比天然之t-PA低，故其具有較長的半衰期。 排除 對急性心肌梗塞的病人，給與tenecteplase單一劑量靜脈注射後，tenecteplase抗原是呈雙相性(biphasic) 從血漿排除。在治療劑量範圍內，tenecteplase之排除與劑量不相關。初期主要半衰期為24 ± 5.5分鐘(mean ± SD)，比天然t-PA長5倍；末相半衰期為129 ± 87分鐘，血漿清除率為119 ± 49毫升/分鐘。 體重之增加會導致tenecteplase之清除率呈中度上升。年齡之增加會使清除率略微降低。女性之清除率通常較男性為低，此可能由於女性的體重一般比男性為輕。 線性/非線性 基於AUC的劑量線性分析顯示，tenecteplase在其研究的劑量範圍(即5至50 mg)內表現出非線性藥物動力學。 特殊族群 腎臟及肝臟功能不全 由於tenecteplase是經肝臟排泄，腎功能低下應不致影響Metalyse之藥動學，動物研究的資料也支持此觀點。然而，有關肝腎功能低下對tenecteplase之人體藥動學的影響，尚未被特別研究。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "12",
+          "parent_id": null,
+          "level": 1,
+          "number": "12",
+          "title": "臨床試驗資料",
+          "title_html": "臨床試驗資料",
+          "path": [
+            "臨床試驗資料"
+          ],
+          "content_text": "12.1 AcT 試驗 Alteplase compared to Tenecteplase (AcT) 試驗，為一項務實性、以登記資料庫為基礎、前瞻性、隨機分配、開放性對照試驗，採用盲法終點評估(PROBE)，對於根據現行指引符合靜脈血栓溶解條件的急性缺血性中風病人，在最後已知正常時間的 4.5 小時內以 tenecteplase 0.25 mg/kg（最高 25 mg，依體重分為五層劑量）治療，比較其療效是否不劣於alteplase 0.9 mg/kg（最高 90 mg）。該試驗之主要療效指標結果滿足了預設之不劣性條件，詳見表3。\n表 3 急性缺血性中風病人於不同治療窗期之療效結果(ITT 分析群體) 發作後0-3 小時內 發作後3-4.5 小時內 主要療效指標 Tenecteplase 組 N=590 Alteplase 組 N=551 Tenecteplase 組 N=207 Alteplase 組 N=206 在 90-120 天時的 mRS 評分數為 0-1 之人數比例 36.6% 35.9% 38.6% 32.0% 未校正的風險差異% (95% CI) 0.70% (-4.90%, 6.30%) 6.60% (-2.60%, 5.80%) mRS: 修正Rankin 量表，0 分表示無任何失能現象，1 分表示失能程度極低。\n關鍵安全性結果為發生在血栓溶解施用後 24 小時內之症狀性顱內出血、口內血管性水腫，和需要輸血的顱外出血，以及 90 天全因性死亡率。 24 小時有症狀的顱內出血發生率並無有意義的差異。90 天死亡率自治療 90 天以來並無有意義的差異。口內血管性水腫和需要輸血的周邊出血在兩組中均相當罕見且相似（請參閱表 4）。\n表4. 在 tenecteplase 和 alteplase 組的關鍵安全性結果於不同治療窗期之發生率: 發作後0-3 小時內 發作後3-4.5 小時內 Tenecteplase 組 Alteplase 組 風險差 （95% CI） Tenecteplase 組 Alteplase 組 風險差 （95% CI） 隨機分配後90 天內死亡 89/590 (15.1%) 83/551 (15.1%) 0.0 (-4.1 至4.2) 33/206 (16.0%) 34/207 (16.4%) -0.4 (-7.5 至6.7) 24 小時有症狀的顱內出血 20/592 (3.4%) 17/555 (3.1%) 0.3 (-1.7 至2.4) 7/208 (3.4%) 7/208 (3.4%) 0.0 (-3.5 至3.5) 需要輸血的顱外出血 6/592 (1.0%) 4/555 (0.7%) 0.3 (-0.8 至1.4) 0/208 (0%) 2/208 (1.0%) -1.0 (-2.3 至0.4) 口內血管性水腫 6/592 (1.0%) 8/555 (1.4%) -0.4 (-1.7 至0.9) 3/208 (1.4%) 1/208 (0.5%) 1.0 (-0.9至2.8%)",
+          "content_html": "<p><span style=\"color:black;\"><strong><u>12.1 AcT&nbsp;試驗</u></strong></span></p><p><span style=\"color:black;\">Alteplase compared to Tenecteplase (AcT)&nbsp;試驗，為一項務實性、以登記資料庫為基礎、前瞻性、隨機分配、開放性對照試驗，採用盲法終點評估(PROBE)，對於根據現行指引符合靜脈血栓溶解條件的急性缺血性中風病人，在最後已知正常時間的 4.5&nbsp;小時內以 tenecteplase 0.25 mg/kg（最高 25 mg，依體重分為五層劑量）治療，比較其療效是否不劣於alteplase 0.9 mg/kg（最高 90 mg）。該試驗之主要療效指標結果滿足了預設之不劣性條件，詳見表3。</span></p>\n<p><span style=\"color:black;\">表 3&nbsp;急性缺血性中風病人於不同治療窗期之療效結果(ITT&nbsp;分析群體)</span></p><figure class=\"table\"><table><tbody><tr><td style=\"border:1.0pt solid windowtext;padding:0cm 5.4pt;vertical-align:top;width:148.6pt;\">&nbsp;</td><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:none;border-right-style:solid;border-top-style:solid;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:178.1pt;\" colspan=\"2\"><p style=\"text-align:center;\"><span style=\"color:black;\">發作後0-3&nbsp;小時內</span></p></td><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:none;border-right-style:solid;border-top-style:solid;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:176.8pt;\" colspan=\"2\"><p style=\"text-align:center;\"><span style=\"color:black;\">發作後3-4.5&nbsp;小時內</span></p></td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:148.6pt;\"><span style=\"color:black;\">主要療效指標</span></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;width:92.15pt;\"><p style=\"text-align:center;\"><span style=\"color:black;\">Tenecteplase &nbsp;組</span></p><p style=\"text-align:center;\"><span style=\"color:black;\">N=590</span></p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;width:85.95pt;\"><p style=\"text-align:center;\"><span style=\"color:black;\">Alteplase&nbsp;組</span></p><p style=\"text-align:center;\"><span style=\"color:black;\">N=551</span></p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;width:88.75pt;\"><p style=\"text-align:center;\"><span style=\"color:black;\">Tenecteplase &nbsp;組</span></p><p style=\"text-align:center;\"><span style=\"color:black;\">N=207</span></p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;width:88.05pt;\"><p style=\"text-align:center;\"><span style=\"color:black;\">Alteplase&nbsp;組</span></p><p style=\"text-align:center;\"><span style=\"color:black;\">N=206</span></p></td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:148.6pt;\"><span style=\"color:black;\">在 90-120&nbsp;天時的 mRS &nbsp;評分數為 0-1&nbsp;之人數比例</span></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;width:92.15pt;\"><p style=\"text-align:center;\"><span style=\"color:black;\">36.6%</span></p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;width:85.95pt;\"><p style=\"text-align:center;\"><span style=\"color:black;\">35.9%</span></p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;width:88.75pt;\"><p style=\"text-align:center;\"><span style=\"color:black;\">38.6%</span></p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;width:88.05pt;\"><p style=\"text-align:center;\"><span style=\"color:black;\">32.0%</span></p></td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:148.6pt;\"><p><span style=\"color:black;\">未校正的風險差異%&nbsp;</span></p><p><span style=\"color:black;\">(95% CI)</span></p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;width:178.1pt;\" colspan=\"2\"><p style=\"text-align:center;\"><span style=\"color:black;\">0.70% (-4.90%, 6.30%)</span></p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;width:176.8pt;\" colspan=\"2\"><p style=\"text-align:center;\"><span style=\"color:black;\">6.60% (-2.60%, 5.80%)</span></p></td></tr></tbody></table></figure><p style=\"text-align:justify;\"><span style=\"color:black;\">mRS:&nbsp;修正Rankin&nbsp;量表，0&nbsp;分表示無任何失能現象，1&nbsp;分表示失能程度極低。</span></p>\n<p><span style=\"color:black;\">關鍵安全性結果為發生在血栓溶解施用後 24&nbsp;小時內之症狀性顱內出血、口內血管性水腫，和需要輸血的顱外出血，以及 90&nbsp;天全因性死亡率。</span></p><p><span style=\"color:black;\">24&nbsp;小時有症狀的顱內出血發生率並無有意義的差異。90&nbsp;天死亡率自治療 90&nbsp;天以來並無有意義的差異。口內血管性水腫和需要輸血的周邊出血在兩組中均相當罕見且相似（請參閱表 4）。</span></p>\n<p style=\"margin-left:0cm;\"><span style=\"color:black;\">表4.&nbsp;在 tenecteplase&nbsp;和 alteplase&nbsp;組的關鍵安全性結果於不同治療窗期之發生率:</span></p><figure class=\"table\"><table><tbody><tr><td style=\"border:1.0pt solid black;padding:0cm 5.4pt;vertical-align:top;width:16.32%;\">&nbsp;</td><td style=\"border-bottom-style:solid;border-color:black;border-left-style:none;border-right-style:solid;border-top-style:solid;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:42.24%;\" colspan=\"3\"><p style=\"text-align:center;\"><span style=\"color:black;\">發作後0-3&nbsp;小時內</span></p></td><td style=\"border-bottom-style:solid;border-color:black;border-left-style:none;border-right-style:solid;border-top-style:solid;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:41.44%;\" colspan=\"3\"><p style=\"text-align:center;\"><span style=\"color:black;\">發作後3-4.5&nbsp;小時內</span></p></td></tr><tr><td style=\"border-bottom-style:solid;border-color:black;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:16.32%;\">&nbsp;</td><td style=\"border-bottom:1.0pt solid black;border-left-style:none;border-right:1.0pt solid black;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:14.36%;\"><p style=\"text-align:center;\"><span style=\"color:black;\">Tenecteplase&nbsp;組</span></p></td><td style=\"border-bottom:1.0pt solid black;border-left-style:none;border-right:1.0pt solid black;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:12.92%;\"><p style=\"text-align:center;\"><span style=\"color:black;\">Alteplase&nbsp;組</span></p></td><td style=\"border-bottom:1.0pt solid black;border-left-style:none;border-right:1.0pt solid black;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:14.96%;\"><p style=\"text-align:center;\"><span style=\"color:black;\">風險差</span></p><p style=\"text-align:center;\"><span style=\"color:black;\">（95% CI）</span></p></td><td style=\"border-bottom:1.0pt solid black;border-left-style:none;border-right:1.0pt solid black;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:13.54%;\"><p style=\"text-align:center;\"><span style=\"color:black;\">Tenecteplase&nbsp;組</span></p></td><td style=\"border-bottom:1.0pt solid black;border-left-style:none;border-right:1.0pt solid black;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:12.48%;\"><p style=\"text-align:center;\"><span style=\"color:black;\">Alteplase&nbsp;組</span></p></td><td style=\"border-bottom:1.0pt solid black;border-left-style:none;border-right:1.0pt solid black;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:15.42%;\"><p style=\"text-align:center;\"><span style=\"color:black;\">風險差</span></p><p style=\"text-align:center;\"><span style=\"color:black;\">（95% CI）</span></p></td></tr><tr><td style=\"border-bottom-style:solid;border-color:black;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:16.32%;\"><span style=\"color:black;\">隨機分配後90&nbsp;天內死亡</span></td><td style=\"border-bottom:1.0pt solid black;border-left-style:none;border-right:1.0pt solid black;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:14.36%;\"><p style=\"text-align:center;\"><span style=\"color:black;\">89/590</span></p><p style=\"text-align:center;\"><span style=\"color:black;\">(15.1%)</span></p></td><td style=\"border-bottom:1.0pt solid black;border-left-style:none;border-right:1.0pt solid black;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:12.92%;\"><p style=\"text-align:center;\"><span style=\"color:black;\">83/551</span></p><p style=\"text-align:center;\"><span style=\"color:black;\">(15.1%)</span></p></td><td style=\"border-bottom:1.0pt solid black;border-left-style:none;border-right:1.0pt solid black;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:14.96%;\"><p style=\"text-align:center;\"><span style=\"color:black;\">0.0&nbsp;</span></p><p style=\"text-align:center;\"><span style=\"color:black;\">(-4.1&nbsp;至4.2)</span></p></td><td style=\"border-bottom:1.0pt solid black;border-left-style:none;border-right:1.0pt solid black;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:13.54%;\"><p style=\"text-align:center;\"><span style=\"color:black;\">33/206</span></p><p style=\"text-align:center;\"><span style=\"color:black;\">(16.0%)</span></p></td><td style=\"border-bottom:1.0pt solid black;border-left-style:none;border-right:1.0pt solid black;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:12.48%;\"><p style=\"text-align:center;\"><span style=\"color:black;\">34/207</span></p><p style=\"text-align:center;\"><span style=\"color:black;\">(16.4%)</span></p></td><td style=\"border-bottom:1.0pt solid black;border-left-style:none;border-right:1.0pt solid black;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:15.42%;\"><p style=\"text-align:center;\"><span style=\"color:black;\">-0.4&nbsp;</span></p><p style=\"text-align:center;\"><span style=\"color:black;\">(-7.5&nbsp;至6.7)</span></p></td></tr><tr><td style=\"border-bottom-style:solid;border-color:black;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:16.32%;\"><span style=\"color:black;\">24&nbsp;小時有症狀的顱內出血</span></td><td style=\"border-bottom:1.0pt solid black;border-left-style:none;border-right:1.0pt solid black;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:14.36%;\"><p style=\"text-align:center;\"><span style=\"color:black;\">20/592</span></p><p style=\"text-align:center;\"><span style=\"color:black;\">(3.4%)</span></p></td><td style=\"border-bottom:1.0pt solid black;border-left-style:none;border-right:1.0pt solid black;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:12.92%;\"><p style=\"text-align:center;\"><span style=\"color:black;\">17/555</span></p><p style=\"text-align:center;\"><span style=\"color:black;\">(3.1%)</span></p></td><td style=\"border-bottom:1.0pt solid black;border-left-style:none;border-right:1.0pt solid black;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:14.96%;\"><p style=\"text-align:center;\"><span style=\"color:black;\">0.3&nbsp;</span></p><p style=\"text-align:center;\"><span style=\"color:black;\">(-1.7&nbsp;至2.4)</span></p></td><td style=\"border-bottom:1.0pt solid black;border-left-style:none;border-right:1.0pt solid black;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:13.54%;\"><p style=\"text-align:center;\"><span style=\"color:black;\">7/208</span></p><p style=\"text-align:center;\"><span style=\"color:black;\">(3.4%)</span></p></td><td style=\"border-bottom:1.0pt solid black;border-left-style:none;border-right:1.0pt solid black;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:12.48%;\"><p style=\"text-align:center;\"><span style=\"color:black;\">7/208</span></p><p style=\"text-align:center;\"><span style=\"color:black;\">(3.4%)</span></p></td><td style=\"border-bottom:1.0pt solid black;border-left-style:none;border-right:1.0pt solid black;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:15.42%;\"><p style=\"text-align:center;\"><span style=\"color:black;\">0.0&nbsp;</span></p><p style=\"text-align:center;\"><span style=\"color:black;\">(-3.5&nbsp;至3.5)</span></p></td></tr><tr><td style=\"border-bottom-style:solid;border-color:black;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:16.32%;\"><span style=\"color:black;\">需要輸血的顱外出血</span></td><td style=\"border-bottom:1.0pt solid black;border-left-style:none;border-right:1.0pt solid black;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:14.36%;\"><p style=\"text-align:center;\"><span style=\"color:black;\">6/592</span></p><p style=\"text-align:center;\"><span style=\"color:black;\">(1.0%)</span></p></td><td style=\"border-bottom:1.0pt solid black;border-left-style:none;border-right:1.0pt solid black;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:12.92%;\"><p style=\"text-align:center;\"><span style=\"color:black;\">4/555</span></p><p style=\"text-align:center;\"><span style=\"color:black;\">(0.7%)</span></p></td><td style=\"border-bottom:1.0pt solid black;border-left-style:none;border-right:1.0pt solid black;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:14.96%;\"><p style=\"text-align:center;\"><span style=\"color:black;\">0.3&nbsp;</span></p><p style=\"text-align:center;\"><span style=\"color:black;\">(-0.8&nbsp;至1.4)</span></p></td><td style=\"border-bottom:1.0pt solid black;border-left-style:none;border-right:1.0pt solid black;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:13.54%;\"><p style=\"text-align:center;\"><span style=\"color:black;\">0/208&nbsp;</span></p><p style=\"text-align:center;\"><span style=\"color:black;\">(0%)</span></p></td><td style=\"border-bottom:1.0pt solid black;border-left-style:none;border-right:1.0pt solid black;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:12.48%;\"><p style=\"text-align:center;\"><span style=\"color:black;\">2/208</span></p><p style=\"text-align:center;\"><span style=\"color:black;\">(1.0%)</span></p></td><td style=\"border-bottom:1.0pt solid black;border-left-style:none;border-right:1.0pt solid black;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:15.42%;\"><p style=\"text-align:center;\"><span style=\"color:black;\">-1.0&nbsp;</span></p><p style=\"text-align:center;\"><span style=\"color:black;\">(-2.3&nbsp;至0.4)</span></p></td></tr><tr><td style=\"border-bottom-style:solid;border-color:black;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:16.32%;\"><span style=\"color:black;\">口內血管性水腫</span></td><td style=\"border-bottom:1.0pt solid black;border-left-style:none;border-right:1.0pt solid black;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:14.36%;\"><p style=\"text-align:center;\"><span style=\"color:black;\">6/592</span></p><p style=\"text-align:center;\"><span style=\"color:black;\">(1.0%)</span></p></td><td style=\"border-bottom:1.0pt solid black;border-left-style:none;border-right:1.0pt solid black;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:12.92%;\"><p style=\"text-align:center;\"><span style=\"color:black;\">8/555</span></p><p style=\"text-align:center;\"><span style=\"color:black;\">(1.4%)</span></p></td><td style=\"border-bottom:1.0pt solid black;border-left-style:none;border-right:1.0pt solid black;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:14.96%;\"><p style=\"text-align:center;\"><span style=\"color:black;\">-0.4&nbsp;</span></p><p style=\"text-align:center;\"><span style=\"color:black;\">(-1.7&nbsp;至0.9)</span></p></td><td style=\"border-bottom:1.0pt solid black;border-left-style:none;border-right:1.0pt solid black;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:13.54%;\"><p style=\"text-align:center;\"><span style=\"color:black;\">3/208</span></p><p style=\"text-align:center;\"><span style=\"color:black;\">(1.4%)</span></p></td><td style=\"border-bottom:1.0pt solid black;border-left-style:none;border-right:1.0pt solid black;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:12.48%;\"><p style=\"text-align:center;\"><span style=\"color:black;\">1/208</span></p><p style=\"text-align:center;\"><span style=\"color:black;\">(0.5%)</span></p></td><td style=\"border-bottom:1.0pt solid black;border-left-style:none;border-right:1.0pt solid black;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:15.42%;\"><p style=\"text-align:center;\"><span style=\"color:black;\">1.0&nbsp;</span></p><p style=\"text-align:center;\"><span style=\"color:black;\">(-0.9至2.8%)</span></p></td></tr></tbody></table></figure><p>&nbsp;</p>",
+          "search_text": "12\n臨床試驗資料\n12.1 AcT 試驗 Alteplase compared to Tenecteplase (AcT) 試驗，為一項務實性、以登記資料庫為基礎、前瞻性、隨機分配、開放性對照試驗，採用盲法終點評估(PROBE)，對於根據現行指引符合靜脈血栓溶解條件的急性缺血性中風病人，在最後已知正常時間的 4.5 小時內以 tenecteplase 0.25 mg/kg（最高 25 mg，依體重分為五層劑量）治療，比較其療效是否不劣於alteplase 0.9 mg/kg（最高 90 mg）。該試驗之主要療效指標結果滿足了預設之不劣性條件，詳見表3。\n表 3 急性缺血性中風病人於不同治療窗期之療效結果(ITT 分析群體) 發作後0-3 小時內 發作後3-4.5 小時內 主要療效指標 Tenecteplase 組 N=590 Alteplase 組 N=551 Tenecteplase 組 N=207 Alteplase 組 N=206 在 90-120 天時的 mRS 評分數為 0-1 之人數比例 36.6% 35.9% 38.6% 32.0% 未校正的風險差異% (95% CI) 0.70% (-4.90%, 6.30%) 6.60% (-2.60%, 5.80%) mRS: 修正Rankin 量表，0 分表示無任何失能現象，1 分表示失能程度極低。\n關鍵安全性結果為發生在血栓溶解施用後 24 小時內之症狀性顱內出血、口內血管性水腫，和需要輸血的顱外出血，以及 90 天全因性死亡率。 24 小時有症狀的顱內出血發生率並無有意義的差異。90 天死亡率自治療 90 天以來並無有意義的差異。口內血管性水腫和需要輸血的周邊出血在兩組中均相當罕見且相似（請參閱表 4）。\n表4. 在 tenecteplase 和 alteplase 組的關鍵安全性結果於不同治療窗期之發生率: 發作後0-3 小時內 發作後3-4.5 小時內 Tenecteplase 組 Alteplase 組 風險差 （95% CI） Tenecteplase 組 Alteplase 組 風險差 （95% CI） 隨機分配後90 天內死亡 89/590 (15.1%) 83/551 (15.1%) 0.0 (-4.1 至4.2) 33/206 (16.0%) 34/207 (16.4%) -0.4 (-7.5 至6.7) 24 小時有症狀的顱內出血 20/592 (3.4%) 17/555 (3.1%) 0.3 (-1.7 至2.4) 7/208 (3.4%) 7/208 (3.4%) 0.0 (-3.5 至3.5) 需要輸血的顱外出血 6/592 (1.0%) 4/555 (0.7%) 0.3 (-0.8 至1.4) 0/208 (0%) 2/208 (1.0%) -1.0 (-2.3 至0.4) 口內血管性水腫 6/592 (1.0%) 8/555 (1.4%) -0.4 (-1.7 至0.9) 3/208 (1.4%) 1/208 (0.5%) 1.0 (-0.9至2.8%)",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "13",
+          "parent_id": null,
+          "level": 1,
+          "number": "13",
+          "title": "包裝及儲存",
+          "title_html": "包裝及儲存",
+          "path": [
+            "包裝及儲存"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "13\n包裝及儲存",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "13.1",
+          "parent_id": "13",
+          "level": 2,
+          "number": "13.1",
+          "title": "包裝",
+          "title_html": "包裝",
+          "path": [
+            "包裝及儲存",
+            "包裝"
+          ],
+          "content_text": "外盒包裝含一支Type I玻璃小瓶，內含 25 mg tenecteplase 凍晶粉末。",
+          "content_html": "<p><span style=\"color:black;\">外盒包裝含一支Type I玻璃小瓶，內含 25 mg tenecteplase&nbsp;凍晶粉末。</span></p>",
+          "search_text": "13.1\n包裝\n外盒包裝含一支Type I玻璃小瓶，內含 25 mg tenecteplase 凍晶粉末。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "13.2",
+          "parent_id": "13",
+          "level": 2,
+          "number": "13.2",
+          "title": "效期",
+          "title_html": "效期",
+          "path": [
+            "包裝及儲存",
+            "效期"
+          ],
+          "content_text": "請見包裝。",
+          "content_html": "<p><span style=\"color:black;\">請見包裝。</span></p>",
+          "search_text": "13.2\n效期\n請見包裝。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "13.3",
+          "parent_id": "13",
+          "level": 2,
+          "number": "13.3",
+          "title": "儲存條件",
+          "title_html": "儲存條件",
+          "path": [
+            "包裝及儲存",
+            "儲存條件"
+          ],
+          "content_text": "本藥請勿貯存於攝氏 30 度以上。 藥品應置於外盒內避光貯存。 請存放於兒童伸手不及之處！",
+          "content_html": "<p><span style=\"color:black;\">本藥請勿貯存於攝氏 30&nbsp;度以上。</span></p><p><span style=\"color:black;\">藥品應置於外盒內避光貯存。</span></p><p><span style=\"color:black;\">請存放於兒童伸手不及之處！</span></p>",
+          "search_text": "13.3\n儲存條件\n本藥請勿貯存於攝氏 30 度以上。 藥品應置於外盒內避光貯存。 請存放於兒童伸手不及之處！",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "13.4",
+          "parent_id": "13",
+          "level": 2,
+          "number": "13.4",
+          "title": "儲存注意事項",
+          "title_html": "儲存注意事項",
+          "path": [
+            "包裝及儲存",
+            "儲存注意事項"
+          ],
+          "content_text": "使用中儲存的特殊注意事項 化學和物理之使用中穩定性 配製後的溶液在 2 – 8°C 下可穩定使用 24 小時，在 30°C 下可穩定使用 8 小時。 微生物學之使用中穩定性 從微生物學的觀點來看，藥品應在配製後立即使用。若未立即使用，使用者應對使用前之貯存時間及狀況負責，通常存放在 2 - 8°C 下不超過 24 小時，在 30°C 下不超過 4 小時。",
+          "content_html": "<p><span style=\"color:black;\"><strong>使用中儲存的特殊注意事項</strong></span></p><p style=\"margin-left:0cm;\"><span style=\"color:black;\"><strong><u>化學和物理之使用中穩定性</u></strong></span></p><p><span style=\"color:black;\">配製後的溶液在 2 – 8°C&nbsp;下可穩定使用 24&nbsp;小時，在 30°C 下可穩定使用 8&nbsp;小時。</span></p><p style=\"margin-left:0cm;\"><span style=\"color:black;\"><strong><u>微生物學之使用中穩定性</u></strong></span></p><p><span style=\"color:black;\">從微生物學的觀點來看，藥品應在配製後立即使用。若未立即使用，使用者應對使用前之貯存時間及狀況負責，通常存放在 2 - 8°C&nbsp;下不超過 24&nbsp;小時，在 30°C&nbsp;下不超過 4 &nbsp;小時。</span></p>",
+          "search_text": "13.4\n儲存注意事項\n使用中儲存的特殊注意事項 化學和物理之使用中穩定性 配製後的溶液在 2 – 8°C 下可穩定使用 24 小時，在 30°C 下可穩定使用 8 小時。 微生物學之使用中穩定性 從微生物學的觀點來看，藥品應在配製後立即使用。若未立即使用，使用者應對使用前之貯存時間及狀況負責，通常存放在 2 - 8°C 下不超過 24 小時，在 30°C 下不超過 4 小時。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "14",
+          "parent_id": null,
+          "level": 1,
+          "number": "14",
+          "title": "病人使用須知",
+          "title_html": "病人使用須知",
+          "path": [
+            "病人使用須知"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "14\n病人使用須知",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "15",
+          "parent_id": null,
+          "level": 1,
+          "number": "15",
+          "title": "其他",
+          "title_html": "其他",
+          "path": [
+            "其他"
+          ],
+          "content_text": "核定日期：2026年2月 參考版本 29 Jul 2024",
+          "content_html": "<p><span style=\"color:black;\">核定日期：2026年2月</span></p><p><span style=\"color:black;\">參考版本 29 Jul 2024</span></p>",
+          "search_text": "15\n其他\n核定日期：2026年2月 參考版本 29 Jul 2024",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        }
+      ],
+      "full_text": "1\n性狀\n1.1\n有效成分及含量\nMetalyse 5,000 單位 (units)： 每1 小瓶內含 5,000 單位 (25 mg) tenecteplase。 配製後的溶液每 ml 含有 1,000 單位 (5 mg) tenecteplase。 Tenecteplase之效價是以單位(units, U) 表示，係採用tenecteplase特有的參考標準而訂定，與其他血栓溶解劑使用的單位不可比。\n1.2\n賦形劑\nArginine, phosphoric acid, polysorbate 20\n1.3\n劑型\n凍晶乾燥注射劑\n1.4\n藥品外觀\n白色至淡黃色凍晶\n2\n適應症\nMetalyse適用於急性缺血性中風（AIS）成人病人，在排除顱內出血後作為血栓溶解治療。\n3\n用法及用量\n3.1\n用法用量\n用量 應於中風發作3小時內盡早開始治療，並且以適當造影技術排除顱內出血後施用。治療效果與時間有關；因此，盡早治療會增加有利結果的可能性。 應根據體重施用 Metalyse，最大單一劑量為 5,000 單位 (25 mg) tenecteplase。對於體重低於50公斤之病人，由於資料有限，應審慎評估Metalyse治療之風險效益。\n可依下表 (表1) 計算施用正確總劑量所需的溶液量：\n表1: 病人的體重類別 （公斤） Tenecteplase (U) Tenecteplase (mg) 對應體積的配製溶液 (ml) < 60 3,000 15.0 3.0 ≥ 60 to < 70 3,500 17.5 3.5 ≥ 70 to < 80 4,000 20.0 4.0 ≥ 80 to < 90 4,500 22.5 4.5 ≥ 90 5,000 25.0 5.0\n輔助治療 (Adjunctive therapy) 影響凝血/血小板功能之藥物 經Metalyse治療後最初 24 小時內併用肝素或血小板凝集抑制劑（例如:乙醯水楊酸）的安全性和療效尚未被充分研究。因此，由於出血風險會增加，在接受 Metalyse 治療後 24 小時內應避免靜脈注射肝素或血小板凝集抑制劑(例如:乙醯水楊酸)。 若因其他適應症需要使用肝素，則須考量每位病人的利益風險並參考現有治療準則。\n用法 完成配製的溶液應立即以靜脈給藥方式使用。 所需劑量應以單次靜脈推注 (Intravenous bolus)方式於 5 至10 秒鐘注射完畢。\n3.2\n調製方式\n應使用針頭和注射器（包裝中未提供），將適當容量的無菌注射用水加入裝有注射液用粉末的小瓶中，以配置 Metalyse。 1. 取下小瓶的翻蓋 (crimp cap)。 2. 將 5 ml 無菌注射用水注入注射器，並以針頭刺穿小瓶瓶塞中央。 3. 為避免產生泡沫，緩慢地將注射器柱塞向下推，把所有無菌注射用水加入小瓶中。 4. 保持注射器與小瓶相接連，輕輕地旋轉使溶液混合。 5. 配妥的溶液呈無色至淡黃色、澄清的溶液。只有清澈無顆粒之溶液方可使用。 6. 施用配妥溶液前，在注射器仍接合的狀況下倒轉小瓶，使注射器位於小瓶下方。 7. 依病人體重所需，用注射器抽取適量已配妥的Metalyse溶液（請參閱表 1）。 8. 已預先放置的靜脈管路可用於投與Metalyse，但此靜脈管路只限曾給予 0.9% 氯化鈉溶液者。Metalyse 不應與其他藥物混合，不論是在相同小瓶或相同靜脈管路中（即使是與肝素也不可以）。 9. Metalyse 應以單一劑量靜脈注射方式施用，於 5 至 10 秒鐘注射完畢。由於 Metalyse 與葡萄糖溶液 (dextrose solution) 不相容，因此不應將其施用於含有葡萄糖的管路中。 10. 應在 Metalyse 注射後沖洗管路，以確保正確輸送。 11. 任何未使用的溶液都應該丟棄。\n3.3\n特殊族群用法用量\n4\n禁忌\n對主成分、任何在第1.2節中列出的賦形劑，或對gentamicin（製造過程中的微量殘留物）過敏者禁用。 此外，由於溶栓治療與出血風險增加有關，Metalyse 禁用於以下情況： 目前或過去6個月內曾有重大出血性疾病 接受有效抗凝血劑的病人（例如：維生素K拮抗劑，且INR >1.7）（見第5節「出血」） 已知有顱內出血病史或懷疑有顱內出血 有蛛網膜下腔出血的症狀，即使電腦斷層掃描（CT）結果正常 臨床(例如NIHSS＞25)及⁄或適當之影像術評估為嚴重之中風 急性缺血性中風但無致殘性神經功能缺損，或在注射前症狀迅速改善 有任何中樞神經系統損傷的病史（即腫瘤 (neoplasm)、動脈瘤 (aneurysm)、顱內或脊椎手術） 已知的出血傾向(hemorrhagic diathesis) 嚴重且未受控制的動脈高血壓（見第5節） 過去2個月內接受重大手術、實質器官活檢或重大創傷 最近頭部或顱部曾發生創傷 細菌性心內膜炎、心包炎 急性胰臟炎 嚴重肝功能障礙，包括肝衰竭、肝硬化、肝門脈高壓（食道靜脈曲張）和活動性肝炎 正患有胃腸道潰瘍，且合併活動性出血 已知的動脈瘤，及/或動脈／靜脈畸形 伴隨出血風險增加的腫瘤 過去48小時內使用heparin，且凝血酶原時間超出實驗室檢測值正常上限 最近三個月內有中風病史 血小板少於 100,000/mm³ 經處置後持續維持收縮壓> 185 mmHg 或舒張壓> 110 mmHg 經處置後持續維持血糖< 50 mg/dL 或血糖> 400 mg/dL\n5\n警語及注意事項\n5.1\n警語/注意事項\n5.1.1可追溯性 為了提高生物藥品的可追溯性，應清楚記錄所使用產品的商品名稱與批號。 溶栓治療需進行適當監測。治療必須由接受過神經血管照護與溶栓治療訓練且具經驗的醫師負責與追蹤，並配備有監測設施。\n5.1.2出血 Tenecteplase 治療中最常見的併發症為出血。同時使用其他會影響凝血或血小板功能的活性物質（例如：肝素）可能導致出血，詳見第3與4節。由於治療期間纖維蛋白會被溶解，近期的穿刺部位可能出血。因此，溶栓治療時應謹慎注意所有可能的出血部位（包括導管插入處、動脈和靜脈穿刺處、切開處與針刺處）。治療期間應避免使用硬導管、肌肉注射及非必要的處置。 如發生嚴重的出血，尤其是腦部出血，應立即停止併用之heparin。若出血前四小時內曾給予heparin，應考慮給予protamine。至於對這些保守處置無反應之少數病人，經判斷後可輸注適當的血液製品。應於每次輸注冷凍沉澱品(cryoprecipitate)、新鮮之冷凍血漿和血小板後，進行臨床及檢驗方面的再評估。在輸注冷凍沉澱品(cryoprecipitate)後，纖維蛋白原(fibrinogen)之理想目標值為1 g/L。抗纖維蛋白溶解劑是為最後的替代選項。 以下情況可能增加 tenecteplase 治療風險，應與預期效益權衡考量： 近期肌肉注射、小型創傷(例如切片檢查)或大血管穿刺 接受口服抗凝血劑治療的病人：經適當的檢測顯示沒有臨床相關的抗凝血劑活性時（如維生素K拮抗劑 INR ≤ 1.7 或其他口服抗凝劑的檢測值在正常上限內），可考慮使用 Metalyse，詳見第4節 長時間（>2分鐘）或創傷性心肺復甦術或心臟按摩 顱內出血是急性缺血性中風治療中最常見的不良事件。急性缺血性中風病人發生顱內出血的風險，可能會隨著使用 Metalyse 而增加。 尤其是以下情況： 從最後已知正常狀態至治療時間延遲，因此，不應延遲 Metalyse 的給藥。 預先接受乙醯水楊酸 (acetylsalicylic acid, ASA) 治療的病人可能有較高的顱內出血和/或死亡風險，特別是若 延遲Metalyse 治療時。 相較於較年輕的病人，80 歲以上之病人當血栓溶解時發生顱內出血的風險可能會升高，治療淨效益也可能較低。急性缺血性中風病人必須依據個別狀況評估其血栓溶解的效益風險。\n5.1.3血栓栓塞症(Thrombo-embolism) 已有血栓的病人，例如左心血栓 (僧帽瓣狹窄或心房纖維顫動等)，使用Metalyse會增加血栓性栓塞事件的風險。\n5.1.4血壓監測 在給予治療的最初24 小時內需要進行血壓監測。若收縮壓 >180 mmHg 或舒張壓 >105 mmHg，建議採用靜脈輸注降血壓療法。\n5.1.5效益/風險較低的特殊族群 曾中風或存在無法控制的糖尿病的病人，其溶栓治療的效益/風險比被認為較低，但仍為正向效益。 有下列情況的 AIS 病人應充分考慮施用 Metalyse 的效益／風險比： 中風發作時癲癇發作（在未懷疑為中風假象（stroke mimic）或無重大頭部創傷的前提下，方可考慮對此類病人進行溶栓治療） 初始血糖 < 50 mg/dL 者，經矯正至正常範圍後仍符合 AIS 診斷，可考慮溶栓治療（詳見第4節） 在中風病人中，從症狀發作到接受溶栓治療的時間越長、年齡越大、中風嚴重程度越高，以及入院時血糖值越高，皆會降低其獲得良好預後的可能性；而無論是否接受治療，嚴重失能、死亡或症狀性顱內出血的可能性亦會隨之提高。\n5.1.6腦水腫 缺血區域的再灌流(reperfusion)可能在梗塞區域誘發腦水腫。\n5.1.7過敏反應/再次給藥 與施用 Metalyse 相關的免疫媒介性過敏反應，可能由主成分 tenecteplase、gentamicin（製造過程中的微量殘留物質）或本藥之任何賦形劑引起，詳見第4與1.2節。 治療後未觀察到對 tenecteplase 的抗體持續形成。然而目前並無再次施用 tenecteplase 的詳盡經驗。 也有透過非免疫機制介導過敏反應的風險。 血管性水腫是 Metalyse 最常通報的過敏反應。急性缺血性中風適應症和／或併用 ACE 抑制劑治療可能會增加此風險。 接受 Metalyse 治療的病人應在施用期間和施用後 24 小時內監測血管性水腫情況。 若發生嚴重過敏反應（例如：血管性水腫），應立即開始適當治療措施，可能包括插管。\n5.1.8兒童族群 Metalyse 尚無未滿 18 歲兒童的安全性和療效資料。因此不建議用於未滿 18 歲的兒童。\n5.1.9 Metalyse 含有Polysorbate 20 本藥每瓶25 毫克，含 2.0 毫克polysorbate 20。polysorbate 20可能會引起過敏反應。\n5.2\n藥物濫用及依賴性\n5.3\n操作機械能力\n5.4\n實驗室檢測\n5.5\n其他注意事項\n6\n特殊族群注意事項\n6.1\n懷孕\n使用Metalyse於孕婦之資料有限。 從已知的藥物藥理特性，以tenecteplase進行的非臨床研究顯示母體出血會導致繼發性死亡且在少數情況下會發生流產和胎兒再吸收(僅在重複給藥時觀察到此現象)。tenecteplase不被認為具致畸性(請參閱臨床前安全性資料)。 如懷孕應先評估潛在之危險性與治療之利益。\n6.2\n哺乳\n尚未知tenecteplase是否會分泌至人類乳汁中。 應謹慎使用Metalyse於哺乳期婦女，並且必須決定是否應在使用Metalyse後的24小時內停止哺乳。\n6.3\n有生育能力的女性與男性\n尚未有關於tenecteplase (Metalyse)的臨床數據和非臨床生育力研究。\n6.4\n小兒\n6.5\n老年人\n6.6\n肝功能不全\n6.7\n腎功能不全\n6.8\n其他族群\n7\n交互作用\n尚無有關Metalyse與其他常用於治療急性缺血性中風病人之藥物交互作用的正式研究。 影響凝血／血小板功能的藥物 影響凝血或改變血小板功能的藥物可能會增加出血風險。因此，應避免在Metalyse治療急性缺血性中風後的最初24 小時內使用，請參閱「用法用量」、「禁忌」與「警語及注意事項」章節。 ACE 抑制劑 併用 ACE 抑制劑治療可能提高發生過敏反應的風險（請參閱警語及注意事項章節）。\n8\n副作用/不良反應\n8.1\n臨床重要副作用/不良反應\n安全性概況摘要 出血是使用 tenecteplase 最常見的不良反應。出血類型可能是注射部位的表淺性出血，也可能是任何部位或體腔的內部出血。 曾有報告指出，出血事件可能導致死亡或永久性殘疾。\n不良反應列表 下列不良反應依照發生頻率及系統器官分類進行分類。頻率定義如下： 非常常見（≥ 1/10） 常見（≥ 1/100 至 < 1/10） 不常見（≥ 1/1,000 至 < 1/100） 罕見（≥ 1/10,000 至 < 1/1,000） 非常罕見（< 1/10,000） 未知（無法從現有資料估算）\n表2. 不良反應的發生頻率: 系統器官分類不良反應 免疫系統疾病 罕見 類過敏反應 (包括皮疹、蕁麻疹、支氣管痙攣、喉部水腫) 神經系統疾病 非常常見 顱內出血 (如腦部出血、腦血腫、出血性中風、出血性轉化中風、顱內血腫、蛛網膜下出血) ，包括相關症狀，如嗜睡、失語、偏癱、抽搐 眼部疾病 不常見 眼睛出血 心臟疾病 罕見 心包出血 (pericardial haemorrhage) 血管疾病 非常常見 出血 罕見 栓塞 (血栓栓塞) 呼吸道，胸腔及縱膈疾病 常見 鼻衂血(epistaxis) 罕見 肺部出血 腸胃道疾病 常見 腸胃道出血(如胃出血、胃潰瘍出血、直腸出血、嘔血、黑糞、口腔出血) 不常見 後腹腔出血(如後腹腔血腫) 未知 噁心、嘔吐 皮膚及皮下組織疾病 常見 瘀斑 (ecchymosis) 腎臟及泌尿道疾病 常見 泌尿生殖器出血 (如血尿、泌尿道出血) 一般及給藥部位 常見 注射部位出血、穿刺部位出血 研究調查 罕見 血壓下降 未知 體溫上升 受傷、中毒及操作之合併症 未知 脂肪栓塞，可能對相關器官造成影響。 手術或醫學處理 未知 輸血\n疑似不良反應通報 在藥品獲准上市後通報疑似不良反應是非常重要的，這有助於持續監測藥品的效益/風險。 醫療專業人員應通報任何疑似不良反應。\n8.2\n臨床試驗經驗\n8.3\n上市後經驗\n9\n過量\n症狀 過量時，可能會增加出血的危險。 治療 如發生嚴重而持久的出血，可考慮替代治療(substitution therapy)。\n10\n藥理特性\n藥理分類：抗血栓製劑 ATC代碼：B01AD11\n10.1\n作用機轉\nTenecteplase是藉基因重組技術將天然之t-PA蛋白質構造的三個部位加以改進，成為對纖維蛋白具專一性的胞漿素原活化劑。Tenecteplase會和血栓 (血塊) 的纖維蛋白結合，選擇性地把與血栓結合之胞漿素原轉化為胞漿素，胞漿素會分解血栓的纖維蛋白基質(fibrin matrix)。與天然之t-PA相較，tenecteplase具有較高的纖維蛋白專一性，且較能抵抗內生性之抑制劑(PAI-1)之不活化作用。\n10.2\n藥效藥理特性\n給予tenecteplase後，可觀察到α2-antiplasmin (plasmin之液態抑制劑)之消耗量與tenecteplase的劑量大小有關，因而增加全身性胞漿素(plasmin)產生的濃度。此與影響胞漿素原活化之結果一致。在比較性研究觀察到，給與tenecteplase最高劑量(10,000 U，相當於50毫克)，纖維蛋白原降低少於15%，胞漿素原降低少於25%；而alteplase卻會使纖維蛋白原和胞漿素原的濃度降低約50%。使用後第30天時，並未偵測出與臨床有關之抗體的生成。\n10.3\n臨床前安全性資料\n對大鼠、兔子、狗給予靜脈注射單一劑量之本藥後，會導致與劑量相關且可逆之凝血數據改變，伴隨注射部位出之局部出血，此被認為是由於tenecteplase之藥效學作用所致。在大鼠和狗所進行之多劑量毒性研究亦證實前述之觀察，但因對人類tenecteplase蛋白質產生抗體而導致過敏，所以研究期間僅為期二週。 由對獼猴所進行之藥理學安全性研究的資料，顯示會使血壓降低，伴隨短暫的心電圖變化，但這些現象是發生在暴露於比臨床劑量高出許多的劑量下。 有關本藥在人類之適應症及給予單次劑量之影響，本藥之生殖毒性的研究僅限於作為敏感性物種的兔子。Tenecteplase不會誘發致畸胎性。給予重複劑量會導致母兔出血及續發性死亡(secondary mortality)。在少數例子曾發生流產和胚胎吸收的情形。在給予單一劑量之tenecteplase時並未發現有這些影響。 以基因重組技術製成的蛋白質未被預期有致突變性和致癌性，故不需進行有關致基因毒性(genotoxicity)和致癌性(carcinogenicity)的試驗。 靜脈注射、動脈內注射、靜脈旁(paravenous)注射本藥後，都未觀察到對血管有局部刺激的情形。\n11\n藥物動力學特性\n吸收及分布 Tenecteplase以靜脈注射給藥，為基因重組技術製造的蛋白質，能活化胞漿素原。 為急性心肌梗塞病人靜脈注射Tenecteplase 30毫克，最初估計Tenecteplase血漿濃度為6.45 ± 3.60 μg/mL (平均值± SD)。在劑量範圍為5至50毫克給藥後，其分布為給藥後總AUC的31% ± 22%至69% ± 15% (平均值± SD) 有關本藥的組織分布的資料是來自對大鼠所進行放射活性標示之tenecteplase的研究。Tenecteplase的主要分布器官為肝臟。目前仍未知tenecteplase是否會與人類血漿蛋白結合及其結合程度。在體內的平均停留時間(MRT) 約為1小時，穩態(Vss) 的平均(± SD) 分布容積範圍為6.3 ± 2 L至15 ± 7 L。 代謝 Tenecteplase會與肝臟之特殊接受體結合而被代謝成較小的胜肽分子，而從循環系統清除至體外。其與肝臟接受體的結合程度比天然之t-PA低，故其具有較長的半衰期。 排除 對急性心肌梗塞的病人，給與tenecteplase單一劑量靜脈注射後，tenecteplase抗原是呈雙相性(biphasic) 從血漿排除。在治療劑量範圍內，tenecteplase之排除與劑量不相關。初期主要半衰期為24 ± 5.5分鐘(mean ± SD)，比天然t-PA長5倍；末相半衰期為129 ± 87分鐘，血漿清除率為119 ± 49毫升/分鐘。 體重之增加會導致tenecteplase之清除率呈中度上升。年齡之增加會使清除率略微降低。女性之清除率通常較男性為低，此可能由於女性的體重一般比男性為輕。 線性/非線性 基於AUC的劑量線性分析顯示，tenecteplase在其研究的劑量範圍(即5至50 mg)內表現出非線性藥物動力學。 特殊族群 腎臟及肝臟功能不全 由於tenecteplase是經肝臟排泄，腎功能低下應不致影響Metalyse之藥動學，動物研究的資料也支持此觀點。然而，有關肝腎功能低下對tenecteplase之人體藥動學的影響，尚未被特別研究。\n12\n臨床試驗資料\n12.1 AcT 試驗 Alteplase compared to Tenecteplase (AcT) 試驗，為一項務實性、以登記資料庫為基礎、前瞻性、隨機分配、開放性對照試驗，採用盲法終點評估(PROBE)，對於根據現行指引符合靜脈血栓溶解條件的急性缺血性中風病人，在最後已知正常時間的 4.5 小時內以 tenecteplase 0.25 mg/kg（最高 25 mg，依體重分為五層劑量）治療，比較其療效是否不劣於alteplase 0.9 mg/kg（最高 90 mg）。該試驗之主要療效指標結果滿足了預設之不劣性條件，詳見表3。\n表 3 急性缺血性中風病人於不同治療窗期之療效結果(ITT 分析群體) 發作後0-3 小時內 發作後3-4.5 小時內 主要療效指標 Tenecteplase 組 N=590 Alteplase 組 N=551 Tenecteplase 組 N=207 Alteplase 組 N=206 在 90-120 天時的 mRS 評分數為 0-1 之人數比例 36.6% 35.9% 38.6% 32.0% 未校正的風險差異% (95% CI) 0.70% (-4.90%, 6.30%) 6.60% (-2.60%, 5.80%) mRS: 修正Rankin 量表，0 分表示無任何失能現象，1 分表示失能程度極低。\n關鍵安全性結果為發生在血栓溶解施用後 24 小時內之症狀性顱內出血、口內血管性水腫，和需要輸血的顱外出血，以及 90 天全因性死亡率。 24 小時有症狀的顱內出血發生率並無有意義的差異。90 天死亡率自治療 90 天以來並無有意義的差異。口內血管性水腫和需要輸血的周邊出血在兩組中均相當罕見且相似（請參閱表 4）。\n表4. 在 tenecteplase 和 alteplase 組的關鍵安全性結果於不同治療窗期之發生率: 發作後0-3 小時內 發作後3-4.5 小時內 Tenecteplase 組 Alteplase 組 風險差 （95% CI） Tenecteplase 組 Alteplase 組 風險差 （95% CI） 隨機分配後90 天內死亡 89/590 (15.1%) 83/551 (15.1%) 0.0 (-4.1 至4.2) 33/206 (16.0%) 34/207 (16.4%) -0.4 (-7.5 至6.7) 24 小時有症狀的顱內出血 20/592 (3.4%) 17/555 (3.1%) 0.3 (-1.7 至2.4) 7/208 (3.4%) 7/208 (3.4%) 0.0 (-3.5 至3.5) 需要輸血的顱外出血 6/592 (1.0%) 4/555 (0.7%) 0.3 (-0.8 至1.4) 0/208 (0%) 2/208 (1.0%) -1.0 (-2.3 至0.4) 口內血管性水腫 6/592 (1.0%) 8/555 (1.4%) -0.4 (-1.7 至0.9) 3/208 (1.4%) 1/208 (0.5%) 1.0 (-0.9至2.8%)\n13\n包裝及儲存\n13.1\n包裝\n外盒包裝含一支Type I玻璃小瓶，內含 25 mg tenecteplase 凍晶粉末。\n13.2\n效期\n請見包裝。\n13.3\n儲存條件\n本藥請勿貯存於攝氏 30 度以上。 藥品應置於外盒內避光貯存。 請存放於兒童伸手不及之處！\n13.4\n儲存注意事項\n使用中儲存的特殊注意事項 化學和物理之使用中穩定性 配製後的溶液在 2 – 8°C 下可穩定使用 24 小時，在 30°C 下可穩定使用 8 小時。 微生物學之使用中穩定性 從微生物學的觀點來看，藥品應在配製後立即使用。若未立即使用，使用者應對使用前之貯存時間及狀況負責，通常存放在 2 - 8°C 下不超過 24 小時，在 30°C 下不超過 4 小時。\n14\n病人使用須知\n15\n其他\n核定日期：2026年2月 參考版本 29 Jul 2024",
+      "main_factories": [
+        {
+          "number": "1",
+          "name": "BOEHRINGER INGELHEIM PHARMA GMBH & CO. KG",
+          "address": "BIRKENDORFER STRASSE 65, 88397 BIBERACH AN DER RISS, GERMANY"
+        }
+      ],
+      "sub_factories": [
+        {
+          "number": "1",
+          "name": "BOEHRINGER INGELHEIM INTERNATIONAL GMBH",
+          "address": "BINGER STRASSE 173, 55216 INGELHEIM AM RHEIN, GERMANY"
+        }
+      ],
+      "companies": [
+        {
+          "number": "1",
+          "name": "台灣百靈佳殷格翰股份有限公司",
+          "address": "台北市中山區民生東路三段2號12樓"
+        }
+      ]
+    }
+  ]
+}

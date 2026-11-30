@@ -1,0 +1,365 @@
+{
+  "schema_version": 1,
+  "retrieved_at": "2026-11-30T20:52:34.131228+00:00",
+  "source": {
+    "provider": "衛生福利部食品藥物管理署",
+    "endpoint": "https://mcp.fda.gov.tw/Serv/Query.asmx/GetDrugDoc",
+    "query": {
+      "license": "",
+      "s_code": "",
+      "startdate": "2025/12/12",
+      "enddate": "2025/12/12"
+    }
+  },
+  "document_count": 1,
+  "invalid_xml_chars_removed": 0,
+  "documents": [
+    {
+      "id": "衛署藥製字第048158號:2",
+      "source_kind": "tfda_structured_insert",
+      "license_no": "衛署藥製字第048158號",
+      "matched_license_code": "",
+      "matched_nhi_code": "",
+      "drug_name_zh": "立痛錠",
+      "drug_name_en": "Litong Tablets",
+      "drug_category": "醫師藥師藥劑生指示藥品",
+      "display_category": "",
+      "version": "2",
+      "approved_at": "2025-12-12",
+      "characteristics": {
+        "html": "<p>Acetaminophen&nbsp;是一種鎮痛劑和解熱劑，常被推薦用於緩解疼痛和發燒的情況，如：頭痛、牙痛、感冒與流行性感冒、風濕痛和月經困擾。</p>",
+        "text": "Acetaminophen 是一種鎮痛劑和解熱劑，常被推薦用於緩解疼痛和發燒的情況，如：頭痛、牙痛、感冒與流行性感冒、風濕痛和月經困擾。"
+      },
+      "warning": {
+        "html": "",
+        "text": ""
+      },
+      "sections": [
+        {
+          "id": "1",
+          "parent_id": null,
+          "level": 1,
+          "number": "1",
+          "title": "成分",
+          "title_html": "成分",
+          "path": [
+            "成分"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "1\n成分",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.1",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.1",
+          "title": "有效成分及含量",
+          "title_html": "有效成分及含量",
+          "path": [
+            "成分",
+            "有效成分及含量"
+          ],
+          "content_text": "每錠含 600mg的 Acetaminophen granules 83.3% (相當於 Acetaminophen 500mg) 與 50mg的 Caffeine Anhydrous。",
+          "content_html": "<p>每錠含 600mg的 Acetaminophen granules 83.3% (相當於 Acetaminophen 500mg)&nbsp;與 50mg的 Caffeine Anhydrous。&nbsp;</p>",
+          "search_text": "1.1\n有效成分及含量\n每錠含 600mg的 Acetaminophen granules 83.3% (相當於 Acetaminophen 500mg) 與 50mg的 Caffeine Anhydrous。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.2",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.2",
+          "title": "其他成分(賦形劑)",
+          "title_html": "其他成分(賦形劑)",
+          "path": [
+            "成分",
+            "其他成分(賦形劑)"
+          ],
+          "content_text": "Ac-Di-Sol、Aerosil 200、Aspartame、Povidone K30、Magnesium Stearate。",
+          "content_html": "<p>Ac-Di-Sol、Aerosil 200、Aspartame、Povidone K30、Magnesium Stearate。</p>",
+          "search_text": "1.2\n其他成分(賦形劑)\nAc-Di-Sol、Aerosil 200、Aspartame、Povidone K30、Magnesium Stearate。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "2",
+          "parent_id": null,
+          "level": 1,
+          "number": "2",
+          "title": "用途(適應症)",
+          "title_html": "用途(適應症)",
+          "path": [
+            "用途(適應症)"
+          ],
+          "content_text": "退燒、止痛 (緩解頭痛、牙痛、咽喉痛、關節痛、神經痛、肌肉酸痛、月經痛)。",
+          "content_html": "<p>退燒、止痛 (緩解頭痛、牙痛、咽喉痛、關節痛、神經痛、肌肉酸痛、月經痛)。</p>",
+          "search_text": "2\n用途(適應症)\n退燒、止痛 (緩解頭痛、牙痛、咽喉痛、關節痛、神經痛、肌肉酸痛、月經痛)。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3",
+          "parent_id": null,
+          "level": 1,
+          "number": "3",
+          "title": "使用上注意事項",
+          "title_html": "使用上注意事項",
+          "path": [
+            "使用上注意事項"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3\n使用上注意事項",
+          "images": [],
+          "style": {
+            "border": true,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.1",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.1",
+          "title": "有下列情形者，請勿使用",
+          "title_html": "有下列情形者，請勿使用",
+          "path": [
+            "使用上注意事項",
+            "有下列情形者，請勿使用"
+          ],
+          "content_text": "對 Acetaminophen 或其他成份有過敏者禁用。不可與其他含 Acetaminophen 的產品併用。",
+          "content_html": "<p>對 Acetaminophen&nbsp;或其他成份有過敏者禁用。不可與其他含 Acetaminophen&nbsp;的產品併用。</p>",
+          "search_text": "3.1\n有下列情形者，請勿使用\n對 Acetaminophen 或其他成份有過敏者禁用。不可與其他含 Acetaminophen 的產品併用。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.2",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.2",
+          "title": "有下列情形者，使用前請洽醫師診治",
+          "title_html": "有下列情形者，使用前請洽醫師診治",
+          "path": [
+            "使用上注意事項",
+            "有下列情形者，使用前請洽醫師診治"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.2\n有下列情形者，使用前請洽醫師診治",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.3",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.3",
+          "title": "有下列情形者，使用前請先諮詢醫師藥師藥劑生",
+          "title_html": "有下列情形者，使用前請先諮詢醫師藥師藥劑生",
+          "path": [
+            "使用上注意事項",
+            "有下列情形者，使用前請先諮詢醫師藥師藥劑生"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.3\n有下列情形者，使用前請先諮詢醫師藥師藥劑生",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.4",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.4",
+          "title": "其他使用上注意事項",
+          "title_html": "其他使用上注意事項",
+          "path": [
+            "使用上注意事項",
+            "其他使用上注意事項"
+          ],
+          "content_text": "為防止兒童誤食請妥善保管。 ​避免陽光直射，宜保存於陰涼之處。 ​除非有醫師藥師藥劑生指示，孕婦及授乳婦不建議自行使用。 ​勿超過建議劑量，若有不適情況產生，應停止使用並請教醫師藥師藥劑生。 ​不得併服含酒精飲料。 ​醫療人員應囑咐病人，病人亦應注意藥品的標示中是否含有 Acetaminophen 或 Paracetamol 成分，不可同時使用超過一種含有 Acetaminophen 成分之藥品。如果一天誤服超過 4,000 毫克的 Acetaminophen，即使並未感覺不適，也應立即就醫。",
+          "content_html": "<ol><li>為防止兒童誤食請妥善保管。</li><li>​避免陽光直射，宜保存於陰涼之處。</li><li>​除非有醫師藥師藥劑生指示，孕婦及授乳婦不建議自行使用。</li><li>​勿超過建議劑量，若有不適情況產生，應停止使用並請教醫師藥師藥劑生。</li><li>​不得併服含酒精飲料。</li><li>​醫療人員應囑咐病人，病人亦應注意藥品的標示中是否含有 Acetaminophen&nbsp;或 Paracetamol&nbsp;成分，不可同時使用超過一種含有 Acetaminophen&nbsp;成分之藥品。如果一天誤服超過 4,000&nbsp;毫克的 Acetaminophen，即使並未感覺不適，也應立即就醫。</li></ol>",
+          "search_text": "3.4\n其他使用上注意事項\n為防止兒童誤食請妥善保管。 ​避免陽光直射，宜保存於陰涼之處。 ​除非有醫師藥師藥劑生指示，孕婦及授乳婦不建議自行使用。 ​勿超過建議劑量，若有不適情況產生，應停止使用並請教醫師藥師藥劑生。 ​不得併服含酒精飲料。 ​醫療人員應囑咐病人，病人亦應注意藥品的標示中是否含有 Acetaminophen 或 Paracetamol 成分，不可同時使用超過一種含有 Acetaminophen 成分之藥品。如果一天誤服超過 4,000 毫克的 Acetaminophen，即使並未感覺不適，也應立即就醫。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "4",
+          "parent_id": null,
+          "level": 1,
+          "number": "4",
+          "title": "用法用量",
+          "title_html": "用法用量",
+          "path": [
+            "用法用量"
+          ],
+          "content_text": "發燒或需要時服用，若症狀持續，則每 4~6 小時可重複服用，每 24 小時內不可超過 4 次。成人每次 1 錠，12 歲以上適用成人劑量；​6 歲以上未滿 12 歲，每次 1/2 錠；​3 歲以上未滿 6 歲，每次 1/4 錠；​3 歲以下之嬰幼兒，請洽醫師診治，不宜自行使用。 ​醫師藥師藥劑生指示藥品。",
+          "content_html": "<p>發燒或需要時服用，若症狀持續，則每 4~6&nbsp;小時可重複服用，每 24&nbsp;小時內不可超過 4&nbsp;次。成人每次 1&nbsp;錠，12&nbsp;歲以上適用成人劑量；​6&nbsp;歲以上未滿 12&nbsp;歲，每次 1/2&nbsp;錠；​3&nbsp;歲以上未滿 6&nbsp;歲，每次 1/4&nbsp;錠；​3&nbsp;歲以下之嬰幼兒，請洽醫師診治，不宜自行使用。<br>​醫師藥師藥劑生指示藥品。</p>",
+          "search_text": "4\n用法用量\n發燒或需要時服用，若症狀持續，則每 4~6 小時可重複服用，每 24 小時內不可超過 4 次。成人每次 1 錠，12 歲以上適用成人劑量；​6 歲以上未滿 12 歲，每次 1/2 錠；​3 歲以上未滿 6 歲，每次 1/4 錠；​3 歲以下之嬰幼兒，請洽醫師診治，不宜自行使用。 ​醫師藥師藥劑生指示藥品。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5",
+          "parent_id": null,
+          "level": 1,
+          "number": "5",
+          "title": "警語",
+          "title_html": "警語",
+          "path": [
+            "警語"
+          ],
+          "content_text": "服用後，若有發疹、發紅、噁心、嘔吐、食慾不振、頭暈、耳鳴等症狀時，應停藥並就醫。 ​除非有醫師藥師藥劑生指示，請遵循下列情況服(使)用： (1)​3 歲以下不建議自行使用。 (2)曾經因藥物引起過敏症狀者不得使用。 ​服用本類製劑三天後，發燒、疼痛症狀未見改善，應停藥就醫。 ​成人不得連續服用本類製劑超過 7 天，小孩不得超過 3 天，視情形需要，繼續服用本類製劑前，請洽醫師。 ​酒精警語： 不得併服含酒精飲料，因為 Acetaminophen 可能造成肝損害。慢性重度酒精濫用者亦可能會因過度使用 Acetaminophen 而增加肝毒性危險，本品不應與酒精併用。 ​本藥含咖啡因類成分，應限制再服用含咖啡因藥品、飲料 (如：茶、咖啡、可樂等)。過多的咖啡因會引起神經緊張，興奮與失眠，且常會引起心搏過速。 ​肝毒性： ​使用 Acetaminophen (Paracetamol) 曾有發生急性肝衰竭的案例，並可能導致肝臟移植及死亡。大部份發生肝臟損害之病例係因使用超過每日 4,000 毫克的 Acetaminophen 所致，且多涉及使用超過一種以上含 Acetaminophen 成分之藥品。 ​過量服用 Acetaminophen 可能是因想要獲得更大的疼痛緩解效果，或是在不知道的情況下同時使用了其他同樣含有 Acetaminophen 成分之藥品，因而造成用藥過量。 ​ 3. 有潛在肝臟疾病的病人，以及於使用 Acetaminophen 期間喝酒者，有較高發生急性肝衰竭的風險。 藥物過量： ​服用過量 Acetaminophen 會在服藥 24 小時內看到初期症狀，可能包括：胃腸道不適、厭食、噁心、嘔吐、不適、蒼白及出汗。 ​本品單次或多次過量使用有潛在的藥物成癮或濫用之可能，情況允許下，建議諮詢適當的專家。 ​Acetaminophen 過量最嚴重之不良反應為致命性之肝臟壞死。亦可能發生腎小管壞死、低血糖昏迷以及凝血異常之不良反應。用藥過量之肝毒性早期症狀可能包括：噁心、嘔吐、出汗和全身不適。肝毒性的臨床及實驗室證據可能要等到攝入後 48~72 小時才明顯可見。 ​過敏/過敏性反應： ​上市後曾有發生與使用 Acetaminophen 相關之過敏及過敏性反應的報告。臨床表徵包括臉、口及喉嚨腫脹、呼吸窘迫、蕁麻疹、皮疹、搔癢以及嘔吐。偶有發生危及生命並須緊急送醫治療之過敏性反應的案例。 ​醫療人員應提醒病人，如果發生這些症狀，應立即停藥並就醫治療。 ​曾對 Acetaminophen 過敏的病人，亦應主動告知醫療人員，切勿使用含該成分之藥品。 ​嚴重皮膚反應： ​使用 Acetaminophen 的病人中，曾有少數發生嚴重且可能致命之皮膚反應的報告，如急性全身發疹性膿皰病 (Acute Generalized Exanthematous Pustulosis, AGEP)、史蒂文生氏-強生症候群 (Stevens-Johnson Syndrome, SJS) 和毒性表皮壊死溶解症 (Toxic Epidermal Necrolysis, TEN)。 ​病人應瞭解並被告知嚴重皮膚反應的症狀，以及出現皮疹或其他過敏症狀時，應停止使用本藥。",
+          "content_html": "<ol><li>服用後，若有發疹、發紅、噁心、嘔吐、食慾不振、頭暈、耳鳴等症狀時，應停藥並就醫。</li><li>​除非有醫師藥師藥劑生指示，請遵循下列情況服(使)用：<br>(1)​3&nbsp;歲以下不建議自行使用。<br>(2)曾經因藥物引起過敏症狀者不得使用。</li><li>​服用本類製劑三天後，發燒、疼痛症狀未見改善，應停藥就醫。</li><li>​成人不得連續服用本類製劑超過 7&nbsp;天，小孩不得超過 3&nbsp;天，視情形需要，繼續服用本類製劑前，請洽醫師。</li><li>​<strong>酒精警語：</strong> 不得併服含酒精飲料，因為 Acetaminophen&nbsp;可能造成肝損害。慢性重度酒精濫用者亦可能會因過度使用 Acetaminophen&nbsp;而增加肝毒性危險，本品不應與酒精併用。</li><li>​本藥含咖啡因類成分，應限制再服用含咖啡因藥品、飲料 (如：茶、咖啡、可樂等)。過多的咖啡因會引起神經緊張，興奮與失眠，且常會引起心搏過速。</li></ol><p>​<strong>肝毒性：</strong></p><ol><li>​使用 Acetaminophen (Paracetamol)&nbsp;曾有發生急性肝衰竭的案例，並可能導致肝臟移植及死亡。大部份發生肝臟損害之病例係因使用超過每日 4,000&nbsp;毫克的 Acetaminophen&nbsp;所致，且多涉及使用超過一種以上含 Acetaminophen&nbsp;成分之藥品。</li><li>​過量服用 Acetaminophen&nbsp;可能是因想要獲得更大的疼痛緩解效果，或是在不知道的情況下同時使用了其他同樣含有 Acetaminophen&nbsp;成分之藥品，因而造成用藥過量。</li></ol><p>​ &nbsp; &nbsp; &nbsp;3. 有潛在肝臟疾病的病人，以及於使用 Acetaminophen&nbsp;期間喝酒者，有較高發生急性肝衰竭的風險。<br><strong>藥物過量：</strong></p><ol><li>​服用過量 Acetaminophen&nbsp;會在服藥 24&nbsp;小時內看到初期症狀，可能包括：胃腸道不適、厭食、噁心、嘔吐、不適、蒼白及出汗。</li><li>​本品單次或多次過量使用有潛在的藥物成癮或濫用之可能，情況允許下，建議諮詢適當的專家。</li><li>​Acetaminophen &nbsp;過量最嚴重之不良反應為致命性之肝臟壞死。亦可能發生腎小管壞死、低血糖昏迷以及凝血異常之不良反應。用藥過量之肝毒性早期症狀可能包括：噁心、嘔吐、出汗和全身不適。肝毒性的臨床及實驗室證據可能要等到攝入後 48~72&nbsp;小時才明顯可見。</li></ol><p>​<strong>過敏/過敏性反應：</strong></p><ol><li>​上市後曾有發生與使用 Acetaminophen&nbsp;相關之過敏及過敏性反應的報告。臨床表徵包括臉、口及喉嚨腫脹、呼吸窘迫、蕁麻疹、皮疹、搔癢以及嘔吐。偶有發生危及生命並須緊急送醫治療之過敏性反應的案例。</li><li>​醫療人員應提醒病人，如果發生這些症狀，應立即停藥並就醫治療。</li><li>​曾對 Acetaminophen&nbsp;過敏的病人，亦應主動告知醫療人員，切勿使用含該成分之藥品。</li></ol><p>​<strong>嚴重皮膚反應：</strong></p><ol><li>​使用 Acetaminophen&nbsp;的病人中，曾有少數發生嚴重且可能致命之皮膚反應的報告，如急性全身發疹性膿皰病 (Acute Generalized Exanthematous Pustulosis, AGEP)、史蒂文生氏-強生症候群 (Stevens-Johnson Syndrome, SJS)&nbsp;和毒性表皮壊死溶解症 (Toxic Epidermal Necrolysis, TEN)。</li><li>​病人應瞭解並被告知嚴重皮膚反應的症狀，以及出現皮疹或其他過敏症狀時，應停止使用本藥。</li></ol>",
+          "search_text": "5\n警語\n服用後，若有發疹、發紅、噁心、嘔吐、食慾不振、頭暈、耳鳴等症狀時，應停藥並就醫。 ​除非有醫師藥師藥劑生指示，請遵循下列情況服(使)用： (1)​3 歲以下不建議自行使用。 (2)曾經因藥物引起過敏症狀者不得使用。 ​服用本類製劑三天後，發燒、疼痛症狀未見改善，應停藥就醫。 ​成人不得連續服用本類製劑超過 7 天，小孩不得超過 3 天，視情形需要，繼續服用本類製劑前，請洽醫師。 ​酒精警語： 不得併服含酒精飲料，因為 Acetaminophen 可能造成肝損害。慢性重度酒精濫用者亦可能會因過度使用 Acetaminophen 而增加肝毒性危險，本品不應與酒精併用。 ​本藥含咖啡因類成分，應限制再服用含咖啡因藥品、飲料 (如：茶、咖啡、可樂等)。過多的咖啡因會引起神經緊張，興奮與失眠，且常會引起心搏過速。 ​肝毒性： ​使用 Acetaminophen (Paracetamol) 曾有發生急性肝衰竭的案例，並可能導致肝臟移植及死亡。大部份發生肝臟損害之病例係因使用超過每日 4,000 毫克的 Acetaminophen 所致，且多涉及使用超過一種以上含 Acetaminophen 成分之藥品。 ​過量服用 Acetaminophen 可能是因想要獲得更大的疼痛緩解效果，或是在不知道的情況下同時使用了其他同樣含有 Acetaminophen 成分之藥品，因而造成用藥過量。 ​ 3. 有潛在肝臟疾病的病人，以及於使用 Acetaminophen 期間喝酒者，有較高發生急性肝衰竭的風險。 藥物過量： ​服用過量 Acetaminophen 會在服藥 24 小時內看到初期症狀，可能包括：胃腸道不適、厭食、噁心、嘔吐、不適、蒼白及出汗。 ​本品單次或多次過量使用有潛在的藥物成癮或濫用之可能，情況允許下，建議諮詢適當的專家。 ​Acetaminophen 過量最嚴重之不良反應為致命性之肝臟壞死。亦可能發生腎小管壞死、低血糖昏迷以及凝血異常之不良反應。用藥過量之肝毒性早期症狀可能包括：噁心、嘔吐、出汗和全身不適。肝毒性的臨床及實驗室證據可能要等到攝入後 48~72 小時才明顯可見。 ​過敏/過敏性反應： ​上市後曾有發生與使用 Acetaminophen 相關之過敏及過敏性反應的報告。臨床表徵包括臉、口及喉嚨腫脹、呼吸窘迫、蕁麻疹、皮疹、搔癢以及嘔吐。偶有發生危及生命並須緊急送醫治療之過敏性反應的案例。 ​醫療人員應提醒病人，如果發生這些症狀，應立即停藥並就醫治療。 ​曾對 Acetaminophen 過敏的病人，亦應主動告知醫療人員，切勿使用含該成分之藥品。 ​嚴重皮膚反應： ​使用 Acetaminophen 的病人中，曾有少數發生嚴重且可能致命之皮膚反應的報告，如急性全身發疹性膿皰病 (Acute Generalized Exanthematous Pustulosis, AGEP)、史蒂文生氏-強生症候群 (Stevens-Johnson Syndrome, SJS) 和毒性表皮壊死溶解症 (Toxic Epidermal Necrolysis, TEN)。 ​病人應瞭解並被告知嚴重皮膚反應的症狀，以及出現皮疹或其他過敏症狀時，應停止使用本藥。",
+          "images": [],
+          "style": {
+            "border": true,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.1",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.1",
+          "title": "服用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生",
+          "title_html": "服用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生",
+          "path": [
+            "警語",
+            "服用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生"
+          ],
+          "content_text": "1.偶有過敏反應。 2.在建議劑量下使用少有副作用發生。 3.​過量服用會引起肝毒性，在兒童急性中毒劑量小於 150\\text{mg}/\\text{kg}。 4.神經質、興奮、睡不著與心搏加快。",
+          "content_html": "<p>1.偶有過敏反應。<br>2.在建議劑量下使用少有副作用發生。<br>3.​過量服用會引起肝毒性，在兒童急性中毒劑量小於 150\\text{mg}/\\text{kg}。<br>4.神經質、興奮、睡不著與心搏加快。</p>",
+          "search_text": "5.1\n服用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生\n1.偶有過敏反應。 2.在建議劑量下使用少有副作用發生。 3.​過量服用會引起肝毒性，在兒童急性中毒劑量小於 150\\text{mg}/\\text{kg}。 4.神經質、興奮、睡不著與心搏加快。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.2",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.2",
+          "title": "服用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治",
+          "title_html": "服用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治",
+          "path": [
+            "警語",
+            "服用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "5.2\n服用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6",
+          "parent_id": null,
+          "level": 1,
+          "number": "6",
+          "title": "包裝",
+          "title_html": "包裝",
+          "path": [
+            "包裝"
+          ],
+          "content_text": "2-1,000 錠 PTP 鋁箔盒、塑膠瓶裝。",
+          "content_html": "<p>2-1,000&nbsp;錠 PTP&nbsp;鋁箔盒、塑膠瓶裝。&nbsp;</p>",
+          "search_text": "6\n包裝\n2-1,000 錠 PTP 鋁箔盒、塑膠瓶裝。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "7",
+          "parent_id": null,
+          "level": 1,
+          "number": "7",
+          "title": "儲存方式",
+          "title_html": "儲存方式",
+          "path": [
+            "儲存方式"
+          ],
+          "content_text": "儲存在 25oC 以下之乾燥處。",
+          "content_html": "<p>儲存在 25<sup>o</sup>C&nbsp;以下之乾燥處。</p>",
+          "search_text": "7\n儲存方式\n儲存在 25oC 以下之乾燥處。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        }
+      ],
+      "full_text": "Acetaminophen 是一種鎮痛劑和解熱劑，常被推薦用於緩解疼痛和發燒的情況，如：頭痛、牙痛、感冒與流行性感冒、風濕痛和月經困擾。\n1\n成分\n1.1\n有效成分及含量\n每錠含 600mg的 Acetaminophen granules 83.3% (相當於 Acetaminophen 500mg) 與 50mg的 Caffeine Anhydrous。\n1.2\n其他成分(賦形劑)\nAc-Di-Sol、Aerosil 200、Aspartame、Povidone K30、Magnesium Stearate。\n2\n用途(適應症)\n退燒、止痛 (緩解頭痛、牙痛、咽喉痛、關節痛、神經痛、肌肉酸痛、月經痛)。\n3\n使用上注意事項\n3.1\n有下列情形者，請勿使用\n對 Acetaminophen 或其他成份有過敏者禁用。不可與其他含 Acetaminophen 的產品併用。\n3.2\n有下列情形者，使用前請洽醫師診治\n3.3\n有下列情形者，使用前請先諮詢醫師藥師藥劑生\n3.4\n其他使用上注意事項\n為防止兒童誤食請妥善保管。 ​避免陽光直射，宜保存於陰涼之處。 ​除非有醫師藥師藥劑生指示，孕婦及授乳婦不建議自行使用。 ​勿超過建議劑量，若有不適情況產生，應停止使用並請教醫師藥師藥劑生。 ​不得併服含酒精飲料。 ​醫療人員應囑咐病人，病人亦應注意藥品的標示中是否含有 Acetaminophen 或 Paracetamol 成分，不可同時使用超過一種含有 Acetaminophen 成分之藥品。如果一天誤服超過 4,000 毫克的 Acetaminophen，即使並未感覺不適，也應立即就醫。\n4\n用法用量\n發燒或需要時服用，若症狀持續，則每 4~6 小時可重複服用，每 24 小時內不可超過 4 次。成人每次 1 錠，12 歲以上適用成人劑量；​6 歲以上未滿 12 歲，每次 1/2 錠；​3 歲以上未滿 6 歲，每次 1/4 錠；​3 歲以下之嬰幼兒，請洽醫師診治，不宜自行使用。 ​醫師藥師藥劑生指示藥品。\n5\n警語\n服用後，若有發疹、發紅、噁心、嘔吐、食慾不振、頭暈、耳鳴等症狀時，應停藥並就醫。 ​除非有醫師藥師藥劑生指示，請遵循下列情況服(使)用： (1)​3 歲以下不建議自行使用。 (2)曾經因藥物引起過敏症狀者不得使用。 ​服用本類製劑三天後，發燒、疼痛症狀未見改善，應停藥就醫。 ​成人不得連續服用本類製劑超過 7 天，小孩不得超過 3 天，視情形需要，繼續服用本類製劑前，請洽醫師。 ​酒精警語： 不得併服含酒精飲料，因為 Acetaminophen 可能造成肝損害。慢性重度酒精濫用者亦可能會因過度使用 Acetaminophen 而增加肝毒性危險，本品不應與酒精併用。 ​本藥含咖啡因類成分，應限制再服用含咖啡因藥品、飲料 (如：茶、咖啡、可樂等)。過多的咖啡因會引起神經緊張，興奮與失眠，且常會引起心搏過速。 ​肝毒性： ​使用 Acetaminophen (Paracetamol) 曾有發生急性肝衰竭的案例，並可能導致肝臟移植及死亡。大部份發生肝臟損害之病例係因使用超過每日 4,000 毫克的 Acetaminophen 所致，且多涉及使用超過一種以上含 Acetaminophen 成分之藥品。 ​過量服用 Acetaminophen 可能是因想要獲得更大的疼痛緩解效果，或是在不知道的情況下同時使用了其他同樣含有 Acetaminophen 成分之藥品，因而造成用藥過量。 ​ 3. 有潛在肝臟疾病的病人，以及於使用 Acetaminophen 期間喝酒者，有較高發生急性肝衰竭的風險。 藥物過量： ​服用過量 Acetaminophen 會在服藥 24 小時內看到初期症狀，可能包括：胃腸道不適、厭食、噁心、嘔吐、不適、蒼白及出汗。 ​本品單次或多次過量使用有潛在的藥物成癮或濫用之可能，情況允許下，建議諮詢適當的專家。 ​Acetaminophen 過量最嚴重之不良反應為致命性之肝臟壞死。亦可能發生腎小管壞死、低血糖昏迷以及凝血異常之不良反應。用藥過量之肝毒性早期症狀可能包括：噁心、嘔吐、出汗和全身不適。肝毒性的臨床及實驗室證據可能要等到攝入後 48~72 小時才明顯可見。 ​過敏/過敏性反應： ​上市後曾有發生與使用 Acetaminophen 相關之過敏及過敏性反應的報告。臨床表徵包括臉、口及喉嚨腫脹、呼吸窘迫、蕁麻疹、皮疹、搔癢以及嘔吐。偶有發生危及生命並須緊急送醫治療之過敏性反應的案例。 ​醫療人員應提醒病人，如果發生這些症狀，應立即停藥並就醫治療。 ​曾對 Acetaminophen 過敏的病人，亦應主動告知醫療人員，切勿使用含該成分之藥品。 ​嚴重皮膚反應： ​使用 Acetaminophen 的病人中，曾有少數發生嚴重且可能致命之皮膚反應的報告，如急性全身發疹性膿皰病 (Acute Generalized Exanthematous Pustulosis, AGEP)、史蒂文生氏-強生症候群 (Stevens-Johnson Syndrome, SJS) 和毒性表皮壊死溶解症 (Toxic Epidermal Necrolysis, TEN)。 ​病人應瞭解並被告知嚴重皮膚反應的症狀，以及出現皮疹或其他過敏症狀時，應停止使用本藥。\n5.1\n服用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生\n1.偶有過敏反應。 2.在建議劑量下使用少有副作用發生。 3.​過量服用會引起肝毒性，在兒童急性中毒劑量小於 150\\text{mg}/\\text{kg}。 4.神經質、興奮、睡不著與心搏加快。\n5.2\n服用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治\n6\n包裝\n2-1,000 錠 PTP 鋁箔盒、塑膠瓶裝。\n7\n儲存方式\n儲存在 25oC 以下之乾燥處。",
+      "main_factories": [
+        {
+          "number": "1",
+          "name": "旭能醫藥生技股份有限公司",
+          "address": "苗栗縣竹南鎮科研路25號"
+        }
+      ],
+      "sub_factories": [],
+      "companies": [
+        {
+          "number": "1",
+          "name": "臺灣源山股份有限公司",
+          "address": "台北市內湖區民權東路六段264號2樓"
+        }
+      ]
+    }
+  ]
+}

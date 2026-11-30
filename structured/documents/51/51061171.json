@@ -1,0 +1,693 @@
+{
+  "schema_version": 1,
+  "retrieved_at": "2026-11-30T21:04:16.685527+00:00",
+  "source": {
+    "provider": "衛生福利部食品藥物管理署",
+    "endpoint": "https://mcp.fda.gov.tw/Serv/Query.asmx/GetDrugDoc",
+    "query": {
+      "license": "",
+      "s_code": "",
+      "startdate": "2026/01/16",
+      "enddate": "2026/01/16"
+    }
+  },
+  "document_count": 1,
+  "invalid_xml_chars_removed": 0,
+  "documents": [
+    {
+      "id": "衛部藥製字第061171號:3",
+      "source_kind": "tfda_structured_insert",
+      "license_no": "衛部藥製字第061171號",
+      "matched_license_code": "",
+      "matched_nhi_code": "",
+      "drug_name_zh": "愛洩敏膜衣錠10毫克",
+      "drug_name_en": "Icemine F.C. Tablets 10mg",
+      "drug_category": "醫師藥師藥劑生指示藥品",
+      "display_category": "",
+      "version": "3",
+      "approved_at": "2026-01-16",
+      "characteristics": {
+        "html": "<p><span style=\"font-family:標楷體;\">本藥成分</span>Cetirizine<span style=\"font-family:標楷體;\">，每日服用一次</span>10<span style=\"font-family:標楷體;\">毫克</span>Cetirizine<span style=\"font-family:標楷體;\">，能夠抑制過敏反應。</span></p>",
+        "text": "本藥成分Cetirizine，每日服用一次10毫克Cetirizine，能夠抑制過敏反應。"
+      },
+      "warning": {
+        "html": "",
+        "text": ""
+      },
+      "sections": [
+        {
+          "id": "1",
+          "parent_id": null,
+          "level": 1,
+          "number": "1",
+          "title": "成分",
+          "title_html": "成分",
+          "path": [
+            "成分"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "1\n成分",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.1",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.1",
+          "title": "有效成分及含量",
+          "title_html": "有效成分及含量",
+          "path": [
+            "成分",
+            "有效成分及含量"
+          ],
+          "content_text": "每錠含Cetirizine dihydrochloride 10毫克。",
+          "content_html": "<p><span style=\"font-family:標楷體;\"><strong>每錠含</strong></span><strong>Cetirizine dihydrochloride 10</strong><span style=\"font-family:標楷體;\"><strong>毫克。</strong></span></p>",
+          "search_text": "1.1\n有效成分及含量\n每錠含Cetirizine dihydrochloride 10毫克。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.2",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.2",
+          "title": "其他成分(賦形劑)",
+          "title_html": "其他成分(賦形劑)",
+          "path": [
+            "成分",
+            "其他成分(賦形劑)"
+          ],
+          "content_text": "Lactose, Corn starch, Povidone, Magnesium stearate, Hydeoxypropyl Methylcellulose 2910, Titanium dioxide, Castor oil",
+          "content_html": "<p>Lactose, Corn starch, Povidone, Magnesium stearate, Hydeoxypropyl Methylcellulose 2910, Titanium dioxide, Castor oil</p>",
+          "search_text": "1.2\n其他成分(賦形劑)\nLactose, Corn starch, Povidone, Magnesium stearate, Hydeoxypropyl Methylcellulose 2910, Titanium dioxide, Castor oil",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "2",
+          "parent_id": null,
+          "level": 1,
+          "number": "2",
+          "title": "用途(適應症)",
+          "title_html": "用途(適應症)",
+          "path": [
+            "用途(適應症)"
+          ],
+          "content_text": "緩解鼻子過敏流鼻水，眼睛、皮膚搔癢等過敏現象。",
+          "content_html": "<p><span style=\"font-family:標楷體;\">緩解鼻子過敏流鼻水，眼睛、皮膚搔癢等過敏現象。</span></p>",
+          "search_text": "2\n用途(適應症)\n緩解鼻子過敏流鼻水，眼睛、皮膚搔癢等過敏現象。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3",
+          "parent_id": null,
+          "level": 1,
+          "number": "3",
+          "title": "使用上注意事項",
+          "title_html": "使用上注意事項",
+          "path": [
+            "使用上注意事項"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3\n使用上注意事項",
+          "images": [],
+          "style": {
+            "border": true,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.1",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.1",
+          "title": "有下列情形者，請勿使用",
+          "title_html": "有下列情形者，請勿使用",
+          "path": [
+            "使用上注意事項",
+            "有下列情形者，請勿使用"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.1\n有下列情形者，請勿使用",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.1.1",
+          "parent_id": "3.1",
+          "level": 3,
+          "number": "3.1.1",
+          "title": "對本藥中任何成分、hydroxyzine及piperazine衍生物有過過敏反應的人",
+          "title_html": "對本藥中任何成分、hydroxyzine及piperazine衍生物有過過敏反應的人",
+          "path": [
+            "使用上注意事項",
+            "有下列情形者，請勿使用",
+            "對本藥中任何成分、hydroxyzine及piperazine衍生物有過過敏反應的人"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.1.1\n對本藥中任何成分、hydroxyzine及piperazine衍生物有過過敏反應的人",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.1.2",
+          "parent_id": "3.1",
+          "level": 3,
+          "number": "3.1.2",
+          "title": "哺乳婦",
+          "title_html": "哺乳婦",
+          "path": [
+            "使用上注意事項",
+            "有下列情形者，請勿使用",
+            "哺乳婦"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.1.2\n哺乳婦",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.2",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.2",
+          "title": "有下列情形者，使用前請洽醫師診治",
+          "title_html": "有下列情形者，使用前請洽醫師診治",
+          "path": [
+            "使用上注意事項",
+            "有下列情形者，使用前請洽醫師診治"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.2\n有下列情形者，使用前請洽醫師診治",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.2.1",
+          "parent_id": "3.2",
+          "level": 3,
+          "number": "3.2.1",
+          "title": "6歲以下",
+          "title_html": "6歲以下",
+          "path": [
+            "使用上注意事項",
+            "有下列情形者，使用前請洽醫師診治",
+            "6歲以下"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.2.1\n6歲以下",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.2.2",
+          "parent_id": "3.2",
+          "level": 3,
+          "number": "3.2.2",
+          "title": "有肝腎疾病的人",
+          "title_html": "有肝腎疾病的人",
+          "path": [
+            "使用上注意事項",
+            "有下列情形者，使用前請洽醫師診治",
+            "有肝腎疾病的人"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.2.2\n有肝腎疾病的人",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.3",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.3",
+          "title": "有下列情形者，使用前請先諮詢醫師藥師藥劑生",
+          "title_html": "有下列情形者，使用前請先諮詢醫師藥師藥劑生",
+          "path": [
+            "使用上注意事項",
+            "有下列情形者，使用前請先諮詢醫師藥師藥劑生"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.3\n有下列情形者，使用前請先諮詢醫師藥師藥劑生",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.3.1",
+          "parent_id": "3.3",
+          "level": 3,
+          "number": "3.3.1",
+          "title": "孕婦、可能懷孕婦女",
+          "title_html": "孕婦、可能懷孕婦女",
+          "path": [
+            "使用上注意事項",
+            "有下列情形者，使用前請先諮詢醫師藥師藥劑生",
+            "孕婦、可能懷孕婦女"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.3.1\n孕婦、可能懷孕婦女",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.3.2",
+          "parent_id": "3.3",
+          "level": 3,
+          "number": "3.3.2",
+          "title": "65歲以上",
+          "title_html": "65歲以上",
+          "path": [
+            "使用上注意事項",
+            "有下列情形者，使用前請先諮詢醫師藥師藥劑生",
+            "65歲以上"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.3.2\n65歲以上",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.3.3",
+          "parent_id": "3.3",
+          "level": 3,
+          "number": "3.3.3",
+          "title": "併服任何其他藥物時(如：鎮靜藥、安眠劑、綜合感冒藥、鼻炎藥、抗過敏藥等)",
+          "title_html": "併服任何其他藥物時(如：鎮靜藥、安眠劑、綜合感冒藥、鼻炎藥、抗過敏藥等)",
+          "path": [
+            "使用上注意事項",
+            "有下列情形者，使用前請先諮詢醫師藥師藥劑生",
+            "併服任何其他藥物時(如：鎮靜藥、安眠劑、綜合感冒藥、鼻炎藥、抗過敏藥等)"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.3.3\n併服任何其他藥物時(如：鎮靜藥、安眠劑、綜合感冒藥、鼻炎藥、抗過敏藥等)",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.4",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.4",
+          "title": "其他使用上注意事項",
+          "title_html": "其他使用上注意事項",
+          "path": [
+            "使用上注意事項",
+            "其他使用上注意事項"
+          ],
+          "content_text": "上市後曾接獲使用 cetirizine 治療前無搔癢情形的病人，於停用 cetirizine 後發生搔癢的通報案例。搔癢發生在停藥後的數天內，多數案例為長期使用 cetirizine（例如數月至數年）的病人。這些案例並不常見，但部分個案症狀嚴重，出現大面積的嚴重搔癢。若出現相關症狀，請諮詢醫療專業人員協助。",
+          "content_html": "<p><span style=\"color:black;\">上市後曾接獲使用&nbsp;cetirizine&nbsp;治療前無搔癢情形的病人，於停用&nbsp;cetirizine&nbsp;後發生搔癢的通報案例。搔癢發生在停藥後的數天內，多數案例為長期使用&nbsp;cetirizine（例如數月至數年）的病人。這些案例並不常見，但部分個案症狀嚴重，出現大面積的嚴重搔癢。若出現相關症狀，請諮詢醫療專業人員協助。</span></p>",
+          "search_text": "3.4\n其他使用上注意事項\n上市後曾接獲使用 cetirizine 治療前無搔癢情形的病人，於停用 cetirizine 後發生搔癢的通報案例。搔癢發生在停藥後的數天內，多數案例為長期使用 cetirizine（例如數月至數年）的病人。這些案例並不常見，但部分個案症狀嚴重，出現大面積的嚴重搔癢。若出現相關症狀，請諮詢醫療專業人員協助。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.4.1",
+          "parent_id": "3.4",
+          "level": 3,
+          "number": "3.4.1",
+          "title": "為防止兒童誤食請妥善保管",
+          "title_html": "為防止兒童誤食請妥善保管",
+          "path": [
+            "使用上注意事項",
+            "其他使用上注意事項",
+            "為防止兒童誤食請妥善保管"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.4.1\n為防止兒童誤食請妥善保管",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.4.2",
+          "parent_id": "3.4",
+          "level": 3,
+          "number": "3.4.2",
+          "title": "服用本藥前後，避免喝酒或飲用酒精性飲料",
+          "title_html": "服用本藥前後，避免喝酒或飲用酒精性飲料",
+          "path": [
+            "使用上注意事項",
+            "其他使用上注意事項",
+            "服用本藥前後，避免喝酒或飲用酒精性飲料"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.4.2\n服用本藥前後，避免喝酒或飲用酒精性飲料",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.4.3",
+          "parent_id": "3.4",
+          "level": 3,
+          "number": "3.4.3",
+          "title": "避免陽光直射，宜保存於陰涼之處",
+          "title_html": "避免陽光直射，宜保存於陰涼之處",
+          "path": [
+            "使用上注意事項",
+            "其他使用上注意事項",
+            "避免陽光直射，宜保存於陰涼之處"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.4.3\n避免陽光直射，宜保存於陰涼之處",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.4.4",
+          "parent_id": "3.4",
+          "level": 3,
+          "number": "3.4.4",
+          "title": "勿超過建議劑量，若有不適情況產生，應立即停藥就醫",
+          "title_html": "勿超過建議劑量，若有不適情況產生，應立即停藥就醫",
+          "path": [
+            "使用上注意事項",
+            "其他使用上注意事項",
+            "勿超過建議劑量，若有不適情況產生，應立即停藥就醫"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.4.4\n勿超過建議劑量，若有不適情況產生，應立即停藥就醫",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.4.5",
+          "parent_id": "3.4",
+          "level": 3,
+          "number": "3.4.5",
+          "title": "2歲以下，請勿使用",
+          "title_html": "2歲以下，請勿使用",
+          "path": [
+            "使用上注意事項",
+            "其他使用上注意事項",
+            "2歲以下，請勿使用"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.4.5\n2歲以下，請勿使用",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "4",
+          "parent_id": null,
+          "level": 1,
+          "number": "4",
+          "title": "用法用量",
+          "title_html": "用法用量",
+          "path": [
+            "用法用量"
+          ],
+          "content_text": "成人及6歲以上孩童每天10毫克(即1錠)，於晚餐時服用，配服充分飲用水",
+          "content_html": "<figure class=\"table\" style=\"width:488.8pt;\"><table><tbody><tr><td style=\"border:1.0pt solid windowtext;padding:0cm 5.4pt;vertical-align:top;width:120.25pt;\"><span style=\"font-family:標楷體;\">成人及6歲以上孩童</span></td><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:none;border-right-style:solid;border-top-style:solid;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:13.0cm;\"><span style=\"font-family:標楷體;\">每天10毫克(即1錠)，於晚餐時服用，配服充分飲用水</span></td></tr></tbody></table></figure>",
+          "search_text": "4\n用法用量\n成人及6歲以上孩童每天10毫克(即1錠)，於晚餐時服用，配服充分飲用水",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5",
+          "parent_id": null,
+          "level": 1,
+          "number": "5",
+          "title": "警語",
+          "title_html": "警語",
+          "path": [
+            "警語"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "5\n警語",
+          "images": [],
+          "style": {
+            "border": true,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.1",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.1",
+          "title": "服用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生",
+          "title_html": "服用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生",
+          "path": [
+            "警語",
+            "服用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生"
+          ],
+          "content_text": "身體部位 症狀 循環系統 心搏過速、血相變動 神經系統 嗜睡、暈眩、頭痛 呼吸系統 咽頭炎、鼻炎 消化系統 口乾、腹痛、噁心、腹瀉、肝功能異常、排尿困難 皮膚系統 皮膚起疹子、搔癢加劇 精神系統 躁動、失眠、驚厥 其他 疲憊、倦怠無力或任何懷疑服藥後的不適症狀",
+          "content_html": "<figure class=\"table\"><table><tbody><tr><td style=\"border:1.0pt solid windowtext;padding:0cm 5.4pt;vertical-align:top;width:89.15pt;\"><p style=\"margin-left:0cm;\"><span style=\"font-family:標楷體;\"><strong>身體部位</strong></span></p></td><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:none;border-right-style:solid;border-top-style:solid;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:373.65pt;\"><p style=\"margin-left:0cm;\"><span style=\"font-family:標楷體;\"><strong>症狀</strong></span></p></td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:89.15pt;\"><p style=\"margin-left:0cm;\"><span style=\"font-family:標楷體;\"><strong>循環系統</strong></span></p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:373.65pt;\"><p style=\"margin-left:0cm;\"><span style=\"font-family:標楷體;\"><strong>心搏過速、血相變動</strong></span></p></td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:89.15pt;\"><p style=\"margin-left:0cm;\"><span style=\"font-family:標楷體;\"><strong>神經系統</strong></span></p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:373.65pt;\"><p style=\"margin-left:0cm;\"><span style=\"font-family:標楷體;\"><strong>嗜睡、暈眩、頭痛</strong></span></p></td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:89.15pt;\"><p style=\"margin-left:0cm;\"><span style=\"font-family:標楷體;\"><strong>呼吸系統</strong></span></p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:373.65pt;\"><p style=\"margin-left:0cm;\"><span style=\"font-family:標楷體;\"><strong>咽頭炎、鼻炎</strong></span></p></td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:89.15pt;\"><p style=\"margin-left:0cm;\"><span style=\"font-family:標楷體;\"><strong>消化系統</strong></span></p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:373.65pt;\"><p style=\"margin-left:0cm;\"><span style=\"font-family:標楷體;\"><strong>口乾、腹痛、噁心、腹瀉、肝功能異常、排尿困難</strong></span></p></td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:89.15pt;\"><p style=\"margin-left:0cm;\"><span style=\"font-family:標楷體;\"><strong>皮膚系統</strong></span></p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:373.65pt;\"><p style=\"margin-left:0cm;\"><span style=\"font-family:標楷體;\"><strong>皮膚起疹子、搔癢加劇</strong></span></p></td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:89.15pt;\"><p style=\"margin-left:0cm;\"><span style=\"font-family:標楷體;\"><strong>精神系統</strong></span></p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:373.65pt;\"><p style=\"margin-left:0cm;\"><span style=\"font-family:標楷體;\"><strong>躁動、失眠、驚厥</strong></span></p></td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:89.15pt;\"><p style=\"margin-left:0cm;\"><span style=\"font-family:標楷體;\"><strong>其他</strong></span></p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:373.65pt;\"><p style=\"margin-left:0cm;\"><span style=\"font-family:標楷體;\"><strong>疲憊、倦怠無力或任何懷疑服藥後的不適症狀</strong></span></p></td></tr></tbody></table></figure>",
+          "search_text": "5.1\n服用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生\n身體部位 症狀 循環系統 心搏過速、血相變動 神經系統 嗜睡、暈眩、頭痛 呼吸系統 咽頭炎、鼻炎 消化系統 口乾、腹痛、噁心、腹瀉、肝功能異常、排尿困難 皮膚系統 皮膚起疹子、搔癢加劇 精神系統 躁動、失眠、驚厥 其他 疲憊、倦怠無力或任何懷疑服藥後的不適症狀",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.2",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.2",
+          "title": "服用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治",
+          "title_html": "服用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治",
+          "path": [
+            "警語",
+            "服用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "5.2\n服用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.2.1",
+          "parent_id": "5.2",
+          "level": 3,
+          "number": "5.2.1",
+          "title": "若有任何不適情況發生。",
+          "title_html": "若有任何不適情況發生。",
+          "path": [
+            "警語",
+            "服用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治",
+            "若有任何不適情況發生。"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "5.2.1\n若有任何不適情況發生。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.2.2",
+          "parent_id": "5.2",
+          "level": 3,
+          "number": "5.2.2",
+          "title": "連續服用本藥7日後，如果症狀沒有緩解，應停藥立即就醫。",
+          "title_html": "連續服用本藥7日後，如果症狀沒有緩解，應停藥立即就醫。",
+          "path": [
+            "警語",
+            "服用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治",
+            "連續服用本藥7日後，如果症狀沒有緩解，應停藥立即就醫。"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "5.2.2\n連續服用本藥7日後，如果症狀沒有緩解，應停藥立即就醫。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6",
+          "parent_id": null,
+          "level": 1,
+          "number": "6",
+          "title": "包裝",
+          "title_html": "包裝",
+          "path": [
+            "包裝"
+          ],
+          "content_text": "10、1000錠 鋁箔盒裝",
+          "content_html": "<p><span style=\"font-family:標楷體;\">10、1000錠 鋁箔盒裝</span></p>",
+          "search_text": "6\n包裝\n10、1000錠 鋁箔盒裝",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "7",
+          "parent_id": null,
+          "level": 1,
+          "number": "7",
+          "title": "儲存方式",
+          "title_html": "儲存方式",
+          "path": [
+            "儲存方式"
+          ],
+          "content_text": "儲存溫度不可超過30℃",
+          "content_html": "<p><span style=\"font-family:標楷體;\">儲存溫度不可超過30℃</span></p>",
+          "search_text": "7\n儲存方式\n儲存溫度不可超過30℃",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "8",
+          "parent_id": null,
+          "level": 1,
+          "number": "8",
+          "title": "保存期限",
+          "title_html": "保存期限",
+          "path": [
+            "保存期限"
+          ],
+          "content_text": "標示於外盒上；若逾該期限，請勿使用",
+          "content_html": "<p><span style=\"font-family:標楷體;\">標示於外盒上；若逾該期限，請勿使用</span></p>",
+          "search_text": "8\n保存期限\n標示於外盒上；若逾該期限，請勿使用",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        }
+      ],
+      "full_text": "本藥成分Cetirizine，每日服用一次10毫克Cetirizine，能夠抑制過敏反應。\n1\n成分\n1.1\n有效成分及含量\n每錠含Cetirizine dihydrochloride 10毫克。\n1.2\n其他成分(賦形劑)\nLactose, Corn starch, Povidone, Magnesium stearate, Hydeoxypropyl Methylcellulose 2910, Titanium dioxide, Castor oil\n2\n用途(適應症)\n緩解鼻子過敏流鼻水，眼睛、皮膚搔癢等過敏現象。\n3\n使用上注意事項\n3.1\n有下列情形者，請勿使用\n3.1.1\n對本藥中任何成分、hydroxyzine及piperazine衍生物有過過敏反應的人\n3.1.2\n哺乳婦\n3.2\n有下列情形者，使用前請洽醫師診治\n3.2.1\n6歲以下\n3.2.2\n有肝腎疾病的人\n3.3\n有下列情形者，使用前請先諮詢醫師藥師藥劑生\n3.3.1\n孕婦、可能懷孕婦女\n3.3.2\n65歲以上\n3.3.3\n併服任何其他藥物時(如：鎮靜藥、安眠劑、綜合感冒藥、鼻炎藥、抗過敏藥等)\n3.4\n其他使用上注意事項\n上市後曾接獲使用 cetirizine 治療前無搔癢情形的病人，於停用 cetirizine 後發生搔癢的通報案例。搔癢發生在停藥後的數天內，多數案例為長期使用 cetirizine（例如數月至數年）的病人。這些案例並不常見，但部分個案症狀嚴重，出現大面積的嚴重搔癢。若出現相關症狀，請諮詢醫療專業人員協助。\n3.4.1\n為防止兒童誤食請妥善保管\n3.4.2\n服用本藥前後，避免喝酒或飲用酒精性飲料\n3.4.3\n避免陽光直射，宜保存於陰涼之處\n3.4.4\n勿超過建議劑量，若有不適情況產生，應立即停藥就醫\n3.4.5\n2歲以下，請勿使用\n4\n用法用量\n成人及6歲以上孩童每天10毫克(即1錠)，於晚餐時服用，配服充分飲用水\n5\n警語\n5.1\n服用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生\n身體部位 症狀 循環系統 心搏過速、血相變動 神經系統 嗜睡、暈眩、頭痛 呼吸系統 咽頭炎、鼻炎 消化系統 口乾、腹痛、噁心、腹瀉、肝功能異常、排尿困難 皮膚系統 皮膚起疹子、搔癢加劇 精神系統 躁動、失眠、驚厥 其他 疲憊、倦怠無力或任何懷疑服藥後的不適症狀\n5.2\n服用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治\n5.2.1\n若有任何不適情況發生。\n5.2.2\n連續服用本藥7日後，如果症狀沒有緩解，應停藥立即就醫。\n6\n包裝\n10、1000錠 鋁箔盒裝\n7\n儲存方式\n儲存溫度不可超過30℃\n8\n保存期限\n標示於外盒上；若逾該期限，請勿使用",
+      "main_factories": [
+        {
+          "number": "1",
+          "name": "十全實業股份有限公司",
+          "address": "南投縣南投市仁和路２７號"
+        }
+      ],
+      "sub_factories": [],
+      "companies": [
+        {
+          "number": "1",
+          "name": "十安藥品股份有限公司",
+          "address": "南投縣南投市仁和路42號"
+        }
+      ]
+    }
+  ]
+}

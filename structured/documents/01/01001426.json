@@ -1,23 +1,24 @@
 {
   "schema_version": 1,
-  "retrieved_at": "2026-11-25T19:03:49.090308+00:00",
+  "retrieved_at": "2026-11-30T21:29:48.301021+00:00",
   "source": {
     "provider": "衛生福利部食品藥物管理署",
     "endpoint": "https://mcp.fda.gov.tw/Serv/Query.asmx/GetDrugDoc",
     "query": {
-      "license": "01001426",
+      "license": "",
       "s_code": "",
-      "startdate": "",
-      "enddate": ""
+      "startdate": "2026/03/24",
+      "enddate": "2026/03/24"
     }
   },
   "document_count": 1,
+  "invalid_xml_chars_removed": 0,
   "documents": [
     {
       "id": "衛署藥製字第001426號:2",
       "source_kind": "tfda_structured_insert",
       "license_no": "衛署藥製字第001426號",
-      "matched_license_code": "01001426",
+      "matched_license_code": "",
       "matched_nhi_code": "",
       "drug_name_zh": "\"華盛頓\"胃乳",
       "drug_name_en": "ALUM GEL \"WASHINGTON\"",

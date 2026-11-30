@@ -1,23 +1,24 @@
 {
   "schema_version": 1,
-  "retrieved_at": "2026-11-25T19:05:29.442608+00:00",
+  "retrieved_at": "2026-11-30T21:43:35.826955+00:00",
   "source": {
     "provider": "衛生福利部食品藥物管理署",
     "endpoint": "https://mcp.fda.gov.tw/Serv/Query.asmx/GetDrugDoc",
     "query": {
-      "license": "01002756",
+      "license": "",
       "s_code": "",
-      "startdate": "",
-      "enddate": ""
+      "startdate": "2026/04/02",
+      "enddate": "2026/04/02"
     }
   },
   "document_count": 1,
+  "invalid_xml_chars_removed": 0,
   "documents": [
     {
       "id": "衛署藥製字第002756號:2",
       "source_kind": "tfda_structured_insert",
       "license_no": "衛署藥製字第002756號",
-      "matched_license_code": "01002756",
+      "matched_license_code": "",
       "matched_nhi_code": "",
       "drug_name_zh": "\" 優生 \"壓降樂錠",
       "drug_name_en": "YAJUNLO TABLETS \"YU SHENG\"",

@@ -1,0 +1,376 @@
+{
+  "schema_version": 1,
+  "retrieved_at": "2026-11-30T21:32:12.369871+00:00",
+  "source": {
+    "provider": "衛生福利部食品藥物管理署",
+    "endpoint": "https://mcp.fda.gov.tw/Serv/Query.asmx/GetDrugDoc",
+    "query": {
+      "license": "",
+      "s_code": "",
+      "startdate": "2026/03/26",
+      "enddate": "2026/03/26"
+    }
+  },
+  "document_count": 1,
+  "invalid_xml_chars_removed": 0,
+  "documents": [
+    {
+      "id": "衛署藥輸字第025683號:2",
+      "source_kind": "tfda_structured_insert",
+      "license_no": "衛署藥輸字第025683號",
+      "matched_license_code": "",
+      "matched_nhi_code": "",
+      "drug_name_zh": "複方毒掃丸",
+      "drug_name_en": "Fukuho-Dokusogan",
+      "drug_category": "醫師藥師藥劑生指示藥品",
+      "display_category": "",
+      "version": "2",
+      "approved_at": "2026-03-26",
+      "characteristics": {
+        "html": "<p>複方毒掃丸由六種生藥製成，原料均符合日本藥局方之規格，是溫和之便秘治療藥。</p>",
+        "text": "複方毒掃丸由六種生藥製成，原料均符合日本藥局方之規格，是溫和之便秘治療藥。"
+      },
+      "warning": {
+        "html": "",
+        "text": ""
+      },
+      "sections": [
+        {
+          "id": "1",
+          "parent_id": null,
+          "level": 1,
+          "number": "1",
+          "title": "成分",
+          "title_html": "成分",
+          "path": [
+            "成分"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "1\n成分",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.1",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.1",
+          "title": "有效成分及含量",
+          "title_html": "有效成分及含量",
+          "path": [
+            "成分",
+            "有效成分及含量"
+          ],
+          "content_text": "一日量 90粒中： 成分分量作用科名藥用部分 日局 大黃末 Rhei Rhizoma (Rhubarb)1.2g促進大腸蠕動，自然通便蓼科根莖 日局 野玫瑰果末 Rosae Fructus (Rose fruit)0.8g促進大腸蠕動，自然通便薔薇科果實 日局 土茯苓末 Smilacis Rhizoma (Smilax rhizome)0.8g有皮膚排膿、解毒效果可抑止面皰或肌膚乾燥百合科根莖 日局 甘草末 Glycyrrhizae Radix (Glycyrrhiza)0.5g有鎮痛效果，可抑止肚子疼痛或痔瘡引起的不舒服豆科根 日局 川芎末 Cnidium Rhizome (Cnidium)0.5g補血作用可加強血液循環舒緩上火、頭重等症狀繖型科根莖 日局 厚朴末 Magnoliae Cortex (Magnolia)0.4g有健胃整腸效果，可改善食慾不振、腹脹、腸內異常發酵木蘭科樹皮",
+          "content_html": "<p>一日量 90粒中：&nbsp;</p><figure class=\"table\"><table><tbody><tr><td style=\"background-color:Yellow;border:0.5pt solid Black;text-align:center;\">成分</td><td style=\"background-color:Yellow;border:0.5pt solid Black;text-align:center;\">分量</td><td style=\"background-color:Yellow;border:0.5pt solid Black;text-align:center;\">作用</td><td style=\"background-color:Yellow;border:0.5pt solid Black;text-align:center;\">科名</td><td style=\"background-color:Yellow;border:0.5pt solid Black;text-align:center;\">藥用部分</td></tr><tr><td style=\"border:0.5pt solid Black;\">日局 大黃末 Rhei Rhizoma (Rhubarb)</td><td style=\"border:0.5pt solid Black;text-align:center;\">1.2g</td><td style=\"border:0.5pt solid Black;\">促進大腸蠕動，自然通便</td><td style=\"border:0.5pt solid Black;text-align:center;\">蓼科</td><td style=\"border:0.5pt solid Black;text-align:center;\">根莖</td></tr><tr><td style=\"border:0.5pt solid Black;\">日局 野玫瑰果末 &nbsp;Rosae Fructus (Rose fruit)</td><td style=\"border:0.5pt solid Black;text-align:center;\">0.8g</td><td style=\"border:0.5pt solid Black;\">促進大腸蠕動，自然通便</td><td style=\"border:0.5pt solid Black;text-align:center;\">薔薇科</td><td style=\"border:0.5pt solid Black;text-align:center;\">果實</td></tr><tr><td style=\"border:0.5pt solid Black;\">日局 土茯苓末 Smilacis Rhizoma (Smilax rhizome)</td><td style=\"border:0.5pt solid Black;text-align:center;\">0.8g</td><td style=\"border:0.5pt solid Black;\">有皮膚排膿、解毒效果可抑止面皰或肌膚乾燥</td><td style=\"border:0.5pt solid Black;text-align:center;\">百合科</td><td style=\"border:0.5pt solid Black;text-align:center;\">根莖</td></tr><tr><td style=\"border:0.5pt solid Black;\">日局 甘草末 Glycyrrhizae Radix (Glycyrrhiza)</td><td style=\"border:0.5pt solid Black;text-align:center;\">0.5g</td><td style=\"border:0.5pt solid Black;\">有鎮痛效果，可抑止肚子疼痛或痔瘡引起的不舒服</td><td style=\"border:0.5pt solid Black;text-align:center;\">豆科</td><td style=\"border:0.5pt solid Black;text-align:center;\">根</td></tr><tr><td style=\"border:0.5pt solid Black;\">日局 川芎末 Cnidium Rhizome (Cnidium)</td><td style=\"border:0.5pt solid Black;text-align:center;\">0.5g</td><td style=\"border:0.5pt solid Black;\">補血作用可加強血液循環舒緩上火、頭重等症狀</td><td style=\"border:0.5pt solid Black;text-align:center;\">繖型科</td><td style=\"border:0.5pt solid Black;text-align:center;\">根莖</td></tr><tr><td style=\"border:0.5pt solid Black;\">日局 厚朴末 Magnoliae Cortex (Magnolia)</td><td style=\"border:0.5pt solid Black;text-align:center;\">0.4g</td><td style=\"border:0.5pt solid Black;\">有健胃整腸效果，可改善食慾不振、腹脹、腸內異常發酵</td><td style=\"border:0.5pt solid Black;text-align:center;\">木蘭科</td><td style=\"border:0.5pt solid Black;text-align:center;\">樹皮</td></tr></tbody></table></figure><p>&nbsp;</p>",
+          "search_text": "1.1\n有效成分及含量\n一日量 90粒中： 成分分量作用科名藥用部分 日局 大黃末 Rhei Rhizoma (Rhubarb)1.2g促進大腸蠕動，自然通便蓼科根莖 日局 野玫瑰果末 Rosae Fructus (Rose fruit)0.8g促進大腸蠕動，自然通便薔薇科果實 日局 土茯苓末 Smilacis Rhizoma (Smilax rhizome)0.8g有皮膚排膿、解毒效果可抑止面皰或肌膚乾燥百合科根莖 日局 甘草末 Glycyrrhizae Radix (Glycyrrhiza)0.5g有鎮痛效果，可抑止肚子疼痛或痔瘡引起的不舒服豆科根 日局 川芎末 Cnidium Rhizome (Cnidium)0.5g補血作用可加強血液循環舒緩上火、頭重等症狀繖型科根莖 日局 厚朴末 Magnoliae Cortex (Magnolia)0.4g有健胃整腸效果，可改善食慾不振、腹脹、腸內異常發酵木蘭科樹皮",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.2",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.2",
+          "title": "其他成分(賦形劑)",
+          "title_html": "其他成分(賦形劑)",
+          "path": [
+            "成分",
+            "其他成分(賦形劑)"
+          ],
+          "content_text": "寒梅粉、碳酸鈣、羧甲基纖維素鈣、藥用炭、滑石 〈註〉本藥劑中含大黃成分，服用後排尿呈現黃褐色及赤褐色為正常狀況，請不用擔心 若有皮膚紅、皮膚癢等過敏症狀時，應停止使用並請教醫師藥師藥劑生",
+          "content_html": "<p>寒梅粉、碳酸鈣、羧甲基纖維素鈣、藥用炭、滑石</p><p>〈註〉本藥劑中含大黃成分，服用後排尿呈現黃褐色及赤褐色為正常狀況，請不用擔心</p><p>　　　若有皮膚紅、皮膚癢等過敏症狀時，應停止使用並請教醫師藥師藥劑生</p>",
+          "search_text": "1.2\n其他成分(賦形劑)\n寒梅粉、碳酸鈣、羧甲基纖維素鈣、藥用炭、滑石 〈註〉本藥劑中含大黃成分，服用後排尿呈現黃褐色及赤褐色為正常狀況，請不用擔心 若有皮膚紅、皮膚癢等過敏症狀時，應停止使用並請教醫師藥師藥劑生",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "2",
+          "parent_id": null,
+          "level": 1,
+          "number": "2",
+          "title": "用途(適應症)",
+          "title_html": "用途(適應症)",
+          "path": [
+            "用途(適應症)"
+          ],
+          "content_text": "軟便、緩解便秘",
+          "content_html": "<p>軟便、緩解便秘</p>",
+          "search_text": "2\n用途(適應症)\n軟便、緩解便秘",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3",
+          "parent_id": null,
+          "level": 1,
+          "number": "3",
+          "title": "使用上注意事項",
+          "title_html": "使用上注意事項",
+          "path": [
+            "使用上注意事項"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3\n使用上注意事項",
+          "images": [],
+          "style": {
+            "border": true,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.1",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.1",
+          "title": "有下列情形者，請勿使用",
+          "title_html": "有下列情形者，請勿使用",
+          "path": [
+            "使用上注意事項",
+            "有下列情形者，請勿使用"
+          ],
+          "content_text": "哺乳中的婦女 未滿三歲之幼兒 曾因本藥成分引起過敏的人 胃腸道阻塞、腹痛、嘔吐、噁心的人",
+          "content_html": "<ol><li>哺乳中的婦女</li><li>未滿三歲之幼兒</li><li>曾因本藥成分引起過敏的人</li><li>胃腸道阻塞、腹痛、嘔吐、噁心的人</li></ol>",
+          "search_text": "3.1\n有下列情形者，請勿使用\n哺乳中的婦女 未滿三歲之幼兒 曾因本藥成分引起過敏的人 胃腸道阻塞、腹痛、嘔吐、噁心的人",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.2",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.2",
+          "title": "有下列情形者，使用前請洽醫師診治",
+          "title_html": "有下列情形者，使用前請洽醫師診治",
+          "path": [
+            "使用上注意事項",
+            "有下列情形者，使用前請洽醫師診治"
+          ],
+          "content_text": "嚴重腹瀉、胃腸道重症及糞便水分過多的人",
+          "content_html": "<ol><li>嚴重腹瀉、胃腸道重症及糞便水分過多的人</li></ol>",
+          "search_text": "3.2\n有下列情形者，使用前請洽醫師診治\n嚴重腹瀉、胃腸道重症及糞便水分過多的人",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.3",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.3",
+          "title": "有下列情形者，使用前請先諮詢醫師藥師藥劑生",
+          "title_html": "有下列情形者，使用前請先諮詢醫師藥師藥劑生",
+          "path": [
+            "使用上注意事項",
+            "有下列情形者，使用前請先諮詢醫師藥師藥劑生"
+          ],
+          "content_text": "孕婦、可能懷孕婦女 本人或家族有過敏體質的人 身體虛弱的人 腸胃不舒服容易腹瀉的人 併用其他瀉劑 連續使用一星期以上 有服用抗生素、接受化學治療及相關類似用藥的人",
+          "content_html": "<ol><li>孕婦、可能懷孕婦女</li><li>本人或家族有過敏體質的人</li><li>身體虛弱的人</li><li>腸胃不舒服容易腹瀉的人</li><li>併用其他瀉劑</li><li>連續使用一星期以上</li><li>有服用抗生素、接受化學治療及相關類似用藥的人</li></ol>",
+          "search_text": "3.3\n有下列情形者，使用前請先諮詢醫師藥師藥劑生\n孕婦、可能懷孕婦女 本人或家族有過敏體質的人 身體虛弱的人 腸胃不舒服容易腹瀉的人 併用其他瀉劑 連續使用一星期以上 有服用抗生素、接受化學治療及相關類似用藥的人",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.4",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.4",
+          "title": "其他使用上注意事項",
+          "title_html": "其他使用上注意事項",
+          "path": [
+            "使用上注意事項",
+            "其他使用上注意事項"
+          ],
+          "content_text": "勿超過建議使用量 為防止兒童誤食，請妥善保管 本藥不應長期使用，長期使用會造成電解質不平衡與水分缺乏，一旦排便正常，即應停藥。應盡量以含纖維飲食，充分攝取水份及運動來改善便秘。 避免陽光直射 本藥食用期間可能會有腹瀉發生 兒童服用時，請於家長監護下服用以免發生危險 3歲以上幼兒服用時，請特別注意預防藥丸哽塞於喉嚨 消除便祕小建議 務必吃早餐，為培養固定的排便習慣，一天一次在固定時間如廁。 早上起床後飲用冷水或牛乳，平常多攝取蔬菜、水果、蒟蒻、寒天、海藻、等富含纖維的食物或可促進腸子蠕動的優格、乳酸菌等。 適度做腹筋運動或慢跑，按摩肚子以促進腸子蠕動。",
+          "content_html": "<ol><li>勿超過建議使用量</li><li>為防止兒童誤食，請妥善保管</li><li>本藥不應長期使用，長期使用會造成電解質不平衡與水分缺乏，一旦排便正常，即應停藥。應盡量以含纖維飲食，充分攝取水份及運動來改善便秘。</li><li>避免陽光直射</li><li>本藥食用期間可能會有腹瀉發生</li><li>兒童服用時，請於家長監護下服用以免發生危險</li><li>3歲以上幼兒服用時，請特別注意預防藥丸哽塞於喉嚨</li><li>消除便祕小建議<ol style=\"list-style-type:decimal-leading-zero;\"><li>務必吃早餐，為培養固定的排便習慣，一天一次在固定時間如廁。</li><li>早上起床後飲用冷水或牛乳，平常多攝取蔬菜、水果、蒟蒻、寒天、海藻、等富含纖維的食物或可促進腸子蠕動的優格、乳酸菌等。</li><li>適度做腹筋運動或慢跑，按摩肚子以促進腸子蠕動。</li></ol></li></ol>",
+          "search_text": "3.4\n其他使用上注意事項\n勿超過建議使用量 為防止兒童誤食，請妥善保管 本藥不應長期使用，長期使用會造成電解質不平衡與水分缺乏，一旦排便正常，即應停藥。應盡量以含纖維飲食，充分攝取水份及運動來改善便秘。 避免陽光直射 本藥食用期間可能會有腹瀉發生 兒童服用時，請於家長監護下服用以免發生危險 3歲以上幼兒服用時，請特別注意預防藥丸哽塞於喉嚨 消除便祕小建議 務必吃早餐，為培養固定的排便習慣，一天一次在固定時間如廁。 早上起床後飲用冷水或牛乳，平常多攝取蔬菜、水果、蒟蒻、寒天、海藻、等富含纖維的食物或可促進腸子蠕動的優格、乳酸菌等。 適度做腹筋運動或慢跑，按摩肚子以促進腸子蠕動。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "4",
+          "parent_id": null,
+          "level": 1,
+          "number": "4",
+          "title": "用法用量",
+          "title_html": "用法用量",
+          "path": [
+            "用法用量"
+          ],
+          "content_text": "請1天3次，於三餐飯前服用(飯前30分鐘以內服用) 初次服用請依下表中最小量開始服用，依通便狀況少量增加或減少 年齡1次服用量1日服用量 15歲以上15~30粒3次 7歲以上未滿15歲10~20粒 3歲以上未滿7歲5~10粒 未滿3歲請勿服用",
+          "content_html": "<ol><li>請1天3次，於三餐飯前服用(飯前30分鐘以內服用)</li><li>初次服用請依下表中最小量開始服用，依通便狀況少量增加或減少</li></ol><figure class=\"table\"><table><tbody><tr><td style=\"background-color:Yellow;border:0.5pt solid Black;text-align:center;\">年齡</td><td style=\"background-color:Yellow;border:0.5pt solid Black;text-align:center;\">1次服用量</td><td style=\"background-color:Yellow;border:0.5pt solid Black;text-align:center;\">1日服用量</td></tr><tr><td style=\"border:0.5pt solid Black;text-align:center;\">15歲以上</td><td style=\"border:0.5pt solid Black;text-align:center;\">15~30粒</td><td style=\"border:0.5pt solid Black;text-align:center;\" rowspan=\"3\">3次</td></tr><tr><td style=\"border:0.5pt solid Black;text-align:center;\">7歲以上未滿15歲</td><td style=\"border:0.5pt solid Black;text-align:center;\">10~20粒</td></tr><tr><td style=\"border:0.5pt solid Black;text-align:center;\">3歲以上未滿7歲</td><td style=\"border:0.5pt solid Black;text-align:center;\">5~10粒</td></tr><tr><td style=\"border:0.5pt solid Black;text-align:center;\">未滿3歲</td><td style=\"border:0.5pt solid Black;text-align:center;\" colspan=\"2\">請勿服用</td></tr></tbody></table></figure>",
+          "search_text": "4\n用法用量\n請1天3次，於三餐飯前服用(飯前30分鐘以內服用) 初次服用請依下表中最小量開始服用，依通便狀況少量增加或減少 年齡1次服用量1日服用量 15歲以上15~30粒3次 7歲以上未滿15歲10~20粒 3歲以上未滿7歲5~10粒 未滿3歲請勿服用",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5",
+          "parent_id": null,
+          "level": 1,
+          "number": "5",
+          "title": "警語",
+          "title_html": "警語",
+          "path": [
+            "警語"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "5\n警語",
+          "images": [],
+          "style": {
+            "border": true,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.1",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.1",
+          "title": "服用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生",
+          "title_html": "服用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生",
+          "path": [
+            "警語",
+            "服用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生"
+          ],
+          "content_text": "身體部位副作用 腸胃道噁心、嘔吐、嚴重腹痛 其他發疹、皮膚紅、皮膚癢等過敏症狀",
+          "content_html": "<figure class=\"table\"><table><tbody><tr><td style=\"background-color:Yellow;border:0.5pt solid Black;text-align:center;\">身體部位</td><td style=\"background-color:Yellow;border:0.5pt solid Black;text-align:center;\">副作用</td></tr><tr><td style=\"border:0.5pt solid Black;text-align:center;\">腸胃道</td><td style=\"border:0.5pt solid Black;text-align:center;\">噁心、嘔吐、嚴重腹痛</td></tr><tr><td style=\"border:0.5pt solid Black;text-align:center;\">其他</td><td style=\"border:0.5pt solid Black;text-align:center;\">發疹、皮膚紅、皮膚癢等過敏症狀</td></tr></tbody></table></figure>",
+          "search_text": "5.1\n服用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生\n身體部位副作用 腸胃道噁心、嘔吐、嚴重腹痛 其他發疹、皮膚紅、皮膚癢等過敏症狀",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.2",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.2",
+          "title": "服用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治",
+          "title_html": "服用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治",
+          "path": [
+            "警語",
+            "服用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治"
+          ],
+          "content_text": "有任何不適情況產生 腹瀉持續不止或更嚴重 有血便及自發性腸道出血狀況 使用一星期後無效",
+          "content_html": "<ol><li>有任何不適情況產生</li><li>腹瀉持續不止或更嚴重</li><li>有血便及自發性腸道出血狀況</li><li>使用一星期後無效</li></ol>",
+          "search_text": "5.2\n服用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治\n有任何不適情況產生 腹瀉持續不止或更嚴重 有血便及自發性腸道出血狀況 使用一星期後無效",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6",
+          "parent_id": null,
+          "level": 1,
+          "number": "6",
+          "title": "包裝",
+          "title_html": "包裝",
+          "path": [
+            "包裝"
+          ],
+          "content_text": "90-1000粒 塑膠瓶 (PP聚丙烯) 裝或鋁箔袋盒裝",
+          "content_html": "<p>90-1000粒 塑膠瓶 (PP聚丙烯) 裝或鋁箔袋盒裝</p>",
+          "search_text": "6\n包裝\n90-1000粒 塑膠瓶 (PP聚丙烯) 裝或鋁箔袋盒裝",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "7",
+          "parent_id": null,
+          "level": 1,
+          "number": "7",
+          "title": "儲存方式",
+          "title_html": "儲存方式",
+          "path": [
+            "儲存方式"
+          ],
+          "content_text": "儲存條件：儲存於25℃以下 製造批號、保存期限詳見外包裝及盒底",
+          "content_html": "<p>儲存條件：儲存於25℃以下</p><p>製造批號、保存期限詳見外包裝及盒底</p>",
+          "search_text": "7\n儲存方式\n儲存條件：儲存於25℃以下 製造批號、保存期限詳見外包裝及盒底",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        }
+      ],
+      "full_text": "複方毒掃丸由六種生藥製成，原料均符合日本藥局方之規格，是溫和之便秘治療藥。\n1\n成分\n1.1\n有效成分及含量\n一日量 90粒中： 成分分量作用科名藥用部分 日局 大黃末 Rhei Rhizoma (Rhubarb)1.2g促進大腸蠕動，自然通便蓼科根莖 日局 野玫瑰果末 Rosae Fructus (Rose fruit)0.8g促進大腸蠕動，自然通便薔薇科果實 日局 土茯苓末 Smilacis Rhizoma (Smilax rhizome)0.8g有皮膚排膿、解毒效果可抑止面皰或肌膚乾燥百合科根莖 日局 甘草末 Glycyrrhizae Radix (Glycyrrhiza)0.5g有鎮痛效果，可抑止肚子疼痛或痔瘡引起的不舒服豆科根 日局 川芎末 Cnidium Rhizome (Cnidium)0.5g補血作用可加強血液循環舒緩上火、頭重等症狀繖型科根莖 日局 厚朴末 Magnoliae Cortex (Magnolia)0.4g有健胃整腸效果，可改善食慾不振、腹脹、腸內異常發酵木蘭科樹皮\n1.2\n其他成分(賦形劑)\n寒梅粉、碳酸鈣、羧甲基纖維素鈣、藥用炭、滑石 〈註〉本藥劑中含大黃成分，服用後排尿呈現黃褐色及赤褐色為正常狀況，請不用擔心 若有皮膚紅、皮膚癢等過敏症狀時，應停止使用並請教醫師藥師藥劑生\n2\n用途(適應症)\n軟便、緩解便秘\n3\n使用上注意事項\n3.1\n有下列情形者，請勿使用\n哺乳中的婦女 未滿三歲之幼兒 曾因本藥成分引起過敏的人 胃腸道阻塞、腹痛、嘔吐、噁心的人\n3.2\n有下列情形者，使用前請洽醫師診治\n嚴重腹瀉、胃腸道重症及糞便水分過多的人\n3.3\n有下列情形者，使用前請先諮詢醫師藥師藥劑生\n孕婦、可能懷孕婦女 本人或家族有過敏體質的人 身體虛弱的人 腸胃不舒服容易腹瀉的人 併用其他瀉劑 連續使用一星期以上 有服用抗生素、接受化學治療及相關類似用藥的人\n3.4\n其他使用上注意事項\n勿超過建議使用量 為防止兒童誤食，請妥善保管 本藥不應長期使用，長期使用會造成電解質不平衡與水分缺乏，一旦排便正常，即應停藥。應盡量以含纖維飲食，充分攝取水份及運動來改善便秘。 避免陽光直射 本藥食用期間可能會有腹瀉發生 兒童服用時，請於家長監護下服用以免發生危險 3歲以上幼兒服用時，請特別注意預防藥丸哽塞於喉嚨 消除便祕小建議 務必吃早餐，為培養固定的排便習慣，一天一次在固定時間如廁。 早上起床後飲用冷水或牛乳，平常多攝取蔬菜、水果、蒟蒻、寒天、海藻、等富含纖維的食物或可促進腸子蠕動的優格、乳酸菌等。 適度做腹筋運動或慢跑，按摩肚子以促進腸子蠕動。\n4\n用法用量\n請1天3次，於三餐飯前服用(飯前30分鐘以內服用) 初次服用請依下表中最小量開始服用，依通便狀況少量增加或減少 年齡1次服用量1日服用量 15歲以上15~30粒3次 7歲以上未滿15歲10~20粒 3歲以上未滿7歲5~10粒 未滿3歲請勿服用\n5\n警語\n5.1\n服用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生\n身體部位副作用 腸胃道噁心、嘔吐、嚴重腹痛 其他發疹、皮膚紅、皮膚癢等過敏症狀\n5.2\n服用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治\n有任何不適情況產生 腹瀉持續不止或更嚴重 有血便及自發性腸道出血狀況 使用一星期後無效\n6\n包裝\n90-1000粒 塑膠瓶 (PP聚丙烯) 裝或鋁箔袋盒裝\n7\n儲存方式\n儲存條件：儲存於25℃以下 製造批號、保存期限詳見外包裝及盒底",
+      "main_factories": [
+        {
+          "number": "1",
+          "name": "YAMAZAKI TEIKOKUDO CO., LTD. KASHIWA FACTORY",
+          "address": "73-1, TOYOSHIKI, KASHIWA-CITY, CHIBA-PREF., JAPAN"
+        }
+      ],
+      "sub_factories": [
+        {
+          "number": "1",
+          "name": "YAMAZAKI TEIKOKUDO CO., LTD",
+          "address": "73-1, TOYOSHIKI, KASHIWA-CITY, CHIBA-PREF., JAPAN"
+        }
+      ],
+      "companies": [
+        {
+          "number": "1",
+          "name": "電話",
+          "address": "02-2521-2192"
+        },
+        {
+          "number": "2",
+          "name": "榮高生技有限公司",
+          "address": "臺北市信義區基隆路2段51號7樓之7"
+        }
+      ]
+    }
+  ]
+}

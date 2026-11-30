@@ -1,0 +1,993 @@
+{
+  "schema_version": 1,
+  "retrieved_at": "2026-11-30T21:07:20.916217+00:00",
+  "source": {
+    "provider": "衛生福利部食品藥物管理署",
+    "endpoint": "https://mcp.fda.gov.tw/Serv/Query.asmx/GetDrugDoc",
+    "query": {
+      "license": "",
+      "s_code": "",
+      "startdate": "2026/01/23",
+      "enddate": "2026/01/23"
+    }
+  },
+  "document_count": 1,
+  "invalid_xml_chars_removed": 0,
+  "documents": [
+    {
+      "id": "衛署藥輸字第024397號:2",
+      "source_kind": "tfda_structured_insert",
+      "license_no": "衛署藥輸字第024397號",
+      "matched_license_code": "",
+      "matched_nhi_code": "",
+      "drug_name_zh": "隆特明眼用懸浮液0.5%",
+      "drug_name_en": "Lotemax Ophthalmic Suspension 0.5%",
+      "drug_category": "須由醫師處方使用",
+      "display_category": "",
+      "version": "2",
+      "approved_at": "2026-01-23",
+      "characteristics": {
+        "html": "",
+        "text": ""
+      },
+      "warning": {
+        "html": "",
+        "text": ""
+      },
+      "sections": [
+        {
+          "id": "1",
+          "parent_id": null,
+          "level": 1,
+          "number": "1",
+          "title": "性狀",
+          "title_html": "性狀",
+          "path": [
+            "性狀"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "1\n性狀",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.1",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.1",
+          "title": "有效成分及含量",
+          "title_html": "有效成分及含量",
+          "path": [
+            "性狀",
+            "有效成分及含量"
+          ],
+          "content_text": "每毫升含Loteprednol etabonate 5 mg (0.5%)",
+          "content_html": "<p>每毫升含Loteprednol etabonate 5 mg (0.5%)</p>",
+          "search_text": "1.1\n有效成分及含量\n每毫升含Loteprednol etabonate 5 mg (0.5%)",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.2",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.2",
+          "title": "賦形劑",
+          "title_html": "賦形劑",
+          "path": [
+            "性狀",
+            "賦形劑"
+          ],
+          "content_text": "Edetate Disodium, Glycerin, Povidone, Purified Water和Tyloxapol製成懸浮液。 Hydrochloric Acid和/或Sodium Hydroxide加入以調整pH值到5.5-5.6。滲壓是250-310 mOsmol/kg和淚液等滲壓。 防腐劑：Benzalkonium Chloride 0.01%。",
+          "content_html": "<p>Edetate Disodium, Glycerin, Povidone, Purified Water和Tyloxapol製成懸浮液。</p><p>Hydrochloric Acid和/或Sodium Hydroxide加入以調整pH值到5.5-5.6。滲壓是250-310 mOsmol/kg和淚液等滲壓。</p><p>防腐劑：Benzalkonium Chloride 0.01%。</p>",
+          "search_text": "1.2\n賦形劑\nEdetate Disodium, Glycerin, Povidone, Purified Water和Tyloxapol製成懸浮液。 Hydrochloric Acid和/或Sodium Hydroxide加入以調整pH值到5.5-5.6。滲壓是250-310 mOsmol/kg和淚液等滲壓。 防腐劑：Benzalkonium Chloride 0.01%。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.3",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.3",
+          "title": "劑型",
+          "title_html": "劑型",
+          "path": [
+            "性狀",
+            "劑型"
+          ],
+          "content_text": "點眼懸液劑",
+          "content_html": "<p>點眼懸液劑</p>",
+          "search_text": "1.3\n劑型\n點眼懸液劑",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.4",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.4",
+          "title": "藥品外觀",
+          "title_html": "藥品外觀",
+          "path": [
+            "性狀",
+            "藥品外觀"
+          ],
+          "content_text": "乳白色懸液劑",
+          "content_html": "<p>乳白色懸液劑</p>",
+          "search_text": "1.4\n藥品外觀\n乳白色懸液劑",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "2",
+          "parent_id": null,
+          "level": 1,
+          "number": "2",
+          "title": "適應症",
+          "title_html": "適應症",
+          "path": [
+            "適應症"
+          ],
+          "content_text": "治療眼瞼結膜及眼球結膜、角膜及眼球前部構造等對類固醇有反應之發炎，如過敏性結膜炎、酒渣鼻角膜炎、表淺性點狀角膜炎、帶狀疱疹角膜炎、虹膜炎、睫狀體炎，以及其他感染性結膜炎等因需要減輕水腫與發炎而可接受類固醇之潛在風險者，及眼睛手術之發炎。 説明： 對急性前葡萄膜炎做二個28天的臨床對照研究發現，Lotemax的效力稍遜於prednisolone acetate 1%，用Lotemax治療，72%的病人於28天內眼前房細胞發炎消退；用prednisolone acetate 1%治療，有87%的病人發炎消退。但臨床上有意義的眼內壓增高(≥10 mmHg)之發生率，用Lotemax治療是1%，用prednisolone acetate 1%治療是6%。Lotemax不適用於對此適應症需要較強效類固醇治療之病人。",
+          "content_html": "<p>治療眼瞼結膜及眼球結膜、角膜及眼球前部構造等對類固醇有反應之發炎，如過敏性結膜炎、酒渣鼻角膜炎、表淺性點狀角膜炎、帶狀疱疹角膜炎、虹膜炎、睫狀體炎，以及其他感染性結膜炎等因需要減輕水腫與發炎而可接受類固醇之潛在風險者，及眼睛手術之發炎。</p><p>説明：</p><p>對急性前葡萄膜炎做二個28天的臨床對照研究發現，Lotemax的效力稍遜於prednisolone acetate 1%，用Lotemax治療，72%的病人於28天內眼前房細胞發炎消退；用prednisolone acetate 1%治療，有87%的病人發炎消退。但臨床上有意義的眼內壓增高(≥10 mmHg)之發生率，用Lotemax治療是1%，用prednisolone acetate 1%治療是6%。Lotemax不適用於對此適應症需要較強效類固醇治療之病人。</p>",
+          "search_text": "2\n適應症\n治療眼瞼結膜及眼球結膜、角膜及眼球前部構造等對類固醇有反應之發炎，如過敏性結膜炎、酒渣鼻角膜炎、表淺性點狀角膜炎、帶狀疱疹角膜炎、虹膜炎、睫狀體炎，以及其他感染性結膜炎等因需要減輕水腫與發炎而可接受類固醇之潛在風險者，及眼睛手術之發炎。 説明： 對急性前葡萄膜炎做二個28天的臨床對照研究發現，Lotemax的效力稍遜於prednisolone acetate 1%，用Lotemax治療，72%的病人於28天內眼前房細胞發炎消退；用prednisolone acetate 1%治療，有87%的病人發炎消退。但臨床上有意義的眼內壓增高(≥10 mmHg)之發生率，用Lotemax治療是1%，用prednisolone acetate 1%治療是6%。Lotemax不適用於對此適應症需要較強效類固醇治療之病人。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3",
+          "parent_id": null,
+          "level": 1,
+          "number": "3",
+          "title": "用法及用量",
+          "title_html": "用法及用量",
+          "path": [
+            "用法及用量"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3\n用法及用量",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.1",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.1",
+          "title": "用法用量",
+          "title_html": "用法用量",
+          "path": [
+            "用法及用量",
+            "用法用量"
+          ],
+          "content_text": "本藥須由醫師處方使用 使用前用力搖一搖。對類固醇有反應之發炎：滴1-2滴的Lotemax進入被感染眼睛的結膜囊，每天4次。開始治療的第一個星期，若有需要可增加劑量至每小時一滴。注意不要太早停止治療。如果二天後症狀仍未改善，應評估是否要繼續使用。 本藥亦適用於治療眼睛手術後發炎：手術後24小時內滴1-2滴的Lotemax進入眼結膜囊，每天4次，直至手術後2星期。 本藥不適用於需要較強類固醇治療的虹膜炎病人。 當用本藥時應建議病人停戴隱形眼鏡。",
+          "content_html": "<p>本藥須由醫師處方使用</p><ol><li>使用前用力搖一搖。對類固醇有反應之發炎：滴1-2滴的Lotemax進入被感染眼睛的結膜囊，每天4次。開始治療的第一個星期，若有需要可增加劑量至每小時一滴。注意不要太早停止治療。如果二天後症狀仍未改善，應評估是否要繼續使用。</li><li>本藥亦適用於治療眼睛手術後發炎：手術後24小時內滴1-2滴的Lotemax進入眼結膜囊，每天4次，直至手術後2星期。</li><li>本藥不適用於需要較強類固醇治療的虹膜炎病人。</li><li>當用本藥時應建議病人停戴隱形眼鏡。</li></ol>",
+          "search_text": "3.1\n用法用量\n本藥須由醫師處方使用 使用前用力搖一搖。對類固醇有反應之發炎：滴1-2滴的Lotemax進入被感染眼睛的結膜囊，每天4次。開始治療的第一個星期，若有需要可增加劑量至每小時一滴。注意不要太早停止治療。如果二天後症狀仍未改善，應評估是否要繼續使用。 本藥亦適用於治療眼睛手術後發炎：手術後24小時內滴1-2滴的Lotemax進入眼結膜囊，每天4次，直至手術後2星期。 本藥不適用於需要較強類固醇治療的虹膜炎病人。 當用本藥時應建議病人停戴隱形眼鏡。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.2",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.2",
+          "title": "調製方式",
+          "title_html": "調製方式",
+          "path": [
+            "用法及用量",
+            "調製方式"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.2\n調製方式",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.3",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.3",
+          "title": "特殊族群用法用量",
+          "title_html": "特殊族群用法用量",
+          "path": [
+            "用法及用量",
+            "特殊族群用法用量"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.3\n特殊族群用法用量",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "4",
+          "parent_id": null,
+          "level": 1,
+          "number": "4",
+          "title": "禁忌",
+          "title_html": "禁忌",
+          "path": [
+            "禁忌"
+          ],
+          "content_text": "與其它的類固醇製劑一樣，禁用於大部分角膜和結膜之病毒疾病，如上皮單純疱疹角膜炎（樹突狀角膜炎）、牛痘病毒、水痘病毒和眼睛分枝桿菌感染，眼睛黴菌感染。 已知或懷疑對本品任何成分及其它類固醇過敏者應禁用。",
+          "content_html": "<p>與其它的類固醇製劑一樣，禁用於大部分角膜和結膜之病毒疾病，如上皮單純疱疹角膜炎（樹突狀角膜炎）、牛痘病毒、水痘病毒和眼睛分枝桿菌感染，眼睛黴菌感染。</p><p>已知或懷疑對本品任何成分及其它類固醇過敏者應禁用。</p>",
+          "search_text": "4\n禁忌\n與其它的類固醇製劑一樣，禁用於大部分角膜和結膜之病毒疾病，如上皮單純疱疹角膜炎（樹突狀角膜炎）、牛痘病毒、水痘病毒和眼睛分枝桿菌感染，眼睛黴菌感染。 已知或懷疑對本品任何成分及其它類固醇過敏者應禁用。",
+          "images": [],
+          "style": {
+            "border": true,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5",
+          "parent_id": null,
+          "level": 1,
+          "number": "5",
+          "title": "警語及注意事項",
+          "title_html": "警語及注意事項",
+          "path": [
+            "警語及注意事項"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "5\n警語及注意事項",
+          "images": [],
+          "style": {
+            "border": true,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.1",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.1",
+          "title": "警語/注意事項",
+          "title_html": "警語/注意事項",
+          "path": [
+            "警語及注意事項",
+            "警語/注意事項"
+          ],
+          "content_text": "長期使用皮質類固醇會導致青光眼和視神經損害，視力和視野缺損，以及後囊下白內障之形成。青光眼病人使用類固醇應注意。長期使用皮質類固醇可能會抑制身體的反應，增加繼發性眼睛感染之危險。疾病造成的角膜或鞏膜變薄，使用局部類固醇容易發生穿孔。於眼睛急性化膿情況，類固醇可能會掩蓋感染或促進原有的感染。 白內障手術後使用類固醇可能會延緩治癒和增加大水疱形成的發生率。 一般情況：限用於眼睛。於開始治療前和持續治療超過14天時，必需經醫師以細隙燈生體顯微鏡和螢光染色來檢査眼睛。如果用藥2天後症狀沒改善，應評估是否要繼續使用。 用藥超過10天應檢査病人的眼內壓。 長期使用局部類固醇特別容易引起角膜黴菌感染。已經使用或正在使用類固醇之處，若有任何持續性角膜潰瘍，必須考慮到是否黴菌入侵眼睛，應做黴菌之培養。 給病人之資料：本品是無菌包裝，應告知病人勿將滴嘴接觸到任何表面，以免污染懸浮液。假如發生疼痛和發紅、發癢或發炎變得較嚴重，應請教醫師。如所有含benzalkonium chloride的眼用製劑一樣，當用Lotemax時，病人應將隱形眼鏡取下。",
+          "content_html": "<p>長期使用皮質類固醇會導致青光眼和視神經損害，視力和視野缺損，以及後囊下白內障之形成。青光眼病人使用類固醇應注意。長期使用皮質類固醇可能會抑制身體的反應，增加繼發性眼睛感染之危險。疾病造成的角膜或鞏膜變薄，使用局部類固醇容易發生穿孔。於眼睛急性化膿情況，類固醇可能會掩蓋感染或促進原有的感染。</p><p>白內障手術後使用類固醇可能會延緩治癒和增加大水疱形成的發生率。</p><p><u>一般情況</u>：限用於眼睛。於開始治療前和持續治療超過14天時，必需經醫師以細隙燈生體顯微鏡和螢光染色來檢査眼睛。如果用藥2天後症狀沒改善，應評估是否要繼續使用。</p><p>用藥超過10天應檢査病人的眼內壓。</p><p>長期使用局部類固醇特別容易引起角膜黴菌感染。已經使用或正在使用類固醇之處，若有任何持續性角膜潰瘍，必須考慮到是否黴菌入侵眼睛，應做黴菌之培養。</p><p><u>給病人之資料</u>：本品是無菌包裝，應告知病人勿將滴嘴接觸到任何表面，以免污染懸浮液。假如發生疼痛和發紅、發癢或發炎變得較嚴重，應請教醫師。如所有含benzalkonium chloride的眼用製劑一樣，當用Lotemax時，病人應將隱形眼鏡取下。</p>",
+          "search_text": "5.1\n警語/注意事項\n長期使用皮質類固醇會導致青光眼和視神經損害，視力和視野缺損，以及後囊下白內障之形成。青光眼病人使用類固醇應注意。長期使用皮質類固醇可能會抑制身體的反應，增加繼發性眼睛感染之危險。疾病造成的角膜或鞏膜變薄，使用局部類固醇容易發生穿孔。於眼睛急性化膿情況，類固醇可能會掩蓋感染或促進原有的感染。 白內障手術後使用類固醇可能會延緩治癒和增加大水疱形成的發生率。 一般情況：限用於眼睛。於開始治療前和持續治療超過14天時，必需經醫師以細隙燈生體顯微鏡和螢光染色來檢査眼睛。如果用藥2天後症狀沒改善，應評估是否要繼續使用。 用藥超過10天應檢査病人的眼內壓。 長期使用局部類固醇特別容易引起角膜黴菌感染。已經使用或正在使用類固醇之處，若有任何持續性角膜潰瘍，必須考慮到是否黴菌入侵眼睛，應做黴菌之培養。 給病人之資料：本品是無菌包裝，應告知病人勿將滴嘴接觸到任何表面，以免污染懸浮液。假如發生疼痛和發紅、發癢或發炎變得較嚴重，應請教醫師。如所有含benzalkonium chloride的眼用製劑一樣，當用Lotemax時，病人應將隱形眼鏡取下。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.2",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.2",
+          "title": "藥物濫用及依賴性",
+          "title_html": "藥物濫用及依賴性",
+          "path": [
+            "警語及注意事項",
+            "藥物濫用及依賴性"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "5.2\n藥物濫用及依賴性",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.3",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.3",
+          "title": "操作機械能力",
+          "title_html": "操作機械能力",
+          "path": [
+            "警語及注意事項",
+            "操作機械能力"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "5.3\n操作機械能力",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.4",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.4",
+          "title": "實驗室檢測",
+          "title_html": "實驗室檢測",
+          "path": [
+            "警語及注意事項",
+            "實驗室檢測"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "5.4\n實驗室檢測",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.5",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.5",
+          "title": "其他注意事項",
+          "title_html": "其他注意事項",
+          "path": [
+            "警語及注意事項",
+            "其他注意事項"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "5.5\n其他注意事項",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6",
+          "parent_id": null,
+          "level": 1,
+          "number": "6",
+          "title": "特殊族群注意事項",
+          "title_html": "特殊族群注意事項",
+          "path": [
+            "特殊族群注意事項"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "6\n特殊族群注意事項",
+          "images": [],
+          "style": {
+            "border": true,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.1",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.1",
+          "title": "懷孕",
+          "title_html": "懷孕",
+          "path": [
+            "特殊族群注意事項",
+            "懷孕"
+          ],
+          "content_text": "致畸胎作用：懷孕用藥級數C。兔子於器官形成期間每天每公斤體重口服3亳克的Loteprednol etabonate（35倍每天最大臨床劑量），已証明有胚胎毒性（延緩性骨化）和致畸胎作用（增加腦脊髓膜膨出之發生率，左頸動脈異常，四肢彎曲），但對母體沒有毒性。沒有觀察到這些作用之劑量(NOEL)是每天每公斤口服0.5毫克（6倍每天最大臨床劑量）。於老鼠器官形成期間口服治療會造成畸胎（每天每公斤≥5毫克，無髖骨動脈；每天每公斤≥50毫克，裂顎和臍赫尼亞）和胚胎毒性（每天每公斤≥100毫克會增加胚胎著床後流產；每天每公斤≥50毫克胎兒體重減輕和骨骼骨化）。老鼠於器官形成期間每天每公斤0.5毫克（6倍最大臨床劑量）不會導致任何生殖之毒性。當懐孕的老鼠於器官形成期間每天每公斤給予≥5亳克的Loteprednol etabonate對母體有毒性（於治療期間明顯體重減輕）。 於開始懷胎至授乳結束期間，雌鼠每天每公斤體重口服50毫克的Loteprednol etabonate，對母體有毒性（明顯體重減輕），減少胎兒生長和存活，並於授乳期間造成幼鼠發育遲緩；其NOEL（沒有觀察到這些作用之劑量）是每天每公斤5毫克。老鼠懷胎期間每天每公斤口服50毫克，不會影響妊娠和分娩時間之長短。",
+          "content_html": "<p>致畸胎作用：懷孕用藥級數C。兔子於器官形成期間每天每公斤體重口服3亳克的Loteprednol etabonate（35倍每天最大臨床劑量），已証明有胚胎毒性（延緩性骨化）和致畸胎作用（增加腦脊髓膜膨出之發生率，左頸動脈異常，四肢彎曲），但對母體沒有毒性。沒有觀察到這些作用之劑量(NOEL)是每天每公斤口服0.5毫克（6倍每天最大臨床劑量）。於老鼠器官形成期間口服治療會造成畸胎（每天每公斤≥5毫克，無髖骨動脈；每天每公斤≥50毫克，裂顎和臍赫尼亞）和胚胎毒性（每天每公斤≥100毫克會增加胚胎著床後流產；每天每公斤≥50毫克胎兒體重減輕和骨骼骨化）。老鼠於器官形成期間每天每公斤0.5毫克（6倍最大臨床劑量）不會導致任何生殖之毒性。當懐孕的老鼠於器官形成期間每天每公斤給予≥5亳克的Loteprednol etabonate對母體有毒性（於治療期間明顯體重減輕）。</p><p>於開始懷胎至授乳結束期間，雌鼠每天每公斤體重口服50毫克的Loteprednol etabonate，對母體有毒性（明顯體重減輕），減少胎兒生長和存活，並於授乳期間造成幼鼠發育遲緩；其NOEL（沒有觀察到這些作用之劑量）是每天每公斤5毫克。老鼠懷胎期間每天每公斤口服50毫克，不會影響妊娠和分娩時間之長短。</p>",
+          "search_text": "6.1\n懷孕\n致畸胎作用：懷孕用藥級數C。兔子於器官形成期間每天每公斤體重口服3亳克的Loteprednol etabonate（35倍每天最大臨床劑量），已証明有胚胎毒性（延緩性骨化）和致畸胎作用（增加腦脊髓膜膨出之發生率，左頸動脈異常，四肢彎曲），但對母體沒有毒性。沒有觀察到這些作用之劑量(NOEL)是每天每公斤口服0.5毫克（6倍每天最大臨床劑量）。於老鼠器官形成期間口服治療會造成畸胎（每天每公斤≥5毫克，無髖骨動脈；每天每公斤≥50毫克，裂顎和臍赫尼亞）和胚胎毒性（每天每公斤≥100毫克會增加胚胎著床後流產；每天每公斤≥50毫克胎兒體重減輕和骨骼骨化）。老鼠於器官形成期間每天每公斤0.5毫克（6倍最大臨床劑量）不會導致任何生殖之毒性。當懐孕的老鼠於器官形成期間每天每公斤給予≥5亳克的Loteprednol etabonate對母體有毒性（於治療期間明顯體重減輕）。 於開始懷胎至授乳結束期間，雌鼠每天每公斤體重口服50毫克的Loteprednol etabonate，對母體有毒性（明顯體重減輕），減少胎兒生長和存活，並於授乳期間造成幼鼠發育遲緩；其NOEL（沒有觀察到這些作用之劑量）是每天每公斤5毫克。老鼠懷胎期間每天每公斤口服50毫克，不會影響妊娠和分娩時間之長短。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.2",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.2",
+          "title": "哺乳",
+          "title_html": "哺乳",
+          "path": [
+            "特殊族群注意事項",
+            "哺乳"
+          ],
+          "content_text": "尚不知道眼睛局部使用類固醇是否會導致足夠的全身性吸收而於母乳中測得出其含量。全身性的類固醇會出現在母乳中使生長受到抑制，干擾內生性皮質類固醇之產生，或造成其他不利之作用。當Lotemax給予喂乳婦時應注意。",
+          "content_html": "<p>尚不知道眼睛局部使用類固醇是否會導致足夠的全身性吸收而於母乳中測得出其含量。全身性的類固醇會出現在母乳中使生長受到抑制，干擾內生性皮質類固醇之產生，或造成其他不利之作用。當Lotemax給予喂乳婦時應注意。</p>",
+          "search_text": "6.2\n哺乳\n尚不知道眼睛局部使用類固醇是否會導致足夠的全身性吸收而於母乳中測得出其含量。全身性的類固醇會出現在母乳中使生長受到抑制，干擾內生性皮質類固醇之產生，或造成其他不利之作用。當Lotemax給予喂乳婦時應注意。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.3",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.3",
+          "title": "有生育能力的女性與男性",
+          "title_html": "有生育能力的女性與男性",
+          "path": [
+            "特殊族群注意事項",
+            "有生育能力的女性與男性"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "6.3\n有生育能力的女性與男性",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.4",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.4",
+          "title": "小兒",
+          "title_html": "小兒",
+          "path": [
+            "特殊族群注意事項",
+            "小兒"
+          ],
+          "content_text": "於兒童的安全性和效果尚未確立。",
+          "content_html": "<p>於兒童的安全性和效果尚未確立。</p>",
+          "search_text": "6.4\n小兒\n於兒童的安全性和效果尚未確立。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.5",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.5",
+          "title": "老年人",
+          "title_html": "老年人",
+          "path": [
+            "特殊族群注意事項",
+            "老年人"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "6.5\n老年人",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.6",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.6",
+          "title": "肝功能不全",
+          "title_html": "肝功能不全",
+          "path": [
+            "特殊族群注意事項",
+            "肝功能不全"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "6.6\n肝功能不全",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.7",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.7",
+          "title": "腎功能不全",
+          "title_html": "腎功能不全",
+          "path": [
+            "特殊族群注意事項",
+            "腎功能不全"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "6.7\n腎功能不全",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.8",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.8",
+          "title": "其他族群",
+          "title_html": "其他族群",
+          "path": [
+            "特殊族群注意事項",
+            "其他族群"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "6.8\n其他族群",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "7",
+          "parent_id": null,
+          "level": 1,
+          "number": "7",
+          "title": "交互作用",
+          "title_html": "交互作用",
+          "path": [
+            "交互作用"
+          ],
+          "content_text": "目前尚無資訊",
+          "content_html": "<p>目前尚無資訊</p>",
+          "search_text": "7\n交互作用\n目前尚無資訊",
+          "images": [],
+          "style": {
+            "border": true,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "8",
+          "parent_id": null,
+          "level": 1,
+          "number": "8",
+          "title": "副作用/不良反應",
+          "title_html": "副作用/不良反應",
+          "path": [
+            "副作用/不良反應"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "8\n副作用/不良反應",
+          "images": [],
+          "style": {
+            "border": true,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "8.1",
+          "parent_id": "8",
+          "level": 2,
+          "number": "8.1",
+          "title": "臨床重要副作用/不良反應",
+          "title_html": "臨床重要副作用/不良反應",
+          "path": [
+            "副作用/不良反應",
+            "臨床重要副作用/不良反應"
+          ],
+          "content_text": "眼壓升高，有時伴隨視神經損害、視力和視野缺損、後下囊白內障之形成及繼發性眼睛感染包括單純疱疹。 臨床試驗使用Loteprednol etabonate ophthalmic suspension (0.2%-0.5%)治療，有5-15%的病人發生不良反應，包括點眼時視力異常/模糊和灼熱、結膜水腫、眼睛乾燥、淚溢、異物感、發癢、充血及畏光。其他的不良反應之發生低於5%，包括結膜炎、角膜異常、眼瞼發紅丶角膜結膜炎、眼睛刺激/疼痛/不舒服、結膜乳突和葡萄膜炎。 低於15%的病人有非眼睛的不良反應發生，這些包括頭痛、鼻炎、咽炎。 在一個對照隨機試驗28天或更久，比較眼內壓有意義升高(≥10 mmHg)之發生率，Loteprednol etabonate是2%(15/901)，1% Prednisolone acetate是7%(11/164)，安慰劑是0.5%(3/583)。",
+          "content_html": "<p>眼壓升高，有時伴隨視神經損害、視力和視野缺損、後下囊白內障之形成及繼發性眼睛感染包括單純疱疹。</p><p>臨床試驗使用Loteprednol etabonate ophthalmic suspension (0.2%-0.5%)治療，有5-15%的病人發生不良反應，包括點眼時視力異常/模糊和灼熱、結膜水腫、眼睛乾燥、淚溢、異物感、發癢、充血及畏光。其他的不良反應之發生低於5%，包括結膜炎、角膜異常、眼瞼發紅丶角膜結膜炎、眼睛刺激/疼痛/不舒服、結膜乳突和葡萄膜炎。</p><p>低於15%的病人有非眼睛的不良反應發生，這些包括頭痛、鼻炎、咽炎。</p><p>在一個對照隨機試驗28天或更久，比較眼內壓有意義升高(≥10 mmHg)之發生率，Loteprednol etabonate是2%(15/901)，1% Prednisolone acetate是7%(11/164)，安慰劑是0.5%(3/583)。</p>",
+          "search_text": "8.1\n臨床重要副作用/不良反應\n眼壓升高，有時伴隨視神經損害、視力和視野缺損、後下囊白內障之形成及繼發性眼睛感染包括單純疱疹。 臨床試驗使用Loteprednol etabonate ophthalmic suspension (0.2%-0.5%)治療，有5-15%的病人發生不良反應，包括點眼時視力異常/模糊和灼熱、結膜水腫、眼睛乾燥、淚溢、異物感、發癢、充血及畏光。其他的不良反應之發生低於5%，包括結膜炎、角膜異常、眼瞼發紅丶角膜結膜炎、眼睛刺激/疼痛/不舒服、結膜乳突和葡萄膜炎。 低於15%的病人有非眼睛的不良反應發生，這些包括頭痛、鼻炎、咽炎。 在一個對照隨機試驗28天或更久，比較眼內壓有意義升高(≥10 mmHg)之發生率，Loteprednol etabonate是2%(15/901)，1% Prednisolone acetate是7%(11/164)，安慰劑是0.5%(3/583)。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "8.2",
+          "parent_id": "8",
+          "level": 2,
+          "number": "8.2",
+          "title": "臨床試驗經驗",
+          "title_html": "臨床試驗經驗",
+          "path": [
+            "副作用/不良反應",
+            "臨床試驗經驗"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "8.2\n臨床試驗經驗",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "8.3",
+          "parent_id": "8",
+          "level": 2,
+          "number": "8.3",
+          "title": "上市後經驗",
+          "title_html": "上市後經驗",
+          "path": [
+            "副作用/不良反應",
+            "上市後經驗"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "8.3\n上市後經驗",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "9",
+          "parent_id": null,
+          "level": 1,
+          "number": "9",
+          "title": "過量",
+          "title_html": "過量",
+          "path": [
+            "過量"
+          ],
+          "content_text": "目前尚無資訊",
+          "content_html": "<p>目前尚無資訊</p>",
+          "search_text": "9\n過量\n目前尚無資訊",
+          "images": [],
+          "style": {
+            "border": true,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "10",
+          "parent_id": null,
+          "level": 1,
+          "number": "10",
+          "title": "藥理特性",
+          "title_html": "藥理特性",
+          "path": [
+            "藥理特性"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "10\n藥理特性",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "10.1",
+          "parent_id": "10",
+          "level": 2,
+          "number": "10.1",
+          "title": "作用機轉",
+          "title_html": "作用機轉",
+          "path": [
+            "藥理特性",
+            "作用機轉"
+          ],
+          "content_text": "雖然眼用類固醇的作用機轉尚未有定論，然而類固醇的作用被認定是由誘導磷脂酵素A2抑制蛋白質，統稱爲皮質脂抑素，以抑制前列腺素和白三烯前驅物（花生四烯酸）之釋出，因之控制發炎介質的合成。花生四烯酸是藉由磷脂酵素A2的作用而從細胞膜上之磷脂釋放出來。",
+          "content_html": "<p>雖然眼用類固醇的作用機轉尚未有定論，然而類固醇的作用被認定是由誘導磷脂酵素A<sub>2</sub>抑制蛋白質，統稱爲皮質脂抑素，以抑制前列腺素和白三烯前驅物（花生四烯酸）之釋出，因之控制發炎介質的合成。花生四烯酸是藉由磷脂酵素A<sub>2</sub>的作用而從細胞膜上之磷脂釋放出來。</p>",
+          "search_text": "10.1\n作用機轉\n雖然眼用類固醇的作用機轉尚未有定論，然而類固醇的作用被認定是由誘導磷脂酵素A2抑制蛋白質，統稱爲皮質脂抑素，以抑制前列腺素和白三烯前驅物（花生四烯酸）之釋出，因之控制發炎介質的合成。花生四烯酸是藉由磷脂酵素A2的作用而從細胞膜上之磷脂釋放出來。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "10.2",
+          "parent_id": "10",
+          "level": 2,
+          "number": "10.2",
+          "title": "藥效藥理特性",
+          "title_html": "藥效藥理特性",
+          "path": [
+            "藥理特性",
+            "藥效藥理特性"
+          ],
+          "content_text": "類固醇抑制各種物質所引起的發炎反應，可能會延緩和減慢疾病的痊癒。它可抑制水腫、纖維素沉澱、毛細管擴張、白血球移動、毛細管增生、成纖維細胞增生、膠原沉積和發炎後疤痕的形成。類固醇會引起眼內壓升高。",
+          "content_html": "<p>類固醇抑制各種物質所引起的發炎反應，可能會延緩和減慢疾病的痊癒。它可抑制水腫、纖維素沉澱、毛細管擴張、白血球移動、毛細管增生、成纖維細胞增生、膠原沉積和發炎後疤痕的形成。類固醇會引起眼內壓升高。</p>",
+          "search_text": "10.2\n藥效藥理特性\n類固醇抑制各種物質所引起的發炎反應，可能會延緩和減慢疾病的痊癒。它可抑制水腫、纖維素沉澱、毛細管擴張、白血球移動、毛細管增生、成纖維細胞增生、膠原沉積和發炎後疤痕的形成。類固醇會引起眼內壓升高。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "10.3",
+          "parent_id": "10",
+          "level": 2,
+          "number": "10.3",
+          "title": "臨床前安全性資料",
+          "title_html": "臨床前安全性資料",
+          "path": [
+            "藥理特性",
+            "臨床前安全性資料"
+          ],
+          "content_text": "致癌·突變·生育力傷害：尚未做長期的動物試驗評估是否Loteprednol etabonate有致癌的可能性。於體外Ames測驗、老鼠淋巴瘤tk分析、或人類淋巴球之染色體異常測驗、或老鼠體內單一劑量微核分析，都沒有基因之毒性。於交配前和交配期間，雄鼠每天每公斤體重給予高達50毫克，雌鼠每天每公斤給予高達25毫克的Loteprednol etabonate（相當於600和300倍最大臨床劑量），都沒有生育力之傷害。",
+          "content_html": "<p><u>致癌·突變·生育力傷害</u>：尚未做長期的動物試驗評估是否Loteprednol etabonate有致癌的可能性。於體外Ames測驗、老鼠淋巴瘤tk分析、或人類淋巴球之染色體異常測驗、或老鼠體內單一劑量微核分析，都沒有基因之毒性。於交配前和交配期間，雄鼠每天每公斤體重給予高達50毫克，雌鼠每天每公斤給予高達25毫克的Loteprednol etabonate（相當於600和300倍最大臨床劑量），都沒有生育力之傷害。</p>",
+          "search_text": "10.3\n臨床前安全性資料\n致癌·突變·生育力傷害：尚未做長期的動物試驗評估是否Loteprednol etabonate有致癌的可能性。於體外Ames測驗、老鼠淋巴瘤tk分析、或人類淋巴球之染色體異常測驗、或老鼠體內單一劑量微核分析，都沒有基因之毒性。於交配前和交配期間，雄鼠每天每公斤體重給予高達50毫克，雌鼠每天每公斤給予高達25毫克的Loteprednol etabonate（相當於600和300倍最大臨床劑量），都沒有生育力之傷害。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "11",
+          "parent_id": null,
+          "level": 1,
+          "number": "11",
+          "title": "藥物動力學特性",
+          "title_html": "藥物動力學特性",
+          "path": [
+            "藥物動力學特性"
+          ],
+          "content_text": "除了第20位置無酮基外，Loteprednol etabonate之結構類似其他類固醇。它具有高脂溶性，可增加其對細胞的穿透性。 Loteprednol etabonate是由Prednisolone相關化合物修改其結構而合成，於體內外臨床前代謝作用之研究証明它經過新陳代謝後轉變成不具活性的carboxylic acid代謝物。 於正常志願者生體可用率硏究之結果確立在所有的採血時點當中，Loteprednol etabonate和其主要非活性代謝產物△1cortienic acid etabonate (PJ91)之血漿濃度低於最低準確測量濃度(1 ng/mL)。由兩眼各點0.5%的Loteprednol etabonate，每天8次，持續2天，或每天4次，持續42天，亦可獲得此結果。這研究顯示少量(＜1 ng/mL)的Lotemax可由全身吸收。",
+          "content_html": "<p>除了第20位置無酮基外，Loteprednol etabonate之結構類似其他類固醇。它具有高脂溶性，可增加其對細胞的穿透性。</p><p>Loteprednol etabonate是由Prednisolone相關化合物修改其結構而合成，於體內外臨床前代謝作用之研究証明它經過新陳代謝後轉變成不具活性的carboxylic acid代謝物。</p><p>於正常志願者生體可用率硏究之結果確立在所有的採血時點當中，Loteprednol etabonate和其主要非活性代謝產物△<sup>1</sup>cortienic acid etabonate (PJ91)之血漿濃度低於最低準確測量濃度(1 ng/mL)。由兩眼各點0.5%的Loteprednol etabonate，每天8次，持續2天，或每天4次，持續42天，亦可獲得此結果。這研究顯示少量(＜1 ng/mL)的Lotemax可由全身吸收。</p>",
+          "search_text": "11\n藥物動力學特性\n除了第20位置無酮基外，Loteprednol etabonate之結構類似其他類固醇。它具有高脂溶性，可增加其對細胞的穿透性。 Loteprednol etabonate是由Prednisolone相關化合物修改其結構而合成，於體內外臨床前代謝作用之研究証明它經過新陳代謝後轉變成不具活性的carboxylic acid代謝物。 於正常志願者生體可用率硏究之結果確立在所有的採血時點當中，Loteprednol etabonate和其主要非活性代謝產物△1cortienic acid etabonate (PJ91)之血漿濃度低於最低準確測量濃度(1 ng/mL)。由兩眼各點0.5%的Loteprednol etabonate，每天8次，持續2天，或每天4次，持續42天，亦可獲得此結果。這研究顯示少量(＜1 ng/mL)的Lotemax可由全身吸收。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "12",
+          "parent_id": null,
+          "level": 1,
+          "number": "12",
+          "title": "臨床試驗資料",
+          "title_html": "臨床試驗資料",
+          "path": [
+            "臨床試驗資料"
+          ],
+          "content_text": "手術後發炎：安慰劑對照臨床研究証明Lotemax可有效的治療眼前房發炎。 巨乳突結膜炎：安慰劑對照臨床硏究証明用Lotemax治療一星期後即有效的減少巨乳突結膜炎之症狀，可持續治療達6星期。 季節型過敏性結膜炎：安慰劑對照臨床硏究証明Lotemax有效的減少花粉高峰期之過敏性結膜炎症狀。 葡萄膜炎：臨床對照研究証明Lotemax的效力稍遜於prednisolone acetate 1%，用Lotemax治療，72%的病人於28天內眼前房細胞發炎消退；用prednisolone acetate 1%治療，有87%的病人發炎消退。但臨床上有意義的眼內壓增高(≥10 mmHg)之發生率，用 Lotemax治療是1%，用prednisolone acetate 1%治療是6%，是Lotemax的6倍。",
+          "content_html": "<p>手術後發炎：安慰劑對照臨床研究証明Lotemax可有效的治療眼前房發炎。</p><p>巨乳突結膜炎：安慰劑對照臨床硏究証明用Lotemax治療一星期後即有效的減少巨乳突結膜炎之症狀，可持續治療達6星期。</p><p>季節型過敏性結膜炎：安慰劑對照臨床硏究証明Lotemax有效的減少花粉高峰期之過敏性結膜炎症狀。</p><p>葡萄膜炎：臨床對照研究証明Lotemax的效力稍遜於prednisolone acetate 1%，用Lotemax治療，72%的病人於28天內眼前房細胞發炎消退；用prednisolone acetate 1%治療，有87%的病人發炎消退。但臨床上有意義的眼內壓增高(≥10 mmHg)之發生率，用 Lotemax治療是1%，用prednisolone acetate 1%治療是6%，是Lotemax的6倍。</p>",
+          "search_text": "12\n臨床試驗資料\n手術後發炎：安慰劑對照臨床研究証明Lotemax可有效的治療眼前房發炎。 巨乳突結膜炎：安慰劑對照臨床硏究証明用Lotemax治療一星期後即有效的減少巨乳突結膜炎之症狀，可持續治療達6星期。 季節型過敏性結膜炎：安慰劑對照臨床硏究証明Lotemax有效的減少花粉高峰期之過敏性結膜炎症狀。 葡萄膜炎：臨床對照研究証明Lotemax的效力稍遜於prednisolone acetate 1%，用Lotemax治療，72%的病人於28天內眼前房細胞發炎消退；用prednisolone acetate 1%治療，有87%的病人發炎消退。但臨床上有意義的眼內壓增高(≥10 mmHg)之發生率，用 Lotemax治療是1%，用prednisolone acetate 1%治療是6%，是Lotemax的6倍。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "13",
+          "parent_id": null,
+          "level": 1,
+          "number": "13",
+          "title": "包裝及儲存",
+          "title_html": "包裝及儲存",
+          "path": [
+            "包裝及儲存"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "13\n包裝及儲存",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "13.1",
+          "parent_id": "13",
+          "level": 2,
+          "number": "13.1",
+          "title": "包裝",
+          "title_html": "包裝",
+          "path": [
+            "包裝及儲存",
+            "包裝"
+          ],
+          "content_text": "100 mL以下塑膠滴瓶裝。",
+          "content_html": "<p>100 mL以下塑膠滴瓶裝。</p>",
+          "search_text": "13.1\n包裝\n100 mL以下塑膠滴瓶裝。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "13.2",
+          "parent_id": "13",
+          "level": 2,
+          "number": "13.2",
+          "title": "效期",
+          "title_html": "效期",
+          "path": [
+            "包裝及儲存",
+            "效期"
+          ],
+          "content_text": "有效期限標示於外盒/瓶。",
+          "content_html": "<p>有效期限標示於外盒/瓶。</p>",
+          "search_text": "13.2\n效期\n有效期限標示於外盒/瓶。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "13.3",
+          "parent_id": "13",
+          "level": 2,
+          "number": "13.3",
+          "title": "儲存條件",
+          "title_html": "儲存條件",
+          "path": [
+            "包裝及儲存",
+            "儲存條件"
+          ],
+          "content_text": "貯存於15-25°C (59-77°F)，不要冷藏。",
+          "content_html": "<p>貯存於15-25°C (59-77°F)，不要冷藏。</p>",
+          "search_text": "13.3\n儲存條件\n貯存於15-25°C (59-77°F)，不要冷藏。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "13.4",
+          "parent_id": "13",
+          "level": 2,
+          "number": "13.4",
+          "title": "儲存注意事項",
+          "title_html": "儲存注意事項",
+          "path": [
+            "包裝及儲存",
+            "儲存注意事項"
+          ],
+          "content_text": "存放於兒童伸手不及之處。",
+          "content_html": "<p>存放於兒童伸手不及之處。</p>",
+          "search_text": "13.4\n儲存注意事項\n存放於兒童伸手不及之處。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "14",
+          "parent_id": null,
+          "level": 1,
+          "number": "14",
+          "title": "病人使用須知",
+          "title_html": "病人使用須知",
+          "path": [
+            "病人使用須知"
+          ],
+          "content_text": "假如瓶頸所印之''Protective Seal\"和黃色的圖案不完整，不要使用。",
+          "content_html": "<p>假如瓶頸所印之''Protective&nbsp;Seal\"和黃色的圖案不完整，不要使用。</p>",
+          "search_text": "14\n病人使用須知\n假如瓶頸所印之''Protective Seal\"和黃色的圖案不完整，不要使用。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "15",
+          "parent_id": null,
+          "level": 1,
+          "number": "15",
+          "title": "其他",
+          "title_html": "其他",
+          "path": [
+            "其他"
+          ],
+          "content_text": "Lotemax是無菌的局部抗炎類固醇眼用滴劑。主成分Loteprednol etabonate爲白色至類白色的粉末。 Lotemax的化學名稱是Chloromethyl 17α-【(ethoxycarbonyl) oxy】-11β-hydroxy-3-oxoandrosta-1, 4-diene-17β-carboxylate。",
+          "content_html": "<p>Lotemax是無菌的局部抗炎類固醇眼用滴劑。主成分Loteprednol etabonate爲白色至類白色的粉末。</p><p>Lotemax的化學名稱是Chloromethyl 17α-【(ethoxycarbonyl) oxy】-11β-hydroxy-3-oxoandrosta-1, 4-diene-17β-carboxylate。</p>",
+          "search_text": "15\n其他\nLotemax是無菌的局部抗炎類固醇眼用滴劑。主成分Loteprednol etabonate爲白色至類白色的粉末。 Lotemax的化學名稱是Chloromethyl 17α-【(ethoxycarbonyl) oxy】-11β-hydroxy-3-oxoandrosta-1, 4-diene-17β-carboxylate。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        }
+      ],
+      "full_text": "1\n性狀\n1.1\n有效成分及含量\n每毫升含Loteprednol etabonate 5 mg (0.5%)\n1.2\n賦形劑\nEdetate Disodium, Glycerin, Povidone, Purified Water和Tyloxapol製成懸浮液。 Hydrochloric Acid和/或Sodium Hydroxide加入以調整pH值到5.5-5.6。滲壓是250-310 mOsmol/kg和淚液等滲壓。 防腐劑：Benzalkonium Chloride 0.01%。\n1.3\n劑型\n點眼懸液劑\n1.4\n藥品外觀\n乳白色懸液劑\n2\n適應症\n治療眼瞼結膜及眼球結膜、角膜及眼球前部構造等對類固醇有反應之發炎，如過敏性結膜炎、酒渣鼻角膜炎、表淺性點狀角膜炎、帶狀疱疹角膜炎、虹膜炎、睫狀體炎，以及其他感染性結膜炎等因需要減輕水腫與發炎而可接受類固醇之潛在風險者，及眼睛手術之發炎。 説明： 對急性前葡萄膜炎做二個28天的臨床對照研究發現，Lotemax的效力稍遜於prednisolone acetate 1%，用Lotemax治療，72%的病人於28天內眼前房細胞發炎消退；用prednisolone acetate 1%治療，有87%的病人發炎消退。但臨床上有意義的眼內壓增高(≥10 mmHg)之發生率，用Lotemax治療是1%，用prednisolone acetate 1%治療是6%。Lotemax不適用於對此適應症需要較強效類固醇治療之病人。\n3\n用法及用量\n3.1\n用法用量\n本藥須由醫師處方使用 使用前用力搖一搖。對類固醇有反應之發炎：滴1-2滴的Lotemax進入被感染眼睛的結膜囊，每天4次。開始治療的第一個星期，若有需要可增加劑量至每小時一滴。注意不要太早停止治療。如果二天後症狀仍未改善，應評估是否要繼續使用。 本藥亦適用於治療眼睛手術後發炎：手術後24小時內滴1-2滴的Lotemax進入眼結膜囊，每天4次，直至手術後2星期。 本藥不適用於需要較強類固醇治療的虹膜炎病人。 當用本藥時應建議病人停戴隱形眼鏡。\n3.2\n調製方式\n3.3\n特殊族群用法用量\n4\n禁忌\n與其它的類固醇製劑一樣，禁用於大部分角膜和結膜之病毒疾病，如上皮單純疱疹角膜炎（樹突狀角膜炎）、牛痘病毒、水痘病毒和眼睛分枝桿菌感染，眼睛黴菌感染。 已知或懷疑對本品任何成分及其它類固醇過敏者應禁用。\n5\n警語及注意事項\n5.1\n警語/注意事項\n長期使用皮質類固醇會導致青光眼和視神經損害，視力和視野缺損，以及後囊下白內障之形成。青光眼病人使用類固醇應注意。長期使用皮質類固醇可能會抑制身體的反應，增加繼發性眼睛感染之危險。疾病造成的角膜或鞏膜變薄，使用局部類固醇容易發生穿孔。於眼睛急性化膿情況，類固醇可能會掩蓋感染或促進原有的感染。 白內障手術後使用類固醇可能會延緩治癒和增加大水疱形成的發生率。 一般情況：限用於眼睛。於開始治療前和持續治療超過14天時，必需經醫師以細隙燈生體顯微鏡和螢光染色來檢査眼睛。如果用藥2天後症狀沒改善，應評估是否要繼續使用。 用藥超過10天應檢査病人的眼內壓。 長期使用局部類固醇特別容易引起角膜黴菌感染。已經使用或正在使用類固醇之處，若有任何持續性角膜潰瘍，必須考慮到是否黴菌入侵眼睛，應做黴菌之培養。 給病人之資料：本品是無菌包裝，應告知病人勿將滴嘴接觸到任何表面，以免污染懸浮液。假如發生疼痛和發紅、發癢或發炎變得較嚴重，應請教醫師。如所有含benzalkonium chloride的眼用製劑一樣，當用Lotemax時，病人應將隱形眼鏡取下。\n5.2\n藥物濫用及依賴性\n5.3\n操作機械能力\n5.4\n實驗室檢測\n5.5\n其他注意事項\n6\n特殊族群注意事項\n6.1\n懷孕\n致畸胎作用：懷孕用藥級數C。兔子於器官形成期間每天每公斤體重口服3亳克的Loteprednol etabonate（35倍每天最大臨床劑量），已証明有胚胎毒性（延緩性骨化）和致畸胎作用（增加腦脊髓膜膨出之發生率，左頸動脈異常，四肢彎曲），但對母體沒有毒性。沒有觀察到這些作用之劑量(NOEL)是每天每公斤口服0.5毫克（6倍每天最大臨床劑量）。於老鼠器官形成期間口服治療會造成畸胎（每天每公斤≥5毫克，無髖骨動脈；每天每公斤≥50毫克，裂顎和臍赫尼亞）和胚胎毒性（每天每公斤≥100毫克會增加胚胎著床後流產；每天每公斤≥50毫克胎兒體重減輕和骨骼骨化）。老鼠於器官形成期間每天每公斤0.5毫克（6倍最大臨床劑量）不會導致任何生殖之毒性。當懐孕的老鼠於器官形成期間每天每公斤給予≥5亳克的Loteprednol etabonate對母體有毒性（於治療期間明顯體重減輕）。 於開始懷胎至授乳結束期間，雌鼠每天每公斤體重口服50毫克的Loteprednol etabonate，對母體有毒性（明顯體重減輕），減少胎兒生長和存活，並於授乳期間造成幼鼠發育遲緩；其NOEL（沒有觀察到這些作用之劑量）是每天每公斤5毫克。老鼠懷胎期間每天每公斤口服50毫克，不會影響妊娠和分娩時間之長短。\n6.2\n哺乳\n尚不知道眼睛局部使用類固醇是否會導致足夠的全身性吸收而於母乳中測得出其含量。全身性的類固醇會出現在母乳中使生長受到抑制，干擾內生性皮質類固醇之產生，或造成其他不利之作用。當Lotemax給予喂乳婦時應注意。\n6.3\n有生育能力的女性與男性\n6.4\n小兒\n於兒童的安全性和效果尚未確立。\n6.5\n老年人\n6.6\n肝功能不全\n6.7\n腎功能不全\n6.8\n其他族群\n7\n交互作用\n目前尚無資訊\n8\n副作用/不良反應\n8.1\n臨床重要副作用/不良反應\n眼壓升高，有時伴隨視神經損害、視力和視野缺損、後下囊白內障之形成及繼發性眼睛感染包括單純疱疹。 臨床試驗使用Loteprednol etabonate ophthalmic suspension (0.2%-0.5%)治療，有5-15%的病人發生不良反應，包括點眼時視力異常/模糊和灼熱、結膜水腫、眼睛乾燥、淚溢、異物感、發癢、充血及畏光。其他的不良反應之發生低於5%，包括結膜炎、角膜異常、眼瞼發紅丶角膜結膜炎、眼睛刺激/疼痛/不舒服、結膜乳突和葡萄膜炎。 低於15%的病人有非眼睛的不良反應發生，這些包括頭痛、鼻炎、咽炎。 在一個對照隨機試驗28天或更久，比較眼內壓有意義升高(≥10 mmHg)之發生率，Loteprednol etabonate是2%(15/901)，1% Prednisolone acetate是7%(11/164)，安慰劑是0.5%(3/583)。\n8.2\n臨床試驗經驗\n8.3\n上市後經驗\n9\n過量\n目前尚無資訊\n10\n藥理特性\n10.1\n作用機轉\n雖然眼用類固醇的作用機轉尚未有定論，然而類固醇的作用被認定是由誘導磷脂酵素A2抑制蛋白質，統稱爲皮質脂抑素，以抑制前列腺素和白三烯前驅物（花生四烯酸）之釋出，因之控制發炎介質的合成。花生四烯酸是藉由磷脂酵素A2的作用而從細胞膜上之磷脂釋放出來。\n10.2\n藥效藥理特性\n類固醇抑制各種物質所引起的發炎反應，可能會延緩和減慢疾病的痊癒。它可抑制水腫、纖維素沉澱、毛細管擴張、白血球移動、毛細管增生、成纖維細胞增生、膠原沉積和發炎後疤痕的形成。類固醇會引起眼內壓升高。\n10.3\n臨床前安全性資料\n致癌·突變·生育力傷害：尚未做長期的動物試驗評估是否Loteprednol etabonate有致癌的可能性。於體外Ames測驗、老鼠淋巴瘤tk分析、或人類淋巴球之染色體異常測驗、或老鼠體內單一劑量微核分析，都沒有基因之毒性。於交配前和交配期間，雄鼠每天每公斤體重給予高達50毫克，雌鼠每天每公斤給予高達25毫克的Loteprednol etabonate（相當於600和300倍最大臨床劑量），都沒有生育力之傷害。\n11\n藥物動力學特性\n除了第20位置無酮基外，Loteprednol etabonate之結構類似其他類固醇。它具有高脂溶性，可增加其對細胞的穿透性。 Loteprednol etabonate是由Prednisolone相關化合物修改其結構而合成，於體內外臨床前代謝作用之研究証明它經過新陳代謝後轉變成不具活性的carboxylic acid代謝物。 於正常志願者生體可用率硏究之結果確立在所有的採血時點當中，Loteprednol etabonate和其主要非活性代謝產物△1cortienic acid etabonate (PJ91)之血漿濃度低於最低準確測量濃度(1 ng/mL)。由兩眼各點0.5%的Loteprednol etabonate，每天8次，持續2天，或每天4次，持續42天，亦可獲得此結果。這研究顯示少量(＜1 ng/mL)的Lotemax可由全身吸收。\n12\n臨床試驗資料\n手術後發炎：安慰劑對照臨床研究証明Lotemax可有效的治療眼前房發炎。 巨乳突結膜炎：安慰劑對照臨床硏究証明用Lotemax治療一星期後即有效的減少巨乳突結膜炎之症狀，可持續治療達6星期。 季節型過敏性結膜炎：安慰劑對照臨床硏究証明Lotemax有效的減少花粉高峰期之過敏性結膜炎症狀。 葡萄膜炎：臨床對照研究証明Lotemax的效力稍遜於prednisolone acetate 1%，用Lotemax治療，72%的病人於28天內眼前房細胞發炎消退；用prednisolone acetate 1%治療，有87%的病人發炎消退。但臨床上有意義的眼內壓增高(≥10 mmHg)之發生率，用 Lotemax治療是1%，用prednisolone acetate 1%治療是6%，是Lotemax的6倍。\n13\n包裝及儲存\n13.1\n包裝\n100 mL以下塑膠滴瓶裝。\n13.2\n效期\n有效期限標示於外盒/瓶。\n13.3\n儲存條件\n貯存於15-25°C (59-77°F)，不要冷藏。\n13.4\n儲存注意事項\n存放於兒童伸手不及之處。\n14\n病人使用須知\n假如瓶頸所印之''Protective Seal\"和黃色的圖案不完整，不要使用。\n15\n其他\nLotemax是無菌的局部抗炎類固醇眼用滴劑。主成分Loteprednol etabonate爲白色至類白色的粉末。 Lotemax的化學名稱是Chloromethyl 17α-【(ethoxycarbonyl) oxy】-11β-hydroxy-3-oxoandrosta-1, 4-diene-17β-carboxylate。",
+      "main_factories": [
+        {
+          "number": "1",
+          "name": "BAUSCH & LOMB INCORPORATED",
+          "address": "8500 HIDDEN RIVER PARKWAY TAMPA, FLORIDA 33637, U.S.A."
+        }
+      ],
+      "sub_factories": [
+        {
+          "number": "1",
+          "name": "新竹物流股份有限公司",
+          "address": "新竹縣新豐鄉松柏村德昌街228號"
+        }
+      ],
+      "companies": [
+        {
+          "number": "1",
+          "name": "博士倫股份有限公司",
+          "address": "台北市大安區敦化南路2段95號29樓"
+        }
+      ]
+    }
+  ]
+}

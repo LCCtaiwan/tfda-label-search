@@ -1,0 +1,987 @@
+{
+  "schema_version": 1,
+  "retrieved_at": "2026-11-30T21:10:40.653541+00:00",
+  "source": {
+    "provider": "衛生福利部食品藥物管理署",
+    "endpoint": "https://mcp.fda.gov.tw/Serv/Query.asmx/GetDrugDoc",
+    "query": {
+      "license": "",
+      "s_code": "",
+      "startdate": "2026/01/29",
+      "enddate": "2026/01/29"
+    }
+  },
+  "document_count": 1,
+  "invalid_xml_chars_removed": 0,
+  "documents": [
+    {
+      "id": "衛部藥製字第059017號:3",
+      "source_kind": "tfda_structured_insert",
+      "license_no": "衛部藥製字第059017號",
+      "matched_license_code": "",
+      "matched_nhi_code": "",
+      "drug_name_zh": "\"安星\"抑菌安注射液5毫克/毫升",
+      "drug_name_en": "E-Jean Injection 5mg/ml \"Astar\"",
+      "drug_category": "限由醫師使用",
+      "display_category": "",
+      "version": "3",
+      "approved_at": "2026-01-29",
+      "characteristics": {
+        "html": "",
+        "text": ""
+      },
+      "warning": {
+        "html": "<p>Fluoroquinolone 類藥品可能與發生長期、失能及潛在不可逆嚴重不良反應相關，不同系統之不良反應可能同時發生，包括肌腱炎、肌腱斷裂、周邊神經炎及中樞神經系統作用（如精神及中樞神經系統不良反應）。過去使用fluoroquinolone或quinolone 類藥品曾發生嚴重不良反應的病人，應避免使用本藥。&nbsp;</p><p>使用本藥治療下列適應症時，應保留於沒有其他替代治療選擇時：</p><ul><li>慢性支氣管炎急性惡化</li><li>急性非複雜性膀胱炎</li><li>非複雜性泌尿道感染</li><li>急性鼻竇炎<br>&nbsp;</li></ul>",
+        "text": "Fluoroquinolone 類藥品可能與發生長期、失能及潛在不可逆嚴重不良反應相關，不同系統之不良反應可能同時發生，包括肌腱炎、肌腱斷裂、周邊神經炎及中樞神經系統作用（如精神及中樞神經系統不良反應）。過去使用fluoroquinolone或quinolone 類藥品曾發生嚴重不良反應的病人，應避免使用本藥。 使用本藥治療下列適應症時，應保留於沒有其他替代治療選擇時： 慢性支氣管炎急性惡化 急性非複雜性膀胱炎 非複雜性泌尿道感染 急性鼻竇炎"
+      },
+      "sections": [
+        {
+          "id": "1",
+          "parent_id": null,
+          "level": 1,
+          "number": "1",
+          "title": "性狀",
+          "title_html": "性狀",
+          "path": [
+            "性狀"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "1\n性狀",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.1",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.1",
+          "title": "有效成分及含量",
+          "title_html": "有效成分及含量",
+          "path": [
+            "性狀",
+            "有效成分及含量"
+          ],
+          "content_text": "每mL含有: Levofloxacin Hemihydrate............5.1246mg (eq to Levofloxacin............5mg)",
+          "content_html": "<p>每mL含有:&nbsp;<br>Levofloxacin Hemihydrate............5.1246mg&nbsp;<br>(eq to Levofloxacin............5mg)<br>&nbsp;</p>",
+          "search_text": "1.1\n有效成分及含量\n每mL含有: Levofloxacin Hemihydrate............5.1246mg (eq to Levofloxacin............5mg)",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.2",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.2",
+          "title": "賦形劑",
+          "title_html": "賦形劑",
+          "path": [
+            "性狀",
+            "賦形劑"
+          ],
+          "content_text": "Hydrochloric Acid、Water For Injection、Dextrose",
+          "content_html": "<p><span style=\"color:Black;\">Hydrochloric Acid</span><span style=\"color:Black;font-family:標楷體;\">、</span><span style=\"color:Black;\">Water For Injection</span><span style=\"color:Black;font-family:標楷體;\">、</span><span style=\"color:Black;\">Dextrose&nbsp;</span></p>",
+          "search_text": "1.2\n賦形劑\nHydrochloric Acid、Water For Injection、Dextrose",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.3",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.3",
+          "title": "劑型",
+          "title_html": "劑型",
+          "path": [
+            "性狀",
+            "劑型"
+          ],
+          "content_text": "注射劑。",
+          "content_html": "<p>注射劑。</p>",
+          "search_text": "1.3\n劑型\n注射劑。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.4",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.4",
+          "title": "藥品外觀",
+          "title_html": "藥品外觀",
+          "path": [
+            "性狀",
+            "藥品外觀"
+          ],
+          "content_text": "微黃色澄清藥液。",
+          "content_html": "<p>微黃色澄清藥液。</p>",
+          "search_text": "1.4\n藥品外觀\n微黃色澄清藥液。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "2",
+          "parent_id": null,
+          "level": 1,
+          "number": "2",
+          "title": "適應症",
+          "title_html": "適應症",
+          "path": [
+            "適應症"
+          ],
+          "content_text": "治療成人因對 levofloxacin 有感受性的致病菌引起之下列感染： 社區型肺炎 複雜性泌尿道感染(包括腎盂腎炎) 慢性細菌性前列腺炎 皮膚和軟組織感染 說明：開立levofloxacin 處方前，應考慮適當使用 fluoroquinolones 抗生素之準則。",
+          "content_html": "<p>治療成人因對 levofloxacin 有感受性的致病菌引起之下列感染：</p><ol><li>社區型肺炎</li><li>複雜性泌尿道感染(包括腎盂腎炎)</li><li>慢性細菌性前列腺炎</li><li>皮膚和軟組織感染&nbsp;<br>說明：開立levofloxacin 處方前，應考慮適當使用 fluoroquinolones 抗生素之準則。&nbsp;<br>&nbsp;</li></ol>",
+          "search_text": "2\n適應症\n治療成人因對 levofloxacin 有感受性的致病菌引起之下列感染： 社區型肺炎 複雜性泌尿道感染(包括腎盂腎炎) 慢性細菌性前列腺炎 皮膚和軟組織感染 說明：開立levofloxacin 處方前，應考慮適當使用 fluoroquinolones 抗生素之準則。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3",
+          "parent_id": null,
+          "level": 1,
+          "number": "3",
+          "title": "用法及用量",
+          "title_html": "用法及用量",
+          "path": [
+            "用法及用量"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3\n用法及用量",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.1",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.1",
+          "title": "用法用量",
+          "title_html": "用法用量",
+          "path": [
+            "用法及用量",
+            "用法用量"
+          ],
+          "content_text": "本藥限由醫師使用。 Levofloxacin 注射液每天經由靜脈緩慢注射一或兩次。劑量依據感染類型與嚴重性，及假定致病病原的敏感性而定。通常可以依據患者狀況，在幾天內由一開始的靜脈注射治療轉換為口服治療 (levofloxacin膜衣錠500毫克) 由於非腸道與口服形式具有生體等效性，可以使用相同地劑量。 治療持續時間 視病情而有差異。如同一般抗生素治療,患者復原或有證據顯示細菌根除後，應持續施用levofloxacin (注射液或錠劑)至少48到72小時。 施打方法 levofloxacin 注射液僅適用於緩慢靜脈注射：每日施用一或兩次。 250毫克的注射時間必須至少30分鐘。而500毫克levofloxacin 注射液至少為60分鐘(見「特別警告與使用注意事項-注射時間」)。依據患者狀況，可以在一開始施用靜脈注射幾天後，轉換為口服。不相容性請見「不相容性」，與其他注射液的相容性請見「棄置特殊注意事項」。 劑量 建議施打下劑量的levofloxacin: 腎功能正常患者的使用劑量(肌酸酐清除率>50mL/min) 適應症每日給藥劑量(依據嚴重性) 社區型肺炎每日兩次500毫克 複雜性泌尿道感染(包括腎盂腎炎)每日一次250毫克 慢性細菌性前列腺炎每日一次500毫克 皮膚及軟組織感染每日兩次500毫克 嚴重感染案例應考慮增加劑量。 肝功能受損 不須調整劑量，因為 levofloxacin 並非由肝臟任何部位代謝，主要由腎臟排除。 年長者 年長患者不須調整劑量，只需考量腎功能(見「特別警告與使用注意事項- QT間隔延長」)。 兒童 Levofloxacin 禁用於兒童及生長期青少年(見「禁忌症」) 血糖過低 如同所有quinolone類藥物，曾發生過血糖過低事件，通常在併用口服降血糖藥物(如glibenclamide)或胰島素治療的糖尿病患者身上發生。用於這些糖尿病患者時，建議小心監測血糖(見「副作用」)。",
+          "content_html": "<p>本藥限由醫師使用。&nbsp;<br>Levofloxacin 注射液每天經由靜脈緩慢注射一或兩次。劑量依據感染類型與嚴重性，及假定致病病原的敏感性而定。通常可以依據患者狀況，在幾天內由一開始的靜脈注射治療轉換為口服治療 (levofloxacin膜衣錠500毫克) 由於非腸道與口服形式具有生體等效性，可以使用相同地劑量。</p><ul><li>治療持續時間<br>視病情而有差異。如同一般抗生素治療,患者復原或有證據顯示細菌根除後，應持續施用levofloxacin (注射液或錠劑)至少48到72小時。</li><li>施打方法&nbsp;<br>levofloxacin 注射液僅適用於緩慢靜脈注射：每日施用一或兩次。 250毫克的注射時間必須至少30分鐘。而500毫克levofloxacin 注射液至少為60分鐘(見「特別警告與使用注意事項-注射時間」)。依據患者狀況，可以在一開始施用靜脈注射幾天後，轉換為口服。不相容性請見「不相容性」，與其他注射液的相容性請見「棄置特殊注意事項」。</li><li>劑量&nbsp;<br>建議施打下劑量的levofloxacin:&nbsp;<br>腎功能正常患者的使用劑量(肌酸酐清除率&gt;50mL/min)</li></ul><figure class=\"table\"><table style=\"border:1px solid Black;\"><tbody><tr><td style=\"border:1px solid Black;\">適應症</td><td style=\"border:1px solid Black;\">每日給藥劑量(依據嚴重性)</td></tr><tr><td style=\"border:1px solid Black;\">社區型肺炎</td><td style=\"border:1px solid Black;\">每日兩次500毫克</td></tr><tr><td style=\"border:1px solid Black;\">複雜性泌尿道感染(包括腎盂腎炎)</td><td style=\"border:1px solid Black;\">每日一次250毫克</td></tr><tr><td style=\"border:1px solid Black;\">慢性細菌性前列腺炎</td><td style=\"border:1px solid Black;\">每日一次500毫克</td></tr><tr><td style=\"border:1px solid Black;\">皮膚及軟組織感染</td><td style=\"border:1px solid Black;\">每日兩次500毫克</td></tr></tbody></table></figure><p>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 嚴重感染案例應考慮增加劑量。</p><ul><li>肝功能受損</li></ul><p style=\"margin-left:40px;\">不須調整劑量，因為 levofloxacin 並非由肝臟任何部位代謝，主要由腎臟排除。</p><ul><li>年長者</li></ul><p style=\"margin-left:40px;\">年長患者不須調整劑量，只需考量腎功能(見「特別警告與使用注意事項- QT間隔延長」)。</p><ul><li>兒童</li></ul><p style=\"margin-left:40px;\">Levofloxacin 禁用於兒童及生長期青少年(見「禁忌症」)</p><ul><li>血糖過低</li></ul><p style=\"margin-left:40px;\">如同所有quinolone類藥物，曾發生過血糖過低事件，通常在併用口服降血糖藥物(如glibenclamide)或胰島素治療的糖尿病患者身上發生。用於這些糖尿病患者時，建議小心監測血糖(見「副作用」)。</p>",
+          "search_text": "3.1\n用法用量\n本藥限由醫師使用。 Levofloxacin 注射液每天經由靜脈緩慢注射一或兩次。劑量依據感染類型與嚴重性，及假定致病病原的敏感性而定。通常可以依據患者狀況，在幾天內由一開始的靜脈注射治療轉換為口服治療 (levofloxacin膜衣錠500毫克) 由於非腸道與口服形式具有生體等效性，可以使用相同地劑量。 治療持續時間 視病情而有差異。如同一般抗生素治療,患者復原或有證據顯示細菌根除後，應持續施用levofloxacin (注射液或錠劑)至少48到72小時。 施打方法 levofloxacin 注射液僅適用於緩慢靜脈注射：每日施用一或兩次。 250毫克的注射時間必須至少30分鐘。而500毫克levofloxacin 注射液至少為60分鐘(見「特別警告與使用注意事項-注射時間」)。依據患者狀況，可以在一開始施用靜脈注射幾天後，轉換為口服。不相容性請見「不相容性」，與其他注射液的相容性請見「棄置特殊注意事項」。 劑量 建議施打下劑量的levofloxacin: 腎功能正常患者的使用劑量(肌酸酐清除率>50mL/min) 適應症每日給藥劑量(依據嚴重性) 社區型肺炎每日兩次500毫克 複雜性泌尿道感染(包括腎盂腎炎)每日一次250毫克 慢性細菌性前列腺炎每日一次500毫克 皮膚及軟組織感染每日兩次500毫克 嚴重感染案例應考慮增加劑量。 肝功能受損 不須調整劑量，因為 levofloxacin 並非由肝臟任何部位代謝，主要由腎臟排除。 年長者 年長患者不須調整劑量，只需考量腎功能(見「特別警告與使用注意事項- QT間隔延長」)。 兒童 Levofloxacin 禁用於兒童及生長期青少年(見「禁忌症」) 血糖過低 如同所有quinolone類藥物，曾發生過血糖過低事件，通常在併用口服降血糖藥物(如glibenclamide)或胰島素治療的糖尿病患者身上發生。用於這些糖尿病患者時，建議小心監測血糖(見「副作用」)。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.2",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.2",
+          "title": "調製方式",
+          "title_html": "調製方式",
+          "path": [
+            "用法及用量",
+            "調製方式"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.2\n調製方式",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.3",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.3",
+          "title": "特殊族群用法用量",
+          "title_html": "特殊族群用法用量",
+          "path": [
+            "用法及用量",
+            "特殊族群用法用量"
+          ],
+          "content_text": "特殊族群 腎功能受損(肌酸酐清除率≦50mL/min) 給藥方式 250 mg/ 24h500 mg/ 24h500 mg/ 24h 肌酸酐清除率首次劑量： 250 mg首次劑量： 500 mg首次劑量： 500 mg 50~20 mL/min之後： 125 mg/ 24h之後： 250 mg/ 24h之後： 250 mg/ 12h 19~10 mL/min之後： 125 mg/ 48h之後： 125 mg/ 24h之後： 125 mg/ 12h <10 mL/min(包含血液透析及腹膜透析)之後： 125 mg/ 48h之後： 125 mg/ 24h之後： 125 mg/ 24h 血液透析或腹膜透析 (CAPD)後不需使用後續劑量。",
+          "content_html": "<p>特殊族群</p><p style=\"margin-left:40px;\">腎功能受損(肌酸酐清除率≦50mL/min)</p><figure class=\"table\"><table style=\"border:1px solid Black;\"><tbody><tr><td style=\"border:1px solid Black;\" rowspan=\"2\">&nbsp;</td><td style=\"border:1px solid Black;\" colspan=\"3\"><p style=\"text-align:center;\">給藥方式</p></td></tr><tr><td style=\"border:1px solid Black;\">250 mg/ 24h</td><td style=\"border:1px solid Black;\">500 mg/ 24h</td><td style=\"border:1px solid Black;\">500 mg/ 24h</td></tr><tr><td style=\"border:1px solid Black;\">肌酸酐清除率</td><td style=\"border:1px solid Black;\">首次劑量：<br>250 mg</td><td style=\"border:1px solid Black;\">首次劑量：<br>500 mg</td><td style=\"border:1px solid Black;\">首次劑量：<br>500 mg</td></tr><tr><td style=\"border:1px solid Black;\">50~20 mL/min</td><td style=\"border:1px solid Black;\">之後：<br>125 mg/ 24h</td><td style=\"border:1px solid Black;\">之後：<br>250 mg/ 24h</td><td style=\"border:1px solid Black;\">之後：<br>250 mg/ 12h</td></tr><tr><td style=\"border:1px solid Black;\">19~10 mL/min</td><td style=\"border:1px solid Black;\">之後：<br>125 mg/ 48h</td><td style=\"border:1px solid Black;\">之後：<br>125 mg/ 24h</td><td style=\"border:1px solid Black;\">之後：<br>125 mg/ 12h</td></tr><tr><td style=\"border:1px solid Black;\">&lt;10 mL/min(包含血液透析及腹膜透析)</td><td style=\"border:1px solid Black;\">之後：<br>125 mg/ 48h</td><td style=\"border:1px solid Black;\">之後：<br>125 mg/ 24h</td><td style=\"border:1px solid Black;\">之後：<br>125 mg/ 24h</td></tr></tbody></table></figure><p><br>&nbsp;血液透析或腹膜透析 (CAPD)後不需使用後續劑量。</p>",
+          "search_text": "3.3\n特殊族群用法用量\n特殊族群 腎功能受損(肌酸酐清除率≦50mL/min) 給藥方式 250 mg/ 24h500 mg/ 24h500 mg/ 24h 肌酸酐清除率首次劑量： 250 mg首次劑量： 500 mg首次劑量： 500 mg 50~20 mL/min之後： 125 mg/ 24h之後： 250 mg/ 24h之後： 250 mg/ 12h 19~10 mL/min之後： 125 mg/ 48h之後： 125 mg/ 24h之後： 125 mg/ 12h <10 mL/min(包含血液透析及腹膜透析)之後： 125 mg/ 48h之後： 125 mg/ 24h之後： 125 mg/ 24h 血液透析或腹膜透析 (CAPD)後不需使用後續劑量。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "4",
+          "parent_id": null,
+          "level": 1,
+          "number": "4",
+          "title": "禁忌",
+          "title_html": "禁忌",
+          "path": [
+            "禁忌"
+          ],
+          "content_text": "依文獻記載 Levofloxacin注射液不得用於： 對Levofloxacin或任何其他quinolone及任何賦形劑過敏的患者。 癲癇患者。 患有施用fluoroquinolone有關的肌腱病變病史的患者。 懷孕期間。 哺乳女性。",
+          "content_html": "<p><span style=\"background-color:rgb(255,255,255);color:rgb(51,51,51);\">依文獻記載</span></p><p>Levofloxacin注射液不得用於：</p><ul><li>對Levofloxacin或任何其他quinolone及任何賦形劑過敏的患者。</li><li>癲癇患者。</li><li>患有施用fluoroquinolone有關的肌腱病變病史的患者。</li><li>懷孕期間。</li><li>哺乳女性。<br>&nbsp;</li></ul>",
+          "search_text": "4\n禁忌\n依文獻記載 Levofloxacin注射液不得用於： 對Levofloxacin或任何其他quinolone及任何賦形劑過敏的患者。 癲癇患者。 患有施用fluoroquinolone有關的肌腱病變病史的患者。 懷孕期間。 哺乳女性。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": true
+          }
+        },
+        {
+          "id": "5",
+          "parent_id": null,
+          "level": 1,
+          "number": "5",
+          "title": "警語及注意事項",
+          "title_html": "警語及注意事項",
+          "path": [
+            "警語及注意事項"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "5\n警語及注意事項",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": true
+          }
+        },
+        {
+          "id": "5.1",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.1",
+          "title": "警語/注意事項",
+          "title_html": "警語/注意事項",
+          "path": [
+            "警語及注意事項",
+            "警語/注意事項"
+          ],
+          "content_text": "依文獻記載 1.過去使用Quinolone或fluoroquinolone類藥品曾發生嚴重不良反應的病人，應避免使用本藥。 2.肌腱炎及肌腱斷裂 肌腱炎及肌腱斷裂(好發於阿基里斯腱)，有時為雙側，可能在開始使用fluoroquinolone類藥品的48小時內很快發生，也可能甚至在停藥數個月後才發生。老年人、腎功能不良、曾進行器官移植或同時併用皮質類固醇的病人會增加肌腱炎及肌腱斷裂的風險，故使用本藥應避免併用皮質類固醇。 當出現肌腱炎的初期徵兆(如疼痛腫脹、發炎) ，應停用本藥並考慮使用替代藥物。受到影響的肢體應加以適當的治療(如加以固定)。倘出現肌腱病變的微兆應避免使用皮質類固醇。 3.中樞神經系統作用: (1)精神相關不良反應 fluoroquinolone類藥品可能增加精神相關不良反應，包括中毒性精神病、精神病反應進展至自殺意念/想法、幻覺或妄想：憂鬱或自殘行為如企圖自殺或完成自殺；焦慮、譟動或緊張；精神混亂、瞻妄、失去方向感或注意力無法集中；失眠或做惡夢；記憶力受損。這些反應可能發生在第一次投藥後。建議使用本藥之病人倘出現前述不良反應，應立即告知醫療人員，停用此藥並開始適當的治療。 (2)中樞神經系統不良反應 fluoroquinolone類藥品可能增加癲癇(痙攣)風險，增加顱內壓(假性腦腫瘤)、頭暈和顫抖有關，此類藥物已知會誘發癲癇或降低癲癇閥值。曾有癲癇重積狀態的通報案例，應小心使用於癲癇病人及已知或疑似患有可能會誘發癲癇或降低癲癇閥值之中樞神經疾病(如嚴重腦動脈硬化、有痙攣病史、腦部血流減少、腦部結構改變或中風) ，或具其他可能會誘發癲癇或降低癲癇閥值危險因子(如藥物、腎功能不全)的病人。如發生癲癇應停用本藥並開始適當的治療。 4.周邊神經病變： 曾有使用fluoroquinolone類抗生素發生感覺或感覺運動神經產生多發性神經病變，造成感覺異常、感覺 遲鈍或無力等症狀之案例。醫療人員應提醒病人，在持續處方本品（或成分名）前，若出現神經病變之相關症狀如疼痛、 燒灼感、針刺感、發麻或無力症狀時應告知醫師，以避免潛在不可逆之情況發生。當病人出現神經病變症狀時應立即停藥。 5.血糖異常 fluoroquinolone類藥品可能與血糖異常有關，包括有症狀的高血糖和低血糖，通常發生於同時使用口服降血糖藥物(如glyburide)或胰島素之糖尿病病人，建議針對這些病人要小心監控血糖值。曾有嚴重低血糖導致昏迷或死亡的通報案例。如使用本藥之病人發生低血糖反應，應停用本藥並立即開始適當的治療。 流行病學研究報告顯示，使用fluoroquinolone類藥品可能增加主動脈瘤及主動脈剝離相關風險，尤其是老年人。 當病人有動脈瘤疾病之家族史，或經診斷已有主動脈瘤及/或主動脈剝離，或具有加重主動脈瘤及主動脈剝離之危險因子(如：Marfan syndrome vascular Ehlers-Danlos syndrome、Takayasu arteritis-giant cell arteritis、Behcet's disease、高血壓、已知有動脈粥樣硬化)時，fluoroquinolone類藥品需經謹慎評估其效益及風險與其他治療方式後方得使用。建議病人如有突發性腹痛、胸或背痛，應立即就醫。",
+          "content_html": "<p><span style=\"background-color:rgb(255,255,255);color:rgb(51,51,51);\">依文獻記載</span></p><p>1.過去使用Quinolone或fluoroquinolone類藥品曾發生嚴重不良反應的病人，應避免使用本藥。</p><p>2.肌腱炎及肌腱斷裂</p><p style=\"margin-left:40px;\">肌腱炎及肌腱斷裂(好發於阿基里斯腱)，有時為雙側，可能在開始使用fluoroquinolone類藥品的48小時內很快發生，也可能甚至在停藥數個月後才發生。老年人、腎功能不良、曾進行器官移植或同時併用皮質類固醇的病人會增加肌腱炎及肌腱斷裂的風險，故使用本藥應避免併用皮質類固醇。</p><p style=\"margin-left:40px;\">當出現肌腱炎的初期徵兆(如疼痛腫脹、發炎) ，應停用本藥並考慮使用替代藥物。受到影響的肢體應加以適當的治療(如加以固定)。倘出現肌腱病變的微兆應避免使用皮質類固醇。</p><p>3.中樞神經系統作用:</p><p style=\"margin-left:40px;\">(1)精神相關不良反應</p><p style=\"margin-left:80px;\">fluoroquinolone類藥品可能增加精神相關不良反應，包括中毒性精神病、精神病反應進展至自殺意念/想法、幻覺或妄想：憂鬱或自殘行為如企圖自殺或完成自殺；焦慮、譟動或緊張；精神混亂、瞻妄、失去方向感或注意力無法集中；失眠或做惡夢；記憶力受損。這些反應可能發生在第一次投藥後。建議使用本藥之病人倘出現前述不良反應，應立即告知醫療人員，停用此藥並開始適當的治療。</p><p style=\"margin-left:40px;\">(2)中樞神經系統不良反應</p><p style=\"margin-left:80px;\">fluoroquinolone類藥品可能增加癲癇(痙攣)風險，增加顱內壓(假性腦腫瘤)、頭暈和顫抖有關，此類藥物已知會誘發癲癇或降低癲癇閥值。曾有癲癇重積狀態的通報案例，應小心使用於癲癇病人及已知或疑似患有可能會誘發癲癇或降低癲癇閥值之中樞神經疾病(如嚴重腦動脈硬化、有痙攣病史、腦部血流減少、腦部結構改變或中風) ，或具其他可能會誘發癲癇或降低癲癇閥值危險因子(如藥物、腎功能不全)的病人。如發生癲癇應停用本藥並開始適當的治療。</p><p>4.周邊神經病變：</p><p style=\"margin-left:40px;\">曾有使用fluoroquinolone類抗生素發生感覺或感覺運動神經產生多發性神經病變，造成感覺異常、感覺 遲鈍或無力等症狀之案例。醫療人員應提醒病人，在持續處方本品（或成分名）前，若出現神經病變之相關症狀如疼痛、 燒灼感、針刺感、發麻或無力症狀時應告知醫師，以避免潛在不可逆之情況發生。當病人出現神經病變症狀時應立即停藥。&nbsp;</p><p>5.血糖異常</p><p style=\"margin-left:40px;\">fluoroquinolone類藥品可能與血糖異常有關，包括有症狀的高血糖和低血糖，通常發生於同時使用口服降血糖藥物(如glyburide)或胰島素之糖尿病病人，建議針對這些病人要小心監控血糖值。曾有嚴重低血糖導致昏迷或死亡的通報案例。如使用本藥之病人發生低血糖反應，應停用本藥並立即開始適當的治療。</p><p>流行病學研究報告顯示，使用fluoroquinolone類藥品可能增加主動脈瘤及主動脈剝離相關風險，尤其是老年人。<br>當病人有動脈瘤疾病之家族史，或經診斷已有主動脈瘤及/或主動脈剝離，或具有加重主動脈瘤及主動脈剝離之危險因子(如：Marfan syndrome vascular Ehlers-Danlos syndrome、Takayasu arteritis-giant cell arteritis、Behcet's disease、高血壓、已知有動脈粥樣硬化)時，fluoroquinolone類藥品需經謹慎評估其效益及風險與其他治療方式後方得使用。建議病人如有突發性腹痛、胸或背痛，應立即就醫。<br><br>&nbsp;</p>",
+          "search_text": "5.1\n警語/注意事項\n依文獻記載 1.過去使用Quinolone或fluoroquinolone類藥品曾發生嚴重不良反應的病人，應避免使用本藥。 2.肌腱炎及肌腱斷裂 肌腱炎及肌腱斷裂(好發於阿基里斯腱)，有時為雙側，可能在開始使用fluoroquinolone類藥品的48小時內很快發生，也可能甚至在停藥數個月後才發生。老年人、腎功能不良、曾進行器官移植或同時併用皮質類固醇的病人會增加肌腱炎及肌腱斷裂的風險，故使用本藥應避免併用皮質類固醇。 當出現肌腱炎的初期徵兆(如疼痛腫脹、發炎) ，應停用本藥並考慮使用替代藥物。受到影響的肢體應加以適當的治療(如加以固定)。倘出現肌腱病變的微兆應避免使用皮質類固醇。 3.中樞神經系統作用: (1)精神相關不良反應 fluoroquinolone類藥品可能增加精神相關不良反應，包括中毒性精神病、精神病反應進展至自殺意念/想法、幻覺或妄想：憂鬱或自殘行為如企圖自殺或完成自殺；焦慮、譟動或緊張；精神混亂、瞻妄、失去方向感或注意力無法集中；失眠或做惡夢；記憶力受損。這些反應可能發生在第一次投藥後。建議使用本藥之病人倘出現前述不良反應，應立即告知醫療人員，停用此藥並開始適當的治療。 (2)中樞神經系統不良反應 fluoroquinolone類藥品可能增加癲癇(痙攣)風險，增加顱內壓(假性腦腫瘤)、頭暈和顫抖有關，此類藥物已知會誘發癲癇或降低癲癇閥值。曾有癲癇重積狀態的通報案例，應小心使用於癲癇病人及已知或疑似患有可能會誘發癲癇或降低癲癇閥值之中樞神經疾病(如嚴重腦動脈硬化、有痙攣病史、腦部血流減少、腦部結構改變或中風) ，或具其他可能會誘發癲癇或降低癲癇閥值危險因子(如藥物、腎功能不全)的病人。如發生癲癇應停用本藥並開始適當的治療。 4.周邊神經病變： 曾有使用fluoroquinolone類抗生素發生感覺或感覺運動神經產生多發性神經病變，造成感覺異常、感覺 遲鈍或無力等症狀之案例。醫療人員應提醒病人，在持續處方本品（或成分名）前，若出現神經病變之相關症狀如疼痛、 燒灼感、針刺感、發麻或無力症狀時應告知醫師，以避免潛在不可逆之情況發生。當病人出現神經病變症狀時應立即停藥。 5.血糖異常 fluoroquinolone類藥品可能與血糖異常有關，包括有症狀的高血糖和低血糖，通常發生於同時使用口服降血糖藥物(如glyburide)或胰島素之糖尿病病人，建議針對這些病人要小心監控血糖值。曾有嚴重低血糖導致昏迷或死亡的通報案例。如使用本藥之病人發生低血糖反應，應停用本藥並立即開始適當的治療。 流行病學研究報告顯示，使用fluoroquinolone類藥品可能增加主動脈瘤及主動脈剝離相關風險，尤其是老年人。 當病人有動脈瘤疾病之家族史，或經診斷已有主動脈瘤及/或主動脈剝離，或具有加重主動脈瘤及主動脈剝離之危險因子(如：Marfan syndrome vascular Ehlers-Danlos syndrome、Takayasu arteritis-giant cell arteritis、Behcet's disease、高血壓、已知有動脈粥樣硬化)時，fluoroquinolone類藥品需經謹慎評估其效益及風險與其他治療方式後方得使用。建議病人如有突發性腹痛、胸或背痛，應立即就醫。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.2",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.2",
+          "title": "藥物濫用及依賴性",
+          "title_html": "藥物濫用及依賴性",
+          "path": [
+            "警語及注意事項",
+            "藥物濫用及依賴性"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "5.2\n藥物濫用及依賴性",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.3",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.3",
+          "title": "操作機械能力",
+          "title_html": "操作機械能力",
+          "path": [
+            "警語及注意事項",
+            "操作機械能力"
+          ],
+          "content_text": "依文獻記載 某些不良影響(如昏眩、嗜睡、視覺模糊)可能影響患者的集中力與反應能力，因此在這些能力特別重要的情況下，可能會造成風險(如，開車或操作機器)。",
+          "content_html": "<p><span style=\"background-color:rgb(255,255,255);color:rgb(51,51,51);\">依文獻記載</span></p><p>某些不良影響(如昏眩、嗜睡、視覺模糊)可能影響患者的集中力與反應能力，因此在這些能力特別重要的情況下，可能會造成風險(如，開車或操作機器)。</p>",
+          "search_text": "5.3\n操作機械能力\n依文獻記載 某些不良影響(如昏眩、嗜睡、視覺模糊)可能影響患者的集中力與反應能力，因此在這些能力特別重要的情況下，可能會造成風險(如，開車或操作機器)。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.4",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.4",
+          "title": "實驗室檢測",
+          "title_html": "實驗室檢測",
+          "path": [
+            "警語及注意事項",
+            "實驗室檢測"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "5.4\n實驗室檢測",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.5",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.5",
+          "title": "其他注意事項",
+          "title_html": "其他注意事項",
+          "path": [
+            "警語及注意事項",
+            "其他注意事項"
+          ],
+          "content_text": "依文獻記載 特別警告與使用注意事項 對於肺炎球菌引發的嚴重肺炎，levofloxacin可能不是最佳治療方式。 綠膿桿菌(P.aeruginosa)引起的院內感染可能需要合併治療。 觀察到使用levofloxacin兒童患者，比起來使用者更易發生肌肉骨骼疾病（關節痛、關節炎、肌腱和步態異常）之不良反應。動物實驗中在未成年的大鼠和幼犬，給予口服和靜脈注射之levofloxacin皆會導致骨軟骨病(osteochondrosis)增加，且於幼犬組織病理學檢查顯示，其承受重量的關節(weight bearing joint)軟骨持續病變。其他氟喹諾酮類藥物亦會造成未 成年動物承受重量的關節軟骨病變及關節病等不良反應。 注射時間 250毫克levofloxacin注射液的建議注射時間為至少30分鐘，而500毫克為至少60分鐘。已知使用ofloxacin時，注射期間可能會發展出心跳過快及暫時性血壓降低。在罕見情況下，由於血壓大幅降低，可能發生循環性虛脫。如果懷疑注射levofloxacin(ofloxacin 的 L異構物)期間血壓降低，必須立即暫停注射。 梭狀芽孢桿菌(Clostridium difficile)引起的疾病 Levofloxacin注射液治療期間或之後發生的下痢，尤其是嚴重、持續及/或出血，可能是梭狀芽孢桿菌引起的疾病症狀，最嚴重的症狀是偽膜性大腸炎(pseudomembranous colitis)。如果懷疑發生偽膜性大腸炎，應立即停用levofloxacin注射液，並立即針對患者進行支持性治療(如，口服萬古黴素)。在這種臨床情況下，禁用抑制腸蠕動的藥物。 肌腱炎及肌腱破裂 罕見情況下可能會發生肌腱炎。最常發生在Achilles tendon，並可能導致肌腱破裂。在年長患者及使用皮質類固醇的患者身上，肌腱炎及肌腱破裂的風險會增加。因此如果為這類患者開立levofloxacin注射液處方，應密切觀察。如果發生肌腱炎症狀，所有患者均應諮詢醫師。如果懷疑發生肌腱炎，必須立即停止levofloxacin注射液治療，並針對發病的肌腱，開始進行適當的治療。本藥品具有使重症肌無力惡化之風險，具有重症肌無力患者應避免使用。 容易發生癲癇的患者 Levofloxacin注射液和其他quinolone類藥物一樣，禁用於具有癲癇病史的患者，且用於容易發痙攣的患者時，應特別小心，例如具有中樞神經病灶的患者，併用fenbufen與類似的非固醇類抗發炎藥物，或降低大腦痙攣閥值的藥物，如茶鹼的患者(見「交互作用-Theophylline、fenbufen或類似的非皮質類固醇抗發炎藥物」)。抽搐發作時，應停用levofloxacin治療。 缺乏G-6磷酸去氫酶的患者 患有潛在或實際葡萄糖-6-磷酸去氫酶活性缺失的患者，使用quinolone抗細菌感染藥物治療時，可能會發生溶血反應，因此使用levofloxacin時應特別注意。 腎臟受損患者 由於levofloxacin主要由腎臟排除，應調整腎臟受損患者的levofloxacin注射液劑量(見「用法用量-肝功能受損」)。 過敏反應 Levofloxacin可能導致嚴重，甚至致命的過敏反應（如，導致過敏性休克的血管性水腫），有時在初次給藥後就會發生(見「副作用」)。患者應立即停止治療，並聯繫醫師或急診室醫師，醫師會進行適當的緊急醫療處置。 血糖過低 如同所有quinolone類藥物，曾發生過血糖過低事件，通常在併用口服降血糖藥物(如glibenclamide)或胰島素治療的糖尿病患者身上發生。用於這些糖尿病患者時，建議小心監測血糖(見「副作用」)。 預防光過敏反應 雖然levofloxacin引發的光過敏反應很罕見，建議患者應儘量不要接觸強烈日光或人工紫外線光(如，白熾燈或日光浴)，以避免發生光過敏反應。 使用維他命K拮抗劑治療的患者 由於使用levofloxacin治療的患者併用維他命K拮抗劑(如warfarin)時，可能會增加凝血檢測參數(PT/INR)及/或出血，同時施用這些藥物時，應進行凝血檢測(見「交互作用-維他命K拮抗劑」)。 精神病反應 服用quinolone類藥物的患者曾發生過精神病反應，包含levofloxacin。在極罕見情況下，這些精神病反應會發展出自殺念頭及自殘行為，有時僅施用一劑levofloxacin就會發生(見「副作用」)。患者發展出這些反應時，應停用levofloxacin並採取適當的措施。如果要將levofloxacin用於精神病患，或具有精神病史的患者，應特別注意。 QT間隔延長 將包含levofloxacin在內的fluoroquinolones用於已知有QT間隔延長風險因子的患者時，應特別注意。這些風險因子包含： 先天性QT症候群 併用已知會延長QT間隔的藥物(如，類別IA與III抗心律不整藥物，三環抗憂鬱藥物，巨環黴素等) 電解質失衡尚未回復(如，血鉀過低症、血鎂過低症) 年長患者 心臟疾病(如心臟衰竭、心肌梗塞、心跳過慢)(見「用法用量-肝功能受損」年長，見「交互作用-已知延長QT間隔的藥物」，見「副作用」，見「過量」) 周邊神增病變 服用fluoroquinolones(包含levofloxacin)的患者曾發生過感覺或感覺運動周邊神經病變，其發作可能非常迅速。如果患者發生神經病變症狀，應停用levofloxacin，以避免發展出不可逆病症。鴉片類麻醉藥物使用levofloxacin治療的患者，尿液鴉片類麻醉劑檢測可能會出現偽陽性結果。可能需要使用專一性更高的方法，確認陽性藥物篩檢結果。 肝膽管疾病 使用levofloxacin曾發生過肝臟壞死案例，甚至產生危及生命的肝衰竭，這些案例主要發生在患有潛在嚴重疾病的患者身上 ，如敗血症(見「副作用」)。如果發展出肝臟疾病徵兆與症狀，如食慾不振、黃疸、尿液暗沉、腹部搔癢或易痛感，應建議患者停止治療並聯繫其醫師。",
+          "content_html": "<p><span style=\"background-color:rgb(255,255,255);color:rgb(51,51,51);\">依文獻記載</span></p><p>特別警告與使用注意事項</p><p style=\"margin-left:40px;\">對於肺炎球菌引發的嚴重肺炎，levofloxacin可能不是最佳治療方式。&nbsp;</p><p style=\"margin-left:40px;\">綠膿桿菌(P.aeruginosa)引起的院內感染可能需要合併治療。</p><p style=\"margin-left:40px;\">觀察到使用levofloxacin兒童患者，比起來使用者更易發生肌肉骨骼疾病（關節痛、關節炎、肌腱和步態異常）之不良反應。動物實驗中在未成年的大鼠和幼犬，給予口服和靜脈注射之levofloxacin皆會導致骨軟骨病(osteochondrosis)增加，且於幼犬組織病理學檢查顯示，其承受重量的關節(weight bearing joint)軟骨持續病變。其他氟喹諾酮類藥物亦會造成未<br>成年動物承受重量的關節軟骨病變及關節病等不良反應。</p><ul><li>注射時間</li></ul><p style=\"margin-left:40px;\">250毫克levofloxacin注射液的建議注射時間為至少30分鐘，而500毫克為至少60分鐘。已知使用ofloxacin時，注射期間可能會發展出心跳過快及暫時性血壓降低。在罕見情況下，由於血壓大幅降低，可能發生循環性虛脫。如果懷疑注射levofloxacin(ofloxacin 的 L異構物)期間血壓降低，必須立即暫停注射。</p><ul><li>梭狀芽孢桿菌(Clostridium difficile)引起的疾病</li></ul><p style=\"margin-left:40px;\">Levofloxacin注射液治療期間或之後發生的下痢，尤其是嚴重、持續及/或出血，可能是梭狀芽孢桿菌引起的疾病症狀，最嚴重的症狀是偽膜性大腸炎(pseudomembranous colitis)。如果懷疑發生偽膜性大腸炎，應立即停用levofloxacin注射液，並立即針對患者進行支持性治療(如，口服萬古黴素)。在這種臨床情況下，禁用抑制腸蠕動的藥物。</p><ul><li>肌腱炎及肌腱破裂</li></ul><p style=\"margin-left:40px;\">罕見情況下可能會發生肌腱炎。最常發生在Achilles tendon，並可能導致肌腱破裂。在年長患者及使用皮質類固醇的患者身上，肌腱炎及肌腱破裂的風險會增加。因此如果為這類患者開立levofloxacin注射液處方，應密切觀察。如果發生肌腱炎症狀，所有患者均應諮詢醫師。如果懷疑發生肌腱炎，必須立即停止levofloxacin注射液治療，並針對發病的肌腱，開始進行適當的治療。本藥品具有使重症肌無力惡化之風險，具有重症肌無力患者應避免使用。</p><ul><li>容易發生癲癇的患者</li></ul><p style=\"margin-left:40px;\">Levofloxacin注射液和其他quinolone類藥物一樣，禁用於具有癲癇病史的患者，且用於容易發痙攣的患者時，應特別小心，例如具有中樞神經病灶的患者，併用fenbufen與類似的非固醇類抗發炎藥物，或降低大腦痙攣閥值的藥物，如茶鹼的患者(見「交互作用-Theophylline、fenbufen或類似的非皮質類固醇抗發炎藥物」)。抽搐發作時，應停用levofloxacin治療。</p><ul><li>缺乏G-6磷酸去氫酶的患者</li></ul><p style=\"margin-left:40px;\">患有潛在或實際葡萄糖-6-磷酸去氫酶活性缺失的患者，使用quinolone抗細菌感染藥物治療時，可能會發生溶血反應，因此使用levofloxacin時應特別注意。</p><ul><li>腎臟受損患者</li></ul><p style=\"margin-left:40px;\">由於levofloxacin主要由腎臟排除，應調整腎臟受損患者的levofloxacin注射液劑量(見「用法用量-肝功能受損」)。</p><ul><li>過敏反應</li></ul><p style=\"margin-left:40px;\">Levofloxacin可能導致嚴重，甚至致命的過敏反應（如，導致過敏性休克的血管性水腫），有時在初次給藥後就會發生(見「副作用」)。患者應立即停止治療，並聯繫醫師或急診室醫師，醫師會進行適當的緊急醫療處置。</p><ul><li>血糖過低</li></ul><p style=\"margin-left:40px;\">如同所有quinolone類藥物，曾發生過血糖過低事件，通常在併用口服降血糖藥物(如glibenclamide)或胰島素治療的糖尿病患者身上發生。用於這些糖尿病患者時，建議小心監測血糖(見「副作用」)。</p><ul><li>預防光過敏反應</li></ul><p style=\"margin-left:40px;\">雖然levofloxacin引發的光過敏反應很罕見，建議患者應儘量不要接觸強烈日光或人工紫外線光(如，白熾燈或日光浴)，以避免發生光過敏反應。</p><ul><li>使用維他命K拮抗劑治療的患者</li></ul><p style=\"margin-left:40px;\">由於使用levofloxacin治療的患者併用維他命K拮抗劑(如warfarin)時，可能會增加凝血檢測參數(PT/INR)及/或出血，同時施用這些藥物時，應進行凝血檢測(見「交互作用-維他命K拮抗劑」)。</p><ul><li>精神病反應</li></ul><p style=\"margin-left:40px;\">服用quinolone類藥物的患者曾發生過精神病反應，包含levofloxacin。在極罕見情況下，這些精神病反應會發展出自殺念頭及自殘行為，有時僅施用一劑levofloxacin就會發生(見「副作用」)。患者發展出這些反應時，應停用levofloxacin並採取適當的措施。如果要將levofloxacin用於精神病患，或具有精神病史的患者，應特別注意。</p><ul><li>QT間隔延長</li></ul><p style=\"margin-left:40px;\">將包含levofloxacin在內的fluoroquinolones用於已知有QT間隔延長風險因子的患者時，應特別注意。這些風險因子包含：</p><ul><li>先天性QT症候群</li><li>併用已知會延長QT間隔的藥物(如，類別IA與III抗心律不整藥物，三環抗憂鬱藥物，巨環黴素等)</li><li>電解質失衡尚未回復(如，血鉀過低症、血鎂過低症)</li><li>年長患者</li><li>心臟疾病(如心臟衰竭、心肌梗塞、心跳過慢)(見「用法用量-肝功能受損」年長，見「交互作用-已知延長QT間隔的藥物」，見「副作用」，見「過量」)</li><li>周邊神增病變</li></ul><p style=\"margin-left:40px;\">服用fluoroquinolones(包含levofloxacin)的患者曾發生過感覺或感覺運動周邊神經病變，其發作可能非常迅速。如果患者發生神經病變症狀，應停用levofloxacin，以避免發展出不可逆病症。鴉片類麻醉藥物使用levofloxacin治療的患者，尿液鴉片類麻醉劑檢測可能會出現偽陽性結果。可能需要使用專一性更高的方法，確認陽性藥物篩檢結果。</p><ul><li>肝膽管疾病</li></ul><p style=\"margin-left:40px;\">使用levofloxacin曾發生過肝臟壞死案例，甚至產生危及生命的肝衰竭，這些案例主要發生在患有潛在嚴重疾病的患者身上 ，如敗血症(見「副作用」)。如果發展出肝臟疾病徵兆與症狀，如食慾不振、黃疸、尿液暗沉、腹部搔癢或易痛感，應建議患者停止治療並聯繫其醫師。<br>&nbsp;</p>",
+          "search_text": "5.5\n其他注意事項\n依文獻記載 特別警告與使用注意事項 對於肺炎球菌引發的嚴重肺炎，levofloxacin可能不是最佳治療方式。 綠膿桿菌(P.aeruginosa)引起的院內感染可能需要合併治療。 觀察到使用levofloxacin兒童患者，比起來使用者更易發生肌肉骨骼疾病（關節痛、關節炎、肌腱和步態異常）之不良反應。動物實驗中在未成年的大鼠和幼犬，給予口服和靜脈注射之levofloxacin皆會導致骨軟骨病(osteochondrosis)增加，且於幼犬組織病理學檢查顯示，其承受重量的關節(weight bearing joint)軟骨持續病變。其他氟喹諾酮類藥物亦會造成未 成年動物承受重量的關節軟骨病變及關節病等不良反應。 注射時間 250毫克levofloxacin注射液的建議注射時間為至少30分鐘，而500毫克為至少60分鐘。已知使用ofloxacin時，注射期間可能會發展出心跳過快及暫時性血壓降低。在罕見情況下，由於血壓大幅降低，可能發生循環性虛脫。如果懷疑注射levofloxacin(ofloxacin 的 L異構物)期間血壓降低，必須立即暫停注射。 梭狀芽孢桿菌(Clostridium difficile)引起的疾病 Levofloxacin注射液治療期間或之後發生的下痢，尤其是嚴重、持續及/或出血，可能是梭狀芽孢桿菌引起的疾病症狀，最嚴重的症狀是偽膜性大腸炎(pseudomembranous colitis)。如果懷疑發生偽膜性大腸炎，應立即停用levofloxacin注射液，並立即針對患者進行支持性治療(如，口服萬古黴素)。在這種臨床情況下，禁用抑制腸蠕動的藥物。 肌腱炎及肌腱破裂 罕見情況下可能會發生肌腱炎。最常發生在Achilles tendon，並可能導致肌腱破裂。在年長患者及使用皮質類固醇的患者身上，肌腱炎及肌腱破裂的風險會增加。因此如果為這類患者開立levofloxacin注射液處方，應密切觀察。如果發生肌腱炎症狀，所有患者均應諮詢醫師。如果懷疑發生肌腱炎，必須立即停止levofloxacin注射液治療，並針對發病的肌腱，開始進行適當的治療。本藥品具有使重症肌無力惡化之風險，具有重症肌無力患者應避免使用。 容易發生癲癇的患者 Levofloxacin注射液和其他quinolone類藥物一樣，禁用於具有癲癇病史的患者，且用於容易發痙攣的患者時，應特別小心，例如具有中樞神經病灶的患者，併用fenbufen與類似的非固醇類抗發炎藥物，或降低大腦痙攣閥值的藥物，如茶鹼的患者(見「交互作用-Theophylline、fenbufen或類似的非皮質類固醇抗發炎藥物」)。抽搐發作時，應停用levofloxacin治療。 缺乏G-6磷酸去氫酶的患者 患有潛在或實際葡萄糖-6-磷酸去氫酶活性缺失的患者，使用quinolone抗細菌感染藥物治療時，可能會發生溶血反應，因此使用levofloxacin時應特別注意。 腎臟受損患者 由於levofloxacin主要由腎臟排除，應調整腎臟受損患者的levofloxacin注射液劑量(見「用法用量-肝功能受損」)。 過敏反應 Levofloxacin可能導致嚴重，甚至致命的過敏反應（如，導致過敏性休克的血管性水腫），有時在初次給藥後就會發生(見「副作用」)。患者應立即停止治療，並聯繫醫師或急診室醫師，醫師會進行適當的緊急醫療處置。 血糖過低 如同所有quinolone類藥物，曾發生過血糖過低事件，通常在併用口服降血糖藥物(如glibenclamide)或胰島素治療的糖尿病患者身上發生。用於這些糖尿病患者時，建議小心監測血糖(見「副作用」)。 預防光過敏反應 雖然levofloxacin引發的光過敏反應很罕見，建議患者應儘量不要接觸強烈日光或人工紫外線光(如，白熾燈或日光浴)，以避免發生光過敏反應。 使用維他命K拮抗劑治療的患者 由於使用levofloxacin治療的患者併用維他命K拮抗劑(如warfarin)時，可能會增加凝血檢測參數(PT/INR)及/或出血，同時施用這些藥物時，應進行凝血檢測(見「交互作用-維他命K拮抗劑」)。 精神病反應 服用quinolone類藥物的患者曾發生過精神病反應，包含levofloxacin。在極罕見情況下，這些精神病反應會發展出自殺念頭及自殘行為，有時僅施用一劑levofloxacin就會發生(見「副作用」)。患者發展出這些反應時，應停用levofloxacin並採取適當的措施。如果要將levofloxacin用於精神病患，或具有精神病史的患者，應特別注意。 QT間隔延長 將包含levofloxacin在內的fluoroquinolones用於已知有QT間隔延長風險因子的患者時，應特別注意。這些風險因子包含： 先天性QT症候群 併用已知會延長QT間隔的藥物(如，類別IA與III抗心律不整藥物，三環抗憂鬱藥物，巨環黴素等) 電解質失衡尚未回復(如，血鉀過低症、血鎂過低症) 年長患者 心臟疾病(如心臟衰竭、心肌梗塞、心跳過慢)(見「用法用量-肝功能受損」年長，見「交互作用-已知延長QT間隔的藥物」，見「副作用」，見「過量」) 周邊神增病變 服用fluoroquinolones(包含levofloxacin)的患者曾發生過感覺或感覺運動周邊神經病變，其發作可能非常迅速。如果患者發生神經病變症狀，應停用levofloxacin，以避免發展出不可逆病症。鴉片類麻醉藥物使用levofloxacin治療的患者，尿液鴉片類麻醉劑檢測可能會出現偽陽性結果。可能需要使用專一性更高的方法，確認陽性藥物篩檢結果。 肝膽管疾病 使用levofloxacin曾發生過肝臟壞死案例，甚至產生危及生命的肝衰竭，這些案例主要發生在患有潛在嚴重疾病的患者身上 ，如敗血症(見「副作用」)。如果發展出肝臟疾病徵兆與症狀，如食慾不振、黃疸、尿液暗沉、腹部搔癢或易痛感，應建議患者停止治療並聯繫其醫師。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6",
+          "parent_id": null,
+          "level": 1,
+          "number": "6",
+          "title": "特殊族群注意事項",
+          "title_html": "特殊族群注意事項",
+          "path": [
+            "特殊族群注意事項"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "6\n特殊族群注意事項",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": true
+          }
+        },
+        {
+          "id": "6.1",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.1",
+          "title": "懷孕",
+          "title_html": "懷孕",
+          "path": [
+            "特殊族群注意事項",
+            "懷孕"
+          ],
+          "content_text": "依文獻記載 動物生殖研究沒有發生具體的問題。不過在缺乏人類資料，且fluoroquinolones 具有破壞成長生物承重軟骨的可能實驗風險的情况下，levofloxacin注射液不應用於懷孕女性(見「禁忌症」與「臨床前安全性資料」)。",
+          "content_html": "<p><span style=\"background-color:rgb(255,255,255);color:rgb(51,51,51);\">依文獻記載</span></p><p>動物生殖研究沒有發生具體的問題。不過在缺乏人類資料，且fluoroquinolones 具有破壞成長生物承重軟骨的可能實驗風險的情况下，levofloxacin注射液不應用於懷孕女性(見「禁忌症」與「臨床前安全性資料」)。</p>",
+          "search_text": "6.1\n懷孕\n依文獻記載 動物生殖研究沒有發生具體的問題。不過在缺乏人類資料，且fluoroquinolones 具有破壞成長生物承重軟骨的可能實驗風險的情况下，levofloxacin注射液不應用於懷孕女性(見「禁忌症」與「臨床前安全性資料」)。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.2",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.2",
+          "title": "哺乳",
+          "title_html": "哺乳",
+          "path": [
+            "特殊族群注意事項",
+            "哺乳"
+          ],
+          "content_text": "依文獻記載 在缺乏人類資料，且fluoroquinolones具有破壞成長生物承重軟骨的可能實驗風險的情況下，lcvofloxacin注射液不應用於哺乳女性(見「禁忌症」與「臨床前安全性資料」)。",
+          "content_html": "<p><span style=\"background-color:rgb(255,255,255);color:rgb(51,51,51);\">依文獻記載</span></p><p>在缺乏人類資料，且fluoroquinolones具有破壞成長生物承重軟骨的可能實驗風險的情況下，lcvofloxacin注射液不應用於哺乳女性(見「禁忌症」與「臨床前安全性資料」)。</p>",
+          "search_text": "6.2\n哺乳\n依文獻記載 在缺乏人類資料，且fluoroquinolones具有破壞成長生物承重軟骨的可能實驗風險的情況下，lcvofloxacin注射液不應用於哺乳女性(見「禁忌症」與「臨床前安全性資料」)。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.3",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.3",
+          "title": "有生育能力的女性與男性",
+          "title_html": "有生育能力的女性與男性",
+          "path": [
+            "特殊族群注意事項",
+            "有生育能力的女性與男性"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "6.3\n有生育能力的女性與男性",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.4",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.4",
+          "title": "小兒",
+          "title_html": "小兒",
+          "path": [
+            "特殊族群注意事項",
+            "小兒"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "6.4\n小兒",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.5",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.5",
+          "title": "老年人",
+          "title_html": "老年人",
+          "path": [
+            "特殊族群注意事項",
+            "老年人"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "6.5\n老年人",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.6",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.6",
+          "title": "肝功能不全",
+          "title_html": "肝功能不全",
+          "path": [
+            "特殊族群注意事項",
+            "肝功能不全"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "6.6\n肝功能不全",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.7",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.7",
+          "title": "腎功能不全",
+          "title_html": "腎功能不全",
+          "path": [
+            "特殊族群注意事項",
+            "腎功能不全"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "6.7\n腎功能不全",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.8",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.8",
+          "title": "其他族群",
+          "title_html": "其他族群",
+          "path": [
+            "特殊族群注意事項",
+            "其他族群"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "6.8\n其他族群",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "7",
+          "parent_id": null,
+          "level": 1,
+          "number": "7",
+          "title": "交互作用",
+          "title_html": "交互作用",
+          "path": [
+            "交互作用"
+          ],
+          "content_text": "依文獻記載 1.其他醫藥產品對於levofloxacin注射液的影響 Theophylline、fenbufen或類似的非皮質類固醇抗發炎藥物 臨床研究中沒有發現到levofloxacin和theophylline會產生藥物動力學交互作用。不過quinolones與theophylline、非皮質類固醇發炎藥物、或降低痙攣閥值的藥物同時施用時，可能會導致大腦痙攣閥值大幅降低。在fenbufen存在的情況下，levofloxacin的濃度大約比單獨施用時高13%。 Probenecid與cimetidine Probenecid與cimetidine在統計上會顯著影響levofloxacin的排除，Cimetidine與probenecid分別會降低levofloxacin的腎臟排除率24%與34%。這是因為這兩種藥物都能阻斷levofloxacin透過腎管分泌，不過，使用研究測試過的劑量時，統計上有顯著的動力學差異，但不太可能產生臨床上重要的影響。同時施用levofloxacin及影響腎管分泌的藥物， 如probenecid與cimetidine時，應特別注意，尤其是用在腎臟受損的患者身上時。 其他重要資訊 臨床藥理學研究已經顯示，levofloxacin與下列藥物同時施用時，其藥物動力學不會受到臨床上重要的影響：碳酸鈣、毛地黃glibenclamide、ranitidine。 2.Levofloxacin注射液對於其他藥物的影響 Ciclosporin Ciclosporin與levofloxacin同時施用時，半衰期會增加33%。 3.維他命K拮抗劑 併用levofloxacin與維他命K拮抗劑(如warfarin)的患者，曾發生凝血檢測參數(PT/INR)及/或出血增加的情況，這些情況可能很嚴重。因此，應密切監測使用維他命K拮抗劑治療患者的凝血參數(見「特殊警告與使用注意事項-使用維他命K拮抗劑治療的患者」)。 4.已知延長QT間隔的藥物 Levofloxacin和其他fluoroquinolones一樣，用於服用已知延長QT間隔藥物的患者時，應特別小心(如，類IA與III抗心律不整藥物、三環抗憂鬱劑、巨環黴素)(見「用法用量-QT間隔延長」)。",
+          "content_html": "<p><span style=\"background-color:rgb(255,255,255);color:rgb(51,51,51);\">依文獻記載</span></p><p>1.其他醫藥產品對於levofloxacin注射液的影響</p><ul><li>Theophylline、fenbufen或類似的非皮質類固醇抗發炎藥物</li></ul><p style=\"margin-left:40px;\">臨床研究中沒有發現到levofloxacin和theophylline會產生藥物動力學交互作用。不過quinolones與theophylline、非皮質類固醇發炎藥物、或降低痙攣閥值的藥物同時施用時，可能會導致大腦痙攣閥值大幅降低。在fenbufen存在的情況下，levofloxacin的濃度大約比單獨施用時高13%。</p><ul><li>Probenecid與cimetidine</li></ul><p style=\"margin-left:40px;\">Probenecid與cimetidine在統計上會顯著影響levofloxacin的排除，Cimetidine與probenecid分別會降低levofloxacin的腎臟排除率24%與34%。這是因為這兩種藥物都能阻斷levofloxacin透過腎管分泌，不過，使用研究測試過的劑量時，統計上有顯著的動力學差異，但不太可能產生臨床上重要的影響。同時施用levofloxacin及影響腎管分泌的藥物，<br>如probenecid與cimetidine時，應特別注意，尤其是用在腎臟受損的患者身上時。</p><ul><li>其他重要資訊</li></ul><p style=\"margin-left:40px;\">臨床藥理學研究已經顯示，levofloxacin與下列藥物同時施用時，其藥物動力學不會受到臨床上重要的影響：碳酸鈣、毛地黃glibenclamide、ranitidine。</p><p>2.Levofloxacin注射液對於其他藥物的影響</p><ul><li>Ciclosporin</li></ul><p style=\"margin-left:40px;\">Ciclosporin與levofloxacin同時施用時，半衰期會增加33%。</p><p>3.維他命K拮抗劑</p><p style=\"margin-left:40px;\">併用levofloxacin與維他命K拮抗劑(如warfarin)的患者，曾發生凝血檢測參數(PT/INR)及/或出血增加的情況，這些情況可能很嚴重。因此，應密切監測使用維他命K拮抗劑治療患者的凝血參數(見「特殊警告與使用注意事項-使用維他命K拮抗劑治療的患者」)。</p><p>4.已知延長QT間隔的藥物</p><p style=\"margin-left:40px;\">Levofloxacin和其他fluoroquinolones一樣，用於服用已知延長QT間隔藥物的患者時，應特別小心(如，類IA與III抗心律不整藥物、三環抗憂鬱劑、巨環黴素)(見「用法用量-QT間隔延長」)。<br>&nbsp;</p>",
+          "search_text": "7\n交互作用\n依文獻記載 1.其他醫藥產品對於levofloxacin注射液的影響 Theophylline、fenbufen或類似的非皮質類固醇抗發炎藥物 臨床研究中沒有發現到levofloxacin和theophylline會產生藥物動力學交互作用。不過quinolones與theophylline、非皮質類固醇發炎藥物、或降低痙攣閥值的藥物同時施用時，可能會導致大腦痙攣閥值大幅降低。在fenbufen存在的情況下，levofloxacin的濃度大約比單獨施用時高13%。 Probenecid與cimetidine Probenecid與cimetidine在統計上會顯著影響levofloxacin的排除，Cimetidine與probenecid分別會降低levofloxacin的腎臟排除率24%與34%。這是因為這兩種藥物都能阻斷levofloxacin透過腎管分泌，不過，使用研究測試過的劑量時，統計上有顯著的動力學差異，但不太可能產生臨床上重要的影響。同時施用levofloxacin及影響腎管分泌的藥物， 如probenecid與cimetidine時，應特別注意，尤其是用在腎臟受損的患者身上時。 其他重要資訊 臨床藥理學研究已經顯示，levofloxacin與下列藥物同時施用時，其藥物動力學不會受到臨床上重要的影響：碳酸鈣、毛地黃glibenclamide、ranitidine。 2.Levofloxacin注射液對於其他藥物的影響 Ciclosporin Ciclosporin與levofloxacin同時施用時，半衰期會增加33%。 3.維他命K拮抗劑 併用levofloxacin與維他命K拮抗劑(如warfarin)的患者，曾發生凝血檢測參數(PT/INR)及/或出血增加的情況，這些情況可能很嚴重。因此，應密切監測使用維他命K拮抗劑治療患者的凝血參數(見「特殊警告與使用注意事項-使用維他命K拮抗劑治療的患者」)。 4.已知延長QT間隔的藥物 Levofloxacin和其他fluoroquinolones一樣，用於服用已知延長QT間隔藥物的患者時，應特別小心(如，類IA與III抗心律不整藥物、三環抗憂鬱劑、巨環黴素)(見「用法用量-QT間隔延長」)。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": true
+          }
+        },
+        {
+          "id": "8",
+          "parent_id": null,
+          "level": 1,
+          "number": "8",
+          "title": "副作用/不良反應",
+          "title_html": "副作用/不良反應",
+          "path": [
+            "副作用/不良反應"
+          ],
+          "content_text": "依文獻記載 有案例報告指出使用fluoroquinolone類抗生素可能導致長期（長達數月甚至數年）、失能及潛在性不可逆之嚴重藥品不良反應。這些不良反應涉及多個器官系統和感官，症狀包括肌腱炎、肌腱斷裂、關節疼痛、四肢疼痛、步態不穩，與感覺異常有關聯之神經病變、疲勞、精神症狀、記憶受損，及聽力、視覺、味覺和嗅覺受損，且有部分案例無相關風險因子（詳警語及注意事項段落）。可能發生之精神症狀包含但不限於睡眠疾病、焦慮、恐慌發作、混淆或憂鬱等。對於fluoroquinolones 引起之長期或失能嚴重不良反應症狀，目前尚無明確的藥品治療建議。依現有資料尚無法確定fluoroquinolone 類抗生素引起長期、失能及潛在不可逆嚴重不良反應之發生率，但根據國際間藥品不良反應通報資料，其通報率至少在1/1,000 和 1/10,000 之間（對應到罕見之發 生頻率範圍）。",
+          "content_html": "<p><span style=\"background-color:rgb(255,255,255);color:rgb(51,51,51);\">依文獻記載</span></p><p>有案例報告指出使用fluoroquinolone類抗生素可能導致長期（長達數月甚至數年）、失能及潛在性不可逆之嚴重藥品不良反應。這些不良反應涉及多個器官系統和感官，症狀包括肌腱炎、肌腱斷裂、關節疼痛、四肢疼痛、步態不穩，與感覺異常有關聯之神經病變、疲勞、精神症狀、記憶受損，及聽力、視覺、味覺和嗅覺受損，且有部分案例無相關風險因子（詳警語及注意事項段落）。可能發生之精神症狀包含但不限於睡眠疾病、焦慮、恐慌發作、混淆或憂鬱等。對於fluoroquinolones 引起之長期或失能嚴重不良反應症狀，目前尚無明確的藥品治療建議。依現有資料尚無法確定fluoroquinolone 類抗生素引起長期、失能及潛在不可逆嚴重不良反應之發生率，但根據國際間藥品不良反應通報資料，其通報率至少在1/1,000 和 1/10,000 之間（對應到罕見之發<br>生頻率範圍）。</p>",
+          "search_text": "8\n副作用/不良反應\n依文獻記載 有案例報告指出使用fluoroquinolone類抗生素可能導致長期（長達數月甚至數年）、失能及潛在性不可逆之嚴重藥品不良反應。這些不良反應涉及多個器官系統和感官，症狀包括肌腱炎、肌腱斷裂、關節疼痛、四肢疼痛、步態不穩，與感覺異常有關聯之神經病變、疲勞、精神症狀、記憶受損，及聽力、視覺、味覺和嗅覺受損，且有部分案例無相關風險因子（詳警語及注意事項段落）。可能發生之精神症狀包含但不限於睡眠疾病、焦慮、恐慌發作、混淆或憂鬱等。對於fluoroquinolones 引起之長期或失能嚴重不良反應症狀，目前尚無明確的藥品治療建議。依現有資料尚無法確定fluoroquinolone 類抗生素引起長期、失能及潛在不可逆嚴重不良反應之發生率，但根據國際間藥品不良反應通報資料，其通報率至少在1/1,000 和 1/10,000 之間（對應到罕見之發 生頻率範圍）。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": true
+          }
+        },
+        {
+          "id": "8.1",
+          "parent_id": "8",
+          "level": 2,
+          "number": "8.1",
+          "title": "臨床重要副作用/不良反應",
+          "title_html": "臨床重要副作用/不良反應",
+          "path": [
+            "副作用/不良反應",
+            "臨床重要副作用/不良反應"
+          ],
+          "content_text": "依文獻記載 下列資訊來自超過5000位患者參與的臨床研究，及上市後的廣泛用藥經驗。不良反應依據下表的MedDRA系統器官類別描述。表中列出的頻率定義如下：很常見(≥1/10)，常見(≥1/100，<1/10)，不常見(≥1/1000，≤1/100)，罕見(≥1/10000，≤1/1000)，很罕見(≥1/10000)，未知(無法依據現有資料推估)。在每個頻率分群中，不良反應應依據遞減的嚴重性排序。 a.傳染與感染 不常見：真菌感染(及其他具抗藥性微生物增生) b.血液與淋巴系統疾病 不常見：白血球減少，嗜伊紅血球增加（cosinophilia） 罕見：血小板減少，嗜中性白血球減少 很罕見：粒性白血球缺乏症 未知：各類血球細胞減少，溶血性貧血 c.免疫系統疾病 很罕見：過敏性休克(見「特殊警告與使用注意事項-過敏反應」) 過敏性與類過敏性反應有時可能在第一劑後就發生 未知：過敏(見「特殊警告與使用注意事項-過敏反應」) d.代謝與營養疾病 不常見：食慾不振 很罕見：血糖過低，尤其是糖尿病患者(見「特殊警告與使用注意事項-血糖過低」) e.精神疾病 不常見：失眠，神經質 罕見：精神疾病、憂鬱、意識混淆、易感易怒；焦慮 很罕見：具有自殘行為的精神病反應，包含自殺念頭或行為(見「特殊警告與使用注意事項-精神病反應」)，幻覺 f.精神系統疾病系統 不常見：暈眩，頭痛，嗜睡 罕見：抽搐，顫抖，感覺異常 很罕見：感覺或感覺運動周邊神經病變，包含喪失味覺在内的味覺 障礙，包含喪失嗅覺在內的嗅覺錯亂。 g.眼疾 很罕見：視覺模糊 h.耳朵與迷路病變 不常見：暈眩 很罕見：聽力受損 未知：耳鳴 i.心臟疾病 罕見：心跳過快 未知：心電圖QT間隔延長(見「特殊警告與使用注意事項-QT間隔延長」及見「過量」) j.血管疾病 常見：靜脈炎 罕見：低血壓 k.呼吸、胸部及縱膈疾病 罕見：支氣管痙攣，呼吸困難 很罕見：過敏性肺炎 l.胃腸道疾病 常見：下痢，噁心 不常見：嘔吐、腹部疼痛、消化不良、脹氣、便秘 罕見：極罕見的出血性下痢案例顯示可能患有腸炎，包含偽膜性大腸炎 m.肝膽道疾病 常見：肝膽酵素增加(ALT/AST、鹼性磷酸酶、GGT) 不常見：血中膽紅素增加 很罕見：肝炎 未知：使用levofloxacin的患者曾發生過黃疸與嚴重肝受損，包含急性肝衰竭，主要發生在患有嚴重潛在疾病的患者(見「特殊警告與使用注意事項-肝膽管疾病」) n.皮膚與皮下組織疾病皮膚 不常見：出疹，搔癢症 罕見：蕁麻疹 很罕見：血管神經性血腫、光敏感反應 未知：毒性表皮壞死、Stevens-Johnson症候群，多形性紅斑，多汗症黏膜皮膚反應有時候在第一劑後就會發生 0.肌肉骨骼與結締組織疾病 罕見：肌腱病變（見「特殊警告與使用注意事項-肌腱炎及肌腱破裂」）、包含肌腱炎（如，阿基里斯腱Achilles tendon）、關節痛，肌肉痛 很罕見：肌腱破裂（見「特殊警告與使用注意事項-肌腱炎及肌腱破裂」），這項不良效果可能在開始治療後48小時發生，並可能兩側同時發生，肌肉虛弱對患有重症肌無力的患者可能特別重要 未知：橫紋肌溶解 p.腎臟與尿道疾病 不常見：血中肌酸酐增加 很罕見：急性腎衰竭(如，導因於間質性腎炎) q.一般疾病及施用部位症狀 常見：注射部位反應 不常見：虛弱 很罕見：發熱 未知：疼痛（包含背部、胸腔及四肢疼痛） r.其他與施用fluoroquinolone類藥物有關的不良作用包含： 錐體外徑症狀及其他肌肉協調疾病 過敏性血管炎 紫質症患者紫質沉積發作",
+          "content_html": "<p><span style=\"background-color:rgb(255,255,255);color:rgb(51,51,51);\">依文獻記載</span></p><p>下列資訊來自超過5000位患者參與的臨床研究，及上市後的廣泛用藥經驗。不良反應依據下表的MedDRA系統器官類別描述。表中列出的頻率定義如下：很常見(≥1/10)，常見(≥1/100，&lt;1/10)，不常見(≥1/1000，≤1/100)，罕見(≥1/10000，≤1/1000)，很罕見(≥1/10000)，未知(無法依據現有資料推估)。在每個頻率分群中，不良反應應依據遞減的嚴重性排序。</p><p>a.傳染與感染</p><p style=\"margin-left:40px;\">不常見：真菌感染(及其他具抗藥性微生物增生)</p><p>b.血液與淋巴系統疾病</p><p style=\"margin-left:40px;\">不常見：白血球減少，嗜伊紅血球增加（cosinophilia）</p><p style=\"margin-left:40px;\">罕見：血小板減少，嗜中性白血球減少</p><p style=\"margin-left:40px;\">很罕見：粒性白血球缺乏症</p><p style=\"margin-left:40px;\">未知：各類血球細胞減少，溶血性貧血</p><p>c.免疫系統疾病</p><p style=\"margin-left:40px;\">很罕見：過敏性休克(見「特殊警告與使用注意事項-過敏反應」)</p><p style=\"margin-left:40px;\">過敏性與類過敏性反應有時可能在第一劑後就發生</p><p style=\"margin-left:40px;\">未知：過敏(見「特殊警告與使用注意事項-過敏反應」)</p><p>d.代謝與營養疾病</p><p style=\"margin-left:40px;\">不常見：食慾不振</p><p style=\"margin-left:40px;\">很罕見：血糖過低，尤其是糖尿病患者(見「特殊警告與使用注意事項-血糖過低」)</p><p>e.精神疾病</p><p style=\"margin-left:40px;\">不常見：失眠，神經質</p><p style=\"margin-left:40px;\">罕見：精神疾病、憂鬱、意識混淆、易感易怒；焦慮</p><p style=\"margin-left:40px;\">很罕見：具有自殘行為的精神病反應，包含自殺念頭或行為(見「特殊警告與使用注意事項-精神病反應」)，幻覺</p><p>f.精神系統疾病系統</p><p style=\"margin-left:40px;\">不常見：暈眩，頭痛，嗜睡</p><p style=\"margin-left:40px;\">罕見：抽搐，顫抖，感覺異常</p><p style=\"margin-left:40px;\">很罕見：感覺或感覺運動周邊神經病變，包含喪失味覺在内的味覺</p><p style=\"margin-left:40px;\">障礙，包含喪失嗅覺在內的嗅覺錯亂。</p><p>g.眼疾</p><p style=\"margin-left:40px;\">很罕見：視覺模糊</p><p>h.耳朵與迷路病變</p><p style=\"margin-left:40px;\">不常見：暈眩</p><p style=\"margin-left:40px;\">很罕見：聽力受損</p><p style=\"margin-left:40px;\">未知：耳鳴</p><p>i.心臟疾病</p><p style=\"margin-left:40px;\">罕見：心跳過快</p><p style=\"margin-left:40px;\">未知：心電圖QT間隔延長(見「特殊警告與使用注意事項-QT間隔延長」及見「過量」)</p><p>j.血管疾病</p><p style=\"margin-left:40px;\">常見：靜脈炎</p><p style=\"margin-left:40px;\">罕見：低血壓</p><p>k.呼吸、胸部及縱膈疾病</p><p style=\"margin-left:40px;\">罕見：支氣管痙攣，呼吸困難</p><p style=\"margin-left:40px;\">很罕見：過敏性肺炎</p><p>l.胃腸道疾病</p><p style=\"margin-left:40px;\">常見：下痢，噁心</p><p style=\"margin-left:40px;\">不常見：嘔吐、腹部疼痛、消化不良、脹氣、便秘</p><p style=\"margin-left:40px;\">罕見：極罕見的出血性下痢案例顯示可能患有腸炎，包含偽膜性大腸炎</p><p>m.肝膽道疾病</p><p style=\"margin-left:40px;\">常見：肝膽酵素增加(ALT/AST、鹼性磷酸酶、GGT)</p><p style=\"margin-left:40px;\">不常見：血中膽紅素增加</p><p style=\"margin-left:40px;\">很罕見：肝炎</p><p style=\"margin-left:40px;\">未知：使用levofloxacin的患者曾發生過黃疸與嚴重肝受損，包含急性肝衰竭，主要發生在患有嚴重潛在疾病的患者(見「特殊警告與使用注意事項-肝膽管疾病」)</p><p>n.皮膚與皮下組織疾病皮膚</p><p style=\"margin-left:40px;\">不常見：出疹，搔癢症</p><p style=\"margin-left:40px;\">罕見：蕁麻疹</p><p style=\"margin-left:40px;\">很罕見：血管神經性血腫、光敏感反應</p><p style=\"margin-left:40px;\">未知：毒性表皮壞死、Stevens-Johnson症候群，多形性紅斑，多汗症黏膜皮膚反應有時候在第一劑後就會發生</p><p>0.肌肉骨骼與結締組織疾病</p><p style=\"margin-left:40px;\">罕見：肌腱病變（見「特殊警告與使用注意事項-肌腱炎及肌腱破裂」）、包含肌腱炎（如，阿基里斯腱Achilles tendon）、關節痛，肌肉痛</p><p style=\"margin-left:40px;\">很罕見：肌腱破裂（見「特殊警告與使用注意事項-肌腱炎及肌腱破裂」），這項不良效果可能在開始治療後48小時發生，並可能兩側同時發生，肌肉虛弱對患有重症肌無力的患者可能特別重要</p><p style=\"margin-left:40px;\">未知：橫紋肌溶解</p><p>p.腎臟與尿道疾病</p><p style=\"margin-left:40px;\">不常見：血中肌酸酐增加</p><p style=\"margin-left:40px;\">很罕見：急性腎衰竭(如，導因於間質性腎炎)</p><p>q.一般疾病及施用部位症狀</p><p style=\"margin-left:40px;\">常見：注射部位反應</p><p style=\"margin-left:40px;\">不常見：虛弱</p><p style=\"margin-left:40px;\">很罕見：發熱</p><p style=\"margin-left:40px;\">未知：疼痛（包含背部、胸腔及四肢疼痛）</p><p>r.其他與施用fluoroquinolone類藥物有關的不良作用包含：</p><ul><li>錐體外徑症狀及其他肌肉協調疾病</li><li>過敏性血管炎</li><li>紫質症患者紫質沉積發作<br><br><br>&nbsp;</li></ul>",
+          "search_text": "8.1\n臨床重要副作用/不良反應\n依文獻記載 下列資訊來自超過5000位患者參與的臨床研究，及上市後的廣泛用藥經驗。不良反應依據下表的MedDRA系統器官類別描述。表中列出的頻率定義如下：很常見(≥1/10)，常見(≥1/100，<1/10)，不常見(≥1/1000，≤1/100)，罕見(≥1/10000，≤1/1000)，很罕見(≥1/10000)，未知(無法依據現有資料推估)。在每個頻率分群中，不良反應應依據遞減的嚴重性排序。 a.傳染與感染 不常見：真菌感染(及其他具抗藥性微生物增生) b.血液與淋巴系統疾病 不常見：白血球減少，嗜伊紅血球增加（cosinophilia） 罕見：血小板減少，嗜中性白血球減少 很罕見：粒性白血球缺乏症 未知：各類血球細胞減少，溶血性貧血 c.免疫系統疾病 很罕見：過敏性休克(見「特殊警告與使用注意事項-過敏反應」) 過敏性與類過敏性反應有時可能在第一劑後就發生 未知：過敏(見「特殊警告與使用注意事項-過敏反應」) d.代謝與營養疾病 不常見：食慾不振 很罕見：血糖過低，尤其是糖尿病患者(見「特殊警告與使用注意事項-血糖過低」) e.精神疾病 不常見：失眠，神經質 罕見：精神疾病、憂鬱、意識混淆、易感易怒；焦慮 很罕見：具有自殘行為的精神病反應，包含自殺念頭或行為(見「特殊警告與使用注意事項-精神病反應」)，幻覺 f.精神系統疾病系統 不常見：暈眩，頭痛，嗜睡 罕見：抽搐，顫抖，感覺異常 很罕見：感覺或感覺運動周邊神經病變，包含喪失味覺在内的味覺 障礙，包含喪失嗅覺在內的嗅覺錯亂。 g.眼疾 很罕見：視覺模糊 h.耳朵與迷路病變 不常見：暈眩 很罕見：聽力受損 未知：耳鳴 i.心臟疾病 罕見：心跳過快 未知：心電圖QT間隔延長(見「特殊警告與使用注意事項-QT間隔延長」及見「過量」) j.血管疾病 常見：靜脈炎 罕見：低血壓 k.呼吸、胸部及縱膈疾病 罕見：支氣管痙攣，呼吸困難 很罕見：過敏性肺炎 l.胃腸道疾病 常見：下痢，噁心 不常見：嘔吐、腹部疼痛、消化不良、脹氣、便秘 罕見：極罕見的出血性下痢案例顯示可能患有腸炎，包含偽膜性大腸炎 m.肝膽道疾病 常見：肝膽酵素增加(ALT/AST、鹼性磷酸酶、GGT) 不常見：血中膽紅素增加 很罕見：肝炎 未知：使用levofloxacin的患者曾發生過黃疸與嚴重肝受損，包含急性肝衰竭，主要發生在患有嚴重潛在疾病的患者(見「特殊警告與使用注意事項-肝膽管疾病」) n.皮膚與皮下組織疾病皮膚 不常見：出疹，搔癢症 罕見：蕁麻疹 很罕見：血管神經性血腫、光敏感反應 未知：毒性表皮壞死、Stevens-Johnson症候群，多形性紅斑，多汗症黏膜皮膚反應有時候在第一劑後就會發生 0.肌肉骨骼與結締組織疾病 罕見：肌腱病變（見「特殊警告與使用注意事項-肌腱炎及肌腱破裂」）、包含肌腱炎（如，阿基里斯腱Achilles tendon）、關節痛，肌肉痛 很罕見：肌腱破裂（見「特殊警告與使用注意事項-肌腱炎及肌腱破裂」），這項不良效果可能在開始治療後48小時發生，並可能兩側同時發生，肌肉虛弱對患有重症肌無力的患者可能特別重要 未知：橫紋肌溶解 p.腎臟與尿道疾病 不常見：血中肌酸酐增加 很罕見：急性腎衰竭(如，導因於間質性腎炎) q.一般疾病及施用部位症狀 常見：注射部位反應 不常見：虛弱 很罕見：發熱 未知：疼痛（包含背部、胸腔及四肢疼痛） r.其他與施用fluoroquinolone類藥物有關的不良作用包含： 錐體外徑症狀及其他肌肉協調疾病 過敏性血管炎 紫質症患者紫質沉積發作",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "8.2",
+          "parent_id": "8",
+          "level": 2,
+          "number": "8.2",
+          "title": "臨床試驗經驗",
+          "title_html": "臨床試驗經驗",
+          "path": [
+            "副作用/不良反應",
+            "臨床試驗經驗"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "8.2\n臨床試驗經驗",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "8.3",
+          "parent_id": "8",
+          "level": 2,
+          "number": "8.3",
+          "title": "上市後經驗",
+          "title_html": "上市後經驗",
+          "path": [
+            "副作用/不良反應",
+            "上市後經驗"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "8.3\n上市後經驗",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "9",
+          "parent_id": null,
+          "level": 1,
+          "number": "9",
+          "title": "過量",
+          "title_html": "過量",
+          "path": [
+            "過量"
+          ],
+          "content_text": "依文獻記載 依據超過治療劑量的動物研究或臨床藥理學研究，最重要的levofloxacin注射液急性劑量過量徵兆為中樞神經系統症狀，例如精神混亂，暈眩，意識模糊，及抽搐性痙攣，QT間隔增加。劑量過量時，應針對症狀進行治療。應進行心電圖監測，因為可能產生QT間隔延長。血液透析，包含腹部透析與CAPD，不足以將levofloxacin從身體排除。目前沒有專用的解毒劑。",
+          "content_html": "<p><span style=\"background-color:rgb(255,255,255);color:rgb(51,51,51);\">依文獻記載</span></p><p>依據超過治療劑量的動物研究或臨床藥理學研究，最重要的levofloxacin注射液急性劑量過量徵兆為中樞神經系統症狀，例如精神混亂，暈眩，意識模糊，及抽搐性痙攣，QT間隔增加。劑量過量時，應針對症狀進行治療。應進行心電圖監測，因為可能產生QT間隔延長。血液透析，包含腹部透析與CAPD，不足以將levofloxacin從身體排除。目前沒有專用的解毒劑。<br>&nbsp;</p>",
+          "search_text": "9\n過量\n依文獻記載 依據超過治療劑量的動物研究或臨床藥理學研究，最重要的levofloxacin注射液急性劑量過量徵兆為中樞神經系統症狀，例如精神混亂，暈眩，意識模糊，及抽搐性痙攣，QT間隔增加。劑量過量時，應針對症狀進行治療。應進行心電圖監測，因為可能產生QT間隔延長。血液透析，包含腹部透析與CAPD，不足以將levofloxacin從身體排除。目前沒有專用的解毒劑。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": true
+          }
+        },
+        {
+          "id": "10",
+          "parent_id": null,
+          "level": 1,
+          "number": "10",
+          "title": "藥理特性",
+          "title_html": "藥理特性",
+          "path": [
+            "藥理特性"
+          ],
+          "content_text": "依文獻記載 藥物治療分類:quinolones類抗細菌感染藥物，fluoroquinolones ATC代碼:J01MA12 Levofloxacin是一種類合成fluoroquinolones類抗細菌感染藥物，是左右旋混合藥物ofloxacin的S(-)對映異構體。",
+          "content_html": "<p><span style=\"background-color:rgb(255,255,255);color:rgb(51,51,51);\">依文獻記載</span></p><p>藥物治療分類:quinolones類抗細菌感染藥物，fluoroquinolones<br>ATC代碼:J01MA12<br>Levofloxacin是一種類合成fluoroquinolones類抗細菌感染藥物，是左右旋混合藥物ofloxacin的S(-)對映異構體。<br>&nbsp;</p>",
+          "search_text": "10\n藥理特性\n依文獻記載 藥物治療分類:quinolones類抗細菌感染藥物，fluoroquinolones ATC代碼:J01MA12 Levofloxacin是一種類合成fluoroquinolones類抗細菌感染藥物，是左右旋混合藥物ofloxacin的S(-)對映異構體。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "10.1",
+          "parent_id": "10",
+          "level": 2,
+          "number": "10.1",
+          "title": "作用機轉",
+          "title_html": "作用機轉",
+          "path": [
+            "藥理特性",
+            "作用機轉"
+          ],
+          "content_text": "依文獻記載 作為一種fluoroquinolones類抗細菌感染藥物，levofloxacin作用在DNA-DNA-促旋酶(gyrase) 複合體第四型拓樸異構酶(topoisomerase IV)。",
+          "content_html": "<p><span style=\"background-color:rgb(255,255,255);color:rgb(51,51,51);\">依文獻記載</span></p><p>作為一種fluoroquinolones類抗細菌感染藥物，levofloxacin作用在DNA-DNA-促旋酶(gyrase) 複合體第四型拓樸異構酶(topoisomerase IV)。</p>",
+          "search_text": "10.1\n作用機轉\n依文獻記載 作為一種fluoroquinolones類抗細菌感染藥物，levofloxacin作用在DNA-DNA-促旋酶(gyrase) 複合體第四型拓樸異構酶(topoisomerase IV)。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "10.2",
+          "parent_id": "10",
+          "level": 2,
+          "number": "10.2",
+          "title": "藥效藥理特性",
+          "title_html": "藥效藥理特性",
+          "path": [
+            "藥理特性",
+            "藥效藥理特性"
+          ],
+          "content_text": "依文獻記載 PK/PD關聯性 Levofloxacin的殺菌活性，與血中最大濃度(Cmax)或曲線下面積(AUC)和最低抑制濃度(MIC)之間的比例有關。 抗藥性產生機制 主要抗藥性機制來自一個gyr-A基因突變。在體外研究中，levofloxacin 與其他 fluoroquinolones之間有交叉抗藥性。 基於其他機制，levofloxacin 與其他類別的抗細菌感染藥物之間，通常没有交叉抗藥性。 用藥臨界點 EUCAST 將levofloxacin 易感與中度易感菌種分開，中度易感與抗藥性菌種分開，其建議之MIC用藥臨界點列在下面的MIC檢測(mg/L)表中。 EUCAST 的 levofloxacin 用藥臨床MIC臨界點(2006-06-20): 病原易感性抗藥性 腸桿菌(Entcrobactcriacac)≦1 mg / L> 2 mg / L 假單胞菌屬(Pseudomonas spp.)≦1 mg / L> 2 mg / L 不動桿菌屬(Acinetobacter spp.)≦1 mg / L> 2 mg / L 葡萄球菌屬(Staphylococcus spp.)≦1 mg / L> 2 mg / L 肺炎鏈球菌(S.pneumoniae)1≦2 mg / L> 2 mg / L A,B,C,G型鏈球菌≦1 mg / L> 2 mg / L 感冒嗜血桿菌(H.influenzae) 黏膜炎莫氏菌(M.catarrhalis)2≦1 mg / L> 1 mg / L 與菌種無關之用藥臨界點3≦1 mg / L> 2 mg / L 1IS/I用藥臨界點從1.0增加到2.0，以避免將野生種MIC分布分開。 該用藥臨界點與高劑量治療有關。 2MIC數值超過S/I用藥臨界點的菌株很罕見或尚未見諸報告。這些菌種的辨識與抗微生物藥物易感性檢測，必須再度進行，如果確認結果，菌種必須送到參考實驗室。 3與菌種無關之用藥臨界點，主要依據藥物動力學/藥物效力學資料決定，與具體菌株的MIC分布無關。這些僅用於還沒有提供菌種專用用藥臨界點的菌種，而非用於易感性檢測顯示不建議使用，或證據不足以證實該菌種為良好標的菌種 (腸球菌、奈瑟氏菌種、革蘭氏陰性厭氧菌)。 CLSI (臨床與實驗室標准機構，前身為NCCLS) 將levofloxacin易感與中度易感菌種分開，中度易感與抗藥性菌種分開，其建議之MIC用藥臨界點列在下面的MIC檢測 (ug/mL) 或培養皿擴散檢測 (使用5ug levofloxacin 培養皿的區域直徑〔mm〕)表中。 CLSI建議的levofloxacin MIC與培養皿擴散臨界點(M100-S17，2007)： 病原易感性抗藥性 腸桿菌(Entcrobactcriacac)≦ 2 ug / mL ≧ 17 mm≦ 8 ug / mL ≧ 13 mm 非腸桿菌(Non Enterobacteriacae)≦ 2 ug / mL ≧ 17 mm≦ 8 ug / mL ≧ 13 mm 不動桿菌屬(Acinetobacter spp.)≦ 2 ug / mL ≧ 17 mm≦ 8 ug / mL ≧ 13 mm Stenotrophomonas maltophilia≦ 2 ug / mL ≧ 17 mm≦ 8 ug / mL ≧ 13 mm 葡萄球菌屬(Staphylococcus spp.)≦ 1 ug / mL ≧ 19 mm≦ 4 ug / mL ≧ 15 mm 腸球菌屬(Enterococcus spp.)≦ 2 ug / mL ≧ 17 mm≦ 8 ug / mL ≧ 13 mm 感冒嗜血桿菌(H.influenzae) 黏膜炎莫氏菌(M.catarrhalis) ≦ 2 ug / mL ≧ 17 mm 肺炎鏈球菌≦ 2 ug / mL ≧ 17 mm≦ 8 ug / mL ≧ 13 mm Beta 溶血性鏈球菌≦ 2 ug / mL ≧ 17 mm≦ 8 ug / mL ≧ 13 mm 1若抗藥性菌株不存在或罕見，則預先排除(易感性)以外的所有結果類別。若菌種出現結果顯示屬於(非易感性)類別，應由參考實驗室使用CLSI參照稀釋方法確認菌種辦識與抗微生物藥物易感性檢測結果。 抗藥範圍 特定菌種不同地區時間的抗藥性發生率可能有差異，最好能取得當地抗藥性資訊，尤其是治療嚴重感染的時候。在當地抗藥性發生率達到將藥物用於至少某些類型感染的效果存疑時，應視需要尋求專家建議。 常見易感性菌種 好氧革蘭氏陽性菌 甲氧苯青徽素(methicillin)有效之金黄色葡萄球菌* 腐生性葡萄球菌(Staphylococcus saprophyticus) C型及G型鏈球菌 無乳鏈球菌(Streptococcus agalactiae) 肺炎鏈球菌* 化膿性鏈球菌(Streptococcus pyrogenes)* 好氧性革蘭氏陰性菌 Burkholderia cepacia$ 嚙蝕艾肯氏菌(Eikenella corrodens) 感冒嗜血捍菌(Haemophilus influenzae)* 副流感嗜血桿菌(Haemophilus parainfluenzae)* 產酸克雷伯氏菌(Klebsiella oxytoca) 肺炎克雷伯氏菌(Klebsiella pneumoniae) Moraxella catarrhalis* 巴斯德桿菌(Pasteurella multocida) 普通變形桿菌 (Proteus vulgaris) Providencia rettgeri 厭氧菌 消化鏈球菌屬(Pepostreprococcus) 其他 肺炎披衣菌(Chlamydophila pneumoniae)* 鸚鵡熱披衣菌(Chlamydophila psittaci) 砂眼披衣菌(Chlamydia trachomatis) 肺炎退伍軍人桿菌(Leginoella pneumophila)* 肺炎黴漿菌(Mycoplasma pneumoniae)* 人型黴漿菌(Mycoplasma hominis) 尿溶性尿漿菌(Ureaplasma urealyticum) 獲得抗藥性後可能造成問題的菌種 好氧革蘭氏陽性菌 翼腸球菌(Enterococcus faecalis)* 具甲氧苯青黴素抗藥性之金黃色葡萄球菌 凝血酶陰性之葡萄球菌屬 好氧性革蘭氏陰性菌 鮑氏不動桿菌(Acinetobacter baumannii)* 弗氏檸檬酸菌(Citrobacter freundii)* 產氣桿菌(Enterobacter aerogenes) Enterobacter agglomerans 陰溝腸桿菌(Enterobacter cloacae)* 大腸桿菌(Escherichia coli)* Morganella morganii* 奇異變形桿菌(Proteus mirabilis)* Providencia stuartii 綠膿桿菌(Pseudomonas aeruginosa)* 沙雷氏黏質菌(Serratia marcescens)* 厭氧菌 鬆脆桿菌(Bacteroides fragilis) 卵形類桿菌(Bacteroides ovatus) $ 多形類桿菌(Bacteroides thetaiotamicron) $ 普通類桿菌(Bacteroides vulgatus) $ 芽胞桿菌(Clostridium difficile)$ *經證實在核可臨床適用症中，對易感性菌種有臨床藥效。 $天然的中度易感性 其他資訊 綠膿桿菌(P.aeruginosa)引起的院内感染可能需要合併治療。",
+          "content_html": "<p><span style=\"background-color:rgb(255,255,255);color:rgb(51,51,51);\">依文獻記載</span></p><ul><li>PK/PD關聯性<br>Levofloxacin的殺菌活性，與血中最大濃度(Cmax)或曲線下面積(AUC)和最低抑制濃度(MIC)之間的比例有關。</li><li>抗藥性產生機制<br>主要抗藥性機制來自一個gyr-A基因突變。在體外研究中，levofloxacin 與其他 fluoroquinolones之間有交叉抗藥性。<br>基於其他機制，levofloxacin 與其他類別的抗細菌感染藥物之間，通常没有交叉抗藥性。</li><li>用藥臨界點<br>EUCAST 將levofloxacin 易感與中度易感菌種分開，中度易感與抗藥性菌種分開，其建議之MIC用藥臨界點列在下面的MIC檢測(mg/L)表中。</li><li>EUCAST 的 levofloxacin 用藥臨床MIC臨界點(2006-06-20):</li></ul><figure class=\"table\"><table style=\"border:1px solid Black;\"><tbody><tr><td style=\"border:1px solid Black;\">病原</td><td style=\"border:1px solid Black;\">易感性</td><td style=\"border:1px solid Black;\">抗藥性</td></tr><tr><td style=\"border:1px solid Black;\">腸桿菌(Entcrobactcriacac)</td><td style=\"border:1px solid Black;\">≦1 mg / L</td><td style=\"border:1px solid Black;\">&gt; 2 mg / L</td></tr><tr><td style=\"border:1px solid Black;\">假單胞菌屬(Pseudomonas spp.)</td><td style=\"border:1px solid Black;\">≦1 mg / L</td><td style=\"border:1px solid Black;\">&gt; 2 mg / L</td></tr><tr><td style=\"border:1px solid Black;\">不動桿菌屬(Acinetobacter spp.)</td><td style=\"border:1px solid Black;\">≦1 mg / L</td><td style=\"border:1px solid Black;\">&gt; 2 mg / L</td></tr><tr><td style=\"border:1px solid Black;\">葡萄球菌屬(Staphylococcus spp.)</td><td style=\"border:1px solid Black;\">≦1 mg / L</td><td style=\"border:1px solid Black;\">&gt; 2 mg / L</td></tr><tr><td style=\"border:1px solid Black;\">肺炎鏈球菌(S.pneumoniae)<sup>1</sup></td><td style=\"border:1px solid Black;\">≦2 mg / L</td><td style=\"border:1px solid Black;\">&gt; 2 mg / L</td></tr><tr><td style=\"border:1px solid Black;\">A,B,C,G型鏈球菌</td><td style=\"border:1px solid Black;\">≦1 mg / L</td><td style=\"border:1px solid Black;\">&gt; 2 mg / L</td></tr><tr><td style=\"border:1px solid Black;\">感冒嗜血桿菌(H.influenzae)&nbsp;<br>黏膜炎莫氏菌(M.catarrhalis)<sup>2</sup></td><td style=\"border:1px solid Black;\">≦1 mg / L</td><td style=\"border:1px solid Black;\">&gt; 1 mg / L</td></tr><tr><td style=\"border:1px solid Black;\">與菌種無關之用藥臨界點<sup>3</sup></td><td style=\"border:1px solid Black;\">≦1 mg / L</td><td style=\"border:1px solid Black;\">&gt; 2 mg / L</td></tr></tbody></table></figure><p style=\"margin-left:40px;\"><sup>1</sup>IS/I用藥臨界點從1.0增加到2.0，以避免將野生種MIC分布分開。<br>該用藥臨界點與高劑量治療有關。<br><sup>2</sup>MIC數值超過S/I用藥臨界點的菌株很罕見或尚未見諸報告。這些菌種的辨識與抗微生物藥物易感性檢測，必須再度進行，如果確認結果，菌種必須送到參考實驗室。<br><sup>3</sup>與菌種無關之用藥臨界點，主要依據藥物動力學/藥物效力學資料決定，與具體菌株的MIC分布無關。這些僅用於還沒有提供菌種專用用藥臨界點的菌種，而非用於易感性檢測顯示不建議使用，或證據不足以證實該菌種為良好標的菌種 (腸球菌、奈瑟氏菌種、革蘭氏陰性厭氧菌)。</p><p style=\"margin-left:40px;\">CLSI (臨床與實驗室標准機構，前身為NCCLS) 將levofloxacin易感與中度易感菌種分開，中度易感與抗藥性菌種分開，其建議之MIC用藥臨界點列在下面的MIC檢測 (ug/mL) 或培養皿擴散檢測 (使用5ug levofloxacin 培養皿的區域直徑〔mm〕)表中。<br>CLSI建議的levofloxacin MIC與培養皿擴散臨界點(M100-S17，2007)：</p><figure class=\"table\"><table style=\"border-color:Black;border-style:solid;\"><tbody><tr><td style=\"border:1px solid Black;\">病原</td><td style=\"border:1px solid Black;\">易感性</td><td style=\"border:1px solid Black;\">抗藥性</td></tr><tr><td style=\"border:1px solid Black;\">腸桿菌(Entcrobactcriacac)</td><td style=\"border:1px solid Black;\">≦ 2 ug / mL<br>≧ 17 mm</td><td style=\"border:1px solid Black;\">≦ 8 ug / mL<br>≧ 13 mm</td></tr><tr><td style=\"border:1px solid Black;\">非腸桿菌(Non Enterobacteriacae)</td><td style=\"border:1px solid Black;\">≦ 2 ug / mL<br>≧ 17 mm</td><td style=\"border:1px solid Black;\">≦ 8 ug / mL<br>≧ 13 mm</td></tr><tr><td style=\"border:1px solid Black;\">不動桿菌屬(Acinetobacter spp.)</td><td style=\"border:1px solid Black;\">≦ 2 ug / mL<br>≧ 17 mm</td><td style=\"border:1px solid Black;\">≦ 8 ug / mL<br>≧ 13 mm</td></tr><tr><td style=\"border:1px solid Black;\">Stenotrophomonas maltophilia</td><td style=\"border:1px solid Black;\">≦ 2 ug / mL<br>≧ 17 mm</td><td style=\"border:1px solid Black;\">≦ 8 ug / mL<br>≧ 13 mm</td></tr><tr><td style=\"border:1px solid Black;\">葡萄球菌屬(Staphylococcus spp.)</td><td style=\"border:1px solid Black;\">≦ 1 ug / mL<br>≧ 19 mm</td><td style=\"border:1px solid Black;\">≦ 4 ug / mL<br>≧ 15 mm</td></tr><tr><td style=\"border:1px solid Black;\">腸球菌屬(Enterococcus spp.)</td><td style=\"border:1px solid Black;\">≦ 2 ug / mL<br>≧ 17 mm</td><td style=\"border:1px solid Black;\">≦ 8 ug / mL<br>≧ 13 mm</td></tr><tr><td style=\"border:1px solid Black;\">感冒嗜血桿菌(H.influenzae)<br>黏膜炎莫氏菌(M.catarrhalis)<br>&nbsp;</td><td style=\"border:1px solid Black;\">≦ 2 ug / mL<br>≧ 17 mm</td><td style=\"border:1px solid Black;\">&nbsp;</td></tr><tr><td style=\"border:1px solid Black;\">肺炎鏈球菌</td><td style=\"border:1px solid Black;\">≦ 2 ug / mL<br>≧ 17 mm</td><td style=\"border:1px solid Black;\">≦ 8 ug / mL<br>≧ 13 mm</td></tr><tr><td style=\"border:1px solid Black;\">Beta 溶血性鏈球菌</td><td style=\"border:1px solid Black;\">≦ 2 ug / mL<br>≧ 17 mm</td><td style=\"border:1px solid Black;\">≦ 8 ug / mL<br>≧ 13 mm</td></tr><tr><td colspan=\"3\"><sup>1</sup>若抗藥性菌株不存在或罕見，則預先排除(易感性)以外的所有結果類別。若菌種出現結果顯示屬於(非易感性)類別，應由參考實驗室使用CLSI參照稀釋方法確認菌種辦識與抗微生物藥物易感性檢測結果。</td></tr></tbody></table></figure><ul><li>抗藥範圍<br>特定菌種不同地區時間的抗藥性發生率可能有差異，最好能取得當地抗藥性資訊，尤其是治療嚴重感染的時候。在當地抗藥性發生率達到將藥物用於至少某些類型感染的效果存疑時，應視需要尋求專家建議。</li><li>常見易感性菌種<br><strong>好氧革蘭氏陽性菌</strong><br>甲氧苯青徽素(methicillin)有效之金黄色葡萄球菌*<br>腐生性葡萄球菌(Staphylococcus saprophyticus)<br>C型及G型鏈球菌<br>無乳鏈球菌(Streptococcus agalactiae)<br>肺炎鏈球菌*<br>化膿性鏈球菌(Streptococcus pyrogenes)*<br><br><strong>好氧性革蘭氏陰性菌</strong><br>Burkholderia cepacia$<br>嚙蝕艾肯氏菌(Eikenella corrodens)<br>感冒嗜血捍菌(Haemophilus influenzae)*<br>副流感嗜血桿菌(Haemophilus parainfluenzae)*<br>產酸克雷伯氏菌(Klebsiella oxytoca)<br>肺炎克雷伯氏菌(Klebsiella pneumoniae)<br>Moraxella catarrhalis*<br>巴斯德桿菌(Pasteurella multocida)<br>普通變形桿菌 (Proteus vulgaris)<br>Providencia rettgeri<br><br><strong>厭氧菌</strong><br>消化鏈球菌屬(Pepostreprococcus)<br><br><strong>其他</strong><br>肺炎披衣菌(Chlamydophila pneumoniae)*<br>鸚鵡熱披衣菌(Chlamydophila psittaci)<br>砂眼披衣菌(Chlamydia trachomatis)<br>肺炎退伍軍人桿菌(Leginoella pneumophila)*<br>肺炎黴漿菌(Mycoplasma pneumoniae)*<br>人型黴漿菌(Mycoplasma hominis)<br>尿溶性尿漿菌(Ureaplasma urealyticum)<br><br><strong>獲得抗藥性後可能造成問題的菌種</strong><br><strong>好氧革蘭氏陽性菌</strong><br>翼腸球菌(Enterococcus faecalis)*<br>具甲氧苯青黴素抗藥性之金黃色葡萄球菌<br>凝血酶陰性之葡萄球菌屬<br><br><strong>好氧性革蘭氏陰性菌</strong><br>鮑氏不動桿菌(Acinetobacter baumannii)*<br>弗氏檸檬酸菌(Citrobacter freundii)*<br>產氣桿菌(Enterobacter aerogenes)<br>Enterobacter agglomerans<br>陰溝腸桿菌(Enterobacter cloacae)*<br>大腸桿菌(Escherichia coli)*<br>Morganella morganii*<br>奇異變形桿菌(Proteus mirabilis)*<br>Providencia stuartii<br>綠膿桿菌(Pseudomonas aeruginosa)*<br>沙雷氏黏質菌(Serratia marcescens)*<br><br><strong>厭氧菌</strong><br>鬆脆桿菌(Bacteroides fragilis)<br>卵形類桿菌(Bacteroides ovatus) $<br>多形類桿菌(Bacteroides thetaiotamicron) $<br>普通類桿菌(Bacteroides vulgatus) $<br>芽胞桿菌(Clostridium difficile)$<br><br>*經證實在核可臨床適用症中，對易感性菌種有臨床藥效。<br>$天然的中度易感性<br><br><strong>其他資訊</strong><br>綠膿桿菌(P.aeruginosa)引起的院内感染可能需要合併治療。<br>&nbsp;</li></ul>",
+          "search_text": "10.2\n藥效藥理特性\n依文獻記載 PK/PD關聯性 Levofloxacin的殺菌活性，與血中最大濃度(Cmax)或曲線下面積(AUC)和最低抑制濃度(MIC)之間的比例有關。 抗藥性產生機制 主要抗藥性機制來自一個gyr-A基因突變。在體外研究中，levofloxacin 與其他 fluoroquinolones之間有交叉抗藥性。 基於其他機制，levofloxacin 與其他類別的抗細菌感染藥物之間，通常没有交叉抗藥性。 用藥臨界點 EUCAST 將levofloxacin 易感與中度易感菌種分開，中度易感與抗藥性菌種分開，其建議之MIC用藥臨界點列在下面的MIC檢測(mg/L)表中。 EUCAST 的 levofloxacin 用藥臨床MIC臨界點(2006-06-20): 病原易感性抗藥性 腸桿菌(Entcrobactcriacac)≦1 mg / L> 2 mg / L 假單胞菌屬(Pseudomonas spp.)≦1 mg / L> 2 mg / L 不動桿菌屬(Acinetobacter spp.)≦1 mg / L> 2 mg / L 葡萄球菌屬(Staphylococcus spp.)≦1 mg / L> 2 mg / L 肺炎鏈球菌(S.pneumoniae)1≦2 mg / L> 2 mg / L A,B,C,G型鏈球菌≦1 mg / L> 2 mg / L 感冒嗜血桿菌(H.influenzae) 黏膜炎莫氏菌(M.catarrhalis)2≦1 mg / L> 1 mg / L 與菌種無關之用藥臨界點3≦1 mg / L> 2 mg / L 1IS/I用藥臨界點從1.0增加到2.0，以避免將野生種MIC分布分開。 該用藥臨界點與高劑量治療有關。 2MIC數值超過S/I用藥臨界點的菌株很罕見或尚未見諸報告。這些菌種的辨識與抗微生物藥物易感性檢測，必須再度進行，如果確認結果，菌種必須送到參考實驗室。 3與菌種無關之用藥臨界點，主要依據藥物動力學/藥物效力學資料決定，與具體菌株的MIC分布無關。這些僅用於還沒有提供菌種專用用藥臨界點的菌種，而非用於易感性檢測顯示不建議使用，或證據不足以證實該菌種為良好標的菌種 (腸球菌、奈瑟氏菌種、革蘭氏陰性厭氧菌)。 CLSI (臨床與實驗室標准機構，前身為NCCLS) 將levofloxacin易感與中度易感菌種分開，中度易感與抗藥性菌種分開，其建議之MIC用藥臨界點列在下面的MIC檢測 (ug/mL) 或培養皿擴散檢測 (使用5ug levofloxacin 培養皿的區域直徑〔mm〕)表中。 CLSI建議的levofloxacin MIC與培養皿擴散臨界點(M100-S17，2007)： 病原易感性抗藥性 腸桿菌(Entcrobactcriacac)≦ 2 ug / mL ≧ 17 mm≦ 8 ug / mL ≧ 13 mm 非腸桿菌(Non Enterobacteriacae)≦ 2 ug / mL ≧ 17 mm≦ 8 ug / mL ≧ 13 mm 不動桿菌屬(Acinetobacter spp.)≦ 2 ug / mL ≧ 17 mm≦ 8 ug / mL ≧ 13 mm Stenotrophomonas maltophilia≦ 2 ug / mL ≧ 17 mm≦ 8 ug / mL ≧ 13 mm 葡萄球菌屬(Staphylococcus spp.)≦ 1 ug / mL ≧ 19 mm≦ 4 ug / mL ≧ 15 mm 腸球菌屬(Enterococcus spp.)≦ 2 ug / mL ≧ 17 mm≦ 8 ug / mL ≧ 13 mm 感冒嗜血桿菌(H.influenzae) 黏膜炎莫氏菌(M.catarrhalis) ≦ 2 ug / mL ≧ 17 mm 肺炎鏈球菌≦ 2 ug / mL ≧ 17 mm≦ 8 ug / mL ≧ 13 mm Beta 溶血性鏈球菌≦ 2 ug / mL ≧ 17 mm≦ 8 ug / mL ≧ 13 mm 1若抗藥性菌株不存在或罕見，則預先排除(易感性)以外的所有結果類別。若菌種出現結果顯示屬於(非易感性)類別，應由參考實驗室使用CLSI參照稀釋方法確認菌種辦識與抗微生物藥物易感性檢測結果。 抗藥範圍 特定菌種不同地區時間的抗藥性發生率可能有差異，最好能取得當地抗藥性資訊，尤其是治療嚴重感染的時候。在當地抗藥性發生率達到將藥物用於至少某些類型感染的效果存疑時，應視需要尋求專家建議。 常見易感性菌種 好氧革蘭氏陽性菌 甲氧苯青徽素(methicillin)有效之金黄色葡萄球菌* 腐生性葡萄球菌(Staphylococcus saprophyticus) C型及G型鏈球菌 無乳鏈球菌(Streptococcus agalactiae) 肺炎鏈球菌* 化膿性鏈球菌(Streptococcus pyrogenes)* 好氧性革蘭氏陰性菌 Burkholderia cepacia$ 嚙蝕艾肯氏菌(Eikenella corrodens) 感冒嗜血捍菌(Haemophilus influenzae)* 副流感嗜血桿菌(Haemophilus parainfluenzae)* 產酸克雷伯氏菌(Klebsiella oxytoca) 肺炎克雷伯氏菌(Klebsiella pneumoniae) Moraxella catarrhalis* 巴斯德桿菌(Pasteurella multocida) 普通變形桿菌 (Proteus vulgaris) Providencia rettgeri 厭氧菌 消化鏈球菌屬(Pepostreprococcus) 其他 肺炎披衣菌(Chlamydophila pneumoniae)* 鸚鵡熱披衣菌(Chlamydophila psittaci) 砂眼披衣菌(Chlamydia trachomatis) 肺炎退伍軍人桿菌(Leginoella pneumophila)* 肺炎黴漿菌(Mycoplasma pneumoniae)* 人型黴漿菌(Mycoplasma hominis) 尿溶性尿漿菌(Ureaplasma urealyticum) 獲得抗藥性後可能造成問題的菌種 好氧革蘭氏陽性菌 翼腸球菌(Enterococcus faecalis)* 具甲氧苯青黴素抗藥性之金黃色葡萄球菌 凝血酶陰性之葡萄球菌屬 好氧性革蘭氏陰性菌 鮑氏不動桿菌(Acinetobacter baumannii)* 弗氏檸檬酸菌(Citrobacter freundii)* 產氣桿菌(Enterobacter aerogenes) Enterobacter agglomerans 陰溝腸桿菌(Enterobacter cloacae)* 大腸桿菌(Escherichia coli)* Morganella morganii* 奇異變形桿菌(Proteus mirabilis)* Providencia stuartii 綠膿桿菌(Pseudomonas aeruginosa)* 沙雷氏黏質菌(Serratia marcescens)* 厭氧菌 鬆脆桿菌(Bacteroides fragilis) 卵形類桿菌(Bacteroides ovatus) $ 多形類桿菌(Bacteroides thetaiotamicron) $ 普通類桿菌(Bacteroides vulgatus) $ 芽胞桿菌(Clostridium difficile)$ *經證實在核可臨床適用症中，對易感性菌種有臨床藥效。 $天然的中度易感性 其他資訊 綠膿桿菌(P.aeruginosa)引起的院内感染可能需要合併治療。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "10.3",
+          "parent_id": "10",
+          "level": 2,
+          "number": "10.3",
+          "title": "臨床前安全性資料",
+          "title_html": "臨床前安全性資料",
+          "path": [
+            "藥理特性",
+            "臨床前安全性資料"
+          ],
+          "content_text": "依文獻記載 急性毒性 小鼠與大鼠静脈注射施用 levofloxacin的中位致死劑量(LD50)數值介於250〜400mg/kg；狗的LD50數值大約為200mg/kg，接受這個劑量的動物有一半會死亡。 重複給藥毒性 在大鼠(20、60、180mg/kg/day)與猴子(10、25、63mg/kg/day)進行過静脈注射施用一個月研究，而大鼠進行過三個月研究(10、30、90mg/kg/day)。大鼠研究中，一個月與三個月沒有觀察到不良事件的濃度(NOEL)分別為20與30mg/kg/day。兩組研究在劑量20mg/kg/day及更高時，尿液中都觀察到結晶狀殘留物。高劑量(一個月研究中180mg/kg/day或三個月研究中30mg/kg/day及更高)會略微降低食物消耗量與體重。血液檢查顯示1個月結束時，紅血球减少而白血球及網狀血球增加，但是3個月研究沒有變化。猴子研究中NOEL為63mg/kg/day，這個劑量時，只會略微降低食物與飲水消耗量。 生殖系統毒性 口服劑量高達360mg/kg/day，或静脈注射劑量高達100mg/kg/day的levofloxacin，不會導致大鼠的生育力或生殖能力受到影響。口服劑量高達810mg/kg/day，或静脈注射劑量高達160mg/kg/day，不會對大鼠造成致畸胎影響。兔子口服劑量高達50mg/kg/day或静脈注射劑量高達25mg/kg/day時，没有觀察到致畸胎性質。Levofloxacin 對生育力没有影響，而對於胚胎的唯一影響是生長遲緩，這是母體毒性造成的結果。 基因毒性 Levofloxacin 不會對細菌或哺乳類造成基因毒性，但是在100g/mL或更高濃度時，會在沒有經過代謝活化的情形下，誘發體外的中國倉鼠肺細胞(CHL)產生染色體異常。體内試驗(微核，姊妹染色體交換，未排定DNA合成，顯性致命試驗)沒有發現任何致基因毒性能力。 光毒性能力 小鼠静脈注射及口服研究顯示，levofloxacin只會在很高劑量具有光毒性活性。Levofloxacin在光致突變檢测中，沒有觀察到任何基因毒性，且在光致癌性檢測中，減緩腫瘤的發展。 致癌可能性 老鼠飲食施用兩年的研究中，沒有發現任何致癌可能性(0、10、30 and 100mg/kg/day)。 對關節的毒性 如同其他fluoroquinolones 類，levofloxacin 對大鼠與狗的軟骨有影響(出現氣泡與空腔)。這些結果在幼年動物中較明顯。",
+          "content_html": "<p><span style=\"background-color:rgb(255,255,255);color:rgb(51,51,51);\">依文獻記載</span></p><ol><li>急性毒性<br>小鼠與大鼠静脈注射施用 levofloxacin的中位致死劑量(LD50)數值介於250〜400mg/kg；狗的LD50數值大約為200mg/kg，接受這個劑量的動物有一半會死亡。</li><li>重複給藥毒性<br>在大鼠(20、60、180mg/kg/day)與猴子(10、25、63mg/kg/day)進行過静脈注射施用一個月研究，而大鼠進行過三個月研究(10、30、90mg/kg/day)。大鼠研究中，一個月與三個月沒有觀察到不良事件的濃度(NOEL)分別為20與30mg/kg/day。兩組研究在劑量20mg/kg/day及更高時，尿液中都觀察到結晶狀殘留物。高劑量(一個月研究中180mg/kg/day或三個月研究中30mg/kg/day及更高)會略微降低食物消耗量與體重。血液檢查顯示1個月結束時，紅血球减少而白血球及網狀血球增加，但是3個月研究沒有變化。猴子研究中NOEL為63mg/kg/day，這個劑量時，只會略微降低食物與飲水消耗量。</li><li>生殖系統毒性<br>口服劑量高達360mg/kg/day，或静脈注射劑量高達100mg/kg/day的levofloxacin，不會導致大鼠的生育力或生殖能力受到影響。口服劑量高達810mg/kg/day，或静脈注射劑量高達160mg/kg/day，不會對大鼠造成致畸胎影響。兔子口服劑量高達50mg/kg/day或静脈注射劑量高達25mg/kg/day時，没有觀察到致畸胎性質。Levofloxacin 對生育力没有影響，而對於胚胎的唯一影響是生長遲緩，這是母體毒性造成的結果。</li><li>基因毒性<br>Levofloxacin 不會對細菌或哺乳類造成基因毒性，但是在100g/mL或更高濃度時，會在沒有經過代謝活化的情形下，誘發體外的中國倉鼠肺細胞(CHL)產生染色體異常。體内試驗(微核，姊妹染色體交換，未排定DNA合成，顯性致命試驗)沒有發現任何致基因毒性能力。</li><li>光毒性能力<br>小鼠静脈注射及口服研究顯示，levofloxacin只會在很高劑量具有光毒性活性。Levofloxacin在光致突變檢测中，沒有觀察到任何基因毒性，且在光致癌性檢測中，減緩腫瘤的發展。</li><li>致癌可能性<br>老鼠飲食施用兩年的研究中，沒有發現任何致癌可能性(0、10、30 and 100mg/kg/day)。</li><li>對關節的毒性<br>如同其他fluoroquinolones 類，levofloxacin 對大鼠與狗的軟骨有影響(出現氣泡與空腔)。這些結果在幼年動物中較明顯。<br>&nbsp;</li></ol>",
+          "search_text": "10.3\n臨床前安全性資料\n依文獻記載 急性毒性 小鼠與大鼠静脈注射施用 levofloxacin的中位致死劑量(LD50)數值介於250〜400mg/kg；狗的LD50數值大約為200mg/kg，接受這個劑量的動物有一半會死亡。 重複給藥毒性 在大鼠(20、60、180mg/kg/day)與猴子(10、25、63mg/kg/day)進行過静脈注射施用一個月研究，而大鼠進行過三個月研究(10、30、90mg/kg/day)。大鼠研究中，一個月與三個月沒有觀察到不良事件的濃度(NOEL)分別為20與30mg/kg/day。兩組研究在劑量20mg/kg/day及更高時，尿液中都觀察到結晶狀殘留物。高劑量(一個月研究中180mg/kg/day或三個月研究中30mg/kg/day及更高)會略微降低食物消耗量與體重。血液檢查顯示1個月結束時，紅血球减少而白血球及網狀血球增加，但是3個月研究沒有變化。猴子研究中NOEL為63mg/kg/day，這個劑量時，只會略微降低食物與飲水消耗量。 生殖系統毒性 口服劑量高達360mg/kg/day，或静脈注射劑量高達100mg/kg/day的levofloxacin，不會導致大鼠的生育力或生殖能力受到影響。口服劑量高達810mg/kg/day，或静脈注射劑量高達160mg/kg/day，不會對大鼠造成致畸胎影響。兔子口服劑量高達50mg/kg/day或静脈注射劑量高達25mg/kg/day時，没有觀察到致畸胎性質。Levofloxacin 對生育力没有影響，而對於胚胎的唯一影響是生長遲緩，這是母體毒性造成的結果。 基因毒性 Levofloxacin 不會對細菌或哺乳類造成基因毒性，但是在100g/mL或更高濃度時，會在沒有經過代謝活化的情形下，誘發體外的中國倉鼠肺細胞(CHL)產生染色體異常。體内試驗(微核，姊妹染色體交換，未排定DNA合成，顯性致命試驗)沒有發現任何致基因毒性能力。 光毒性能力 小鼠静脈注射及口服研究顯示，levofloxacin只會在很高劑量具有光毒性活性。Levofloxacin在光致突變檢测中，沒有觀察到任何基因毒性，且在光致癌性檢測中，減緩腫瘤的發展。 致癌可能性 老鼠飲食施用兩年的研究中，沒有發現任何致癌可能性(0、10、30 and 100mg/kg/day)。 對關節的毒性 如同其他fluoroquinolones 類，levofloxacin 對大鼠與狗的軟骨有影響(出現氣泡與空腔)。這些結果在幼年動物中較明顯。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "11",
+          "parent_id": null,
+          "level": 1,
+          "number": "11",
+          "title": "藥物動力學特性",
+          "title_html": "藥物動力學特性",
+          "path": [
+            "藥物動力學特性"
+          ],
+          "content_text": "依文獻記載 吸收 口服施用levofloxacin 會迅速並幾乎完全吸收，1小時内達到最高血中濃度。絕對生體可利用率幾乎為100%。 食物對levofloxacin 吸收的影響很小。 分佈 大約30〜40%的 levofloxacin 與血中蛋白質結合。每日一次500毫克levofloxacin 多次給藥後，藥量累積可以忽略不計。每日兩次500毫克給藥後，levofloxacin 出現中度但可預測的藥量累積情形。3天内會達到穩定狀態。 穿透進入組織與體液: 穿透進入支氣管黏膜，上皮内襯液體(Epithelial Lining Fluid, ELF) 支氣管黏膜與上皮內襯液體經過 口服500毫克後的最大levofloxacin濃度分別為8.3ug/g與10.8ug/mL。這些大約會在施用後一小時達到。 穿透進入肺組織 口服500毫克levofloxacin後，肺組織的最大 levofloxacin 濃度大約為11.3 ug/g，在施打後4到6小時之間達到。肺部濃度持續超過血中濃度。 穿透進入氣泡液體 每日給藥一次或兩次500毫克，給藥三天，施用2-4小時，水泡液體中的最大levofloxacin 濃度大約分別為4.0與6.7ug/mL。 穿透進入腦脊髓液 Levofloxacin 穿透到腦脊髓液的能力很差。 穿透進入前列腺組織 每日口服施用一次500毫克levofloxacin三天後，施用2小時、6小時及24小時後，前列腺組織的平均濃度為8.7 ug/g、8.2 ug/g與2.0 ug/g;平均前列腺/血中濃度比為1.84。 尿液中的濃度 單次口服施用150毫克、300毫克或500毫克 levofloxacin 8-12小时後，平均尿液中濃度分别為44mg/L、91mg/L典 200mg/L。 生體轉換 Levofloxacin 被代謝的比例很低，代謝物為desmethyl-levofloxacin 與levofloxacin N-oxide。這些代謝物佔尿液排出劑量的5%以下。 Levofloxacin的立體化學性質穩定，不會進行鏡像異構物轉換。 排除 口服與静脈施用levofloxacin後，會以相對較慢的速率從血中排出(t1/2：6-8小時)。主要經由腎臟途徑排除(>85%的施用劑量)。静脈注射與口服施用levofloxacin後，藥物動力學沒有重大差異，顯示口服與静脈注射給藥方式可以互換。 線性 Levofloxacin 在 50到600毫克劑量範圍内，遵循線性藥物動力學。 腎功能不足患者 Levofloxacin 的藥物動力學可能會受到腎功能不足的影響。腎功能下降時，腎臟的排出與清除量會下降。而排除半衰期會如下表所示增加： Cl CT 〔mL/min〕<2020~4050~80 Cl R 〔mL/min〕132657 t1/2 〔hr〕35279 年者患者 年輕與年長受試者的levofloxacin藥物動力學沒有顯著差異，與肌酸酐清除率有關的參數除外。 性别差異 男性與女性受試者的獨立分析顯示，levofloxacin 藥物動力學有很小到最低限度的性別差異。沒有證據顯示這些性別差異在臨床上有任何重要性。",
+          "content_html": "<p><span style=\"background-color:rgb(255,255,255);color:rgb(51,51,51);\">依文獻記載</span></p><ul><li>吸收<br>口服施用levofloxacin 會迅速並幾乎完全吸收，1小時内達到最高血中濃度。絕對生體可利用率幾乎為100%。<br>食物對levofloxacin 吸收的影響很小。</li><li>分佈<br>大約30〜40%的 levofloxacin 與血中蛋白質結合。每日一次500毫克levofloxacin 多次給藥後，藥量累積可以忽略不計。每日兩次500毫克給藥後，levofloxacin 出現中度但可預測的藥量累積情形。3天内會達到穩定狀態。</li><li>穿透進入組織與體液:<br>穿透進入支氣管黏膜，上皮内襯液體(Epithelial Lining Fluid, ELF)</li><li>支氣管黏膜與上皮內襯液體經過<br>口服500毫克後的最大levofloxacin濃度分別為8.3ug/g與10.8ug/mL。這些大約會在施用後一小時達到。</li><li>穿透進入肺組織<br>口服500毫克levofloxacin後，肺組織的最大 levofloxacin 濃度大約為11.3 ug/g，在施打後4到6小時之間達到。肺部濃度持續超過血中濃度。</li><li>穿透進入氣泡液體<br>每日給藥一次或兩次500毫克，給藥三天，施用2-4小時，水泡液體中的最大levofloxacin 濃度大約分別為4.0與6.7ug/mL。</li><li>穿透進入腦脊髓液<br>Levofloxacin 穿透到腦脊髓液的能力很差。</li><li>穿透進入前列腺組織<br>每日口服施用一次500毫克levofloxacin三天後，施用2小時、6小時及24小時後，前列腺組織的平均濃度為8.7 ug/g、8.2 ug/g與2.0 ug/g;平均前列腺/血中濃度比為1.84。</li><li>尿液中的濃度<br>單次口服施用150毫克、300毫克或500毫克 levofloxacin 8-12小时後，平均尿液中濃度分别為44mg/L、91mg/L典 200mg/L。</li><li>生體轉換<br>Levofloxacin 被代謝的比例很低，代謝物為desmethyl-levofloxacin 與levofloxacin N-oxide。這些代謝物佔尿液排出劑量的5%以下。<br>Levofloxacin的立體化學性質穩定，不會進行鏡像異構物轉換。</li><li>排除<br>口服與静脈施用levofloxacin後，會以相對較慢的速率從血中排出(t<sub>1/2</sub>：6-8小時)。主要經由腎臟途徑排除(&gt;85%的施用劑量)。静脈注射與口服施用levofloxacin後，藥物動力學沒有重大差異，顯示口服與静脈注射給藥方式可以互換。</li><li>線性<br>Levofloxacin 在 50到600毫克劑量範圍内，遵循線性藥物動力學。</li><li>腎功能不足患者<br>Levofloxacin 的藥物動力學可能會受到腎功能不足的影響。腎功能下降時，腎臟的排出與清除量會下降。而排除半衰期會如下表所示增加：</li></ul><figure class=\"table\"><table style=\"border:1px solid Black;\"><tbody><tr><td style=\"border:1px solid Black;\">Cl <sub>CT</sub> 〔mL/min〕</td><td style=\"border:1px solid Black;\">&lt;20</td><td style=\"border:1px solid Black;\">20~40</td><td style=\"border:1px solid Black;\">50~80</td></tr><tr><td style=\"border:1px solid Black;\">Cl<sub> R</sub> 〔mL/min〕</td><td style=\"border:1px solid Black;\">13</td><td style=\"border:1px solid Black;\">26</td><td style=\"border:1px solid Black;\">57</td></tr><tr><td style=\"border:1px solid Black;\">t<sub>1/2</sub> &nbsp;〔hr〕</td><td style=\"border:1px solid Black;\">35</td><td style=\"border:1px solid Black;\">27</td><td style=\"border:1px solid Black;\">9</td></tr></tbody></table></figure><ul><li>年者患者<br>年輕與年長受試者的levofloxacin藥物動力學沒有顯著差異，與肌酸酐清除率有關的參數除外。</li><li>性别差異<br>男性與女性受試者的獨立分析顯示，levofloxacin 藥物動力學有很小到最低限度的性別差異。沒有證據顯示這些性別差異在臨床上有任何重要性。<br>&nbsp;</li></ul>",
+          "search_text": "11\n藥物動力學特性\n依文獻記載 吸收 口服施用levofloxacin 會迅速並幾乎完全吸收，1小時内達到最高血中濃度。絕對生體可利用率幾乎為100%。 食物對levofloxacin 吸收的影響很小。 分佈 大約30〜40%的 levofloxacin 與血中蛋白質結合。每日一次500毫克levofloxacin 多次給藥後，藥量累積可以忽略不計。每日兩次500毫克給藥後，levofloxacin 出現中度但可預測的藥量累積情形。3天内會達到穩定狀態。 穿透進入組織與體液: 穿透進入支氣管黏膜，上皮内襯液體(Epithelial Lining Fluid, ELF) 支氣管黏膜與上皮內襯液體經過 口服500毫克後的最大levofloxacin濃度分別為8.3ug/g與10.8ug/mL。這些大約會在施用後一小時達到。 穿透進入肺組織 口服500毫克levofloxacin後，肺組織的最大 levofloxacin 濃度大約為11.3 ug/g，在施打後4到6小時之間達到。肺部濃度持續超過血中濃度。 穿透進入氣泡液體 每日給藥一次或兩次500毫克，給藥三天，施用2-4小時，水泡液體中的最大levofloxacin 濃度大約分別為4.0與6.7ug/mL。 穿透進入腦脊髓液 Levofloxacin 穿透到腦脊髓液的能力很差。 穿透進入前列腺組織 每日口服施用一次500毫克levofloxacin三天後，施用2小時、6小時及24小時後，前列腺組織的平均濃度為8.7 ug/g、8.2 ug/g與2.0 ug/g;平均前列腺/血中濃度比為1.84。 尿液中的濃度 單次口服施用150毫克、300毫克或500毫克 levofloxacin 8-12小时後，平均尿液中濃度分别為44mg/L、91mg/L典 200mg/L。 生體轉換 Levofloxacin 被代謝的比例很低，代謝物為desmethyl-levofloxacin 與levofloxacin N-oxide。這些代謝物佔尿液排出劑量的5%以下。 Levofloxacin的立體化學性質穩定，不會進行鏡像異構物轉換。 排除 口服與静脈施用levofloxacin後，會以相對較慢的速率從血中排出(t1/2：6-8小時)。主要經由腎臟途徑排除(>85%的施用劑量)。静脈注射與口服施用levofloxacin後，藥物動力學沒有重大差異，顯示口服與静脈注射給藥方式可以互換。 線性 Levofloxacin 在 50到600毫克劑量範圍内，遵循線性藥物動力學。 腎功能不足患者 Levofloxacin 的藥物動力學可能會受到腎功能不足的影響。腎功能下降時，腎臟的排出與清除量會下降。而排除半衰期會如下表所示增加： Cl CT 〔mL/min〕<2020~4050~80 Cl R 〔mL/min〕132657 t1/2 〔hr〕35279 年者患者 年輕與年長受試者的levofloxacin藥物動力學沒有顯著差異，與肌酸酐清除率有關的參數除外。 性别差異 男性與女性受試者的獨立分析顯示，levofloxacin 藥物動力學有很小到最低限度的性別差異。沒有證據顯示這些性別差異在臨床上有任何重要性。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "12",
+          "parent_id": null,
+          "level": 1,
+          "number": "12",
+          "title": "臨床試驗資料",
+          "title_html": "臨床試驗資料",
+          "path": [
+            "臨床試驗資料"
+          ],
+          "content_text": "⽬前無相關資訊。",
+          "content_html": "<p>⽬前無相關資訊。</p>",
+          "search_text": "12\n臨床試驗資料\n⽬前無相關資訊。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "13",
+          "parent_id": null,
+          "level": 1,
+          "number": "13",
+          "title": "包裝及儲存",
+          "title_html": "包裝及儲存",
+          "path": [
+            "包裝及儲存"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "13\n包裝及儲存",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "13.1",
+          "parent_id": "13",
+          "level": 2,
+          "number": "13.1",
+          "title": "包裝",
+          "title_html": "包裝",
+          "path": [
+            "包裝及儲存",
+            "包裝"
+          ],
+          "content_text": "100ml PVC塑膠軟袋。 150ml PVC塑膠軟袋。",
+          "content_html": "<p>100ml PVC塑膠軟袋。<br>150ml PVC塑膠軟袋。<br>&nbsp;</p>",
+          "search_text": "13.1\n包裝\n100ml PVC塑膠軟袋。 150ml PVC塑膠軟袋。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "13.2",
+          "parent_id": "13",
+          "level": 2,
+          "number": "13.2",
+          "title": "效期",
+          "title_html": "效期",
+          "path": [
+            "包裝及儲存",
+            "效期"
+          ],
+          "content_text": "請依外包裝標⽰，於有效期限內使⽤完畢。",
+          "content_html": "<p>請依外包裝標⽰，於有效期限內使⽤完畢。</p>",
+          "search_text": "13.2\n效期\n請依外包裝標⽰，於有效期限內使⽤完畢。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "13.3",
+          "parent_id": "13",
+          "level": 2,
+          "number": "13.3",
+          "title": "儲存條件",
+          "title_html": "儲存條件",
+          "path": [
+            "包裝及儲存",
+            "儲存條件"
+          ],
+          "content_text": "25℃以下儲存。 移除外包裝後保存期限：3天(室內照明下)。 微生物學觀點來看，注射液應立即使用。如果沒有立即使用，使用中儲存時間與條件為使用者應承擔之責任。",
+          "content_html": "<p>25℃以下儲存。<br>移除外包裝後保存期限：3天(室內照明下)。<br>微生物學觀點來看，注射液應立即使用。如果沒有立即使用，使用中儲存時間與條件為使用者應承擔之責任。<br>&nbsp;</p>",
+          "search_text": "13.3\n儲存條件\n25℃以下儲存。 移除外包裝後保存期限：3天(室內照明下)。 微生物學觀點來看，注射液應立即使用。如果沒有立即使用，使用中儲存時間與條件為使用者應承擔之責任。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "13.4",
+          "parent_id": "13",
+          "level": 2,
+          "number": "13.4",
+          "title": "儲存注意事項",
+          "title_html": "儲存注意事項",
+          "path": [
+            "包裝及儲存",
+            "儲存注意事項"
+          ],
+          "content_text": "應防止光照(見「儲存條件」)。使用前先檢查外觀。只應使用不含顆粒的清澈溶液。如注射液之溶液外觀已變色時，切勿使用。",
+          "content_html": "<p>應防止光照(見「儲存條件」)。使用前先檢查外觀。只應使用不含顆粒的清澈溶液。如注射液之溶液外觀已變色時，切勿使用。<br><br>&nbsp;</p>",
+          "search_text": "13.4\n儲存注意事項\n應防止光照(見「儲存條件」)。使用前先檢查外觀。只應使用不含顆粒的清澈溶液。如注射液之溶液外觀已變色時，切勿使用。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "14",
+          "parent_id": null,
+          "level": 1,
+          "number": "14",
+          "title": "病人使用須知",
+          "title_html": "病人使用須知",
+          "path": [
+            "病人使用須知"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "14\n病人使用須知",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "15",
+          "parent_id": null,
+          "level": 1,
+          "number": "15",
+          "title": "其他",
+          "title_html": "其他",
+          "path": [
+            "其他"
+          ],
+          "content_text": "1.不相容性 Levofloxacin注射液5mg/mL不應與肝素或鹼性溶液混合(如碳酸氫鈉)。 除了(3.與其他注射液混合使用)所列產品外，本藥品不得與其他藥品混合。 2.棄置特殊注意事項 注射時不需避免光照。 如同所有藥物，任何未使用的藥品應依據並符合當地環保法規棄置。 3.與其他注射液混合使用 Levofloxacin注射液與下列注射液相容： 0.9%氯化鈉溶液。 5%葡萄糖注射液。 含2.5%葡萄糖的林格氏液。 與非腸道營養劑併用(胺基酸，碳水化合物，電解質)。 不相容性請參見(1.不相容)",
+          "content_html": "<p>1.不相容性</p><p style=\"margin-left:40px;\">Levofloxacin注射液5mg/mL不應與肝素或鹼性溶液混合(如碳酸氫鈉)。<br>除了(3.與其他注射液混合使用)所列產品外，本藥品不得與其他藥品混合。</p><p>2.棄置特殊注意事項</p><p style=\"margin-left:40px;\">注射時不需避免光照。<br>如同所有藥物，任何未使用的藥品應依據並符合當地環保法規棄置。</p><p>3.與其他注射液混合使用</p><p style=\"margin-left:40px;\">Levofloxacin注射液與下列注射液相容：<br>0.9%氯化鈉溶液。<br>5%葡萄糖注射液。<br>含2.5%葡萄糖的林格氏液。<br>與非腸道營養劑併用(胺基酸，碳水化合物，電解質)。<br>不相容性請參見(1.不相容)<br>&nbsp;</p>",
+          "search_text": "15\n其他\n1.不相容性 Levofloxacin注射液5mg/mL不應與肝素或鹼性溶液混合(如碳酸氫鈉)。 除了(3.與其他注射液混合使用)所列產品外，本藥品不得與其他藥品混合。 2.棄置特殊注意事項 注射時不需避免光照。 如同所有藥物，任何未使用的藥品應依據並符合當地環保法規棄置。 3.與其他注射液混合使用 Levofloxacin注射液與下列注射液相容： 0.9%氯化鈉溶液。 5%葡萄糖注射液。 含2.5%葡萄糖的林格氏液。 與非腸道營養劑併用(胺基酸，碳水化合物，電解質)。 不相容性請參見(1.不相容)",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        }
+      ],
+      "full_text": "Fluoroquinolone 類藥品可能與發生長期、失能及潛在不可逆嚴重不良反應相關，不同系統之不良反應可能同時發生，包括肌腱炎、肌腱斷裂、周邊神經炎及中樞神經系統作用（如精神及中樞神經系統不良反應）。過去使用fluoroquinolone或quinolone 類藥品曾發生嚴重不良反應的病人，應避免使用本藥。 使用本藥治療下列適應症時，應保留於沒有其他替代治療選擇時： 慢性支氣管炎急性惡化 急性非複雜性膀胱炎 非複雜性泌尿道感染 急性鼻竇炎\n1\n性狀\n1.1\n有效成分及含量\n每mL含有: Levofloxacin Hemihydrate............5.1246mg (eq to Levofloxacin............5mg)\n1.2\n賦形劑\nHydrochloric Acid、Water For Injection、Dextrose\n1.3\n劑型\n注射劑。\n1.4\n藥品外觀\n微黃色澄清藥液。\n2\n適應症\n治療成人因對 levofloxacin 有感受性的致病菌引起之下列感染： 社區型肺炎 複雜性泌尿道感染(包括腎盂腎炎) 慢性細菌性前列腺炎 皮膚和軟組織感染 說明：開立levofloxacin 處方前，應考慮適當使用 fluoroquinolones 抗生素之準則。\n3\n用法及用量\n3.1\n用法用量\n本藥限由醫師使用。 Levofloxacin 注射液每天經由靜脈緩慢注射一或兩次。劑量依據感染類型與嚴重性，及假定致病病原的敏感性而定。通常可以依據患者狀況，在幾天內由一開始的靜脈注射治療轉換為口服治療 (levofloxacin膜衣錠500毫克) 由於非腸道與口服形式具有生體等效性，可以使用相同地劑量。 治療持續時間 視病情而有差異。如同一般抗生素治療,患者復原或有證據顯示細菌根除後，應持續施用levofloxacin (注射液或錠劑)至少48到72小時。 施打方法 levofloxacin 注射液僅適用於緩慢靜脈注射：每日施用一或兩次。 250毫克的注射時間必須至少30分鐘。而500毫克levofloxacin 注射液至少為60分鐘(見「特別警告與使用注意事項-注射時間」)。依據患者狀況，可以在一開始施用靜脈注射幾天後，轉換為口服。不相容性請見「不相容性」，與其他注射液的相容性請見「棄置特殊注意事項」。 劑量 建議施打下劑量的levofloxacin: 腎功能正常患者的使用劑量(肌酸酐清除率>50mL/min) 適應症每日給藥劑量(依據嚴重性) 社區型肺炎每日兩次500毫克 複雜性泌尿道感染(包括腎盂腎炎)每日一次250毫克 慢性細菌性前列腺炎每日一次500毫克 皮膚及軟組織感染每日兩次500毫克 嚴重感染案例應考慮增加劑量。 肝功能受損 不須調整劑量，因為 levofloxacin 並非由肝臟任何部位代謝，主要由腎臟排除。 年長者 年長患者不須調整劑量，只需考量腎功能(見「特別警告與使用注意事項- QT間隔延長」)。 兒童 Levofloxacin 禁用於兒童及生長期青少年(見「禁忌症」) 血糖過低 如同所有quinolone類藥物，曾發生過血糖過低事件，通常在併用口服降血糖藥物(如glibenclamide)或胰島素治療的糖尿病患者身上發生。用於這些糖尿病患者時，建議小心監測血糖(見「副作用」)。\n3.2\n調製方式\n3.3\n特殊族群用法用量\n特殊族群 腎功能受損(肌酸酐清除率≦50mL/min) 給藥方式 250 mg/ 24h500 mg/ 24h500 mg/ 24h 肌酸酐清除率首次劑量： 250 mg首次劑量： 500 mg首次劑量： 500 mg 50~20 mL/min之後： 125 mg/ 24h之後： 250 mg/ 24h之後： 250 mg/ 12h 19~10 mL/min之後： 125 mg/ 48h之後： 125 mg/ 24h之後： 125 mg/ 12h <10 mL/min(包含血液透析及腹膜透析)之後： 125 mg/ 48h之後： 125 mg/ 24h之後： 125 mg/ 24h 血液透析或腹膜透析 (CAPD)後不需使用後續劑量。\n4\n禁忌\n依文獻記載 Levofloxacin注射液不得用於： 對Levofloxacin或任何其他quinolone及任何賦形劑過敏的患者。 癲癇患者。 患有施用fluoroquinolone有關的肌腱病變病史的患者。 懷孕期間。 哺乳女性。\n5\n警語及注意事項\n5.1\n警語/注意事項\n依文獻記載 1.過去使用Quinolone或fluoroquinolone類藥品曾發生嚴重不良反應的病人，應避免使用本藥。 2.肌腱炎及肌腱斷裂 肌腱炎及肌腱斷裂(好發於阿基里斯腱)，有時為雙側，可能在開始使用fluoroquinolone類藥品的48小時內很快發生，也可能甚至在停藥數個月後才發生。老年人、腎功能不良、曾進行器官移植或同時併用皮質類固醇的病人會增加肌腱炎及肌腱斷裂的風險，故使用本藥應避免併用皮質類固醇。 當出現肌腱炎的初期徵兆(如疼痛腫脹、發炎) ，應停用本藥並考慮使用替代藥物。受到影響的肢體應加以適當的治療(如加以固定)。倘出現肌腱病變的微兆應避免使用皮質類固醇。 3.中樞神經系統作用: (1)精神相關不良反應 fluoroquinolone類藥品可能增加精神相關不良反應，包括中毒性精神病、精神病反應進展至自殺意念/想法、幻覺或妄想：憂鬱或自殘行為如企圖自殺或完成自殺；焦慮、譟動或緊張；精神混亂、瞻妄、失去方向感或注意力無法集中；失眠或做惡夢；記憶力受損。這些反應可能發生在第一次投藥後。建議使用本藥之病人倘出現前述不良反應，應立即告知醫療人員，停用此藥並開始適當的治療。 (2)中樞神經系統不良反應 fluoroquinolone類藥品可能增加癲癇(痙攣)風險，增加顱內壓(假性腦腫瘤)、頭暈和顫抖有關，此類藥物已知會誘發癲癇或降低癲癇閥值。曾有癲癇重積狀態的通報案例，應小心使用於癲癇病人及已知或疑似患有可能會誘發癲癇或降低癲癇閥值之中樞神經疾病(如嚴重腦動脈硬化、有痙攣病史、腦部血流減少、腦部結構改變或中風) ，或具其他可能會誘發癲癇或降低癲癇閥值危險因子(如藥物、腎功能不全)的病人。如發生癲癇應停用本藥並開始適當的治療。 4.周邊神經病變： 曾有使用fluoroquinolone類抗生素發生感覺或感覺運動神經產生多發性神經病變，造成感覺異常、感覺 遲鈍或無力等症狀之案例。醫療人員應提醒病人，在持續處方本品（或成分名）前，若出現神經病變之相關症狀如疼痛、 燒灼感、針刺感、發麻或無力症狀時應告知醫師，以避免潛在不可逆之情況發生。當病人出現神經病變症狀時應立即停藥。 5.血糖異常 fluoroquinolone類藥品可能與血糖異常有關，包括有症狀的高血糖和低血糖，通常發生於同時使用口服降血糖藥物(如glyburide)或胰島素之糖尿病病人，建議針對這些病人要小心監控血糖值。曾有嚴重低血糖導致昏迷或死亡的通報案例。如使用本藥之病人發生低血糖反應，應停用本藥並立即開始適當的治療。 流行病學研究報告顯示，使用fluoroquinolone類藥品可能增加主動脈瘤及主動脈剝離相關風險，尤其是老年人。 當病人有動脈瘤疾病之家族史，或經診斷已有主動脈瘤及/或主動脈剝離，或具有加重主動脈瘤及主動脈剝離之危險因子(如：Marfan syndrome vascular Ehlers-Danlos syndrome、Takayasu arteritis-giant cell arteritis、Behcet's disease、高血壓、已知有動脈粥樣硬化)時，fluoroquinolone類藥品需經謹慎評估其效益及風險與其他治療方式後方得使用。建議病人如有突發性腹痛、胸或背痛，應立即就醫。\n5.2\n藥物濫用及依賴性\n5.3\n操作機械能力\n依文獻記載 某些不良影響(如昏眩、嗜睡、視覺模糊)可能影響患者的集中力與反應能力，因此在這些能力特別重要的情況下，可能會造成風險(如，開車或操作機器)。\n5.4\n實驗室檢測\n5.5\n其他注意事項\n依文獻記載 特別警告與使用注意事項 對於肺炎球菌引發的嚴重肺炎，levofloxacin可能不是最佳治療方式。 綠膿桿菌(P.aeruginosa)引起的院內感染可能需要合併治療。 觀察到使用levofloxacin兒童患者，比起來使用者更易發生肌肉骨骼疾病（關節痛、關節炎、肌腱和步態異常）之不良反應。動物實驗中在未成年的大鼠和幼犬，給予口服和靜脈注射之levofloxacin皆會導致骨軟骨病(osteochondrosis)增加，且於幼犬組織病理學檢查顯示，其承受重量的關節(weight bearing joint)軟骨持續病變。其他氟喹諾酮類藥物亦會造成未 成年動物承受重量的關節軟骨病變及關節病等不良反應。 注射時間 250毫克levofloxacin注射液的建議注射時間為至少30分鐘，而500毫克為至少60分鐘。已知使用ofloxacin時，注射期間可能會發展出心跳過快及暫時性血壓降低。在罕見情況下，由於血壓大幅降低，可能發生循環性虛脫。如果懷疑注射levofloxacin(ofloxacin 的 L異構物)期間血壓降低，必須立即暫停注射。 梭狀芽孢桿菌(Clostridium difficile)引起的疾病 Levofloxacin注射液治療期間或之後發生的下痢，尤其是嚴重、持續及/或出血，可能是梭狀芽孢桿菌引起的疾病症狀，最嚴重的症狀是偽膜性大腸炎(pseudomembranous colitis)。如果懷疑發生偽膜性大腸炎，應立即停用levofloxacin注射液，並立即針對患者進行支持性治療(如，口服萬古黴素)。在這種臨床情況下，禁用抑制腸蠕動的藥物。 肌腱炎及肌腱破裂 罕見情況下可能會發生肌腱炎。最常發生在Achilles tendon，並可能導致肌腱破裂。在年長患者及使用皮質類固醇的患者身上，肌腱炎及肌腱破裂的風險會增加。因此如果為這類患者開立levofloxacin注射液處方，應密切觀察。如果發生肌腱炎症狀，所有患者均應諮詢醫師。如果懷疑發生肌腱炎，必須立即停止levofloxacin注射液治療，並針對發病的肌腱，開始進行適當的治療。本藥品具有使重症肌無力惡化之風險，具有重症肌無力患者應避免使用。 容易發生癲癇的患者 Levofloxacin注射液和其他quinolone類藥物一樣，禁用於具有癲癇病史的患者，且用於容易發痙攣的患者時，應特別小心，例如具有中樞神經病灶的患者，併用fenbufen與類似的非固醇類抗發炎藥物，或降低大腦痙攣閥值的藥物，如茶鹼的患者(見「交互作用-Theophylline、fenbufen或類似的非皮質類固醇抗發炎藥物」)。抽搐發作時，應停用levofloxacin治療。 缺乏G-6磷酸去氫酶的患者 患有潛在或實際葡萄糖-6-磷酸去氫酶活性缺失的患者，使用quinolone抗細菌感染藥物治療時，可能會發生溶血反應，因此使用levofloxacin時應特別注意。 腎臟受損患者 由於levofloxacin主要由腎臟排除，應調整腎臟受損患者的levofloxacin注射液劑量(見「用法用量-肝功能受損」)。 過敏反應 Levofloxacin可能導致嚴重，甚至致命的過敏反應（如，導致過敏性休克的血管性水腫），有時在初次給藥後就會發生(見「副作用」)。患者應立即停止治療，並聯繫醫師或急診室醫師，醫師會進行適當的緊急醫療處置。 血糖過低 如同所有quinolone類藥物，曾發生過血糖過低事件，通常在併用口服降血糖藥物(如glibenclamide)或胰島素治療的糖尿病患者身上發生。用於這些糖尿病患者時，建議小心監測血糖(見「副作用」)。 預防光過敏反應 雖然levofloxacin引發的光過敏反應很罕見，建議患者應儘量不要接觸強烈日光或人工紫外線光(如，白熾燈或日光浴)，以避免發生光過敏反應。 使用維他命K拮抗劑治療的患者 由於使用levofloxacin治療的患者併用維他命K拮抗劑(如warfarin)時，可能會增加凝血檢測參數(PT/INR)及/或出血，同時施用這些藥物時，應進行凝血檢測(見「交互作用-維他命K拮抗劑」)。 精神病反應 服用quinolone類藥物的患者曾發生過精神病反應，包含levofloxacin。在極罕見情況下，這些精神病反應會發展出自殺念頭及自殘行為，有時僅施用一劑levofloxacin就會發生(見「副作用」)。患者發展出這些反應時，應停用levofloxacin並採取適當的措施。如果要將levofloxacin用於精神病患，或具有精神病史的患者，應特別注意。 QT間隔延長 將包含levofloxacin在內的fluoroquinolones用於已知有QT間隔延長風險因子的患者時，應特別注意。這些風險因子包含： 先天性QT症候群 併用已知會延長QT間隔的藥物(如，類別IA與III抗心律不整藥物，三環抗憂鬱藥物，巨環黴素等) 電解質失衡尚未回復(如，血鉀過低症、血鎂過低症) 年長患者 心臟疾病(如心臟衰竭、心肌梗塞、心跳過慢)(見「用法用量-肝功能受損」年長，見「交互作用-已知延長QT間隔的藥物」，見「副作用」，見「過量」) 周邊神增病變 服用fluoroquinolones(包含levofloxacin)的患者曾發生過感覺或感覺運動周邊神經病變，其發作可能非常迅速。如果患者發生神經病變症狀，應停用levofloxacin，以避免發展出不可逆病症。鴉片類麻醉藥物使用levofloxacin治療的患者，尿液鴉片類麻醉劑檢測可能會出現偽陽性結果。可能需要使用專一性更高的方法，確認陽性藥物篩檢結果。 肝膽管疾病 使用levofloxacin曾發生過肝臟壞死案例，甚至產生危及生命的肝衰竭，這些案例主要發生在患有潛在嚴重疾病的患者身上 ，如敗血症(見「副作用」)。如果發展出肝臟疾病徵兆與症狀，如食慾不振、黃疸、尿液暗沉、腹部搔癢或易痛感，應建議患者停止治療並聯繫其醫師。\n6\n特殊族群注意事項\n6.1\n懷孕\n依文獻記載 動物生殖研究沒有發生具體的問題。不過在缺乏人類資料，且fluoroquinolones 具有破壞成長生物承重軟骨的可能實驗風險的情况下，levofloxacin注射液不應用於懷孕女性(見「禁忌症」與「臨床前安全性資料」)。\n6.2\n哺乳\n依文獻記載 在缺乏人類資料，且fluoroquinolones具有破壞成長生物承重軟骨的可能實驗風險的情況下，lcvofloxacin注射液不應用於哺乳女性(見「禁忌症」與「臨床前安全性資料」)。\n6.3\n有生育能力的女性與男性\n6.4\n小兒\n6.5\n老年人\n6.6\n肝功能不全\n6.7\n腎功能不全\n6.8\n其他族群\n7\n交互作用\n依文獻記載 1.其他醫藥產品對於levofloxacin注射液的影響 Theophylline、fenbufen或類似的非皮質類固醇抗發炎藥物 臨床研究中沒有發現到levofloxacin和theophylline會產生藥物動力學交互作用。不過quinolones與theophylline、非皮質類固醇發炎藥物、或降低痙攣閥值的藥物同時施用時，可能會導致大腦痙攣閥值大幅降低。在fenbufen存在的情況下，levofloxacin的濃度大約比單獨施用時高13%。 Probenecid與cimetidine Probenecid與cimetidine在統計上會顯著影響levofloxacin的排除，Cimetidine與probenecid分別會降低levofloxacin的腎臟排除率24%與34%。這是因為這兩種藥物都能阻斷levofloxacin透過腎管分泌，不過，使用研究測試過的劑量時，統計上有顯著的動力學差異，但不太可能產生臨床上重要的影響。同時施用levofloxacin及影響腎管分泌的藥物， 如probenecid與cimetidine時，應特別注意，尤其是用在腎臟受損的患者身上時。 其他重要資訊 臨床藥理學研究已經顯示，levofloxacin與下列藥物同時施用時，其藥物動力學不會受到臨床上重要的影響：碳酸鈣、毛地黃glibenclamide、ranitidine。 2.Levofloxacin注射液對於其他藥物的影響 Ciclosporin Ciclosporin與levofloxacin同時施用時，半衰期會增加33%。 3.維他命K拮抗劑 併用levofloxacin與維他命K拮抗劑(如warfarin)的患者，曾發生凝血檢測參數(PT/INR)及/或出血增加的情況，這些情況可能很嚴重。因此，應密切監測使用維他命K拮抗劑治療患者的凝血參數(見「特殊警告與使用注意事項-使用維他命K拮抗劑治療的患者」)。 4.已知延長QT間隔的藥物 Levofloxacin和其他fluoroquinolones一樣，用於服用已知延長QT間隔藥物的患者時，應特別小心(如，類IA與III抗心律不整藥物、三環抗憂鬱劑、巨環黴素)(見「用法用量-QT間隔延長」)。\n8\n副作用/不良反應\n依文獻記載 有案例報告指出使用fluoroquinolone類抗生素可能導致長期（長達數月甚至數年）、失能及潛在性不可逆之嚴重藥品不良反應。這些不良反應涉及多個器官系統和感官，症狀包括肌腱炎、肌腱斷裂、關節疼痛、四肢疼痛、步態不穩，與感覺異常有關聯之神經病變、疲勞、精神症狀、記憶受損，及聽力、視覺、味覺和嗅覺受損，且有部分案例無相關風險因子（詳警語及注意事項段落）。可能發生之精神症狀包含但不限於睡眠疾病、焦慮、恐慌發作、混淆或憂鬱等。對於fluoroquinolones 引起之長期或失能嚴重不良反應症狀，目前尚無明確的藥品治療建議。依現有資料尚無法確定fluoroquinolone 類抗生素引起長期、失能及潛在不可逆嚴重不良反應之發生率，但根據國際間藥品不良反應通報資料，其通報率至少在1/1,000 和 1/10,000 之間（對應到罕見之發 生頻率範圍）。\n8.1\n臨床重要副作用/不良反應\n依文獻記載 下列資訊來自超過5000位患者參與的臨床研究，及上市後的廣泛用藥經驗。不良反應依據下表的MedDRA系統器官類別描述。表中列出的頻率定義如下：很常見(≥1/10)，常見(≥1/100，<1/10)，不常見(≥1/1000，≤1/100)，罕見(≥1/10000，≤1/1000)，很罕見(≥1/10000)，未知(無法依據現有資料推估)。在每個頻率分群中，不良反應應依據遞減的嚴重性排序。 a.傳染與感染 不常見：真菌感染(及其他具抗藥性微生物增生) b.血液與淋巴系統疾病 不常見：白血球減少，嗜伊紅血球增加（cosinophilia） 罕見：血小板減少，嗜中性白血球減少 很罕見：粒性白血球缺乏症 未知：各類血球細胞減少，溶血性貧血 c.免疫系統疾病 很罕見：過敏性休克(見「特殊警告與使用注意事項-過敏反應」) 過敏性與類過敏性反應有時可能在第一劑後就發生 未知：過敏(見「特殊警告與使用注意事項-過敏反應」) d.代謝與營養疾病 不常見：食慾不振 很罕見：血糖過低，尤其是糖尿病患者(見「特殊警告與使用注意事項-血糖過低」) e.精神疾病 不常見：失眠，神經質 罕見：精神疾病、憂鬱、意識混淆、易感易怒；焦慮 很罕見：具有自殘行為的精神病反應，包含自殺念頭或行為(見「特殊警告與使用注意事項-精神病反應」)，幻覺 f.精神系統疾病系統 不常見：暈眩，頭痛，嗜睡 罕見：抽搐，顫抖，感覺異常 很罕見：感覺或感覺運動周邊神經病變，包含喪失味覺在内的味覺 障礙，包含喪失嗅覺在內的嗅覺錯亂。 g.眼疾 很罕見：視覺模糊 h.耳朵與迷路病變 不常見：暈眩 很罕見：聽力受損 未知：耳鳴 i.心臟疾病 罕見：心跳過快 未知：心電圖QT間隔延長(見「特殊警告與使用注意事項-QT間隔延長」及見「過量」) j.血管疾病 常見：靜脈炎 罕見：低血壓 k.呼吸、胸部及縱膈疾病 罕見：支氣管痙攣，呼吸困難 很罕見：過敏性肺炎 l.胃腸道疾病 常見：下痢，噁心 不常見：嘔吐、腹部疼痛、消化不良、脹氣、便秘 罕見：極罕見的出血性下痢案例顯示可能患有腸炎，包含偽膜性大腸炎 m.肝膽道疾病 常見：肝膽酵素增加(ALT/AST、鹼性磷酸酶、GGT) 不常見：血中膽紅素增加 很罕見：肝炎 未知：使用levofloxacin的患者曾發生過黃疸與嚴重肝受損，包含急性肝衰竭，主要發生在患有嚴重潛在疾病的患者(見「特殊警告與使用注意事項-肝膽管疾病」) n.皮膚與皮下組織疾病皮膚 不常見：出疹，搔癢症 罕見：蕁麻疹 很罕見：血管神經性血腫、光敏感反應 未知：毒性表皮壞死、Stevens-Johnson症候群，多形性紅斑，多汗症黏膜皮膚反應有時候在第一劑後就會發生 0.肌肉骨骼與結締組織疾病 罕見：肌腱病變（見「特殊警告與使用注意事項-肌腱炎及肌腱破裂」）、包含肌腱炎（如，阿基里斯腱Achilles tendon）、關節痛，肌肉痛 很罕見：肌腱破裂（見「特殊警告與使用注意事項-肌腱炎及肌腱破裂」），這項不良效果可能在開始治療後48小時發生，並可能兩側同時發生，肌肉虛弱對患有重症肌無力的患者可能特別重要 未知：橫紋肌溶解 p.腎臟與尿道疾病 不常見：血中肌酸酐增加 很罕見：急性腎衰竭(如，導因於間質性腎炎) q.一般疾病及施用部位症狀 常見：注射部位反應 不常見：虛弱 很罕見：發熱 未知：疼痛（包含背部、胸腔及四肢疼痛） r.其他與施用fluoroquinolone類藥物有關的不良作用包含： 錐體外徑症狀及其他肌肉協調疾病 過敏性血管炎 紫質症患者紫質沉積發作\n8.2\n臨床試驗經驗\n8.3\n上市後經驗\n9\n過量\n依文獻記載 依據超過治療劑量的動物研究或臨床藥理學研究，最重要的levofloxacin注射液急性劑量過量徵兆為中樞神經系統症狀，例如精神混亂，暈眩，意識模糊，及抽搐性痙攣，QT間隔增加。劑量過量時，應針對症狀進行治療。應進行心電圖監測，因為可能產生QT間隔延長。血液透析，包含腹部透析與CAPD，不足以將levofloxacin從身體排除。目前沒有專用的解毒劑。\n10\n藥理特性\n依文獻記載 藥物治療分類:quinolones類抗細菌感染藥物，fluoroquinolones ATC代碼:J01MA12 Levofloxacin是一種類合成fluoroquinolones類抗細菌感染藥物，是左右旋混合藥物ofloxacin的S(-)對映異構體。\n10.1\n作用機轉\n依文獻記載 作為一種fluoroquinolones類抗細菌感染藥物，levofloxacin作用在DNA-DNA-促旋酶(gyrase) 複合體第四型拓樸異構酶(topoisomerase IV)。\n10.2\n藥效藥理特性\n依文獻記載 PK/PD關聯性 Levofloxacin的殺菌活性，與血中最大濃度(Cmax)或曲線下面積(AUC)和最低抑制濃度(MIC)之間的比例有關。 抗藥性產生機制 主要抗藥性機制來自一個gyr-A基因突變。在體外研究中，levofloxacin 與其他 fluoroquinolones之間有交叉抗藥性。 基於其他機制，levofloxacin 與其他類別的抗細菌感染藥物之間，通常没有交叉抗藥性。 用藥臨界點 EUCAST 將levofloxacin 易感與中度易感菌種分開，中度易感與抗藥性菌種分開，其建議之MIC用藥臨界點列在下面的MIC檢測(mg/L)表中。 EUCAST 的 levofloxacin 用藥臨床MIC臨界點(2006-06-20): 病原易感性抗藥性 腸桿菌(Entcrobactcriacac)≦1 mg / L> 2 mg / L 假單胞菌屬(Pseudomonas spp.)≦1 mg / L> 2 mg / L 不動桿菌屬(Acinetobacter spp.)≦1 mg / L> 2 mg / L 葡萄球菌屬(Staphylococcus spp.)≦1 mg / L> 2 mg / L 肺炎鏈球菌(S.pneumoniae)1≦2 mg / L> 2 mg / L A,B,C,G型鏈球菌≦1 mg / L> 2 mg / L 感冒嗜血桿菌(H.influenzae) 黏膜炎莫氏菌(M.catarrhalis)2≦1 mg / L> 1 mg / L 與菌種無關之用藥臨界點3≦1 mg / L> 2 mg / L 1IS/I用藥臨界點從1.0增加到2.0，以避免將野生種MIC分布分開。 該用藥臨界點與高劑量治療有關。 2MIC數值超過S/I用藥臨界點的菌株很罕見或尚未見諸報告。這些菌種的辨識與抗微生物藥物易感性檢測，必須再度進行，如果確認結果，菌種必須送到參考實驗室。 3與菌種無關之用藥臨界點，主要依據藥物動力學/藥物效力學資料決定，與具體菌株的MIC分布無關。這些僅用於還沒有提供菌種專用用藥臨界點的菌種，而非用於易感性檢測顯示不建議使用，或證據不足以證實該菌種為良好標的菌種 (腸球菌、奈瑟氏菌種、革蘭氏陰性厭氧菌)。 CLSI (臨床與實驗室標准機構，前身為NCCLS) 將levofloxacin易感與中度易感菌種分開，中度易感與抗藥性菌種分開，其建議之MIC用藥臨界點列在下面的MIC檢測 (ug/mL) 或培養皿擴散檢測 (使用5ug levofloxacin 培養皿的區域直徑〔mm〕)表中。 CLSI建議的levofloxacin MIC與培養皿擴散臨界點(M100-S17，2007)： 病原易感性抗藥性 腸桿菌(Entcrobactcriacac)≦ 2 ug / mL ≧ 17 mm≦ 8 ug / mL ≧ 13 mm 非腸桿菌(Non Enterobacteriacae)≦ 2 ug / mL ≧ 17 mm≦ 8 ug / mL ≧ 13 mm 不動桿菌屬(Acinetobacter spp.)≦ 2 ug / mL ≧ 17 mm≦ 8 ug / mL ≧ 13 mm Stenotrophomonas maltophilia≦ 2 ug / mL ≧ 17 mm≦ 8 ug / mL ≧ 13 mm 葡萄球菌屬(Staphylococcus spp.)≦ 1 ug / mL ≧ 19 mm≦ 4 ug / mL ≧ 15 mm 腸球菌屬(Enterococcus spp.)≦ 2 ug / mL ≧ 17 mm≦ 8 ug / mL ≧ 13 mm 感冒嗜血桿菌(H.influenzae) 黏膜炎莫氏菌(M.catarrhalis) ≦ 2 ug / mL ≧ 17 mm 肺炎鏈球菌≦ 2 ug / mL ≧ 17 mm≦ 8 ug / mL ≧ 13 mm Beta 溶血性鏈球菌≦ 2 ug / mL ≧ 17 mm≦ 8 ug / mL ≧ 13 mm 1若抗藥性菌株不存在或罕見，則預先排除(易感性)以外的所有結果類別。若菌種出現結果顯示屬於(非易感性)類別，應由參考實驗室使用CLSI參照稀釋方法確認菌種辦識與抗微生物藥物易感性檢測結果。 抗藥範圍 特定菌種不同地區時間的抗藥性發生率可能有差異，最好能取得當地抗藥性資訊，尤其是治療嚴重感染的時候。在當地抗藥性發生率達到將藥物用於至少某些類型感染的效果存疑時，應視需要尋求專家建議。 常見易感性菌種 好氧革蘭氏陽性菌 甲氧苯青徽素(methicillin)有效之金黄色葡萄球菌* 腐生性葡萄球菌(Staphylococcus saprophyticus) C型及G型鏈球菌 無乳鏈球菌(Streptococcus agalactiae) 肺炎鏈球菌* 化膿性鏈球菌(Streptococcus pyrogenes)* 好氧性革蘭氏陰性菌 Burkholderia cepacia$ 嚙蝕艾肯氏菌(Eikenella corrodens) 感冒嗜血捍菌(Haemophilus influenzae)* 副流感嗜血桿菌(Haemophilus parainfluenzae)* 產酸克雷伯氏菌(Klebsiella oxytoca) 肺炎克雷伯氏菌(Klebsiella pneumoniae) Moraxella catarrhalis* 巴斯德桿菌(Pasteurella multocida) 普通變形桿菌 (Proteus vulgaris) Providencia rettgeri 厭氧菌 消化鏈球菌屬(Pepostreprococcus) 其他 肺炎披衣菌(Chlamydophila pneumoniae)* 鸚鵡熱披衣菌(Chlamydophila psittaci) 砂眼披衣菌(Chlamydia trachomatis) 肺炎退伍軍人桿菌(Leginoella pneumophila)* 肺炎黴漿菌(Mycoplasma pneumoniae)* 人型黴漿菌(Mycoplasma hominis) 尿溶性尿漿菌(Ureaplasma urealyticum) 獲得抗藥性後可能造成問題的菌種 好氧革蘭氏陽性菌 翼腸球菌(Enterococcus faecalis)* 具甲氧苯青黴素抗藥性之金黃色葡萄球菌 凝血酶陰性之葡萄球菌屬 好氧性革蘭氏陰性菌 鮑氏不動桿菌(Acinetobacter baumannii)* 弗氏檸檬酸菌(Citrobacter freundii)* 產氣桿菌(Enterobacter aerogenes) Enterobacter agglomerans 陰溝腸桿菌(Enterobacter cloacae)* 大腸桿菌(Escherichia coli)* Morganella morganii* 奇異變形桿菌(Proteus mirabilis)* Providencia stuartii 綠膿桿菌(Pseudomonas aeruginosa)* 沙雷氏黏質菌(Serratia marcescens)* 厭氧菌 鬆脆桿菌(Bacteroides fragilis) 卵形類桿菌(Bacteroides ovatus) $ 多形類桿菌(Bacteroides thetaiotamicron) $ 普通類桿菌(Bacteroides vulgatus) $ 芽胞桿菌(Clostridium difficile)$ *經證實在核可臨床適用症中，對易感性菌種有臨床藥效。 $天然的中度易感性 其他資訊 綠膿桿菌(P.aeruginosa)引起的院内感染可能需要合併治療。\n10.3\n臨床前安全性資料\n依文獻記載 急性毒性 小鼠與大鼠静脈注射施用 levofloxacin的中位致死劑量(LD50)數值介於250〜400mg/kg；狗的LD50數值大約為200mg/kg，接受這個劑量的動物有一半會死亡。 重複給藥毒性 在大鼠(20、60、180mg/kg/day)與猴子(10、25、63mg/kg/day)進行過静脈注射施用一個月研究，而大鼠進行過三個月研究(10、30、90mg/kg/day)。大鼠研究中，一個月與三個月沒有觀察到不良事件的濃度(NOEL)分別為20與30mg/kg/day。兩組研究在劑量20mg/kg/day及更高時，尿液中都觀察到結晶狀殘留物。高劑量(一個月研究中180mg/kg/day或三個月研究中30mg/kg/day及更高)會略微降低食物消耗量與體重。血液檢查顯示1個月結束時，紅血球减少而白血球及網狀血球增加，但是3個月研究沒有變化。猴子研究中NOEL為63mg/kg/day，這個劑量時，只會略微降低食物與飲水消耗量。 生殖系統毒性 口服劑量高達360mg/kg/day，或静脈注射劑量高達100mg/kg/day的levofloxacin，不會導致大鼠的生育力或生殖能力受到影響。口服劑量高達810mg/kg/day，或静脈注射劑量高達160mg/kg/day，不會對大鼠造成致畸胎影響。兔子口服劑量高達50mg/kg/day或静脈注射劑量高達25mg/kg/day時，没有觀察到致畸胎性質。Levofloxacin 對生育力没有影響，而對於胚胎的唯一影響是生長遲緩，這是母體毒性造成的結果。 基因毒性 Levofloxacin 不會對細菌或哺乳類造成基因毒性，但是在100g/mL或更高濃度時，會在沒有經過代謝活化的情形下，誘發體外的中國倉鼠肺細胞(CHL)產生染色體異常。體内試驗(微核，姊妹染色體交換，未排定DNA合成，顯性致命試驗)沒有發現任何致基因毒性能力。 光毒性能力 小鼠静脈注射及口服研究顯示，levofloxacin只會在很高劑量具有光毒性活性。Levofloxacin在光致突變檢测中，沒有觀察到任何基因毒性，且在光致癌性檢測中，減緩腫瘤的發展。 致癌可能性 老鼠飲食施用兩年的研究中，沒有發現任何致癌可能性(0、10、30 and 100mg/kg/day)。 對關節的毒性 如同其他fluoroquinolones 類，levofloxacin 對大鼠與狗的軟骨有影響(出現氣泡與空腔)。這些結果在幼年動物中較明顯。\n11\n藥物動力學特性\n依文獻記載 吸收 口服施用levofloxacin 會迅速並幾乎完全吸收，1小時内達到最高血中濃度。絕對生體可利用率幾乎為100%。 食物對levofloxacin 吸收的影響很小。 分佈 大約30〜40%的 levofloxacin 與血中蛋白質結合。每日一次500毫克levofloxacin 多次給藥後，藥量累積可以忽略不計。每日兩次500毫克給藥後，levofloxacin 出現中度但可預測的藥量累積情形。3天内會達到穩定狀態。 穿透進入組織與體液: 穿透進入支氣管黏膜，上皮内襯液體(Epithelial Lining Fluid, ELF) 支氣管黏膜與上皮內襯液體經過 口服500毫克後的最大levofloxacin濃度分別為8.3ug/g與10.8ug/mL。這些大約會在施用後一小時達到。 穿透進入肺組織 口服500毫克levofloxacin後，肺組織的最大 levofloxacin 濃度大約為11.3 ug/g，在施打後4到6小時之間達到。肺部濃度持續超過血中濃度。 穿透進入氣泡液體 每日給藥一次或兩次500毫克，給藥三天，施用2-4小時，水泡液體中的最大levofloxacin 濃度大約分別為4.0與6.7ug/mL。 穿透進入腦脊髓液 Levofloxacin 穿透到腦脊髓液的能力很差。 穿透進入前列腺組織 每日口服施用一次500毫克levofloxacin三天後，施用2小時、6小時及24小時後，前列腺組織的平均濃度為8.7 ug/g、8.2 ug/g與2.0 ug/g;平均前列腺/血中濃度比為1.84。 尿液中的濃度 單次口服施用150毫克、300毫克或500毫克 levofloxacin 8-12小时後，平均尿液中濃度分别為44mg/L、91mg/L典 200mg/L。 生體轉換 Levofloxacin 被代謝的比例很低，代謝物為desmethyl-levofloxacin 與levofloxacin N-oxide。這些代謝物佔尿液排出劑量的5%以下。 Levofloxacin的立體化學性質穩定，不會進行鏡像異構物轉換。 排除 口服與静脈施用levofloxacin後，會以相對較慢的速率從血中排出(t1/2：6-8小時)。主要經由腎臟途徑排除(>85%的施用劑量)。静脈注射與口服施用levofloxacin後，藥物動力學沒有重大差異，顯示口服與静脈注射給藥方式可以互換。 線性 Levofloxacin 在 50到600毫克劑量範圍内，遵循線性藥物動力學。 腎功能不足患者 Levofloxacin 的藥物動力學可能會受到腎功能不足的影響。腎功能下降時，腎臟的排出與清除量會下降。而排除半衰期會如下表所示增加： Cl CT 〔mL/min〕<2020~4050~80 Cl R 〔mL/min〕132657 t1/2 〔hr〕35279 年者患者 年輕與年長受試者的levofloxacin藥物動力學沒有顯著差異，與肌酸酐清除率有關的參數除外。 性别差異 男性與女性受試者的獨立分析顯示，levofloxacin 藥物動力學有很小到最低限度的性別差異。沒有證據顯示這些性別差異在臨床上有任何重要性。\n12\n臨床試驗資料\n⽬前無相關資訊。\n13\n包裝及儲存\n13.1\n包裝\n100ml PVC塑膠軟袋。 150ml PVC塑膠軟袋。\n13.2\n效期\n請依外包裝標⽰，於有效期限內使⽤完畢。\n13.3\n儲存條件\n25℃以下儲存。 移除外包裝後保存期限：3天(室內照明下)。 微生物學觀點來看，注射液應立即使用。如果沒有立即使用，使用中儲存時間與條件為使用者應承擔之責任。\n13.4\n儲存注意事項\n應防止光照(見「儲存條件」)。使用前先檢查外觀。只應使用不含顆粒的清澈溶液。如注射液之溶液外觀已變色時，切勿使用。\n14\n病人使用須知\n15\n其他\n1.不相容性 Levofloxacin注射液5mg/mL不應與肝素或鹼性溶液混合(如碳酸氫鈉)。 除了(3.與其他注射液混合使用)所列產品外，本藥品不得與其他藥品混合。 2.棄置特殊注意事項 注射時不需避免光照。 如同所有藥物，任何未使用的藥品應依據並符合當地環保法規棄置。 3.與其他注射液混合使用 Levofloxacin注射液與下列注射液相容： 0.9%氯化鈉溶液。 5%葡萄糖注射液。 含2.5%葡萄糖的林格氏液。 與非腸道營養劑併用(胺基酸，碳水化合物，電解質)。 不相容性請參見(1.不相容)",
+      "main_factories": [
+        {
+          "number": "1",
+          "name": "安星製藥股份有限公司",
+          "address": "新竹縣新豐鄉鳳坑村坑子口６７３號"
+        }
+      ],
+      "sub_factories": [],
+      "companies": [
+        {
+          "number": "1",
+          "name": "安星製藥股份有限公司",
+          "address": "新竹縣新豐鄉鳳坑村坑子口６７３號"
+        }
+      ]
+    }
+  ]
+}

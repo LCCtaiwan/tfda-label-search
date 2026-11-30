@@ -1,0 +1,987 @@
+{
+  "schema_version": 1,
+  "retrieved_at": "2026-11-30T21:11:56.511416+00:00",
+  "source": {
+    "provider": "衛生福利部食品藥物管理署",
+    "endpoint": "https://mcp.fda.gov.tw/Serv/Query.asmx/GetDrugDoc",
+    "query": {
+      "license": "",
+      "s_code": "",
+      "startdate": "2026/02/03",
+      "enddate": "2026/02/03"
+    }
+  },
+  "document_count": 1,
+  "invalid_xml_chars_removed": 0,
+  "documents": [
+    {
+      "id": "衛署藥製字第047642號:4",
+      "source_kind": "tfda_structured_insert",
+      "license_no": "衛署藥製字第047642號",
+      "matched_license_code": "",
+      "matched_nhi_code": "",
+      "drug_name_zh": "\"皇佳\"伊思倍麗凝膠0.1%",
+      "drug_name_en": "Acnely gel 0.1% \"Royal\"",
+      "drug_category": "須由醫師處方使用",
+      "display_category": "",
+      "version": "4",
+      "approved_at": "2026-02-03",
+      "characteristics": {
+        "html": "",
+        "text": ""
+      },
+      "warning": {
+        "html": "<p><span style=\"background-color:rgb(237,249,255);color:rgb(0,0,0);font-family:標楷體;\"><i><strong>本藥於懷孕期間使用的安全性及有效性尚未確立，懷孕期間除非無其他替代藥品，且臨床效益大於風險時方可考慮使用；而育齡婦女使用期間應採行必要的避孕措施。因依據動物研究顯示含</strong></i></span><i><strong>RETINOIDS</strong></i><span style=\"background-color:rgb(237,249,255);color:rgb(0,0,0);font-family:標楷體;\"><i><strong>類口服劑型藥品用於懷孕婦女可能導致胎兒具有先天性異常之風險，雖依目前臨床文獻資料，若依照仿單建議用法用量，外用劑型</strong></i></span><i><strong>RETINOIDS</strong></i><span style=\"background-color:rgb(237,249,255);color:rgb(0,0,0);font-family:標楷體;\"><i><strong>類藥品，因經皮吸收量微小，並未有明確證據顯示對於胎兒健康有害，但仍應經過審慎評估後使用。</strong></i></span></p>",
+        "text": "本藥於懷孕期間使用的安全性及有效性尚未確立，懷孕期間除非無其他替代藥品，且臨床效益大於風險時方可考慮使用；而育齡婦女使用期間應採行必要的避孕措施。因依據動物研究顯示含RETINOIDS類口服劑型藥品用於懷孕婦女可能導致胎兒具有先天性異常之風險，雖依目前臨床文獻資料，若依照仿單建議用法用量，外用劑型RETINOIDS類藥品，因經皮吸收量微小，並未有明確證據顯示對於胎兒健康有害，但仍應經過審慎評估後使用。"
+      },
+      "sections": [
+        {
+          "id": "1",
+          "parent_id": null,
+          "level": 1,
+          "number": "1",
+          "title": "性狀",
+          "title_html": "性狀",
+          "path": [
+            "性狀"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "1\n性狀",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.1",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.1",
+          "title": "有效成分及含量",
+          "title_html": "有效成分及含量",
+          "path": [
+            "性狀",
+            "有效成分及含量"
+          ],
+          "content_text": "主成分 Adapalene 1mg",
+          "content_html": "<p>主成分 Adapalene &nbsp; 1mg</p>",
+          "search_text": "1.1\n有效成分及含量\n主成分 Adapalene 1mg",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.2",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.2",
+          "title": "賦形劑",
+          "title_html": "賦形劑",
+          "path": [
+            "性狀",
+            "賦形劑"
+          ],
+          "content_text": "2-Phenoxyethanol, Triethanolamine, Pluronic L-62, Propylene glycol, Kollidon VA-64, Carbopol 940, Methylparaben, EDTA。",
+          "content_html": "<p>2-Phenoxyethanol, Triethanolamine, Pluronic L-62, Propylene glycol, Kollidon VA-64, Carbopol 940, Methylparaben, EDTA。</p>",
+          "search_text": "1.2\n賦形劑\n2-Phenoxyethanol, Triethanolamine, Pluronic L-62, Propylene glycol, Kollidon VA-64, Carbopol 940, Methylparaben, EDTA。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.3",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.3",
+          "title": "劑型",
+          "title_html": "劑型",
+          "path": [
+            "性狀",
+            "劑型"
+          ],
+          "content_text": "凝膠劑。",
+          "content_html": "<p>凝膠劑。</p>",
+          "search_text": "1.3\n劑型\n凝膠劑。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.4",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.4",
+          "title": "藥品外觀",
+          "title_html": "藥品外觀",
+          "path": [
+            "性狀",
+            "藥品外觀"
+          ],
+          "content_text": "無色半透明凝膠。",
+          "content_html": "<p>無色半透明凝膠。</p>",
+          "search_text": "1.4\n藥品外觀\n無色半透明凝膠。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "2",
+          "parent_id": null,
+          "level": 1,
+          "number": "2",
+          "title": "適應症",
+          "title_html": "適應症",
+          "path": [
+            "適應症"
+          ],
+          "content_text": "治療尋常性痤瘡。 說 明 : Acnely凝膠係經皮膚使用，主要用於發生粉刺、丘疹及膿胞的尋常痤瘡；適合治療面部、胸部或背部的痤瘡。",
+          "content_html": "<p><span style=\"font-family:標楷體;\">治療尋常性痤瘡。</span></p><p><span style=\"font-family:標楷體;\">說</span>&nbsp; <span style=\"font-family:標楷體;\">明</span>&nbsp;: Acnely<span style=\"font-family:標楷體;\">凝膠係經皮膚使用，主要用於發生粉刺、丘疹及膿胞的尋常痤瘡；適合治療面部、胸部或背部的痤瘡。</span></p>",
+          "search_text": "2\n適應症\n治療尋常性痤瘡。 說 明 : Acnely凝膠係經皮膚使用，主要用於發生粉刺、丘疹及膿胞的尋常痤瘡；適合治療面部、胸部或背部的痤瘡。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3",
+          "parent_id": null,
+          "level": 1,
+          "number": "3",
+          "title": "用法及用量",
+          "title_html": "用法及用量",
+          "path": [
+            "用法及用量"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3\n用法及用量",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.1",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.1",
+          "title": "用法用量",
+          "title_html": "用法用量",
+          "path": [
+            "用法及用量",
+            "用法用量"
+          ],
+          "content_text": "本藥須由醫師處方使用 Acnely凝膠須於休息前及洗臉後每日一次施用於痤瘡患部，施用一層凝膠薄膜，且避開眼部及嘴唇(參考「警語及注意事項」)，用藥前確定患部已乾燥。 對於需要減少用藥頻率或暫時停藥病人，一旦評定病人已可再度接受治療時，則可再次恢復用藥頻率或重新建立療程。 若病人使用化粧品，則化粧品須為非致粉刺性且為非收斂性。 Acnely凝膠用於12歲以下幼童的安全性及效果尚未經研究。 使用指南：由底部輕輕擠壓軟管，將足夠覆蓋患部的定量凝膠擠在指尖上；用後緊密蓋上蓋子。",
+          "content_html": "<p><span style=\"font-family:標楷體;\">本藥須由醫師處方使用</span></p><p>Acnely<span style=\"font-family:標楷體;\">凝膠須於休息前及洗臉後每日一次施用於痤瘡患部，施用一層凝膠薄膜，且避開眼部及嘴唇</span>(<span style=\"font-family:標楷體;\">參考「警語及注意事項」</span>)<span style=\"font-family:標楷體;\">，用藥前確定患部已乾燥。</span></p><p><span style=\"font-family:標楷體;\">對於需要減少用藥頻率或暫時停藥病人，一旦評定病人已可再度接受治療時，則可再次恢復用藥頻率或重新建立療程。</span></p><p><span style=\"font-family:標楷體;\">若病人使用化粧品，則化粧品須為非致粉刺性且為非收斂性。</span></p><p>Acnely<span style=\"font-family:標楷體;\">凝膠用於</span>12<span style=\"font-family:標楷體;\">歲以下幼童的安全性及效果尚未經研究。</span></p><p><span style=\"font-family:標楷體;\">使用指南：由底部輕輕擠壓軟管，將足夠覆蓋患部的定量凝膠擠在指尖上；用後緊密蓋上蓋子。</span></p>",
+          "search_text": "3.1\n用法用量\n本藥須由醫師處方使用 Acnely凝膠須於休息前及洗臉後每日一次施用於痤瘡患部，施用一層凝膠薄膜，且避開眼部及嘴唇(參考「警語及注意事項」)，用藥前確定患部已乾燥。 對於需要減少用藥頻率或暫時停藥病人，一旦評定病人已可再度接受治療時，則可再次恢復用藥頻率或重新建立療程。 若病人使用化粧品，則化粧品須為非致粉刺性且為非收斂性。 Acnely凝膠用於12歲以下幼童的安全性及效果尚未經研究。 使用指南：由底部輕輕擠壓軟管，將足夠覆蓋患部的定量凝膠擠在指尖上；用後緊密蓋上蓋子。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.2",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.2",
+          "title": "調製方式",
+          "title_html": "調製方式",
+          "path": [
+            "用法及用量",
+            "調製方式"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.2\n調製方式",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.3",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.3",
+          "title": "特殊族群用法用量",
+          "title_html": "特殊族群用法用量",
+          "path": [
+            "用法及用量",
+            "特殊族群用法用量"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.3\n特殊族群用法用量",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "4",
+          "parent_id": null,
+          "level": 1,
+          "number": "4",
+          "title": "禁忌",
+          "title_html": "禁忌",
+          "path": [
+            "禁忌"
+          ],
+          "content_text": "依文獻記載 對本藥品的任何成分過敏者不適用。",
+          "content_html": "<p><span style=\"background-color:rgb(255,255,255);color:rgb(34,34,34);\">依文獻記載</span></p><p><span style=\"font-family:標楷體;\"><i>對本藥品的任何成分過敏者不適用。</i></span></p>",
+          "search_text": "4\n禁忌\n依文獻記載 對本藥品的任何成分過敏者不適用。",
+          "images": [],
+          "style": {
+            "border": true,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5",
+          "parent_id": null,
+          "level": 1,
+          "number": "5",
+          "title": "警語及注意事項",
+          "title_html": "警語及注意事項",
+          "path": [
+            "警語及注意事項"
+          ],
+          "content_text": "依文獻記載",
+          "content_html": "<p><span style=\"background-color:rgb(255,255,255);color:rgb(34,34,34);\">依文獻記載</span></p>",
+          "search_text": "5\n警語及注意事項\n依文獻記載",
+          "images": [],
+          "style": {
+            "border": true,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.1",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.1",
+          "title": "警語/注意事項",
+          "title_html": "警語/注意事項",
+          "path": [
+            "警語及注意事項",
+            "警語/注意事項"
+          ],
+          "content_text": "一般性：若出現可能代表敏感或嚴重刺激的反應時，應停止用藥；若局部刺激的程度不嚴重，可指示病人降低用藥頻率，使用非致粉刺性保濕劑、暫時停藥或完全停藥。Acnely凝膠不可接觸眼、口、鼻角或黏膜；如果產品不慎進入眼部，則應立即用溫水沖洗。本產品勿施用於破損皮膚(割傷及挫傷)、曬傷或濕疹性皮膚，也不可用於嚴重痤瘡病人。與其他A酸類產品一樣，使用ADAPALENE治療的皮膚應避免進行熱蠟除毛。 由於Acnely 凝膠有可能在某些病人中引起局部刺激，因此同時使用其他可能具刺激性的外用產品（含藥或磨砂肥皂和清潔劑，具有強力皮膚乾燥作用的肥皂和化妝品，以及含有高濃度的酒精、收斂劑、香料或石灰的產品）應謹慎考慮。 應特別小心合併使用Acnely凝膠與含有硫磺、間苯二酚(resorcinol)或水楊酸的製劑；如果已使用這些製劑，在此類製劑的作用消退前，建議不要開始使用 Acnely乳凝膠進行治療。 曝曬於陽光或人造UV光下，包含太陽燈，應使用最少量ADAPALENE。若無法避免曝曬，建議使用防曬乳以及防曬衣物遮蔽患部。 Acnely凝膠所含之賦形劑methylparaben 可能會引起過敏反應（可能延遲出現）。Acnely凝膠每克亦還含有賦形劑 propylene glycol可能會引起皮膚刺激。",
+          "content_html": "<p><span style=\"font-family:標楷體;\"><i>一般性：若出現可能代表敏感或嚴重刺激的反應時，應停止用藥；若局部刺激的程度不嚴重，可指示病人降低用藥頻率，使用非致粉刺性保濕劑、暫時停藥或完全停藥。Acnely</i></span><i>凝膠</i><span style=\"font-family:標楷體;\"><i>不可接觸眼、口、鼻角或黏膜；如果產品不慎進入眼部，則應立即用溫水沖洗。本產品勿施用於破損皮膚</i></span><i>(</i><span style=\"font-family:標楷體;\"><i>割傷及挫傷</i></span><i>)、</i><span style=\"font-family:標楷體;\"><i>曬傷或濕疹性皮膚，也不可用於嚴重痤瘡病人。與其他</i></span><i>A</i><span style=\"font-family:標楷體;\"><i>酸類產品一樣，使用</i></span><i>ADAPALENE</i><span style=\"font-family:標楷體;\"><i>治療的皮膚應避免進行熱蠟除毛。</i></span></p><p><span style=\"font-family:標楷體;\"><i>由於Acnely</i></span><i>&nbsp;凝膠</i><span style=\"font-family:標楷體;\"><i>有可能在某些病人中引起局部刺激，因此同時使用其他可能具刺激性的外用產品（含藥或磨砂肥皂和清潔劑，具有強力皮膚乾燥作用的肥皂和化妝品，以及含有高濃度的酒精、收斂劑、香料或石灰的產品）應謹慎考慮。</i></span><i>&nbsp;</i><span style=\"font-family:標楷體;\"><i>應特別小心合併使用Acnely凝膠與含有硫磺、間苯二酚</i></span><i>(resorcinol)</i><span style=\"font-family:標楷體;\"><i>或水楊酸的製劑；如果已使用這些製劑，在此類製劑的作用消退前，建議不要開始使用</i></span><i> Acnely乳凝膠</i><span style=\"font-family:標楷體;\"><i>進行治療。</i></span></p><p><span style=\"font-family:標楷體;\"><i>曝曬於陽光或人造</i></span><i>UV</i><span style=\"font-family:標楷體;\"><i>光下，包含太陽燈，應使用最少量</i></span><i>ADAPALENE</i><span style=\"font-family:標楷體;\"><i>。若無法避免曝曬，建議使用防曬乳以及防曬衣物遮蔽患部。</i></span></p><p>&nbsp;</p><p><span style=\"font-family:標楷體;\"><i>Acnely凝膠所含之賦形劑</i></span><i>methylparaben&nbsp;可能會</i><span style=\"font-family:標楷體;\"><i>引起過敏反應（可能延遲出現）。Acnely凝膠每克亦還含有賦形劑 propylene glycol</i></span><i>可能會</i><span style=\"font-family:標楷體;\"><i>引起皮膚刺激。</i></span></p>",
+          "search_text": "5.1\n警語/注意事項\n一般性：若出現可能代表敏感或嚴重刺激的反應時，應停止用藥；若局部刺激的程度不嚴重，可指示病人降低用藥頻率，使用非致粉刺性保濕劑、暫時停藥或完全停藥。Acnely凝膠不可接觸眼、口、鼻角或黏膜；如果產品不慎進入眼部，則應立即用溫水沖洗。本產品勿施用於破損皮膚(割傷及挫傷)、曬傷或濕疹性皮膚，也不可用於嚴重痤瘡病人。與其他A酸類產品一樣，使用ADAPALENE治療的皮膚應避免進行熱蠟除毛。 由於Acnely 凝膠有可能在某些病人中引起局部刺激，因此同時使用其他可能具刺激性的外用產品（含藥或磨砂肥皂和清潔劑，具有強力皮膚乾燥作用的肥皂和化妝品，以及含有高濃度的酒精、收斂劑、香料或石灰的產品）應謹慎考慮。 應特別小心合併使用Acnely凝膠與含有硫磺、間苯二酚(resorcinol)或水楊酸的製劑；如果已使用這些製劑，在此類製劑的作用消退前，建議不要開始使用 Acnely乳凝膠進行治療。 曝曬於陽光或人造UV光下，包含太陽燈，應使用最少量ADAPALENE。若無法避免曝曬，建議使用防曬乳以及防曬衣物遮蔽患部。 Acnely凝膠所含之賦形劑methylparaben 可能會引起過敏反應（可能延遲出現）。Acnely凝膠每克亦還含有賦形劑 propylene glycol可能會引起皮膚刺激。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.2",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.2",
+          "title": "藥物濫用及依賴性",
+          "title_html": "藥物濫用及依賴性",
+          "path": [
+            "警語及注意事項",
+            "藥物濫用及依賴性"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "5.2\n藥物濫用及依賴性",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.3",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.3",
+          "title": "操作機械能力",
+          "title_html": "操作機械能力",
+          "path": [
+            "警語及注意事項",
+            "操作機械能力"
+          ],
+          "content_text": "基於藥物動力學方面及臨床經驗，有關開車及操縱機械的能力不致受影響。",
+          "content_html": "<p><span style=\"font-family:標楷體;\"><i>基於藥物動力學方面及臨床經驗，有關開車及操縱機械的能力不致受影響。</i></span></p>",
+          "search_text": "5.3\n操作機械能力\n基於藥物動力學方面及臨床經驗，有關開車及操縱機械的能力不致受影響。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.4",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.4",
+          "title": "實驗室檢測",
+          "title_html": "實驗室檢測",
+          "path": [
+            "警語及注意事項",
+            "實驗室檢測"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "5.4\n實驗室檢測",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.5",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.5",
+          "title": "其他注意事項",
+          "title_html": "其他注意事項",
+          "path": [
+            "警語及注意事項",
+            "其他注意事項"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "5.5\n其他注意事項",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6",
+          "parent_id": null,
+          "level": 1,
+          "number": "6",
+          "title": "特殊族群注意事項",
+          "title_html": "特殊族群注意事項",
+          "path": [
+            "特殊族群注意事項"
+          ],
+          "content_text": "依文獻記載",
+          "content_html": "<p><span style=\"background-color:rgb(255,255,255);color:rgb(34,34,34);\">依文獻記載</span></p>",
+          "search_text": "6\n特殊族群注意事項\n依文獻記載",
+          "images": [],
+          "style": {
+            "border": true,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.1",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.1",
+          "title": "懷孕",
+          "title_html": "懷孕",
+          "path": [
+            "特殊族群注意事項",
+            "懷孕"
+          ],
+          "content_text": "目前對於孕婦的影響資訊有限，但是ADAPALENE有很低的可能性會經由皮膚吸收，因此，懷孕及即將懷孕的病人應停止使用。",
+          "content_html": "<p><span style=\"font-family:標楷體;\"><i>目前對於孕婦的影響資訊有限，但是</i></span><i>ADAPALENE</i><span style=\"font-family:標楷體;\"><i>有很低的可能性會經由皮膚吸收，因此，懷孕及即將懷孕的病人應停止使用。</i></span></p>",
+          "search_text": "6.1\n懷孕\n目前對於孕婦的影響資訊有限，但是ADAPALENE有很低的可能性會經由皮膚吸收，因此，懷孕及即將懷孕的病人應停止使用。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.2",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.2",
+          "title": "哺乳",
+          "title_html": "哺乳",
+          "path": [
+            "特殊族群注意事項",
+            "哺乳"
+          ],
+          "content_text": "目前對本品是否被分泌於動物或人類乳汁中也尚未知。由於多種藥物皆可能分泌於乳汁中，因此授乳期婦女使用Acnely凝膠時應謹慎。避免產品直接接觸嬰兒此產品不應使用於胸部。",
+          "content_html": "<p><span style=\"font-family:標楷體;\"><i>目前對本品是否被分泌於動物或人類乳汁中也尚未知。由於多種藥物皆可能分泌於乳汁中，因此授乳期婦女使用Acnely凝膠時應謹慎。避免產品直接接觸嬰兒此產品不應使用於胸部。</i></span></p>",
+          "search_text": "6.2\n哺乳\n目前對本品是否被分泌於動物或人類乳汁中也尚未知。由於多種藥物皆可能分泌於乳汁中，因此授乳期婦女使用Acnely凝膠時應謹慎。避免產品直接接觸嬰兒此產品不應使用於胸部。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.3",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.3",
+          "title": "有生育能力的女性與男性",
+          "title_html": "有生育能力的女性與男性",
+          "path": [
+            "特殊族群注意事項",
+            "有生育能力的女性與男性"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "6.3\n有生育能力的女性與男性",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.4",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.4",
+          "title": "小兒",
+          "title_html": "小兒",
+          "path": [
+            "特殊族群注意事項",
+            "小兒"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "6.4\n小兒",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.5",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.5",
+          "title": "老年人",
+          "title_html": "老年人",
+          "path": [
+            "特殊族群注意事項",
+            "老年人"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "6.5\n老年人",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.6",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.6",
+          "title": "肝功能不全",
+          "title_html": "肝功能不全",
+          "path": [
+            "特殊族群注意事項",
+            "肝功能不全"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "6.6\n肝功能不全",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.7",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.7",
+          "title": "腎功能不全",
+          "title_html": "腎功能不全",
+          "path": [
+            "特殊族群注意事項",
+            "腎功能不全"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "6.7\n腎功能不全",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.8",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.8",
+          "title": "其他族群",
+          "title_html": "其他族群",
+          "path": [
+            "特殊族群注意事項",
+            "其他族群"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "6.8\n其他族群",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "7",
+          "parent_id": null,
+          "level": 1,
+          "number": "7",
+          "title": "交互作用",
+          "title_html": "交互作用",
+          "path": [
+            "交互作用"
+          ],
+          "content_text": "依文獻記載 Acnely凝膠與任何其它藥物同時使用於皮膚時可能出現的交互作用尚未知。但其它維生素A酸類或具有類似作用模式的藥物則不可與本產品同時使用。Adapalene本質上對氧氣及光線穩定且不具化學反應性，而在動物及人體試驗進行徹底研究中也顯示Adapalene不具有光毒性或光敏性的可能，但使用Adapalene期間持續的曝露於日光或紫外光照射的安全性尚未於動物或人體試驗中建立，故用藥期間應避免過度曝露於日光或紫外光下。Adapalene經由人類皮膚的吸收性低，故與全身性用藥產生藥物交互作用的可能性低，並無任何證據指出口服用藥例如避孕藥及抗生素的效果受到皮膚使用Acnely凝膠的影響。由於Acnely凝膠可能產生輕度局部刺激性，因此同時使用剝脫劑、收斂劑或刺激性產品會造成加成的刺激副作用；然而當Acnely凝膠於夜間使用時，可於早晨使用經皮膚的抗痤瘡療法，例如紅黴素(Erythromycin) (最高4%)或迅麗歐黴素(Clindamycin phosphate) (基劑約 0.1%)溶液或過氧化苯甲醯(Ｂenzoyl Peroxide)水基劑凝膠劑(最高10%)，而不會造成交互降低效果或累加的刺激性。",
+          "content_html": "<p style=\"margin-left:9.1pt;\"><span style=\"background-color:rgb(255,255,255);color:rgb(34,34,34);\">依文獻記載</span></p><p style=\"margin-left:9.1pt;\"><i>Acnely</i><span style=\"font-family:標楷體;\"><i>凝膠與任何其它藥物同時使用於皮膚時可能出現的交互作用尚未知。但其它維生素</i></span><i>A</i><span style=\"font-family:標楷體;\"><i>酸類或具有類似作用模式的藥物則不可與本產品同時使用。</i></span><i>Adapalene</i><span style=\"font-family:標楷體;\"><i>本質上對氧氣及光線穩定且不具化學反應性，而在動物及人體試驗進行徹底研究中也顯示</i></span><i>Adapalene</i><span style=\"font-family:標楷體;\"><i>不具有光毒性或光敏性的可能，但使用</i></span><i>Adapalene</i><span style=\"font-family:標楷體;\"><i>期間持續的曝露於日光或紫外光照射的安全性尚未於動物或人體試驗中建立，故用藥期間應避免過度曝露於日光或紫外光下。</i></span><i>Adapalene</i><span style=\"font-family:標楷體;\"><i>經由人類皮膚的吸收性低，故與全身性用藥產生藥物交互作用的可能性低，並無任何證據指出口服用藥例如避孕藥及抗生素的效果受到皮膚使用Acnely凝膠的影響。由於Acnely凝膠可能產生輕度局部刺激性，因此同時使用剝脫劑、收斂劑或刺激性產品會造成加成的刺激副作用；然而當Acnely凝膠於夜間使用時，可於早晨使用經皮膚的抗痤瘡療法，例如紅黴素</i></span><i>(Erythromycin) (</i><span style=\"font-family:標楷體;\"><i>最高</i></span><i>4%)</i><span style=\"font-family:標楷體;\"><i>或迅麗歐黴素</i></span><i>(Clindamycin phosphate) (</i><span style=\"font-family:標楷體;\"><i>基劑約</i></span><i> 0.1%)</i><span style=\"font-family:標楷體;\"><i>溶液或過氧化苯甲醯</i></span><i>(</i><span style=\"font-family:標楷體;\"><i>Ｂ</i></span><i>enzoyl Peroxide)</i><span style=\"font-family:標楷體;\"><i>水基劑凝膠劑</i></span><i>(</i><span style=\"font-family:標楷體;\"><i>最高</i></span><i>10%)</i><span style=\"font-family:標楷體;\"><i>，而不會造成交互降低效果或累加的刺激性。</i></span></p>",
+          "search_text": "7\n交互作用\n依文獻記載 Acnely凝膠與任何其它藥物同時使用於皮膚時可能出現的交互作用尚未知。但其它維生素A酸類或具有類似作用模式的藥物則不可與本產品同時使用。Adapalene本質上對氧氣及光線穩定且不具化學反應性，而在動物及人體試驗進行徹底研究中也顯示Adapalene不具有光毒性或光敏性的可能，但使用Adapalene期間持續的曝露於日光或紫外光照射的安全性尚未於動物或人體試驗中建立，故用藥期間應避免過度曝露於日光或紫外光下。Adapalene經由人類皮膚的吸收性低，故與全身性用藥產生藥物交互作用的可能性低，並無任何證據指出口服用藥例如避孕藥及抗生素的效果受到皮膚使用Acnely凝膠的影響。由於Acnely凝膠可能產生輕度局部刺激性，因此同時使用剝脫劑、收斂劑或刺激性產品會造成加成的刺激副作用；然而當Acnely凝膠於夜間使用時，可於早晨使用經皮膚的抗痤瘡療法，例如紅黴素(Erythromycin) (最高4%)或迅麗歐黴素(Clindamycin phosphate) (基劑約 0.1%)溶液或過氧化苯甲醯(Ｂenzoyl Peroxide)水基劑凝膠劑(最高10%)，而不會造成交互降低效果或累加的刺激性。",
+          "images": [],
+          "style": {
+            "border": true,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "8",
+          "parent_id": null,
+          "level": 1,
+          "number": "8",
+          "title": "副作用/不良反應",
+          "title_html": "副作用/不良反應",
+          "path": [
+            "副作用/不良反應"
+          ],
+          "content_text": "依文獻記載 主要副作用為可能使皮膚有刺激感。當治療頻率減少或中斷治療時即可回復正常。",
+          "content_html": "<p><span style=\"background-color:rgb(255,255,255);color:rgb(34,34,34);\">依文獻記載</span></p><p><span style=\"font-family:標楷體;\"><i>主要副作用為可能使皮膚有刺激感。當治療頻率減少或中斷治療時即可回復正常。</i></span></p>",
+          "search_text": "8\n副作用/不良反應\n依文獻記載 主要副作用為可能使皮膚有刺激感。當治療頻率減少或中斷治療時即可回復正常。",
+          "images": [],
+          "style": {
+            "border": true,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "8.1",
+          "parent_id": "8",
+          "level": 2,
+          "number": "8.1",
+          "title": "臨床重要副作用/不良反應",
+          "title_html": "臨床重要副作用/不良反應",
+          "path": [
+            "副作用/不良反應",
+            "臨床重要副作用/不良反應"
+          ],
+          "content_text": "Acnely可能引發之不良反應如下: 系統器官分類發生率不良反應 皮膚與皮下組織疾病 常見 (≧1/100到＜1/10) 皮膚乾燥、皮膚刺激感、皮膚燒灼感、紅斑 不常見 (≧1/1000到＜1/100) 接觸性皮膚炎、皮膚不適、曬斑、搔癢症、脫皮、痤瘡 未知*過敏性皮膚炎(過敏性接觸皮膚炎)、皮膚疼痛、皮膚水腫、塗抹處灼傷**、皮膚色素減少、皮膚色素增加 眼部疾病未知*眼瞼刺激感、眼瞼紅斑、眼瞼搔癢症、眼瞼水腫 免疫系統異常未知*過敏反應、血管性水腫 *不良反應來自上市後通報。**大部分塗抹處灼傷案例為表皮灼傷，少數通報案例為二度灼傷。 疑似不良反應通報: 藥品核准後的疑似不良反應通報很重要。 這讓我們能夠繼續監測藥品的效益/風險平衡。 醫事人員與民眾可透過「全國藥物不良反應通報系統」(專線：02-2396-0100；網址：https://adr.fda.gov.tw)，通報任何疑似不良反應。",
+          "content_html": "<p><i>Acnely</i><span style=\"font-family:標楷體;\"><i>可能引發之不良反應如下</i></span><i>:</i></p><p>&nbsp;</p><figure class=\"table\"><table><tbody><tr><td style=\"border:1.0pt solid windowtext;height:12.25pt;padding:0cm 1.4pt;vertical-align:top;width:103.25pt;\"><span style=\"font-family:標楷體;\"><i>系統器官分類</i></span></td><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:none;border-right-style:solid;border-top-style:solid;border-width:1.0pt;height:12.25pt;padding:0cm 1.4pt;vertical-align:top;width:103.35pt;\"><span style=\"font-family:標楷體;\"><i>發生率</i></span></td><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:none;border-right-style:solid;border-top-style:solid;border-width:1.0pt;height:12.25pt;padding:0cm 1.4pt;vertical-align:top;width:103.35pt;\"><span style=\"font-family:標楷體;\"><i>不良反應</i></span></td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;height:34.3pt;padding:0cm 1.4pt;vertical-align:top;width:103.25pt;\" rowspan=\"3\"><span style=\"font-family:標楷體;\"><i>皮膚與皮下組織疾病</i></span></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;height:34.3pt;padding:0cm 1.4pt;vertical-align:top;width:103.35pt;\"><p><span style=\"font-family:標楷體;\"><i>常見</i></span></p><p><i>(</i><span style=\"font-family:標楷體;\"><i>≧</i></span><i>1/100</i><span style=\"font-family:標楷體;\"><i>到＜</i></span><i>1/10)</i></p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;height:34.3pt;padding:0cm 1.4pt;vertical-align:top;width:103.35pt;\"><span style=\"font-family:標楷體;\"><i>皮膚乾燥、皮膚刺激感、皮膚燒灼感、紅斑</i></span></td></tr><tr><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;height:7.05pt;padding:0cm 1.4pt;vertical-align:top;width:103.35pt;\"><p><span style=\"font-family:標楷體;\"><i>不常見</i></span></p><p><i>(</i><span style=\"font-family:標楷體;\"><i>≧</i></span><i>1/1000</i><span style=\"font-family:標楷體;\"><i>到＜</i></span><i>1/100)</i></p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;height:7.05pt;padding:0cm 1.4pt;vertical-align:top;width:103.35pt;\"><span style=\"font-family:標楷體;\"><i>接觸性皮膚炎、皮膚不適、曬斑、搔癢症、脫皮、痤瘡</i></span></td></tr><tr><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;height:7.05pt;padding:0cm 1.4pt;vertical-align:top;width:103.35pt;\"><span style=\"font-family:標楷體;\"><i>未知</i></span><i>*</i></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;height:7.05pt;padding:0cm 1.4pt;vertical-align:top;width:103.35pt;\"><span style=\"font-family:標楷體;\"><i>過敏性皮膚炎</i></span><i>(</i><span style=\"font-family:標楷體;\"><i>過敏性接觸皮膚炎</i></span><i>)</i><span style=\"font-family:標楷體;\"><i>、皮膚疼痛、皮膚水腫、塗抹處灼傷</i></span><i>**</i><span style=\"font-family:標楷體;\"><i>、皮膚色素減少、皮膚色素增加</i></span></td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;height:7.05pt;padding:0cm 1.4pt;vertical-align:top;width:103.25pt;\"><span style=\"font-family:標楷體;\"><i>眼部疾病</i></span></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;height:7.05pt;padding:0cm 1.4pt;vertical-align:top;width:103.35pt;\"><span style=\"font-family:標楷體;\"><i>未知</i></span><i>*</i></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;height:7.05pt;padding:0cm 1.4pt;vertical-align:top;width:103.35pt;\"><span style=\"font-family:標楷體;\"><i>眼瞼刺激感、眼瞼紅斑、眼瞼搔癢症、眼瞼水腫</i></span></td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;height:7.05pt;padding:0cm 1.4pt;vertical-align:top;width:103.25pt;\"><span style=\"font-family:標楷體;\"><i>免疫系統異常</i></span></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;height:7.05pt;padding:0cm 1.4pt;vertical-align:top;width:103.35pt;\"><span style=\"font-family:標楷體;\"><i>未知</i></span><i>*</i></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;height:7.05pt;padding:0cm 1.4pt;vertical-align:top;width:103.35pt;\"><span style=\"font-family:標楷體;\"><i>過敏反應、血管性水腫</i></span></td></tr></tbody></table></figure><p><i>*</i><span style=\"font-family:標楷體;\"><i>不良反應來自上市後通報。</i></span><i>**</i><span style=\"font-family:標楷體;\"><i>大部分塗抹處灼傷案例為表皮灼傷，少數通報案例為二度灼傷。</i></span></p><p><span style=\"font-family:標楷體;\"><i>疑似不良反應通報</i></span><i>:</i></p><p><span style=\"font-family:標楷體;\"><i>藥品核准後的疑似不良反應通報很重要。</i></span></p><p><span style=\"font-family:標楷體;\"><i>這讓我們能夠繼續監測藥品的效益</i></span><i>/</i><span style=\"font-family:標楷體;\"><i>風險平衡。</i></span></p><p><span style=\"font-family:標楷體;\"><i>醫事人員與民眾可透過「全國藥物不良反應通報系統」</i></span><i>(</i><span style=\"font-family:標楷體;\"><i>專線：</i></span><i>02-2396-0100</i><span style=\"font-family:標楷體;\"><i>；網址：</i></span><i>https://adr.fda.gov.tw)</i><span style=\"font-family:標楷體;\"><i>，通報任何疑似不良反應。</i></span></p>",
+          "search_text": "8.1\n臨床重要副作用/不良反應\nAcnely可能引發之不良反應如下: 系統器官分類發生率不良反應 皮膚與皮下組織疾病 常見 (≧1/100到＜1/10) 皮膚乾燥、皮膚刺激感、皮膚燒灼感、紅斑 不常見 (≧1/1000到＜1/100) 接觸性皮膚炎、皮膚不適、曬斑、搔癢症、脫皮、痤瘡 未知*過敏性皮膚炎(過敏性接觸皮膚炎)、皮膚疼痛、皮膚水腫、塗抹處灼傷**、皮膚色素減少、皮膚色素增加 眼部疾病未知*眼瞼刺激感、眼瞼紅斑、眼瞼搔癢症、眼瞼水腫 免疫系統異常未知*過敏反應、血管性水腫 *不良反應來自上市後通報。**大部分塗抹處灼傷案例為表皮灼傷，少數通報案例為二度灼傷。 疑似不良反應通報: 藥品核准後的疑似不良反應通報很重要。 這讓我們能夠繼續監測藥品的效益/風險平衡。 醫事人員與民眾可透過「全國藥物不良反應通報系統」(專線：02-2396-0100；網址：https://adr.fda.gov.tw)，通報任何疑似不良反應。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "8.2",
+          "parent_id": "8",
+          "level": 2,
+          "number": "8.2",
+          "title": "臨床試驗經驗",
+          "title_html": "臨床試驗經驗",
+          "path": [
+            "副作用/不良反應",
+            "臨床試驗經驗"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "8.2\n臨床試驗經驗",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "8.3",
+          "parent_id": "8",
+          "level": 2,
+          "number": "8.3",
+          "title": "上市後經驗",
+          "title_html": "上市後經驗",
+          "path": [
+            "副作用/不良反應",
+            "上市後經驗"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "8.3\n上市後經驗",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "9",
+          "parent_id": null,
+          "level": 1,
+          "number": "9",
+          "title": "過量",
+          "title_html": "過量",
+          "path": [
+            "過量"
+          ],
+          "content_text": "依文獻記載 Acnely凝膠禁止口服，限供皮膚使用；若用藥過量不會產生更迅速或更佳效果反而可能出現顯著發紅、脫皮或不適。 在小鼠急毒性實驗中，Acnely凝膠口服急毒性劑量為大於10 g/kg，雖然如此， 除非誤食的量小，否則意外攝食時應考慮適當地採行洗胃。",
+          "content_html": "<p><span style=\"background-color:rgb(255,255,255);color:rgb(34,34,34);\">依文獻記載</span></p><p><i>Acnely凝</i><span style=\"font-family:標楷體;\"><i>膠禁止口服，限供皮膚使用；若用藥過量不會產生更迅速或更佳效果反而可能出現顯著發紅、脫皮或不適。</i></span></p><p><span style=\"font-family:標楷體;\"><i>在小鼠急毒性實驗中，Acnely凝膠口服急毒性劑量為大於</i></span><i>10 g/kg</i><span style=\"font-family:標楷體;\"><i>，雖然如此，</i></span><i>&nbsp;</i><span style=\"font-family:標楷體;\"><i>除非誤食的量小，否則意外攝食時應考慮適當地採行洗胃。</i></span></p>",
+          "search_text": "9\n過量\n依文獻記載 Acnely凝膠禁止口服，限供皮膚使用；若用藥過量不會產生更迅速或更佳效果反而可能出現顯著發紅、脫皮或不適。 在小鼠急毒性實驗中，Acnely凝膠口服急毒性劑量為大於10 g/kg，雖然如此， 除非誤食的量小，否則意外攝食時應考慮適當地採行洗胃。",
+          "images": [],
+          "style": {
+            "border": true,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "10",
+          "parent_id": null,
+          "level": 1,
+          "number": "10",
+          "title": "藥理特性",
+          "title_html": "藥理特性",
+          "path": [
+            "藥理特性"
+          ],
+          "content_text": "依文獻記載",
+          "content_html": "<p><span style=\"background-color:rgb(255,255,255);color:rgb(34,34,34);\">依文獻記載</span></p>",
+          "search_text": "10\n藥理特性\n依文獻記載",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "10.1",
+          "parent_id": "10",
+          "level": 2,
+          "number": "10.1",
+          "title": "作用機轉",
+          "title_html": "作用機轉",
+          "path": [
+            "藥理特性",
+            "作用機轉"
+          ],
+          "content_text": "Adapalene是一種維生素A類化合物，於活體試驗及體外試驗發炎反應中皆顯示其具有抗發炎性。Adapalene本質上對氧氣及光線呈現穩定狀態，且不會產生化學反應。就機轉而言，Adapalene類似維生素A酸(Tretinoin)，可結合特定維生素A酸細胞核受體(Retinoic acid nuclear receptors)；但和維生素A酸 (Tretinoin)不同的是，Adapalene不會和細胞質受體結合蛋白(Cytosolic receptor binding proteins)相結合。 Adapalene在Rhino小鼠試驗模式施用於皮膚時，具有分解粉刺的性質，且對異常的表皮角質化、分化過程有療效。而表皮異常角質化、分化即為促成尋常痤瘡(acne vulgaris)的病理因素。因此推測Adapalene的作用模式係使毛囊上皮細胞分化正常而導致微細粉刺的生成減少。 Adapalene在標準抗發炎檢定分析中皆比參考品維生素A酸類優異，此分析包括體外試驗及活體試驗。就機轉方面而言，Adapalene可抑制人類多形核白血球之趨化反應及化學動力學反應，同時也可抑制花生四烯酸(Arachidonic Acid)脂肪氧化(Lipoxidation)的方式，抑制其形成發炎前驅媒介物此一代謝作用。此種情況即顯示粉刺的細胞媒介發炎成份可被Adapalene改變。",
+          "content_html": "<p>Adapalene<span style=\"font-family:標楷體;\">是一種維生素</span>A<span style=\"font-family:標楷體;\">類化合物，於活體試驗及體外試驗發炎反應中皆顯示其具有抗發炎性。</span>Adapalene<span style=\"font-family:標楷體;\">本質上對氧氣及光線呈現穩定狀態，且不會產生化學反應。就機轉而言，</span>Adapalene<span style=\"font-family:標楷體;\">類似維生素</span>A<span style=\"font-family:標楷體;\">酸</span>(Tretinoin)<span style=\"font-family:標楷體;\">，可結合特定維生素</span>A<span style=\"font-family:標楷體;\">酸細胞核受體</span>(Retinoic acid nuclear receptors)<span style=\"font-family:標楷體;\">；但和維生素</span>A<span style=\"font-family:標楷體;\">酸</span> (Tretinoin)<span style=\"font-family:標楷體;\">不同的是，</span>Adapalene<span style=\"font-family:標楷體;\">不會和細胞質受體結合蛋白</span>(Cytosolic receptor binding proteins)<span style=\"font-family:標楷體;\">相結合。</span></p><p>Adapalene<span style=\"font-family:標楷體;\">在</span>Rhino<span style=\"font-family:標楷體;\">小鼠試驗模式施用於皮膚時，具有分解粉刺的性質，且對異常的表皮角質化、分化過程有療效。而表皮異常角質化、分化即為促成尋常痤瘡</span>(acne vulgaris)<span style=\"font-family:標楷體;\">的病理因素。因此推測</span>Adapalene<span style=\"font-family:標楷體;\">的作用模式係使毛囊上皮細胞分化正常而導致微細粉刺的生成減少。</span></p><p>Adapalene<span style=\"font-family:標楷體;\">在標準抗發炎檢定分析中皆比參考品維生素</span>A<span style=\"font-family:標楷體;\">酸類優異，此分析包括體外試驗及活體試驗。就機轉方面而言，</span>Adapalene<span style=\"font-family:標楷體;\">可抑制人類多形核白血球之趨化反應及化學動力學反應，同時也可抑制花生四烯酸</span>(Arachidonic Acid)<span style=\"font-family:標楷體;\">脂肪氧化</span>(Lipoxidation)<span style=\"font-family:標楷體;\">的方式，抑制其形成發炎前驅媒介物此一代謝作用。此種情況即顯示粉刺的細胞媒介發炎成份可被</span>Adapalene<span style=\"font-family:標楷體;\">改變。</span></p>",
+          "search_text": "10.1\n作用機轉\nAdapalene是一種維生素A類化合物，於活體試驗及體外試驗發炎反應中皆顯示其具有抗發炎性。Adapalene本質上對氧氣及光線呈現穩定狀態，且不會產生化學反應。就機轉而言，Adapalene類似維生素A酸(Tretinoin)，可結合特定維生素A酸細胞核受體(Retinoic acid nuclear receptors)；但和維生素A酸 (Tretinoin)不同的是，Adapalene不會和細胞質受體結合蛋白(Cytosolic receptor binding proteins)相結合。 Adapalene在Rhino小鼠試驗模式施用於皮膚時，具有分解粉刺的性質，且對異常的表皮角質化、分化過程有療效。而表皮異常角質化、分化即為促成尋常痤瘡(acne vulgaris)的病理因素。因此推測Adapalene的作用模式係使毛囊上皮細胞分化正常而導致微細粉刺的生成減少。 Adapalene在標準抗發炎檢定分析中皆比參考品維生素A酸類優異，此分析包括體外試驗及活體試驗。就機轉方面而言，Adapalene可抑制人類多形核白血球之趨化反應及化學動力學反應，同時也可抑制花生四烯酸(Arachidonic Acid)脂肪氧化(Lipoxidation)的方式，抑制其形成發炎前驅媒介物此一代謝作用。此種情況即顯示粉刺的細胞媒介發炎成份可被Adapalene改變。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "10.2",
+          "parent_id": "10",
+          "level": 2,
+          "number": "10.2",
+          "title": "藥效藥理特性",
+          "title_html": "藥效藥理特性",
+          "path": [
+            "藥理特性",
+            "藥效藥理特性"
+          ],
+          "content_text": "對人類病人進行研究也提供了臨床證據，證實施用Adapalene於皮膚可有效減少粉刺之發炎成分(即丘疹和膿胞顯著減少)。",
+          "content_html": "<p><span style=\"font-family:標楷體;\">對人類病人進行研究也提供了臨床證據，證實施用</span>Adapalene<span style=\"font-family:標楷體;\">於皮膚可有效減少粉刺之發炎成分</span>(<span style=\"font-family:標楷體;\">即丘疹和膿胞顯著減少</span>)<span style=\"font-family:標楷體;\">。</span></p>",
+          "search_text": "10.2\n藥效藥理特性\n對人類病人進行研究也提供了臨床證據，證實施用Adapalene於皮膚可有效減少粉刺之發炎成分(即丘疹和膿胞顯著減少)。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "10.3",
+          "parent_id": "10",
+          "level": 2,
+          "number": "10.3",
+          "title": "臨床前安全性資料",
+          "title_html": "臨床前安全性資料",
+          "path": [
+            "藥理特性",
+            "臨床前安全性資料"
+          ],
+          "content_text": "動物研究中，施用Adapalene於兔皮膚長達6個月時間及小鼠皮膚長達2年時間，皆對Adapalene的忍受性良好。全部動物以口服投藥的實驗中，發現的主要毒性症狀係為類似維生素A過量症候群，包括了骨質溶解，鹼性磷酸酵素增高，及略為貧血。口服大劑量Adapalene對動物體並未造成神經、心血管、或呼吸方面的不良影響；Adapalene不具致突變性。於小鼠皮膚劑量0.6、2及6 mg.kg-1.d-1，及大鼠口服劑量0.15、0.5及1.5 mg.kg-1.d-1已完成Adapalene的終生使用研究，唯一有意義的發現是，接受Adapalene 1.5 mg.kg-1.d-1劑量的雄大鼠，腎上腺髓質的良性嗜鉻細胞瘤統計上顯著增加。此種改變被視為與經皮膚使用Adapalene無關。",
+          "content_html": "<p><span style=\"font-family:標楷體;\">動物研究中，施用</span>Adapalene<span style=\"font-family:標楷體;\">於兔皮膚長達</span>6<span style=\"font-family:標楷體;\">個月時間及小鼠皮膚長達</span>2<span style=\"font-family:標楷體;\">年時間，皆對</span>Adapalene<span style=\"font-family:標楷體;\">的忍受性良好。全部動物以口服投藥的實驗中，發現的主要毒性症狀係為類似維生素</span>A<span style=\"font-family:標楷體;\">過量症候群，包括了骨質溶解，鹼性磷酸酵素增高，及略為貧血。口服大劑量</span>Adapalene<span style=\"font-family:標楷體;\">對動物體並未造成神經、心血管、或呼吸方面的不良影響；</span>Adapalene<span style=\"font-family:標楷體;\">不具致突變性。於小鼠皮膚劑量</span>0.6<span style=\"font-family:標楷體;\">、</span>2<span style=\"font-family:標楷體;\">及</span>6 mg.kg<sup>-1</sup>.d<sup>-1</sup><span style=\"font-family:標楷體;\">，及大鼠口服劑量</span>0.15<span style=\"font-family:標楷體;\">、</span>0.5<span style=\"font-family:標楷體;\">及</span>1.5 mg.kg<sup>-1</sup>.d<sup>-1</sup><span style=\"font-family:標楷體;\">已完成</span>Adapalene<span style=\"font-family:標楷體;\">的終生使用研究，唯一有意義的發現是，接受</span>Adapalene 1.5 mg.kg<sup>-1</sup>.d<sup>-1</sup><span style=\"font-family:標楷體;\">劑量的雄大鼠，腎上腺髓質的良性嗜鉻細胞瘤統計上顯著增加。此種改變被視為與經皮膚使用</span>Adapalene<span style=\"font-family:標楷體;\">無關。</span></p>",
+          "search_text": "10.3\n臨床前安全性資料\n動物研究中，施用Adapalene於兔皮膚長達6個月時間及小鼠皮膚長達2年時間，皆對Adapalene的忍受性良好。全部動物以口服投藥的實驗中，發現的主要毒性症狀係為類似維生素A過量症候群，包括了骨質溶解，鹼性磷酸酵素增高，及略為貧血。口服大劑量Adapalene對動物體並未造成神經、心血管、或呼吸方面的不良影響；Adapalene不具致突變性。於小鼠皮膚劑量0.6、2及6 mg.kg-1.d-1，及大鼠口服劑量0.15、0.5及1.5 mg.kg-1.d-1已完成Adapalene的終生使用研究，唯一有意義的發現是，接受Adapalene 1.5 mg.kg-1.d-1劑量的雄大鼠，腎上腺髓質的良性嗜鉻細胞瘤統計上顯著增加。此種改變被視為與經皮膚使用Adapalene無關。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "11",
+          "parent_id": null,
+          "level": 1,
+          "number": "11",
+          "title": "藥物動力學特性",
+          "title_html": "藥物動力學特性",
+          "path": [
+            "藥物動力學特性"
+          ],
+          "content_text": "依文獻記載 Adapalene經由人類皮膚之吸收量低；臨床試驗中，長時間經皮膚用藥於大面積粉刺皮膚後採用0.15 ng.mL-1之靈敏度分析，結果並未發現任何可測量的血漿Adapalene濃度。在投予放射線標示之[14C] –Adapalene 於大鼠(IV，IP，口服及經皮膚吸收)、兔(IV，口服及經皮膚吸收)、犬(IV及口服)後，放射性則分佈於數種組織中，最高濃度出現於肝、脾、腎上腺及卵巢；動物體內代謝已被證實主要係經O-去甲基化(O-Demethylation)、羥基化(Hydroxylation)，及共軛接合反應(Conjugation)，排泄主要係經由膽汁途徑。",
+          "content_html": "<p><span style=\"background-color:rgb(255,255,255);color:rgb(34,34,34);\">依文獻記載</span></p><p>Adapalene<span style=\"font-family:標楷體;\">經由人類皮膚之吸收量低；臨床試驗中，長時間經皮膚用藥於大面積粉刺皮膚後採用</span>0.15 ng.mL<sup>-1</sup><span style=\"font-family:標楷體;\">之靈敏度分析，結果並未發現任何可測量的血漿</span>Adapalene<span style=\"font-family:標楷體;\">濃度。在投予放射線標示之</span>[<sup>14</sup>C] –Adapalene&nbsp;<span style=\"font-family:標楷體;\">於大鼠</span>(IV<span style=\"font-family:標楷體;\">，</span>IP<span style=\"font-family:標楷體;\">，口服及經皮膚吸收</span>)<span style=\"font-family:標楷體;\">、兔</span>(IV<span style=\"font-family:標楷體;\">，口服及經皮膚吸收</span>)<span style=\"font-family:標楷體;\">、犬</span>(IV<span style=\"font-family:標楷體;\">及口服</span>)<span style=\"font-family:標楷體;\">後，放射性則分佈於數種組織中，最高濃度出現於肝、脾、腎上腺及卵巢；動物體內代謝已被證實主要係經</span>O-<span style=\"font-family:標楷體;\">去甲基化</span>(O-Demethylation)<span style=\"font-family:標楷體;\">、羥基化</span>(Hydroxylation)<span style=\"font-family:標楷體;\">，及共軛接合反應</span>(Conjugation)<span style=\"font-family:標楷體;\">，排泄主要係經由膽汁途徑。</span></p><p>&nbsp;</p>",
+          "search_text": "11\n藥物動力學特性\n依文獻記載 Adapalene經由人類皮膚之吸收量低；臨床試驗中，長時間經皮膚用藥於大面積粉刺皮膚後採用0.15 ng.mL-1之靈敏度分析，結果並未發現任何可測量的血漿Adapalene濃度。在投予放射線標示之[14C] –Adapalene 於大鼠(IV，IP，口服及經皮膚吸收)、兔(IV，口服及經皮膚吸收)、犬(IV及口服)後，放射性則分佈於數種組織中，最高濃度出現於肝、脾、腎上腺及卵巢；動物體內代謝已被證實主要係經O-去甲基化(O-Demethylation)、羥基化(Hydroxylation)，及共軛接合反應(Conjugation)，排泄主要係經由膽汁途徑。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "12",
+          "parent_id": null,
+          "level": 1,
+          "number": "12",
+          "title": "臨床試驗資料",
+          "title_html": "臨床試驗資料",
+          "path": [
+            "臨床試驗資料"
+          ],
+          "content_text": "目前尚無資訊。",
+          "content_html": "<p><span style=\"background-color:rgb(255,255,255);color:rgb(0,0,0);\">目前尚無資訊。</span></p>",
+          "search_text": "12\n臨床試驗資料\n目前尚無資訊。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "13",
+          "parent_id": null,
+          "level": 1,
+          "number": "13",
+          "title": "包裝及儲存",
+          "title_html": "包裝及儲存",
+          "path": [
+            "包裝及儲存"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "13\n包裝及儲存",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "13.1",
+          "parent_id": "13",
+          "level": 2,
+          "number": "13.1",
+          "title": "包裝",
+          "title_html": "包裝",
+          "path": [
+            "包裝及儲存",
+            "包裝"
+          ],
+          "content_text": "1000公克以下塑膠瓶裝及塑膠軟管裝。",
+          "content_html": "<p>1000<span style=\"font-family:標楷體;\">公克以下塑膠瓶裝及塑膠軟管裝。</span></p>",
+          "search_text": "13.1\n包裝\n1000公克以下塑膠瓶裝及塑膠軟管裝。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "13.2",
+          "parent_id": "13",
+          "level": 2,
+          "number": "13.2",
+          "title": "效期",
+          "title_html": "效期",
+          "path": [
+            "包裝及儲存",
+            "效期"
+          ],
+          "content_text": "如外包裝所示。",
+          "content_html": "<p>如外包裝所示。</p>",
+          "search_text": "13.2\n效期\n如外包裝所示。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "13.3",
+          "parent_id": "13",
+          "level": 2,
+          "number": "13.3",
+          "title": "儲存條件",
+          "title_html": "儲存條件",
+          "path": [
+            "包裝及儲存",
+            "儲存條件"
+          ],
+          "content_text": "25℃以下儲存。",
+          "content_html": "<p>25<span style=\"font-family:標楷體;\">℃以下儲存。</span></p>",
+          "search_text": "13.3\n儲存條件\n25℃以下儲存。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "13.4",
+          "parent_id": "13",
+          "level": 2,
+          "number": "13.4",
+          "title": "儲存注意事項",
+          "title_html": "儲存注意事項",
+          "path": [
+            "包裝及儲存",
+            "儲存注意事項"
+          ],
+          "content_text": "運送及儲存期間避免冷凍。 置本品於孩童無法觸及之處。",
+          "content_html": "<p><span style=\"font-family:標楷體;\">運送及儲存期間避免冷凍。</span></p><p><span style=\"font-family:標楷體;\">置本品於孩童無法觸及之處。</span></p>",
+          "search_text": "13.4\n儲存注意事項\n運送及儲存期間避免冷凍。 置本品於孩童無法觸及之處。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "14",
+          "parent_id": null,
+          "level": 1,
+          "number": "14",
+          "title": "病人使用須知",
+          "title_html": "病人使用須知",
+          "path": [
+            "病人使用須知"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "14\n病人使用須知",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "15",
+          "parent_id": null,
+          "level": 1,
+          "number": "15",
+          "title": "其他",
+          "title_html": "其他",
+          "path": [
+            "其他"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "15\n其他",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        }
+      ],
+      "full_text": "本藥於懷孕期間使用的安全性及有效性尚未確立，懷孕期間除非無其他替代藥品，且臨床效益大於風險時方可考慮使用；而育齡婦女使用期間應採行必要的避孕措施。因依據動物研究顯示含RETINOIDS類口服劑型藥品用於懷孕婦女可能導致胎兒具有先天性異常之風險，雖依目前臨床文獻資料，若依照仿單建議用法用量，外用劑型RETINOIDS類藥品，因經皮吸收量微小，並未有明確證據顯示對於胎兒健康有害，但仍應經過審慎評估後使用。\n1\n性狀\n1.1\n有效成分及含量\n主成分 Adapalene 1mg\n1.2\n賦形劑\n2-Phenoxyethanol, Triethanolamine, Pluronic L-62, Propylene glycol, Kollidon VA-64, Carbopol 940, Methylparaben, EDTA。\n1.3\n劑型\n凝膠劑。\n1.4\n藥品外觀\n無色半透明凝膠。\n2\n適應症\n治療尋常性痤瘡。 說 明 : Acnely凝膠係經皮膚使用，主要用於發生粉刺、丘疹及膿胞的尋常痤瘡；適合治療面部、胸部或背部的痤瘡。\n3\n用法及用量\n3.1\n用法用量\n本藥須由醫師處方使用 Acnely凝膠須於休息前及洗臉後每日一次施用於痤瘡患部，施用一層凝膠薄膜，且避開眼部及嘴唇(參考「警語及注意事項」)，用藥前確定患部已乾燥。 對於需要減少用藥頻率或暫時停藥病人，一旦評定病人已可再度接受治療時，則可再次恢復用藥頻率或重新建立療程。 若病人使用化粧品，則化粧品須為非致粉刺性且為非收斂性。 Acnely凝膠用於12歲以下幼童的安全性及效果尚未經研究。 使用指南：由底部輕輕擠壓軟管，將足夠覆蓋患部的定量凝膠擠在指尖上；用後緊密蓋上蓋子。\n3.2\n調製方式\n3.3\n特殊族群用法用量\n4\n禁忌\n依文獻記載 對本藥品的任何成分過敏者不適用。\n5\n警語及注意事項\n依文獻記載\n5.1\n警語/注意事項\n一般性：若出現可能代表敏感或嚴重刺激的反應時，應停止用藥；若局部刺激的程度不嚴重，可指示病人降低用藥頻率，使用非致粉刺性保濕劑、暫時停藥或完全停藥。Acnely凝膠不可接觸眼、口、鼻角或黏膜；如果產品不慎進入眼部，則應立即用溫水沖洗。本產品勿施用於破損皮膚(割傷及挫傷)、曬傷或濕疹性皮膚，也不可用於嚴重痤瘡病人。與其他A酸類產品一樣，使用ADAPALENE治療的皮膚應避免進行熱蠟除毛。 由於Acnely 凝膠有可能在某些病人中引起局部刺激，因此同時使用其他可能具刺激性的外用產品（含藥或磨砂肥皂和清潔劑，具有強力皮膚乾燥作用的肥皂和化妝品，以及含有高濃度的酒精、收斂劑、香料或石灰的產品）應謹慎考慮。 應特別小心合併使用Acnely凝膠與含有硫磺、間苯二酚(resorcinol)或水楊酸的製劑；如果已使用這些製劑，在此類製劑的作用消退前，建議不要開始使用 Acnely乳凝膠進行治療。 曝曬於陽光或人造UV光下，包含太陽燈，應使用最少量ADAPALENE。若無法避免曝曬，建議使用防曬乳以及防曬衣物遮蔽患部。 Acnely凝膠所含之賦形劑methylparaben 可能會引起過敏反應（可能延遲出現）。Acnely凝膠每克亦還含有賦形劑 propylene glycol可能會引起皮膚刺激。\n5.2\n藥物濫用及依賴性\n5.3\n操作機械能力\n基於藥物動力學方面及臨床經驗，有關開車及操縱機械的能力不致受影響。\n5.4\n實驗室檢測\n5.5\n其他注意事項\n6\n特殊族群注意事項\n依文獻記載\n6.1\n懷孕\n目前對於孕婦的影響資訊有限，但是ADAPALENE有很低的可能性會經由皮膚吸收，因此，懷孕及即將懷孕的病人應停止使用。\n6.2\n哺乳\n目前對本品是否被分泌於動物或人類乳汁中也尚未知。由於多種藥物皆可能分泌於乳汁中，因此授乳期婦女使用Acnely凝膠時應謹慎。避免產品直接接觸嬰兒此產品不應使用於胸部。\n6.3\n有生育能力的女性與男性\n6.4\n小兒\n6.5\n老年人\n6.6\n肝功能不全\n6.7\n腎功能不全\n6.8\n其他族群\n7\n交互作用\n依文獻記載 Acnely凝膠與任何其它藥物同時使用於皮膚時可能出現的交互作用尚未知。但其它維生素A酸類或具有類似作用模式的藥物則不可與本產品同時使用。Adapalene本質上對氧氣及光線穩定且不具化學反應性，而在動物及人體試驗進行徹底研究中也顯示Adapalene不具有光毒性或光敏性的可能，但使用Adapalene期間持續的曝露於日光或紫外光照射的安全性尚未於動物或人體試驗中建立，故用藥期間應避免過度曝露於日光或紫外光下。Adapalene經由人類皮膚的吸收性低，故與全身性用藥產生藥物交互作用的可能性低，並無任何證據指出口服用藥例如避孕藥及抗生素的效果受到皮膚使用Acnely凝膠的影響。由於Acnely凝膠可能產生輕度局部刺激性，因此同時使用剝脫劑、收斂劑或刺激性產品會造成加成的刺激副作用；然而當Acnely凝膠於夜間使用時，可於早晨使用經皮膚的抗痤瘡療法，例如紅黴素(Erythromycin) (最高4%)或迅麗歐黴素(Clindamycin phosphate) (基劑約 0.1%)溶液或過氧化苯甲醯(Ｂenzoyl Peroxide)水基劑凝膠劑(最高10%)，而不會造成交互降低效果或累加的刺激性。\n8\n副作用/不良反應\n依文獻記載 主要副作用為可能使皮膚有刺激感。當治療頻率減少或中斷治療時即可回復正常。\n8.1\n臨床重要副作用/不良反應\nAcnely可能引發之不良反應如下: 系統器官分類發生率不良反應 皮膚與皮下組織疾病 常見 (≧1/100到＜1/10) 皮膚乾燥、皮膚刺激感、皮膚燒灼感、紅斑 不常見 (≧1/1000到＜1/100) 接觸性皮膚炎、皮膚不適、曬斑、搔癢症、脫皮、痤瘡 未知*過敏性皮膚炎(過敏性接觸皮膚炎)、皮膚疼痛、皮膚水腫、塗抹處灼傷**、皮膚色素減少、皮膚色素增加 眼部疾病未知*眼瞼刺激感、眼瞼紅斑、眼瞼搔癢症、眼瞼水腫 免疫系統異常未知*過敏反應、血管性水腫 *不良反應來自上市後通報。**大部分塗抹處灼傷案例為表皮灼傷，少數通報案例為二度灼傷。 疑似不良反應通報: 藥品核准後的疑似不良反應通報很重要。 這讓我們能夠繼續監測藥品的效益/風險平衡。 醫事人員與民眾可透過「全國藥物不良反應通報系統」(專線：02-2396-0100；網址：https://adr.fda.gov.tw)，通報任何疑似不良反應。\n8.2\n臨床試驗經驗\n8.3\n上市後經驗\n9\n過量\n依文獻記載 Acnely凝膠禁止口服，限供皮膚使用；若用藥過量不會產生更迅速或更佳效果反而可能出現顯著發紅、脫皮或不適。 在小鼠急毒性實驗中，Acnely凝膠口服急毒性劑量為大於10 g/kg，雖然如此， 除非誤食的量小，否則意外攝食時應考慮適當地採行洗胃。\n10\n藥理特性\n依文獻記載\n10.1\n作用機轉\nAdapalene是一種維生素A類化合物，於活體試驗及體外試驗發炎反應中皆顯示其具有抗發炎性。Adapalene本質上對氧氣及光線呈現穩定狀態，且不會產生化學反應。就機轉而言，Adapalene類似維生素A酸(Tretinoin)，可結合特定維生素A酸細胞核受體(Retinoic acid nuclear receptors)；但和維生素A酸 (Tretinoin)不同的是，Adapalene不會和細胞質受體結合蛋白(Cytosolic receptor binding proteins)相結合。 Adapalene在Rhino小鼠試驗模式施用於皮膚時，具有分解粉刺的性質，且對異常的表皮角質化、分化過程有療效。而表皮異常角質化、分化即為促成尋常痤瘡(acne vulgaris)的病理因素。因此推測Adapalene的作用模式係使毛囊上皮細胞分化正常而導致微細粉刺的生成減少。 Adapalene在標準抗發炎檢定分析中皆比參考品維生素A酸類優異，此分析包括體外試驗及活體試驗。就機轉方面而言，Adapalene可抑制人類多形核白血球之趨化反應及化學動力學反應，同時也可抑制花生四烯酸(Arachidonic Acid)脂肪氧化(Lipoxidation)的方式，抑制其形成發炎前驅媒介物此一代謝作用。此種情況即顯示粉刺的細胞媒介發炎成份可被Adapalene改變。\n10.2\n藥效藥理特性\n對人類病人進行研究也提供了臨床證據，證實施用Adapalene於皮膚可有效減少粉刺之發炎成分(即丘疹和膿胞顯著減少)。\n10.3\n臨床前安全性資料\n動物研究中，施用Adapalene於兔皮膚長達6個月時間及小鼠皮膚長達2年時間，皆對Adapalene的忍受性良好。全部動物以口服投藥的實驗中，發現的主要毒性症狀係為類似維生素A過量症候群，包括了骨質溶解，鹼性磷酸酵素增高，及略為貧血。口服大劑量Adapalene對動物體並未造成神經、心血管、或呼吸方面的不良影響；Adapalene不具致突變性。於小鼠皮膚劑量0.6、2及6 mg.kg-1.d-1，及大鼠口服劑量0.15、0.5及1.5 mg.kg-1.d-1已完成Adapalene的終生使用研究，唯一有意義的發現是，接受Adapalene 1.5 mg.kg-1.d-1劑量的雄大鼠，腎上腺髓質的良性嗜鉻細胞瘤統計上顯著增加。此種改變被視為與經皮膚使用Adapalene無關。\n11\n藥物動力學特性\n依文獻記載 Adapalene經由人類皮膚之吸收量低；臨床試驗中，長時間經皮膚用藥於大面積粉刺皮膚後採用0.15 ng.mL-1之靈敏度分析，結果並未發現任何可測量的血漿Adapalene濃度。在投予放射線標示之[14C] –Adapalene 於大鼠(IV，IP，口服及經皮膚吸收)、兔(IV，口服及經皮膚吸收)、犬(IV及口服)後，放射性則分佈於數種組織中，最高濃度出現於肝、脾、腎上腺及卵巢；動物體內代謝已被證實主要係經O-去甲基化(O-Demethylation)、羥基化(Hydroxylation)，及共軛接合反應(Conjugation)，排泄主要係經由膽汁途徑。\n12\n臨床試驗資料\n目前尚無資訊。\n13\n包裝及儲存\n13.1\n包裝\n1000公克以下塑膠瓶裝及塑膠軟管裝。\n13.2\n效期\n如外包裝所示。\n13.3\n儲存條件\n25℃以下儲存。\n13.4\n儲存注意事項\n運送及儲存期間避免冷凍。 置本品於孩童無法觸及之處。\n14\n病人使用須知\n15\n其他",
+      "main_factories": [
+        {
+          "number": "1",
+          "name": "皇佳化學製藥股份有限公司",
+          "address": "高雄市鳥松區?埔里埔安街1號"
+        }
+      ],
+      "sub_factories": [],
+      "companies": [
+        {
+          "number": "1",
+          "name": "皇佳化學製藥股份有限公司",
+          "address": "高雄市鳥松區埔安街1號"
+        }
+      ]
+    }
+  ]
+}

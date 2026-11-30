@@ -1,0 +1,370 @@
+{
+  "schema_version": 1,
+  "retrieved_at": "2026-11-30T21:32:12.369871+00:00",
+  "source": {
+    "provider": "衛生福利部食品藥物管理署",
+    "endpoint": "https://mcp.fda.gov.tw/Serv/Query.asmx/GetDrugDoc",
+    "query": {
+      "license": "",
+      "s_code": "",
+      "startdate": "2026/03/26",
+      "enddate": "2026/03/26"
+    }
+  },
+  "document_count": 1,
+  "invalid_xml_chars_removed": 0,
+  "documents": [
+    {
+      "id": "衛署藥製字第049430號:2",
+      "source_kind": "tfda_structured_insert",
+      "license_no": "衛署藥製字第049430號",
+      "matched_license_code": "",
+      "matched_nhi_code": "",
+      "drug_name_zh": "療足黴噴劑 10 毫克/公克",
+      "drug_name_en": "Foot Relief Spray 10mg/gm",
+      "drug_category": "醫師藥師藥劑生指示藥品",
+      "display_category": "",
+      "version": "2",
+      "approved_at": "2026-03-26",
+      "characteristics": {
+        "html": "<p>1. 本藥含有效成分Terbinafine具廣效抗黴菌作用。<br>2. Terbinafine不會影響荷爾蒙或其他藥物的代謝，交互作用少。</p>",
+        "text": "1. 本藥含有效成分Terbinafine具廣效抗黴菌作用。 2. Terbinafine不會影響荷爾蒙或其他藥物的代謝，交互作用少。"
+      },
+      "warning": {
+        "html": "",
+        "text": ""
+      },
+      "sections": [
+        {
+          "id": "1",
+          "parent_id": null,
+          "level": 1,
+          "number": "1",
+          "title": "成分",
+          "title_html": "成分",
+          "path": [
+            "成分"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "1\n成分",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.1",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.1",
+          "title": "有效成分及含量",
+          "title_html": "有效成分及含量",
+          "path": [
+            "成分",
+            "有效成分及含量"
+          ],
+          "content_text": "每公克內含： Terbinafine hydrochloride................................10 mg",
+          "content_html": "<p>每公克內含：</p><p>Terbinafine hydrochloride................................10 mg</p>",
+          "search_text": "1.1\n有效成分及含量\n每公克內含： Terbinafine hydrochloride................................10 mg",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.2",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.2",
+          "title": "其他成分(賦形劑)",
+          "title_html": "其他成分(賦形劑)",
+          "path": [
+            "成分",
+            "其他成分(賦形劑)"
+          ],
+          "content_text": "Cetomacrogol, Propylene Glycol, Alcohol 95%, Purified Water.",
+          "content_html": "<p>Cetomacrogol, Propylene Glycol, Alcohol 95%, Purified Water.</p>",
+          "search_text": "1.2\n其他成分(賦形劑)\nCetomacrogol, Propylene Glycol, Alcohol 95%, Purified Water.",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "2",
+          "parent_id": null,
+          "level": 1,
+          "number": "2",
+          "title": "用途(適應症)",
+          "title_html": "用途(適應症)",
+          "path": [
+            "用途(適應症)"
+          ],
+          "content_text": "治療皮膚表淺性黴菌感染，如足癬（香港腳）、體癬、股癬、汗斑。",
+          "content_html": "<p>治療皮膚表淺性黴菌感染，如足癬（香港腳）、體癬、股癬、汗斑。</p>",
+          "search_text": "2\n用途(適應症)\n治療皮膚表淺性黴菌感染，如足癬（香港腳）、體癬、股癬、汗斑。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3",
+          "parent_id": null,
+          "level": 1,
+          "number": "3",
+          "title": "使用上注意事項",
+          "title_html": "使用上注意事項",
+          "path": [
+            "使用上注意事項"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3\n使用上注意事項",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": true
+          }
+        },
+        {
+          "id": "3.1",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.1",
+          "title": "有下列情形者，請勿使用",
+          "title_html": "有下列情形者，請勿使用",
+          "path": [
+            "使用上注意事項",
+            "有下列情形者，請勿使用"
+          ],
+          "content_text": "(一)曾因本藥成分引起過敏者。",
+          "content_html": "<p>(一)曾因本藥成分引起過敏者。</p>",
+          "search_text": "3.1\n有下列情形者，請勿使用\n(一)曾因本藥成分引起過敏者。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.2",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.2",
+          "title": "有下列情形者，使用前請洽醫師診治",
+          "title_html": "有下列情形者，使用前請洽醫師診治",
+          "path": [
+            "使用上注意事項",
+            "有下列情形者，使用前請洽醫師診治"
+          ],
+          "content_text": "(一)12歲以下。 (二)有深部皮膚組織感染。",
+          "content_html": "<p>(一)12歲以下。<br>(二)有深部皮膚組織感染。</p>",
+          "search_text": "3.2\n有下列情形者，使用前請洽醫師診治\n(一)12歲以下。 (二)有深部皮膚組織感染。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.3",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.3",
+          "title": "有下列情形者，使用前請先諮詢醫師藥師藥劑生",
+          "title_html": "有下列情形者，使用前請先諮詢醫師藥師藥劑生",
+          "path": [
+            "使用上注意事項",
+            "有下列情形者，使用前請先諮詢醫師藥師藥劑生"
+          ],
+          "content_text": "(一)兒童、孕婦、可能懷孕婦女及哺乳婦。 (二)正在接受醫師治療。 (三)患部在臉上。 (四)患部化膿。",
+          "content_html": "<p>(一)兒童、孕婦、可能懷孕婦女及哺乳婦。<br>(二)正在接受醫師治療。<br>(三)患部在臉上。<br>(四)患部化膿。</p>",
+          "search_text": "3.3\n有下列情形者，使用前請先諮詢醫師藥師藥劑生\n(一)兒童、孕婦、可能懷孕婦女及哺乳婦。 (二)正在接受醫師治療。 (三)患部在臉上。 (四)患部化膿。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.4",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.4",
+          "title": "其他使用上注意事項",
+          "title_html": "其他使用上注意事項",
+          "path": [
+            "使用上注意事項",
+            "其他使用上注意事項"
+          ],
+          "content_text": "(一)為防止兒童誤食請妥善保管。 (二)避免陽光直射。 (三)勿超過建議使用量或使用次數。 (四)使用部位或其周圍髒污時，請洗乾淨後再用藥。 (五)使用本藥前後應徹底洗淨雙手。 (六)本藥限於外用不得內服，亦不得用於眼睛四周或黏膜(如口腔、鼻腔、陰道、陰囊、外陰部等)，濕疹，浸潤、潰爛、龜裂或嚴重外傷的患部。 (七)請注意不要誤入眼睛。萬一誤入眼睛，請立刻以水或清水沖洗，並立即前往眼科就醫。 (八)本藥勿使用於大面積之體表(以超過使用者的兩手掌面積為參考)。 (九)使用後請保持塗抹部位透氣，勿密封，以免增加副作用。 (十)一般黴菌感染療程至少為2週，視感染的程度、部位而定。使用本藥需完成全部療程。 (十一)勿接近火源。",
+          "content_html": "<p>(一)為防止兒童誤食請妥善保管。</p><p>(二)避免陽光直射。</p><p>(三)勿超過建議使用量或使用次數。</p><p>(四)使用部位或其周圍髒污時，請洗乾淨後再用藥。</p><p>(五)使用本藥前後應徹底洗淨雙手。</p><p>(六)本藥限於外用不得內服，亦不得用於眼睛四周或黏膜(如口腔、鼻腔、陰道、陰囊、外陰部等)，濕疹，浸潤、潰爛、龜裂或嚴重外傷的患部。</p><p>(七)請注意不要誤入眼睛。萬一誤入眼睛，請立刻以水或清水沖洗，並立即前往眼科就醫。</p><p>(八)本藥勿使用於大面積之體表(以超過使用者的兩手掌面積為參考)。</p><p>(九)使用後請保持塗抹部位透氣，勿密封，以免增加副作用。</p><p>(十)一般黴菌感染療程至少為2週，視感染的程度、部位而定。使用本藥需完成全部療程。</p><p>(十一)勿接近火源。</p>",
+          "search_text": "3.4\n其他使用上注意事項\n(一)為防止兒童誤食請妥善保管。 (二)避免陽光直射。 (三)勿超過建議使用量或使用次數。 (四)使用部位或其周圍髒污時，請洗乾淨後再用藥。 (五)使用本藥前後應徹底洗淨雙手。 (六)本藥限於外用不得內服，亦不得用於眼睛四周或黏膜(如口腔、鼻腔、陰道、陰囊、外陰部等)，濕疹，浸潤、潰爛、龜裂或嚴重外傷的患部。 (七)請注意不要誤入眼睛。萬一誤入眼睛，請立刻以水或清水沖洗，並立即前往眼科就醫。 (八)本藥勿使用於大面積之體表(以超過使用者的兩手掌面積為參考)。 (九)使用後請保持塗抹部位透氣，勿密封，以免增加副作用。 (十)一般黴菌感染療程至少為2週，視感染的程度、部位而定。使用本藥需完成全部療程。 (十一)勿接近火源。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "4",
+          "parent_id": null,
+          "level": 1,
+          "number": "4",
+          "title": "用法用量",
+          "title_html": "用法用量",
+          "path": [
+            "用法用量"
+          ],
+          "content_text": "用量用法 1天1次 1天2次 體癬、股癬、足癬 汗斑",
+          "content_html": "<figure class=\"table\"><table><tbody><tr><td style=\"border:1.0pt solid windowtext;padding:0cm 5.4pt;vertical-align:top;width:65.0pt;\">用量</td><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:none;border-right-style:solid;border-top-style:solid;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:202.65pt;\">用法</td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:65.0pt;\"><p>1天1次</p><p>1天2次</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:202.65pt;\"><p>體癬、股癬、足癬</p><p>汗斑</p></td></tr></tbody></table></figure>",
+          "search_text": "4\n用法用量\n用量用法 1天1次 1天2次 體癬、股癬、足癬 汗斑",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5",
+          "parent_id": null,
+          "level": 1,
+          "number": "5",
+          "title": "警語",
+          "title_html": "警語",
+          "path": [
+            "警語"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "5\n警語",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": true
+          }
+        },
+        {
+          "id": "5.1",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.1",
+          "title": "使用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生",
+          "title_html": "使用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生",
+          "path": [
+            "警語",
+            "使用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生"
+          ],
+          "content_text": "部位副作用 皮膚局部皮膚刺激及灼熱感、過敏性皮膚炎：如紅、腫、水泡、脫皮、瘙癢等。",
+          "content_html": "<figure class=\"table\"><table><tbody><tr><td style=\"border:1.0pt solid windowtext;padding:0cm 5.4pt;vertical-align:top;width:43.8pt;\">部位</td><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:none;border-right-style:solid;border-top-style:solid;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:223.85pt;\">副作用</td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:43.8pt;\">皮膚</td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:223.85pt;\">局部皮膚刺激及灼熱感、過敏性皮膚炎：如紅、腫、水泡、脫皮、瘙癢等。</td></tr></tbody></table></figure>",
+          "search_text": "5.1\n使用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生\n部位副作用 皮膚局部皮膚刺激及灼熱感、過敏性皮膚炎：如紅、腫、水泡、脫皮、瘙癢等。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.2",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.2",
+          "title": "使用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治",
+          "title_html": "使用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治",
+          "path": [
+            "警語",
+            "使用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治"
+          ],
+          "content_text": "(一)若有上述外之其他不適情況產生。 (二)自覺狀況沒有改善或更惡化。 (三)一般黴菌治療七天症狀會改善，股癬和體癬為2週，足癬為4週，如經過前述治療時間，症狀若沒有改善，則應停藥立即就醫。如即使若症狀改善停藥後，病情復發亦應立即就醫。",
+          "content_html": "<p>(一)若有上述外之其他不適情況產生。<br>(二)自覺狀況沒有改善或更惡化。<br>(三)一般黴菌治療七天症狀會改善，股癬和體癬為2週，足癬為4週，如經過前述治療時間，症狀若沒有改善，則應停藥立即就醫。如即使若症狀改善停藥後，病情復發亦應立即就醫。</p>",
+          "search_text": "5.2\n使用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治\n(一)若有上述外之其他不適情況產生。 (二)自覺狀況沒有改善或更惡化。 (三)一般黴菌治療七天症狀會改善，股癬和體癬為2週，足癬為4週，如經過前述治療時間，症狀若沒有改善，則應停藥立即就醫。如即使若症狀改善停藥後，病情復發亦應立即就醫。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6",
+          "parent_id": null,
+          "level": 1,
+          "number": "6",
+          "title": "包裝",
+          "title_html": "包裝",
+          "path": [
+            "包裝"
+          ],
+          "content_text": "4000 ml 以下塑膠瓶裝。",
+          "content_html": "<p>4000 ml 以下塑膠瓶裝。</p>",
+          "search_text": "6\n包裝\n4000 ml 以下塑膠瓶裝。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "7",
+          "parent_id": null,
+          "level": 1,
+          "number": "7",
+          "title": "儲存方式",
+          "title_html": "儲存方式",
+          "path": [
+            "儲存方式"
+          ],
+          "content_text": "25℃ 以下陰涼避光處貯存，遠離火源。",
+          "content_html": "<p>25℃ 以下陰涼避光處貯存，遠離火源。</p>",
+          "search_text": "7\n儲存方式\n25℃ 以下陰涼避光處貯存，遠離火源。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        }
+      ],
+      "full_text": "1. 本藥含有效成分Terbinafine具廣效抗黴菌作用。 2. Terbinafine不會影響荷爾蒙或其他藥物的代謝，交互作用少。\n1\n成分\n1.1\n有效成分及含量\n每公克內含： Terbinafine hydrochloride................................10 mg\n1.2\n其他成分(賦形劑)\nCetomacrogol, Propylene Glycol, Alcohol 95%, Purified Water.\n2\n用途(適應症)\n治療皮膚表淺性黴菌感染，如足癬（香港腳）、體癬、股癬、汗斑。\n3\n使用上注意事項\n3.1\n有下列情形者，請勿使用\n(一)曾因本藥成分引起過敏者。\n3.2\n有下列情形者，使用前請洽醫師診治\n(一)12歲以下。 (二)有深部皮膚組織感染。\n3.3\n有下列情形者，使用前請先諮詢醫師藥師藥劑生\n(一)兒童、孕婦、可能懷孕婦女及哺乳婦。 (二)正在接受醫師治療。 (三)患部在臉上。 (四)患部化膿。\n3.4\n其他使用上注意事項\n(一)為防止兒童誤食請妥善保管。 (二)避免陽光直射。 (三)勿超過建議使用量或使用次數。 (四)使用部位或其周圍髒污時，請洗乾淨後再用藥。 (五)使用本藥前後應徹底洗淨雙手。 (六)本藥限於外用不得內服，亦不得用於眼睛四周或黏膜(如口腔、鼻腔、陰道、陰囊、外陰部等)，濕疹，浸潤、潰爛、龜裂或嚴重外傷的患部。 (七)請注意不要誤入眼睛。萬一誤入眼睛，請立刻以水或清水沖洗，並立即前往眼科就醫。 (八)本藥勿使用於大面積之體表(以超過使用者的兩手掌面積為參考)。 (九)使用後請保持塗抹部位透氣，勿密封，以免增加副作用。 (十)一般黴菌感染療程至少為2週，視感染的程度、部位而定。使用本藥需完成全部療程。 (十一)勿接近火源。\n4\n用法用量\n用量用法 1天1次 1天2次 體癬、股癬、足癬 汗斑\n5\n警語\n5.1\n使用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生\n部位副作用 皮膚局部皮膚刺激及灼熱感、過敏性皮膚炎：如紅、腫、水泡、脫皮、瘙癢等。\n5.2\n使用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治\n(一)若有上述外之其他不適情況產生。 (二)自覺狀況沒有改善或更惡化。 (三)一般黴菌治療七天症狀會改善，股癬和體癬為2週，足癬為4週，如經過前述治療時間，症狀若沒有改善，則應停藥立即就醫。如即使若症狀改善停藥後，病情復發亦應立即就醫。\n6\n包裝\n4000 ml 以下塑膠瓶裝。\n7\n儲存方式\n25℃ 以下陰涼避光處貯存，遠離火源。",
+      "main_factories": [
+        {
+          "number": "1",
+          "name": "中生生技製藥股份有限公司淡水廠",
+          "address": "新北市淡水區埤島里行忠路120號"
+        }
+      ],
+      "sub_factories": [],
+      "companies": [
+        {
+          "number": "1",
+          "name": "幸生實業股份有限公司",
+          "address": "台北市中山區松江路520號6樓"
+        },
+        {
+          "number": "2",
+          "name": "",
+          "address": "(02)2596-9138"
+        }
+      ]
+    }
+  ]
+}

@@ -1,23 +1,24 @@
 {
   "schema_version": 1,
-  "retrieved_at": "2026-11-25T18:58:57.365570+00:00",
+  "retrieved_at": "2026-11-30T20:55:52.211378+00:00",
   "source": {
     "provider": "衛生福利部食品藥物管理署",
     "endpoint": "https://mcp.fda.gov.tw/Serv/Query.asmx/GetDrugDoc",
     "query": {
-      "license": "10000677",
+      "license": "",
       "s_code": "",
-      "startdate": "",
-      "enddate": ""
+      "startdate": "2025/12/24",
+      "enddate": "2025/12/24"
     }
   },
   "document_count": 1,
+  "invalid_xml_chars_removed": 0,
   "documents": [
     {
       "id": "衛署菌疫輸字第000677號:5",
       "source_kind": "tfda_structured_insert",
       "license_no": "衛署菌疫輸字第000677號",
-      "matched_license_code": "10000677",
+      "matched_license_code": "",
       "matched_nhi_code": "",
       "drug_name_zh": "諾德欣注射劑10毫克 /1.5毫升",
       "drug_name_en": "Norditropin FlexPro 10mg/1.5ml",

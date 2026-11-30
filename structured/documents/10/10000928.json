@@ -1,23 +1,24 @@
 {
   "schema_version": 1,
-  "retrieved_at": "2026-11-25T19:01:04.569748+00:00",
+  "retrieved_at": "2026-11-30T21:26:34.979790+00:00",
   "source": {
     "provider": "衛生福利部食品藥物管理署",
     "endpoint": "https://mcp.fda.gov.tw/Serv/Query.asmx/GetDrugDoc",
     "query": {
-      "license": "10000928",
+      "license": "",
       "s_code": "",
-      "startdate": "",
-      "enddate": ""
+      "startdate": "2026/03/18",
+      "enddate": "2026/03/18"
     }
   },
   "document_count": 1,
+  "invalid_xml_chars_removed": 0,
   "documents": [
     {
       "id": "衛署菌疫輸字第000928號:5",
       "source_kind": "tfda_structured_insert",
       "license_no": "衛署菌疫輸字第000928號",
-      "matched_license_code": "10000928",
+      "matched_license_code": "",
       "matched_nhi_code": "",
       "drug_name_zh": "莫須瘤注射劑",
       "drug_name_en": "Mabthera solution for IV Infusion",
