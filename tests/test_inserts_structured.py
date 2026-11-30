@@ -3,6 +3,7 @@ import json
 from pathlib import Path
 import tempfile
 import unittest
+from unittest.mock import MagicMock, patch
 from urllib.error import HTTPError
 
 from tools.inserts.tfda_structured import (
@@ -11,6 +12,7 @@ from tools.inserts.tfda_structured import (
     Query,
     QueryError,
     build_url,
+    fetch_xml,
     parse_xml,
     refresh,
     retry_delay,
@@ -53,6 +55,38 @@ SAMPLE = f"""<?xml version="1.0" encoding="UTF-8"?>
 
 
 class StructuredInsertTests(unittest.TestCase):
+    def test_date_read_timeout_is_240_and_license_timeout_remains_45(self):
+        for query, timeout in ((Query(start_date="2026-09-01", end_date="2026-09-10"), 240),
+                               (Query(license_code="01016162"), 45)):
+            opener = MagicMock()
+            response = opener.open.return_value.__enter__.return_value
+            response.geturl.return_value = build_url(query)
+            response.headers = {}
+            response.read.return_value = SAMPLE
+            with patch("tools.inserts.tfda_structured.build_opener", return_value=opener):
+                self.assertEqual(fetch_xml(query), SAMPLE)
+            self.assertEqual(opener.open.call_args.kwargs["timeout"], timeout)
+            response.read.assert_called_once_with(64 * 1024 * 1024 + 1)
+
+    def test_transport_date_retries_are_spaced_and_response_cap_still_applies(self):
+        query = Query(start_date="2026-09-01", end_date="2026-09-10")
+        opener = MagicMock()
+        response = opener.open.return_value.__enter__.return_value
+        response.geturl.return_value = build_url(query)
+        response.headers = {"Content-Length": str(64 * 1024 * 1024 + 1)}
+        with patch("tools.inserts.tfda_structured.build_opener", return_value=opener):
+            with self.assertRaisesRegex(APIResponseError, "64 MiB"):
+                fetch_xml(query)
+        response.read.assert_not_called()
+        opener.open.reset_mock()
+        opener.open.side_effect = TimeoutError("slow")
+        sleep = MagicMock()
+        with patch("tools.inserts.tfda_structured.build_opener", return_value=opener):
+            with self.assertRaises(TimeoutError):
+                fetch_xml(query, sleep=sleep)
+        self.assertEqual(opener.open.call_count, 3)
+        self.assertEqual([call.args[0] for call in sleep.call_args_list], [2, 4])
+
     def test_retry_after_is_honored_and_bounded(self):
         delayed = HTTPError("https://mcp.fda.gov.tw", 429, "busy", {"Retry-After": "15"}, None)
         excessive = HTTPError("https://mcp.fda.gov.tw", 503, "busy", {"Retry-After": "600"}, None)

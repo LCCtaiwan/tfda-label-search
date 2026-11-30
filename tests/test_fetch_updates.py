@@ -3,6 +3,7 @@ from datetime import date
 from pathlib import Path
 import tempfile
 import unittest
+from unittest.mock import patch
 
 from tools.pipeline.fetch_updates import UpdateBatchError, fetch_updates
 from tools.pipeline.static_release import active_catalog
@@ -89,7 +90,8 @@ class StructuredUpdateTests(unittest.TestCase):
             ("2026/09/11", "2026/09/15"),
         ])
 
-    def test_failed_window_keeps_previous_cursor(self):
+    @patch("tools.pipeline.fetch_updates.time.sleep")
+    def test_failed_window_keeps_previous_cursor(self, sleep):
         with tempfile.TemporaryDirectory() as directory:
             output = Path(directory) / "structured"
             seed_initial_state(output)

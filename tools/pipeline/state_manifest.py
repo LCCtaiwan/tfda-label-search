@@ -5,7 +5,7 @@ from __future__ import annotations
 
 import argparse
 from collections import Counter
-from datetime import datetime, timezone
+from datetime import date, datetime, timedelta, timezone
 import hashlib
 import json
 import os
@@ -123,7 +123,7 @@ def validate_downloaded_documents(
         raise StaticReleaseError(f"結構化仿單檔沒有對應的 downloaded 狀態：{relative}")
 
 
-def summarize_incremental(path: Path, catalog_hash: str) -> dict:
+def summarize_incremental(path: Path, catalog_hash: str, checkpoint_error: dict | None = None) -> dict:
     if not path.is_file():
         return {
             "incremental_initialized": False,
@@ -136,7 +136,7 @@ def summarize_incremental(path: Path, catalog_hash: str) -> dict:
         raise StaticReleaseError("結構化仿單增量狀態格式錯誤")
     if state.get("catalog_hash") != catalog_hash:
         raise StaticReleaseError("增量狀態使用的藥證清單不是目前版本")
-    if state.get("last_error"):
+    if state.get("last_error") and state["last_error"] != checkpoint_error:
         raise StaticReleaseError("增量狀態仍留有未解決錯誤")
     try:
         next_date = datetime.fromisoformat(str(state["next_date"])).date()
@@ -152,7 +152,7 @@ def summarize_incremental(path: Path, catalog_hash: str) -> dict:
     }
 
 
-def summarize_backfill(path: Path, build_state: dict) -> dict:
+def summarize_backfill(path: Path, build_state: dict, checkpoint_error: dict | None = None) -> dict:
     if not path.is_file():
         if build_state.get("backfill_complete"):
             raise StaticReleaseError("已完成的日期回補游標遺失")
@@ -167,13 +167,55 @@ def summarize_backfill(path: Path, build_state: dict) -> dict:
     complete = state.get("complete")
     if (state.get("schema_version") != 1 or not isinstance(complete, bool)
         or start > through or cursor < start or complete != (cursor > through)
-        or state.get("last_error")):
+        or (state.get("last_error") and state["last_error"] != checkpoint_error)):
         raise StaticReleaseError("日期回補狀態不一致或仍有未解決錯誤")
     if bool(build_state.get("backfill_complete")) != complete:
         raise StaticReleaseError("日期回補與建庫完成狀態不一致")
     return {"backfill_initialized": True, "backfill_complete": complete,
             "backfill_start_date": start.isoformat(), "backfill_next_date": cursor.isoformat(),
             "backfill_closed_through_date": through.isoformat()}
+
+
+def validate_checkpoint_report(path: Path, structured_dir: Path) -> tuple[bool, dict]:
+    """Accept only a failed request after a contiguous, fully saved checkpoint.
+
+    This permits saving progress, never publishing it. Default release validation
+    continues to reject last_error. All source/document/hash/size checks still run.
+    """
+    try:
+        report = json.loads(path.read_text(encoding="utf-8"))
+        progress = report["progress"]
+        backfill = progress["backfill"]
+        if report.get("partial_progress") is not True or not isinstance(backfill, bool):
+            raise ValueError("missing marker")
+        state = json.loads((structured_dir / ("backfill-state.json" if backfill else "updates-state.json")).read_text())
+        error = progress["failed_window"]
+        cursor = date.fromisoformat(state["next_date"])
+        failed_end = date.fromisoformat(error["window_end"])
+        if (state.get("last_error") != error or progress["next_date"] != cursor.isoformat()
+            or error["window_start"] != cursor.isoformat() or not 0 <= (failed_end - cursor).days <= 9):
+            raise ValueError("failed window differs from cursor")
+        results = progress["window_results"]
+        if progress["windows"] != len(results):
+            raise ValueError("window count differs")
+        previous_end = None
+        for result in results:
+            start, end = date.fromisoformat(result["start"]), date.fromisoformat(result["end"])
+            if not 0 <= (end - start).days <= 9 or (previous_end and start != previous_end + timedelta(days=1)):
+                raise ValueError("non-contiguous completed windows")
+            previous_end = end
+        if results:
+            last = state["last_completed_window"]
+            if previous_end + timedelta(days=1) != cursor or any(last.get(key) != value for key, value in results[-1].items()):
+                raise ValueError("completed window differs from checkpoint")
+        else:
+            skip = progress["cursor_skip"]
+            if (not backfill or state["cursor_skips"][-1] != skip or skip["to_date"] != cursor.isoformat()
+                or date.fromisoformat(skip["from_date"]) >= cursor):
+                raise ValueError("missing forward skip")
+        return backfill, error
+    except (OSError, KeyError, TypeError, ValueError, IndexError) as error:
+        raise StaticReleaseError("部分進度證據與已完成游標不一致，拒絕提交") from error
 
 
 def build_manifest(
@@ -185,7 +227,10 @@ def build_manifest(
     allow_initial_building: bool = False,
     max_incremental_lag_days: int | None = None,
     max_official_snapshot_age_days: int | None = None,
+    checkpoint_report: Path | None = None,
 ) -> dict:
+    if checkpoint_report and (require_incremental or allow_initial_building):
+        raise StaticReleaseError("部分進度只可保存，不可作為發布預檢")
     official_dir = official_dir.resolve()
     structured_dir = structured_dir.resolve()
     source_manifest, bundles = validated_source_snapshot(
@@ -207,7 +252,9 @@ def build_manifest(
     state = json.loads((structured_dir / "state.json").read_text(encoding="utf-8"))
     if state.get("catalog_hash") != license_bundle.get("content_hash"):
         raise StaticReleaseError("續傳狀態使用的藥證清單不是目前版本")
-    backfill = summarize_backfill(structured_dir / "backfill-state.json", state)
+    checkpoint = validate_checkpoint_report(checkpoint_report, structured_dir) if checkpoint_report else None
+    backfill = summarize_backfill(structured_dir / "backfill-state.json", state,
+                                  checkpoint[1] if checkpoint and checkpoint[0] else None)
     documents = sorted((structured_dir / "documents").rglob("*.json"))
     validate_downloaded_documents(structured_dir, state, active)
     summary = summarize_state(state, active, documents)
@@ -224,7 +271,8 @@ def build_manifest(
     ):
         raise StaticReleaseError("續傳狀態仍有失敗或未知狀態，不能發布")
     incremental = summarize_incremental(
-        structured_dir / "updates-state.json", license_bundle["content_hash"]
+        structured_dir / "updates-state.json", license_bundle["content_hash"],
+        checkpoint[1] if checkpoint and not checkpoint[0] else None,
     )
     if state.get("incremental_initialized") is True and not incremental["incremental_initialized"]:
         raise StaticReleaseError("既有增量更新游標遺失，不可退回初次建庫例外")
@@ -254,6 +302,7 @@ def build_manifest(
         "official_snapshot_age_days": snapshot_age_days,
         "catalog_hash": license_bundle["content_hash"],
         "data_sha256": tree_hash(files, common_root),
+        "partial_progress": checkpoint is not None,
         **payload,
         **summary,
         **incremental,
@@ -270,6 +319,7 @@ def main() -> None:
     parser.add_argument("--require-incremental", action="store_true")
     parser.add_argument("--allow-initial-building", action="store_true")
     parser.add_argument("--max-incremental-lag-days", type=int)
+    parser.add_argument("--checkpoint-report", type=Path)
     parser.add_argument("--max-official-snapshot-age-days", type=int)
     args = parser.parse_args()
     manifest = build_manifest(
@@ -280,6 +330,7 @@ def main() -> None:
         allow_initial_building=args.allow_initial_building,
         max_incremental_lag_days=args.max_incremental_lag_days,
         max_official_snapshot_age_days=args.max_official_snapshot_age_days,
+        checkpoint_report=args.checkpoint_report,
     )
     atomic_json(args.output, manifest)
     print(json.dumps(manifest, ensure_ascii=False))

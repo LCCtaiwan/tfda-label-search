@@ -79,14 +79,34 @@ class WorkflowGuardTests(unittest.TestCase):
         self.assertIn('default: "per_license"', workflow)
         self.assertIn('          - "date_backfill"', workflow)
         block = workflow.split('      max_backfill_windows:', 1)[1].split('      max_items:', 1)[0]
-        self.assertEqual(re.findall(r'          - "(\d+)"', block), ["1", "10", "50", "200"])
+        self.assertEqual(re.findall(r'          - "(\d+)"', block), ["1", "10", "50", "200", "400"])
         self.assertIn('backfill_start_date:', workflow)
         self.assertIn("github.event_name == 'schedule' && 'per_license' || inputs.fetch_mode", workflow)
         self.assertIn('--fetch-mode "$FETCH_MODE"', workflow)
         self.assertIn('--backfill-start-date "$BACKFILL_START_DATE"', workflow)
+        self.assertIn('backfill_skip_to_date:', workflow)
+        self.assertIn("github.event_name == 'workflow_dispatch' && inputs.backfill_skip_to_date || ''", workflow)
+        self.assertIn('--backfill-skip-to-date "$BACKFILL_SKIP_TO_DATE"', workflow)
         self.assertIn('--max-backfill-windows "$MAX_BACKFILL_WINDOWS"', workflow)
         self.assertLess(workflow.index('sync_structured.py'), workflow.index('git add README.md official structured'))
         self.assertNotIn('continue-on-error', workflow)
+
+    def test_partial_progress_requires_manifest_validation_and_keeps_job_failed(self):
+        workflow = (ROOT / ".github/workflows/refresh-data.yml").read_text()
+        self.assertIn('timeout-minutes: 120', workflow)
+        validate = workflow.split('      - name: Validate and describe', 1)[1].split('      - name:', 1)[0]
+        commit = workflow.split('      - name: Commit the complete', 1)[1].split('      - name:', 1)[0]
+        self.assertIn("!cancelled() && (success() || steps.structured_sync.outputs.partial_progress == 'true')", validate)
+        self.assertIn('checkpoint_args=(--checkpoint-report "$RUNNER_TEMP/structured-sync.json")', validate)
+        self.assertIn('--output data-state-manifest.json "${checkpoint_args[@]}"', validate)
+        self.assertIn("!cancelled() && steps.validate_state.outcome == 'success'", commit)
+        self.assertNotIn('continue-on-error', workflow)
+        self.assertNotIn('|| true', workflow)
+        # Provenance still requires overall success; a failed scheduled checkpoint
+        # cannot supply a successful workflow_run to the deployment workflow.
+        self.assertIn("if: github.event_name == 'schedule'", workflow)
+        deploy = (ROOT / ".github/workflows/deploy-pages.yml").read_text()
+        self.assertIn("github.event.workflow_run.conclusion == 'success'", deploy)
 
     def test_automatic_deployment_is_pinned_and_only_reviewed_smoke_records_approval(self):
         workflow = (ROOT / ".github/workflows/deploy-pages.yml").read_text()

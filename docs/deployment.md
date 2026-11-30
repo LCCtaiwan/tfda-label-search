@@ -9,13 +9,15 @@
 ### 手動日期回補
 
 1. 保留既有 TFDA 變數授權、九來源 snapshot 驗證與 14 天限制。第一次仍須 `refresh_all_nine`，之後可用已驗證 snapshot；本輪沒有正式 API 實測。
-2. 選 `fetch_mode=date_backfill`；首次填 `backfill_start_date=YYYY-MM-DD`，例如僅在已另行確認起始日後填入，不預設或猜官方最早日期。先選 `max_backfill_windows=1` 做授權實測，再依實際 bytes 決定 10／50／200。`max_items` 只管逐張模式，不限制日期回應份數。
+2. 選 `fetch_mode=date_backfill`；首次填 `backfill_start_date=YYYY-MM-DD`，例如僅在已另行確認起始日後填入，不預設或猜官方最早日期。先選 `max_backfill_windows=1` 做授權實測，再依實際 bytes 決定 10／50／200／400。上限計算原本的十日窗，拆窗不額外消耗此上限；`window_results` 則逐筆列出實際成功的子窗。`max_items` 只管逐張模式，不限制日期回應份數。
 3. 必須同時勾 `authorization_ack` 與 `incremental_authorization_ack`。仍需 `TFDA_API_CALLS_AUTHORIZED=true`；沒有完整授權就停止，不呼叫日期 API。日期窗可以一次回傳很多份，不能把「一窗」當「一張」。
-4. 每窗最多 10 個日曆日，維持 2 秒間隔及既有 Retry-After。summary 的 `window_results` 與逐窗 log 都有起訖日、回傳文件數與 `response_bytes`（含非有效藥證回應）。64 MiB 回應上限保留；超限會顯示日期窗及原因、游標不前進，不能默默跳過該窗。若實際單窗超限，停止交由維護者調整方案，不能提高上限硬抓。
-5. 游標存在 `structured/backfill-state.json`：`start_date`、`closed_through_date`、`next_date`、`complete`、最後完成窗／bytes。終點固定為第一次啟動時的臺灣上一個完整日；續跑起始日留白或與原值一致，不可悄悄改日跳過歷史。重抓官方 snapshot 會更新 catalog hash，不重設日期游標。
+4. 每窗最多 10 個日曆日，日期查詢的 read timeout 為 **240 秒**，逐張仍為 **45 秒**。逾時或 HTTP 5xx 最多再試兩次，退避 2、4 秒；429／5xx 仍尊重 Retry-After（最多 60 秒）。所有原窗、子窗及重試都維持至少 2 秒間隔。三次仍逾時時，十日窗拆成最多 5 日窗，五日窗再拆成逐日；逐日仍逾時才失敗。持續 5xx、格式錯誤或超限則明確失敗，不當成空窗。每次請求 log 有起訖日、attempt、documents、response_bytes、elapsed_seconds；失敗時 documents 為 null，bytes 是已完整讀到的 bytes（讀取逾時無完整 payload 時為 0），另列錯誤。summary 的 window_results 保留成功子窗與統計。**64 MiB** 上限不變，超限不跳窗、不提高上限。job 時限由 30 分鐘調為 120 分鐘，容納 10→5→1 日各三次 240 秒的最壞逾時路徑。
+5. 游標存在 `structured/backfill-state.json`：`start_date`、`closed_through_date`、`next_date`、`complete`、最後完成窗／bytes。終點固定為第一次啟動時的臺灣上一個完整日；續跑起始日留白或與原值一致，不可悄悄改日跳過歷史。重抓官方 snapshot 會更新 catalog hash，不重設日期游標。若明確決定略過一段歷史，只在手動 date_backfill 填 backfill_skip_to_date=YYYY-MM-DD；必須尚未完成、嚴格晚於 next_date 且不超過固定終點。留白不跳過；同日、倒退、完成後、排程或逐張模式皆拒絕。狀態 cursor_skips 與 log／report 會記錄 from_date、to_date、recorded_at，略過的日期不能視為已查證無文件。
 6. 用既有 `newest_document` 選每張有效藥證最新仿單，舊窗不覆蓋較新版本；非有效藥證只記合計、不發布。回補過程不提早把未看到的藥證標成無仿單，也不讀取院內 Secret 或清單。
 7. 游標跨過固定終點後標 `complete=true`。無已知下載文件的有效藥證設 `no_document`；保留先前已下載的較新文件。同步建立／銜接 `updates-state.json`，不倒退既有增量游標。下一輪日期模式與排程走既有增量，追到當時最新的完整日；發布仍受既有增量 14 天限制。
-8. 整輪成功才執行既有 state manifest、原子 commit／push；任何一步失敗都不提交半套 data-state。程序內保留最後成功窗與錯誤便於查原因；GitHub 新一輪從**上一個已提交批次**續跑，失敗批次已抓的窗可能重抓，合併版本不重複。
+8. 成功窗（含子窗）先完整解析並選好各藥證版本，再寫文件、建庫狀態與游標。若後續請求失敗，CLI 仍 exit 1 並留下清楚錯誤；只有本輪已有成功窗或明確跳日、且失敗窗尚未寫入文件時，才輸出 partial_progress=true。workflow 據此繼續驗證及一次原子 commit／push 已完成進度，游標停在失敗子窗起日；structured-sync.json 留下本輪完成窗及錯誤，狀態保留 last_error，下一輪從該日續跑。沒有進度、文件寫入失敗或完整性驗證失敗時不提交。
+
+部分進度只可用 --checkpoint-report 配合本輪報告驗證：必須核對連續完成窗、最後完成窗、失敗起日及 next_date；只有明確跳日但零成功窗時，另核對 cursor_skips。九來源、SHA／筆數、文件／downloaded 對應與 95 MiB 保護仍全部執行。這個選項只供保存進度，不能搭配發布預檢；一般發布仍拒絕 last_error。失敗的 refresh 不產生成功排程 provenance，也不觸發自動發布。人工取消或 job 被強制終止不保證執行保存步驟。
 
 排程不自動開始歷史回補：若回補尚未完成，保持既有 500 張逐張／一窗增量行為；已完成則只做增量，不走逐張或院內排序。手動 `fetch_mode=per_license` 仍是備案，可處理 pending 藥證；其他授權與首次／同版自動發布政策不變。若游標錯誤、遺失或不一致，停止檢查，不手改資料假裝完成。
 
@@ -24,7 +26,7 @@
 
 ## 更新與發布
 
-`refresh-data.yml` 保存完整成功批次到 `data-state`；失敗不 push。`deploy-pages.yml` 讀取不可變的 app/data SHA，重驗來源、資料與網站後才發布。初次建庫未完成也可發布，不再要求 98% 結構化文字涵蓋率。網站顯示「逐步補齊中：已有結構化仿單 X／有效藥證 Y（Z%）」與官方資料最後更新日期，並保留 `coverage.json`。
+`refresh-data.yml` 保存完整成功批次到 data-state；日期回補與增量的後續請求失敗時，也會驗證並原子保存前面已完成的安全進度，整輪仍為失敗。`deploy-pages.yml` 讀取不可變的 app/data SHA，重驗來源、資料與網站後才發布。初次建庫未完成也可發布，不再要求 98% 結構化文字涵蓋率。網站顯示「逐步補齊中：已有結構化仿單 X／有效藥證 Y（Z%）」與官方資料最後更新日期，並保留 `coverage.json`。
 
 資料完整性關卡仍包括九來源網址、SHA-256、原始／整理筆數、downloaded 仿單路徑及藥證一致、結構化文字來源、無 PDF／官方檔案備援連結、食藥署備援頁僅允許 `https://mcp.fda.gov.tw/im_detail_1/<編碼藥證>`、95 MiB 單檔保護、同義詞及發布權利／署名檢查。九來源 snapshot 必須不超過 14 天。初次建庫尚未完成且沒有增量游標時，允許先發布；一旦已有游標，就算有新增藥證尚未補完，也須通過游標格式、來源版本、無未解決錯誤及落後不超過 14 天。初次建庫完成卻沒有游標仍會停止，須再跑一次獲授權的增量更新。
 

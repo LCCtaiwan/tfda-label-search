@@ -6,8 +6,9 @@ from pathlib import Path
 import tempfile
 import unittest
 from unittest.mock import patch
+from urllib.error import HTTPError, URLError
 
-from tools.pipeline.fetch_updates import UpdateBatchError
+from tools.pipeline.fetch_updates import UpdateBatchError, fetch_date_xml
 from tools.pipeline.state_manifest import summarize_backfill, validate_downloaded_documents
 from tools.pipeline.static_release import active_catalog
 from tools.pipeline.sync_structured import IncrementalAuthorizationError, sync_structured
@@ -71,24 +72,127 @@ class DateBackfillTests(unittest.TestCase):
                     self.run_sync(output, fetch_incremental=forbidden, **options)
             self.assertFalse((output / "backfill-state.json").exists())
 
-    def test_failed_second_window_retains_cursor_and_error_for_safe_retry(self):
+    @patch("tools.pipeline.fetch_updates.time.sleep")
+    def test_failed_second_window_retains_cursor_and_error_for_safe_retry(self, sleep):
         with tempfile.TemporaryDirectory() as directory:
             output = Path(directory)
             count = 0
             def failing(query):
                 nonlocal count
                 count += 1
-                if count == 2:
+                if query.start_date >= "2026-09-11":
                     raise TimeoutError("test timeout")
                 return XML
-            with self.assertRaisesRegex(UpdateBatchError, "test timeout"):
+            with self.assertRaisesRegex(UpdateBatchError, "test timeout") as caught:
                 self.run_sync(output, max_backfill_windows=10, fetch_incremental=failing)
+            self.assertEqual(caught.exception.progress["windows"], 1)
             state = json.loads((output / "backfill-state.json").read_text())
             self.assertEqual(state["next_date"], "2026-09-11")
             self.assertEqual(state["last_error"]["category"], "TimeoutError")
             self.assertFalse((output / "updates-state.json").exists())
             self.run_sync(output, backfill_start_date=None, fetch_incremental=lambda _: EMPTY)
             self.assertNotIn("last_error", json.loads((output / "backfill-state.json").read_text()))
+
+    @patch("tools.pipeline.fetch_updates.time.sleep")
+    def test_timeout_and_5xx_retry_success_without_duplicate_windows(self, sleep):
+        for error in (TimeoutError("slow"), URLError(TimeoutError("slow")),
+                      HTTPError("https://mcp.fda.gov.tw", 503, "busy", {"Retry-After": "5"}, None),
+                      HTTPError("https://mcp.fda.gov.tw", 501, "busy", {}, None)):
+            with self.subTest(error=error), tempfile.TemporaryDirectory() as directory:
+                fetch = unittest.mock.Mock(side_effect=[error, XML])
+                with patch("tools.pipeline.fetch_updates.RateLimiter") as limiter:
+                    report = self.run_sync(Path(directory), fetch_incremental=fetch)
+                self.assertEqual(fetch.call_count, 2)
+                self.assertEqual(limiter.return_value.wait.call_count, 2)
+                self.assertEqual(report["backfill"]["windows"], 1)
+                self.assertEqual(report["backfill"]["documents"], 1)
+        self.assertTrue(all(call.args[0] >= 2 for call in sleep.call_args_list))
+        # Production transport makes one attempt; the coordinator owns the three
+        # attempts, so retries cannot multiply into nine requests per window.
+        with patch("tools.pipeline.fetch_updates.fetch_xml", return_value=EMPTY) as transport:
+            query = unittest.mock.Mock()
+            self.assertEqual(fetch_date_xml(query), EMPTY)
+            transport.assert_called_once_with(query, attempts=1)
+
+    @patch("tools.pipeline.fetch_updates.time.sleep")
+    def test_persistent_timeout_splits_to_five_then_one_day_without_gaps(self, sleep):
+        calls = []
+        def fetch(query):
+            calls.append((query.start_date, query.end_date))
+            start, end = date.fromisoformat(query.start_date), date.fromisoformat(query.end_date)
+            if (end - start).days > 0 and start.day <= 5:
+                raise TimeoutError("split me")
+            return XML
+        with tempfile.TemporaryDirectory() as directory:
+            log = io.StringIO()
+            with redirect_stdout(log), patch("tools.pipeline.fetch_updates.RateLimiter") as limiter:
+                result = self.run_sync(Path(directory), fetch_incremental=fetch)["backfill"]
+            self.assertEqual(result["windows"], 6)
+            self.assertEqual(result["next_date"], "2026-09-11")
+            self.assertEqual(calls[:3], [("2026-09-01", "2026-09-10")] * 3)
+            self.assertEqual(calls[3:6], [("2026-09-01", "2026-09-05")] * 3)
+            self.assertEqual(calls[6:], [(f"2026-09-0{i}", f"2026-09-0{i}") for i in range(1, 6)]
+                             + [("2026-09-06", "2026-09-10")])
+            self.assertEqual(limiter.return_value.wait.call_count, len(calls))
+            for line in log.getvalue().splitlines():
+                entry = json.loads(line).get("date_window")
+                if entry:
+                    self.assertIn("documents", entry)
+                    self.assertIn("response_bytes", entry)
+                    self.assertGreaterEqual(entry["elapsed_seconds"], 0)
+
+    @patch("tools.pipeline.fetch_updates.time.sleep")
+    def test_real_run_failure_keeps_all_157_completed_empty_windows(self, sleep):
+        failed_calls = []
+        def fetch(query):
+            if query.start_date >= "2022-04-30":
+                failed_calls.append((query.start_date, query.end_date))
+                raise TimeoutError("The read operation timed out")
+            return EMPTY
+        with tempfile.TemporaryDirectory() as directory, redirect_stdout(io.StringIO()):
+            output = Path(directory)
+            with self.assertRaises(UpdateBatchError) as caught:
+                self.run_sync(output, max_backfill_windows=200, backfill_start_date=date(2018, 1, 11),
+                              through_date=date(2022, 5, 31), fetch_incremental=fetch)
+            state = json.loads((output / "backfill-state.json").read_text())
+            self.assertEqual(caught.exception.progress["windows"], 157)
+            self.assertEqual(state["next_date"], "2022-04-30")
+            self.assertEqual(state["last_completed_window"]["end"], "2022-04-29")
+            self.assertEqual(failed_calls, [("2022-04-30", "2022-05-09")] * 3
+                             + [("2022-04-30", "2022-05-04")] * 3
+                             + [("2022-04-30", "2022-04-30")] * 3)
+
+    def test_explicit_skip_is_forward_only_manual_incomplete_and_recorded(self):
+        with tempfile.TemporaryDirectory() as directory:
+            output = Path(directory)
+            self.run_sync(output, through_date=date(2026, 10, 15))
+            for target in (date(2026, 9, 1), date(2026, 9, 11), date(2026, 10, 16)):
+                before = (output / "backfill-state.json").read_bytes()
+                with self.assertRaisesRegex(ValueError, "只能向前"):
+                    self.run_sync(output, backfill_skip_to_date=target,
+                                  fetch_incremental=lambda _: self.fail("must not request"))
+                self.assertEqual((output / "backfill-state.json").read_bytes(), before)
+            log = io.StringIO()
+            with redirect_stdout(log):
+                report = self.run_sync(output, backfill_skip_to_date=date(2026, 10, 1))
+            state = json.loads((output / "backfill-state.json").read_text())
+            self.assertEqual(state["next_date"], "2026-10-11")
+            self.assertEqual(state["cursor_skips"][-1]["from_date"], "2026-09-11")
+            self.assertEqual(state["cursor_skips"][-1]["to_date"], "2026-10-01")
+            self.assertEqual(report["backfill"]["cursor_skip"], state["cursor_skips"][-1])
+            self.assertIn('"backfill_cursor_skip"', log.getvalue())
+            for options in ({"scheduled": True}, {"fetch_mode": "per_license"}):
+                with self.assertRaisesRegex(ValueError, "只允許手動"):
+                    self.run_sync(output, backfill_skip_to_date=date(2026, 10, 12), **options)
+            self.run_sync(output)
+            with self.assertRaisesRegex(ValueError, "只允許手動"):
+                self.run_sync(output, backfill_skip_to_date=date(2026, 10, 16))
+
+    def test_400_windows_are_allowed(self):
+        with tempfile.TemporaryDirectory() as directory, redirect_stdout(io.StringIO()):
+            report = self.run_sync(Path(directory), max_backfill_windows=400,
+                                   backfill_start_date=date(2010, 1, 1), fetch_incremental=lambda _: EMPTY)
+            self.assertEqual(report["backfill"]["windows"], 400)
 
     def test_response_limit_is_clear_and_does_not_skip_window(self):
         with tempfile.TemporaryDirectory() as directory:

@@ -9,14 +9,16 @@ from datetime import date, datetime, timedelta, timezone
 import json
 from pathlib import Path
 import sys
+import time
 from typing import Callable
+from urllib.error import HTTPError, URLError
 from zoneinfo import ZoneInfo
 
 PROJECT_ROOT = Path(__file__).resolve().parents[2]
 if str(PROJECT_ROOT) not in sys.path:
     sys.path.insert(0, str(PROJECT_ROOT))
 
-from tools.inserts.tfda_structured import Query, fetch_xml, parse_xml
+from tools.inserts.tfda_structured import Query, fetch_xml, parse_xml, retry_delay
 from tools.pipeline.fetch_structured import RateLimiter, state_value
 from tools.pipeline.static_release import active_catalog, atomic_json, document_order, license_code
 from tools.sources import official
@@ -24,6 +26,10 @@ from tools.sources import official
 
 class UpdateBatchError(RuntimeError):
     """An update window failed; the last successful cursor remains usable."""
+
+    def __init__(self, message: str, progress: dict | None = None):
+        super().__init__(message)
+        self.progress = progress
 
 
 TERMINAL_INITIAL_STATUSES = {"downloaded", "no_document", "unqueryable"}
@@ -100,6 +106,50 @@ def windows(start: date, end: date, maximum: int) -> list[tuple[date, date]]:
     return result
 
 
+def fetch_date_xml(query: Query) -> bytes:
+    # Date-window retries belong to the coordinator, including its rate limiter.
+    return fetch_xml(query, attempts=1)
+
+
+def is_timeout(error: Exception) -> bool:
+    return isinstance(error, TimeoutError) or (
+        isinstance(error, URLError) and isinstance(error.reason, TimeoutError)
+    )
+
+
+def fetch_window(query: Query, fetch: Callable[[Query], bytes], limiter: RateLimiter) -> tuple[dict, int, float]:
+    for attempt in range(3):
+        limiter.wait()
+        started = time.monotonic()
+        response_bytes = 0
+        try:
+            payload = fetch(query)
+            response_bytes = len(payload)
+            parsed = parse_xml(payload, query)
+        except Exception as error:
+            elapsed = round(time.monotonic() - started, 3)
+            retryable = (is_timeout(error) or isinstance(error, (ConnectionError, URLError)))
+            if isinstance(error, HTTPError):
+                retryable = error.code == 429 or 500 <= error.code <= 599
+            print(json.dumps({"date_window": {
+                "start": query.start_date, "end": query.end_date, "attempt": attempt + 1,
+                "documents": None, "response_bytes": response_bytes, "elapsed_seconds": elapsed,
+                "error": type(error).__name__, "message": str(error)[:500],
+            }}, ensure_ascii=False), flush=True)
+            if not retryable or attempt == 2:
+                raise
+            delay = retry_delay(error, attempt + 1) if isinstance(error, HTTPError) else float(2 ** (attempt + 1))
+            time.sleep(max(2.0, delay))
+            continue
+        elapsed = round(time.monotonic() - started, 3)
+        print(json.dumps({"date_window": {
+            "start": query.start_date, "end": query.end_date, "attempt": attempt + 1,
+            "documents": parsed["document_count"], "response_bytes": response_bytes,
+            "elapsed_seconds": elapsed,
+        }}, ensure_ascii=False), flush=True)
+        return parsed, response_bytes, elapsed
+
+
 def fetch_updates(
     license_source: Path,
     output_dir: Path,
@@ -108,14 +158,17 @@ def fetch_updates(
     through_date: date,
     max_windows: int = 1,
     request_delay: float = 2.0,
-    fetch: Callable[[Query], bytes] = fetch_xml,
+    fetch: Callable[[Query], bytes] = fetch_date_xml,
     backfill: bool = False,
+    skip_to_date: date | None = None,
 ) -> dict:
-    maximum = 200 if backfill else 100
+    maximum = 400 if backfill else 100
     if not 1 <= max_windows <= maximum:
         raise ValueError(f"每批日期區間必須是 1 到 {maximum}")
-    if backfill and max_windows not in (1, 10, 50, 200):
-        raise ValueError("日期回補區間數必須是 1、10、50 或 200")
+    if backfill and max_windows not in (1, 10, 50, 200, 400):
+        raise ValueError("日期回補區間數必須是 1、10、50、200 或 400")
+    if skip_to_date and not backfill:
+        raise ValueError("skip_to_date 只允許未完成的日期回補")
     bundle = official.build_bundle("licenses", license_source.read_bytes(), allow_small=True)
     active = active_catalog(bundle)
     output_dir.mkdir(parents=True, exist_ok=True)
@@ -142,6 +195,17 @@ def fetch_updates(
             state.update(start_date=cursor.isoformat(), closed_through_date=through_date.isoformat(), complete=False)
     else:
         raise ValueError("第一次日期回補必須提供 backfill_start_date" if backfill else "第一次增量更新必須提供 start_date")
+    skip = None
+    if skip_to_date:
+        if not cursor < skip_to_date <= through_date:
+            raise ValueError("backfill_skip_to_date 只能向前且不可超過回補終點")
+        skip = {"from_date": cursor.isoformat(), "to_date": skip_to_date.isoformat(),
+                "recorded_at": datetime.now(timezone.utc).isoformat()}
+        state.setdefault("cursor_skips", []).append(skip)
+        state["next_date"] = skip_to_date.isoformat()
+        state.pop("last_error", None)
+        cursor = skip_to_date
+        print(json.dumps({"backfill_cursor_skip": skip}, ensure_ascii=False), flush=True)
     state["catalog_hash"] = bundle["content_hash"]
     atomic_json(state_path, state)
     if not backfill:
@@ -151,12 +215,31 @@ def fetch_updates(
     limiter = RateLimiter(request_delay)
     report = {"windows": 0, "documents": 0, "updated_licenses": 0, "ignored_inactive": 0,
               "response_bytes": 0, "window_results": []}
-    for window_start, window_end in windows(cursor, through_date, max_windows):
+    if skip:
+        report["cursor_skip"] = skip
+    pending = windows(cursor, through_date, max_windows)
+    while pending:
+        window_start, window_end = pending.pop(0)
         query = Query(start_date=window_start.isoformat(), end_date=window_end.isoformat())
+        writing = False
         try:
-            limiter.wait()
-            payload = fetch(query)
-            parsed = parse_xml(payload, query)
+            try:
+                parsed, response_bytes, elapsed = fetch_window(query, fetch, limiter)
+            except Exception as error:
+                if is_timeout(error) and window_start < window_end:
+                    step = 5 if (window_end - window_start).days >= 5 else 1
+                    parts = []
+                    part_start = window_start
+                    while part_start <= window_end:
+                        part_end = min(part_start + timedelta(days=step - 1), window_end)
+                        parts.append((part_start, part_end))
+                        part_start = part_end + timedelta(days=1)
+                    pending[0:0] = parts
+                    print(json.dumps({"date_window_split": {
+                        "start": query.start_date, "end": query.end_date, "days": step,
+                    }}), flush=True)
+                    continue
+                raise
             by_license: dict[str, list[dict]] = defaultdict(list)
             for document in parsed["documents"]:
                 number = document["license_no"]
@@ -164,6 +247,7 @@ def fetch_updates(
                     report["ignored_inactive"] += 1
                     continue
                 by_license[number].append(document)
+            prepared = []
             for number, documents in by_license.items():
                 code = active[number].get("license_code") or license_code(number)
                 if not code:
@@ -173,23 +257,34 @@ def fetch_updates(
                 output = dict(parsed)
                 output["documents"] = [latest]
                 output["document_count"] = 1
+                prepared.append((number, code, destination, output, len(documents)))
+            # Resolve every document before mutating the checkpoint. If a local
+            # write fails, no partial-progress marker may authorize a commit.
+            writing = True
+            for number, code, destination, output, count in prepared:
                 atomic_json(destination, output)
                 build_state["items"][number] = {
                     "status": "downloaded",
                     "license_code": code,
                     "checked_at": datetime.now(timezone.utc).isoformat(),
                 }
-                report["documents"] += len(documents)
+                report["documents"] += count
                 report["updated_licenses"] += 1
             atomic_json(output_dir / "state.json", build_state)
             window_result = {
                 "start": window_start.isoformat(), "end": window_end.isoformat(),
-                "documents": parsed["document_count"], "response_bytes": len(payload),
+                "documents": parsed["document_count"], "response_bytes": response_bytes,
+                "elapsed_seconds": elapsed,
             }
+            state.pop("last_error", None)
+            state["next_date"] = (window_end + timedelta(days=1)).isoformat()
+            state["last_completed_window"] = {
+                **window_result, "completed_at": datetime.now(timezone.utc).isoformat(),
+            }
+            atomic_json(state_path, state)
             report["window_results"].append(window_result)
-            report["response_bytes"] += len(payload)
-            # Only official dates and aggregate counts; no formulary information.
-            print(json.dumps({"date_window": window_result}, ensure_ascii=False), flush=True)
+            report["response_bytes"] += response_bytes
+            report["windows"] += 1
         except Exception as exc:
             state["last_error"] = {
                 "window_start": window_start.isoformat(),
@@ -199,19 +294,14 @@ def fetch_updates(
                 "failed_at": datetime.now(timezone.utc).isoformat(),
             }
             atomic_json(state_path, state)
+            progress = None
+            if not writing and (report["windows"] or skip):
+                progress = {**report, "next_date": state["next_date"],
+                            "failed_window": state["last_error"], "backfill": backfill}
             raise UpdateBatchError(
-                f"{window_start} 至 {window_end} 更新失敗，續傳游標未前進：{exc}"
+                f"{window_start} 至 {window_end} 更新失敗；已完成 {report['windows']} 窗，"
+                f"續傳游標停在 {state['next_date']}：{exc}", progress=progress,
             ) from exc
-        state.pop("last_error", None)
-        state["next_date"] = (window_end + timedelta(days=1)).isoformat()
-        state["last_completed_window"] = {
-            "start": window_start.isoformat(),
-            "end": window_end.isoformat(),
-            "completed_at": datetime.now(timezone.utc).isoformat(),
-            "documents": parsed["document_count"], "response_bytes": len(payload),
-        }
-        atomic_json(state_path, state)
-        report["windows"] += 1
 
     next_date = date.fromisoformat(state["next_date"])
     report["next_date"] = next_date.isoformat()

@@ -451,3 +451,30 @@ python3 tools/pipeline/static_release.py --release-id lookup-c032 \
 - Workflow：`.github/workflows/refresh-data.yml`、`ci.yml`；deploy-pages 本身政策未改。
 - 測試：`tests/pagefind-build.test.mjs` 改為 `tests/lookup-build.test.mjs`、新增 `tests/lookup.test.mjs`、`tests/test_date_backfill.py`；修改 `tests/deployed-smoke.test.mjs`、`tests/e2e/search.spec.mjs`、`tests/test_static_release.py`、`tests/test_approval_summary.py`、`tests/test_workflow_guards.py`、`tests/test_offline_deployment.py`。`tests/fixtures/pagefind-search-sample.json` 改名 `lookup-sample.json` 並補合成成分欄位。
 - 文件：`README.md`、`SPEC.md` 現行範圍註記、`PROGRESS.md`、`CHANGELOG.md`、`docs/deployment.md`、`docs/integration.md`、`docs/static-releases.md`、`docs/data-state-branch.md`、本開發紀錄。核准的 `docs/spec-lookup.html` 保持原樣。
+
+
+### 2026-12-01：C-033 日期窗失敗保留進度、逾時拆窗與明確跳日
+
+- 接續 C-032 checkpoint；讀取 AGENTS、README、SPEC 現行範圍、PROGRESS、部署與開發紀錄。機器 ~/.machine-role=air；遵守本輪限制，未讀寫 .git、查／切分支、commit、push、呼叫外部網路、TFDA 或 GitHub。使用者提供 run 46457701161：2018-01-11 起 157 個空窗成功，但 2022-04-30..2022-05-09 逾時造成整批未提交；本輪只用 fixture／mock 重現，未連線查 run。
+- 可驗證成果：日期回補及增量的後續請求失敗時，已完整成功的窗／子窗及游標仍能通過資料完整性檢查、供 workflow 一次原子保存；整輪 exit 1 且保留清楚錯誤，不能觸發自動發布。
+- 實作：先解析與選好整窗所有文件，再開始寫文件、建庫狀態、游標。請求／解析失敗且本輪已有成功窗或明確跳日時，UpdateBatchError 帶進度報告，CLI 寫 structured-sync.json 及 GITHUB_OUTPUT partial_progress=true。任何文件寫入階段失敗不產生標記。workflow 只有標記存在或整體成功才執行驗證，驗證成功才 commit；未使用 continue-on-error，也未吞掉原始非零狀態。
+- 保存與發布分開驗證：state_manifest --checkpoint-report 必須核對本輪連續完成窗、最後完成窗、next_date 等於失敗起日，以及狀態 last_error 與報告一致；零成功窗必須有狀態一致的向前跳日證據。九來源／SHA／筆數、文件內容與 downloaded 對應、資料 tree hash 及 95 MiB 單檔門檻全部照常檢查。部分保存 manifest 標 partial_progress=true；此選項不得搭配發布預檢，一般發布仍拒絕 last_error。
+- 日期 read timeout=240 秒，逐張=45 秒；日期協調器每個窗共三次，2／4 秒退避、保留 Retry-After（最多 60 秒）及所有請求 2 秒間隔，底層 transport 設 attempts=1 避免重試相乘。持續逾時依 10→5→1 日拆窗；5xx 重試耗盡及格式／超限錯誤直接失敗。每次原／子窗 log 包含 documents、response_bytes、elapsed_seconds、attempt 與錯誤；成功報告記實際子窗。64 MiB 上限不變。workflow 時限調為 120 分鐘，避免 10／5／1 日各三次 240 秒先超過原本 30 分鐘時限；人工取消及強制終止仍不保證保存。
+- 新增 backfill_skip_to_date：只能明確手動 date_backfill、尚未完成、嚴格向前且不超過固定終點；留白維持原游標。cursor_skips 與 log／report 留 from_date、to_date、recorded_at。沒有修改實際資料游標，也沒有把 157 空窗輸出冒充本機 API 實測。回補上限新增 400；計算原始十日窗，拆分子窗不另扣上限。
+
+工具檢查（pass，離線）：
+
+```sh
+python3 -m unittest discover -s tests -p 'test_*.py'
+# 111 tests, OK
+node --test tests/*.test.mjs
+# 16 passed, 0 failed
+```
+
+- 新增／更新測試：逾時或 5xx 後成功、沒有重複保存；持續逾時三次後 5 日再 1 日拆分、間隔與 log 耗時；157 空窗後失敗保留 next_date=2022-04-30、last_completed_window.end=2022-04-29；增量兩個成功子窗後失敗保留游標；CLI exit 1 仍輸出進度標記；無進度及本機寫入失敗無標記；向前跳日、同日／倒退／超過終點／完成後／排程／逐張拒絕；跳日後立即失敗仍保存明確跳日紀錄；400 窗可用；日期 240／逐張 45 秒與 64 MiB 保留。
+- 部分進度不繞過驗證：成功子窗報告可建立 checkpoint manifest，但一般發布驗證仍拒絕未解決錯誤；文件損壞、官方 raw 損壞、報告游標遭修改，均拒絕提交。workflow 條件與原有成功排程發布限制有回歸斷言。
+- 額外工具檢查：PyYAML BaseLoader 解析 3 份 workflow，將 GitHub expression 替換為 placeholder 後，35 個 run block 全數 bash -n 通過；只檢查語法，未執行其中命令，未使用 Git。
+- 自己檢查：比對 /tmp/tfda-c033-before 開工副本與修改檔，保留原有差異，不以 git diff 讀取 .git。變更限本輪 pipeline、refresh workflow、測試及相關文件；未改前端或其他專案。
+- 使用者驗收：尚未進行。未驗證：TFDA 真實慢回應／頻率、GitHub Actions 條件與原子 commit／push 的正式執行；沒有外連、部署或 Chromium 驗收。本輪所有修改保持未提交。
+
+修改檔：.github/workflows/refresh-data.yml；tools/inserts/tfda_structured.py；tools/pipeline/fetch_updates.py、sync_structured.py、state_manifest.py；tests/test_date_backfill.py、test_fetch_updates.py、test_inserts_structured.py、test_workflow_guards.py、新增 test_partial_progress.py；README.md、PROGRESS.md、CHANGELOG.md、docs/deployment.md、docs/data-state-branch.md、本紀錄。

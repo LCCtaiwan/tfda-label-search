@@ -150,11 +150,12 @@ def fetch_xml(
 ) -> bytes:
     """Fetch one bounded response, retrying only temporary failures."""
     url = _validate_official_url(build_url(query))
+    timeout = 240 if query.start_date else 45
     opener = build_opener(OfficialRedirect())
     for attempt in range(attempts):
         try:
             request = Request(url, headers={"User-Agent": "TFDA-label-search/0.1"})
-            with opener.open(request, timeout=45) as response:
+            with opener.open(request, timeout=timeout) as response:
                 _validate_official_url(response.geturl())
                 declared = response.headers.get("Content-Length")
                 if declared and int(declared) > MAX_RESPONSE_BYTES:
@@ -166,12 +167,12 @@ def fetch_xml(
         except HTTPError as exc:
             if exc.code not in TRANSIENT_HTTP_CODES or attempt + 1 == attempts:
                 raise
-            delay = retry_delay(exc, attempt)
+            delay = retry_delay(exc, attempt + 1 if query.start_date else attempt)
         except (TimeoutError, ConnectionError, URLError):
             if attempt + 1 == attempts:
                 raise
-            delay = float(2**attempt)
-        sleep(delay)
+            delay = float(2 ** (attempt + 1 if query.start_date else attempt))
+        sleep(max(2.0, delay) if query.start_date else delay)
     raise APIResponseError("TFDA API 下載失敗")
 
 

@@ -18,6 +18,11 @@ on:
         required: false
         default: ""
         type: string
+      backfill_skip_to_date:
+        description: "僅未完成回補：明確跳到較晚的 YYYY-MM-DD（留白不跳過）；會記錄略過區間"
+        required: false
+        default: ""
+        type: string
       max_backfill_windows:
         description: "日期回補本輪最多幾個 10 日窗；每窗回應上限 64 MiB"
         required: true
@@ -28,6 +33,7 @@ on:
           - "10"
           - "50"
           - "200"
+          - "400"
       max_items:
         description: "初次建庫本輪最多逐張查幾張仿單；不限制日期增量回傳筆數"
         required: true
@@ -77,11 +83,12 @@ concurrency:
 jobs:
   refresh:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 120
     env:
       SCHEDULED_RUN: ${{ github.event_name == 'schedule' && 'true' || 'false' }}
       FETCH_MODE: ${{ github.event_name == 'schedule' && 'per_license' || inputs.fetch_mode }}
       BACKFILL_START_DATE: ${{ github.event_name == 'schedule' && '' || inputs.backfill_start_date }}
+      BACKFILL_SKIP_TO_DATE: ${{ github.event_name == 'workflow_dispatch' && inputs.backfill_skip_to_date || '' }}
       MAX_BACKFILL_WINDOWS: ${{ github.event_name == 'schedule' && '1' || inputs.max_backfill_windows }}
       MAX_ITEMS: ${{ github.event_name == 'schedule' && '500' || inputs.max_items }}
       MAX_UPDATE_WINDOWS: ${{ github.event_name == 'schedule' && '1' || inputs.max_update_windows }}
@@ -164,6 +171,7 @@ jobs:
           --output "${{ runner.temp }}/official-preflight.json"
 
       - name: Build initial labels or fetch bounded incremental windows
+        id: structured_sync
         env:
           FORMULARY_CSV_URL: ${{ secrets.FORMULARY_CSV_URL }}
         run: >-
@@ -173,6 +181,7 @@ jobs:
           --scheduled "$SCHEDULED_RUN"
           --fetch-mode "$FETCH_MODE"
           --backfill-start-date "$BACKFILL_START_DATE"
+          --backfill-skip-to-date "$BACKFILL_SKIP_TO_DATE"
           --max-backfill-windows "$MAX_BACKFILL_WINDOWS"
           --max-initial-items "$MAX_ITEMS"
           --max-update-windows "$MAX_UPDATE_WINDOWS"
@@ -181,13 +190,23 @@ jobs:
           --report "${{ runner.temp }}/structured-sync.json"
 
       - name: Validate and describe the new data state
-        run: >-
-          python3 "$APP_COPY/tools/pipeline/state_manifest.py"
-          --official-dir official/current
-          --structured-dir structured
-          --output data-state-manifest.json
+        id: validate_state
+        if: ${{ !cancelled() && (success() || steps.structured_sync.outputs.partial_progress == 'true') }}
+        env:
+          PARTIAL_PROGRESS: ${{ steps.structured_sync.outputs.partial_progress }}
+        run: |
+          checkpoint_args=()
+          if [ "$PARTIAL_PROGRESS" = 'true' ]; then
+            checkpoint_args=(--checkpoint-report "$RUNNER_TEMP/structured-sync.json")
+          fi
+          python3 "$APP_COPY/tools/pipeline/state_manifest.py" \
+            --official-dir official/current \
+            --structured-dir structured \
+            --output data-state-manifest.json "${checkpoint_args[@]}"
 
       - name: Commit the complete batch atomically
+        id: commit_state
+        if: ${{ !cancelled() && steps.validate_state.outcome == 'success' }}
         run: |
           cp "$APP_COPY/docs/data-state-branch.md" README.md
           git config user.name github-actions[bot]
@@ -197,6 +216,7 @@ jobs:
           git push origin HEAD:data-state
 
       - name: Add the auditable result to the run summary
+        if: ${{ !cancelled() && steps.commit_state.outcome == 'success' }}
         run: |
           echo 'Official source mode: `${{ steps.source_mode.outputs.mode }}`' >> "$GITHUB_STEP_SUMMARY"
           echo '## Official snapshot preflight' >> "$GITHUB_STEP_SUMMARY"
