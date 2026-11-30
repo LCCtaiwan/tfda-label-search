@@ -1,0 +1,385 @@
+{
+  "schema_version": 1,
+  "retrieved_at": "2026-11-30T18:53:26.012683+00:00",
+  "source": {
+    "provider": "衛生福利部食品藥物管理署",
+    "endpoint": "https://mcp.fda.gov.tw/Serv/Query.asmx/GetDrugDoc",
+    "query": {
+      "license": "",
+      "s_code": "",
+      "startdate": "2023/08/01",
+      "enddate": "2023/08/01"
+    }
+  },
+  "document_count": 1,
+  "invalid_xml_chars_removed": 0,
+  "documents": [
+    {
+      "id": "衛署藥製字第047936號:3",
+      "source_kind": "tfda_structured_insert",
+      "license_no": "衛署藥製字第047936號",
+      "matched_license_code": "",
+      "matched_nhi_code": "",
+      "drug_name_zh": "\"應元\" 氧化鎂錠330毫克",
+      "drug_name_en": "Magnesium Oxide Tablets 330mg \"Y.Y.\"",
+      "drug_category": "醫師藥師藥劑生指示藥品",
+      "display_category": "",
+      "version": "3",
+      "approved_at": "2023-08-01",
+      "characteristics": {
+        "html": "<p><span style=\"font-family:標楷體;\">【作&nbsp; &nbsp; 用】</span></p><p><span style=\"font-family:標楷體;\">&nbsp; &nbsp;本品其中和胃酸後之產物為氯化鎂，但不產生二氧化碳，又於腸內不易被吸收，故不致發生鹼中毒。</span></p>",
+        "text": "【作 用】 本品其中和胃酸後之產物為氯化鎂，但不產生二氧化碳，又於腸內不易被吸收，故不致發生鹼中毒。"
+      },
+      "warning": {
+        "html": "",
+        "text": ""
+      },
+      "sections": [
+        {
+          "id": "1",
+          "parent_id": null,
+          "level": 1,
+          "number": "1",
+          "title": "成分",
+          "title_html": "成分",
+          "path": [
+            "成分"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "1\n成分",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.1",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.1",
+          "title": "有效成分及含量",
+          "title_html": "有效成分及含量",
+          "path": [
+            "成分",
+            "有效成分及含量"
+          ],
+          "content_text": "每錠中含有 有效成分及含量：Magnesium Oxide.......................................330mg （單次劑量之酸中和能力為16.236mEq，鎂含量為16.4mEq）",
+          "content_html": "<p><span style=\"font-family:標楷體;\">每錠中含有</span></p><p><span style=\"font-family:標楷體;\">&nbsp; <strong>有效成分及含量：Magnesium Oxide.......................................330mg</strong></span></p><p><span style=\"font-family:標楷體;\"><strong>&nbsp;</strong>&nbsp;（單次劑量之酸中和能力為16.236mEq，鎂含量為16.4mEq）</span></p>",
+          "search_text": "1.1\n有效成分及含量\n每錠中含有 有效成分及含量：Magnesium Oxide.......................................330mg （單次劑量之酸中和能力為16.236mEq，鎂含量為16.4mEq）",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.2",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.2",
+          "title": "其他成分(賦形劑)",
+          "title_html": "其他成分(賦形劑)",
+          "path": [
+            "成分",
+            "其他成分(賦形劑)"
+          ],
+          "content_text": "Mannitol，Microcrystalline cellulose，Calcium carboxymethylcellulose，Sodium starch glycolate，Silicon dioxide，Sucrose fatty acid ester。",
+          "content_html": "<p><span style=\"font-family:標楷體;\">Mannitol，Microcrystalline cellulose，Calcium carboxymethylcellulose，Sodium starch glycolate，Silicon dioxide，Sucrose fatty acid ester。</span></p>",
+          "search_text": "1.2\n其他成分(賦形劑)\nMannitol，Microcrystalline cellulose，Calcium carboxymethylcellulose，Sodium starch glycolate，Silicon dioxide，Sucrose fatty acid ester。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "2",
+          "parent_id": null,
+          "level": 1,
+          "number": "2",
+          "title": "用途(適應症)",
+          "title_html": "用途(適應症)",
+          "path": [
+            "用途(適應症)"
+          ],
+          "content_text": "緩解胃部不適或灼熱感、或經診斷為胃及十二指腸潰瘍、胃炎、食道炎所伴隨之胃酸過多; 軟便。",
+          "content_html": "<p><span style=\"font-family:標楷體;\">緩解胃部不適或灼熱感、或經診斷為胃及十二指腸潰瘍、胃炎、食道炎所伴隨之胃酸過多; 軟便</span><span style=\"color:windowtext;\">。</span></p>",
+          "search_text": "2\n用途(適應症)\n緩解胃部不適或灼熱感、或經診斷為胃及十二指腸潰瘍、胃炎、食道炎所伴隨之胃酸過多; 軟便。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3",
+          "parent_id": null,
+          "level": 1,
+          "number": "3",
+          "title": "使用上注意事項",
+          "title_html": "使用上注意事項",
+          "path": [
+            "使用上注意事項"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3\n使用上注意事項",
+          "images": [],
+          "style": {
+            "border": true,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.1",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.1",
+          "title": "有下列情形者，請勿使用",
+          "title_html": "有下列情形者，請勿使用",
+          "path": [
+            "使用上注意事項",
+            "有下列情形者，請勿使用"
+          ],
+          "content_text": "3.1.1 曾因本藥成分引起過敏的人。 3.1.2 胃腸道阻塞、腹痛、嘔吐、噁心的人。",
+          "content_html": "<p style=\"margin-left:0.0pt;\"><span style=\"color:windowtext;\">3.1.1 曾因本藥成分引起過敏的人。&nbsp;</span></p><p style=\"margin-left:0.0pt;\"><span style=\"color:windowtext;\">3.1.2 胃腸道阻塞、腹痛、嘔吐、噁心的人。&nbsp;</span></p>",
+          "search_text": "3.1\n有下列情形者，請勿使用\n3.1.1 曾因本藥成分引起過敏的人。 3.1.2 胃腸道阻塞、腹痛、嘔吐、噁心的人。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.2",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.2",
+          "title": "有下列情形者，使用前請洽醫師診治",
+          "title_html": "有下列情形者，使用前請洽醫師診治",
+          "path": [
+            "使用上注意事項",
+            "有下列情形者，使用前請洽醫師診治"
+          ],
+          "content_text": "3.2.1 3歲以下。 3.2.2 消化道潰瘍的人。 3.2.3 有腎臟疾病的人。 3.2.4 闌尾(盲腸)發炎或有其症狀的人(服用本藥可能增加胃腸道穿孔或破裂的風險，使病況變得複雜)。 3.2.5 胃腸或直腸出血的人。 3.2.6 潰瘍性結腸炎、慢性腹瀉(服用本藥可能會增加腹瀉)、憩室炎的人。 3.2.7 有結腸或迴腸造口的人。 3.2.8 有慢性胃痛、胃部不適或灼熱感的人。 3.2.9 高分泌失常，如：十二指腸潰瘍、Zollinger-Ellison Syndrome、多發性內分泌腺瘤和全身性著色性蕁麻疹的病人。",
+          "content_html": "<p style=\"margin-left:0.0pt;\"><span style=\"color:windowtext;\">3.2.1 &nbsp;3歲以下。&nbsp;</span></p><p style=\"margin-left:0.0pt;\"><span style=\"color:windowtext;\">3.2.2 消化道潰瘍的人。</span></p><p style=\"margin-left:0.0pt;\"><span style=\"color:windowtext;\">3.2.3&nbsp;有腎臟疾病的人。</span></p><p style=\"margin-left:0.0pt;\"><span style=\"color:windowtext;\">3.2.4 闌尾(盲腸)發炎或有其症狀的人(服用本藥可能增加胃腸道穿孔或破裂的風險，使病況變得複雜)。</span></p><p style=\"margin-left:0.0pt;\"><span style=\"color:windowtext;\">3.2.5&nbsp;胃腸或直腸出血的人。&nbsp;</span></p><p style=\"margin-left:0.0pt;\"><span style=\"color:windowtext;\">3.2.6 潰瘍性結腸炎</span><span style=\"color:windowtext;font-family:新細明體;\">、</span><span style=\"color:windowtext;\">慢性腹瀉(服用本藥可能會增加腹瀉)、憩室炎的人。</span></p><p style=\"margin-left:0.0pt;\"><span style=\"color:windowtext;\">3.2.7 有結腸或迴腸造口的人。&nbsp;</span></p><p style=\"margin-left:0.0pt;\"><span style=\"color:windowtext;\">3.2.8 有慢性胃痛、胃部不適或灼熱感的人。&nbsp;</span></p><p style=\"margin-left:0.0pt;\"><span style=\"color:windowtext;\">3.2.9 高分泌失常，如：十二指腸潰瘍、Zollinger-Ellison Syndrome、多發性內分泌腺瘤和全身性著色性蕁麻疹的病人。</span></p>",
+          "search_text": "3.2\n有下列情形者，使用前請洽醫師診治\n3.2.1 3歲以下。 3.2.2 消化道潰瘍的人。 3.2.3 有腎臟疾病的人。 3.2.4 闌尾(盲腸)發炎或有其症狀的人(服用本藥可能增加胃腸道穿孔或破裂的風險，使病況變得複雜)。 3.2.5 胃腸或直腸出血的人。 3.2.6 潰瘍性結腸炎、慢性腹瀉(服用本藥可能會增加腹瀉)、憩室炎的人。 3.2.7 有結腸或迴腸造口的人。 3.2.8 有慢性胃痛、胃部不適或灼熱感的人。 3.2.9 高分泌失常，如：十二指腸潰瘍、Zollinger-Ellison Syndrome、多發性內分泌腺瘤和全身性著色性蕁麻疹的病人。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.3",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.3",
+          "title": "有下列情形者，使用前請先諮詢醫師藥師藥劑生",
+          "title_html": "有下列情形者，使用前請先諮詢醫師藥師藥劑生",
+          "path": [
+            "使用上注意事項",
+            "有下列情形者，使用前請先諮詢醫師藥師藥劑生"
+          ],
+          "content_text": "3.3.1 孕婦、可能懷孕婦女及哺乳婦。 3.3.2 併用其他瀉劑或與其他藥品併用時 [如：Cimetidine、Dicumarol、Digoxin、Isoniazid、 Levodopa、Phenothiazines (尤其是Chlorpromazine)、Calcifediol、Calcitriol、Potassium Phosphate、Sodium Phosphate、Chlordiazepoxide、Diazepam、Sodium Polystyrene Sulfonate Resin (SPSR)、Tetracycline]。 3.3.3 連續使用一星期以上。 3.3.4 對於牛奶或乳製品耐受度低者。",
+          "content_html": "<p style=\"margin-left:1.0pt;\"><span style=\"color:windowtext;\">3.3.1 孕婦、可能懷孕婦女及哺乳婦。&nbsp;</span></p><p style=\"margin-left:1.0pt;\"><span style=\"color:windowtext;\">3.3.2 併用其他瀉劑或與其他藥品併用時 [如：Cimetidine、Dicumarol、Digoxin、Isoniazid、 Levodopa、Phenothiazines (尤其是Chlorpromazine)、Calcifediol、Calcitriol、Potassium Phosphate、Sodium Phosphate、Chlordiazepoxide、Diazepam、Sodium Polystyrene Sulfonate Resin (SPSR)、Tetracycline]。&nbsp;</span></p><p style=\"margin-left:1.0pt;\"><span style=\"color:windowtext;\">3.3.3 連續使用一星期以上。</span></p><p style=\"margin-left:1.0pt;\"><span style=\"color:windowtext;\">3.3.4 對於牛奶或乳製品耐受度低者。</span></p>",
+          "search_text": "3.3\n有下列情形者，使用前請先諮詢醫師藥師藥劑生\n3.3.1 孕婦、可能懷孕婦女及哺乳婦。 3.3.2 併用其他瀉劑或與其他藥品併用時 [如：Cimetidine、Dicumarol、Digoxin、Isoniazid、 Levodopa、Phenothiazines (尤其是Chlorpromazine)、Calcifediol、Calcitriol、Potassium Phosphate、Sodium Phosphate、Chlordiazepoxide、Diazepam、Sodium Polystyrene Sulfonate Resin (SPSR)、Tetracycline]。 3.3.3 連續使用一星期以上。 3.3.4 對於牛奶或乳製品耐受度低者。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.4",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.4",
+          "title": "其他使用上注意事項",
+          "title_html": "其他使用上注意事項",
+          "path": [
+            "使用上注意事項",
+            "其他使用上注意事項"
+          ],
+          "content_text": "3.4.1 為防止兒童誤食請妥善保管。 3.4.2 避免陽光直射。 3.4.3 勿超過建議使用量。 3.4.4 一天內不可服用超過一日最大使用量，也不可連續服用一日最大使用量兩週以上。 3.4.5 制酸劑之錠劑應嚼碎後吞服。 3.4.6 本藥單位劑量之酸中和能力為16.236 mEq。 3.4.7 本藥單位劑量之鎂含量為16.4 mEq。 3.4.8 本藥不應長期使用，一旦排便正常，即應停藥。應儘量以含纖維飲食，充分攝取水份及運動來改善便祕。 3.4.9 本藥使用期間可能會有腹瀉產生。 3.4.10 長期使用會造成電解質不平衡與水份缺乏。 3.4.11 雖有報告指出孕婦長期高劑量使用本藥會使新生兒產生伴隨嗜睡、肌肉張力降低、心臟血管和呼吸功能不全之高鎂血症，但於懷孕中期和後期只要避免長期高劑量，一般認為仍可安全使用。 3.4.12 如果在規律服藥中忘記服藥，且發現時，尚未超過兩次服藥時間的中點，則可以補服一次劑量；若已接近下次服藥時間，或發現時已超過兩次服藥時間的中點，則不必補服，照下次服藥時間用藥即可，且下次服藥時不可服用加倍劑量。 3.4.13 飯後1~3小時和睡前服用本藥(尤其是潰瘍病人)可使藥物發揮最大的治療效果。 3.4.14 服用本藥期間建議限制鈉的攝取量。",
+          "content_html": "<p style=\"margin-left:1.0pt;\"><span style=\"color:windowtext;\">3.4.1 為防止兒童誤食請妥善保管。&nbsp;</span></p><p style=\"margin-left:1.0pt;\"><span style=\"color:windowtext;\">3.4.2 避免陽光直射。&nbsp;</span></p><p style=\"margin-left:1.0pt;\"><span style=\"color:windowtext;\">3.4.3 勿超過建議使用量。&nbsp;</span></p><p style=\"margin-left:1.0pt;\"><span style=\"color:windowtext;\">3.4.4 一天內不可服用超過一日最大使用量</span><span style=\"color:windowtext;font-family:新細明體;\">，</span><span style=\"color:windowtext;\">也不可連續服用一日最大使用量兩週以上。&nbsp;</span></p><p style=\"margin-left:1.0pt;\"><span style=\"color:windowtext;\">3.4.5 制酸劑之錠劑應嚼碎後吞服。&nbsp;</span></p><p style=\"margin-left:1.0pt;\"><span style=\"color:windowtext;\">3.4.6 本藥單位劑量之酸中和能力為16.236 mEq。&nbsp;</span></p><p style=\"margin-left:1.0pt;\"><span style=\"color:windowtext;\">3.4.7 本藥單位劑量之鎂含量為16.4 mEq。&nbsp;</span></p><p style=\"margin-left:1.0pt;\"><span style=\"color:windowtext;\">3.4.8 本藥不應長期使用，一旦排便正常，即應停藥。應儘量以含纖維飲食，充分攝取水份及運動來改善便祕。&nbsp;</span></p><p style=\"margin-left:1.0pt;\"><span style=\"color:windowtext;\">3.4.9 本藥使用期間可能會有腹瀉產生。&nbsp;</span></p><p style=\"margin-left:1.0pt;\"><span style=\"color:windowtext;\">3.4.10 長期使用會造成電解質不平衡與水份缺乏。&nbsp;</span></p><p style=\"margin-left:1.0pt;\"><span style=\"color:windowtext;\">3.4.11 雖有報告指出孕婦長期高劑量使用本藥會使新生兒產生伴隨嗜睡、肌肉張力降低、心臟血管和呼吸功能不全之高鎂血症，但於懷孕中期和後期只要避免長期高劑量，一般認為仍可安全使用。&nbsp;</span></p><p style=\"margin-left:1.0pt;\"><span style=\"color:windowtext;\">3.4.12 如果在規律服藥中忘記服藥，且發現時</span><span style=\"color:windowtext;font-family:新細明體;\">，</span><span style=\"color:windowtext;\">尚未超過兩次服藥時間的中點，則可以補服一次劑量；若已接近下次服藥時間，或發現時已超過兩次服藥時間的中點，則不必補服，照下次服藥時間用藥即可，且下次服藥時不可服用加倍劑量。&nbsp;</span></p><p style=\"margin-left:1.0pt;\"><span style=\"color:windowtext;\">3.4.13 飯後1~3小時和睡前服用本藥(尤其是潰瘍病人)可使藥物發揮最大的治療效果。&nbsp;</span></p><p style=\"margin-left:1.0pt;\"><span style=\"color:windowtext;\">3.4.14 服用本藥期間建議限制鈉的攝取量。</span></p>",
+          "search_text": "3.4\n其他使用上注意事項\n3.4.1 為防止兒童誤食請妥善保管。 3.4.2 避免陽光直射。 3.4.3 勿超過建議使用量。 3.4.4 一天內不可服用超過一日最大使用量，也不可連續服用一日最大使用量兩週以上。 3.4.5 制酸劑之錠劑應嚼碎後吞服。 3.4.6 本藥單位劑量之酸中和能力為16.236 mEq。 3.4.7 本藥單位劑量之鎂含量為16.4 mEq。 3.4.8 本藥不應長期使用，一旦排便正常，即應停藥。應儘量以含纖維飲食，充分攝取水份及運動來改善便祕。 3.4.9 本藥使用期間可能會有腹瀉產生。 3.4.10 長期使用會造成電解質不平衡與水份缺乏。 3.4.11 雖有報告指出孕婦長期高劑量使用本藥會使新生兒產生伴隨嗜睡、肌肉張力降低、心臟血管和呼吸功能不全之高鎂血症，但於懷孕中期和後期只要避免長期高劑量，一般認為仍可安全使用。 3.4.12 如果在規律服藥中忘記服藥，且發現時，尚未超過兩次服藥時間的中點，則可以補服一次劑量；若已接近下次服藥時間，或發現時已超過兩次服藥時間的中點，則不必補服，照下次服藥時間用藥即可，且下次服藥時不可服用加倍劑量。 3.4.13 飯後1~3小時和睡前服用本藥(尤其是潰瘍病人)可使藥物發揮最大的治療效果。 3.4.14 服用本藥期間建議限制鈉的攝取量。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "4",
+          "parent_id": null,
+          "level": 1,
+          "number": "4",
+          "title": "用法用量",
+          "title_html": "用法用量",
+          "path": [
+            "用法用量"
+          ],
+          "content_text": "年齡 制酸劑 瀉劑 成人及12 歲以上 每次1錠，一天3~4次，或需要時服用，應嚼碎後吞服。 一日1~3次，1次1~2錠，一日以3次為限。 6 歲以上未滿12 歲 適用成人使用量之 1/2。 適用成人使用量之 1/2。 3 歲以上未滿 6 歲 適用成人使用量之 1/4。 適用成人使用量之 1/4。 未滿3歲 請洽醫師診治。 請洽醫師診治。 瀉劑：服用間隔須4小時以上，於飯前(或隨餐)服用。",
+          "content_html": "<figure class=\"table\" style=\"width:382.35pt;\"><table><tbody><tr><td style=\"border:1.0pt solid windowtext;padding:0pt 5.4pt;vertical-align:top;width:76.35pt;\"><p style=\"margin-left:0.0pt;text-align:center;\"><span style=\"color:windowtext;\">年齡</span></p></td><td style=\"border:1.0pt solid windowtext;padding:0pt 5.4pt;vertical-align:top;width:150.0pt;\"><p style=\"margin-left:0.0pt;text-align:center;\"><span style=\"color:windowtext;\">制酸劑</span></p></td><td style=\"border:1.0pt solid windowtext;padding:0pt 5.4pt;vertical-align:top;width:156.0pt;\"><p style=\"margin-left:0.0pt;text-align:center;\"><span style=\"color:windowtext;\">瀉劑</span></p></td></tr><tr><td style=\"border:1.0pt solid windowtext;padding:0pt 5.4pt;vertical-align:top;width:76.35pt;\"><p style=\"margin-left:0.0pt;\"><span style=\"color:windowtext;\">成人及12 歲以上</span></p></td><td style=\"border:1.0pt solid windowtext;padding:0pt 5.4pt;vertical-align:top;width:150.0pt;\"><p style=\"margin-left:0.0pt;\"><span style=\"color:windowtext;\">每次1錠，一天3~4次，或需要時服用，應嚼碎後吞服。&nbsp;</span></p></td><td style=\"border:1.0pt solid windowtext;padding:0pt 5.4pt;vertical-align:top;width:156.0pt;\"><p style=\"margin-left:0.0pt;\"><span style=\"color:windowtext;\">一日1~3次</span><span style=\"color:windowtext;font-family:新細明體;\">，</span><span style=\"color:windowtext;\">1次1~2錠</span><span style=\"color:windowtext;font-family:新細明體;\">，</span><span style=\"color:windowtext;\">一日以3次為限</span><span style=\"color:windowtext;font-family:新細明體;\">。</span></p></td></tr><tr><td style=\"border:1.0pt solid windowtext;padding:0pt 5.4pt;vertical-align:top;width:76.35pt;\"><p style=\"margin-left:0.0pt;\"><span style=\"color:windowtext;\">6 歲以上未滿12 歲</span></p></td><td style=\"border:1.0pt solid windowtext;padding:0pt 5.4pt;vertical-align:top;width:150.0pt;\"><p style=\"margin-left:0.0pt;\"><span style=\"color:windowtext;\">適用成人使用量之 1/2</span><span style=\"color:windowtext;font-family:新細明體;\">。</span></p></td><td style=\"border:1.0pt solid windowtext;padding:0pt 5.4pt;vertical-align:top;width:156.0pt;\"><p style=\"margin-left:0.0pt;\"><span style=\"color:windowtext;\">適用成人使用量之 1/2</span><span style=\"color:windowtext;font-family:新細明體;\">。</span></p></td></tr><tr><td style=\"border:1.0pt solid windowtext;padding:0pt 5.4pt;vertical-align:top;width:76.35pt;\"><p style=\"margin-left:0.0pt;\"><span style=\"color:windowtext;\">3 歲以上未滿 6 歲</span></p></td><td style=\"border:1.0pt solid windowtext;padding:0pt 5.4pt;vertical-align:top;width:150.0pt;\"><p style=\"margin-left:0.0pt;\"><span style=\"color:windowtext;\">適用成人使用量之 1/4</span><span style=\"color:windowtext;font-family:新細明體;\">。</span></p></td><td style=\"border:1.0pt solid windowtext;padding:0pt 5.4pt;vertical-align:top;width:156.0pt;\"><p style=\"margin-left:0.0pt;\"><span style=\"color:windowtext;\">適用成人使用量之 1/4</span><span style=\"color:windowtext;font-family:新細明體;\">。</span></p></td></tr><tr><td style=\"border:1.0pt solid windowtext;padding:0pt 5.4pt;vertical-align:top;width:76.35pt;\"><p style=\"margin-left:0.0pt;\"><span style=\"color:windowtext;\">未滿3歲</span></p></td><td style=\"border:1.0pt solid windowtext;padding:0pt 5.4pt;vertical-align:top;width:150.0pt;\"><p style=\"margin-left:0.0pt;\"><span style=\"color:windowtext;\">請洽醫師診治</span><span style=\"color:windowtext;font-family:新細明體;\">。</span></p></td><td style=\"border:1.0pt solid windowtext;padding:0pt 5.4pt;vertical-align:top;width:156.0pt;\"><p style=\"margin-left:0.0pt;\"><span style=\"color:windowtext;\">請洽醫師診治</span><span style=\"color:windowtext;font-family:新細明體;\">。</span></p></td></tr><tr><td style=\"border:1.0pt solid windowtext;padding:0pt 5.4pt;vertical-align:top;width:382.35pt;\" colspan=\"3\"><p style=\"margin-left:0.0pt;\"><span style=\"color:windowtext;\">瀉劑</span><span style=\"color:windowtext;font-family:新細明體;\">：</span><span style=\"color:windowtext;\">服用間隔須4小時以上，於飯前(或隨餐)服用</span><span style=\"color:windowtext;font-family:新細明體;\">。</span></p></td></tr></tbody></table></figure>",
+          "search_text": "4\n用法用量\n年齡 制酸劑 瀉劑 成人及12 歲以上 每次1錠，一天3~4次，或需要時服用，應嚼碎後吞服。 一日1~3次，1次1~2錠，一日以3次為限。 6 歲以上未滿12 歲 適用成人使用量之 1/2。 適用成人使用量之 1/2。 3 歲以上未滿 6 歲 適用成人使用量之 1/4。 適用成人使用量之 1/4。 未滿3歲 請洽醫師診治。 請洽醫師診治。 瀉劑：服用間隔須4小時以上，於飯前(或隨餐)服用。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5",
+          "parent_id": null,
+          "level": 1,
+          "number": "5",
+          "title": "警語",
+          "title_html": "警語",
+          "path": [
+            "警語"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "5\n警語",
+          "images": [],
+          "style": {
+            "border": true,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.1",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.1",
+          "title": "服用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生",
+          "title_html": "服用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生",
+          "path": [
+            "警語",
+            "服用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生"
+          ],
+          "content_text": "身體部位 副作用 胃腸道 腹瀉、噁心、嘔吐、嚴重腹痛 其他 1. 發疹等過敏症狀。 2. 暈眩、頭昏眼花、心跳不規則、心情或精神改變、異常疲倦或虛弱(可能為高鎂血症或其他電解質不平衡)。",
+          "content_html": "<figure class=\"table\" style=\"width:298.35pt;\"><table><tbody><tr><td style=\"border:1.0pt solid windowtext;padding:0pt 5.4pt;vertical-align:top;width:65.05pt;\"><p style=\"margin-left:0.0pt;\"><span style=\"color:windowtext;\"><strong>身體部位</strong></span></p></td><td style=\"border:1.0pt solid windowtext;padding:0pt 5.4pt;vertical-align:top;width:233.3pt;\"><p style=\"margin-left:0.0pt;\"><span style=\"color:windowtext;\"><strong>副作用</strong></span></p></td></tr><tr><td style=\"border:1.0pt solid windowtext;padding:0pt 5.4pt;vertical-align:top;width:65.05pt;\"><p style=\"margin-left:0.0pt;\"><span style=\"color:windowtext;\"><strong>胃腸道&nbsp;</strong></span></p></td><td style=\"border:1.0pt solid windowtext;padding:0pt 5.4pt;vertical-align:top;width:233.3pt;\"><p style=\"margin-left:0.0pt;\"><span style=\"color:windowtext;\"><strong>腹瀉</strong></span><span style=\"color:windowtext;font-family:新細明體;\"><strong>、</strong></span><span style=\"color:windowtext;\"><strong>噁心</strong></span><span style=\"color:windowtext;font-family:新細明體;\"><strong>、</strong></span><span style=\"color:windowtext;\"><strong>嘔吐</strong></span><span style=\"color:windowtext;font-family:新細明體;\"><strong>、</strong></span><span style=\"color:windowtext;\"><strong>嚴重腹痛</strong></span></p></td></tr><tr><td style=\"border:1.0pt solid windowtext;padding:0pt 5.4pt;vertical-align:top;width:65.05pt;\"><p style=\"margin-left:0.0pt;\"><span style=\"color:windowtext;\"><strong>其他</strong></span></p></td><td style=\"border:1.0pt solid windowtext;padding:0pt 5.4pt;vertical-align:top;width:233.3pt;\"><p style=\"margin-left:0.0pt;\"><span style=\"color:windowtext;\"><strong>1. 發疹等過敏症狀。&nbsp;</strong></span></p><p style=\"margin-left:0.0pt;\"><span style=\"color:windowtext;\"><strong>2. 暈眩、頭昏眼花、心跳不規則、心情或精神改變、異常疲倦或虛弱(可能為高鎂血症或其他電解質不平衡)。</strong></span></p></td></tr></tbody></table></figure>",
+          "search_text": "5.1\n服用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生\n身體部位 副作用 胃腸道 腹瀉、噁心、嘔吐、嚴重腹痛 其他 1. 發疹等過敏症狀。 2. 暈眩、頭昏眼花、心跳不規則、心情或精神改變、異常疲倦或虛弱(可能為高鎂血症或其他電解質不平衡)。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.3",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.2",
+          "title": "服用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治",
+          "title_html": "服用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治",
+          "path": [
+            "警語",
+            "服用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治"
+          ],
+          "content_text": "5.2.1 若有任何不適情況發生。 5.2.2 連續服用本藥數日後，若症狀沒有改善。 5.2.3 使用一星期後無效。 5.2.4 腹瀉持續不止或更嚴重。 5.2.5 有血便及自發性腸道出血狀況。",
+          "content_html": "<p style=\"margin-left:18.0pt;\"><span style=\"color:windowtext;\">5.2.1 若有任何不適情況發生。&nbsp;</span></p><p style=\"margin-left:18.0pt;\"><span style=\"color:windowtext;\">5.2.2 連續服用本藥數日後，若症狀沒有改善。&nbsp;</span></p><p style=\"margin-left:18.0pt;\"><span style=\"color:windowtext;\">5.2.3 使用一星期後無效。</span></p><p style=\"margin-left:18.0pt;\"><span style=\"color:windowtext;\">&nbsp;5.2.4 腹瀉持續不止或更嚴重。</span></p><p style=\"margin-left:18.0pt;\"><span style=\"color:windowtext;\">&nbsp;5.2.5 有血便及自發性腸道出血狀況</span><span style=\"color:windowtext;font-family:新細明體;\">。</span></p>",
+          "search_text": "5.2\n服用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治\n5.2.1 若有任何不適情況發生。 5.2.2 連續服用本藥數日後，若症狀沒有改善。 5.2.3 使用一星期後無效。 5.2.4 腹瀉持續不止或更嚴重。 5.2.5 有血便及自發性腸道出血狀況。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6",
+          "parent_id": null,
+          "level": 1,
+          "number": "6",
+          "title": "包裝",
+          "title_html": "包裝",
+          "path": [
+            "包裝"
+          ],
+          "content_text": "6~1000錠塑膠瓶裝、鋁箔盒裝。",
+          "content_html": "<p><span style=\"font-family:標楷體;\">6~1000錠塑膠瓶裝、鋁箔盒裝。</span></p>",
+          "search_text": "6\n包裝\n6~1000錠塑膠瓶裝、鋁箔盒裝。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "7",
+          "parent_id": null,
+          "level": 1,
+          "number": "7",
+          "title": "儲存方式",
+          "title_html": "儲存方式",
+          "path": [
+            "儲存方式"
+          ],
+          "content_text": "本品應包裝於緊密容器，貯於25℃以下乾燥處所。",
+          "content_html": "<p><span style=\"font-family:標楷體;\">本品應包裝於緊密容器，貯於25℃以下乾燥處所。</span></p>",
+          "search_text": "7\n儲存方式\n本品應包裝於緊密容器，貯於25℃以下乾燥處所。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "8",
+          "parent_id": null,
+          "level": 1,
+          "number": "8",
+          "title": "類別",
+          "title_html": "類別",
+          "path": [
+            "類別"
+          ],
+          "content_text": "醫師藥師藥劑生指示藥品",
+          "content_html": "<p>醫師藥師藥劑生指示藥品</p>",
+          "search_text": "8\n類別\n醫師藥師藥劑生指示藥品",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        }
+      ],
+      "full_text": "【作 用】 本品其中和胃酸後之產物為氯化鎂，但不產生二氧化碳，又於腸內不易被吸收，故不致發生鹼中毒。\n1\n成分\n1.1\n有效成分及含量\n每錠中含有 有效成分及含量：Magnesium Oxide.......................................330mg （單次劑量之酸中和能力為16.236mEq，鎂含量為16.4mEq）\n1.2\n其他成分(賦形劑)\nMannitol，Microcrystalline cellulose，Calcium carboxymethylcellulose，Sodium starch glycolate，Silicon dioxide，Sucrose fatty acid ester。\n2\n用途(適應症)\n緩解胃部不適或灼熱感、或經診斷為胃及十二指腸潰瘍、胃炎、食道炎所伴隨之胃酸過多; 軟便。\n3\n使用上注意事項\n3.1\n有下列情形者，請勿使用\n3.1.1 曾因本藥成分引起過敏的人。 3.1.2 胃腸道阻塞、腹痛、嘔吐、噁心的人。\n3.2\n有下列情形者，使用前請洽醫師診治\n3.2.1 3歲以下。 3.2.2 消化道潰瘍的人。 3.2.3 有腎臟疾病的人。 3.2.4 闌尾(盲腸)發炎或有其症狀的人(服用本藥可能增加胃腸道穿孔或破裂的風險，使病況變得複雜)。 3.2.5 胃腸或直腸出血的人。 3.2.6 潰瘍性結腸炎、慢性腹瀉(服用本藥可能會增加腹瀉)、憩室炎的人。 3.2.7 有結腸或迴腸造口的人。 3.2.8 有慢性胃痛、胃部不適或灼熱感的人。 3.2.9 高分泌失常，如：十二指腸潰瘍、Zollinger-Ellison Syndrome、多發性內分泌腺瘤和全身性著色性蕁麻疹的病人。\n3.3\n有下列情形者，使用前請先諮詢醫師藥師藥劑生\n3.3.1 孕婦、可能懷孕婦女及哺乳婦。 3.3.2 併用其他瀉劑或與其他藥品併用時 [如：Cimetidine、Dicumarol、Digoxin、Isoniazid、 Levodopa、Phenothiazines (尤其是Chlorpromazine)、Calcifediol、Calcitriol、Potassium Phosphate、Sodium Phosphate、Chlordiazepoxide、Diazepam、Sodium Polystyrene Sulfonate Resin (SPSR)、Tetracycline]。 3.3.3 連續使用一星期以上。 3.3.4 對於牛奶或乳製品耐受度低者。\n3.4\n其他使用上注意事項\n3.4.1 為防止兒童誤食請妥善保管。 3.4.2 避免陽光直射。 3.4.3 勿超過建議使用量。 3.4.4 一天內不可服用超過一日最大使用量，也不可連續服用一日最大使用量兩週以上。 3.4.5 制酸劑之錠劑應嚼碎後吞服。 3.4.6 本藥單位劑量之酸中和能力為16.236 mEq。 3.4.7 本藥單位劑量之鎂含量為16.4 mEq。 3.4.8 本藥不應長期使用，一旦排便正常，即應停藥。應儘量以含纖維飲食，充分攝取水份及運動來改善便祕。 3.4.9 本藥使用期間可能會有腹瀉產生。 3.4.10 長期使用會造成電解質不平衡與水份缺乏。 3.4.11 雖有報告指出孕婦長期高劑量使用本藥會使新生兒產生伴隨嗜睡、肌肉張力降低、心臟血管和呼吸功能不全之高鎂血症，但於懷孕中期和後期只要避免長期高劑量，一般認為仍可安全使用。 3.4.12 如果在規律服藥中忘記服藥，且發現時，尚未超過兩次服藥時間的中點，則可以補服一次劑量；若已接近下次服藥時間，或發現時已超過兩次服藥時間的中點，則不必補服，照下次服藥時間用藥即可，且下次服藥時不可服用加倍劑量。 3.4.13 飯後1~3小時和睡前服用本藥(尤其是潰瘍病人)可使藥物發揮最大的治療效果。 3.4.14 服用本藥期間建議限制鈉的攝取量。\n4\n用法用量\n年齡 制酸劑 瀉劑 成人及12 歲以上 每次1錠，一天3~4次，或需要時服用，應嚼碎後吞服。 一日1~3次，1次1~2錠，一日以3次為限。 6 歲以上未滿12 歲 適用成人使用量之 1/2。 適用成人使用量之 1/2。 3 歲以上未滿 6 歲 適用成人使用量之 1/4。 適用成人使用量之 1/4。 未滿3歲 請洽醫師診治。 請洽醫師診治。 瀉劑：服用間隔須4小時以上，於飯前(或隨餐)服用。\n5\n警語\n5.1\n服用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生\n身體部位 副作用 胃腸道 腹瀉、噁心、嘔吐、嚴重腹痛 其他 1. 發疹等過敏症狀。 2. 暈眩、頭昏眼花、心跳不規則、心情或精神改變、異常疲倦或虛弱(可能為高鎂血症或其他電解質不平衡)。\n5.2\n服用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治\n5.2.1 若有任何不適情況發生。 5.2.2 連續服用本藥數日後，若症狀沒有改善。 5.2.3 使用一星期後無效。 5.2.4 腹瀉持續不止或更嚴重。 5.2.5 有血便及自發性腸道出血狀況。\n6\n包裝\n6~1000錠塑膠瓶裝、鋁箔盒裝。\n7\n儲存方式\n本品應包裝於緊密容器，貯於25℃以下乾燥處所。\n8\n類別\n醫師藥師藥劑生指示藥品",
+      "main_factories": [
+        {
+          "number": "1",
+          "name": "應元化學製藥股份有限公司",
+          "address": "台南市南區新忠路２６號"
+        }
+      ],
+      "sub_factories": [],
+      "companies": [
+        {
+          "number": "1",
+          "name": "應元化學製藥股份有限公司",
+          "address": "台南市南區新忠路２６號"
+        }
+      ]
+    }
+  ]
+}

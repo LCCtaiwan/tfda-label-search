@@ -1,23 +1,24 @@
 {
   "schema_version": 1,
-  "retrieved_at": "2026-11-25T18:57:42.941471+00:00",
+  "retrieved_at": "2026-11-30T19:05:52.000991+00:00",
   "source": {
     "provider": "衛生福利部食品藥物管理署",
     "endpoint": "https://mcp.fda.gov.tw/Serv/Query.asmx/GetDrugDoc",
     "query": {
-      "license": "20000007",
+      "license": "",
       "s_code": "",
-      "startdate": "",
-      "enddate": ""
+      "startdate": "2024/01/10",
+      "enddate": "2024/01/10"
     }
   },
   "document_count": 1,
+  "invalid_xml_chars_removed": 0,
   "documents": [
     {
       "id": "衛署罕藥輸字第000007號:4",
       "source_kind": "tfda_structured_insert",
       "license_no": "衛署罕藥輸字第000007號",
-      "matched_license_code": "20000007",
+      "matched_license_code": "",
       "matched_nhi_code": "",
       "drug_name_zh": "安閣靈 0.5毫克膠囊",
       "drug_name_en": "AGRYLIN 0.5MG CAPSULES",

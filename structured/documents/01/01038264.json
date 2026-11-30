@@ -1,0 +1,365 @@
+{
+  "schema_version": 1,
+  "retrieved_at": "2026-11-30T18:39:09.638492+00:00",
+  "source": {
+    "provider": "衛生福利部食品藥物管理署",
+    "endpoint": "https://mcp.fda.gov.tw/Serv/Query.asmx/GetDrugDoc",
+    "query": {
+      "license": "",
+      "s_code": "",
+      "startdate": "2022/12/01",
+      "enddate": "2022/12/01"
+    }
+  },
+  "document_count": 1,
+  "invalid_xml_chars_removed": 0,
+  "documents": [
+    {
+      "id": "衛署藥製字第038264號:3",
+      "source_kind": "tfda_structured_insert",
+      "license_no": "衛署藥製字第038264號",
+      "matched_license_code": "",
+      "matched_nhi_code": "",
+      "drug_name_zh": "\"得力\"黴皮保軟膏",
+      "drug_name_en": "MEIPYBAO OINTMENT \"TE LI\"",
+      "drug_category": "醫師藥師藥劑生指示藥品",
+      "display_category": "",
+      "version": "3",
+      "approved_at": "2022-12-01",
+      "characteristics": {
+        "html": "<p><span style=\"font-family:標楷體;\">本劑為水溶性乳膏，其主要成分Econazole nitrate，用來治療皮癬菌、黴菌及革蘭氏陽性菌等所引起的皮膚病及發炎。Triamicinolone Acetonide則具有抗發炎、抗過敏、抑制搔癢等作用。</span></p>",
+        "text": "本劑為水溶性乳膏，其主要成分Econazole nitrate，用來治療皮癬菌、黴菌及革蘭氏陽性菌等所引起的皮膚病及發炎。Triamicinolone Acetonide則具有抗發炎、抗過敏、抑制搔癢等作用。"
+      },
+      "warning": {
+        "html": "",
+        "text": ""
+      },
+      "sections": [
+        {
+          "id": "1",
+          "parent_id": null,
+          "level": 1,
+          "number": "1",
+          "title": "成分",
+          "title_html": "成分",
+          "path": [
+            "成分"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "1\n成分",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.1",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.1",
+          "title": "有效成分及含量",
+          "title_html": "有效成分及含量",
+          "path": [
+            "成分",
+            "有效成分及含量"
+          ],
+          "content_text": "Econazole nitrate…………………10mg Triamcinolone Acetonide……..1mg",
+          "content_html": "<p style=\"margin-left:24.0pt;\"><strong>Econazole nitrate…………………10mg</strong></p><p style=\"margin-left:24.0pt;\"><strong>Triamcinolone Acetonide……..1mg</strong></p>",
+          "search_text": "1.1\n有效成分及含量\nEconazole nitrate…………………10mg Triamcinolone Acetonide……..1mg",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.2",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.2",
+          "title": "其他成分(賦形劑)",
+          "title_html": "其他成分(賦形劑)",
+          "path": [
+            "成分",
+            "其他成分(賦形劑)"
+          ],
+          "content_text": "Polyoxyl 40 Stearate、Stearly Alcohol、White Petrolatum Liquid Paraffin、Methyl Paraben、Propyl paraben Disodium EDTA、Jasmine Oil、Tuberose、Carbopol 934、Sodium Hydroxide、Glycerin、Purified Water",
+          "content_html": "<p style=\"margin-left:14.15pt;\">Polyoxyl 40 Stearate<span style=\"font-family:標楷體;\">、</span>Stearly Alcohol<span style=\"font-family:標楷體;\">、</span>White Petrolatum Liquid Paraffin<span style=\"font-family:標楷體;\">、</span>Methyl Paraben<span style=\"font-family:標楷體;\">、</span>Propyl paraben Disodium EDTA<span style=\"font-family:標楷體;\">、</span>Jasmine Oil<span style=\"font-family:標楷體;\">、</span>Tuberose<span style=\"font-family:標楷體;\">、</span>Carbopol 934<span style=\"font-family:標楷體;\">、</span>Sodium Hydroxide<span style=\"font-family:標楷體;\">、</span>Glycerin<span style=\"font-family:標楷體;\">、</span>Purified Water</p>",
+          "search_text": "1.2\n其他成分(賦形劑)\nPolyoxyl 40 Stearate、Stearly Alcohol、White Petrolatum Liquid Paraffin、Methyl Paraben、Propyl paraben Disodium EDTA、Jasmine Oil、Tuberose、Carbopol 934、Sodium Hydroxide、Glycerin、Purified Water",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "2",
+          "parent_id": null,
+          "level": 1,
+          "number": "2",
+          "title": "用途(適應症)",
+          "title_html": "用途(適應症)",
+          "path": [
+            "用途(適應症)"
+          ],
+          "content_text": "治療皮膚表淺性黴菌感染，如足癬（香港腳）、股癬、汗斑。緩解濕疹或皮膚炎。",
+          "content_html": "<p><span style=\"font-family:標楷體;\">治療皮膚表淺性黴菌感染，如足癬（香港腳）、股癬、汗斑。緩解濕疹或皮膚炎。</span></p>",
+          "search_text": "2\n用途(適應症)\n治療皮膚表淺性黴菌感染，如足癬（香港腳）、股癬、汗斑。緩解濕疹或皮膚炎。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3",
+          "parent_id": null,
+          "level": 1,
+          "number": "3",
+          "title": "使用上注意事項",
+          "title_html": "使用上注意事項",
+          "path": [
+            "使用上注意事項"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3\n使用上注意事項",
+          "images": [],
+          "style": {
+            "border": true,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.1",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.1",
+          "title": "有下列情形者，請勿使用",
+          "title_html": "有下列情形者，請勿使用",
+          "path": [
+            "使用上注意事項",
+            "有下列情形者，請勿使用"
+          ],
+          "content_text": "曾因本藥成分引起過敏的人。 皮膚結核、梅毒或病毒感染的人（如疱疹、牛痘、水痘）。",
+          "content_html": "<ol><li><span style=\"font-family:標楷體;\">曾因本藥成分引起過敏的人。</span></li><li><span style=\"font-family:標楷體;\">皮膚結核、梅毒或病毒感染的人（如疱疹、牛痘、水痘）。</span></li></ol>",
+          "search_text": "3.1\n有下列情形者，請勿使用\n曾因本藥成分引起過敏的人。 皮膚結核、梅毒或病毒感染的人（如疱疹、牛痘、水痘）。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.2",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.2",
+          "title": "有下列情形者，使用前請洽醫師診治",
+          "title_html": "有下列情形者，使用前請洽醫師診治",
+          "path": [
+            "使用上注意事項",
+            "有下列情形者，使用前請洽醫師診治"
+          ],
+          "content_text": "深部皮膚組織感染。",
+          "content_html": "<ol><li><span style=\"font-family:標楷體;\">深部皮膚組織感染。</span></li></ol>",
+          "search_text": "3.2\n有下列情形者，使用前請洽醫師診治\n深部皮膚組織感染。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.3",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.3",
+          "title": "有下列情形者，使用前請先諮詢醫師藥師藥劑生",
+          "title_html": "有下列情形者，使用前請先諮詢醫師藥師藥劑生",
+          "path": [
+            "使用上注意事項",
+            "有下列情形者，使用前請先諮詢醫師藥師藥劑生"
+          ],
+          "content_text": "兒童、孕婦、可能懷孕婦女及哺乳婦。",
+          "content_html": "<ol><li><span style=\"font-family:標楷體;\">兒童、孕婦、可能懷孕婦女及哺乳婦。</span></li></ol>",
+          "search_text": "3.3\n有下列情形者，使用前請先諮詢醫師藥師藥劑生\n兒童、孕婦、可能懷孕婦女及哺乳婦。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.4",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.4",
+          "title": "其他使用上注意事項",
+          "title_html": "其他使用上注意事項",
+          "path": [
+            "使用上注意事項",
+            "其他使用上注意事項"
+          ],
+          "content_text": "為防止兒童誤食請妥善保管。 避免陽光直射。 勿超過建議使用量。 塗抹皮膚外用藥後應徹底洗淨雙手後，再戴隠形眼鏡。 本藥限於皮膚外用不得內服，或使用於眼睛內，亦不得用於眼睛四周或黏膜。 本藥勿使用於大面積之體表（以使用者的兩手掌面積為參考）或皮膚深部感染。 使用後請勿覆蓋，以免增加副作用。 黴菌治療至少二星期，使用本藥須完成全程療程。 類固醇抗發炎劑不可連續使用超過二星期。 皮膚的黴菌或細菌性皮膚感染有時不易與其他皮膚炎區分，誤用類固醇會使病情惡化並造成日後診斷及治療之困難。 小孩長期使用較易引起庫欣氏症候群及腎上腺功能障礙。 臉部、腋部及鼠蹊部，若長期使用類固醇容易出現局部皮膚萎縮。 不可以使用於皮膚施打活性或活性減毒疫苗處。 若在停止使用本藥後數周(通常為兩周內)症狀復發，或症狀已緩解，但皮膚發紅、刺痛、灼熱感，可能為停藥症候群，請持此說明書諮詢醫師藥師藥劑生。",
+          "content_html": "<ol><li><span style=\"font-family:標楷體;\">為防止兒童誤食請妥善保管。</span></li><li><span style=\"font-family:標楷體;\">避免陽光直射。</span></li><li><span style=\"font-family:標楷體;\">勿超過建議使用量。</span></li><li><span style=\"font-family:標楷體;\">塗抹皮膚外用藥後應徹底洗淨雙手後，再戴隠形眼鏡。</span></li><li><span style=\"font-family:標楷體;\">本藥限於皮膚外用不得內服，或使用於眼睛內，亦不得用於眼睛四周或黏膜。</span></li><li><span style=\"font-family:標楷體;\">本藥勿使用於大面積之體表（以使用者的兩手掌面積為參考）或皮膚深部感染。</span></li><li><span style=\"font-family:標楷體;\">使用後請勿覆蓋，以免增加副作用。</span></li><li><span style=\"font-family:標楷體;\">黴菌治療至少二星期，使用本藥須完成全程療程。</span></li><li><span style=\"font-family:標楷體;\">類固醇抗發炎劑不可連續使用超過二星期。</span></li><li><span style=\"font-family:標楷體;\">皮膚的黴菌或細菌性皮膚感染有時不易與其他皮膚炎區分，誤用類固醇會使病情惡化並造成日後診斷及治療之困難。</span></li><li><span style=\"font-family:標楷體;\">小孩長期使用較易引起庫欣氏症候群及腎上腺功能障礙。</span></li><li><span style=\"font-family:標楷體;\">臉部、腋部及鼠蹊部，若長期使用類固醇容易出現局部皮膚萎縮。</span></li><li><span style=\"font-family:標楷體;\">不可以使用於皮膚施打活性或活性減毒疫苗處。</span></li><li><span style=\"font-family:標楷體;\">若在停止使用本藥後數周(通常為兩周內)症狀復發，或症狀已緩解，但皮膚發紅、刺痛、灼熱感，可能為停藥症候群，請持此說明書諮詢醫師藥師藥劑生。</span></li></ol>",
+          "search_text": "3.4\n其他使用上注意事項\n為防止兒童誤食請妥善保管。 避免陽光直射。 勿超過建議使用量。 塗抹皮膚外用藥後應徹底洗淨雙手後，再戴隠形眼鏡。 本藥限於皮膚外用不得內服，或使用於眼睛內，亦不得用於眼睛四周或黏膜。 本藥勿使用於大面積之體表（以使用者的兩手掌面積為參考）或皮膚深部感染。 使用後請勿覆蓋，以免增加副作用。 黴菌治療至少二星期，使用本藥須完成全程療程。 類固醇抗發炎劑不可連續使用超過二星期。 皮膚的黴菌或細菌性皮膚感染有時不易與其他皮膚炎區分，誤用類固醇會使病情惡化並造成日後診斷及治療之困難。 小孩長期使用較易引起庫欣氏症候群及腎上腺功能障礙。 臉部、腋部及鼠蹊部，若長期使用類固醇容易出現局部皮膚萎縮。 不可以使用於皮膚施打活性或活性減毒疫苗處。 若在停止使用本藥後數周(通常為兩周內)症狀復發，或症狀已緩解，但皮膚發紅、刺痛、灼熱感，可能為停藥症候群，請持此說明書諮詢醫師藥師藥劑生。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "4",
+          "parent_id": null,
+          "level": 1,
+          "number": "4",
+          "title": "用法用量",
+          "title_html": "用法用量",
+          "path": [
+            "用法用量"
+          ],
+          "content_text": "取本劑適量塗擦於患部，不超過一天2次，早晚各塗敷1次。",
+          "content_html": "<p><span style=\"font-family:標楷體;\">取本劑適量塗擦於患部，不超過一天2次，早晚各塗敷1次。</span></p>",
+          "search_text": "4\n用法用量\n取本劑適量塗擦於患部，不超過一天2次，早晚各塗敷1次。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5",
+          "parent_id": null,
+          "level": 1,
+          "number": "5",
+          "title": "警語",
+          "title_html": "警語",
+          "path": [
+            "警語"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "5\n警語",
+          "images": [],
+          "style": {
+            "border": true,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.1",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.1",
+          "title": "服用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生",
+          "title_html": "服用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生",
+          "path": [
+            "警語",
+            "服用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生"
+          ],
+          "content_text": "身體部位副作用 皮膚 局部皮膚刺激及灼熱感、過敏性皮膚炎（如︰紅、腫、水泡、脫皮、搔癢等）、搔癢、刺痛、紅斑、皮膚感染、毛囊炎、青春痘、皮膚濕軟、繼發性感染、多毛症、皮膚萎縮、痱子、毛細管擴張。 停藥症候群（使用本藥一段時間後，停藥時可能會有發紅、灼熱或刺痛感、劇烈搔癢、脫皮、滲膿等相關副作用，且可能蔓延超出原本治療範圍。） 全身性庫欣氏症候群（如滿月臉、體重增加、疲倦、高血壓、多毛症、月經異常、水腫、多尿、多渴等）。繼發性腎上腺功能不足（如疲倦、無力、噁心嘔吐、食慾不振、體重減輕、低血壓、腹痛、便秘或腹瀉等）",
+          "content_html": "<figure class=\"table\"><table><tbody><tr><td><span style=\"font-family:標楷體;\">身體部位</span></td><td><span style=\"font-family:標楷體;\">副作用</span></td></tr><tr><td><span style=\"font-family:標楷體;\">皮膚</span></td><td><p><span style=\"font-family:標楷體;\">局部皮膚刺激及灼熱感、過敏性皮膚炎（如︰紅、腫、水泡、脫皮、搔癢等）、搔癢、刺痛、紅斑、皮膚感染、毛囊炎、青春痘、皮膚濕軟、繼發性感染、多毛症、皮膚萎縮、痱子、毛細管擴張。</span></p><p><span style=\"font-family:標楷體;\">停藥症候群（使用本藥一段時間後，停藥時可能會有發紅、灼熱或刺痛感、劇烈搔癢、脫皮、滲膿等相關副作用，且可能蔓延超出原本治療範圍。）</span></p></td></tr><tr><td><span style=\"font-family:標楷體;\">全身性</span></td><td><span style=\"font-family:標楷體;\">庫欣氏症候群（如滿月臉、體重增加、疲倦、高血壓、多毛症、月經異常、水腫、多尿、多渴等）。繼發性腎上腺功能不足（如疲倦、無力、噁心嘔吐、食慾不振、體重減輕、低血壓、腹痛、便秘或腹瀉等）</span></td></tr></tbody></table></figure>",
+          "search_text": "5.1\n服用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生\n身體部位副作用 皮膚 局部皮膚刺激及灼熱感、過敏性皮膚炎（如︰紅、腫、水泡、脫皮、搔癢等）、搔癢、刺痛、紅斑、皮膚感染、毛囊炎、青春痘、皮膚濕軟、繼發性感染、多毛症、皮膚萎縮、痱子、毛細管擴張。 停藥症候群（使用本藥一段時間後，停藥時可能會有發紅、灼熱或刺痛感、劇烈搔癢、脫皮、滲膿等相關副作用，且可能蔓延超出原本治療範圍。） 全身性庫欣氏症候群（如滿月臉、體重增加、疲倦、高血壓、多毛症、月經異常、水腫、多尿、多渴等）。繼發性腎上腺功能不足（如疲倦、無力、噁心嘔吐、食慾不振、體重減輕、低血壓、腹痛、便秘或腹瀉等）",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.3",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.2",
+          "title": "服用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治",
+          "title_html": "服用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治",
+          "path": [
+            "警語",
+            "服用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治"
+          ],
+          "content_text": "若有任何不適情況產生。 自覺狀況沒有改善或更惡化。 經治療後，一般黴菌一星期、股癬和體癬二星期、足癬四星期症狀會改善，若症狀沒有改善，但停藥後病情又復發。",
+          "content_html": "<ol><li><span style=\"font-family:標楷體;\">若有任何不適情況產生。</span></li><li><span style=\"font-family:標楷體;\">自覺狀況沒有改善或更惡化。</span></li><li><span style=\"font-family:標楷體;\">經治療後，一般黴菌一星期、股癬和體癬二星期、足癬四星期症狀會改善，若症狀沒有改善，但停藥後病情又復發。</span></li></ol>",
+          "search_text": "5.2\n服用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治\n若有任何不適情況產生。 自覺狀況沒有改善或更惡化。 經治療後，一般黴菌一星期、股癬和體癬二星期、足癬四星期症狀會改善，若症狀沒有改善，但停藥後病情又復發。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6",
+          "parent_id": null,
+          "level": 1,
+          "number": "6",
+          "title": "包裝",
+          "title_html": "包裝",
+          "path": [
+            "包裝"
+          ],
+          "content_text": "1000公克以下塑膠罐裝、鋁軟管裝。",
+          "content_html": "<p><span style=\"font-family:標楷體;\">1000公克以下塑膠罐裝、鋁軟管裝。</span></p>",
+          "search_text": "6\n包裝\n1000公克以下塑膠罐裝、鋁軟管裝。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "7",
+          "parent_id": null,
+          "level": 1,
+          "number": "7",
+          "title": "儲存方式",
+          "title_html": "儲存方式",
+          "path": [
+            "儲存方式"
+          ],
+          "content_text": "儲存於25℃以下",
+          "content_html": "<p><span style=\"font-family:標楷體;\">儲存於25℃以下</span></p>",
+          "search_text": "7\n儲存方式\n儲存於25℃以下",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        }
+      ],
+      "full_text": "本劑為水溶性乳膏，其主要成分Econazole nitrate，用來治療皮癬菌、黴菌及革蘭氏陽性菌等所引起的皮膚病及發炎。Triamicinolone Acetonide則具有抗發炎、抗過敏、抑制搔癢等作用。\n1\n成分\n1.1\n有效成分及含量\nEconazole nitrate…………………10mg Triamcinolone Acetonide……..1mg\n1.2\n其他成分(賦形劑)\nPolyoxyl 40 Stearate、Stearly Alcohol、White Petrolatum Liquid Paraffin、Methyl Paraben、Propyl paraben Disodium EDTA、Jasmine Oil、Tuberose、Carbopol 934、Sodium Hydroxide、Glycerin、Purified Water\n2\n用途(適應症)\n治療皮膚表淺性黴菌感染，如足癬（香港腳）、股癬、汗斑。緩解濕疹或皮膚炎。\n3\n使用上注意事項\n3.1\n有下列情形者，請勿使用\n曾因本藥成分引起過敏的人。 皮膚結核、梅毒或病毒感染的人（如疱疹、牛痘、水痘）。\n3.2\n有下列情形者，使用前請洽醫師診治\n深部皮膚組織感染。\n3.3\n有下列情形者，使用前請先諮詢醫師藥師藥劑生\n兒童、孕婦、可能懷孕婦女及哺乳婦。\n3.4\n其他使用上注意事項\n為防止兒童誤食請妥善保管。 避免陽光直射。 勿超過建議使用量。 塗抹皮膚外用藥後應徹底洗淨雙手後，再戴隠形眼鏡。 本藥限於皮膚外用不得內服，或使用於眼睛內，亦不得用於眼睛四周或黏膜。 本藥勿使用於大面積之體表（以使用者的兩手掌面積為參考）或皮膚深部感染。 使用後請勿覆蓋，以免增加副作用。 黴菌治療至少二星期，使用本藥須完成全程療程。 類固醇抗發炎劑不可連續使用超過二星期。 皮膚的黴菌或細菌性皮膚感染有時不易與其他皮膚炎區分，誤用類固醇會使病情惡化並造成日後診斷及治療之困難。 小孩長期使用較易引起庫欣氏症候群及腎上腺功能障礙。 臉部、腋部及鼠蹊部，若長期使用類固醇容易出現局部皮膚萎縮。 不可以使用於皮膚施打活性或活性減毒疫苗處。 若在停止使用本藥後數周(通常為兩周內)症狀復發，或症狀已緩解，但皮膚發紅、刺痛、灼熱感，可能為停藥症候群，請持此說明書諮詢醫師藥師藥劑生。\n4\n用法用量\n取本劑適量塗擦於患部，不超過一天2次，早晚各塗敷1次。\n5\n警語\n5.1\n服用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生\n身體部位副作用 皮膚 局部皮膚刺激及灼熱感、過敏性皮膚炎（如︰紅、腫、水泡、脫皮、搔癢等）、搔癢、刺痛、紅斑、皮膚感染、毛囊炎、青春痘、皮膚濕軟、繼發性感染、多毛症、皮膚萎縮、痱子、毛細管擴張。 停藥症候群（使用本藥一段時間後，停藥時可能會有發紅、灼熱或刺痛感、劇烈搔癢、脫皮、滲膿等相關副作用，且可能蔓延超出原本治療範圍。） 全身性庫欣氏症候群（如滿月臉、體重增加、疲倦、高血壓、多毛症、月經異常、水腫、多尿、多渴等）。繼發性腎上腺功能不足（如疲倦、無力、噁心嘔吐、食慾不振、體重減輕、低血壓、腹痛、便秘或腹瀉等）\n5.2\n服用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治\n若有任何不適情況產生。 自覺狀況沒有改善或更惡化。 經治療後，一般黴菌一星期、股癬和體癬二星期、足癬四星期症狀會改善，若症狀沒有改善，但停藥後病情又復發。\n6\n包裝\n1000公克以下塑膠罐裝、鋁軟管裝。\n7\n儲存方式\n儲存於25℃以下",
+      "main_factories": [
+        {
+          "number": "1",
+          "name": "恒安製藥工業股份有限公司",
+          "address": "台中市西屯區台中工業區一路１０１號"
+        }
+      ],
+      "sub_factories": [],
+      "companies": [
+        {
+          "number": "1",
+          "name": "得力興生技藥業股份有限公司",
+          "address": "台中市豐原區博愛街190號"
+        }
+      ]
+    }
+  ]
+}

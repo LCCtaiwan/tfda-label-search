@@ -1,0 +1,987 @@
+{
+  "schema_version": 1,
+  "retrieved_at": "2026-11-30T18:54:56.563684+00:00",
+  "source": {
+    "provider": "衛生福利部食品藥物管理署",
+    "endpoint": "https://mcp.fda.gov.tw/Serv/Query.asmx/GetDrugDoc",
+    "query": {
+      "license": "",
+      "s_code": "",
+      "startdate": "2023/09/04",
+      "enddate": "2023/09/04"
+    }
+  },
+  "document_count": 1,
+  "invalid_xml_chars_removed": 0,
+  "documents": [
+    {
+      "id": "衛部藥輸字第026800號:4",
+      "source_kind": "tfda_structured_insert",
+      "license_no": "衛部藥輸字第026800號",
+      "matched_license_code": "",
+      "matched_nhi_code": "",
+      "drug_name_zh": "拉滅滋諾膜衣錠",
+      "drug_name_en": "Zidolam (Lamivudine and Zidovudine Tablets 150mg/300mg)",
+      "drug_category": "須由醫師處方使用",
+      "display_category": "本藥須由醫師處方使用",
+      "version": "4",
+      "approved_at": "2023-09-04",
+      "characteristics": {
+        "html": "",
+        "text": ""
+      },
+      "warning": {
+        "html": "",
+        "text": ""
+      },
+      "sections": [
+        {
+          "id": "1",
+          "parent_id": null,
+          "level": 1,
+          "number": "1",
+          "title": "性狀",
+          "title_html": "性狀",
+          "path": [
+            "性狀"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "1\n性狀",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.1",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.1",
+          "title": "有效成分及含量",
+          "title_html": "有效成分及含量",
+          "path": [
+            "性狀",
+            "有效成分及含量"
+          ],
+          "content_text": "Zidolam含有150毫克之lamivudine和300毫克之zidovudine。",
+          "content_html": "<p>Zidolam含有150毫克之lamivudine和300毫克之zidovudine。</p>",
+          "search_text": "1.1\n有效成分及含量\nZidolam含有150毫克之lamivudine和300毫克之zidovudine。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.2",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.2",
+          "title": "賦形劑",
+          "title_html": "賦形劑",
+          "path": [
+            "性狀",
+            "賦形劑"
+          ],
+          "content_text": "Microcrystalline cellulose, Sodium starch glycolate, Colloidal silicon dioxide, Magnesium stearate, Opadry white YS-1-7003，Purified water。",
+          "content_html": "<p>Microcrystalline cellulose, Sodium starch glycolate, Colloidal silicon dioxide, Magnesium stearate, Opadry white YS-1-7003，Purified water。</p>",
+          "search_text": "1.2\n賦形劑\nMicrocrystalline cellulose, Sodium starch glycolate, Colloidal silicon dioxide, Magnesium stearate, Opadry white YS-1-7003，Purified water。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.3",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.3",
+          "title": "劑型",
+          "title_html": "劑型",
+          "path": [
+            "性狀",
+            "劑型"
+          ],
+          "content_text": "膜衣錠。",
+          "content_html": "<p>膜衣錠。</p>",
+          "search_text": "1.3\n劑型\n膜衣錠。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.4",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.4",
+          "title": "藥品外觀",
+          "title_html": "藥品外觀",
+          "path": [
+            "性狀",
+            "藥品外觀"
+          ],
+          "content_text": "Zidolam為⽩⾊之膠囊狀有刻痕膜衣錠，一⾯刻有’H’字樣，另一面刻有’2’字樣。",
+          "content_html": "<p>Zidolam為⽩⾊之膠囊狀有刻痕膜衣錠，一⾯刻有’H’字樣，另一面刻有’2’字樣。</p>",
+          "search_text": "1.4\n藥品外觀\nZidolam為⽩⾊之膠囊狀有刻痕膜衣錠，一⾯刻有’H’字樣，另一面刻有’2’字樣。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "2",
+          "parent_id": null,
+          "level": 1,
+          "number": "2",
+          "title": "適應症",
+          "title_html": "適應症",
+          "path": [
+            "適應症"
+          ],
+          "content_text": "與其他抗反轉錄病毒劑併用，以治療HIV-1感染。 【說明】 Zidolam適用於治療HIV感染且出現漸進性免疫不足現象(CD4+數目≤ 500 cells/mm³)的病人。Lamivudine併⽤zidovudine可減少HIV-1的病毒數量及增加CD4+細胞數目。臨床數據指出，lamivudine和zidovudine兩種錠劑的合併使用，或按照治療療程的合併錠劑都會顯著降低疾病惡化之危險性及死亡率。",
+          "content_html": "<p style=\"text-align:justify;\">與其他抗反轉錄病毒劑併用，以治療HIV-1感染。</p><p style=\"text-align:justify;\">【說明】</p><p>Zidolam適用於治療HIV感染且出現漸進性免疫不足現象(CD4+數目≤ 500 cells/mm³)的病人。Lamivudine併⽤zidovudine可減少HIV-1的病毒數量及增加CD4+細胞數目。臨床數據指出，lamivudine和zidovudine兩種錠劑的合併使用，或按照治療療程的合併錠劑都會顯著降低疾病惡化之危險性及死亡率。</p>",
+          "search_text": "2\n適應症\n與其他抗反轉錄病毒劑併用，以治療HIV-1感染。 【說明】 Zidolam適用於治療HIV感染且出現漸進性免疫不足現象(CD4+數目≤ 500 cells/mm³)的病人。Lamivudine併⽤zidovudine可減少HIV-1的病毒數量及增加CD4+細胞數目。臨床數據指出，lamivudine和zidovudine兩種錠劑的合併使用，或按照治療療程的合併錠劑都會顯著降低疾病惡化之危險性及死亡率。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3",
+          "parent_id": null,
+          "level": 1,
+          "number": "3",
+          "title": "用法及用量",
+          "title_html": "用法及用量",
+          "path": [
+            "用法及用量"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3\n用法及用量",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.1",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.1",
+          "title": "用法用量",
+          "title_html": "用法用量",
+          "path": [
+            "用法及用量",
+            "用法用量"
+          ],
+          "content_text": "應由具治療HIV感染經驗的醫師來進行Zidolam的治療並予以監測。 Zidolam可飯前或飯後服用。 為了確實服用正確的完整劑量，理論上藥錠不宜壓碎後吞服。若病人無法吞服藥錠，則可在壓碎藥錠後加入少量半固態食物或液體，並立即服用(參閱11. 藥物動⼒學特性)。 病⼈族群 成人與體重至少30 kg的青少年： Zidolam的建議劑量為每天兩次，每次一錠。 體重21至30 kg的兒童： 建議的Zidolam口服劑量為早晨服用1/2粒藥錠以及晚上服用完整的1粒藥錠。 體重14至21 kg的兒童： 建議的Zidolam口服劑量為每日服用1/2粒藥錠兩次。 體重14至30 kg兒童的劑量主要是根據藥物動力學的模型，及個別成分臨床試驗數據的支持，zidovudine的全身暴露量較高，因此，這些病人應密切監測安全性。 體重低於14 kg的孩童，須根據藥品的處方劑量分別服用lamivudine和zidovudine。 如果臨床上需要減少Zidolam劑量，或需減量或停用Zidolam其中的一種成分(lamivudine或zidovudine)時，lamivudine和zidovudine分別有錠劑/膠囊及口服溶液的單獨製劑。 老年病人的使用劑量： 目前沒有特別針對此病人群的參考依據，但仍應特別注意這類病人，因老化可能會造成某些生理性變化，例如腎功能降低及血液學資料的改變。 腎功能不全病人： 當病人的肌酸酐廓清率(creatinine clearance)低於50毫升/分鐘(ml/min) (參閱11. 藥物動⼒學特性、5. 警語及注意事項)，則必須調整lamivudine的劑量，因此建議以lamivudine和zidovudine的分開製劑投予此類病人。 肝功能不全病人： 肝功能不全的病人可能需要調整zidovudine的使用劑量(參閱11. 藥物動⼒學特性)。因此建議以lamivudine和zidovudine的分開製劑給予嚴重肝臟功能受損的病人。 血液不良反應病人之劑量調整： 當血紅素值降至9 g/dL或5.59 mmol/L以下，或者嗜中性白血球數目降至1.0x109/L時，可能需要調整zidovudine的劑量(參閱4. 禁忌、5. 警語及注意事項)。這些現象可能會發生在治療前已有骨髓功能不全的病人身上，特別是罹患晚期HIV疾病者。若無法調整Zidolam劑量時，應分別使用zidovudine和lamivudine的單獨製劑，醫師應該參考這些藥物的個別用法。",
+          "content_html": "<p style=\"text-align:justify;\">應由具治療HIV感染經驗的醫師來進行Zidolam的治療並予以監測。</p><p style=\"text-align:justify;\">Zidolam可飯前或飯後服用。</p><p style=\"text-align:justify;\">為了確實服用正確的完整劑量，理論上藥錠不宜壓碎後吞服。若病人無法吞服藥錠，則可在壓碎藥錠後加入少量半固態食物或液體，並立即服用(參閱11. 藥物動⼒學特性)。</p><p style=\"text-align:justify;\">病⼈族群</p><ul><li style=\"text-align:justify;\">成人與體重至少30 kg的青少年：</li></ul><p style=\"text-align:justify;\">Zidolam的建議劑量為每天兩次，每次一錠。</p><ul><li style=\"text-align:justify;\">體重21至30 kg的兒童：</li></ul><p style=\"text-align:justify;\">建議的Zidolam口服劑量為早晨服用1/2粒藥錠以及晚上服用完整的1粒藥錠。</p><ul><li style=\"text-align:justify;\">體重14至21 kg的兒童：</li></ul><p style=\"text-align:justify;\">建議的Zidolam口服劑量為每日服用1/2粒藥錠兩次。</p><p style=\"text-align:justify;\">體重14至30 kg兒童的劑量主要是根據藥物動力學的模型，及個別成分臨床試驗數據的支持，zidovudine的全身暴露量較高，因此，這些病人應密切監測安全性。</p><p style=\"text-align:justify;\">體重低於14 kg的孩童，須根據藥品的處方劑量分別服用lamivudine和zidovudine。</p><p style=\"text-align:justify;\">如果臨床上需要減少Zidolam劑量，或需減量或停用Zidolam其中的一種成分(lamivudine或zidovudine)時，lamivudine和zidovudine分別有錠劑/膠囊及口服溶液的單獨製劑。</p><ul><li style=\"text-align:justify;\">老年病人的使用劑量：</li></ul><p style=\"text-align:justify;\">目前沒有特別針對此病人群的參考依據，但仍應特別注意這類病人，因老化可能會造成某些生理性變化，例如腎功能降低及血液學資料的改變。</p><ul><li style=\"text-align:justify;\">腎功能不全病人：</li></ul><p style=\"text-align:justify;\">當病人的肌酸酐廓清率(creatinine clearance)低於50毫升/分鐘(ml/min) (參閱11.&nbsp;藥物動⼒學特性、5.&nbsp;警語及注意事項)，則必須調整lamivudine的劑量，因此建議以lamivudine和zidovudine的分開製劑投予此類病人。</p><ul><li style=\"text-align:justify;\">肝功能不全病人：</li></ul><p style=\"text-align:justify;\">肝功能不全的病人可能需要調整zidovudine的使用劑量(參閱11. 藥物動⼒學特性)。因此建議以lamivudine和zidovudine的分開製劑給予嚴重肝臟功能受損的病人。</p><ul><li style=\"text-align:justify;\">血液不良反應病人之劑量調整：</li></ul><p>當血紅素值降至9 g/dL或5.59 mmol/L以下，或者嗜中性白血球數目降至1.0x10<sup>9</sup>/L時，可能需要調整zidovudine的劑量(參閱4. 禁忌、5.&nbsp;警語及注意事項)。這些現象可能會發生在治療前已有骨髓功能不全的病人身上，特別是罹患晚期HIV疾病者。若無法調整Zidolam劑量時，應分別使用zidovudine和lamivudine的單獨製劑，醫師應該參考這些藥物的個別用法。</p>",
+          "search_text": "3.1\n用法用量\n應由具治療HIV感染經驗的醫師來進行Zidolam的治療並予以監測。 Zidolam可飯前或飯後服用。 為了確實服用正確的完整劑量，理論上藥錠不宜壓碎後吞服。若病人無法吞服藥錠，則可在壓碎藥錠後加入少量半固態食物或液體，並立即服用(參閱11. 藥物動⼒學特性)。 病⼈族群 成人與體重至少30 kg的青少年： Zidolam的建議劑量為每天兩次，每次一錠。 體重21至30 kg的兒童： 建議的Zidolam口服劑量為早晨服用1/2粒藥錠以及晚上服用完整的1粒藥錠。 體重14至21 kg的兒童： 建議的Zidolam口服劑量為每日服用1/2粒藥錠兩次。 體重14至30 kg兒童的劑量主要是根據藥物動力學的模型，及個別成分臨床試驗數據的支持，zidovudine的全身暴露量較高，因此，這些病人應密切監測安全性。 體重低於14 kg的孩童，須根據藥品的處方劑量分別服用lamivudine和zidovudine。 如果臨床上需要減少Zidolam劑量，或需減量或停用Zidolam其中的一種成分(lamivudine或zidovudine)時，lamivudine和zidovudine分別有錠劑/膠囊及口服溶液的單獨製劑。 老年病人的使用劑量： 目前沒有特別針對此病人群的參考依據，但仍應特別注意這類病人，因老化可能會造成某些生理性變化，例如腎功能降低及血液學資料的改變。 腎功能不全病人： 當病人的肌酸酐廓清率(creatinine clearance)低於50毫升/分鐘(ml/min) (參閱11. 藥物動⼒學特性、5. 警語及注意事項)，則必須調整lamivudine的劑量，因此建議以lamivudine和zidovudine的分開製劑投予此類病人。 肝功能不全病人： 肝功能不全的病人可能需要調整zidovudine的使用劑量(參閱11. 藥物動⼒學特性)。因此建議以lamivudine和zidovudine的分開製劑給予嚴重肝臟功能受損的病人。 血液不良反應病人之劑量調整： 當血紅素值降至9 g/dL或5.59 mmol/L以下，或者嗜中性白血球數目降至1.0x109/L時，可能需要調整zidovudine的劑量(參閱4. 禁忌、5. 警語及注意事項)。這些現象可能會發生在治療前已有骨髓功能不全的病人身上，特別是罹患晚期HIV疾病者。若無法調整Zidolam劑量時，應分別使用zidovudine和lamivudine的單獨製劑，醫師應該參考這些藥物的個別用法。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.2",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.2",
+          "title": "調製方式",
+          "title_html": "調製方式",
+          "path": [
+            "用法及用量",
+            "調製方式"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.2\n調製方式",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.3",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.3",
+          "title": "特殊族群用法用量",
+          "title_html": "特殊族群用法用量",
+          "path": [
+            "用法及用量",
+            "特殊族群用法用量"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.3\n特殊族群用法用量",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "4",
+          "parent_id": null,
+          "level": 1,
+          "number": "4",
+          "title": "禁忌",
+          "title_html": "禁忌",
+          "path": [
+            "禁忌"
+          ],
+          "content_text": "(依文獻記載) Zidolam禁用於對lamivudine、zidovudine或對本製劑中任何一種成分過敏的病人。 Zidovudine禁用於嗜中性白血球數目過低(< 0.75x109/L)，或血紅素值過低(< 7.5 g/dL或4.65 mmol/L)的病人，因此Zidolam亦禁用於這類病人(參閱5. 警語及注意事項)。",
+          "content_html": "<p><strong>(依文獻記載)</strong></p><p style=\"text-align:justify;\">Zidolam禁用於對lamivudine、zidovudine或對本製劑中任何一種成分過敏的病人。</p><p>Zidovudine禁用於嗜中性白血球數目過低(&lt; 0.75x10<sup>9</sup>/L)，或血紅素值過低(&lt; 7.5 g/dL或4.65 mmol/L)的病人，因此Zidolam亦禁用於這類病人(參閱5. 警語及注意事項)。</p>",
+          "search_text": "4\n禁忌\n(依文獻記載) Zidolam禁用於對lamivudine、zidovudine或對本製劑中任何一種成分過敏的病人。 Zidovudine禁用於嗜中性白血球數目過低(< 0.75x109/L)，或血紅素值過低(< 7.5 g/dL或4.65 mmol/L)的病人，因此Zidolam亦禁用於這類病人(參閱5. 警語及注意事項)。",
+          "images": [],
+          "style": {
+            "border": true,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5",
+          "parent_id": null,
+          "level": 1,
+          "number": "5",
+          "title": "警語及注意事項",
+          "title_html": "警語及注意事項",
+          "path": [
+            "警語及注意事項"
+          ],
+          "content_text": "(依文獻記載)",
+          "content_html": "<p><strong>(依文獻記載)</strong></p>",
+          "search_text": "5\n警語及注意事項\n(依文獻記載)",
+          "images": [],
+          "style": {
+            "border": true,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.1",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.1",
+          "title": "警語/注意事項",
+          "title_html": "警語/注意事項",
+          "path": [
+            "警語及注意事項",
+            "警語/注意事項"
+          ],
+          "content_text": "有關lamivudine和zidovudine的警語與注意事項都包含於此章節中。沒有有關合併之Zidolam的額外注意事項與警語。 當需要個別調整lamivudine或zidovudine的劑量時，則建議分開採用此兩種藥物的單獨製劑。在這些情況中，醫師應參考這類治療的個別處方用法。 應注意病人是否同時自行服用其他藥物(參閱7. 交互作用)。 伺機感染 接受Zidolam或任何其他抗反轉錄病毒治療的病人，可能會持續發展出伺機性感染及其他HIV感染的併發症。因此有治療HIV感染經驗的醫師應持續密切觀察病人情況。 血液學 接受zidovudine的病人很可能會發生貧血、嗜中性白血球減少症(neutropenia)及白血球減少症(leucopenia)，這些副作用較常出現在病人服用較高劑量的zidovudine (1200-1500毫克/每天)、晚期HIV及治療前骨髓留存功能極差的病人(參閱8. 副作用/不良反應)，因此應小心監測接受Zidolam病人的血液學資料(參閱4. 禁忌)。 通常在四至六個星期的治療前並不會觀察到這些血液學的影響。對於晚期已有症狀的HIV病人，一般建議在治療的前三個月期間內，每兩個星期至少進行一次血液檢查，之後至少每個月做一次。在早期HIV感染病人中，並不常見血液學方面的不良反應。視病人的整體情況，可酌量減少進行血液檢查的頻率，例如每一至三個月做一次即可。 如果在Zidolam的治療期間發生嚴重貧血或骨髓抑制現象，或者已存在骨髓功能不全，即血紅素< 9 g/dL (5.59 mmol/L)或嗜中性白血球數目< 1.0x109/L時，可能需要額外調整zidovudine的劑量。若無法調整Zidolam劑量時，應分別使用lamivudine和zidovudine的單獨製劑(參閱4. 禁忌)。 胰臟炎 接受lamivudine和zidovudine治療的病人很少有產生胰臟炎的病例。但胰臟炎是因病人接受藥物治療或原本的HIV疾病所引起的則尚待了解。若病人出現腹痛、噁心、嘔吐或胰臟炎相關之生化指數升高的現象，就必須考慮胰臟炎的可能性，並且暫時停止Zidolam的治療，直到胰臟炎的診斷被排除為止。 乳酸性酸血症/肝臟脂肪變性之嚴重肝腫大 當單獨或合併使用抗反轉錄病毒核苷類似物(包括lamivudine與zidovudine)治療HIV感染時，已有報告指出可能發生乳酸性酸血症與伴隨肝臟脂肪變性之嚴重肝腫大，並包含一些死亡案例，這些案例主要發生在女性身上。 當病人有以下的臨床徵兆出現時表示可能已發生乳酸性酸血症：全身無力，缺乏食慾，體重突然降低，胃腸道症狀和呼吸道症狀(呼吸急促與呼吸困難)。 在給予Zidolam時都必須非常謹慎，特別是已知具有肝臟疾病危險因子的病人。而在Zidolam治療期間，如果發現病人的臨床症狀或檢驗數據顯示可能產生乳酸性酸血症並有或無肝炎時(此時病人可能有肝腫大和脂肪變性的情形，但是其血清轉氨酶濃度並未顯著升高)，必須立刻停止服用Zidolam。 體脂肪移位 病人接受抗反轉錄病毒藥物合併治療時，體脂肪會產生移位與堆積的情形，可以觀察到包括腹部肥胖、肩頸部脂肪腫大(俗稱水牛肩)、週邊消瘦、臉部消瘦和乳房腫大的症狀，並且可以觀察到某些病人的血脂與血糖濃度兩者可能會單獨或同時上升(參閱8.副作用/不良反應)。目前已知使用PI與NRTI這兩大類臨床上用於治療的藥物與一或更多這些副作用有相關，通常一般的症狀是脂質代謝異常，資料指出個體間及個別的治療分級會有不同的風險。 而脂質代謝異常為一個多重病因學的症候群，會受到病人HIV感染的程度、年齡與接受抗反轉錄病毒藥物治療時間的長短等因子的影響，每個因素皆扮演重要角色且可能有協同作用。 脂肪萎縮 接受zidovudine治療與皮下脂肪的減少有相關性，而此現象和zidovudine之粒線體毒性有關。脂肪萎縮的發生率與嚴重度與zidovudine的累積暴露量有關。這脂肪減少的現象在臉部、四肢及屁股最為明顯，停藥後可能也無法回復。病人接受Zidolam與其他含有zidovudine藥物(Retrovir與Trizivir)治療期間應定期接受脂肪萎縮病癥的評估，若疑似脂肪萎縮發生時應改用其他替代療法。 血脂與血糖 在接受抗反轉錄病毒治療期間體重及血脂與血糖濃度或許會增加；而疾病的控制與生活型態的改變或許也是導致此現象的原因。 目前尚不瞭解這些不良反應的長期結果為何，須考慮監測病人的血脂與血糖值，而脂肪異常應給予適當之醫療處置。 免疫重建症候群(IRIS) 在HIV感染的病人伴隨著嚴重的免疫功能缺乏的病人，開始給予抗反轉錄病毒藥物治療(ART)時，無症狀或伺機性感染之發炎反應可能造成嚴重的臨床症狀或加劇症狀。通常這些反應多出現在抗反轉錄病毒藥物治療的前數週或數月，相關的例子有巨細胞病毒視網膜炎、全身性或局部的分枝桿菌感染和肺囊蟲肺炎(即PCP)。任何的發炎症狀都必須毫不遲疑的評估並於需要時立即治療。在免疫重建的情況下，曾有發生自體免疫疾病(如Graves氏症、多發性肌炎與Guillain-Barre症候群)的報告，不過，開始發生的時間較為多變，可能會在開始治療許多個月之後才發生，有時也可能會出現非典型的表現。 肌肉病變 長期使用zidovudine曾發生肌肉病變與肌炎，其病理變化與HIV-1疾病所產生類似，因此，Zidolam也可能發生。 合併感染B型肝炎之病人 Lamivudine之臨床試驗及上市後使用經驗已證實，有些合併有慢性B型肝炎病毒(HBV)感染之病人於停用lamivudine後，可能會出現肝炎復發之臨床或檢驗數據；而在肝臟無法代償之肝病人者，可能會引起更嚴重的後遺症。合併HIV及HBV感染之病人如果停用Zidolam，必須考慮定期做肝功能檢測及HBV複製指標之監測。 同時感染C型肝炎病毒的病人 曾有ribavirin在使用zidovudine作為治療HIV療程的藥物之一時造成貧血症狀的通報病例，但真正的機轉仍有待查明，因此不建議合併使用ribavirin和zidovudine。若正在進行合併藥物ART療法，則應考慮是否更換zidovudine。這對於已知曾有zidovudine誘發貧血病史的病人尤其重要。 合併有C型肝炎病毒感染的病人接受合併抗反轉錄病毒藥物與interferon α治療時曾發生肝臟無法代謝，一部份致命。接受interferon α加或不加上ribavirin與Zidolam治療時應嚴密監測不良反應，尤其是肝臟無法代償、嗜中性白血球減少症與貧血。臨床上必要時，應停用Zidolam。若不良反應更嚴重，包括肝臟無法代償(例如Child-Pugh大於6)，interferon α、ribavirin或兩者應減少劑量或停用。 中度腎功能不全病人 相較於肌酸酐清除率≥50毫升/分鐘的病人，肌酸酐清除率介於30至49毫升/分鐘的病人服用Zidolam時可能會有較高的lamivudine暴露量(AUC增高1.6倍至3.3倍)。目前尚無來自隨機、對照試驗針對肌酸酐清除率介於30至49毫升/分鐘的病人，比較服用Zidolam與服用調整lamivudine劑量之個別成分單方製劑的安全性資料。在原先lamivudine的查驗登記試驗中，與zidovudine合併使用時，較高的lamivudine暴露量與較高比率的血液學毒性(嗜中性白血球減少症與貧血)相關，雖然僅有分別< 1%受試者因嗜中性白血球減少症或貧血而中止試驗。可能會發生其他lamivudine相關不良事件(如胃腸 道與肝臟疾患)。 使用Zidolam的病人，包括肌酸酐廓清率持續介於30至49毫升/分鐘的病人，應小心監測血液學參數。如新發生嗜中性白血球減少症或貧血，或有加重情形，可能需要調整zidovudine、lamivudine的劑量。如果需要調整劑量，應停用Zidolam並使用個別成分藥物來治療。",
+          "content_html": "<p style=\"text-align:justify;\">有關lamivudine和zidovudine的警語與注意事項都包含於此章節中。沒有有關合併之Zidolam的額外注意事項與警語。</p><p style=\"text-align:justify;\">當需要個別調整lamivudine或zidovudine的劑量時，則建議分開採用此兩種藥物的單獨製劑。在這些情況中，醫師應參考這類治療的個別處方用法。</p><p style=\"text-align:justify;\">應注意病人是否同時自行服用其他藥物(參閱7.&nbsp;交互作用)。</p><ul><li style=\"text-align:justify;\">伺機感染</li></ul><p style=\"text-align:justify;\">接受Zidolam或任何其他抗反轉錄病毒治療的病人，可能會持續發展出伺機性感染及其他HIV感染的併發症。因此有治療HIV感染經驗的醫師應持續密切觀察病人情況。</p><ul><li style=\"text-align:justify;\">血液學</li></ul><p style=\"text-align:justify;\">接受zidovudine的病人很可能會發生貧血、嗜中性白血球減少症(neutropenia)及白血球減少症(leucopenia)，這些副作用較常出現在病人服用較高劑量的zidovudine (1200-1500毫克/每天)、晚期HIV及治療前骨髓留存功能極差的病人(參閱8.&nbsp;副作用/不良反應)，因此應小心監測接受Zidolam病人的血液學資料(參閱4.&nbsp;禁忌)。</p><p style=\"text-align:justify;\">通常在四至六個星期的治療前並不會觀察到這些血液學的影響。對於晚期已有症狀的HIV病人，一般建議在治療的前三個月期間內，每兩個星期至少進行一次血液檢查，之後至少每個月做一次。在早期HIV感染病人中，並不常見血液學方面的不良反應。視病人的整體情況，可酌量減少進行血液檢查的頻率，例如每一至三個月做一次即可。</p><p style=\"text-align:justify;\">如果在Zidolam的治療期間發生嚴重貧血或骨髓抑制現象，或者已存在骨髓功能不全，即血紅素&lt; 9 g/dL (5.59 mmol/L)或嗜中性白血球數目&lt; 1.0x10<sup>9</sup>/L時，可能需要額外調整zidovudine的劑量。若無法調整Zidolam劑量時，應分別使用lamivudine和zidovudine的單獨製劑(參閱4.&nbsp;禁忌)。</p><ul><li style=\"text-align:justify;\">胰臟炎</li></ul><p style=\"text-align:justify;\">接受lamivudine和zidovudine治療的病人很少有產生胰臟炎的病例。但胰臟炎是因病人接受藥物治療或原本的HIV疾病所引起的則尚待了解。若病人出現腹痛、噁心、嘔吐或胰臟炎相關之生化指數升高的現象，就必須考慮胰臟炎的可能性，並且暫時停止Zidolam的治療，直到胰臟炎的診斷被排除為止。</p><ul><li style=\"text-align:justify;\">乳酸性酸血症/肝臟脂肪變性之嚴重肝腫大</li></ul><p style=\"text-align:justify;\">當單獨或合併使用抗反轉錄病毒核苷類似物(包括lamivudine與zidovudine)治療HIV感染時，已有報告指出可能發生乳酸性酸血症與伴隨肝臟脂肪變性之嚴重肝腫大，並包含一些死亡案例，這些案例主要發生在女性身上。</p><p style=\"text-align:justify;\">當病人有以下的臨床徵兆出現時表示可能已發生乳酸性酸血症：全身無力，缺乏食慾，體重突然降低，胃腸道症狀和呼吸道症狀(呼吸急促與呼吸困難)。</p><p style=\"text-align:justify;\">在給予Zidolam時都必須非常謹慎，特別是已知具有肝臟疾病危險因子的病人。而在Zidolam治療期間，如果發現病人的臨床症狀或檢驗數據顯示可能產生乳酸性酸血症並有或無肝炎時(此時病人可能有肝腫大和脂肪變性的情形，但是其血清轉氨酶濃度並未顯著升高)，必須立刻停止服用Zidolam。</p><ul><li style=\"text-align:justify;\">體脂肪移位</li></ul><p style=\"text-align:justify;\">病人接受抗反轉錄病毒藥物合併治療時，體脂肪會產生移位與堆積的情形，可以觀察到包括腹部肥胖、肩頸部脂肪腫大(俗稱水牛肩)、週邊消瘦、臉部消瘦和乳房腫大的症狀，並且可以觀察到某些病人的血脂與血糖濃度兩者可能會單獨或同時上升(參閱8.副作用/不良反應)。目前已知使用PI與NRTI這兩大類臨床上用於治療的藥物與一或更多這些副作用有相關，通常一般的症狀是脂質代謝異常，資料指出個體間及個別的治療分級會有不同的風險。</p><p style=\"text-align:justify;\">而脂質代謝異常為一個多重病因學的症候群，會受到病人HIV感染的程度、年齡與接受抗反轉錄病毒藥物治療時間的長短等因子的影響，每個因素皆扮演重要角色且可能有協同作用。</p><ul><li style=\"text-align:justify;\">脂肪萎縮</li></ul><p style=\"text-align:justify;\">接受zidovudine治療與皮下脂肪的減少有相關性，而此現象和zidovudine之粒線體毒性有關。脂肪萎縮的發生率與嚴重度與zidovudine的累積暴露量有關。這脂肪減少的現象在臉部、四肢及屁股最為明顯，停藥後可能也無法回復。病人接受Zidolam與其他含有zidovudine藥物(Retrovir與Trizivir)治療期間應定期接受脂肪萎縮病癥的評估，若疑似脂肪萎縮發生時應改用其他替代療法。</p><ul><li style=\"text-align:justify;\">血脂與血糖</li></ul><p style=\"text-align:justify;\">在接受抗反轉錄病毒治療期間體重及血脂與血糖濃度或許會增加；而疾病的控制與生活型態的改變或許也是導致此現象的原因。</p><p style=\"text-align:justify;\">目前尚不瞭解這些不良反應的長期結果為何，須考慮監測病人的血脂與血糖值，而脂肪異常應給予適當之醫療處置。</p><ul><li style=\"text-align:justify;\">免疫重建症候群(IRIS)</li></ul><p style=\"text-align:justify;\">在HIV感染的病人伴隨著嚴重的免疫功能缺乏的病人，開始給予抗反轉錄病毒藥物治療(ART)時，無症狀或伺機性感染之發炎反應可能造成嚴重的臨床症狀或加劇症狀。通常這些反應多出現在抗反轉錄病毒藥物治療的前數週或數月，相關的例子有巨細胞病毒視網膜炎、全身性或局部的分枝桿菌感染和肺囊蟲肺炎(即PCP)。任何的發炎症狀都必須毫不遲疑的評估並於需要時立即治療。在免疫重建的情況下，曾有發生自體免疫疾病(如Graves氏症、多發性肌炎與Guillain-Barre症候群)的報告，不過，開始發生的時間較為多變，可能會在開始治療許多個月之後才發生，有時也可能會出現非典型的表現。</p><ul><li style=\"text-align:justify;\">肌肉病變</li></ul><p style=\"text-align:justify;\">長期使用zidovudine曾發生肌肉病變與肌炎，其病理變化與HIV-1疾病所產生類似，因此，Zidolam也可能發生。</p><ul><li style=\"text-align:justify;\">合併感染B型肝炎之病人</li></ul><p style=\"text-align:justify;\">Lamivudine之臨床試驗及上市後使用經驗已證實，有些合併有慢性B型肝炎病毒(HBV)感染之病人於停用lamivudine後，可能會出現肝炎復發之臨床或檢驗數據；而在肝臟無法代償之肝病人者，可能會引起更嚴重的後遺症。合併HIV及HBV感染之病人如果停用Zidolam，必須考慮定期做肝功能檢測及HBV複製指標之監測。</p><ul><li style=\"text-align:justify;\">同時感染C型肝炎病毒的病人</li></ul><p style=\"text-align:justify;\">曾有ribavirin在使用zidovudine作為治療HIV療程的藥物之一時造成貧血症狀的通報病例，但真正的機轉仍有待查明，因此不建議合併使用ribavirin和zidovudine。若正在進行合併藥物ART療法，則應考慮是否更換zidovudine。這對於已知曾有zidovudine誘發貧血病史的病人尤其重要。</p><p style=\"text-align:justify;\">合併有C型肝炎病毒感染的病人接受合併抗反轉錄病毒藥物與interferon α治療時曾發生肝臟無法代謝，一部份致命。接受interferon α加或不加上ribavirin與Zidolam治療時應嚴密監測不良反應，尤其是肝臟無法代償、嗜中性白血球減少症與貧血。臨床上必要時，應停用Zidolam。若不良反應更嚴重，包括肝臟無法代償(例如Child-Pugh大於6)，interferon α、ribavirin或兩者應減少劑量或停用。</p><ul><li style=\"text-align:justify;\">中度腎功能不全病人</li></ul><p style=\"text-align:justify;\">相較於肌酸酐清除率≥50毫升/分鐘的病人，肌酸酐清除率介於30至49毫升/分鐘的病人服用Zidolam時可能會有較高的lamivudine暴露量(AUC增高1.6倍至3.3倍)。目前尚無來自隨機、對照試驗針對肌酸酐清除率介於30至49毫升/分鐘的病人，比較服用Zidolam與服用調整lamivudine劑量之個別成分單方製劑的安全性資料。在原先lamivudine的查驗登記試驗中，與zidovudine合併使用時，較高的lamivudine暴露量與較高比率的血液學毒性(嗜中性白血球減少症與貧血)相關，雖然僅有分別&lt; 1%受試者因嗜中性白血球減少症或貧血而中止試驗。可能會發生其他lamivudine相關不良事件(如胃腸</p><p style=\"text-align:justify;\">道與肝臟疾患)。</p><p>使用Zidolam的病人，包括肌酸酐廓清率持續介於30至49毫升/分鐘的病人，應小心監測血液學參數。如新發生嗜中性白血球減少症或貧血，或有加重情形，可能需要調整zidovudine、lamivudine的劑量。如果需要調整劑量，應停用Zidolam並使用個別成分藥物來治療。</p>",
+          "search_text": "5.1\n警語/注意事項\n有關lamivudine和zidovudine的警語與注意事項都包含於此章節中。沒有有關合併之Zidolam的額外注意事項與警語。 當需要個別調整lamivudine或zidovudine的劑量時，則建議分開採用此兩種藥物的單獨製劑。在這些情況中，醫師應參考這類治療的個別處方用法。 應注意病人是否同時自行服用其他藥物(參閱7. 交互作用)。 伺機感染 接受Zidolam或任何其他抗反轉錄病毒治療的病人，可能會持續發展出伺機性感染及其他HIV感染的併發症。因此有治療HIV感染經驗的醫師應持續密切觀察病人情況。 血液學 接受zidovudine的病人很可能會發生貧血、嗜中性白血球減少症(neutropenia)及白血球減少症(leucopenia)，這些副作用較常出現在病人服用較高劑量的zidovudine (1200-1500毫克/每天)、晚期HIV及治療前骨髓留存功能極差的病人(參閱8. 副作用/不良反應)，因此應小心監測接受Zidolam病人的血液學資料(參閱4. 禁忌)。 通常在四至六個星期的治療前並不會觀察到這些血液學的影響。對於晚期已有症狀的HIV病人，一般建議在治療的前三個月期間內，每兩個星期至少進行一次血液檢查，之後至少每個月做一次。在早期HIV感染病人中，並不常見血液學方面的不良反應。視病人的整體情況，可酌量減少進行血液檢查的頻率，例如每一至三個月做一次即可。 如果在Zidolam的治療期間發生嚴重貧血或骨髓抑制現象，或者已存在骨髓功能不全，即血紅素< 9 g/dL (5.59 mmol/L)或嗜中性白血球數目< 1.0x109/L時，可能需要額外調整zidovudine的劑量。若無法調整Zidolam劑量時，應分別使用lamivudine和zidovudine的單獨製劑(參閱4. 禁忌)。 胰臟炎 接受lamivudine和zidovudine治療的病人很少有產生胰臟炎的病例。但胰臟炎是因病人接受藥物治療或原本的HIV疾病所引起的則尚待了解。若病人出現腹痛、噁心、嘔吐或胰臟炎相關之生化指數升高的現象，就必須考慮胰臟炎的可能性，並且暫時停止Zidolam的治療，直到胰臟炎的診斷被排除為止。 乳酸性酸血症/肝臟脂肪變性之嚴重肝腫大 當單獨或合併使用抗反轉錄病毒核苷類似物(包括lamivudine與zidovudine)治療HIV感染時，已有報告指出可能發生乳酸性酸血症與伴隨肝臟脂肪變性之嚴重肝腫大，並包含一些死亡案例，這些案例主要發生在女性身上。 當病人有以下的臨床徵兆出現時表示可能已發生乳酸性酸血症：全身無力，缺乏食慾，體重突然降低，胃腸道症狀和呼吸道症狀(呼吸急促與呼吸困難)。 在給予Zidolam時都必須非常謹慎，特別是已知具有肝臟疾病危險因子的病人。而在Zidolam治療期間，如果發現病人的臨床症狀或檢驗數據顯示可能產生乳酸性酸血症並有或無肝炎時(此時病人可能有肝腫大和脂肪變性的情形，但是其血清轉氨酶濃度並未顯著升高)，必須立刻停止服用Zidolam。 體脂肪移位 病人接受抗反轉錄病毒藥物合併治療時，體脂肪會產生移位與堆積的情形，可以觀察到包括腹部肥胖、肩頸部脂肪腫大(俗稱水牛肩)、週邊消瘦、臉部消瘦和乳房腫大的症狀，並且可以觀察到某些病人的血脂與血糖濃度兩者可能會單獨或同時上升(參閱8.副作用/不良反應)。目前已知使用PI與NRTI這兩大類臨床上用於治療的藥物與一或更多這些副作用有相關，通常一般的症狀是脂質代謝異常，資料指出個體間及個別的治療分級會有不同的風險。 而脂質代謝異常為一個多重病因學的症候群，會受到病人HIV感染的程度、年齡與接受抗反轉錄病毒藥物治療時間的長短等因子的影響，每個因素皆扮演重要角色且可能有協同作用。 脂肪萎縮 接受zidovudine治療與皮下脂肪的減少有相關性，而此現象和zidovudine之粒線體毒性有關。脂肪萎縮的發生率與嚴重度與zidovudine的累積暴露量有關。這脂肪減少的現象在臉部、四肢及屁股最為明顯，停藥後可能也無法回復。病人接受Zidolam與其他含有zidovudine藥物(Retrovir與Trizivir)治療期間應定期接受脂肪萎縮病癥的評估，若疑似脂肪萎縮發生時應改用其他替代療法。 血脂與血糖 在接受抗反轉錄病毒治療期間體重及血脂與血糖濃度或許會增加；而疾病的控制與生活型態的改變或許也是導致此現象的原因。 目前尚不瞭解這些不良反應的長期結果為何，須考慮監測病人的血脂與血糖值，而脂肪異常應給予適當之醫療處置。 免疫重建症候群(IRIS) 在HIV感染的病人伴隨著嚴重的免疫功能缺乏的病人，開始給予抗反轉錄病毒藥物治療(ART)時，無症狀或伺機性感染之發炎反應可能造成嚴重的臨床症狀或加劇症狀。通常這些反應多出現在抗反轉錄病毒藥物治療的前數週或數月，相關的例子有巨細胞病毒視網膜炎、全身性或局部的分枝桿菌感染和肺囊蟲肺炎(即PCP)。任何的發炎症狀都必須毫不遲疑的評估並於需要時立即治療。在免疫重建的情況下，曾有發生自體免疫疾病(如Graves氏症、多發性肌炎與Guillain-Barre症候群)的報告，不過，開始發生的時間較為多變，可能會在開始治療許多個月之後才發生，有時也可能會出現非典型的表現。 肌肉病變 長期使用zidovudine曾發生肌肉病變與肌炎，其病理變化與HIV-1疾病所產生類似，因此，Zidolam也可能發生。 合併感染B型肝炎之病人 Lamivudine之臨床試驗及上市後使用經驗已證實，有些合併有慢性B型肝炎病毒(HBV)感染之病人於停用lamivudine後，可能會出現肝炎復發之臨床或檢驗數據；而在肝臟無法代償之肝病人者，可能會引起更嚴重的後遺症。合併HIV及HBV感染之病人如果停用Zidolam，必須考慮定期做肝功能檢測及HBV複製指標之監測。 同時感染C型肝炎病毒的病人 曾有ribavirin在使用zidovudine作為治療HIV療程的藥物之一時造成貧血症狀的通報病例，但真正的機轉仍有待查明，因此不建議合併使用ribavirin和zidovudine。若正在進行合併藥物ART療法，則應考慮是否更換zidovudine。這對於已知曾有zidovudine誘發貧血病史的病人尤其重要。 合併有C型肝炎病毒感染的病人接受合併抗反轉錄病毒藥物與interferon α治療時曾發生肝臟無法代謝，一部份致命。接受interferon α加或不加上ribavirin與Zidolam治療時應嚴密監測不良反應，尤其是肝臟無法代償、嗜中性白血球減少症與貧血。臨床上必要時，應停用Zidolam。若不良反應更嚴重，包括肝臟無法代償(例如Child-Pugh大於6)，interferon α、ribavirin或兩者應減少劑量或停用。 中度腎功能不全病人 相較於肌酸酐清除率≥50毫升/分鐘的病人，肌酸酐清除率介於30至49毫升/分鐘的病人服用Zidolam時可能會有較高的lamivudine暴露量(AUC增高1.6倍至3.3倍)。目前尚無來自隨機、對照試驗針對肌酸酐清除率介於30至49毫升/分鐘的病人，比較服用Zidolam與服用調整lamivudine劑量之個別成分單方製劑的安全性資料。在原先lamivudine的查驗登記試驗中，與zidovudine合併使用時，較高的lamivudine暴露量與較高比率的血液學毒性(嗜中性白血球減少症與貧血)相關，雖然僅有分別< 1%受試者因嗜中性白血球減少症或貧血而中止試驗。可能會發生其他lamivudine相關不良事件(如胃腸 道與肝臟疾患)。 使用Zidolam的病人，包括肌酸酐廓清率持續介於30至49毫升/分鐘的病人，應小心監測血液學參數。如新發生嗜中性白血球減少症或貧血，或有加重情形，可能需要調整zidovudine、lamivudine的劑量。如果需要調整劑量，應停用Zidolam並使用個別成分藥物來治療。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.2",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.2",
+          "title": "藥物濫用及依賴性",
+          "title_html": "藥物濫用及依賴性",
+          "path": [
+            "警語及注意事項",
+            "藥物濫用及依賴性"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "5.2\n藥物濫用及依賴性",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.3",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.3",
+          "title": "操作機械能力",
+          "title_html": "操作機械能力",
+          "path": [
+            "警語及注意事項",
+            "操作機械能力"
+          ],
+          "content_text": "目前未有關於lamivudine或zidovudine影響駕駛行為或操作機械能力的研究報告。且從藥物之藥理特性並無法預測對這類活動是否會引起不利影響，儘管如此，當討論病人開車或操作機械的能力時，應切記病人的狀況及lamivudine和zidovudine的副作用。",
+          "content_html": "<p>目前未有關於lamivudine或zidovudine影響駕駛行為或操作機械能力的研究報告。且從藥物之藥理特性並無法預測對這類活動是否會引起不利影響，儘管如此，當討論病人開車或操作機械的能力時，應切記病人的狀況及lamivudine和zidovudine的副作用。</p>",
+          "search_text": "5.3\n操作機械能力\n目前未有關於lamivudine或zidovudine影響駕駛行為或操作機械能力的研究報告。且從藥物之藥理特性並無法預測對這類活動是否會引起不利影響，儘管如此，當討論病人開車或操作機械的能力時，應切記病人的狀況及lamivudine和zidovudine的副作用。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.4",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.4",
+          "title": "實驗室檢測",
+          "title_html": "實驗室檢測",
+          "path": [
+            "警語及注意事項",
+            "實驗室檢測"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "5.4\n實驗室檢測",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.5",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.5",
+          "title": "其他注意事項",
+          "title_html": "其他注意事項",
+          "path": [
+            "警語及注意事項",
+            "其他注意事項"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "5.5\n其他注意事項",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6",
+          "parent_id": null,
+          "level": 1,
+          "number": "6",
+          "title": "特殊族群注意事項",
+          "title_html": "特殊族群注意事項",
+          "path": [
+            "特殊族群注意事項"
+          ],
+          "content_text": "(依文獻記載)",
+          "content_html": "<p><strong>(依文獻記載)</strong></p>",
+          "search_text": "6\n特殊族群注意事項\n(依文獻記載)",
+          "images": [],
+          "style": {
+            "border": true,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.1",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.1",
+          "title": "懷孕",
+          "title_html": "懷孕",
+          "path": [
+            "特殊族群注意事項",
+            "懷孕"
+          ],
+          "content_text": "在抗反轉錄病毒懷孕資料庫(The Antiretroviral Pregnancy Registry)中，分別已有超過11,000和13,000名婦女在懷孕或產後使用lamivudine和zidovudine而被評估，依照可使用的人類資料顯示，使用lamivudine或zidovudine和背景參考值相比，並未觀察到主要生育缺陷的比率有升高(請見臨床資料)。 然而對懷孕婦女並沒有足夠且控制良好的臨床試驗研究，因此使用lamivudine與zidovudine在懷孕時的安全性仍尚未被建立。因此，當預期之利益大於帶給胎兒可能的風險時，才可考慮在懷孕期間給予Zidolam的治療。 人體研究已證實lamivudine和zidovudine會通過胎盤(請參見11. 藥物動力學特性)。 Zidovudine用於孕婦，並對新生兒給予後續治療已顯示會降低母體-胎兒間HIV的傳染率，但Zidolam並沒有這類資料可供參考。 Lamivudine和zidovudine已在動物生殖試驗(請參見10.3 臨床前安全性資料)中找到相關的發現。依據動物致癌性及突變性結果(請參見10.3 臨床前安全性資料)，則無法排除藥物導致人類罹患癌症的可能性。接觸過zidovudine之感染及未感染嬰兒是否與此結果有關則尚待了解。孕婦於懷孕期間考慮使用Zidolam治療時應注意這些情況。 目前有報告指出，當新生兒或嬰兒在子宮或產程中暴露在核苷反轉錄酶抑制劑(NRTIs)的作用下，將會因為粒線體的功能異常而使血清中的乳酸濃度輕微地短暫的升高，此現象與臨床症狀上的關聯目前還未知。另外，也有極少數的報告指出服用NRTIs會造成生長遲緩、癲癇和其他神經病變，但目前並無直接證據證明其與在子宮或產程中暴露在NRTIs作用下有關，因此，目前臨床上使用抗反轉錄病毒藥物來預防孕婦對新生兒產生HIV垂直感染的建議並不受影響。 臨床資料 抗反轉錄病毒懷孕資料庫(The Antiretroviral Pregnancy Registry)已經收到超過11,000筆在懷孕中有暴露於lamivudine並順利生產的資料。其中包含超過4,500筆資料是在懷孕第一期暴露於lamivudine，超過7,200筆是在懷孕第二期與第三期間暴露於lamivudone，但其中產生生育缺陷者分別為143和207筆。在懷孕第一期出現缺陷的發生率(95%信賴區間)為3.1% (2.6, 3.7%)，而在第二期與第三期的發生率為2.9% (2.5, 3.3%)。根據抗反轉錄病毒懷孕資料庫(APR)已經收到超過13,000筆在懷孕中有暴露於zidovudine並順利生產的資料，其中包含超過4,100筆資料是在懷孕第一期暴露於zidovudine，超過9,300筆是在懷孕第二期與第三期間暴露於zidovudine，而其中發生生育缺陷者分別為133和264位。在懷孕第一期出現缺陷的發生率(95%信賴區間)為3.2% (2.7, 3.8%)，而在第二期與第三期的發生率為2.8% (2.5, 3.2%)，而這兩個比率都並沒有顯著高於這兩個監測系統的基礎族群(分別為每100位順利生產中有2.72位及4.17位)。依該資料庫資料顯示，使用lamivudine或zidovudine分別和背景參考值相比，並未觀察到主要生育缺陷的比率有明顯升高。",
+          "content_html": "<p style=\"text-align:justify;\">在抗反轉錄病毒懷孕資料庫(The Antiretroviral Pregnancy Registry)中，分別已有超過11,000和13,000名婦女在懷孕或產後使用lamivudine和zidovudine而被評估，依照可使用的人類資料顯示，使用lamivudine或zidovudine和背景參考值相比，並未觀察到主要生育缺陷的比率有升高(請見臨床資料)。</p><p style=\"text-align:justify;\">然而對懷孕婦女並沒有足夠且控制良好的臨床試驗研究，因此使用lamivudine與zidovudine在懷孕時的安全性仍尚未被建立。因此，當預期之利益大於帶給胎兒可能的風險時，才可考慮在懷孕期間給予Zidolam的治療。</p><p style=\"text-align:justify;\">人體研究已證實lamivudine和zidovudine會通過胎盤(請參見11. 藥物動力學特性)。</p><p style=\"text-align:justify;\">Zidovudine用於孕婦，並對新生兒給予後續治療已顯示會降低母體-胎兒間HIV的傳染率，但Zidolam並沒有這類資料可供參考。</p><p style=\"text-align:justify;\">Lamivudine和zidovudine已在動物生殖試驗(請參見10.3 臨床前安全性資料)中找到相關的發現。依據動物致癌性及突變性結果(請參見10.3 臨床前安全性資料)，則無法排除藥物導致人類罹患癌症的可能性。接觸過zidovudine之感染及未感染嬰兒是否與此結果有關則尚待了解。孕婦於懷孕期間考慮使用Zidolam治療時應注意這些情況。</p><p style=\"text-align:justify;\">目前有報告指出，當新生兒或嬰兒在子宮或產程中暴露在核苷反轉錄酶抑制劑(NRTIs)的作用下，將會因為粒線體的功能異常而使血清中的乳酸濃度輕微地短暫的升高，此現象與臨床症狀上的關聯目前還未知。另外，也有極少數的報告指出服用NRTIs會造成生長遲緩、癲癇和其他神經病變，但目前並無直接證據證明其與在子宮或產程中暴露在NRTIs作用下有關，因此，目前臨床上使用抗反轉錄病毒藥物來預防孕婦對新生兒產生HIV垂直感染的建議並不受影響。</p><p style=\"text-align:justify;\"><u>臨床資料</u></p><p>抗反轉錄病毒懷孕資料庫(The Antiretroviral Pregnancy Registry)已經收到超過11,000筆在懷孕中有暴露於lamivudine並順利生產的資料。其中包含超過4,500筆資料是在懷孕第一期暴露於lamivudine，超過7,200筆是在懷孕第二期與第三期間暴露於lamivudone，但其中產生生育缺陷者分別為143和207筆。在懷孕第一期出現缺陷的發生率(95%信賴區間)為3.1% (2.6, 3.7%)，而在第二期與第三期的發生率為2.9% (2.5, 3.3%)。根據抗反轉錄病毒懷孕資料庫(APR)已經收到超過13,000筆在懷孕中有暴露於zidovudine並順利生產的資料，其中包含超過4,100筆資料是在懷孕第一期暴露於zidovudine，超過9,300筆是在懷孕第二期與第三期間暴露於zidovudine，而其中發生生育缺陷者分別為133和264位。在懷孕第一期出現缺陷的發生率(95%信賴區間)為3.2% (2.7, 3.8%)，而在第二期與第三期的發生率為2.8% (2.5, 3.2%)，而這兩個比率都並沒有顯著高於這兩個監測系統的基礎族群(分別為每100位順利生產中有2.72位及4.17位)。依該資料庫資料顯示，使用lamivudine或zidovudine分別和背景參考值相比，並未觀察到主要生育缺陷的比率有明顯升高。</p>",
+          "search_text": "6.1\n懷孕\n在抗反轉錄病毒懷孕資料庫(The Antiretroviral Pregnancy Registry)中，分別已有超過11,000和13,000名婦女在懷孕或產後使用lamivudine和zidovudine而被評估，依照可使用的人類資料顯示，使用lamivudine或zidovudine和背景參考值相比，並未觀察到主要生育缺陷的比率有升高(請見臨床資料)。 然而對懷孕婦女並沒有足夠且控制良好的臨床試驗研究，因此使用lamivudine與zidovudine在懷孕時的安全性仍尚未被建立。因此，當預期之利益大於帶給胎兒可能的風險時，才可考慮在懷孕期間給予Zidolam的治療。 人體研究已證實lamivudine和zidovudine會通過胎盤(請參見11. 藥物動力學特性)。 Zidovudine用於孕婦，並對新生兒給予後續治療已顯示會降低母體-胎兒間HIV的傳染率，但Zidolam並沒有這類資料可供參考。 Lamivudine和zidovudine已在動物生殖試驗(請參見10.3 臨床前安全性資料)中找到相關的發現。依據動物致癌性及突變性結果(請參見10.3 臨床前安全性資料)，則無法排除藥物導致人類罹患癌症的可能性。接觸過zidovudine之感染及未感染嬰兒是否與此結果有關則尚待了解。孕婦於懷孕期間考慮使用Zidolam治療時應注意這些情況。 目前有報告指出，當新生兒或嬰兒在子宮或產程中暴露在核苷反轉錄酶抑制劑(NRTIs)的作用下，將會因為粒線體的功能異常而使血清中的乳酸濃度輕微地短暫的升高，此現象與臨床症狀上的關聯目前還未知。另外，也有極少數的報告指出服用NRTIs會造成生長遲緩、癲癇和其他神經病變，但目前並無直接證據證明其與在子宮或產程中暴露在NRTIs作用下有關，因此，目前臨床上使用抗反轉錄病毒藥物來預防孕婦對新生兒產生HIV垂直感染的建議並不受影響。 臨床資料 抗反轉錄病毒懷孕資料庫(The Antiretroviral Pregnancy Registry)已經收到超過11,000筆在懷孕中有暴露於lamivudine並順利生產的資料。其中包含超過4,500筆資料是在懷孕第一期暴露於lamivudine，超過7,200筆是在懷孕第二期與第三期間暴露於lamivudone，但其中產生生育缺陷者分別為143和207筆。在懷孕第一期出現缺陷的發生率(95%信賴區間)為3.1% (2.6, 3.7%)，而在第二期與第三期的發生率為2.9% (2.5, 3.3%)。根據抗反轉錄病毒懷孕資料庫(APR)已經收到超過13,000筆在懷孕中有暴露於zidovudine並順利生產的資料，其中包含超過4,100筆資料是在懷孕第一期暴露於zidovudine，超過9,300筆是在懷孕第二期與第三期間暴露於zidovudine，而其中發生生育缺陷者分別為133和264位。在懷孕第一期出現缺陷的發生率(95%信賴區間)為3.2% (2.7, 3.8%)，而在第二期與第三期的發生率為2.8% (2.5, 3.2%)，而這兩個比率都並沒有顯著高於這兩個監測系統的基礎族群(分別為每100位順利生產中有2.72位及4.17位)。依該資料庫資料顯示，使用lamivudine或zidovudine分別和背景參考值相比，並未觀察到主要生育缺陷的比率有明顯升高。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.2",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.2",
+          "title": "哺乳",
+          "title_html": "哺乳",
+          "path": [
+            "特殊族群注意事項",
+            "哺乳"
+          ],
+          "content_text": "健康專家建議，有可能感染HIV的婦女都不可以餵母乳，以避免傳染HIV給嬰兒。若在無法提供配方奶的情況下，考慮於抗反轉錄病毒療法期間哺乳，應遵循當地正式的哺乳與治療規範。 在一試驗中，重複給予lamivudine 150mg一天二次(合併給予zidovudine 300 mg一天二次)或lamivudine 300 mg一天二次的口服劑量後，lamivudine分泌於人體母乳的濃度(0.5至8.2 micrograms/ml)與其分泌至血清中的濃度相近，而在給予感染HIV的女性單一劑量zidovudine 200 mg之後，zidovudine在人體母乳與血清中的平均濃度相當。在其他試驗中，重複給予口服劑量lamivudine 150 mg (合併zidovudine 300 mg給予或者以lamivudine/zidovudine 150/300 mg或lamivudine/zidovudine/abacavir sulfate 150/300/351 mg給予)和zidovudine 300 mg一天二次(以單方藥物給予或者以lamivudine/zidovudine 150/300 mg或lamivudine/zidovudine/abacavir sulfate 150/300/351 mg給予)的口服劑量後，zidovudine的母體血漿與母乳濃度比範圍在0.4至3.2之間，lamivudine的濃度比範圍則在0.6至3.3之間。Lamivudine的嬰兒血清濃度中位數在18至28 ng/mL間，但在其中一項試驗無法測出(測定敏感度為7 ng/mL)。在一項試驗中，zidovudine嬰兒血清濃度中位數為24 ng/mL，另一項試驗則低於定量測定限制(30 ng/mL)。並未測量哺乳嬰兒的細胞內zidovudine與lamivudine的triphosphate (zidovudine與lamivudine的活性代謝物)濃度。故不清楚所測原型化合物的血清濃度是否具臨床相關性。",
+          "content_html": "<p style=\"text-align:justify;\">健康專家建議，有可能感染HIV的婦女都不可以餵母乳，以避免傳染HIV給嬰兒。若在無法提供配方奶的情況下，考慮於抗反轉錄病毒療法期間哺乳，應遵循當地正式的哺乳與治療規範。</p><p>在一試驗中，重複給予lamivudine 150mg一天二次(合併給予zidovudine 300 mg一天二次)或lamivudine 300 mg一天二次的口服劑量後，lamivudine分泌於人體母乳的濃度(0.5至8.2 micrograms/ml)與其分泌至血清中的濃度相近，而在給予感染HIV的女性單一劑量zidovudine 200 mg之後，zidovudine在人體母乳與血清中的平均濃度相當。在其他試驗中，重複給予口服劑量lamivudine 150 mg (合併zidovudine 300 mg給予或者以lamivudine/zidovudine 150/300 mg或lamivudine/zidovudine/abacavir sulfate 150/300/351 mg給予)和zidovudine 300 mg一天二次(以單方藥物給予或者以lamivudine/zidovudine 150/300 mg或lamivudine/zidovudine/abacavir sulfate 150/300/351 mg給予)的口服劑量後，zidovudine的母體血漿與母乳濃度比範圍在0.4至3.2之間，lamivudine的濃度比範圍則在0.6至3.3之間。Lamivudine的嬰兒血清濃度中位數在18至28 ng/mL間，但在其中一項試驗無法測出(測定敏感度為7 ng/mL)。在一項試驗中，zidovudine嬰兒血清濃度中位數為24 ng/mL，另一項試驗則低於定量測定限制(30 ng/mL)。並未測量哺乳嬰兒的細胞內zidovudine與lamivudine的triphosphate (zidovudine與lamivudine的活性代謝物)濃度。故不清楚所測原型化合物的血清濃度是否具臨床相關性。</p>",
+          "search_text": "6.2\n哺乳\n健康專家建議，有可能感染HIV的婦女都不可以餵母乳，以避免傳染HIV給嬰兒。若在無法提供配方奶的情況下，考慮於抗反轉錄病毒療法期間哺乳，應遵循當地正式的哺乳與治療規範。 在一試驗中，重複給予lamivudine 150mg一天二次(合併給予zidovudine 300 mg一天二次)或lamivudine 300 mg一天二次的口服劑量後，lamivudine分泌於人體母乳的濃度(0.5至8.2 micrograms/ml)與其分泌至血清中的濃度相近，而在給予感染HIV的女性單一劑量zidovudine 200 mg之後，zidovudine在人體母乳與血清中的平均濃度相當。在其他試驗中，重複給予口服劑量lamivudine 150 mg (合併zidovudine 300 mg給予或者以lamivudine/zidovudine 150/300 mg或lamivudine/zidovudine/abacavir sulfate 150/300/351 mg給予)和zidovudine 300 mg一天二次(以單方藥物給予或者以lamivudine/zidovudine 150/300 mg或lamivudine/zidovudine/abacavir sulfate 150/300/351 mg給予)的口服劑量後，zidovudine的母體血漿與母乳濃度比範圍在0.4至3.2之間，lamivudine的濃度比範圍則在0.6至3.3之間。Lamivudine的嬰兒血清濃度中位數在18至28 ng/mL間，但在其中一項試驗無法測出(測定敏感度為7 ng/mL)。在一項試驗中，zidovudine嬰兒血清濃度中位數為24 ng/mL，另一項試驗則低於定量測定限制(30 ng/mL)。並未測量哺乳嬰兒的細胞內zidovudine與lamivudine的triphosphate (zidovudine與lamivudine的活性代謝物)濃度。故不清楚所測原型化合物的血清濃度是否具臨床相關性。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.3",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.3",
+          "title": "有生育能力的女性與男性",
+          "title_html": "有生育能力的女性與男性",
+          "path": [
+            "特殊族群注意事項",
+            "有生育能力的女性與男性"
+          ],
+          "content_text": "Zidovudine和lamivudine都未顯示影響人類女性生育力的數據。而在男性中，zidovudine未顯示會影響精子數目、形態及游動力。",
+          "content_html": "<p>Zidovudine和lamivudine都未顯示影響人類女性生育力的數據。而在男性中，zidovudine未顯示會影響精子數目、形態及游動力。</p>",
+          "search_text": "6.3\n有生育能力的女性與男性\nZidovudine和lamivudine都未顯示影響人類女性生育力的數據。而在男性中，zidovudine未顯示會影響精子數目、形態及游動力。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.4",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.4",
+          "title": "小兒",
+          "title_html": "小兒",
+          "path": [
+            "特殊族群注意事項",
+            "小兒"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "6.4\n小兒",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.5",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.5",
+          "title": "老年人",
+          "title_html": "老年人",
+          "path": [
+            "特殊族群注意事項",
+            "老年人"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "6.5\n老年人",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.6",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.6",
+          "title": "肝功能不全",
+          "title_html": "肝功能不全",
+          "path": [
+            "特殊族群注意事項",
+            "肝功能不全"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "6.6\n肝功能不全",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.7",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.7",
+          "title": "腎功能不全",
+          "title_html": "腎功能不全",
+          "path": [
+            "特殊族群注意事項",
+            "腎功能不全"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "6.7\n腎功能不全",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.8",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.8",
+          "title": "其他族群",
+          "title_html": "其他族群",
+          "path": [
+            "特殊族群注意事項",
+            "其他族群"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "6.8\n其他族群",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "7",
+          "parent_id": null,
+          "level": 1,
+          "number": "7",
+          "title": "交互作用",
+          "title_html": "交互作用",
+          "path": [
+            "交互作用"
+          ],
+          "content_text": "(依文獻記載) 因Zidolam含有lamivudine和zidovudine，因此任何和這兩種藥物所可能產生的藥物交互作用都可能發生在使用Zidolam。下述所列之交互作用雖未包括所有的情況但可為這類藥物應注意的代表。 Lamivudine對其他藥物製劑之藥物動力學的影響 在細胞試驗中，lamivudine對藥物運送蛋白、有機陰離子運輸蛋白1B1 (organic anion transporter 1B1, OATP1B1), OATP1B3,乳癌抑制蛋白(breast cancer resistance protein, BCRP)或P-糖蛋白(P-glycoprotein, Pgp)、多重藥物及毒物排除蛋白1 (multidrug and toxin extrusion protein 1, MATE1)、MATE2-K或有機陽離子運輸蛋白3 (organic cation transporter 3, OCT3)顯示為沒有或低抑制性。因此，Lamivudine預期不會影響這些藥物運輸蛋白之受質在血清中的濃度。 在細胞中，Lamivudine是OCT1及OCT2抑制劑，其IC50值分別為17與33 μM；然而當lamivudine治療藥物暴露量(最高300 mg)時對OCT1與OCT2受質的血清濃度具有潛在的影響。 其他藥物製劑對Lamivudine之藥物動力學的影響 Lamivudine在細胞中是MATE1、MATE2-K及OCT2的受質。Trimethoprim (是這些藥物運輸蛋白的一種抑制劑)已經顯示會增加lamivudine血清中的濃度，然而這個交互作用並不認為具臨床上的顯著意義，因此不需要調整lamivudine的劑量。 Lamivudine是肝吸收運輸蛋白OCT1的受質。因肝排出路徑對lamivudine的清除扮演非常小的角色，因此抑制OCT1對藥物的交互作用似乎不具顯著的臨床意義。 Lamivudine是Pgp及BCRP的受質，然而因Lamivudine有高度的身體可用率，故這些運輸蛋白對lamivudine的吸收並非扮演重要的角色。因此，與這些抑制排出運輸蛋白的藥物併用時並不會影響lamivudine的分佈與代謝。 Lamivudine有關的交互作用： Lamivudine因有限的代謝作用與血漿蛋白質結合率，同時藥物幾乎完全以原型由腎臟排泄，所以產生藥品交互反應的可能性很低。 Lamivudine主要由主動有機陽離子分泌排泄。必須考量與其他併服藥品發生藥品交互作用之可能性，尤其是當這些藥品的主要排泄途徑乃是經由有機陽離子運送系統之主動腎臟分泌時，例如trimethoprim。其他藥品(例如ranitidine、cimetidine)僅部分由此機轉排泄，而且已證實它們不會與lamivudine發生交互作用。大部分經由主動有機陰離子途徑或腎絲球過濾排泄之藥品，並不會與lamivudine發生具有臨床意義的交互作用。 山梨糖醇：服用單一劑量lamivudine口服液300 mg時，並用山梨糖醇液(3.2 g，10.2 g，13.4 g)會產生藥效劑量反應，並降低lamivudine的暴露量(AUC∞) 14%，32%及36%，且會降低在成人中的lamivudine Cmax 28%，52%及55%。盡可能避免併用含山梨糖醇之藥物，當無法避免長期併用時，則考慮更頻繁的監控HIV-1病毒量。 Trimethoprim：給予trimethoprim/sulphamethoxazole 160/800毫克(co-trimoxazole)會因其中之trimethoprim而使lamivudine暴露量增加40%。但是，除非病人具有腎臟功能不全，否則不需要調整lamivudine之劑量。Lamivudine對trimethoprim或sulphamethoxazole的藥物動力學沒有影響。同時投予lamivudine及較高劑量之co-trimoxazole對治療肺囊蟲肺炎及毒漿體原蟲病(toxoplasmosis)之影響尚未研究。 Emtricitabine：Lamivudin與emtricitabine同時使用時可能會抑制emtricitabine的細胞內磷酸化作用。此外，lamivudine與emtricitabine的病毒抗藥性機制都是以同一種病毒反轉錄酶基因(M184V)的突變為媒介，故此類藥物併用時可能會限制其療效。Zidolam不建議與emtricitabine或包含emtricitabine的複方藥物併用。 與zidovudine有關的交互作用： Zidovudine的排除作用主要是經由肝臟結合作用而形成非活性的醛糖酸化(glucuronidated)代謝物。因此經由肝臟代謝，特別是經由醛糖酸化的作用為主要排除作用的藥物極有可能會抑制zidovudine的代謝。 Atovaquone：Zidovudine似乎不會影響atovaquone的藥物動力學。然而，藥物動力學的數據顯示atovaquone似乎會降低zidovudine形成醛糖酸化代謝物的代謝速率(zidovudine穩定的血中濃度曲線下面積增加33%，同時醛糖酸最高血漿中濃度降低19%)。當zidovudine服用劑量為500或600毫克/每天，併用atovaquone治療急性卡式肺囊蟲性肺炎為期三周的療程中，看起來似乎不可能由於zidovudine較高的血漿中濃度而可能會導致增加副作用的危險性。病人接受長期的atovaquone治療時需要接受額外的監測照護。 Clarithromycin：Clarithromycin錠劑會降低zidovudine的吸收。這可藉由分開服用zidovudine與clarithromycin至少間隔2小時來避免其交互作用。 Lamivudine：併用zidovudine和lamivudine會造成zidovudine的血中暴露量增加13%，而最高血中濃度增加28%。然而未顯著影響總暴露量(血中濃度曲線下面積)。Zidovudine不會影響lamivudine的藥物動力學特性。 Phenytoin：曾有報告指出，某些接受zidovudine的病人會降低phenytoin的血中濃度，但有一位病人卻呈現濃度增加的現象。此觀察結果顯示，對於同時服用Zidolam和phenytoin的病人，應小心監測phenytoin的濃度。 Probenecid：有限的資料指出，probenecid因會減少醛糖酸化作用而增加zidovudine的平均半衰期及血中濃度曲線下面積。Probenecid也會降低醛糖酸化物(也可能為zidovudine本身)的腎臟排出作用。 Rifampicin：有限的資料指出，一起服用zidovudine和rifampicin會降低zidovudine 48% ± 34%的血中濃度曲線下面積。然而其臨床上的意義則是未知。 Stavudine：當同時服用zidovudine和stavudine時，zidovudine可能會抑制stavudine對於細胞內磷酸化的作用。因此，不建議stavudine與Zidolam共同服用。 其他：包括aspirin、codeine、morphine、methadone、indomethacin、ketoprofen、naproxen、oxazepam、lorazepam、cimetidine、clofibrate、dapsone和isoprinosine都可能經抑制醛糖酸化作用或直接抑制肝臟微小體代謝作用而改變zidovudine的代謝，且不只限於這些藥物。當這些藥物要和Zidolam併用前，應小心產生藥物交互作用的可能性，特別是在長期治療下。 與具有腎臟毒性或骨髓抑制性藥物(例如，全身性pentamidine、dapsone、pyrimethamine、co-trimoxazole、amphotericin、flucytosine、ganciclovir、interferon、vincristine、vinblastine和doxorubicin)合併治療時，可能也會增加與zidovudine有關之不良反應的危險性，特別是在緊急治療時。如果需要合併Zidolam和任何一種這類藥物時，應額外小心監測腎臟功能及血液學資料，如果需要，應降低一種或更多藥物的劑量。 因為有些服用Zidolam的病人可能會持續發展出伺機性感染，所以可能需考慮同時給予預防性抗生素治療。這類預防性藥物包括co-trimoxazole、aerosolised pentamidine、pyrimethamine和acyclovir。臨床試驗所得到的有限數據並未指出併用這些藥物會增加與zidovudine有關之不良反應的危險性。",
+          "content_html": "<p><strong>(依文獻記載)</strong></p><p style=\"text-align:justify;\">因Zidolam含有lamivudine和zidovudine，因此任何和這兩種藥物所可能產生的藥物交互作用都可能發生在使用Zidolam。下述所列之交互作用雖未包括所有的情況但可為這類藥物應注意的代表。</p><p style=\"text-align:justify;\"><u>Lamivudine對其他藥物製劑之藥物動力學的影響</u></p><p style=\"text-align:justify;\">在細胞試驗中，lamivudine對藥物運送蛋白、有機陰離子運輸蛋白1B1 (organic anion transporter 1B1, OATP1B1), OATP1B3,乳癌抑制蛋白(breast cancer resistance protein, BCRP)或P-糖蛋白(P-glycoprotein, Pgp)、多重藥物及毒物排除蛋白1 (multidrug and toxin extrusion protein 1, MATE1)、MATE2-K或有機陽離子運輸蛋白3 (organic cation transporter 3, OCT3)顯示為沒有或低抑制性。因此，Lamivudine預期不會影響這些藥物運輸蛋白之受質在血清中的濃度。</p><p style=\"text-align:justify;\">在細胞中，Lamivudine是OCT1及OCT2抑制劑，其IC<sub>50</sub>值分別為17與33&nbsp;μM；然而當lamivudine治療藥物暴露量(最高300 mg)時對OCT1與OCT2受質的血清濃度具有潛在的影響。</p><p style=\"text-align:justify;\"><u>其他藥物製劑對Lamivudine之藥物動力學的影響</u></p><p style=\"text-align:justify;\">Lamivudine在細胞中是MATE1、MATE2-K及OCT2的受質。Trimethoprim (是這些藥物運輸蛋白的一種抑制劑)已經顯示會增加lamivudine血清中的濃度，然而這個交互作用並不認為具臨床上的顯著意義，因此不需要調整lamivudine的劑量。</p><p style=\"text-align:justify;\">Lamivudine是肝吸收運輸蛋白OCT1的受質。因肝排出路徑對lamivudine的清除扮演非常小的角色，因此抑制OCT1對藥物的交互作用似乎不具顯著的臨床意義。</p><p style=\"text-align:justify;\">Lamivudine是Pgp及BCRP的受質，然而因Lamivudine有高度的身體可用率，故這些運輸蛋白對lamivudine的吸收並非扮演重要的角色。因此，與這些抑制排出運輸蛋白的藥物併用時並不會影響lamivudine的分佈與代謝。</p><ul><li style=\"text-align:justify;\">Lamivudine有關的交互作用：</li></ul><p style=\"text-align:justify;\">Lamivudine因有限的代謝作用與血漿蛋白質結合率，同時藥物幾乎完全以原型由腎臟排泄，所以產生藥品交互反應的可能性很低。</p><p style=\"text-align:justify;\">Lamivudine主要由主動有機陽離子分泌排泄。必須考量與其他併服藥品發生藥品交互作用之可能性，尤其是當這些藥品的主要排泄途徑乃是經由有機陽離子運送系統之主動腎臟分泌時，例如trimethoprim。其他藥品(例如ranitidine、cimetidine)僅部分由此機轉排泄，而且已證實它們不會與lamivudine發生交互作用。大部分經由主動有機陰離子途徑或腎絲球過濾排泄之藥品，並不會與lamivudine發生具有臨床意義的交互作用。</p><p style=\"text-align:justify;\">山梨糖醇：服用單一劑量lamivudine口服液300 mg時，並用山梨糖醇液(3.2 g，10.2 g，13.4 g)會產生藥效劑量反應，並降低lamivudine的暴露量(AUC<sub>∞</sub>) 14%，32%及36%，且會降低在成人中的lamivudine C<sub>max</sub> 28%，52%及55%。盡可能避免併用含山梨糖醇之藥物，當無法避免長期併用時，則考慮更頻繁的監控HIV-1病毒量。</p><p style=\"text-align:justify;\">Trimethoprim：給予trimethoprim/sulphamethoxazole 160/800毫克(co-trimoxazole)會因其中之trimethoprim而使lamivudine暴露量增加40%。但是，除非病人具有腎臟功能不全，否則不需要調整lamivudine之劑量。Lamivudine對trimethoprim或sulphamethoxazole的藥物動力學沒有影響。同時投予lamivudine及較高劑量之co-trimoxazole對治療肺囊蟲肺炎及毒漿體原蟲病(toxoplasmosis)之影響尚未研究。</p><p style=\"text-align:justify;\">Emtricitabine：Lamivudin與emtricitabine同時使用時可能會抑制emtricitabine的細胞內磷酸化作用。此外，lamivudine與emtricitabine的病毒抗藥性機制都是以同一種病毒反轉錄酶基因(M184V)的突變為媒介，故此類藥物併用時可能會限制其療效。Zidolam不建議與emtricitabine或包含emtricitabine的複方藥物併用。</p><ul><li style=\"text-align:justify;\">與zidovudine有關的交互作用：</li></ul><p style=\"text-align:justify;\">Zidovudine的排除作用主要是經由肝臟結合作用而形成非活性的醛糖酸化(glucuronidated)代謝物。因此經由肝臟代謝，特別是經由醛糖酸化的作用為主要排除作用的藥物極有可能會抑制zidovudine的代謝。</p><p style=\"text-align:justify;\">Atovaquone：Zidovudine似乎不會影響atovaquone的藥物動力學。然而，藥物動力學的數據顯示atovaquone似乎會降低zidovudine形成醛糖酸化代謝物的代謝速率(zidovudine穩定的血中濃度曲線下面積增加33%，同時醛糖酸最高血漿中濃度降低19%)。當zidovudine服用劑量為500或600毫克/每天，併用atovaquone治療急性卡式肺囊蟲性肺炎為期三周的療程中，看起來似乎不可能由於zidovudine較高的血漿中濃度而可能會導致增加副作用的危險性。病人接受長期的atovaquone治療時需要接受額外的監測照護。</p><p style=\"text-align:justify;\">Clarithromycin：Clarithromycin錠劑會降低zidovudine的吸收。這可藉由分開服用zidovudine與clarithromycin至少間隔2小時來避免其交互作用。</p><p style=\"text-align:justify;\">Lamivudine：併用zidovudine和lamivudine會造成zidovudine的血中暴露量增加13%，而最高血中濃度增加28%。然而未顯著影響總暴露量(血中濃度曲線下面積)。Zidovudine不會影響lamivudine的藥物動力學特性。</p><p style=\"text-align:justify;\">Phenytoin：曾有報告指出，某些接受zidovudine的病人會降低phenytoin的血中濃度，但有一位病人卻呈現濃度增加的現象。此觀察結果顯示，對於同時服用Zidolam和phenytoin的病人，應小心監測phenytoin的濃度。</p><p style=\"text-align:justify;\">Probenecid：有限的資料指出，probenecid因會減少醛糖酸化作用而增加zidovudine的平均半衰期及血中濃度曲線下面積。Probenecid也會降低醛糖酸化物(也可能為zidovudine本身)的腎臟排出作用。</p><p style=\"text-align:justify;\">Rifampicin：有限的資料指出，一起服用zidovudine和rifampicin會降低zidovudine 48% ± 34%的血中濃度曲線下面積。然而其臨床上的意義則是未知。</p><p style=\"text-align:justify;\">Stavudine：當同時服用zidovudine和stavudine時，zidovudine可能會抑制stavudine對於細胞內磷酸化的作用。因此，不建議stavudine與Zidolam共同服用。</p><p style=\"text-align:justify;\">其他：包括aspirin、codeine、morphine、methadone、indomethacin、ketoprofen、naproxen、oxazepam、lorazepam、cimetidine、clofibrate、dapsone和isoprinosine都可能經抑制醛糖酸化作用或直接抑制肝臟微小體代謝作用而改變zidovudine的代謝，且不只限於這些藥物。當這些藥物要和Zidolam併用前，應小心產生藥物交互作用的可能性，特別是在長期治療下。</p><p style=\"text-align:justify;\">與具有腎臟毒性或骨髓抑制性藥物(例如，全身性pentamidine、dapsone、pyrimethamine、co-trimoxazole、amphotericin、flucytosine、ganciclovir、interferon、vincristine、vinblastine和doxorubicin)合併治療時，可能也會增加與zidovudine有關之不良反應的危險性，特別是在緊急治療時。如果需要合併Zidolam和任何一種這類藥物時，應額外小心監測腎臟功能及血液學資料，如果需要，應降低一種或更多藥物的劑量。</p><p>因為有些服用Zidolam的病人可能會持續發展出伺機性感染，所以可能需考慮同時給予預防性抗生素治療。這類預防性藥物包括co-trimoxazole、aerosolised pentamidine、pyrimethamine和acyclovir。臨床試驗所得到的有限數據並未指出併用這些藥物會增加與zidovudine有關之不良反應的危險性。</p>",
+          "search_text": "7\n交互作用\n(依文獻記載) 因Zidolam含有lamivudine和zidovudine，因此任何和這兩種藥物所可能產生的藥物交互作用都可能發生在使用Zidolam。下述所列之交互作用雖未包括所有的情況但可為這類藥物應注意的代表。 Lamivudine對其他藥物製劑之藥物動力學的影響 在細胞試驗中，lamivudine對藥物運送蛋白、有機陰離子運輸蛋白1B1 (organic anion transporter 1B1, OATP1B1), OATP1B3,乳癌抑制蛋白(breast cancer resistance protein, BCRP)或P-糖蛋白(P-glycoprotein, Pgp)、多重藥物及毒物排除蛋白1 (multidrug and toxin extrusion protein 1, MATE1)、MATE2-K或有機陽離子運輸蛋白3 (organic cation transporter 3, OCT3)顯示為沒有或低抑制性。因此，Lamivudine預期不會影響這些藥物運輸蛋白之受質在血清中的濃度。 在細胞中，Lamivudine是OCT1及OCT2抑制劑，其IC50值分別為17與33 μM；然而當lamivudine治療藥物暴露量(最高300 mg)時對OCT1與OCT2受質的血清濃度具有潛在的影響。 其他藥物製劑對Lamivudine之藥物動力學的影響 Lamivudine在細胞中是MATE1、MATE2-K及OCT2的受質。Trimethoprim (是這些藥物運輸蛋白的一種抑制劑)已經顯示會增加lamivudine血清中的濃度，然而這個交互作用並不認為具臨床上的顯著意義，因此不需要調整lamivudine的劑量。 Lamivudine是肝吸收運輸蛋白OCT1的受質。因肝排出路徑對lamivudine的清除扮演非常小的角色，因此抑制OCT1對藥物的交互作用似乎不具顯著的臨床意義。 Lamivudine是Pgp及BCRP的受質，然而因Lamivudine有高度的身體可用率，故這些運輸蛋白對lamivudine的吸收並非扮演重要的角色。因此，與這些抑制排出運輸蛋白的藥物併用時並不會影響lamivudine的分佈與代謝。 Lamivudine有關的交互作用： Lamivudine因有限的代謝作用與血漿蛋白質結合率，同時藥物幾乎完全以原型由腎臟排泄，所以產生藥品交互反應的可能性很低。 Lamivudine主要由主動有機陽離子分泌排泄。必須考量與其他併服藥品發生藥品交互作用之可能性，尤其是當這些藥品的主要排泄途徑乃是經由有機陽離子運送系統之主動腎臟分泌時，例如trimethoprim。其他藥品(例如ranitidine、cimetidine)僅部分由此機轉排泄，而且已證實它們不會與lamivudine發生交互作用。大部分經由主動有機陰離子途徑或腎絲球過濾排泄之藥品，並不會與lamivudine發生具有臨床意義的交互作用。 山梨糖醇：服用單一劑量lamivudine口服液300 mg時，並用山梨糖醇液(3.2 g，10.2 g，13.4 g)會產生藥效劑量反應，並降低lamivudine的暴露量(AUC∞) 14%，32%及36%，且會降低在成人中的lamivudine Cmax 28%，52%及55%。盡可能避免併用含山梨糖醇之藥物，當無法避免長期併用時，則考慮更頻繁的監控HIV-1病毒量。 Trimethoprim：給予trimethoprim/sulphamethoxazole 160/800毫克(co-trimoxazole)會因其中之trimethoprim而使lamivudine暴露量增加40%。但是，除非病人具有腎臟功能不全，否則不需要調整lamivudine之劑量。Lamivudine對trimethoprim或sulphamethoxazole的藥物動力學沒有影響。同時投予lamivudine及較高劑量之co-trimoxazole對治療肺囊蟲肺炎及毒漿體原蟲病(toxoplasmosis)之影響尚未研究。 Emtricitabine：Lamivudin與emtricitabine同時使用時可能會抑制emtricitabine的細胞內磷酸化作用。此外，lamivudine與emtricitabine的病毒抗藥性機制都是以同一種病毒反轉錄酶基因(M184V)的突變為媒介，故此類藥物併用時可能會限制其療效。Zidolam不建議與emtricitabine或包含emtricitabine的複方藥物併用。 與zidovudine有關的交互作用： Zidovudine的排除作用主要是經由肝臟結合作用而形成非活性的醛糖酸化(glucuronidated)代謝物。因此經由肝臟代謝，特別是經由醛糖酸化的作用為主要排除作用的藥物極有可能會抑制zidovudine的代謝。 Atovaquone：Zidovudine似乎不會影響atovaquone的藥物動力學。然而，藥物動力學的數據顯示atovaquone似乎會降低zidovudine形成醛糖酸化代謝物的代謝速率(zidovudine穩定的血中濃度曲線下面積增加33%，同時醛糖酸最高血漿中濃度降低19%)。當zidovudine服用劑量為500或600毫克/每天，併用atovaquone治療急性卡式肺囊蟲性肺炎為期三周的療程中，看起來似乎不可能由於zidovudine較高的血漿中濃度而可能會導致增加副作用的危險性。病人接受長期的atovaquone治療時需要接受額外的監測照護。 Clarithromycin：Clarithromycin錠劑會降低zidovudine的吸收。這可藉由分開服用zidovudine與clarithromycin至少間隔2小時來避免其交互作用。 Lamivudine：併用zidovudine和lamivudine會造成zidovudine的血中暴露量增加13%，而最高血中濃度增加28%。然而未顯著影響總暴露量(血中濃度曲線下面積)。Zidovudine不會影響lamivudine的藥物動力學特性。 Phenytoin：曾有報告指出，某些接受zidovudine的病人會降低phenytoin的血中濃度，但有一位病人卻呈現濃度增加的現象。此觀察結果顯示，對於同時服用Zidolam和phenytoin的病人，應小心監測phenytoin的濃度。 Probenecid：有限的資料指出，probenecid因會減少醛糖酸化作用而增加zidovudine的平均半衰期及血中濃度曲線下面積。Probenecid也會降低醛糖酸化物(也可能為zidovudine本身)的腎臟排出作用。 Rifampicin：有限的資料指出，一起服用zidovudine和rifampicin會降低zidovudine 48% ± 34%的血中濃度曲線下面積。然而其臨床上的意義則是未知。 Stavudine：當同時服用zidovudine和stavudine時，zidovudine可能會抑制stavudine對於細胞內磷酸化的作用。因此，不建議stavudine與Zidolam共同服用。 其他：包括aspirin、codeine、morphine、methadone、indomethacin、ketoprofen、naproxen、oxazepam、lorazepam、cimetidine、clofibrate、dapsone和isoprinosine都可能經抑制醛糖酸化作用或直接抑制肝臟微小體代謝作用而改變zidovudine的代謝，且不只限於這些藥物。當這些藥物要和Zidolam併用前，應小心產生藥物交互作用的可能性，特別是在長期治療下。 與具有腎臟毒性或骨髓抑制性藥物(例如，全身性pentamidine、dapsone、pyrimethamine、co-trimoxazole、amphotericin、flucytosine、ganciclovir、interferon、vincristine、vinblastine和doxorubicin)合併治療時，可能也會增加與zidovudine有關之不良反應的危險性，特別是在緊急治療時。如果需要合併Zidolam和任何一種這類藥物時，應額外小心監測腎臟功能及血液學資料，如果需要，應降低一種或更多藥物的劑量。 因為有些服用Zidolam的病人可能會持續發展出伺機性感染，所以可能需考慮同時給予預防性抗生素治療。這類預防性藥物包括co-trimoxazole、aerosolised pentamidine、pyrimethamine和acyclovir。臨床試驗所得到的有限數據並未指出併用這些藥物會增加與zidovudine有關之不良反應的危險性。",
+          "images": [],
+          "style": {
+            "border": true,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "8",
+          "parent_id": null,
+          "level": 1,
+          "number": "8",
+          "title": "副作用/不良反應",
+          "title_html": "副作用/不良反應",
+          "path": [
+            "副作用/不良反應"
+          ],
+          "content_text": "(依文獻記載)",
+          "content_html": "<p><strong>(依文獻記載)</strong></p>",
+          "search_text": "8\n副作用/不良反應\n(依文獻記載)",
+          "images": [],
+          "style": {
+            "border": true,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "8.1",
+          "parent_id": "8",
+          "level": 2,
+          "number": "8.1",
+          "title": "臨床重要副作用/不良反應",
+          "title_html": "臨床重要副作用/不良反應",
+          "path": [
+            "副作用/不良反應",
+            "臨床重要副作用/不良反應"
+          ],
+          "content_text": "在lamivudine和zidovudine分開或合併用於治療HIV疾病時都有副作用報告。而其中有許多副作用並不確定是否是因lamivudine、zidovudine，或者因治療HIV疾病時的多種藥物使用所引起的，或者只是原本之疾病病程所造成的結果。因Zidolam含有lamivudine和zidovudine，所以必須同時考慮到兩種藥物所引起的副作用類型及嚴重程度，可能預期的副作用列於後附。但在併用兩種藥物下，並沒有毒性加成的現象。 發生頻率之分類的慣用表示方式如下：極常見(高於或等於1/10)、常見(高於或等於1/100，但低於1/10)、不常見(高於或等於1/1000，但低於1/100)、罕見(高於或等於1/10,000，但低於1/1000)、以及極罕見(低於1/10,000)。 Lamivudine： 血液與淋巴系統疾病 不常見：嗜中性白血球減少症、貧血和血小板減少症。 極罕見：純紅血球發育不全(pure red cell aplasia)。 營養與代謝疾病 常見：高乳酸血症。 罕見：乳酸性酸血症(參閱5. 警語及注意事項)。 體脂肪移位與堆積(參閱5. 警語及注意事項)，其發生率是依據多重因素包括與特定抗反轉錄病毒劑併用。 神經系統疾病 常見：頭痛。 極罕見：感覺異常。曾有周邊神經病變之報告，然其與治療之間的因果關係不明。 胃腸道疾病 常見：噁心、嘔吐、上腹部疼痛、腹瀉。 罕見：胰臟炎。血清澱粉酵素升高。 肝膽障礙 不常見：血清肝臟酵素(AST, ALT)短暫升高。 罕見：肝炎。 皮膚與皮下組織疾病 常見：皮疹、禿頭。 骨骼肌與結締組織疾病 常見：關節痛、肌肉病變。 罕見：橫紋肌溶解。 一般性疾病及給藥部位狀況 常見：疲倦、身體不適、發燒。 Zidovudine： 血液與淋巴系統疾病 常見：包括貧血(可能需要輸血)、嗜中性白血球減少症及白血球減少症。 這些副作用較常出現在高劑量(1200-1500毫克/每天)及晚期HIV疾病病人的身上(特別在治療前就存在骨髓功能不全的情況)，特別是CD4+細胞數目< 100/mm³的病人。此時可能需要降低劑量或停止治療(參閱3. 用法及用量)。在zidovudine治療初期即出現嗜中性白血球數目、血紅素值及血清維生素B12值下降的病人，都會增加嗜中性白血球減少症的發生機率。 不常見：血小板減少症和伴隨骨髓發育不全的全血球減少症。 罕見：純紅血球發育不全(pure red cell aplasia)。 極罕見：再生不良性貧血。 營養與代謝疾病 常見：高乳酸血症。 罕見：乳酸性酸血症(參閱5. 警語及注意事項)與神經性厭食症。 體脂肪移位與堆積(參閱5. 警語及注意事項)，其發生率是依據多重因素包括與特定抗反轉錄病毒劑併用。使用Zidovudine治療與皮下脂肪的減少有關(請參閱5. 警語及注意事項)。 精神疾病 罕見：焦慮與抑鬱。 神經系統疾病 極常見：頭痛。 常見：暈眩。 罕見：失眠、感覺異常、嗜睡、喪失精神敏銳度與痙攣。 心血管疾病 罕見：心肌症。 呼吸道、胸腔與橫膈膜疾病 不常見：呼吸困難。 罕見：咳嗽。 胃腸道疾病 極常見：噁心。 常見：嘔吐、腹痛和腹瀉。 不常見：脹氣。 罕見：口腔黏膜出現色素沉澱、味覺倒錯、消化不良和胰臟炎。 肝膽疾病 常見：血清中肝臟酵素及膽紅素的值升高。 罕見：肝臟疾病，例如伴隨脂肪病變之嚴重肝腫大。 皮膚與皮下組織疾病 不常見：皮疹和搔癢。 罕見：指甲、皮膚出現色素沉澱，蕁麻疹和盜汗。 骨骼肌與結締組織疾病 常見：肌肉疼痛。 不常見：肌肉病變。 腎臟與泌尿系統疾病 罕見：頻尿。 生殖系統與乳房疾病 罕見：乳腺增生。 一般性疾病及給藥部位狀況 常見：身體不適。 不常見：發燒、全身性疼痛和無力。 罕見：寒顫、胸痛和類流行性感冒症候群。",
+          "content_html": "<p style=\"text-align:justify;\">在lamivudine和zidovudine分開或合併用於治療HIV疾病時都有副作用報告。而其中有許多副作用並不確定是否是因lamivudine、zidovudine，或者因治療HIV疾病時的多種藥物使用所引起的，或者只是原本之疾病病程所造成的結果。因Zidolam含有lamivudine和zidovudine，所以必須同時考慮到兩種藥物所引起的副作用類型及嚴重程度，可能預期的副作用列於後附。但在併用兩種藥物下，並沒有毒性加成的現象。</p><p style=\"text-align:justify;\">發生頻率之分類的慣用表示方式如下：極常見(高於或等於1/10)、常見(高於或等於1/100，但低於1/10)、不常見(高於或等於1/1000，但低於1/100)、罕見(高於或等於1/10,000，但低於1/1000)、以及極罕見(低於1/10,000)。</p><p style=\"text-align:justify;\"><u>Lamivudine：</u></p><p style=\"text-align:justify;\">血液與淋巴系統疾病</p><p style=\"text-align:justify;\">不常見：嗜中性白血球減少症、貧血和血小板減少症。</p><p style=\"text-align:justify;\">極罕見：純紅血球發育不全(pure red cell aplasia)。</p><p style=\"text-align:justify;\">營養與代謝疾病</p><p style=\"text-align:justify;\">常見：高乳酸血症。</p><p style=\"text-align:justify;\">罕見：乳酸性酸血症(參閱5.&nbsp;警語及注意事項)。</p><p style=\"text-align:justify;\">體脂肪移位與堆積(參閱5.&nbsp;警語及注意事項)，其發生率是依據多重因素包括與特定抗反轉錄病毒劑併用。</p><p style=\"text-align:justify;\">神經系統疾病</p><p style=\"text-align:justify;\">常見：頭痛。</p><p style=\"text-align:justify;\">極罕見：感覺異常。曾有周邊神經病變之報告，然其與治療之間的因果關係不明。</p><p style=\"text-align:justify;\">胃腸道疾病</p><p style=\"text-align:justify;\">常見：噁心、嘔吐、上腹部疼痛、腹瀉。</p><p style=\"text-align:justify;\">罕見：胰臟炎。血清澱粉酵素升高。</p><p style=\"text-align:justify;\">肝膽障礙</p><p style=\"text-align:justify;\">不常見：血清肝臟酵素(AST, ALT)短暫升高。</p><p style=\"text-align:justify;\">罕見：肝炎。</p><p style=\"text-align:justify;\">皮膚與皮下組織疾病</p><p style=\"text-align:justify;\">常見：皮疹、禿頭。</p><p style=\"text-align:justify;\">骨骼肌與結締組織疾病</p><p style=\"text-align:justify;\">常見：關節痛、肌肉病變。</p><p style=\"text-align:justify;\">罕見：橫紋肌溶解。</p><p style=\"text-align:justify;\">一般性疾病及給藥部位狀況</p><p style=\"text-align:justify;\">常見：疲倦、身體不適、發燒。</p><p style=\"text-align:justify;\"><u>Zidovudine：</u></p><p style=\"text-align:justify;\">血液與淋巴系統疾病</p><p style=\"text-align:justify;\">常見：包括貧血(可能需要輸血)、嗜中性白血球減少症及白血球減少症。</p><p style=\"text-align:justify;\">這些副作用較常出現在高劑量(1200-1500毫克/每天)及晚期HIV疾病病人的身上(特別在治療前就存在骨髓功能不全的情況)，特別是CD4+細胞數目&lt; 100/mm³的病人。此時可能需要降低劑量或停止治療(參閱3.&nbsp;用法及用量)。在zidovudine治療初期即出現嗜中性白血球數目、血紅素值及血清維生素B12值下降的病人，都會增加嗜中性白血球減少症的發生機率。</p><p style=\"text-align:justify;\">不常見：血小板減少症和伴隨骨髓發育不全的全血球減少症。</p><p style=\"text-align:justify;\">罕見：純紅血球發育不全(pure red cell aplasia)。</p><p style=\"text-align:justify;\">極罕見：再生不良性貧血。</p><p style=\"text-align:justify;\">營養與代謝疾病</p><p style=\"text-align:justify;\">常見：高乳酸血症。</p><p style=\"text-align:justify;\">罕見：乳酸性酸血症(參閱5.&nbsp;警語及注意事項)與神經性厭食症。</p><p style=\"text-align:justify;\">體脂肪移位與堆積(參閱5.&nbsp;警語及注意事項)，其發生率是依據多重因素包括與特定抗反轉錄病毒劑併用。使用Zidovudine治療與皮下脂肪的減少有關(請參閱5.&nbsp;警語及注意事項)。</p><p style=\"text-align:justify;\">精神疾病</p><p style=\"text-align:justify;\">罕見：焦慮與抑鬱。</p><p style=\"text-align:justify;\">神經系統疾病</p><p style=\"text-align:justify;\">極常見：頭痛。</p><p style=\"text-align:justify;\">常見：暈眩。</p><p style=\"text-align:justify;\">罕見：失眠、感覺異常、嗜睡、喪失精神敏銳度與痙攣。</p><p style=\"text-align:justify;\">心血管疾病</p><p style=\"text-align:justify;\">罕見：心肌症。</p><p style=\"text-align:justify;\">呼吸道、胸腔與橫膈膜疾病</p><p style=\"text-align:justify;\">不常見：呼吸困難。</p><p style=\"text-align:justify;\">罕見：咳嗽。</p><p style=\"text-align:justify;\">胃腸道疾病</p><p style=\"text-align:justify;\">極常見：噁心。</p><p style=\"text-align:justify;\">常見：嘔吐、腹痛和腹瀉。</p><p style=\"text-align:justify;\">不常見：脹氣。</p><p style=\"text-align:justify;\">罕見：口腔黏膜出現色素沉澱、味覺倒錯、消化不良和胰臟炎。</p><p style=\"text-align:justify;\">肝膽疾病</p><p style=\"text-align:justify;\">常見：血清中肝臟酵素及膽紅素的值升高。</p><p style=\"text-align:justify;\">罕見：肝臟疾病，例如伴隨脂肪病變之嚴重肝腫大。</p><p style=\"text-align:justify;\">皮膚與皮下組織疾病</p><p style=\"text-align:justify;\">不常見：皮疹和搔癢。</p><p style=\"text-align:justify;\">罕見：指甲、皮膚出現色素沉澱，蕁麻疹和盜汗。</p><p style=\"text-align:justify;\">骨骼肌與結締組織疾病</p><p style=\"text-align:justify;\">常見：肌肉疼痛。</p><p style=\"text-align:justify;\">不常見：肌肉病變。</p><p style=\"text-align:justify;\">腎臟與泌尿系統疾病</p><p style=\"text-align:justify;\">罕見：頻尿。</p><p style=\"text-align:justify;\">生殖系統與乳房疾病</p><p style=\"text-align:justify;\">罕見：乳腺增生。</p><p style=\"text-align:justify;\">一般性疾病及給藥部位狀況</p><p style=\"text-align:justify;\">常見：身體不適。</p><p style=\"text-align:justify;\">不常見：發燒、全身性疼痛和無力。</p><p style=\"text-align:justify;\">罕見：寒顫、胸痛和類流行性感冒症候群。</p>",
+          "search_text": "8.1\n臨床重要副作用/不良反應\n在lamivudine和zidovudine分開或合併用於治療HIV疾病時都有副作用報告。而其中有許多副作用並不確定是否是因lamivudine、zidovudine，或者因治療HIV疾病時的多種藥物使用所引起的，或者只是原本之疾病病程所造成的結果。因Zidolam含有lamivudine和zidovudine，所以必須同時考慮到兩種藥物所引起的副作用類型及嚴重程度，可能預期的副作用列於後附。但在併用兩種藥物下，並沒有毒性加成的現象。 發生頻率之分類的慣用表示方式如下：極常見(高於或等於1/10)、常見(高於或等於1/100，但低於1/10)、不常見(高於或等於1/1000，但低於1/100)、罕見(高於或等於1/10,000，但低於1/1000)、以及極罕見(低於1/10,000)。 Lamivudine： 血液與淋巴系統疾病 不常見：嗜中性白血球減少症、貧血和血小板減少症。 極罕見：純紅血球發育不全(pure red cell aplasia)。 營養與代謝疾病 常見：高乳酸血症。 罕見：乳酸性酸血症(參閱5. 警語及注意事項)。 體脂肪移位與堆積(參閱5. 警語及注意事項)，其發生率是依據多重因素包括與特定抗反轉錄病毒劑併用。 神經系統疾病 常見：頭痛。 極罕見：感覺異常。曾有周邊神經病變之報告，然其與治療之間的因果關係不明。 胃腸道疾病 常見：噁心、嘔吐、上腹部疼痛、腹瀉。 罕見：胰臟炎。血清澱粉酵素升高。 肝膽障礙 不常見：血清肝臟酵素(AST, ALT)短暫升高。 罕見：肝炎。 皮膚與皮下組織疾病 常見：皮疹、禿頭。 骨骼肌與結締組織疾病 常見：關節痛、肌肉病變。 罕見：橫紋肌溶解。 一般性疾病及給藥部位狀況 常見：疲倦、身體不適、發燒。 Zidovudine： 血液與淋巴系統疾病 常見：包括貧血(可能需要輸血)、嗜中性白血球減少症及白血球減少症。 這些副作用較常出現在高劑量(1200-1500毫克/每天)及晚期HIV疾病病人的身上(特別在治療前就存在骨髓功能不全的情況)，特別是CD4+細胞數目< 100/mm³的病人。此時可能需要降低劑量或停止治療(參閱3. 用法及用量)。在zidovudine治療初期即出現嗜中性白血球數目、血紅素值及血清維生素B12值下降的病人，都會增加嗜中性白血球減少症的發生機率。 不常見：血小板減少症和伴隨骨髓發育不全的全血球減少症。 罕見：純紅血球發育不全(pure red cell aplasia)。 極罕見：再生不良性貧血。 營養與代謝疾病 常見：高乳酸血症。 罕見：乳酸性酸血症(參閱5. 警語及注意事項)與神經性厭食症。 體脂肪移位與堆積(參閱5. 警語及注意事項)，其發生率是依據多重因素包括與特定抗反轉錄病毒劑併用。使用Zidovudine治療與皮下脂肪的減少有關(請參閱5. 警語及注意事項)。 精神疾病 罕見：焦慮與抑鬱。 神經系統疾病 極常見：頭痛。 常見：暈眩。 罕見：失眠、感覺異常、嗜睡、喪失精神敏銳度與痙攣。 心血管疾病 罕見：心肌症。 呼吸道、胸腔與橫膈膜疾病 不常見：呼吸困難。 罕見：咳嗽。 胃腸道疾病 極常見：噁心。 常見：嘔吐、腹痛和腹瀉。 不常見：脹氣。 罕見：口腔黏膜出現色素沉澱、味覺倒錯、消化不良和胰臟炎。 肝膽疾病 常見：血清中肝臟酵素及膽紅素的值升高。 罕見：肝臟疾病，例如伴隨脂肪病變之嚴重肝腫大。 皮膚與皮下組織疾病 不常見：皮疹和搔癢。 罕見：指甲、皮膚出現色素沉澱，蕁麻疹和盜汗。 骨骼肌與結締組織疾病 常見：肌肉疼痛。 不常見：肌肉病變。 腎臟與泌尿系統疾病 罕見：頻尿。 生殖系統與乳房疾病 罕見：乳腺增生。 一般性疾病及給藥部位狀況 常見：身體不適。 不常見：發燒、全身性疼痛和無力。 罕見：寒顫、胸痛和類流行性感冒症候群。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "8.2",
+          "parent_id": "8",
+          "level": 2,
+          "number": "8.2",
+          "title": "臨床試驗經驗",
+          "title_html": "臨床試驗經驗",
+          "path": [
+            "副作用/不良反應",
+            "臨床試驗經驗"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "8.2\n臨床試驗經驗",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "8.3",
+          "parent_id": "8",
+          "level": 2,
+          "number": "8.3",
+          "title": "上市後經驗",
+          "title_html": "上市後經驗",
+          "path": [
+            "副作用/不良反應",
+            "上市後經驗"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "8.3\n上市後經驗",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "9",
+          "parent_id": null,
+          "level": 1,
+          "number": "9",
+          "title": "過量",
+          "title_html": "過量",
+          "path": [
+            "過量"
+          ],
+          "content_text": "(依文獻記載) 症狀與徵狀 Zidolam過量的經驗相當有限。在lamivudine和zidovudine急性過量情況下尚未出現與列出之不良反應不同的特殊徵狀或症狀。 治療 如果發生過量時，應監測病人的中毒症狀(參閱8. 副作用/不良反應)，需要時給予支持性治療。因為lamivudine可經透析排出體外，因此持續血液透析可用以治療過量，但這並未經研究證實。血液透析及腹膜透析似乎對排除zidovudine的效果有限，但可加強醛糖酸代謝物的排除。醫師應參考lamivudine和zidovudine的個別處分用藥資訊以獲得進一步的瞭解。",
+          "content_html": "<p><strong>(依文獻記載)</strong></p><p style=\"text-align:justify;\"><u>症狀與徵狀</u></p><p style=\"text-align:justify;\">Zidolam過量的經驗相當有限。在lamivudine和zidovudine急性過量情況下尚未出現與列出之不良反應不同的特殊徵狀或症狀。</p><p style=\"text-align:justify;\"><u>治療</u></p><p>如果發生過量時，應監測病人的中毒症狀(參閱8. 副作用/不良反應)，需要時給予支持性治療。因為lamivudine可經透析排出體外，因此持續血液透析可用以治療過量，但這並未經研究證實。血液透析及腹膜透析似乎對排除zidovudine的效果有限，但可加強醛糖酸代謝物的排除。醫師應參考lamivudine和zidovudine的個別處分用藥資訊以獲得進一步的瞭解。</p>",
+          "search_text": "9\n過量\n(依文獻記載) 症狀與徵狀 Zidolam過量的經驗相當有限。在lamivudine和zidovudine急性過量情況下尚未出現與列出之不良反應不同的特殊徵狀或症狀。 治療 如果發生過量時，應監測病人的中毒症狀(參閱8. 副作用/不良反應)，需要時給予支持性治療。因為lamivudine可經透析排出體外，因此持續血液透析可用以治療過量，但這並未經研究證實。血液透析及腹膜透析似乎對排除zidovudine的效果有限，但可加強醛糖酸代謝物的排除。醫師應參考lamivudine和zidovudine的個別處分用藥資訊以獲得進一步的瞭解。",
+          "images": [],
+          "style": {
+            "border": true,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "10",
+          "parent_id": null,
+          "level": 1,
+          "number": "10",
+          "title": "藥理特性",
+          "title_html": "藥理特性",
+          "path": [
+            "藥理特性"
+          ],
+          "content_text": "(依文獻記載)",
+          "content_html": "<p><strong>(依文獻記載)</strong></p>",
+          "search_text": "10\n藥理特性\n(依文獻記載)",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "10.1",
+          "parent_id": "10",
+          "level": 2,
+          "number": "10.1",
+          "title": "作用機轉",
+          "title_html": "作用機轉",
+          "path": [
+            "藥理特性",
+            "作用機轉"
+          ],
+          "content_text": "Lamivudine和zidovudine為HIV-1及HIV-2之強效、選擇性抑制劑。兩種藥物都會經由細胞內激酵素(kinase)代謝為5'-triphosphate (TP)。Lamivudine-TP和zidovudine-TP為HIV反轉錄酵素之接受器，因此為其競爭性抑制物。但是，其主要抗病毒活性是以三磷酸形式(triphosphate)嵌入病毒DNA鏈中以造成鏈結終斷。Lamivudine和zidovudine之三磷酸(triphosphate)化合物對寄主細胞之DNA聚合酵素(polymerases)的親和力明顯較低。Lamivudine與其他反轉錄病毒藥物(測試藥物: abacavir, didanosine, nevirapine, zalcitabine和zidovudine)在體外無拮抗作用。Zidovudine與其他反轉錄病毒藥物(測試藥物: abacavir, didanosine, lamivudine和干擾素-α)在體外無拮抗作用。在體外研究中證實，lamivudine對週邊血液淋巴球、已建立之淋巴及單核白血球-巨噬細胞的細胞株、體外各種骨髓前驅細胞皆為低細胞毒性，因此，lamivudine在體外有較高的治療劑量範圍。",
+          "content_html": "<p>Lamivudine和zidovudine為HIV-1及HIV-2之強效、選擇性抑制劑。兩種藥物都會經由細胞內激酵素(kinase)代謝為5'-triphosphate (TP)。Lamivudine-TP和zidovudine-TP為HIV反轉錄酵素之接受器，因此為其競爭性抑制物。但是，其主要抗病毒活性是以三磷酸形式(triphosphate)嵌入病毒DNA鏈中以造成鏈結終斷。Lamivudine和zidovudine之三磷酸(triphosphate)化合物對寄主細胞之DNA聚合酵素(polymerases)的親和力明顯較低。Lamivudine與其他反轉錄病毒藥物(測試藥物: abacavir, didanosine, nevirapine, zalcitabine和zidovudine)在體外無拮抗作用。Zidovudine與其他反轉錄病毒藥物(測試藥物: abacavir, didanosine, lamivudine和干擾素-α)在體外無拮抗作用。在體外研究中證實，lamivudine對週邊血液淋巴球、已建立之淋巴及單核白血球-巨噬細胞的細胞株、體外各種骨髓前驅細胞皆為低細胞毒性，因此，lamivudine在體外有較高的治療劑量範圍。</p>",
+          "search_text": "10.1\n作用機轉\nLamivudine和zidovudine為HIV-1及HIV-2之強效、選擇性抑制劑。兩種藥物都會經由細胞內激酵素(kinase)代謝為5'-triphosphate (TP)。Lamivudine-TP和zidovudine-TP為HIV反轉錄酵素之接受器，因此為其競爭性抑制物。但是，其主要抗病毒活性是以三磷酸形式(triphosphate)嵌入病毒DNA鏈中以造成鏈結終斷。Lamivudine和zidovudine之三磷酸(triphosphate)化合物對寄主細胞之DNA聚合酵素(polymerases)的親和力明顯較低。Lamivudine與其他反轉錄病毒藥物(測試藥物: abacavir, didanosine, nevirapine, zalcitabine和zidovudine)在體外無拮抗作用。Zidovudine與其他反轉錄病毒藥物(測試藥物: abacavir, didanosine, lamivudine和干擾素-α)在體外無拮抗作用。在體外研究中證實，lamivudine對週邊血液淋巴球、已建立之淋巴及單核白血球-巨噬細胞的細胞株、體外各種骨髓前驅細胞皆為低細胞毒性，因此，lamivudine在體外有較高的治療劑量範圍。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "10.2",
+          "parent_id": "10",
+          "level": 2,
+          "number": "10.2",
+          "title": "藥效藥理特性",
+          "title_html": "藥效藥理特性",
+          "path": [
+            "藥理特性",
+            "藥效藥理特性"
+          ],
+          "content_text": "ATC代碼 藥理治療群-核苷類似物，ATC Code: J05AF30。 藥效動⼒學 HIV-1對於lamivudine產生抗藥性的機轉，可能與病毒在接近其反轉錄(RT)活性位置的第184個胺基酸發生改變(M184V)有關。此突變造成在體外試驗時或HIV-1感染的病人身上給予lamivudine抗反轉錄藥物治療的時間被延長。M184V突變後的病毒對於lamivudine的感受性明顯降低，並且在體外試驗中可以發現病毒複製的數量減少。體外試驗顯示，具zidovudine抗藥性的病毒在獲得lamivudine抗藥性的同時，可能轉變為對zidovudine敏感。這些臨床證據還必須被進一步證實。 M184V RT的突變作為交互抗藥性的參考指標，只局限於核苷抑制劑此類的抗反轉錄病毒藥物。Zidovudine與stavudine對於具有lamivudine抗藥性的HIV-1病毒仍然具有活性，而abacavir對於產生M184V RT突變以外具有lamivudine抗藥性的HIV-1病毒仍然具有活性，M184V RT突變病毒株對於didanosine與zalcitabine的感受性降低至少四倍；這些具有臨床上的顯著意義的發現還不十分清楚。 HIV病毒已知會對胸腺嘧啶類似物的藥物(zidovudine為其中之一)產生抗藥性，其抗藥性的產生是因為HIV反轉錄酶第41、67、70、210、215和219的位置逐步地累積產生多達6個專一性的突變。對於胸腺嘧啶類似物的藥物，病毒會經由合併第41和215個位置的突變而獲得顯性抗藥性；或是經由累積6個突變位置中至少4個突變位置。這些對胸腺嘧啶類似物的單獨突變的HIV反轉錄酶，對於任何其他的核苷並不會引起高量的交互抗藥性，因此容許病人接著使用其他已核准的反轉錄酶抑制劑。 在兩種多重抗藥性的突變模式中，第一種是HIV反轉錄酶第62、75、77、116和151的位置產生突變；第二種通常是包含了第T69的位置改變為S (Serine)的突變，加上同一位置插入6個鹼基對，因而造成對zidovudine和其他已核准的核苷反轉錄酶抑制劑的顯性抗藥性。這兩種的任何一種多核苷抗藥性的突變模式都會嚴重的限制未來治療的選擇性。 臨床試驗已證實，lamivudine與zidovudine併用可減少HIV-1病毒量(viral load)並增加CD4+細胞的數目。臨床終點資料指出，lamivudine與zidovudine併用，或與包含zidovudine之療法併用，可以顯著減低疾病進展及死亡的危險性。 個別來說，在體外試驗中lamivudine和zidovudine治療曾接觸之核苷類似物的HIV臨床分離菌株其敏感度會降低。臨床試驗證實併用lamivudine與zidovudine，對先前未經抗反轉錄病毒藥物治療的分離菌株可以延緩其出現單獨地zidovudine抗藥性。 體外試驗中的敏感度試驗尚未經標準化且結果亦可能因不同的方法而有變異。體外試驗中對lamivudine和/或zidovudine的HIV感受性和藥物治療所可能產生的臨床反應則尚在研究當中。 Lamivudine與zidovudine經常與其他同種類的核苷反轉錄酶抑制劑或其他不同種類的抗反轉錄病毒劑(蛋白酶抑制劑、非核苷反轉錄酶抑制劑)一起使用於抗反轉錄病毒合併療法中。 含有lamivudine的抗反轉錄病毒合併療法，對於抗反轉錄病毒劑無效及體內具有M184V突變病毒株的病人仍可顯示其治療效果。 暴露後的預防(PEP)： 國際認可的規範(疾病管制及預防中心-1998年，6月)建議：在意外暴露於愛滋病原感染過的血液時，例如針頭刺傷，應立即合併投予zidovudine及lamivudine (於1-2小時內)，若是高危險之感染應加入蛋白酶抑制劑於療程中。建議抗反轉錄病毒的預防應持續4個星期。由於暴露後預防的對照型臨床研究並未進行，故其輔助資料有限。即使是馬上使用抗反轉錄病毒藥來治療，還是可能會產生血清轉化(受感染)的結果。",
+          "content_html": "<p style=\"text-align:justify;\"><u>ATC代碼</u></p><p style=\"text-align:justify;\">藥理治療群-核苷類似物，ATC Code: J05AF30。</p><p style=\"text-align:justify;\"><u>藥效動⼒學</u></p><p style=\"text-align:justify;\">HIV-1對於lamivudine產生抗藥性的機轉，可能與病毒在接近其反轉錄(RT)活性位置的第184個胺基酸發生改變(M184V)有關。此突變造成在體外試驗時或HIV-1感染的病人身上給予lamivudine抗反轉錄藥物治療的時間被延長。M184V突變後的病毒對於lamivudine的感受性明顯降低，並且在體外試驗中可以發現病毒複製的數量減少。體外試驗顯示，具zidovudine抗藥性的病毒在獲得lamivudine抗藥性的同時，可能轉變為對zidovudine敏感。這些臨床證據還必須被進一步證實。</p><p style=\"text-align:justify;\">M184V RT的突變作為交互抗藥性的參考指標，只局限於核苷抑制劑此類的抗反轉錄病毒藥物。Zidovudine與stavudine對於具有lamivudine抗藥性的HIV-1病毒仍然具有活性，而abacavir對於產生M184V RT突變以外具有lamivudine抗藥性的HIV-1病毒仍然具有活性，M184V RT突變病毒株對於didanosine與zalcitabine的感受性降低至少四倍；這些具有臨床上的顯著意義的發現還不十分清楚。</p><p style=\"text-align:justify;\">HIV病毒已知會對胸腺嘧啶類似物的藥物(zidovudine為其中之一)產生抗藥性，其抗藥性的產生是因為HIV反轉錄酶第41、67、70、210、215和219的位置逐步地累積產生多達6個專一性的突變。對於胸腺嘧啶類似物的藥物，病毒會經由合併第41和215個位置的突變而獲得顯性抗藥性；或是經由累積6個突變位置中至少4個突變位置。這些對胸腺嘧啶類似物的單獨突變的HIV反轉錄酶，對於任何其他的核苷並不會引起高量的交互抗藥性，因此容許病人接著使用其他已核准的反轉錄酶抑制劑。</p><p style=\"text-align:justify;\">在兩種多重抗藥性的突變模式中，第一種是HIV反轉錄酶第62、75、77、116和151的位置產生突變；第二種通常是包含了第T69的位置改變為S (Serine)的突變，加上同一位置插入6個鹼基對，因而造成對zidovudine和其他已核准的核苷反轉錄酶抑制劑的顯性抗藥性。這兩種的任何一種多核苷抗藥性的突變模式都會嚴重的限制未來治療的選擇性。</p><p style=\"text-align:justify;\">臨床試驗已證實，lamivudine與zidovudine併用可減少HIV-1病毒量(viral load)並增加CD4+細胞的數目。臨床終點資料指出，lamivudine與zidovudine併用，或與包含zidovudine之療法併用，可以顯著減低疾病進展及死亡的危險性。</p><p style=\"text-align:justify;\">個別來說，在體外試驗中lamivudine和zidovudine治療曾接觸之核苷類似物的HIV臨床分離菌株其敏感度會降低。臨床試驗證實併用lamivudine與zidovudine，對先前未經抗反轉錄病毒藥物治療的分離菌株可以延緩其出現單獨地zidovudine抗藥性。</p><p style=\"text-align:justify;\">體外試驗中的敏感度試驗尚未經標準化且結果亦可能因不同的方法而有變異。體外試驗中對lamivudine和/或zidovudine的HIV感受性和藥物治療所可能產生的臨床反應則尚在研究當中。</p><p style=\"text-align:justify;\">Lamivudine與zidovudine經常與其他同種類的核苷反轉錄酶抑制劑或其他不同種類的抗反轉錄病毒劑(蛋白酶抑制劑、非核苷反轉錄酶抑制劑)一起使用於抗反轉錄病毒合併療法中。</p><p style=\"text-align:justify;\">含有lamivudine的抗反轉錄病毒合併療法，對於抗反轉錄病毒劑無效及體內具有M184V突變病毒株的病人仍可顯示其治療效果。</p><p style=\"text-align:justify;\"><u>暴露後的預防(PEP)：</u></p><p>國際認可的規範(疾病管制及預防中心-1998年，6月)建議：在意外暴露於愛滋病原感染過的血液時，例如針頭刺傷，應立即合併投予zidovudine及lamivudine (於1-2小時內)，若是高危險之感染應加入蛋白酶抑制劑於療程中。建議抗反轉錄病毒的預防應持續4個星期。由於暴露後預防的對照型臨床研究並未進行，故其輔助資料有限。即使是馬上使用抗反轉錄病毒藥來治療，還是可能會產生血清轉化(受感染)的結果。</p>",
+          "search_text": "10.2\n藥效藥理特性\nATC代碼 藥理治療群-核苷類似物，ATC Code: J05AF30。 藥效動⼒學 HIV-1對於lamivudine產生抗藥性的機轉，可能與病毒在接近其反轉錄(RT)活性位置的第184個胺基酸發生改變(M184V)有關。此突變造成在體外試驗時或HIV-1感染的病人身上給予lamivudine抗反轉錄藥物治療的時間被延長。M184V突變後的病毒對於lamivudine的感受性明顯降低，並且在體外試驗中可以發現病毒複製的數量減少。體外試驗顯示，具zidovudine抗藥性的病毒在獲得lamivudine抗藥性的同時，可能轉變為對zidovudine敏感。這些臨床證據還必須被進一步證實。 M184V RT的突變作為交互抗藥性的參考指標，只局限於核苷抑制劑此類的抗反轉錄病毒藥物。Zidovudine與stavudine對於具有lamivudine抗藥性的HIV-1病毒仍然具有活性，而abacavir對於產生M184V RT突變以外具有lamivudine抗藥性的HIV-1病毒仍然具有活性，M184V RT突變病毒株對於didanosine與zalcitabine的感受性降低至少四倍；這些具有臨床上的顯著意義的發現還不十分清楚。 HIV病毒已知會對胸腺嘧啶類似物的藥物(zidovudine為其中之一)產生抗藥性，其抗藥性的產生是因為HIV反轉錄酶第41、67、70、210、215和219的位置逐步地累積產生多達6個專一性的突變。對於胸腺嘧啶類似物的藥物，病毒會經由合併第41和215個位置的突變而獲得顯性抗藥性；或是經由累積6個突變位置中至少4個突變位置。這些對胸腺嘧啶類似物的單獨突變的HIV反轉錄酶，對於任何其他的核苷並不會引起高量的交互抗藥性，因此容許病人接著使用其他已核准的反轉錄酶抑制劑。 在兩種多重抗藥性的突變模式中，第一種是HIV反轉錄酶第62、75、77、116和151的位置產生突變；第二種通常是包含了第T69的位置改變為S (Serine)的突變，加上同一位置插入6個鹼基對，因而造成對zidovudine和其他已核准的核苷反轉錄酶抑制劑的顯性抗藥性。這兩種的任何一種多核苷抗藥性的突變模式都會嚴重的限制未來治療的選擇性。 臨床試驗已證實，lamivudine與zidovudine併用可減少HIV-1病毒量(viral load)並增加CD4+細胞的數目。臨床終點資料指出，lamivudine與zidovudine併用，或與包含zidovudine之療法併用，可以顯著減低疾病進展及死亡的危險性。 個別來說，在體外試驗中lamivudine和zidovudine治療曾接觸之核苷類似物的HIV臨床分離菌株其敏感度會降低。臨床試驗證實併用lamivudine與zidovudine，對先前未經抗反轉錄病毒藥物治療的分離菌株可以延緩其出現單獨地zidovudine抗藥性。 體外試驗中的敏感度試驗尚未經標準化且結果亦可能因不同的方法而有變異。體外試驗中對lamivudine和/或zidovudine的HIV感受性和藥物治療所可能產生的臨床反應則尚在研究當中。 Lamivudine與zidovudine經常與其他同種類的核苷反轉錄酶抑制劑或其他不同種類的抗反轉錄病毒劑(蛋白酶抑制劑、非核苷反轉錄酶抑制劑)一起使用於抗反轉錄病毒合併療法中。 含有lamivudine的抗反轉錄病毒合併療法，對於抗反轉錄病毒劑無效及體內具有M184V突變病毒株的病人仍可顯示其治療效果。 暴露後的預防(PEP)： 國際認可的規範(疾病管制及預防中心-1998年，6月)建議：在意外暴露於愛滋病原感染過的血液時，例如針頭刺傷，應立即合併投予zidovudine及lamivudine (於1-2小時內)，若是高危險之感染應加入蛋白酶抑制劑於療程中。建議抗反轉錄病毒的預防應持續4個星期。由於暴露後預防的對照型臨床研究並未進行，故其輔助資料有限。即使是馬上使用抗反轉錄病毒藥來治療，還是可能會產生血清轉化(受感染)的結果。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "10.3",
+          "parent_id": "10",
+          "level": 2,
+          "number": "10.3",
+          "title": "臨床前安全性資料",
+          "title_html": "臨床前安全性資料",
+          "path": [
+            "藥理特性",
+            "臨床前安全性資料"
+          ],
+          "content_text": "在lamivudine併用zidovudine的研究中並未觀察到有毒性加成作用。兩種藥物併用的臨床相關性影響為貧血、嗜中性白血球減少症及白血球減少症。 致癌性、致突變性 在長期口服致癌性的大鼠及小鼠研究結果中，lamivudine未顯示有任何致癌的可能性。 於大鼠及小鼠之zidovudine口服致癌性研究結果中，發現晚期出現陰道上皮細胞腫瘤。目前不論是在性別或其他物種中，並沒有觀察到與zidovudine相關之腫瘤。在一系列陰道致癌性研究中則證實，陰道腫瘤的產生是因為齧齒類動物的陰道上皮細胞長期暴露於尿液中高濃度未代謝的zidovudine這項假說。齧齒類動物致癌性對於人類的預測值研究還不確定，並且依此方式進行而在臨床上具有顯著意義的發現還並不十分清楚。 此外，目前已進行兩組小鼠經胎盤致癌性的研究，其中一個研究是由美國國家癌症研究所進行，在母鼠懷孕的第12到第18天，給予母鼠zidovudine最大耐受劑量，初生小鼠出生一年後，發現在最高劑量組(420毫克/公斤/體重)會增加小鼠肺臟、肝臟和雌鼠的生殖道中腫瘤產生的機率。 第二個研究則給予小鼠最高劑量達40毫克/公斤的zidovudine 24個月，包含暴露藥物於開始形成胎鼠的懷孕第10天。治療相關的結果僅限於小鼠晚期發生陰道上皮細胞腫瘤，其結果與標準口服致癌性研究的結果具有相似的發生率和相同的時間點發病。因此第二個研究結果提出，沒有證據顯示zidovudine具有經胎盤的致癌性的風險。 綜合第一個研究結果顯示有經胎盤致癌性的假設性風險，然而感染HIV的孕婦服用zidovudine已證明會降低母嬰垂直感染的機率。 Lamivudine和zidovudine在細菌試驗中都不具突變性，但如同許多核苷類似物，在哺乳動物之體外試驗中都仍具有這類活性，例如老鼠淋巴瘤分析試驗。體內研究中，lamivudine在高於臨床血漿值40-50倍的劑量下未顯示具有任何遺傳毒性。因為lamivudine的體外突變性活性無法在體內試驗中得證，因此lamivudine對接受治療的病人來說不應被視為具遺傳毒性危險性。 Zidovudine在老鼠核仁試驗中，在口服多次劑量後顯示具碎裂性作用(clastogenic effect)。從接受zidovudine治療的AIDS病人所取得之血液淋巴細胞檢體中，亦觀察到較高數目的染色體斷裂現象。一項前導型的研究證實，zidovudine會嵌入成人(包括感染HIV的孕婦正以服用zidovudine治療；或是預防母嬰垂直感染)白血球細胞核中的DNA，服用zidovudine治療的孕婦也發現，zidovudine會嵌入嬰兒臍帶血中的白血球DNA。此結果所引發的臨床表現則尚待了解。 生殖毒理學 在動物的生殖研究顯示lamivudine和zidovudine會通過胎盤，而此項結果在人類的生殖研究中也已確認。對懷孕兔子投予相當於人類全身性暴露量的lamivudine，會使早期胚胎死亡小幅度增加。然而，大鼠在非常高的全身性暴露量下，並沒有胚胎死亡的證據。Zidovudine只有在極高的全身性暴露量下，才會在這兩種動物中看得到類似的作用。 在動物的研究中顯示lamivudine並不會導致畸胎。當zidovudine於母體毒性劑量下，會增加胚胎小鼠在器官形成時導致畸型的機率，但是目前沒有證據顯示低劑量下會有胚胎異常的情況。 在母鼠和公鼠的的研究中沒有證據顯示zidovudine和lamivudine會影響生育力。",
+          "content_html": "<p style=\"text-align:justify;\">在lamivudine併用zidovudine的研究中並未觀察到有毒性加成作用。兩種藥物併用的臨床相關性影響為貧血、嗜中性白血球減少症及白血球減少症。</p><ul><li style=\"text-align:justify;\">致癌性、致突變性</li></ul><p style=\"text-align:justify;\">在長期口服致癌性的大鼠及小鼠研究結果中，lamivudine未顯示有任何致癌的可能性。</p><p style=\"text-align:justify;\">於大鼠及小鼠之zidovudine口服致癌性研究結果中，發現晚期出現陰道上皮細胞腫瘤。目前不論是在性別或其他物種中，並沒有觀察到與zidovudine相關之腫瘤。在一系列陰道致癌性研究中則證實，陰道腫瘤的產生是因為齧齒類動物的陰道上皮細胞長期暴露於尿液中高濃度未代謝的zidovudine這項假說。齧齒類動物致癌性對於人類的預測值研究還不確定，並且依此方式進行而在臨床上具有顯著意義的發現還並不十分清楚。</p><p style=\"text-align:justify;\">此外，目前已進行兩組小鼠經胎盤致癌性的研究，其中一個研究是由美國國家癌症研究所進行，在母鼠懷孕的第12到第18天，給予母鼠zidovudine最大耐受劑量，初生小鼠出生一年後，發現在最高劑量組(420毫克/公斤/體重)會增加小鼠肺臟、肝臟和雌鼠的生殖道中腫瘤產生的機率。</p><p style=\"text-align:justify;\">第二個研究則給予小鼠最高劑量達40毫克/公斤的zidovudine 24個月，包含暴露藥物於開始形成胎鼠的懷孕第10天。治療相關的結果僅限於小鼠晚期發生陰道上皮細胞腫瘤，其結果與標準口服致癌性研究的結果具有相似的發生率和相同的時間點發病。因此第二個研究結果提出，沒有證據顯示zidovudine具有經胎盤的致癌性的風險。</p><p style=\"text-align:justify;\">綜合第一個研究結果顯示有經胎盤致癌性的假設性風險，然而感染HIV的孕婦服用zidovudine已證明會降低母嬰垂直感染的機率。</p><p style=\"text-align:justify;\">Lamivudine和zidovudine在細菌試驗中都不具突變性，但如同許多核苷類似物，在哺乳動物之體外試驗中都仍具有這類活性，例如老鼠淋巴瘤分析試驗。體內研究中，lamivudine在高於臨床血漿值40-50倍的劑量下未顯示具有任何遺傳毒性。因為lamivudine的體外突變性活性無法在體內試驗中得證，因此lamivudine對接受治療的病人來說不應被視為具遺傳毒性危險性。</p><p style=\"text-align:justify;\">Zidovudine在老鼠核仁試驗中，在口服多次劑量後顯示具碎裂性作用(clastogenic effect)。從接受zidovudine治療的AIDS病人所取得之血液淋巴細胞檢體中，亦觀察到較高數目的染色體斷裂現象。一項前導型的研究證實，zidovudine會嵌入成人(包括感染HIV的孕婦正以服用zidovudine治療；或是預防母嬰垂直感染)白血球細胞核中的DNA，服用zidovudine治療的孕婦也發現，zidovudine會嵌入嬰兒臍帶血中的白血球DNA。此結果所引發的臨床表現則尚待了解。</p><ul><li style=\"text-align:justify;\">生殖毒理學</li></ul><p style=\"text-align:justify;\">在動物的生殖研究顯示lamivudine和zidovudine會通過胎盤，而此項結果在人類的生殖研究中也已確認。對懷孕兔子投予相當於人類全身性暴露量的lamivudine，會使早期胚胎死亡小幅度增加。然而，大鼠在非常高的全身性暴露量下，並沒有胚胎死亡的證據。Zidovudine只有在極高的全身性暴露量下，才會在這兩種動物中看得到類似的作用。</p><p style=\"text-align:justify;\">在動物的研究中顯示lamivudine並不會導致畸胎。當zidovudine於母體毒性劑量下，會增加胚胎小鼠在器官形成時導致畸型的機率，但是目前沒有證據顯示低劑量下會有胚胎異常的情況。</p><p>在母鼠和公鼠的的研究中沒有證據顯示zidovudine和lamivudine會影響生育力。</p>",
+          "search_text": "10.3\n臨床前安全性資料\n在lamivudine併用zidovudine的研究中並未觀察到有毒性加成作用。兩種藥物併用的臨床相關性影響為貧血、嗜中性白血球減少症及白血球減少症。 致癌性、致突變性 在長期口服致癌性的大鼠及小鼠研究結果中，lamivudine未顯示有任何致癌的可能性。 於大鼠及小鼠之zidovudine口服致癌性研究結果中，發現晚期出現陰道上皮細胞腫瘤。目前不論是在性別或其他物種中，並沒有觀察到與zidovudine相關之腫瘤。在一系列陰道致癌性研究中則證實，陰道腫瘤的產生是因為齧齒類動物的陰道上皮細胞長期暴露於尿液中高濃度未代謝的zidovudine這項假說。齧齒類動物致癌性對於人類的預測值研究還不確定，並且依此方式進行而在臨床上具有顯著意義的發現還並不十分清楚。 此外，目前已進行兩組小鼠經胎盤致癌性的研究，其中一個研究是由美國國家癌症研究所進行，在母鼠懷孕的第12到第18天，給予母鼠zidovudine最大耐受劑量，初生小鼠出生一年後，發現在最高劑量組(420毫克/公斤/體重)會增加小鼠肺臟、肝臟和雌鼠的生殖道中腫瘤產生的機率。 第二個研究則給予小鼠最高劑量達40毫克/公斤的zidovudine 24個月，包含暴露藥物於開始形成胎鼠的懷孕第10天。治療相關的結果僅限於小鼠晚期發生陰道上皮細胞腫瘤，其結果與標準口服致癌性研究的結果具有相似的發生率和相同的時間點發病。因此第二個研究結果提出，沒有證據顯示zidovudine具有經胎盤的致癌性的風險。 綜合第一個研究結果顯示有經胎盤致癌性的假設性風險，然而感染HIV的孕婦服用zidovudine已證明會降低母嬰垂直感染的機率。 Lamivudine和zidovudine在細菌試驗中都不具突變性，但如同許多核苷類似物，在哺乳動物之體外試驗中都仍具有這類活性，例如老鼠淋巴瘤分析試驗。體內研究中，lamivudine在高於臨床血漿值40-50倍的劑量下未顯示具有任何遺傳毒性。因為lamivudine的體外突變性活性無法在體內試驗中得證，因此lamivudine對接受治療的病人來說不應被視為具遺傳毒性危險性。 Zidovudine在老鼠核仁試驗中，在口服多次劑量後顯示具碎裂性作用(clastogenic effect)。從接受zidovudine治療的AIDS病人所取得之血液淋巴細胞檢體中，亦觀察到較高數目的染色體斷裂現象。一項前導型的研究證實，zidovudine會嵌入成人(包括感染HIV的孕婦正以服用zidovudine治療；或是預防母嬰垂直感染)白血球細胞核中的DNA，服用zidovudine治療的孕婦也發現，zidovudine會嵌入嬰兒臍帶血中的白血球DNA。此結果所引發的臨床表現則尚待了解。 生殖毒理學 在動物的生殖研究顯示lamivudine和zidovudine會通過胎盤，而此項結果在人類的生殖研究中也已確認。對懷孕兔子投予相當於人類全身性暴露量的lamivudine，會使早期胚胎死亡小幅度增加。然而，大鼠在非常高的全身性暴露量下，並沒有胚胎死亡的證據。Zidovudine只有在極高的全身性暴露量下，才會在這兩種動物中看得到類似的作用。 在動物的研究中顯示lamivudine並不會導致畸胎。當zidovudine於母體毒性劑量下，會增加胚胎小鼠在器官形成時導致畸型的機率，但是目前沒有證據顯示低劑量下會有胚胎異常的情況。 在母鼠和公鼠的的研究中沒有證據顯示zidovudine和lamivudine會影響生育力。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "11",
+          "parent_id": null,
+          "level": 1,
+          "number": "11",
+          "title": "藥物動力學特性",
+          "title_html": "藥物動力學特性",
+          "path": [
+            "藥物動力學特性"
+          ],
+          "content_text": "(依文獻記載) 【吸收】 Lamivudine和zidovudine在腸道之吸收良好。成人口服lamivudine的生體可用率為80-85%，而zidovudine為60-70%。 在一項生體相等性(bioequivalence)研究中比較lamivudine/zidovudine 150/300 mg膜衣錠和lamivudine 150毫克及zidovudine 300毫克錠劑併用的情況。而食物對吸收速率及程度的影響也進行研究。當給予空腹病人lamivudine/zidovudine 150/300 mg膜衣錠和lamivudine150毫克及zidovudine 300毫克錠劑分開給予時具生體相等性。 在lamivudine/zidovudine 150/300 mg膜衣錠給藥後，lamivudine和zidovudine的Cmax值(95%的信賴區間)分別為1.5 (1.3-1.8) μg/mL及1.8 (1.5-2.2) μg/mL。平均(範圍) lamivudine和zidovudine的tmax值分別為0.75 (0.50-2.00)小時及0.50 (0.25-2.00)小時。lamivudine/zidovudine 150/300 mg膜衣錠與食物同時服用後，lamivudine和zidovudine的吸收程度(AUC)及半衰期的評估值和空腹時的情況相同，但吸收速率(Cmax, tmax)較慢。根據這些資料，Zidolam可於飯前或飯後給予。 壓碎藥錠後加入少量半固態食物或液體服用應不會對藥物性質產生影響，因此也應不會改變臨床療效。此結論係基於病人壓碎藥錠後100%加入少量半固態食物或液體並立即服用的假設，從藥物活性成份的物化和藥動學特性、以及體外試驗lamivudine-zidovudine藥錠於水中的溶解行為推論而來。 【分佈】 Lamivudine和zidovudine的靜脈研究顯示其平均擬似分佈體積分別為1.3和1.6 L/kg。Lamivudine在治療劑量範圍內呈線性藥物動力學特性，且和主要的血漿蛋白(白蛋白)的結合率有限(在體外試驗中< 36%的血清白蛋白)。Zidovudine和血漿蛋白結合率為34%至38%。不必考慮Zidolam與蛋白結合部位置換有關的交互作用。 數據顯示lamivudine和zidovudine會通過中樞神經系統，並到達腦脊髓液(CSF)。Lamivudine和zidovudine在口服2-4小時後在CSF/血清的平均濃度比率分別約為0.12及0.5。Lamivudine的真正穿透程度或與臨床有效性間的相關性則仍待了解。 【代謝】 Lamivudine的代謝作用並不是主要的排除路徑。Lamivudine主要是以原態形式經由腎臟排泄達到清除的目的。因肝臟代謝作用只佔小部份(5-10%)且血漿結合率低，因此代謝性藥物和lamivudine產生交互作用的可能性很低。Zidovudine的5'-glucuronide為血漿及尿液中的主要代謝物，約佔腎臟排泄藥物的50-80%。Zidovudine在靜脈給藥後的代謝物為3'-amino-3'-deoxythymidine (AMT)。 【排除】 Lamivudine之排除半衰期為18至19小時。Lamivudine的平均全身清除率約為0.32 L/h/kg，主要是經由有機性陽離子傳遞系統的腎臟來清除(> 70%)。在zidovudine的靜脈研究中，平均最終血漿半衰期為1.1小時，而平均全身清除率為1.6 L/h/kg。Zidovudine腎臟清除的估計值為0.34 L/h/kg，主要是經由腎臟之腎小球過濾作用及主動腎小管分泌作用。 特殊病人族群 老人： 尚未有65歲以上老人有關lamivudine和zidovudine之藥物動力學資料。 孩童： 對年齡5至6個月以上的孩童，zidovudine的藥動學特性與成人相似。Zidovudine可從腸道吸收，在所有針對成人和孩童研究的劑量中，生體利用率為60至74%，平均值65%。服用劑量為120 mg zidovudine(於液體中)/m2體表面積後的Cssmax量為4.45 μM (1.19 μg/mL)，劑量為180 mg/m2體表面積時則是7.7 μM (2.06 μg/mL)。孩童每日服用180 mg/m2劑量四次產生的全身接觸量(24小時AUC 40.0 hr μM或10.7 hr μg/mL)，與成人每日服用200 mg劑量六次產生的全身接觸量(40.7 hr μM或10.9 hr μg/m)相同。 針對6位年齡2至13歲的HIV感染孩童受試者，在每日服用三次120 mg/m2 zidovudine以及轉換成每日兩次180 mg/m2後皆評估其zidovudine血漿藥動學。每日服用兩次療法的血漿中全身接觸量(每日AUC和Cmax)，與每日服用三次但每日總劑量相同的全身接觸量相當。 一般來說，孩童病人的lamivudine藥動學與成人相似。然而，年齡低於12歲的孩童病人其絕對生體利用率(約55-65%)較低。此外，年齡較低的孩童病人其全身廓清率較高，然後隨年齡增長而減少，約12歲時即與成人相當。由於這些差異，孩童的lamivudine建議劑量(3個月至12歲；約6 kg至40 kg)為8 mg/kg/day。 此劑量會達成平均AUC0-12範圍約3,800至5,300 ng·h/ml。最近的研究結果指出，與其他年齡群組相比，2歲以上至未滿6歲的孩童接觸量降低約30%。目前仍有待支持本結論的進一步數據出爐。至今現有的數據並未暗示lamivudine對此年齡層療效較差。 腎臟功能不全： 於腎臟功能有障礙的病人的研究中顯示，由於腎臟廓清率的下降，會導致lamivudine在血中濃度曲線下面積(AUC)上升，因此病人的肌酸酐(creatinine)廓清率若低於30毫升/分鐘(mL/min)則需降低其劑量。嚴重腎衰竭病人的zidovudine濃度會增加。 肝功能不全： 有限的肝硬化的病人所得之資料顯示，肝功能不全的病人因醛糖酸化作用(glucuronidation)的減少，可能會發生zidovudine累積的現象。因此對於嚴重肝功能受損的病人可能需要調整zidovudine的劑量。 孕婦： 孕婦之lamivudine和zidovudine藥物動力學與未懷孕之成人類似。在人類，由於lamivudine會經由被動運輸通過胎盤，當嬰兒出生時，其lamivudine血清濃度與分娩時之母體及臍帶濃度相似。在血漿中測得的zidovudine和觀察到的結果都與lamivudine相似。",
+          "content_html": "<p><strong>(依文獻記載)</strong></p><p style=\"text-align:justify;\"><strong>【吸收】</strong></p><p style=\"text-align:justify;\">Lamivudine和zidovudine在腸道之吸收良好。成人口服lamivudine的生體可用率為80-85%，而zidovudine為60-70%。</p><p style=\"text-align:justify;\">在一項生體相等性(bioequivalence)研究中比較lamivudine/zidovudine 150/300 mg膜衣錠和lamivudine 150毫克及zidovudine 300毫克錠劑併用的情況。而食物對吸收速率及程度的影響也進行研究。當給予空腹病人lamivudine/zidovudine 150/300 mg膜衣錠和lamivudine150毫克及zidovudine 300毫克錠劑分開給予時具生體相等性。</p><p style=\"text-align:justify;\">在lamivudine/zidovudine 150/300 mg膜衣錠給藥後，lamivudine和zidovudine的C<sub>max</sub>值(95%的信賴區間)分別為1.5 (1.3-1.8) μg/mL及1.8 (1.5-2.2) μg/mL。平均(範圍) lamivudine和zidovudine的t<sub>max</sub>值分別為0.75 (0.50-2.00)小時及0.50 (0.25-2.00)小時。lamivudine/zidovudine 150/300 mg膜衣錠與食物同時服用後，lamivudine和zidovudine的吸收程度(AUC)及半衰期的評估值和空腹時的情況相同，但吸收速率(C<sub>max</sub>, t<sub>max</sub>)較慢。根據這些資料，Zidolam可於飯前或飯後給予。</p><p style=\"text-align:justify;\">壓碎藥錠後加入少量半固態食物或液體服用應不會對藥物性質產生影響，因此也應不會改變臨床療效。此結論係基於病人壓碎藥錠後100%加入少量半固態食物或液體並立即服用的假設，從藥物活性成份的物化和藥動學特性、以及體外試驗lamivudine-zidovudine藥錠於水中的溶解行為推論而來。</p><p style=\"text-align:justify;\"><strong>【分佈】</strong></p><p style=\"text-align:justify;\">Lamivudine和zidovudine的靜脈研究顯示其平均擬似分佈體積分別為1.3和1.6 L/kg。Lamivudine在治療劑量範圍內呈線性藥物動力學特性，且和主要的血漿蛋白(白蛋白)的結合率有限(在體外試驗中&lt; 36%的血清白蛋白)。Zidovudine和血漿蛋白結合率為34%至38%。不必考慮Zidolam與蛋白結合部位置換有關的交互作用。</p><p style=\"text-align:justify;\">數據顯示lamivudine和zidovudine會通過中樞神經系統，並到達腦脊髓液(CSF)。Lamivudine和zidovudine在口服2-4小時後在CSF/血清的平均濃度比率分別約為0.12及0.5。Lamivudine的真正穿透程度或與臨床有效性間的相關性則仍待了解。</p><p style=\"text-align:justify;\"><strong>【代謝】</strong></p><p style=\"text-align:justify;\">Lamivudine的代謝作用並不是主要的排除路徑。Lamivudine主要是以原態形式經由腎臟排泄達到清除的目的。因肝臟代謝作用只佔小部份(5-10%)且血漿結合率低，因此代謝性藥物和lamivudine產生交互作用的可能性很低。Zidovudine的5'-glucuronide為血漿及尿液中的主要代謝物，約佔腎臟排泄藥物的50-80%。Zidovudine在靜脈給藥後的代謝物為3'-amino-3'-deoxythymidine (AMT)。</p><p style=\"text-align:justify;\"><strong>【排除】</strong></p><p style=\"text-align:justify;\">Lamivudine之排除半衰期為18至19小時。Lamivudine的平均全身清除率約為0.32 L/h/kg，主要是經由有機性陽離子傳遞系統的腎臟來清除(&gt; 70%)。在zidovudine的靜脈研究中，平均最終血漿半衰期為1.1小時，而平均全身清除率為1.6 L/h/kg。Zidovudine腎臟清除的估計值為0.34 L/h/kg，主要是經由腎臟之腎小球過濾作用及主動腎小管分泌作用。</p><ul><li style=\"text-align:justify;\">特殊病人族群</li></ul><p style=\"text-align:justify;\"><strong>老人：</strong></p><p style=\"text-align:justify;\">尚未有65歲以上老人有關lamivudine和zidovudine之藥物動力學資料。</p><p style=\"text-align:justify;\"><strong>孩童：</strong></p><p>對年齡5至6個月以上的孩童，zidovudine的藥動學特性與成人相似。Zidovudine可從腸道吸收，在所有針對成人和孩童研究的劑量中，生體利用率為60至74%，平均值65%。服用劑量為120 mg zidovudine(於液體中)/m<sup>2</sup>體表面積後的C<sub>ssmax</sub>量為4.45 μM (1.19 μg/mL)，劑量為180 mg/m<sup>2</sup>體表面積時則是7.7 μM (2.06 μg/mL)。孩童每日服用180 mg/m<sup>2</sup>劑量四次產生的全身接觸量(24小時AUC 40.0 hr μM或10.7 hr μg/mL)，與成人每日服用200 mg劑量六次產生的全身接觸量(40.7 hr μM或10.9 hr&nbsp;μg/m)相同。</p><p style=\"text-align:justify;\">針對6位年齡2至13歲的HIV感染孩童受試者，在每日服用三次120 mg/m<sup>2</sup> zidovudine以及轉換成每日兩次180 mg/m<sup>2</sup>後皆評估其zidovudine血漿藥動學。每日服用兩次療法的血漿中全身接觸量(每日AUC和C<sub>max</sub>)，與每日服用三次但每日總劑量相同的全身接觸量相當。</p><p style=\"text-align:justify;\">一般來說，孩童病人的lamivudine藥動學與成人相似。然而，年齡低於12歲的孩童病人其絕對生體利用率(約55-65%)較低。此外，年齡較低的孩童病人其全身廓清率較高，然後隨年齡增長而減少，約12歲時即與成人相當。由於這些差異，孩童的lamivudine建議劑量(3個月至12歲；約6 kg至40 kg)為8 mg/kg/day。</p><p style=\"text-align:justify;\">此劑量會達成平均AUC<sub>0-12</sub>範圍約3,800至5,300 ng·h/ml。最近的研究結果指出，與其他年齡群組相比，2歲以上至未滿6歲的孩童接觸量降低約30%。目前仍有待支持本結論的進一步數據出爐。至今現有的數據並未暗示lamivudine對此年齡層療效較差。</p><p style=\"text-align:justify;\"><strong>腎臟功能不全：</strong></p><p style=\"text-align:justify;\">於腎臟功能有障礙的病人的研究中顯示，由於腎臟廓清率的下降，會導致lamivudine在血中濃度曲線下面積(AUC)上升，因此病人的肌酸酐(creatinine)廓清率若低於30毫升/分鐘(mL/min)則需降低其劑量。嚴重腎衰竭病人的zidovudine濃度會增加。</p><p style=\"text-align:justify;\"><strong>肝功能不全：</strong></p><p style=\"text-align:justify;\">有限的肝硬化的病人所得之資料顯示，肝功能不全的病人因醛糖酸化作用(glucuronidation)的減少，可能會發生zidovudine累積的現象。因此對於嚴重肝功能受損的病人可能需要調整zidovudine的劑量。</p><p style=\"text-align:justify;\"><strong>孕婦：</strong></p><p style=\"text-align:justify;\">孕婦之lamivudine和zidovudine藥物動力學與未懷孕之成人類似。在人類，由於lamivudine會經由被動運輸通過胎盤，當嬰兒出生時，其lamivudine血清濃度與分娩時之母體及臍帶濃度相似。在血漿中測得的zidovudine和觀察到的結果都與lamivudine相似。</p>",
+          "search_text": "11\n藥物動力學特性\n(依文獻記載) 【吸收】 Lamivudine和zidovudine在腸道之吸收良好。成人口服lamivudine的生體可用率為80-85%，而zidovudine為60-70%。 在一項生體相等性(bioequivalence)研究中比較lamivudine/zidovudine 150/300 mg膜衣錠和lamivudine 150毫克及zidovudine 300毫克錠劑併用的情況。而食物對吸收速率及程度的影響也進行研究。當給予空腹病人lamivudine/zidovudine 150/300 mg膜衣錠和lamivudine150毫克及zidovudine 300毫克錠劑分開給予時具生體相等性。 在lamivudine/zidovudine 150/300 mg膜衣錠給藥後，lamivudine和zidovudine的Cmax值(95%的信賴區間)分別為1.5 (1.3-1.8) μg/mL及1.8 (1.5-2.2) μg/mL。平均(範圍) lamivudine和zidovudine的tmax值分別為0.75 (0.50-2.00)小時及0.50 (0.25-2.00)小時。lamivudine/zidovudine 150/300 mg膜衣錠與食物同時服用後，lamivudine和zidovudine的吸收程度(AUC)及半衰期的評估值和空腹時的情況相同，但吸收速率(Cmax, tmax)較慢。根據這些資料，Zidolam可於飯前或飯後給予。 壓碎藥錠後加入少量半固態食物或液體服用應不會對藥物性質產生影響，因此也應不會改變臨床療效。此結論係基於病人壓碎藥錠後100%加入少量半固態食物或液體並立即服用的假設，從藥物活性成份的物化和藥動學特性、以及體外試驗lamivudine-zidovudine藥錠於水中的溶解行為推論而來。 【分佈】 Lamivudine和zidovudine的靜脈研究顯示其平均擬似分佈體積分別為1.3和1.6 L/kg。Lamivudine在治療劑量範圍內呈線性藥物動力學特性，且和主要的血漿蛋白(白蛋白)的結合率有限(在體外試驗中< 36%的血清白蛋白)。Zidovudine和血漿蛋白結合率為34%至38%。不必考慮Zidolam與蛋白結合部位置換有關的交互作用。 數據顯示lamivudine和zidovudine會通過中樞神經系統，並到達腦脊髓液(CSF)。Lamivudine和zidovudine在口服2-4小時後在CSF/血清的平均濃度比率分別約為0.12及0.5。Lamivudine的真正穿透程度或與臨床有效性間的相關性則仍待了解。 【代謝】 Lamivudine的代謝作用並不是主要的排除路徑。Lamivudine主要是以原態形式經由腎臟排泄達到清除的目的。因肝臟代謝作用只佔小部份(5-10%)且血漿結合率低，因此代謝性藥物和lamivudine產生交互作用的可能性很低。Zidovudine的5'-glucuronide為血漿及尿液中的主要代謝物，約佔腎臟排泄藥物的50-80%。Zidovudine在靜脈給藥後的代謝物為3'-amino-3'-deoxythymidine (AMT)。 【排除】 Lamivudine之排除半衰期為18至19小時。Lamivudine的平均全身清除率約為0.32 L/h/kg，主要是經由有機性陽離子傳遞系統的腎臟來清除(> 70%)。在zidovudine的靜脈研究中，平均最終血漿半衰期為1.1小時，而平均全身清除率為1.6 L/h/kg。Zidovudine腎臟清除的估計值為0.34 L/h/kg，主要是經由腎臟之腎小球過濾作用及主動腎小管分泌作用。 特殊病人族群 老人： 尚未有65歲以上老人有關lamivudine和zidovudine之藥物動力學資料。 孩童： 對年齡5至6個月以上的孩童，zidovudine的藥動學特性與成人相似。Zidovudine可從腸道吸收，在所有針對成人和孩童研究的劑量中，生體利用率為60至74%，平均值65%。服用劑量為120 mg zidovudine(於液體中)/m2體表面積後的Cssmax量為4.45 μM (1.19 μg/mL)，劑量為180 mg/m2體表面積時則是7.7 μM (2.06 μg/mL)。孩童每日服用180 mg/m2劑量四次產生的全身接觸量(24小時AUC 40.0 hr μM或10.7 hr μg/mL)，與成人每日服用200 mg劑量六次產生的全身接觸量(40.7 hr μM或10.9 hr μg/m)相同。 針對6位年齡2至13歲的HIV感染孩童受試者，在每日服用三次120 mg/m2 zidovudine以及轉換成每日兩次180 mg/m2後皆評估其zidovudine血漿藥動學。每日服用兩次療法的血漿中全身接觸量(每日AUC和Cmax)，與每日服用三次但每日總劑量相同的全身接觸量相當。 一般來說，孩童病人的lamivudine藥動學與成人相似。然而，年齡低於12歲的孩童病人其絕對生體利用率(約55-65%)較低。此外，年齡較低的孩童病人其全身廓清率較高，然後隨年齡增長而減少，約12歲時即與成人相當。由於這些差異，孩童的lamivudine建議劑量(3個月至12歲；約6 kg至40 kg)為8 mg/kg/day。 此劑量會達成平均AUC0-12範圍約3,800至5,300 ng·h/ml。最近的研究結果指出，與其他年齡群組相比，2歲以上至未滿6歲的孩童接觸量降低約30%。目前仍有待支持本結論的進一步數據出爐。至今現有的數據並未暗示lamivudine對此年齡層療效較差。 腎臟功能不全： 於腎臟功能有障礙的病人的研究中顯示，由於腎臟廓清率的下降，會導致lamivudine在血中濃度曲線下面積(AUC)上升，因此病人的肌酸酐(creatinine)廓清率若低於30毫升/分鐘(mL/min)則需降低其劑量。嚴重腎衰竭病人的zidovudine濃度會增加。 肝功能不全： 有限的肝硬化的病人所得之資料顯示，肝功能不全的病人因醛糖酸化作用(glucuronidation)的減少，可能會發生zidovudine累積的現象。因此對於嚴重肝功能受損的病人可能需要調整zidovudine的劑量。 孕婦： 孕婦之lamivudine和zidovudine藥物動力學與未懷孕之成人類似。在人類，由於lamivudine會經由被動運輸通過胎盤，當嬰兒出生時，其lamivudine血清濃度與分娩時之母體及臍帶濃度相似。在血漿中測得的zidovudine和觀察到的結果都與lamivudine相似。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "12",
+          "parent_id": null,
+          "level": 1,
+          "number": "12",
+          "title": "臨床試驗資料",
+          "title_html": "臨床試驗資料",
+          "path": [
+            "臨床試驗資料"
+          ],
+          "content_text": "⽬前尚無資訊。",
+          "content_html": "<p style=\"text-align:justify;\">⽬前尚無資訊。</p>",
+          "search_text": "12\n臨床試驗資料\n⽬前尚無資訊。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "13",
+          "parent_id": null,
+          "level": 1,
+          "number": "13",
+          "title": "包裝及儲存",
+          "title_html": "包裝及儲存",
+          "path": [
+            "包裝及儲存"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "13\n包裝及儲存",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "13.1",
+          "parent_id": "13",
+          "level": 2,
+          "number": "13.1",
+          "title": "包裝",
+          "title_html": "包裝",
+          "path": [
+            "包裝及儲存",
+            "包裝"
+          ],
+          "content_text": "包裝：4-1000錠HDPE塑膠瓶裝。",
+          "content_html": "<p style=\"text-align:justify;\">包裝：4-1000錠HDPE塑膠瓶裝。</p>",
+          "search_text": "13.1\n包裝\n包裝：4-1000錠HDPE塑膠瓶裝。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "13.2",
+          "parent_id": "13",
+          "level": 2,
+          "number": "13.2",
+          "title": "效期",
+          "title_html": "效期",
+          "path": [
+            "包裝及儲存",
+            "效期"
+          ],
+          "content_text": "有效期限標示於包裝外盒上。",
+          "content_html": "<p style=\"text-align:justify;\">有效期限標示於包裝外盒上。</p>",
+          "search_text": "13.2\n效期\n有效期限標示於包裝外盒上。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "13.3",
+          "parent_id": "13",
+          "level": 2,
+          "number": "13.3",
+          "title": "儲存條件",
+          "title_html": "儲存條件",
+          "path": [
+            "包裝及儲存",
+            "儲存條件"
+          ],
+          "content_text": "貯存溫度切勿超過25°C。",
+          "content_html": "<p style=\"text-align:justify;\">貯存溫度切勿超過25°C。</p>",
+          "search_text": "13.3\n儲存條件\n貯存溫度切勿超過25°C。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "13.4",
+          "parent_id": "13",
+          "level": 2,
+          "number": "13.4",
+          "title": "儲存注意事項",
+          "title_html": "儲存注意事項",
+          "path": [
+            "包裝及儲存",
+            "儲存注意事項"
+          ],
+          "content_text": "【不相容性】 無任何已知的不相容性。",
+          "content_html": "<p style=\"text-align:justify;\">【不相容性】</p><p style=\"text-align:justify;\">無任何已知的不相容性。</p>",
+          "search_text": "13.4\n儲存注意事項\n【不相容性】 無任何已知的不相容性。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "14",
+          "parent_id": null,
+          "level": 1,
+          "number": "14",
+          "title": "病人使用須知",
+          "title_html": "病人使用須知",
+          "path": [
+            "病人使用須知"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "14\n病人使用須知",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "15",
+          "parent_id": null,
+          "level": 1,
+          "number": "15",
+          "title": "其他",
+          "title_html": "其他",
+          "path": [
+            "其他"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "15\n其他",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        }
+      ],
+      "full_text": "1\n性狀\n1.1\n有效成分及含量\nZidolam含有150毫克之lamivudine和300毫克之zidovudine。\n1.2\n賦形劑\nMicrocrystalline cellulose, Sodium starch glycolate, Colloidal silicon dioxide, Magnesium stearate, Opadry white YS-1-7003，Purified water。\n1.3\n劑型\n膜衣錠。\n1.4\n藥品外觀\nZidolam為⽩⾊之膠囊狀有刻痕膜衣錠，一⾯刻有’H’字樣，另一面刻有’2’字樣。\n2\n適應症\n與其他抗反轉錄病毒劑併用，以治療HIV-1感染。 【說明】 Zidolam適用於治療HIV感染且出現漸進性免疫不足現象(CD4+數目≤ 500 cells/mm³)的病人。Lamivudine併⽤zidovudine可減少HIV-1的病毒數量及增加CD4+細胞數目。臨床數據指出，lamivudine和zidovudine兩種錠劑的合併使用，或按照治療療程的合併錠劑都會顯著降低疾病惡化之危險性及死亡率。\n3\n用法及用量\n3.1\n用法用量\n應由具治療HIV感染經驗的醫師來進行Zidolam的治療並予以監測。 Zidolam可飯前或飯後服用。 為了確實服用正確的完整劑量，理論上藥錠不宜壓碎後吞服。若病人無法吞服藥錠，則可在壓碎藥錠後加入少量半固態食物或液體，並立即服用(參閱11. 藥物動⼒學特性)。 病⼈族群 成人與體重至少30 kg的青少年： Zidolam的建議劑量為每天兩次，每次一錠。 體重21至30 kg的兒童： 建議的Zidolam口服劑量為早晨服用1/2粒藥錠以及晚上服用完整的1粒藥錠。 體重14至21 kg的兒童： 建議的Zidolam口服劑量為每日服用1/2粒藥錠兩次。 體重14至30 kg兒童的劑量主要是根據藥物動力學的模型，及個別成分臨床試驗數據的支持，zidovudine的全身暴露量較高，因此，這些病人應密切監測安全性。 體重低於14 kg的孩童，須根據藥品的處方劑量分別服用lamivudine和zidovudine。 如果臨床上需要減少Zidolam劑量，或需減量或停用Zidolam其中的一種成分(lamivudine或zidovudine)時，lamivudine和zidovudine分別有錠劑/膠囊及口服溶液的單獨製劑。 老年病人的使用劑量： 目前沒有特別針對此病人群的參考依據，但仍應特別注意這類病人，因老化可能會造成某些生理性變化，例如腎功能降低及血液學資料的改變。 腎功能不全病人： 當病人的肌酸酐廓清率(creatinine clearance)低於50毫升/分鐘(ml/min) (參閱11. 藥物動⼒學特性、5. 警語及注意事項)，則必須調整lamivudine的劑量，因此建議以lamivudine和zidovudine的分開製劑投予此類病人。 肝功能不全病人： 肝功能不全的病人可能需要調整zidovudine的使用劑量(參閱11. 藥物動⼒學特性)。因此建議以lamivudine和zidovudine的分開製劑給予嚴重肝臟功能受損的病人。 血液不良反應病人之劑量調整： 當血紅素值降至9 g/dL或5.59 mmol/L以下，或者嗜中性白血球數目降至1.0x109/L時，可能需要調整zidovudine的劑量(參閱4. 禁忌、5. 警語及注意事項)。這些現象可能會發生在治療前已有骨髓功能不全的病人身上，特別是罹患晚期HIV疾病者。若無法調整Zidolam劑量時，應分別使用zidovudine和lamivudine的單獨製劑，醫師應該參考這些藥物的個別用法。\n3.2\n調製方式\n3.3\n特殊族群用法用量\n4\n禁忌\n(依文獻記載) Zidolam禁用於對lamivudine、zidovudine或對本製劑中任何一種成分過敏的病人。 Zidovudine禁用於嗜中性白血球數目過低(< 0.75x109/L)，或血紅素值過低(< 7.5 g/dL或4.65 mmol/L)的病人，因此Zidolam亦禁用於這類病人(參閱5. 警語及注意事項)。\n5\n警語及注意事項\n(依文獻記載)\n5.1\n警語/注意事項\n有關lamivudine和zidovudine的警語與注意事項都包含於此章節中。沒有有關合併之Zidolam的額外注意事項與警語。 當需要個別調整lamivudine或zidovudine的劑量時，則建議分開採用此兩種藥物的單獨製劑。在這些情況中，醫師應參考這類治療的個別處方用法。 應注意病人是否同時自行服用其他藥物(參閱7. 交互作用)。 伺機感染 接受Zidolam或任何其他抗反轉錄病毒治療的病人，可能會持續發展出伺機性感染及其他HIV感染的併發症。因此有治療HIV感染經驗的醫師應持續密切觀察病人情況。 血液學 接受zidovudine的病人很可能會發生貧血、嗜中性白血球減少症(neutropenia)及白血球減少症(leucopenia)，這些副作用較常出現在病人服用較高劑量的zidovudine (1200-1500毫克/每天)、晚期HIV及治療前骨髓留存功能極差的病人(參閱8. 副作用/不良反應)，因此應小心監測接受Zidolam病人的血液學資料(參閱4. 禁忌)。 通常在四至六個星期的治療前並不會觀察到這些血液學的影響。對於晚期已有症狀的HIV病人，一般建議在治療的前三個月期間內，每兩個星期至少進行一次血液檢查，之後至少每個月做一次。在早期HIV感染病人中，並不常見血液學方面的不良反應。視病人的整體情況，可酌量減少進行血液檢查的頻率，例如每一至三個月做一次即可。 如果在Zidolam的治療期間發生嚴重貧血或骨髓抑制現象，或者已存在骨髓功能不全，即血紅素< 9 g/dL (5.59 mmol/L)或嗜中性白血球數目< 1.0x109/L時，可能需要額外調整zidovudine的劑量。若無法調整Zidolam劑量時，應分別使用lamivudine和zidovudine的單獨製劑(參閱4. 禁忌)。 胰臟炎 接受lamivudine和zidovudine治療的病人很少有產生胰臟炎的病例。但胰臟炎是因病人接受藥物治療或原本的HIV疾病所引起的則尚待了解。若病人出現腹痛、噁心、嘔吐或胰臟炎相關之生化指數升高的現象，就必須考慮胰臟炎的可能性，並且暫時停止Zidolam的治療，直到胰臟炎的診斷被排除為止。 乳酸性酸血症/肝臟脂肪變性之嚴重肝腫大 當單獨或合併使用抗反轉錄病毒核苷類似物(包括lamivudine與zidovudine)治療HIV感染時，已有報告指出可能發生乳酸性酸血症與伴隨肝臟脂肪變性之嚴重肝腫大，並包含一些死亡案例，這些案例主要發生在女性身上。 當病人有以下的臨床徵兆出現時表示可能已發生乳酸性酸血症：全身無力，缺乏食慾，體重突然降低，胃腸道症狀和呼吸道症狀(呼吸急促與呼吸困難)。 在給予Zidolam時都必須非常謹慎，特別是已知具有肝臟疾病危險因子的病人。而在Zidolam治療期間，如果發現病人的臨床症狀或檢驗數據顯示可能產生乳酸性酸血症並有或無肝炎時(此時病人可能有肝腫大和脂肪變性的情形，但是其血清轉氨酶濃度並未顯著升高)，必須立刻停止服用Zidolam。 體脂肪移位 病人接受抗反轉錄病毒藥物合併治療時，體脂肪會產生移位與堆積的情形，可以觀察到包括腹部肥胖、肩頸部脂肪腫大(俗稱水牛肩)、週邊消瘦、臉部消瘦和乳房腫大的症狀，並且可以觀察到某些病人的血脂與血糖濃度兩者可能會單獨或同時上升(參閱8.副作用/不良反應)。目前已知使用PI與NRTI這兩大類臨床上用於治療的藥物與一或更多這些副作用有相關，通常一般的症狀是脂質代謝異常，資料指出個體間及個別的治療分級會有不同的風險。 而脂質代謝異常為一個多重病因學的症候群，會受到病人HIV感染的程度、年齡與接受抗反轉錄病毒藥物治療時間的長短等因子的影響，每個因素皆扮演重要角色且可能有協同作用。 脂肪萎縮 接受zidovudine治療與皮下脂肪的減少有相關性，而此現象和zidovudine之粒線體毒性有關。脂肪萎縮的發生率與嚴重度與zidovudine的累積暴露量有關。這脂肪減少的現象在臉部、四肢及屁股最為明顯，停藥後可能也無法回復。病人接受Zidolam與其他含有zidovudine藥物(Retrovir與Trizivir)治療期間應定期接受脂肪萎縮病癥的評估，若疑似脂肪萎縮發生時應改用其他替代療法。 血脂與血糖 在接受抗反轉錄病毒治療期間體重及血脂與血糖濃度或許會增加；而疾病的控制與生活型態的改變或許也是導致此現象的原因。 目前尚不瞭解這些不良反應的長期結果為何，須考慮監測病人的血脂與血糖值，而脂肪異常應給予適當之醫療處置。 免疫重建症候群(IRIS) 在HIV感染的病人伴隨著嚴重的免疫功能缺乏的病人，開始給予抗反轉錄病毒藥物治療(ART)時，無症狀或伺機性感染之發炎反應可能造成嚴重的臨床症狀或加劇症狀。通常這些反應多出現在抗反轉錄病毒藥物治療的前數週或數月，相關的例子有巨細胞病毒視網膜炎、全身性或局部的分枝桿菌感染和肺囊蟲肺炎(即PCP)。任何的發炎症狀都必須毫不遲疑的評估並於需要時立即治療。在免疫重建的情況下，曾有發生自體免疫疾病(如Graves氏症、多發性肌炎與Guillain-Barre症候群)的報告，不過，開始發生的時間較為多變，可能會在開始治療許多個月之後才發生，有時也可能會出現非典型的表現。 肌肉病變 長期使用zidovudine曾發生肌肉病變與肌炎，其病理變化與HIV-1疾病所產生類似，因此，Zidolam也可能發生。 合併感染B型肝炎之病人 Lamivudine之臨床試驗及上市後使用經驗已證實，有些合併有慢性B型肝炎病毒(HBV)感染之病人於停用lamivudine後，可能會出現肝炎復發之臨床或檢驗數據；而在肝臟無法代償之肝病人者，可能會引起更嚴重的後遺症。合併HIV及HBV感染之病人如果停用Zidolam，必須考慮定期做肝功能檢測及HBV複製指標之監測。 同時感染C型肝炎病毒的病人 曾有ribavirin在使用zidovudine作為治療HIV療程的藥物之一時造成貧血症狀的通報病例，但真正的機轉仍有待查明，因此不建議合併使用ribavirin和zidovudine。若正在進行合併藥物ART療法，則應考慮是否更換zidovudine。這對於已知曾有zidovudine誘發貧血病史的病人尤其重要。 合併有C型肝炎病毒感染的病人接受合併抗反轉錄病毒藥物與interferon α治療時曾發生肝臟無法代謝，一部份致命。接受interferon α加或不加上ribavirin與Zidolam治療時應嚴密監測不良反應，尤其是肝臟無法代償、嗜中性白血球減少症與貧血。臨床上必要時，應停用Zidolam。若不良反應更嚴重，包括肝臟無法代償(例如Child-Pugh大於6)，interferon α、ribavirin或兩者應減少劑量或停用。 中度腎功能不全病人 相較於肌酸酐清除率≥50毫升/分鐘的病人，肌酸酐清除率介於30至49毫升/分鐘的病人服用Zidolam時可能會有較高的lamivudine暴露量(AUC增高1.6倍至3.3倍)。目前尚無來自隨機、對照試驗針對肌酸酐清除率介於30至49毫升/分鐘的病人，比較服用Zidolam與服用調整lamivudine劑量之個別成分單方製劑的安全性資料。在原先lamivudine的查驗登記試驗中，與zidovudine合併使用時，較高的lamivudine暴露量與較高比率的血液學毒性(嗜中性白血球減少症與貧血)相關，雖然僅有分別< 1%受試者因嗜中性白血球減少症或貧血而中止試驗。可能會發生其他lamivudine相關不良事件(如胃腸 道與肝臟疾患)。 使用Zidolam的病人，包括肌酸酐廓清率持續介於30至49毫升/分鐘的病人，應小心監測血液學參數。如新發生嗜中性白血球減少症或貧血，或有加重情形，可能需要調整zidovudine、lamivudine的劑量。如果需要調整劑量，應停用Zidolam並使用個別成分藥物來治療。\n5.2\n藥物濫用及依賴性\n5.3\n操作機械能力\n目前未有關於lamivudine或zidovudine影響駕駛行為或操作機械能力的研究報告。且從藥物之藥理特性並無法預測對這類活動是否會引起不利影響，儘管如此，當討論病人開車或操作機械的能力時，應切記病人的狀況及lamivudine和zidovudine的副作用。\n5.4\n實驗室檢測\n5.5\n其他注意事項\n6\n特殊族群注意事項\n(依文獻記載)\n6.1\n懷孕\n在抗反轉錄病毒懷孕資料庫(The Antiretroviral Pregnancy Registry)中，分別已有超過11,000和13,000名婦女在懷孕或產後使用lamivudine和zidovudine而被評估，依照可使用的人類資料顯示，使用lamivudine或zidovudine和背景參考值相比，並未觀察到主要生育缺陷的比率有升高(請見臨床資料)。 然而對懷孕婦女並沒有足夠且控制良好的臨床試驗研究，因此使用lamivudine與zidovudine在懷孕時的安全性仍尚未被建立。因此，當預期之利益大於帶給胎兒可能的風險時，才可考慮在懷孕期間給予Zidolam的治療。 人體研究已證實lamivudine和zidovudine會通過胎盤(請參見11. 藥物動力學特性)。 Zidovudine用於孕婦，並對新生兒給予後續治療已顯示會降低母體-胎兒間HIV的傳染率，但Zidolam並沒有這類資料可供參考。 Lamivudine和zidovudine已在動物生殖試驗(請參見10.3 臨床前安全性資料)中找到相關的發現。依據動物致癌性及突變性結果(請參見10.3 臨床前安全性資料)，則無法排除藥物導致人類罹患癌症的可能性。接觸過zidovudine之感染及未感染嬰兒是否與此結果有關則尚待了解。孕婦於懷孕期間考慮使用Zidolam治療時應注意這些情況。 目前有報告指出，當新生兒或嬰兒在子宮或產程中暴露在核苷反轉錄酶抑制劑(NRTIs)的作用下，將會因為粒線體的功能異常而使血清中的乳酸濃度輕微地短暫的升高，此現象與臨床症狀上的關聯目前還未知。另外，也有極少數的報告指出服用NRTIs會造成生長遲緩、癲癇和其他神經病變，但目前並無直接證據證明其與在子宮或產程中暴露在NRTIs作用下有關，因此，目前臨床上使用抗反轉錄病毒藥物來預防孕婦對新生兒產生HIV垂直感染的建議並不受影響。 臨床資料 抗反轉錄病毒懷孕資料庫(The Antiretroviral Pregnancy Registry)已經收到超過11,000筆在懷孕中有暴露於lamivudine並順利生產的資料。其中包含超過4,500筆資料是在懷孕第一期暴露於lamivudine，超過7,200筆是在懷孕第二期與第三期間暴露於lamivudone，但其中產生生育缺陷者分別為143和207筆。在懷孕第一期出現缺陷的發生率(95%信賴區間)為3.1% (2.6, 3.7%)，而在第二期與第三期的發生率為2.9% (2.5, 3.3%)。根據抗反轉錄病毒懷孕資料庫(APR)已經收到超過13,000筆在懷孕中有暴露於zidovudine並順利生產的資料，其中包含超過4,100筆資料是在懷孕第一期暴露於zidovudine，超過9,300筆是在懷孕第二期與第三期間暴露於zidovudine，而其中發生生育缺陷者分別為133和264位。在懷孕第一期出現缺陷的發生率(95%信賴區間)為3.2% (2.7, 3.8%)，而在第二期與第三期的發生率為2.8% (2.5, 3.2%)，而這兩個比率都並沒有顯著高於這兩個監測系統的基礎族群(分別為每100位順利生產中有2.72位及4.17位)。依該資料庫資料顯示，使用lamivudine或zidovudine分別和背景參考值相比，並未觀察到主要生育缺陷的比率有明顯升高。\n6.2\n哺乳\n健康專家建議，有可能感染HIV的婦女都不可以餵母乳，以避免傳染HIV給嬰兒。若在無法提供配方奶的情況下，考慮於抗反轉錄病毒療法期間哺乳，應遵循當地正式的哺乳與治療規範。 在一試驗中，重複給予lamivudine 150mg一天二次(合併給予zidovudine 300 mg一天二次)或lamivudine 300 mg一天二次的口服劑量後，lamivudine分泌於人體母乳的濃度(0.5至8.2 micrograms/ml)與其分泌至血清中的濃度相近，而在給予感染HIV的女性單一劑量zidovudine 200 mg之後，zidovudine在人體母乳與血清中的平均濃度相當。在其他試驗中，重複給予口服劑量lamivudine 150 mg (合併zidovudine 300 mg給予或者以lamivudine/zidovudine 150/300 mg或lamivudine/zidovudine/abacavir sulfate 150/300/351 mg給予)和zidovudine 300 mg一天二次(以單方藥物給予或者以lamivudine/zidovudine 150/300 mg或lamivudine/zidovudine/abacavir sulfate 150/300/351 mg給予)的口服劑量後，zidovudine的母體血漿與母乳濃度比範圍在0.4至3.2之間，lamivudine的濃度比範圍則在0.6至3.3之間。Lamivudine的嬰兒血清濃度中位數在18至28 ng/mL間，但在其中一項試驗無法測出(測定敏感度為7 ng/mL)。在一項試驗中，zidovudine嬰兒血清濃度中位數為24 ng/mL，另一項試驗則低於定量測定限制(30 ng/mL)。並未測量哺乳嬰兒的細胞內zidovudine與lamivudine的triphosphate (zidovudine與lamivudine的活性代謝物)濃度。故不清楚所測原型化合物的血清濃度是否具臨床相關性。\n6.3\n有生育能力的女性與男性\nZidovudine和lamivudine都未顯示影響人類女性生育力的數據。而在男性中，zidovudine未顯示會影響精子數目、形態及游動力。\n6.4\n小兒\n6.5\n老年人\n6.6\n肝功能不全\n6.7\n腎功能不全\n6.8\n其他族群\n7\n交互作用\n(依文獻記載) 因Zidolam含有lamivudine和zidovudine，因此任何和這兩種藥物所可能產生的藥物交互作用都可能發生在使用Zidolam。下述所列之交互作用雖未包括所有的情況但可為這類藥物應注意的代表。 Lamivudine對其他藥物製劑之藥物動力學的影響 在細胞試驗中，lamivudine對藥物運送蛋白、有機陰離子運輸蛋白1B1 (organic anion transporter 1B1, OATP1B1), OATP1B3,乳癌抑制蛋白(breast cancer resistance protein, BCRP)或P-糖蛋白(P-glycoprotein, Pgp)、多重藥物及毒物排除蛋白1 (multidrug and toxin extrusion protein 1, MATE1)、MATE2-K或有機陽離子運輸蛋白3 (organic cation transporter 3, OCT3)顯示為沒有或低抑制性。因此，Lamivudine預期不會影響這些藥物運輸蛋白之受質在血清中的濃度。 在細胞中，Lamivudine是OCT1及OCT2抑制劑，其IC50值分別為17與33 μM；然而當lamivudine治療藥物暴露量(最高300 mg)時對OCT1與OCT2受質的血清濃度具有潛在的影響。 其他藥物製劑對Lamivudine之藥物動力學的影響 Lamivudine在細胞中是MATE1、MATE2-K及OCT2的受質。Trimethoprim (是這些藥物運輸蛋白的一種抑制劑)已經顯示會增加lamivudine血清中的濃度，然而這個交互作用並不認為具臨床上的顯著意義，因此不需要調整lamivudine的劑量。 Lamivudine是肝吸收運輸蛋白OCT1的受質。因肝排出路徑對lamivudine的清除扮演非常小的角色，因此抑制OCT1對藥物的交互作用似乎不具顯著的臨床意義。 Lamivudine是Pgp及BCRP的受質，然而因Lamivudine有高度的身體可用率，故這些運輸蛋白對lamivudine的吸收並非扮演重要的角色。因此，與這些抑制排出運輸蛋白的藥物併用時並不會影響lamivudine的分佈與代謝。 Lamivudine有關的交互作用： Lamivudine因有限的代謝作用與血漿蛋白質結合率，同時藥物幾乎完全以原型由腎臟排泄，所以產生藥品交互反應的可能性很低。 Lamivudine主要由主動有機陽離子分泌排泄。必須考量與其他併服藥品發生藥品交互作用之可能性，尤其是當這些藥品的主要排泄途徑乃是經由有機陽離子運送系統之主動腎臟分泌時，例如trimethoprim。其他藥品(例如ranitidine、cimetidine)僅部分由此機轉排泄，而且已證實它們不會與lamivudine發生交互作用。大部分經由主動有機陰離子途徑或腎絲球過濾排泄之藥品，並不會與lamivudine發生具有臨床意義的交互作用。 山梨糖醇：服用單一劑量lamivudine口服液300 mg時，並用山梨糖醇液(3.2 g，10.2 g，13.4 g)會產生藥效劑量反應，並降低lamivudine的暴露量(AUC∞) 14%，32%及36%，且會降低在成人中的lamivudine Cmax 28%，52%及55%。盡可能避免併用含山梨糖醇之藥物，當無法避免長期併用時，則考慮更頻繁的監控HIV-1病毒量。 Trimethoprim：給予trimethoprim/sulphamethoxazole 160/800毫克(co-trimoxazole)會因其中之trimethoprim而使lamivudine暴露量增加40%。但是，除非病人具有腎臟功能不全，否則不需要調整lamivudine之劑量。Lamivudine對trimethoprim或sulphamethoxazole的藥物動力學沒有影響。同時投予lamivudine及較高劑量之co-trimoxazole對治療肺囊蟲肺炎及毒漿體原蟲病(toxoplasmosis)之影響尚未研究。 Emtricitabine：Lamivudin與emtricitabine同時使用時可能會抑制emtricitabine的細胞內磷酸化作用。此外，lamivudine與emtricitabine的病毒抗藥性機制都是以同一種病毒反轉錄酶基因(M184V)的突變為媒介，故此類藥物併用時可能會限制其療效。Zidolam不建議與emtricitabine或包含emtricitabine的複方藥物併用。 與zidovudine有關的交互作用： Zidovudine的排除作用主要是經由肝臟結合作用而形成非活性的醛糖酸化(glucuronidated)代謝物。因此經由肝臟代謝，特別是經由醛糖酸化的作用為主要排除作用的藥物極有可能會抑制zidovudine的代謝。 Atovaquone：Zidovudine似乎不會影響atovaquone的藥物動力學。然而，藥物動力學的數據顯示atovaquone似乎會降低zidovudine形成醛糖酸化代謝物的代謝速率(zidovudine穩定的血中濃度曲線下面積增加33%，同時醛糖酸最高血漿中濃度降低19%)。當zidovudine服用劑量為500或600毫克/每天，併用atovaquone治療急性卡式肺囊蟲性肺炎為期三周的療程中，看起來似乎不可能由於zidovudine較高的血漿中濃度而可能會導致增加副作用的危險性。病人接受長期的atovaquone治療時需要接受額外的監測照護。 Clarithromycin：Clarithromycin錠劑會降低zidovudine的吸收。這可藉由分開服用zidovudine與clarithromycin至少間隔2小時來避免其交互作用。 Lamivudine：併用zidovudine和lamivudine會造成zidovudine的血中暴露量增加13%，而最高血中濃度增加28%。然而未顯著影響總暴露量(血中濃度曲線下面積)。Zidovudine不會影響lamivudine的藥物動力學特性。 Phenytoin：曾有報告指出，某些接受zidovudine的病人會降低phenytoin的血中濃度，但有一位病人卻呈現濃度增加的現象。此觀察結果顯示，對於同時服用Zidolam和phenytoin的病人，應小心監測phenytoin的濃度。 Probenecid：有限的資料指出，probenecid因會減少醛糖酸化作用而增加zidovudine的平均半衰期及血中濃度曲線下面積。Probenecid也會降低醛糖酸化物(也可能為zidovudine本身)的腎臟排出作用。 Rifampicin：有限的資料指出，一起服用zidovudine和rifampicin會降低zidovudine 48% ± 34%的血中濃度曲線下面積。然而其臨床上的意義則是未知。 Stavudine：當同時服用zidovudine和stavudine時，zidovudine可能會抑制stavudine對於細胞內磷酸化的作用。因此，不建議stavudine與Zidolam共同服用。 其他：包括aspirin、codeine、morphine、methadone、indomethacin、ketoprofen、naproxen、oxazepam、lorazepam、cimetidine、clofibrate、dapsone和isoprinosine都可能經抑制醛糖酸化作用或直接抑制肝臟微小體代謝作用而改變zidovudine的代謝，且不只限於這些藥物。當這些藥物要和Zidolam併用前，應小心產生藥物交互作用的可能性，特別是在長期治療下。 與具有腎臟毒性或骨髓抑制性藥物(例如，全身性pentamidine、dapsone、pyrimethamine、co-trimoxazole、amphotericin、flucytosine、ganciclovir、interferon、vincristine、vinblastine和doxorubicin)合併治療時，可能也會增加與zidovudine有關之不良反應的危險性，特別是在緊急治療時。如果需要合併Zidolam和任何一種這類藥物時，應額外小心監測腎臟功能及血液學資料，如果需要，應降低一種或更多藥物的劑量。 因為有些服用Zidolam的病人可能會持續發展出伺機性感染，所以可能需考慮同時給予預防性抗生素治療。這類預防性藥物包括co-trimoxazole、aerosolised pentamidine、pyrimethamine和acyclovir。臨床試驗所得到的有限數據並未指出併用這些藥物會增加與zidovudine有關之不良反應的危險性。\n8\n副作用/不良反應\n(依文獻記載)\n8.1\n臨床重要副作用/不良反應\n在lamivudine和zidovudine分開或合併用於治療HIV疾病時都有副作用報告。而其中有許多副作用並不確定是否是因lamivudine、zidovudine，或者因治療HIV疾病時的多種藥物使用所引起的，或者只是原本之疾病病程所造成的結果。因Zidolam含有lamivudine和zidovudine，所以必須同時考慮到兩種藥物所引起的副作用類型及嚴重程度，可能預期的副作用列於後附。但在併用兩種藥物下，並沒有毒性加成的現象。 發生頻率之分類的慣用表示方式如下：極常見(高於或等於1/10)、常見(高於或等於1/100，但低於1/10)、不常見(高於或等於1/1000，但低於1/100)、罕見(高於或等於1/10,000，但低於1/1000)、以及極罕見(低於1/10,000)。 Lamivudine： 血液與淋巴系統疾病 不常見：嗜中性白血球減少症、貧血和血小板減少症。 極罕見：純紅血球發育不全(pure red cell aplasia)。 營養與代謝疾病 常見：高乳酸血症。 罕見：乳酸性酸血症(參閱5. 警語及注意事項)。 體脂肪移位與堆積(參閱5. 警語及注意事項)，其發生率是依據多重因素包括與特定抗反轉錄病毒劑併用。 神經系統疾病 常見：頭痛。 極罕見：感覺異常。曾有周邊神經病變之報告，然其與治療之間的因果關係不明。 胃腸道疾病 常見：噁心、嘔吐、上腹部疼痛、腹瀉。 罕見：胰臟炎。血清澱粉酵素升高。 肝膽障礙 不常見：血清肝臟酵素(AST, ALT)短暫升高。 罕見：肝炎。 皮膚與皮下組織疾病 常見：皮疹、禿頭。 骨骼肌與結締組織疾病 常見：關節痛、肌肉病變。 罕見：橫紋肌溶解。 一般性疾病及給藥部位狀況 常見：疲倦、身體不適、發燒。 Zidovudine： 血液與淋巴系統疾病 常見：包括貧血(可能需要輸血)、嗜中性白血球減少症及白血球減少症。 這些副作用較常出現在高劑量(1200-1500毫克/每天)及晚期HIV疾病病人的身上(特別在治療前就存在骨髓功能不全的情況)，特別是CD4+細胞數目< 100/mm³的病人。此時可能需要降低劑量或停止治療(參閱3. 用法及用量)。在zidovudine治療初期即出現嗜中性白血球數目、血紅素值及血清維生素B12值下降的病人，都會增加嗜中性白血球減少症的發生機率。 不常見：血小板減少症和伴隨骨髓發育不全的全血球減少症。 罕見：純紅血球發育不全(pure red cell aplasia)。 極罕見：再生不良性貧血。 營養與代謝疾病 常見：高乳酸血症。 罕見：乳酸性酸血症(參閱5. 警語及注意事項)與神經性厭食症。 體脂肪移位與堆積(參閱5. 警語及注意事項)，其發生率是依據多重因素包括與特定抗反轉錄病毒劑併用。使用Zidovudine治療與皮下脂肪的減少有關(請參閱5. 警語及注意事項)。 精神疾病 罕見：焦慮與抑鬱。 神經系統疾病 極常見：頭痛。 常見：暈眩。 罕見：失眠、感覺異常、嗜睡、喪失精神敏銳度與痙攣。 心血管疾病 罕見：心肌症。 呼吸道、胸腔與橫膈膜疾病 不常見：呼吸困難。 罕見：咳嗽。 胃腸道疾病 極常見：噁心。 常見：嘔吐、腹痛和腹瀉。 不常見：脹氣。 罕見：口腔黏膜出現色素沉澱、味覺倒錯、消化不良和胰臟炎。 肝膽疾病 常見：血清中肝臟酵素及膽紅素的值升高。 罕見：肝臟疾病，例如伴隨脂肪病變之嚴重肝腫大。 皮膚與皮下組織疾病 不常見：皮疹和搔癢。 罕見：指甲、皮膚出現色素沉澱，蕁麻疹和盜汗。 骨骼肌與結締組織疾病 常見：肌肉疼痛。 不常見：肌肉病變。 腎臟與泌尿系統疾病 罕見：頻尿。 生殖系統與乳房疾病 罕見：乳腺增生。 一般性疾病及給藥部位狀況 常見：身體不適。 不常見：發燒、全身性疼痛和無力。 罕見：寒顫、胸痛和類流行性感冒症候群。\n8.2\n臨床試驗經驗\n8.3\n上市後經驗\n9\n過量\n(依文獻記載) 症狀與徵狀 Zidolam過量的經驗相當有限。在lamivudine和zidovudine急性過量情況下尚未出現與列出之不良反應不同的特殊徵狀或症狀。 治療 如果發生過量時，應監測病人的中毒症狀(參閱8. 副作用/不良反應)，需要時給予支持性治療。因為lamivudine可經透析排出體外，因此持續血液透析可用以治療過量，但這並未經研究證實。血液透析及腹膜透析似乎對排除zidovudine的效果有限，但可加強醛糖酸代謝物的排除。醫師應參考lamivudine和zidovudine的個別處分用藥資訊以獲得進一步的瞭解。\n10\n藥理特性\n(依文獻記載)\n10.1\n作用機轉\nLamivudine和zidovudine為HIV-1及HIV-2之強效、選擇性抑制劑。兩種藥物都會經由細胞內激酵素(kinase)代謝為5'-triphosphate (TP)。Lamivudine-TP和zidovudine-TP為HIV反轉錄酵素之接受器，因此為其競爭性抑制物。但是，其主要抗病毒活性是以三磷酸形式(triphosphate)嵌入病毒DNA鏈中以造成鏈結終斷。Lamivudine和zidovudine之三磷酸(triphosphate)化合物對寄主細胞之DNA聚合酵素(polymerases)的親和力明顯較低。Lamivudine與其他反轉錄病毒藥物(測試藥物: abacavir, didanosine, nevirapine, zalcitabine和zidovudine)在體外無拮抗作用。Zidovudine與其他反轉錄病毒藥物(測試藥物: abacavir, didanosine, lamivudine和干擾素-α)在體外無拮抗作用。在體外研究中證實，lamivudine對週邊血液淋巴球、已建立之淋巴及單核白血球-巨噬細胞的細胞株、體外各種骨髓前驅細胞皆為低細胞毒性，因此，lamivudine在體外有較高的治療劑量範圍。\n10.2\n藥效藥理特性\nATC代碼 藥理治療群-核苷類似物，ATC Code: J05AF30。 藥效動⼒學 HIV-1對於lamivudine產生抗藥性的機轉，可能與病毒在接近其反轉錄(RT)活性位置的第184個胺基酸發生改變(M184V)有關。此突變造成在體外試驗時或HIV-1感染的病人身上給予lamivudine抗反轉錄藥物治療的時間被延長。M184V突變後的病毒對於lamivudine的感受性明顯降低，並且在體外試驗中可以發現病毒複製的數量減少。體外試驗顯示，具zidovudine抗藥性的病毒在獲得lamivudine抗藥性的同時，可能轉變為對zidovudine敏感。這些臨床證據還必須被進一步證實。 M184V RT的突變作為交互抗藥性的參考指標，只局限於核苷抑制劑此類的抗反轉錄病毒藥物。Zidovudine與stavudine對於具有lamivudine抗藥性的HIV-1病毒仍然具有活性，而abacavir對於產生M184V RT突變以外具有lamivudine抗藥性的HIV-1病毒仍然具有活性，M184V RT突變病毒株對於didanosine與zalcitabine的感受性降低至少四倍；這些具有臨床上的顯著意義的發現還不十分清楚。 HIV病毒已知會對胸腺嘧啶類似物的藥物(zidovudine為其中之一)產生抗藥性，其抗藥性的產生是因為HIV反轉錄酶第41、67、70、210、215和219的位置逐步地累積產生多達6個專一性的突變。對於胸腺嘧啶類似物的藥物，病毒會經由合併第41和215個位置的突變而獲得顯性抗藥性；或是經由累積6個突變位置中至少4個突變位置。這些對胸腺嘧啶類似物的單獨突變的HIV反轉錄酶，對於任何其他的核苷並不會引起高量的交互抗藥性，因此容許病人接著使用其他已核准的反轉錄酶抑制劑。 在兩種多重抗藥性的突變模式中，第一種是HIV反轉錄酶第62、75、77、116和151的位置產生突變；第二種通常是包含了第T69的位置改變為S (Serine)的突變，加上同一位置插入6個鹼基對，因而造成對zidovudine和其他已核准的核苷反轉錄酶抑制劑的顯性抗藥性。這兩種的任何一種多核苷抗藥性的突變模式都會嚴重的限制未來治療的選擇性。 臨床試驗已證實，lamivudine與zidovudine併用可減少HIV-1病毒量(viral load)並增加CD4+細胞的數目。臨床終點資料指出，lamivudine與zidovudine併用，或與包含zidovudine之療法併用，可以顯著減低疾病進展及死亡的危險性。 個別來說，在體外試驗中lamivudine和zidovudine治療曾接觸之核苷類似物的HIV臨床分離菌株其敏感度會降低。臨床試驗證實併用lamivudine與zidovudine，對先前未經抗反轉錄病毒藥物治療的分離菌株可以延緩其出現單獨地zidovudine抗藥性。 體外試驗中的敏感度試驗尚未經標準化且結果亦可能因不同的方法而有變異。體外試驗中對lamivudine和/或zidovudine的HIV感受性和藥物治療所可能產生的臨床反應則尚在研究當中。 Lamivudine與zidovudine經常與其他同種類的核苷反轉錄酶抑制劑或其他不同種類的抗反轉錄病毒劑(蛋白酶抑制劑、非核苷反轉錄酶抑制劑)一起使用於抗反轉錄病毒合併療法中。 含有lamivudine的抗反轉錄病毒合併療法，對於抗反轉錄病毒劑無效及體內具有M184V突變病毒株的病人仍可顯示其治療效果。 暴露後的預防(PEP)： 國際認可的規範(疾病管制及預防中心-1998年，6月)建議：在意外暴露於愛滋病原感染過的血液時，例如針頭刺傷，應立即合併投予zidovudine及lamivudine (於1-2小時內)，若是高危險之感染應加入蛋白酶抑制劑於療程中。建議抗反轉錄病毒的預防應持續4個星期。由於暴露後預防的對照型臨床研究並未進行，故其輔助資料有限。即使是馬上使用抗反轉錄病毒藥來治療，還是可能會產生血清轉化(受感染)的結果。\n10.3\n臨床前安全性資料\n在lamivudine併用zidovudine的研究中並未觀察到有毒性加成作用。兩種藥物併用的臨床相關性影響為貧血、嗜中性白血球減少症及白血球減少症。 致癌性、致突變性 在長期口服致癌性的大鼠及小鼠研究結果中，lamivudine未顯示有任何致癌的可能性。 於大鼠及小鼠之zidovudine口服致癌性研究結果中，發現晚期出現陰道上皮細胞腫瘤。目前不論是在性別或其他物種中，並沒有觀察到與zidovudine相關之腫瘤。在一系列陰道致癌性研究中則證實，陰道腫瘤的產生是因為齧齒類動物的陰道上皮細胞長期暴露於尿液中高濃度未代謝的zidovudine這項假說。齧齒類動物致癌性對於人類的預測值研究還不確定，並且依此方式進行而在臨床上具有顯著意義的發現還並不十分清楚。 此外，目前已進行兩組小鼠經胎盤致癌性的研究，其中一個研究是由美國國家癌症研究所進行，在母鼠懷孕的第12到第18天，給予母鼠zidovudine最大耐受劑量，初生小鼠出生一年後，發現在最高劑量組(420毫克/公斤/體重)會增加小鼠肺臟、肝臟和雌鼠的生殖道中腫瘤產生的機率。 第二個研究則給予小鼠最高劑量達40毫克/公斤的zidovudine 24個月，包含暴露藥物於開始形成胎鼠的懷孕第10天。治療相關的結果僅限於小鼠晚期發生陰道上皮細胞腫瘤，其結果與標準口服致癌性研究的結果具有相似的發生率和相同的時間點發病。因此第二個研究結果提出，沒有證據顯示zidovudine具有經胎盤的致癌性的風險。 綜合第一個研究結果顯示有經胎盤致癌性的假設性風險，然而感染HIV的孕婦服用zidovudine已證明會降低母嬰垂直感染的機率。 Lamivudine和zidovudine在細菌試驗中都不具突變性，但如同許多核苷類似物，在哺乳動物之體外試驗中都仍具有這類活性，例如老鼠淋巴瘤分析試驗。體內研究中，lamivudine在高於臨床血漿值40-50倍的劑量下未顯示具有任何遺傳毒性。因為lamivudine的體外突變性活性無法在體內試驗中得證，因此lamivudine對接受治療的病人來說不應被視為具遺傳毒性危險性。 Zidovudine在老鼠核仁試驗中，在口服多次劑量後顯示具碎裂性作用(clastogenic effect)。從接受zidovudine治療的AIDS病人所取得之血液淋巴細胞檢體中，亦觀察到較高數目的染色體斷裂現象。一項前導型的研究證實，zidovudine會嵌入成人(包括感染HIV的孕婦正以服用zidovudine治療；或是預防母嬰垂直感染)白血球細胞核中的DNA，服用zidovudine治療的孕婦也發現，zidovudine會嵌入嬰兒臍帶血中的白血球DNA。此結果所引發的臨床表現則尚待了解。 生殖毒理學 在動物的生殖研究顯示lamivudine和zidovudine會通過胎盤，而此項結果在人類的生殖研究中也已確認。對懷孕兔子投予相當於人類全身性暴露量的lamivudine，會使早期胚胎死亡小幅度增加。然而，大鼠在非常高的全身性暴露量下，並沒有胚胎死亡的證據。Zidovudine只有在極高的全身性暴露量下，才會在這兩種動物中看得到類似的作用。 在動物的研究中顯示lamivudine並不會導致畸胎。當zidovudine於母體毒性劑量下，會增加胚胎小鼠在器官形成時導致畸型的機率，但是目前沒有證據顯示低劑量下會有胚胎異常的情況。 在母鼠和公鼠的的研究中沒有證據顯示zidovudine和lamivudine會影響生育力。\n11\n藥物動力學特性\n(依文獻記載) 【吸收】 Lamivudine和zidovudine在腸道之吸收良好。成人口服lamivudine的生體可用率為80-85%，而zidovudine為60-70%。 在一項生體相等性(bioequivalence)研究中比較lamivudine/zidovudine 150/300 mg膜衣錠和lamivudine 150毫克及zidovudine 300毫克錠劑併用的情況。而食物對吸收速率及程度的影響也進行研究。當給予空腹病人lamivudine/zidovudine 150/300 mg膜衣錠和lamivudine150毫克及zidovudine 300毫克錠劑分開給予時具生體相等性。 在lamivudine/zidovudine 150/300 mg膜衣錠給藥後，lamivudine和zidovudine的Cmax值(95%的信賴區間)分別為1.5 (1.3-1.8) μg/mL及1.8 (1.5-2.2) μg/mL。平均(範圍) lamivudine和zidovudine的tmax值分別為0.75 (0.50-2.00)小時及0.50 (0.25-2.00)小時。lamivudine/zidovudine 150/300 mg膜衣錠與食物同時服用後，lamivudine和zidovudine的吸收程度(AUC)及半衰期的評估值和空腹時的情況相同，但吸收速率(Cmax, tmax)較慢。根據這些資料，Zidolam可於飯前或飯後給予。 壓碎藥錠後加入少量半固態食物或液體服用應不會對藥物性質產生影響，因此也應不會改變臨床療效。此結論係基於病人壓碎藥錠後100%加入少量半固態食物或液體並立即服用的假設，從藥物活性成份的物化和藥動學特性、以及體外試驗lamivudine-zidovudine藥錠於水中的溶解行為推論而來。 【分佈】 Lamivudine和zidovudine的靜脈研究顯示其平均擬似分佈體積分別為1.3和1.6 L/kg。Lamivudine在治療劑量範圍內呈線性藥物動力學特性，且和主要的血漿蛋白(白蛋白)的結合率有限(在體外試驗中< 36%的血清白蛋白)。Zidovudine和血漿蛋白結合率為34%至38%。不必考慮Zidolam與蛋白結合部位置換有關的交互作用。 數據顯示lamivudine和zidovudine會通過中樞神經系統，並到達腦脊髓液(CSF)。Lamivudine和zidovudine在口服2-4小時後在CSF/血清的平均濃度比率分別約為0.12及0.5。Lamivudine的真正穿透程度或與臨床有效性間的相關性則仍待了解。 【代謝】 Lamivudine的代謝作用並不是主要的排除路徑。Lamivudine主要是以原態形式經由腎臟排泄達到清除的目的。因肝臟代謝作用只佔小部份(5-10%)且血漿結合率低，因此代謝性藥物和lamivudine產生交互作用的可能性很低。Zidovudine的5'-glucuronide為血漿及尿液中的主要代謝物，約佔腎臟排泄藥物的50-80%。Zidovudine在靜脈給藥後的代謝物為3'-amino-3'-deoxythymidine (AMT)。 【排除】 Lamivudine之排除半衰期為18至19小時。Lamivudine的平均全身清除率約為0.32 L/h/kg，主要是經由有機性陽離子傳遞系統的腎臟來清除(> 70%)。在zidovudine的靜脈研究中，平均最終血漿半衰期為1.1小時，而平均全身清除率為1.6 L/h/kg。Zidovudine腎臟清除的估計值為0.34 L/h/kg，主要是經由腎臟之腎小球過濾作用及主動腎小管分泌作用。 特殊病人族群 老人： 尚未有65歲以上老人有關lamivudine和zidovudine之藥物動力學資料。 孩童： 對年齡5至6個月以上的孩童，zidovudine的藥動學特性與成人相似。Zidovudine可從腸道吸收，在所有針對成人和孩童研究的劑量中，生體利用率為60至74%，平均值65%。服用劑量為120 mg zidovudine(於液體中)/m2體表面積後的Cssmax量為4.45 μM (1.19 μg/mL)，劑量為180 mg/m2體表面積時則是7.7 μM (2.06 μg/mL)。孩童每日服用180 mg/m2劑量四次產生的全身接觸量(24小時AUC 40.0 hr μM或10.7 hr μg/mL)，與成人每日服用200 mg劑量六次產生的全身接觸量(40.7 hr μM或10.9 hr μg/m)相同。 針對6位年齡2至13歲的HIV感染孩童受試者，在每日服用三次120 mg/m2 zidovudine以及轉換成每日兩次180 mg/m2後皆評估其zidovudine血漿藥動學。每日服用兩次療法的血漿中全身接觸量(每日AUC和Cmax)，與每日服用三次但每日總劑量相同的全身接觸量相當。 一般來說，孩童病人的lamivudine藥動學與成人相似。然而，年齡低於12歲的孩童病人其絕對生體利用率(約55-65%)較低。此外，年齡較低的孩童病人其全身廓清率較高，然後隨年齡增長而減少，約12歲時即與成人相當。由於這些差異，孩童的lamivudine建議劑量(3個月至12歲；約6 kg至40 kg)為8 mg/kg/day。 此劑量會達成平均AUC0-12範圍約3,800至5,300 ng·h/ml。最近的研究結果指出，與其他年齡群組相比，2歲以上至未滿6歲的孩童接觸量降低約30%。目前仍有待支持本結論的進一步數據出爐。至今現有的數據並未暗示lamivudine對此年齡層療效較差。 腎臟功能不全： 於腎臟功能有障礙的病人的研究中顯示，由於腎臟廓清率的下降，會導致lamivudine在血中濃度曲線下面積(AUC)上升，因此病人的肌酸酐(creatinine)廓清率若低於30毫升/分鐘(mL/min)則需降低其劑量。嚴重腎衰竭病人的zidovudine濃度會增加。 肝功能不全： 有限的肝硬化的病人所得之資料顯示，肝功能不全的病人因醛糖酸化作用(glucuronidation)的減少，可能會發生zidovudine累積的現象。因此對於嚴重肝功能受損的病人可能需要調整zidovudine的劑量。 孕婦： 孕婦之lamivudine和zidovudine藥物動力學與未懷孕之成人類似。在人類，由於lamivudine會經由被動運輸通過胎盤，當嬰兒出生時，其lamivudine血清濃度與分娩時之母體及臍帶濃度相似。在血漿中測得的zidovudine和觀察到的結果都與lamivudine相似。\n12\n臨床試驗資料\n⽬前尚無資訊。\n13\n包裝及儲存\n13.1\n包裝\n包裝：4-1000錠HDPE塑膠瓶裝。\n13.2\n效期\n有效期限標示於包裝外盒上。\n13.3\n儲存條件\n貯存溫度切勿超過25°C。\n13.4\n儲存注意事項\n【不相容性】 無任何已知的不相容性。\n14\n病人使用須知\n15\n其他",
+      "main_factories": [
+        {
+          "number": "1",
+          "name": "HETERO LABS LIMITED, UNIT III",
+          "address": "22-110 INDUSTRIAL DEVELOPMENT AREA, JEEDIMETLA, HYDERABAD, Telangana, INDIA, 500055"
+        }
+      ],
+      "sub_factories": [],
+      "companies": [
+        {
+          "number": "1",
+          "name": "凱沛爾藥品有限公司",
+          "address": "臺北市信義區光復南路495號6樓"
+        }
+      ]
+    }
+  ]
+}

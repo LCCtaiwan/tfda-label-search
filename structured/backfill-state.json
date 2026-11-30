@@ -1,17 +1,17 @@
 {
   "schema_version": 1,
-  "next_date": "2022-08-01",
+  "next_date": "2024-03-23",
   "start_date": "2018-01-01",
   "closed_through_date": "2026-11-30",
   "complete": false,
   "catalog_hash": "c3b852bcbc34ffc02bbbb0f042a8c31990a67fd56a1673244b3ec6790aec739e",
   "last_completed_window": {
-    "start": "2022-07-31",
-    "end": "2022-07-31",
-    "documents": 0,
-    "response_bytes": 56,
-    "elapsed_seconds": 0.464,
-    "completed_at": "2026-11-30T18:21:49.526658+00:00"
+    "start": "2024-03-22",
+    "end": "2024-03-22",
+    "documents": 1,
+    "response_bytes": 1689776,
+    "elapsed_seconds": 3.78,
+    "completed_at": "2026-11-30T19:12:56.738881+00:00"
   },
   "cursor_skips": [
     {
@@ -28,12 +28,5 @@
       "last_tried_at": "2026-11-30T18:18:25.927327+00:00"
     }
   ],
-  "consecutive_server_failures": 0,
-  "last_error": {
-    "window_start": "2022-08-01",
-    "window_end": "2022-08-01",
-    "category": "APIResponseError",
-    "message": "TFDA 回應不是有效 XML（reference to invalid character number: line 848, column 172）；byte offset=223235; context[223135:223335/5785466]=b'\\xe9\\x99\\xa4\\xe5\\x8a\\x91&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;span style=\"font-family:\\xe5\\xbe\\xae\\xe8\\xbb\\x9f\\xe6\\xad\\xa3\\xe9\\xbb\\x91\\xe9\\xab\\x94;\"&gt;\\xe3\\x80\\x90\\xe7\\x89\\xb9\\xe6\\x80\\xa7\\xe3\\x80\\x91 &#x1;&amp;nbsp;&lt;/span&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;span style=\"font-family:\\xe5\\xbe\\xae\\xe8\\xbb\\x9f\\xe6\\xad\\xa3\\xe9\\xbb\\x91\\xe9\\xab'",
-    "failed_at": "2026-11-30T18:21:59.826348+00:00"
-  }
+  "consecutive_server_failures": 0
 }

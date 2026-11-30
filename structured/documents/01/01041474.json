@@ -1,0 +1,391 @@
+{
+  "schema_version": 1,
+  "retrieved_at": "2026-11-30T18:57:45.281084+00:00",
+  "source": {
+    "provider": "衛生福利部食品藥物管理署",
+    "endpoint": "https://mcp.fda.gov.tw/Serv/Query.asmx/GetDrugDoc",
+    "query": {
+      "license": "",
+      "s_code": "",
+      "startdate": "2023/10/13",
+      "enddate": "2023/10/13"
+    }
+  },
+  "document_count": 1,
+  "invalid_xml_chars_removed": 0,
+  "documents": [
+    {
+      "id": "衛署藥製字第041474號:4",
+      "source_kind": "tfda_structured_insert",
+      "license_no": "衛署藥製字第041474號",
+      "matched_license_code": "",
+      "matched_nhi_code": "",
+      "drug_name_zh": "口舒爽嘴破口腔錠0.025毫克（丙酮特安皮質醇）",
+      "drug_name_en": "Carboxe Healing Buccal Tablets",
+      "drug_category": "醫師藥師藥劑生指示藥品",
+      "display_category": "",
+      "version": "4",
+      "approved_at": "2023-10-13",
+      "characteristics": {
+        "html": "<p>本品白色層含有Triamcinolone acetonide為glucocorticoid類，具有抗發炎及抗過敏之作用，因含有polymer，故可黏附於口腔黏膜，唾液<br>使其膨脹濕潤，並徐徐溶解，發揮藥效。</p>",
+        "text": "本品白色層含有Triamcinolone acetonide為glucocorticoid類，具有抗發炎及抗過敏之作用，因含有polymer，故可黏附於口腔黏膜，唾液 使其膨脹濕潤，並徐徐溶解，發揮藥效。"
+      },
+      "warning": {
+        "html": "",
+        "text": ""
+      },
+      "sections": [
+        {
+          "id": "1",
+          "parent_id": null,
+          "level": 1,
+          "number": "1",
+          "title": "成分",
+          "title_html": "成分",
+          "path": [
+            "成分"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "1\n成分",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.1",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.1",
+          "title": "有效成分及含量",
+          "title_html": "有效成分及含量",
+          "path": [
+            "成分",
+            "有效成分及含量"
+          ],
+          "content_text": "每錠含Triamcinolone acetonide 0.025mg",
+          "content_html": "<p>每錠含Triamcinolone acetonide 0.025mg</p>",
+          "search_text": "1.1\n有效成分及含量\n每錠含Triamcinolone acetonide 0.025mg",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.2",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.2",
+          "title": "其他成分(賦形劑)",
+          "title_html": "其他成分(賦形劑)",
+          "path": [
+            "成分",
+            "其他成分(賦形劑)"
+          ],
+          "content_text": "Lactose, Magnesium stearate, Carbopol, Silicon dioxide, Tartrazine, HPC-L, Methylcellulose.",
+          "content_html": "<p>Lactose, Magnesium stearate, Carbopol, Silicon dioxide, Tartrazine, HPC-L, Methylcellulose.</p>",
+          "search_text": "1.2\n其他成分(賦形劑)\nLactose, Magnesium stearate, Carbopol, Silicon dioxide, Tartrazine, HPC-L, Methylcellulose.",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "2",
+          "parent_id": null,
+          "level": 1,
+          "number": "2",
+          "title": "用途(適應症)",
+          "title_html": "用途(適應症)",
+          "path": [
+            "用途(適應症)"
+          ],
+          "content_text": "短期緩解急慢性口腔黏膜破損。",
+          "content_html": "<p>短期緩解急慢性口腔黏膜破損。</p>",
+          "search_text": "2\n用途(適應症)\n短期緩解急慢性口腔黏膜破損。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3",
+          "parent_id": null,
+          "level": 1,
+          "number": "3",
+          "title": "使用上注意事項",
+          "title_html": "使用上注意事項",
+          "path": [
+            "使用上注意事項"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3\n使用上注意事項",
+          "images": [],
+          "style": {
+            "border": true,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.1",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.1",
+          "title": "有下列情形者，請勿使用",
+          "title_html": "有下列情形者，請勿使用",
+          "path": [
+            "使用上注意事項",
+            "有下列情形者，請勿使用"
+          ],
+          "content_text": "1. 曾因本藥成分引起過敏的人。 2. 結核病患者丶消化潰瘍或糖尿病患者。",
+          "content_html": "<p>1. 曾因本藥成分引起過敏的人。<br>2. 結核病患者丶消化潰瘍或糖尿病患者。</p>",
+          "search_text": "3.1\n有下列情形者，請勿使用\n1. 曾因本藥成分引起過敏的人。 2. 結核病患者丶消化潰瘍或糖尿病患者。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.2",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.2",
+          "title": "有下列情形者，使用前請洽醫師診治",
+          "title_html": "有下列情形者，使用前請洽醫師診治",
+          "path": [
+            "使用上注意事項",
+            "有下列情形者，使用前請洽醫師診治"
+          ],
+          "content_text": "1. 5歲以下兒童。 2. 孕婦丶可能懷孕婦女及哺乳婦。 3. 口腔內有感染症狀者，使用類固醇製劑可能會惡化感染症，考慮併用抗菌劑或抗真菌劑治療。",
+          "content_html": "<p>1. 5歲以下兒童。<br>2. 孕婦丶可能懷孕婦女及哺乳婦。<br>3. 口腔內有感染症狀者，使用類固醇製劑可能會惡化感染症，考慮併用抗菌劑或抗真菌劑治療。</p>",
+          "search_text": "3.2\n有下列情形者，使用前請洽醫師診治\n1. 5歲以下兒童。 2. 孕婦丶可能懷孕婦女及哺乳婦。 3. 口腔內有感染症狀者，使用類固醇製劑可能會惡化感染症，考慮併用抗菌劑或抗真菌劑治療。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.3",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.3",
+          "title": "有下列情形者，使用前請先諮詢醫師藥師藥劑生",
+          "title_html": "有下列情形者，使用前請先諮詢醫師藥師藥劑生",
+          "path": [
+            "使用上注意事項",
+            "有下列情形者，使用前請先諮詢醫師藥師藥劑生"
+          ],
+          "content_text": "1. 65歲以上。 2. 患部範圍較大的人。 3. 正在接受醫師或牙醫師治療的人。",
+          "content_html": "<p>1. 65歲以上。<br>2. 患部範圍較大的人。<br>3. 正在接受醫師或牙醫師治療的人。</p>",
+          "search_text": "3.3\n有下列情形者，使用前請先諮詢醫師藥師藥劑生\n1. 65歲以上。 2. 患部範圍較大的人。 3. 正在接受醫師或牙醫師治療的人。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.4",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.4",
+          "title": "其他使用上注意事項",
+          "title_html": "其他使用上注意事項",
+          "path": [
+            "使用上注意事項",
+            "其他使用上注意事項"
+          ],
+          "content_text": "1. 為防止兒童誤食請妥善保管。 2. 避免陽光直射。 3. 請勿超過建議使用量或使用次數 。 4. 本藥貼上後會隨著時間自然溶解，不需要再另外撕除錠劑。 5. 5歲以上兒童使用時，需有家長在旁協助指導監督，避免兒童撕除已貼上的錠劑。 6. 本藥為口腔黏膜附著劑，請勿吞服。若不慎吞服，請重新貼於患部。吞服並無治療之效果。 7. 本劑的白色面若被口水沾濕，會造成本藥的附著性變差，使用前可以紙巾輕輕擦拭患部後，再重新使用。 8. 貼上患部後，避免用舌頭強力碰觸， 以免造成錠劑脫落的情形發生。 9. 建議於就寢前使用，使用後暫時避免飲食。 10. 本藥從鋁箔包裝取出後，請儘快使用。",
+          "content_html": "<p>1. 為防止兒童誤食請妥善保管。<br>2. 避免陽光直射。<br>3. 請勿超過建議使用量或使用次數 。<br>4. 本藥貼上後會隨著時間自然溶解，不需要再另外撕除錠劑。<br>5. 5歲以上兒童使用時，需有家長在旁協助指導監督，避免兒童撕除已貼上的錠劑。<br>6. 本藥為口腔黏膜附著劑，請勿吞服。若不慎吞服，請重新貼於患部。吞服並無治療之效果。<br>7. 本劑的白色面若被口水沾濕，會造成本藥的附著性變差，使用前可以紙巾輕輕擦拭患部後，再重新使用。<br>8. 貼上患部後，避免用舌頭強力碰觸， 以免造成錠劑脫落的情形發生。<br>9. 建議於就寢前使用，使用後暫時避免飲食。<br>10. 本藥從鋁箔包裝取出後，請儘快使用。</p>",
+          "search_text": "3.4\n其他使用上注意事項\n1. 為防止兒童誤食請妥善保管。 2. 避免陽光直射。 3. 請勿超過建議使用量或使用次數 。 4. 本藥貼上後會隨著時間自然溶解，不需要再另外撕除錠劑。 5. 5歲以上兒童使用時，需有家長在旁協助指導監督，避免兒童撕除已貼上的錠劑。 6. 本藥為口腔黏膜附著劑，請勿吞服。若不慎吞服，請重新貼於患部。吞服並無治療之效果。 7. 本劑的白色面若被口水沾濕，會造成本藥的附著性變差，使用前可以紙巾輕輕擦拭患部後，再重新使用。 8. 貼上患部後，避免用舌頭強力碰觸， 以免造成錠劑脫落的情形發生。 9. 建議於就寢前使用，使用後暫時避免飲食。 10. 本藥從鋁箔包裝取出後，請儘快使用。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "4",
+          "parent_id": null,
+          "level": 1,
+          "number": "4",
+          "title": "用法用量",
+          "title_html": "用法用量",
+          "path": [
+            "用法用量"
+          ],
+          "content_text": "用法用量 白色面附著 於患處。通常於患處一次一錠， 一日 1-2次，可視症狀增量之。",
+          "content_html": "<figure class=\"table\"><table><tbody><tr><td>用法</td><td>用量</td></tr><tr><td>白色面附著<br>於患處。</td><td>通常於患處一次一錠， 一日<br>1-2次，可視症狀增量之。</td></tr></tbody></table></figure>",
+          "search_text": "4\n用法用量\n用法用量 白色面附著 於患處。通常於患處一次一錠， 一日 1-2次，可視症狀增量之。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5",
+          "parent_id": null,
+          "level": 1,
+          "number": "5",
+          "title": "警語",
+          "title_html": "警語",
+          "path": [
+            "警語"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "5\n警語",
+          "images": [],
+          "style": {
+            "border": true,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.2",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.1",
+          "title": "使用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生",
+          "title_html": "使用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生",
+          "path": [
+            "警語",
+            "使用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生"
+          ],
+          "content_text": "身體部位副作用 口腔內白斑（懷疑有念珠菌感染）丶患部產生黃膿（懷疑有細菌感染） 其他過敏症狀（氣喘丶浮腫等）。",
+          "content_html": "<figure class=\"table\"><table style=\"border-color:Black;border-style:solid;\"><tbody><tr><td style=\"border-color:Black;border-style:solid;\">身體部位</td><td style=\"border-color:Black;border-style:solid;\">副作用</td></tr><tr><td style=\"border-color:Black;border-style:solid;\">口腔內</td><td style=\"border-color:Black;border-style:solid;\">白斑（懷疑有念珠菌感染）丶患部產生黃膿（懷疑有細菌感染）</td></tr><tr><td style=\"border-color:Black;border-style:solid;\">其他</td><td style=\"border-color:Black;border-style:solid;\">過敏症狀（氣喘丶浮腫等）。</td></tr></tbody></table></figure>",
+          "search_text": "5.1\n使用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生\n身體部位副作用 口腔內白斑（懷疑有念珠菌感染）丶患部產生黃膿（懷疑有細菌感染） 其他過敏症狀（氣喘丶浮腫等）。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.4",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.2",
+          "title": "使用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治",
+          "title_html": "使用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治",
+          "path": [
+            "警語",
+            "使用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治"
+          ],
+          "content_text": "1. 發熱丶食慾不振丶全身倦怠感丶淋巴節腫脹、水疱、發疹丶發紅丶搔癢、患部擴散本藥品無法覆蓋的程度、眼睛痠痛丶視力模糊、外陰部潰瘍。 2. 若有上述外之其他不適情況產生。 3. 連續使用5天後症狀未改善或使用1-2日症狀更惡化。",
+          "content_html": "<p>1. 發熱丶食慾不振丶全身倦怠感丶淋巴節腫脹、水疱、發疹丶發紅丶搔癢、患部擴散本藥品無法覆蓋的程度、眼睛痠痛丶視力模糊、外陰部潰瘍。<br>2. 若有上述外之其他不適情況產生。<br>3. 連續使用5天後症狀未改善或使用1-2日症狀更惡化。</p>",
+          "search_text": "5.2\n使用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治\n1. 發熱丶食慾不振丶全身倦怠感丶淋巴節腫脹、水疱、發疹丶發紅丶搔癢、患部擴散本藥品無法覆蓋的程度、眼睛痠痛丶視力模糊、外陰部潰瘍。 2. 若有上述外之其他不適情況產生。 3. 連續使用5天後症狀未改善或使用1-2日症狀更惡化。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6",
+          "parent_id": null,
+          "level": 1,
+          "number": "6",
+          "title": "包裝",
+          "title_html": "包裝",
+          "path": [
+            "包裝"
+          ],
+          "content_text": "2-24錠塑膠瓶裝丶鋁箔盒裝。",
+          "content_html": "<p>2-24錠塑膠瓶裝丶鋁箔盒裝。</p>",
+          "search_text": "6\n包裝\n2-24錠塑膠瓶裝丶鋁箔盒裝。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "7",
+          "parent_id": null,
+          "level": 1,
+          "number": "7",
+          "title": "儲存方式",
+          "title_html": "儲存方式",
+          "path": [
+            "儲存方式"
+          ],
+          "content_text": "本品應存放於25 °C 以下，乾燥處。",
+          "content_html": "<p>本品應存放於25 °C 以下，乾燥處。</p>",
+          "search_text": "7\n儲存方式\n本品應存放於25 °C 以下，乾燥處。",
+          "images": [
+            {
+              "filename": "",
+              "encoding": "base64",
+              "encoded_characters": 544964
+            },
+            {
+              "filename": "",
+              "encoding": "base64",
+              "encoded_characters": 316404
+            },
+            {
+              "filename": "",
+              "encoding": "base64",
+              "encoded_characters": 1207224
+            },
+            {
+              "filename": "",
+              "encoding": "base64",
+              "encoded_characters": 883040
+            },
+            {
+              "filename": "",
+              "encoding": "base64",
+              "encoded_characters": 1181032
+            }
+          ],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        }
+      ],
+      "full_text": "本品白色層含有Triamcinolone acetonide為glucocorticoid類，具有抗發炎及抗過敏之作用，因含有polymer，故可黏附於口腔黏膜，唾液 使其膨脹濕潤，並徐徐溶解，發揮藥效。\n1\n成分\n1.1\n有效成分及含量\n每錠含Triamcinolone acetonide 0.025mg\n1.2\n其他成分(賦形劑)\nLactose, Magnesium stearate, Carbopol, Silicon dioxide, Tartrazine, HPC-L, Methylcellulose.\n2\n用途(適應症)\n短期緩解急慢性口腔黏膜破損。\n3\n使用上注意事項\n3.1\n有下列情形者，請勿使用\n1. 曾因本藥成分引起過敏的人。 2. 結核病患者丶消化潰瘍或糖尿病患者。\n3.2\n有下列情形者，使用前請洽醫師診治\n1. 5歲以下兒童。 2. 孕婦丶可能懷孕婦女及哺乳婦。 3. 口腔內有感染症狀者，使用類固醇製劑可能會惡化感染症，考慮併用抗菌劑或抗真菌劑治療。\n3.3\n有下列情形者，使用前請先諮詢醫師藥師藥劑生\n1. 65歲以上。 2. 患部範圍較大的人。 3. 正在接受醫師或牙醫師治療的人。\n3.4\n其他使用上注意事項\n1. 為防止兒童誤食請妥善保管。 2. 避免陽光直射。 3. 請勿超過建議使用量或使用次數 。 4. 本藥貼上後會隨著時間自然溶解，不需要再另外撕除錠劑。 5. 5歲以上兒童使用時，需有家長在旁協助指導監督，避免兒童撕除已貼上的錠劑。 6. 本藥為口腔黏膜附著劑，請勿吞服。若不慎吞服，請重新貼於患部。吞服並無治療之效果。 7. 本劑的白色面若被口水沾濕，會造成本藥的附著性變差，使用前可以紙巾輕輕擦拭患部後，再重新使用。 8. 貼上患部後，避免用舌頭強力碰觸， 以免造成錠劑脫落的情形發生。 9. 建議於就寢前使用，使用後暫時避免飲食。 10. 本藥從鋁箔包裝取出後，請儘快使用。\n4\n用法用量\n用法用量 白色面附著 於患處。通常於患處一次一錠， 一日 1-2次，可視症狀增量之。\n5\n警語\n5.1\n使用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生\n身體部位副作用 口腔內白斑（懷疑有念珠菌感染）丶患部產生黃膿（懷疑有細菌感染） 其他過敏症狀（氣喘丶浮腫等）。\n5.2\n使用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治\n1. 發熱丶食慾不振丶全身倦怠感丶淋巴節腫脹、水疱、發疹丶發紅丶搔癢、患部擴散本藥品無法覆蓋的程度、眼睛痠痛丶視力模糊、外陰部潰瘍。 2. 若有上述外之其他不適情況產生。 3. 連續使用5天後症狀未改善或使用1-2日症狀更惡化。\n6\n包裝\n2-24錠塑膠瓶裝丶鋁箔盒裝。\n7\n儲存方式\n本品應存放於25 °C 以下，乾燥處。",
+      "main_factories": [
+        {
+          "number": "1",
+          "name": "西德有機化學藥品股份有限公司",
+          "address": "新北市三重區中正北路５６０巷３６號"
+        }
+      ],
+      "sub_factories": [],
+      "companies": [
+        {
+          "number": "1",
+          "name": "西德有機化學藥品股份有限公司",
+          "address": "新北市三重區中正北路560巷36號"
+        }
+      ]
+    }
+  ]
+}

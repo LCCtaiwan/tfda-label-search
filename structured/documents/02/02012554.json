@@ -1,0 +1,987 @@
+{
+  "schema_version": 1,
+  "retrieved_at": "2026-11-30T18:49:33.859164+00:00",
+  "source": {
+    "provider": "衛生福利部食品藥物管理署",
+    "endpoint": "https://mcp.fda.gov.tw/Serv/Query.asmx/GetDrugDoc",
+    "query": {
+      "license": "",
+      "s_code": "",
+      "startdate": "2023/05/17",
+      "enddate": "2023/05/17"
+    }
+  },
+  "document_count": 1,
+  "invalid_xml_chars_removed": 0,
+  "documents": [
+    {
+      "id": "衛署藥輸字第012554號:3",
+      "source_kind": "tfda_structured_insert",
+      "license_no": "衛署藥輸字第012554號",
+      "matched_license_code": "",
+      "matched_nhi_code": "",
+      "drug_name_zh": "安得卡錠",
+      "drug_name_en": "ANDROCUR TABLETS",
+      "drug_category": "須由醫師處方使用",
+      "display_category": "",
+      "version": "3",
+      "approved_at": "2023-05-17",
+      "characteristics": {
+        "html": "",
+        "text": ""
+      },
+      "warning": {
+        "html": "",
+        "text": ""
+      },
+      "sections": [
+        {
+          "id": "1",
+          "parent_id": null,
+          "level": 1,
+          "number": "1",
+          "title": "性狀",
+          "title_html": "性狀",
+          "path": [
+            "性狀"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "1\n性狀",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.1",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.1",
+          "title": "有效成分及含量",
+          "title_html": "有效成分及含量",
+          "path": [
+            "性狀",
+            "有效成分及含量"
+          ],
+          "content_text": "本品每錠含 50 mg cyproterone acetate。 賦形劑請參考章節 “1.2賦形劑”。",
+          "content_html": "<p><span style=\"font-family:標楷體;\">本品每錠含</span> 50 mg cyproterone acetate<span style=\"font-family:標楷體;\">。</span></p><p><span style=\"font-family:標楷體;\">賦形劑請參考章節</span> “1.2<span style=\"font-family:標楷體;\">賦形劑</span>”<span style=\"font-family:標楷體;\">。</span></p>",
+          "search_text": "1.1\n有效成分及含量\n本品每錠含 50 mg cyproterone acetate。 賦形劑請參考章節 “1.2賦形劑”。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.2",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.2",
+          "title": "賦形劑",
+          "title_html": "賦形劑",
+          "path": [
+            "性狀",
+            "賦形劑"
+          ],
+          "content_text": "Lactose monohydrate Maize starch Povidone 25 Colloidal anhydrous silica Magnesium stearate",
+          "content_html": "<p style=\"text-align:justify;\"><span style=\"color:black;\">Lactose monohydrate</span></p><p style=\"text-align:justify;\"><span style=\"color:black;\">Maize starch</span></p><p style=\"text-align:justify;\"><span style=\"color:black;\">Povidone 25</span></p><p style=\"text-align:justify;\"><span style=\"color:black;\">Colloidal anhydrous silica</span></p><p style=\"text-align:justify;\"><span style=\"color:black;\">Magnesium stearate</span></p>",
+          "search_text": "1.2\n賦形劑\nLactose monohydrate Maize starch Povidone 25 Colloidal anhydrous silica Magnesium stearate",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.3",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.3",
+          "title": "劑型",
+          "title_html": "劑型",
+          "path": [
+            "性狀",
+            "劑型"
+          ],
+          "content_text": "錠劑。",
+          "content_html": "<p><span style=\"font-family:標楷體;\">錠劑。</span></p>",
+          "search_text": "1.3\n劑型\n錠劑。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.4",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.4",
+          "title": "藥品外觀",
+          "title_html": "藥品外觀",
+          "path": [
+            "性狀",
+            "藥品外觀"
+          ],
+          "content_text": "白色至淡黃色的錠劑，一面有刻痕，另一面為正六角形內浮印”BV”字樣。此錠劑可等分為二半。",
+          "content_html": "<p><span style=\"font-family:標楷體;\">白色至淡黃色的錠劑，一面有刻痕，另一面為正六角形內浮印</span>”BV”<span style=\"font-family:標楷體;\">字樣。此錠劑可等分為二半。</span></p>",
+          "search_text": "1.4\n藥品外觀\n白色至淡黃色的錠劑，一面有刻痕，另一面為正六角形內浮印”BV”字樣。此錠劑可等分為二半。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "2",
+          "parent_id": null,
+          "level": 1,
+          "number": "2",
+          "title": "適應症",
+          "title_html": "適應症",
+          "path": [
+            "適應症"
+          ],
+          "content_text": "女性：嚴重的男性化徵狀、青春痘、多毛症。僅適用無其他治療選項或以其他治療方式無效時方能使用。 男性：1. 嚴重性慾過強。僅適用無其他治療選項或以其他治療方式無效時方能使用。2. 抗雄性素治療前列腺腫瘤。",
+          "content_html": "<ul><li style=\"text-align:justify;\"><span style=\"color:black;font-family:標楷體;\">女性：嚴重的男性化徵狀</span><span style=\"font-family:標楷體;\">、</span><span style=\"color:black;font-family:標楷體;\">青春痘</span><span style=\"font-family:標楷體;\">、</span><span style=\"color:black;font-family:標楷體;\">多毛症。僅適用無其他治療選項或以其他治療方式無效時方能使用。</span></li><li style=\"text-align:justify;\"><span style=\"color:black;font-family:標楷體;\">男性：</span><span style=\"color:black;\">1.&nbsp;</span><span style=\"color:black;font-family:標楷體;\">嚴重性慾過強。僅適用無其他治療選項或以其他治療方式無效時方能使用。</span><span style=\"color:black;\">2.&nbsp;</span><span style=\"color:black;font-family:標楷體;\">抗雄性素治療前列腺腫瘤。</span></li></ul>",
+          "search_text": "2\n適應症\n女性：嚴重的男性化徵狀、青春痘、多毛症。僅適用無其他治療選項或以其他治療方式無效時方能使用。 男性：1. 嚴重性慾過強。僅適用無其他治療選項或以其他治療方式無效時方能使用。2. 抗雄性素治療前列腺腫瘤。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3",
+          "parent_id": null,
+          "level": 1,
+          "number": "3",
+          "title": "用法及用量",
+          "title_html": "用法及用量",
+          "path": [
+            "用法及用量"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3\n用法及用量",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.1",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.1",
+          "title": "用法用量",
+          "title_html": "用法用量",
+          "path": [
+            "用法及用量",
+            "用法用量"
+          ],
+          "content_text": "使用本藥品前應由醫師評估其臨床效益及風險，並由醫師依個別病人狀況決定適用劑量。當臨床症狀獲得改善以後，應使用最低有效劑量維持效果。 使用方法 口服使用。 給藥方式 於飯後以少量液體吞服。 每日最大劑量為300毫克。 女性的用法用量 懷孕的婦女不可使用本品，故開始治療前須排除懷孕的可能。 我們建議生育年齡的婦女從月經週期的第一天(月經出血的第一天)開始治療。無月經的婦女可從醫師處方日立即開始治療，此時以治療的第一天當作週期的第一天，則下列的建議即可視為一般原則。 從月經週期的第一天到第十天每天服用本品二錠。此外，讓婦女併服含黃體素-動情素製劑，例如：從月經週期的第一天到第21天每天併服一錠黛麗安(Diane-35)，如此既可提供必要的避孕措施並可維持週期的穩定。 接受週期性合併療法的婦女應於每天的固定時間服藥。 用藥21天後有7天停藥期，此期間會出現斷藥消褪性出血，在開始第一個療程四週後，i.e.一週的同一天，不論出血是否終止了，請開始服用下一包藥。 臨床症狀獲得改善以後，前面10天與Diane-35合併使用的安得卡劑量可減少到1或1/2錠，或單獨使用Diane-35就足夠了。停經初期應重新評估是否繼續使用安得卡錠治療。應避免長期使用(數年)安得卡錠(參見章節5.1警語/注意事項)。 已停經或切除子宮的婦女可單獨給予安得卡錠。依據身體不適的嚴重程度，平均劑量應為1/2至1錠，每天一次，使用21天，緊接著7天的停藥期。 月經未來潮 如果停藥期間未出現月經來潮，請先暫停治療，待排除懷孕的可能性後再恢復服藥。 漏服藥錠 接受週期性合併療法的婦女應於每天的固定時間服藥。漏服Diane-35超過12小時此週期的避孕保護會降低。須特別注意Diane-35的藥品資訊(特別是避孕的可靠度及漏服藥錠的建議)。如果此週期結束後月經仍未來潮，待排除懷孕的可能性後再恢復服藥。 漏服安得卡也許會降低治療的有效性及導致週期內的出血。不管漏服的安得卡(不需補服漏服的藥錠)，恢復在固定的時間與Diane-35一併服用。 男性的用法用量 降低過度旺盛的性慾 通常於開始治療時得以每天二次，每次一錠的劑量給藥。需要時可增加到每天二次，每次二錠。短期使用甚至可以增加到每天三次，每次二錠。一旦達到滿意的效果就應以最低的劑量維持療效，通常每天二次，每次半錠就足夠了。維持劑量確立後或想停藥時都不宜遽然減低劑量，而須以緩慢減量方式，也就是應以數週的間隔，每次減少一顆或最好半顆的速度減量。 為了穩定療效通常本品須服用一長段時間，可能的話應同時給予心理治療。 當抗雄性素使用治療不能開刀的前列腺癌 每天2-3次，每次2錠(相當於200-300 mg)。 當病情改善或症狀緩解後不應隨便更改治療方式、劑量或中斷治療。 - 降低以GnRH促進劑併用治療導致的初期雄性荷爾蒙增加情形 剛開始的5-7天單獨使用本品，每天二次，每次2錠(相當於200 mg)，緊接著3-4週除了使用本品每天二次，每次2錠(相當於200 mg)外，併用廠商推薦劑量的GnRH agonist。 - 治療併用GnRH類似產品或睪丸切除後引發的熱潮紅 使用本品每天1-3錠(相當於50-150 mg)須要時可向上調高至每天三次，每次2錠(相當於300 mg)。",
+          "content_html": "<p style=\"text-align:justify;\"><span style=\"color:black;font-family:標楷體;\">使用本藥品前應由醫師評估其臨床效益及風險，並由醫師依個別病人狀況決定適用劑量。當臨床症狀獲得改善以後，應使用最低有效劑量維持效果。</span></p><p style=\"text-align:justify;\">&nbsp;</p><p style=\"text-align:justify;\"><span style=\"color:black;font-family:標楷體;\"><strong>使用方法</strong></span></p><p style=\"text-align:justify;\"><span style=\"color:black;font-family:標楷體;\">口服使用。</span></p><p style=\"text-align:justify;\">&nbsp;</p><p style=\"text-align:justify;\"><span style=\"color:black;font-family:標楷體;\"><strong>給藥方式</strong></span></p><p style=\"text-align:justify;\"><span style=\"color:black;font-family:標楷體;\">於飯後以少量液體吞服。</span></p><p style=\"text-align:justify;\"><span style=\"color:black;font-family:標楷體;\">每日最大劑量為</span><span style=\"color:black;\">300</span><span style=\"color:black;font-family:標楷體;\">毫克。</span></p><p style=\"text-align:justify;\">&nbsp;</p><p style=\"text-align:justify;\"><span style=\"color:black;font-family:標楷體;\"><strong>女性的用法用量</strong></span></p><p style=\"text-align:justify;\"><span style=\"color:black;font-family:標楷體;\">懷孕的婦女不可使用本品，故開始治療前須排除懷孕的可能。</span></p><p style=\"text-align:justify;\"><span style=\"color:black;font-family:標楷體;\">我們建議生育年齡的婦女從月經週期的第一天</span><span style=\"color:black;\">(</span><span style=\"color:black;font-family:標楷體;\">月經出血的第一天</span><span style=\"color:black;\">)</span><span style=\"color:black;font-family:標楷體;\">開始治療。無月經的婦女可從醫師處方日立即開始治療，此時以治療的第一天當作週期的第一天，則下列的建議即可視為一般原則。</span></p><p style=\"text-align:justify;\"><span style=\"color:black;font-family:標楷體;\">從月經週期的第一天到第十天每天服用本品二錠。此外，讓婦女併服含黃體素</span><span style=\"color:black;\">-</span><span style=\"color:black;font-family:標楷體;\">動情素製劑，例如：從月經週期的第一天到第</span><span style=\"color:black;\">21</span><span style=\"color:black;font-family:標楷體;\">天每天併服一錠黛麗安</span><span style=\"color:black;\">(Diane-35)</span><span style=\"color:black;font-family:標楷體;\">，如此既可提供必要的避孕措施並可維持週期的穩定。</span></p><p style=\"text-align:justify;\"><span style=\"color:black;font-family:標楷體;\">接受週期性合併療法的婦女應於每天的固定時間服藥。</span></p><p style=\"text-align:justify;\"><span style=\"color:black;font-family:標楷體;\">用藥</span><span style=\"color:black;\">21</span><span style=\"color:black;font-family:標楷體;\">天後有</span><span style=\"color:black;\">7</span><span style=\"color:black;font-family:標楷體;\">天停藥期，此期間會出現斷藥消褪性出血，在開始第一個療程四週後，</span><span style=\"color:black;\">i.e.</span><span style=\"color:black;font-family:標楷體;\">一週的同一天，不論出血是否終止了，請開始服用下一包藥。</span></p><p style=\"text-align:justify;\"><span style=\"color:black;font-family:標楷體;\">臨床症狀獲得改善以後，前面</span><span style=\"color:black;\">10</span><span style=\"color:black;font-family:標楷體;\">天與</span><span style=\"color:black;\">Diane-35</span><span style=\"color:black;font-family:標楷體;\">合併使用的安得卡劑量可減少到</span><span style=\"color:black;\">1</span><span style=\"color:black;font-family:標楷體;\">或</span><span style=\"color:black;\">1/2</span><span style=\"color:black;font-family:標楷體;\">錠，或單獨使用</span><span style=\"color:black;\">Diane-35</span><span style=\"color:black;font-family:標楷體;\">就足夠了。停經初期應重新評估是否繼續使用安得卡錠治療。應避免長期使用</span><span style=\"color:black;\">(</span><span style=\"color:black;font-family:標楷體;\">數年</span><span style=\"color:black;\">)</span><span style=\"color:black;font-family:標楷體;\">安得卡錠</span><span style=\"color:black;\">(</span><span style=\"color:black;font-family:標楷體;\">參見章節</span><span style=\"color:black;\">5.1</span><span style=\"color:black;font-family:標楷體;\">警語</span><span style=\"color:black;\">/</span><span style=\"color:black;font-family:標楷體;\">注意事項</span><span style=\"color:black;\">)</span><span style=\"color:black;font-family:標楷體;\">。</span></p><p style=\"text-align:justify;\"><span style=\"color:black;font-family:標楷體;\">已停經或切除子宮的婦女可單獨給予安得卡錠。依據身體不適的嚴重程度，平均劑量應為</span><span style=\"color:black;\">1/2</span><span style=\"color:black;font-family:標楷體;\">至</span><span style=\"color:black;\">1</span><span style=\"color:black;font-family:標楷體;\">錠，每天一次，使用</span><span style=\"color:black;\">21</span><span style=\"color:black;font-family:標楷體;\">天，緊接著</span><span style=\"color:black;\">7</span><span style=\"color:black;font-family:標楷體;\">天的停藥期。</span></p><p style=\"text-align:justify;\"><span style=\"color:black;font-family:標楷體;\"><i><u>月經未來潮</u></i></span></p><p style=\"text-align:justify;\"><span style=\"color:black;font-family:標楷體;\">如果停藥期間未出現月經來潮，請先暫停治療，待排除懷孕的可能性後再恢復服藥。</span></p><p style=\"text-align:justify;\"><span style=\"color:black;font-family:標楷體;\"><i><u>漏服藥錠</u></i></span></p><p style=\"text-align:justify;\"><span style=\"color:black;font-family:標楷體;\">接受週期性合併療法的婦女應於每天的固定時間服藥。漏服</span><span style=\"color:black;\">Diane-35</span><span style=\"color:black;font-family:標楷體;\">超過</span><span style=\"color:black;\">12</span><span style=\"color:black;font-family:標楷體;\">小時此週期的避孕保護會降低。須特別注意</span><span style=\"color:black;\">Diane-35</span><span style=\"color:black;font-family:標楷體;\">的藥品資訊</span><span style=\"color:black;\">(</span><span style=\"color:black;font-family:標楷體;\">特別是避孕的可靠度及漏服藥錠的建議</span><span style=\"color:black;\">)</span><span style=\"color:black;font-family:標楷體;\">。如果此週期結束後月經仍未來潮，待排除懷孕的可能性後再恢復服藥。</span></p><p style=\"text-align:justify;\"><span style=\"color:black;font-family:標楷體;\">漏服安得卡也許會降低治療的有效性及導致週期內的出血。不管漏服的安得卡</span><span style=\"color:black;\">(</span><span style=\"color:black;font-family:標楷體;\">不需補服漏服的藥錠</span><span style=\"color:black;\">)</span><span style=\"color:black;font-family:標楷體;\">，恢復在固定的時間與</span><span style=\"color:black;\">Diane-35</span><span style=\"color:black;font-family:標楷體;\">一併服用。</span></p><p style=\"text-align:justify;\">&nbsp;</p><p style=\"text-align:justify;\"><span style=\"color:black;font-family:標楷體;\"><strong>男性的用法用量</strong></span></p><ul><li style=\"text-align:justify;\"><span style=\"color:black;font-family:標楷體;\"><strong>降低過度旺盛的性慾</strong></span></li></ul><p style=\"text-align:justify;\"><span style=\"color:black;font-family:標楷體;\">通常於開始治療時得以每天二次，每次一錠的劑量給藥。需要時可增加到每天二次，每次二錠。短期使用甚至可以增加到每天三次，每次二錠。一旦達到滿意的效果就應以最低的劑量維持療效，通常每天二次，每次半錠就足夠了。維持劑量確立後或想停藥時都不宜遽然減低劑量，而須以緩慢減量方式，也就是應以數週的間隔，每次減少一顆或最好半顆的速度減量。</span></p><p style=\"text-align:justify;\"><span style=\"color:black;font-family:標楷體;\">為了穩定療效通常本品須服用一長段時間，可能的話應同時給予心理治療。</span></p><ul><li style=\"text-align:justify;\"><span style=\"color:black;font-family:標楷體;\"><strong>當抗雄性素使用治療不能開刀的前列腺癌</strong></span></li></ul><p style=\"text-align:justify;\"><span style=\"color:black;font-family:標楷體;\">每天</span><span style=\"color:black;\">2-3</span><span style=\"color:black;font-family:標楷體;\">次，每次</span><span style=\"color:black;\">2</span><span style=\"color:black;font-family:標楷體;\">錠</span><span style=\"color:black;\">(</span><span style=\"color:black;font-family:標楷體;\">相當於</span><span style=\"color:black;\">200-300 mg)</span><span style=\"color:black;font-family:標楷體;\">。</span></p><p style=\"text-align:justify;\"><span style=\"color:black;font-family:標楷體;\">當病情改善或症狀緩解後不應隨便更改治療方式、劑量或中斷治療。</span></p><p style=\"text-align:justify;\"><span style=\"color:black;\"><i><u>-&nbsp;</u></i></span><span style=\"color:black;font-family:標楷體;\"><i><u>降低以</u></i></span><span style=\"color:black;\"><i><u>GnRH</u></i></span><span style=\"color:black;font-family:標楷體;\"><i><u>促進劑併用治療導致的初期雄性荷爾蒙增加情形</u></i></span></p><p style=\"text-align:justify;\"><span style=\"color:black;font-family:標楷體;\">剛開始的</span><span style=\"color:black;\">5-7</span><span style=\"color:black;font-family:標楷體;\">天單獨使用本品，每天二次，每次</span><span style=\"color:black;\">2</span><span style=\"color:black;font-family:標楷體;\">錠</span><span style=\"color:black;\">(</span><span style=\"color:black;font-family:標楷體;\">相當於</span><span style=\"color:black;\">200 mg)</span><span style=\"color:black;font-family:標楷體;\">，緊接著</span><span style=\"color:black;\">3-4</span><span style=\"color:black;font-family:標楷體;\">週除了使用本品每天二次，每次</span><span style=\"color:black;\">2</span><span style=\"color:black;font-family:標楷體;\">錠</span><span style=\"color:black;\">(</span><span style=\"color:black;font-family:標楷體;\">相當於</span><span style=\"color:black;\">200 mg)</span><span style=\"color:black;font-family:標楷體;\">外，併用廠商推薦劑量的</span><span style=\"color:black;\">GnRH agonist</span><span style=\"color:black;font-family:標楷體;\">。</span></p><p style=\"text-align:justify;\"><span style=\"color:black;\"><i><u>-&nbsp;</u></i></span><span style=\"color:black;font-family:標楷體;\"><i><u>治療併用</u></i></span><span style=\"color:black;\"><i><u>GnRH</u></i></span><span style=\"color:black;font-family:標楷體;\"><i><u>類似產品或睪丸切除後引發的熱潮紅</u></i></span></p><p style=\"text-align:justify;\"><span style=\"color:black;font-family:標楷體;\">使用本品每天</span><span style=\"color:black;\">1-3</span><span style=\"color:black;font-family:標楷體;\">錠</span><span style=\"color:black;\">(</span><span style=\"color:black;font-family:標楷體;\">相當於</span><span style=\"color:black;\">50-150 mg)</span><span style=\"color:black;font-family:標楷體;\">須要時可向上調高至每天三次，每次</span><span style=\"color:black;\">2</span><span style=\"color:black;font-family:標楷體;\">錠</span><span style=\"color:black;\">(</span><span style=\"color:black;font-family:標楷體;\">相當於</span><span style=\"color:black;\">300 mg)</span><span style=\"color:black;font-family:標楷體;\">。</span></p>",
+          "search_text": "3.1\n用法用量\n使用本藥品前應由醫師評估其臨床效益及風險，並由醫師依個別病人狀況決定適用劑量。當臨床症狀獲得改善以後，應使用最低有效劑量維持效果。 使用方法 口服使用。 給藥方式 於飯後以少量液體吞服。 每日最大劑量為300毫克。 女性的用法用量 懷孕的婦女不可使用本品，故開始治療前須排除懷孕的可能。 我們建議生育年齡的婦女從月經週期的第一天(月經出血的第一天)開始治療。無月經的婦女可從醫師處方日立即開始治療，此時以治療的第一天當作週期的第一天，則下列的建議即可視為一般原則。 從月經週期的第一天到第十天每天服用本品二錠。此外，讓婦女併服含黃體素-動情素製劑，例如：從月經週期的第一天到第21天每天併服一錠黛麗安(Diane-35)，如此既可提供必要的避孕措施並可維持週期的穩定。 接受週期性合併療法的婦女應於每天的固定時間服藥。 用藥21天後有7天停藥期，此期間會出現斷藥消褪性出血，在開始第一個療程四週後，i.e.一週的同一天，不論出血是否終止了，請開始服用下一包藥。 臨床症狀獲得改善以後，前面10天與Diane-35合併使用的安得卡劑量可減少到1或1/2錠，或單獨使用Diane-35就足夠了。停經初期應重新評估是否繼續使用安得卡錠治療。應避免長期使用(數年)安得卡錠(參見章節5.1警語/注意事項)。 已停經或切除子宮的婦女可單獨給予安得卡錠。依據身體不適的嚴重程度，平均劑量應為1/2至1錠，每天一次，使用21天，緊接著7天的停藥期。 月經未來潮 如果停藥期間未出現月經來潮，請先暫停治療，待排除懷孕的可能性後再恢復服藥。 漏服藥錠 接受週期性合併療法的婦女應於每天的固定時間服藥。漏服Diane-35超過12小時此週期的避孕保護會降低。須特別注意Diane-35的藥品資訊(特別是避孕的可靠度及漏服藥錠的建議)。如果此週期結束後月經仍未來潮，待排除懷孕的可能性後再恢復服藥。 漏服安得卡也許會降低治療的有效性及導致週期內的出血。不管漏服的安得卡(不需補服漏服的藥錠)，恢復在固定的時間與Diane-35一併服用。 男性的用法用量 降低過度旺盛的性慾 通常於開始治療時得以每天二次，每次一錠的劑量給藥。需要時可增加到每天二次，每次二錠。短期使用甚至可以增加到每天三次，每次二錠。一旦達到滿意的效果就應以最低的劑量維持療效，通常每天二次，每次半錠就足夠了。維持劑量確立後或想停藥時都不宜遽然減低劑量，而須以緩慢減量方式，也就是應以數週的間隔，每次減少一顆或最好半顆的速度減量。 為了穩定療效通常本品須服用一長段時間，可能的話應同時給予心理治療。 當抗雄性素使用治療不能開刀的前列腺癌 每天2-3次，每次2錠(相當於200-300 mg)。 當病情改善或症狀緩解後不應隨便更改治療方式、劑量或中斷治療。 - 降低以GnRH促進劑併用治療導致的初期雄性荷爾蒙增加情形 剛開始的5-7天單獨使用本品，每天二次，每次2錠(相當於200 mg)，緊接著3-4週除了使用本品每天二次，每次2錠(相當於200 mg)外，併用廠商推薦劑量的GnRH agonist。 - 治療併用GnRH類似產品或睪丸切除後引發的熱潮紅 使用本品每天1-3錠(相當於50-150 mg)須要時可向上調高至每天三次，每次2錠(相當於300 mg)。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.2",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.2",
+          "title": "調製方式",
+          "title_html": "調製方式",
+          "path": [
+            "用法及用量",
+            "調製方式"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.2\n調製方式",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.3",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.3",
+          "title": "特殊族群用法用量",
+          "title_html": "特殊族群用法用量",
+          "path": [
+            "用法及用量",
+            "特殊族群用法用量"
+          ],
+          "content_text": "兒童和青少年 本品若使用在女性，只可用於青春期結束後之女性病人。無資料顯示劑量調整之需要。 因缺乏安全性和療效之資料，本品不建議使用在18歲以下之男性兒童及青少年。 青春期結束前不可給予本品，因為無法排除對身高成長及仍然不穩定之內分泌功能的不利影響。 老年病人 無資料顯示老年病人有調整劑量之必要性。 肝損傷病人 本品不可使用在有肝疾病之病人(即只要是肝功能指數未回復至正常值)。 腎損傷病人 無資料顯示腎損傷病人有調整劑量之必要性。",
+          "content_html": "<ul><li style=\"text-align:justify;\"><span style=\"color:black;font-family:標楷體;\"><strong>兒童和青少年</strong></span></li></ul><p style=\"text-align:justify;\"><span style=\"color:black;font-family:標楷體;\">本品若使用在女性，只可用於青春期結束後之女性病人。無資料顯示劑量調整之需要。</span></p><p style=\"text-align:justify;\"><span style=\"color:black;font-family:標楷體;\">因缺乏安全性和療效之資料，本品不建議使用在</span><span style=\"color:black;\">18</span><span style=\"color:black;font-family:標楷體;\">歲以下之男性兒童及青少年。</span></p><p style=\"text-align:justify;\"><span style=\"color:black;font-family:標楷體;\">青春期結束前不可給予本品，因為無法排除對身高成長及仍然不穩定之內分泌功能的不利影響。</span></p><p style=\"text-align:justify;\">&nbsp;</p><ul><li style=\"text-align:justify;\"><span style=\"color:black;font-family:標楷體;\"><strong>老年病人</strong></span></li></ul><p style=\"text-align:justify;\"><span style=\"color:black;font-family:標楷體;\">無資料顯示老年病人有調整劑量之必要性。</span></p><p style=\"text-align:justify;\">&nbsp;</p><ul><li style=\"text-align:justify;\"><span style=\"color:black;font-family:標楷體;\"><strong>肝損傷病人</strong></span></li></ul><p style=\"text-align:justify;\"><span style=\"color:black;font-family:標楷體;\">本品不可使用在有肝疾病之病人</span><span style=\"color:black;\">(</span><span style=\"color:black;font-family:標楷體;\">即只要是肝功能指數未回復至正常值</span><span style=\"color:black;\">)</span><span style=\"color:black;font-family:標楷體;\">。</span></p><p style=\"text-align:justify;\">&nbsp;</p><ul><li style=\"text-align:justify;\"><span style=\"color:black;font-family:標楷體;\"><strong>腎損傷病人</strong></span></li></ul><p style=\"text-align:justify;\"><span style=\"color:black;font-family:標楷體;\">無資料顯示腎損傷病人有調整劑量之必要性。</span></p>",
+          "search_text": "3.3\n特殊族群用法用量\n兒童和青少年 本品若使用在女性，只可用於青春期結束後之女性病人。無資料顯示劑量調整之需要。 因缺乏安全性和療效之資料，本品不建議使用在18歲以下之男性兒童及青少年。 青春期結束前不可給予本品，因為無法排除對身高成長及仍然不穩定之內分泌功能的不利影響。 老年病人 無資料顯示老年病人有調整劑量之必要性。 肝損傷病人 本品不可使用在有肝疾病之病人(即只要是肝功能指數未回復至正常值)。 腎損傷病人 無資料顯示腎損傷病人有調整劑量之必要性。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "4",
+          "parent_id": null,
+          "level": 1,
+          "number": "4",
+          "title": "禁忌",
+          "title_html": "禁忌",
+          "path": [
+            "禁忌"
+          ],
+          "content_text": "女性的禁忌症 懷孕 授乳 肝病 Dubin-Johnson症候，Rotor症 先前懷孕有黃疸或持續搔癢病史 妊娠庖疹病史 曾有或現有肝腫瘤 現罹患腦膜瘤或有腦膜瘤病史之病人 消耗性疾病 嚴重的慢性憂鬱症 曾有或現有血栓栓塞 併有血管病變的嚴重糖尿病病人 鐮形細胞貧血 對本品主成份或任一賦形劑過敏者。 對嚴重女人男性化的週期併用治療，須同時注意併用製品如黛麗安仿單上的禁忌事項。 男性的禁忌症 降低過度旺盛的性慾 肝病 Dubin-Johnson症候，Rotor症 曾有或現有肝腫瘤 現罹患腦膜瘤或有腦膜瘤病史之病人 消耗性疾病 嚴重的慢性憂鬱症 曾有或現有血栓栓塞 併有血管病變的嚴重糖尿病病人 鐮形細胞貧血 對本品主成份或任一賦形劑過敏者。 ● 當抗雄性素使用治療不能開刀的前列腺癌 肝病 Dubin-Johnson症候，Rotor症 曾有或現有肝腫瘤(只有不是由前列腺癌轉移引起的) 現罹患腦膜瘤或有腦膜瘤病史之病人 消耗性疾病(不能開刀的前列腺癌除外) 嚴重的慢性憂鬱症 現有血栓栓塞 對本品主成份或任一賦形劑過敏者。",
+          "content_html": "<p style=\"text-align:justify;\"><span style=\"color:black;font-family:標楷體;\"><strong>女性的禁忌症</strong></span></p><ul><li style=\"text-align:justify;\"><span style=\"color:black;font-family:標楷體;\">懷孕</span></li><li style=\"text-align:justify;\"><span style=\"color:black;font-family:標楷體;\">授乳</span></li><li style=\"text-align:justify;\"><span style=\"color:black;font-family:標楷體;\">肝病</span></li><li style=\"text-align:justify;\"><span style=\"color:black;\">Dubin-Johnson</span><span style=\"color:black;font-family:標楷體;\">症候，</span><span style=\"color:black;\">Rotor</span><span style=\"color:black;font-family:標楷體;\">症</span></li><li style=\"text-align:justify;\"><span style=\"color:black;font-family:標楷體;\">先前懷孕有黃疸或持續搔癢病史</span></li><li style=\"text-align:justify;\"><span style=\"color:black;font-family:標楷體;\">妊娠庖疹病史</span></li><li style=\"text-align:justify;\"><span style=\"color:black;font-family:標楷體;\">曾有或現有肝腫瘤</span></li><li style=\"text-align:justify;\"><span style=\"color:black;font-family:標楷體;\">現罹患腦膜瘤或有腦膜瘤病史之病人</span></li><li style=\"text-align:justify;\"><span style=\"color:black;font-family:標楷體;\">消耗性疾病</span></li><li style=\"text-align:justify;\"><span style=\"color:black;font-family:標楷體;\">嚴重的慢性憂鬱症</span></li><li style=\"text-align:justify;\"><span style=\"color:black;font-family:標楷體;\">曾有或現有血栓栓塞</span></li><li style=\"text-align:justify;\"><span style=\"color:black;font-family:標楷體;\">併有血管病變的嚴重糖尿病病人</span></li><li style=\"text-align:justify;\"><span style=\"color:black;font-family:標楷體;\">鐮形細胞貧血</span></li><li style=\"text-align:justify;\"><span style=\"color:black;font-family:標楷體;\">對本品主成份或任一賦形劑過敏者。</span></li></ul><p style=\"text-align:justify;\"><span style=\"color:black;font-family:標楷體;\">對嚴重女人男性化的週期併用治療，須同時注意併用製品如黛麗安仿單上的禁忌事項。</span></p><p style=\"text-align:justify;\">&nbsp;</p><p style=\"text-align:justify;\"><span style=\"color:black;font-family:標楷體;\"><strong>男性的禁忌症</strong></span></p><ul><li style=\"text-align:justify;\"><span style=\"color:black;font-family:標楷體;\"><strong>降低過度旺盛的性慾</strong></span></li><li style=\"text-align:justify;\"><span style=\"color:black;font-family:標楷體;\">肝病</span></li><li style=\"text-align:justify;\"><span style=\"color:black;\">Dubin-Johnson</span><span style=\"color:black;font-family:標楷體;\">症候，</span><span style=\"color:black;\">Rotor</span><span style=\"color:black;font-family:標楷體;\">症</span></li><li style=\"text-align:justify;\"><span style=\"color:black;font-family:標楷體;\">曾有或現有肝腫瘤</span></li><li style=\"text-align:justify;\"><span style=\"color:black;font-family:標楷體;\">現罹患腦膜瘤或有腦膜瘤病史之病人</span></li><li style=\"text-align:justify;\"><span style=\"color:black;font-family:標楷體;\">消耗性疾病</span></li><li style=\"text-align:justify;\"><span style=\"color:black;font-family:標楷體;\">嚴重的慢性憂鬱症</span></li><li style=\"text-align:justify;\"><span style=\"color:black;font-family:標楷體;\">曾有或現有血栓栓塞</span></li><li style=\"text-align:justify;\"><span style=\"color:black;font-family:標楷體;\">併有血管病變的嚴重糖尿病病人</span></li><li style=\"text-align:justify;\"><span style=\"color:black;font-family:標楷體;\">鐮形細胞貧血</span></li><li style=\"text-align:justify;\"><span style=\"color:black;font-family:標楷體;\">對本品主成份或任一賦形劑過敏者。</span></li></ul><p style=\"text-align:justify;\"><span style=\"color:black;font-family:標楷體;\"><strong>●</strong></span><span style=\"color:black;\"><strong>&nbsp;</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>當抗雄性素使用治療不能開刀的前列腺癌</strong></span></p><ul><li style=\"text-align:justify;\"><span style=\"color:black;font-family:標楷體;\">肝病</span></li><li style=\"text-align:justify;\"><span style=\"color:black;\">Dubin-Johnson</span><span style=\"color:black;font-family:標楷體;\">症候，</span><span style=\"color:black;\">Rotor</span><span style=\"color:black;font-family:標楷體;\">症</span></li><li style=\"text-align:justify;\"><span style=\"color:black;font-family:標楷體;\">曾有或現有肝腫瘤</span><span style=\"color:black;\">(</span><span style=\"color:black;font-family:標楷體;\">只有不是由前列腺癌轉移引起的</span><span style=\"color:black;\">)</span></li><li style=\"text-align:justify;\"><span style=\"color:black;font-family:標楷體;\">現罹患腦膜瘤或有腦膜瘤病史之病人</span></li><li style=\"text-align:justify;\"><span style=\"color:black;font-family:標楷體;\">消耗性疾病</span><span style=\"color:black;\">(</span><span style=\"color:black;font-family:標楷體;\">不能開刀的前列腺癌除外</span><span style=\"color:black;\">)</span></li><li style=\"text-align:justify;\"><span style=\"color:black;font-family:標楷體;\">嚴重的慢性憂鬱症</span></li><li style=\"text-align:justify;\"><span style=\"color:black;font-family:標楷體;\">現有血栓栓塞</span></li><li style=\"text-align:justify;\"><span style=\"color:black;font-family:標楷體;\">對本品主成份或任一賦形劑過敏者。</span></li></ul>",
+          "search_text": "4\n禁忌\n女性的禁忌症 懷孕 授乳 肝病 Dubin-Johnson症候，Rotor症 先前懷孕有黃疸或持續搔癢病史 妊娠庖疹病史 曾有或現有肝腫瘤 現罹患腦膜瘤或有腦膜瘤病史之病人 消耗性疾病 嚴重的慢性憂鬱症 曾有或現有血栓栓塞 併有血管病變的嚴重糖尿病病人 鐮形細胞貧血 對本品主成份或任一賦形劑過敏者。 對嚴重女人男性化的週期併用治療，須同時注意併用製品如黛麗安仿單上的禁忌事項。 男性的禁忌症 降低過度旺盛的性慾 肝病 Dubin-Johnson症候，Rotor症 曾有或現有肝腫瘤 現罹患腦膜瘤或有腦膜瘤病史之病人 消耗性疾病 嚴重的慢性憂鬱症 曾有或現有血栓栓塞 併有血管病變的嚴重糖尿病病人 鐮形細胞貧血 對本品主成份或任一賦形劑過敏者。 ● 當抗雄性素使用治療不能開刀的前列腺癌 肝病 Dubin-Johnson症候，Rotor症 曾有或現有肝腫瘤(只有不是由前列腺癌轉移引起的) 現罹患腦膜瘤或有腦膜瘤病史之病人 消耗性疾病(不能開刀的前列腺癌除外) 嚴重的慢性憂鬱症 現有血栓栓塞 對本品主成份或任一賦形劑過敏者。",
+          "images": [],
+          "style": {
+            "border": true,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5",
+          "parent_id": null,
+          "level": 1,
+          "number": "5",
+          "title": "警語及注意事項",
+          "title_html": "警語及注意事項",
+          "path": [
+            "警語及注意事項"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "5\n警語及注意事項",
+          "images": [],
+          "style": {
+            "border": true,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.1",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.1",
+          "title": "警語/注意事項",
+          "title_html": "警語/注意事項",
+          "path": [
+            "警語及注意事項",
+            "警語/注意事項"
+          ],
+          "content_text": "肝臟 針對接受Androcur治療的病人，發現直接的肝毒性包括黃疸、肝炎及肝臟衰竭等。慢性肝病者，如慢性病毒性肝炎、慢性酒精性肝病者、高齡與每日劑量大於或等於100mg者，服用本藥導致藥物性肝損傷之機率與嚴重度較大，宜特別小心。 處方服用本藥前，宜詢問病人肝病史，並檢測病人至少包括ALT、AST、ALK-P、total bilirubin之肝功能值。服藥後前6個月，建議每個月檢測一次肝生化值，服藥6個月後，建議每3個月進行一次肝生化值檢查，或評估是否有肝毒性之相關徵兆。如有異常，宜考慮立即停藥。開始治療後若出現嘔吐、噁心、上腹部不適、倦怠、皮膚或眼睛發黃、茶色尿等症狀，應立即就醫。 病人若有肝腫瘤病史，不宜使用本藥。使用本品已有極罕見良性與惡性的肝臟腫瘤可能引發致命性腹內出血的情形發生過。若有嚴重的上腹部不適、肝腫大或腹內出血現象出現，鑑別診斷考量應包含肝臟腫瘤。 腦膜瘤 停經前和停經後的婦女長期(數年)使用cyproterone acetate每天25mg和以上的劑量，已被報導與腦膜瘤(單一和多重)發生有關。以本品治療的病人若被診斷出腦膜瘤，必須停止治療。依據臨床文獻資料顯示，使用含cyproterone成分藥品可能會發生腦膜瘤(單一和多發)之不良反應，特別是多年長期使用或每天使用25 mg以上劑量。研究指出腦膜瘤發生風險可能隨著cyproterone劑量累積而增加，累積劑量增加可能因多年長期使用或短期使用高劑量造成。建議醫師處方含cyproterone成分藥品時，應提醒病人服藥後若出現不適症狀應立即回診，並注意病人用藥期間是否出現腦膜瘤的臨床症狀及癥兆，這些症狀可能包括視力變化、聽力喪失或耳鳴、嗅覺喪失、隨時間惡化之頭痛、記憶力喪失、癲癇發作或四肢無力等(參見章節“ 4禁忌”)。 血栓栓塞事件 曾有報導使用本品的病人發生血栓栓塞症，雖然其間的因果關係尚未建立。曾有動脈或靜脈栓塞事件(深層靜脈栓塞，肺栓塞，心肌梗塞)的病人或有腦血管意外病變或晚期腫瘤都會增加血栓栓塞的風險。 對於當抗雄性素使用治療不能開刀的前列腺癌，有血栓栓塞，鐮形細胞貧血或併有血管病變的嚴重糖尿病病人，在開立本品處方前應仔細對風險及效益做評估。 貧血 曾有報導使用本品治療期間發生貧血。因此，紅血球數應於治療期間作定期的檢查。 糖尿病 病人患有糖尿病時須要特別嚴謹的醫療監視，因為在治療期間可能改變口服抗糖尿病製劑或胰島素的需求量。(參見章節“ 4禁忌”) 腎上腺皮質功能 臨床前資料建議因本品的類似腎上腺皮質類固醇作用導致可能的抑制效果；故於治療期間，腎上腺皮質功能應作定期的檢查。(參見章節“ 10.3臨床前安全性資料”) 呼吸急促 本品在高劑量治療下可能發生呼吸急促感。 合併治療 女性病人於合併治療期間若發生出血，藥錠服用不應中斷。 須要額外加用Diane-35時，有關Diane-35的注意事項都應列入注意。 其他情況 對於男性適應症為“降低嚴重性慾過強”，酒精的影響可使治療效用降低。",
+          "content_html": "<p style=\"text-align:justify;\"><span style=\"color:black;font-family:標楷體;\"><strong>肝臟</strong></span></p><p style=\"text-align:justify;\"><span style=\"color:black;font-family:標楷體;\">針對接受</span><span style=\"color:black;\">Androcur</span><span style=\"color:black;font-family:標楷體;\">治療的病人，發現直接的肝毒性包括黃疸、肝炎及肝臟衰竭等。慢性肝病者，如慢性病毒性肝炎、慢性酒精性肝病者、高齡與每日劑量大於或等於</span><span style=\"color:black;\">100mg</span><span style=\"color:black;font-family:標楷體;\">者，服用本藥導致藥物性肝損傷之機率與嚴重度較大，宜特別小心。</span></p><p style=\"text-align:justify;\"><span style=\"color:black;font-family:標楷體;\">處方服用本藥前，宜詢問病人肝病史，並檢測病人至少包括</span><span style=\"color:black;\">ALT</span><span style=\"color:black;font-family:標楷體;\">、</span><span style=\"color:black;\">AST</span><span style=\"color:black;font-family:標楷體;\">、</span><span style=\"color:black;\">ALK-P</span><span style=\"color:black;font-family:標楷體;\">、</span><span style=\"color:black;\">total bilirubin</span><span style=\"color:black;font-family:標楷體;\">之肝功能值。服藥後前</span><span style=\"color:black;\">6</span><span style=\"color:black;font-family:標楷體;\">個月，建議每個月檢測一次肝生化值，服藥</span><span style=\"color:black;\">6</span><span style=\"color:black;font-family:標楷體;\">個月後，建議每</span><span style=\"color:black;\">3</span><span style=\"color:black;font-family:標楷體;\">個月進行一次肝生化值檢查，或評估是否有肝毒性之相關徵兆。如有異常，宜考慮立即停藥。開始治療後若出現嘔吐、噁心、上腹部不適、倦怠、皮膚或眼睛發黃、茶色尿等症狀，應立即就醫。</span></p><p style=\"text-align:justify;\"><span style=\"color:black;font-family:標楷體;\">病人若有肝腫瘤病史，不宜使用本藥。使用本品已有極罕見良性與惡性的肝臟腫瘤可能引發致命性腹內出血的情形發生過。若有嚴重的上腹部不適、肝腫大或腹內出血現象出現，鑑別診斷考量應包含肝臟腫瘤。</span></p><p style=\"text-align:justify;\">&nbsp;</p><p style=\"text-align:justify;\"><span style=\"color:black;font-family:標楷體;\"><strong>腦膜瘤</strong></span></p><p style=\"text-align:justify;\"><span style=\"color:black;font-family:標楷體;\">停經前和停經後的婦女長期</span><span style=\"color:black;\">(</span><span style=\"color:black;font-family:標楷體;\">數年</span><span style=\"color:black;\">)</span><span style=\"color:black;font-family:標楷體;\">使用</span><span style=\"color:black;\">cyproterone acetate</span><span style=\"color:black;font-family:標楷體;\">每天</span><span style=\"color:black;\">25mg</span><span style=\"color:black;font-family:標楷體;\">和以上的劑量，已被報導與腦膜瘤</span><span style=\"color:black;\">(</span><span style=\"color:black;font-family:標楷體;\">單一和多重</span><span style=\"color:black;\">)</span><span style=\"color:black;font-family:標楷體;\">發生有關。以本品治療的病人若被診斷出腦膜瘤，必須停止治療。依據臨床文獻資料顯示，使用含</span><span style=\"color:black;\">cyproterone</span><span style=\"color:black;font-family:標楷體;\">成分藥品可能會發生腦膜瘤</span><span style=\"color:black;\">(</span><span style=\"color:black;font-family:標楷體;\">單一和多發</span><span style=\"color:black;\">)</span><span style=\"color:black;font-family:標楷體;\">之不良反應，特別是多年長期使用或每天使用</span><span style=\"color:black;\">25 mg</span><span style=\"color:black;font-family:標楷體;\">以上劑量。研究指出腦膜瘤發生風險可能隨著</span><span style=\"color:black;\">cyproterone</span><span style=\"color:black;font-family:標楷體;\">劑量累積而增加，累積劑量增加可能因多年長期使用或短期使用高劑量造成。建議醫師處方含</span><span style=\"color:black;\">cyproterone</span><span style=\"color:black;font-family:標楷體;\">成分藥品時，應提醒病人服藥後若出現不適症狀應立即回診，並注意病人用藥期間是否出現腦膜瘤的臨床症狀及癥兆，這些症狀可能包括視力變化、聽力喪失或耳鳴、嗅覺喪失、隨時間惡化之頭痛、記憶力喪失、癲癇發作或四肢無力等</span><span style=\"color:black;\">(</span><span style=\"color:black;font-family:標楷體;\">參見章節</span><span style=\"color:black;\">“</span>&nbsp;<span style=\"color:black;\">4</span><span style=\"color:black;font-family:標楷體;\">禁忌</span><span style=\"color:black;\">”)</span><span style=\"color:black;font-family:標楷體;\">。</span></p><p style=\"text-align:justify;\">&nbsp;</p><p style=\"text-align:justify;\"><span style=\"color:black;font-family:標楷體;\"><strong>血栓栓塞事件</strong></span></p><p style=\"text-align:justify;\"><span style=\"color:black;font-family:標楷體;\">曾有報導使用本品的病人發生血栓栓塞症，雖然其間的因果關係尚未建立。曾有動脈或靜脈栓塞事件</span><span style=\"color:black;\">(</span><span style=\"color:black;font-family:標楷體;\">深層靜脈栓塞，肺栓塞，心肌梗塞</span><span style=\"color:black;\">)</span><span style=\"color:black;font-family:標楷體;\">的病人或有腦血管意外病變或晚期腫瘤都會增加血栓栓塞的風險。</span></p><p style=\"text-align:justify;\"><span style=\"color:black;font-family:標楷體;\">對於當抗雄性素使用治療不能開刀的前列腺癌，有血栓栓塞，鐮形細胞貧血或併有血管病變的嚴重糖尿病病人，在開立本品處方前應仔細對風險及效益做評估。</span></p><p style=\"text-align:justify;\">&nbsp;</p><p style=\"text-align:justify;\"><span style=\"color:black;font-family:標楷體;\"><strong>貧血</strong></span></p><p style=\"text-align:justify;\"><span style=\"color:black;font-family:標楷體;\">曾有報導使用本品治療期間發生貧血。因此，紅血球數應於治療期間作定期的檢查。</span></p><p style=\"text-align:justify;\">&nbsp;</p><p style=\"text-align:justify;\"><span style=\"color:black;font-family:標楷體;\"><strong>糖尿病</strong></span></p><p style=\"text-align:justify;\"><span style=\"color:black;font-family:標楷體;\">病人患有糖尿病時須要特別嚴謹的醫療監視，因為在治療期間可能改變口服抗糖尿病製劑或胰島素的需求量。</span><span style=\"color:black;\">(</span><span style=\"color:black;font-family:標楷體;\">參見章節</span><span style=\"color:black;\">“</span>&nbsp;<span style=\"color:black;\">4</span><span style=\"color:black;font-family:標楷體;\">禁忌</span><span style=\"color:black;\">”)</span></p><p style=\"text-align:justify;\">&nbsp;</p><p style=\"text-align:justify;\"><span style=\"color:black;font-family:標楷體;\"><strong>腎上腺皮質功能</strong></span></p><p style=\"text-align:justify;\"><span style=\"color:black;font-family:標楷體;\">臨床前資料建議因本品的類似腎上腺皮質類固醇作用導致可能的抑制效果；故於治療期間，腎上腺皮質功能應作定期的檢查。</span><span style=\"color:black;\">(</span><span style=\"color:black;font-family:標楷體;\">參見章節</span><span style=\"color:black;\">“</span>&nbsp;<span style=\"color:black;\">10.3</span><span style=\"color:black;font-family:標楷體;\">臨床前安全性資料</span><span style=\"color:black;\">”)</span></p><p style=\"text-align:justify;\">&nbsp;</p><p style=\"text-align:justify;\"><span style=\"color:black;font-family:標楷體;\"><strong>呼吸急促</strong></span></p><p style=\"text-align:justify;\"><span style=\"color:black;font-family:標楷體;\">本品在高劑量治療下可能發生呼吸急促感。</span></p><p style=\"text-align:justify;\">&nbsp;</p><p style=\"text-align:justify;\"><span style=\"color:black;font-family:標楷體;\"><strong>合併治療</strong></span></p><p style=\"text-align:justify;\"><span style=\"color:black;font-family:標楷體;\">女性病人於合併治療期間若發生出血，藥錠服用不應中斷。</span></p><p style=\"text-align:justify;\"><span style=\"color:black;font-family:標楷體;\">須要額外加用</span><span style=\"color:black;\">Diane-35</span><span style=\"color:black;font-family:標楷體;\">時，有關</span><span style=\"color:black;\">Diane-35</span><span style=\"color:black;font-family:標楷體;\">的注意事項都應列入注意。</span></p><p style=\"text-align:justify;\">&nbsp;</p><p style=\"text-align:justify;\"><span style=\"color:black;font-family:標楷體;\"><strong>其他情況</strong></span></p><p style=\"text-align:justify;\"><span style=\"color:black;font-family:標楷體;\">對於男性適應症為</span><span style=\"color:black;\">“</span><span style=\"color:black;font-family:標楷體;\">降低嚴重性慾過強</span><span style=\"color:black;\">”</span><span style=\"color:black;font-family:標楷體;\">，酒精的影響可使治療效用降低。</span></p>",
+          "search_text": "5.1\n警語/注意事項\n肝臟 針對接受Androcur治療的病人，發現直接的肝毒性包括黃疸、肝炎及肝臟衰竭等。慢性肝病者，如慢性病毒性肝炎、慢性酒精性肝病者、高齡與每日劑量大於或等於100mg者，服用本藥導致藥物性肝損傷之機率與嚴重度較大，宜特別小心。 處方服用本藥前，宜詢問病人肝病史，並檢測病人至少包括ALT、AST、ALK-P、total bilirubin之肝功能值。服藥後前6個月，建議每個月檢測一次肝生化值，服藥6個月後，建議每3個月進行一次肝生化值檢查，或評估是否有肝毒性之相關徵兆。如有異常，宜考慮立即停藥。開始治療後若出現嘔吐、噁心、上腹部不適、倦怠、皮膚或眼睛發黃、茶色尿等症狀，應立即就醫。 病人若有肝腫瘤病史，不宜使用本藥。使用本品已有極罕見良性與惡性的肝臟腫瘤可能引發致命性腹內出血的情形發生過。若有嚴重的上腹部不適、肝腫大或腹內出血現象出現，鑑別診斷考量應包含肝臟腫瘤。 腦膜瘤 停經前和停經後的婦女長期(數年)使用cyproterone acetate每天25mg和以上的劑量，已被報導與腦膜瘤(單一和多重)發生有關。以本品治療的病人若被診斷出腦膜瘤，必須停止治療。依據臨床文獻資料顯示，使用含cyproterone成分藥品可能會發生腦膜瘤(單一和多發)之不良反應，特別是多年長期使用或每天使用25 mg以上劑量。研究指出腦膜瘤發生風險可能隨著cyproterone劑量累積而增加，累積劑量增加可能因多年長期使用或短期使用高劑量造成。建議醫師處方含cyproterone成分藥品時，應提醒病人服藥後若出現不適症狀應立即回診，並注意病人用藥期間是否出現腦膜瘤的臨床症狀及癥兆，這些症狀可能包括視力變化、聽力喪失或耳鳴、嗅覺喪失、隨時間惡化之頭痛、記憶力喪失、癲癇發作或四肢無力等(參見章節“ 4禁忌”)。 血栓栓塞事件 曾有報導使用本品的病人發生血栓栓塞症，雖然其間的因果關係尚未建立。曾有動脈或靜脈栓塞事件(深層靜脈栓塞，肺栓塞，心肌梗塞)的病人或有腦血管意外病變或晚期腫瘤都會增加血栓栓塞的風險。 對於當抗雄性素使用治療不能開刀的前列腺癌，有血栓栓塞，鐮形細胞貧血或併有血管病變的嚴重糖尿病病人，在開立本品處方前應仔細對風險及效益做評估。 貧血 曾有報導使用本品治療期間發生貧血。因此，紅血球數應於治療期間作定期的檢查。 糖尿病 病人患有糖尿病時須要特別嚴謹的醫療監視，因為在治療期間可能改變口服抗糖尿病製劑或胰島素的需求量。(參見章節“ 4禁忌”) 腎上腺皮質功能 臨床前資料建議因本品的類似腎上腺皮質類固醇作用導致可能的抑制效果；故於治療期間，腎上腺皮質功能應作定期的檢查。(參見章節“ 10.3臨床前安全性資料”) 呼吸急促 本品在高劑量治療下可能發生呼吸急促感。 合併治療 女性病人於合併治療期間若發生出血，藥錠服用不應中斷。 須要額外加用Diane-35時，有關Diane-35的注意事項都應列入注意。 其他情況 對於男性適應症為“降低嚴重性慾過強”，酒精的影響可使治療效用降低。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.2",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.2",
+          "title": "藥物濫用及依賴性",
+          "title_html": "藥物濫用及依賴性",
+          "path": [
+            "警語及注意事項",
+            "藥物濫用及依賴性"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "5.2\n藥物濫用及依賴性",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.3",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.3",
+          "title": "操作機械能力",
+          "title_html": "操作機械能力",
+          "path": [
+            "警語及注意事項",
+            "操作機械能力"
+          ],
+          "content_text": "本品會引起疲倦、體力衰退而降低專注能力。",
+          "content_html": "<p style=\"text-align:justify;\"><span style=\"color:black;font-family:標楷體;\">本品會引起疲倦、體力衰退而降低專注能力。</span></p>",
+          "search_text": "5.3\n操作機械能力\n本品會引起疲倦、體力衰退而降低專注能力。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.4",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.4",
+          "title": "實驗室檢測",
+          "title_html": "實驗室檢測",
+          "path": [
+            "警語及注意事項",
+            "實驗室檢測"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "5.4\n實驗室檢測",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.5",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.5",
+          "title": "其他注意事項",
+          "title_html": "其他注意事項",
+          "path": [
+            "警語及注意事項",
+            "其他注意事項"
+          ],
+          "content_text": "配伍禁忌 沒有。",
+          "content_html": "<p><span style=\"color:black;font-family:標楷體;\"><strong>配伍禁忌</strong></span></p><p><span style=\"color:black;font-family:標楷體;\">沒有。</span></p>",
+          "search_text": "5.5\n其他注意事項\n配伍禁忌 沒有。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6",
+          "parent_id": null,
+          "level": 1,
+          "number": "6",
+          "title": "特殊族群注意事項",
+          "title_html": "特殊族群注意事項",
+          "path": [
+            "特殊族群注意事項"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "6\n特殊族群注意事項",
+          "images": [],
+          "style": {
+            "border": true,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.1",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.1",
+          "title": "懷孕",
+          "title_html": "懷孕",
+          "path": [
+            "特殊族群注意事項",
+            "懷孕"
+          ],
+          "content_text": "懷孕及授乳期間不能使用本品。 本品用於男性之治療指示不適用於女性。",
+          "content_html": "<p style=\"text-align:justify;\"><span style=\"color:black;font-family:標楷體;\">懷孕及授乳期間不能使用本品。</span></p><p style=\"text-align:justify;\"><span style=\"color:black;font-family:標楷體;\">本品用於男性之治療指示不適用於女性。</span></p>",
+          "search_text": "6.1\n懷孕\n懷孕及授乳期間不能使用本品。 本品用於男性之治療指示不適用於女性。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.2",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.2",
+          "title": "哺乳",
+          "title_html": "哺乳",
+          "path": [
+            "特殊族群注意事項",
+            "哺乳"
+          ],
+          "content_text": "參見章節”6.1懷孕”。",
+          "content_html": "<p style=\"text-align:justify;\"><span style=\"color:black;font-family:標楷體;\">參見章節</span><span style=\"color:black;\">”6.1</span><span style=\"color:black;font-family:標楷體;\">懷孕</span><span style=\"color:black;\">”</span><span style=\"color:black;font-family:標楷體;\">。</span></p>",
+          "search_text": "6.2\n哺乳\n參見章節”6.1懷孕”。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.3",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.3",
+          "title": "有生育能力的女性與男性",
+          "title_html": "有生育能力的女性與男性",
+          "path": [
+            "特殊族群注意事項",
+            "有生育能力的女性與男性"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "6.3\n有生育能力的女性與男性",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.4",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.4",
+          "title": "小兒",
+          "title_html": "小兒",
+          "path": [
+            "特殊族群注意事項",
+            "小兒"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "6.4\n小兒",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.5",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.5",
+          "title": "老年人",
+          "title_html": "老年人",
+          "path": [
+            "特殊族群注意事項",
+            "老年人"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "6.5\n老年人",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.6",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.6",
+          "title": "肝功能不全",
+          "title_html": "肝功能不全",
+          "path": [
+            "特殊族群注意事項",
+            "肝功能不全"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "6.6\n肝功能不全",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.7",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.7",
+          "title": "腎功能不全",
+          "title_html": "腎功能不全",
+          "path": [
+            "特殊族群注意事項",
+            "腎功能不全"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "6.7\n腎功能不全",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.8",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.8",
+          "title": "其他族群",
+          "title_html": "其他族群",
+          "path": [
+            "特殊族群注意事項",
+            "其他族群"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "6.8\n其他族群",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "7",
+          "parent_id": null,
+          "level": 1,
+          "number": "7",
+          "title": "交互作用",
+          "title_html": "交互作用",
+          "path": [
+            "交互作用"
+          ],
+          "content_text": "雖然還未做臨床相互作用實驗，但因本品被CYP3A4代謝，可被預期的是ketoconazole，itraconazole，clotrimazole，ritonavir及其他強效的CYP3A4抑制劑會抑制cyproterone acetate的代謝。另一方面，CYP3A4的誘導劑，如rifampicin， phenytoin及含有St. John’s wort的產品也許會降低cyproterone acetate的濃度。 根據試管內抑制試驗，在每天3次100 mg高劑量的cyproterone acetate之下，可能會對細胞色素P450 酵素 CYP2C8，2C9，2C19，3A4及2D6有抑制作用。 當主要經由CYP3A4代謝的HMGCoA抑制劑(statins)與高劑量的 cyproterone acetate併用時，因為它們共用代謝途徑，則與Statin相關的肌病或橫紋肌溶解症發生的風險可能會增加。",
+          "content_html": "<p style=\"text-align:justify;\"><span style=\"color:black;font-family:標楷體;\">雖然還未做臨床相互作用實驗，但因本品被</span><span style=\"color:black;\">CYP3A4</span><span style=\"color:black;font-family:標楷體;\">代謝，可被預期的是</span><span style=\"color:black;\">ketoconazole</span><span style=\"color:black;font-family:標楷體;\">，</span><span style=\"color:black;\">itraconazole</span><span style=\"color:black;font-family:標楷體;\">，</span><span style=\"color:black;\">clotrimazole</span><span style=\"color:black;font-family:標楷體;\">，</span><span style=\"color:black;\">ritonavir</span><span style=\"color:black;font-family:標楷體;\">及其他強效的</span><span style=\"color:black;\">CYP3A4</span><span style=\"color:black;font-family:標楷體;\">抑制劑會抑制</span><span style=\"color:black;\">cyproterone acetate</span><span style=\"color:black;font-family:標楷體;\">的代謝。另一方面，</span><span style=\"color:black;\">CYP3A4</span><span style=\"color:black;font-family:標楷體;\">的誘導劑，如</span><span style=\"color:black;\">rifampicin</span><span style=\"color:black;font-family:標楷體;\">，</span><span style=\"color:black;\"> phenytoin</span><span style=\"color:black;font-family:標楷體;\">及含有</span><span style=\"color:black;\">St. John’s wort</span><span style=\"color:black;font-family:標楷體;\">的產品也許會降低</span><span style=\"color:black;\">cyproterone acetate</span><span style=\"color:black;font-family:標楷體;\">的濃度。</span></p><p style=\"text-align:justify;\"><span style=\"color:black;font-family:標楷體;\">根據試管內抑制試驗，在每天</span><span style=\"color:black;\">3</span><span style=\"color:black;font-family:標楷體;\">次</span><span style=\"color:black;\">100 mg</span><span style=\"color:black;font-family:標楷體;\">高劑量的</span><span style=\"color:black;\">cyproterone acetate</span><span style=\"color:black;font-family:標楷體;\">之下，可能會對細胞色素</span><span style=\"color:black;\">P450&nbsp;</span><span style=\"color:black;font-family:標楷體;\">酵素</span><span style=\"color:black;\"> CYP2C8</span><span style=\"color:black;font-family:標楷體;\">，</span><span style=\"color:black;\">2C9</span><span style=\"color:black;font-family:標楷體;\">，</span><span style=\"color:black;\">2C19</span><span style=\"color:black;font-family:標楷體;\">，</span><span style=\"color:black;\">3A4</span><span style=\"color:black;font-family:標楷體;\">及</span><span style=\"color:black;\">2D6</span><span style=\"color:black;font-family:標楷體;\">有抑制作用。</span></p><p style=\"text-align:justify;\"><span style=\"color:black;font-family:標楷體;\">當主要經由</span><span style=\"color:black;\">CYP3A4</span><span style=\"color:black;font-family:標楷體;\">代謝的</span><span style=\"color:black;\">HMGCoA</span><span style=\"color:black;font-family:標楷體;\">抑制劑</span><span style=\"color:black;\">(statins)</span><span style=\"color:black;font-family:標楷體;\">與高劑量的</span><span style=\"color:black;\"> cyproterone acetate</span><span style=\"color:black;font-family:標楷體;\">併用時，因為它們共用代謝途徑，則與</span><span style=\"color:black;\">Statin</span><span style=\"color:black;font-family:標楷體;\">相關的肌病或橫紋肌溶解症發生的風險可能會增加。</span></p>",
+          "search_text": "7\n交互作用\n雖然還未做臨床相互作用實驗，但因本品被CYP3A4代謝，可被預期的是ketoconazole，itraconazole，clotrimazole，ritonavir及其他強效的CYP3A4抑制劑會抑制cyproterone acetate的代謝。另一方面，CYP3A4的誘導劑，如rifampicin， phenytoin及含有St. John’s wort的產品也許會降低cyproterone acetate的濃度。 根據試管內抑制試驗，在每天3次100 mg高劑量的cyproterone acetate之下，可能會對細胞色素P450 酵素 CYP2C8，2C9，2C19，3A4及2D6有抑制作用。 當主要經由CYP3A4代謝的HMGCoA抑制劑(statins)與高劑量的 cyproterone acetate併用時，因為它們共用代謝途徑，則與Statin相關的肌病或橫紋肌溶解症發生的風險可能會增加。",
+          "images": [],
+          "style": {
+            "border": true,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "8",
+          "parent_id": null,
+          "level": 1,
+          "number": "8",
+          "title": "副作用/不良反應",
+          "title_html": "副作用/不良反應",
+          "path": [
+            "副作用/不良反應"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "8\n副作用/不良反應",
+          "images": [],
+          "style": {
+            "border": true,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "8.1",
+          "parent_id": "8",
+          "level": 2,
+          "number": "8.1",
+          "title": "臨床重要副作用/不良反應",
+          "title_html": "臨床重要副作用/不良反應",
+          "path": [
+            "副作用/不良反應",
+            "臨床重要副作用/不良反應"
+          ],
+          "content_text": "女性的不良反應 安全性概況摘要 使用本品之病人最常被報告之不良反應為出血、體重增加和情緒低落。 使用本品之病人最嚴重的不良反應為肝臟毒性、可能引發致命性腹內出血的良性與惡性肝臟腫瘤，及血栓栓塞事件。 不良反應列表 與本品有關的不良反應列在下表，為根據上市後資料和累積的經驗，其發生頻率無法評估： 表1: 上市後監視期間和累積的經驗報告之藥物不良反應 器官類別 MedDRA 頻率未知 良性與惡性腫瘤 良性與惡性肝臟腫瘤*，腦膜瘤§* 免疫系統失調 過敏 代謝及營養失調 體重增加，體重減少 心理失調 情緒低落，煩躁(短暫性)，性慾降低，性慾升高 血管失調 血栓栓塞事件*† 呼吸、胸和橫膈膜失調 呼吸急促* 腸胃失調 腹內出血* 肝膽失調 藥物性肝損傷，肝臟毒性，黃疸，肝炎，肝衰竭* 皮膚及皮下組織失調 紅疹 生殖系統和乳房功能失調 抑制排卵，乳房觸痛，出血* 全身性失調和注射部位情況 疲勞 § 參見章節“ 4禁忌” *進一步資料參見章節“5警語及注意事項” † 與本品之因果關係尚未建立 本表使用MedDRA最合適的詞描述某種反應。同義或相關的情況雖未列出仍包含在內。 不良反應說明 女性病人在合併療法下排卵會受到抑制，故呈現不孕狀態。 須要額外加用Diane-35時，有關Diane-35產品資訊的不良反應都應特別注意。 長期(數年)使用本品25mg和以上劑量已被報導與腦膜瘤有關。(參見章節“4禁忌”和“5警語及注意事項”) 男性的不良反應 安全性概況摘要 使用本品之病人最常被發現之不良反應為性慾降低、勃起障礙和精子形成抑制。 使用本品之病人最嚴重的不良反應為肝臟毒性、可能引發致命性腹內出血的良性與惡性肝臟腫瘤，及血栓栓塞事件。 不良反應列表 不良反應之頻率歸納於下表。頻率定義為非常常見(≥ 1/10)，常見(≥ 1/100, <1/10)，不常見(≥ 1/1,000, < 1/100)，罕見(≥ 1/10,000< 1/1,000)和非常罕見(<1/10,000)。僅確認在上市後監測期間發生之不良反應，無法評估發生頻率的不良反應列在”未知”欄位下。 表1: 臨床試驗或上市後監視期間報告之藥物不良反應 器官類別 MedDRA 非常常見 常見 不常見 罕見 非常罕見 未知 良性、惡性和未特定的腫瘤 良性與惡性肝臟腫瘤*) 腦膜瘤§)*) 血液和淋巴系統失調 貧血*) 免疫系統失調 過敏 代謝及營養失調 體重增加或體重減少 心理失調 性慾降低，勃起障礙 情緒低落 煩躁(短暫性) 血管失調 血栓栓塞事件*)**) 呼吸、胸和橫膈膜失調 呼吸急促*) 腸胃失調 腹內出血*) 肝膽失調 藥物性肝損傷，肝臟毒性，肝炎*) 黃疸、肝衰竭*) 皮膚及皮下組織失調 紅疹 骨骼肌肉和結締組織失調 骨質疏鬆 生殖系統和乳房功能失調 精子形成抑制 男性女乳症 全身性失調和注射部位情況 疲勞 潮熱 流汗 §)參見章節“ 4禁忌” *)進一步資料參見章節 “5警語及注意事項” **)與本品之因果關係尚未建立 不良反應說明 使用本品治療，性的衝動及能力會減低，以及生殖腺功能會被抑制。在停止治療後，這些改變是可恢復的。 治療幾週後，因本品的抗雄性素及抗性腺激素作用也許會進而抑制精子生成能力，此能力在停藥後的數個月內可望恢復。 本品常會引起男乳房增殖症(有時併有乳頭觸痛感)，停藥後通常會恢復。 與其他抗雄性素治療相同，長期使用本品對抗雄性素後也許會引發骨質疏鬆症。 長期(數年)使用本品25mg和以上的劑量已被報導與腦膜瘤有關。(參見章節“4禁忌”和“5警語及注意事項”) 本表使用MedDRA最合適的詞描述某種反應。同義或相關的情況雖未列出仍包含在內。",
+          "content_html": "<p style=\"text-align:justify;\"><span style=\"color:black;font-family:標楷體;\"><strong>女性的不良反應</strong></span></p><ul><li style=\"text-align:justify;\"><span style=\"color:black;font-family:標楷體;\"><strong>安全性概況摘要</strong></span></li></ul><p style=\"text-align:justify;\"><span style=\"color:black;font-family:標楷體;\">使用本品之病人最常被報告之不良反應為出血、體重增加和情緒低落。</span></p><p style=\"text-align:justify;\"><span style=\"color:black;font-family:標楷體;\">使用本品之病人最嚴重的不良反應為肝臟毒性、可能引發致命性腹內出血的良性與惡性肝臟腫瘤，及血栓栓塞事件。</span><br>&nbsp;</p><ul style=\"list-style-type:disc;\"><li style=\"text-align:justify;\"><span style=\"color:black;font-family:標楷體;\"><strong>不良反應列表</strong></span></li></ul><p style=\"text-align:justify;\"><span style=\"color:black;font-family:標楷體;\">與本品有關的不良反應列在下表，為根據上市後資料和累積的經驗，其發生頻率無法評估：</span></p><p style=\"text-align:justify;\"><span style=\"color:black;\">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp;</span><span style=\"color:black;font-family:標楷體;\">表</span><span style=\"color:black;\">1:&nbsp;</span><span style=\"color:black;font-family:標楷體;\">上市後監視期間和累積的經驗報告之藥物不良反應</span></p><figure class=\"table\"><table><tbody><tr><td style=\"border:1.0pt solid windowtext;padding:0cm 5.4pt;vertical-align:top;width:105.25pt;\"><p style=\"text-align:justify;\"><span style=\"color:black;font-family:標楷體;\">器官類別</span></p><p style=\"text-align:justify;\"><span style=\"color:black;\">MedDRA</span></p></td><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:none;border-right-style:solid;border-top-style:solid;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:270.65pt;\"><p style=\"text-align:justify;\"><span style=\"color:black;font-family:標楷體;\">頻率未知</span></p></td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:105.25pt;\"><p style=\"text-align:justify;\"><span style=\"color:black;font-family:標楷體;\">良性與惡性腫瘤</span></p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:270.65pt;\"><p style=\"text-align:justify;\"><span style=\"color:black;font-family:標楷體;\">良性與惡性肝臟腫瘤</span><span style=\"color:black;\">*</span><span style=\"color:black;font-family:標楷體;\">，腦膜瘤</span><span style=\"color:black;\"><strong><sup>§</sup></strong>*</span></p></td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:105.25pt;\"><p style=\"text-align:justify;\"><span style=\"color:black;font-family:標楷體;\">免疫系統失調</span></p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:270.65pt;\"><p style=\"text-align:justify;\"><span style=\"color:black;font-family:標楷體;\">過敏</span></p></td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:105.25pt;\"><p style=\"text-align:justify;\"><span style=\"color:black;font-family:標楷體;\">代謝及營養失調</span></p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:270.65pt;\"><p style=\"text-align:justify;\"><span style=\"color:black;font-family:標楷體;\">體重增加，體重減少</span></p></td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:105.25pt;\"><p style=\"text-align:justify;\"><span style=\"color:black;font-family:標楷體;\">心理失調</span></p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:270.65pt;\"><p style=\"text-align:justify;\"><span style=\"color:black;font-family:標楷體;\">情緒低落，煩躁</span><span style=\"color:black;\">(</span><span style=\"color:black;font-family:標楷體;\">短暫性</span><span style=\"color:black;\">)</span><span style=\"color:black;font-family:標楷體;\">，性慾降低，性慾升高</span></p></td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:105.25pt;\"><p style=\"text-align:justify;\"><span style=\"color:black;font-family:標楷體;\">血管失調</span></p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:270.65pt;\"><p style=\"text-align:justify;\"><span style=\"color:black;font-family:標楷體;\">血栓栓塞事件</span><span style=\"color:black;\">*<sup>†</sup></span></p></td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:105.25pt;\"><p style=\"text-align:justify;\"><span style=\"color:black;font-family:標楷體;\">呼吸、胸和橫膈膜失調</span></p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:270.65pt;\"><p style=\"text-align:justify;\"><span style=\"color:black;font-family:標楷體;\">呼吸急促</span><span style=\"color:black;\">*</span></p></td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:105.25pt;\"><p style=\"text-align:justify;\"><span style=\"color:black;font-family:標楷體;\">腸胃失調</span></p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:270.65pt;\"><p style=\"text-align:justify;\"><span style=\"color:black;font-family:標楷體;\">腹內出血</span><span style=\"color:black;\">*</span></p></td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:105.25pt;\"><p style=\"text-align:justify;\"><span style=\"color:black;font-family:標楷體;\">肝膽失調</span></p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:270.65pt;\"><p style=\"text-align:justify;\"><span style=\"color:black;font-family:標楷體;\">藥物性肝損傷，肝臟毒性，黃疸，肝炎，肝衰竭</span><span style=\"color:black;\">*</span></p></td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:105.25pt;\"><p style=\"text-align:justify;\"><span style=\"color:black;font-family:標楷體;\">皮膚及皮下組織失調</span></p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:270.65pt;\"><p style=\"text-align:justify;\"><span style=\"color:black;font-family:標楷體;\">紅疹</span></p></td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:105.25pt;\"><p style=\"text-align:justify;\"><span style=\"color:black;font-family:標楷體;\">生殖系統和乳房功能失調</span></p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:270.65pt;\"><p style=\"text-align:justify;\"><span style=\"color:black;font-family:標楷體;\">抑制排卵，乳房觸痛，出血</span><span style=\"color:black;\">*</span></p></td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:105.25pt;\"><p style=\"text-align:justify;\"><span style=\"color:black;font-family:標楷體;\">全身性失調和注射部位情況</span></p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:270.65pt;\"><p style=\"text-align:justify;\"><span style=\"color:black;font-family:標楷體;\">疲勞</span></p><p style=\"text-align:justify;\">&nbsp;</p></td></tr></tbody></table></figure><p><span style=\"color:black;\"><i><strong><sup>§</sup></strong></i><strong><sup>&nbsp;</sup></strong></span><span style=\"color:black;font-family:標楷體;\">參見章節</span><span style=\"color:black;\">“</span> <span style=\"color:black;\">4</span><span style=\"color:black;font-family:標楷體;\">禁忌”</span></p><p><span style=\"color:black;\">*</span><span style=\"color:black;font-family:標楷體;\">進一步資料參見章節</span><span style=\"color:black;\">“5</span><span style=\"color:black;font-family:標楷體;\">警語及注意事項</span><span style=\"color:black;\">”</span></p><p><span style=\"color:black;\"><sup>†&nbsp;</sup></span><span style=\"color:black;font-family:標楷體;\">與本品之因果關係尚未建立</span></p><p style=\"text-align:justify;\">&nbsp;</p><p style=\"text-align:justify;\"><span style=\"color:black;font-family:標楷體;\">本表使用</span><span style=\"color:black;\">MedDRA</span><span style=\"color:black;font-family:標楷體;\">最合適的詞描述某種反應。同義或相關的情況雖未列出仍包含在內。</span></p><p style=\"text-align:justify;\">&nbsp;</p><ul><li style=\"text-align:justify;\"><span style=\"color:black;font-family:標楷體;\"><strong>不良反應說明</strong></span></li></ul><p style=\"text-align:justify;\"><span style=\"color:black;font-family:標楷體;\">女性病人在合併療法下排卵會受到抑制，故呈現不孕狀態。</span></p><p style=\"text-align:justify;\"><span style=\"color:black;font-family:標楷體;\">須要額外加用</span><span style=\"color:black;\">Diane-35</span><span style=\"color:black;font-family:標楷體;\">時，有關</span><span style=\"color:black;\">Diane-35</span><span style=\"color:black;font-family:標楷體;\">產品資訊的不良反應都應特別注意。</span></p><p style=\"text-align:justify;\"><span style=\"color:black;font-family:標楷體;\">長期</span><span style=\"color:black;\">(</span><span style=\"color:black;font-family:標楷體;\">數年</span><span style=\"color:black;\">)</span><span style=\"color:black;font-family:標楷體;\">使用本品</span><span style=\"color:black;\">25mg</span><span style=\"color:black;font-family:標楷體;\">和以上劑量已被報導與腦膜瘤有關。</span><span style=\"color:black;\">(</span><span style=\"color:black;font-family:標楷體;\">參見章節</span><span style=\"color:black;\">“4</span><span style=\"color:black;font-family:標楷體;\">禁忌</span><span style=\"color:black;\">”</span><span style=\"color:black;font-family:標楷體;\">和</span><span style=\"color:black;\">“5</span><span style=\"color:black;font-family:標楷體;\">警語及注意事項</span><span style=\"color:black;\">”)</span></p><p style=\"text-align:justify;\">&nbsp;</p><p style=\"text-align:justify;\"><span style=\"color:black;font-family:標楷體;\"><strong>男性的不良反應</strong></span></p><ul><li style=\"text-align:justify;\"><span style=\"color:black;font-family:標楷體;\"><strong>安全性概況摘要</strong></span></li></ul><p style=\"text-align:justify;\"><span style=\"color:black;font-family:標楷體;\">使用本品之病人最常被發現之不良反應為性慾降低、勃起障礙和精子形成抑制。</span></p><p style=\"text-align:justify;\"><span style=\"color:black;font-family:標楷體;\">使用本品之病人最嚴重的不良反應為肝臟毒性、可能引發致命性腹內出血的良性與惡性肝臟腫瘤，及血栓栓塞事件。</span><br><br>&nbsp;</p><ul><li style=\"text-align:justify;\"><span style=\"color:black;font-family:標楷體;\"><strong>不良反應列表</strong></span></li></ul><p style=\"text-align:justify;\"><span style=\"color:black;font-family:標楷體;\">不良反應之頻率歸納於下表。頻率定義為非常常見</span><span style=\"color:black;\">(≥ 1/10)</span><span style=\"color:black;font-family:標楷體;\">，常見</span><span style=\"color:black;\">(≥ 1/100, &lt;1/10)</span><span style=\"color:black;font-family:標楷體;\">，不常見</span><span style=\"color:black;\">(≥ 1/1,000, &lt; 1/100)</span><span style=\"color:black;font-family:標楷體;\">，罕見</span><span style=\"color:black;\">(≥ 1/10,000&lt; 1/1,000)</span><span style=\"color:black;font-family:標楷體;\">和非常罕見</span><span style=\"color:black;\">(&lt;1/10,000)</span><span style=\"color:black;font-family:標楷體;\">。僅確認在上市後監測期間發生之不良反應，無法評估發生頻率的不良反應列在</span><span style=\"color:black;\">”</span><span style=\"color:black;font-family:標楷體;\">未知</span><span style=\"color:black;\">”</span><span style=\"color:black;font-family:標楷體;\">欄位下。</span></p><p style=\"text-align:justify;\"><span style=\"color:black;font-family:標楷體;\">表</span><span style=\"color:black;\">1:&nbsp;</span><span style=\"color:black;font-family:標楷體;\">臨床試驗或上市後監視期間報告之藥物不良反應</span></p><figure class=\"table\"><table><tbody><tr><td style=\"border:1.0pt solid windowtext;padding:0cm 5.4pt;vertical-align:top;width:70.05pt;\"><p style=\"text-align:justify;\"><span style=\"color:black;font-family:標楷體;\">器官類別</span></p><p style=\"text-align:justify;\"><span style=\"color:black;\">MedDRA</span></p></td><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:none;border-right-style:solid;border-top-style:solid;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:47.7pt;\"><p style=\"text-align:justify;\"><span style=\"color:black;font-family:標楷體;\">非常常見</span></p></td><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:none;border-right-style:solid;border-top-style:solid;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:57.5pt;\"><p style=\"text-align:justify;\"><span style=\"color:black;font-family:標楷體;\">常見</span></p></td><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:none;border-right-style:solid;border-top-style:solid;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:51.8pt;\"><p style=\"text-align:justify;\"><span style=\"color:black;font-family:標楷體;\">不常見</span></p></td><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:none;border-right-style:solid;border-top-style:solid;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:57.2pt;\"><p style=\"text-align:justify;\"><span style=\"color:black;font-family:標楷體;\">罕見</span></p></td><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:none;border-right-style:solid;border-top-style:solid;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:53.45pt;\"><p style=\"text-align:justify;\"><span style=\"color:black;font-family:標楷體;\">非常罕見</span></p></td><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:none;border-right-style:solid;border-top-style:solid;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:56.25pt;\"><p style=\"text-align:justify;\"><span style=\"color:black;font-family:標楷體;\">未知</span></p></td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:70.05pt;\"><p style=\"text-align:justify;\"><span style=\"color:black;font-family:標楷體;\">良性、惡性和未特定的腫瘤</span></p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:47.7pt;\"><p style=\"text-align:justify;\">&nbsp;</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:57.5pt;\"><p style=\"text-align:justify;\">&nbsp;</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:51.8pt;\"><p style=\"text-align:justify;\">&nbsp;</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:57.2pt;\"><p style=\"text-align:justify;\">&nbsp;</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:53.45pt;\"><p style=\"text-align:justify;\"><span style=\"color:black;font-family:標楷體;\">良性與惡性肝臟腫瘤</span><span style=\"color:black;\">*<sup>)</sup></span></p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:56.25pt;\"><p style=\"text-align:justify;\"><span style=\"color:black;font-family:標楷體;\">腦膜瘤</span><span style=\"color:black;\"><sup>§)*)</sup></span></p></td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:70.05pt;\"><p style=\"text-align:justify;\"><span style=\"color:black;font-family:標楷體;\">血液和淋巴系統失調</span></p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:47.7pt;\"><p style=\"text-align:justify;\">&nbsp;</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:57.5pt;\"><p style=\"text-align:justify;\">&nbsp;</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:51.8pt;\"><p style=\"text-align:justify;\">&nbsp;</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:57.2pt;\"><p style=\"text-align:justify;\">&nbsp;</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:53.45pt;\"><p style=\"text-align:justify;\">&nbsp;</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:56.25pt;\"><p style=\"text-align:justify;\"><span style=\"color:black;font-family:標楷體;\">貧血</span><span style=\"color:black;\">*<sup>)</sup></span></p></td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:70.05pt;\"><p style=\"text-align:justify;\"><span style=\"color:black;font-family:標楷體;\">免疫系統失調</span></p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:47.7pt;\"><p style=\"text-align:justify;\">&nbsp;</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:57.5pt;\"><p style=\"text-align:justify;\">&nbsp;</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:51.8pt;\"><p style=\"text-align:justify;\">&nbsp;</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:57.2pt;\"><p style=\"text-align:justify;\"><span style=\"color:black;font-family:標楷體;\">過敏</span></p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:53.45pt;\"><p style=\"text-align:justify;\">&nbsp;</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:56.25pt;\"><p style=\"text-align:justify;\">&nbsp;</p></td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:70.05pt;\"><p style=\"text-align:justify;\"><span style=\"color:black;font-family:標楷體;\">代謝及營養失調</span></p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:47.7pt;\"><p style=\"text-align:justify;\">&nbsp;</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:57.5pt;\"><p style=\"text-align:justify;\"><span style=\"color:black;font-family:標楷體;\">體重增加或體重減少</span></p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:51.8pt;\"><p style=\"text-align:justify;\">&nbsp;</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:57.2pt;\"><p style=\"text-align:justify;\">&nbsp;</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:53.45pt;\"><p style=\"text-align:justify;\">&nbsp;</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:56.25pt;\"><p style=\"text-align:justify;\">&nbsp;</p></td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:70.05pt;\"><p style=\"text-align:justify;\"><span style=\"color:black;font-family:標楷體;\">心理失調</span></p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:47.7pt;\"><p style=\"text-align:justify;\"><span style=\"color:black;font-family:標楷體;\">性慾降低，勃起障礙</span></p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:57.5pt;\"><p style=\"text-align:justify;\"><span style=\"color:black;font-family:標楷體;\">情緒低落</span></p><p style=\"text-align:justify;\"><span style=\"color:black;font-family:標楷體;\">煩躁</span><span style=\"color:black;\">(</span><span style=\"color:black;font-family:標楷體;\">短暫性</span><span style=\"color:black;\">)</span></p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:51.8pt;\"><p style=\"text-align:justify;\">&nbsp;</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:57.2pt;\"><p style=\"text-align:justify;\">&nbsp;</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:53.45pt;\"><p style=\"text-align:justify;\">&nbsp;</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:56.25pt;\"><p style=\"text-align:justify;\">&nbsp;</p></td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:70.05pt;\"><p style=\"text-align:justify;\"><span style=\"color:black;font-family:標楷體;\">血管失調</span></p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:47.7pt;\"><p style=\"text-align:justify;\">&nbsp;</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:57.5pt;\"><p style=\"text-align:justify;\">&nbsp;</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:51.8pt;\"><p style=\"text-align:justify;\">&nbsp;</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:57.2pt;\"><p style=\"text-align:justify;\">&nbsp;</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:53.45pt;\"><p style=\"text-align:justify;\">&nbsp;</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:56.25pt;\"><p style=\"text-align:justify;\"><span style=\"color:black;font-family:標楷體;\">血栓栓塞事件</span><span style=\"color:black;\">*<sup>)</sup>**<sup>)</sup></span></p></td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:70.05pt;\"><p style=\"text-align:justify;\"><span style=\"color:black;font-family:標楷體;\">呼吸、胸和橫膈膜失調</span></p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:47.7pt;\"><p style=\"text-align:justify;\">&nbsp;</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:57.5pt;\"><p style=\"text-align:justify;\"><span style=\"color:black;font-family:標楷體;\">呼吸急促</span><span style=\"color:black;\">*<sup>)</sup></span></p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:51.8pt;\"><p style=\"text-align:justify;\">&nbsp;</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:57.2pt;\"><p style=\"text-align:justify;\">&nbsp;</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:53.45pt;\"><p style=\"text-align:justify;\">&nbsp;</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:56.25pt;\"><p style=\"text-align:justify;\">&nbsp;</p></td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:70.05pt;\"><p style=\"text-align:justify;\"><span style=\"color:black;font-family:標楷體;\">腸胃失調</span></p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:47.7pt;\"><p style=\"text-align:justify;\">&nbsp;</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:57.5pt;\"><p style=\"text-align:justify;\">&nbsp;</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:51.8pt;\"><p style=\"text-align:justify;\">&nbsp;</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:57.2pt;\"><p style=\"text-align:justify;\">&nbsp;</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:53.45pt;\"><p style=\"text-align:justify;\">&nbsp;</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:56.25pt;\"><p style=\"text-align:justify;\"><span style=\"color:black;font-family:標楷體;\">腹內出血</span><span style=\"color:black;\">*<sup>)</sup></span></p></td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:70.05pt;\"><p style=\"text-align:justify;\"><span style=\"color:black;font-family:標楷體;\">肝膽失調</span></p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:47.7pt;\"><p style=\"text-align:justify;\">&nbsp;</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:57.5pt;\"><p style=\"text-align:justify;\"><span style=\"color:black;font-family:標楷體;\">藥物性肝損傷，肝臟毒性，肝炎</span><span style=\"color:black;\">*<sup>)</sup></span></p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:51.8pt;\"><p style=\"text-align:justify;\"><span style=\"color:black;font-family:標楷體;\">黃疸、肝衰竭</span><span style=\"color:black;\">*<sup>)</sup></span></p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:57.2pt;\"><p style=\"text-align:justify;\">&nbsp;</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:53.45pt;\"><p style=\"text-align:justify;\">&nbsp;</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:56.25pt;\"><p style=\"text-align:justify;\">&nbsp;</p></td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:70.05pt;\"><p style=\"text-align:justify;\"><span style=\"color:black;font-family:標楷體;\">皮膚及皮下組織失調</span></p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:47.7pt;\"><p style=\"text-align:justify;\">&nbsp;</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:57.5pt;\"><p style=\"text-align:justify;\">&nbsp;</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:51.8pt;\"><p style=\"text-align:justify;\"><span style=\"color:black;font-family:標楷體;\">紅疹</span></p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:57.2pt;\"><p style=\"text-align:justify;\">&nbsp;</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:53.45pt;\"><p style=\"text-align:justify;\">&nbsp;</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:56.25pt;\"><p style=\"text-align:justify;\">&nbsp;</p></td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:70.05pt;\"><p style=\"text-align:justify;\"><span style=\"color:black;font-family:標楷體;\">骨骼肌肉和結締組織失調</span></p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:47.7pt;\"><p style=\"text-align:justify;\">&nbsp;</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:57.5pt;\"><p style=\"text-align:justify;\">&nbsp;</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:51.8pt;\"><p style=\"text-align:justify;\">&nbsp;</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:57.2pt;\"><p style=\"text-align:justify;\">&nbsp;</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:53.45pt;\"><p style=\"text-align:justify;\">&nbsp;</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:56.25pt;\"><p style=\"text-align:justify;\"><span style=\"color:black;font-family:標楷體;\">骨質疏鬆</span></p></td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:70.05pt;\"><p style=\"text-align:justify;\"><span style=\"color:black;font-family:標楷體;\">生殖系統和乳房功能失調</span></p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:47.7pt;\"><p style=\"text-align:justify;\"><span style=\"color:black;font-family:標楷體;\">精子形成抑制</span></p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:57.5pt;\"><p style=\"text-align:justify;\"><span style=\"color:black;font-family:標楷體;\">男性女乳症</span></p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:51.8pt;\"><p style=\"text-align:justify;\">&nbsp;</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:57.2pt;\"><p style=\"text-align:justify;\">&nbsp;</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:53.45pt;\"><p style=\"text-align:justify;\">&nbsp;</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:56.25pt;\"><p style=\"text-align:justify;\">&nbsp;</p></td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:70.05pt;\"><p style=\"text-align:justify;\"><span style=\"color:black;font-family:標楷體;\">全身性失調和注射部位情況</span></p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:47.7pt;\"><p style=\"text-align:justify;\">&nbsp;</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:57.5pt;\"><p style=\"text-align:justify;\"><span style=\"color:black;font-family:標楷體;\">疲勞</span></p><p style=\"text-align:justify;\"><span style=\"color:black;font-family:標楷體;\">潮熱</span></p><p style=\"text-align:justify;\"><span style=\"color:black;font-family:標楷體;\">流汗</span></p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:51.8pt;\"><p style=\"text-align:justify;\">&nbsp;</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:57.2pt;\"><p style=\"text-align:justify;\">&nbsp;</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:53.45pt;\"><p style=\"text-align:justify;\">&nbsp;</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:56.25pt;\"><p style=\"text-align:justify;\">&nbsp;</p></td></tr></tbody></table></figure><p style=\"text-align:justify;\"><span style=\"color:black;\"><i><strong><sup>§)</sup></strong></i></span><span style=\"color:black;font-family:標楷體;\">參見章節</span><span style=\"color:black;\">“</span>&nbsp;<span style=\"color:black;\">4</span><span style=\"color:black;font-family:標楷體;\">禁忌</span><span style=\"color:black;\">”</span></p><p style=\"text-align:justify;\"><span style=\"color:black;\">*<sup>)</sup></span><span style=\"color:black;font-family:標楷體;\">進一步資料參見章節</span><span style=\"color:black;\"> “5</span><span style=\"color:black;font-family:標楷體;\">警語及注意事項</span><span style=\"color:black;\">”</span></p><p style=\"text-align:justify;\"><span style=\"color:black;\">**<sup>)</sup></span><span style=\"color:black;font-family:標楷體;\">與本品之因果關係尚未建立</span></p><p style=\"text-align:justify;\">&nbsp;</p><ul><li style=\"text-align:justify;\"><span style=\"color:black;font-family:標楷體;\"><strong>不良反應說明</strong></span></li></ul><p style=\"text-align:justify;\"><span style=\"color:black;font-family:標楷體;\">使用本品治療，性的衝動及能力會減低，以及生殖腺功能會被抑制。在停止治療後，這些改變是可恢復的。</span></p><p style=\"text-align:justify;\"><span style=\"color:black;font-family:標楷體;\">治療幾週後，因本品的抗雄性素及抗性腺激素作用也許會進而抑制精子生成能力，此能力在停藥後的數個月內可望恢復。</span></p><p style=\"text-align:justify;\"><span style=\"color:black;font-family:標楷體;\">本品常會引起男乳房增殖症</span><span style=\"color:black;\">(</span><span style=\"color:black;font-family:標楷體;\">有時併有乳頭觸痛感</span><span style=\"color:black;\">)</span><span style=\"color:black;font-family:標楷體;\">，停藥後通常會恢復。</span></p><p style=\"text-align:justify;\"><span style=\"color:black;font-family:標楷體;\">與其他抗雄性素治療相同，長期使用本品對抗雄性素後也許會引發骨質疏鬆症。</span></p><p style=\"text-align:justify;\"><span style=\"color:black;font-family:標楷體;\">長期</span><span style=\"color:black;\">(</span><span style=\"color:black;font-family:標楷體;\">數年</span><span style=\"color:black;\">)</span><span style=\"color:black;font-family:標楷體;\">使用本品</span><span style=\"color:black;\">25mg</span><span style=\"color:black;font-family:標楷體;\">和以上的劑量已被報導與腦膜瘤有關。</span><span style=\"color:black;\">(</span><span style=\"color:black;font-family:標楷體;\">參見章節</span><span style=\"color:black;\">“4</span><span style=\"color:black;font-family:標楷體;\">禁忌</span><span style=\"color:black;\">”</span><span style=\"color:black;font-family:標楷體;\">和</span><span style=\"color:black;\">“5</span><span style=\"color:black;font-family:標楷體;\">警語及注意事項”</span><span style=\"color:black;\">)</span></p><p style=\"text-align:justify;\"><span style=\"color:black;font-family:標楷體;\">本表使用</span><span style=\"color:black;\">MedDRA</span><span style=\"color:black;font-family:標楷體;\">最合適的詞描述某種反應。同義或相關的情況雖未列出仍包含在內。</span></p><p>&nbsp;</p>",
+          "search_text": "8.1\n臨床重要副作用/不良反應\n女性的不良反應 安全性概況摘要 使用本品之病人最常被報告之不良反應為出血、體重增加和情緒低落。 使用本品之病人最嚴重的不良反應為肝臟毒性、可能引發致命性腹內出血的良性與惡性肝臟腫瘤，及血栓栓塞事件。 不良反應列表 與本品有關的不良反應列在下表，為根據上市後資料和累積的經驗，其發生頻率無法評估： 表1: 上市後監視期間和累積的經驗報告之藥物不良反應 器官類別 MedDRA 頻率未知 良性與惡性腫瘤 良性與惡性肝臟腫瘤*，腦膜瘤§* 免疫系統失調 過敏 代謝及營養失調 體重增加，體重減少 心理失調 情緒低落，煩躁(短暫性)，性慾降低，性慾升高 血管失調 血栓栓塞事件*† 呼吸、胸和橫膈膜失調 呼吸急促* 腸胃失調 腹內出血* 肝膽失調 藥物性肝損傷，肝臟毒性，黃疸，肝炎，肝衰竭* 皮膚及皮下組織失調 紅疹 生殖系統和乳房功能失調 抑制排卵，乳房觸痛，出血* 全身性失調和注射部位情況 疲勞 § 參見章節“ 4禁忌” *進一步資料參見章節“5警語及注意事項” † 與本品之因果關係尚未建立 本表使用MedDRA最合適的詞描述某種反應。同義或相關的情況雖未列出仍包含在內。 不良反應說明 女性病人在合併療法下排卵會受到抑制，故呈現不孕狀態。 須要額外加用Diane-35時，有關Diane-35產品資訊的不良反應都應特別注意。 長期(數年)使用本品25mg和以上劑量已被報導與腦膜瘤有關。(參見章節“4禁忌”和“5警語及注意事項”) 男性的不良反應 安全性概況摘要 使用本品之病人最常被發現之不良反應為性慾降低、勃起障礙和精子形成抑制。 使用本品之病人最嚴重的不良反應為肝臟毒性、可能引發致命性腹內出血的良性與惡性肝臟腫瘤，及血栓栓塞事件。 不良反應列表 不良反應之頻率歸納於下表。頻率定義為非常常見(≥ 1/10)，常見(≥ 1/100, <1/10)，不常見(≥ 1/1,000, < 1/100)，罕見(≥ 1/10,000< 1/1,000)和非常罕見(<1/10,000)。僅確認在上市後監測期間發生之不良反應，無法評估發生頻率的不良反應列在”未知”欄位下。 表1: 臨床試驗或上市後監視期間報告之藥物不良反應 器官類別 MedDRA 非常常見 常見 不常見 罕見 非常罕見 未知 良性、惡性和未特定的腫瘤 良性與惡性肝臟腫瘤*) 腦膜瘤§)*) 血液和淋巴系統失調 貧血*) 免疫系統失調 過敏 代謝及營養失調 體重增加或體重減少 心理失調 性慾降低，勃起障礙 情緒低落 煩躁(短暫性) 血管失調 血栓栓塞事件*)**) 呼吸、胸和橫膈膜失調 呼吸急促*) 腸胃失調 腹內出血*) 肝膽失調 藥物性肝損傷，肝臟毒性，肝炎*) 黃疸、肝衰竭*) 皮膚及皮下組織失調 紅疹 骨骼肌肉和結締組織失調 骨質疏鬆 生殖系統和乳房功能失調 精子形成抑制 男性女乳症 全身性失調和注射部位情況 疲勞 潮熱 流汗 §)參見章節“ 4禁忌” *)進一步資料參見章節 “5警語及注意事項” **)與本品之因果關係尚未建立 不良反應說明 使用本品治療，性的衝動及能力會減低，以及生殖腺功能會被抑制。在停止治療後，這些改變是可恢復的。 治療幾週後，因本品的抗雄性素及抗性腺激素作用也許會進而抑制精子生成能力，此能力在停藥後的數個月內可望恢復。 本品常會引起男乳房增殖症(有時併有乳頭觸痛感)，停藥後通常會恢復。 與其他抗雄性素治療相同，長期使用本品對抗雄性素後也許會引發骨質疏鬆症。 長期(數年)使用本品25mg和以上的劑量已被報導與腦膜瘤有關。(參見章節“4禁忌”和“5警語及注意事項”) 本表使用MedDRA最合適的詞描述某種反應。同義或相關的情況雖未列出仍包含在內。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "8.2",
+          "parent_id": "8",
+          "level": 2,
+          "number": "8.2",
+          "title": "臨床試驗經驗",
+          "title_html": "臨床試驗經驗",
+          "path": [
+            "副作用/不良反應",
+            "臨床試驗經驗"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "8.2\n臨床試驗經驗",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "8.3",
+          "parent_id": "8",
+          "level": 2,
+          "number": "8.3",
+          "title": "上市後經驗",
+          "title_html": "上市後經驗",
+          "path": [
+            "副作用/不良反應",
+            "上市後經驗"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "8.3\n上市後經驗",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "9",
+          "parent_id": null,
+          "level": 1,
+          "number": "9",
+          "title": "過量",
+          "title_html": "過量",
+          "path": [
+            "過量"
+          ],
+          "content_text": "根據本品有效成份Cyproterone acetate單次給藥的急性毒性研究顯示，本品屬於無毒性藥物。縱使不經意服用治療劑量的多倍份量亦不會有任何急性中毒的危險性。",
+          "content_html": "<p><span style=\"color:black;font-family:標楷體;\">根據本品有效成份</span><span style=\"color:black;\">Cyproterone acetate</span><span style=\"color:black;font-family:標楷體;\">單次給藥的急性毒性研究顯示，本品屬於無毒性藥物。縱使不經意服用治療劑量的多倍份量亦不會有任何急性中毒的危險性。</span></p>",
+          "search_text": "9\n過量\n根據本品有效成份Cyproterone acetate單次給藥的急性毒性研究顯示，本品屬於無毒性藥物。縱使不經意服用治療劑量的多倍份量亦不會有任何急性中毒的危險性。",
+          "images": [],
+          "style": {
+            "border": true,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "10",
+          "parent_id": null,
+          "level": 1,
+          "number": "10",
+          "title": "藥理特性",
+          "title_html": "藥理特性",
+          "path": [
+            "藥理特性"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "10\n藥理特性",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "10.1",
+          "parent_id": "10",
+          "level": 2,
+          "number": "10.1",
+          "title": "作用機轉",
+          "title_html": "作用機轉",
+          "path": [
+            "藥理特性",
+            "作用機轉"
+          ],
+          "content_text": "目前尚無資訊。",
+          "content_html": "<p><span style=\"font-family:標楷體;\">目前尚無資訊。</span></p>",
+          "search_text": "10.1\n作用機轉\n目前尚無資訊。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "10.2",
+          "parent_id": "10",
+          "level": 2,
+          "number": "10.2",
+          "title": "藥效藥理特性",
+          "title_html": "藥效藥理特性",
+          "path": [
+            "藥理特性",
+            "藥效藥理特性"
+          ],
+          "content_text": "腦膜瘤：依據一項法國流行病學世代研究結果顯示，腦膜瘤發生風險可能隨著cyproterone劑量累積而增加。該研究是利用法國健康保險(CNAM)資料庫，於253,777名使用cyproterone 50-100 mg之女性中，比較暴露於高劑量(累積劑量≥ 3g) cyproterone與低劑量(累積劑量<3g) cyproterone之病人間，須接受手術或放射性治療之腦膜瘤發生率與cyproterone累積劑量之關聯性。 不同劑量之cyproterone與腦膜瘤發生率及風險比 Cyproterone累積劑量腦膜瘤發生率(單位：人年)校正後風險比[95%Cl]a 低劑量(累積劑量<3g)4.5/100,000Ref. 高劑量(累積劑量≥3g)23.8/100,0006.6 [4.0-11.1] 12-36g26/100,0006.4 [3.6-11.5] 36-60g54.4/100,00011.3 [5.8-22.2] 大於60g129.1/100,00021.7 [10.8-43.5] a以年齡為時間依存性變數即包含雌激素進行校正。 累積劑量12g相當於一年的每個月有20天服用50 mg cyproterone。",
+          "content_html": "<p><span style=\"font-family:標楷體;\"><strong>腦膜瘤：</strong>依據一項法國流行病學世代研究結果顯示，腦膜瘤發生風險可能隨著</span>cyproterone<span style=\"font-family:標楷體;\">劑量累積而增加。該研究是利用法國健康保險</span>(CNAM)<span style=\"font-family:標楷體;\">資料庫，於</span>253,777<span style=\"font-family:標楷體;\">名使用</span>cyproterone 50-100 mg<span style=\"font-family:標楷體;\">之女性中，比較暴露於高劑量</span>(<span style=\"font-family:標楷體;\">累積劑量</span>≥ 3g) cyproterone<span style=\"font-family:標楷體;\">與低劑量</span>(<span style=\"font-family:標楷體;\">累積劑量</span>&lt;3g) cyproterone<span style=\"font-family:標楷體;\">之病人間，須接受手術或放射性治療之腦膜瘤發生率與</span>cyproterone<span style=\"font-family:標楷體;\">累積劑量之關聯性。</span></p><figure class=\"table\"><table><tbody><tr><td style=\"border:1.0pt solid windowtext;padding:0cm 5.4pt;width:414.8pt;\" colspan=\"3\"><p style=\"text-align:center;\"><span style=\"font-family:標楷體;\">不同劑量之</span>cyproterone<span style=\"font-family:標楷體;\">與腦膜瘤發生率及風險比</span></p></td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:127.35pt;\">Cyproterone<span style=\"font-family:標楷體;\">累積劑量</span></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:155.9pt;\"><span style=\"font-family:標楷體;\">腦膜瘤發生率</span>(<span style=\"font-family:標楷體;\">單位</span>：<span style=\"font-family:標楷體;\">人年</span>)</td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:131.55pt;\"><span style=\"font-family:標楷體;\">校正後風險比</span>[95%Cl]<sup>a</sup></td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:127.35pt;\"><span style=\"font-family:標楷體;\">低劑量</span>(<span style=\"font-family:標楷體;\">累積劑量</span>&lt;3g)</td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:155.9pt;\">4.5/100,000</td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:131.55pt;\">Ref.</td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:127.35pt;\"><span style=\"font-family:標楷體;\">高劑量</span>(<span style=\"font-family:標楷體;\">累積劑量</span>≥3g)</td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:155.9pt;\">23.8/100,000</td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:131.55pt;\">6.6 [4.0-11.1]</td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:127.35pt;\">12-36g</td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:155.9pt;\">26/100,000</td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:131.55pt;\">6.4 [3.6-11.5]</td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:127.35pt;\">36-60g</td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:155.9pt;\">54.4/100,000</td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:131.55pt;\">11.3 [5.8-22.2]</td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:127.35pt;\"><span style=\"font-family:標楷體;\">大於</span>60g</td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:155.9pt;\">129.1/100,000</td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:131.55pt;\">21.7 [10.8-43.5]</td></tr></tbody></table></figure><p><sup>a</sup><span style=\"font-family:標楷體;\">以年齡為時間依存性變數即包含雌激素進行校正。</span><br><span style=\"font-family:標楷體;\">累積劑量</span>12g<span style=\"font-family:標楷體;\">相當於一年的每個月有</span>20<span style=\"font-family:標楷體;\">天服用</span>50 mg cyproterone<span style=\"font-family:標楷體;\">。</span></p>",
+          "search_text": "10.2\n藥效藥理特性\n腦膜瘤：依據一項法國流行病學世代研究結果顯示，腦膜瘤發生風險可能隨著cyproterone劑量累積而增加。該研究是利用法國健康保險(CNAM)資料庫，於253,777名使用cyproterone 50-100 mg之女性中，比較暴露於高劑量(累積劑量≥ 3g) cyproterone與低劑量(累積劑量<3g) cyproterone之病人間，須接受手術或放射性治療之腦膜瘤發生率與cyproterone累積劑量之關聯性。 不同劑量之cyproterone與腦膜瘤發生率及風險比 Cyproterone累積劑量腦膜瘤發生率(單位：人年)校正後風險比[95%Cl]a 低劑量(累積劑量<3g)4.5/100,000Ref. 高劑量(累積劑量≥3g)23.8/100,0006.6 [4.0-11.1] 12-36g26/100,0006.4 [3.6-11.5] 36-60g54.4/100,00011.3 [5.8-22.2] 大於60g129.1/100,00021.7 [10.8-43.5] a以年齡為時間依存性變數即包含雌激素進行校正。 累積劑量12g相當於一年的每個月有20天服用50 mg cyproterone。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "10.3",
+          "parent_id": "10",
+          "level": 2,
+          "number": "10.3",
+          "title": "臨床前安全性資料",
+          "title_html": "臨床前安全性資料",
+          "path": [
+            "藥理特性",
+            "臨床前安全性資料"
+          ],
+          "content_text": "全身毒性 臨床前資料顯示，根據傳統的重複劑量毒性試驗對人體沒有特殊的危害。 胚胎毒性/ 致畸胎作用 研究顯示在發展外生殖器前的器官形成期使用本品並不會有胚胎毒性或致畸胎作用。而在性器官分化的荷爾蒙敏感期在大量使用本品後可能出現男胎兒女性化的現象。觀察曾在子宮內暴露於cyproterone acetate下的男新生兒並未發現女性化的徵兆。縱使如此，懷孕時應禁用本品。 生殖毒性 暫時性生殖能力的抑制在公老鼠身上做每日口服的治療並未顯示本品會導致可能會使後代生殖力不正常或受損的傷害。 基因毒性和致癌性 Cyproterone acetate在基因毒性的第一線試驗(first-line test)呈陰性反應。然而進一步的試驗顯示本品可對鼠、猴子及新鮮分離出的人體肝細胞引發DNA內收(及增強DNA修復活性)作用，狗的肝細胞偵測到DNA內收現象非常低。 全身性的暴露在cyproterone acetate的建議劑量下便可能產生DNA內收作用。生體使用本品治療會令細胞酵素被改變了的雌鼠增加局部(可能屬癌症前期)肝臟損傷的發生率，也會讓攜帶致突變細菌基因的突變鼠(transgenic rats)增加突變的機率。 目前為止，臨床經驗及完善設計的流行病學試驗都未顯示本品在人體會增加肝腫瘤的發生率。對鼠類從事的致腫瘤研究也未顯示特定的致癌潛力。然而仍須注意性荷爾蒙會促進若干接受性荷爾蒙刺激之組織及腫瘤的生長。 整體而言，本品只要在合乎適應症及其指示的劑量下使用，並不會發生毒害資料。 於鼠及狗類的實驗研究顯示，本品對腎上腺有腎上腺類皮質素類似作用，故在人體高劑量使用時(300 mg/day)可能也有類似效應。",
+          "content_html": "<p style=\"text-align:justify;\"><span style=\"color:black;font-family:標楷體;\"><strong>全身毒性</strong></span></p><p style=\"text-align:justify;\"><span style=\"color:black;font-family:標楷體;\">臨床前資料顯示，根據傳統的重複劑量毒性試驗對人體沒有特殊的危害。</span></p><p style=\"text-align:justify;\">&nbsp;</p><p style=\"text-align:justify;\"><span style=\"color:black;font-family:標楷體;\"><strong>胚胎毒性</strong></span><span style=\"color:black;\"><strong>/&nbsp;</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>致畸胎作用</strong></span></p><p style=\"text-align:justify;\"><span style=\"color:black;font-family:標楷體;\">研究顯示在發展外生殖器前的器官形成期使用本品並不會有胚胎毒性或致畸胎作用。而在性器官分化的荷爾蒙敏感期在大量使用本品後可能出現男胎兒女性化的現象。觀察曾在子宮內暴露於</span><span style=\"color:black;\">cyproterone acetate</span><span style=\"color:black;font-family:標楷體;\">下的男新生兒並未發現女性化的徵兆。縱使如此，懷孕時應禁用本品。</span></p><p style=\"text-align:justify;\">&nbsp;</p><p style=\"text-align:justify;\"><span style=\"color:black;font-family:標楷體;\"><strong>生殖毒性</strong></span></p><p style=\"text-align:justify;\"><span style=\"color:black;font-family:標楷體;\">暫時性生殖能力的抑制在公老鼠身上做每日口服的治療並未顯示本品會導致可能會使後代生殖力不正常或受損的傷害。</span></p><p style=\"text-align:justify;\">&nbsp;</p><p style=\"text-align:justify;\"><span style=\"color:black;font-family:標楷體;\"><strong>基因毒性和致癌性</strong></span></p><p style=\"text-align:justify;\"><span style=\"color:black;\">Cyproterone acetate</span><span style=\"color:black;font-family:標楷體;\">在基因毒性的第一線試驗</span><span style=\"color:black;\">(first-line test)</span><span style=\"color:black;font-family:標楷體;\">呈陰性反應。然而進一步的試驗顯示本品可對鼠、猴子及新鮮分離出的人體肝細胞引發</span><span style=\"color:black;\">DNA</span><span style=\"color:black;font-family:標楷體;\">內收</span><span style=\"color:black;\">(</span><span style=\"color:black;font-family:標楷體;\">及增強</span><span style=\"color:black;\">DNA</span><span style=\"color:black;font-family:標楷體;\">修復活性</span><span style=\"color:black;\">)</span><span style=\"color:black;font-family:標楷體;\">作用，狗的肝細胞偵測到</span><span style=\"color:black;\">DNA</span><span style=\"color:black;font-family:標楷體;\">內收現象非常低。</span></p><p style=\"text-align:justify;\"><span style=\"color:black;font-family:標楷體;\">全身性的暴露在</span><span style=\"color:black;\">cyproterone acetate</span><span style=\"color:black;font-family:標楷體;\">的建議劑量下便可能產生</span><span style=\"color:black;\">DNA</span><span style=\"color:black;font-family:標楷體;\">內收作用。生體使用本品治療會令細胞酵素被改變了的雌鼠增加局部</span><span style=\"color:black;\">(</span><span style=\"color:black;font-family:標楷體;\">可能屬癌症前期</span><span style=\"color:black;\">)</span><span style=\"color:black;font-family:標楷體;\">肝臟損傷的發生率，也會讓攜帶致突變細菌基因的突變鼠</span><span style=\"color:black;\">(transgenic rats)</span><span style=\"color:black;font-family:標楷體;\">增加突變的機率。</span></p><p style=\"text-align:justify;\"><span style=\"color:black;font-family:標楷體;\">目前為止，臨床經驗及完善設計的流行病學試驗都未顯示本品在人體會增加肝腫瘤的發生率。對鼠類從事的致腫瘤研究也未顯示特定的致癌潛力。然而仍須注意性荷爾蒙會促進若干接受性荷爾蒙刺激之組織及腫瘤的生長。</span></p><p style=\"text-align:justify;\"><span style=\"color:black;font-family:標楷體;\">整體而言，本品只要在合乎適應症及其指示的劑量下使用，並不會發生毒害資料。</span></p><p style=\"text-align:justify;\"><span style=\"color:black;font-family:標楷體;\">於鼠及狗類的實驗研究顯示，本品對腎上腺有腎上腺類皮質素類似作用，故在人體高劑量使用時</span><span style=\"color:black;\">(300 mg/day)</span><span style=\"color:black;font-family:標楷體;\">可能也有類似效應。</span></p>",
+          "search_text": "10.3\n臨床前安全性資料\n全身毒性 臨床前資料顯示，根據傳統的重複劑量毒性試驗對人體沒有特殊的危害。 胚胎毒性/ 致畸胎作用 研究顯示在發展外生殖器前的器官形成期使用本品並不會有胚胎毒性或致畸胎作用。而在性器官分化的荷爾蒙敏感期在大量使用本品後可能出現男胎兒女性化的現象。觀察曾在子宮內暴露於cyproterone acetate下的男新生兒並未發現女性化的徵兆。縱使如此，懷孕時應禁用本品。 生殖毒性 暫時性生殖能力的抑制在公老鼠身上做每日口服的治療並未顯示本品會導致可能會使後代生殖力不正常或受損的傷害。 基因毒性和致癌性 Cyproterone acetate在基因毒性的第一線試驗(first-line test)呈陰性反應。然而進一步的試驗顯示本品可對鼠、猴子及新鮮分離出的人體肝細胞引發DNA內收(及增強DNA修復活性)作用，狗的肝細胞偵測到DNA內收現象非常低。 全身性的暴露在cyproterone acetate的建議劑量下便可能產生DNA內收作用。生體使用本品治療會令細胞酵素被改變了的雌鼠增加局部(可能屬癌症前期)肝臟損傷的發生率，也會讓攜帶致突變細菌基因的突變鼠(transgenic rats)增加突變的機率。 目前為止，臨床經驗及完善設計的流行病學試驗都未顯示本品在人體會增加肝腫瘤的發生率。對鼠類從事的致腫瘤研究也未顯示特定的致癌潛力。然而仍須注意性荷爾蒙會促進若干接受性荷爾蒙刺激之組織及腫瘤的生長。 整體而言，本品只要在合乎適應症及其指示的劑量下使用，並不會發生毒害資料。 於鼠及狗類的實驗研究顯示，本品對腎上腺有腎上腺類皮質素類似作用，故在人體高劑量使用時(300 mg/day)可能也有類似效應。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "11",
+          "parent_id": null,
+          "level": 1,
+          "number": "11",
+          "title": "藥物動力學特性",
+          "title_html": "藥物動力學特性",
+          "path": [
+            "藥物動力學特性"
+          ],
+          "content_text": "目前尚無資訊。",
+          "content_html": "<p><span style=\"font-family:標楷體;\">目前尚無資訊。</span></p>",
+          "search_text": "11\n藥物動力學特性\n目前尚無資訊。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "12",
+          "parent_id": null,
+          "level": 1,
+          "number": "12",
+          "title": "臨床試驗資料",
+          "title_html": "臨床試驗資料",
+          "path": [
+            "臨床試驗資料"
+          ],
+          "content_text": "目前尚無資訊。",
+          "content_html": "<p><span style=\"font-family:標楷體;\">目前尚無資訊。</span></p>",
+          "search_text": "12\n臨床試驗資料\n目前尚無資訊。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "13",
+          "parent_id": null,
+          "level": 1,
+          "number": "13",
+          "title": "包裝及儲存",
+          "title_html": "包裝及儲存",
+          "path": [
+            "包裝及儲存"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "13\n包裝及儲存",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "13.1",
+          "parent_id": "13",
+          "level": 2,
+          "number": "13.1",
+          "title": "包裝",
+          "title_html": "包裝",
+          "path": [
+            "包裝及儲存",
+            "包裝"
+          ],
+          "content_text": "1-1000錠瓶裝或鋁箔裝。",
+          "content_html": "<p>1-1000<span style=\"font-family:標楷體;\">錠瓶裝或鋁箔裝。</span></p>",
+          "search_text": "13.1\n包裝\n1-1000錠瓶裝或鋁箔裝。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "13.2",
+          "parent_id": "13",
+          "level": 2,
+          "number": "13.2",
+          "title": "效期",
+          "title_html": "效期",
+          "path": [
+            "包裝及儲存",
+            "效期"
+          ],
+          "content_text": "如外包裝所示。",
+          "content_html": "<p><span style=\"font-family:標楷體;\">如外包裝所示。</span></p>",
+          "search_text": "13.2\n效期\n如外包裝所示。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "13.3",
+          "parent_id": "13",
+          "level": 2,
+          "number": "13.3",
+          "title": "儲存條件",
+          "title_html": "儲存條件",
+          "path": [
+            "包裝及儲存",
+            "儲存條件"
+          ],
+          "content_text": "適當貯存藥品於30℃以下乾燥處，並置於幼童無法接觸之處。",
+          "content_html": "<p style=\"text-align:justify;\"><span style=\"color:black;font-family:標楷體;\">適當貯存藥品於</span><span style=\"color:black;\">30℃</span><span style=\"color:black;font-family:標楷體;\">以下乾燥處，並置於幼童無法接觸之處。</span></p>",
+          "search_text": "13.3\n儲存條件\n適當貯存藥品於30℃以下乾燥處，並置於幼童無法接觸之處。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "13.4",
+          "parent_id": "13",
+          "level": 2,
+          "number": "13.4",
+          "title": "儲存注意事項",
+          "title_html": "儲存注意事項",
+          "path": [
+            "包裝及儲存",
+            "儲存注意事項"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "13.4\n儲存注意事項",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "14",
+          "parent_id": null,
+          "level": 1,
+          "number": "14",
+          "title": "病人使用須知",
+          "title_html": "病人使用須知",
+          "path": [
+            "病人使用須知"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "14\n病人使用須知",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "15",
+          "parent_id": null,
+          "level": 1,
+          "number": "15",
+          "title": "其他",
+          "title_html": "其他",
+          "path": [
+            "其他"
+          ],
+          "content_text": "版本：Androcur / CCDS 13 / TW 04 / Jan 2023",
+          "content_html": "<p style=\"text-align:justify;\"><span style=\"color:black;font-family:標楷體;\">版本：</span><span style=\"color:black;\">Androcur / CCDS 13 / TW 04 / Jan 2023</span></p>",
+          "search_text": "15\n其他\n版本：Androcur / CCDS 13 / TW 04 / Jan 2023",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        }
+      ],
+      "full_text": "1\n性狀\n1.1\n有效成分及含量\n本品每錠含 50 mg cyproterone acetate。 賦形劑請參考章節 “1.2賦形劑”。\n1.2\n賦形劑\nLactose monohydrate Maize starch Povidone 25 Colloidal anhydrous silica Magnesium stearate\n1.3\n劑型\n錠劑。\n1.4\n藥品外觀\n白色至淡黃色的錠劑，一面有刻痕，另一面為正六角形內浮印”BV”字樣。此錠劑可等分為二半。\n2\n適應症\n女性：嚴重的男性化徵狀、青春痘、多毛症。僅適用無其他治療選項或以其他治療方式無效時方能使用。 男性：1. 嚴重性慾過強。僅適用無其他治療選項或以其他治療方式無效時方能使用。2. 抗雄性素治療前列腺腫瘤。\n3\n用法及用量\n3.1\n用法用量\n使用本藥品前應由醫師評估其臨床效益及風險，並由醫師依個別病人狀況決定適用劑量。當臨床症狀獲得改善以後，應使用最低有效劑量維持效果。 使用方法 口服使用。 給藥方式 於飯後以少量液體吞服。 每日最大劑量為300毫克。 女性的用法用量 懷孕的婦女不可使用本品，故開始治療前須排除懷孕的可能。 我們建議生育年齡的婦女從月經週期的第一天(月經出血的第一天)開始治療。無月經的婦女可從醫師處方日立即開始治療，此時以治療的第一天當作週期的第一天，則下列的建議即可視為一般原則。 從月經週期的第一天到第十天每天服用本品二錠。此外，讓婦女併服含黃體素-動情素製劑，例如：從月經週期的第一天到第21天每天併服一錠黛麗安(Diane-35)，如此既可提供必要的避孕措施並可維持週期的穩定。 接受週期性合併療法的婦女應於每天的固定時間服藥。 用藥21天後有7天停藥期，此期間會出現斷藥消褪性出血，在開始第一個療程四週後，i.e.一週的同一天，不論出血是否終止了，請開始服用下一包藥。 臨床症狀獲得改善以後，前面10天與Diane-35合併使用的安得卡劑量可減少到1或1/2錠，或單獨使用Diane-35就足夠了。停經初期應重新評估是否繼續使用安得卡錠治療。應避免長期使用(數年)安得卡錠(參見章節5.1警語/注意事項)。 已停經或切除子宮的婦女可單獨給予安得卡錠。依據身體不適的嚴重程度，平均劑量應為1/2至1錠，每天一次，使用21天，緊接著7天的停藥期。 月經未來潮 如果停藥期間未出現月經來潮，請先暫停治療，待排除懷孕的可能性後再恢復服藥。 漏服藥錠 接受週期性合併療法的婦女應於每天的固定時間服藥。漏服Diane-35超過12小時此週期的避孕保護會降低。須特別注意Diane-35的藥品資訊(特別是避孕的可靠度及漏服藥錠的建議)。如果此週期結束後月經仍未來潮，待排除懷孕的可能性後再恢復服藥。 漏服安得卡也許會降低治療的有效性及導致週期內的出血。不管漏服的安得卡(不需補服漏服的藥錠)，恢復在固定的時間與Diane-35一併服用。 男性的用法用量 降低過度旺盛的性慾 通常於開始治療時得以每天二次，每次一錠的劑量給藥。需要時可增加到每天二次，每次二錠。短期使用甚至可以增加到每天三次，每次二錠。一旦達到滿意的效果就應以最低的劑量維持療效，通常每天二次，每次半錠就足夠了。維持劑量確立後或想停藥時都不宜遽然減低劑量，而須以緩慢減量方式，也就是應以數週的間隔，每次減少一顆或最好半顆的速度減量。 為了穩定療效通常本品須服用一長段時間，可能的話應同時給予心理治療。 當抗雄性素使用治療不能開刀的前列腺癌 每天2-3次，每次2錠(相當於200-300 mg)。 當病情改善或症狀緩解後不應隨便更改治療方式、劑量或中斷治療。 - 降低以GnRH促進劑併用治療導致的初期雄性荷爾蒙增加情形 剛開始的5-7天單獨使用本品，每天二次，每次2錠(相當於200 mg)，緊接著3-4週除了使用本品每天二次，每次2錠(相當於200 mg)外，併用廠商推薦劑量的GnRH agonist。 - 治療併用GnRH類似產品或睪丸切除後引發的熱潮紅 使用本品每天1-3錠(相當於50-150 mg)須要時可向上調高至每天三次，每次2錠(相當於300 mg)。\n3.2\n調製方式\n3.3\n特殊族群用法用量\n兒童和青少年 本品若使用在女性，只可用於青春期結束後之女性病人。無資料顯示劑量調整之需要。 因缺乏安全性和療效之資料，本品不建議使用在18歲以下之男性兒童及青少年。 青春期結束前不可給予本品，因為無法排除對身高成長及仍然不穩定之內分泌功能的不利影響。 老年病人 無資料顯示老年病人有調整劑量之必要性。 肝損傷病人 本品不可使用在有肝疾病之病人(即只要是肝功能指數未回復至正常值)。 腎損傷病人 無資料顯示腎損傷病人有調整劑量之必要性。\n4\n禁忌\n女性的禁忌症 懷孕 授乳 肝病 Dubin-Johnson症候，Rotor症 先前懷孕有黃疸或持續搔癢病史 妊娠庖疹病史 曾有或現有肝腫瘤 現罹患腦膜瘤或有腦膜瘤病史之病人 消耗性疾病 嚴重的慢性憂鬱症 曾有或現有血栓栓塞 併有血管病變的嚴重糖尿病病人 鐮形細胞貧血 對本品主成份或任一賦形劑過敏者。 對嚴重女人男性化的週期併用治療，須同時注意併用製品如黛麗安仿單上的禁忌事項。 男性的禁忌症 降低過度旺盛的性慾 肝病 Dubin-Johnson症候，Rotor症 曾有或現有肝腫瘤 現罹患腦膜瘤或有腦膜瘤病史之病人 消耗性疾病 嚴重的慢性憂鬱症 曾有或現有血栓栓塞 併有血管病變的嚴重糖尿病病人 鐮形細胞貧血 對本品主成份或任一賦形劑過敏者。 ● 當抗雄性素使用治療不能開刀的前列腺癌 肝病 Dubin-Johnson症候，Rotor症 曾有或現有肝腫瘤(只有不是由前列腺癌轉移引起的) 現罹患腦膜瘤或有腦膜瘤病史之病人 消耗性疾病(不能開刀的前列腺癌除外) 嚴重的慢性憂鬱症 現有血栓栓塞 對本品主成份或任一賦形劑過敏者。\n5\n警語及注意事項\n5.1\n警語/注意事項\n肝臟 針對接受Androcur治療的病人，發現直接的肝毒性包括黃疸、肝炎及肝臟衰竭等。慢性肝病者，如慢性病毒性肝炎、慢性酒精性肝病者、高齡與每日劑量大於或等於100mg者，服用本藥導致藥物性肝損傷之機率與嚴重度較大，宜特別小心。 處方服用本藥前，宜詢問病人肝病史，並檢測病人至少包括ALT、AST、ALK-P、total bilirubin之肝功能值。服藥後前6個月，建議每個月檢測一次肝生化值，服藥6個月後，建議每3個月進行一次肝生化值檢查，或評估是否有肝毒性之相關徵兆。如有異常，宜考慮立即停藥。開始治療後若出現嘔吐、噁心、上腹部不適、倦怠、皮膚或眼睛發黃、茶色尿等症狀，應立即就醫。 病人若有肝腫瘤病史，不宜使用本藥。使用本品已有極罕見良性與惡性的肝臟腫瘤可能引發致命性腹內出血的情形發生過。若有嚴重的上腹部不適、肝腫大或腹內出血現象出現，鑑別診斷考量應包含肝臟腫瘤。 腦膜瘤 停經前和停經後的婦女長期(數年)使用cyproterone acetate每天25mg和以上的劑量，已被報導與腦膜瘤(單一和多重)發生有關。以本品治療的病人若被診斷出腦膜瘤，必須停止治療。依據臨床文獻資料顯示，使用含cyproterone成分藥品可能會發生腦膜瘤(單一和多發)之不良反應，特別是多年長期使用或每天使用25 mg以上劑量。研究指出腦膜瘤發生風險可能隨著cyproterone劑量累積而增加，累積劑量增加可能因多年長期使用或短期使用高劑量造成。建議醫師處方含cyproterone成分藥品時，應提醒病人服藥後若出現不適症狀應立即回診，並注意病人用藥期間是否出現腦膜瘤的臨床症狀及癥兆，這些症狀可能包括視力變化、聽力喪失或耳鳴、嗅覺喪失、隨時間惡化之頭痛、記憶力喪失、癲癇發作或四肢無力等(參見章節“ 4禁忌”)。 血栓栓塞事件 曾有報導使用本品的病人發生血栓栓塞症，雖然其間的因果關係尚未建立。曾有動脈或靜脈栓塞事件(深層靜脈栓塞，肺栓塞，心肌梗塞)的病人或有腦血管意外病變或晚期腫瘤都會增加血栓栓塞的風險。 對於當抗雄性素使用治療不能開刀的前列腺癌，有血栓栓塞，鐮形細胞貧血或併有血管病變的嚴重糖尿病病人，在開立本品處方前應仔細對風險及效益做評估。 貧血 曾有報導使用本品治療期間發生貧血。因此，紅血球數應於治療期間作定期的檢查。 糖尿病 病人患有糖尿病時須要特別嚴謹的醫療監視，因為在治療期間可能改變口服抗糖尿病製劑或胰島素的需求量。(參見章節“ 4禁忌”) 腎上腺皮質功能 臨床前資料建議因本品的類似腎上腺皮質類固醇作用導致可能的抑制效果；故於治療期間，腎上腺皮質功能應作定期的檢查。(參見章節“ 10.3臨床前安全性資料”) 呼吸急促 本品在高劑量治療下可能發生呼吸急促感。 合併治療 女性病人於合併治療期間若發生出血，藥錠服用不應中斷。 須要額外加用Diane-35時，有關Diane-35的注意事項都應列入注意。 其他情況 對於男性適應症為“降低嚴重性慾過強”，酒精的影響可使治療效用降低。\n5.2\n藥物濫用及依賴性\n5.3\n操作機械能力\n本品會引起疲倦、體力衰退而降低專注能力。\n5.4\n實驗室檢測\n5.5\n其他注意事項\n配伍禁忌 沒有。\n6\n特殊族群注意事項\n6.1\n懷孕\n懷孕及授乳期間不能使用本品。 本品用於男性之治療指示不適用於女性。\n6.2\n哺乳\n參見章節”6.1懷孕”。\n6.3\n有生育能力的女性與男性\n6.4\n小兒\n6.5\n老年人\n6.6\n肝功能不全\n6.7\n腎功能不全\n6.8\n其他族群\n7\n交互作用\n雖然還未做臨床相互作用實驗，但因本品被CYP3A4代謝，可被預期的是ketoconazole，itraconazole，clotrimazole，ritonavir及其他強效的CYP3A4抑制劑會抑制cyproterone acetate的代謝。另一方面，CYP3A4的誘導劑，如rifampicin， phenytoin及含有St. John’s wort的產品也許會降低cyproterone acetate的濃度。 根據試管內抑制試驗，在每天3次100 mg高劑量的cyproterone acetate之下，可能會對細胞色素P450 酵素 CYP2C8，2C9，2C19，3A4及2D6有抑制作用。 當主要經由CYP3A4代謝的HMGCoA抑制劑(statins)與高劑量的 cyproterone acetate併用時，因為它們共用代謝途徑，則與Statin相關的肌病或橫紋肌溶解症發生的風險可能會增加。\n8\n副作用/不良反應\n8.1\n臨床重要副作用/不良反應\n女性的不良反應 安全性概況摘要 使用本品之病人最常被報告之不良反應為出血、體重增加和情緒低落。 使用本品之病人最嚴重的不良反應為肝臟毒性、可能引發致命性腹內出血的良性與惡性肝臟腫瘤，及血栓栓塞事件。 不良反應列表 與本品有關的不良反應列在下表，為根據上市後資料和累積的經驗，其發生頻率無法評估： 表1: 上市後監視期間和累積的經驗報告之藥物不良反應 器官類別 MedDRA 頻率未知 良性與惡性腫瘤 良性與惡性肝臟腫瘤*，腦膜瘤§* 免疫系統失調 過敏 代謝及營養失調 體重增加，體重減少 心理失調 情緒低落，煩躁(短暫性)，性慾降低，性慾升高 血管失調 血栓栓塞事件*† 呼吸、胸和橫膈膜失調 呼吸急促* 腸胃失調 腹內出血* 肝膽失調 藥物性肝損傷，肝臟毒性，黃疸，肝炎，肝衰竭* 皮膚及皮下組織失調 紅疹 生殖系統和乳房功能失調 抑制排卵，乳房觸痛，出血* 全身性失調和注射部位情況 疲勞 § 參見章節“ 4禁忌” *進一步資料參見章節“5警語及注意事項” † 與本品之因果關係尚未建立 本表使用MedDRA最合適的詞描述某種反應。同義或相關的情況雖未列出仍包含在內。 不良反應說明 女性病人在合併療法下排卵會受到抑制，故呈現不孕狀態。 須要額外加用Diane-35時，有關Diane-35產品資訊的不良反應都應特別注意。 長期(數年)使用本品25mg和以上劑量已被報導與腦膜瘤有關。(參見章節“4禁忌”和“5警語及注意事項”) 男性的不良反應 安全性概況摘要 使用本品之病人最常被發現之不良反應為性慾降低、勃起障礙和精子形成抑制。 使用本品之病人最嚴重的不良反應為肝臟毒性、可能引發致命性腹內出血的良性與惡性肝臟腫瘤，及血栓栓塞事件。 不良反應列表 不良反應之頻率歸納於下表。頻率定義為非常常見(≥ 1/10)，常見(≥ 1/100, <1/10)，不常見(≥ 1/1,000, < 1/100)，罕見(≥ 1/10,000< 1/1,000)和非常罕見(<1/10,000)。僅確認在上市後監測期間發生之不良反應，無法評估發生頻率的不良反應列在”未知”欄位下。 表1: 臨床試驗或上市後監視期間報告之藥物不良反應 器官類別 MedDRA 非常常見 常見 不常見 罕見 非常罕見 未知 良性、惡性和未特定的腫瘤 良性與惡性肝臟腫瘤*) 腦膜瘤§)*) 血液和淋巴系統失調 貧血*) 免疫系統失調 過敏 代謝及營養失調 體重增加或體重減少 心理失調 性慾降低，勃起障礙 情緒低落 煩躁(短暫性) 血管失調 血栓栓塞事件*)**) 呼吸、胸和橫膈膜失調 呼吸急促*) 腸胃失調 腹內出血*) 肝膽失調 藥物性肝損傷，肝臟毒性，肝炎*) 黃疸、肝衰竭*) 皮膚及皮下組織失調 紅疹 骨骼肌肉和結締組織失調 骨質疏鬆 生殖系統和乳房功能失調 精子形成抑制 男性女乳症 全身性失調和注射部位情況 疲勞 潮熱 流汗 §)參見章節“ 4禁忌” *)進一步資料參見章節 “5警語及注意事項” **)與本品之因果關係尚未建立 不良反應說明 使用本品治療，性的衝動及能力會減低，以及生殖腺功能會被抑制。在停止治療後，這些改變是可恢復的。 治療幾週後，因本品的抗雄性素及抗性腺激素作用也許會進而抑制精子生成能力，此能力在停藥後的數個月內可望恢復。 本品常會引起男乳房增殖症(有時併有乳頭觸痛感)，停藥後通常會恢復。 與其他抗雄性素治療相同，長期使用本品對抗雄性素後也許會引發骨質疏鬆症。 長期(數年)使用本品25mg和以上的劑量已被報導與腦膜瘤有關。(參見章節“4禁忌”和“5警語及注意事項”) 本表使用MedDRA最合適的詞描述某種反應。同義或相關的情況雖未列出仍包含在內。\n8.2\n臨床試驗經驗\n8.3\n上市後經驗\n9\n過量\n根據本品有效成份Cyproterone acetate單次給藥的急性毒性研究顯示，本品屬於無毒性藥物。縱使不經意服用治療劑量的多倍份量亦不會有任何急性中毒的危險性。\n10\n藥理特性\n10.1\n作用機轉\n目前尚無資訊。\n10.2\n藥效藥理特性\n腦膜瘤：依據一項法國流行病學世代研究結果顯示，腦膜瘤發生風險可能隨著cyproterone劑量累積而增加。該研究是利用法國健康保險(CNAM)資料庫，於253,777名使用cyproterone 50-100 mg之女性中，比較暴露於高劑量(累積劑量≥ 3g) cyproterone與低劑量(累積劑量<3g) cyproterone之病人間，須接受手術或放射性治療之腦膜瘤發生率與cyproterone累積劑量之關聯性。 不同劑量之cyproterone與腦膜瘤發生率及風險比 Cyproterone累積劑量腦膜瘤發生率(單位：人年)校正後風險比[95%Cl]a 低劑量(累積劑量<3g)4.5/100,000Ref. 高劑量(累積劑量≥3g)23.8/100,0006.6 [4.0-11.1] 12-36g26/100,0006.4 [3.6-11.5] 36-60g54.4/100,00011.3 [5.8-22.2] 大於60g129.1/100,00021.7 [10.8-43.5] a以年齡為時間依存性變數即包含雌激素進行校正。 累積劑量12g相當於一年的每個月有20天服用50 mg cyproterone。\n10.3\n臨床前安全性資料\n全身毒性 臨床前資料顯示，根據傳統的重複劑量毒性試驗對人體沒有特殊的危害。 胚胎毒性/ 致畸胎作用 研究顯示在發展外生殖器前的器官形成期使用本品並不會有胚胎毒性或致畸胎作用。而在性器官分化的荷爾蒙敏感期在大量使用本品後可能出現男胎兒女性化的現象。觀察曾在子宮內暴露於cyproterone acetate下的男新生兒並未發現女性化的徵兆。縱使如此，懷孕時應禁用本品。 生殖毒性 暫時性生殖能力的抑制在公老鼠身上做每日口服的治療並未顯示本品會導致可能會使後代生殖力不正常或受損的傷害。 基因毒性和致癌性 Cyproterone acetate在基因毒性的第一線試驗(first-line test)呈陰性反應。然而進一步的試驗顯示本品可對鼠、猴子及新鮮分離出的人體肝細胞引發DNA內收(及增強DNA修復活性)作用，狗的肝細胞偵測到DNA內收現象非常低。 全身性的暴露在cyproterone acetate的建議劑量下便可能產生DNA內收作用。生體使用本品治療會令細胞酵素被改變了的雌鼠增加局部(可能屬癌症前期)肝臟損傷的發生率，也會讓攜帶致突變細菌基因的突變鼠(transgenic rats)增加突變的機率。 目前為止，臨床經驗及完善設計的流行病學試驗都未顯示本品在人體會增加肝腫瘤的發生率。對鼠類從事的致腫瘤研究也未顯示特定的致癌潛力。然而仍須注意性荷爾蒙會促進若干接受性荷爾蒙刺激之組織及腫瘤的生長。 整體而言，本品只要在合乎適應症及其指示的劑量下使用，並不會發生毒害資料。 於鼠及狗類的實驗研究顯示，本品對腎上腺有腎上腺類皮質素類似作用，故在人體高劑量使用時(300 mg/day)可能也有類似效應。\n11\n藥物動力學特性\n目前尚無資訊。\n12\n臨床試驗資料\n目前尚無資訊。\n13\n包裝及儲存\n13.1\n包裝\n1-1000錠瓶裝或鋁箔裝。\n13.2\n效期\n如外包裝所示。\n13.3\n儲存條件\n適當貯存藥品於30℃以下乾燥處，並置於幼童無法接觸之處。\n13.4\n儲存注意事項\n14\n病人使用須知\n15\n其他\n版本：Androcur / CCDS 13 / TW 04 / Jan 2023",
+      "main_factories": [
+        {
+          "number": "1",
+          "name": "BAYER WEIMAR GMBH UND CO KG",
+          "address": "DOEBEREINER STRASSE 20, D-99427 WEIMAR, GERMANY"
+        }
+      ],
+      "sub_factories": [],
+      "companies": [
+        {
+          "number": "1",
+          "name": "台灣拜耳股份有限公司",
+          "address": "台北市信義區信義路5段7號53樓 電話：(02) 8101-1000"
+        }
+      ]
+    }
+  ]
+}

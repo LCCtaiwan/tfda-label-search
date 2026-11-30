@@ -1,0 +1,987 @@
+{
+  "schema_version": 1,
+  "retrieved_at": "2026-11-30T18:43:56.090494+00:00",
+  "source": {
+    "provider": "衛生福利部食品藥物管理署",
+    "endpoint": "https://mcp.fda.gov.tw/Serv/Query.asmx/GetDrugDoc",
+    "query": {
+      "license": "",
+      "s_code": "",
+      "startdate": "2023/02/02",
+      "enddate": "2023/02/02"
+    }
+  },
+  "document_count": 1,
+  "invalid_xml_chars_removed": 0,
+  "documents": [
+    {
+      "id": "衛署藥製字第044568號:2",
+      "source_kind": "tfda_structured_insert",
+      "license_no": "衛署藥製字第044568號",
+      "matched_license_code": "",
+      "matched_nhi_code": "",
+      "drug_name_zh": "天之麗乳膏0.1%（瑞婷羅）",
+      "drug_name_en": "CHEINA CREAM 0.1% (TRETINOIN)",
+      "drug_category": "須由醫師處方使用",
+      "display_category": "",
+      "version": "2",
+      "approved_at": "2023-02-02",
+      "characteristics": {
+        "html": "",
+        "text": ""
+      },
+      "warning": {
+        "html": "<p style=\"text-align:justify;\"><strong>懷孕：</strong></p><p><strong>本藥於懷孕期間使用的安全性及有效性尚未確立，懷孕期間除非無其他替代藥品，且臨床效益大於風險時方可考慮使用；而育齡婦女使用期間應採行必要的避孕措施。因依據動物研究顯示含retinoids類口服劑型藥品用於懷孕婦女可能會導致胎兒具有先天性異常之風險，雖依目前臨床文獻資料，若依照仿單建議用法用量，外用劑型retinoids類藥品，因經皮吸收量微小，並未有明確證據顯示對於胎兒健康有害，但仍應經過審慎評估後使用。</strong></p>",
+        "text": "懷孕： 本藥於懷孕期間使用的安全性及有效性尚未確立，懷孕期間除非無其他替代藥品，且臨床效益大於風險時方可考慮使用；而育齡婦女使用期間應採行必要的避孕措施。因依據動物研究顯示含retinoids類口服劑型藥品用於懷孕婦女可能會導致胎兒具有先天性異常之風險，雖依目前臨床文獻資料，若依照仿單建議用法用量，外用劑型retinoids類藥品，因經皮吸收量微小，並未有明確證據顯示對於胎兒健康有害，但仍應經過審慎評估後使用。"
+      },
+      "sections": [
+        {
+          "id": "1",
+          "parent_id": null,
+          "level": 1,
+          "number": "1",
+          "title": "性狀",
+          "title_html": "性狀",
+          "path": [
+            "性狀"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "1\n性狀",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.1",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.1",
+          "title": "有效成分及含量",
+          "title_html": "有效成分及含量",
+          "path": [
+            "性狀",
+            "有效成分及含量"
+          ],
+          "content_text": "Each gm contains： Tretinoin……………………………………….1mg",
+          "content_html": "<p>Each gm contains：</p><p style=\"margin-left:36.95pt;\">Tretinoin……………………………………….1mg</p>",
+          "search_text": "1.1\n有效成分及含量\nEach gm contains： Tretinoin……………………………………….1mg",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.2",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.2",
+          "title": "賦形劑",
+          "title_html": "賦形劑",
+          "path": [
+            "性狀",
+            "賦形劑"
+          ],
+          "content_text": "Bouquet、Tefose 63、Cetostearyl Alcohol、Octylsosecanol、Caprylic/capric triglyceride、 Dimethicone、Carbopol 940、Triethanolamine(50%)、Propylene Glycol、Transcutol P、 Methylparaben、Propylparaben、Talc、Purified Water。",
+          "content_html": "<p><span style=\"color:black;\">Bouquet、</span>Tefose 63<span style=\"color:black;\">、Cetostearyl Alcohol、Octylsosecanol</span>、Caprylic/capric triglyceride<span style=\"color:black;\">、</span></p><p>Dimethicone<span style=\"color:black;\">、</span>Carbopol 940、Triethanolamine(50%)<span style=\"color:black;\">、Propylene Glycol、</span>Transcutol P、</p><p><span style=\"color:black;\">Methylparaben、Propylparaben、Talc、Purified Water。</span></p>",
+          "search_text": "1.2\n賦形劑\nBouquet、Tefose 63、Cetostearyl Alcohol、Octylsosecanol、Caprylic/capric triglyceride、 Dimethicone、Carbopol 940、Triethanolamine(50%)、Propylene Glycol、Transcutol P、 Methylparaben、Propylparaben、Talc、Purified Water。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.3",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.3",
+          "title": "劑型",
+          "title_html": "劑型",
+          "path": [
+            "性狀",
+            "劑型"
+          ],
+          "content_text": "乳膏劑",
+          "content_html": "<p>乳膏劑</p>",
+          "search_text": "1.3\n劑型\n乳膏劑",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.4",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.4",
+          "title": "藥品外觀",
+          "title_html": "藥品外觀",
+          "path": [
+            "性狀",
+            "藥品外觀"
+          ],
+          "content_text": "淡黃色乳膏",
+          "content_html": "<p>淡黃色乳膏</p>",
+          "search_text": "1.4\n藥品外觀\n淡黃色乳膏",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "2",
+          "parent_id": null,
+          "level": 1,
+          "number": "2",
+          "title": "適應症",
+          "title_html": "適應症",
+          "path": [
+            "適應症"
+          ],
+          "content_text": "尋常性痤瘡(面皰)，皮膚角質化。",
+          "content_html": "<p>尋常性痤瘡(面皰)，皮膚角質化。</p>",
+          "search_text": "2\n適應症\n尋常性痤瘡(面皰)，皮膚角質化。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3",
+          "parent_id": null,
+          "level": 1,
+          "number": "3",
+          "title": "用法及用量",
+          "title_html": "用法及用量",
+          "path": [
+            "用法及用量"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3\n用法及用量",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.1",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.1",
+          "title": "用法用量",
+          "title_html": "用法用量",
+          "path": [
+            "用法及用量",
+            "用法用量"
+          ],
+          "content_text": "請先用溫水及中性面皂，清洗面部，再用手指或清潔棉球沾藥少許塗於患部，每日使用之次數，依皮膚反應而定，普通每晚睡前用藥一次，或早晚各一次，至於皮膚較為敏感者可二天一次。",
+          "content_html": "<p style=\"margin-left:52.0pt;text-align:justify;\">請先用溫水及中性面皂，清洗面部，再用手指或清潔棉球沾藥少許塗於患部，每日使用之次數，依皮膚反應而定，普通每晚睡前用藥一次，或早晚各一次，至於皮膚較為敏感者可二天一次。</p>",
+          "search_text": "3.1\n用法用量\n請先用溫水及中性面皂，清洗面部，再用手指或清潔棉球沾藥少許塗於患部，每日使用之次數，依皮膚反應而定，普通每晚睡前用藥一次，或早晚各一次，至於皮膚較為敏感者可二天一次。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.2",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.2",
+          "title": "調製方式",
+          "title_html": "調製方式",
+          "path": [
+            "用法及用量",
+            "調製方式"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.2\n調製方式",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.3",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.3",
+          "title": "特殊族群用法用量",
+          "title_html": "特殊族群用法用量",
+          "path": [
+            "用法及用量",
+            "特殊族群用法用量"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.3\n特殊族群用法用量",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "4",
+          "parent_id": null,
+          "level": 1,
+          "number": "4",
+          "title": "禁忌",
+          "title_html": "禁忌",
+          "path": [
+            "禁忌"
+          ],
+          "content_text": "已對此藥有過敏者，不可再使用。",
+          "content_html": "<p><span style=\"font-family:標楷體;\"><strong>已對此藥有過敏者，不可再使用。</strong></span></p>",
+          "search_text": "4\n禁忌\n已對此藥有過敏者，不可再使用。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": true
+          }
+        },
+        {
+          "id": "5",
+          "parent_id": null,
+          "level": 1,
+          "number": "5",
+          "title": "警語及注意事項",
+          "title_html": "警語及注意事項",
+          "path": [
+            "警語及注意事項"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "5\n警語及注意事項",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": true
+          }
+        },
+        {
+          "id": "5.1",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.1",
+          "title": "警語/注意事項",
+          "title_html": "警語/注意事項",
+          "path": [
+            "警語及注意事項",
+            "警語/注意事項"
+          ],
+          "content_text": "請勿接觸到黏膜、眼睛、口唇及鼻孔等過敏部位，且不要塗抹在傷口上，以免刺激。 本劑可能減少皮膚的色素，治療中不可作日光浴、紫外線照射或直接與日光照射，以免增強本劑之刺激性及用藥部位脫皮、紅腫的副作用，除使用防曬用品外可善用陽傘衣物等防曬器具。 不宜與腦下垂體皮質素合併治療，以免黑頭之形成。 避免使用含藥肥皂、磨砂膏或含高濃度之酒精、收斂香料、石灰水等化妝品、保養品以免過度刺激而傷害皮膚。 部分使用者會有青春痘浮現的現象，這是將皮膚底層隱藏的青春痘或粉刺一併清除，使皮膚更加健康。另有些黑斑患者，用藥時在患部有暫時性黑色素增加現象，此為過渡現象，若有此情形時，應加強防曬措施。過量的使用並無更快或更好的效果產生，反而有紅腫、脫皮及不舒服的感覺產生。 近來以白鼠研究此藥對紫外線照射可加速腫瘍的發生，其即使對人類的反應不明顯，但對患者應避免或減少日光照射。 對日光之暴露（包含日光燈）及日傷的患者，不可使用本品，除非病患完全復原，因為使用本品對日光有過敏現象。患者因職業關係而有較多的日曬時，在使用時應特別慎重，如無法避免日光時，可考慮使用日光過濾、遮光物覆蓋治療部位。其他如極冷強風的天氣，也會刺激患者，故在眼嘴、鼻尖、黏膜處應避免使用。 局部使用可能引起嚴重的紅腫及使用處脫皮的現象。因此局部治療時，有刺激性產生，應減少使用、暫時或完全停止使用。 Tretinoin在嚴重刺激因素下，有皮膚發疹現象，故應小心使用。",
+          "content_html": "<ol><li><span style=\"font-family:標楷體;\"><strong>請勿接觸到黏膜、眼睛、口唇及鼻孔等過敏部位，且不要塗抹在傷口上，以免刺激。</strong></span></li><li><span style=\"font-family:標楷體;\"><strong>本劑可能減少皮膚的色素，治療中不可作日光浴、紫外線照射或直接與日光照射，以免增強本劑之刺激性及用藥部位脫皮、紅腫的副作用，除使用防曬用品外可善用陽傘衣物等防曬器具。</strong></span></li><li><span style=\"font-family:標楷體;\"><strong>不宜與腦下垂體皮質素合併治療，以免黑頭之形成。</strong></span></li><li><span style=\"font-family:標楷體;\"><strong>避免使用含藥肥皂、磨砂膏或含高濃度之酒精、收斂香料、石灰水等化妝品、保養品以免過度刺激而傷害皮膚。</strong></span></li><li><span style=\"font-family:標楷體;\"><strong>部分使用者會有青春痘浮現的現象，這是將皮膚底層隱藏的青春痘或粉刺一併清除，使皮膚更加健康</strong></span><strong>。</strong><span style=\"font-family:標楷體;\"><strong>另有些黑斑患者，用藥時在患部有暫時性黑色素增加現象，此為過渡現象，若有此情形時，應加強防曬措施</strong></span><strong>。</strong><span style=\"font-family:標楷體;\"><strong>過量的使用並無更快或更好的效果產生，反而有紅腫、脫皮及不舒服的感覺產生。</strong></span></li><li><span style=\"font-family:標楷體;\"><strong>近來以白鼠研究此藥對紫外線照射可加速腫瘍的發生，其即使對人類的反應不明顯，但對患者應避免或減少日光照射。</strong></span></li><li><span style=\"font-family:標楷體;\"><strong>對日光之暴露（包含日光燈）及日傷的患者，不可使用本品，除非病患完全復原，因為使用本品對日光有過敏現象。患者因職業關係而有較多的日曬時，在使用時應特別慎重，如無法避免日光時，可考慮使用日光過濾、遮光物覆蓋治療部位。其他如極冷強風的天氣，也會刺激患者，故在眼嘴、鼻尖、黏膜處應避免使用。</strong></span></li><li><span style=\"font-family:標楷體;\"><strong>局部使用可能引起嚴重的紅腫及使用處脫皮的現象。因此局部治療時，有刺激性產生，應減少使用、暫時或完全停止使用。</strong></span></li><li><strong>Tretinoin</strong><span style=\"font-family:標楷體;\"><strong>在嚴重刺激因素下，有皮膚發疹現象，故應小心使用。</strong></span></li></ol>",
+          "search_text": "5.1\n警語/注意事項\n請勿接觸到黏膜、眼睛、口唇及鼻孔等過敏部位，且不要塗抹在傷口上，以免刺激。 本劑可能減少皮膚的色素，治療中不可作日光浴、紫外線照射或直接與日光照射，以免增強本劑之刺激性及用藥部位脫皮、紅腫的副作用，除使用防曬用品外可善用陽傘衣物等防曬器具。 不宜與腦下垂體皮質素合併治療，以免黑頭之形成。 避免使用含藥肥皂、磨砂膏或含高濃度之酒精、收斂香料、石灰水等化妝品、保養品以免過度刺激而傷害皮膚。 部分使用者會有青春痘浮現的現象，這是將皮膚底層隱藏的青春痘或粉刺一併清除，使皮膚更加健康。另有些黑斑患者，用藥時在患部有暫時性黑色素增加現象，此為過渡現象，若有此情形時，應加強防曬措施。過量的使用並無更快或更好的效果產生，反而有紅腫、脫皮及不舒服的感覺產生。 近來以白鼠研究此藥對紫外線照射可加速腫瘍的發生，其即使對人類的反應不明顯，但對患者應避免或減少日光照射。 對日光之暴露（包含日光燈）及日傷的患者，不可使用本品，除非病患完全復原，因為使用本品對日光有過敏現象。患者因職業關係而有較多的日曬時，在使用時應特別慎重，如無法避免日光時，可考慮使用日光過濾、遮光物覆蓋治療部位。其他如極冷強風的天氣，也會刺激患者，故在眼嘴、鼻尖、黏膜處應避免使用。 局部使用可能引起嚴重的紅腫及使用處脫皮的現象。因此局部治療時，有刺激性產生，應減少使用、暫時或完全停止使用。 Tretinoin在嚴重刺激因素下，有皮膚發疹現象，故應小心使用。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.2",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.2",
+          "title": "藥物濫用及依賴性",
+          "title_html": "藥物濫用及依賴性",
+          "path": [
+            "警語及注意事項",
+            "藥物濫用及依賴性"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "5.2\n藥物濫用及依賴性",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.3",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.3",
+          "title": "操作機械能力",
+          "title_html": "操作機械能力",
+          "path": [
+            "警語及注意事項",
+            "操作機械能力"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "5.3\n操作機械能力",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.4",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.4",
+          "title": "實驗室檢測",
+          "title_html": "實驗室檢測",
+          "path": [
+            "警語及注意事項",
+            "實驗室檢測"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "5.4\n實驗室檢測",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.5",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.5",
+          "title": "其他注意事項",
+          "title_html": "其他注意事項",
+          "path": [
+            "警語及注意事項",
+            "其他注意事項"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "5.5\n其他注意事項",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6",
+          "parent_id": null,
+          "level": 1,
+          "number": "6",
+          "title": "特殊族群注意事項",
+          "title_html": "特殊族群注意事項",
+          "path": [
+            "特殊族群注意事項"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "6\n特殊族群注意事項",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": true
+          }
+        },
+        {
+          "id": "6.1",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.1",
+          "title": "懷孕",
+          "title_html": "懷孕",
+          "path": [
+            "特殊族群注意事項",
+            "懷孕"
+          ],
+          "content_text": "懷孕期間請勿使用本品。",
+          "content_html": "<p><span style=\"font-family:標楷體;\"><strong>懷孕期間請勿使用本品。</strong></span></p>",
+          "search_text": "6.1\n懷孕\n懷孕期間請勿使用本品。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.2",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.2",
+          "title": "哺乳",
+          "title_html": "哺乳",
+          "path": [
+            "特殊族群注意事項",
+            "哺乳"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "6.2\n哺乳",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.3",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.3",
+          "title": "有生育能力的女性與男性",
+          "title_html": "有生育能力的女性與男性",
+          "path": [
+            "特殊族群注意事項",
+            "有生育能力的女性與男性"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "6.3\n有生育能力的女性與男性",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.4",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.4",
+          "title": "小兒",
+          "title_html": "小兒",
+          "path": [
+            "特殊族群注意事項",
+            "小兒"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "6.4\n小兒",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.5",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.5",
+          "title": "老年人",
+          "title_html": "老年人",
+          "path": [
+            "特殊族群注意事項",
+            "老年人"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "6.5\n老年人",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.6",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.6",
+          "title": "肝功能不全",
+          "title_html": "肝功能不全",
+          "path": [
+            "特殊族群注意事項",
+            "肝功能不全"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "6.6\n肝功能不全",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.7",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.7",
+          "title": "腎功能不全",
+          "title_html": "腎功能不全",
+          "path": [
+            "特殊族群注意事項",
+            "腎功能不全"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "6.7\n腎功能不全",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.8",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.8",
+          "title": "其他族群",
+          "title_html": "其他族群",
+          "path": [
+            "特殊族群注意事項",
+            "其他族群"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "6.8\n其他族群",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "7",
+          "parent_id": null,
+          "level": 1,
+          "number": "7",
+          "title": "交互作用",
+          "title_html": "交互作用",
+          "path": [
+            "交互作用"
+          ],
+          "content_text": "對使用含有脫皮劑（如Sulfur，Resorcinol，Benzoic acid，Salicylic acid）之製劑時，可能有交互作用，對患者之皮膚應該給予適當的休息，直到脫皮劑之作用完全消失後再使用。",
+          "content_html": "<p><span style=\"font-family:標楷體;\"><strong>對使用含有脫皮劑（如</strong></span><strong>Sulfur</strong><span style=\"font-family:標楷體;\"><strong>，</strong></span><strong>Resorcinol</strong><span style=\"font-family:標楷體;\"><strong>，</strong></span><strong>Benzoic acid</strong><span style=\"font-family:標楷體;\"><strong>，</strong></span><strong>Salicylic acid</strong><span style=\"font-family:標楷體;\"><strong>）之製劑時，可能有交互作用，對患者之皮膚應該給予適當的休息，直到脫皮劑之作用完全消失後再使用。</strong></span></p>",
+          "search_text": "7\n交互作用\n對使用含有脫皮劑（如Sulfur，Resorcinol，Benzoic acid，Salicylic acid）之製劑時，可能有交互作用，對患者之皮膚應該給予適當的休息，直到脫皮劑之作用完全消失後再使用。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": true
+          }
+        },
+        {
+          "id": "8",
+          "parent_id": null,
+          "level": 1,
+          "number": "8",
+          "title": "副作用/不良反應",
+          "title_html": "副作用/不良反應",
+          "path": [
+            "副作用/不良反應"
+          ],
+          "content_text": "可使皮膚過敏，變成嚴重的紅色、水腫、水泡或膿痂疹，如有此反應發生時，應停藥，直到皮膚完全恢復或耐藥性消失時，才可再使用。局部過敏現象是很少有的，如有暫時的色素改變是因為重複使用而引起，如在日光下使用時，也會增加過敏現象，但此副作用停藥後即可消失。",
+          "content_html": "<p><span style=\"font-family:標楷體;\"><strong>可使皮膚過敏，變成嚴重的紅色、水腫、水泡或膿痂疹，如有此反應發生時，應停藥，直到皮膚完全恢復或耐藥性消失時，才可再使用。局部過敏現象是很少有的，如有暫時的色素改變是因為重複使用而引起，如在日光下使用時，也會增加過敏現象，但此副作用停藥後即可消失。</strong></span></p>",
+          "search_text": "8\n副作用/不良反應\n可使皮膚過敏，變成嚴重的紅色、水腫、水泡或膿痂疹，如有此反應發生時，應停藥，直到皮膚完全恢復或耐藥性消失時，才可再使用。局部過敏現象是很少有的，如有暫時的色素改變是因為重複使用而引起，如在日光下使用時，也會增加過敏現象，但此副作用停藥後即可消失。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": true
+          }
+        },
+        {
+          "id": "8.1",
+          "parent_id": "8",
+          "level": 2,
+          "number": "8.1",
+          "title": "臨床重要副作用/不良反應",
+          "title_html": "臨床重要副作用/不良反應",
+          "path": [
+            "副作用/不良反應",
+            "臨床重要副作用/不良反應"
+          ],
+          "content_text": "目前尚無資訊",
+          "content_html": "<p>目前尚無資訊</p>",
+          "search_text": "8.1\n臨床重要副作用/不良反應\n目前尚無資訊",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "8.2",
+          "parent_id": "8",
+          "level": 2,
+          "number": "8.2",
+          "title": "臨床試驗經驗",
+          "title_html": "臨床試驗經驗",
+          "path": [
+            "副作用/不良反應",
+            "臨床試驗經驗"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "8.2\n臨床試驗經驗",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "8.3",
+          "parent_id": "8",
+          "level": 2,
+          "number": "8.3",
+          "title": "上市後經驗",
+          "title_html": "上市後經驗",
+          "path": [
+            "副作用/不良反應",
+            "上市後經驗"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "8.3\n上市後經驗",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "9",
+          "parent_id": null,
+          "level": 1,
+          "number": "9",
+          "title": "過量",
+          "title_html": "過量",
+          "path": [
+            "過量"
+          ],
+          "content_text": "目前尚無資訊",
+          "content_html": "<p>目前尚無資訊</p>",
+          "search_text": "9\n過量\n目前尚無資訊",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": true
+          }
+        },
+        {
+          "id": "10",
+          "parent_id": null,
+          "level": 1,
+          "number": "10",
+          "title": "藥理特性",
+          "title_html": "藥理特性",
+          "path": [
+            "藥理特性"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "10\n藥理特性",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "10.1",
+          "parent_id": "10",
+          "level": 2,
+          "number": "10.1",
+          "title": "作用機轉",
+          "title_html": "作用機轉",
+          "path": [
+            "藥理特性",
+            "作用機轉"
+          ],
+          "content_text": "目前尚無資訊",
+          "content_html": "<p>目前尚無資訊</p>",
+          "search_text": "10.1\n作用機轉\n目前尚無資訊",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "10.2",
+          "parent_id": "10",
+          "level": 2,
+          "number": "10.2",
+          "title": "藥效藥理特性",
+          "title_html": "藥效藥理特性",
+          "path": [
+            "藥理特性",
+            "藥效藥理特性"
+          ],
+          "content_text": "尋常性痤瘡(面皰)乃是一種發生於青春期，由於毛囊皮脂孔道病變所引起，而有粉刺(Comedo)、丘疹(papule)、膿皰(pustule)、結節(Nodule)及囊腫(cyst)等臨床症狀，並引起疤痕，此種症狀不但可以治療又可預防。本藥不但有脫皮作用，可使表皮細胞分裂趨於正常化，並且能侵入黑頭粉刺之厚壁以解除角化症。治療尋常性痤瘡(面皰)之效果良好，並可配合食物節制合併治療。",
+          "content_html": "<p style=\"text-align:justify;\">尋常性痤瘡(面皰)乃是一種發生於青春期，由於毛囊皮脂孔道病變所引起，而有粉刺(Comedo)、丘疹(papule)、膿皰(pustule)、結節(Nodule)及囊腫(cyst)等臨床症狀，並引起疤痕，此種症狀不但可以治療又可預防。本藥不但有脫皮作用，可使表皮細胞分裂趨於正常化，並且能侵入黑頭粉刺之厚壁以解除角化症。治療尋常性痤瘡(面皰)之效果良好，並可配合食物節制合併治療。</p><p style=\"text-align:justify;\">&nbsp;</p><p style=\"text-align:justify;\">&nbsp;</p>",
+          "search_text": "10.2\n藥效藥理特性\n尋常性痤瘡(面皰)乃是一種發生於青春期，由於毛囊皮脂孔道病變所引起，而有粉刺(Comedo)、丘疹(papule)、膿皰(pustule)、結節(Nodule)及囊腫(cyst)等臨床症狀，並引起疤痕，此種症狀不但可以治療又可預防。本藥不但有脫皮作用，可使表皮細胞分裂趨於正常化，並且能侵入黑頭粉刺之厚壁以解除角化症。治療尋常性痤瘡(面皰)之效果良好，並可配合食物節制合併治療。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "10.3",
+          "parent_id": "10",
+          "level": 2,
+          "number": "10.3",
+          "title": "臨床前安全性資料",
+          "title_html": "臨床前安全性資料",
+          "path": [
+            "藥理特性",
+            "臨床前安全性資料"
+          ],
+          "content_text": "目前尚無資訊",
+          "content_html": "<p>目前尚無資訊</p>",
+          "search_text": "10.3\n臨床前安全性資料\n目前尚無資訊",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "11",
+          "parent_id": null,
+          "level": 1,
+          "number": "11",
+          "title": "藥物動力學特性",
+          "title_html": "藥物動力學特性",
+          "path": [
+            "藥物動力學特性"
+          ],
+          "content_text": "目前尚無資訊",
+          "content_html": "<p>目前尚無資訊</p>",
+          "search_text": "11\n藥物動力學特性\n目前尚無資訊",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "12",
+          "parent_id": null,
+          "level": 1,
+          "number": "12",
+          "title": "臨床試驗資料",
+          "title_html": "臨床試驗資料",
+          "path": [
+            "臨床試驗資料"
+          ],
+          "content_text": "目前尚無資訊",
+          "content_html": "<p>目前尚無資訊</p>",
+          "search_text": "12\n臨床試驗資料\n目前尚無資訊",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "13",
+          "parent_id": null,
+          "level": 1,
+          "number": "13",
+          "title": "包裝及儲存",
+          "title_html": "包裝及儲存",
+          "path": [
+            "包裝及儲存"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "13\n包裝及儲存",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "13.1",
+          "parent_id": "13",
+          "level": 2,
+          "number": "13.1",
+          "title": "包裝",
+          "title_html": "包裝",
+          "path": [
+            "包裝及儲存",
+            "包裝"
+          ],
+          "content_text": "1000公克以下鋁軟管裝、塑膠軟管裝、塑膠瓶裝。",
+          "content_html": "<p>1000公克以下鋁軟管裝、塑膠軟管裝、塑膠瓶裝。</p>",
+          "search_text": "13.1\n包裝\n1000公克以下鋁軟管裝、塑膠軟管裝、塑膠瓶裝。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "13.2",
+          "parent_id": "13",
+          "level": 2,
+          "number": "13.2",
+          "title": "效期",
+          "title_html": "效期",
+          "path": [
+            "包裝及儲存",
+            "效期"
+          ],
+          "content_text": "詳見外包裝標示",
+          "content_html": "<p>詳見外包裝標示</p>",
+          "search_text": "13.2\n效期\n詳見外包裝標示",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "13.3",
+          "parent_id": "13",
+          "level": 2,
+          "number": "13.3",
+          "title": "儲存條件",
+          "title_html": "儲存條件",
+          "path": [
+            "包裝及儲存",
+            "儲存條件"
+          ],
+          "content_text": "目前尚無資訊。",
+          "content_html": "<p><span style=\"color:black;\">目前尚無資訊。</span></p>",
+          "search_text": "13.3\n儲存條件\n目前尚無資訊。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "13.4",
+          "parent_id": "13",
+          "level": 2,
+          "number": "13.4",
+          "title": "儲存注意事項",
+          "title_html": "儲存注意事項",
+          "path": [
+            "包裝及儲存",
+            "儲存注意事項"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "13.4\n儲存注意事項",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "14",
+          "parent_id": null,
+          "level": 1,
+          "number": "14",
+          "title": "病人使用須知",
+          "title_html": "病人使用須知",
+          "path": [
+            "病人使用須知"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "14\n病人使用須知",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "15",
+          "parent_id": null,
+          "level": 1,
+          "number": "15",
+          "title": "其他",
+          "title_html": "其他",
+          "path": [
+            "其他"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "15\n其他",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        }
+      ],
+      "full_text": "懷孕： 本藥於懷孕期間使用的安全性及有效性尚未確立，懷孕期間除非無其他替代藥品，且臨床效益大於風險時方可考慮使用；而育齡婦女使用期間應採行必要的避孕措施。因依據動物研究顯示含retinoids類口服劑型藥品用於懷孕婦女可能會導致胎兒具有先天性異常之風險，雖依目前臨床文獻資料，若依照仿單建議用法用量，外用劑型retinoids類藥品，因經皮吸收量微小，並未有明確證據顯示對於胎兒健康有害，但仍應經過審慎評估後使用。\n1\n性狀\n1.1\n有效成分及含量\nEach gm contains： Tretinoin……………………………………….1mg\n1.2\n賦形劑\nBouquet、Tefose 63、Cetostearyl Alcohol、Octylsosecanol、Caprylic/capric triglyceride、 Dimethicone、Carbopol 940、Triethanolamine(50%)、Propylene Glycol、Transcutol P、 Methylparaben、Propylparaben、Talc、Purified Water。\n1.3\n劑型\n乳膏劑\n1.4\n藥品外觀\n淡黃色乳膏\n2\n適應症\n尋常性痤瘡(面皰)，皮膚角質化。\n3\n用法及用量\n3.1\n用法用量\n請先用溫水及中性面皂，清洗面部，再用手指或清潔棉球沾藥少許塗於患部，每日使用之次數，依皮膚反應而定，普通每晚睡前用藥一次，或早晚各一次，至於皮膚較為敏感者可二天一次。\n3.2\n調製方式\n3.3\n特殊族群用法用量\n4\n禁忌\n已對此藥有過敏者，不可再使用。\n5\n警語及注意事項\n5.1\n警語/注意事項\n請勿接觸到黏膜、眼睛、口唇及鼻孔等過敏部位，且不要塗抹在傷口上，以免刺激。 本劑可能減少皮膚的色素，治療中不可作日光浴、紫外線照射或直接與日光照射，以免增強本劑之刺激性及用藥部位脫皮、紅腫的副作用，除使用防曬用品外可善用陽傘衣物等防曬器具。 不宜與腦下垂體皮質素合併治療，以免黑頭之形成。 避免使用含藥肥皂、磨砂膏或含高濃度之酒精、收斂香料、石灰水等化妝品、保養品以免過度刺激而傷害皮膚。 部分使用者會有青春痘浮現的現象，這是將皮膚底層隱藏的青春痘或粉刺一併清除，使皮膚更加健康。另有些黑斑患者，用藥時在患部有暫時性黑色素增加現象，此為過渡現象，若有此情形時，應加強防曬措施。過量的使用並無更快或更好的效果產生，反而有紅腫、脫皮及不舒服的感覺產生。 近來以白鼠研究此藥對紫外線照射可加速腫瘍的發生，其即使對人類的反應不明顯，但對患者應避免或減少日光照射。 對日光之暴露（包含日光燈）及日傷的患者，不可使用本品，除非病患完全復原，因為使用本品對日光有過敏現象。患者因職業關係而有較多的日曬時，在使用時應特別慎重，如無法避免日光時，可考慮使用日光過濾、遮光物覆蓋治療部位。其他如極冷強風的天氣，也會刺激患者，故在眼嘴、鼻尖、黏膜處應避免使用。 局部使用可能引起嚴重的紅腫及使用處脫皮的現象。因此局部治療時，有刺激性產生，應減少使用、暫時或完全停止使用。 Tretinoin在嚴重刺激因素下，有皮膚發疹現象，故應小心使用。\n5.2\n藥物濫用及依賴性\n5.3\n操作機械能力\n5.4\n實驗室檢測\n5.5\n其他注意事項\n6\n特殊族群注意事項\n6.1\n懷孕\n懷孕期間請勿使用本品。\n6.2\n哺乳\n6.3\n有生育能力的女性與男性\n6.4\n小兒\n6.5\n老年人\n6.6\n肝功能不全\n6.7\n腎功能不全\n6.8\n其他族群\n7\n交互作用\n對使用含有脫皮劑（如Sulfur，Resorcinol，Benzoic acid，Salicylic acid）之製劑時，可能有交互作用，對患者之皮膚應該給予適當的休息，直到脫皮劑之作用完全消失後再使用。\n8\n副作用/不良反應\n可使皮膚過敏，變成嚴重的紅色、水腫、水泡或膿痂疹，如有此反應發生時，應停藥，直到皮膚完全恢復或耐藥性消失時，才可再使用。局部過敏現象是很少有的，如有暫時的色素改變是因為重複使用而引起，如在日光下使用時，也會增加過敏現象，但此副作用停藥後即可消失。\n8.1\n臨床重要副作用/不良反應\n目前尚無資訊\n8.2\n臨床試驗經驗\n8.3\n上市後經驗\n9\n過量\n目前尚無資訊\n10\n藥理特性\n10.1\n作用機轉\n目前尚無資訊\n10.2\n藥效藥理特性\n尋常性痤瘡(面皰)乃是一種發生於青春期，由於毛囊皮脂孔道病變所引起，而有粉刺(Comedo)、丘疹(papule)、膿皰(pustule)、結節(Nodule)及囊腫(cyst)等臨床症狀，並引起疤痕，此種症狀不但可以治療又可預防。本藥不但有脫皮作用，可使表皮細胞分裂趨於正常化，並且能侵入黑頭粉刺之厚壁以解除角化症。治療尋常性痤瘡(面皰)之效果良好，並可配合食物節制合併治療。\n10.3\n臨床前安全性資料\n目前尚無資訊\n11\n藥物動力學特性\n目前尚無資訊\n12\n臨床試驗資料\n目前尚無資訊\n13\n包裝及儲存\n13.1\n包裝\n1000公克以下鋁軟管裝、塑膠軟管裝、塑膠瓶裝。\n13.2\n效期\n詳見外包裝標示\n13.3\n儲存條件\n目前尚無資訊。\n13.4\n儲存注意事項\n14\n病人使用須知\n15\n其他",
+      "main_factories": [
+        {
+          "number": "1",
+          "name": "明大化學製藥股份有限公司",
+          "address": "台中市外埔區水美村水美路５２號"
+        }
+      ],
+      "sub_factories": [],
+      "companies": [
+        {
+          "number": "1",
+          "name": "天理生物科技有限公司",
+          "address": "台中市外埔區水美里水美路１４７號"
+        }
+      ]
+    }
+  ]
+}

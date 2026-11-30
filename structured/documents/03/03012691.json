@@ -1,0 +1,365 @@
+{
+  "schema_version": 1,
+  "retrieved_at": "2026-11-30T19:05:21.257943+00:00",
+  "source": {
+    "provider": "衛生福利部食品藥物管理署",
+    "endpoint": "https://mcp.fda.gov.tw/Serv/Query.asmx/GetDrugDoc",
+    "query": {
+      "license": "",
+      "s_code": "",
+      "startdate": "2024/01/03",
+      "enddate": "2024/01/03"
+    }
+  },
+  "document_count": 1,
+  "invalid_xml_chars_removed": 0,
+  "documents": [
+    {
+      "id": "衛署成製字第012691號:3",
+      "source_kind": "tfda_structured_insert",
+      "license_no": "衛署成製字第012691號",
+      "matched_license_code": "",
+      "matched_nhi_code": "",
+      "drug_name_zh": "優良生醫消毒潔手酒精液70%",
+      "drug_name_en": "UHC Anti-Bacterial Hand Solution 70%",
+      "drug_category": "乙類成藥",
+      "display_category": "",
+      "version": "3",
+      "approved_at": "2024-01-03",
+      "characteristics": {
+        "html": "<ul><li style=\"text-align:justify;\">免用水即可瞬間揮別90%以上手部有害之細菌，溫和不殘留。</li><li style=\"text-align:justify;\">用餐前後、休閒、旅遊戶外活動、餵食嬰幼兒前、搭乘交通工具、進出醫院診所、如廁前後、以防手部細菌感染。</li><li style=\"text-align:justify;\">可於雙手以水沖洗後，再搭配乾洗手使用，效果更佳。</li><li style=\"text-align:justify;\">可有效減少汗水，避免汗味，保持乾爽。</li></ul>",
+        "text": "免用水即可瞬間揮別90%以上手部有害之細菌，溫和不殘留。 用餐前後、休閒、旅遊戶外活動、餵食嬰幼兒前、搭乘交通工具、進出醫院診所、如廁前後、以防手部細菌感染。 可於雙手以水沖洗後，再搭配乾洗手使用，效果更佳。 可有效減少汗水，避免汗味，保持乾爽。"
+      },
+      "warning": {
+        "html": "",
+        "text": ""
+      },
+      "sections": [
+        {
+          "id": "1",
+          "parent_id": null,
+          "level": 1,
+          "number": "1",
+          "title": "成分",
+          "title_html": "成分",
+          "path": [
+            "成分"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "1\n成分",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.1",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.1",
+          "title": "有效成分及含量",
+          "title_html": "有效成分及含量",
+          "path": [
+            "成分",
+            "有效成分及含量"
+          ],
+          "content_text": "每ml含： 有效成分 含量 Ethanol 95% 0.7370 ml (eq. to Ethanol 0.700 ml)",
+          "content_html": "<p><span style=\"color:#221E1F;\"><strong>每ml含：</strong></span></p><figure class=\"table\"><table><tbody><tr><td style=\"background-color:#D9D9D9;border:1.0pt solid windowtext;padding:0cm 5.4pt;width:7.0cm;\"><p style=\"text-align:center;\"><span style=\"color:#221E1F;\"><strong>有效成分</strong></span></p></td><td style=\"background-color:#D9D9D9;border-bottom-style:solid;border-color:windowtext;border-left-style:none;border-right-style:solid;border-top-style:solid;border-width:1.0pt;padding:0cm 5.4pt;width:285.0pt;\"><p style=\"text-align:center;\"><span style=\"color:#221E1F;\"><strong>含量</strong></span></p></td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;width:7.0cm;\"><p style=\"text-align:center;\"><strong>Ethanol 95%</strong></p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;width:285.0pt;\"><p style=\"text-align:justify;\"><strong>0.7370 ml (eq. to Ethanol 0.700 ml)</strong></p></td></tr></tbody></table></figure>",
+          "search_text": "1.1\n有效成分及含量\n每ml含： 有效成分 含量 Ethanol 95% 0.7370 ml (eq. to Ethanol 0.700 ml)",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.2",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.2",
+          "title": "其他成分(賦形劑)",
+          "title_html": "其他成分(賦形劑)",
+          "path": [
+            "成分",
+            "其他成分(賦形劑)"
+          ],
+          "content_text": "Purified Water",
+          "content_html": "<p>Purified Water</p><p>&nbsp;</p>",
+          "search_text": "1.2\n其他成分(賦形劑)\nPurified Water",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "2",
+          "parent_id": null,
+          "level": 1,
+          "number": "2",
+          "title": "用途(適應症)",
+          "title_html": "用途(適應症)",
+          "path": [
+            "用途(適應症)"
+          ],
+          "content_text": "肌膚及手部清潔、消毒、抗菌。",
+          "content_html": "<p style=\"text-align:justify;\">肌膚及手部清潔、消毒、抗菌<span style=\"color:#221E1F;\">。</span></p>",
+          "search_text": "2\n用途(適應症)\n肌膚及手部清潔、消毒、抗菌。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3",
+          "parent_id": null,
+          "level": 1,
+          "number": "3",
+          "title": "使用上注意事項",
+          "title_html": "使用上注意事項",
+          "path": [
+            "使用上注意事項"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3\n使用上注意事項",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": true
+          }
+        },
+        {
+          "id": "3.1",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.1",
+          "title": "有下列情形者，請勿使用",
+          "title_html": "有下列情形者，請勿使用",
+          "path": [
+            "使用上注意事項",
+            "有下列情形者，請勿使用"
+          ],
+          "content_text": "曾因本藥成分引起過敏的人。",
+          "content_html": "<p><span style=\"color:Black;font-family:標楷體;\"><strong>曾因本藥成分引起過敏的人。</strong></span></p>",
+          "search_text": "3.1\n有下列情形者，請勿使用\n曾因本藥成分引起過敏的人。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.2",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.2",
+          "title": "有下列情形者，使用前請洽醫師診治",
+          "title_html": "有下列情形者，使用前請洽醫師診治",
+          "path": [
+            "使用上注意事項",
+            "有下列情形者，使用前請洽醫師診治"
+          ],
+          "content_text": "深度皮膚組織感染。",
+          "content_html": "<p><span style=\"color:Black;font-family:標楷體;\"><strong>深度皮膚組織感染。</strong></span></p>",
+          "search_text": "3.2\n有下列情形者，使用前請洽醫師診治\n深度皮膚組織感染。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.3",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.3",
+          "title": "有下列情形者，使用前請先諮詢醫師藥師藥劑生",
+          "title_html": "有下列情形者，使用前請先諮詢醫師藥師藥劑生",
+          "path": [
+            "使用上注意事項",
+            "有下列情形者，使用前請先諮詢醫師藥師藥劑生"
+          ],
+          "content_text": "兒童、孕婦、可能懷孕婦女及哺乳婦。",
+          "content_html": "<p><span style=\"color:Black;font-family:標楷體;\"><strong>兒童、孕婦、可能懷孕婦女及哺乳婦。</strong></span></p>",
+          "search_text": "3.3\n有下列情形者，使用前請先諮詢醫師藥師藥劑生\n兒童、孕婦、可能懷孕婦女及哺乳婦。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.4",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.4",
+          "title": "其他使用上注意事項",
+          "title_html": "其他使用上注意事項",
+          "path": [
+            "使用上注意事項",
+            "其他使用上注意事項"
+          ],
+          "content_text": "1.不可內服。 2.避免陽光直射。 3.使用時請避開眼睛，有傷口處之手指、皮膚、嘴唇等黏膜部位，使用時出現紅腫或搔癢等異常或過敏刺激時，請中止使用。 4.本藥限於皮膚外用不得內服，或使用於眼睛內，亦不得施於眼睛四周或黏膜。 5.含高濃度酒精，請遠離火源及避免直接日曬。置於通風良好處，緊蓋容器。 6.小孩須由成人輔導使用。請置於兒童觸摸不到處。 7.取適量於手中，雙手搓揉，初期之微覺刺鼻味，乃正常現象；將產品搓揉至乾後，在滋潤雙手的同時散發自然清香。 8.本產品溫和不殘留，使用後，可直接取用食物，請安心使用。",
+          "content_html": "<p><span style=\"color:Black;\"><strong>1.</strong></span><span style=\"color:Black;font-family:標楷體;\"><strong>不可內服。</strong></span></p><p><span style=\"color:Black;\"><strong>2.</strong></span><span style=\"color:Black;font-family:標楷體;\"><strong>避免陽光直射。</strong></span></p><p><span style=\"color:Black;\"><strong>3.</strong></span><span style=\"color:Black;font-family:標楷體;\"><strong>使用時請避開眼睛，有傷口處之手指、皮膚、嘴唇等黏膜部位，使用時出現紅腫或搔癢等異常或過敏刺激時，請中止使用。</strong></span></p><p><span style=\"color:Black;\"><strong>4.</strong></span><span style=\"color:Black;font-family:標楷體;\"><strong>本藥限於皮膚外用不得內服，或使用於眼睛內，亦不得施於眼睛四周或黏膜。</strong></span></p><p><span style=\"color:Black;\"><strong>5.</strong></span><span style=\"color:Black;font-family:標楷體;\"><strong>含高濃度酒精，請遠離火源及避免直接日曬。置於通風良好處，緊蓋容器。</strong></span></p><p><span style=\"color:Black;\"><strong>6.</strong></span><span style=\"color:Black;font-family:標楷體;\"><strong>小孩須由成人輔導使用。請置於兒童觸摸不到處。</strong></span></p><p><span style=\"color:Black;\"><strong>7.</strong></span><span style=\"color:Black;font-family:標楷體;\"><strong>取適量於手中，雙手搓揉，初期之微覺刺鼻味，乃正常現象；將產品搓揉至乾後，在滋潤雙手的同時散發自然清香。</strong></span></p><p><span style=\"color:Black;\"><strong>8.</strong></span><span style=\"color:Black;font-family:標楷體;\"><strong>本產品溫和不殘留，使用後，可直接取用食物，請安心使用。</strong></span></p>",
+          "search_text": "3.4\n其他使用上注意事項\n1.不可內服。 2.避免陽光直射。 3.使用時請避開眼睛，有傷口處之手指、皮膚、嘴唇等黏膜部位，使用時出現紅腫或搔癢等異常或過敏刺激時，請中止使用。 4.本藥限於皮膚外用不得內服，或使用於眼睛內，亦不得施於眼睛四周或黏膜。 5.含高濃度酒精，請遠離火源及避免直接日曬。置於通風良好處，緊蓋容器。 6.小孩須由成人輔導使用。請置於兒童觸摸不到處。 7.取適量於手中，雙手搓揉，初期之微覺刺鼻味，乃正常現象；將產品搓揉至乾後，在滋潤雙手的同時散發自然清香。 8.本產品溫和不殘留，使用後，可直接取用食物，請安心使用。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "4",
+          "parent_id": null,
+          "level": 1,
+          "number": "4",
+          "title": "用法用量",
+          "title_html": "用法用量",
+          "path": [
+            "用法用量"
+          ],
+          "content_text": "用量 用法 適量(約1ml) 直接於手中搓揉至乾即可達到清潔效果。 若有明顯汙垢，可用紙巾沾取適量擦拭。",
+          "content_html": "<figure class=\"table\"><table><tbody><tr><td style=\"background-color:#D0CECE;border:1.0pt solid windowtext;padding:0cm 5.4pt;vertical-align:top;width:95.2pt;\"><p style=\"margin-left:0cm;text-align:center;\"><span style=\"color:#221E1F;\">用量</span></p></td><td style=\"background-color:#D0CECE;border-bottom-style:solid;border-color:windowtext;border-left-style:none;border-right-style:solid;border-top-style:solid;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:304.75pt;\"><p style=\"margin-left:0cm;text-align:center;\"><span style=\"color:#221E1F;\">用法</span></p></td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:95.2pt;\"><p style=\"margin-left:0cm;text-align:justify;\"><span style=\"color:#221E1F;\">適量(約1ml)</span></p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:304.75pt;\"><ol><li style=\"text-align:justify;\"><span style=\"color:#221E1F;\">直接於手中搓揉至乾即可達到清潔效果。</span></li><li style=\"text-align:justify;\"><span style=\"color:#221E1F;\">若有明顯汙垢，可用紙巾沾取適量擦拭。</span></li></ol></td></tr></tbody></table></figure>",
+          "search_text": "4\n用法用量\n用量 用法 適量(約1ml) 直接於手中搓揉至乾即可達到清潔效果。 若有明顯汙垢，可用紙巾沾取適量擦拭。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5",
+          "parent_id": null,
+          "level": 1,
+          "number": "5",
+          "title": "警語",
+          "title_html": "警語",
+          "path": [
+            "警語"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "5\n警語",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": true
+          }
+        },
+        {
+          "id": "5.1",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.1",
+          "title": "服用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生",
+          "title_html": "服用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生",
+          "path": [
+            "警語",
+            "服用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生"
+          ],
+          "content_text": "身體部位 副作用 皮膚 紅腫、搔癢、過敏刺激。",
+          "content_html": "<figure class=\"table\"><table><tbody><tr><td style=\"border:1.0pt solid windowtext;padding:0cm 5.4pt;vertical-align:top;width:169.85pt;\"><p style=\"margin-left:0cm;text-align:center;\"><span style=\"color:Black;font-family:標楷體;\"><strong>身體部位</strong></span></p></td><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:none;border-right-style:solid;border-top-style:solid;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:233.9pt;\"><p style=\"margin-left:0cm;text-align:center;\"><span style=\"color:Black;font-family:標楷體;\"><strong>副作用</strong></span></p></td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:169.85pt;\"><p style=\"margin-left:0cm;text-align:center;\"><span style=\"color:Black;font-family:標楷體;\"><strong>皮膚</strong></span></p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:233.9pt;\"><p style=\"margin-left:0cm;text-align:center;\"><span style=\"color:Black;font-family:標楷體;\"><strong>紅腫、搔癢、過敏刺激。</strong></span></p></td></tr></tbody></table></figure>",
+          "search_text": "5.1\n服用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生\n身體部位 副作用 皮膚 紅腫、搔癢、過敏刺激。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.2",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.2",
+          "title": "服用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治",
+          "title_html": "服用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治",
+          "path": [
+            "警語",
+            "服用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治"
+          ],
+          "content_text": "若有上述外之其他不適情況產生。",
+          "content_html": "<p><span style=\"color:Black;font-family:標楷體;\"><strong>若有上述外之其他不適情況產生。</strong></span></p>",
+          "search_text": "5.2\n服用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治\n若有上述外之其他不適情況產生。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6",
+          "parent_id": null,
+          "level": 1,
+          "number": "6",
+          "title": "包裝",
+          "title_html": "包裝",
+          "path": [
+            "包裝"
+          ],
+          "content_text": "4000 ml以下塑膠瓶裝。",
+          "content_html": "<p><span style=\"color:#221E1F;\">4000 ml以下塑膠瓶裝。</span></p>",
+          "search_text": "6\n包裝\n4000 ml以下塑膠瓶裝。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "7",
+          "parent_id": null,
+          "level": 1,
+          "number": "7",
+          "title": "儲存方式",
+          "title_html": "儲存方式",
+          "path": [
+            "儲存方式"
+          ],
+          "content_text": "25℃以下儲存",
+          "content_html": "<p><span style=\"color:#221E1F;\">25℃以下儲存</span></p>",
+          "search_text": "7\n儲存方式\n25℃以下儲存",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        }
+      ],
+      "full_text": "免用水即可瞬間揮別90%以上手部有害之細菌，溫和不殘留。 用餐前後、休閒、旅遊戶外活動、餵食嬰幼兒前、搭乘交通工具、進出醫院診所、如廁前後、以防手部細菌感染。 可於雙手以水沖洗後，再搭配乾洗手使用，效果更佳。 可有效減少汗水，避免汗味，保持乾爽。\n1\n成分\n1.1\n有效成分及含量\n每ml含： 有效成分 含量 Ethanol 95% 0.7370 ml (eq. to Ethanol 0.700 ml)\n1.2\n其他成分(賦形劑)\nPurified Water\n2\n用途(適應症)\n肌膚及手部清潔、消毒、抗菌。\n3\n使用上注意事項\n3.1\n有下列情形者，請勿使用\n曾因本藥成分引起過敏的人。\n3.2\n有下列情形者，使用前請洽醫師診治\n深度皮膚組織感染。\n3.3\n有下列情形者，使用前請先諮詢醫師藥師藥劑生\n兒童、孕婦、可能懷孕婦女及哺乳婦。\n3.4\n其他使用上注意事項\n1.不可內服。 2.避免陽光直射。 3.使用時請避開眼睛，有傷口處之手指、皮膚、嘴唇等黏膜部位，使用時出現紅腫或搔癢等異常或過敏刺激時，請中止使用。 4.本藥限於皮膚外用不得內服，或使用於眼睛內，亦不得施於眼睛四周或黏膜。 5.含高濃度酒精，請遠離火源及避免直接日曬。置於通風良好處，緊蓋容器。 6.小孩須由成人輔導使用。請置於兒童觸摸不到處。 7.取適量於手中，雙手搓揉，初期之微覺刺鼻味，乃正常現象；將產品搓揉至乾後，在滋潤雙手的同時散發自然清香。 8.本產品溫和不殘留，使用後，可直接取用食物，請安心使用。\n4\n用法用量\n用量 用法 適量(約1ml) 直接於手中搓揉至乾即可達到清潔效果。 若有明顯汙垢，可用紙巾沾取適量擦拭。\n5\n警語\n5.1\n服用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生\n身體部位 副作用 皮膚 紅腫、搔癢、過敏刺激。\n5.2\n服用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治\n若有上述外之其他不適情況產生。\n6\n包裝\n4000 ml以下塑膠瓶裝。\n7\n儲存方式\n25℃以下儲存",
+      "main_factories": [
+        {
+          "number": "1",
+          "name": "健康化學製藥股份有限公司",
+          "address": "台中市大甲區幼獅工業區幼四路１２號"
+        }
+      ],
+      "sub_factories": [],
+      "companies": [
+        {
+          "number": "1",
+          "name": "健喬信元醫藥生技股份有限公司",
+          "address": "303 新竹縣湖口鄉工業一路6號"
+        }
+      ]
+    }
+  ]
+}

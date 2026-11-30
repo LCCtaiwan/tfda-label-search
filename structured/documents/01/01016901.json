@@ -1,0 +1,365 @@
+{
+  "schema_version": 1,
+  "retrieved_at": "2026-11-30T18:39:04.946724+00:00",
+  "source": {
+    "provider": "衛生福利部食品藥物管理署",
+    "endpoint": "https://mcp.fda.gov.tw/Serv/Query.asmx/GetDrugDoc",
+    "query": {
+      "license": "",
+      "s_code": "",
+      "startdate": "2022/11/30",
+      "enddate": "2022/11/30"
+    }
+  },
+  "document_count": 1,
+  "invalid_xml_chars_removed": 0,
+  "documents": [
+    {
+      "id": "衛署藥製字第016901號:3",
+      "source_kind": "tfda_structured_insert",
+      "license_no": "衛署藥製字第016901號",
+      "matched_license_code": "",
+      "matched_nhi_code": "",
+      "drug_name_zh": "養膚軟膏",
+      "drug_name_en": "YONFU OINTMENT",
+      "drug_category": "醫師藥師藥劑生指示藥品",
+      "display_category": "",
+      "version": "3",
+      "approved_at": "2022-11-30",
+      "characteristics": {
+        "html": "",
+        "text": ""
+      },
+      "warning": {
+        "html": "",
+        "text": ""
+      },
+      "sections": [
+        {
+          "id": "1",
+          "parent_id": null,
+          "level": 1,
+          "number": "1",
+          "title": "成分",
+          "title_html": "成分",
+          "path": [
+            "成分"
+          ],
+          "content_text": "Each gm contains",
+          "content_html": "<p style=\"margin-left:0.0pt;\"><span style=\"color:windowtext;\">Each gm contains</span></p>",
+          "search_text": "1\n成分\nEach gm contains",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.1",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.1",
+          "title": "有效成分及含量",
+          "title_html": "有效成分及含量",
+          "path": [
+            "成分",
+            "有效成分及含量"
+          ],
+          "content_text": "Prednisolone………………………………………..………………………………1mg Diphenhydramine HCl…………………………….………………………………5mg",
+          "content_html": "<p style=\"margin-left:0.0pt;\"><span style=\"color:windowtext;\"><strong>Prednisolone………………………………………..………………………………1mg</strong></span></p><p style=\"margin-left:0.0pt;\"><span style=\"color:windowtext;\"><strong>Diphenhydramine HCl…………………………….………………………………5mg</strong></span></p>",
+          "search_text": "1.1\n有效成分及含量\nPrednisolone………………………………………..………………………………1mg Diphenhydramine HCl…………………………….………………………………5mg",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.2",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.2",
+          "title": "其他成分(賦形劑)",
+          "title_html": "其他成分(賦形劑)",
+          "path": [
+            "成分",
+            "其他成分(賦形劑)"
+          ],
+          "content_text": "Zinc oxide，Polysorbate 80，PEG 4000， PEG 400，Purified water",
+          "content_html": "<p style=\"margin-left:0.0pt;\"><span style=\"color:windowtext;\">Zinc oxide</span><span style=\"color:windowtext;font-family:新細明體;\">，</span><span style=\"color:windowtext;\">Polysorbate 80</span><span style=\"color:windowtext;font-family:新細明體;\">，</span><span style=\"color:windowtext;\">PEG 4000</span><span style=\"color:windowtext;font-family:新細明體;\">，</span><span style=\"color:windowtext;\"> PEG 400</span><span style=\"color:windowtext;font-family:新細明體;\">，</span><span style=\"color:windowtext;\">Purified water</span></p>",
+          "search_text": "1.2\n其他成分(賦形劑)\nZinc oxide，Polysorbate 80，PEG 4000， PEG 400，Purified water",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "2",
+          "parent_id": null,
+          "level": 1,
+          "number": "2",
+          "title": "用途(適應症)",
+          "title_html": "用途(適應症)",
+          "path": [
+            "用途(適應症)"
+          ],
+          "content_text": "濕疹或皮膚炎、暫時緩解皮膚搔癢、緩解皮膚刺激及尿布疹。",
+          "content_html": "<p style=\"margin-left:0.0pt;\"><span style=\"background-color:#FFFFFF;color:#000000;\">濕疹或皮膚炎、暫時緩解皮膚搔癢、緩解皮膚刺激及尿布疹</span><span style=\"color:#000000;\">。</span></p>",
+          "search_text": "2\n用途(適應症)\n濕疹或皮膚炎、暫時緩解皮膚搔癢、緩解皮膚刺激及尿布疹。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3",
+          "parent_id": null,
+          "level": 1,
+          "number": "3",
+          "title": "使用上注意事項",
+          "title_html": "使用上注意事項",
+          "path": [
+            "使用上注意事項"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3\n使用上注意事項",
+          "images": [],
+          "style": {
+            "border": true,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.1",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.1",
+          "title": "有下列情形者，請勿使用",
+          "title_html": "有下列情形者，請勿使用",
+          "path": [
+            "使用上注意事項",
+            "有下列情形者，請勿使用"
+          ],
+          "content_text": "曾因本藥成分引起過敏",
+          "content_html": "<p style=\"margin-left:0.0pt;\"><span style=\"color:#000000;\">曾因本藥成分引起過敏</span></p>",
+          "search_text": "3.1\n有下列情形者，請勿使用\n曾因本藥成分引起過敏",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.2",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.2",
+          "title": "有下列情形者，使用前請洽醫師診治",
+          "title_html": "有下列情形者，使用前請洽醫師診治",
+          "path": [
+            "使用上注意事項",
+            "有下列情形者，使用前請洽醫師診治"
+          ],
+          "content_text": "1. 3 歲以下。 2. 有深部皮膚組織感染。",
+          "content_html": "<p style=\"margin-left:0.0pt;\"><span style=\"color:#000000;\">1.&nbsp;&nbsp;3 歲以下。&nbsp;</span></p><p style=\"margin-left:0.0pt;\"><span style=\"color:#000000;\">2.&nbsp;有深部皮膚組織感染。&nbsp;</span></p>",
+          "search_text": "3.2\n有下列情形者，使用前請洽醫師診治\n1. 3 歲以下。 2. 有深部皮膚組織感染。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.3",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.3",
+          "title": "有下列情形者，使用前請先諮詢醫師藥師藥劑生",
+          "title_html": "有下列情形者，使用前請先諮詢醫師藥師藥劑生",
+          "path": [
+            "使用上注意事項",
+            "有下列情形者，使用前請先諮詢醫師藥師藥劑生"
+          ],
+          "content_text": "1. 兒童、孕婦、可能懷孕婦女及哺乳婦。 2. 要使用於臉部。",
+          "content_html": "<p style=\"margin-left:0.0pt;\"><span style=\"color:#000000;\">1.&nbsp;兒童、孕婦、可能懷孕婦女及哺乳婦。&nbsp;</span></p><p style=\"margin-left:0.0pt;\"><span style=\"color:#000000;\">2.&nbsp;要使用於臉部。</span></p>",
+          "search_text": "3.3\n有下列情形者，使用前請先諮詢醫師藥師藥劑生\n1. 兒童、孕婦、可能懷孕婦女及哺乳婦。 2. 要使用於臉部。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.4",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.4",
+          "title": "其他使用上注意事項",
+          "title_html": "其他使用上注意事項",
+          "path": [
+            "使用上注意事項",
+            "其他使用上注意事項"
+          ],
+          "content_text": "1. 為防止兒童誤食請妥善保管。 2. 避免陽光直射。 3. 勿超過建議使用量或使用次數。 4. 使用部位或其周圍髒汙時，請洗乾淨後再用藥。 5. 使用本藥前後應徹底洗淨雙手。 6. 本藥限於外用不得內服，亦不得用於眼睛四周或黏膜(如口腔、鼻腔、陰道、陰囊、外 陰部等），潰爛、龜裂或嚴重外傷的患部。 7. 請注意不要誤入眼睛。萬一誤入眼睛，請立刻以水或溫水沖洗，並立刻前往眼科就醫。 8. 本藥勿使用於大面積之體表(以超過使用者的兩手掌面積為參考)。 9. 使用後請保持塗抹部位透氣，勿密封，以免增加副作用。 10. 請勿使用在患部以外，也勿當作預防使用。 11. 本藥不可連續使用超過 7 天。 12. 本藥含有類固醇成分需注意： （1）皮膚的黴菌或細菌性皮膚感染有時不易與其他皮膚炎區分，誤用類固醇會使病情惡化並造成日後診斷及治療之困難。 （2）小孩長期使用較易引起庫欣氏症候群及腎上腺功能障礙。 （3）臉部、腋部及鼠蹊部，若長期使用類固醇容易出現局部皮膚萎縮。 （4）癬類或其他皮膚感染症，應使用抗感染劑，單獨使用類固醇會使病情惡化。 （5）若在停止使用本藥後數周(通常為兩周內)症狀復發，或症狀已緩解，但皮膚發紅、刺痛、灼熱感，可能為停藥症候群，請持此說明書諮詢醫師藥師藥劑生。",
+          "content_html": "<p style=\"margin-left:0.0pt;\"><span style=\"color:#000000;\">1.&nbsp;為防止兒童誤食請妥善保管。&nbsp;</span></p><p style=\"margin-left:0.0pt;\"><span style=\"color:#000000;\">2.&nbsp;避免陽光直射。&nbsp;</span></p><p style=\"margin-left:0.0pt;\"><span style=\"color:#000000;\">3.&nbsp;勿超過建議使用量或使用次數。&nbsp;</span></p><p style=\"margin-left:0.0pt;\"><span style=\"color:#000000;\">4.&nbsp;使用部位或其周圍髒汙時，請洗乾淨後再用藥。&nbsp;</span></p><p style=\"margin-left:0.0pt;\"><span style=\"color:#000000;\">5.&nbsp;使用本藥前後應徹底洗淨雙手。&nbsp;</span></p><p style=\"margin-left:0.0pt;\"><span style=\"color:#000000;\">6.&nbsp;本藥限於外用不得內服，亦不得用於眼睛四周或黏膜(如口腔、鼻腔、陰道、陰囊、外</span></p><p style=\"margin-left:0.0pt;\"><span style=\"color:#000000;\">陰部等），潰爛、龜裂或嚴重外傷的患部。&nbsp;</span></p><p style=\"margin-left:0.0pt;\"><span style=\"color:#000000;\">7.&nbsp;請注意不要誤入眼睛。萬一誤入眼睛，請立刻以水或溫水沖洗，並立刻前往眼科就醫。</span></p><p style=\"margin-left:0.0pt;\"><span style=\"color:#000000;\">8.&nbsp;本藥勿使用於大面積之體表(以超過使用者的兩手掌面積為參考)。&nbsp;</span></p><p style=\"margin-left:0.0pt;\"><span style=\"color:#000000;\">9.&nbsp;使用後請保持塗抹部位透氣，勿密封，以免增加副作用。&nbsp;</span></p><p style=\"margin-left:0.0pt;\"><span style=\"color:#000000;\">10.&nbsp;請勿使用在患部以外，也勿當作預防使用。&nbsp;</span></p><p style=\"margin-left:0.0pt;\"><span style=\"color:#000000;\">11.&nbsp;本藥不可連續使用超過 7 天。</span></p><p style=\"margin-left:0.0pt;\"><span style=\"color:#000000;\">12.&nbsp;本藥含有類固醇成分需注意：&nbsp;</span></p><p style=\"margin-left:0.0pt;\"><span style=\"color:#000000;font-family:新細明體;\">（</span><span style=\"color:#000000;\">1</span><span style=\"color:#000000;font-family:新細明體;\">）</span><span style=\"color:#000000;\">皮膚的黴菌或細菌性皮膚感染有時不易與其他皮膚炎區分，誤用類固醇會使病情惡化並造成日後診斷及治療之困難。&nbsp;</span></p><p style=\"margin-left:0.0pt;\"><span style=\"color:#000000;font-family:新細明體;\">（</span><span style=\"color:#000000;\">2</span><span style=\"color:#000000;font-family:新細明體;\">）</span><span style=\"color:#000000;\">小孩長期使用較易引起庫欣氏症候群及腎上腺功能障礙。&nbsp;</span></p><p style=\"margin-left:0.0pt;\"><span style=\"color:#000000;font-family:新細明體;\">（</span><span style=\"color:#000000;\">3</span><span style=\"color:#000000;font-family:新細明體;\">）</span><span style=\"color:#000000;\">臉部、腋部及鼠蹊部，若長期使用類固醇容易出現局部皮膚萎縮。&nbsp;</span></p><p style=\"margin-left:0.0pt;\"><span style=\"color:#000000;font-family:新細明體;\">（</span><span style=\"color:#000000;\">4</span><span style=\"color:#000000;font-family:新細明體;\">）</span><span style=\"color:#000000;\">癬類或其他皮膚感染症，應使用抗感染劑，單獨使用類固醇會使病情惡化。</span></p><p style=\"margin-left:0.0pt;\"><span style=\"color:#000000;font-family:新細明體;\">（</span><span style=\"color:#000000;\">5</span><span style=\"color:#000000;font-family:新細明體;\">）</span><span style=\"color:#000000;\">若在停止使用本藥後數周(通常為兩周內)症狀復發，或症狀已緩解，但皮膚發紅、刺痛、灼熱感，可能為停藥症候群，請持此說明書諮詢醫師藥師藥劑生。</span></p>",
+          "search_text": "3.4\n其他使用上注意事項\n1. 為防止兒童誤食請妥善保管。 2. 避免陽光直射。 3. 勿超過建議使用量或使用次數。 4. 使用部位或其周圍髒汙時，請洗乾淨後再用藥。 5. 使用本藥前後應徹底洗淨雙手。 6. 本藥限於外用不得內服，亦不得用於眼睛四周或黏膜(如口腔、鼻腔、陰道、陰囊、外 陰部等），潰爛、龜裂或嚴重外傷的患部。 7. 請注意不要誤入眼睛。萬一誤入眼睛，請立刻以水或溫水沖洗，並立刻前往眼科就醫。 8. 本藥勿使用於大面積之體表(以超過使用者的兩手掌面積為參考)。 9. 使用後請保持塗抹部位透氣，勿密封，以免增加副作用。 10. 請勿使用在患部以外，也勿當作預防使用。 11. 本藥不可連續使用超過 7 天。 12. 本藥含有類固醇成分需注意： （1）皮膚的黴菌或細菌性皮膚感染有時不易與其他皮膚炎區分，誤用類固醇會使病情惡化並造成日後診斷及治療之困難。 （2）小孩長期使用較易引起庫欣氏症候群及腎上腺功能障礙。 （3）臉部、腋部及鼠蹊部，若長期使用類固醇容易出現局部皮膚萎縮。 （4）癬類或其他皮膚感染症，應使用抗感染劑，單獨使用類固醇會使病情惡化。 （5）若在停止使用本藥後數周(通常為兩周內)症狀復發，或症狀已緩解，但皮膚發紅、刺痛、灼熱感，可能為停藥症候群，請持此說明書諮詢醫師藥師藥劑生。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "4",
+          "parent_id": null,
+          "level": 1,
+          "number": "4",
+          "title": "用法用量",
+          "title_html": "用法用量",
+          "path": [
+            "用法用量"
+          ],
+          "content_text": "1 天 2-4 次 塗抹薄層，以可覆蓋患部為主。",
+          "content_html": "<figure class=\"table\"><table><tbody><tr><td style=\"border:1.0pt solid windowtext;padding:0pt 5.4pt;vertical-align:top;width:54.0pt;\"><p style=\"margin-left:0.0pt;\"><span style=\"color:windowtext;\">1 天 2-4 次</span></p></td><td style=\"border:1.0pt solid windowtext;padding:0pt 5.4pt;vertical-align:top;width:153.0pt;\"><p style=\"margin-left:0.0pt;\"><span style=\"color:windowtext;\">塗抹薄層，以可覆蓋患部為主。</span></p></td></tr></tbody></table></figure><p>&nbsp;</p>",
+          "search_text": "4\n用法用量\n1 天 2-4 次 塗抹薄層，以可覆蓋患部為主。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5",
+          "parent_id": null,
+          "level": 1,
+          "number": "5",
+          "title": "警語",
+          "title_html": "警語",
+          "path": [
+            "警語"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "5\n警語",
+          "images": [],
+          "style": {
+            "border": true,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.1",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.1",
+          "title": "服用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生",
+          "title_html": "服用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生",
+          "path": [
+            "警語",
+            "服用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生"
+          ],
+          "content_text": "身體部分 副作用 皮膚 搔癢、刺痛、紅斑、皮膚感染、毛囊炎、青春痘、皮膚濕軟、繼發性感染、多毛症、皮膚萎縮、痱子、毛細管擴張。 停藥症候群(使用本藥一段時間後，停藥時可能會有發紅、灼熱或刺痛感、劇烈搔癢、脫皮、滲膿等相關副作用，且可能蔓延超出原本治療範圍)。 全身性 庫欣式症候群(如滿月臉、體重增加、疲倦、高血壓、多毛症、月經異常、人格異常、水腫、多尿、多渴等）。繼發性腎上腺功能不足 （如疲倦、無力、噁心嘔吐、食慾不振、體重減輕、低血壓、腹痛、便祕或腹瀉等）。 1. 若有上述外之其他不適情況產生。 2. 使用 7 天後，自覺狀況沒有改善或更惡化。",
+          "content_html": "<figure class=\"table\" style=\"width:297.0pt;\"><table><tbody><tr><td style=\"border:1.0pt solid windowtext;padding:0pt 5.4pt;vertical-align:top;width:45.0pt;\"><p style=\"margin-left:0.0pt;\"><span style=\"color:windowtext;\">身體部分</span></p></td><td style=\"border:1.0pt solid windowtext;padding:0pt 5.4pt;vertical-align:top;width:252.0pt;\"><p style=\"margin-left:0.0pt;\"><span style=\"color:windowtext;\">副作用</span></p></td></tr><tr><td style=\"border:1.0pt solid windowtext;padding:0pt 5.4pt;vertical-align:top;width:45.0pt;\"><p style=\"margin-left:0.0pt;\"><span style=\"color:windowtext;\">皮膚</span></p></td><td style=\"border:1.0pt solid windowtext;padding:0pt 5.4pt;vertical-align:top;width:252.0pt;\"><p style=\"margin-left:0.0pt;\"><span style=\"color:windowtext;\">搔癢、刺痛、紅斑、皮膚感染、毛囊炎、青春痘、皮膚濕軟、繼發性感染、多毛症、皮膚萎縮、痱子、毛細管擴張。</span></p><p style=\"margin-left:0.0pt;\"><span style=\"color:windowtext;\">停藥症候群(使用本藥一段時間後，停藥時可能會有發紅、灼熱或刺痛感、劇烈搔癢、脫皮、滲膿等相關副作用，且可能蔓延超出原本治療範圍)。</span></p></td></tr><tr><td style=\"border:1.0pt solid windowtext;padding:0pt 5.4pt;vertical-align:top;width:45.0pt;\"><p style=\"margin-left:0.0pt;\"><span style=\"color:windowtext;\">全身性</span></p></td><td style=\"border:1.0pt solid windowtext;padding:0pt 5.4pt;vertical-align:top;width:252.0pt;\"><p style=\"margin-left:0.0pt;\"><span style=\"color:windowtext;\">庫欣式症候群(如滿月臉、體重增加、疲倦、高血壓、多毛症、月經異常、人格異常、水腫、多尿、多渴等）。繼發性腎上腺功能不足</span></p><p style=\"margin-left:0.0pt;\"><span style=\"color:windowtext;\">（如疲倦、無力、噁心嘔吐、食慾不振、體重減輕、低血壓、腹痛、便祕或腹瀉等）。&nbsp;</span></p></td></tr></tbody></table></figure><p style=\"margin-left:0.0pt;\"><span style=\"color:#000000;\">1.&nbsp;若有上述外之其他不適情況產生。&nbsp;</span></p><p style=\"margin-left:0.0pt;\"><span style=\"color:#000000;\">2.&nbsp;使用 7 天後，自覺狀況沒有改善或更惡化。</span></p>",
+          "search_text": "5.1\n服用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生\n身體部分 副作用 皮膚 搔癢、刺痛、紅斑、皮膚感染、毛囊炎、青春痘、皮膚濕軟、繼發性感染、多毛症、皮膚萎縮、痱子、毛細管擴張。 停藥症候群(使用本藥一段時間後，停藥時可能會有發紅、灼熱或刺痛感、劇烈搔癢、脫皮、滲膿等相關副作用，且可能蔓延超出原本治療範圍)。 全身性 庫欣式症候群(如滿月臉、體重增加、疲倦、高血壓、多毛症、月經異常、人格異常、水腫、多尿、多渴等）。繼發性腎上腺功能不足 （如疲倦、無力、噁心嘔吐、食慾不振、體重減輕、低血壓、腹痛、便祕或腹瀉等）。 1. 若有上述外之其他不適情況產生。 2. 使用 7 天後，自覺狀況沒有改善或更惡化。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.3",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.2",
+          "title": "服用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治",
+          "title_html": "服用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治",
+          "path": [
+            "警語",
+            "服用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "5.2\n服用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6",
+          "parent_id": null,
+          "level": 1,
+          "number": "6",
+          "title": "包裝",
+          "title_html": "包裝",
+          "path": [
+            "包裝"
+          ],
+          "content_text": "1000公克以下軟管裝、瓶裝",
+          "content_html": "<p style=\"margin-left:0.0pt;\"><span style=\"color:windowtext;\">1000公克以下軟管裝、瓶裝</span></p>",
+          "search_text": "6\n包裝\n1000公克以下軟管裝、瓶裝",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "7",
+          "parent_id": null,
+          "level": 1,
+          "number": "7",
+          "title": "儲存方式",
+          "title_html": "儲存方式",
+          "path": [
+            "儲存方式"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "7\n儲存方式",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        }
+      ],
+      "full_text": "1\n成分\nEach gm contains\n1.1\n有效成分及含量\nPrednisolone………………………………………..………………………………1mg Diphenhydramine HCl…………………………….………………………………5mg\n1.2\n其他成分(賦形劑)\nZinc oxide，Polysorbate 80，PEG 4000， PEG 400，Purified water\n2\n用途(適應症)\n濕疹或皮膚炎、暫時緩解皮膚搔癢、緩解皮膚刺激及尿布疹。\n3\n使用上注意事項\n3.1\n有下列情形者，請勿使用\n曾因本藥成分引起過敏\n3.2\n有下列情形者，使用前請洽醫師診治\n1. 3 歲以下。 2. 有深部皮膚組織感染。\n3.3\n有下列情形者，使用前請先諮詢醫師藥師藥劑生\n1. 兒童、孕婦、可能懷孕婦女及哺乳婦。 2. 要使用於臉部。\n3.4\n其他使用上注意事項\n1. 為防止兒童誤食請妥善保管。 2. 避免陽光直射。 3. 勿超過建議使用量或使用次數。 4. 使用部位或其周圍髒汙時，請洗乾淨後再用藥。 5. 使用本藥前後應徹底洗淨雙手。 6. 本藥限於外用不得內服，亦不得用於眼睛四周或黏膜(如口腔、鼻腔、陰道、陰囊、外 陰部等），潰爛、龜裂或嚴重外傷的患部。 7. 請注意不要誤入眼睛。萬一誤入眼睛，請立刻以水或溫水沖洗，並立刻前往眼科就醫。 8. 本藥勿使用於大面積之體表(以超過使用者的兩手掌面積為參考)。 9. 使用後請保持塗抹部位透氣，勿密封，以免增加副作用。 10. 請勿使用在患部以外，也勿當作預防使用。 11. 本藥不可連續使用超過 7 天。 12. 本藥含有類固醇成分需注意： （1）皮膚的黴菌或細菌性皮膚感染有時不易與其他皮膚炎區分，誤用類固醇會使病情惡化並造成日後診斷及治療之困難。 （2）小孩長期使用較易引起庫欣氏症候群及腎上腺功能障礙。 （3）臉部、腋部及鼠蹊部，若長期使用類固醇容易出現局部皮膚萎縮。 （4）癬類或其他皮膚感染症，應使用抗感染劑，單獨使用類固醇會使病情惡化。 （5）若在停止使用本藥後數周(通常為兩周內)症狀復發，或症狀已緩解，但皮膚發紅、刺痛、灼熱感，可能為停藥症候群，請持此說明書諮詢醫師藥師藥劑生。\n4\n用法用量\n1 天 2-4 次 塗抹薄層，以可覆蓋患部為主。\n5\n警語\n5.1\n服用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生\n身體部分 副作用 皮膚 搔癢、刺痛、紅斑、皮膚感染、毛囊炎、青春痘、皮膚濕軟、繼發性感染、多毛症、皮膚萎縮、痱子、毛細管擴張。 停藥症候群(使用本藥一段時間後，停藥時可能會有發紅、灼熱或刺痛感、劇烈搔癢、脫皮、滲膿等相關副作用，且可能蔓延超出原本治療範圍)。 全身性 庫欣式症候群(如滿月臉、體重增加、疲倦、高血壓、多毛症、月經異常、人格異常、水腫、多尿、多渴等）。繼發性腎上腺功能不足 （如疲倦、無力、噁心嘔吐、食慾不振、體重減輕、低血壓、腹痛、便祕或腹瀉等）。 1. 若有上述外之其他不適情況產生。 2. 使用 7 天後，自覺狀況沒有改善或更惡化。\n5.2\n服用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治\n6\n包裝\n1000公克以下軟管裝、瓶裝\n7\n儲存方式",
+      "main_factories": [
+        {
+          "number": "1",
+          "name": "應元化學製藥股份有限公司",
+          "address": "台南市南區新忠路２６號"
+        }
+      ],
+      "sub_factories": [],
+      "companies": [
+        {
+          "number": "1",
+          "name": "應元化學製藥股份有限公司",
+          "address": "台南市南區新忠路２６號"
+        }
+      ]
+    }
+  ]
+}

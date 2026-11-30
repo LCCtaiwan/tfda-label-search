@@ -1,0 +1,365 @@
+{
+  "schema_version": 1,
+  "retrieved_at": "2026-11-30T18:47:35.888963+00:00",
+  "source": {
+    "provider": "衛生福利部食品藥物管理署",
+    "endpoint": "https://mcp.fda.gov.tw/Serv/Query.asmx/GetDrugDoc",
+    "query": {
+      "license": "",
+      "s_code": "",
+      "startdate": "2023/04/06",
+      "enddate": "2023/04/06"
+    }
+  },
+  "document_count": 1,
+  "invalid_xml_chars_removed": 0,
+  "documents": [
+    {
+      "id": "衛署藥製字第039073號:2",
+      "source_kind": "tfda_structured_insert",
+      "license_no": "衛署藥製字第039073號",
+      "matched_license_code": "",
+      "matched_nhi_code": "",
+      "drug_name_zh": "\"寶齡\"敵過敏洗劑１．０％（乙酸皮質醇）",
+      "drug_name_en": "HYDROSONE LOTION 1.0% (HYDROCORTISONE ACETATE) \"BOWLIN\"",
+      "drug_category": "醫師藥師藥劑生指示藥品",
+      "display_category": "",
+      "version": "2",
+      "approved_at": "2023-04-06",
+      "characteristics": {
+        "html": "<p><span style=\"font-family:標楷體;\">【作用】本品含腎上腺皮脂賀爾蒙，具消炎、止癢和血管收縮效果，可治療異位性皮膚炎、接觸性皮膚炎及非特異性搔癢症。</span></p>",
+        "text": "【作用】本品含腎上腺皮脂賀爾蒙，具消炎、止癢和血管收縮效果，可治療異位性皮膚炎、接觸性皮膚炎及非特異性搔癢症。"
+      },
+      "warning": {
+        "html": "",
+        "text": ""
+      },
+      "sections": [
+        {
+          "id": "1",
+          "parent_id": null,
+          "level": 1,
+          "number": "1",
+          "title": "成分",
+          "title_html": "成分",
+          "path": [
+            "成分"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "1\n成分",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.1",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.1",
+          "title": "有效成分及含量",
+          "title_html": "有效成分及含量",
+          "path": [
+            "成分",
+            "有效成分及含量"
+          ],
+          "content_text": "Hydrocortisone Acetate 10.0 mg/gm",
+          "content_html": "<p style=\"margin-left:7.1pt;\"><strong>Hydrocortisone Acetate 10.0 mg/gm</strong></p>",
+          "search_text": "1.1\n有效成分及含量\nHydrocortisone Acetate 10.0 mg/gm",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.2",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.2",
+          "title": "其他成分(賦形劑)",
+          "title_html": "其他成分(賦形劑)",
+          "path": [
+            "成分",
+            "其他成分(賦形劑)"
+          ],
+          "content_text": "Cetanol、Stearic Acid、Isoproply Palmitate、Triethanolamine、Xanthan Gum、Imidazolidinyl Urea、Aloe Vera Juice、Citric Acid、Purified Water。",
+          "content_html": "<p><span style=\"color:black;\">Cetanol</span><span style=\"color:black;font-family:標楷體;\">、</span><span style=\"color:black;\">Stearic Acid</span><span style=\"color:black;font-family:標楷體;\">、</span><span style=\"color:black;\">Isoproply Palmitate</span><span style=\"color:black;font-family:標楷體;\">、</span><span style=\"color:black;\">Triethanolamine</span><span style=\"color:black;font-family:標楷體;\">、</span><span style=\"color:black;\">Xanthan Gum</span><span style=\"color:black;font-family:標楷體;\">、</span><span style=\"color:black;\">Imidazolidinyl Urea</span><span style=\"color:black;font-family:標楷體;\">、</span><span style=\"color:black;\">Aloe Vera Juice</span><span style=\"color:black;font-family:標楷體;\">、</span><span style=\"color:black;\">Citric Acid</span><span style=\"color:black;font-family:標楷體;\">、</span><span style=\"color:black;\">Purified Water</span><span style=\"color:black;font-family:標楷體;\">。</span></p>",
+          "search_text": "1.2\n其他成分(賦形劑)\nCetanol、Stearic Acid、Isoproply Palmitate、Triethanolamine、Xanthan Gum、Imidazolidinyl Urea、Aloe Vera Juice、Citric Acid、Purified Water。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "2",
+          "parent_id": null,
+          "level": 1,
+          "number": "2",
+          "title": "用途(適應症)",
+          "title_html": "用途(適應症)",
+          "path": [
+            "用途(適應症)"
+          ],
+          "content_text": "溼疹或皮膚炎。",
+          "content_html": "<p><span style=\"color:black;font-family:標楷體;\">溼疹或皮膚炎。</span></p>",
+          "search_text": "2\n用途(適應症)\n溼疹或皮膚炎。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3",
+          "parent_id": null,
+          "level": 1,
+          "number": "3",
+          "title": "使用上注意事項",
+          "title_html": "使用上注意事項",
+          "path": [
+            "使用上注意事項"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3\n使用上注意事項",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": true
+          }
+        },
+        {
+          "id": "3.1",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.1",
+          "title": "有下列情形者，請勿使用",
+          "title_html": "有下列情形者，請勿使用",
+          "path": [
+            "使用上注意事項",
+            "有下列情形者，請勿使用"
+          ],
+          "content_text": "曾因本藥成分引起過敏。",
+          "content_html": "<p><strong>曾因本藥成分引起過敏。</strong></p>",
+          "search_text": "3.1\n有下列情形者，請勿使用\n曾因本藥成分引起過敏。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.2",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.2",
+          "title": "有下列情形者，使用前請洽醫師診治",
+          "title_html": "有下列情形者，使用前請洽醫師診治",
+          "path": [
+            "使用上注意事項",
+            "有下列情形者，使用前請洽醫師診治"
+          ],
+          "content_text": "三歲以下。 有深部皮膚組織感染。",
+          "content_html": "<ol><li><strong>三歲以下。</strong></li><li><strong>有深部皮膚組織感染。</strong></li></ol>",
+          "search_text": "3.2\n有下列情形者，使用前請洽醫師診治\n三歲以下。 有深部皮膚組織感染。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.3",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.3",
+          "title": "有下列情形者，使用前請先諮詢醫師藥師藥劑生",
+          "title_html": "有下列情形者，使用前請先諮詢醫師藥師藥劑生",
+          "path": [
+            "使用上注意事項",
+            "有下列情形者，使用前請先諮詢醫師藥師藥劑生"
+          ],
+          "content_text": "兒童、孕婦、可能懷孕婦女及哺乳婦。 要使用於臉部。",
+          "content_html": "<ol><li><strong>兒童、孕婦、可能懷孕婦女及哺乳婦。</strong></li><li><strong>要使用於臉部。</strong></li></ol>",
+          "search_text": "3.3\n有下列情形者，使用前請先諮詢醫師藥師藥劑生\n兒童、孕婦、可能懷孕婦女及哺乳婦。 要使用於臉部。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.4",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.4",
+          "title": "其他使用上注意事項",
+          "title_html": "其他使用上注意事項",
+          "path": [
+            "使用上注意事項",
+            "其他使用上注意事項"
+          ],
+          "content_text": "為防止兒童誤食請妥善保管。 避免陽光直射。 勿超過建議使用量或使用次數。 使用部位或其周圍髒污時，請洗乾淨後再用藥。 使用本藥前後應徹底洗淨雙手。 本藥限於外用不得內服，亦不得用於眼睛四周或黏膜(如口腔、鼻腔、陰道、陰囊、外陰部等)，潰爛、龜裂或嚴重外傷的患部。 請注意不要誤入眼睛。萬一誤入眼睛，請立刻以水或溫水沖洗，並立刻前往眼科就醫。 本藥勿使用於大面積之體表(以超過使用者的兩手掌面積為參考)。 使用後請保持塗抹部位透氣，勿密封，以免增加副作用。 請勿使用在患部以外，也勿當作預防使用。 本藥不可連續使用超過7天。 皮膚的黴菌或細菌性皮膚感染有時不易與其它皮膚炎區分，誤用類固醇會使病情惡化並造成日後診斷及治療之困難。 小孩長期使用較易引起庫欣氏症候群及腎上腺功能障礙。 臉部、腋部及鼠蹊部，若長期使用類固醇容易出現局部皮膚萎縮。 癬類或其他皮膚感染症，應使用抗感染劑，單獨使用類固醇會使病情惡化。 若在停止使用本藥後數周(通常為兩周內)症狀復發，或症狀已緩解，但皮膚發紅、刺痛、灼熱感，可能為停藥症後群，請持此說明書諮詢醫師藥師藥劑生。",
+          "content_html": "<ol><li><strong>為防止兒童誤食請妥善保管。</strong></li><li><strong>避免陽光直射。</strong></li><li><strong>勿超過建議使用量或使用次數。</strong></li><li><strong>使用部位或其周圍髒污時，請洗乾淨後再用藥。</strong></li><li><strong>使用本藥前後應徹底洗淨雙手。</strong></li><li><strong>本藥限於外用不得內服，亦不得用於眼睛四周或黏膜(如口腔、鼻腔、陰道、陰囊、外陰部等)，潰爛、龜裂或嚴重外傷的患部。</strong></li><li><strong>請注意不要誤入眼睛。萬一誤入眼睛，請立刻以水或溫水沖洗，並立刻前往眼科就醫。</strong></li><li><strong>本藥勿使用於大面積之體表(以超過使用者的兩手掌面積為參考)。</strong></li><li><strong>使用後請保持塗抹部位透氣，勿密封，以免增加副作用。</strong></li><li><strong>請勿使用在患部以外，也勿當作預防使用。</strong></li><li><strong>本藥不可連續使用超過7天。</strong></li><li><strong>皮膚的黴菌或細菌性皮膚感染有時不易與其它皮膚炎區分，誤用類固醇會使病情惡化並造成日後診斷及治療之困難。</strong></li><li><strong>小孩長期使用較易引起庫欣氏症候群及腎上腺功能障礙。</strong></li><li><strong>臉部、腋部及鼠蹊部，若長期使用類固醇容易出現局部皮膚萎縮。</strong></li><li><strong>癬類或其他皮膚感染症，應使用抗感染劑，單獨使用類固醇會使病情惡化。</strong></li><li><strong>若在停止使用本藥後數周(通常為兩周內)症狀復發，或症狀已緩解，但皮膚發紅、刺痛、灼熱感，可能為停藥症後群，請持此說明書諮詢醫師藥師藥劑生。</strong></li></ol>",
+          "search_text": "3.4\n其他使用上注意事項\n為防止兒童誤食請妥善保管。 避免陽光直射。 勿超過建議使用量或使用次數。 使用部位或其周圍髒污時，請洗乾淨後再用藥。 使用本藥前後應徹底洗淨雙手。 本藥限於外用不得內服，亦不得用於眼睛四周或黏膜(如口腔、鼻腔、陰道、陰囊、外陰部等)，潰爛、龜裂或嚴重外傷的患部。 請注意不要誤入眼睛。萬一誤入眼睛，請立刻以水或溫水沖洗，並立刻前往眼科就醫。 本藥勿使用於大面積之體表(以超過使用者的兩手掌面積為參考)。 使用後請保持塗抹部位透氣，勿密封，以免增加副作用。 請勿使用在患部以外，也勿當作預防使用。 本藥不可連續使用超過7天。 皮膚的黴菌或細菌性皮膚感染有時不易與其它皮膚炎區分，誤用類固醇會使病情惡化並造成日後診斷及治療之困難。 小孩長期使用較易引起庫欣氏症候群及腎上腺功能障礙。 臉部、腋部及鼠蹊部，若長期使用類固醇容易出現局部皮膚萎縮。 癬類或其他皮膚感染症，應使用抗感染劑，單獨使用類固醇會使病情惡化。 若在停止使用本藥後數周(通常為兩周內)症狀復發，或症狀已緩解，但皮膚發紅、刺痛、灼熱感，可能為停藥症後群，請持此說明書諮詢醫師藥師藥劑生。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "4",
+          "parent_id": null,
+          "level": 1,
+          "number": "4",
+          "title": "用法用量",
+          "title_html": "用法用量",
+          "path": [
+            "用法用量"
+          ],
+          "content_text": "1天3〜4次取適量塗擦於患區",
+          "content_html": "<figure class=\"table\"><table><tbody><tr><td style=\"border:1.0pt solid windowtext;padding:0cm 5.4pt;vertical-align:top;width:77.95pt;\">1<span style=\"font-family:標楷體;\">天</span>3<span style=\"font-family:標楷體;\">〜</span>4<span style=\"font-family:標楷體;\">次</span></td><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:none;border-right-style:solid;border-top-style:solid;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:120.5pt;\"><span style=\"font-family:標楷體;\">取適量塗擦於患區</span></td></tr></tbody></table></figure>",
+          "search_text": "4\n用法用量\n1天3〜4次取適量塗擦於患區",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5",
+          "parent_id": null,
+          "level": 1,
+          "number": "5",
+          "title": "警語",
+          "title_html": "警語",
+          "path": [
+            "警語"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "5\n警語",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": true
+          }
+        },
+        {
+          "id": "5.2",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.1",
+          "title": "使用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生",
+          "title_html": "使用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生",
+          "path": [
+            "警語",
+            "使用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生"
+          ],
+          "content_text": "身體部位 副作用 皮膚 搔癢、刺痛、紅斑、皮膚感染、毛囊炎、青春痘、皮膚濕軟、繼發性感染、多毛症、皮膚萎縮、痱子、毛細管擴張。 停藥症後群(使用本藥一段時間後，停藥時可能會有發紅、灼熱或刺痛感、劇烈搔癢、脫皮、滲膿等相關副作用，且可能蔓延超出原本治療範圍)。 全身性庫欣氏症候群(如滿月臉、體重增加、疲倦、高血壓、多毛症、月經異常、人格異常、水腫、多尿、多渴等)。繼發性腎上腺功能不足(如疲倦、無力、噁心嘔吐、食慾不振、體重減輕、低血壓、腹痛、便祕或腹瀉等)。",
+          "content_html": "<figure class=\"table\" style=\"width:361.45pt;\"><table><tbody><tr><td style=\"border:1.0pt solid windowtext;padding:0cm 5.4pt;vertical-align:top;width:77.95pt;\"><strong>身體部位</strong></td><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:none;border-right-style:solid;border-top-style:solid;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:10.0cm;\"><p style=\"margin-left:1.0cm;\"><strong>副作用</strong></p></td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:77.95pt;\"><strong>皮膚</strong></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:10.0cm;\"><p><strong>搔癢、刺痛、紅斑、皮膚感染、毛囊炎、青春痘、皮膚濕軟、繼發性感染、多毛症、皮膚萎縮、痱子、毛細管擴張。</strong></p><p><strong>停藥症後群(使用本藥一段時間後，停藥時可能會有發紅、灼熱或刺痛感、劇烈搔癢、脫皮、滲膿等相關副作用，且可能蔓延超出原本治療範圍)。</strong></p></td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:77.95pt;\"><strong>全身性</strong></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:10.0cm;\"><strong>庫欣氏症候群(如滿月臉、體重增加、疲倦、高血壓、多毛症、月經異常、人格異常、水腫、多尿、多渴等)。繼發性腎上腺功能不足(如疲倦、無力、噁心嘔吐、食慾不振、體重減輕、低血壓、腹痛、便祕或腹瀉等)。</strong></td></tr></tbody></table></figure>",
+          "search_text": "5.1\n使用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生\n身體部位 副作用 皮膚 搔癢、刺痛、紅斑、皮膚感染、毛囊炎、青春痘、皮膚濕軟、繼發性感染、多毛症、皮膚萎縮、痱子、毛細管擴張。 停藥症後群(使用本藥一段時間後，停藥時可能會有發紅、灼熱或刺痛感、劇烈搔癢、脫皮、滲膿等相關副作用，且可能蔓延超出原本治療範圍)。 全身性庫欣氏症候群(如滿月臉、體重增加、疲倦、高血壓、多毛症、月經異常、人格異常、水腫、多尿、多渴等)。繼發性腎上腺功能不足(如疲倦、無力、噁心嘔吐、食慾不振、體重減輕、低血壓、腹痛、便祕或腹瀉等)。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.4",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.2",
+          "title": "使用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治",
+          "title_html": "使用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治",
+          "path": [
+            "警語",
+            "使用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治"
+          ],
+          "content_text": "若有上述外之其他不適情況產生。 使用7天後，自覺狀況沒有改善或更惡化。",
+          "content_html": "<ol><li><strong>若有上述外之其他不適情況產生。</strong></li><li><strong>使用7天後，自覺狀況沒有改善或更惡化。</strong></li></ol>",
+          "search_text": "5.2\n使用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治\n若有上述外之其他不適情況產生。 使用7天後，自覺狀況沒有改善或更惡化。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6",
+          "parent_id": null,
+          "level": 1,
+          "number": "6",
+          "title": "包裝",
+          "title_html": "包裝",
+          "path": [
+            "包裝"
+          ],
+          "content_text": "4000毫升以下玻璃瓶裝、塑膠瓶裝。",
+          "content_html": "<p>4000<span style=\"font-family:標楷體;\">毫升以下玻璃瓶裝、塑膠瓶裝。</span></p>",
+          "search_text": "6\n包裝\n4000毫升以下玻璃瓶裝、塑膠瓶裝。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "7",
+          "parent_id": null,
+          "level": 1,
+          "number": "7",
+          "title": "儲存方式",
+          "title_html": "儲存方式",
+          "path": [
+            "儲存方式"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "7\n儲存方式",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        }
+      ],
+      "full_text": "【作用】本品含腎上腺皮脂賀爾蒙，具消炎、止癢和血管收縮效果，可治療異位性皮膚炎、接觸性皮膚炎及非特異性搔癢症。\n1\n成分\n1.1\n有效成分及含量\nHydrocortisone Acetate 10.0 mg/gm\n1.2\n其他成分(賦形劑)\nCetanol、Stearic Acid、Isoproply Palmitate、Triethanolamine、Xanthan Gum、Imidazolidinyl Urea、Aloe Vera Juice、Citric Acid、Purified Water。\n2\n用途(適應症)\n溼疹或皮膚炎。\n3\n使用上注意事項\n3.1\n有下列情形者，請勿使用\n曾因本藥成分引起過敏。\n3.2\n有下列情形者，使用前請洽醫師診治\n三歲以下。 有深部皮膚組織感染。\n3.3\n有下列情形者，使用前請先諮詢醫師藥師藥劑生\n兒童、孕婦、可能懷孕婦女及哺乳婦。 要使用於臉部。\n3.4\n其他使用上注意事項\n為防止兒童誤食請妥善保管。 避免陽光直射。 勿超過建議使用量或使用次數。 使用部位或其周圍髒污時，請洗乾淨後再用藥。 使用本藥前後應徹底洗淨雙手。 本藥限於外用不得內服，亦不得用於眼睛四周或黏膜(如口腔、鼻腔、陰道、陰囊、外陰部等)，潰爛、龜裂或嚴重外傷的患部。 請注意不要誤入眼睛。萬一誤入眼睛，請立刻以水或溫水沖洗，並立刻前往眼科就醫。 本藥勿使用於大面積之體表(以超過使用者的兩手掌面積為參考)。 使用後請保持塗抹部位透氣，勿密封，以免增加副作用。 請勿使用在患部以外，也勿當作預防使用。 本藥不可連續使用超過7天。 皮膚的黴菌或細菌性皮膚感染有時不易與其它皮膚炎區分，誤用類固醇會使病情惡化並造成日後診斷及治療之困難。 小孩長期使用較易引起庫欣氏症候群及腎上腺功能障礙。 臉部、腋部及鼠蹊部，若長期使用類固醇容易出現局部皮膚萎縮。 癬類或其他皮膚感染症，應使用抗感染劑，單獨使用類固醇會使病情惡化。 若在停止使用本藥後數周(通常為兩周內)症狀復發，或症狀已緩解，但皮膚發紅、刺痛、灼熱感，可能為停藥症後群，請持此說明書諮詢醫師藥師藥劑生。\n4\n用法用量\n1天3〜4次取適量塗擦於患區\n5\n警語\n5.1\n使用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生\n身體部位 副作用 皮膚 搔癢、刺痛、紅斑、皮膚感染、毛囊炎、青春痘、皮膚濕軟、繼發性感染、多毛症、皮膚萎縮、痱子、毛細管擴張。 停藥症後群(使用本藥一段時間後，停藥時可能會有發紅、灼熱或刺痛感、劇烈搔癢、脫皮、滲膿等相關副作用，且可能蔓延超出原本治療範圍)。 全身性庫欣氏症候群(如滿月臉、體重增加、疲倦、高血壓、多毛症、月經異常、人格異常、水腫、多尿、多渴等)。繼發性腎上腺功能不足(如疲倦、無力、噁心嘔吐、食慾不振、體重減輕、低血壓、腹痛、便祕或腹瀉等)。\n5.2\n使用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治\n若有上述外之其他不適情況產生。 使用7天後，自覺狀況沒有改善或更惡化。\n6\n包裝\n4000毫升以下玻璃瓶裝、塑膠瓶裝。\n7\n儲存方式",
+      "main_factories": [
+        {
+          "number": "1",
+          "name": "寶齡富錦生技股份有限公司平鎮廠",
+          "address": "桃園市平鎮區興隆路２６６號"
+        }
+      ],
+      "sub_factories": [],
+      "companies": [
+        {
+          "number": "1",
+          "name": "寶齡富錦生技股份有限公司",
+          "address": "台北市南港區園區街三號16樓"
+        }
+      ]
+    }
+  ]
+}

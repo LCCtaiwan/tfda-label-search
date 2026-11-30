@@ -1,0 +1,955 @@
+{
+  "schema_version": 1,
+  "retrieved_at": "2026-11-30T18:36:07.412952+00:00",
+  "source": {
+    "provider": "衛生福利部食品藥物管理署",
+    "endpoint": "https://mcp.fda.gov.tw/Serv/Query.asmx/GetDrugDoc",
+    "query": {
+      "license": "",
+      "s_code": "",
+      "startdate": "2022/10/31",
+      "enddate": "2022/10/31"
+    }
+  },
+  "document_count": 1,
+  "invalid_xml_chars_removed": 0,
+  "documents": [
+    {
+      "id": "衛署藥製字第045675號:1",
+      "source_kind": "tfda_structured_insert",
+      "license_no": "衛署藥製字第045675號",
+      "matched_license_code": "",
+      "matched_nhi_code": "",
+      "drug_name_zh": "理研胃腸藥三層錠",
+      "drug_name_en": "RIKEN ICHIOYAKU TRIPLE TABLETS",
+      "drug_category": "醫師藥師藥劑生指示藥品",
+      "display_category": "",
+      "version": "1",
+      "approved_at": "2022-10-31",
+      "characteristics": {
+        "html": "<p>理研胃腸藥三層錠，其製劑分為三層：<br>外層含有制酸劑，能中和過多的胃酸，保護且修護受創的胃黏膜，呈現最適合消化酵素作用之狀態。<br>內層含有：消化酵素，膽汁分泌促進劑，鎮痛，鎮痙劑，能幫助消化，改善不舒服之症狀。</p>",
+        "text": "理研胃腸藥三層錠，其製劑分為三層： 外層含有制酸劑，能中和過多的胃酸，保護且修護受創的胃黏膜，呈現最適合消化酵素作用之狀態。 內層含有：消化酵素，膽汁分泌促進劑，鎮痛，鎮痙劑，能幫助消化，改善不舒服之症狀。"
+      },
+      "warning": {
+        "html": "",
+        "text": ""
+      },
+      "sections": [
+        {
+          "id": "1",
+          "parent_id": null,
+          "level": 1,
+          "number": "1",
+          "title": "成分",
+          "title_html": "成分",
+          "path": [
+            "成分"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "1\n成分",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.1",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.1",
+          "title": "有效成分及含量",
+          "title_html": "有效成分及含量",
+          "path": [
+            "成分",
+            "有效成分及含量"
+          ],
+          "content_text": "外 層 Aldioxa10mg Synthetic Hydrotalcite100mg Sodium Bicarbonate50mg 內 層 Biodiastase 100015mg Dehydrocholic Acid20mg Scopolia Extract 15mg3.33mg",
+          "content_html": "<figure class=\"table\"><table><tbody><tr><td style=\"border-style:solid;\" rowspan=\"3\"><p>外</p><p>層</p></td><td style=\"border-style:solid;\">Aldioxa</td><td style=\"border-style:solid;\">10mg</td></tr><tr><td style=\"border-style:solid;\">Synthetic Hydrotalcite</td><td style=\"border-style:solid;\">100mg</td></tr><tr><td style=\"border-style:solid;\">Sodium Bicarbonate</td><td style=\"border-style:solid;\">50mg</td></tr><tr><td style=\"border-style:solid;\" rowspan=\"3\"><p>內</p><p>層</p></td><td style=\"border-style:solid;\">Biodiastase 1000</td><td style=\"border-style:solid;\">15mg</td></tr><tr><td style=\"border-style:solid;\">Dehydrocholic Acid</td><td style=\"border-style:solid;\">20mg</td></tr><tr><td style=\"border-style:solid;\">Scopolia Extract<br>15mg</td><td style=\"border-style:solid;\">3.33mg</td></tr></tbody></table></figure>",
+          "search_text": "1.1\n有效成分及含量\n外 層 Aldioxa10mg Synthetic Hydrotalcite100mg Sodium Bicarbonate50mg 內 層 Biodiastase 100015mg Dehydrocholic Acid20mg Scopolia Extract 15mg3.33mg",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.2",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.2",
+          "title": "其他成分(賦形劑)",
+          "title_html": "其他成分(賦形劑)",
+          "path": [
+            "成分",
+            "其他成分(賦形劑)"
+          ],
+          "content_text": "外層:Lactose、Crystalline Cellulose、Hydroxypropyl Starch、L-Menthol、 Magnesium Stearate 內層:Light Anhydrous Silicic Acid、Lactose、 Anhydrous Dibasic Calcium Phosphate、 Low Substituted Hydroxypropylcellulose、Magnesium Stearate",
+          "content_html": "<p>外層:Lactose、Crystalline Cellulose、Hydroxypropyl Starch、L-Menthol、<br>Magnesium Stearate<br>內層:Light Anhydrous Silicic Acid、Lactose、 Anhydrous Dibasic Calcium<br>Phosphate、 Low Substituted Hydroxypropylcellulose、Magnesium Stearate</p>",
+          "search_text": "1.2\n其他成分(賦形劑)\n外層:Lactose、Crystalline Cellulose、Hydroxypropyl Starch、L-Menthol、 Magnesium Stearate 內層:Light Anhydrous Silicic Acid、Lactose、 Anhydrous Dibasic Calcium Phosphate、 Low Substituted Hydroxypropylcellulose、Magnesium Stearate",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "2",
+          "parent_id": null,
+          "level": 1,
+          "number": "2",
+          "title": "用途(適應症)",
+          "title_html": "用途(適應症)",
+          "path": [
+            "用途(適應症)"
+          ],
+          "content_text": "胃痛、胃酸過多、消化不良、食慾不振、腹部脹氣。",
+          "content_html": "<p>胃痛、胃酸過多、消化不良、食慾不振、腹部脹氣。</p>",
+          "search_text": "2\n用途(適應症)\n胃痛、胃酸過多、消化不良、食慾不振、腹部脹氣。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3",
+          "parent_id": null,
+          "level": 1,
+          "number": "3",
+          "title": "使用上注意事項",
+          "title_html": "使用上注意事項",
+          "path": [
+            "使用上注意事項"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3\n使用上注意事項",
+          "images": [],
+          "style": {
+            "border": true,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.1",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.1",
+          "title": "有下列情形者，請勿使用",
+          "title_html": "有下列情形者，請勿使用",
+          "path": [
+            "使用上注意事項",
+            "有下列情形者，請勿使用"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.1\n有下列情形者，請勿使用",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.1.1",
+          "parent_id": "3.1",
+          "level": 3,
+          "number": "3.1.1",
+          "title": "曾因本藥成分引起過敏的人。",
+          "title_html": "曾因本藥成分引起過敏的人。",
+          "path": [
+            "使用上注意事項",
+            "有下列情形者，請勿使用",
+            "曾因本藥成分引起過敏的人。"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.1.1\n曾因本藥成分引起過敏的人。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.1.2",
+          "parent_id": "3.1",
+          "level": 3,
+          "number": "3.1.2",
+          "title": "未滿5歲 。",
+          "title_html": "未滿5歲 。",
+          "path": [
+            "使用上注意事項",
+            "有下列情形者，請勿使用",
+            "未滿5歲 。"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.1.2\n未滿5歲 。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.2",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.2",
+          "title": "有下列情形者，使用前請洽醫師診治",
+          "title_html": "有下列情形者，使用前請洽醫師診治",
+          "path": [
+            "使用上注意事項",
+            "有下列情形者，使用前請洽醫師診治"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.2\n有下列情形者，使用前請洽醫師診治",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.2.1",
+          "parent_id": "3.2",
+          "level": 3,
+          "number": "3.2.1",
+          "title": "正在接受醫師治療的人。",
+          "title_html": "正在接受醫師治療的人。",
+          "path": [
+            "使用上注意事項",
+            "有下列情形者，使用前請洽醫師診治",
+            "正在接受醫師治療的人。"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.2.1\n正在接受醫師治療的人。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.2.2",
+          "parent_id": "3.2",
+          "level": 3,
+          "number": "3.2.2",
+          "title": "消化道潰瘍的人。",
+          "title_html": "消化道潰瘍的人。",
+          "path": [
+            "使用上注意事項",
+            "有下列情形者，使用前請洽醫師診治",
+            "消化道潰瘍的人。"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.2.2\n消化道潰瘍的人。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.2.3",
+          "parent_id": "3.2",
+          "level": 3,
+          "number": "3.2.3",
+          "title": "有腎臟疾病的人。",
+          "title_html": "有腎臟疾病的人。",
+          "path": [
+            "使用上注意事項",
+            "有下列情形者，使用前請洽醫師診治",
+            "有腎臟疾病的人。"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.2.3\n有腎臟疾病的人。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.2.4",
+          "parent_id": "3.2",
+          "level": 3,
+          "number": "3.2.4",
+          "title": "須限鹽飲食的的人。",
+          "title_html": "須限鹽飲食的的人。",
+          "path": [
+            "使用上注意事項",
+            "有下列情形者，使用前請洽醫師診治",
+            "須限鹽飲食的的人。"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.2.4\n須限鹽飲食的的人。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.2.5",
+          "parent_id": "3.2",
+          "level": 3,
+          "number": "3.2.5",
+          "title": "有高血壓、心臟病、腎疾、腹水、水腫的人。",
+          "title_html": "有高血壓、心臟病、腎疾、腹水、水腫的人。",
+          "path": [
+            "使用上注意事項",
+            "有下列情形者，使用前請洽醫師診治",
+            "有高血壓、心臟病、腎疾、腹水、水腫的人。"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.2.5\n有高血壓、心臟病、腎疾、腹水、水腫的人。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.2.6",
+          "parent_id": "3.2",
+          "level": 3,
+          "number": "3.2.6",
+          "title": "腎衰竭病患(長期服用含鋁胃藥可能導致或加重透析治療引起之透析性骨軟化症、透析性腦病變及低磷血 症，應謹慎小心使用)。",
+          "title_html": "腎衰竭病患(長期服用含鋁胃藥可能導致或加重透析治療引起之透析性骨軟化症、透析性腦病變及低磷血 症，應謹慎小心使用)。",
+          "path": [
+            "使用上注意事項",
+            "有下列情形者，使用前請洽醫師診治",
+            "腎衰竭病患(長期服用含鋁胃藥可能導致或加重透析治療引起之透析性骨軟化症、透析性腦病變及低磷血 症，應謹慎小心使用)。"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.2.6\n腎衰竭病患(長期服用含鋁胃藥可能導致或加重透析治療引起之透析性骨軟化症、透析性腦病變及低磷血 症，應謹慎小心使用)。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.3",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.3",
+          "title": "有下列情形者，使用前請先諮詢醫師藥師藥劑生",
+          "title_html": "有下列情形者，使用前請先諮詢醫師藥師藥劑生",
+          "path": [
+            "使用上注意事項",
+            "有下列情形者，使用前請先諮詢醫師藥師藥劑生"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.3\n有下列情形者，使用前請先諮詢醫師藥師藥劑生",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.3.1",
+          "parent_id": "3.3",
+          "level": 3,
+          "number": "3.3.1",
+          "title": "孕婦、可能懷孕婦女及哺乳婦。",
+          "title_html": "孕婦、可能懷孕婦女及哺乳婦。",
+          "path": [
+            "使用上注意事項",
+            "有下列情形者，使用前請先諮詢醫師藥師藥劑生",
+            "孕婦、可能懷孕婦女及哺乳婦。"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.3.1\n孕婦、可能懷孕婦女及哺乳婦。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.3.2",
+          "parent_id": "3.3",
+          "level": 3,
+          "number": "3.3.2",
+          "title": "與其他藥品併用時。",
+          "title_html": "與其他藥品併用時。",
+          "path": [
+            "使用上注意事項",
+            "有下列情形者，使用前請先諮詢醫師藥師藥劑生",
+            "與其他藥品併用時。"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.3.2\n與其他藥品併用時。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.4",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.4",
+          "title": "其他使用上注意事項",
+          "title_html": "其他使用上注意事項",
+          "path": [
+            "使用上注意事項",
+            "其他使用上注意事項"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.4\n其他使用上注意事項",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.4.1",
+          "parent_id": "3.4",
+          "level": 3,
+          "number": "3.4.1",
+          "title": "為防止兒童誤食請妥善保管。",
+          "title_html": "為防止兒童誤食請妥善保管。",
+          "path": [
+            "使用上注意事項",
+            "其他使用上注意事項",
+            "為防止兒童誤食請妥善保管。"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.4.1\n為防止兒童誤食請妥善保管。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.4.2",
+          "parent_id": "3.4",
+          "level": 3,
+          "number": "3.4.2",
+          "title": "避免陽光直射。",
+          "title_html": "避免陽光直射。",
+          "path": [
+            "使用上注意事項",
+            "其他使用上注意事項",
+            "避免陽光直射。"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.4.2\n避免陽光直射。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.4.3",
+          "parent_id": "3.4",
+          "level": 3,
+          "number": "3.4.3",
+          "title": "勿超過建議使用量。",
+          "title_html": "勿超過建議使用量。",
+          "path": [
+            "使用上注意事項",
+            "其他使用上注意事項",
+            "勿超過建議使用量。"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.4.3\n勿超過建議使用量。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.4.4",
+          "parent_id": "3.4",
+          "level": 3,
+          "number": "3.4.4",
+          "title": "一天內不可服用超過一日最大使用量，也不可連續服用一日最大使用量兩週以上。",
+          "title_html": "一天內不可服用超過一日最大使用量，也不可連續服用一日最大使用量兩週以上。",
+          "path": [
+            "使用上注意事項",
+            "其他使用上注意事項",
+            "一天內不可服用超過一日最大使用量，也不可連續服用一日最大使用量兩週以上。"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.4.4\n一天內不可服用超過一日最大使用量，也不可連續服用一日最大使用量兩週以上。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.4.5",
+          "parent_id": "3.4",
+          "level": 3,
+          "number": "3.4.5",
+          "title": "如長期與鈣質牛奶併用，會引起高血鈣、腎衰竭、鹼中毒、噁心、嘔吐、頭痛、意識不清、厭食等現象。",
+          "title_html": "如長期與鈣質牛奶併用，會引起高血鈣、腎衰竭、鹼中毒、噁心、嘔吐、頭痛、意識不清、厭食等現象。",
+          "path": [
+            "使用上注意事項",
+            "其他使用上注意事項",
+            "如長期與鈣質牛奶併用，會引起高血鈣、腎衰竭、鹼中毒、噁心、嘔吐、頭痛、意識不清、厭食等現象。"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.4.5\n如長期與鈣質牛奶併用，會引起高血鈣、腎衰竭、鹼中毒、噁心、嘔吐、頭痛、意識不清、厭食等現象。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.4.6",
+          "parent_id": "3.4",
+          "level": 3,
+          "number": "3.4.6",
+          "title": "腎臟病患者使用高劑量會引起鹼中毒；會加重高血壓、心衰竭、腎衰竭、水腫、腹水。",
+          "title_html": "腎臟病患者使用高劑量會引起鹼中毒；會加重高血壓、心衰竭、腎衰竭、水腫、腹水。",
+          "path": [
+            "使用上注意事項",
+            "其他使用上注意事項",
+            "腎臟病患者使用高劑量會引起鹼中毒；會加重高血壓、心衰竭、腎衰竭、水腫、腹水。"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.4.6\n腎臟病患者使用高劑量會引起鹼中毒；會加重高血壓、心衰竭、腎衰竭、水腫、腹水。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.4.7",
+          "parent_id": "3.4",
+          "level": 3,
+          "number": "3.4.7",
+          "title": "可能引起腹脹、打嗝。",
+          "title_html": "可能引起腹脹、打嗝。",
+          "path": [
+            "使用上注意事項",
+            "其他使用上注意事項",
+            "可能引起腹脹、打嗝。"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.4.7\n可能引起腹脹、打嗝。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.4.8",
+          "parent_id": "3.4",
+          "level": 3,
+          "number": "3.4.8",
+          "title": "制酸劑之錠劑應嚼碎後吞服。",
+          "title_html": "制酸劑之錠劑應嚼碎後吞服。",
+          "path": [
+            "使用上注意事項",
+            "其他使用上注意事項",
+            "制酸劑之錠劑應嚼碎後吞服。"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.4.8\n制酸劑之錠劑應嚼碎後吞服。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.4.9",
+          "parent_id": "3.4",
+          "level": 3,
+          "number": "3.4.9",
+          "title": "小兒應在成人的指導或是協助下服用。",
+          "title_html": "小兒應在成人的指導或是協助下服用。",
+          "path": [
+            "使用上注意事項",
+            "其他使用上注意事項",
+            "小兒應在成人的指導或是協助下服用。"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.4.9\n小兒應在成人的指導或是協助下服用。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.4.10",
+          "parent_id": "3.4",
+          "level": 3,
+          "number": "3.4.10",
+          "title": "服用本藥，可能會發生口渴、便秘或腹瀉的狀況，但並不常見。",
+          "title_html": "服用本藥，可能會發生口渴、便秘或腹瀉的狀況，但並不常見。",
+          "path": [
+            "使用上注意事項",
+            "其他使用上注意事項",
+            "服用本藥，可能會發生口渴、便秘或腹瀉的狀況，但並不常見。"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.4.10\n服用本藥，可能會發生口渴、便秘或腹瀉的狀況，但並不常見。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.4.11",
+          "parent_id": "3.4",
+          "level": 3,
+          "number": "3.4.11",
+          "title": "本劑服用之同時，應致力於飲食及生活習慣之改善調整。",
+          "title_html": "本劑服用之同時，應致力於飲食及生活習慣之改善調整。",
+          "path": [
+            "使用上注意事項",
+            "其他使用上注意事項",
+            "本劑服用之同時，應致力於飲食及生活習慣之改善調整。"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.4.11\n本劑服用之同時，應致力於飲食及生活習慣之改善調整。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "4",
+          "parent_id": null,
+          "level": 1,
+          "number": "4",
+          "title": "用法用量",
+          "title_html": "用法用量",
+          "path": [
+            "用法用量"
+          ],
+          "content_text": "年 齡劑 量 １５歲以上１次３錠１日３次， 飯後服用 １１歲以上，未滿１５歲１次２錠 ５歲以上，未滿１１歲１次１錠",
+          "content_html": "<figure class=\"table\"><table><tbody><tr><td style=\"border-style:solid;\">年 &nbsp;齡</td><td style=\"border-style:solid;\" colspan=\"2\">劑 &nbsp; &nbsp; &nbsp;　量</td></tr><tr><td style=\"border-style:solid;\">１５歲以上</td><td style=\"border-style:solid;\">１次３錠</td><td style=\"border-style:solid;\" rowspan=\"3\">１日３次，<br>飯後服用</td></tr><tr><td style=\"border-style:solid;\">１１歲以上，未滿１５歲</td><td style=\"border-style:solid;\">１次２錠</td></tr><tr><td style=\"border-style:solid;\">５歲以上，未滿１１歲</td><td style=\"border-style:solid;\">１次１錠</td></tr></tbody></table></figure>",
+          "search_text": "4\n用法用量\n年 齡劑 量 １５歲以上１次３錠１日３次， 飯後服用 １１歲以上，未滿１５歲１次２錠 ５歲以上，未滿１１歲１次１錠",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5",
+          "parent_id": null,
+          "level": 1,
+          "number": "5",
+          "title": "警語",
+          "title_html": "警語",
+          "path": [
+            "警語"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "5\n警語",
+          "images": [],
+          "style": {
+            "border": true,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.1",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.1",
+          "title": "服用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生",
+          "title_html": "服用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生",
+          "path": [
+            "警語",
+            "服用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生"
+          ],
+          "content_text": "身 體 部 位副 作 用 皮 膚發疹、搔癢 胃 腸 道噁心、嘔吐、腹瀉",
+          "content_html": "<figure class=\"table\"><table style=\"border-style:solid;\"><tbody><tr><td style=\"border-style:solid;\">身 &nbsp; &nbsp; &nbsp;體 &nbsp; &nbsp;部 &nbsp; &nbsp;位</td><td style=\"border-style:solid;\">副 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 作 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;用</td></tr><tr><td style=\"border-style:solid;\">皮 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;膚</td><td style=\"border-style:solid;\">發疹、搔癢</td></tr><tr><td style=\"border-style:solid;\">胃 &nbsp; &nbsp; &nbsp; &nbsp; 腸 &nbsp; &nbsp; &nbsp; 道</td><td style=\"border-style:solid;\">噁心、嘔吐、腹瀉</td></tr></tbody></table></figure>",
+          "search_text": "5.1\n服用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生\n身 體 部 位副 作 用 皮 膚發疹、搔癢 胃 腸 道噁心、嘔吐、腹瀉",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.3",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.2",
+          "title": "服用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治",
+          "title_html": "服用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治",
+          "path": [
+            "警語",
+            "服用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "5.2\n服用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.2.1",
+          "parent_id": "5.3",
+          "level": 3,
+          "number": "5.2.1",
+          "title": "若有任何不適情況產生。",
+          "title_html": "若有任何不適情況產生。",
+          "path": [
+            "警語",
+            "服用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治",
+            "若有任何不適情況產生。"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "5.2.1\n若有任何不適情況產生。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.2.2",
+          "parent_id": "5.3",
+          "level": 3,
+          "number": "5.2.2",
+          "title": "連續服用本藥兩週後，如果症狀沒有改善。",
+          "title_html": "連續服用本藥兩週後，如果症狀沒有改善。",
+          "path": [
+            "警語",
+            "服用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治",
+            "連續服用本藥兩週後，如果症狀沒有改善。"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "5.2.2\n連續服用本藥兩週後，如果症狀沒有改善。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6",
+          "parent_id": null,
+          "level": 1,
+          "number": "6",
+          "title": "包裝",
+          "title_html": "包裝",
+          "path": [
+            "包裝"
+          ],
+          "content_text": "6 ~ 1,000粒玻璃瓶裝。",
+          "content_html": "<p>6 ~ 1,000粒玻璃瓶裝。</p>",
+          "search_text": "6\n包裝\n6 ~ 1,000粒玻璃瓶裝。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "7",
+          "parent_id": null,
+          "level": 1,
+          "number": "7",
+          "title": "儲存方式",
+          "title_html": "儲存方式",
+          "path": [
+            "儲存方式"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "7\n儲存方式",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "7.1",
+          "parent_id": "7",
+          "level": 2,
+          "number": "7.1",
+          "title": "請避免濕氣，高溫及日光直射，緊閉瓶蓋，置於兒童拿不到的地方。",
+          "title_html": "請避免濕氣，高溫及日光直射，緊閉瓶蓋，置於兒童拿不到的地方。",
+          "path": [
+            "儲存方式",
+            "請避免濕氣，高溫及日光直射，緊閉瓶蓋，置於兒童拿不到的地方。"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "7.1\n請避免濕氣，高溫及日光直射，緊閉瓶蓋，置於兒童拿不到的地方。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "7.2",
+          "parent_id": "7",
+          "level": 2,
+          "number": "7.2",
+          "title": "為避免誤用及確保品質，請勿換裝其他容器。",
+          "title_html": "為避免誤用及確保品質，請勿換裝其他容器。",
+          "path": [
+            "儲存方式",
+            "為避免誤用及確保品質，請勿換裝其他容器。"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "7.2\n為避免誤用及確保品質，請勿換裝其他容器。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "7.3",
+          "parent_id": "7",
+          "level": 2,
+          "number": "7.3",
+          "title": "單包開封後，若未一次服用完畢，請折疊封口，以便保存，並及早服用。",
+          "title_html": "單包開封後，若未一次服用完畢，請折疊封口，以便保存，並及早服用。",
+          "path": [
+            "儲存方式",
+            "單包開封後，若未一次服用完畢，請折疊封口，以便保存，並及早服用。"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "7.3\n單包開封後，若未一次服用完畢，請折疊封口，以便保存，並及早服用。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "7.4",
+          "parent_id": "7",
+          "level": 2,
+          "number": "7.4",
+          "title": "請儲存於30℃以下。",
+          "title_html": "請儲存於30℃以下。",
+          "path": [
+            "儲存方式",
+            "請儲存於30℃以下。"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "7.4\n請儲存於30℃以下。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        }
+      ],
+      "full_text": "理研胃腸藥三層錠，其製劑分為三層： 外層含有制酸劑，能中和過多的胃酸，保護且修護受創的胃黏膜，呈現最適合消化酵素作用之狀態。 內層含有：消化酵素，膽汁分泌促進劑，鎮痛，鎮痙劑，能幫助消化，改善不舒服之症狀。\n1\n成分\n1.1\n有效成分及含量\n外 層 Aldioxa10mg Synthetic Hydrotalcite100mg Sodium Bicarbonate50mg 內 層 Biodiastase 100015mg Dehydrocholic Acid20mg Scopolia Extract 15mg3.33mg\n1.2\n其他成分(賦形劑)\n外層:Lactose、Crystalline Cellulose、Hydroxypropyl Starch、L-Menthol、 Magnesium Stearate 內層:Light Anhydrous Silicic Acid、Lactose、 Anhydrous Dibasic Calcium Phosphate、 Low Substituted Hydroxypropylcellulose、Magnesium Stearate\n2\n用途(適應症)\n胃痛、胃酸過多、消化不良、食慾不振、腹部脹氣。\n3\n使用上注意事項\n3.1\n有下列情形者，請勿使用\n3.1.1\n曾因本藥成分引起過敏的人。\n3.1.2\n未滿5歲 。\n3.2\n有下列情形者，使用前請洽醫師診治\n3.2.1\n正在接受醫師治療的人。\n3.2.2\n消化道潰瘍的人。\n3.2.3\n有腎臟疾病的人。\n3.2.4\n須限鹽飲食的的人。\n3.2.5\n有高血壓、心臟病、腎疾、腹水、水腫的人。\n3.2.6\n腎衰竭病患(長期服用含鋁胃藥可能導致或加重透析治療引起之透析性骨軟化症、透析性腦病變及低磷血 症，應謹慎小心使用)。\n3.3\n有下列情形者，使用前請先諮詢醫師藥師藥劑生\n3.3.1\n孕婦、可能懷孕婦女及哺乳婦。\n3.3.2\n與其他藥品併用時。\n3.4\n其他使用上注意事項\n3.4.1\n為防止兒童誤食請妥善保管。\n3.4.2\n避免陽光直射。\n3.4.3\n勿超過建議使用量。\n3.4.4\n一天內不可服用超過一日最大使用量，也不可連續服用一日最大使用量兩週以上。\n3.4.5\n如長期與鈣質牛奶併用，會引起高血鈣、腎衰竭、鹼中毒、噁心、嘔吐、頭痛、意識不清、厭食等現象。\n3.4.6\n腎臟病患者使用高劑量會引起鹼中毒；會加重高血壓、心衰竭、腎衰竭、水腫、腹水。\n3.4.7\n可能引起腹脹、打嗝。\n3.4.8\n制酸劑之錠劑應嚼碎後吞服。\n3.4.9\n小兒應在成人的指導或是協助下服用。\n3.4.10\n服用本藥，可能會發生口渴、便秘或腹瀉的狀況，但並不常見。\n3.4.11\n本劑服用之同時，應致力於飲食及生活習慣之改善調整。\n4\n用法用量\n年 齡劑 量 １５歲以上１次３錠１日３次， 飯後服用 １１歲以上，未滿１５歲１次２錠 ５歲以上，未滿１１歲１次１錠\n5\n警語\n5.1\n服用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生\n身 體 部 位副 作 用 皮 膚發疹、搔癢 胃 腸 道噁心、嘔吐、腹瀉\n5.2\n服用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治\n5.2.1\n若有任何不適情況產生。\n5.2.2\n連續服用本藥兩週後，如果症狀沒有改善。\n6\n包裝\n6 ~ 1,000粒玻璃瓶裝。\n7\n儲存方式\n7.1\n請避免濕氣，高溫及日光直射，緊閉瓶蓋，置於兒童拿不到的地方。\n7.2\n為避免誤用及確保品質，請勿換裝其他容器。\n7.3\n單包開封後，若未一次服用完畢，請折疊封口，以便保存，並及早服用。\n7.4\n請儲存於30℃以下。",
+      "main_factories": [
+        {
+          "number": "1",
+          "name": "中國化學製藥股份有限公司新豐工廠",
+          "address": "新竹縣新豐鄉坑子口１８２之１號"
+        }
+      ],
+      "sub_factories": [],
+      "companies": [
+        {
+          "number": "1",
+          "name": "婦潔藥品有限公司",
+          "address": "台北市松山區復興北路333號9樓之一"
+        }
+      ]
+    }
+  ]
+}

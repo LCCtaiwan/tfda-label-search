@@ -1,0 +1,371 @@
+{
+  "schema_version": 1,
+  "retrieved_at": "2026-11-30T19:07:54.310790+00:00",
+  "source": {
+    "provider": "衛生福利部食品藥物管理署",
+    "endpoint": "https://mcp.fda.gov.tw/Serv/Query.asmx/GetDrugDoc",
+    "query": {
+      "license": "",
+      "s_code": "",
+      "startdate": "2024/01/30",
+      "enddate": "2024/01/30"
+    }
+  },
+  "document_count": 1,
+  "invalid_xml_chars_removed": 0,
+  "documents": [
+    {
+      "id": "衛署成製字第014771號:2",
+      "source_kind": "tfda_structured_insert",
+      "license_no": "衛署成製字第014771號",
+      "matched_license_code": "",
+      "matched_nhi_code": "",
+      "drug_name_zh": "克司博 75% 酒精液",
+      "drug_name_en": "Kespol 75% Ethanol Solution",
+      "drug_category": "乙類成藥",
+      "display_category": "",
+      "version": "2",
+      "approved_at": "2024-01-30",
+      "characteristics": {
+        "html": "",
+        "text": ""
+      },
+      "warning": {
+        "html": "",
+        "text": ""
+      },
+      "sections": [
+        {
+          "id": "1",
+          "parent_id": null,
+          "level": 1,
+          "number": "1",
+          "title": "成分",
+          "title_html": "成分",
+          "path": [
+            "成分"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "1\n成分",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.1",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.1",
+          "title": "有效成分及含量",
+          "title_html": "有效成分及含量",
+          "path": [
+            "成分",
+            "有效成分及含量"
+          ],
+          "content_text": "Each mL contains Ethanol--95%--0.78 mL ( eq. to Ethanol -- 0.75 mL)",
+          "content_html": "<p>Each mL contains</p><p>Ethanol--95%--0.78 mL ( eq. to Ethanol -- 0.75 mL)</p>",
+          "search_text": "1.1\n有效成分及含量\nEach mL contains Ethanol--95%--0.78 mL ( eq. to Ethanol -- 0.75 mL)",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.2",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.2",
+          "title": "其他成分(賦形劑)",
+          "title_html": "其他成分(賦形劑)",
+          "path": [
+            "成分",
+            "其他成分(賦形劑)"
+          ],
+          "content_text": "Purified water",
+          "content_html": "<p>Purified water</p>",
+          "search_text": "1.2\n其他成分(賦形劑)\nPurified water",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "2",
+          "parent_id": null,
+          "level": 1,
+          "number": "2",
+          "title": "用途(適應症)",
+          "title_html": "用途(適應症)",
+          "path": [
+            "用途(適應症)"
+          ],
+          "content_text": "肌膚及手部之清潔、消毒、抗菌。",
+          "content_html": "<p>肌膚及手部之清潔、消毒、抗菌。</p>",
+          "search_text": "2\n用途(適應症)\n肌膚及手部之清潔、消毒、抗菌。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3",
+          "parent_id": null,
+          "level": 1,
+          "number": "3",
+          "title": "使用上注意事項",
+          "title_html": "使用上注意事項",
+          "path": [
+            "使用上注意事項"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3\n使用上注意事項",
+          "images": [],
+          "style": {
+            "border": true,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.1",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.1",
+          "title": "有下列情形者，請勿使用",
+          "title_html": "有下列情形者，請勿使用",
+          "path": [
+            "使用上注意事項",
+            "有下列情形者，請勿使用"
+          ],
+          "content_text": "曾因本藥成分引起過敏者。",
+          "content_html": "<p>曾因本藥成分引起過敏者。</p>",
+          "search_text": "3.1\n有下列情形者，請勿使用\n曾因本藥成分引起過敏者。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.2",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.2",
+          "title": "有下列情形者，使用前請洽醫師診治",
+          "title_html": "有下列情形者，使用前請洽醫師診治",
+          "path": [
+            "使用上注意事項",
+            "有下列情形者，使用前請洽醫師診治"
+          ],
+          "content_text": "使用時出現紅腫或搔癢等異常或過敏、刺激時請終止使用。",
+          "content_html": "<p>使用時出現紅腫或搔癢等異常或過敏、刺激時請終止使用。</p>",
+          "search_text": "3.2\n有下列情形者，使用前請洽醫師診治\n使用時出現紅腫或搔癢等異常或過敏、刺激時請終止使用。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.3",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.3",
+          "title": "有下列情形者，使用前請先諮詢醫師藥師藥劑生",
+          "title_html": "有下列情形者，使用前請先諮詢醫師藥師藥劑生",
+          "path": [
+            "使用上注意事項",
+            "有下列情形者，使用前請先諮詢醫師藥師藥劑生"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.3\n有下列情形者，使用前請先諮詢醫師藥師藥劑生",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.4",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.4",
+          "title": "其他使用上注意事項",
+          "title_html": "其他使用上注意事項",
+          "path": [
+            "使用上注意事項",
+            "其他使用上注意事項"
+          ],
+          "content_text": "(1) 含高濃度酒精，請遠離火源及避免直接日曬，請置於通風良好處，緊蓋容器。 (2) 使用時請避開眼睛、有傷口處之手指、皮膚、嘴唇等黏膜部位。 (3) 本產品溫和不殘留，敬請安心使用。 (4) 小孩須由大人輔導使用，請置於兒童觸摸不到處。 (5) 不可內服。",
+          "content_html": "<p>(1) 含高濃度酒精，請遠離火源及避免直接日曬，請置於通風良好處，緊蓋容器。</p><p>(2) 使用時請避開眼睛、有傷口處之手指、皮膚、嘴唇等黏膜部位。</p><p>(3) 本產品溫和不殘留，敬請安心使用。</p><p>(4) 小孩須由大人輔導使用，請置於兒童觸摸不到處。</p><p>(5) 不可內服。</p>",
+          "search_text": "3.4\n其他使用上注意事項\n(1) 含高濃度酒精，請遠離火源及避免直接日曬，請置於通風良好處，緊蓋容器。 (2) 使用時請避開眼睛、有傷口處之手指、皮膚、嘴唇等黏膜部位。 (3) 本產品溫和不殘留，敬請安心使用。 (4) 小孩須由大人輔導使用，請置於兒童觸摸不到處。 (5) 不可內服。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "4",
+          "parent_id": null,
+          "level": 1,
+          "number": "4",
+          "title": "用法用量",
+          "title_html": "用法用量",
+          "path": [
+            "用法用量"
+          ],
+          "content_text": "1. 取適量(約 1 mL)，直接於手中搓揉至乾即可達到清潔效果。 2. 若有明顯汙垢，可用紙巾沾取適量擦拭。",
+          "content_html": "<p>1. 取適量(約 1 mL)，直接於手中搓揉至乾即可達到清潔效果。</p><p>2. 若有明顯汙垢，可用紙巾沾取適量擦拭。</p>",
+          "search_text": "4\n用法用量\n1. 取適量(約 1 mL)，直接於手中搓揉至乾即可達到清潔效果。 2. 若有明顯汙垢，可用紙巾沾取適量擦拭。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5",
+          "parent_id": null,
+          "level": 1,
+          "number": "5",
+          "title": "警語",
+          "title_html": "警語",
+          "path": [
+            "警語"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "5\n警語",
+          "images": [],
+          "style": {
+            "border": true,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.1",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.1",
+          "title": "使用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生",
+          "title_html": "使用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生",
+          "path": [
+            "警語",
+            "使用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "5.1\n使用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生",
+          "images": [
+            {
+              "filename": "",
+              "encoding": "base64",
+              "encoded_characters": 13000
+            }
+          ],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.2",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.2",
+          "title": "使用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治",
+          "title_html": "使用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治",
+          "path": [
+            "警語",
+            "使用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治"
+          ],
+          "content_text": "使用本藥後，若有發生任何不適情況，請立即停止使用並就醫。",
+          "content_html": "<p>使用本藥後，若有發生任何不適情況，請立即停止使用並就醫。</p>",
+          "search_text": "5.2\n使用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治\n使用本藥後，若有發生任何不適情況，請立即停止使用並就醫。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6",
+          "parent_id": null,
+          "level": 1,
+          "number": "6",
+          "title": "包裝",
+          "title_html": "包裝",
+          "path": [
+            "包裝"
+          ],
+          "content_text": "5公升、10公升、20公升塑膠瓶裝。 4公升塑膠瓶裝(HDPE)含鋁箔墊片。 500毫升以下PP塑膠瓶裝含鋁箔墊片、PP塑膠瓶裝含塑膠墊片。",
+          "content_html": "<p>5公升、10公升、20公升塑膠瓶裝。</p><p>4公升塑膠瓶裝(HDPE)含鋁箔墊片。</p><p>500毫升以下PP塑膠瓶裝含鋁箔墊片、PP塑膠瓶裝含塑膠墊片。</p>",
+          "search_text": "6\n包裝\n5公升、10公升、20公升塑膠瓶裝。 4公升塑膠瓶裝(HDPE)含鋁箔墊片。 500毫升以下PP塑膠瓶裝含鋁箔墊片、PP塑膠瓶裝含塑膠墊片。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "7",
+          "parent_id": null,
+          "level": 1,
+          "number": "7",
+          "title": "儲存方式",
+          "title_html": "儲存方式",
+          "path": [
+            "儲存方式"
+          ],
+          "content_text": "5公升、10公升、20公升塑膠瓶裝，於25℃以下儲存。 4公升塑膠瓶裝(HDPE)含鋁箔墊片、500毫升以下PP塑膠瓶裝含鋁箔墊片、PP塑膠瓶裝含塑膠墊片於30℃以下儲存",
+          "content_html": "<p>5公升、10公升、20公升塑膠瓶裝，於25℃以下儲存。</p><p>4公升塑膠瓶裝(HDPE)含鋁箔墊片、500毫升以下PP塑膠瓶裝含鋁箔墊片、PP塑膠瓶裝含塑膠墊片於30℃以下儲存</p><p>&nbsp;</p>",
+          "search_text": "7\n儲存方式\n5公升、10公升、20公升塑膠瓶裝，於25℃以下儲存。 4公升塑膠瓶裝(HDPE)含鋁箔墊片、500毫升以下PP塑膠瓶裝含鋁箔墊片、PP塑膠瓶裝含塑膠墊片於30℃以下儲存",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        }
+      ],
+      "full_text": "1\n成分\n1.1\n有效成分及含量\nEach mL contains Ethanol--95%--0.78 mL ( eq. to Ethanol -- 0.75 mL)\n1.2\n其他成分(賦形劑)\nPurified water\n2\n用途(適應症)\n肌膚及手部之清潔、消毒、抗菌。\n3\n使用上注意事項\n3.1\n有下列情形者，請勿使用\n曾因本藥成分引起過敏者。\n3.2\n有下列情形者，使用前請洽醫師診治\n使用時出現紅腫或搔癢等異常或過敏、刺激時請終止使用。\n3.3\n有下列情形者，使用前請先諮詢醫師藥師藥劑生\n3.4\n其他使用上注意事項\n(1) 含高濃度酒精，請遠離火源及避免直接日曬，請置於通風良好處，緊蓋容器。 (2) 使用時請避開眼睛、有傷口處之手指、皮膚、嘴唇等黏膜部位。 (3) 本產品溫和不殘留，敬請安心使用。 (4) 小孩須由大人輔導使用，請置於兒童觸摸不到處。 (5) 不可內服。\n4\n用法用量\n1. 取適量(約 1 mL)，直接於手中搓揉至乾即可達到清潔效果。 2. 若有明顯汙垢，可用紙巾沾取適量擦拭。\n5\n警語\n5.1\n使用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生\n5.2\n使用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治\n使用本藥後，若有發生任何不適情況，請立即停止使用並就醫。\n6\n包裝\n5公升、10公升、20公升塑膠瓶裝。 4公升塑膠瓶裝(HDPE)含鋁箔墊片。 500毫升以下PP塑膠瓶裝含鋁箔墊片、PP塑膠瓶裝含塑膠墊片。\n7\n儲存方式\n5公升、10公升、20公升塑膠瓶裝，於25℃以下儲存。 4公升塑膠瓶裝(HDPE)含鋁箔墊片、500毫升以下PP塑膠瓶裝含鋁箔墊片、PP塑膠瓶裝含塑膠墊片於30℃以下儲存",
+      "main_factories": [
+        {
+          "number": "1",
+          "name": "醫強科技股份有限公司",
+          "address": "屏東縣長治鄉德和村農園路27號"
+        }
+      ],
+      "sub_factories": [],
+      "companies": [
+        {
+          "number": "1",
+          "name": "國韶實業股份有限公司",
+          "address": "高雄市左營區大中二路232號"
+        }
+      ]
+    }
+  ]
+}

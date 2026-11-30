@@ -1,23 +1,24 @@
 {
   "schema_version": 1,
-  "retrieved_at": "2026-11-25T18:45:43.782037+00:00",
+  "retrieved_at": "2026-11-30T19:06:04.571419+00:00",
   "source": {
     "provider": "衛生福利部食品藥物管理署",
     "endpoint": "https://mcp.fda.gov.tw/Serv/Query.asmx/GetDrugDoc",
     "query": {
-      "license": "12000337",
+      "license": "",
       "s_code": "",
-      "startdate": "",
-      "enddate": ""
+      "startdate": "2024/01/12",
+      "enddate": "2024/01/12"
     }
   },
   "document_count": 1,
+  "invalid_xml_chars_removed": 0,
   "documents": [
     {
       "id": "內衛藥製字第000337號:2",
       "source_kind": "tfda_structured_insert",
       "license_no": "內衛藥製字第000337號",
-      "matched_license_code": "12000337",
+      "matched_license_code": "",
       "matched_nhi_code": "",
       "drug_name_zh": "\"濟生\"新斯狄格明注射液",
       "drug_name_en": "NEOSTIGMINE INJECTION \"CHI SHENG\"",

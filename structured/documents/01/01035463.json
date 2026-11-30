@@ -1,0 +1,607 @@
+{
+  "schema_version": 1,
+  "retrieved_at": "2026-11-30T18:31:39.907677+00:00",
+  "source": {
+    "provider": "衛生福利部食品藥物管理署",
+    "endpoint": "https://mcp.fda.gov.tw/Serv/Query.asmx/GetDrugDoc",
+    "query": {
+      "license": "",
+      "s_code": "",
+      "startdate": "2022/08/22",
+      "enddate": "2022/08/22"
+    }
+  },
+  "document_count": 1,
+  "invalid_xml_chars_removed": 0,
+  "documents": [
+    {
+      "id": "衛署藥製字第035463號:3",
+      "source_kind": "tfda_structured_insert",
+      "license_no": "衛署藥製字第035463號",
+      "matched_license_code": "",
+      "matched_nhi_code": "",
+      "drug_name_zh": "\"世達\"敵咳錠２０毫克（氫溴酸右旋美索芬）",
+      "drug_name_en": "DECO TABLETS 20MG \"S.D.\"(DEXTROMETHORPHAN HYDROBROMIDE)",
+      "drug_category": "醫師藥師藥劑生指示藥品",
+      "display_category": "",
+      "version": "3",
+      "approved_at": "2022-08-22",
+      "characteristics": {
+        "html": "<p><span style=\"color:black;font-family:標楷體;\">【簡&nbsp;介】</span></p><p><span style=\"color:black;font-family:標楷體;\">“世達”敵咳錠所含之</span><span style=\"color:black;font-family:'Times New Roman';\">Dextromethorphan Hydrobromide</span><span style=\"color:black;font-family:標楷體;\">是一種鎮咳劑。</span></p>",
+        "text": "【簡 介】 “世達”敵咳錠所含之Dextromethorphan Hydrobromide是一種鎮咳劑。"
+      },
+      "warning": {
+        "html": "",
+        "text": ""
+      },
+      "sections": [
+        {
+          "id": "1",
+          "parent_id": null,
+          "level": 1,
+          "number": "1",
+          "title": "成分",
+          "title_html": "成分",
+          "path": [
+            "成分"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "1\n成分",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.1",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.1",
+          "title": "有效成分及含量",
+          "title_html": "有效成分及含量",
+          "path": [
+            "成分",
+            "有效成分及含量"
+          ],
+          "content_text": "每錠中含：有效成分及含量： Dextromethorphan Hydrobromide……………………20.0 mg",
+          "content_html": "<p><span style=\"color:black;font-family:標楷體;\">每錠中含：<strong>有效成分及含量：</strong></span></p><p><span style=\"color:black;font-family:'Times New Roman';\"><strong>&nbsp; &nbsp; &nbsp; &nbsp;</strong></span><strong>Dextromethorphan Hydrobromide……………………20.0 mg</strong></p>",
+          "search_text": "1.1\n有效成分及含量\n每錠中含：有效成分及含量： Dextromethorphan Hydrobromide……………………20.0 mg",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.2",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.2",
+          "title": "其他成分(賦形劑)",
+          "title_html": "其他成分(賦形劑)",
+          "path": [
+            "成分",
+            "其他成分(賦形劑)"
+          ],
+          "content_text": "Povidone K-30, Lactose, Potato Starch, Saccharin Soluble, Sunset Yellow FCF, Magnesium Stearate.",
+          "content_html": "<p><span style=\"color:black;font-family:'Times New Roman';\">Povidone K-30, Lactose, Potato Starch, Saccharin Soluble, Sunset Yellow FCF, Magnesium Stearate.</span></p>",
+          "search_text": "1.2\n其他成分(賦形劑)\nPovidone K-30, Lactose, Potato Starch, Saccharin Soluble, Sunset Yellow FCF, Magnesium Stearate.",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "2",
+          "parent_id": null,
+          "level": 1,
+          "number": "2",
+          "title": "用途(適應症)",
+          "title_html": "用途(適應症)",
+          "path": [
+            "用途(適應症)"
+          ],
+          "content_text": "鎮咳。",
+          "content_html": "<p><span style=\"color:black;font-family:標楷體;\">鎮咳。</span></p>",
+          "search_text": "2\n用途(適應症)\n鎮咳。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3",
+          "parent_id": null,
+          "level": 1,
+          "number": "3",
+          "title": "使用上注意事項",
+          "title_html": "使用上注意事項",
+          "path": [
+            "使用上注意事項"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3\n使用上注意事項",
+          "images": [],
+          "style": {
+            "border": true,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.1",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.1",
+          "title": "有下列情形者，請勿使用",
+          "title_html": "有下列情形者，請勿使用",
+          "path": [
+            "使用上注意事項",
+            "有下列情形者，請勿使用"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.1\n有下列情形者，請勿使用",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.1.1",
+          "parent_id": "3.1",
+          "level": 3,
+          "number": "3.1.1",
+          "title": "曾因本藥成分引起過敏的人。",
+          "title_html": "曾因本藥成分引起過敏的人。",
+          "path": [
+            "使用上注意事項",
+            "有下列情形者，請勿使用",
+            "曾因本藥成分引起過敏的人。"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.1.1\n曾因本藥成分引起過敏的人。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.1.2",
+          "parent_id": "3.1",
+          "level": 3,
+          "number": "3.1.2",
+          "title": "服用單胺氣化酶抑制劑（MAOI）或血清素回收抑制劑型的抗憂鬱劑（SSRI）的人。",
+          "title_html": "服用單胺氣化酶抑制劑（MAOI）或血清素回收抑制劑型的抗憂鬱劑（SSRI）的人。",
+          "path": [
+            "使用上注意事項",
+            "有下列情形者，請勿使用",
+            "服用單胺氣化酶抑制劑（MAOI）或血清素回收抑制劑型的抗憂鬱劑（SSRI）的人。"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.1.2\n服用單胺氣化酶抑制劑（MAOI）或血清素回收抑制劑型的抗憂鬱劑（SSRI）的人。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.2",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.2",
+          "title": "有下列情形者，使用前請洽醫師診治",
+          "title_html": "有下列情形者，使用前請洽醫師診治",
+          "path": [
+            "使用上注意事項",
+            "有下列情形者，使用前請洽醫師診治"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.2\n有下列情形者，使用前請洽醫師診治",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.2.1",
+          "parent_id": "3.2",
+          "level": 3,
+          "number": "3.2.1",
+          "title": "吸菸、氣喘、慢性阻塞性肺疾(慢性支氣管炎、肺氣腫)所引起的咳嗽及咳嗽有濃痰的人。",
+          "title_html": "吸菸、氣喘、慢性阻塞性肺疾(慢性支氣管炎、肺氣腫)所引起的咳嗽及咳嗽有濃痰的人。",
+          "path": [
+            "使用上注意事項",
+            "有下列情形者，使用前請洽醫師診治",
+            "吸菸、氣喘、慢性阻塞性肺疾(慢性支氣管炎、肺氣腫)所引起的咳嗽及咳嗽有濃痰的人。"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.2.1\n吸菸、氣喘、慢性阻塞性肺疾(慢性支氣管炎、肺氣腫)所引起的咳嗽及咳嗽有濃痰的人。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.2.2",
+          "parent_id": "3.2",
+          "level": 3,
+          "number": "3.2.2",
+          "title": "3歲以下。",
+          "title_html": "3歲以下。",
+          "path": [
+            "使用上注意事項",
+            "有下列情形者，使用前請洽醫師診治",
+            "3歲以下。"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.2.2\n3歲以下。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.3",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.3",
+          "title": "有下列情形者，使用前請先諮詢醫師藥師藥劑生",
+          "title_html": "有下列情形者，使用前請先諮詢醫師藥師藥劑生",
+          "path": [
+            "使用上注意事項",
+            "有下列情形者，使用前請先諮詢醫師藥師藥劑生"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.3\n有下列情形者，使用前請先諮詢醫師藥師藥劑生",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.3.1",
+          "parent_id": "3.3",
+          "level": 3,
+          "number": "3.3.1",
+          "title": "孕婦、可能懷孕婦女及哺乳婦。",
+          "title_html": "孕婦、可能懷孕婦女及哺乳婦。",
+          "path": [
+            "使用上注意事項",
+            "有下列情形者，使用前請先諮詢醫師藥師藥劑生",
+            "孕婦、可能懷孕婦女及哺乳婦。"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.3.1\n孕婦、可能懷孕婦女及哺乳婦。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.4",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.4",
+          "title": "其他使用上注意事項",
+          "title_html": "其他使用上注意事項",
+          "path": [
+            "使用上注意事項",
+            "其他使用上注意事項"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.4\n其他使用上注意事項",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.4.1",
+          "parent_id": "3.4",
+          "level": 3,
+          "number": "3.4.1",
+          "title": "為防止兒童誤食，本藥請妥善保管。",
+          "title_html": "為防止兒童誤食，本藥請妥善保管。",
+          "path": [
+            "使用上注意事項",
+            "其他使用上注意事項",
+            "為防止兒童誤食，本藥請妥善保管。"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.4.1\n為防止兒童誤食，本藥請妥善保管。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.4.2",
+          "parent_id": "3.4",
+          "level": 3,
+          "number": "3.4.2",
+          "title": "避免陽光直射。",
+          "title_html": "避免陽光直射。",
+          "path": [
+            "使用上注意事項",
+            "其他使用上注意事項",
+            "避免陽光直射。"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.4.2\n避免陽光直射。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.4.3",
+          "parent_id": "3.4",
+          "level": 3,
+          "number": "3.4.3",
+          "title": "勿超過建議使用量。",
+          "title_html": "勿超過建議使用量。",
+          "path": [
+            "使用上注意事項",
+            "其他使用上注意事項",
+            "勿超過建議使用量。"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.4.3\n勿超過建議使用量。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.4.4",
+          "parent_id": "3.4",
+          "level": 3,
+          "number": "3.4.4",
+          "title": "不得與含酒精飲料併用。",
+          "title_html": "不得與含酒精飲料併用。",
+          "path": [
+            "使用上注意事項",
+            "其他使用上注意事項",
+            "不得與含酒精飲料併用。"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.4.4\n不得與含酒精飲料併用。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "4",
+          "parent_id": null,
+          "level": 1,
+          "number": "4",
+          "title": "用法用量",
+          "title_html": "用法用量",
+          "path": [
+            "用法用量"
+          ],
+          "content_text": "年齡劑量 成人及12歲以上每次1錠，一天3次。 6歲以上未滿12歲每次1/2錠，一天3次。 3歲以上未滿6歲每次1/4錠，一天3次。 3歲以下請洽醫師診治。",
+          "content_html": "<figure class=\"table\"><table><tbody><tr><td style=\"border:1.0pt solid black;padding:0cm 5.4pt;vertical-align:top;width:127.6pt;\"><span style=\"color:black;font-family:標楷體;\">年齡</span></td><td style=\"border-bottom-style:solid;border-color:black;border-left-style:none;border-right-style:solid;border-top-style:solid;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:181.6pt;\"><span style=\"color:black;font-family:標楷體;\">劑量</span></td></tr><tr><td style=\"border-bottom-style:solid;border-color:black;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:127.6pt;\"><span style=\"color:black;font-family:標楷體;\">成人及</span><span style=\"color:black;font-family:'Times New Roman';\">12</span><span style=\"color:black;font-family:標楷體;\">歲以上</span></td><td style=\"border-bottom:1.0pt solid black;border-left-style:none;border-right:1.0pt solid black;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:181.6pt;\"><span style=\"color:black;font-family:標楷體;\">每次</span><span style=\"color:black;font-family:'Times New Roman';\">1</span><span style=\"color:black;font-family:標楷體;\">錠，一天</span><span style=\"color:black;font-family:'Times New Roman';\">3</span><span style=\"color:black;font-family:標楷體;\">次。</span></td></tr><tr><td style=\"border-bottom-style:solid;border-color:black;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:127.6pt;\"><span style=\"color:black;font-family:'Times New Roman';\">6</span><span style=\"color:black;font-family:標楷體;\">歲以上未滿</span><span style=\"color:black;font-family:'Times New Roman';\">12</span><span style=\"color:black;font-family:標楷體;\">歲</span></td><td style=\"border-bottom:1.0pt solid black;border-left-style:none;border-right:1.0pt solid black;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:181.6pt;\"><span style=\"color:black;font-family:標楷體;\">每次</span><span style=\"color:black;font-family:'Times New Roman';\">1/2</span><span style=\"color:black;font-family:標楷體;\">錠，一天</span><span style=\"color:black;font-family:'Times New Roman';\">3</span><span style=\"color:black;font-family:標楷體;\">次。</span></td></tr><tr><td style=\"border-bottom-style:solid;border-color:black;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:127.6pt;\"><span style=\"color:black;font-family:'Times New Roman';\">3</span><span style=\"color:black;font-family:標楷體;\">歲以上未滿</span><span style=\"color:black;font-family:'Times New Roman';\">6</span><span style=\"color:black;font-family:標楷體;\">歲</span></td><td style=\"border-bottom:1.0pt solid black;border-left-style:none;border-right:1.0pt solid black;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:181.6pt;\"><span style=\"color:black;font-family:標楷體;\">每次</span><span style=\"color:black;font-family:'Times New Roman';\">1/4</span><span style=\"color:black;font-family:標楷體;\">錠，一天</span><span style=\"color:black;font-family:'Times New Roman';\">3</span><span style=\"color:black;font-family:標楷體;\">次。</span></td></tr><tr><td style=\"border-bottom-style:solid;border-color:black;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:127.6pt;\"><span style=\"color:black;font-family:'Times New Roman';\">3</span><span style=\"color:black;font-family:標楷體;\">歲以下</span></td><td style=\"border-bottom:1.0pt solid black;border-left-style:none;border-right:1.0pt solid black;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:181.6pt;\"><span style=\"color:black;font-family:標楷體;\">請洽醫師診治。</span></td></tr></tbody></table></figure><p>&nbsp;</p>",
+          "search_text": "4\n用法用量\n年齡劑量 成人及12歲以上每次1錠，一天3次。 6歲以上未滿12歲每次1/2錠，一天3次。 3歲以上未滿6歲每次1/4錠，一天3次。 3歲以下請洽醫師診治。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5",
+          "parent_id": null,
+          "level": 1,
+          "number": "5",
+          "title": "警語",
+          "title_html": "警語",
+          "path": [
+            "警語"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "5\n警語",
+          "images": [],
+          "style": {
+            "border": true,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.1",
+          "parent_id": "5",
+          "level": 2,
+          "number": "",
+          "title": "服用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生",
+          "title_html": "服用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生",
+          "path": [
+            "警語",
+            "服用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "服用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.3",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.1",
+          "title": "服用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治",
+          "title_html": "服用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治",
+          "path": [
+            "警語",
+            "服用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "5.1\n服用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.1.1",
+          "parent_id": "5.3",
+          "level": 3,
+          "number": "5.1.1",
+          "title": "若有任何不適情況產生。",
+          "title_html": "若有任何不適情況產生。",
+          "path": [
+            "警語",
+            "服用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治",
+            "若有任何不適情況產生。"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "5.1.1\n若有任何不適情況產生。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.1.2",
+          "parent_id": "5.3",
+          "level": 3,
+          "number": "5.1.2",
+          "title": "有高燒、出疹、持續性頭痛，及持續達一星期以上的咳嗽，或有復發情形。",
+          "title_html": "有高燒、出疹、持續性頭痛，及持續達一星期以上的咳嗽，或有復發情形。",
+          "path": [
+            "警語",
+            "服用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治",
+            "有高燒、出疹、持續性頭痛，及持續達一星期以上的咳嗽，或有復發情形。"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "5.1.2\n有高燒、出疹、持續性頭痛，及持續達一星期以上的咳嗽，或有復發情形。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6",
+          "parent_id": null,
+          "level": 1,
+          "number": "6",
+          "title": "包裝",
+          "title_html": "包裝",
+          "path": [
+            "包裝"
+          ],
+          "content_text": "6~1000錠塑膠瓶裝。",
+          "content_html": "<p><span style=\"color:black;font-family:'Times New Roman';\">6~1000</span><span style=\"color:black;font-family:標楷體;\">錠塑膠瓶裝。</span></p>",
+          "search_text": "6\n包裝\n6~1000錠塑膠瓶裝。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "7",
+          "parent_id": null,
+          "level": 1,
+          "number": "7",
+          "title": "儲存方式",
+          "title_html": "儲存方式",
+          "path": [
+            "儲存方式"
+          ],
+          "content_text": "儲存於25℃以下。",
+          "content_html": "<p><span style=\"color:black;font-family:標楷體;\">儲存於</span><span style=\"color:black;font-family:'Times New Roman';\">25℃</span><span style=\"color:black;font-family:標楷體;\">以下。</span></p>",
+          "search_text": "7\n儲存方式\n儲存於25℃以下。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        }
+      ],
+      "full_text": "【簡 介】 “世達”敵咳錠所含之Dextromethorphan Hydrobromide是一種鎮咳劑。\n1\n成分\n1.1\n有效成分及含量\n每錠中含：有效成分及含量： Dextromethorphan Hydrobromide……………………20.0 mg\n1.2\n其他成分(賦形劑)\nPovidone K-30, Lactose, Potato Starch, Saccharin Soluble, Sunset Yellow FCF, Magnesium Stearate.\n2\n用途(適應症)\n鎮咳。\n3\n使用上注意事項\n3.1\n有下列情形者，請勿使用\n3.1.1\n曾因本藥成分引起過敏的人。\n3.1.2\n服用單胺氣化酶抑制劑（MAOI）或血清素回收抑制劑型的抗憂鬱劑（SSRI）的人。\n3.2\n有下列情形者，使用前請洽醫師診治\n3.2.1\n吸菸、氣喘、慢性阻塞性肺疾(慢性支氣管炎、肺氣腫)所引起的咳嗽及咳嗽有濃痰的人。\n3.2.2\n3歲以下。\n3.3\n有下列情形者，使用前請先諮詢醫師藥師藥劑生\n3.3.1\n孕婦、可能懷孕婦女及哺乳婦。\n3.4\n其他使用上注意事項\n3.4.1\n為防止兒童誤食，本藥請妥善保管。\n3.4.2\n避免陽光直射。\n3.4.3\n勿超過建議使用量。\n3.4.4\n不得與含酒精飲料併用。\n4\n用法用量\n年齡劑量 成人及12歲以上每次1錠，一天3次。 6歲以上未滿12歲每次1/2錠，一天3次。 3歲以上未滿6歲每次1/4錠，一天3次。 3歲以下請洽醫師診治。\n5\n警語\n服用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生\n5.1\n服用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治\n5.1.1\n若有任何不適情況產生。\n5.1.2\n有高燒、出疹、持續性頭痛，及持續達一星期以上的咳嗽，或有復發情形。\n6\n包裝\n6~1000錠塑膠瓶裝。\n7\n儲存方式\n儲存於25℃以下。",
+      "main_factories": [
+        {
+          "number": "1",
+          "name": "長安化學工業股份有限公司",
+          "address": "彰化縣福興鄉萬豐村福工路19號、19-1號"
+        }
+      ],
+      "sub_factories": [],
+      "companies": [
+        {
+          "number": "1",
+          "name": "世達藥品工業股份有限公司",
+          "address": "台中市西屯區工業區十五路２號"
+        }
+      ]
+    }
+  ]
+}

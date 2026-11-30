@@ -1,0 +1,365 @@
+{
+  "schema_version": 1,
+  "retrieved_at": "2026-11-30T18:42:13.715139+00:00",
+  "source": {
+    "provider": "衛生福利部食品藥物管理署",
+    "endpoint": "https://mcp.fda.gov.tw/Serv/Query.asmx/GetDrugDoc",
+    "query": {
+      "license": "",
+      "s_code": "",
+      "startdate": "2023/01/05",
+      "enddate": "2023/01/05"
+    }
+  },
+  "document_count": 1,
+  "invalid_xml_chars_removed": 0,
+  "documents": [
+    {
+      "id": "衛署藥製字第036591號:2",
+      "source_kind": "tfda_structured_insert",
+      "license_no": "衛署藥製字第036591號",
+      "matched_license_code": "",
+      "matched_nhi_code": "",
+      "drug_name_zh": "\"龍昌\"消炎修護軟膏10毫克/公克(老公根)",
+      "drug_name_en": "Anti-inflammatory Repair Ointment 10mg/gm \"Longcheng\"(Centella Asiatica)",
+      "drug_category": "醫師藥師藥劑生指示藥品",
+      "display_category": "",
+      "version": "2",
+      "approved_at": "2023-01-05",
+      "characteristics": {
+        "html": "",
+        "text": ""
+      },
+      "warning": {
+        "html": "",
+        "text": ""
+      },
+      "sections": [
+        {
+          "id": "1",
+          "parent_id": null,
+          "level": 1,
+          "number": "1",
+          "title": "成分",
+          "title_html": "成分",
+          "path": [
+            "成分"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "1\n成分",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.1",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.1",
+          "title": "有效成分及含量",
+          "title_html": "有效成分及含量",
+          "path": [
+            "成分",
+            "有效成分及含量"
+          ],
+          "content_text": "每公克含Centella Asiatica Triterpenes 10mg。",
+          "content_html": "<p>每公克含Centella Asiatica Triterpenes 10mg。</p>",
+          "search_text": "1.1\n有效成分及含量\n每公克含Centella Asiatica Triterpenes 10mg。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.2",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.2",
+          "title": "其他成分(賦形劑)",
+          "title_html": "其他成分(賦形劑)",
+          "path": [
+            "成分",
+            "其他成分(賦形劑)"
+          ],
+          "content_text": "Vaselin, dl-Borneol, Liquid Paraffin。",
+          "content_html": "<p>Vaselin, dl-Borneol, Liquid Paraffin。</p>",
+          "search_text": "1.2\n其他成分(賦形劑)\nVaselin, dl-Borneol, Liquid Paraffin。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "2",
+          "parent_id": null,
+          "level": 1,
+          "number": "2",
+          "title": "用途(適應症)",
+          "title_html": "用途(適應症)",
+          "path": [
+            "用途(適應症)"
+          ],
+          "content_text": "皮膚潰瘍之局部輔助治療。",
+          "content_html": "<p>皮膚潰瘍之局部輔助治療。</p>",
+          "search_text": "2\n用途(適應症)\n皮膚潰瘍之局部輔助治療。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3",
+          "parent_id": null,
+          "level": 1,
+          "number": "3",
+          "title": "使用上注意事項",
+          "title_html": "使用上注意事項",
+          "path": [
+            "使用上注意事項"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3\n使用上注意事項",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": true
+          }
+        },
+        {
+          "id": "3.1",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.1",
+          "title": "有下列情形者，請勿使用",
+          "title_html": "有下列情形者，請勿使用",
+          "path": [
+            "使用上注意事項",
+            "有下列情形者，請勿使用"
+          ],
+          "content_text": "曾因本藥成分引起過敏的人。 曾因高燒而患癲癇之兒童。 哺乳婦。",
+          "content_html": "<ol><li>曾因本藥成分引起過敏的人。</li><li>曾因高燒而患癲癇之兒童。</li><li>哺乳婦。</li></ol>",
+          "search_text": "3.1\n有下列情形者，請勿使用\n曾因本藥成分引起過敏的人。 曾因高燒而患癲癇之兒童。 哺乳婦。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.2",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.2",
+          "title": "有下列情形者，使用前請洽醫師診治",
+          "title_html": "有下列情形者，使用前請洽醫師診治",
+          "path": [
+            "使用上注意事項",
+            "有下列情形者，使用前請洽醫師診治"
+          ],
+          "content_text": "三歲以下。 老人。 有深部皮膚組織感染或大面積傷口、動物咬傷、嚴重燒燙傷。",
+          "content_html": "<ol><li>三歲以下。</li><li>老人。</li><li>有深部皮膚組織感染或大面積傷口、動物咬傷、嚴重燒燙傷。</li></ol>",
+          "search_text": "3.2\n有下列情形者，使用前請洽醫師診治\n三歲以下。 老人。 有深部皮膚組織感染或大面積傷口、動物咬傷、嚴重燒燙傷。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.3",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.3",
+          "title": "有下列情形者，使用前請先諮詢醫師藥師藥劑生",
+          "title_html": "有下列情形者，使用前請先諮詢醫師藥師藥劑生",
+          "path": [
+            "使用上注意事項",
+            "有下列情形者，使用前請先諮詢醫師藥師藥劑生"
+          ],
+          "content_text": "兒童、孕婦、可能懷孕婦女及哺乳婦。",
+          "content_html": "<ol><li>兒童、孕婦、可能懷孕婦女及哺乳婦。</li></ol>",
+          "search_text": "3.3\n有下列情形者，使用前請先諮詢醫師藥師藥劑生\n兒童、孕婦、可能懷孕婦女及哺乳婦。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.4",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.4",
+          "title": "其他使用上注意事項",
+          "title_html": "其他使用上注意事項",
+          "path": [
+            "使用上注意事項",
+            "其他使用上注意事項"
+          ],
+          "content_text": "過量使用會導致嬰兒或兒童癲癇發生之風險。 為防止兒童誤食請妥善保管。 避免陽光直射。 勿超過建議使用量或使用次數。 使用部位或其周圍髒汙時，請洗乾淨後再用藥。 使用本藥前後應徹底洗淨雙手。 本藥限於外用不得內服，亦不得用於眼睛四周或黏膜(如口腔、鼻腔、陰道、陰囊、外陰部等)，濕疹、浸潤、潰爛、龜裂或嚴重外傷的患部。 請注意不要誤入眼睛。萬一誤入眼睛，請立刻以水或溫水沖洗，並立即前往眼科就醫。 本藥勿使用於大面積之體表(以超過使用者的兩手掌面積為參考)。 使用後請保持塗抹部位透氣，勿密封，以免增加副作用。 請勿使用於患部以外，也勿當作預防使用。 本藥不可連續使用超過七天。",
+          "content_html": "<ol><li>過量使用會導致嬰兒或兒童癲癇發生之風險。</li><li>為防止兒童誤食請妥善保管。</li><li>避免陽光直射。</li><li>勿超過建議使用量或使用次數。</li><li>使用部位或其周圍髒汙時，請洗乾淨後再用藥。</li><li>使用本藥前後應徹底洗淨雙手。</li><li>本藥限於外用不得內服，亦不得用於眼睛四周或黏膜(如口腔、鼻腔、陰道、陰囊、外陰部等)，濕疹、浸潤、潰爛、龜裂或嚴重外傷的患部。</li><li>請注意不要誤入眼睛。萬一誤入眼睛，請立刻以水或溫水沖洗，並立即前往眼科就醫。</li><li>本藥勿使用於大面積之體表(以超過使用者的兩手掌面積為參考)。</li><li>使用後請保持塗抹部位透氣，勿密封，以免增加副作用。</li><li>請勿使用於患部以外，也勿當作預防使用。</li><li>本藥不可連續使用超過七天。</li></ol>",
+          "search_text": "3.4\n其他使用上注意事項\n過量使用會導致嬰兒或兒童癲癇發生之風險。 為防止兒童誤食請妥善保管。 避免陽光直射。 勿超過建議使用量或使用次數。 使用部位或其周圍髒汙時，請洗乾淨後再用藥。 使用本藥前後應徹底洗淨雙手。 本藥限於外用不得內服，亦不得用於眼睛四周或黏膜(如口腔、鼻腔、陰道、陰囊、外陰部等)，濕疹、浸潤、潰爛、龜裂或嚴重外傷的患部。 請注意不要誤入眼睛。萬一誤入眼睛，請立刻以水或溫水沖洗，並立即前往眼科就醫。 本藥勿使用於大面積之體表(以超過使用者的兩手掌面積為參考)。 使用後請保持塗抹部位透氣，勿密封，以免增加副作用。 請勿使用於患部以外，也勿當作預防使用。 本藥不可連續使用超過七天。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "4",
+          "parent_id": null,
+          "level": 1,
+          "number": "4",
+          "title": "用法用量",
+          "title_html": "用法用量",
+          "path": [
+            "用法用量"
+          ],
+          "content_text": "1天1至2次均勻塗於患部。",
+          "content_html": "<figure class=\"table\"><table><tbody><tr><td style=\"text-align:center;\">1天1至2次</td><td style=\"text-align:center;\">均勻塗於患部。</td></tr></tbody></table></figure>",
+          "search_text": "4\n用法用量\n1天1至2次均勻塗於患部。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5",
+          "parent_id": null,
+          "level": 1,
+          "number": "5",
+          "title": "警語",
+          "title_html": "警語",
+          "path": [
+            "警語"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "5\n警語",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": true
+          }
+        },
+        {
+          "id": "5.2",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.1",
+          "title": "使用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生",
+          "title_html": "使用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生",
+          "path": [
+            "警語",
+            "使用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生"
+          ],
+          "content_text": "身體部位副作用 皮膚發疹等過敏性皮膚炎。 腎臟腎毒性。",
+          "content_html": "<figure class=\"table\"><table><tbody><tr><td style=\"text-align:center;\">身體部位</td><td style=\"text-align:center;\">副作用</td></tr><tr><td style=\"text-align:center;\">皮膚</td><td style=\"text-align:center;\">發疹等過敏性皮膚炎。</td></tr><tr><td style=\"text-align:center;\">腎臟</td><td style=\"text-align:center;\">腎毒性。</td></tr></tbody></table></figure>",
+          "search_text": "5.1\n使用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生\n身體部位副作用 皮膚發疹等過敏性皮膚炎。 腎臟腎毒性。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.4",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.2",
+          "title": "使用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治",
+          "title_html": "使用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治",
+          "path": [
+            "警語",
+            "使用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治"
+          ],
+          "content_text": "若有上述外之其他不適情況產生。 使用七天後，症狀若沒有改善，則應停藥立即就醫。",
+          "content_html": "<ol><li>若有上述外之其他不適情況產生。</li><li>使用七天後，症狀若沒有改善，則應停藥立即就醫。</li></ol>",
+          "search_text": "5.2\n使用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治\n若有上述外之其他不適情況產生。 使用七天後，症狀若沒有改善，則應停藥立即就醫。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6",
+          "parent_id": null,
+          "level": 1,
+          "number": "6",
+          "title": "包裝",
+          "title_html": "包裝",
+          "path": [
+            "包裝"
+          ],
+          "content_text": "1000公克以下塑膠瓶裝、鋁軟管裝。",
+          "content_html": "<p>1000公克以下塑膠瓶裝、鋁軟管裝。</p>",
+          "search_text": "6\n包裝\n1000公克以下塑膠瓶裝、鋁軟管裝。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "7",
+          "parent_id": null,
+          "level": 1,
+          "number": "7",
+          "title": "儲存方式",
+          "title_html": "儲存方式",
+          "path": [
+            "儲存方式"
+          ],
+          "content_text": "儲存於25°C以下。",
+          "content_html": "<p>儲存於25<span style=\"background-color:rgb(255,255,255);color:rgb(32,33,34);\">°C以下。</span></p>",
+          "search_text": "7\n儲存方式\n儲存於25°C以下。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        }
+      ],
+      "full_text": "1\n成分\n1.1\n有效成分及含量\n每公克含Centella Asiatica Triterpenes 10mg。\n1.2\n其他成分(賦形劑)\nVaselin, dl-Borneol, Liquid Paraffin。\n2\n用途(適應症)\n皮膚潰瘍之局部輔助治療。\n3\n使用上注意事項\n3.1\n有下列情形者，請勿使用\n曾因本藥成分引起過敏的人。 曾因高燒而患癲癇之兒童。 哺乳婦。\n3.2\n有下列情形者，使用前請洽醫師診治\n三歲以下。 老人。 有深部皮膚組織感染或大面積傷口、動物咬傷、嚴重燒燙傷。\n3.3\n有下列情形者，使用前請先諮詢醫師藥師藥劑生\n兒童、孕婦、可能懷孕婦女及哺乳婦。\n3.4\n其他使用上注意事項\n過量使用會導致嬰兒或兒童癲癇發生之風險。 為防止兒童誤食請妥善保管。 避免陽光直射。 勿超過建議使用量或使用次數。 使用部位或其周圍髒汙時，請洗乾淨後再用藥。 使用本藥前後應徹底洗淨雙手。 本藥限於外用不得內服，亦不得用於眼睛四周或黏膜(如口腔、鼻腔、陰道、陰囊、外陰部等)，濕疹、浸潤、潰爛、龜裂或嚴重外傷的患部。 請注意不要誤入眼睛。萬一誤入眼睛，請立刻以水或溫水沖洗，並立即前往眼科就醫。 本藥勿使用於大面積之體表(以超過使用者的兩手掌面積為參考)。 使用後請保持塗抹部位透氣，勿密封，以免增加副作用。 請勿使用於患部以外，也勿當作預防使用。 本藥不可連續使用超過七天。\n4\n用法用量\n1天1至2次均勻塗於患部。\n5\n警語\n5.1\n使用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生\n身體部位副作用 皮膚發疹等過敏性皮膚炎。 腎臟腎毒性。\n5.2\n使用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治\n若有上述外之其他不適情況產生。 使用七天後，症狀若沒有改善，則應停藥立即就醫。\n6\n包裝\n1000公克以下塑膠瓶裝、鋁軟管裝。\n7\n儲存方式\n儲存於25°C以下。",
+      "main_factories": [
+        {
+          "number": "1",
+          "name": "明德製藥股份有限公司",
+          "address": "桃園市楊梅區瑞原里7鄰民富路二段３６０號"
+        }
+      ],
+      "sub_factories": [],
+      "companies": [
+        {
+          "number": "1",
+          "name": "龍昌藥品有限公司",
+          "address": "新北市樹林區保安里千歲街70巷1弄20號"
+        }
+      ]
+    }
+  ]
+}

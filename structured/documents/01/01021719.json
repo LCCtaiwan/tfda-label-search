@@ -1,0 +1,365 @@
+{
+  "schema_version": 1,
+  "retrieved_at": "2026-11-30T19:05:15.839135+00:00",
+  "source": {
+    "provider": "衛生福利部食品藥物管理署",
+    "endpoint": "https://mcp.fda.gov.tw/Serv/Query.asmx/GetDrugDoc",
+    "query": {
+      "license": "",
+      "s_code": "",
+      "startdate": "2024/01/02",
+      "enddate": "2024/01/02"
+    }
+  },
+  "document_count": 1,
+  "invalid_xml_chars_removed": 0,
+  "documents": [
+    {
+      "id": "衛署藥製字第021719號:8",
+      "source_kind": "tfda_structured_insert",
+      "license_no": "衛署藥製字第021719號",
+      "matched_license_code": "",
+      "matched_nhi_code": "",
+      "drug_name_zh": "\"尼斯可\"噴鼻液",
+      "drug_name_en": "NASAL SPRAY \"NYSCO\"",
+      "drug_category": "醫師藥師藥劑生指示藥品",
+      "display_category": "",
+      "version": "8",
+      "approved_at": "2024-01-02",
+      "characteristics": {
+        "html": "",
+        "text": ""
+      },
+      "warning": {
+        "html": "",
+        "text": ""
+      },
+      "sections": [
+        {
+          "id": "1",
+          "parent_id": null,
+          "level": 1,
+          "number": "1",
+          "title": "成分",
+          "title_html": "成分",
+          "path": [
+            "成分"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "1\n成分",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.1",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.1",
+          "title": "有效成分及含量",
+          "title_html": "有效成分及含量",
+          "path": [
+            "成分",
+            "有效成分及含量"
+          ],
+          "content_text": "Naphazoline nitrate.........................0.5mg Chlorpheniramine maleate............1.0mg",
+          "content_html": "<p>Naphazoline nitrate.........................0.5mg</p><p>Chlorpheniramine maleate............1.0mg</p>",
+          "search_text": "1.1\n有效成分及含量\nNaphazoline nitrate.........................0.5mg Chlorpheniramine maleate............1.0mg",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.2",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.2",
+          "title": "其他成分(賦形劑)",
+          "title_html": "其他成分(賦形劑)",
+          "path": [
+            "成分",
+            "其他成分(賦形劑)"
+          ],
+          "content_text": "Chlorobutanol、Glycein、Purified water\n薄荷口味：Chlorobutanol、Glycein、Purified water、Menthol",
+          "content_html": "<p><span style=\"background-color:rgb(255,255,255);color:rgb(51,51,51);\">Chlorobutanol、Glycein、Purified water&nbsp;</span></p>\n<p><span style=\"background-color:rgb(255,255,255);color:rgb(51,51,51);\">薄荷口味：Chlorobutanol、Glycein、Purified water、Menthol</span></p>",
+          "search_text": "1.2\n其他成分(賦形劑)\nChlorobutanol、Glycein、Purified water\n薄荷口味：Chlorobutanol、Glycein、Purified water、Menthol",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "2",
+          "parent_id": null,
+          "level": 1,
+          "number": "2",
+          "title": "用途(適應症)",
+          "title_html": "用途(適應症)",
+          "path": [
+            "用途(適應症)"
+          ],
+          "content_text": "暫時緩解因鼻炎、過敏性鼻炎、過敏或感冒引起之鼻塞、流鼻水、打噴嚏症狀。",
+          "content_html": "<p>暫時緩解因鼻炎、過敏性鼻炎、過敏或感冒引起之鼻塞、流鼻水、打噴嚏症狀。</p>",
+          "search_text": "2\n用途(適應症)\n暫時緩解因鼻炎、過敏性鼻炎、過敏或感冒引起之鼻塞、流鼻水、打噴嚏症狀。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3",
+          "parent_id": null,
+          "level": 1,
+          "number": "3",
+          "title": "使用上注意事項",
+          "title_html": "使用上注意事項",
+          "path": [
+            "使用上注意事項"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3\n使用上注意事項",
+          "images": [],
+          "style": {
+            "border": true,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.1",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.1",
+          "title": "有下列情形者，請勿使用",
+          "title_html": "有下列情形者，請勿使用",
+          "path": [
+            "使用上注意事項",
+            "有下列情形者，請勿使用"
+          ],
+          "content_text": "(一)曾因本藥成分引起過敏的人。",
+          "content_html": "<p>(一)曾因本藥成分引起過敏的人。</p>",
+          "search_text": "3.1\n有下列情形者，請勿使用\n(一)曾因本藥成分引起過敏的人。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.2",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.2",
+          "title": "有下列情形者，使用前請洽醫師診治",
+          "title_html": "有下列情形者，使用前請洽醫師診治",
+          "path": [
+            "使用上注意事項",
+            "有下列情形者，使用前請洽醫師診治"
+          ],
+          "content_text": "(一)未滿12歲。 (二)有心臟疾病、高血壓、甲狀腺疾病、糖尿病、青光眼或因攝護腺肥大造 成排尿困難的人。",
+          "content_html": "<p>(一)未滿12歲。</p><p>(二)有心臟疾病、高血壓、甲狀腺疾病、糖尿病、青光眼或因攝護腺肥大造</p><p>&nbsp; &nbsp; &nbsp; &nbsp;成排尿困難的人。</p>",
+          "search_text": "3.2\n有下列情形者，使用前請洽醫師診治\n(一)未滿12歲。 (二)有心臟疾病、高血壓、甲狀腺疾病、糖尿病、青光眼或因攝護腺肥大造 成排尿困難的人。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.3",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.3",
+          "title": "有下列情形者，使用前請先諮詢醫師藥師藥劑生",
+          "title_html": "有下列情形者，使用前請先諮詢醫師藥師藥劑生",
+          "path": [
+            "使用上注意事項",
+            "有下列情形者，使用前請先諮詢醫師藥師藥劑生"
+          ],
+          "content_text": "(一)正在接受醫師治療的人。 (二)孕婦、可能懷孕婦女及哺乳婦。 (三)正在使用含鼻充血解除成分之藥品，如綜合感冒、鼻炎或抗過敏等藥品。",
+          "content_html": "<p>(一)正在接受醫師治療的人。</p><p>(二)孕婦、可能懷孕婦女及哺乳婦。</p><p>(三)正在使用含鼻充血解除成分之藥品，如綜合感冒、鼻炎或抗過敏等藥品。</p>",
+          "search_text": "3.3\n有下列情形者，使用前請先諮詢醫師藥師藥劑生\n(一)正在接受醫師治療的人。 (二)孕婦、可能懷孕婦女及哺乳婦。 (三)正在使用含鼻充血解除成分之藥品，如綜合感冒、鼻炎或抗過敏等藥品。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.4",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.4",
+          "title": "其他使用上注意事項",
+          "title_html": "其他使用上注意事項",
+          "path": [
+            "使用上注意事項",
+            "其他使用上注意事項"
+          ],
+          "content_text": "(一)為防止兒童誤食請妥善保管。 (二)避免陽光直射。 (三)勿超過建議使用量或使用次數。 (四)使用後症狀有改善，亦請勿連續使用本藥超過7天。過度頻繁使用或延長使用可能會造成再度鼻塞或鼻塞惡化。 (五)為避免交互感染，請勿與他人共用。 (六)本藥使用後可能會對鼻腔造成暫時的不適感，如乾燥、灼熱、刺痛、打噴嚏、或鼻分泌物增加。 (七)使用前請先擤鼻涕。",
+          "content_html": "<p>&nbsp;(一)為防止兒童誤食請妥善保管。</p><p>&nbsp;(二)避免陽光直射。</p><p>&nbsp;(三)勿超過建議使用量或使用次數。</p><p>&nbsp;(四)使用後症狀有改善，亦請勿連續使用本藥超過7天。過度頻繁使用或延長使用可能會造成再度鼻塞或鼻塞惡化。</p><p>&nbsp;(五)為避免交互感染，請勿與他人共用。</p><p>&nbsp;(六)本藥使用後可能會對鼻腔造成暫時的不適感，如乾燥、灼熱、刺痛、打噴嚏、或鼻分泌物增加。</p><p>&nbsp;(七)使用前請先擤鼻涕。</p>",
+          "search_text": "3.4\n其他使用上注意事項\n(一)為防止兒童誤食請妥善保管。 (二)避免陽光直射。 (三)勿超過建議使用量或使用次數。 (四)使用後症狀有改善，亦請勿連續使用本藥超過7天。過度頻繁使用或延長使用可能會造成再度鼻塞或鼻塞惡化。 (五)為避免交互感染，請勿與他人共用。 (六)本藥使用後可能會對鼻腔造成暫時的不適感，如乾燥、灼熱、刺痛、打噴嚏、或鼻分泌物增加。 (七)使用前請先擤鼻涕。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "4",
+          "parent_id": null,
+          "level": 1,
+          "number": "4",
+          "title": "用法用量",
+          "title_html": "用法用量",
+          "path": [
+            "用法用量"
+          ],
+          "content_text": "12歲以上一日3～4次，每次噴1～3下(0.13ml/下)，間隔需超過4小時。 未滿12歲請洽醫師診治。",
+          "content_html": "<p>&nbsp;</p><figure class=\"table\"><table><tbody><tr><td>12歲以上</td><td>一日3～4次，每次噴1～3下(0.13ml/下)，間隔需超過4小時。</td></tr><tr><td>未滿12歲</td><td>請洽醫師診治。</td></tr></tbody></table></figure>",
+          "search_text": "4\n用法用量\n12歲以上一日3～4次，每次噴1～3下(0.13ml/下)，間隔需超過4小時。 未滿12歲請洽醫師診治。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5",
+          "parent_id": null,
+          "level": 1,
+          "number": "5",
+          "title": "警語",
+          "title_html": "警語",
+          "path": [
+            "警語"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "5\n警語",
+          "images": [],
+          "style": {
+            "border": true,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.1",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.1",
+          "title": "服用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生",
+          "title_html": "服用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生",
+          "path": [
+            "警語",
+            "服用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生"
+          ],
+          "content_text": "一、 身體部位副作用 皮膚發疹、發紅、發癢 鼻腔腫脹、刺激感",
+          "content_html": "<p>一、</p><figure class=\"table\"><table><tbody><tr><td>身體部位</td><td>副作用</td></tr><tr><td>皮膚</td><td>發疹、發紅、發癢</td></tr><tr><td>鼻腔</td><td>腫脹、刺激感</td></tr></tbody></table></figure>",
+          "search_text": "5.1\n服用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生\n一、 身體部位副作用 皮膚發疹、發紅、發癢 鼻腔腫脹、刺激感",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.2",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.2",
+          "title": "服用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治",
+          "title_html": "服用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治",
+          "path": [
+            "警語",
+            "服用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治"
+          ],
+          "content_text": "(一)若有上述外之其他不適情況產生。 (二)使用後若持續鼻塞，或連續使用3天後症狀未改善或更惡化。",
+          "content_html": "<p>(一)若有上述外之其他不適情況產生。</p><p>(二)使用後若持續鼻塞，或連續使用3天後症狀未改善或更惡化。</p>",
+          "search_text": "5.2\n服用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治\n(一)若有上述外之其他不適情況產生。 (二)使用後若持續鼻塞，或連續使用3天後症狀未改善或更惡化。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6",
+          "parent_id": null,
+          "level": 1,
+          "number": "6",
+          "title": "包裝",
+          "title_html": "包裝",
+          "path": [
+            "包裝"
+          ],
+          "content_text": "100毫升以下塑膠瓶裝。",
+          "content_html": "<p>100毫升以下塑膠瓶裝。</p>",
+          "search_text": "6\n包裝\n100毫升以下塑膠瓶裝。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "7",
+          "parent_id": null,
+          "level": 1,
+          "number": "7",
+          "title": "儲存方式",
+          "title_html": "儲存方式",
+          "path": [
+            "儲存方式"
+          ],
+          "content_text": "於25°C以下儲存。",
+          "content_html": "<p>於25°C以下儲存。</p>",
+          "search_text": "7\n儲存方式\n於25°C以下儲存。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        }
+      ],
+      "full_text": "1\n成分\n1.1\n有效成分及含量\nNaphazoline nitrate.........................0.5mg Chlorpheniramine maleate............1.0mg\n1.2\n其他成分(賦形劑)\nChlorobutanol、Glycein、Purified water\n薄荷口味：Chlorobutanol、Glycein、Purified water、Menthol\n2\n用途(適應症)\n暫時緩解因鼻炎、過敏性鼻炎、過敏或感冒引起之鼻塞、流鼻水、打噴嚏症狀。\n3\n使用上注意事項\n3.1\n有下列情形者，請勿使用\n(一)曾因本藥成分引起過敏的人。\n3.2\n有下列情形者，使用前請洽醫師診治\n(一)未滿12歲。 (二)有心臟疾病、高血壓、甲狀腺疾病、糖尿病、青光眼或因攝護腺肥大造 成排尿困難的人。\n3.3\n有下列情形者，使用前請先諮詢醫師藥師藥劑生\n(一)正在接受醫師治療的人。 (二)孕婦、可能懷孕婦女及哺乳婦。 (三)正在使用含鼻充血解除成分之藥品，如綜合感冒、鼻炎或抗過敏等藥品。\n3.4\n其他使用上注意事項\n(一)為防止兒童誤食請妥善保管。 (二)避免陽光直射。 (三)勿超過建議使用量或使用次數。 (四)使用後症狀有改善，亦請勿連續使用本藥超過7天。過度頻繁使用或延長使用可能會造成再度鼻塞或鼻塞惡化。 (五)為避免交互感染，請勿與他人共用。 (六)本藥使用後可能會對鼻腔造成暫時的不適感，如乾燥、灼熱、刺痛、打噴嚏、或鼻分泌物增加。 (七)使用前請先擤鼻涕。\n4\n用法用量\n12歲以上一日3～4次，每次噴1～3下(0.13ml/下)，間隔需超過4小時。 未滿12歲請洽醫師診治。\n5\n警語\n5.1\n服用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生\n一、 身體部位副作用 皮膚發疹、發紅、發癢 鼻腔腫脹、刺激感\n5.2\n服用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治\n(一)若有上述外之其他不適情況產生。 (二)使用後若持續鼻塞，或連續使用3天後症狀未改善或更惡化。\n6\n包裝\n100毫升以下塑膠瓶裝。\n7\n儲存方式\n於25°C以下儲存。",
+      "main_factories": [
+        {
+          "number": "1",
+          "name": "衛肯生技製藥股份有限公司",
+          "address": "桃園市平鎮區工業十路15號"
+        }
+      ],
+      "sub_factories": [],
+      "companies": [
+        {
+          "number": "1",
+          "name": "尼斯可生技股份有限公司",
+          "address": "台北市大安區仁愛路四段110號六樓之一"
+        }
+      ]
+    }
+  ]
+}

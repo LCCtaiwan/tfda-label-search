@@ -1,0 +1,405 @@
+{
+  "schema_version": 1,
+  "retrieved_at": "2026-11-30T19:11:50.002578+00:00",
+  "source": {
+    "provider": "衛生福利部食品藥物管理署",
+    "endpoint": "https://mcp.fda.gov.tw/Serv/Query.asmx/GetDrugDoc",
+    "query": {
+      "license": "",
+      "s_code": "",
+      "startdate": "2024/03/12",
+      "enddate": "2024/03/12"
+    }
+  },
+  "document_count": 1,
+  "invalid_xml_chars_removed": 0,
+  "documents": [
+    {
+      "id": "衛署藥製字第023483號:3",
+      "source_kind": "tfda_structured_insert",
+      "license_no": "衛署藥製字第023483號",
+      "matched_license_code": "",
+      "matched_nhi_code": "",
+      "drug_name_zh": "\"陽生\" 固胃寧錠(希每得定)",
+      "drug_name_en": "KU-WE-RIN TABLETS \"Y.S.\" (CIMETIDINE)",
+      "drug_category": "醫師藥師藥劑生指示藥品",
+      "display_category": "",
+      "version": "3",
+      "approved_at": "2024-03-12",
+      "characteristics": {
+        "html": "",
+        "text": ""
+      },
+      "warning": {
+        "html": "",
+        "text": ""
+      },
+      "sections": [
+        {
+          "id": "1",
+          "parent_id": null,
+          "level": 1,
+          "number": "1",
+          "title": "成分",
+          "title_html": "成分",
+          "path": [
+            "成分"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "1\n成分",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.1",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.1",
+          "title": "有效成分及含量",
+          "title_html": "有效成分及含量",
+          "path": [
+            "成分",
+            "有效成分及含量"
+          ],
+          "content_text": "Cimetidine......200mg",
+          "content_html": "<p><strong>Cimetidine......200mg</strong></p>",
+          "search_text": "1.1\n有效成分及含量\nCimetidine......200mg",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.2",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.2",
+          "title": "其他成分(賦形劑)",
+          "title_html": "其他成分(賦形劑)",
+          "path": [
+            "成分",
+            "其他成分(賦形劑)"
+          ],
+          "content_text": "Lactose、Starch、Povidone K30、Calcium Carboxymethyl Cellulose、Magnesium Stearate、Tartrazine、Indigo Carmine",
+          "content_html": "<p><span style=\"color:black;font-family:標楷體;\">Lactose、Starch、Povidone K30、Calcium Carboxymethyl Cellulose、Magnesium Stearate、Tartrazine、Indigo Carmine</span></p>",
+          "search_text": "1.2\n其他成分(賦形劑)\nLactose、Starch、Povidone K30、Calcium Carboxymethyl Cellulose、Magnesium Stearate、Tartrazine、Indigo Carmine",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "2",
+          "parent_id": null,
+          "level": 1,
+          "number": "2",
+          "title": "用途(適應症)",
+          "title_html": "用途(適應症)",
+          "path": [
+            "用途(適應症)"
+          ],
+          "content_text": "緩解下列的症狀:胃灼熱、消化不良(酸引起)、胃酸過多。",
+          "content_html": "<p>緩解下列的症狀:胃灼熱、消化不良(酸引起)、胃酸過多<span style=\"color:black;font-family:標楷體;\">。</span></p>",
+          "search_text": "2\n用途(適應症)\n緩解下列的症狀:胃灼熱、消化不良(酸引起)、胃酸過多。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3",
+          "parent_id": null,
+          "level": 1,
+          "number": "3",
+          "title": "使用上注意事項",
+          "title_html": "使用上注意事項",
+          "path": [
+            "使用上注意事項"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3\n使用上注意事項",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": true
+          }
+        },
+        {
+          "id": "3.1",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.1",
+          "title": "有下列情形者，請勿使用",
+          "title_html": "有下列情形者，請勿使用",
+          "path": [
+            "使用上注意事項",
+            "有下列情形者，請勿使用"
+          ],
+          "content_text": "曾因本藥成分引起過敏的⼈。",
+          "content_html": "<p>曾因本藥成分引起過敏的⼈<span style=\"color:black;font-family:標楷體;\">。</span></p>",
+          "search_text": "3.1\n有下列情形者，請勿使用\n曾因本藥成分引起過敏的⼈。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.2",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.2",
+          "title": "有下列情形者，使用前請洽醫師診治",
+          "title_html": "有下列情形者，使用前請洽醫師診治",
+          "path": [
+            "使用上注意事項",
+            "有下列情形者，使用前請洽醫師診治"
+          ],
+          "content_text": "12歲以下。 消化道潰瘍的⼈。 胃灼熱持續3個⽉以上，這可能是其他嚴重疾病的徵兆。 有肝臟疾病，或有腎臟疾病的⼈。 不明原因體重減輕的⼈。 持續腹痛的⼈。 合併其他症狀時，例如胸痛、哮喘(尤其與胃灼熱同時發⽣)、噁⼼或嘔吐、胃痛、頭暈或冒汗等。",
+          "content_html": "<ol style=\"list-style-type:decimal;\"><li>12歲以下。</li><li>消化道潰瘍的⼈。</li><li>胃灼熱持續3個⽉以上，這可能是其他嚴重疾病的徵兆。</li><li>有肝臟疾病，或有腎臟疾病的⼈。</li><li>不明原因體重減輕的⼈。</li><li>持續腹痛的⼈。</li><li>合併其他症狀時，例如胸痛、哮喘(尤其與胃灼熱同時發⽣)、噁⼼或嘔吐、胃痛、頭暈或冒汗等。</li></ol>",
+          "search_text": "3.2\n有下列情形者，使用前請洽醫師診治\n12歲以下。 消化道潰瘍的⼈。 胃灼熱持續3個⽉以上，這可能是其他嚴重疾病的徵兆。 有肝臟疾病，或有腎臟疾病的⼈。 不明原因體重減輕的⼈。 持續腹痛的⼈。 合併其他症狀時，例如胸痛、哮喘(尤其與胃灼熱同時發⽣)、噁⼼或嘔吐、胃痛、頭暈或冒汗等。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.3",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.3",
+          "title": "有下列情形者，使用前請先諮詢醫師藥師藥劑生",
+          "title_html": "有下列情形者，使用前請先諮詢醫師藥師藥劑生",
+          "path": [
+            "使用上注意事項",
+            "有下列情形者，使用前請先諮詢醫師藥師藥劑生"
+          ],
+          "content_text": "孕婦、可能懷孕婦女及哺乳婦。 與其他藥品併⽤時。",
+          "content_html": "<ol><li>孕婦、可能懷孕婦女及哺乳婦。</li><li>與其他藥品併⽤時。</li></ol>",
+          "search_text": "3.3\n有下列情形者，使用前請先諮詢醫師藥師藥劑生\n孕婦、可能懷孕婦女及哺乳婦。 與其他藥品併⽤時。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.4",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.4",
+          "title": "其他使用上注意事項",
+          "title_html": "其他使用上注意事項",
+          "path": [
+            "使用上注意事項",
+            "其他使用上注意事項"
+          ],
+          "content_text": "為防⽌兒童誤食請妥善保管。 避免陽光直射。 勿超過建議使⽤量。 ⼀天內不可服⽤超過⼀⽇最⼤使⽤量，也不可連續服⽤⼀⽇最⼤使⽤量兩週以上。",
+          "content_html": "<ol style=\"list-style-type:decimal;\"><li>為防⽌兒童誤食請妥善保管。</li><li>避免陽光直射。</li><li>勿超過建議使⽤量。</li><li>⼀天內不可服⽤超過⼀⽇最⼤使⽤量，也不可連續服⽤⼀⽇最⼤使⽤量兩週以上。</li></ol>",
+          "search_text": "3.4\n其他使用上注意事項\n為防⽌兒童誤食請妥善保管。 避免陽光直射。 勿超過建議使⽤量。 ⼀天內不可服⽤超過⼀⽇最⼤使⽤量，也不可連續服⽤⼀⽇最⼤使⽤量兩週以上。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "4",
+          "parent_id": null,
+          "level": 1,
+          "number": "4",
+          "title": "用法用量",
+          "title_html": "用法用量",
+          "path": [
+            "用法用量"
+          ],
+          "content_text": "年齡使用量 成人及12歲以上每次1錠，一天不超過 2錠。 12歲以下請洽醫師診治。",
+          "content_html": "<figure class=\"table\" style=\"height:400px;width:400px;\"><table style=\"border-color:Black;border-style:solid;\"><tbody><tr><td style=\"border-color:Black;border-style:solid;\">年齡</td><td style=\"border-color:Black;border-style:solid;\">使用量</td></tr><tr><td style=\"border-color:Black;border-style:solid;\">成人及12歲以上</td><td style=\"border-color:Black;border-style:solid;\">每次1錠，一天不超過 2錠。</td></tr><tr><td style=\"border-color:Black;border-style:solid;\">12歲以下</td><td style=\"border-color:Black;border-style:solid;\">請洽醫師診治。</td></tr></tbody></table></figure>",
+          "search_text": "4\n用法用量\n年齡使用量 成人及12歲以上每次1錠，一天不超過 2錠。 12歲以下請洽醫師診治。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5",
+          "parent_id": null,
+          "level": 1,
+          "number": "5",
+          "title": "警語",
+          "title_html": "警語",
+          "path": [
+            "警語"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "5\n警語",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": true
+          }
+        },
+        {
+          "id": "5.1",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.1",
+          "title": "服用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生",
+          "title_html": "服用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生",
+          "path": [
+            "警語",
+            "服用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生"
+          ],
+          "content_text": "身體部位副作用 皮膚發疹、發紅、癢、腫脹 胃腸道腹瀉 其他倦怠感、頭暈、暈眩、男性乳房增殖",
+          "content_html": "<figure class=\"table\" style=\"height:400px;width:400px;\"><table style=\"border-color:Black;border-style:solid;\"><tbody><tr><td style=\"border-color:Black;border-style:solid;\">身體部位</td><td style=\"border-color:Black;border-style:solid;\">副作用</td></tr><tr><td style=\"border-color:Black;border-style:solid;\">皮膚</td><td style=\"border-color:Black;border-style:solid;\">發疹、發紅、癢、腫脹</td></tr><tr><td style=\"border-color:Black;border-style:solid;\">胃腸道</td><td style=\"border-color:Black;border-style:solid;\">腹瀉</td></tr><tr><td style=\"border-color:Black;border-style:solid;\">其他</td><td style=\"border-color:Black;border-style:solid;\">倦怠感、頭暈、暈眩、男性乳房增殖</td></tr></tbody></table></figure>",
+          "search_text": "5.1\n服用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生\n身體部位副作用 皮膚發疹、發紅、癢、腫脹 胃腸道腹瀉 其他倦怠感、頭暈、暈眩、男性乳房增殖",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.2",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.2",
+          "title": "服用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治",
+          "title_html": "服用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治",
+          "path": [
+            "警語",
+            "服用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治"
+          ],
+          "content_text": "若有任何不適情況產⽣。 連續服⽤本藥三⽇後，若症狀沒有改善。",
+          "content_html": "<ol style=\"list-style-type:decimal;\"><li>若有任何不適情況產⽣。</li><li>連續服⽤本藥三⽇後，若症狀沒有改善。</li></ol>",
+          "search_text": "5.2\n服用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治\n若有任何不適情況產⽣。 連續服⽤本藥三⽇後，若症狀沒有改善。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6",
+          "parent_id": null,
+          "level": 1,
+          "number": "6",
+          "title": "包裝",
+          "title_html": "包裝",
+          "path": [
+            "包裝"
+          ],
+          "content_text": "10-1000錠塑膠瓶裝、鋁箔盒裝",
+          "content_html": "<p style=\"margin-left:42.0pt;\"><span style=\"background-color:rgb(255,255,255);color:rgb(51,51,51);\">10-1000錠塑膠瓶裝、鋁箔盒裝</span></p>",
+          "search_text": "6\n包裝\n10-1000錠塑膠瓶裝、鋁箔盒裝",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "7",
+          "parent_id": null,
+          "level": 1,
+          "number": "7",
+          "title": "儲存方式",
+          "title_html": "儲存方式",
+          "path": [
+            "儲存方式"
+          ],
+          "content_text": "25℃以下",
+          "content_html": "<p style=\"margin-left:42.0pt;\"><span style=\"background-color:rgb(255,255,255);color:rgb(51,51,51);\">25℃以下</span></p>",
+          "search_text": "7\n儲存方式\n25℃以下",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "8",
+          "parent_id": null,
+          "level": 1,
+          "number": "8",
+          "title": "類別",
+          "title_html": "類別",
+          "path": [
+            "類別"
+          ],
+          "content_text": "醫師藥師藥劑生指示藥品",
+          "content_html": "<p>醫師藥師藥劑生指示藥品</p>",
+          "search_text": "8\n類別\n醫師藥師藥劑生指示藥品",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "9",
+          "parent_id": null,
+          "level": 1,
+          "number": "9",
+          "title": "給胃灼熱患者的建議",
+          "title_html": "給胃灼熱患者的建議",
+          "path": [
+            "給胃灼熱患者的建議"
+          ],
+          "content_text": "• 飯後不要馬上平躺或彎腰。 • 避免太晚或就寢前進食。 • 少吃刺激性食物或飲料，如辛辣製品、酒、咖啡、濃茶等。",
+          "content_html": "<p>• 飯後不要馬上平躺或彎腰。<br>• 避免太晚或就寢前進食。<br>• 少吃刺激性食物或飲料，如辛辣製品、酒、咖啡、濃茶等。</p>",
+          "search_text": "9\n給胃灼熱患者的建議\n• 飯後不要馬上平躺或彎腰。 • 避免太晚或就寢前進食。 • 少吃刺激性食物或飲料，如辛辣製品、酒、咖啡、濃茶等。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        }
+      ],
+      "full_text": "1\n成分\n1.1\n有效成分及含量\nCimetidine......200mg\n1.2\n其他成分(賦形劑)\nLactose、Starch、Povidone K30、Calcium Carboxymethyl Cellulose、Magnesium Stearate、Tartrazine、Indigo Carmine\n2\n用途(適應症)\n緩解下列的症狀:胃灼熱、消化不良(酸引起)、胃酸過多。\n3\n使用上注意事項\n3.1\n有下列情形者，請勿使用\n曾因本藥成分引起過敏的⼈。\n3.2\n有下列情形者，使用前請洽醫師診治\n12歲以下。 消化道潰瘍的⼈。 胃灼熱持續3個⽉以上，這可能是其他嚴重疾病的徵兆。 有肝臟疾病，或有腎臟疾病的⼈。 不明原因體重減輕的⼈。 持續腹痛的⼈。 合併其他症狀時，例如胸痛、哮喘(尤其與胃灼熱同時發⽣)、噁⼼或嘔吐、胃痛、頭暈或冒汗等。\n3.3\n有下列情形者，使用前請先諮詢醫師藥師藥劑生\n孕婦、可能懷孕婦女及哺乳婦。 與其他藥品併⽤時。\n3.4\n其他使用上注意事項\n為防⽌兒童誤食請妥善保管。 避免陽光直射。 勿超過建議使⽤量。 ⼀天內不可服⽤超過⼀⽇最⼤使⽤量，也不可連續服⽤⼀⽇最⼤使⽤量兩週以上。\n4\n用法用量\n年齡使用量 成人及12歲以上每次1錠，一天不超過 2錠。 12歲以下請洽醫師診治。\n5\n警語\n5.1\n服用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生\n身體部位副作用 皮膚發疹、發紅、癢、腫脹 胃腸道腹瀉 其他倦怠感、頭暈、暈眩、男性乳房增殖\n5.2\n服用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治\n若有任何不適情況產⽣。 連續服⽤本藥三⽇後，若症狀沒有改善。\n6\n包裝\n10-1000錠塑膠瓶裝、鋁箔盒裝\n7\n儲存方式\n25℃以下\n8\n類別\n醫師藥師藥劑生指示藥品\n9\n給胃灼熱患者的建議\n• 飯後不要馬上平躺或彎腰。 • 避免太晚或就寢前進食。 • 少吃刺激性食物或飲料，如辛辣製品、酒、咖啡、濃茶等。",
+      "main_factories": [
+        {
+          "number": "1",
+          "name": "台灣陽生製藥工業股份有限公司",
+          "address": "屏東縣屏東市龍華路３８１號"
+        }
+      ],
+      "sub_factories": [],
+      "companies": [
+        {
+          "number": "1",
+          "name": "台灣陽生製藥工業股份有限公司",
+          "address": "屏東縣屏東市龍華路３８１號"
+        }
+      ]
+    }
+  ]
+}

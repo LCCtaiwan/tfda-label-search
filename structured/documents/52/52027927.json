@@ -1,0 +1,993 @@
+{
+  "schema_version": 1,
+  "retrieved_at": "2026-11-30T19:11:55.201397+00:00",
+  "source": {
+    "provider": "衛生福利部食品藥物管理署",
+    "endpoint": "https://mcp.fda.gov.tw/Serv/Query.asmx/GetDrugDoc",
+    "query": {
+      "license": "",
+      "s_code": "",
+      "startdate": "2024/03/13",
+      "enddate": "2024/03/13"
+    }
+  },
+  "document_count": 1,
+  "invalid_xml_chars_removed": 0,
+  "documents": [
+    {
+      "id": "衛部藥輸字第027927號:3",
+      "source_kind": "tfda_structured_insert",
+      "license_no": "衛部藥輸字第027927號",
+      "matched_license_code": "",
+      "matched_nhi_code": "",
+      "drug_name_zh": "安思泰樂泡沫劑",
+      "drug_name_en": "Enstilar 50 micrograms/g + 0.5 mg/g Cutaneous Foam",
+      "drug_category": "須由醫師處方使用",
+      "display_category": "",
+      "version": "3",
+      "approved_at": "2024-03-13",
+      "characteristics": {
+        "html": "",
+        "text": ""
+      },
+      "warning": {
+        "html": "",
+        "text": ""
+      },
+      "sections": [
+        {
+          "id": "1",
+          "parent_id": null,
+          "level": 1,
+          "number": "1",
+          "title": "性狀",
+          "title_html": "性狀",
+          "path": [
+            "性狀"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "1\n性狀",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.1",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.1",
+          "title": "有效成分及含量",
+          "title_html": "有效成分及含量",
+          "path": [
+            "性狀",
+            "有效成分及含量"
+          ],
+          "content_text": "1克皮膚用泡沫含相當於50微克calcipotriol之calcipotriol monohydrate與相當於0.5 毫克betamethasone之 betamethasone dipropionate。 具已知作用之賦形劑： Butylhydroxytoluene (E321) 50 mcg/g皮膚用泡沫。 有關賦形劑完整列表，請參閱第1.2節。",
+          "content_html": "<p style=\"margin-left:0in;text-align:justify;\">1<span style=\"font-family:標楷體;\">克皮膚用泡沫含相當於</span>50<span style=\"font-family:標楷體;\">微克</span>calcipotriol<span style=\"font-family:標楷體;\">之</span>calcipotriol monohydrate<span style=\"font-family:標楷體;\">與相當於</span>0.5&nbsp;<span style=\"font-family:標楷體;\">毫克</span>betamethasone<span style=\"font-family:標楷體;\">之</span> betamethasone dipropionate<span style=\"font-family:標楷體;\">。</span></p><p style=\"margin-left:0in;text-align:justify;\"><span style=\"font-family:標楷體;\"><u>具已知作用之賦形劑</u>：</span></p><p style=\"margin-left:0in;text-align:justify;\">Butylhydroxytoluene (E321) 50 mcg/g<span style=\"font-family:標楷體;\">皮膚用泡沫。</span></p><p><span style=\"font-family:標楷體;\">有關賦形劑完整列表，請參閱第</span>1.2<span style=\"font-family:標楷體;\">節。</span></p>",
+          "search_text": "1.1\n有效成分及含量\n1克皮膚用泡沫含相當於50微克calcipotriol之calcipotriol monohydrate與相當於0.5 毫克betamethasone之 betamethasone dipropionate。 具已知作用之賦形劑： Butylhydroxytoluene (E321) 50 mcg/g皮膚用泡沫。 有關賦形劑完整列表，請參閱第1.2節。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.2",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.2",
+          "title": "賦形劑",
+          "title_html": "賦形劑",
+          "path": [
+            "性狀",
+            "賦形劑"
+          ],
+          "content_text": "Liquid paraffin Polyoxypropylene stearyl ether All-rac-α-tocopherol White soft paraffin Butylhydroxytoluene (E321) Butane Dimethyl ether",
+          "content_html": "<p>Liquid paraffin&nbsp;</p><p style=\"margin-left:0in;\">Polyoxypropylene stearyl ether&nbsp;</p><p style=\"margin-left:0in;\">All-rac-<span style=\"color:black;\">α</span>-tocopherol</p><p style=\"margin-left:0in;\">White soft paraffin</p><p style=\"margin-left:0in;\">Butylhydroxytoluene (E321)</p><p style=\"margin-left:0in;\">Butane</p><p style=\"margin-left:0in;\">Dimethyl ether</p>",
+          "search_text": "1.2\n賦形劑\nLiquid paraffin Polyoxypropylene stearyl ether All-rac-α-tocopherol White soft paraffin Butylhydroxytoluene (E321) Butane Dimethyl ether",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.3",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.3",
+          "title": "劑型",
+          "title_html": "劑型",
+          "path": [
+            "性狀",
+            "劑型"
+          ],
+          "content_text": "泡沫劑。",
+          "content_html": "<p><span style=\"color:black;font-family:標楷體;\">泡沫劑</span><span style=\"font-family:標楷體;\">。</span></p>",
+          "search_text": "1.3\n劑型\n泡沫劑。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.4",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.4",
+          "title": "藥品外觀",
+          "title_html": "藥品外觀",
+          "path": [
+            "性狀",
+            "藥品外觀"
+          ],
+          "content_text": "噴灑後，會形成一層白色-米白色泡沫。 泡沫具有不膨脹的外觀，噴灑後逐漸塌陷。",
+          "content_html": "<p style=\"margin-left:0in;text-align:justify;\"><span style=\"font-family:標楷體;\">噴灑後，會形成一層白色</span>-<span style=\"font-family:標楷體;\">米白色泡沫。</span></p><p style=\"margin-left:0in;text-align:justify;\"><span style=\"font-family:標楷體;\">泡沫具有不膨脹的外觀，噴灑後逐漸塌陷。</span></p>",
+          "search_text": "1.4\n藥品外觀\n噴灑後，會形成一層白色-米白色泡沫。 泡沫具有不膨脹的外觀，噴灑後逐漸塌陷。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "2",
+          "parent_id": null,
+          "level": 1,
+          "number": "2",
+          "title": "適應症",
+          "title_html": "適應症",
+          "path": [
+            "適應症"
+          ],
+          "content_text": "成人尋常性牛皮癬(psoriasis vulgaris)外用治療。",
+          "content_html": "<p><span style=\"font-family:標楷體;\">成人尋常性牛皮癬</span>(psoriasis vulgaris)<span style=\"font-family:標楷體;\">外用治療。</span></p>",
+          "search_text": "2\n適應症\n成人尋常性牛皮癬(psoriasis vulgaris)外用治療。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3",
+          "parent_id": null,
+          "level": 1,
+          "number": "3",
+          "title": "用法及用量",
+          "title_html": "用法及用量",
+          "path": [
+            "用法及用量"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3\n用法及用量",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.1",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.1",
+          "title": "用法用量",
+          "title_html": "用法用量",
+          "path": [
+            "用法及用量",
+            "用法用量"
+          ],
+          "content_text": "劑量 症狀發作期治療 每天一次塗抹於患部，最長治療4週。如果在此期間後需要繼續或重新開始治療，應經醫療評估並在定期觀察下繼續治療。 長期維持治療 使用 Enstilar 每天一次在 4 週治療中出現反應的病人適用長期維持治療。 Enstilar 應每週兩次，且非連續兩天，塗抹於之前尋常性牛皮癬的患部。每次塗抹應間隔 2-3 天，期間不應進行Enstilar 治療。 如果出現復發跡象，應重新開始上述的症狀發作期治療。 最大劑量 每日總劑量不得超過15 g，即60 g鋁罐應使用至少4天的治療。鋁罐壓頭按到底約一分鐘可投予15 g藥物、按壓兩秒約提供0.5 g藥物，0.5 g泡沫約可覆蓋成人手掌面積之皮膚。 除Enstilar外，若同時使用其他含有calcipotriol的外用產品，所有含calcipotriol產品的總劑量不得超過每天15 g。 接受治療之總體表面積不得超過30%。 給藥方式 皮膚外用藥。 使用前須搖晃藥罐數秒。使用Enstilar時，藥罐應於距離皮膚至少3公分(cm)處噴灑。除了不可水平橫放藥罐外，可以任何角度噴灑泡沫。 Enstilar應直接噴灑於皮膚患部並輕輕塗抹均勻。 若是使用於頭皮，應將 Enstilar 噴灑於手掌上，然後用指尖塗抹在頭皮患部。使用後應清洗雙手(除非以Enstilar治療雙手)，以避免不小心將藥物塗抹至身體其他部位及手部對於藥物不必要的吸收。使用於密閉性敷料下方會增加皮質類固醇的全身性吸收作用，故應避免。建議使用Enstilar後，勿立刻淋浴或泡澡。讓Enstilar停留在頭皮及/或皮膚上整個夜間或日間。 當您洗髮時，下列步驟將有助於清洗： 在乾的頭髮上塗抹溫和的非藥用洗髮精，特別是有塗抹泡沫的部位。將洗髮精塗抹在乾髮上時，可較易去除 Enstilar，因為水會稀釋洗髮精的清潔效果。 在乾的頭髮/頭皮上以洗髮精按摩。沖洗前，讓洗髮精留在頭皮上數分鐘。 用水徹底地沖洗。 若有須要，再重複一般洗髮步驟。",
+          "content_html": "<p style=\"margin-left:0in;text-align:justify;\"><span style=\"font-family:標楷體;\"><u>劑量</u></span></p><p style=\"margin-left:0in;text-align:justify;\"><span style=\"font-family:標楷體;\"><i>症狀發作期治療</i></span></p><p style=\"margin-left:0in;text-align:justify;\"><span style=\"font-family:標楷體;\">每天一次塗抹於患部，最長治療</span>4<span style=\"font-family:標楷體;\">週。如果在此期間後需要繼續或重新開始治療，應經醫療評估並在定期觀察下繼續治療。</span></p><p style=\"margin-left:0in;text-align:justify;\">&nbsp;</p><p><span style=\"font-family:標楷體;\"><i>長期維持治療</i></span></p><p style=\"margin-left:0in;text-align:justify;\"><span style=\"font-family:標楷體;\">使用</span> Enstilar&nbsp;<span style=\"font-family:標楷體;\">每天一次在</span> 4&nbsp;<span style=\"font-family:標楷體;\">週治療中出現反應的病人適用長期維持治療。</span> Enstilar&nbsp;<span style=\"font-family:標楷體;\">應每週兩次，且非連續兩天，塗抹於之前尋常性牛皮癬的患部。每次塗抹應間隔</span> 2-3&nbsp;<span style=\"font-family:標楷體;\">天，期間不應進行</span>Enstilar&nbsp;<span style=\"font-family:標楷體;\">治療。</span></p><p style=\"margin-left:0in;text-align:justify;\"><span style=\"font-family:標楷體;\">如果出現復發跡象，應重新開始上述的症狀發作期治療。</span></p><p style=\"margin-left:0in;text-align:justify;\">&nbsp;</p><p style=\"margin-left:0in;text-align:justify;\"><span style=\"font-family:標楷體;\"><i>最大劑量</i></span></p><p style=\"margin-left:0in;text-align:justify;\"><span style=\"font-family:標楷體;\">每日總劑量不得超過</span>15 g<span style=\"font-family:標楷體;\">，即</span>60 g<span style=\"font-family:標楷體;\">鋁罐應使用至少</span>4<span style=\"font-family:標楷體;\">天的治療。鋁罐壓頭按到底約一分鐘可投予</span>15 g<span style=\"font-family:標楷體;\">藥物、按壓兩秒約提供</span>0.5 g<span style=\"font-family:標楷體;\">藥物，</span>0.5 g<span style=\"font-family:標楷體;\">泡沫約可覆蓋成人手掌面積之皮膚。</span></p><p style=\"margin-left:0in;text-align:justify;\">&nbsp;</p><p style=\"margin-left:0in;text-align:justify;\"><span style=\"font-family:標楷體;\">除</span>Enstilar<span style=\"font-family:標楷體;\">外，若同時使用其他含有</span>calcipotriol<span style=\"font-family:標楷體;\">的外用產品，所有含</span>calcipotriol<span style=\"font-family:標楷體;\">產品的總劑量不得超過每天</span>15 g<span style=\"font-family:標楷體;\">。</span></p><p style=\"margin-left:0in;text-align:justify;\">&nbsp;</p><p style=\"margin-left:0in;text-align:justify;\"><span style=\"font-family:標楷體;\">接受治療之總體表面積不得超過</span>30%<span style=\"font-family:標楷體;\">。</span></p><p>&nbsp;</p><p style=\"margin-left:0in;text-align:justify;\"><span style=\"font-family:標楷體;\"><u>給藥方式</u></span><u>&nbsp;</u></p><p style=\"margin-left:0in;text-align:justify;\"><span style=\"font-family:標楷體;\">皮膚外用藥。</span></p><p style=\"margin-left:0in;text-align:justify;\">&nbsp;</p><p style=\"margin-left:0in;text-align:justify;\"><span style=\"font-family:標楷體;\">使用前須搖晃藥罐數秒。使用</span>Enstilar<span style=\"font-family:標楷體;\">時，藥罐應於距離皮膚至少</span>3<span style=\"font-family:標楷體;\">公分</span>(cm)<span style=\"font-family:標楷體;\">處噴灑。除了不可水平橫放藥罐外，可以任何角度噴灑泡沫。</span></p><p style=\"text-align:justify;\">&nbsp;</p><p style=\"margin-left:0in;text-align:justify;\">Enstilar<span style=\"font-family:標楷體;\">應直接噴灑於皮膚患部並輕輕塗抹均勻。</span></p><p style=\"margin-left:0in;text-align:justify;\"><span style=\"color:black;font-family:標楷體;\">若是使用於頭皮，應將&nbsp;</span><span style=\"color:black;\">Enstilar</span><span style=\"color:black;font-family:標楷體;\">&nbsp;噴灑於手掌上，然後用指尖塗抹在頭皮患部。</span><span style=\"font-family:標楷體;\">使用後應清洗雙手</span>(<span style=\"font-family:標楷體;\">除非以</span>Enstilar<span style=\"font-family:標楷體;\">治療雙手</span>)<span style=\"font-family:標楷體;\">，以避免不小心將藥物塗抹至身體其他部位及手部對於藥物不必要的吸收。使用於密閉性敷料下方會增加皮質類固醇的全身性吸收作用，故應避免。建議使用</span>Enstilar<span style=\"font-family:標楷體;\">後，勿立刻淋浴或泡澡。讓</span>Enstilar<span style=\"font-family:標楷體;\">停留在頭皮及</span>/<span style=\"font-family:標楷體;\">或皮膚上整個夜間或日間。</span></p><p>&nbsp;</p><p><span style=\"font-family:標楷體;\"><u>當您洗髮時，下列步驟將有助於清洗：</u></span></p><ol><li><span style=\"font-family:標楷體;\">在乾的頭髮上塗抹溫和的非藥用洗髮精，特別是有塗抹泡沫的部位。將洗髮精塗抹在乾髮上時，可較易去除</span> Enstilar<span style=\"font-family:標楷體;\">，因為水會稀釋洗髮精的清潔效果。</span></li><li><span style=\"font-family:標楷體;\">在乾的頭髮</span>/<span style=\"font-family:標楷體;\">頭皮上以洗髮精按摩。沖洗前，讓洗髮精留在頭皮上數分鐘。</span></li><li><span style=\"font-family:標楷體;\">用水徹底地沖洗。</span></li><li><span style=\"font-family:標楷體;\">若有須要，再重複一般洗髮步驟。</span></li></ol>",
+          "search_text": "3.1\n用法用量\n劑量 症狀發作期治療 每天一次塗抹於患部，最長治療4週。如果在此期間後需要繼續或重新開始治療，應經醫療評估並在定期觀察下繼續治療。 長期維持治療 使用 Enstilar 每天一次在 4 週治療中出現反應的病人適用長期維持治療。 Enstilar 應每週兩次，且非連續兩天，塗抹於之前尋常性牛皮癬的患部。每次塗抹應間隔 2-3 天，期間不應進行Enstilar 治療。 如果出現復發跡象，應重新開始上述的症狀發作期治療。 最大劑量 每日總劑量不得超過15 g，即60 g鋁罐應使用至少4天的治療。鋁罐壓頭按到底約一分鐘可投予15 g藥物、按壓兩秒約提供0.5 g藥物，0.5 g泡沫約可覆蓋成人手掌面積之皮膚。 除Enstilar外，若同時使用其他含有calcipotriol的外用產品，所有含calcipotriol產品的總劑量不得超過每天15 g。 接受治療之總體表面積不得超過30%。 給藥方式 皮膚外用藥。 使用前須搖晃藥罐數秒。使用Enstilar時，藥罐應於距離皮膚至少3公分(cm)處噴灑。除了不可水平橫放藥罐外，可以任何角度噴灑泡沫。 Enstilar應直接噴灑於皮膚患部並輕輕塗抹均勻。 若是使用於頭皮，應將 Enstilar 噴灑於手掌上，然後用指尖塗抹在頭皮患部。使用後應清洗雙手(除非以Enstilar治療雙手)，以避免不小心將藥物塗抹至身體其他部位及手部對於藥物不必要的吸收。使用於密閉性敷料下方會增加皮質類固醇的全身性吸收作用，故應避免。建議使用Enstilar後，勿立刻淋浴或泡澡。讓Enstilar停留在頭皮及/或皮膚上整個夜間或日間。 當您洗髮時，下列步驟將有助於清洗： 在乾的頭髮上塗抹溫和的非藥用洗髮精，特別是有塗抹泡沫的部位。將洗髮精塗抹在乾髮上時，可較易去除 Enstilar，因為水會稀釋洗髮精的清潔效果。 在乾的頭髮/頭皮上以洗髮精按摩。沖洗前，讓洗髮精留在頭皮上數分鐘。 用水徹底地沖洗。 若有須要，再重複一般洗髮步驟。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.2",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.2",
+          "title": "調製方式",
+          "title_html": "調製方式",
+          "path": [
+            "用法及用量",
+            "調製方式"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.2\n調製方式",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.3",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.3",
+          "title": "特殊族群用法用量",
+          "title_html": "特殊族群用法用量",
+          "path": [
+            "用法及用量",
+            "特殊族群用法用量"
+          ],
+          "content_text": "小兒 尚未確立Enstilar用於18歲以下兒童的安全性與療效。由於兒童病人有較大的皮膚表面積與體重比，因此可能較容易發生全身毒性反應。 肝功能不全 尚未評估Enstilar用於肝功能不全病人的安全性與療效。 腎功能不全 尚未評估Enstilar用於腎功能不全病人的安全性與療效。",
+          "content_html": "<p style=\"margin-left:0in;text-align:justify;\"><span style=\"font-family:標楷體;\"><i>小兒</i></span></p><p style=\"margin-left:0in;text-align:justify;\"><span style=\"font-family:標楷體;\">尚未確立</span>Enstilar<span style=\"font-family:標楷體;\">用於</span>18<span style=\"font-family:標楷體;\">歲以下兒童的安全性與療效。由於兒童病人有較大的皮膚表面積與體重比，因此可能較容易發生全身毒性反應。</span></p><p style=\"margin-left:0in;text-align:justify;\">&nbsp;</p><p style=\"margin-left:0in;text-align:justify;\"><span style=\"font-family:標楷體;\"><i>肝功能不全</i></span></p><p style=\"margin-left:0in;text-align:justify;\"><span style=\"font-family:標楷體;\">尚未評估</span>Enstilar<span style=\"font-family:標楷體;\">用於肝功能不全病人的安全性與療效。</span></p><p style=\"margin-left:0in;text-align:justify;\">&nbsp;</p><p style=\"margin-left:0in;text-align:justify;\"><span style=\"font-family:標楷體;\"><i>腎功能不全</i></span></p><p style=\"margin-left:0in;text-align:justify;\"><span style=\"font-family:標楷體;\">尚未評估</span>Enstilar<span style=\"font-family:標楷體;\">用於腎功能不全病人的安全性與療效。</span></p>",
+          "search_text": "3.3\n特殊族群用法用量\n小兒 尚未確立Enstilar用於18歲以下兒童的安全性與療效。由於兒童病人有較大的皮膚表面積與體重比，因此可能較容易發生全身毒性反應。 肝功能不全 尚未評估Enstilar用於肝功能不全病人的安全性與療效。 腎功能不全 尚未評估Enstilar用於腎功能不全病人的安全性與療效。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "4",
+          "parent_id": null,
+          "level": 1,
+          "number": "4",
+          "title": "禁忌",
+          "title_html": "禁忌",
+          "path": [
+            "禁忌"
+          ],
+          "content_text": "對主成分或第1.2節所列之任何賦形劑過敏者。 Enstilar禁用於紅皮狀、剝落性或膿皰狀牛皮癬。 由於Enstilar含有calcipotriol，因此禁用於已知患有鈣代謝疾病的病人(請參閱第5.1節)。 由於本藥品含有皮質類固醇，因此治療部位出現下列狀況時應禁用：皮膚病毒性(例如泡疹或水痘)病灶、真菌或細菌性皮膚感染、寄生蟲感染、與肺結核相關之皮膚表徵、口腔周圍皮膚炎、皮膚萎縮、萎縮紋、皮膚靜脈脆弱、魚鱗癬、尋常性痤瘡、玫瑰痤瘡、玫瑰斑、潰瘍及傷口(請參閱第5.1節)。",
+          "content_html": "<p style=\"margin-left:0in;text-align:justify;\"><strong>對主成分或第1.2節所列之任何賦形劑過敏者。</strong></p><p style=\"text-align:justify;\">&nbsp;</p><p style=\"margin-left:0in;text-align:justify;\"><strong>Enstilar禁用於紅皮狀、剝落性或膿皰狀牛皮癬。</strong></p><p style=\"margin-left:0in;text-align:justify;\">&nbsp;</p><p style=\"margin-left:0in;text-align:justify;\"><strong>由於Enstilar含有calcipotriol，因此禁用於已知患有鈣代謝疾病的病人(請參閱第5.1節)。</strong></p><p style=\"margin-left:0in;text-align:justify;\">&nbsp;</p><p style=\"margin-left:0in;text-align:justify;\"><strong>由於本藥品含有皮質類固醇，因此治療部位出現下列狀況時應禁用：皮膚病毒性(例如泡疹或水痘)病灶、真菌或細菌性皮膚感染、寄生蟲感染、與肺結核相關之皮膚表徵、口腔周圍皮膚炎、皮膚萎縮、萎縮紋、皮膚靜脈脆弱、魚鱗癬、尋常性痤瘡、玫瑰痤瘡、玫瑰斑、潰瘍及傷口(請參閱第5.1節)。</strong></p>",
+          "search_text": "4\n禁忌\n對主成分或第1.2節所列之任何賦形劑過敏者。 Enstilar禁用於紅皮狀、剝落性或膿皰狀牛皮癬。 由於Enstilar含有calcipotriol，因此禁用於已知患有鈣代謝疾病的病人(請參閱第5.1節)。 由於本藥品含有皮質類固醇，因此治療部位出現下列狀況時應禁用：皮膚病毒性(例如泡疹或水痘)病灶、真菌或細菌性皮膚感染、寄生蟲感染、與肺結核相關之皮膚表徵、口腔周圍皮膚炎、皮膚萎縮、萎縮紋、皮膚靜脈脆弱、魚鱗癬、尋常性痤瘡、玫瑰痤瘡、玫瑰斑、潰瘍及傷口(請參閱第5.1節)。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": true
+          }
+        },
+        {
+          "id": "5",
+          "parent_id": null,
+          "level": 1,
+          "number": "5",
+          "title": "警語及注意事項",
+          "title_html": "警語及注意事項",
+          "path": [
+            "警語及注意事項"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "5\n警語及注意事項",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": true
+          }
+        },
+        {
+          "id": "5.1",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.1",
+          "title": "警語/注意事項",
+          "title_html": "警語/注意事項",
+          "path": [
+            "警語及注意事項",
+            "警語/注意事項"
+          ],
+          "content_text": "易燃性： Enstilar中的推進劑易燃。在使用Enstilar的過程中與立即使用後，須遠離火焰，並且避免吸菸。 對內分泌系統的影響： 接受外用皮質類固醇治療時，也可能因為全身性吸收作用導致全身性皮質類固醇治療相關不良反應，例如：腎上腺皮質抑制作用、高血糖症或庫欣症候群(Cushing's syndrome)。發生腎上腺皮質抑制作用時，須逐漸停用Enstilar、降低使用頻率或以效力較低(less potent)的皮質類固醇替代。 使用於密閉性敷料下方會增加皮質類固醇的全身性吸收作用，故應避免。使用於大面積皮膚受傷部位、或黏膜或皮膚皺摺處會增加全身性皮質類固醇吸收作用，故應避免(請參閱第8.1節)。 視覺障礙 全身和局部使用皮質類固醇可能通報有視覺障礙。如果病人出現視力模糊或其他視覺障礙症狀，應考慮將病人轉診至眼科醫生，以評估可能的原因，包括白內障、青光眼或罕見疾病，如中心性漿液性脈絡膜視網膜病變 (CSCR)，這些症狀在使用全身和局部皮質類固醇後曾被通報。 對鈣代謝作用的影響： 由於Enstilar含有calcipotriol，因此可能造成高血鈣症。當發生高血鈣症時，須停止治療。停止治療後，血清鈣濃度一般可恢復正常。若未超過Enstilar的每日最大劑量(15 g)，發生高血鈣症的風險低(請參閱第3.1節)。 局部不良反應： Enstilar含有強效第III類類固醇，應避免與其他類固醇併用於相同治療部位。 臉部皮膚與生殖器對皮質類固醇極為敏感。本藥品不可使用於這些部位。 必須指示病人正確使用藥品，避免將藥品使用於或意外接觸臉部、口腔與眼部。每次用藥後應清洗雙手，避免意外接觸這些部位及手部對於藥物不必要的吸收。 併發性皮膚感染： 若病灶受到繼發性感染時，應接受抗菌治療。但若感染情況惡化則應終止皮質類固醇治療(請參閱第4節)。 停止治療與反彈效應： 以外用皮質類固醇治療牛皮癬時，若停藥可能會發生反彈效應。故停止治療後應持續進行醫療監督。 長期連續或不當使用局部皮質類固醇類藥品會導致停止治療後出現反彈性發作(局部類固醇戒斷反應)。 嚴重反彈性發作範圍可能超出初始治療部位。其症狀可能以皮炎伴有強烈發紅、刺痛和灼熱感，特別是使用於臉部和彎曲區域等較為嬌嫩皮膚部位時更容易發生。如果在治療成功後數天至數週內再次出現上述症狀，應懷疑可能為反彈性發作。另如需重新使用局部皮質類固醇類藥品。請謹慎評估其臨床效益與風險．或考慮改以其他治療方案替代。 長期使用： 長期使用皮質類固醇可能會增加局部及全身性不良反應的風險。若發生與長期使用皮質類固醇有關的不良反應，應終止治療(請參閱第8.1節)。 未曾評估的使用方式： Enstilar未有使用於滴狀牛皮癬的經驗。 對賦形劑的不良反應： Enstilar含有butylhydroxytoluene(E321)賦形劑，可能引起局部皮膚反應(例如：接觸性皮膚炎)或對眼睛和黏膜造成刺激。 眼部不良反應： 外用皮質類固醇可能會增加罹患白內障和青光眼的風險。",
+          "content_html": "<p style=\"text-align:justify;\"><strong><u>易燃性</u>：</strong></p><p style=\"text-align:justify;\"><strong>Enstilar中的推進劑易燃。在使用Enstilar的過程中與立即使用後，須遠離火焰，並且避免吸菸。</strong></p><p style=\"text-align:justify;\">&nbsp;</p><p style=\"margin-left:0in;text-align:justify;\"><strong><u>對內分泌系統的影響</u>：</strong></p><p style=\"margin-left:0in;text-align:justify;\"><strong>接受外用皮質類固醇治療時，也可能因為全身性吸收作用導致全身性皮質類固醇治療相關不良反應，例如：腎上腺皮質抑制作用、高血糖症或庫欣症候群(Cushing's syndrome)。發生腎上腺皮質抑制作用時，須逐漸停用Enstilar、降低使用頻率或以效力較低(less potent)的皮質類固醇替代。</strong></p><p style=\"text-align:justify;\">&nbsp;</p><p style=\"margin-left:0in;text-align:justify;\"><strong>使用於密閉性敷料下方會增加皮質類固醇的全身性吸收作用，故應避免。使用於大面積皮膚受傷部位、或黏膜或皮膚皺摺處會增加全身性皮質類固醇吸收作用，故應避免(請參閱第8.1節)。&nbsp;</strong></p><p style=\"margin-left:0in;text-align:justify;\">&nbsp;</p><p style=\"text-align:justify;\"><strong><u>視覺障礙</u></strong></p><p style=\"margin-left:0in;text-align:justify;\"><strong>全身和局部使用皮質類固醇可能通報有視覺障礙。如果病人出現視力模糊或其他視覺障礙症狀，應考慮將病人轉診至眼科醫生，以評估可能的原因，包括白內障、青光眼或罕見疾病，如中心性漿液性脈絡膜視網膜病變 (CSCR)，這些症狀在使用全身和局部皮質類固醇後曾被通報。</strong></p><p style=\"margin-left:0in;text-align:justify;\">&nbsp;</p><p style=\"margin-left:0in;text-align:justify;\"><strong><u>對鈣代謝作用的影響</u>：</strong></p><p style=\"margin-left:0in;text-align:justify;\"><strong>由於Enstilar含有calcipotriol，因此可能造成高血鈣症。當發生高血鈣症時，須停止治療。停止治療後，血清鈣濃度一般可恢復正常。若未超過Enstilar的每日最大劑量(15 g)，發生高血鈣症的風險低(請參閱第3.1節)。</strong></p><p style=\"margin-left:0in;text-align:justify;\">&nbsp;</p><p style=\"margin-left:0in;text-align:justify;\"><strong><u>局部不良反應</u>：</strong></p><p style=\"margin-left:0in;text-align:justify;\"><strong>Enstilar含有強效第III類類固醇，應避免與其他類固醇併用於相同治療部位。</strong></p><p style=\"margin-left:0in;\">&nbsp;</p><p style=\"margin-left:0in;text-align:justify;\"><strong>臉部皮膚與生殖器對皮質類固醇極為敏感。本藥品不可使用於這些部位。</strong></p><p style=\"margin-left:0in;text-align:justify;\">&nbsp;</p><p style=\"margin-left:0in;text-align:justify;\"><strong>必須指示病人正確使用藥品，避免將藥品使用於或意外接觸臉部、口腔與眼部。每次用藥後應清洗雙手，避免意外接觸這些部位及手部對於藥物不必要的吸收。</strong></p><p style=\"margin-left:0in;text-align:justify;\">&nbsp;</p><p style=\"margin-left:0in;text-align:justify;\"><strong><u>併發性皮膚感染</u>：</strong></p><p style=\"margin-left:0in;text-align:justify;\"><strong>若病灶受到繼發性感染時，應接受抗菌治療。但若感染情況惡化則應終止皮質類固醇治療(請參閱第4節)。</strong></p><p style=\"margin-left:0in;text-align:justify;\">&nbsp;</p><p style=\"margin-left:0in;text-align:justify;\"><strong><u>停止治療與反彈效應</u>：</strong></p><p style=\"margin-left:0in;text-align:justify;\"><strong>以外用皮質類固醇治療牛皮癬時，若停藥可能會發生反彈效應。故停止治療後應持續進行醫療監督。</strong></p><p style=\"margin-left:0in;text-align:justify;\">&nbsp;</p><p style=\"text-align:justify;\"><strong>長期連續或不當使用局部皮質類固醇類藥品會導致停止治療後出現反彈性發作(局部類固醇戒斷反應)。</strong></p><p style=\"text-align:justify;\"><strong>嚴重反彈性發作範圍可能超出初始治療部位。其症狀可能以皮炎伴有強烈發紅、刺痛和灼熱感，特別是使用於臉部和彎曲區域等較為嬌嫩皮膚部位時更容易發生。如果在治療成功後數天至數週內再次出現上述症狀，應懷疑可能為反彈性發作。另如需重新使用局部皮質類固醇類藥品。請謹慎評估其臨床效益與風險．或考慮改以其他治療方案替代。</strong></p><p style=\"margin-left:0in;text-align:justify;\">&nbsp;</p><p style=\"margin-left:0in;text-align:justify;\"><strong><u>長期使用</u>：</strong></p><p style=\"margin-left:0in;text-align:justify;\"><strong>長期使用皮質類固醇可能會增加局部及全身性不良反應的風險。若發生與長期使用皮質類固醇有關的不良反應，應終止治療(請參閱第8.1節)。</strong></p><p style=\"margin-left:0in;text-align:justify;\">&nbsp;</p><p style=\"margin-left:0in;text-align:justify;\"><strong><u>未曾評估的使用方式</u>：&nbsp;</strong></p><p style=\"margin-left:0in;text-align:justify;\"><strong>Enstilar未有使用於滴狀牛皮癬的經驗。</strong></p><p style=\"margin-left:0in;text-align:justify;\">&nbsp;</p><p style=\"margin-left:0in;text-align:justify;\"><strong><u>對賦形劑的不良反應</u>：</strong></p><p style=\"margin-left:0in;text-align:justify;\"><strong>Enstilar含有butylhydroxytoluene(E321)賦形劑，可能引起局部皮膚反應(例如：接觸性皮膚炎)或對眼睛和黏膜造成刺激。</strong></p><p style=\"margin-left:0in;text-align:justify;\">&nbsp;</p><p style=\"margin-left:0in;text-align:justify;\"><strong><u>眼部不良反應</u>：</strong></p><p style=\"margin-left:0in;text-align:justify;\"><strong>外用皮質類固醇可能會增加罹患白內障和青光眼的風險。</strong></p>",
+          "search_text": "5.1\n警語/注意事項\n易燃性： Enstilar中的推進劑易燃。在使用Enstilar的過程中與立即使用後，須遠離火焰，並且避免吸菸。 對內分泌系統的影響： 接受外用皮質類固醇治療時，也可能因為全身性吸收作用導致全身性皮質類固醇治療相關不良反應，例如：腎上腺皮質抑制作用、高血糖症或庫欣症候群(Cushing's syndrome)。發生腎上腺皮質抑制作用時，須逐漸停用Enstilar、降低使用頻率或以效力較低(less potent)的皮質類固醇替代。 使用於密閉性敷料下方會增加皮質類固醇的全身性吸收作用，故應避免。使用於大面積皮膚受傷部位、或黏膜或皮膚皺摺處會增加全身性皮質類固醇吸收作用，故應避免(請參閱第8.1節)。 視覺障礙 全身和局部使用皮質類固醇可能通報有視覺障礙。如果病人出現視力模糊或其他視覺障礙症狀，應考慮將病人轉診至眼科醫生，以評估可能的原因，包括白內障、青光眼或罕見疾病，如中心性漿液性脈絡膜視網膜病變 (CSCR)，這些症狀在使用全身和局部皮質類固醇後曾被通報。 對鈣代謝作用的影響： 由於Enstilar含有calcipotriol，因此可能造成高血鈣症。當發生高血鈣症時，須停止治療。停止治療後，血清鈣濃度一般可恢復正常。若未超過Enstilar的每日最大劑量(15 g)，發生高血鈣症的風險低(請參閱第3.1節)。 局部不良反應： Enstilar含有強效第III類類固醇，應避免與其他類固醇併用於相同治療部位。 臉部皮膚與生殖器對皮質類固醇極為敏感。本藥品不可使用於這些部位。 必須指示病人正確使用藥品，避免將藥品使用於或意外接觸臉部、口腔與眼部。每次用藥後應清洗雙手，避免意外接觸這些部位及手部對於藥物不必要的吸收。 併發性皮膚感染： 若病灶受到繼發性感染時，應接受抗菌治療。但若感染情況惡化則應終止皮質類固醇治療(請參閱第4節)。 停止治療與反彈效應： 以外用皮質類固醇治療牛皮癬時，若停藥可能會發生反彈效應。故停止治療後應持續進行醫療監督。 長期連續或不當使用局部皮質類固醇類藥品會導致停止治療後出現反彈性發作(局部類固醇戒斷反應)。 嚴重反彈性發作範圍可能超出初始治療部位。其症狀可能以皮炎伴有強烈發紅、刺痛和灼熱感，特別是使用於臉部和彎曲區域等較為嬌嫩皮膚部位時更容易發生。如果在治療成功後數天至數週內再次出現上述症狀，應懷疑可能為反彈性發作。另如需重新使用局部皮質類固醇類藥品。請謹慎評估其臨床效益與風險．或考慮改以其他治療方案替代。 長期使用： 長期使用皮質類固醇可能會增加局部及全身性不良反應的風險。若發生與長期使用皮質類固醇有關的不良反應，應終止治療(請參閱第8.1節)。 未曾評估的使用方式： Enstilar未有使用於滴狀牛皮癬的經驗。 對賦形劑的不良反應： Enstilar含有butylhydroxytoluene(E321)賦形劑，可能引起局部皮膚反應(例如：接觸性皮膚炎)或對眼睛和黏膜造成刺激。 眼部不良反應： 外用皮質類固醇可能會增加罹患白內障和青光眼的風險。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.2",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.2",
+          "title": "藥物濫用及依賴性",
+          "title_html": "藥物濫用及依賴性",
+          "path": [
+            "警語及注意事項",
+            "藥物濫用及依賴性"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "5.2\n藥物濫用及依賴性",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.3",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.3",
+          "title": "操作機械能力",
+          "title_html": "操作機械能力",
+          "path": [
+            "警語及注意事項",
+            "操作機械能力"
+          ],
+          "content_text": "Enstilar對駕駛與操作機器能力影響不大。",
+          "content_html": "<p><strong>Enstilar對駕駛與操作機器能力影響不大。</strong></p>",
+          "search_text": "5.3\n操作機械能力\nEnstilar對駕駛與操作機器能力影響不大。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.4",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.4",
+          "title": "實驗室檢測",
+          "title_html": "實驗室檢測",
+          "path": [
+            "警語及注意事項",
+            "實驗室檢測"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "5.4\n實驗室檢測",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.5",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.5",
+          "title": "其他注意事項",
+          "title_html": "其他注意事項",
+          "path": [
+            "警語及注意事項",
+            "其他注意事項"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "5.5\n其他注意事項",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6",
+          "parent_id": null,
+          "level": 1,
+          "number": "6",
+          "title": "特殊族群注意事項",
+          "title_html": "特殊族群注意事項",
+          "path": [
+            "特殊族群注意事項"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "6\n特殊族群注意事項",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": true
+          }
+        },
+        {
+          "id": "6.1",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.1",
+          "title": "懷孕",
+          "title_html": "懷孕",
+          "path": [
+            "特殊族群注意事項",
+            "懷孕"
+          ],
+          "content_text": "目前缺乏懷孕女性使用Enstilar的足夠數據。對動物進行口服給藥時，calcipotriol的試驗結果未發現具致畸胎作用，但顯示具有生殖毒性(請參閱第10.3節)。糖皮質固醇的動物試驗中已顯示其具生殖毒性(請參閱第10.3節)，但多項流行病學試驗(未滿300例懷孕結果)中並未顯示女性於懷孕期間接受皮質類固醇治療後，會產下先天性異常之嬰兒。對人體的潛在風險仍不明。當懷孕期間母體所接受的外用強效皮質類固醇總劑量大於300克時，會增加嬰兒低出生體重的風險。因此在懷孕期間，應僅於潛在效益優於潛在風險時使用Enstilar。",
+          "content_html": "<p><strong>目前缺乏懷孕女性使用Enstilar的足夠數據。對動物進行口服給藥時，calcipotriol的試驗結果未發現具致畸胎作用，但顯示具有生殖毒性(請參閱第10.3節)。糖皮質固醇的動物試驗中已顯示其具生殖毒性(請參閱第10.3節)，但多項流行病學試驗(未滿300例懷孕結果)中並未顯示女性於懷孕期間接受皮質類固醇治療後，會產下先天性異常之嬰兒。對人體的潛在風險仍不明。當懷孕期間母體所接受的外用強效皮質類固醇總劑量大於300克時，會增加嬰兒低出生體重的風險。因此在懷孕期間，應僅於潛在效益優於潛在風險時使用Enstilar。</strong></p>",
+          "search_text": "6.1\n懷孕\n目前缺乏懷孕女性使用Enstilar的足夠數據。對動物進行口服給藥時，calcipotriol的試驗結果未發現具致畸胎作用，但顯示具有生殖毒性(請參閱第10.3節)。糖皮質固醇的動物試驗中已顯示其具生殖毒性(請參閱第10.3節)，但多項流行病學試驗(未滿300例懷孕結果)中並未顯示女性於懷孕期間接受皮質類固醇治療後，會產下先天性異常之嬰兒。對人體的潛在風險仍不明。當懷孕期間母體所接受的外用強效皮質類固醇總劑量大於300克時，會增加嬰兒低出生體重的風險。因此在懷孕期間，應僅於潛在效益優於潛在風險時使用Enstilar。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.2",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.2",
+          "title": "哺乳",
+          "title_html": "哺乳",
+          "path": [
+            "特殊族群注意事項",
+            "哺乳"
+          ],
+          "content_text": "目前未有充分資訊以說明外用calcipotriol與betamethasone dipropionate是否會分泌至乳汁內，以及對母乳餵養嬰兒的影響。在外用給藥後，calcipotriol在血中的濃度低，因此推測其在母乳中的濃度亦低。尚未知在外用投予大量betamethasone dipropionate(BDP)後，是否會因全身吸收作用而導致母乳中產生可檢測的BDP。因此，對哺乳女性開立Enstilar處方時應謹慎，必須同時考慮哺乳對嬰兒發育與健康的效益、母親對Enstilar的臨床需求、Enstilar對母乳餵養的嬰兒所可能造成的潛在風險及母親本身的狀況。應指示哺乳病人不可將Enstilar使用於乳房以避免嬰兒的直接接觸，且應儘可縮短治療期並將Enstilar施用於最小皮膚範圍。",
+          "content_html": "<p><span style=\"color:black;\"><strong>目前未有充分資訊以說明外用calcipotriol與betamethasone dipropionate是否會分泌至乳汁內，以及對母乳餵養嬰兒的影響。在外用給藥後，calcipotriol在血中的濃度低，因此推測其在母乳中的濃度亦低。尚未知在外用投予大量betamethasone dipropionate(BDP)後，是否會因全身吸收作用而導致母乳中產生可檢測的BDP。因此，</strong></span><strong>對哺乳女性開立Enstilar處方時應謹慎，必須同時考慮哺乳對嬰兒發育與健康的效益、母親對Enstilar的臨床需求、Enstilar對母乳餵養的嬰兒所可能造成的潛在風險及母親本身的狀況。應指示哺乳病人不可將Enstilar使用於乳房以避免嬰兒的直接接觸，且應儘可縮短治療期並將Enstilar施用於最小皮膚範圍。</strong></p>",
+          "search_text": "6.2\n哺乳\n目前未有充分資訊以說明外用calcipotriol與betamethasone dipropionate是否會分泌至乳汁內，以及對母乳餵養嬰兒的影響。在外用給藥後，calcipotriol在血中的濃度低，因此推測其在母乳中的濃度亦低。尚未知在外用投予大量betamethasone dipropionate(BDP)後，是否會因全身吸收作用而導致母乳中產生可檢測的BDP。因此，對哺乳女性開立Enstilar處方時應謹慎，必須同時考慮哺乳對嬰兒發育與健康的效益、母親對Enstilar的臨床需求、Enstilar對母乳餵養的嬰兒所可能造成的潛在風險及母親本身的狀況。應指示哺乳病人不可將Enstilar使用於乳房以避免嬰兒的直接接觸，且應儘可縮短治療期並將Enstilar施用於最小皮膚範圍。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.3",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.3",
+          "title": "有生育能力的女性與男性",
+          "title_html": "有生育能力的女性與男性",
+          "path": [
+            "特殊族群注意事項",
+            "有生育能力的女性與男性"
+          ],
+          "content_text": "在大鼠試驗中顯示，口服calcipotriol或betamethasone dipropionate不會對雄性及雌性動物的生育力造成損害(請參閱第10.3節)。尚無有關人類生育能力的資料。",
+          "content_html": "<p><strong>在大鼠試驗中顯示，口服calcipotriol或betamethasone dipropionate不會對雄性及雌性動物的生育力造成損害(請參閱第10.3節)。尚無有關人類生育能力的資料。</strong></p>",
+          "search_text": "6.3\n有生育能力的女性與男性\n在大鼠試驗中顯示，口服calcipotriol或betamethasone dipropionate不會對雄性及雌性動物的生育力造成損害(請參閱第10.3節)。尚無有關人類生育能力的資料。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.4",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.4",
+          "title": "小兒",
+          "title_html": "小兒",
+          "path": [
+            "特殊族群注意事項",
+            "小兒"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "6.4\n小兒",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.5",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.5",
+          "title": "老年人",
+          "title_html": "老年人",
+          "path": [
+            "特殊族群注意事項",
+            "老年人"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "6.5\n老年人",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.6",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.6",
+          "title": "肝功能不全",
+          "title_html": "肝功能不全",
+          "path": [
+            "特殊族群注意事項",
+            "肝功能不全"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "6.6\n肝功能不全",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.7",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.7",
+          "title": "腎功能不全",
+          "title_html": "腎功能不全",
+          "path": [
+            "特殊族群注意事項",
+            "腎功能不全"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "6.7\n腎功能不全",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.8",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.8",
+          "title": "其他族群",
+          "title_html": "其他族群",
+          "path": [
+            "特殊族群注意事項",
+            "其他族群"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "6.8\n其他族群",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "7",
+          "parent_id": null,
+          "level": 1,
+          "number": "7",
+          "title": "交互作用",
+          "title_html": "交互作用",
+          "path": [
+            "交互作用"
+          ],
+          "content_text": "Enstilar未曾進行交互作用試驗。",
+          "content_html": "<p><strong>Enstilar未曾進行交互作用試驗。</strong></p>",
+          "search_text": "7\n交互作用\nEnstilar未曾進行交互作用試驗。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": true
+          }
+        },
+        {
+          "id": "8",
+          "parent_id": null,
+          "level": 1,
+          "number": "8",
+          "title": "副作用/不良反應",
+          "title_html": "副作用/不良反應",
+          "path": [
+            "副作用/不良反應"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "8\n副作用/不良反應",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": true
+          }
+        },
+        {
+          "id": "8.1",
+          "parent_id": "8",
+          "level": 2,
+          "number": "8.1",
+          "title": "臨床重要副作用/不良反應",
+          "title_html": "臨床重要副作用/不良反應",
+          "path": [
+            "副作用/不良反應",
+            "臨床重要副作用/不良反應"
+          ],
+          "content_text": "不良反應頻率的評估方式，是根據臨床試驗資料的綜合分析結果。 治療期間最常通報發生的不良反應為給藥部位反應。 不良反應依據MedDRA SOC列出，而個別的不良反應，由最常通報的開始列出。依嚴重程度由高至低列出各頻率組別之不良反應。 極常見(≥ 1/10) 常見(≥ 1/100至< 1/10) 不常見(≥ 1/1,000至< 1/100) 罕見(≥ 1/10,000至< 1/1,000) 極罕見(< 1/10,000) 未知(無法根據現有資料進行預估) 感染與寄生蟲 不常見≥ 1/1,000至< 1/100 毛囊炎 免疫系統疾病 不常見≥ 1/1,000至< 1/100 過敏 代謝與營養疾病 不常見≥ 1/1,000至< 1/100 高血鈣症* 眼睛疾病 未知 視力模糊** 皮膚與皮下組織疾病 不常見≥ 1/1,000至< 1/100 皮膚黑色素減退 未知 髮色改變*** 全身疾病與給藥部位症狀 不常見≥ 1/1,000至< 1/100 反彈效應 給藥部位搔癢 給藥部位刺激 給藥部位疼痛**** 未知 給藥部位紅斑***** * 曾觀察到輕微高血鈣症。 **請參閱第5.1節。 ***曾有Calcipotriol與betamethasone併用藥物引起頭皮用藥部位發生短暫髮色改變的案例報告。 ****給藥部位灼熱包含於給藥部位疼痛。 *****依據上市後經驗。 一般認為下列不良反應分別與calcipotriol及betamethasone的藥物類別有關： Calcipotriol： 不良反應包括給藥部位反應、搔癢、皮膚刺激、灼熱感與刺痛感、皮膚乾燥、紅斑、皮疹、皮膚炎、牛皮癬惡化、光敏感與過敏反應，包括非常罕見的血管性水腫及臉部水腫案例。 在非常罕見的情況下可能出現外用的全身性反應，造成高血鈣症或高尿鈣症(請參閱第5.1節)。 Betamethasone (dipropionate)： 外用後可能會造成局部反應，尤其是長期使用，包括皮膚萎縮、毛細管擴張、皮紋、毛囊炎、多毛症、口腔周圍皮膚炎、過敏性接觸性皮膚炎、脫色作用以及膠質粟粒疹。 以外用皮質類固醇治療牛皮癬時，可能會有泛發性膿皰狀牛皮癬的風險。 成人鮮少發生外用皮質類固醇造成的全身性反應；但可能會相當嚴重。可能會發生腎上腺皮質抑制作用、白內障、感染、糖尿病血糖控制不良以及眼內壓升高，尤其是接受長期治療。使用於閉合部位(柔軟部位、皮膚皺褶處)、大面積皮膚用藥以及長期治療的全身性反應發生率較高(請參閱第5.1節)。 皮膚和皮下組織疾病-戒斷反應(頻率未知)：皮膚發紅、可能會蔓延超出初始治療區域、灼熱或刺痛感、搔癢、皮膚脫屑、滲膿。 疑似不良反應的通報 可疑的不良反應通報在藥品上市後是非常重要的。如此可繼續監視藥品之利益/風險平衡。醫療專業人員應透過全國藥物不良反應通報系統通報任何發生之可疑的不良反應。",
+          "content_html": "<p style=\"margin-left:0in;\"><strong>不良反應頻率的評估方式，是根據臨床試驗資料的綜合分析結果。</strong></p><p style=\"margin-left:0in;\"><strong>治療期間最常通報發生的不良反應為給藥部位反應。</strong></p><p style=\"margin-left:0in;\"><strong>不良反應依據MedDRA SOC列出，而個別的不良反應，由最常通報的開始列出。依嚴重程度由高至低列出各頻率組別之不良反應。</strong></p><p style=\"margin-left:0in;\"><strong>極常見(≥ 1/10)</strong></p><p style=\"margin-left:0in;\"><strong>常見(≥ 1/100至&lt; 1/10)</strong></p><p style=\"margin-left:0in;\"><strong>不常見(≥ 1/1,000至&lt; 1/100)</strong></p><p style=\"margin-left:0in;\"><strong>罕見(≥ 1/10,000至&lt; 1/1,000)</strong></p><p style=\"margin-left:0in;\"><strong>極罕見(&lt; 1/10,000)</strong></p><p style=\"margin-left:0in;\"><strong>未知(無法根據現有資料進行預估)</strong></p><figure class=\"table\" style=\"width:381.4pt;\"><table style=\"border-color:Black;border-style:outset;\"><tbody><tr><td style=\"border:1.0pt solid windowtext;padding:0in;vertical-align:top;width:381.4pt;\" colspan=\"2\"><p style=\"margin-left:0in;\"><strong>感染與寄生蟲</strong></p></td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;height:27.0pt;padding:0in;vertical-align:top;width:170.35pt;\"><p style=\"margin-left:14.45pt;\"><strong>不常見≥ 1/1,000至&lt; 1/100</strong></p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;height:27.0pt;padding:0in;vertical-align:top;width:211.05pt;\"><strong>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;毛囊炎</strong></td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0in;vertical-align:top;width:381.4pt;\" colspan=\"2\"><p style=\"margin-left:0in;\"><strong>免疫系統疾病</strong></p></td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;height:24.55pt;padding:0in;vertical-align:top;width:170.35pt;\"><p style=\"margin-left:14.45pt;\"><strong>不常見≥ 1/1,000至&lt; 1/100</strong></p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;height:24.55pt;padding:0in;vertical-align:top;width:211.05pt;\"><strong>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 過敏</strong></td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0in;vertical-align:top;width:381.4pt;\" colspan=\"2\"><p style=\"margin-left:0in;\"><strong>代謝與營養疾病</strong></p></td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;height:24.55pt;padding:0in;vertical-align:top;width:170.35pt;\"><p style=\"margin-left:14.45pt;\"><strong>不常見≥ 1/1,000至&lt; 1/100</strong></p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;height:24.55pt;padding:0in;vertical-align:top;width:211.05pt;\"><strong>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 高血鈣症*</strong></td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;height:16.55pt;padding:0in;vertical-align:top;width:381.4pt;\" colspan=\"2\"><p style=\"margin-left:0in;\"><strong>眼睛疾病</strong></p></td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;height:24.55pt;padding:0in;vertical-align:top;width:170.35pt;\"><p style=\"margin-left:14.45pt;\"><strong>未知</strong></p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;height:24.55pt;padding:0in;vertical-align:top;width:211.05pt;\"><strong>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 視力模糊**</strong></td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0in;vertical-align:top;width:381.4pt;\" colspan=\"2\"><p style=\"margin-left:0in;\"><strong>皮膚與皮下組織疾病</strong></p></td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;height:24.55pt;padding:0in;vertical-align:top;width:170.35pt;\"><p style=\"margin-left:14.45pt;\"><strong>不常見≥ 1/1,000至&lt; 1/100</strong></p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;height:24.55pt;padding:0in;vertical-align:top;width:211.05pt;\"><p style=\"margin-left:.5in;\"><strong>皮膚黑色素減退</strong></p></td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;height:24.55pt;padding:0in;vertical-align:top;width:170.35pt;\"><p style=\"margin-left:14.45pt;\"><strong>未知</strong></p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;height:24.55pt;padding:0in;vertical-align:top;width:211.05pt;\"><strong>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;髮色改變***</strong></td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0in;vertical-align:top;width:381.4pt;\" colspan=\"2\"><p style=\"margin-left:0in;\"><strong>全身疾病與給藥部位症狀</strong></p></td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0in;vertical-align:top;width:170.35pt;\"><p style=\"margin-left:14.45pt;\"><strong>不常見≥ 1/1,000至&lt; 1/100</strong></p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0in;vertical-align:top;width:211.05pt;\"><p><strong>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;反彈效應</strong></p><p><strong>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;給藥部位搔癢</strong></p><p><strong>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;給藥部位刺激</strong></p><p><strong>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;給藥部位疼痛****</strong></p></td></tr><tr><td style=\"border-color:Black;border-style:solid;\">&nbsp; &nbsp;<strong>未知</strong></td><td style=\"border-color:Black;border-style:solid;\"><strong>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp;給藥部位紅斑*****</strong></td></tr></tbody></table></figure><p style=\"margin-left:0in;\"><strong>*&nbsp;曾觀察到輕微高血鈣症。</strong></p><p style=\"margin-left:0in;\"><strong>**請參閱第5.1節。</strong></p><p style=\"margin-left:0in;text-align:justify;\"><strong>***曾有Calcipotriol與betamethasone併用藥物引起頭皮用藥部位發生短暫髮色改變的案例報告。</strong></p><p style=\"margin-left:0in;text-align:justify;\"><strong>****給藥部位灼熱包含於給藥部位疼痛。</strong></p><p style=\"margin-left:0in;text-align:justify;\"><strong>*****依據上市後經驗。</strong></p><p style=\"margin-left:0in;text-align:justify;\">&nbsp;</p><p style=\"margin-left:0in;text-align:justify;\"><strong>一般認為下列不良反應分別與calcipotriol及betamethasone的藥物類別有關：</strong></p><p style=\"margin-left:0in;text-align:justify;\">&nbsp;</p><p style=\"margin-left:0in;text-align:justify;\"><strong>Calcipotriol：</strong></p><p style=\"margin-left:0in;text-align:justify;\"><strong>不良反應包括給藥部位反應、搔癢、皮膚刺激、灼熱感與刺痛感、皮膚乾燥、紅斑、皮疹、皮膚炎、牛皮癬惡化、光敏感與過敏反應，包括非常罕見的血管性水腫及臉部水腫案例。</strong></p><p style=\"margin-left:0in;text-align:justify;\">&nbsp;</p><p style=\"margin-left:0in;text-align:justify;\"><strong>在非常罕見的情況下可能出現外用的全身性反應，造成高血鈣症或高尿鈣症(請參閱第5.1節)。</strong></p><p style=\"margin-left:0in;text-align:justify;\">&nbsp;</p><p style=\"margin-left:0in;text-align:justify;\"><strong>Betamethasone (dipropionate)：</strong></p><p style=\"margin-left:0in;text-align:justify;\"><strong>外用後可能會造成局部反應，尤其是長期使用，包括皮膚萎縮、毛細管擴張、皮紋、毛囊炎、多毛症、口腔周圍皮膚炎、過敏性接觸性皮膚炎、脫色作用以及膠質粟粒疹。</strong></p><p style=\"margin-left:0in;text-align:justify;\">&nbsp;</p><p style=\"margin-left:0in;text-align:justify;\"><strong>以外用皮質類固醇治療牛皮癬時，可能會有泛發性膿皰狀牛皮癬的風險。</strong></p><p style=\"margin-left:0in;text-align:justify;\">&nbsp;</p><p style=\"margin-left:0in;text-align:justify;\"><strong>成人鮮少發生外用皮質類固醇造成的全身性反應；但可能會相當嚴重。可能會發生腎上腺皮質抑制作用、白內障、感染、糖尿病血糖控制不良以及眼內壓升高，尤其是接受長期治療。使用於閉合部位(柔軟部位、皮膚皺褶處)、大面積皮膚用藥以及長期治療的全身性反應發生率較高(請參閱第5.1節)。</strong></p><p style=\"margin-left:0in;text-align:justify;\">&nbsp;</p><p><strong>皮膚和皮下組織疾病-</strong><span style=\"color:black;\"><strong>戒斷反應(頻率未知)：皮膚發紅、可能會蔓延超出初始治療區域、灼熱或刺痛感、搔癢、皮膚脫屑、滲膿。</strong></span></p><p style=\"margin-left:0in;text-align:justify;\">&nbsp;</p><p style=\"margin-left:0in;text-align:justify;\"><strong><u>疑似不良反應的通報</u></strong></p><p><span style=\"color:black;\"><strong>可疑的不良反應通報在藥品上市後是非常重要的。如此可繼續監視藥品之利益/風險平衡。醫療專業人員應透過全國藥物不良反應通報系統通報任何發生之可疑的不良反應。</strong></span></p>",
+          "search_text": "8.1\n臨床重要副作用/不良反應\n不良反應頻率的評估方式，是根據臨床試驗資料的綜合分析結果。 治療期間最常通報發生的不良反應為給藥部位反應。 不良反應依據MedDRA SOC列出，而個別的不良反應，由最常通報的開始列出。依嚴重程度由高至低列出各頻率組別之不良反應。 極常見(≥ 1/10) 常見(≥ 1/100至< 1/10) 不常見(≥ 1/1,000至< 1/100) 罕見(≥ 1/10,000至< 1/1,000) 極罕見(< 1/10,000) 未知(無法根據現有資料進行預估) 感染與寄生蟲 不常見≥ 1/1,000至< 1/100 毛囊炎 免疫系統疾病 不常見≥ 1/1,000至< 1/100 過敏 代謝與營養疾病 不常見≥ 1/1,000至< 1/100 高血鈣症* 眼睛疾病 未知 視力模糊** 皮膚與皮下組織疾病 不常見≥ 1/1,000至< 1/100 皮膚黑色素減退 未知 髮色改變*** 全身疾病與給藥部位症狀 不常見≥ 1/1,000至< 1/100 反彈效應 給藥部位搔癢 給藥部位刺激 給藥部位疼痛**** 未知 給藥部位紅斑***** * 曾觀察到輕微高血鈣症。 **請參閱第5.1節。 ***曾有Calcipotriol與betamethasone併用藥物引起頭皮用藥部位發生短暫髮色改變的案例報告。 ****給藥部位灼熱包含於給藥部位疼痛。 *****依據上市後經驗。 一般認為下列不良反應分別與calcipotriol及betamethasone的藥物類別有關： Calcipotriol： 不良反應包括給藥部位反應、搔癢、皮膚刺激、灼熱感與刺痛感、皮膚乾燥、紅斑、皮疹、皮膚炎、牛皮癬惡化、光敏感與過敏反應，包括非常罕見的血管性水腫及臉部水腫案例。 在非常罕見的情況下可能出現外用的全身性反應，造成高血鈣症或高尿鈣症(請參閱第5.1節)。 Betamethasone (dipropionate)： 外用後可能會造成局部反應，尤其是長期使用，包括皮膚萎縮、毛細管擴張、皮紋、毛囊炎、多毛症、口腔周圍皮膚炎、過敏性接觸性皮膚炎、脫色作用以及膠質粟粒疹。 以外用皮質類固醇治療牛皮癬時，可能會有泛發性膿皰狀牛皮癬的風險。 成人鮮少發生外用皮質類固醇造成的全身性反應；但可能會相當嚴重。可能會發生腎上腺皮質抑制作用、白內障、感染、糖尿病血糖控制不良以及眼內壓升高，尤其是接受長期治療。使用於閉合部位(柔軟部位、皮膚皺褶處)、大面積皮膚用藥以及長期治療的全身性反應發生率較高(請參閱第5.1節)。 皮膚和皮下組織疾病-戒斷反應(頻率未知)：皮膚發紅、可能會蔓延超出初始治療區域、灼熱或刺痛感、搔癢、皮膚脫屑、滲膿。 疑似不良反應的通報 可疑的不良反應通報在藥品上市後是非常重要的。如此可繼續監視藥品之利益/風險平衡。醫療專業人員應透過全國藥物不良反應通報系統通報任何發生之可疑的不良反應。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "8.2",
+          "parent_id": "8",
+          "level": 2,
+          "number": "8.2",
+          "title": "臨床試驗經驗",
+          "title_html": "臨床試驗經驗",
+          "path": [
+            "副作用/不良反應",
+            "臨床試驗經驗"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "8.2\n臨床試驗經驗",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "8.3",
+          "parent_id": "8",
+          "level": 2,
+          "number": "8.3",
+          "title": "上市後經驗",
+          "title_html": "上市後經驗",
+          "path": [
+            "副作用/不良反應",
+            "上市後經驗"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "8.3\n上市後經驗",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "9",
+          "parent_id": null,
+          "level": 1,
+          "number": "9",
+          "title": "過量",
+          "title_html": "過量",
+          "path": [
+            "過量"
+          ],
+          "content_text": "使用超過建議劑量可能引起血清鈣濃度升高，若停止治療會自動緩解。高血鈣症的症狀包括多尿、便祕、肌肉無力、意識混淆與昏迷。 過度長期使用外用皮質類固醇可能會造成腎上腺皮質抑制作用，此作用通常為可逆性。可進行症狀性治療。 若發生慢性中毒，必須漸進停止皮質類固醇治療。",
+          "content_html": "<p style=\"margin-left:0in;text-align:justify;\"><strong>使用超過建議劑量可能引起血清鈣濃度升高，若停止治療會自動緩解。高血鈣症的症狀包括多尿、便祕、肌肉無力、意識混淆與昏迷。</strong></p><p style=\"margin-left:0in;text-align:justify;\"><strong>過度長期使用外用皮質類固醇可能會造成腎上腺皮質抑制作用，此作用通常為可逆性。可進行症狀性治療。</strong></p><p style=\"margin-left:0in;text-align:justify;\"><strong>若發生慢性中毒，必須漸進停止皮質類固醇治療。</strong></p>",
+          "search_text": "9\n過量\n使用超過建議劑量可能引起血清鈣濃度升高，若停止治療會自動緩解。高血鈣症的症狀包括多尿、便祕、肌肉無力、意識混淆與昏迷。 過度長期使用外用皮質類固醇可能會造成腎上腺皮質抑制作用，此作用通常為可逆性。可進行症狀性治療。 若發生慢性中毒，必須漸進停止皮質類固醇治療。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": true
+          }
+        },
+        {
+          "id": "10",
+          "parent_id": null,
+          "level": 1,
+          "number": "10",
+          "title": "藥理特性",
+          "title_html": "藥理特性",
+          "path": [
+            "藥理特性"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "10\n藥理特性",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "10.1",
+          "parent_id": "10",
+          "level": 2,
+          "number": "10.1",
+          "title": "作用機轉",
+          "title_html": "作用機轉",
+          "path": [
+            "藥理特性",
+            "作用機轉"
+          ],
+          "content_text": "藥物分類：抗牛皮癬藥物。其他外用抗牛皮癬藥物、Calcipotriol，複方。 ATC碼：D05AX52。 作用機轉： Enstilar泡沫結合了合成維他命D3類似物calcipotriol hydrate與合成皮質類固醇betamethasone dipropionate的藥理作用。 罹患牛皮癬時，維他命D與其類似物的主要作用為抑制角質細胞增生並誘發角質細胞分化。維他命D於角質細胞內的潛在抗增生機轉為誘發生長抑制因子轉型生長因子-β (ransforming growth factor-β)與誘發週期蛋白依賴性磷酸酶(cyclin‑dependent kinase)抑制劑，導致細胞週期G1期生長停滯以及兩種增生因子：早期生長反應-1 (early growth response‑1)與polo-like激酶-2 (polo‑like kinase‑2)的調降作用。 此外，維生素D具有免疫調節作用，可抑制Th17/Th1細胞的活化與分化作用，而誘發Th2/Treg的反應。 罹患牛皮癬時，皮質類固醇會抑制免疫系統，尤其是促發炎細胞激素(cytokines)與趨化激素(chemokines)，進而抑制T細胞活化作用。在分子層面，皮質類固醇會透過細胞內糖皮質固醇受體產生作用，其抗發炎效果則是透過促發炎轉錄因子，例如核因子κB (nuclear factor κB)、激活蛋白-1 (activator protein‑1)以及干擾素調節因子-3 (interferon regulatory factor‑3)的轉錄抑制作用。 合併使用Calcipotriol monohydrate與betamethasone dipropionate的抗發炎與抗增生效果，較個別單獨使用的效果更強。",
+          "content_html": "<p style=\"margin-left:0in;text-align:justify;\"><span style=\"font-family:標楷體;\"><u>藥物分類</u>：抗牛皮癬藥物。其他外用抗牛皮癬藥物、</span>Calcipotriol<span style=\"font-family:標楷體;\">，複方。</span></p><p style=\"margin-left:0in;text-align:justify;\">ATC<span style=\"font-family:標楷體;\">碼：</span>D05AX52<span style=\"font-family:標楷體;\">。</span></p><p style=\"margin-left:0in;text-align:justify;\">&nbsp;</p><p style=\"margin-left:0in;text-align:justify;\"><span style=\"font-family:標楷體;\"><u>作用機轉</u>：</span></p><p style=\"margin-left:0in;text-align:justify;\">Enstilar<span style=\"font-family:標楷體;\">泡沫結合了合成維他命</span>D3<span style=\"font-family:標楷體;\">類似物</span>calcipotriol hydrate<span style=\"font-family:標楷體;\">與合成皮質類固醇</span>betamethasone dipropionate<span style=\"font-family:標楷體;\">的藥理作用。</span></p><p style=\"margin-left:0in;text-align:justify;\">&nbsp;</p><p style=\"margin-left:0in;text-align:justify;\"><span style=\"font-family:標楷體;\">罹患牛皮癬時，維他命</span>D<span style=\"font-family:標楷體;\">與其類似物的主要作用為抑制角質細胞增生並誘發角質細胞分化。維他命</span>D<span style=\"font-family:標楷體;\">於角質細胞內的潛在抗增生機轉為誘發生長抑制因子轉型生長因子</span>-β (ransforming growth factor-β)<span style=\"font-family:標楷體;\">與誘發週期蛋白依賴性磷酸酶</span>(cyclin‑dependent kinase)<span style=\"font-family:標楷體;\">抑制劑，導致細胞週期</span>G1<span style=\"font-family:標楷體;\">期生長停滯以及兩種增生因子：早期生長反應</span>-1&nbsp;(early growth response‑1)<span style=\"font-family:標楷體;\">與</span>polo-like<span style=\"font-family:標楷體;\">激酶</span>-2 (polo‑like kinase‑2)<span style=\"font-family:標楷體;\">的調降作用。</span></p><p style=\"margin-left:0in;text-align:justify;\">&nbsp;</p><p style=\"margin-left:0in;text-align:justify;\"><span style=\"font-family:標楷體;\">此外，維生素</span>D<span style=\"font-family:標楷體;\">具有免疫調節作用，可抑制</span>Th17/Th1<span style=\"font-family:標楷體;\">細胞的活化與分化作用，而誘發</span>Th2/Treg<span style=\"font-family:標楷體;\">的反應。</span></p><p style=\"margin-left:0in;text-align:justify;\">&nbsp;</p><p style=\"margin-left:0in;\"><span style=\"font-family:標楷體;\">罹患牛皮癬時，皮質類固醇會抑制免疫系統，尤其是促發炎細胞激素</span>(cytokines)<span style=\"font-family:標楷體;\">與趨化激素</span>(chemokines)<span style=\"font-family:標楷體;\">，進而抑制</span>T<span style=\"font-family:標楷體;\">細胞活化作用。在分子層面，皮質類固醇會透過細胞內糖皮質固醇受體產生作用，其抗發炎效果則是透過促發炎轉錄因子，例如核因子</span>κB&nbsp;(nuclear factor κB)<span style=\"font-family:標楷體;\">、激活蛋白</span>-1 (activator protein‑1)<span style=\"font-family:標楷體;\">以及干擾素調節因子</span>-3 (interferon regulatory factor‑3)<span style=\"font-family:標楷體;\">的轉錄抑制作用。</span></p><p style=\"margin-left:0in;\">&nbsp;</p><p style=\"margin-left:0in;text-align:justify;\"><span style=\"font-family:標楷體;\">合併使用</span>Calcipotriol monohydrate<span style=\"font-family:標楷體;\">與</span>betamethasone dipropionate<span style=\"font-family:標楷體;\">的抗發炎與抗增生效果，較個別單獨使用的效果更強。</span></p>",
+          "search_text": "10.1\n作用機轉\n藥物分類：抗牛皮癬藥物。其他外用抗牛皮癬藥物、Calcipotriol，複方。 ATC碼：D05AX52。 作用機轉： Enstilar泡沫結合了合成維他命D3類似物calcipotriol hydrate與合成皮質類固醇betamethasone dipropionate的藥理作用。 罹患牛皮癬時，維他命D與其類似物的主要作用為抑制角質細胞增生並誘發角質細胞分化。維他命D於角質細胞內的潛在抗增生機轉為誘發生長抑制因子轉型生長因子-β (ransforming growth factor-β)與誘發週期蛋白依賴性磷酸酶(cyclin‑dependent kinase)抑制劑，導致細胞週期G1期生長停滯以及兩種增生因子：早期生長反應-1 (early growth response‑1)與polo-like激酶-2 (polo‑like kinase‑2)的調降作用。 此外，維生素D具有免疫調節作用，可抑制Th17/Th1細胞的活化與分化作用，而誘發Th2/Treg的反應。 罹患牛皮癬時，皮質類固醇會抑制免疫系統，尤其是促發炎細胞激素(cytokines)與趨化激素(chemokines)，進而抑制T細胞活化作用。在分子層面，皮質類固醇會透過細胞內糖皮質固醇受體產生作用，其抗發炎效果則是透過促發炎轉錄因子，例如核因子κB (nuclear factor κB)、激活蛋白-1 (activator protein‑1)以及干擾素調節因子-3 (interferon regulatory factor‑3)的轉錄抑制作用。 合併使用Calcipotriol monohydrate與betamethasone dipropionate的抗發炎與抗增生效果，較個別單獨使用的效果更強。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "10.2",
+          "parent_id": "10",
+          "level": 2,
+          "number": "10.2",
+          "title": "藥效藥理特性",
+          "title_html": "藥效藥理特性",
+          "path": [
+            "藥理特性",
+            "藥效藥理特性"
+          ],
+          "content_text": "藥效學作用： 短期資料 於身體與頭皮患有大範圍牛皮癬的受試者，接受最高劑量治療最長4週，經由測量血清皮質醇濃度判斷其對ACTH的腎上腺反應。於ACTH刺激後30或60分，35位受試者的血清皮質醇濃度均未受到抑制。故顯示Enstilar用於大範圍尋常性牛皮癬病人4週，其腎上腺抑制作用風險不高。同樣地，以Enstilar治療大範圍尋常性牛皮癬4週，亦無鈣代謝作用異常的跡象。 長期資料 在患有至少 10% 體表面積的中度至重度尋常型牛皮癬成人受試者中評估了腎上腺對 ACTH 激發的反應。受試者隨機接受每週兩次 Enstilar 或泡沫載體，最多 52 週(長期維持治療)。經歷復發的受試者每天接受一次 Enstilar 治療，持續 4 週，然後繼續隨機治療。 試驗結果與每週兩次使用 Enstilar 且最長持續 52 週的廣泛性牛皮癬（BSA 10-30%）受試者腎上腺抑制的風險較低一致。在該試驗中對鈣代謝沒有臨床相關影響。",
+          "content_html": "<p style=\"margin-left:0in;text-align:justify;\"><span style=\"font-family:標楷體;\"><u>藥效學作用</u>：</span></p><p style=\"margin-left:0in;text-align:justify;\"><span style=\"font-family:標楷體;\"><i>短期資料</i></span></p><p style=\"margin-left:0in;text-align:justify;\"><span style=\"font-family:標楷體;\">於身體與頭皮患有大範圍牛皮癬的受試者，接受最高劑量治療最長</span>4<span style=\"font-family:標楷體;\">週，經由測量血清皮質醇濃度判斷其對</span>ACTH<span style=\"font-family:標楷體;\">的腎上腺反應。</span><span style=\"color:black;font-family:標楷體;\">於</span><span style=\"color:black;\">ACTH</span><span style=\"color:black;font-family:標楷體;\">刺激後</span><span style=\"color:black;\">30</span><span style=\"color:black;font-family:標楷體;\">或</span><span style=\"color:black;\">60</span><span style=\"color:black;font-family:標楷體;\">分，</span>35<span style=\"font-family:標楷體;\">位受試者的血清皮質醇濃度均未受到抑制。故顯示</span>Enstilar<span style=\"font-family:標楷體;\">用於大範圍尋常性牛皮癬病人</span>4<span style=\"font-family:標楷體;\">週，其腎上腺抑制作用風險不高。同樣地，以</span>Enstilar<span style=\"font-family:標楷體;\">治療大範圍尋常性牛皮癬</span>4<span style=\"font-family:標楷體;\">週，亦無鈣代謝作用異常的跡象。</span></p><p style=\"margin-left:0in;text-align:justify;\">&nbsp;</p><p><span style=\"font-family:標楷體;\"><i>長期資料</i></span></p><p><span style=\"font-family:標楷體;\">在患有至少</span> 10%&nbsp;<span style=\"font-family:標楷體;\">體表面積的中度至重度尋常型牛皮癬成人受試者中評估了腎上腺對</span> ACTH&nbsp;<span style=\"font-family:標楷體;\">激發的反應。受試者隨機接受每週兩次</span> Enstilar&nbsp;<span style=\"font-family:標楷體;\">或泡沫載體，最多</span> 52&nbsp;<span style=\"font-family:標楷體;\">週</span>(<span style=\"font-family:標楷體;\">長期維持治療</span>)<span style=\"font-family:標楷體;\">。經歷復發的受試者每天接受一次</span> Enstilar&nbsp;<span style=\"font-family:標楷體;\">治療，持續</span> 4&nbsp;<span style=\"font-family:標楷體;\">週，然後繼續隨機治療。</span></p><p>&nbsp;</p><p><span style=\"font-family:標楷體;\">試驗結果與每週兩次使用</span> Enstilar&nbsp;<span style=\"font-family:標楷體;\">且最長持續</span> 52&nbsp;<span style=\"font-family:標楷體;\">週的廣泛性牛皮癬（</span>BSA 10-30%<span style=\"font-family:標楷體;\">）受試者腎上腺抑制的風險較低一致。在該試驗中對鈣代謝沒有臨床相關影響。</span></p>",
+          "search_text": "10.2\n藥效藥理特性\n藥效學作用： 短期資料 於身體與頭皮患有大範圍牛皮癬的受試者，接受最高劑量治療最長4週，經由測量血清皮質醇濃度判斷其對ACTH的腎上腺反應。於ACTH刺激後30或60分，35位受試者的血清皮質醇濃度均未受到抑制。故顯示Enstilar用於大範圍尋常性牛皮癬病人4週，其腎上腺抑制作用風險不高。同樣地，以Enstilar治療大範圍尋常性牛皮癬4週，亦無鈣代謝作用異常的跡象。 長期資料 在患有至少 10% 體表面積的中度至重度尋常型牛皮癬成人受試者中評估了腎上腺對 ACTH 激發的反應。受試者隨機接受每週兩次 Enstilar 或泡沫載體，最多 52 週(長期維持治療)。經歷復發的受試者每天接受一次 Enstilar 治療，持續 4 週，然後繼續隨機治療。 試驗結果與每週兩次使用 Enstilar 且最長持續 52 週的廣泛性牛皮癬（BSA 10-30%）受試者腎上腺抑制的風險較低一致。在該試驗中對鈣代謝沒有臨床相關影響。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "10.3",
+          "parent_id": "10",
+          "level": 2,
+          "number": "10.3",
+          "title": "臨床前安全性資料",
+          "title_html": "臨床前安全性資料",
+          "path": [
+            "藥理特性",
+            "臨床前安全性資料"
+          ],
+          "content_text": "皮質類固醇在動物試驗中呈現生殖毒性(唇顎裂、骨骼畸形)。在長期口服給予皮質類固醇的大鼠生殖毒性試驗中，發現動物懷孕時間延長以及分娩過程困難並增加產程。此外，也觀察到子代存活率的降低、體重減少及體重增加幅度減少。生育力未受損害。對人體的關聯性仍未知。 分別對大鼠及兔子口服給予calcipotriol 54 µg/kg/天及12 µg/kg/天的劑量時，calcipotriol具有母體及胎兒毒性。合併母體毒性的胎兒異常包含骨骼發育不成熟的現象(恥骨與前肢指骨骨化不全，以及囟門擴大)以及增加贅生肋骨的發生率。 根據安全性藥理學、重複劑量毒性與基因毒性常規試驗的非臨床數據顯示，calcipotriol對人體無特殊危害。 Calcipotriol與betamethasone dipropionate的小鼠皮膚致癌性試驗與大鼠口服致癌性試驗均顯示對人體未有特殊風險。 在一項迷你豬局部耐受性的試驗中，Enstilar造成輕度至中度皮膚刺激作用。",
+          "content_html": "<p style=\"margin-left:0in;text-align:justify;\"><span style=\"font-family:標楷體;\">皮質類固醇在動物試驗中呈現生殖毒性</span>(<span style=\"font-family:標楷體;\">唇顎裂、骨骼畸形</span>)<span style=\"font-family:標楷體;\">。在長期口服給予皮質類固醇的大鼠生殖毒性試驗中，發現動物懷孕時間延長以及分娩過程困難並增加產程。此外，也觀察到子代存活率的降低、體重減少及體重增加幅度減少。生育力未受損害。對人體的關聯性仍未知。</span></p><p style=\"margin-left:0in;text-align:justify;\">&nbsp;</p><p style=\"margin-left:0in;text-align:justify;\"><span style=\"color:black;font-family:標楷體;\">分別對大鼠及兔子口服給予</span><span style=\"color:black;\">calcipotriol 54 µg/kg/</span><span style=\"color:black;font-family:標楷體;\">天及</span><span style=\"color:black;\">12 µg/kg/</span><span style=\"color:black;font-family:標楷體;\">天的劑量時，</span><span style=\"color:black;\">calcipotriol</span><span style=\"color:black;font-family:標楷體;\">具有母體及胎兒毒性。合併母體毒性的胎兒異常包含骨骼發育不成熟的現象</span><span style=\"color:black;\">(</span><span style=\"color:black;font-family:標楷體;\">恥骨與前肢指骨骨化不全，以及囟門擴大</span><span style=\"color:black;\">)</span><span style=\"color:black;font-family:標楷體;\">以及增加贅生肋骨的發生率。</span></p><p style=\"margin-left:0in;text-align:justify;\">&nbsp;</p><p style=\"margin-left:0in;text-align:justify;\"><span style=\"font-family:標楷體;\">根據安全性藥理學、重複劑量毒性與基因毒性常規試驗的非臨床數據顯示，</span>calcipotriol<span style=\"font-family:標楷體;\">對人體無特殊危害。</span></p><p style=\"margin-left:0in;text-align:justify;\">&nbsp;</p><p style=\"margin-left:0in;text-align:justify;\">Calcipotriol<span style=\"font-family:標楷體;\">與</span>betamethasone dipropionate<span style=\"font-family:標楷體;\">的小鼠皮膚致癌性試驗與大鼠口服致癌性試驗均顯示對人體未有特殊風險。</span></p><p style=\"margin-left:0in;text-align:justify;\">&nbsp;</p><p style=\"margin-left:0in;text-align:justify;\"><span style=\"font-family:標楷體;\">在一項迷你豬局部耐受性的試驗中，</span>Enstilar<span style=\"font-family:標楷體;\">造成輕度至中度皮膚刺激作用。</span></p>",
+          "search_text": "10.3\n臨床前安全性資料\n皮質類固醇在動物試驗中呈現生殖毒性(唇顎裂、骨骼畸形)。在長期口服給予皮質類固醇的大鼠生殖毒性試驗中，發現動物懷孕時間延長以及分娩過程困難並增加產程。此外，也觀察到子代存活率的降低、體重減少及體重增加幅度減少。生育力未受損害。對人體的關聯性仍未知。 分別對大鼠及兔子口服給予calcipotriol 54 µg/kg/天及12 µg/kg/天的劑量時，calcipotriol具有母體及胎兒毒性。合併母體毒性的胎兒異常包含骨骼發育不成熟的現象(恥骨與前肢指骨骨化不全，以及囟門擴大)以及增加贅生肋骨的發生率。 根據安全性藥理學、重複劑量毒性與基因毒性常規試驗的非臨床數據顯示，calcipotriol對人體無特殊危害。 Calcipotriol與betamethasone dipropionate的小鼠皮膚致癌性試驗與大鼠口服致癌性試驗均顯示對人體未有特殊風險。 在一項迷你豬局部耐受性的試驗中，Enstilar造成輕度至中度皮膚刺激作用。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "11",
+          "parent_id": null,
+          "level": 1,
+          "number": "11",
+          "title": "藥物動力學特性",
+          "title_html": "藥物動力學特性",
+          "path": [
+            "藥物動力學特性"
+          ],
+          "content_text": "在全身性吸收之後，兩種活性成分－calcipotriol與betamethasone dipropionate－會迅速且完整地被代謝。 Calcipotriol的主要排泄途徑是透過糞便(大白鼠與迷你豬)，而betamethasone dipropionate則是透過尿液(大白鼠與倉鼠)。在大白鼠中，放射性標記 calcipotriol與betamethasone的組織分佈試驗顯示腎臟與肝臟含最高放射劑量。 經皮膚局部投予Enstilar後，兩種活性成分的經皮吸收程度，曾於嚴重尋常性牛皮癬受試者的HPA軸試驗進行評估(請參閱第10.2節)。35位患有嚴重身體及頭皮牛皮癬的受試者，接受每天塗藥一次共4週的Enstilar治療，在平均每週塗抹Enstilar藥量62 ± 28g (mean ± SD)下，大部分受試者體內的calcipotriol與betamethasone dipropionate的血漿濃度皆低於最低可定量極限(分別為50 pg/mL與30 pg/mL)。Calcipotriol曾於1位受試者體內達到可定量濃度，其Cmax與AUClast分別為55.9 pg/mL與82.5 pg*/mL。Betamethasone dipropionate曾於5位受試者達到可定量濃度，其Cmax與AUClast(mean ± SD)分別為52.2 ± 19.7 pg/mL與36.5 ± 27.4 pg*/mL。Calcipotriol與betamethasone dipropion的主要代謝物分別於3位及27位受試者體內可達到定量濃度。",
+          "content_html": "<p style=\"margin-left:0in;text-align:justify;\"><span style=\"font-family:標楷體;\">在全身性吸收之後，兩種活性成分－</span>calcipotriol<span style=\"font-family:標楷體;\">與</span>betamethasone dipropionate<span style=\"font-family:標楷體;\">－會迅速且完整地被代謝。</span></p><p style=\"margin-left:0in;text-align:justify;\">Calcipotriol<span style=\"font-family:標楷體;\">的主要排泄途徑是透過糞便</span>(<span style=\"font-family:標楷體;\">大白鼠與迷你豬</span>)<span style=\"font-family:標楷體;\">，而</span>betamethasone dipropionate<span style=\"font-family:標楷體;\">則是透過尿液</span>(<span style=\"font-family:標楷體;\">大白鼠與倉鼠</span>)<span style=\"font-family:標楷體;\">。在大白鼠中，放射性標記</span> calcipotriol<span style=\"font-family:標楷體;\">與</span>betamethasone<span style=\"font-family:標楷體;\">的組織分佈試驗顯示腎臟與肝臟含最高放射劑量。</span></p><p><span style=\"font-family:標楷體;\">經皮膚局部投予</span>Enstilar<span style=\"font-family:標楷體;\">後，兩種活性成分的經皮吸收程度，曾於嚴重尋常性牛皮癬受試者的</span>HPA<span style=\"font-family:標楷體;\">軸試驗進行評估</span>(<span style=\"font-family:標楷體;\">請參閱第</span>10.2<span style=\"font-family:標楷體;\">節</span>)<span style=\"font-family:標楷體;\">。</span>35<span style=\"font-family:標楷體;\">位患有嚴重身體及頭皮牛皮癬的受試者，接受每天塗藥一次共</span>4<span style=\"font-family:標楷體;\">週的</span>Enstilar<span style=\"font-family:標楷體;\">治療，在平均每週塗抹</span>Enstilar<span style=\"font-family:標楷體;\">藥量</span>62&nbsp;± 28g (mean ± SD)<span style=\"font-family:標楷體;\">下，大部分受試者體內的</span>calcipotriol<span style=\"font-family:標楷體;\">與</span>betamethasone dipropionate<span style=\"font-family:標楷體;\">的血漿濃度皆低於最低可定量極限</span>(<span style=\"font-family:標楷體;\">分別為</span>50 pg/mL<span style=\"font-family:標楷體;\">與</span>30 pg/mL)<span style=\"font-family:標楷體;\">。</span>Calcipotriol<span style=\"font-family:標楷體;\">曾於</span>1<span style=\"font-family:標楷體;\">位受試者體內達到可定量濃度，其</span>C<sub>max</sub><span style=\"font-family:標楷體;\">與</span>AUC<sub>last</sub><span style=\"font-family:標楷體;\">分別為</span>55.9 pg/mL<span style=\"font-family:標楷體;\">與</span>82.5 pg*/mL<span style=\"font-family:標楷體;\">。</span>Betamethasone dipropionate<span style=\"font-family:標楷體;\">曾於</span>5<span style=\"font-family:標楷體;\">位受試者達到可定量濃度，其</span>C<sub>max</sub><span style=\"font-family:標楷體;\">與</span>AUC<sub>last</sub>(mean&nbsp;± SD)<span style=\"font-family:標楷體;\">分別為</span>52.2&nbsp;± 19.7 pg/mL<span style=\"font-family:標楷體;\">與</span>36.5&nbsp;± 27.4 pg*/mL<span style=\"font-family:標楷體;\">。</span>Calcipotriol<span style=\"font-family:標楷體;\">與</span>betamethasone dipropion<span style=\"font-family:標楷體;\">的主要代謝物分別於</span>3<span style=\"font-family:標楷體;\">位及</span>27<span style=\"font-family:標楷體;\">位受試者體內可達到定量濃度。</span></p>",
+          "search_text": "11\n藥物動力學特性\n在全身性吸收之後，兩種活性成分－calcipotriol與betamethasone dipropionate－會迅速且完整地被代謝。 Calcipotriol的主要排泄途徑是透過糞便(大白鼠與迷你豬)，而betamethasone dipropionate則是透過尿液(大白鼠與倉鼠)。在大白鼠中，放射性標記 calcipotriol與betamethasone的組織分佈試驗顯示腎臟與肝臟含最高放射劑量。 經皮膚局部投予Enstilar後，兩種活性成分的經皮吸收程度，曾於嚴重尋常性牛皮癬受試者的HPA軸試驗進行評估(請參閱第10.2節)。35位患有嚴重身體及頭皮牛皮癬的受試者，接受每天塗藥一次共4週的Enstilar治療，在平均每週塗抹Enstilar藥量62 ± 28g (mean ± SD)下，大部分受試者體內的calcipotriol與betamethasone dipropionate的血漿濃度皆低於最低可定量極限(分別為50 pg/mL與30 pg/mL)。Calcipotriol曾於1位受試者體內達到可定量濃度，其Cmax與AUClast分別為55.9 pg/mL與82.5 pg*/mL。Betamethasone dipropionate曾於5位受試者達到可定量濃度，其Cmax與AUClast(mean ± SD)分別為52.2 ± 19.7 pg/mL與36.5 ± 27.4 pg*/mL。Calcipotriol與betamethasone dipropion的主要代謝物分別於3位及27位受試者體內可達到定量濃度。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "12",
+          "parent_id": null,
+          "level": 1,
+          "number": "12",
+          "title": "臨床試驗資料",
+          "title_html": "臨床試驗資料",
+          "path": [
+            "臨床試驗資料"
+          ],
+          "content_text": "臨床療效： 短期資料 三項隨機分配、雙盲或試驗主持人盲性、為期4週的臨床試驗，探討Enstilar每天塗藥一次的療效。試驗共納入超過1,100位根據醫師疾病嚴重度整體評估(PGA)至少患有輕度身體(試驗2包含頭皮)牛皮癬的病人。受試者至少2%體表面積(BSA)受到影響，且修訂版牛皮癬面積嚴重指數(m-PASI)為2以上。IGA (Investigator’s Global Assessment of Disease Severity)使用5分尺度的量表(痊癒、幾乎痊癒、輕度、中度及重度)，為根據所有牛皮癬病灶的平均數值。 主要療效指標為根據IGA於第4週達到「治療成功」(基期患有至少中度疾病之受試者達到「治癒」或「幾乎治癒」，基期患有輕度疾病之受試者達到「治癒」)的受試者比率。 疾病相關基期特徵 試驗1 (N = 426) 試驗2 (N = 302) 試驗3 (N = 376) 基期疾病嚴重度(IGA)： 輕度 65 (15.3%) 41 (13.6%) 63 (16.8%) 中度 319 (74.9%) 230 (76.2%) 292 (77.7%) 重度 42 (9.9%) 31 (10.3%) 21 (5.6%) 平均BSA (範圍) 7.5% (2-30%) 7.1% (2-28%) 7.5% (2-30%) 平均m-PASI (範圍) 7.5 (2.0-47.0) 7.6 (2.0-28.0) 6.8 (2.0-22.6) 第4週身體IGA評估達到「治療成功」的受試者比率 Enstilar 泡沫載體 含BDP泡沫載體 含calcipotriol泡沫載體 Daivobet軟膏 軟膏載體 試驗1 (N = 323) 53.3% (N = 103) 4.8% - - - - 試驗2 (N = 100) 45.0% - (N = 101) 30.7% (N = 101) 14.9% - - 試驗3 (N = 141) 54.6% (N =49) 6.1% - - (N = 135) 43.0% (N = 51) 7.8% 主要療效指標為第4週身體IGA評估達到「治療成功」比率，結果顯示Enstilar的治療效果在統計上顯著優於所有對照品，療效反應於基期所有疾病嚴重度類別皆能觀察到。 試驗2中，Enstilar對頭皮牛皮癬的治療效果係探討第4週頭皮IGA評估達到「治療成功」的受試者比率。 第4週頭皮IGA評估達到「治療成功」的受試者比率 Enstilar 含BDP泡沫載體 含calcipotriol 泡沫載體 試驗2 (N = 100) 53.0 % (N = 101) 47.5 % (N = 101) 35.6 % Enstilar的療效在統計上顯著優於calcipotriol。雖然治療成功的比率高於BDP，惟此差異未達統計上顯著。 試驗1利用0 mm (無搔癢/未失眠) 至100 mm (可想像到之最癢程度/最嚴重失眠)之視覺類比量表(VAS)，探討Enstilar對搔癢及搔癢相關失眠的影響。Enstilar組自治療第3天起及整個治療期間，搔癢及搔癢相關失眠達到降低70%之受試者比率顯著性高於載體組。 試驗1評估Enstilar對生活品質的影響，利用通用的EQ-5D-5L問卷與皮膚科專用的DLQI問卷。結果顯示自治療第1週起及整個治療期間Enstilar組對DLQI生活品質，具有統計上顯著地較大改善效果，EQ-5D-5L於第4週亦有顯著的改善。 長期資料 一項隨機分配、雙盲、載體對照的臨床試驗(試驗 4)，探討 Enstilar 治療的有效性和安全性。受試者接受 Enstilar的開放標籤治療，每天塗藥一次，持續 4 週，然後隨機接受 Enstilar(長期維持治療)或泡沫載體，每週兩次，持續長達 52 週。 出現復發的兩個治療組的受試者接受每天一次 Enstilar 治療，持續 4 週，之後有反應的受試者再繼續隨機治療。 疾病相關基期特徵(所有隨機受試者) 試驗 4 (N=545) 基期疾病嚴重度(PGA)： 輕度 58 (10.6%) 中度 447 (82.0%) 重度 40 (7.3%) 平均BSA (範圍)8.3 (1.0-38.0) 平均m-PASI (範圍)7.8 (2.0-28.0) 與使用泡沫載體的受試者相比，使用 Enstilar 進行長期維持治療的受試者首次復發的時間較長，緩解天數的比例更大，復發率更低。下表概述了該試驗中對復發的影響。 長達52週的長期維持治療療效總結(試驗4) 療效指標試驗中觀察到的數據統計分析結果 (N=521)* 長期維持 + 復發治療 (N=256) 載體 + 復發治療 (N=265) 估計數 [95% CI]P 值 主要： 第一次復發的時間 第一次復發中位時間=56 天第一次復發中位時間=30 天 HR=0.57 [0.47; 0.69] (減少43% [31%; 53%]) p<0.001 次要： 緩解天數的比例 天數中位數=69.3%天數中位數=56.6% DP=11% [8%;14%] (增加41 [29; 53] 天) p<0.001 次要： 復發次數 中位復發次數=2.0中位復發次數=3.0 RR=0.54 [0.46;0.63] (減少46% [37%; 54%]) p<0.001 *統計分析比較長期維持治療+復發治療與載體+復發治療 CI：信賴區間；DP：每年天數比例的差異；HR：危險比；N：全分析集體的受試者人數；RR：比率",
+          "content_html": "<p style=\"margin-left:0in;text-align:justify;\"><span style=\"font-family:標楷體;\"><u>臨床療效</u>：</span></p><p style=\"margin-left:0in;text-align:justify;\"><span style=\"font-family:標楷體;\"><i>短期資料</i></span></p><p style=\"margin-left:0in;text-align:justify;\"><span style=\"font-family:標楷體;\">三項隨機分配、雙盲或試驗主持人盲性、為期</span>4<span style=\"font-family:標楷體;\">週的臨床試驗，探討</span>Enstilar<span style=\"font-family:標楷體;\">每天塗藥一次的療效。試驗共納入超過</span>1,100<span style=\"font-family:標楷體;\">位根據醫師疾病嚴重度整體評估</span>(PGA)<span style=\"font-family:標楷體;\">至少患有輕度身體</span>(<span style=\"font-family:標楷體;\">試驗</span>2<span style=\"font-family:標楷體;\">包含頭皮</span>)<span style=\"font-family:標楷體;\">牛皮癬的病人。受試者至少</span>2%<span style=\"font-family:標楷體;\">體表面積</span>(BSA)<span style=\"font-family:標楷體;\">受到影響，且修訂版牛皮癬面積嚴重指數</span>(m-PASI)<span style=\"font-family:標楷體;\">為</span>2<span style=\"font-family:標楷體;\">以上。</span>IGA (Investigator’s Global Assessment of Disease Severity)<span style=\"font-family:標楷體;\">使用</span>5<span style=\"font-family:標楷體;\">分尺度的量表</span>(<span style=\"font-family:標楷體;\">痊癒、幾乎痊癒、輕度、中度及重度</span>)<span style=\"font-family:標楷體;\">，為根據所有牛皮癬病灶的平均數值。</span></p><p style=\"margin-left:0in;text-align:justify;\">&nbsp;</p><p style=\"margin-left:0in;text-align:justify;\"><span style=\"font-family:標楷體;\">主要療效指標為根據</span>IGA<span style=\"font-family:標楷體;\">於第</span>4<span style=\"font-family:標楷體;\">週達到「治療成功」</span>(<span style=\"font-family:標楷體;\">基期患有至少中度疾病之受試者達到「治癒」或「幾乎治癒」，基期患有輕度疾病之受試者達到「治癒」</span>)<span style=\"font-family:標楷體;\">的受試者比率。</span></p><p style=\"text-align:justify;\">&nbsp;</p><p style=\"margin-left:0in;\"><span style=\"font-family:標楷體;\"><strong>疾病相關基期特徵</strong></span></p><figure class=\"table\"><table style=\"border-color:Black;border-style:solid;\"><tbody><tr><td style=\"border:1.0pt solid black;padding:0in 5.4pt;vertical-align:top;width:163.05pt;\">&nbsp;</td><td style=\"border-bottom-style:solid;border-color:black;border-left-style:none;border-right-style:solid;border-top-style:solid;border-width:1.0pt;padding:0in 5.4pt;vertical-align:top;width:85.05pt;\"><p style=\"text-align:center;\"><span style=\"font-family:標楷體;\"><strong>試驗</strong></span><strong>1</strong></p><p style=\"text-align:center;\"><strong>(N = 426)</strong></p></td><td style=\"border-bottom-style:solid;border-color:black;border-left-style:none;border-right-style:solid;border-top-style:solid;border-width:1.0pt;padding:0in 5.4pt;vertical-align:top;width:85.8pt;\"><p style=\"text-align:center;\"><span style=\"font-family:標楷體;\"><strong>試驗</strong></span><strong>2</strong></p><p style=\"text-align:center;\"><strong>(N = 302)</strong></p></td><td style=\"border-bottom-style:solid;border-color:black;border-left-style:none;border-right-style:solid;border-top-style:solid;border-width:1.0pt;padding:0in 5.4pt;vertical-align:top;width:80.85pt;\"><p style=\"text-align:center;\"><span style=\"font-family:標楷體;\"><strong>試驗</strong></span><strong>3</strong></p><p style=\"text-align:center;\"><strong>(N = 376)</strong></p></td></tr><tr><td style=\"border-bottom-style:none;border-left:1.0pt solid black;border-right:1.0pt solid black;border-top-style:none;padding:0in 5.4pt;vertical-align:top;width:163.05pt;\"><p style=\"margin-left:8.8pt;\"><span style=\"font-family:標楷體;\"><strong>基期疾病嚴重度</strong></span><strong>(IGA)</strong><span style=\"font-family:標楷體;\"><strong>：</strong></span></p></td><td style=\"border-bottom-style:none;border-left-style:none;border-right:1.0pt solid black;border-top-style:none;padding:0in 5.4pt;vertical-align:top;width:85.05pt;\"><p style=\"text-align:center;\">&nbsp;</p></td><td style=\"border-bottom-style:none;border-left-style:none;border-right:1.0pt solid black;border-top-style:none;padding:0in 5.4pt;vertical-align:top;width:85.8pt;\"><p style=\"text-align:center;\">&nbsp;</p></td><td style=\"border-bottom-style:none;border-left-style:none;border-right:1.0pt solid black;border-top-style:none;padding:0in 5.4pt;vertical-align:top;width:80.85pt;\"><p style=\"text-align:center;\">&nbsp;</p></td></tr><tr><td style=\"border-bottom-style:none;border-left:1.0pt solid black;border-right:1.0pt solid black;border-top-style:none;padding:0in 5.4pt;vertical-align:top;width:163.05pt;\"><p style=\"margin-left:51.85pt;\"><span style=\"font-family:標楷體;\"><strong>輕度</strong></span></p></td><td style=\"border-bottom-style:none;border-left-style:none;border-right:1.0pt solid black;border-top-style:none;padding:0in 5.4pt;vertical-align:top;width:85.05pt;\"><p style=\"text-align:center;\">65 (15.3%)</p></td><td style=\"border-bottom-style:none;border-left-style:none;border-right:1.0pt solid black;border-top-style:none;padding:0in 5.4pt;vertical-align:top;width:85.8pt;\"><p style=\"text-align:center;\">41 (13.6%)</p></td><td style=\"border-bottom-style:none;border-left-style:none;border-right:1.0pt solid black;border-top-style:none;padding:0in 5.4pt;vertical-align:top;width:80.85pt;\"><p style=\"text-align:center;\">63 (16.8%)</p></td></tr><tr><td style=\"border-bottom-style:none;border-left:1.0pt solid black;border-right:1.0pt solid black;border-top-style:none;padding:0in 5.4pt;vertical-align:top;width:163.05pt;\"><p style=\"margin-left:51.85pt;\"><span style=\"font-family:標楷體;\"><strong>中度</strong></span></p></td><td style=\"border-bottom-style:none;border-left-style:none;border-right:1.0pt solid black;border-top-style:none;padding:0in 5.4pt;vertical-align:top;width:85.05pt;\"><p style=\"text-align:center;\">319 (74.9%)</p></td><td style=\"border-bottom-style:none;border-left-style:none;border-right:1.0pt solid black;border-top-style:none;padding:0in 5.4pt;vertical-align:top;width:85.8pt;\"><p style=\"text-align:center;\">230 (76.2%)</p></td><td style=\"border-bottom-style:none;border-left-style:none;border-right:1.0pt solid black;border-top-style:none;padding:0in 5.4pt;vertical-align:top;width:80.85pt;\"><p style=\"text-align:center;\">292 (77.7%)</p></td></tr><tr><td style=\"border-bottom-style:solid;border-color:black;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0in 5.4pt;vertical-align:top;width:163.05pt;\"><p style=\"margin-left:51.85pt;\"><span style=\"font-family:標楷體;\"><strong>重度</strong></span></p></td><td style=\"border-bottom:1.0pt solid black;border-left-style:none;border-right:1.0pt solid black;border-top-style:none;padding:0in 5.4pt;vertical-align:top;width:85.05pt;\"><p style=\"text-align:center;\">42 (9.9%)</p></td><td style=\"border-bottom:1.0pt solid black;border-left-style:none;border-right:1.0pt solid black;border-top-style:none;padding:0in 5.4pt;vertical-align:top;width:85.8pt;\"><p style=\"text-align:center;\">31 (10.3%)</p></td><td style=\"border-bottom:1.0pt solid black;border-left-style:none;border-right:1.0pt solid black;border-top-style:none;padding:0in 5.4pt;vertical-align:top;width:80.85pt;\"><p style=\"text-align:center;\">21 (5.6%)</p></td></tr><tr><td style=\"border-bottom-style:solid;border-color:black;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0in 5.4pt;vertical-align:top;width:163.05pt;\"><span style=\"font-family:標楷體;\"><strong>平均</strong></span><strong>BSA (</strong><span style=\"font-family:標楷體;\"><strong>範圍</strong></span><strong>)</strong></td><td style=\"border-bottom:1.0pt solid black;border-left-style:none;border-right:1.0pt solid black;border-top-style:none;padding:0in 5.4pt;vertical-align:top;width:85.05pt;\"><p style=\"text-align:center;\">7.5% (2-30%)</p></td><td style=\"border-bottom:1.0pt solid black;border-left-style:none;border-right:1.0pt solid black;border-top-style:none;padding:0in 5.4pt;vertical-align:top;width:85.8pt;\"><p style=\"text-align:center;\">7.1% (2-28%)</p></td><td style=\"border-bottom:1.0pt solid black;border-left-style:none;border-right:1.0pt solid black;border-top-style:none;padding:0in 5.4pt;vertical-align:top;width:80.85pt;\"><p style=\"text-align:center;\">7.5% (2-30%)</p></td></tr><tr><td style=\"border-bottom-style:solid;border-color:black;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0in 5.4pt;vertical-align:top;width:163.05pt;\"><span style=\"font-family:標楷體;\"><strong>平均</strong></span><strong>m-PASI (</strong><span style=\"font-family:標楷體;\"><strong>範圍</strong></span><strong>)</strong></td><td style=\"border-bottom:1.0pt solid black;border-left-style:none;border-right:1.0pt solid black;border-top-style:none;padding:0in 5.4pt;vertical-align:top;width:85.05pt;\"><p style=\"text-align:center;\">7.5 (2.0-47.0)</p></td><td style=\"border-bottom:1.0pt solid black;border-left-style:none;border-right:1.0pt solid black;border-top-style:none;padding:0in 5.4pt;vertical-align:top;width:85.8pt;\"><p style=\"text-align:center;\">7.6 (2.0-28.0)</p></td><td style=\"border-bottom:1.0pt solid black;border-left-style:none;border-right:1.0pt solid black;border-top-style:none;padding:0in 5.4pt;vertical-align:top;width:80.85pt;\"><p style=\"text-align:center;\">6.8 (2.0-22.6)</p></td></tr></tbody></table></figure><p style=\"margin-left:0in;\">&nbsp;</p><p style=\"margin-left:0in;\"><span style=\"font-family:標楷體;\"><strong>第</strong></span><strong>4</strong><span style=\"font-family:標楷體;\"><strong>週身體</strong></span><strong>IGA</strong><span style=\"font-family:標楷體;\"><strong>評估達到「治療成功」的受試者比率</strong></span><strong>&nbsp;</strong></p><figure class=\"table\"><table style=\"border-color:Black;border-style:solid;\"><tbody><tr><td style=\"border:1.0pt solid windowtext;padding:0in 5.4pt;vertical-align:top;width:58.7pt;\"><p style=\"margin-left:0in;\">&nbsp;</p></td><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:none;border-right-style:solid;border-top-style:solid;border-width:1.0pt;padding:0in 5.4pt;vertical-align:top;width:59.05pt;\"><p style=\"margin-left:0in;text-align:center;\"><strong>Enstilar</strong></p></td><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:none;border-right-style:solid;border-top-style:solid;border-width:1.0pt;padding:0in 5.4pt;vertical-align:top;width:58.75pt;\"><p style=\"margin-left:0in;text-align:center;\"><span style=\"font-family:標楷體;\"><strong>泡沫載體</strong></span></p></td><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:none;border-right-style:solid;border-top-style:solid;border-width:1.0pt;padding:0in 5.4pt;vertical-align:top;width:58.85pt;\"><p style=\"margin-left:0in;text-align:center;\"><span style=\"font-family:標楷體;\"><strong>含</strong></span><strong>BDP</strong><span style=\"font-family:標楷體;\"><strong>泡沫載體</strong></span></p></td><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:none;border-right-style:solid;border-top-style:solid;border-width:1.0pt;padding:0in 5.4pt;vertical-align:top;width:61.7pt;\"><p style=\"margin-left:0in;text-align:center;\"><span style=\"font-family:標楷體;\"><strong>含</strong></span><strong>calcipotriol</strong><span style=\"font-family:標楷體;\"><strong>泡沫載體</strong></span></p></td><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:none;border-right-style:solid;border-top-style:solid;border-width:1.0pt;padding:0in 5.4pt;vertical-align:top;width:59.15pt;\"><p style=\"margin-left:0in;text-align:center;\"><strong>Daivobet</strong><span style=\"font-family:標楷體;\"><strong>軟膏</strong></span></p></td><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:none;border-right-style:solid;border-top-style:solid;border-width:1.0pt;padding:0in 5.4pt;vertical-align:top;width:58.8pt;\"><p style=\"margin-left:0in;text-align:center;\"><span style=\"font-family:標楷體;\"><strong>軟膏載體</strong></span></p></td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0in 5.4pt;vertical-align:top;width:58.7pt;\"><p style=\"margin-left:0in;text-align:center;\"><span style=\"font-family:標楷體;\"><strong>試驗</strong></span><strong>1</strong></p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0in 5.4pt;vertical-align:top;width:59.05pt;\"><p style=\"margin-left:3.05pt;text-align:center;\">(N = 323)</p><p style=\"margin-left:0in;text-align:center;\">53.3%</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0in 5.4pt;vertical-align:top;width:58.75pt;\"><p style=\"margin-left:1.7pt;text-align:center;\">(N = 103)</p><p style=\"margin-left:0in;text-align:center;\">4.8%</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0in 5.4pt;width:58.85pt;\"><p style=\"margin-left:0in;text-align:center;\">-</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0in 5.4pt;width:61.7pt;\"><p style=\"margin-left:0in;text-align:center;\">-</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0in 5.4pt;width:59.15pt;\"><p style=\"margin-left:0in;text-align:center;\">-</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0in 5.4pt;width:58.8pt;\"><p style=\"margin-left:0in;text-align:center;\">-</p></td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0in 5.4pt;vertical-align:top;width:58.7pt;\"><p style=\"margin-left:0in;text-align:center;\"><span style=\"font-family:標楷體;\"><strong>試驗</strong></span><strong>2</strong></p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0in 5.4pt;vertical-align:top;width:59.05pt;\"><p style=\"margin-left:3.05pt;text-align:center;\">(N = 100)</p><p style=\"margin-left:0in;text-align:center;\">45.0%</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0in 5.4pt;width:58.75pt;\"><p style=\"margin-left:0in;text-align:center;\">-</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0in 5.4pt;vertical-align:top;width:58.85pt;\"><p style=\"margin-left:3.8pt;text-align:center;\">(N = 101)</p><p style=\"margin-left:0in;text-align:center;\">30.7%</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0in 5.4pt;vertical-align:top;width:61.7pt;\"><p style=\"margin-left:3.8pt;text-align:center;\">(N = 101)</p><p style=\"margin-left:0in;text-align:center;\">14.9%</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0in 5.4pt;width:59.15pt;\"><p style=\"margin-left:0in;text-align:center;\">-</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0in 5.4pt;width:58.8pt;\"><p style=\"margin-left:0in;text-align:center;\">-</p></td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0in 5.4pt;vertical-align:top;width:58.7pt;\"><p style=\"margin-left:0in;text-align:center;\"><span style=\"font-family:標楷體;\"><strong>試驗</strong></span><strong>3</strong></p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0in 5.4pt;vertical-align:top;width:59.05pt;\"><p style=\"margin-left:3.05pt;text-align:center;\">(N = 141)</p><p style=\"margin-left:0in;text-align:center;\">54.6%</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0in 5.4pt;vertical-align:top;width:58.75pt;\"><p style=\"margin-left:1.7pt;text-align:center;\">(N =49)</p><p style=\"margin-left:0in;text-align:center;\">6.1%</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0in 5.4pt;width:58.85pt;\"><p style=\"margin-left:0in;text-align:center;\">-</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0in 5.4pt;width:61.7pt;\"><p style=\"margin-left:0in;text-align:center;\">-</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0in 5.4pt;vertical-align:top;width:59.15pt;\"><p style=\"margin-left:1.7pt;text-align:center;\">(N = 135)</p><p style=\"margin-left:0in;text-align:center;\">43.0%</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0in 5.4pt;vertical-align:top;width:58.8pt;\"><p style=\"margin-left:1.65pt;text-align:center;\">(N = 51)</p><p style=\"margin-left:0in;text-align:center;\">7.8%</p></td></tr></tbody></table></figure><p style=\"margin-left:0in;\">&nbsp;</p><p style=\"margin-left:0in;text-align:justify;\"><span style=\"font-family:標楷體;\">主要療效指標為第</span>4<span style=\"font-family:標楷體;\">週身體</span>IGA<span style=\"font-family:標楷體;\">評估達到「治療成功」比率，結果顯示</span>Enstilar<span style=\"font-family:標楷體;\">的治療效果在統計上顯著優於所有對照品，療效反應於基期所有疾病嚴重度類別皆能觀察到。</span>&nbsp;</p><p style=\"margin-left:0in;text-align:justify;\"><span style=\"font-family:標楷體;\">試驗</span>2<span style=\"font-family:標楷體;\">中，</span>Enstilar<span style=\"font-family:標楷體;\">對頭皮牛皮癬的治療效果係探討第</span>4<span style=\"font-family:標楷體;\">週頭皮</span>IGA<span style=\"font-family:標楷體;\">評估達到「治療成功」的受試者比率。</span></p><p style=\"margin-left:0in;\"><span style=\"font-family:標楷體;\"><strong>第</strong></span><strong>4</strong><span style=\"font-family:標楷體;\"><strong>週頭皮</strong></span><strong>IGA</strong><span style=\"font-family:標楷體;\"><strong>評估達到「治療成功」的受試者比率</strong></span></p><figure class=\"table\"><table style=\"border-color:Black;border-style:solid;\"><tbody><tr><td style=\"border:1.0pt solid windowtext;padding:0in 5.4pt;vertical-align:top;width:77.85pt;\"><p style=\"margin-left:0in;\">&nbsp;</p></td><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:none;border-right-style:solid;border-top-style:solid;border-width:1.0pt;padding:0in 5.4pt;vertical-align:top;width:112.3pt;\"><p style=\"margin-left:0in;text-align:center;\"><strong>Enstilar</strong></p></td><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:none;border-right-style:solid;border-top-style:solid;border-width:1.0pt;padding:0in 5.4pt;vertical-align:top;width:112.3pt;\"><p style=\"margin-left:0in;text-align:center;\"><span style=\"font-family:標楷體;\"><strong>含</strong></span><strong>BDP</strong><span style=\"font-family:標楷體;\"><strong>泡沫載體</strong></span></p></td><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:none;border-right-style:solid;border-top-style:solid;border-width:1.0pt;padding:0in 5.4pt;vertical-align:top;width:112.35pt;\"><p style=\"margin-left:0in;text-align:center;\"><span style=\"font-family:標楷體;\"><strong>含</strong></span><strong>calcipotriol</strong></p><p style=\"margin-left:0in;text-align:center;\"><span style=\"font-family:標楷體;\"><strong>泡沫載體</strong></span></p></td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0in 5.4pt;vertical-align:top;width:77.85pt;\"><p style=\"margin-left:0in;\"><span style=\"font-family:標楷體;\"><strong>試驗</strong></span><strong>2</strong></p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0in 5.4pt;vertical-align:top;width:112.3pt;\"><p style=\"text-align:center;\">(N = 100)</p><p style=\"margin-left:0in;text-align:center;\">53.0 %</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0in 5.4pt;vertical-align:top;width:112.3pt;\"><p style=\"margin-left:1.65pt;text-align:center;\">(N = 101)</p><p style=\"margin-left:0in;text-align:center;\">47.5 %</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0in 5.4pt;vertical-align:top;width:112.35pt;\"><p style=\"margin-left:11.05pt;text-align:center;\">(N = 101)</p><p style=\"margin-left:0in;text-align:center;\">35.6 %</p></td></tr></tbody></table></figure><p style=\"margin-left:0in;text-align:justify;\">&nbsp;</p><p style=\"margin-left:0in;text-align:justify;\">Enstilar<span style=\"font-family:標楷體;\">的療效在統計上顯著優於</span>calcipotriol<span style=\"font-family:標楷體;\">。雖然治療成功的比率高於</span>BDP<span style=\"font-family:標楷體;\">，惟此差異未達統計上顯著。</span></p><p style=\"margin-left:0in;text-align:justify;\"><span style=\"color:black;font-family:標楷體;\">試驗</span><span style=\"color:black;\">1</span><span style=\"color:black;font-family:標楷體;\">利用</span><span style=\"color:black;\">0 mm (</span><span style=\"color:black;font-family:標楷體;\">無搔癢</span><span style=\"color:black;\">/</span><span style=\"color:black;font-family:標楷體;\">未失眠</span><span style=\"color:black;\">)&nbsp;</span><span style=\"color:black;font-family:標楷體;\">至</span><span style=\"color:black;\">100 mm (</span><span style=\"color:black;font-family:標楷體;\">可想像到之最癢程度</span><span style=\"color:black;\">/</span><span style=\"color:black;font-family:標楷體;\">最嚴重失眠</span><span style=\"color:black;\">)</span><span style=\"color:black;font-family:標楷體;\">之視覺類比量表</span><span style=\"color:black;\">(VAS)</span><span style=\"color:black;font-family:標楷體;\">，探討</span><span style=\"color:black;\">Enstilar</span><span style=\"color:black;font-family:標楷體;\">對搔癢及搔癢相關失眠的影響。</span><span style=\"color:black;\">Enstilar</span><span style=\"color:black;font-family:標楷體;\">組自治療第</span><span style=\"color:black;\">3</span><span style=\"color:black;font-family:標楷體;\">天起及整個治療期間，搔癢及搔癢相關失眠達到降低</span><span style=\"color:black;\">70%</span><span style=\"color:black;font-family:標楷體;\">之受試者比率顯著性高於載體組。</span></p><p style=\"margin-left:0in;text-align:justify;\">&nbsp;</p><p style=\"margin-left:0in;text-align:justify;\"><span style=\"font-family:標楷體;\">試驗</span>1<span style=\"font-family:標楷體;\">評估</span>Enstilar<span style=\"font-family:標楷體;\">對生活品質的影響，利用通用的</span>EQ-5D-5L<span style=\"font-family:標楷體;\">問卷與皮膚科專用的</span>DLQI<span style=\"font-family:標楷體;\">問卷。結果顯示自治療第</span>1<span style=\"font-family:標楷體;\">週起及整個治療期間</span>Enstilar<span style=\"font-family:標楷體;\">組對</span>DLQI<span style=\"font-family:標楷體;\">生活品質，具有統計上顯著地較大改善效果，</span>EQ-5D-5L<span style=\"font-family:標楷體;\">於第</span>4<span style=\"font-family:標楷體;\">週亦有顯著的改善。</span></p><p>&nbsp;</p><p><span style=\"font-family:標楷體;\"><i>長期資料</i></span></p><p><span style=\"font-family:標楷體;\">一項隨機分配、雙盲、載體對照的臨床試驗</span>(<span style=\"font-family:標楷體;\">試驗</span> 4)<span style=\"font-family:標楷體;\">，探討</span> Enstilar&nbsp;<span style=\"font-family:標楷體;\">治療的有效性和安全性。受試者接受</span> Enstilar<span style=\"font-family:標楷體;\">的開放標籤治療，每天塗藥一次，持續</span> 4&nbsp;<span style=\"font-family:標楷體;\">週，然後隨機接受</span> Enstilar(<span style=\"font-family:標楷體;\">長期維持治療</span>)<span style=\"font-family:標楷體;\">或泡沫載體，每週兩次，持續長達</span> 52&nbsp;<span style=\"font-family:標楷體;\">週。</span>&nbsp;<span style=\"font-family:標楷體;\">出現復發的兩個治療組的受試者接受每天一次</span> Enstilar&nbsp;<span style=\"font-family:標楷體;\">治療，持續</span> 4&nbsp;<span style=\"font-family:標楷體;\">週，之後有反應的受試者再繼續隨機治療。</span></p><p>&nbsp;</p><p style=\"margin-left:0in;\"><span style=\"font-family:標楷體;\"><strong>疾病相關基期特徵</strong></span><strong>(</strong><span style=\"font-family:標楷體;\"><strong>所有隨機受試者</strong></span><strong>)</strong></p><figure class=\"table\"><table style=\"border-color:Black;border-style:solid;\"><tbody><tr><td style=\"border:1.0pt solid black;padding:0in 5.4pt;vertical-align:top;width:184.3pt;\">&nbsp;</td><td style=\"border-bottom-style:solid;border-color:black;border-left-style:none;border-right-style:solid;border-top-style:solid;border-width:1.0pt;padding:0in 5.4pt;vertical-align:top;width:3.15in;\"><span style=\"font-family:標楷體;\"><strong>試驗</strong></span><strong> 4 (N=545)</strong></td></tr><tr><td style=\"border-bottom-style:none;border-left:1.0pt solid black;border-right:1.0pt solid black;border-top-style:none;padding:0in 5.4pt;vertical-align:top;width:184.3pt;\"><p style=\"margin-left:8.8pt;\"><span style=\"font-family:標楷體;\">基期疾病嚴重度</span>(PGA)<span style=\"font-family:標楷體;\">：</span></p></td><td style=\"border-bottom-style:none;border-left-style:none;border-right:1.0pt solid black;border-top-style:none;padding:0in 5.4pt;vertical-align:top;width:3.15in;\"><p style=\"text-align:center;\">&nbsp;</p></td></tr><tr><td style=\"border-bottom-style:none;border-left:1.0pt solid black;border-right:1.0pt solid black;border-top-style:none;padding:0in 5.4pt;vertical-align:top;width:184.3pt;\"><p style=\"margin-left:51.85pt;\"><span style=\"font-family:標楷體;\">輕度</span></p></td><td style=\"border-bottom-style:none;border-left-style:none;border-right:1.0pt solid black;border-top-style:none;padding:0in 5.4pt;vertical-align:top;width:3.15in;\">58 (10.6%)</td></tr><tr><td style=\"border-bottom-style:none;border-left:1.0pt solid black;border-right:1.0pt solid black;border-top-style:none;padding:0in 5.4pt;vertical-align:top;width:184.3pt;\"><p style=\"margin-left:51.85pt;\"><span style=\"font-family:標楷體;\">中度</span></p></td><td style=\"border-bottom-style:none;border-left-style:none;border-right:1.0pt solid black;border-top-style:none;padding:0in 5.4pt;vertical-align:top;width:3.15in;\">447 (82.0%)</td></tr><tr><td style=\"border-bottom-style:solid;border-color:black;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0in 5.4pt;vertical-align:top;width:184.3pt;\"><p style=\"margin-left:51.85pt;\"><span style=\"font-family:標楷體;\">重度</span></p></td><td style=\"border-bottom:1.0pt solid black;border-left-style:none;border-right:1.0pt solid black;border-top-style:none;padding:0in 5.4pt;vertical-align:top;width:3.15in;\">40 (7.3%)</td></tr><tr><td style=\"border-bottom-style:solid;border-color:black;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0in 5.4pt;vertical-align:top;width:184.3pt;\"><span style=\"font-family:標楷體;\">平均</span>BSA (<span style=\"font-family:標楷體;\">範圍</span>)</td><td style=\"border-bottom:1.0pt solid black;border-left-style:none;border-right:1.0pt solid black;border-top-style:none;padding:0in 5.4pt;vertical-align:top;width:3.15in;\">8.3 (1.0-38.0)</td></tr><tr><td style=\"border-bottom-style:solid;border-color:black;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0in 5.4pt;vertical-align:top;width:184.3pt;\"><span style=\"font-family:標楷體;\">平均</span>m-PASI (<span style=\"font-family:標楷體;\">範圍</span>)</td><td style=\"border-bottom:1.0pt solid black;border-left-style:none;border-right:1.0pt solid black;border-top-style:none;padding:0in 5.4pt;vertical-align:top;width:3.15in;\">7.8 (2.0-28.0)</td></tr></tbody></table></figure><p>&nbsp;</p><p><span style=\"font-family:標楷體;\">與使用泡沫載體的受試者相比，使用</span> Enstilar&nbsp;<span style=\"font-family:標楷體;\">進行長期維持治療的受試者首次復發的時間較長，緩解天數的比例更大，復發率更低。下表概述了該試驗中對復發的影響。</span></p><p>&nbsp;</p><p><span style=\"font-family:標楷體;\"><strong>長達</strong></span><strong>52</strong><span style=\"font-family:標楷體;\"><strong>週的長期維持治療療效總結</strong></span><strong>(</strong><span style=\"font-family:標楷體;\"><strong>試驗</strong></span><strong>4)</strong></p><figure class=\"table\" style=\"width:99.1%;\"><table style=\"border-color:Black;border-style:solid;\"><tbody><tr><td style=\"border:1.0pt solid windowtext;padding:0in 1.4pt;width:23.58%;\" rowspan=\"2\"><span style=\"font-family:標楷體;\"><strong>療效指標</strong></span></td><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:none;border-right-style:solid;border-top-style:solid;border-width:1.0pt;padding:0in 1.4pt;width:33.78%;\" colspan=\"2\"><span style=\"font-family:標楷體;\"><strong>試驗中觀察到的數據</strong></span></td><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:none;border-right-style:solid;border-top-style:solid;border-width:1.0pt;padding:0in 1.4pt;width:42.64%;\" colspan=\"2\"><span style=\"font-family:標楷體;\"><strong>統計分析結果</strong></span><strong> (N=521)*</strong>&nbsp;</td></tr><tr><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0in 1.4pt;width:16.9%;\"><p><span style=\"font-family:標楷體;\"><strong><u>長期維持</u></strong></span><strong><u> +&nbsp;</u></strong><span style=\"font-family:標楷體;\"><strong><u>復發治療</u></strong></span></p><p><strong>(N=256)</strong></p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0in 1.4pt;width:16.88%;\"><p><span style=\"font-family:標楷體;\"><strong><u>載體</u></strong></span><strong><u> +&nbsp;</u></strong><span style=\"font-family:標楷體;\"><strong><u>復發治療</u></strong></span></p><p><strong>(N=265)</strong></p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0in 1.4pt;width:28.86%;\"><span style=\"font-family:標楷體;\"><strong>估計數</strong></span><strong> [95% CI]</strong></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0in 1.4pt;width:13.78%;\"><strong>P</strong><span style=\"font-family:標楷體;\"><strong>&nbsp;值</strong></span></td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0in 1.4pt;width:23.58%;\"><p><span style=\"font-family:標楷體;\"><strong>主要：</strong></span></p><p><span style=\"font-family:標楷體;\"><strong>第一次復發的時間</strong></span></p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0in 1.4pt;width:16.9%;\"><span style=\"font-family:標楷體;\">第一次復發中位時間</span>=56&nbsp;<span style=\"font-family:標楷體;\">天</span></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0in 1.4pt;width:16.88%;\"><span style=\"font-family:標楷體;\">第一次復發中位時間</span>=30&nbsp;<span style=\"font-family:標楷體;\">天</span></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0in 1.4pt;width:28.86%;\"><p>HR=0.57 [0.47; 0.69]</p><p>(<span style=\"font-family:標楷體;\">減少</span>43% [31%; 53%])</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0in 1.4pt;width:13.78%;\">p&lt;0.001</td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0in 1.4pt;width:23.58%;\"><p><span style=\"font-family:標楷體;\"><strong>次要：</strong></span></p><p><span style=\"font-family:標楷體;\"><strong>緩解天數的比例</strong></span></p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0in 1.4pt;width:16.9%;\"><span style=\"font-family:標楷體;\">天數中位數</span>=69.3%</td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0in 1.4pt;width:16.88%;\"><span style=\"font-family:標楷體;\">天數中位數</span>=56.6%</td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0in 1.4pt;width:28.86%;\"><p>DP=11% [8%;14%]</p><p>(<span style=\"font-family:標楷體;\">增加</span>41 [29; 53]&nbsp;<span style=\"font-family:標楷體;\">天</span>)</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0in 1.4pt;width:13.78%;\">p&lt;0.001</td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0in 1.4pt;width:23.58%;\"><p><span style=\"font-family:標楷體;\"><strong>次要：</strong></span></p><p><span style=\"font-family:標楷體;\"><strong>復發次數</strong></span></p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0in 1.4pt;width:16.9%;\"><span style=\"font-family:標楷體;\">中位復發次數</span>=2.0</td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0in 1.4pt;width:16.88%;\"><span style=\"font-family:標楷體;\">中位復發次數</span>=3.0</td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0in 1.4pt;width:28.86%;\"><p>RR=0.54 [0.46;0.63]</p><p>(<span style=\"font-family:標楷體;\">減少</span>46% [37%; 54%])</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0in 1.4pt;width:13.78%;\">p&lt;0.001</td></tr></tbody></table></figure><p>*<span style=\"font-family:標楷體;\">統計分析比較長期維持治療</span>+<span style=\"font-family:標楷體;\">復發治療與載體</span>+<span style=\"font-family:標楷體;\">復發治療</span></p><p>CI<span style=\"font-family:標楷體;\">：信賴區間；</span>DP<span style=\"font-family:標楷體;\">：每年天數比例的差異；</span>HR<span style=\"font-family:標楷體;\">：危險比；</span>N<span style=\"font-family:標楷體;\">：全分析集體的受試者人數；</span>RR<span style=\"font-family:標楷體;\">：比率</span></p><p style=\"margin-left:0in;text-align:justify;\">&nbsp;</p>",
+          "search_text": "12\n臨床試驗資料\n臨床療效： 短期資料 三項隨機分配、雙盲或試驗主持人盲性、為期4週的臨床試驗，探討Enstilar每天塗藥一次的療效。試驗共納入超過1,100位根據醫師疾病嚴重度整體評估(PGA)至少患有輕度身體(試驗2包含頭皮)牛皮癬的病人。受試者至少2%體表面積(BSA)受到影響，且修訂版牛皮癬面積嚴重指數(m-PASI)為2以上。IGA (Investigator’s Global Assessment of Disease Severity)使用5分尺度的量表(痊癒、幾乎痊癒、輕度、中度及重度)，為根據所有牛皮癬病灶的平均數值。 主要療效指標為根據IGA於第4週達到「治療成功」(基期患有至少中度疾病之受試者達到「治癒」或「幾乎治癒」，基期患有輕度疾病之受試者達到「治癒」)的受試者比率。 疾病相關基期特徵 試驗1 (N = 426) 試驗2 (N = 302) 試驗3 (N = 376) 基期疾病嚴重度(IGA)： 輕度 65 (15.3%) 41 (13.6%) 63 (16.8%) 中度 319 (74.9%) 230 (76.2%) 292 (77.7%) 重度 42 (9.9%) 31 (10.3%) 21 (5.6%) 平均BSA (範圍) 7.5% (2-30%) 7.1% (2-28%) 7.5% (2-30%) 平均m-PASI (範圍) 7.5 (2.0-47.0) 7.6 (2.0-28.0) 6.8 (2.0-22.6) 第4週身體IGA評估達到「治療成功」的受試者比率 Enstilar 泡沫載體 含BDP泡沫載體 含calcipotriol泡沫載體 Daivobet軟膏 軟膏載體 試驗1 (N = 323) 53.3% (N = 103) 4.8% - - - - 試驗2 (N = 100) 45.0% - (N = 101) 30.7% (N = 101) 14.9% - - 試驗3 (N = 141) 54.6% (N =49) 6.1% - - (N = 135) 43.0% (N = 51) 7.8% 主要療效指標為第4週身體IGA評估達到「治療成功」比率，結果顯示Enstilar的治療效果在統計上顯著優於所有對照品，療效反應於基期所有疾病嚴重度類別皆能觀察到。 試驗2中，Enstilar對頭皮牛皮癬的治療效果係探討第4週頭皮IGA評估達到「治療成功」的受試者比率。 第4週頭皮IGA評估達到「治療成功」的受試者比率 Enstilar 含BDP泡沫載體 含calcipotriol 泡沫載體 試驗2 (N = 100) 53.0 % (N = 101) 47.5 % (N = 101) 35.6 % Enstilar的療效在統計上顯著優於calcipotriol。雖然治療成功的比率高於BDP，惟此差異未達統計上顯著。 試驗1利用0 mm (無搔癢/未失眠) 至100 mm (可想像到之最癢程度/最嚴重失眠)之視覺類比量表(VAS)，探討Enstilar對搔癢及搔癢相關失眠的影響。Enstilar組自治療第3天起及整個治療期間，搔癢及搔癢相關失眠達到降低70%之受試者比率顯著性高於載體組。 試驗1評估Enstilar對生活品質的影響，利用通用的EQ-5D-5L問卷與皮膚科專用的DLQI問卷。結果顯示自治療第1週起及整個治療期間Enstilar組對DLQI生活品質，具有統計上顯著地較大改善效果，EQ-5D-5L於第4週亦有顯著的改善。 長期資料 一項隨機分配、雙盲、載體對照的臨床試驗(試驗 4)，探討 Enstilar 治療的有效性和安全性。受試者接受 Enstilar的開放標籤治療，每天塗藥一次，持續 4 週，然後隨機接受 Enstilar(長期維持治療)或泡沫載體，每週兩次，持續長達 52 週。 出現復發的兩個治療組的受試者接受每天一次 Enstilar 治療，持續 4 週，之後有反應的受試者再繼續隨機治療。 疾病相關基期特徵(所有隨機受試者) 試驗 4 (N=545) 基期疾病嚴重度(PGA)： 輕度 58 (10.6%) 中度 447 (82.0%) 重度 40 (7.3%) 平均BSA (範圍)8.3 (1.0-38.0) 平均m-PASI (範圍)7.8 (2.0-28.0) 與使用泡沫載體的受試者相比，使用 Enstilar 進行長期維持治療的受試者首次復發的時間較長，緩解天數的比例更大，復發率更低。下表概述了該試驗中對復發的影響。 長達52週的長期維持治療療效總結(試驗4) 療效指標試驗中觀察到的數據統計分析結果 (N=521)* 長期維持 + 復發治療 (N=256) 載體 + 復發治療 (N=265) 估計數 [95% CI]P 值 主要： 第一次復發的時間 第一次復發中位時間=56 天第一次復發中位時間=30 天 HR=0.57 [0.47; 0.69] (減少43% [31%; 53%]) p<0.001 次要： 緩解天數的比例 天數中位數=69.3%天數中位數=56.6% DP=11% [8%;14%] (增加41 [29; 53] 天) p<0.001 次要： 復發次數 中位復發次數=2.0中位復發次數=3.0 RR=0.54 [0.46;0.63] (減少46% [37%; 54%]) p<0.001 *統計分析比較長期維持治療+復發治療與載體+復發治療 CI：信賴區間；DP：每年天數比例的差異；HR：危險比；N：全分析集體的受試者人數；RR：比率",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "13",
+          "parent_id": null,
+          "level": 1,
+          "number": "13",
+          "title": "包裝及儲存",
+          "title_html": "包裝及儲存",
+          "path": [
+            "包裝及儲存"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "13\n包裝及儲存",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "13.1",
+          "parent_id": "13",
+          "level": 2,
+          "number": "13.1",
+          "title": "包裝",
+          "title_html": "包裝",
+          "path": [
+            "包裝及儲存",
+            "包裝"
+          ],
+          "content_text": "含聚酰胺酰亞胺內漆之鋁罐，配有一體成形閥門與壓頭。 鋁罐內含60 g泡沫，不包括推進劑含量。 包裝規格：60 g。",
+          "content_html": "<p style=\"margin-left:0in;\"><span style=\"font-family:標楷體;\">含聚酰胺酰亞胺內漆之鋁罐，配有一體成形閥門與壓頭。</span></p><p style=\"margin-left:0in;\"><span style=\"font-family:標楷體;\">鋁罐內含</span>60 g<span style=\"font-family:標楷體;\">泡沫，不包括推進劑含量。</span></p><p><span style=\"font-family:標楷體;\">包裝規格：</span>60 g<span style=\"font-family:標楷體;\">。</span></p>",
+          "search_text": "13.1\n包裝\n含聚酰胺酰亞胺內漆之鋁罐，配有一體成形閥門與壓頭。 鋁罐內含60 g泡沫，不包括推進劑含量。 包裝規格：60 g。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "13.2",
+          "parent_id": "13",
+          "level": 2,
+          "number": "13.2",
+          "title": "效期",
+          "title_html": "效期",
+          "path": [
+            "包裝及儲存",
+            "效期"
+          ],
+          "content_text": "2年。 初次開封後：6個月。",
+          "content_html": "<p style=\"margin-left:0in;\">2<span style=\"font-family:標楷體;\">年。</span></p><p style=\"margin-left:0in;\"><span style=\"font-family:標楷體;\">初次開封後：</span>6<span style=\"font-family:標楷體;\">個月。</span></p>",
+          "search_text": "13.2\n效期\n2年。 初次開封後：6個月。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "13.3",
+          "parent_id": "13",
+          "level": 2,
+          "number": "13.3",
+          "title": "儲存條件",
+          "title_html": "儲存條件",
+          "path": [
+            "包裝及儲存",
+            "儲存條件"
+          ],
+          "content_text": "儲存溫度請勿超過25°C。",
+          "content_html": "<p style=\"margin-left:0in;\"><span style=\"font-family:標楷體;\">儲存溫度請勿超過</span>25°C<span style=\"font-family:標楷體;\">。</span></p>",
+          "search_text": "13.3\n儲存條件\n儲存溫度請勿超過25°C。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "13.4",
+          "parent_id": "13",
+          "level": 2,
+          "number": "13.4",
+          "title": "儲存注意事項",
+          "title_html": "儲存注意事項",
+          "path": [
+            "包裝及儲存",
+            "儲存注意事項"
+          ],
+          "content_text": "極易燃氣霧劑。 加壓容器：如果加熱可能會爆裂。 避免陽光照射。 不要暴露在超過50°C的溫度下。 即使在使用後也不要刺破或燃燒。 不要噴灑在明火或其他火源上。 遠離火花，明火和其他火源。 禁止抽菸。",
+          "content_html": "<p style=\"margin-left:0in;\"><strong>極易燃氣霧劑。</strong></p><p style=\"margin-left:0in;\"><strong>加壓容器：如果加熱可能會爆裂。</strong></p><p style=\"margin-left:0in;\"><strong>避免陽光照射。</strong></p><p style=\"margin-left:0in;\"><strong>不要暴露在超過50°C的溫度下。</strong></p><p style=\"margin-left:0in;\"><strong>即使在使用後也不要刺破或燃燒。</strong></p><p style=\"margin-left:0in;\"><strong>不要噴灑在明火或其他火源上。</strong></p><p style=\"margin-left:0in;\"><strong>遠離火花，明火和其他火源。</strong></p><p style=\"margin-left:0in;\"><strong>禁止抽菸。</strong></p>",
+          "search_text": "13.4\n儲存注意事項\n極易燃氣霧劑。 加壓容器：如果加熱可能會爆裂。 避免陽光照射。 不要暴露在超過50°C的溫度下。 即使在使用後也不要刺破或燃燒。 不要噴灑在明火或其他火源上。 遠離火花，明火和其他火源。 禁止抽菸。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "14",
+          "parent_id": null,
+          "level": 1,
+          "number": "14",
+          "title": "病人使用須知",
+          "title_html": "病人使用須知",
+          "path": [
+            "病人使用須知"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "14\n病人使用須知",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "15",
+          "parent_id": null,
+          "level": 1,
+          "number": "15",
+          "title": "其他",
+          "title_html": "其他",
+          "path": [
+            "其他"
+          ],
+          "content_text": "丟棄的特殊注意事項 應依據地方規定丟棄任何未使用的藥品或廢棄材料。 不相容性 不適用。\n內文依據版本：HPRA SmPC (August 2022) TW-PI-202403",
+          "content_html": "<p style=\"margin-left:0in;\"><span style=\"font-family:標楷體;\"><strong>丟棄的特殊注意事項</strong></span><br><span style=\"font-family:標楷體;\">應依據地方規定丟棄任何未使用的藥品或廢棄材料。</span></p><p>&nbsp;</p><p><span style=\"font-family:標楷體;\"><strong>不相容性</strong></span></p><p><span style=\"font-family:標楷體;\">不適用。</span></p>\n<p>內文依據版本：HPRA SmPC (August 2022)</p><p>TW-PI-202403</p>",
+          "search_text": "15\n其他\n丟棄的特殊注意事項 應依據地方規定丟棄任何未使用的藥品或廢棄材料。 不相容性 不適用。\n內文依據版本：HPRA SmPC (August 2022) TW-PI-202403",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        }
+      ],
+      "full_text": "1\n性狀\n1.1\n有效成分及含量\n1克皮膚用泡沫含相當於50微克calcipotriol之calcipotriol monohydrate與相當於0.5 毫克betamethasone之 betamethasone dipropionate。 具已知作用之賦形劑： Butylhydroxytoluene (E321) 50 mcg/g皮膚用泡沫。 有關賦形劑完整列表，請參閱第1.2節。\n1.2\n賦形劑\nLiquid paraffin Polyoxypropylene stearyl ether All-rac-α-tocopherol White soft paraffin Butylhydroxytoluene (E321) Butane Dimethyl ether\n1.3\n劑型\n泡沫劑。\n1.4\n藥品外觀\n噴灑後，會形成一層白色-米白色泡沫。 泡沫具有不膨脹的外觀，噴灑後逐漸塌陷。\n2\n適應症\n成人尋常性牛皮癬(psoriasis vulgaris)外用治療。\n3\n用法及用量\n3.1\n用法用量\n劑量 症狀發作期治療 每天一次塗抹於患部，最長治療4週。如果在此期間後需要繼續或重新開始治療，應經醫療評估並在定期觀察下繼續治療。 長期維持治療 使用 Enstilar 每天一次在 4 週治療中出現反應的病人適用長期維持治療。 Enstilar 應每週兩次，且非連續兩天，塗抹於之前尋常性牛皮癬的患部。每次塗抹應間隔 2-3 天，期間不應進行Enstilar 治療。 如果出現復發跡象，應重新開始上述的症狀發作期治療。 最大劑量 每日總劑量不得超過15 g，即60 g鋁罐應使用至少4天的治療。鋁罐壓頭按到底約一分鐘可投予15 g藥物、按壓兩秒約提供0.5 g藥物，0.5 g泡沫約可覆蓋成人手掌面積之皮膚。 除Enstilar外，若同時使用其他含有calcipotriol的外用產品，所有含calcipotriol產品的總劑量不得超過每天15 g。 接受治療之總體表面積不得超過30%。 給藥方式 皮膚外用藥。 使用前須搖晃藥罐數秒。使用Enstilar時，藥罐應於距離皮膚至少3公分(cm)處噴灑。除了不可水平橫放藥罐外，可以任何角度噴灑泡沫。 Enstilar應直接噴灑於皮膚患部並輕輕塗抹均勻。 若是使用於頭皮，應將 Enstilar 噴灑於手掌上，然後用指尖塗抹在頭皮患部。使用後應清洗雙手(除非以Enstilar治療雙手)，以避免不小心將藥物塗抹至身體其他部位及手部對於藥物不必要的吸收。使用於密閉性敷料下方會增加皮質類固醇的全身性吸收作用，故應避免。建議使用Enstilar後，勿立刻淋浴或泡澡。讓Enstilar停留在頭皮及/或皮膚上整個夜間或日間。 當您洗髮時，下列步驟將有助於清洗： 在乾的頭髮上塗抹溫和的非藥用洗髮精，特別是有塗抹泡沫的部位。將洗髮精塗抹在乾髮上時，可較易去除 Enstilar，因為水會稀釋洗髮精的清潔效果。 在乾的頭髮/頭皮上以洗髮精按摩。沖洗前，讓洗髮精留在頭皮上數分鐘。 用水徹底地沖洗。 若有須要，再重複一般洗髮步驟。\n3.2\n調製方式\n3.3\n特殊族群用法用量\n小兒 尚未確立Enstilar用於18歲以下兒童的安全性與療效。由於兒童病人有較大的皮膚表面積與體重比，因此可能較容易發生全身毒性反應。 肝功能不全 尚未評估Enstilar用於肝功能不全病人的安全性與療效。 腎功能不全 尚未評估Enstilar用於腎功能不全病人的安全性與療效。\n4\n禁忌\n對主成分或第1.2節所列之任何賦形劑過敏者。 Enstilar禁用於紅皮狀、剝落性或膿皰狀牛皮癬。 由於Enstilar含有calcipotriol，因此禁用於已知患有鈣代謝疾病的病人(請參閱第5.1節)。 由於本藥品含有皮質類固醇，因此治療部位出現下列狀況時應禁用：皮膚病毒性(例如泡疹或水痘)病灶、真菌或細菌性皮膚感染、寄生蟲感染、與肺結核相關之皮膚表徵、口腔周圍皮膚炎、皮膚萎縮、萎縮紋、皮膚靜脈脆弱、魚鱗癬、尋常性痤瘡、玫瑰痤瘡、玫瑰斑、潰瘍及傷口(請參閱第5.1節)。\n5\n警語及注意事項\n5.1\n警語/注意事項\n易燃性： Enstilar中的推進劑易燃。在使用Enstilar的過程中與立即使用後，須遠離火焰，並且避免吸菸。 對內分泌系統的影響： 接受外用皮質類固醇治療時，也可能因為全身性吸收作用導致全身性皮質類固醇治療相關不良反應，例如：腎上腺皮質抑制作用、高血糖症或庫欣症候群(Cushing's syndrome)。發生腎上腺皮質抑制作用時，須逐漸停用Enstilar、降低使用頻率或以效力較低(less potent)的皮質類固醇替代。 使用於密閉性敷料下方會增加皮質類固醇的全身性吸收作用，故應避免。使用於大面積皮膚受傷部位、或黏膜或皮膚皺摺處會增加全身性皮質類固醇吸收作用，故應避免(請參閱第8.1節)。 視覺障礙 全身和局部使用皮質類固醇可能通報有視覺障礙。如果病人出現視力模糊或其他視覺障礙症狀，應考慮將病人轉診至眼科醫生，以評估可能的原因，包括白內障、青光眼或罕見疾病，如中心性漿液性脈絡膜視網膜病變 (CSCR)，這些症狀在使用全身和局部皮質類固醇後曾被通報。 對鈣代謝作用的影響： 由於Enstilar含有calcipotriol，因此可能造成高血鈣症。當發生高血鈣症時，須停止治療。停止治療後，血清鈣濃度一般可恢復正常。若未超過Enstilar的每日最大劑量(15 g)，發生高血鈣症的風險低(請參閱第3.1節)。 局部不良反應： Enstilar含有強效第III類類固醇，應避免與其他類固醇併用於相同治療部位。 臉部皮膚與生殖器對皮質類固醇極為敏感。本藥品不可使用於這些部位。 必須指示病人正確使用藥品，避免將藥品使用於或意外接觸臉部、口腔與眼部。每次用藥後應清洗雙手，避免意外接觸這些部位及手部對於藥物不必要的吸收。 併發性皮膚感染： 若病灶受到繼發性感染時，應接受抗菌治療。但若感染情況惡化則應終止皮質類固醇治療(請參閱第4節)。 停止治療與反彈效應： 以外用皮質類固醇治療牛皮癬時，若停藥可能會發生反彈效應。故停止治療後應持續進行醫療監督。 長期連續或不當使用局部皮質類固醇類藥品會導致停止治療後出現反彈性發作(局部類固醇戒斷反應)。 嚴重反彈性發作範圍可能超出初始治療部位。其症狀可能以皮炎伴有強烈發紅、刺痛和灼熱感，特別是使用於臉部和彎曲區域等較為嬌嫩皮膚部位時更容易發生。如果在治療成功後數天至數週內再次出現上述症狀，應懷疑可能為反彈性發作。另如需重新使用局部皮質類固醇類藥品。請謹慎評估其臨床效益與風險．或考慮改以其他治療方案替代。 長期使用： 長期使用皮質類固醇可能會增加局部及全身性不良反應的風險。若發生與長期使用皮質類固醇有關的不良反應，應終止治療(請參閱第8.1節)。 未曾評估的使用方式： Enstilar未有使用於滴狀牛皮癬的經驗。 對賦形劑的不良反應： Enstilar含有butylhydroxytoluene(E321)賦形劑，可能引起局部皮膚反應(例如：接觸性皮膚炎)或對眼睛和黏膜造成刺激。 眼部不良反應： 外用皮質類固醇可能會增加罹患白內障和青光眼的風險。\n5.2\n藥物濫用及依賴性\n5.3\n操作機械能力\nEnstilar對駕駛與操作機器能力影響不大。\n5.4\n實驗室檢測\n5.5\n其他注意事項\n6\n特殊族群注意事項\n6.1\n懷孕\n目前缺乏懷孕女性使用Enstilar的足夠數據。對動物進行口服給藥時，calcipotriol的試驗結果未發現具致畸胎作用，但顯示具有生殖毒性(請參閱第10.3節)。糖皮質固醇的動物試驗中已顯示其具生殖毒性(請參閱第10.3節)，但多項流行病學試驗(未滿300例懷孕結果)中並未顯示女性於懷孕期間接受皮質類固醇治療後，會產下先天性異常之嬰兒。對人體的潛在風險仍不明。當懷孕期間母體所接受的外用強效皮質類固醇總劑量大於300克時，會增加嬰兒低出生體重的風險。因此在懷孕期間，應僅於潛在效益優於潛在風險時使用Enstilar。\n6.2\n哺乳\n目前未有充分資訊以說明外用calcipotriol與betamethasone dipropionate是否會分泌至乳汁內，以及對母乳餵養嬰兒的影響。在外用給藥後，calcipotriol在血中的濃度低，因此推測其在母乳中的濃度亦低。尚未知在外用投予大量betamethasone dipropionate(BDP)後，是否會因全身吸收作用而導致母乳中產生可檢測的BDP。因此，對哺乳女性開立Enstilar處方時應謹慎，必須同時考慮哺乳對嬰兒發育與健康的效益、母親對Enstilar的臨床需求、Enstilar對母乳餵養的嬰兒所可能造成的潛在風險及母親本身的狀況。應指示哺乳病人不可將Enstilar使用於乳房以避免嬰兒的直接接觸，且應儘可縮短治療期並將Enstilar施用於最小皮膚範圍。\n6.3\n有生育能力的女性與男性\n在大鼠試驗中顯示，口服calcipotriol或betamethasone dipropionate不會對雄性及雌性動物的生育力造成損害(請參閱第10.3節)。尚無有關人類生育能力的資料。\n6.4\n小兒\n6.5\n老年人\n6.6\n肝功能不全\n6.7\n腎功能不全\n6.8\n其他族群\n7\n交互作用\nEnstilar未曾進行交互作用試驗。\n8\n副作用/不良反應\n8.1\n臨床重要副作用/不良反應\n不良反應頻率的評估方式，是根據臨床試驗資料的綜合分析結果。 治療期間最常通報發生的不良反應為給藥部位反應。 不良反應依據MedDRA SOC列出，而個別的不良反應，由最常通報的開始列出。依嚴重程度由高至低列出各頻率組別之不良反應。 極常見(≥ 1/10) 常見(≥ 1/100至< 1/10) 不常見(≥ 1/1,000至< 1/100) 罕見(≥ 1/10,000至< 1/1,000) 極罕見(< 1/10,000) 未知(無法根據現有資料進行預估) 感染與寄生蟲 不常見≥ 1/1,000至< 1/100 毛囊炎 免疫系統疾病 不常見≥ 1/1,000至< 1/100 過敏 代謝與營養疾病 不常見≥ 1/1,000至< 1/100 高血鈣症* 眼睛疾病 未知 視力模糊** 皮膚與皮下組織疾病 不常見≥ 1/1,000至< 1/100 皮膚黑色素減退 未知 髮色改變*** 全身疾病與給藥部位症狀 不常見≥ 1/1,000至< 1/100 反彈效應 給藥部位搔癢 給藥部位刺激 給藥部位疼痛**** 未知 給藥部位紅斑***** * 曾觀察到輕微高血鈣症。 **請參閱第5.1節。 ***曾有Calcipotriol與betamethasone併用藥物引起頭皮用藥部位發生短暫髮色改變的案例報告。 ****給藥部位灼熱包含於給藥部位疼痛。 *****依據上市後經驗。 一般認為下列不良反應分別與calcipotriol及betamethasone的藥物類別有關： Calcipotriol： 不良反應包括給藥部位反應、搔癢、皮膚刺激、灼熱感與刺痛感、皮膚乾燥、紅斑、皮疹、皮膚炎、牛皮癬惡化、光敏感與過敏反應，包括非常罕見的血管性水腫及臉部水腫案例。 在非常罕見的情況下可能出現外用的全身性反應，造成高血鈣症或高尿鈣症(請參閱第5.1節)。 Betamethasone (dipropionate)： 外用後可能會造成局部反應，尤其是長期使用，包括皮膚萎縮、毛細管擴張、皮紋、毛囊炎、多毛症、口腔周圍皮膚炎、過敏性接觸性皮膚炎、脫色作用以及膠質粟粒疹。 以外用皮質類固醇治療牛皮癬時，可能會有泛發性膿皰狀牛皮癬的風險。 成人鮮少發生外用皮質類固醇造成的全身性反應；但可能會相當嚴重。可能會發生腎上腺皮質抑制作用、白內障、感染、糖尿病血糖控制不良以及眼內壓升高，尤其是接受長期治療。使用於閉合部位(柔軟部位、皮膚皺褶處)、大面積皮膚用藥以及長期治療的全身性反應發生率較高(請參閱第5.1節)。 皮膚和皮下組織疾病-戒斷反應(頻率未知)：皮膚發紅、可能會蔓延超出初始治療區域、灼熱或刺痛感、搔癢、皮膚脫屑、滲膿。 疑似不良反應的通報 可疑的不良反應通報在藥品上市後是非常重要的。如此可繼續監視藥品之利益/風險平衡。醫療專業人員應透過全國藥物不良反應通報系統通報任何發生之可疑的不良反應。\n8.2\n臨床試驗經驗\n8.3\n上市後經驗\n9\n過量\n使用超過建議劑量可能引起血清鈣濃度升高，若停止治療會自動緩解。高血鈣症的症狀包括多尿、便祕、肌肉無力、意識混淆與昏迷。 過度長期使用外用皮質類固醇可能會造成腎上腺皮質抑制作用，此作用通常為可逆性。可進行症狀性治療。 若發生慢性中毒，必須漸進停止皮質類固醇治療。\n10\n藥理特性\n10.1\n作用機轉\n藥物分類：抗牛皮癬藥物。其他外用抗牛皮癬藥物、Calcipotriol，複方。 ATC碼：D05AX52。 作用機轉： Enstilar泡沫結合了合成維他命D3類似物calcipotriol hydrate與合成皮質類固醇betamethasone dipropionate的藥理作用。 罹患牛皮癬時，維他命D與其類似物的主要作用為抑制角質細胞增生並誘發角質細胞分化。維他命D於角質細胞內的潛在抗增生機轉為誘發生長抑制因子轉型生長因子-β (ransforming growth factor-β)與誘發週期蛋白依賴性磷酸酶(cyclin‑dependent kinase)抑制劑，導致細胞週期G1期生長停滯以及兩種增生因子：早期生長反應-1 (early growth response‑1)與polo-like激酶-2 (polo‑like kinase‑2)的調降作用。 此外，維生素D具有免疫調節作用，可抑制Th17/Th1細胞的活化與分化作用，而誘發Th2/Treg的反應。 罹患牛皮癬時，皮質類固醇會抑制免疫系統，尤其是促發炎細胞激素(cytokines)與趨化激素(chemokines)，進而抑制T細胞活化作用。在分子層面，皮質類固醇會透過細胞內糖皮質固醇受體產生作用，其抗發炎效果則是透過促發炎轉錄因子，例如核因子κB (nuclear factor κB)、激活蛋白-1 (activator protein‑1)以及干擾素調節因子-3 (interferon regulatory factor‑3)的轉錄抑制作用。 合併使用Calcipotriol monohydrate與betamethasone dipropionate的抗發炎與抗增生效果，較個別單獨使用的效果更強。\n10.2\n藥效藥理特性\n藥效學作用： 短期資料 於身體與頭皮患有大範圍牛皮癬的受試者，接受最高劑量治療最長4週，經由測量血清皮質醇濃度判斷其對ACTH的腎上腺反應。於ACTH刺激後30或60分，35位受試者的血清皮質醇濃度均未受到抑制。故顯示Enstilar用於大範圍尋常性牛皮癬病人4週，其腎上腺抑制作用風險不高。同樣地，以Enstilar治療大範圍尋常性牛皮癬4週，亦無鈣代謝作用異常的跡象。 長期資料 在患有至少 10% 體表面積的中度至重度尋常型牛皮癬成人受試者中評估了腎上腺對 ACTH 激發的反應。受試者隨機接受每週兩次 Enstilar 或泡沫載體，最多 52 週(長期維持治療)。經歷復發的受試者每天接受一次 Enstilar 治療，持續 4 週，然後繼續隨機治療。 試驗結果與每週兩次使用 Enstilar 且最長持續 52 週的廣泛性牛皮癬（BSA 10-30%）受試者腎上腺抑制的風險較低一致。在該試驗中對鈣代謝沒有臨床相關影響。\n10.3\n臨床前安全性資料\n皮質類固醇在動物試驗中呈現生殖毒性(唇顎裂、骨骼畸形)。在長期口服給予皮質類固醇的大鼠生殖毒性試驗中，發現動物懷孕時間延長以及分娩過程困難並增加產程。此外，也觀察到子代存活率的降低、體重減少及體重增加幅度減少。生育力未受損害。對人體的關聯性仍未知。 分別對大鼠及兔子口服給予calcipotriol 54 µg/kg/天及12 µg/kg/天的劑量時，calcipotriol具有母體及胎兒毒性。合併母體毒性的胎兒異常包含骨骼發育不成熟的現象(恥骨與前肢指骨骨化不全，以及囟門擴大)以及增加贅生肋骨的發生率。 根據安全性藥理學、重複劑量毒性與基因毒性常規試驗的非臨床數據顯示，calcipotriol對人體無特殊危害。 Calcipotriol與betamethasone dipropionate的小鼠皮膚致癌性試驗與大鼠口服致癌性試驗均顯示對人體未有特殊風險。 在一項迷你豬局部耐受性的試驗中，Enstilar造成輕度至中度皮膚刺激作用。\n11\n藥物動力學特性\n在全身性吸收之後，兩種活性成分－calcipotriol與betamethasone dipropionate－會迅速且完整地被代謝。 Calcipotriol的主要排泄途徑是透過糞便(大白鼠與迷你豬)，而betamethasone dipropionate則是透過尿液(大白鼠與倉鼠)。在大白鼠中，放射性標記 calcipotriol與betamethasone的組織分佈試驗顯示腎臟與肝臟含最高放射劑量。 經皮膚局部投予Enstilar後，兩種活性成分的經皮吸收程度，曾於嚴重尋常性牛皮癬受試者的HPA軸試驗進行評估(請參閱第10.2節)。35位患有嚴重身體及頭皮牛皮癬的受試者，接受每天塗藥一次共4週的Enstilar治療，在平均每週塗抹Enstilar藥量62 ± 28g (mean ± SD)下，大部分受試者體內的calcipotriol與betamethasone dipropionate的血漿濃度皆低於最低可定量極限(分別為50 pg/mL與30 pg/mL)。Calcipotriol曾於1位受試者體內達到可定量濃度，其Cmax與AUClast分別為55.9 pg/mL與82.5 pg*/mL。Betamethasone dipropionate曾於5位受試者達到可定量濃度，其Cmax與AUClast(mean ± SD)分別為52.2 ± 19.7 pg/mL與36.5 ± 27.4 pg*/mL。Calcipotriol與betamethasone dipropion的主要代謝物分別於3位及27位受試者體內可達到定量濃度。\n12\n臨床試驗資料\n臨床療效： 短期資料 三項隨機分配、雙盲或試驗主持人盲性、為期4週的臨床試驗，探討Enstilar每天塗藥一次的療效。試驗共納入超過1,100位根據醫師疾病嚴重度整體評估(PGA)至少患有輕度身體(試驗2包含頭皮)牛皮癬的病人。受試者至少2%體表面積(BSA)受到影響，且修訂版牛皮癬面積嚴重指數(m-PASI)為2以上。IGA (Investigator’s Global Assessment of Disease Severity)使用5分尺度的量表(痊癒、幾乎痊癒、輕度、中度及重度)，為根據所有牛皮癬病灶的平均數值。 主要療效指標為根據IGA於第4週達到「治療成功」(基期患有至少中度疾病之受試者達到「治癒」或「幾乎治癒」，基期患有輕度疾病之受試者達到「治癒」)的受試者比率。 疾病相關基期特徵 試驗1 (N = 426) 試驗2 (N = 302) 試驗3 (N = 376) 基期疾病嚴重度(IGA)： 輕度 65 (15.3%) 41 (13.6%) 63 (16.8%) 中度 319 (74.9%) 230 (76.2%) 292 (77.7%) 重度 42 (9.9%) 31 (10.3%) 21 (5.6%) 平均BSA (範圍) 7.5% (2-30%) 7.1% (2-28%) 7.5% (2-30%) 平均m-PASI (範圍) 7.5 (2.0-47.0) 7.6 (2.0-28.0) 6.8 (2.0-22.6) 第4週身體IGA評估達到「治療成功」的受試者比率 Enstilar 泡沫載體 含BDP泡沫載體 含calcipotriol泡沫載體 Daivobet軟膏 軟膏載體 試驗1 (N = 323) 53.3% (N = 103) 4.8% - - - - 試驗2 (N = 100) 45.0% - (N = 101) 30.7% (N = 101) 14.9% - - 試驗3 (N = 141) 54.6% (N =49) 6.1% - - (N = 135) 43.0% (N = 51) 7.8% 主要療效指標為第4週身體IGA評估達到「治療成功」比率，結果顯示Enstilar的治療效果在統計上顯著優於所有對照品，療效反應於基期所有疾病嚴重度類別皆能觀察到。 試驗2中，Enstilar對頭皮牛皮癬的治療效果係探討第4週頭皮IGA評估達到「治療成功」的受試者比率。 第4週頭皮IGA評估達到「治療成功」的受試者比率 Enstilar 含BDP泡沫載體 含calcipotriol 泡沫載體 試驗2 (N = 100) 53.0 % (N = 101) 47.5 % (N = 101) 35.6 % Enstilar的療效在統計上顯著優於calcipotriol。雖然治療成功的比率高於BDP，惟此差異未達統計上顯著。 試驗1利用0 mm (無搔癢/未失眠) 至100 mm (可想像到之最癢程度/最嚴重失眠)之視覺類比量表(VAS)，探討Enstilar對搔癢及搔癢相關失眠的影響。Enstilar組自治療第3天起及整個治療期間，搔癢及搔癢相關失眠達到降低70%之受試者比率顯著性高於載體組。 試驗1評估Enstilar對生活品質的影響，利用通用的EQ-5D-5L問卷與皮膚科專用的DLQI問卷。結果顯示自治療第1週起及整個治療期間Enstilar組對DLQI生活品質，具有統計上顯著地較大改善效果，EQ-5D-5L於第4週亦有顯著的改善。 長期資料 一項隨機分配、雙盲、載體對照的臨床試驗(試驗 4)，探討 Enstilar 治療的有效性和安全性。受試者接受 Enstilar的開放標籤治療，每天塗藥一次，持續 4 週，然後隨機接受 Enstilar(長期維持治療)或泡沫載體，每週兩次，持續長達 52 週。 出現復發的兩個治療組的受試者接受每天一次 Enstilar 治療，持續 4 週，之後有反應的受試者再繼續隨機治療。 疾病相關基期特徵(所有隨機受試者) 試驗 4 (N=545) 基期疾病嚴重度(PGA)： 輕度 58 (10.6%) 中度 447 (82.0%) 重度 40 (7.3%) 平均BSA (範圍)8.3 (1.0-38.0) 平均m-PASI (範圍)7.8 (2.0-28.0) 與使用泡沫載體的受試者相比，使用 Enstilar 進行長期維持治療的受試者首次復發的時間較長，緩解天數的比例更大，復發率更低。下表概述了該試驗中對復發的影響。 長達52週的長期維持治療療效總結(試驗4) 療效指標試驗中觀察到的數據統計分析結果 (N=521)* 長期維持 + 復發治療 (N=256) 載體 + 復發治療 (N=265) 估計數 [95% CI]P 值 主要： 第一次復發的時間 第一次復發中位時間=56 天第一次復發中位時間=30 天 HR=0.57 [0.47; 0.69] (減少43% [31%; 53%]) p<0.001 次要： 緩解天數的比例 天數中位數=69.3%天數中位數=56.6% DP=11% [8%;14%] (增加41 [29; 53] 天) p<0.001 次要： 復發次數 中位復發次數=2.0中位復發次數=3.0 RR=0.54 [0.46;0.63] (減少46% [37%; 54%]) p<0.001 *統計分析比較長期維持治療+復發治療與載體+復發治療 CI：信賴區間；DP：每年天數比例的差異；HR：危險比；N：全分析集體的受試者人數；RR：比率\n13\n包裝及儲存\n13.1\n包裝\n含聚酰胺酰亞胺內漆之鋁罐，配有一體成形閥門與壓頭。 鋁罐內含60 g泡沫，不包括推進劑含量。 包裝規格：60 g。\n13.2\n效期\n2年。 初次開封後：6個月。\n13.3\n儲存條件\n儲存溫度請勿超過25°C。\n13.4\n儲存注意事項\n極易燃氣霧劑。 加壓容器：如果加熱可能會爆裂。 避免陽光照射。 不要暴露在超過50°C的溫度下。 即使在使用後也不要刺破或燃燒。 不要噴灑在明火或其他火源上。 遠離火花，明火和其他火源。 禁止抽菸。\n14\n病人使用須知\n15\n其他\n丟棄的特殊注意事項 應依據地方規定丟棄任何未使用的藥品或廢棄材料。 不相容性 不適用。\n內文依據版本：HPRA SmPC (August 2022) TW-PI-202403",
+      "main_factories": [
+        {
+          "number": "1",
+          "name": "LEO LABORATORIES LIMITED",
+          "address": "285 CASHEL ROAD, CRUMLIN, DUBLIN 12, IRELAND"
+        }
+      ],
+      "sub_factories": [
+        {
+          "number": "1",
+          "name": "LEO PHARMA A/S",
+          "address": "55,INDUSTRIPARKEN, DK-2750 BALLERUP, DENMARK"
+        }
+      ],
+      "companies": [
+        {
+          "number": "1",
+          "name": "禾利行股份有限公司",
+          "address": "台北市松山區敦化北路311號3樓"
+        }
+      ]
+    }
+  ]
+}

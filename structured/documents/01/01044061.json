@@ -1,0 +1,987 @@
+{
+  "schema_version": 1,
+  "retrieved_at": "2026-11-30T18:54:50.780720+00:00",
+  "source": {
+    "provider": "衛生福利部食品藥物管理署",
+    "endpoint": "https://mcp.fda.gov.tw/Serv/Query.asmx/GetDrugDoc",
+    "query": {
+      "license": "",
+      "s_code": "",
+      "startdate": "2023/09/01",
+      "enddate": "2023/09/01"
+    }
+  },
+  "document_count": 1,
+  "invalid_xml_chars_removed": 0,
+  "documents": [
+    {
+      "id": "衛署藥製字第044061號:4",
+      "source_kind": "tfda_structured_insert",
+      "license_no": "衛署藥製字第044061號",
+      "matched_license_code": "",
+      "matched_nhi_code": "",
+      "drug_name_zh": "\"國嘉\"立泛黴素膠囊300毫克",
+      "drug_name_en": "RIFAMPICIN CAPSULES 300MG \"KOJAR\"",
+      "drug_category": "須由醫師處方使用",
+      "display_category": "",
+      "version": "4",
+      "approved_at": "2023-09-01",
+      "characteristics": {
+        "html": "",
+        "text": ""
+      },
+      "warning": {
+        "html": "",
+        "text": ""
+      },
+      "sections": [
+        {
+          "id": "1",
+          "parent_id": null,
+          "level": 1,
+          "number": "1",
+          "title": "性狀",
+          "title_html": "性狀",
+          "path": [
+            "性狀"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "1\n性狀",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.1",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.1",
+          "title": "有效成分及含量",
+          "title_html": "有效成分及含量",
+          "path": [
+            "性狀",
+            "有效成分及含量"
+          ],
+          "content_text": "Each Capsule Contains： Rifampicin………………300mg(potency)",
+          "content_html": "<p>Each Capsule Contains：</p><p>Rifampicin………………300mg(potency)</p>",
+          "search_text": "1.1\n有效成分及含量\nEach Capsule Contains： Rifampicin………………300mg(potency)",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.2",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.2",
+          "title": "賦形劑",
+          "title_html": "賦形劑",
+          "path": [
+            "性狀",
+            "賦形劑"
+          ],
+          "content_text": "Lactose Powder、Magnesium Stearate、Talc 膠囊殼 (Gelatin、Sodium Lauryl Sulfate、Purified Water、Brilliant Blue FCF、New Coccin、Titanium Dioxide、Tartrazine、Sunset Yellow FCF、Glycerol)",
+          "content_html": "<p>Lactose&nbsp;Powder<span style=\"font-family:標楷體;\">、</span>Magnesium&nbsp; Stearate<span style=\"font-family:標楷體;\">、</span>Talc</p><p><span style=\"font-family:標楷體;\">膠囊殼</span>&nbsp; (Gelatin<span style=\"font-family:標楷體;\">、</span>Sodium Lauryl Sulfate<span style=\"font-family:標楷體;\">、</span>Purified Water<span style=\"font-family:標楷體;\">、</span>Brilliant Blue FCF<span style=\"font-family:標楷體;\">、</span>New&nbsp; Coccin<span style=\"font-family:標楷體;\">、</span>Titanium Dioxide<span style=\"font-family:標楷體;\">、</span>Tartrazine、Sunset Yellow FCF、Glycerol)</p>",
+          "search_text": "1.2\n賦形劑\nLactose Powder、Magnesium Stearate、Talc 膠囊殼 (Gelatin、Sodium Lauryl Sulfate、Purified Water、Brilliant Blue FCF、New Coccin、Titanium Dioxide、Tartrazine、Sunset Yellow FCF、Glycerol)",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.3",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.3",
+          "title": "劑型",
+          "title_html": "劑型",
+          "path": [
+            "性狀",
+            "劑型"
+          ],
+          "content_text": "膠囊劑",
+          "content_html": "<p><span style=\"font-family:標楷體;\">膠囊劑</span></p>",
+          "search_text": "1.3\n劑型\n膠囊劑",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.4",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.4",
+          "title": "藥品外觀",
+          "title_html": "藥品外觀",
+          "path": [
+            "性狀",
+            "藥品外觀"
+          ],
+          "content_text": "褐色膠囊，內含褐色粉末，帽身皆印有KJ190白色字樣。",
+          "content_html": "<p><span style=\"font-family:標楷體;\">褐色膠囊，內含褐色粉末，帽身皆印有</span>KJ190<span style=\"font-family:標楷體;\">白色字樣。</span></p>",
+          "search_text": "1.4\n藥品外觀\n褐色膠囊，內含褐色粉末，帽身皆印有KJ190白色字樣。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "2",
+          "parent_id": null,
+          "level": 1,
+          "number": "2",
+          "title": "適應症",
+          "title_html": "適應症",
+          "path": [
+            "適應症"
+          ],
+          "content_text": "肺結核、奈瑟氏腦膜炎球菌帶原者。",
+          "content_html": "<p><span style=\"font-family:標楷體;\">肺結核、奈瑟氏腦膜炎球菌帶原者。</span></p>",
+          "search_text": "2\n適應症\n肺結核、奈瑟氏腦膜炎球菌帶原者。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3",
+          "parent_id": null,
+          "level": 1,
+          "number": "3",
+          "title": "用法及用量",
+          "title_html": "用法及用量",
+          "path": [
+            "用法及用量"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3\n用法及用量",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.1",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.1",
+          "title": "用法用量",
+          "title_html": "用法用量",
+          "path": [
+            "用法及用量",
+            "用法用量"
+          ],
+          "content_text": "膠囊內容物可與蘋果漿或膠凍(Jelly)混合。如果兒童或成年病人需要使用液體劑型時，可依下列法調製成1%(100 mg/ml)之口服混懸劑： 3.1.1 將300mg之膠囊4粒或150mg膠囊8粒的內容物移入120ml 琥珀色處方調劑瓶。 3.1.2 加入適量(20ml)之單糖漿至瓶中，激烈振搖之。 3.1.3 再加足量之單糖漿至瓶中，使最終容量為120ml，激烈振搖混勻。此1%混懸劑如貯於2~8℃效價可保持6週。應標示出\"用前搖勻\"及\"冷藏\"字樣於標籤上。 一般成人劑量： 3.2.1 奈瑟氏腦膜炎球菌帶原者(Neisseria meningitidis carriers)(無症狀的)－口服600mg ，一日一次 ，共4日。 3.2.2 結核病：與其他抑制結核菌劑併用－口服600mg，一日一次。 [注意]年老及體弱病人－口服，每公斤體重10mg，一日一次。 一般成人處方限量：每日劑量最高不可超過600mg。 [注意]於其他類型的感染上，每日劑量有高達1.8g者。 一般兒童劑量： 3.3.1 5歲以下的兒童－劑量尚未確立。 3.3.2 5歲及5歲以上的兒童： 3.3.2.1 奈瑟氏腦膜炎球菌帶原者(無症狀)－口服，每公斤體重10~20mg，一日一次，共4天。 3.3.2.2 結核病：與其他抑制結核菌劑併用－口服，每公斤體重10~20mg，一日一次。 [注意]每日最大劑量不可超過600mg。",
+          "content_html": "<p><span style=\"font-family:標楷體;\">膠囊內容物可與蘋果漿或膠凍</span>(Jelly)<span style=\"font-family:標楷體;\">混合。如果兒童或成年病人需要使用液體劑型時，可依下列法調製成</span>1%(100 mg/ml)<span style=\"font-family:標楷體;\">之口服混懸劑：</span></p><p>3.1.1&nbsp;<span style=\"font-family:標楷體;\">將</span>300mg<span style=\"font-family:標楷體;\">之膠囊</span>4<span style=\"font-family:標楷體;\">粒或</span>150mg<span style=\"font-family:標楷體;\">膠囊</span>8<span style=\"font-family:標楷體;\">粒的內容物移入</span>120ml&nbsp;<span style=\"font-family:標楷體;\">琥珀色處方調劑瓶。</span></p><p>3.1.2 <span style=\"font-family:標楷體;\">加入適量</span>(20ml)<span style=\"font-family:標楷體;\">之單糖漿至瓶中，激烈振搖之。</span></p><p>3.1.3 <span style=\"font-family:標楷體;\">再加足量之單糖漿至瓶中，使最終容量為</span>120ml<span style=\"font-family:標楷體;\">，激烈振搖混勻。此</span>1%<span style=\"font-family:標楷體;\">混懸劑如貯於</span>2~8<span style=\"font-family:標楷體;\">℃效價可保持</span>6<span style=\"font-family:標楷體;\">週。應標示出</span>\"<span style=\"font-family:標楷體;\">用前搖勻</span>\"<span style=\"font-family:標楷體;\">及</span>\"<span style=\"font-family:標楷體;\">冷藏</span>\"<span style=\"font-family:標楷體;\">字樣於標籤上。</span></p><p><span style=\"font-family:標楷體;\">一般成人劑量：</span></p><p>3.2.1 <span style=\"font-family:標楷體;\">奈瑟氏腦膜炎球菌帶原者</span>(Neisseria&nbsp; meningitidis&nbsp; carriers)(<span style=\"font-family:標楷體;\">無症狀的</span>)<span style=\"font-family:標楷體;\">－口服</span>600mg&nbsp;<span style=\"font-family:標楷體;\">，一日一次</span>&nbsp;<span style=\"font-family:標楷體;\">，共</span>4<span style=\"font-family:標楷體;\">日。</span></p><p>3.2.2 <span style=\"font-family:標楷體;\">結核病：與其他抑制結核菌劑併用－口服</span>600mg<span style=\"font-family:標楷體;\">，一日一次。</span></p><p>[<span style=\"font-family:標楷體;\">注意</span>]<span style=\"font-family:標楷體;\">年老及體弱病人－口服，每公斤體重</span>10mg<span style=\"font-family:標楷體;\">，一日一次。</span></p><p><span style=\"font-family:標楷體;\">一般成人處方限量：每日劑量最高不可超過</span>600mg<span style=\"font-family:標楷體;\">。</span></p><p>&nbsp;</p><p>[<span style=\"font-family:標楷體;\">注意</span>]<span style=\"font-family:標楷體;\">於其他類型的感染上，每日劑量有高達</span>1.8g<span style=\"font-family:標楷體;\">者。</span></p><p><span style=\"font-family:標楷體;\">一般兒童劑量：</span></p><p>3.3.1 5<span style=\"font-family:標楷體;\">歲以下的兒童－劑量尚未確立。</span></p><p>3.3.2&nbsp;5<span style=\"font-family:標楷體;\">歲及</span>5<span style=\"font-family:標楷體;\">歲以上的兒童：</span></p><p>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp;3.3.2.1 <span style=\"font-family:標楷體;\">奈瑟氏腦膜炎球菌帶原者</span>(<span style=\"font-family:標楷體;\">無症狀</span>)<span style=\"font-family:標楷體;\">－口服，每公斤體重</span>10~20mg<span style=\"font-family:標楷體;\">，一日一次，共</span>4<span style=\"font-family:標楷體;\">天。</span></p><p>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp;3.3.2.2 <span style=\"font-family:標楷體;\">結核病：與其他抑制結核菌劑併用－口服，每公斤體重</span>10~20mg<span style=\"font-family:標楷體;\">，一日一次。</span></p><p>[<span style=\"font-family:標楷體;\">注意</span>]<span style=\"font-family:標楷體;\">每日最大劑量不可超過</span>600mg<span style=\"font-family:標楷體;\">。</span></p>",
+          "search_text": "3.1\n用法用量\n膠囊內容物可與蘋果漿或膠凍(Jelly)混合。如果兒童或成年病人需要使用液體劑型時，可依下列法調製成1%(100 mg/ml)之口服混懸劑： 3.1.1 將300mg之膠囊4粒或150mg膠囊8粒的內容物移入120ml 琥珀色處方調劑瓶。 3.1.2 加入適量(20ml)之單糖漿至瓶中，激烈振搖之。 3.1.3 再加足量之單糖漿至瓶中，使最終容量為120ml，激烈振搖混勻。此1%混懸劑如貯於2~8℃效價可保持6週。應標示出\"用前搖勻\"及\"冷藏\"字樣於標籤上。 一般成人劑量： 3.2.1 奈瑟氏腦膜炎球菌帶原者(Neisseria meningitidis carriers)(無症狀的)－口服600mg ，一日一次 ，共4日。 3.2.2 結核病：與其他抑制結核菌劑併用－口服600mg，一日一次。 [注意]年老及體弱病人－口服，每公斤體重10mg，一日一次。 一般成人處方限量：每日劑量最高不可超過600mg。 [注意]於其他類型的感染上，每日劑量有高達1.8g者。 一般兒童劑量： 3.3.1 5歲以下的兒童－劑量尚未確立。 3.3.2 5歲及5歲以上的兒童： 3.3.2.1 奈瑟氏腦膜炎球菌帶原者(無症狀)－口服，每公斤體重10~20mg，一日一次，共4天。 3.3.2.2 結核病：與其他抑制結核菌劑併用－口服，每公斤體重10~20mg，一日一次。 [注意]每日最大劑量不可超過600mg。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.2",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.2",
+          "title": "調製方式",
+          "title_html": "調製方式",
+          "path": [
+            "用法及用量",
+            "調製方式"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.2\n調製方式",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.3",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.3",
+          "title": "特殊族群用法用量",
+          "title_html": "特殊族群用法用量",
+          "path": [
+            "用法及用量",
+            "特殊族群用法用量"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.3\n特殊族群用法用量",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "4",
+          "parent_id": null,
+          "level": 1,
+          "number": "4",
+          "title": "禁忌",
+          "title_html": "禁忌",
+          "path": [
+            "禁忌"
+          ],
+          "content_text": "Rifampin忌用於黃疸病患者及對任何其他Rifampin類有過敏史的病人。",
+          "content_html": "<p>Rifampin<span style=\"font-family:標楷體;\">忌用於黃疸病患者及對任何其他</span>Rifampin<span style=\"font-family:標楷體;\">類有過敏史的病人。</span></p>",
+          "search_text": "4\n禁忌\nRifampin忌用於黃疸病患者及對任何其他Rifampin類有過敏史的病人。",
+          "images": [],
+          "style": {
+            "border": true,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5",
+          "parent_id": null,
+          "level": 1,
+          "number": "5",
+          "title": "警語及注意事項",
+          "title_html": "警語及注意事項",
+          "path": [
+            "警語及注意事項"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "5\n警語及注意事項",
+          "images": [],
+          "style": {
+            "border": true,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.1",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.1",
+          "title": "警語/注意事項",
+          "title_html": "警語/注意事項",
+          "path": [
+            "警語及注意事項",
+            "警語/注意事項"
+          ],
+          "content_text": "5.1.1 患有酒精中毒及肝臟功能不全的病人，本藥之使用應小心考慮。 5.1.2 使用本藥時，肝功能的檢查在病人監視上特別重要。(有些病人依其情況作其他試驗也許較為恰當)，在本藥治療之前及治療期間的每個月或較短時間應作SGOT及SGPT測定。不過，血清數值的提高並非臨床性肝炎之預測，而且，繼續治療時仍可能會恢復正常。 5.1.3 本藥會導致尿液、糞便、唾液、痰、汗及淚液等變為紅橙色到深紅棕色，亦可能會使軟性隱形眼鏡永久性的變色。 5.1.4 投與本藥後，可能會使非感受性的微生物過度繁殖。 5.1.5 投與本藥後，應定期訪視醫師並作檢查。 5.1.6 本藥最好在空腹(飯前1小時，或飯後2小時)與一大杯(240ml)水共服，以獲得最佳的吸收。但若發生胃腸道刺激時，可以與食物同服。 5.1.7 本藥單獨使用以治療結核病時，細菌的抗藥性會迅速產生，因此，本藥應與其他抑制結核菌劑併用。 5.1.8 雖然有些病人較短之治療期即得療效，但一般治療可能需要連續1~2年，有些甚至可能需要好幾年或無限期。在先以一般劑量每日投與一個月後，再以本藥600mg及Isoniazide 900mg併用之每週2次的間歇療法亦已獲得成效。不過，其副作用可能會更為頻繁及/或更為嚴重，尤其是給予高劑量的Rifampin (900mg~1.2g，一週2次。) 5.1.9 本藥不會由血液透析或腹膜透析而自體中移除。 5.1.10 適用於Rifampicin：嚴重水皰性反應–rifampicin已報導了嚴重的水皰性皮膚反應如史蒂文生氏強生症候群(Stevens-Johnson syndrome,SJS)、毒性表皮壞死溶解症(Toxic Epidermal Necrolysis, TEN)和急性廣泛性發疹性膿皰症(AGEP)。如果出現AGEP、SJS或TEN的症狀或病徵，需立即停用rifampicin治療。 5.1.11 適用於Rifampicin, Isoniazid, Pyrazinamide單獨或併用：在抗結核治療的過程中，觀察到嚴重的、系統性過敏反應，包括致命的病例，如藥物反應與嗜伊紅性白血球增多症和全身症狀症候群(DRESS)。重要的是要注意，即使皮疹不明顯，過敏症狀的早期表現，如發熱、淋巴結病或實驗室檢測值異常(包括嗜伊紅性白血球增多症、肝臟異常)也可能存在。如果出現這種症狀或病徵，應建議病人立即諮詢醫生。從症狀和病徵來看，如果病因不能被確認，應停止使用rifampicin。",
+          "content_html": "<p>5.1.1 <span style=\"font-family:標楷體;\">患有酒精中毒及肝臟功能不全的病人，本藥之使用應小心考慮。</span></p><p>5.1.2 <span style=\"font-family:標楷體;\">使用本藥時，肝功能的檢查在病人監視上特別重要。</span>(<span style=\"font-family:標楷體;\">有些病人依其情況作其他試驗也許較為恰當</span>)<span style=\"font-family:標楷體;\">，在本藥治療之前及治療期間的每個月或較短時間應作</span>SGOT<span style=\"font-family:標楷體;\">及</span>SGPT<span style=\"font-family:標楷體;\">測定。不過，血清數值的提高並非臨床性肝炎之預測，而且，繼續治療時仍可能會恢復正常。</span></p><p>5.1.3 <span style=\"font-family:標楷體;\">本藥會導致尿液、糞便、唾液、痰、汗及淚液等變為紅橙色到深紅棕色，亦可能會使軟性隱形眼鏡永久性的變色。</span></p><p>5.1.4 <span style=\"font-family:標楷體;\">投與本藥後，可能會使非感受性的微生物過度繁殖。</span></p><p>5.1.5 <span style=\"font-family:標楷體;\">投與本藥後，應定期訪視醫師並作檢查。</span></p><p>5.1.6 <span style=\"font-family:標楷體;\">本藥最好在空腹</span>(<span style=\"font-family:標楷體;\">飯前</span>1<span style=\"font-family:標楷體;\">小時，或飯後</span>2<span style=\"font-family:標楷體;\">小時</span>)<span style=\"font-family:標楷體;\">與一大杯</span>(240ml)<span style=\"font-family:標楷體;\">水共服，以獲得最佳的吸收。但若發生胃腸道刺激時，可以與食物同服。</span></p><p>5.1.7 <span style=\"font-family:標楷體;\">本藥單獨使用以治療結核病時，細菌的抗藥性會迅速產生，因此，本藥應與其他抑制結核菌劑併用。</span></p><p>5.1.8 <span style=\"font-family:標楷體;\">雖然有些病人較短之治療期即得療效，但一般治療可能需要連續</span>1~2<span style=\"font-family:標楷體;\">年，有些甚至可能需要好幾年或無限期。在先以一般劑量每日投與一個月後，再以本藥</span>600mg<span style=\"font-family:標楷體;\">及</span>Isoniazide&nbsp; 900mg<span style=\"font-family:標楷體;\">併用之每週</span>2<span style=\"font-family:標楷體;\">次的間歇療法亦已獲得成效。不過，其副作用可能會更為頻繁及</span>/<span style=\"font-family:標楷體;\">或更為嚴重，尤其是給予高劑量的</span>Rifampin (900mg~1.2g<span style=\"font-family:標楷體;\">，一週</span>2<span style=\"font-family:標楷體;\">次。</span>)</p><p>5.1.9 <span style=\"font-family:標楷體;\">本藥不會由血液透析或腹膜透析而自體中移除。</span></p><p>5.1.10 <span style=\"font-family:標楷體;\">適用於</span>Rifampicin<span style=\"font-family:標楷體;\">：嚴重水皰性反應</span>–rifampicin<span style=\"font-family:標楷體;\">已報導了嚴重的水皰性皮膚反應如史蒂文生氏強生症候群</span>(Stevens-Johnson syndrome,SJS)<span style=\"font-family:標楷體;\">、毒性表皮壞死溶解症</span>(Toxic Epidermal Necrolysis, TEN)<span style=\"font-family:標楷體;\">和急性廣泛性發疹性膿皰症</span>(AGEP)<span style=\"font-family:標楷體;\">。如果出現</span>AGEP<span style=\"font-family:標楷體;\">、</span>SJS<span style=\"font-family:標楷體;\">或</span>TEN<span style=\"font-family:標楷體;\">的症狀或病徵，需立即停用</span>rifampicin<span style=\"font-family:標楷體;\">治療。</span></p><p>5.1.11 <span style=\"font-family:標楷體;\">適用於</span>Rifampicin, Isoniazid, Pyrazinamide<span style=\"font-family:標楷體;\">單獨或併用：在抗結核治療的過程中，觀察到嚴重的、系統性過敏反應，包括致命的病例，如藥物反應與嗜伊紅性白血球增多症和全身症狀症候群</span>(DRESS)<span style=\"font-family:標楷體;\">。重要的是要注意，即使皮疹不明顯，過敏症狀的早期表現，如發熱、淋巴結病或實驗室檢測值異常</span>(<span style=\"font-family:標楷體;\">包括嗜伊紅性白血球增多症、肝臟異常</span>)<span style=\"font-family:標楷體;\">也可能存在。如果出現這種症狀或病徵，應建議病人立即諮詢醫生。從症狀和病徵來看，如果病因不能被確認，應停止使用</span>rifampicin<span style=\"font-family:標楷體;\">。</span></p><p>&nbsp;</p><p>&nbsp;</p>",
+          "search_text": "5.1\n警語/注意事項\n5.1.1 患有酒精中毒及肝臟功能不全的病人，本藥之使用應小心考慮。 5.1.2 使用本藥時，肝功能的檢查在病人監視上特別重要。(有些病人依其情況作其他試驗也許較為恰當)，在本藥治療之前及治療期間的每個月或較短時間應作SGOT及SGPT測定。不過，血清數值的提高並非臨床性肝炎之預測，而且，繼續治療時仍可能會恢復正常。 5.1.3 本藥會導致尿液、糞便、唾液、痰、汗及淚液等變為紅橙色到深紅棕色，亦可能會使軟性隱形眼鏡永久性的變色。 5.1.4 投與本藥後，可能會使非感受性的微生物過度繁殖。 5.1.5 投與本藥後，應定期訪視醫師並作檢查。 5.1.6 本藥最好在空腹(飯前1小時，或飯後2小時)與一大杯(240ml)水共服，以獲得最佳的吸收。但若發生胃腸道刺激時，可以與食物同服。 5.1.7 本藥單獨使用以治療結核病時，細菌的抗藥性會迅速產生，因此，本藥應與其他抑制結核菌劑併用。 5.1.8 雖然有些病人較短之治療期即得療效，但一般治療可能需要連續1~2年，有些甚至可能需要好幾年或無限期。在先以一般劑量每日投與一個月後，再以本藥600mg及Isoniazide 900mg併用之每週2次的間歇療法亦已獲得成效。不過，其副作用可能會更為頻繁及/或更為嚴重，尤其是給予高劑量的Rifampin (900mg~1.2g，一週2次。) 5.1.9 本藥不會由血液透析或腹膜透析而自體中移除。 5.1.10 適用於Rifampicin：嚴重水皰性反應–rifampicin已報導了嚴重的水皰性皮膚反應如史蒂文生氏強生症候群(Stevens-Johnson syndrome,SJS)、毒性表皮壞死溶解症(Toxic Epidermal Necrolysis, TEN)和急性廣泛性發疹性膿皰症(AGEP)。如果出現AGEP、SJS或TEN的症狀或病徵，需立即停用rifampicin治療。 5.1.11 適用於Rifampicin, Isoniazid, Pyrazinamide單獨或併用：在抗結核治療的過程中，觀察到嚴重的、系統性過敏反應，包括致命的病例，如藥物反應與嗜伊紅性白血球增多症和全身症狀症候群(DRESS)。重要的是要注意，即使皮疹不明顯，過敏症狀的早期表現，如發熱、淋巴結病或實驗室檢測值異常(包括嗜伊紅性白血球增多症、肝臟異常)也可能存在。如果出現這種症狀或病徵，應建議病人立即諮詢醫生。從症狀和病徵來看，如果病因不能被確認，應停止使用rifampicin。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.2",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.2",
+          "title": "藥物濫用及依賴性",
+          "title_html": "藥物濫用及依賴性",
+          "path": [
+            "警語及注意事項",
+            "藥物濫用及依賴性"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "5.2\n藥物濫用及依賴性",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.3",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.3",
+          "title": "操作機械能力",
+          "title_html": "操作機械能力",
+          "path": [
+            "警語及注意事項",
+            "操作機械能力"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "5.3\n操作機械能力",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.4",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.4",
+          "title": "實驗室檢測",
+          "title_html": "實驗室檢測",
+          "path": [
+            "警語及注意事項",
+            "實驗室檢測"
+          ],
+          "content_text": "5.4.1 本藥之使用會使Coombs'試驗呈現陽性反應。本藥也會干擾血清葉酸濃度及血清維生素B12濃度檢測之結果。在肝功能試驗上，Sulfobromophthalein(BSP)的肝臟攝取與排泄會被Rifampin阻滯而導致BSP的滯留；BSP的試驗應在Rifampin每日服藥之前執行，以避免偽陽性之試驗的結果。 5.4.2 本藥之投與會干擾生理學上數據，可能使血中尿素氮(BUN)、血清鹼性磷酸鹽、血清膽紅素、SGOT、SGPT及血清尿酸等濃度增加。",
+          "content_html": "<p>5.4.1 <span style=\"font-family:標楷體;\">本藥之使用會使</span>Coombs'<span style=\"font-family:標楷體;\">試驗呈現陽性反應。本藥也會干擾血清葉酸濃度及血清維生素</span>B<sub>12</sub><span style=\"font-family:標楷體;\">濃度檢測之結果。在肝功能試驗上，</span>Sulfobromophthalein(BSP)<span style=\"font-family:標楷體;\">的肝臟攝取與排泄會被</span>Rifampin<span style=\"font-family:標楷體;\">阻滯而導致</span>BSP<span style=\"font-family:標楷體;\">的滯留；</span>BSP<span style=\"font-family:標楷體;\">的試驗應在</span>Rifampin<span style=\"font-family:標楷體;\">每日服藥之前執行，以避免偽陽性之試驗的結果。</span></p><p>5.4.2 <span style=\"font-family:標楷體;\">本藥之投與會干擾生理學上數據，可能使血中尿素氮</span>(BUN)<span style=\"font-family:標楷體;\">、血清鹼性磷酸鹽、血清膽紅素、</span>SGOT<span style=\"font-family:標楷體;\">、</span>SGPT<span style=\"font-family:標楷體;\">及血清尿酸等濃度增加。</span></p>",
+          "search_text": "5.4\n實驗室檢測\n5.4.1 本藥之使用會使Coombs'試驗呈現陽性反應。本藥也會干擾血清葉酸濃度及血清維生素B12濃度檢測之結果。在肝功能試驗上，Sulfobromophthalein(BSP)的肝臟攝取與排泄會被Rifampin阻滯而導致BSP的滯留；BSP的試驗應在Rifampin每日服藥之前執行，以避免偽陽性之試驗的結果。 5.4.2 本藥之投與會干擾生理學上數據，可能使血中尿素氮(BUN)、血清鹼性磷酸鹽、血清膽紅素、SGOT、SGPT及血清尿酸等濃度增加。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.5",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.5",
+          "title": "其他注意事項",
+          "title_html": "其他注意事項",
+          "path": [
+            "警語及注意事項",
+            "其他注意事項"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "5.5\n其他注意事項",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6",
+          "parent_id": null,
+          "level": 1,
+          "number": "6",
+          "title": "特殊族群注意事項",
+          "title_html": "特殊族群注意事項",
+          "path": [
+            "特殊族群注意事項"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "6\n特殊族群注意事項",
+          "images": [],
+          "style": {
+            "border": true,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.1",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.1",
+          "title": "懷孕",
+          "title_html": "懷孕",
+          "path": [
+            "特殊族群注意事項",
+            "懷孕"
+          ],
+          "content_text": "本藥可通過胎盤，雖然尚未發現有害的效應，但仍應就其使用上之危險與效益加以考慮。在動物研究上，顯示出它會導致顎裂及脊柱裂。此外，新生兒應予小心觀察以鑑知有無副作用。合併療法對於胎兒的效應尚未確立。 FDA Pregnancy Category(懷孕用藥級數)：C",
+          "content_html": "<p><span style=\"font-family:標楷體;\">本藥可通過胎盤，雖然尚未發現有害的效應，但仍應就其使用上之危險與效益加以考慮。在動物研究上，顯示出它會導致顎裂及脊柱裂。此外，新生兒應予小心觀察以鑑知有無副作用。合併療法對於胎兒的效應尚未確立。</span></p><p>FDA&nbsp;Pregnancy&nbsp; Category(<span style=\"font-family:標楷體;\">懷孕用藥級數</span>)<span style=\"font-family:標楷體;\">：</span>C</p>",
+          "search_text": "6.1\n懷孕\n本藥可通過胎盤，雖然尚未發現有害的效應，但仍應就其使用上之危險與效益加以考慮。在動物研究上，顯示出它會導致顎裂及脊柱裂。此外，新生兒應予小心觀察以鑑知有無副作用。合併療法對於胎兒的效應尚未確立。 FDA Pregnancy Category(懷孕用藥級數)：C",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.2",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.2",
+          "title": "哺乳",
+          "title_html": "哺乳",
+          "path": [
+            "特殊族群注意事項",
+            "哺乳"
+          ],
+          "content_text": "本藥能排泄於乳汁中；雖然尚未發現有害的效應，但仍應就其使用上之危險與效益加以考慮。",
+          "content_html": "<p><span style=\"font-family:標楷體;\">本藥能排泄於乳汁中；雖然尚未發現有害的效應，但仍應就其使用上之危險與效益加以考慮。</span></p>",
+          "search_text": "6.2\n哺乳\n本藥能排泄於乳汁中；雖然尚未發現有害的效應，但仍應就其使用上之危險與效益加以考慮。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.3",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.3",
+          "title": "有生育能力的女性與男性",
+          "title_html": "有生育能力的女性與男性",
+          "path": [
+            "特殊族群注意事項",
+            "有生育能力的女性與男性"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "6.3\n有生育能力的女性與男性",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.4",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.4",
+          "title": "小兒",
+          "title_html": "小兒",
+          "path": [
+            "特殊族群注意事項",
+            "小兒"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "6.4\n小兒",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.5",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.5",
+          "title": "老年人",
+          "title_html": "老年人",
+          "path": [
+            "特殊族群注意事項",
+            "老年人"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "6.5\n老年人",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.6",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.6",
+          "title": "肝功能不全",
+          "title_html": "肝功能不全",
+          "path": [
+            "特殊族群注意事項",
+            "肝功能不全"
+          ],
+          "content_text": "肝功能不全的病人，常需要降低劑量(每日每公斤體重不能超過8mg)。",
+          "content_html": "<p><span style=\"font-family:標楷體;\">肝功能不全的病人，常需要降低劑量</span>(<span style=\"font-family:標楷體;\">每日每公斤體重不能超過</span>8mg)<span style=\"font-family:標楷體;\">。</span></p>",
+          "search_text": "6.6\n肝功能不全\n肝功能不全的病人，常需要降低劑量(每日每公斤體重不能超過8mg)。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.7",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.7",
+          "title": "腎功能不全",
+          "title_html": "腎功能不全",
+          "path": [
+            "特殊族群注意事項",
+            "腎功能不全"
+          ],
+          "content_text": "腎功能不全的病人，不需要降低劑量。此外，腎小球過濾速率(GFR)降低及無尿症的病人，並不意味其Rifampin的血漿濃度亦會改變。急性腎衰竭的生成一般認為是有Rifampin誘生過敏性腎間質炎的可能性。",
+          "content_html": "<p><span style=\"font-family:標楷體;\">腎功能不全的病人，不需要降低劑量。此外，腎小球過濾速率</span>(GFR)<span style=\"font-family:標楷體;\">降低及無尿症的病人，並不意味其</span>Rifampin<span style=\"font-family:標楷體;\">的血漿濃度亦會改變。急性腎衰竭的生成一般認為是有</span>Rifampin<span style=\"font-family:標楷體;\">誘生過敏性腎間質炎的可能性。</span></p>",
+          "search_text": "6.7\n腎功能不全\n腎功能不全的病人，不需要降低劑量。此外，腎小球過濾速率(GFR)降低及無尿症的病人，並不意味其Rifampin的血漿濃度亦會改變。急性腎衰竭的生成一般認為是有Rifampin誘生過敏性腎間質炎的可能性。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.8",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.8",
+          "title": "其他族群",
+          "title_html": "其他族群",
+          "path": [
+            "特殊族群注意事項",
+            "其他族群"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "6.8\n其他族群",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "7",
+          "parent_id": null,
+          "level": 1,
+          "number": "7",
+          "title": "交互作用",
+          "title_html": "交互作用",
+          "path": [
+            "交互作用"
+          ],
+          "content_text": "7.1 本藥若每日與酒精併用，可能會導致Rifampin－誘生性肝臟毒性之增加，並加速Rifampin本身的代謝，因此，Rifampin劑量可能需要調整且應密切監視病人的肝臟毒性的徵兆。 7.2 Aminosalicylates若與本藥併用，可能會使本藥的吸收不完全，而導致Rifampin之血中濃度降低，故應告知病人在投與本藥至少6小時內不能服用Aminosalicylates。 7.3 本藥若與口服抗凝血劑、Corticosteroids、Dapsone、Digitoxin、Tolbutamide等併用，可能會降低這些藥物的作用，因為本藥提高了肝臟原漿微粒氧化酶的活性，因此 ，在投與Rifampin治療期間或其後此等藥物之劑量可能需作調整。由於Digoxin受肝臟原漿微粒氧化酶影響之可能性較少，故在使用本藥時選用Digoxin要比Digitoxin來得好。 7.4 本藥若與口服避孕藥併用，由於Estrogen代謝之增加可能會降低口服避孕藥的作用，導致月經不規則、月經期之間的流血、非計劃性懷孕的病人在投與Rifampin期間應勸告使用其他避孕方法。 7.5 本藥若與Isoniazid併用，可能有增加肝臟毒性的危險，特別是先前已有肝臟受損及/或對Isoniazid為快速乙醯化之病人；病人在治療之頭3個月期間應密切監視肝毒性的徵兆。 7.6 本藥若與Methadone併用，可能會降低Methadone療效，因為本藥提高了肝臟原漿微粒氧化酶的活性及 /或減少其吸收，導致產生Methadone的戒斷症狀；故在Rifampin治療期間或其後劑量調整是有其必要。 7.7 Probenecid若與本藥併用，可能會與本藥競爭在肝臟的代謝，導致Rifampin血中濃度或毒性之增加與延長，不過，此藥對Rifampin在血中濃度的效應並非一致性，故與Probenecid併用以增加Rifampin的血中濃度並不被推薦。 7.8 本藥與Trimethoprim併用，可能會增加Trimethoprim的排除並縮短其血清的半衰期。",
+          "content_html": "<p>7.1 <span style=\"font-family:標楷體;\">本藥若每日與酒精併用，可能會導致</span>Rifampin<span style=\"font-family:標楷體;\">－誘生性肝臟毒性之增加，並加速</span>Rifampin<span style=\"font-family:標楷體;\">本身的代謝，因此，</span>Rifampin<span style=\"font-family:標楷體;\">劑量可能需要調整且應密切監視病人的肝臟毒性的徵兆。</span></p><p>7.2&nbsp;Aminosalicylates<span style=\"font-family:標楷體;\">若與本藥併用，可能會使本藥的吸收不完全，而導致</span>Rifampin<span style=\"font-family:標楷體;\">之血中濃度降低，故應告知病人在投與本藥至少</span>6<span style=\"font-family:標楷體;\">小時內不能服用</span>Aminosalicylates<span style=\"font-family:標楷體;\">。</span></p><p>7.3 <span style=\"font-family:標楷體;\">本藥若與口服抗凝血劑、</span>Corticosteroids<span style=\"font-family:標楷體;\">、</span>Dapsone<span style=\"font-family:標楷體;\">、</span>Digitoxin<span style=\"font-family:標楷體;\">、</span>Tolbutamide<span style=\"font-family:標楷體;\">等併用，可能會降低這些藥物的作用，因為本藥提高了肝臟原漿微粒氧化酶的活性，因此</span>&nbsp; <span style=\"font-family:標楷體;\">，在投與</span>Rifampin<span style=\"font-family:標楷體;\">治療期間或其後此等藥物之劑量可能需作調整。由於</span>Digoxin<span style=\"font-family:標楷體;\">受肝臟原漿微粒氧化酶影響之可能性較少，故在使用本藥時選用</span>Digoxin<span style=\"font-family:標楷體;\">要比</span>Digitoxin<span style=\"font-family:標楷體;\">來得好。</span></p><p>7.4 <span style=\"font-family:標楷體;\">本藥若與口服避孕藥併用，由於</span>Estrogen<span style=\"font-family:標楷體;\">代謝之增加可能會降低口服避孕藥的作用，導致月經不規則、月經期之間的流血、非計劃性懷孕的病人在投與</span>Rifampin<span style=\"font-family:標楷體;\">期間應勸告使用其他避孕方法。</span></p><p>7.5 <span style=\"font-family:標楷體;\">本藥若與</span>Isoniazid<span style=\"font-family:標楷體;\">併用，可能有增加肝臟毒性的危險，特別是先前已有肝臟受損及</span>/<span style=\"font-family:標楷體;\">或對</span>Isoniazid<span style=\"font-family:標楷體;\">為快速乙醯化之病人；病人在治療之頭</span>3<span style=\"font-family:標楷體;\">個月期間應密切監視肝毒性的徵兆。</span></p><p>7.6 <span style=\"font-family:標楷體;\">本藥若與</span>Methadone<span style=\"font-family:標楷體;\">併用，可能會降低</span>Methadone<span style=\"font-family:標楷體;\">療效，因為本藥提高了肝臟原漿微粒氧化酶的活性及</span> /<span style=\"font-family:標楷體;\">或減少其吸收，導致產生</span>Methadone<span style=\"font-family:標楷體;\">的戒斷症狀；故在</span>Rifampin<span style=\"font-family:標楷體;\">治療期間或其後劑量調整是有其必要。</span></p><p>7.7&nbsp;Probenecid<span style=\"font-family:標楷體;\">若與本藥併用，可能會與本藥競爭在肝臟的代謝，導致</span>Rifampin<span style=\"font-family:標楷體;\">血中濃度或毒性之增加與延長，不過，此藥對</span>Rifampin<span style=\"font-family:標楷體;\">在血中濃度的效應並非一致性，故與</span>Probenecid<span style=\"font-family:標楷體;\">併用以增加</span>Rifampin<span style=\"font-family:標楷體;\">的血中濃度並不被推薦。</span></p><p>7.8 <span style=\"font-family:標楷體;\">本藥與</span>Trimethoprim<span style=\"font-family:標楷體;\">併用，可能會增加</span>Trimethoprim<span style=\"font-family:標楷體;\">的排除並縮短其血清的半衰期。</span></p>",
+          "search_text": "7\n交互作用\n7.1 本藥若每日與酒精併用，可能會導致Rifampin－誘生性肝臟毒性之增加，並加速Rifampin本身的代謝，因此，Rifampin劑量可能需要調整且應密切監視病人的肝臟毒性的徵兆。 7.2 Aminosalicylates若與本藥併用，可能會使本藥的吸收不完全，而導致Rifampin之血中濃度降低，故應告知病人在投與本藥至少6小時內不能服用Aminosalicylates。 7.3 本藥若與口服抗凝血劑、Corticosteroids、Dapsone、Digitoxin、Tolbutamide等併用，可能會降低這些藥物的作用，因為本藥提高了肝臟原漿微粒氧化酶的活性，因此 ，在投與Rifampin治療期間或其後此等藥物之劑量可能需作調整。由於Digoxin受肝臟原漿微粒氧化酶影響之可能性較少，故在使用本藥時選用Digoxin要比Digitoxin來得好。 7.4 本藥若與口服避孕藥併用，由於Estrogen代謝之增加可能會降低口服避孕藥的作用，導致月經不規則、月經期之間的流血、非計劃性懷孕的病人在投與Rifampin期間應勸告使用其他避孕方法。 7.5 本藥若與Isoniazid併用，可能有增加肝臟毒性的危險，特別是先前已有肝臟受損及/或對Isoniazid為快速乙醯化之病人；病人在治療之頭3個月期間應密切監視肝毒性的徵兆。 7.6 本藥若與Methadone併用，可能會降低Methadone療效，因為本藥提高了肝臟原漿微粒氧化酶的活性及 /或減少其吸收，導致產生Methadone的戒斷症狀；故在Rifampin治療期間或其後劑量調整是有其必要。 7.7 Probenecid若與本藥併用，可能會與本藥競爭在肝臟的代謝，導致Rifampin血中濃度或毒性之增加與延長，不過，此藥對Rifampin在血中濃度的效應並非一致性，故與Probenecid併用以增加Rifampin的血中濃度並不被推薦。 7.8 本藥與Trimethoprim併用，可能會增加Trimethoprim的排除並縮短其血清的半衰期。",
+          "images": [],
+          "style": {
+            "border": true,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "8",
+          "parent_id": null,
+          "level": 1,
+          "number": "8",
+          "title": "副作用/不良反應",
+          "title_html": "副作用/不良反應",
+          "path": [
+            "副作用/不良反應"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "8\n副作用/不良反應",
+          "images": [],
+          "style": {
+            "border": true,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "8.1",
+          "parent_id": "8",
+          "level": 2,
+          "number": "8.1",
+          "title": "臨床重要副作用/不良反應",
+          "title_html": "臨床重要副作用/不良反應",
+          "path": [
+            "副作用/不良反應",
+            "臨床重要副作用/不良反應"
+          ],
+          "content_text": "8.1.1 投與本藥時，如有下列副作用應予醫療照應： 寒慄、呼吸困難、暈眩、頭痛、肌肉及骨骼疼痛、顫抖、無名熱(可能為Flu-like症候群)、排尿次數或尿量大為降低(可能為腎間質炎)；食慾不振、噁心、異常的疲倦或衰弱、嘔吐(可能為肝炎－先兆的徵候)；無法解釋的咽喉痛、異常瘀傷或出血(可能為血液惡病質)以及眼睛或皮膚變黃(可能為肝炎)等。 如有腹瀉；尿液、糞便、唾液、痰、汗及淚液等由紅橙色變為深紅棕色；胃痙攣、搔癢、皮膚疹、紅腫(可能為過敏反應)；唇部或舌頭疼痛(可能為黴菌過分生長)等副作用持續時，也應給予醫療照應。 8.1.2 適用於Rifampicin：皮膚及皮下組織不適–未知：多形性紅斑、急性廣泛性發疹性膿皰症(AGEP)、史蒂文生氏強生症候群(Stevens-Johnson syndrome,SJS)和毒性表皮壞死溶解症(Toxic Epidermal Necrolysis, TEN)、藥物反應與嗜伊紅性白血球增多症和全身症狀症候(DRESS)、皮膚反應、搔癢、皮疹搔癢、 蕁麻疹、過敏性皮炎、類天皰瘡、汗變色。",
+          "content_html": "<p>8.1.1 <span style=\"font-family:標楷體;\">投與本藥時，如有下列副作用應予醫療照應：</span></p><p><span style=\"font-family:標楷體;\">寒慄、呼吸困難、暈眩、頭痛、肌肉及骨骼疼痛、顫抖、無名熱</span>(<span style=\"font-family:標楷體;\">可能為</span>Flu-like<span style=\"font-family:標楷體;\">症候群</span>)<span style=\"font-family:標楷體;\">、排尿次數或尿量大為降低</span>(<span style=\"font-family:標楷體;\">可能為腎間質炎</span>)<span style=\"font-family:標楷體;\">；食慾不振、噁心、異常的疲倦或衰弱、嘔吐</span>(<span style=\"font-family:標楷體;\">可能為肝炎－先兆的徵候</span>)<span style=\"font-family:標楷體;\">；無法解釋的咽喉痛、異常瘀傷或出血</span>(<span style=\"font-family:標楷體;\">可能為血液惡病質</span>)<span style=\"font-family:標楷體;\">以及眼睛或皮膚變黃</span>(<span style=\"font-family:標楷體;\">可能為肝炎</span>)<span style=\"font-family:標楷體;\">等。</span></p><p><span style=\"font-family:標楷體;\">如有腹瀉；尿液、糞便、唾液、痰、汗及淚液等由紅橙色變為深紅棕色；胃痙攣、搔癢、皮膚疹、紅腫</span>(<span style=\"font-family:標楷體;\">可能為過敏反應</span>)<span style=\"font-family:標楷體;\">；唇部或舌頭疼痛</span>(<span style=\"font-family:標楷體;\">可能為黴菌過分生長</span>)<span style=\"font-family:標楷體;\">等副作用持續時，也應給予醫療照應。</span></p><p>8.1.2 <span style=\"font-family:標楷體;\">適用於</span>Rifampicin<span style=\"font-family:標楷體;\">：皮膚及皮下組織不適</span>–<span style=\"font-family:標楷體;\">未知：多形性紅斑、急性廣泛性發疹性膿皰症</span>(AGEP)<span style=\"font-family:標楷體;\">、史蒂文生氏強生症候群</span>(Stevens-Johnson syndrome,SJS)<span style=\"font-family:標楷體;\">和毒性表皮壞死溶解症</span>(Toxic Epidermal Necrolysis, TEN)<span style=\"font-family:標楷體;\">、藥物反應與嗜伊紅性白血球增多症和全身症狀症候</span>(DRESS)<span style=\"font-family:標楷體;\">、皮膚反應、搔癢、皮疹搔癢、</span>&nbsp;<span style=\"font-family:標楷體;\">蕁麻疹、過敏性皮炎、類天皰瘡、汗變色。</span></p>",
+          "search_text": "8.1\n臨床重要副作用/不良反應\n8.1.1 投與本藥時，如有下列副作用應予醫療照應： 寒慄、呼吸困難、暈眩、頭痛、肌肉及骨骼疼痛、顫抖、無名熱(可能為Flu-like症候群)、排尿次數或尿量大為降低(可能為腎間質炎)；食慾不振、噁心、異常的疲倦或衰弱、嘔吐(可能為肝炎－先兆的徵候)；無法解釋的咽喉痛、異常瘀傷或出血(可能為血液惡病質)以及眼睛或皮膚變黃(可能為肝炎)等。 如有腹瀉；尿液、糞便、唾液、痰、汗及淚液等由紅橙色變為深紅棕色；胃痙攣、搔癢、皮膚疹、紅腫(可能為過敏反應)；唇部或舌頭疼痛(可能為黴菌過分生長)等副作用持續時，也應給予醫療照應。 8.1.2 適用於Rifampicin：皮膚及皮下組織不適–未知：多形性紅斑、急性廣泛性發疹性膿皰症(AGEP)、史蒂文生氏強生症候群(Stevens-Johnson syndrome,SJS)和毒性表皮壞死溶解症(Toxic Epidermal Necrolysis, TEN)、藥物反應與嗜伊紅性白血球增多症和全身症狀症候(DRESS)、皮膚反應、搔癢、皮疹搔癢、 蕁麻疹、過敏性皮炎、類天皰瘡、汗變色。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "8.2",
+          "parent_id": "8",
+          "level": 2,
+          "number": "8.2",
+          "title": "臨床試驗經驗",
+          "title_html": "臨床試驗經驗",
+          "path": [
+            "副作用/不良反應",
+            "臨床試驗經驗"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "8.2\n臨床試驗經驗",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "8.3",
+          "parent_id": "8",
+          "level": 2,
+          "number": "8.3",
+          "title": "上市後經驗",
+          "title_html": "上市後經驗",
+          "path": [
+            "副作用/不良反應",
+            "上市後經驗"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "8.3\n上市後經驗",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "9",
+          "parent_id": null,
+          "level": 1,
+          "number": "9",
+          "title": "過量",
+          "title_html": "過量",
+          "path": [
+            "過量"
+          ],
+          "content_text": "過量時，應盡快洗胃，應給予增強支持治療，並依症狀個別對症治療。雖然在人類沒有發現，但動物研究顯示使用甚高劑量的Rifampin可能會有神經抑制作用。",
+          "content_html": "<p><span style=\"font-family:標楷體;\">過量時，應盡快洗胃，應給予增強支持治療，並依症狀個別對症治療。雖然在人類沒有發現，但動物研究顯示使用甚高劑量的</span>Rifampin<span style=\"font-family:標楷體;\">可能會有神經抑制作用。</span></p>",
+          "search_text": "9\n過量\n過量時，應盡快洗胃，應給予增強支持治療，並依症狀個別對症治療。雖然在人類沒有發現，但動物研究顯示使用甚高劑量的Rifampin可能會有神經抑制作用。",
+          "images": [],
+          "style": {
+            "border": true,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "10",
+          "parent_id": null,
+          "level": 1,
+          "number": "10",
+          "title": "藥理特性",
+          "title_html": "藥理特性",
+          "path": [
+            "藥理特性"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "10\n藥理特性",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "10.1",
+          "parent_id": "10",
+          "level": 2,
+          "number": "10.1",
+          "title": "作用機轉",
+          "title_html": "作用機轉",
+          "path": [
+            "藥理特性",
+            "作用機轉"
+          ],
+          "content_text": "Rifampin為半合成廣效殺菌性抗生素，藉與細菌的DNA-依賴性RNA聚合酶(DNA-dependent RNA polymerase) 的β次單元之強力結合，以阻止此附著於DNA，進而抑制細菌RNA的合成，因此阻斷RNA複製之激發作用。",
+          "content_html": "<p>Rifampin<span style=\"font-family:標楷體;\">為半合成廣效殺菌性抗生素，藉與細菌的</span>DNA-<span style=\"font-family:標楷體;\">依賴性</span>RNA<span style=\"font-family:標楷體;\">聚合酶</span>(DNA-dependent&nbsp; RNA&nbsp; polymerase)&nbsp;<span style=\"font-family:標楷體;\">的</span>β<span style=\"font-family:標楷體;\">次單元之強力結合，以阻止此附著於</span>DNA<span style=\"font-family:標楷體;\">，進而抑制細菌</span>RNA<span style=\"font-family:標楷體;\">的合成，因此阻斷</span>RNA<span style=\"font-family:標楷體;\">複製之激發作用。</span></p>",
+          "search_text": "10.1\n作用機轉\nRifampin為半合成廣效殺菌性抗生素，藉與細菌的DNA-依賴性RNA聚合酶(DNA-dependent RNA polymerase) 的β次單元之強力結合，以阻止此附著於DNA，進而抑制細菌RNA的合成，因此阻斷RNA複製之激發作用。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "10.2",
+          "parent_id": "10",
+          "level": 2,
+          "number": "10.2",
+          "title": "藥效藥理特性",
+          "title_html": "藥效藥理特性",
+          "path": [
+            "藥理特性",
+            "藥效藥理特性"
+          ],
+          "content_text": "目前尚無資訊。",
+          "content_html": "<p><span style=\"font-family:標楷體;\">目前尚無資訊。</span></p>",
+          "search_text": "10.2\n藥效藥理特性\n目前尚無資訊。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "10.3",
+          "parent_id": "10",
+          "level": 2,
+          "number": "10.3",
+          "title": "臨床前安全性資料",
+          "title_html": "臨床前安全性資料",
+          "path": [
+            "藥理特性",
+            "臨床前安全性資料"
+          ],
+          "content_text": "目前尚無資訊。",
+          "content_html": "<p><span style=\"font-family:標楷體;\">目前尚無資訊。</span></p>",
+          "search_text": "10.3\n臨床前安全性資料\n目前尚無資訊。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "11",
+          "parent_id": null,
+          "level": 1,
+          "number": "11",
+          "title": "藥物動力學特性",
+          "title_html": "藥物動力學特性",
+          "path": [
+            "藥物動力學特性"
+          ],
+          "content_text": "11.1 本藥之蛋白結合率約為89%。 11.2 本藥可在肝臟中由自體誘生原漿微粒氧化酶(Autoinduced microsomal oxidation enzyme)迅速去乙醯化變成為具有活性的代謝物25-O-desacetyl rifampin；另一部份藥物可能會在體中其他部位被去活化。 11.3 本藥可能會在膽汁/小腸發生腸肝循環，但其去乙醯化活性代謝物則否。劑量中約有60~ 65%出現於糞便。約有6~15%的原型藥經由腎臟排泄，其中約有15%以活性代謝物排泄於尿液中。 11.4 本藥於腎功能不全的病人不會蓄積；於治療期之第一個6~10天中排泄速率可能會增加，可能是因為肝臟原漿微粒氧化酶的自體誘生所致，在投與高劑量後，由於膽汁的排泄機轉已達飽和，故其排泄可能減慢。 11.5 本藥對身體大多數組織及體液，包括腦脊髓液(CSF)在內，均有很好的擴散性。若腦膜發炎則在該液的濃度會增高；在唾液可達到治療的濃度，Rifampin可通過胎盤並出現於乳汁中。由於Rifampin為脂溶性，故可到達及殺滅細胞內及細胞外的分枝桿菌(Mycobacteria Species)。本藥之擬似分佈體積約為每公斤體重1.6公升。 11.6 本藥之半衰期約為3~5小時；其半衰期在連續給藥後會降低，但在單一高劑量給藥則會增加。 11.7 本藥在胃腸道中的吸收很好；在1.5~4小時中可最高血漿濃度，但若在飯後或與含有Bentonite的Aminosalicylates(PAS)的製劑共用，則會降低及延遲。",
+          "content_html": "<p>11.1 <span style=\"font-family:標楷體;\">本藥之蛋白結合率約為</span>89%<span style=\"font-family:標楷體;\">。</span></p><p>11.2 <span style=\"font-family:標楷體;\">本藥可在肝臟中由自體誘生原漿微粒氧化酶</span>(Autoinduced microsomal&nbsp;oxidation enzyme)<span style=\"font-family:標楷體;\">迅速去乙醯化變成為具有活性的代謝物</span>25-O-desacetyl rifampin<span style=\"font-family:標楷體;\">；另一部份藥物可能會在體中其他部位被去活化。</span></p><p>11.3 <span style=\"font-family:標楷體;\">本藥可能會在膽汁</span>/<span style=\"font-family:標楷體;\">小腸發生腸肝循環，但其去乙醯化活性代謝物則否。劑量中約有</span>60~ 65%<span style=\"font-family:標楷體;\">出現於糞便。約有</span>6~15%<span style=\"font-family:標楷體;\">的原型藥經由腎臟排泄，其中約有</span>15%<span style=\"font-family:標楷體;\">以活性代謝物排泄於尿液中。</span></p><p>11.4 <span style=\"font-family:標楷體;\">本藥於腎功能不全的病人不會蓄積；於治療期之第一個</span>6~10<span style=\"font-family:標楷體;\">天中排泄速率可能會增加，可能是因為肝臟原漿微粒氧化酶的自體誘生所致，在投與高劑量後，由於膽汁的排泄機轉已達飽和，故其排泄可能減慢。</span></p><p>11.5 <span style=\"font-family:標楷體;\">本藥對身體大多數組織及體液，包括腦脊髓液</span>(CSF)<span style=\"font-family:標楷體;\">在內，均有很好的擴散性。若腦膜發炎則在該液的濃度會增高；在唾液可達到治療的濃度，</span>Rifampin<span style=\"font-family:標楷體;\">可通過胎盤並出現於乳汁中。由於</span>Rifampin<span style=\"font-family:標楷體;\">為脂溶性，故可到達及殺滅細胞內及細胞外的分枝桿菌</span>(Mycobacteria&nbsp;Species)<span style=\"font-family:標楷體;\">。本藥之擬似分佈體積約為每公斤體重</span>1.6<span style=\"font-family:標楷體;\">公升。</span></p><p>11.6 <span style=\"font-family:標楷體;\">本藥之半衰期約為</span>3~5<span style=\"font-family:標楷體;\">小時；其半衰期在連續給藥後會降低，但在單一高劑量給藥則會增加。</span></p><p>11.7 <span style=\"font-family:標楷體;\">本藥在胃腸道中的吸收很好；在</span>1.5~4<span style=\"font-family:標楷體;\">小時中可最高血漿濃度，但若在飯後或與含有</span>Bentonite<span style=\"font-family:標楷體;\">的</span>Aminosalicylates(PAS)<span style=\"font-family:標楷體;\">的製劑共用，則會降低及延遲。</span></p>",
+          "search_text": "11\n藥物動力學特性\n11.1 本藥之蛋白結合率約為89%。 11.2 本藥可在肝臟中由自體誘生原漿微粒氧化酶(Autoinduced microsomal oxidation enzyme)迅速去乙醯化變成為具有活性的代謝物25-O-desacetyl rifampin；另一部份藥物可能會在體中其他部位被去活化。 11.3 本藥可能會在膽汁/小腸發生腸肝循環，但其去乙醯化活性代謝物則否。劑量中約有60~ 65%出現於糞便。約有6~15%的原型藥經由腎臟排泄，其中約有15%以活性代謝物排泄於尿液中。 11.4 本藥於腎功能不全的病人不會蓄積；於治療期之第一個6~10天中排泄速率可能會增加，可能是因為肝臟原漿微粒氧化酶的自體誘生所致，在投與高劑量後，由於膽汁的排泄機轉已達飽和，故其排泄可能減慢。 11.5 本藥對身體大多數組織及體液，包括腦脊髓液(CSF)在內，均有很好的擴散性。若腦膜發炎則在該液的濃度會增高；在唾液可達到治療的濃度，Rifampin可通過胎盤並出現於乳汁中。由於Rifampin為脂溶性，故可到達及殺滅細胞內及細胞外的分枝桿菌(Mycobacteria Species)。本藥之擬似分佈體積約為每公斤體重1.6公升。 11.6 本藥之半衰期約為3~5小時；其半衰期在連續給藥後會降低，但在單一高劑量給藥則會增加。 11.7 本藥在胃腸道中的吸收很好；在1.5~4小時中可最高血漿濃度，但若在飯後或與含有Bentonite的Aminosalicylates(PAS)的製劑共用，則會降低及延遲。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "12",
+          "parent_id": null,
+          "level": 1,
+          "number": "12",
+          "title": "臨床試驗資料",
+          "title_html": "臨床試驗資料",
+          "path": [
+            "臨床試驗資料"
+          ],
+          "content_text": "目前尚無資訊。",
+          "content_html": "<p><span style=\"font-family:標楷體;\">目前尚無資訊。</span></p>",
+          "search_text": "12\n臨床試驗資料\n目前尚無資訊。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "13",
+          "parent_id": null,
+          "level": 1,
+          "number": "13",
+          "title": "包裝及儲存",
+          "title_html": "包裝及儲存",
+          "path": [
+            "包裝及儲存"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "13\n包裝及儲存",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "13.1",
+          "parent_id": "13",
+          "level": 2,
+          "number": "13.1",
+          "title": "包裝",
+          "title_html": "包裝",
+          "path": [
+            "包裝及儲存",
+            "包裝"
+          ],
+          "content_text": "4~1000粒塑膠瓶裝、鋁箔盒裝。",
+          "content_html": "<p>4~1000<span style=\"font-family:標楷體;\">粒塑膠瓶裝、鋁箔盒裝。</span></p>",
+          "search_text": "13.1\n包裝\n4~1000粒塑膠瓶裝、鋁箔盒裝。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "13.2",
+          "parent_id": "13",
+          "level": 2,
+          "number": "13.2",
+          "title": "效期",
+          "title_html": "效期",
+          "path": [
+            "包裝及儲存",
+            "效期"
+          ],
+          "content_text": "如外包裝所示。",
+          "content_html": "<p><span style=\"font-family:標楷體;\">如外包裝所示。</span></p>",
+          "search_text": "13.2\n效期\n如外包裝所示。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "13.3",
+          "parent_id": "13",
+          "level": 2,
+          "number": "13.3",
+          "title": "儲存條件",
+          "title_html": "儲存條件",
+          "path": [
+            "包裝及儲存",
+            "儲存條件"
+          ],
+          "content_text": "本藥應儲存於25 ℃乾燥避光及小孩接觸不到之處所。",
+          "content_html": "<p><span style=\"font-family:標楷體;\">本藥應儲存於</span>25&nbsp;<span style=\"font-family:標楷體;\">℃乾燥避光及小孩接觸不到之處所。</span></p>",
+          "search_text": "13.3\n儲存條件\n本藥應儲存於25 ℃乾燥避光及小孩接觸不到之處所。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "13.4",
+          "parent_id": "13",
+          "level": 2,
+          "number": "13.4",
+          "title": "儲存注意事項",
+          "title_html": "儲存注意事項",
+          "path": [
+            "包裝及儲存",
+            "儲存注意事項"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "13.4\n儲存注意事項",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "14",
+          "parent_id": null,
+          "level": 1,
+          "number": "14",
+          "title": "病人使用須知",
+          "title_html": "病人使用須知",
+          "path": [
+            "病人使用須知"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "14\n病人使用須知",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "15",
+          "parent_id": null,
+          "level": 1,
+          "number": "15",
+          "title": "其他",
+          "title_html": "其他",
+          "path": [
+            "其他"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "15\n其他",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        }
+      ],
+      "full_text": "1\n性狀\n1.1\n有效成分及含量\nEach Capsule Contains： Rifampicin………………300mg(potency)\n1.2\n賦形劑\nLactose Powder、Magnesium Stearate、Talc 膠囊殼 (Gelatin、Sodium Lauryl Sulfate、Purified Water、Brilliant Blue FCF、New Coccin、Titanium Dioxide、Tartrazine、Sunset Yellow FCF、Glycerol)\n1.3\n劑型\n膠囊劑\n1.4\n藥品外觀\n褐色膠囊，內含褐色粉末，帽身皆印有KJ190白色字樣。\n2\n適應症\n肺結核、奈瑟氏腦膜炎球菌帶原者。\n3\n用法及用量\n3.1\n用法用量\n膠囊內容物可與蘋果漿或膠凍(Jelly)混合。如果兒童或成年病人需要使用液體劑型時，可依下列法調製成1%(100 mg/ml)之口服混懸劑： 3.1.1 將300mg之膠囊4粒或150mg膠囊8粒的內容物移入120ml 琥珀色處方調劑瓶。 3.1.2 加入適量(20ml)之單糖漿至瓶中，激烈振搖之。 3.1.3 再加足量之單糖漿至瓶中，使最終容量為120ml，激烈振搖混勻。此1%混懸劑如貯於2~8℃效價可保持6週。應標示出\"用前搖勻\"及\"冷藏\"字樣於標籤上。 一般成人劑量： 3.2.1 奈瑟氏腦膜炎球菌帶原者(Neisseria meningitidis carriers)(無症狀的)－口服600mg ，一日一次 ，共4日。 3.2.2 結核病：與其他抑制結核菌劑併用－口服600mg，一日一次。 [注意]年老及體弱病人－口服，每公斤體重10mg，一日一次。 一般成人處方限量：每日劑量最高不可超過600mg。 [注意]於其他類型的感染上，每日劑量有高達1.8g者。 一般兒童劑量： 3.3.1 5歲以下的兒童－劑量尚未確立。 3.3.2 5歲及5歲以上的兒童： 3.3.2.1 奈瑟氏腦膜炎球菌帶原者(無症狀)－口服，每公斤體重10~20mg，一日一次，共4天。 3.3.2.2 結核病：與其他抑制結核菌劑併用－口服，每公斤體重10~20mg，一日一次。 [注意]每日最大劑量不可超過600mg。\n3.2\n調製方式\n3.3\n特殊族群用法用量\n4\n禁忌\nRifampin忌用於黃疸病患者及對任何其他Rifampin類有過敏史的病人。\n5\n警語及注意事項\n5.1\n警語/注意事項\n5.1.1 患有酒精中毒及肝臟功能不全的病人，本藥之使用應小心考慮。 5.1.2 使用本藥時，肝功能的檢查在病人監視上特別重要。(有些病人依其情況作其他試驗也許較為恰當)，在本藥治療之前及治療期間的每個月或較短時間應作SGOT及SGPT測定。不過，血清數值的提高並非臨床性肝炎之預測，而且，繼續治療時仍可能會恢復正常。 5.1.3 本藥會導致尿液、糞便、唾液、痰、汗及淚液等變為紅橙色到深紅棕色，亦可能會使軟性隱形眼鏡永久性的變色。 5.1.4 投與本藥後，可能會使非感受性的微生物過度繁殖。 5.1.5 投與本藥後，應定期訪視醫師並作檢查。 5.1.6 本藥最好在空腹(飯前1小時，或飯後2小時)與一大杯(240ml)水共服，以獲得最佳的吸收。但若發生胃腸道刺激時，可以與食物同服。 5.1.7 本藥單獨使用以治療結核病時，細菌的抗藥性會迅速產生，因此，本藥應與其他抑制結核菌劑併用。 5.1.8 雖然有些病人較短之治療期即得療效，但一般治療可能需要連續1~2年，有些甚至可能需要好幾年或無限期。在先以一般劑量每日投與一個月後，再以本藥600mg及Isoniazide 900mg併用之每週2次的間歇療法亦已獲得成效。不過，其副作用可能會更為頻繁及/或更為嚴重，尤其是給予高劑量的Rifampin (900mg~1.2g，一週2次。) 5.1.9 本藥不會由血液透析或腹膜透析而自體中移除。 5.1.10 適用於Rifampicin：嚴重水皰性反應–rifampicin已報導了嚴重的水皰性皮膚反應如史蒂文生氏強生症候群(Stevens-Johnson syndrome,SJS)、毒性表皮壞死溶解症(Toxic Epidermal Necrolysis, TEN)和急性廣泛性發疹性膿皰症(AGEP)。如果出現AGEP、SJS或TEN的症狀或病徵，需立即停用rifampicin治療。 5.1.11 適用於Rifampicin, Isoniazid, Pyrazinamide單獨或併用：在抗結核治療的過程中，觀察到嚴重的、系統性過敏反應，包括致命的病例，如藥物反應與嗜伊紅性白血球增多症和全身症狀症候群(DRESS)。重要的是要注意，即使皮疹不明顯，過敏症狀的早期表現，如發熱、淋巴結病或實驗室檢測值異常(包括嗜伊紅性白血球增多症、肝臟異常)也可能存在。如果出現這種症狀或病徵，應建議病人立即諮詢醫生。從症狀和病徵來看，如果病因不能被確認，應停止使用rifampicin。\n5.2\n藥物濫用及依賴性\n5.3\n操作機械能力\n5.4\n實驗室檢測\n5.4.1 本藥之使用會使Coombs'試驗呈現陽性反應。本藥也會干擾血清葉酸濃度及血清維生素B12濃度檢測之結果。在肝功能試驗上，Sulfobromophthalein(BSP)的肝臟攝取與排泄會被Rifampin阻滯而導致BSP的滯留；BSP的試驗應在Rifampin每日服藥之前執行，以避免偽陽性之試驗的結果。 5.4.2 本藥之投與會干擾生理學上數據，可能使血中尿素氮(BUN)、血清鹼性磷酸鹽、血清膽紅素、SGOT、SGPT及血清尿酸等濃度增加。\n5.5\n其他注意事項\n6\n特殊族群注意事項\n6.1\n懷孕\n本藥可通過胎盤，雖然尚未發現有害的效應，但仍應就其使用上之危險與效益加以考慮。在動物研究上，顯示出它會導致顎裂及脊柱裂。此外，新生兒應予小心觀察以鑑知有無副作用。合併療法對於胎兒的效應尚未確立。 FDA Pregnancy Category(懷孕用藥級數)：C\n6.2\n哺乳\n本藥能排泄於乳汁中；雖然尚未發現有害的效應，但仍應就其使用上之危險與效益加以考慮。\n6.3\n有生育能力的女性與男性\n6.4\n小兒\n6.5\n老年人\n6.6\n肝功能不全\n肝功能不全的病人，常需要降低劑量(每日每公斤體重不能超過8mg)。\n6.7\n腎功能不全\n腎功能不全的病人，不需要降低劑量。此外，腎小球過濾速率(GFR)降低及無尿症的病人，並不意味其Rifampin的血漿濃度亦會改變。急性腎衰竭的生成一般認為是有Rifampin誘生過敏性腎間質炎的可能性。\n6.8\n其他族群\n7\n交互作用\n7.1 本藥若每日與酒精併用，可能會導致Rifampin－誘生性肝臟毒性之增加，並加速Rifampin本身的代謝，因此，Rifampin劑量可能需要調整且應密切監視病人的肝臟毒性的徵兆。 7.2 Aminosalicylates若與本藥併用，可能會使本藥的吸收不完全，而導致Rifampin之血中濃度降低，故應告知病人在投與本藥至少6小時內不能服用Aminosalicylates。 7.3 本藥若與口服抗凝血劑、Corticosteroids、Dapsone、Digitoxin、Tolbutamide等併用，可能會降低這些藥物的作用，因為本藥提高了肝臟原漿微粒氧化酶的活性，因此 ，在投與Rifampin治療期間或其後此等藥物之劑量可能需作調整。由於Digoxin受肝臟原漿微粒氧化酶影響之可能性較少，故在使用本藥時選用Digoxin要比Digitoxin來得好。 7.4 本藥若與口服避孕藥併用，由於Estrogen代謝之增加可能會降低口服避孕藥的作用，導致月經不規則、月經期之間的流血、非計劃性懷孕的病人在投與Rifampin期間應勸告使用其他避孕方法。 7.5 本藥若與Isoniazid併用，可能有增加肝臟毒性的危險，特別是先前已有肝臟受損及/或對Isoniazid為快速乙醯化之病人；病人在治療之頭3個月期間應密切監視肝毒性的徵兆。 7.6 本藥若與Methadone併用，可能會降低Methadone療效，因為本藥提高了肝臟原漿微粒氧化酶的活性及 /或減少其吸收，導致產生Methadone的戒斷症狀；故在Rifampin治療期間或其後劑量調整是有其必要。 7.7 Probenecid若與本藥併用，可能會與本藥競爭在肝臟的代謝，導致Rifampin血中濃度或毒性之增加與延長，不過，此藥對Rifampin在血中濃度的效應並非一致性，故與Probenecid併用以增加Rifampin的血中濃度並不被推薦。 7.8 本藥與Trimethoprim併用，可能會增加Trimethoprim的排除並縮短其血清的半衰期。\n8\n副作用/不良反應\n8.1\n臨床重要副作用/不良反應\n8.1.1 投與本藥時，如有下列副作用應予醫療照應： 寒慄、呼吸困難、暈眩、頭痛、肌肉及骨骼疼痛、顫抖、無名熱(可能為Flu-like症候群)、排尿次數或尿量大為降低(可能為腎間質炎)；食慾不振、噁心、異常的疲倦或衰弱、嘔吐(可能為肝炎－先兆的徵候)；無法解釋的咽喉痛、異常瘀傷或出血(可能為血液惡病質)以及眼睛或皮膚變黃(可能為肝炎)等。 如有腹瀉；尿液、糞便、唾液、痰、汗及淚液等由紅橙色變為深紅棕色；胃痙攣、搔癢、皮膚疹、紅腫(可能為過敏反應)；唇部或舌頭疼痛(可能為黴菌過分生長)等副作用持續時，也應給予醫療照應。 8.1.2 適用於Rifampicin：皮膚及皮下組織不適–未知：多形性紅斑、急性廣泛性發疹性膿皰症(AGEP)、史蒂文生氏強生症候群(Stevens-Johnson syndrome,SJS)和毒性表皮壞死溶解症(Toxic Epidermal Necrolysis, TEN)、藥物反應與嗜伊紅性白血球增多症和全身症狀症候(DRESS)、皮膚反應、搔癢、皮疹搔癢、 蕁麻疹、過敏性皮炎、類天皰瘡、汗變色。\n8.2\n臨床試驗經驗\n8.3\n上市後經驗\n9\n過量\n過量時，應盡快洗胃，應給予增強支持治療，並依症狀個別對症治療。雖然在人類沒有發現，但動物研究顯示使用甚高劑量的Rifampin可能會有神經抑制作用。\n10\n藥理特性\n10.1\n作用機轉\nRifampin為半合成廣效殺菌性抗生素，藉與細菌的DNA-依賴性RNA聚合酶(DNA-dependent RNA polymerase) 的β次單元之強力結合，以阻止此附著於DNA，進而抑制細菌RNA的合成，因此阻斷RNA複製之激發作用。\n10.2\n藥效藥理特性\n目前尚無資訊。\n10.3\n臨床前安全性資料\n目前尚無資訊。\n11\n藥物動力學特性\n11.1 本藥之蛋白結合率約為89%。 11.2 本藥可在肝臟中由自體誘生原漿微粒氧化酶(Autoinduced microsomal oxidation enzyme)迅速去乙醯化變成為具有活性的代謝物25-O-desacetyl rifampin；另一部份藥物可能會在體中其他部位被去活化。 11.3 本藥可能會在膽汁/小腸發生腸肝循環，但其去乙醯化活性代謝物則否。劑量中約有60~ 65%出現於糞便。約有6~15%的原型藥經由腎臟排泄，其中約有15%以活性代謝物排泄於尿液中。 11.4 本藥於腎功能不全的病人不會蓄積；於治療期之第一個6~10天中排泄速率可能會增加，可能是因為肝臟原漿微粒氧化酶的自體誘生所致，在投與高劑量後，由於膽汁的排泄機轉已達飽和，故其排泄可能減慢。 11.5 本藥對身體大多數組織及體液，包括腦脊髓液(CSF)在內，均有很好的擴散性。若腦膜發炎則在該液的濃度會增高；在唾液可達到治療的濃度，Rifampin可通過胎盤並出現於乳汁中。由於Rifampin為脂溶性，故可到達及殺滅細胞內及細胞外的分枝桿菌(Mycobacteria Species)。本藥之擬似分佈體積約為每公斤體重1.6公升。 11.6 本藥之半衰期約為3~5小時；其半衰期在連續給藥後會降低，但在單一高劑量給藥則會增加。 11.7 本藥在胃腸道中的吸收很好；在1.5~4小時中可最高血漿濃度，但若在飯後或與含有Bentonite的Aminosalicylates(PAS)的製劑共用，則會降低及延遲。\n12\n臨床試驗資料\n目前尚無資訊。\n13\n包裝及儲存\n13.1\n包裝\n4~1000粒塑膠瓶裝、鋁箔盒裝。\n13.2\n效期\n如外包裝所示。\n13.3\n儲存條件\n本藥應儲存於25 ℃乾燥避光及小孩接觸不到之處所。\n13.4\n儲存注意事項\n14\n病人使用須知\n15\n其他",
+      "main_factories": [
+        {
+          "number": "1",
+          "name": "國嘉製藥工業股份有限公司幼獅三廠",
+          "address": "臺中市大甲區日南里工十路2號"
+        }
+      ],
+      "sub_factories": [],
+      "companies": [
+        {
+          "number": "1",
+          "name": "國嘉製藥工業股份有限公司幼獅三廠",
+          "address": "臺中市大甲區日南里工十路2號"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,365 @@
+{
+  "schema_version": 1,
+  "retrieved_at": "2026-11-30T18:41:48.412561+00:00",
+  "source": {
+    "provider": "衛生福利部食品藥物管理署",
+    "endpoint": "https://mcp.fda.gov.tw/Serv/Query.asmx/GetDrugDoc",
+    "query": {
+      "license": "",
+      "s_code": "",
+      "startdate": "2022/12/30",
+      "enddate": "2022/12/30"
+    }
+  },
+  "document_count": 1,
+  "invalid_xml_chars_removed": 0,
+  "documents": [
+    {
+      "id": "衛署藥製字第041491號:3",
+      "source_kind": "tfda_structured_insert",
+      "license_no": "衛署藥製字第041491號",
+      "matched_license_code": "",
+      "matched_nhi_code": "",
+      "drug_name_zh": "\"明大\"柳酸軟膏10%（水楊酸）",
+      "drug_name_en": "LEU SUN OINTMENT 10% \"M.T.\" (SALICYLIC ACID)",
+      "drug_category": "醫師藥師藥劑生指示藥品",
+      "display_category": "",
+      "version": "3",
+      "approved_at": "2022-12-30",
+      "characteristics": {
+        "html": "",
+        "text": ""
+      },
+      "warning": {
+        "html": "",
+        "text": ""
+      },
+      "sections": [
+        {
+          "id": "1",
+          "parent_id": null,
+          "level": 1,
+          "number": "1",
+          "title": "成分",
+          "title_html": "成分",
+          "path": [
+            "成分"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "1\n成分",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.1",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.1",
+          "title": "有效成分及含量",
+          "title_html": "有效成分及含量",
+          "path": [
+            "成分",
+            "有效成分及含量"
+          ],
+          "content_text": "每公克含 Salicylic Acid………………………………100mg",
+          "content_html": "<p style=\"margin-left:0cm;\"><strong>每公克含</strong></p><p style=\"margin-left:31.3pt;\"><strong>Salicylic Acid………………………………100mg</strong></p>",
+          "search_text": "1.1\n有效成分及含量\n每公克含 Salicylic Acid………………………………100mg",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.2",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.2",
+          "title": "其他成分(賦形劑)",
+          "title_html": "其他成分(賦形劑)",
+          "path": [
+            "成分",
+            "其他成分(賦形劑)"
+          ],
+          "content_text": "White petrolatum。",
+          "content_html": "<p>White petrolatum<span style=\"color:black;\">。</span></p>",
+          "search_text": "1.2\n其他成分(賦形劑)\nWhite petrolatum。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "2",
+          "parent_id": null,
+          "level": 1,
+          "number": "2",
+          "title": "用途(適應症)",
+          "title_html": "用途(適應症)",
+          "path": [
+            "用途(適應症)"
+          ],
+          "content_text": "治療疣。",
+          "content_html": "<p>&nbsp;治療疣。</p>",
+          "search_text": "2\n用途(適應症)\n治療疣。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3",
+          "parent_id": null,
+          "level": 1,
+          "number": "3",
+          "title": "使用上注意事項",
+          "title_html": "使用上注意事項",
+          "path": [
+            "使用上注意事項"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3\n使用上注意事項",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": true
+          }
+        },
+        {
+          "id": "3.1",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.1",
+          "title": "有下列情形者，請勿使用",
+          "title_html": "有下列情形者，請勿使用",
+          "path": [
+            "使用上注意事項",
+            "有下列情形者，請勿使用"
+          ],
+          "content_text": "(1)曾因本藥成分引起過敏的人。",
+          "content_html": "<p><span style=\"font-family:標楷體;\"><strong>(1)曾因本藥成分引起過敏的人</strong></span><strong>。</strong></p>",
+          "search_text": "3.1\n有下列情形者，請勿使用\n(1)曾因本藥成分引起過敏的人。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.2",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.2",
+          "title": "有下列情形者，使用前請洽醫師診治",
+          "title_html": "有下列情形者，使用前請洽醫師診治",
+          "path": [
+            "使用上注意事項",
+            "有下列情形者，使用前請洽醫師診治"
+          ],
+          "content_text": "(1)有深部皮膚組織感染。",
+          "content_html": "<p><span style=\"font-family:標楷體;\"><strong>(1)有深部皮膚組織感染</strong></span><strong>。</strong></p>",
+          "search_text": "3.2\n有下列情形者，使用前請洽醫師診治\n(1)有深部皮膚組織感染。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.3",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.3",
+          "title": "有下列情形者，使用前請先諮詢醫師藥師藥劑生",
+          "title_html": "有下列情形者，使用前請先諮詢醫師藥師藥劑生",
+          "path": [
+            "使用上注意事項",
+            "有下列情形者，使用前請先諮詢醫師藥師藥劑生"
+          ],
+          "content_text": "(1)兒童、孕婦、可能懷孕婦女及哺乳婦。",
+          "content_html": "<p><span style=\"font-family:標楷體;\"><strong>(1)兒童</strong></span><strong>、</strong><span style=\"font-family:標楷體;\"><strong>孕婦</strong></span><strong>、</strong><span style=\"font-family:標楷體;\"><strong>可能懷孕婦女及哺乳婦</strong></span><strong>。</strong></p>",
+          "search_text": "3.3\n有下列情形者，使用前請先諮詢醫師藥師藥劑生\n(1)兒童、孕婦、可能懷孕婦女及哺乳婦。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.4",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.4",
+          "title": "其他使用上注意事項",
+          "title_html": "其他使用上注意事項",
+          "path": [
+            "使用上注意事項",
+            "其他使用上注意事項"
+          ],
+          "content_text": "(1)為防止兒童誤食請妥善保管。 (2)避免陽光直射。 (3)勿超過建議使用量或使用次數。 (4)使用部位或其周圍髒污時，請洗乾淨後再用藥。 (5)使用本藥前後應徹底洗淨雙手。 (6)本藥限於外用不得內服，亦不得用於眼睛四周或黏膜(如口腔、鼻腔、陰道、陰囊、外陰部等)。 (7)請注意不要誤入眼睛。萬一誤入眼睛，請立刻以水或溫水沖洗，並立刻前往眼科就醫。 (8)使用後請保持塗抹部位透氣，勿密封，以免增加副作用。 (9)大範圍及長期使用會造成水楊酸效應(耳鳴、暈眩、噁心、嘔吐等)。 (10)避免觸碰衣物、塑膠品、木材、金屬。",
+          "content_html": "<p><span style=\"font-family:標楷體;\"><strong>(1)為防止兒童誤食請妥善保管</strong></span><strong>。</strong></p><p><span style=\"font-family:標楷體;\"><strong>(2)避免陽光直射</strong></span><strong>。</strong></p><p><span style=\"font-family:標楷體;\"><strong>(3)勿超過建議使用量或使用次數</strong></span><strong>。</strong></p><p><span style=\"font-family:標楷體;\"><strong>(4)使用部位或其周圍髒污時</strong></span><strong>，</strong><span style=\"font-family:標楷體;\"><strong>請洗乾淨後再用藥</strong></span><strong>。</strong></p><p><span style=\"font-family:標楷體;\"><strong>(5)使用本藥前後應徹底洗淨雙手</strong></span><strong>。</strong></p><p><span style=\"font-family:標楷體;\"><strong>(6)本藥限於外用不得內服</strong></span><strong>，</strong><span style=\"font-family:標楷體;\"><strong>亦不得用於眼睛四周或黏膜(如口腔</strong></span><strong>、</strong><span style=\"font-family:標楷體;\"><strong>鼻腔</strong></span><strong>、</strong><span style=\"font-family:標楷體;\"><strong>陰道</strong></span><strong>、</strong><span style=\"font-family:標楷體;\"><strong>陰囊</strong></span><strong>、</strong><span style=\"font-family:標楷體;\"><strong>外陰部等)</strong></span><strong>。</strong></p><p><span style=\"font-family:標楷體;\"><strong>(7)請注意不要誤入眼睛</strong></span><strong>。</strong><span style=\"font-family:標楷體;\"><strong>萬一誤入眼睛</strong></span><strong>，</strong><span style=\"font-family:標楷體;\"><strong>請立刻以水或溫水沖洗</strong></span><strong>，</strong><span style=\"font-family:標楷體;\"><strong>並立刻前往眼科就醫</strong></span><strong>。</strong></p><p><span style=\"font-family:標楷體;\"><strong>(8)使用後請保持塗抹部位透氣</strong></span><strong>，</strong><span style=\"font-family:標楷體;\"><strong>勿密封</strong></span><strong>，</strong><span style=\"font-family:標楷體;\"><strong>以免增加副作用</strong></span><strong>。</strong></p><p><span style=\"font-family:標楷體;\"><strong>(9)大範圍及長期使用會造成水楊酸效應(耳鳴</strong></span><strong>、</strong><span style=\"font-family:標楷體;\"><strong>暈眩</strong></span><strong>、</strong><span style=\"font-family:標楷體;\"><strong>噁心</strong></span><strong>、</strong><span style=\"font-family:標楷體;\"><strong>嘔吐等)</strong></span><strong>。</strong></p><p><span style=\"font-family:標楷體;\"><strong>(10)避免觸碰衣物</strong></span><strong>、</strong><span style=\"font-family:標楷體;\"><strong>塑膠品</strong></span><strong>、</strong><span style=\"font-family:標楷體;\"><strong>木材</strong></span><strong>、</strong><span style=\"font-family:標楷體;\"><strong>金屬</strong></span><strong>。</strong></p>",
+          "search_text": "3.4\n其他使用上注意事項\n(1)為防止兒童誤食請妥善保管。 (2)避免陽光直射。 (3)勿超過建議使用量或使用次數。 (4)使用部位或其周圍髒污時，請洗乾淨後再用藥。 (5)使用本藥前後應徹底洗淨雙手。 (6)本藥限於外用不得內服，亦不得用於眼睛四周或黏膜(如口腔、鼻腔、陰道、陰囊、外陰部等)。 (7)請注意不要誤入眼睛。萬一誤入眼睛，請立刻以水或溫水沖洗，並立刻前往眼科就醫。 (8)使用後請保持塗抹部位透氣，勿密封，以免增加副作用。 (9)大範圍及長期使用會造成水楊酸效應(耳鳴、暈眩、噁心、嘔吐等)。 (10)避免觸碰衣物、塑膠品、木材、金屬。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "4",
+          "parent_id": null,
+          "level": 1,
+          "number": "4",
+          "title": "用法用量",
+          "title_html": "用法用量",
+          "path": [
+            "用法用量"
+          ],
+          "content_text": "1天1次 塗於患部",
+          "content_html": "<figure class=\"table\"><table><tbody><tr><td style=\"border:1.0pt solid windowtext;height:13.35pt;padding:0cm 5.4pt;width:2.0cm;\"><p style=\"text-align:justify;\">1天1次</p></td><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:none;border-right-style:solid;border-top-style:solid;border-width:1.0pt;height:13.35pt;padding:0cm 5.4pt;width:155.95pt;\"><p style=\"text-align:justify;\">塗於患部</p></td></tr></tbody></table></figure>",
+          "search_text": "4\n用法用量\n1天1次 塗於患部",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5",
+          "parent_id": null,
+          "level": 1,
+          "number": "5",
+          "title": "警語",
+          "title_html": "警語",
+          "path": [
+            "警語"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "5\n警語",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": true
+          }
+        },
+        {
+          "id": "5.2",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.1",
+          "title": "使用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生",
+          "title_html": "使用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生",
+          "path": [
+            "警語",
+            "使用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生"
+          ],
+          "content_text": "身體部位副作用 皮膚紅斑、搔癢、刺痛感。 其他水楊酸反應(耳鳴、暈眩、噁心、嘔吐等)。",
+          "content_html": "<figure class=\"table\"><table><tbody><tr><td style=\"border:1.0pt solid windowtext;padding:0cm 5.4pt;vertical-align:top;width:49.65pt;\"><span style=\"font-family:標楷體;\"><strong>身體部位</strong></span></td><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:none;border-right-style:solid;border-top-style:solid;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:235.3pt;\"><span style=\"font-family:標楷體;\"><strong>副作用</strong></span></td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:49.65pt;\"><span style=\"font-family:標楷體;\"><strong>皮膚</strong></span></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:235.3pt;\"><span style=\"font-family:標楷體;\"><strong>紅斑</strong></span><strong>、</strong><span style=\"font-family:標楷體;\"><strong>搔癢</strong></span><strong>、</strong><span style=\"font-family:標楷體;\"><strong>刺痛感</strong></span><strong>。</strong></td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:49.65pt;\"><span style=\"font-family:標楷體;\"><strong>其他</strong></span></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:235.3pt;\"><span style=\"font-family:標楷體;\"><strong>水楊酸反應(耳鳴</strong></span><strong>、</strong><span style=\"font-family:標楷體;\"><strong>暈眩</strong></span><strong>、</strong><span style=\"font-family:標楷體;\"><strong>噁心</strong></span><strong>、</strong><span style=\"font-family:標楷體;\"><strong>嘔吐等)</strong></span><strong>。</strong></td></tr></tbody></table></figure>",
+          "search_text": "5.1\n使用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生\n身體部位副作用 皮膚紅斑、搔癢、刺痛感。 其他水楊酸反應(耳鳴、暈眩、噁心、嘔吐等)。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.4",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.2",
+          "title": "使用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治",
+          "title_html": "使用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治",
+          "path": [
+            "警語",
+            "使用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治"
+          ],
+          "content_text": "(1)若有上述外之其他不適情況產生。 (2)自覺狀況沒有改善或更惡化。",
+          "content_html": "<p><span style=\"font-family:標楷體;\"><strong>(1)若有上述外之其他不適情況產生</strong></span><strong>。</strong></p><p><span style=\"font-family:標楷體;\"><strong>(2)自覺狀況沒有改善或更惡化</strong></span><strong>。</strong></p>",
+          "search_text": "5.2\n使用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治\n(1)若有上述外之其他不適情況產生。 (2)自覺狀況沒有改善或更惡化。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6",
+          "parent_id": null,
+          "level": 1,
+          "number": "6",
+          "title": "包裝",
+          "title_html": "包裝",
+          "path": [
+            "包裝"
+          ],
+          "content_text": "1000公克以下鋁軟管裝、塑膠瓶裝。",
+          "content_html": "<p>1000公克以下鋁軟管裝、塑膠瓶裝。</p>",
+          "search_text": "6\n包裝\n1000公克以下鋁軟管裝、塑膠瓶裝。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "7",
+          "parent_id": null,
+          "level": 1,
+          "number": "7",
+          "title": "儲存方式",
+          "title_html": "儲存方式",
+          "path": [
+            "儲存方式"
+          ],
+          "content_text": "儲存於 25℃以下。",
+          "content_html": "<p>儲存於 25℃以下。</p>",
+          "search_text": "7\n儲存方式\n儲存於 25℃以下。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        }
+      ],
+      "full_text": "1\n成分\n1.1\n有效成分及含量\n每公克含 Salicylic Acid………………………………100mg\n1.2\n其他成分(賦形劑)\nWhite petrolatum。\n2\n用途(適應症)\n治療疣。\n3\n使用上注意事項\n3.1\n有下列情形者，請勿使用\n(1)曾因本藥成分引起過敏的人。\n3.2\n有下列情形者，使用前請洽醫師診治\n(1)有深部皮膚組織感染。\n3.3\n有下列情形者，使用前請先諮詢醫師藥師藥劑生\n(1)兒童、孕婦、可能懷孕婦女及哺乳婦。\n3.4\n其他使用上注意事項\n(1)為防止兒童誤食請妥善保管。 (2)避免陽光直射。 (3)勿超過建議使用量或使用次數。 (4)使用部位或其周圍髒污時，請洗乾淨後再用藥。 (5)使用本藥前後應徹底洗淨雙手。 (6)本藥限於外用不得內服，亦不得用於眼睛四周或黏膜(如口腔、鼻腔、陰道、陰囊、外陰部等)。 (7)請注意不要誤入眼睛。萬一誤入眼睛，請立刻以水或溫水沖洗，並立刻前往眼科就醫。 (8)使用後請保持塗抹部位透氣，勿密封，以免增加副作用。 (9)大範圍及長期使用會造成水楊酸效應(耳鳴、暈眩、噁心、嘔吐等)。 (10)避免觸碰衣物、塑膠品、木材、金屬。\n4\n用法用量\n1天1次 塗於患部\n5\n警語\n5.1\n使用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生\n身體部位副作用 皮膚紅斑、搔癢、刺痛感。 其他水楊酸反應(耳鳴、暈眩、噁心、嘔吐等)。\n5.2\n使用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治\n(1)若有上述外之其他不適情況產生。 (2)自覺狀況沒有改善或更惡化。\n6\n包裝\n1000公克以下鋁軟管裝、塑膠瓶裝。\n7\n儲存方式\n儲存於 25℃以下。",
+      "main_factories": [
+        {
+          "number": "1",
+          "name": "明大化學製藥股份有限公司",
+          "address": "台中市外埔區水美村水美路５２號"
+        }
+      ],
+      "sub_factories": [],
+      "companies": [
+        {
+          "number": "1",
+          "name": "明大化學製藥股份有限公司",
+          "address": "台中市外埔區水美里水美路５２號"
+        }
+      ]
+    }
+  ]
+}

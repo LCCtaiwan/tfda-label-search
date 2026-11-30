@@ -1,23 +1,24 @@
 {
   "schema_version": 1,
-  "retrieved_at": "2026-11-25T18:51:11.035440+00:00",
+  "retrieved_at": "2026-11-30T18:38:22.981591+00:00",
   "source": {
     "provider": "衛生福利部食品藥物管理署",
     "endpoint": "https://mcp.fda.gov.tw/Serv/Query.asmx/GetDrugDoc",
     "query": {
-      "license": "12005396",
+      "license": "",
       "s_code": "",
-      "startdate": "",
-      "enddate": ""
+      "startdate": "2022/11/23",
+      "enddate": "2022/11/23"
     }
   },
   "document_count": 1,
+  "invalid_xml_chars_removed": 0,
   "documents": [
     {
       "id": "內衛藥製字第005396號:2",
       "source_kind": "tfda_structured_insert",
       "license_no": "內衛藥製字第005396號",
-      "matched_license_code": "12005396",
+      "matched_license_code": "",
       "matched_nhi_code": "",
       "drug_name_zh": "\"西德有機\"新黴素膠囊250毫克",
       "drug_name_en": "NEOMYCIN CAPSULES 250mg \"SHITEH\"",

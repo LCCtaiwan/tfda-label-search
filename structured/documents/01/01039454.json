@@ -1,0 +1,675 @@
+{
+  "schema_version": 1,
+  "retrieved_at": "2026-11-30T18:45:56.022071+00:00",
+  "source": {
+    "provider": "衛生福利部食品藥物管理署",
+    "endpoint": "https://mcp.fda.gov.tw/Serv/Query.asmx/GetDrugDoc",
+    "query": {
+      "license": "",
+      "s_code": "",
+      "startdate": "2023/03/02",
+      "enddate": "2023/03/02"
+    }
+  },
+  "document_count": 1,
+  "invalid_xml_chars_removed": 0,
+  "documents": [
+    {
+      "id": "衛署藥製字第039454號:6",
+      "source_kind": "tfda_structured_insert",
+      "license_no": "衛署藥製字第039454號",
+      "matched_license_code": "",
+      "matched_nhi_code": "",
+      "drug_name_zh": "\"寶齡\" 抑平菌殺菌液４０毫克/毫升（克羅希西定）",
+      "drug_name_en": "ANTIGERM SOLUTION 40 MG/ML \"PBF\" (CHLORHEXIDINE)",
+      "drug_category": "醫師藥師藥劑生指示藥品",
+      "display_category": "",
+      "version": "6",
+      "approved_at": "2023-03-02",
+      "characteristics": {
+        "html": "<p><span style=\"font-family:標楷體;\">【作用】本品為一消毒殺菌劑，可迅速而有效的對抗細菌，其作用範圍廣泛。依研究報告顯示，手術前使用</span>Chlorhexidine Gluconate<span style=\"font-family:標楷體;\">，六分鐘後即可減少</span>99.9%<span style=\"font-family:標楷體;\">之細菌。</span>Chlorhexidine Gluconate<span style=\"font-family:標楷體;\">用於外科手術手套之消毒，可維持六小時以上。</span></p><p><span style=\"font-family:標楷體;\">本品可預防皮膚感染，進而減少交叉感染之危險。</span></p>",
+        "text": "【作用】本品為一消毒殺菌劑，可迅速而有效的對抗細菌，其作用範圍廣泛。依研究報告顯示，手術前使用Chlorhexidine Gluconate，六分鐘後即可減少99.9%之細菌。Chlorhexidine Gluconate用於外科手術手套之消毒，可維持六小時以上。 本品可預防皮膚感染，進而減少交叉感染之危險。"
+      },
+      "warning": {
+        "html": "",
+        "text": ""
+      },
+      "sections": [
+        {
+          "id": "1",
+          "parent_id": null,
+          "level": 1,
+          "number": "1",
+          "title": "成分",
+          "title_html": "成分",
+          "path": [
+            "成分"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "1\n成分",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.1",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.1",
+          "title": "有效成分及含量",
+          "title_html": "有效成分及含量",
+          "path": [
+            "成分",
+            "有效成分及含量"
+          ],
+          "content_text": "Each mL Contains： Chlorhexidine Gluconate…………………………………………40.0 mg",
+          "content_html": "<p><strong>Each mL Contains</strong><span style=\"font-family:標楷體;\"><strong>：</strong></span></p><p><strong>Chlorhexidine Gluconate…………………………………………40.0 mg</strong></p>",
+          "search_text": "1.1\n有效成分及含量\nEach mL Contains： Chlorhexidine Gluconate…………………………………………40.0 mg",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.2",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.2",
+          "title": "其他成分(賦形劑)",
+          "title_html": "其他成分(賦形劑)",
+          "path": [
+            "成分",
+            "其他成分(賦形劑)"
+          ],
+          "content_text": "Decyl Glucoside、Glycerin、Isopropyl Alcohol、Hydroxyethyl Cellulose HHX、Green Herb、Ponceau 4R、Lactic Acid、Purified Water。",
+          "content_html": "<p>Decyl Glucoside<span style=\"font-family:標楷體;\">、</span>Glycerin<span style=\"font-family:標楷體;\">、</span>Isopropyl Alcohol<span style=\"font-family:標楷體;\">、</span>Hydroxyethyl Cellulose HHX<span style=\"font-family:標楷體;\">、</span>Green Herb<span style=\"font-family:標楷體;\">、</span>Ponceau 4R<span style=\"font-family:標楷體;\">、</span>Lactic Acid<span style=\"font-family:標楷體;\">、</span>Purified Water<span style=\"font-family:標楷體;\">。</span></p>",
+          "search_text": "1.2\n其他成分(賦形劑)\nDecyl Glucoside、Glycerin、Isopropyl Alcohol、Hydroxyethyl Cellulose HHX、Green Herb、Ponceau 4R、Lactic Acid、Purified Water。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "2",
+          "parent_id": null,
+          "level": 1,
+          "number": "2",
+          "title": "用途(適應症)",
+          "title_html": "用途(適應症)",
+          "path": [
+            "用途(適應症)"
+          ],
+          "content_text": "一般外用消毒劑，可當作初步傷口處理。",
+          "content_html": "<p><span style=\"font-family:標楷體;\">一般外用消毒劑，可當作初步傷口處理。</span></p>",
+          "search_text": "2\n用途(適應症)\n一般外用消毒劑，可當作初步傷口處理。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3",
+          "parent_id": null,
+          "level": 1,
+          "number": "3",
+          "title": "使用上注意事項",
+          "title_html": "使用上注意事項",
+          "path": [
+            "使用上注意事項"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3\n使用上注意事項",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": true
+          }
+        },
+        {
+          "id": "3.1",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.1",
+          "title": "有下列情形者，請勿使用",
+          "title_html": "有下列情形者，請勿使用",
+          "path": [
+            "使用上注意事項",
+            "有下列情形者，請勿使用"
+          ],
+          "content_text": "曾因本藥成分引起過敏的人。",
+          "content_html": "<p><strong>曾因本藥成分引起過敏的人。</strong></p>",
+          "search_text": "3.1\n有下列情形者，請勿使用\n曾因本藥成分引起過敏的人。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.2",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.2",
+          "title": "有下列情形者，使用前請洽醫師診治",
+          "title_html": "有下列情形者，使用前請洽醫師診治",
+          "path": [
+            "使用上注意事項",
+            "有下列情形者，使用前請洽醫師診治"
+          ],
+          "content_text": "深部皮膚組織感染。",
+          "content_html": "<p><strong>深部皮膚組織感染。</strong></p>",
+          "search_text": "3.2\n有下列情形者，使用前請洽醫師診治\n深部皮膚組織感染。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.3",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.3",
+          "title": "有下列情形者，使用前請先諮詢醫師藥師藥劑生",
+          "title_html": "有下列情形者，使用前請先諮詢醫師藥師藥劑生",
+          "path": [
+            "使用上注意事項",
+            "有下列情形者，使用前請先諮詢醫師藥師藥劑生"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.3\n有下列情形者，使用前請先諮詢醫師藥師藥劑生",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.3.1",
+          "parent_id": "3.3",
+          "level": 3,
+          "number": "3.3.1",
+          "title": "兒童、孕婦、可能懷孕婦女及哺乳婦。",
+          "title_html": "兒童、孕婦、可能懷孕婦女及哺乳婦。",
+          "path": [
+            "使用上注意事項",
+            "有下列情形者，使用前請先諮詢醫師藥師藥劑生",
+            "兒童、孕婦、可能懷孕婦女及哺乳婦。"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.3.1\n兒童、孕婦、可能懷孕婦女及哺乳婦。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.3.2",
+          "parent_id": "3.3",
+          "level": 3,
+          "number": "3.3.2",
+          "title": "使用於大面積之體表（以使用者的兩手掌面積為參考）。",
+          "title_html": "使用於大面積之體表（以使用者的兩手掌面積為參考）。",
+          "path": [
+            "使用上注意事項",
+            "有下列情形者，使用前請先諮詢醫師藥師藥劑生",
+            "使用於大面積之體表（以使用者的兩手掌面積為參考）。"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.3.2\n使用於大面積之體表（以使用者的兩手掌面積為參考）。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.4",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.4",
+          "title": "其他使用上注意事項",
+          "title_html": "其他使用上注意事項",
+          "path": [
+            "使用上注意事項",
+            "其他使用上注意事項"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.4\n其他使用上注意事項",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.4.1",
+          "parent_id": "3.4",
+          "level": 3,
+          "number": "3.4.1",
+          "title": "為防止兒童誤食請妥善保管。",
+          "title_html": "為防止兒童誤食請妥善保管。",
+          "path": [
+            "使用上注意事項",
+            "其他使用上注意事項",
+            "為防止兒童誤食請妥善保管。"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.4.1\n為防止兒童誤食請妥善保管。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.4.2",
+          "parent_id": "3.4",
+          "level": 3,
+          "number": "3.4.2",
+          "title": "避免陽光直射。",
+          "title_html": "避免陽光直射。",
+          "path": [
+            "使用上注意事項",
+            "其他使用上注意事項",
+            "避免陽光直射。"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.4.2\n避免陽光直射。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.4.3",
+          "parent_id": "3.4",
+          "level": 3,
+          "number": "3.4.3",
+          "title": "勿超過建議使用量。",
+          "title_html": "勿超過建議使用量。",
+          "path": [
+            "使用上注意事項",
+            "其他使用上注意事項",
+            "勿超過建議使用量。"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.4.3\n勿超過建議使用量。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.4.4",
+          "parent_id": "3.4",
+          "level": 3,
+          "number": "3.4.4",
+          "title": "塗抹皮膚外用藥後應徹底洗淨雙手後，再戴隱形眼鏡。",
+          "title_html": "塗抹皮膚外用藥後應徹底洗淨雙手後，再戴隱形眼鏡。",
+          "path": [
+            "使用上注意事項",
+            "其他使用上注意事項",
+            "塗抹皮膚外用藥後應徹底洗淨雙手後，再戴隱形眼鏡。"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.4.4\n塗抹皮膚外用藥後應徹底洗淨雙手後，再戴隱形眼鏡。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.4.5",
+          "parent_id": "3.4",
+          "level": 3,
+          "number": "3.4.5",
+          "title": "本藥限於皮膚外用不得內服，或使用於眼睛內，亦不得施於眼睛四周或黏膜。",
+          "title_html": "本藥限於皮膚外用不得內服，或使用於眼睛內，亦不得施於眼睛四周或黏膜。",
+          "path": [
+            "使用上注意事項",
+            "其他使用上注意事項",
+            "本藥限於皮膚外用不得內服，或使用於眼睛內，亦不得施於眼睛四周或黏膜。"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.4.5\n本藥限於皮膚外用不得內服，或使用於眼睛內，亦不得施於眼睛四周或黏膜。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.4.6",
+          "parent_id": "3.4",
+          "level": 3,
+          "number": "3.4.6",
+          "title": "使用後請勿覆蓋，以免增加副作用。",
+          "title_html": "使用後請勿覆蓋，以免增加副作用。",
+          "path": [
+            "使用上注意事項",
+            "其他使用上注意事項",
+            "使用後請勿覆蓋，以免增加副作用。"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.4.6\n使用後請勿覆蓋，以免增加副作用。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.4.7",
+          "parent_id": "3.4",
+          "level": 3,
+          "number": "3.4.7",
+          "title": "避免接觸外耳道，尤其耳膜破裂時進入中耳，有造成耳聾之虞。",
+          "title_html": "避免接觸外耳道，尤其耳膜破裂時進入中耳，有造成耳聾之虞。",
+          "path": [
+            "使用上注意事項",
+            "其他使用上注意事項",
+            "避免接觸外耳道，尤其耳膜破裂時進入中耳，有造成耳聾之虞。"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.4.7\n避免接觸外耳道，尤其耳膜破裂時進入中耳，有造成耳聾之虞。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.4.8",
+          "parent_id": "3.4",
+          "level": 3,
+          "number": "3.4.8",
+          "title": "若有非離子界面活性劑及陰離子等物質存在(如氯離子、碘化鉀)會降低Chlorhexidine效用，而導致抗菌能力下降，請勿與此類產品併用。",
+          "title_html": "若有非離子界面活性劑及陰離子等物質存在(如氯離子、碘化鉀)會降低Chlorhexidine效用，而導致抗菌能力下降，請勿與此類產品併用。",
+          "path": [
+            "使用上注意事項",
+            "其他使用上注意事項",
+            "若有非離子界面活性劑及陰離子等物質存在(如氯離子、碘化鉀)會降低Chlorhexidine效用，而導致抗菌能力下降，請勿與此類產品併用。"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.4.8\n若有非離子界面活性劑及陰離子等物質存在(如氯離子、碘化鉀)會降低Chlorhexidine效用，而導致抗菌能力下降，請勿與此類產品併用。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.4.9",
+          "parent_id": "3.4",
+          "level": 3,
+          "number": "3.4.9",
+          "title": "避免放置於高溫下(40℃)",
+          "title_html": "避免放置於高溫下(40℃)",
+          "path": [
+            "使用上注意事項",
+            "其他使用上注意事項",
+            "避免放置於高溫下(40℃)"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.4.9\n避免放置於高溫下(40℃)",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "4",
+          "parent_id": null,
+          "level": 1,
+          "number": "4",
+          "title": "用法用量",
+          "title_html": "用法用量",
+          "path": [
+            "用法用量"
+          ],
+          "content_text": "用法用量 皮膚創傷及一般皮膚之清潔 以清水濕潤患部後，取適量本品清洗，再以清水充分沖洗。若傷口深及皮膚深部者不適用本品。除非於特殊情況下，本品不建議長期重複使用於清潔廣大面積之肌膚。 手術前之皮膚清潔 取適量以消毒海綿塗擦於所須之部位，停留2分鐘後，以消毒手巾擦乾，重複上述步驟一次。 以清水濕潤頭髮及身體後，取25mL本品清洗，再以清水沖除之，重複上述步驟一次。 開刀之刷手清潔 濕潤手部及前臂，以5mL本品刷洗三分鐘後，特別注意指甲、指間之清潔，以水沖洗後，重複上述步驟一次，以消毒手巾擦乾。 個人居家清潔 以溫水濕潤手部後，取5mL本品清潔15秒後，再以清水充分沖洗後擦乾。",
+          "content_html": "<figure class=\"table\"><table><tbody><tr><td style=\"border:1.0pt solid windowtext;padding:0cm 5.4pt;vertical-align:top;width:117.4pt;\"><p style=\"margin-left:8.5pt;\">&nbsp;</p></td><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:none;border-right-style:solid;border-top-style:solid;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:13.0cm;\"><p style=\"margin-left:8.5pt;\"><span style=\"font-family:標楷體;\">用法用量</span></p></td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:117.4pt;\"><p style=\"margin-left:8.5pt;\"><span style=\"font-family:標楷體;\">皮膚創傷及一般皮膚之清潔</span></p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:13.0cm;\"><p style=\"margin-left:8.5pt;\"><span style=\"font-family:標楷體;\">以清水濕潤患部後，取適量本品清洗，再以清水充分沖洗。若傷口深及皮膚深部者不適用本品。除非於特殊情況下，本品不建議長期重複使用於清潔廣大面積之肌膚。</span></p></td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:117.4pt;\"><p style=\"margin-left:8.5pt;\"><span style=\"font-family:標楷體;\">手術前之皮膚清潔</span></p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:13.0cm;\"><p style=\"margin-left:8.5pt;\"><span style=\"font-family:標楷體;\">取適量以消毒海綿塗擦於所須之部位，停留</span>2<span style=\"font-family:標楷體;\">分鐘後，以消毒手巾擦乾，重複上述步驟一次。</span></p><p style=\"margin-left:8.5pt;\"><span style=\"font-family:標楷體;\">以清水濕潤頭髮及身體後，取</span>25mL<span style=\"font-family:標楷體;\">本品清洗，再以清水沖除之，重複上述步驟一次。</span></p></td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:117.4pt;\"><p style=\"margin-left:8.5pt;\"><span style=\"font-family:標楷體;\">開刀之刷手清潔</span></p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:13.0cm;\"><p style=\"margin-left:8.5pt;\"><span style=\"font-family:標楷體;\">濕潤手部及前臂，以</span>5mL<span style=\"font-family:標楷體;\">本品刷洗三分鐘後，特別注意指甲、指間之清潔，以水沖洗後，重複上述步驟一次，以消毒手巾擦乾。</span></p></td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:117.4pt;\"><p style=\"margin-left:8.5pt;\"><span style=\"font-family:標楷體;\">個人居家清潔</span></p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:13.0cm;\"><p style=\"margin-left:8.5pt;\"><span style=\"font-family:標楷體;\">以溫水濕潤手部後，取</span>5mL<span style=\"font-family:標楷體;\">本品清潔</span>15<span style=\"font-family:標楷體;\">秒後，再以清水充分沖洗後擦乾。</span></p></td></tr></tbody></table></figure>",
+          "search_text": "4\n用法用量\n用法用量 皮膚創傷及一般皮膚之清潔 以清水濕潤患部後，取適量本品清洗，再以清水充分沖洗。若傷口深及皮膚深部者不適用本品。除非於特殊情況下，本品不建議長期重複使用於清潔廣大面積之肌膚。 手術前之皮膚清潔 取適量以消毒海綿塗擦於所須之部位，停留2分鐘後，以消毒手巾擦乾，重複上述步驟一次。 以清水濕潤頭髮及身體後，取25mL本品清洗，再以清水沖除之，重複上述步驟一次。 開刀之刷手清潔 濕潤手部及前臂，以5mL本品刷洗三分鐘後，特別注意指甲、指間之清潔，以水沖洗後，重複上述步驟一次，以消毒手巾擦乾。 個人居家清潔 以溫水濕潤手部後，取5mL本品清潔15秒後，再以清水充分沖洗後擦乾。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5",
+          "parent_id": null,
+          "level": 1,
+          "number": "5",
+          "title": "警語",
+          "title_html": "警語",
+          "path": [
+            "警語"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "5\n警語",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": true
+          }
+        },
+        {
+          "id": "5.2",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.1",
+          "title": "使用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生",
+          "title_html": "使用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生",
+          "path": [
+            "警語",
+            "使用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生"
+          ],
+          "content_text": "身體部位 副作用 皮膚 刺激感、皮膚炎、過敏性反應。",
+          "content_html": "<figure class=\"table\"><table><tbody><tr><td style=\"border:1.0pt solid windowtext;padding:0cm 5.4pt;vertical-align:top;width:73.7pt;\"><p style=\"margin-left:8.5pt;\"><strong>身體部位</strong></p></td><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:none;border-right-style:solid;border-top-style:solid;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:244.7pt;\"><p style=\"margin-left:8.5pt;\"><strong>副作用</strong></p></td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:73.7pt;\"><p style=\"margin-left:8.5pt;\"><strong>皮膚</strong></p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:244.7pt;\"><p style=\"margin-left:8.5pt;\"><strong>刺激感、皮膚炎、過敏性反應。</strong></p></td></tr></tbody></table></figure>",
+          "search_text": "5.1\n使用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生\n身體部位 副作用 皮膚 刺激感、皮膚炎、過敏性反應。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.4",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.2",
+          "title": "使用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治",
+          "title_html": "使用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治",
+          "path": [
+            "警語",
+            "使用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "5.2\n使用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.2.1",
+          "parent_id": "5.4",
+          "level": 3,
+          "number": "5.2.1",
+          "title": "若有任何不適情況產生。",
+          "title_html": "若有任何不適情況產生。",
+          "path": [
+            "警語",
+            "使用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治",
+            "若有任何不適情況產生。"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "5.2.1\n若有任何不適情況產生。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6",
+          "parent_id": null,
+          "level": 1,
+          "number": "6",
+          "title": "包裝",
+          "title_html": "包裝",
+          "path": [
+            "包裝"
+          ],
+          "content_text": "4000毫升以下塑膠瓶裝、5000毫升塑膠瓶裝。",
+          "content_html": "<p>4000<span style=\"font-family:標楷體;\">毫升以下塑膠瓶裝、</span>5000<span style=\"font-family:標楷體;\">毫升塑膠瓶裝。</span></p>",
+          "search_text": "6\n包裝\n4000毫升以下塑膠瓶裝、5000毫升塑膠瓶裝。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "7",
+          "parent_id": null,
+          "level": 1,
+          "number": "7",
+          "title": "儲存方式",
+          "title_html": "儲存方式",
+          "path": [
+            "儲存方式"
+          ],
+          "content_text": "25℃以下儲存。",
+          "content_html": "<p>25℃<span style=\"font-family:標楷體;\">以下儲存。</span></p>",
+          "search_text": "7\n儲存方式\n25℃以下儲存。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "8",
+          "parent_id": null,
+          "level": 1,
+          "number": "8",
+          "title": "類別",
+          "title_html": "類別",
+          "path": [
+            "類別"
+          ],
+          "content_text": "醫師藥師藥劑生指示藥品",
+          "content_html": "<p><span style=\"font-family:標楷體;\">醫師藥師藥劑生指示藥品</span></p>",
+          "search_text": "8\n類別\n醫師藥師藥劑生指示藥品",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "9",
+          "parent_id": null,
+          "level": 1,
+          "number": "9",
+          "title": "QR Code",
+          "title_html": "QR Code",
+          "path": [
+            "QR Code"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "9\nQR Code",
+          "images": [
+            {
+              "filename": "",
+              "encoding": "base64",
+              "encoded_characters": 4764
+            }
+          ],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        }
+      ],
+      "full_text": "【作用】本品為一消毒殺菌劑，可迅速而有效的對抗細菌，其作用範圍廣泛。依研究報告顯示，手術前使用Chlorhexidine Gluconate，六分鐘後即可減少99.9%之細菌。Chlorhexidine Gluconate用於外科手術手套之消毒，可維持六小時以上。 本品可預防皮膚感染，進而減少交叉感染之危險。\n1\n成分\n1.1\n有效成分及含量\nEach mL Contains： Chlorhexidine Gluconate…………………………………………40.0 mg\n1.2\n其他成分(賦形劑)\nDecyl Glucoside、Glycerin、Isopropyl Alcohol、Hydroxyethyl Cellulose HHX、Green Herb、Ponceau 4R、Lactic Acid、Purified Water。\n2\n用途(適應症)\n一般外用消毒劑，可當作初步傷口處理。\n3\n使用上注意事項\n3.1\n有下列情形者，請勿使用\n曾因本藥成分引起過敏的人。\n3.2\n有下列情形者，使用前請洽醫師診治\n深部皮膚組織感染。\n3.3\n有下列情形者，使用前請先諮詢醫師藥師藥劑生\n3.3.1\n兒童、孕婦、可能懷孕婦女及哺乳婦。\n3.3.2\n使用於大面積之體表（以使用者的兩手掌面積為參考）。\n3.4\n其他使用上注意事項\n3.4.1\n為防止兒童誤食請妥善保管。\n3.4.2\n避免陽光直射。\n3.4.3\n勿超過建議使用量。\n3.4.4\n塗抹皮膚外用藥後應徹底洗淨雙手後，再戴隱形眼鏡。\n3.4.5\n本藥限於皮膚外用不得內服，或使用於眼睛內，亦不得施於眼睛四周或黏膜。\n3.4.6\n使用後請勿覆蓋，以免增加副作用。\n3.4.7\n避免接觸外耳道，尤其耳膜破裂時進入中耳，有造成耳聾之虞。\n3.4.8\n若有非離子界面活性劑及陰離子等物質存在(如氯離子、碘化鉀)會降低Chlorhexidine效用，而導致抗菌能力下降，請勿與此類產品併用。\n3.4.9\n避免放置於高溫下(40℃)\n4\n用法用量\n用法用量 皮膚創傷及一般皮膚之清潔 以清水濕潤患部後，取適量本品清洗，再以清水充分沖洗。若傷口深及皮膚深部者不適用本品。除非於特殊情況下，本品不建議長期重複使用於清潔廣大面積之肌膚。 手術前之皮膚清潔 取適量以消毒海綿塗擦於所須之部位，停留2分鐘後，以消毒手巾擦乾，重複上述步驟一次。 以清水濕潤頭髮及身體後，取25mL本品清洗，再以清水沖除之，重複上述步驟一次。 開刀之刷手清潔 濕潤手部及前臂，以5mL本品刷洗三分鐘後，特別注意指甲、指間之清潔，以水沖洗後，重複上述步驟一次，以消毒手巾擦乾。 個人居家清潔 以溫水濕潤手部後，取5mL本品清潔15秒後，再以清水充分沖洗後擦乾。\n5\n警語\n5.1\n使用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生\n身體部位 副作用 皮膚 刺激感、皮膚炎、過敏性反應。\n5.2\n使用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治\n5.2.1\n若有任何不適情況產生。\n6\n包裝\n4000毫升以下塑膠瓶裝、5000毫升塑膠瓶裝。\n7\n儲存方式\n25℃以下儲存。\n8\n類別\n醫師藥師藥劑生指示藥品\n9\nQR Code",
+      "main_factories": [
+        {
+          "number": "1",
+          "name": "寶齡富錦生技股份有限公司平鎮廠",
+          "address": "桃園市平鎮區興隆路２６６號"
+        }
+      ],
+      "sub_factories": [],
+      "companies": [
+        {
+          "number": "1",
+          "name": "寶齡富錦生技股份有限公司",
+          "address": "台北市南港區園區街三號16樓"
+        }
+      ]
+    }
+  ]
+}

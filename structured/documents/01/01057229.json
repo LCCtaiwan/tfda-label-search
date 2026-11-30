@@ -1,0 +1,993 @@
+{
+  "schema_version": 1,
+  "retrieved_at": "2026-11-30T19:02:30.062735+00:00",
+  "source": {
+    "provider": "衛生福利部食品藥物管理署",
+    "endpoint": "https://mcp.fda.gov.tw/Serv/Query.asmx/GetDrugDoc",
+    "query": {
+      "license": "",
+      "s_code": "",
+      "startdate": "2023/11/23",
+      "enddate": "2023/11/23"
+    }
+  },
+  "document_count": 1,
+  "invalid_xml_chars_removed": 0,
+  "documents": [
+    {
+      "id": "衛署藥製字第057229號:3",
+      "source_kind": "tfda_structured_insert",
+      "license_no": "衛署藥製字第057229號",
+      "matched_license_code": "",
+      "matched_nhi_code": "",
+      "drug_name_zh": "倍可舒頭皮洗劑0.5毫克/公克",
+      "drug_name_en": "Beclosol Wash Shampoo 0.5mg/g",
+      "drug_category": "須由醫師處方使用",
+      "display_category": "",
+      "version": "3",
+      "approved_at": "2023-11-23",
+      "characteristics": {
+        "html": "",
+        "text": ""
+      },
+      "warning": {
+        "html": "",
+        "text": ""
+      },
+      "sections": [
+        {
+          "id": "1",
+          "parent_id": null,
+          "level": 1,
+          "number": "1",
+          "title": "性狀",
+          "title_html": "性狀",
+          "path": [
+            "性狀"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "1\n性狀",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.1",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.1",
+          "title": "有效成分及含量",
+          "title_html": "有效成分及含量",
+          "path": [
+            "性狀",
+            "有效成分及含量"
+          ],
+          "content_text": "Each gm contains：Clobetasol 17-Propionate 0.5 mg",
+          "content_html": "<p>Each gm contains<span style=\"font-family:標楷體;\">：</span>Clobetasol 17-Propionate 0.5 mg</p>",
+          "search_text": "1.1\n有效成分及含量\nEach gm contains：Clobetasol 17-Propionate 0.5 mg",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.2",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.2",
+          "title": "賦形劑",
+          "title_html": "賦形劑",
+          "path": [
+            "性狀",
+            "賦形劑"
+          ],
+          "content_text": "Sodium Lauryl Ether Sulfate、Cocamidopropyl Betaine、Cocamide Diethanolamine、Polyquaternium 10、Ethanol、Citric Acid Monohydrate、Sodium Chloride、Purified Water。",
+          "content_html": "<p>Sodium Lauryl Ether Sulfate<span style=\"font-family:標楷體;\">、</span>Cocamidopropyl Betaine<span style=\"font-family:標楷體;\">、</span>Cocamide Diethanolamine<span style=\"font-family:標楷體;\">、</span>Polyquaternium 10<span style=\"font-family:標楷體;\">、</span>Ethanol<span style=\"font-family:標楷體;\">、</span>Citric Acid Monohydrate<span style=\"font-family:標楷體;\">、</span>Sodium Chloride<span style=\"font-family:標楷體;\">、</span>Purified Water<span style=\"font-family:標楷體;\">。</span></p>",
+          "search_text": "1.2\n賦形劑\nSodium Lauryl Ether Sulfate、Cocamidopropyl Betaine、Cocamide Diethanolamine、Polyquaternium 10、Ethanol、Citric Acid Monohydrate、Sodium Chloride、Purified Water。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.3",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.3",
+          "title": "劑型",
+          "title_html": "劑型",
+          "path": [
+            "性狀",
+            "劑型"
+          ],
+          "content_text": "洗髮劑。",
+          "content_html": "<p><span style=\"font-family:標楷體;\">洗髮劑。</span></p>",
+          "search_text": "1.3\n劑型\n洗髮劑。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.4",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.4",
+          "title": "藥品外觀",
+          "title_html": "藥品外觀",
+          "path": [
+            "性狀",
+            "藥品外觀"
+          ],
+          "content_text": "透明無色粘稠溶液。",
+          "content_html": "<p><span style=\"font-family:標楷體;\">透明無色粘稠溶液。</span></p>",
+          "search_text": "1.4\n藥品外觀\n透明無色粘稠溶液。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "2",
+          "parent_id": null,
+          "level": 1,
+          "number": "2",
+          "title": "適應症",
+          "title_html": "適應症",
+          "path": [
+            "適應症"
+          ],
+          "content_text": "局部性治療成人之中度頭皮乾癬。",
+          "content_html": "<p><span style=\"font-family:標楷體;\">局部性治療成人之中度頭皮乾癬。</span></p>",
+          "search_text": "2\n適應症\n局部性治療成人之中度頭皮乾癬。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3",
+          "parent_id": null,
+          "level": 1,
+          "number": "3",
+          "title": "用法及用量",
+          "title_html": "用法及用量",
+          "path": [
+            "用法及用量"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3\n用法及用量",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.1",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.1",
+          "title": "用法用量",
+          "title_html": "用法用量",
+          "path": [
+            "用法及用量",
+            "用法用量"
+          ],
+          "content_text": "每日一次，將小量（約7.5毫升）Clobetasol Propionate藥用頭皮洗劑0.5 mg/g以薄膜形式施用於乾頭皮（並非濕頭皮）上，僅限用於患部，並留置15分鐘後，再將藥用頭皮洗劑起泡並清洗去除。 從頭皮撥開毛髮，暴露出患部，將藥用頭皮洗劑瓶對準病灶位置上方，直接施用小量（約7.5毫升）Clobetasol Propionate藥用頭皮洗劑0.5 mg/g於病灶位置，讓藥品從瓶中自然流出（可溫和擠壓藥瓶）均勻推開，讓整個病灶部位都覆蓋有均勻薄膜，溫和按摩病灶部位，對其它病灶部位重複此種施藥過程。避免Clobetasol Propionate藥用頭皮洗劑0.5 mg/g接觸面部皮膚、眼部、或唇部 ; 一旦接觸時用清水徹底洗滌，施用Clobetasol Propionate藥用頭皮洗劑0.5 mg/g後請洗手。 讓藥用頭皮洗劑留置原位15分鐘，然後將整個頭皮和身體接觸到藥用頭皮洗劑部分（例如雙手、臉部、鼻、和肩膀）加水、起泡、且徹底清洗 ; 避免藥用頭皮洗劑接觸眼睛和嘴唇，儘量減少接觸身體的非患部皮膚區域。雖然無須額外的藥用頭皮洗劑來清洗頭髮，但若有所需，也可使用非含藥藥用洗髮精來洗髮。 治療以4週為限，如同其它皮質類固醇般，於病情獲得控制時，可減少使用次數 ; 此外，使用Clobetasol Propionate藥用頭皮洗劑0.5 mg/g 經過4週治療之後，病情仍然未能完全獲得控制，亦可使用強度較弱的局部外用皮質類固醇製劑來替代。若4週內病情未見任何改善，則必須重新診斷評估。 除非醫師指示，Clobetasol Propionate藥用頭皮洗劑0.5 mg/g不得合併封閉住敷料一起使用。",
+          "content_html": "<p style=\"margin-left:28.3pt;\"><span style=\"font-family:標楷體;\">每日一次，將小量（約</span>7.5<span style=\"font-family:標楷體;\">毫升）</span>Clobetasol Propionate<span style=\"font-family:標楷體;\">藥用頭皮洗劑</span>0.5 mg/g<span style=\"font-family:標楷體;\">以薄膜形式施用於乾頭皮（並非濕頭皮）上，僅限用於患部，並留置</span>15<span style=\"font-family:標楷體;\">分鐘後，再將藥用頭皮洗劑起泡並清洗去除。</span></p><p style=\"margin-left:28.3pt;\"><span style=\"font-family:標楷體;\">從頭皮撥開毛髮，暴露出患部，將藥用頭皮洗劑瓶對準病灶位置上方，直接施用小量（約</span>7.5<span style=\"font-family:標楷體;\">毫升）</span>Clobetasol Propionate<span style=\"font-family:標楷體;\">藥用頭皮洗劑</span>0.5 mg/g<span style=\"font-family:標楷體;\">於病灶位置，讓藥品從瓶中自然流出（可溫和擠壓藥瓶）均勻推開，讓整個病灶部位都覆蓋有均勻薄膜，溫和按摩病灶部位，對其它病灶部位重複此種施藥過程。避免</span>Clobetasol Propionate<span style=\"font-family:標楷體;\">藥用頭皮洗劑</span>0.5 mg/g<span style=\"font-family:標楷體;\">接觸面部皮膚、眼部、或唇部</span> ;&nbsp;<span style=\"font-family:標楷體;\">一旦接觸時用清水徹底洗滌，施用</span>Clobetasol Propionate<span style=\"font-family:標楷體;\">藥用頭皮洗劑</span>0.5 mg/g<span style=\"font-family:標楷體;\">後請洗手。</span></p><p style=\"margin-left:28.3pt;\"><span style=\"font-family:標楷體;\">讓藥用頭皮洗劑留置原位</span>15<span style=\"font-family:標楷體;\">分鐘，然後將整個頭皮和身體接觸到藥用頭皮洗劑部分（例如雙手、臉部、鼻、和肩膀）加水、起泡、且徹底清洗</span> ;&nbsp;<span style=\"font-family:標楷體;\">避免藥用頭皮洗劑接觸眼睛和嘴唇，儘量減少接觸身體的非患部皮膚區域。雖然無須額外的藥用頭皮洗劑來清洗頭髮，但若有所需，也可使用非含藥藥用洗髮精來洗髮。</span></p><p style=\"margin-left:28.3pt;\"><span style=\"font-family:標楷體;\">治療以</span>4<span style=\"font-family:標楷體;\">週為限，如同其它皮質類固醇般，於病情獲得控制時，可減少使用次數</span> ;&nbsp;<span style=\"font-family:標楷體;\">此外，使用</span>Clobetasol Propionate<span style=\"font-family:標楷體;\">藥用頭皮洗劑</span>0.5 mg/g&nbsp;<span style=\"font-family:標楷體;\">經過</span>4<span style=\"font-family:標楷體;\">週治療之後，病情仍然未能完全獲得控制，亦可使用強度較弱的局部外用皮質類固醇製劑來替代。若</span>4<span style=\"font-family:標楷體;\">週內病情未見任何改善，則必須重新診斷評估。</span></p><p style=\"margin-left:28.3pt;\"><span style=\"font-family:標楷體;\">除非醫師指示，</span>Clobetasol Propionate<span style=\"font-family:標楷體;\">藥用頭皮洗劑</span>0.5 mg/g<span style=\"font-family:標楷體;\">不得合併封閉住敷料一起使用。</span></p>",
+          "search_text": "3.1\n用法用量\n每日一次，將小量（約7.5毫升）Clobetasol Propionate藥用頭皮洗劑0.5 mg/g以薄膜形式施用於乾頭皮（並非濕頭皮）上，僅限用於患部，並留置15分鐘後，再將藥用頭皮洗劑起泡並清洗去除。 從頭皮撥開毛髮，暴露出患部，將藥用頭皮洗劑瓶對準病灶位置上方，直接施用小量（約7.5毫升）Clobetasol Propionate藥用頭皮洗劑0.5 mg/g於病灶位置，讓藥品從瓶中自然流出（可溫和擠壓藥瓶）均勻推開，讓整個病灶部位都覆蓋有均勻薄膜，溫和按摩病灶部位，對其它病灶部位重複此種施藥過程。避免Clobetasol Propionate藥用頭皮洗劑0.5 mg/g接觸面部皮膚、眼部、或唇部 ; 一旦接觸時用清水徹底洗滌，施用Clobetasol Propionate藥用頭皮洗劑0.5 mg/g後請洗手。 讓藥用頭皮洗劑留置原位15分鐘，然後將整個頭皮和身體接觸到藥用頭皮洗劑部分（例如雙手、臉部、鼻、和肩膀）加水、起泡、且徹底清洗 ; 避免藥用頭皮洗劑接觸眼睛和嘴唇，儘量減少接觸身體的非患部皮膚區域。雖然無須額外的藥用頭皮洗劑來清洗頭髮，但若有所需，也可使用非含藥藥用洗髮精來洗髮。 治療以4週為限，如同其它皮質類固醇般，於病情獲得控制時，可減少使用次數 ; 此外，使用Clobetasol Propionate藥用頭皮洗劑0.5 mg/g 經過4週治療之後，病情仍然未能完全獲得控制，亦可使用強度較弱的局部外用皮質類固醇製劑來替代。若4週內病情未見任何改善，則必須重新診斷評估。 除非醫師指示，Clobetasol Propionate藥用頭皮洗劑0.5 mg/g不得合併封閉住敷料一起使用。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.2",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.2",
+          "title": "調製方式",
+          "title_html": "調製方式",
+          "path": [
+            "用法及用量",
+            "調製方式"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.2\n調製方式",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.3",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.3",
+          "title": "特殊族群用法用量",
+          "title_html": "特殊族群用法用量",
+          "path": [
+            "用法及用量",
+            "特殊族群用法用量"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.3\n特殊族群用法用量",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "4",
+          "parent_id": null,
+          "level": 1,
+          "number": "4",
+          "title": "禁忌",
+          "title_html": "禁忌",
+          "path": [
+            "禁忌"
+          ],
+          "content_text": "Clobetasol Propionate藥用頭皮洗劑0.5 mg/g禁用於對Clobetasol Propionate、其它皮質類固醇、或本製劑中的任一種成分過敏的病人。",
+          "content_html": "<p><strong>Clobetasol Propionate藥用頭皮洗劑0.5 mg/g禁用於對Clobetasol Propionate、其它皮質類固醇、或本製劑中的任一種成分過敏的病人。</strong></p>",
+          "search_text": "4\n禁忌\nClobetasol Propionate藥用頭皮洗劑0.5 mg/g禁用於對Clobetasol Propionate、其它皮質類固醇、或本製劑中的任一種成分過敏的病人。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": true
+          }
+        },
+        {
+          "id": "5",
+          "parent_id": null,
+          "level": 1,
+          "number": "5",
+          "title": "警語及注意事項",
+          "title_html": "警語及注意事項",
+          "path": [
+            "警語及注意事項"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "5\n警語及注意事項",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": true
+          }
+        },
+        {
+          "id": "5.1",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.1",
+          "title": "警語/注意事項",
+          "title_html": "警語/注意事項",
+          "path": [
+            "警語及注意事項",
+            "警語/注意事項"
+          ],
+          "content_text": "（依文獻記載） 限供外用，禁止使用於眼部 一般注意：Clobetasol Propionate乃強效局部外用皮質類固醇，於最低測試劑量仍然顯示可抑制下視丘-腦垂腺-腎上腺（HPA）軸。 局部外用皮質類固醇的全身性的吸收，可能產生可逆性HPA軸抑制作用，於停止治療後，可能出現糖皮質激素（Glucorticosteroid）缺乏現象；有些病人於治療中，經由局部外用皮質類固醇的全身性吸收，也可能出現庫欣氏症狀群（Cushing’s Syndrome）、高血糖和糖尿的表徵。 一般而言，長期持續使用皮質類固醇、使用封閉的頭巾、大範圍的使用或用於治療兒童均有較有可能引起全身反應。在這些情況下，應加強醫療監督，且定期評估病人是否出現下視丘-腦垂腺-腎上腺軸的機能抑制（HPA Axis Suppression），通常此類全身性作用會於治療停止後消除。然而，突然停藥可導致急性腎上腺功能不全，兒童特別容易出現此狀況。當停用局部外用皮質類固醇時，HPA軸的功能通常可迅速完全恢復；在少見的情況下可能出現糖皮質激素不足的徵象和症狀，需要經全身性補充皮質類固醇。 Clobetasol Propionate藥用頭皮洗劑0.5 mg/g不推薦用於18歲以下的病人，並嚴禁2歲以下之兒童使用。若未滿18歲兒童及青少年必須使用Clobetasol Propionate藥用頭皮洗劑0.5 mg/g，建議應每週回診評估。 當發生刺激現象時，應停用Clobetasol Propionate藥用頭皮洗劑0.5 mg/g，且給予適當治療；使用皮質類固醇所發生的過敏性接觸性皮膚炎，通常是藉著觀察無痊癒，而非觀察臨床惡化（如同大部分不含皮質類固醇的局部外用產品）作診斷，此項觀察須經過適當貼片試驗的證實。 當存在有皮膚感染的情況下，應使用適當抗黴菌劑或抗菌劑；如果未能即刻出現改善，則須停止使用Clobetasol Propionate藥用頭皮洗劑0.5 mg/g至感染獲得充分的控制為止。（參考第8.1節） 雖然Clobetasol Propionate藥用頭皮洗劑0.5 mg/g期望用來治療中度頭皮乾癬，但須注意身體的某些部位例如臉部、鼠蹊部、和腋窩於接受皮質類固醇治療後，比身體其它部位更容易出現萎縮性變化，Clobetasol Propionate藥用頭皮洗劑0.5 mg/g禁用於臉部、鼠蹊部、和腋窩。應避免Clobetasol Propionate藥用頭皮洗劑0.5 mg/g接觸眼睛和嘴唇。 一旦接觸時，徹底使用水清洗身體接觸過藥用頭皮洗劑的全部部位。 長期連續或不當使用局部皮質類固醇類藥品會導致停止治療後出現反彈性發作（局部類固醇戒斷反應）。嚴重反彈性發作範圍可能超出初始治療部位，其症狀可能以皮炎伴有強烈發紅、刺痛和灼熱感，特別使用於臉部和彎曲區域等較為嬌嫩皮膚部位時更容易發生。如果在治療成功後數天至數週內再次出現上述症狀，應懷疑可能為反彈性發作。另如需重新使用局部皮質類固醇類藥品，請謹慎評估其臨床效益與風險，或考慮改以其他治療方案替代。",
+          "content_html": "<p style=\"margin-left:1.0cm;\"><strong>（依文獻記載）</strong></p><p style=\"margin-left:1.0cm;\"><strong>限供外用，禁止使用於眼部</strong></p><p style=\"margin-left:28.3pt;\"><strong>一般注意：Clobetasol Propionate乃強效局部外用皮質類固醇，於最低測試劑量仍然顯示可抑制下視丘-腦垂腺-腎上腺（HPA）軸。</strong></p><p style=\"margin-left:28.3pt;\"><strong>局部外用皮質類固醇的全身性的吸收，可能產生可逆性HPA軸抑制作用，於停止治療後，可能出現糖皮質激素（Glucorticosteroid）缺乏現象；有些病人於治療中，經由局部外用皮質類固醇的全身性吸收，也可能出現庫欣氏症狀群（Cushing’s Syndrome）、高血糖和糖尿的表徵。</strong></p><p style=\"margin-left:28.3pt;\"><strong>一般而言，長期持續使用皮質類固醇、使用封閉的頭巾、大範圍的使用或用於治療兒童均有較有可能引起全身反應。在這些情況下，應加強醫療監督，且定期評估病人是否出現下視丘-腦垂腺-腎上腺軸的機能抑制（HPA Axis Suppression），通常此類全身性作用會於治療停止後消除。然而，突然停藥可導致急性腎上腺功能不全，兒童特別容易出現此狀況。當停用局部外用皮質類固醇時，HPA軸的功能通常可迅速完全恢復；在少見的情況下可能出現糖皮質激素不足的徵象和症狀，需要經全身性補充皮質類固醇。</strong></p><p style=\"margin-left:28.3pt;\"><strong>Clobetasol Propionate藥用頭皮洗劑0.5 mg/g不推薦用於18歲以下的病人，並嚴禁2歲以下之兒童使用。若未滿18歲兒童及青少年必須使用Clobetasol Propionate藥用頭皮洗劑0.5 mg/g，建議應每週回診評估。</strong></p><p style=\"margin-left:28.3pt;\"><strong>當發生刺激現象時，應停用Clobetasol Propionate藥用頭皮洗劑0.5 mg/g，且給予適當治療；使用皮質類固醇所發生的過敏性接觸性皮膚炎，通常是藉著觀察無痊癒，而非觀察臨床惡化（如同大部分不含皮質類固醇的局部外用產品）作診斷，此項觀察須經過適當貼片試驗的證實。</strong></p><p style=\"margin-left:28.3pt;\"><strong>當存在有皮膚感染的情況下，應使用適當抗黴菌劑或抗菌劑；如果未能即刻出現改善，則須停止使用Clobetasol Propionate藥用頭皮洗劑0.5 mg/g至感染獲得充分的控制為止。（參考第8.1節）</strong></p><p style=\"margin-left:28.3pt;\"><strong>雖然Clobetasol Propionate藥用頭皮洗劑0.5 mg/g期望用來治療中度頭皮乾癬，但須注意身體的某些部位例如臉部、鼠蹊部、和腋窩於接受皮質類固醇治療後，比身體其它部位更容易出現萎縮性變化，Clobetasol Propionate藥用頭皮洗劑0.5 mg/g禁用於臉部、鼠蹊部、和腋窩。應避免Clobetasol Propionate藥用頭皮洗劑0.5 mg/g接觸眼睛和嘴唇。 一旦接觸時，徹底使用水清洗身體接觸過藥用頭皮洗劑的全部部位。</strong></p><p style=\"margin-left:28.3pt;\"><strong>長期連續或不當使用局部皮質類固醇類藥品會導致停止治療後出現反彈性發作（局部類固醇戒斷反應）。嚴重反彈性發作範圍可能超出初始治療部位，其症狀可能以皮炎伴有強烈發紅、刺痛和灼熱感，特別使用於臉部和彎曲區域等較為嬌嫩皮膚部位時更容易發生。如果在治療成功後數天至數週內再次出現上述症狀，應懷疑可能為反彈性發作。另如需重新使用局部皮質類固醇類藥品，請謹慎評估其臨床效益與風險，或考慮改以其他治療方案替代。</strong></p>",
+          "search_text": "5.1\n警語/注意事項\n（依文獻記載） 限供外用，禁止使用於眼部 一般注意：Clobetasol Propionate乃強效局部外用皮質類固醇，於最低測試劑量仍然顯示可抑制下視丘-腦垂腺-腎上腺（HPA）軸。 局部外用皮質類固醇的全身性的吸收，可能產生可逆性HPA軸抑制作用，於停止治療後，可能出現糖皮質激素（Glucorticosteroid）缺乏現象；有些病人於治療中，經由局部外用皮質類固醇的全身性吸收，也可能出現庫欣氏症狀群（Cushing’s Syndrome）、高血糖和糖尿的表徵。 一般而言，長期持續使用皮質類固醇、使用封閉的頭巾、大範圍的使用或用於治療兒童均有較有可能引起全身反應。在這些情況下，應加強醫療監督，且定期評估病人是否出現下視丘-腦垂腺-腎上腺軸的機能抑制（HPA Axis Suppression），通常此類全身性作用會於治療停止後消除。然而，突然停藥可導致急性腎上腺功能不全，兒童特別容易出現此狀況。當停用局部外用皮質類固醇時，HPA軸的功能通常可迅速完全恢復；在少見的情況下可能出現糖皮質激素不足的徵象和症狀，需要經全身性補充皮質類固醇。 Clobetasol Propionate藥用頭皮洗劑0.5 mg/g不推薦用於18歲以下的病人，並嚴禁2歲以下之兒童使用。若未滿18歲兒童及青少年必須使用Clobetasol Propionate藥用頭皮洗劑0.5 mg/g，建議應每週回診評估。 當發生刺激現象時，應停用Clobetasol Propionate藥用頭皮洗劑0.5 mg/g，且給予適當治療；使用皮質類固醇所發生的過敏性接觸性皮膚炎，通常是藉著觀察無痊癒，而非觀察臨床惡化（如同大部分不含皮質類固醇的局部外用產品）作診斷，此項觀察須經過適當貼片試驗的證實。 當存在有皮膚感染的情況下，應使用適當抗黴菌劑或抗菌劑；如果未能即刻出現改善，則須停止使用Clobetasol Propionate藥用頭皮洗劑0.5 mg/g至感染獲得充分的控制為止。（參考第8.1節） 雖然Clobetasol Propionate藥用頭皮洗劑0.5 mg/g期望用來治療中度頭皮乾癬，但須注意身體的某些部位例如臉部、鼠蹊部、和腋窩於接受皮質類固醇治療後，比身體其它部位更容易出現萎縮性變化，Clobetasol Propionate藥用頭皮洗劑0.5 mg/g禁用於臉部、鼠蹊部、和腋窩。應避免Clobetasol Propionate藥用頭皮洗劑0.5 mg/g接觸眼睛和嘴唇。 一旦接觸時，徹底使用水清洗身體接觸過藥用頭皮洗劑的全部部位。 長期連續或不當使用局部皮質類固醇類藥品會導致停止治療後出現反彈性發作（局部類固醇戒斷反應）。嚴重反彈性發作範圍可能超出初始治療部位，其症狀可能以皮炎伴有強烈發紅、刺痛和灼熱感，特別使用於臉部和彎曲區域等較為嬌嫩皮膚部位時更容易發生。如果在治療成功後數天至數週內再次出現上述症狀，應懷疑可能為反彈性發作。另如需重新使用局部皮質類固醇類藥品，請謹慎評估其臨床效益與風險，或考慮改以其他治療方案替代。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.2",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.2",
+          "title": "藥物濫用及依賴性",
+          "title_html": "藥物濫用及依賴性",
+          "path": [
+            "警語及注意事項",
+            "藥物濫用及依賴性"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "5.2\n藥物濫用及依賴性",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.3",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.3",
+          "title": "操作機械能力",
+          "title_html": "操作機械能力",
+          "path": [
+            "警語及注意事項",
+            "操作機械能力"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "5.3\n操作機械能力",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.4",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.4",
+          "title": "實驗室檢測",
+          "title_html": "實驗室檢測",
+          "path": [
+            "警語及注意事項",
+            "實驗室檢測"
+          ],
+          "content_text": "Cortrosyn刺激試驗有助於評估病人的 HPA 軸抑制現象。",
+          "content_html": "<p><strong>Cortrosyn刺激試驗有助於評估病人的 HPA&nbsp;軸抑制現象。</strong></p>",
+          "search_text": "5.4\n實驗室檢測\nCortrosyn刺激試驗有助於評估病人的 HPA 軸抑制現象。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.5",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.5",
+          "title": "其他注意事項",
+          "title_html": "其他注意事項",
+          "path": [
+            "警語及注意事項",
+            "其他注意事項"
+          ],
+          "content_text": "致癌作用、致突變發生、生育力受損：尚未進行長期動物試驗來評估 Clobetasol Propionate 的致癌可能性。 依照體外試驗的結果，Clobetasol Propionate並未對中國倉鼠卵巢細胞（CHO細胞），造成染色體變異的增加，亦無代謝活化異常的情況；在小鼠口服投藥後的微核試驗，也呈現陰性反應。 尚未進行Clobetasol Propionate藥用頭皮洗劑0.5mg/g對生育力的影響的調查研究。",
+          "content_html": "<p style=\"margin-left:1.0cm;\"><strong>致癌作用、致突變發生、生育力受損：尚未進行長期動物試驗來評估 Clobetasol Propionate&nbsp;的致癌可能性。</strong></p><p style=\"margin-left:1.0cm;\"><strong>依照體外試驗的結果，Clobetasol Propionate並未對中國倉鼠卵巢細胞（CHO細胞），造成染色體變異的增加，亦無代謝活化異常的情況；在小鼠口服投藥後的微核試驗，也呈現陰性反應。</strong></p><p style=\"margin-left:1.0cm;\"><strong>尚未進行Clobetasol Propionate藥用頭皮洗劑0.5mg/g對生育力的影響的調查研究。</strong></p>",
+          "search_text": "5.5\n其他注意事項\n致癌作用、致突變發生、生育力受損：尚未進行長期動物試驗來評估 Clobetasol Propionate 的致癌可能性。 依照體外試驗的結果，Clobetasol Propionate並未對中國倉鼠卵巢細胞（CHO細胞），造成染色體變異的增加，亦無代謝活化異常的情況；在小鼠口服投藥後的微核試驗，也呈現陰性反應。 尚未進行Clobetasol Propionate藥用頭皮洗劑0.5mg/g對生育力的影響的調查研究。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6",
+          "parent_id": null,
+          "level": 1,
+          "number": "6",
+          "title": "特殊族群注意事項",
+          "title_html": "特殊族群注意事項",
+          "path": [
+            "特殊族群注意事項"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "6\n特殊族群注意事項",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": true
+          }
+        },
+        {
+          "id": "6.1",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.1",
+          "title": "懷孕",
+          "title_html": "懷孕",
+          "path": [
+            "特殊族群注意事項",
+            "懷孕"
+          ],
+          "content_text": "致畸胎作用：孕婦用藥類別C：實驗動物當接受以相對較低劑量濃度全身性投予皮質類固醇時，顯示皮質類固醇具有致畸胎作用，若干皮質類固醇於經皮施用於實驗動物也顯示具有致畸胎作用。 對大鼠進行Clobetasol Propionate使用皮膚的致畸胎作用研究，結果獲得引發母體毒性和胎兒影響的劑量係在每日0.05 mg/kg至0.5 mg/kg，此種劑量分別為人類使用Clobetasol Propionate藥用頭皮洗劑0.5 mg/g局部接觸的Clobetasol Propionate最大劑量的0.1倍至1.0倍左右。異常現象包括胎兒體重減少、臍帶疝氣、唇顎裂、骨骼骨化減少、和其它骨骼異常。 Clobetasol Propionate以0.1 mg/kg劑量，從懷孕第17日起皮下投予大鼠至產後21日，結果造成懷孕期的延長、胎鼠數目的減少、胎鼠於出生的死亡率增高、存活胎鼠開眼延遲，和毛髮長出的延遲。於0.05 mg/kg劑量，也觀察到胎鼠出生死亡率略微增高，0.05 mg/kg和0.1 mg/kg劑量分別為人類使用Clobetasol Propionate藥用頭皮洗劑0.5 mg/g時，暴露於Clobetasol Propionate局部最大劑量的0.1倍和0.2倍左右。 針對Clobetasol Propionate用於孕婦的致畸胎的可能性，尚未有充分且良好對照的研究，惟有於權衡利弊輕重，可能的效應大於對胚胎可能的風險時，才可於懷孕期使用Clobetasol Propionate藥用頭皮洗劑0.5 mg/g。",
+          "content_html": "<p style=\"margin-left:28.3pt;\"><strong>致畸胎作用：孕婦用藥類別C：實驗動物當接受以相對較低劑量濃度全身性投予皮質類固醇時，顯示皮質類固醇具有致畸胎作用，若干皮質類固醇於經皮施用於實驗動物也顯示具有致畸胎作用。</strong></p><p style=\"margin-left:28.3pt;\"><strong>對大鼠進行Clobetasol Propionate使用皮膚的致畸胎作用研究，結果獲得引發母體毒性和胎兒影響的劑量係在每日0.05 mg/kg至0.5 mg/kg，此種劑量分別為人類使用Clobetasol Propionate藥用頭皮洗劑0.5 mg/g局部接觸的Clobetasol Propionate最大劑量的0.1倍至1.0倍左右。異常現象包括胎兒體重減少、臍帶疝氣、唇顎裂、骨骼骨化減少、和其它骨骼異常。</strong></p><p style=\"margin-left:28.3pt;\"><strong>Clobetasol Propionate以0.1 mg/kg劑量，從懷孕第17日起皮下投予大鼠至產後21日，結果造成懷孕期的延長、胎鼠數目的減少、胎鼠於出生的死亡率增高、存活胎鼠開眼延遲，和毛髮長出的延遲。於0.05 mg/kg劑量，也觀察到胎鼠出生死亡率略微增高，0.05 mg/kg和0.1 mg/kg劑量分別為人類使用Clobetasol Propionate藥用頭皮洗劑0.5 mg/g時，暴露於Clobetasol Propionate局部最大劑量的0.1倍和0.2倍左右。</strong></p><p style=\"margin-left:28.3pt;\"><strong>針對Clobetasol Propionate用於孕婦的致畸胎的可能性，尚未有充分且良好對照的研究，惟有於權衡利弊輕重，可能的效應大於對胚胎可能的風險時，才可於懷孕期使用Clobetasol Propionate藥用頭皮洗劑0.5 mg/g。</strong></p>",
+          "search_text": "6.1\n懷孕\n致畸胎作用：孕婦用藥類別C：實驗動物當接受以相對較低劑量濃度全身性投予皮質類固醇時，顯示皮質類固醇具有致畸胎作用，若干皮質類固醇於經皮施用於實驗動物也顯示具有致畸胎作用。 對大鼠進行Clobetasol Propionate使用皮膚的致畸胎作用研究，結果獲得引發母體毒性和胎兒影響的劑量係在每日0.05 mg/kg至0.5 mg/kg，此種劑量分別為人類使用Clobetasol Propionate藥用頭皮洗劑0.5 mg/g局部接觸的Clobetasol Propionate最大劑量的0.1倍至1.0倍左右。異常現象包括胎兒體重減少、臍帶疝氣、唇顎裂、骨骼骨化減少、和其它骨骼異常。 Clobetasol Propionate以0.1 mg/kg劑量，從懷孕第17日起皮下投予大鼠至產後21日，結果造成懷孕期的延長、胎鼠數目的減少、胎鼠於出生的死亡率增高、存活胎鼠開眼延遲，和毛髮長出的延遲。於0.05 mg/kg劑量，也觀察到胎鼠出生死亡率略微增高，0.05 mg/kg和0.1 mg/kg劑量分別為人類使用Clobetasol Propionate藥用頭皮洗劑0.5 mg/g時，暴露於Clobetasol Propionate局部最大劑量的0.1倍和0.2倍左右。 針對Clobetasol Propionate用於孕婦的致畸胎的可能性，尚未有充分且良好對照的研究，惟有於權衡利弊輕重，可能的效應大於對胚胎可能的風險時，才可於懷孕期使用Clobetasol Propionate藥用頭皮洗劑0.5 mg/g。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.2",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.2",
+          "title": "哺乳",
+          "title_html": "哺乳",
+          "path": [
+            "特殊族群注意事項",
+            "哺乳"
+          ],
+          "content_text": "全身性投予皮質類固醇會出現於人類乳汁，可能抑制嬰兒的成長，干擾嬰兒內生性皮質類固醇的製造，或造成其它不良的影響。目前未知局部投予皮質類固醇，是否可能導致有足量的全身性吸收，因而在人類乳汁內產生可檢測數量；由於多項藥物都可能分泌於人類乳汁，因此哺乳婦使用Clobetasol Propionate藥用頭皮洗劑0.5 mg/g時應審慎。",
+          "content_html": "<p style=\"margin-left:1.0cm;\"><strong>全身性投予皮質類固醇會出現於人類乳汁，可能抑制嬰兒的成長，干擾嬰兒內生性皮質類固醇的製造，或造成其它不良的影響。目前未知局部投予皮質類固醇，是否可能導致有足量的全身性吸收，因而在人類乳汁內產生可檢測數量；由於多項藥物都可能分泌於人類乳汁，因此哺乳婦使用Clobetasol Propionate藥用頭皮洗劑0.5 mg/g時應審慎。</strong></p>",
+          "search_text": "6.2\n哺乳\n全身性投予皮質類固醇會出現於人類乳汁，可能抑制嬰兒的成長，干擾嬰兒內生性皮質類固醇的製造，或造成其它不良的影響。目前未知局部投予皮質類固醇，是否可能導致有足量的全身性吸收，因而在人類乳汁內產生可檢測數量；由於多項藥物都可能分泌於人類乳汁，因此哺乳婦使用Clobetasol Propionate藥用頭皮洗劑0.5 mg/g時應審慎。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.3",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.3",
+          "title": "有生育能力的女性與男性",
+          "title_html": "有生育能力的女性與男性",
+          "path": [
+            "特殊族群注意事項",
+            "有生育能力的女性與男性"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "6.3\n有生育能力的女性與男性",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.4",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.4",
+          "title": "小兒",
+          "title_html": "小兒",
+          "path": [
+            "特殊族群注意事項",
+            "小兒"
+          ],
+          "content_text": "由於Clobetasol Propionate藥用頭皮洗劑0.5 mg/g具有強力HPA軸抑制作用，故不推薦用於18歲以下的病人，並嚴禁2歲以下兒童使用（參考第5.1節）。 Clobetasol Propionate藥用頭皮洗劑0. 5mg/g對HPA軸抑制作用的影響，係在一項12歲至17歲的青少年調查研究中進行評估，該項研究中，病人接受Clobetasol Propionate藥用頭皮洗劑0.5 mg/g治療，每日施用一次並等待15分鐘後，再讓藥用頭皮洗劑起泡且清洗去除，經4週後，12位接受評估的個體中，有5位出現HPA軸的抑制現象；五位出現HPA軸抑制的病人中，只有一位接受HPA軸的恢復試驗，該病人於兩週後恢復。 未曾對12歲以下的孩童進行調查研究，但因小兒科病人的皮膚表面積對身體質量比相對為較大，因此小兒科病人接受局部外用皮質類固醇治療時，比成人有更高的發生HPA軸抑制作用和庫欣氏症候群的風險；於治療期間和（或）於治療停藥後，也有較高的腎上腺機能不全的風險。局部外用皮質類固醇不當使用於嬰兒和兒童，曾經報告出現包括條紋等不良反應情況。 兒童使用局部外用皮質類固醇曾經報告出現HPA軸抑制、庫欣氏症候群、線性生長遲滯、體重增加延遲、和顱內高壓；兒童的腎上腺受抑制的表徵包括血漿皮質素濃度（Piasma Cortisol Levels）低，且對ACTH刺激不會發生反應；顱內高壓的表徵包括囪門鼓起、頭痛、和雙側視神經乳頭水腫。 由此Clobetasol Propionate藥用頭皮洗劑0.5 mg/g不推薦用於18歲以下病人，並嚴禁2歲以下兒童使用。若未滿18歲兒童及青少年必須使用Clobetasol Propionate藥用頭皮洗劑0.5 mg/g，建議應每週回診評估。",
+          "content_html": "<p style=\"margin-left:28.3pt;\"><strong>由於Clobetasol Propionate藥用頭皮洗劑0.5 mg/g具有強力HPA軸抑制作用，故不推薦用於18歲以下的病人，並嚴禁2歲以下兒童使用（參考第5.1節）。</strong></p><p style=\"margin-left:28.3pt;\"><strong>Clobetasol Propionate藥用頭皮洗劑0. 5mg/g對HPA軸抑制作用的影響，係在一項12歲至17歲的青少年調查研究中進行評估，該項研究中，病人接受Clobetasol Propionate藥用頭皮洗劑0.5 mg/g治療，每日施用一次並等待15分鐘後，再讓藥用頭皮洗劑起泡且清洗去除，經4週後，12位接受評估的個體中，有5位出現HPA軸的抑制現象；五位出現HPA軸抑制的病人中，只有一位接受HPA軸的恢復試驗，該病人於兩週後恢復。</strong></p><p style=\"margin-left:28.3pt;\"><strong>未曾對12歲以下的孩童進行調查研究，但因小兒科病人的皮膚表面積對身體質量比相對為較大，因此小兒科病人接受局部外用皮質類固醇治療時，比成人有更高的發生HPA軸抑制作用和庫欣氏症候群的風險；於治療期間和（或）於治療停藥後，也有較高的腎上腺機能不全的風險。局部外用皮質類固醇不當使用於嬰兒和兒童，曾經報告出現包括條紋等不良反應情況。</strong></p><p style=\"margin-left:28.3pt;\"><strong>兒童使用局部外用皮質類固醇曾經報告出現HPA軸抑制、庫欣氏症候群、線性生長遲滯、體重增加延遲、和顱內高壓；兒童的腎上腺受抑制的表徵包括血漿皮質素濃度（Piasma Cortisol Levels）低，且對ACTH刺激不會發生反應；顱內高壓的表徵包括囪門鼓起、頭痛、和雙側視神經乳頭水腫。</strong></p><p style=\"margin-left:28.3pt;\"><strong>由此Clobetasol Propionate藥用頭皮洗劑0.5 mg/g不推薦用於18歲以下病人，並嚴禁2歲以下兒童使用。若未滿18歲兒童及青少年必須使用Clobetasol Propionate藥用頭皮洗劑0.5 mg/g，建議應每週回診評估。</strong></p>",
+          "search_text": "6.4\n小兒\n由於Clobetasol Propionate藥用頭皮洗劑0.5 mg/g具有強力HPA軸抑制作用，故不推薦用於18歲以下的病人，並嚴禁2歲以下兒童使用（參考第5.1節）。 Clobetasol Propionate藥用頭皮洗劑0. 5mg/g對HPA軸抑制作用的影響，係在一項12歲至17歲的青少年調查研究中進行評估，該項研究中，病人接受Clobetasol Propionate藥用頭皮洗劑0.5 mg/g治療，每日施用一次並等待15分鐘後，再讓藥用頭皮洗劑起泡且清洗去除，經4週後，12位接受評估的個體中，有5位出現HPA軸的抑制現象；五位出現HPA軸抑制的病人中，只有一位接受HPA軸的恢復試驗，該病人於兩週後恢復。 未曾對12歲以下的孩童進行調查研究，但因小兒科病人的皮膚表面積對身體質量比相對為較大，因此小兒科病人接受局部外用皮質類固醇治療時，比成人有更高的發生HPA軸抑制作用和庫欣氏症候群的風險；於治療期間和（或）於治療停藥後，也有較高的腎上腺機能不全的風險。局部外用皮質類固醇不當使用於嬰兒和兒童，曾經報告出現包括條紋等不良反應情況。 兒童使用局部外用皮質類固醇曾經報告出現HPA軸抑制、庫欣氏症候群、線性生長遲滯、體重增加延遲、和顱內高壓；兒童的腎上腺受抑制的表徵包括血漿皮質素濃度（Piasma Cortisol Levels）低，且對ACTH刺激不會發生反應；顱內高壓的表徵包括囪門鼓起、頭痛、和雙側視神經乳頭水腫。 由此Clobetasol Propionate藥用頭皮洗劑0.5 mg/g不推薦用於18歲以下病人，並嚴禁2歲以下兒童使用。若未滿18歲兒童及青少年必須使用Clobetasol Propionate藥用頭皮洗劑0.5 mg/g，建議應每週回診評估。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.5",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.5",
+          "title": "老年人",
+          "title_html": "老年人",
+          "path": [
+            "特殊族群注意事項",
+            "老年人"
+          ],
+          "content_text": "Clobetasol Propionate藥用頭皮洗劑0.5 mg/g的臨床研究並未含括65歲以上的病人，來判定老年病人的反應是否與年輕人不同；對老年病人的使用劑量須審慎選擇，通常由劑量範區的下限開始使用，因為老人可能有較高頻次會出現肝、腎、或心臟功能減低，和伴隨有其它疾病或需要其它藥物治療。",
+          "content_html": "<p style=\"margin-left:1.0cm;\"><strong>Clobetasol Propionate藥用頭皮洗劑0.5 mg/g的臨床研究並未含括65歲以上的病人，來判定老年病人的反應是否與年輕人不同；對老年病人的使用劑量須審慎選擇，通常由劑量範區的下限開始使用，因為老人可能有較高頻次會出現肝、腎、或心臟功能減低，和伴隨有其它疾病或需要其它藥物治療。</strong></p>",
+          "search_text": "6.5\n老年人\nClobetasol Propionate藥用頭皮洗劑0.5 mg/g的臨床研究並未含括65歲以上的病人，來判定老年病人的反應是否與年輕人不同；對老年病人的使用劑量須審慎選擇，通常由劑量範區的下限開始使用，因為老人可能有較高頻次會出現肝、腎、或心臟功能減低，和伴隨有其它疾病或需要其它藥物治療。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.6",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.6",
+          "title": "肝功能不全",
+          "title_html": "肝功能不全",
+          "path": [
+            "特殊族群注意事項",
+            "肝功能不全"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "6.6\n肝功能不全",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.7",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.7",
+          "title": "腎功能不全",
+          "title_html": "腎功能不全",
+          "path": [
+            "特殊族群注意事項",
+            "腎功能不全"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "6.7\n腎功能不全",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.8",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.8",
+          "title": "其他族群",
+          "title_html": "其他族群",
+          "path": [
+            "特殊族群注意事項",
+            "其他族群"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "6.8\n其他族群",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "7",
+          "parent_id": null,
+          "level": 1,
+          "number": "7",
+          "title": "交互作用",
+          "title_html": "交互作用",
+          "path": [
+            "交互作用"
+          ],
+          "content_text": "目前尚無資訊。",
+          "content_html": "<p><strong>目前尚無資訊。</strong></p>",
+          "search_text": "7\n交互作用\n目前尚無資訊。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": true
+          }
+        },
+        {
+          "id": "8",
+          "parent_id": null,
+          "level": 1,
+          "number": "8",
+          "title": "副作用/不良反應",
+          "title_html": "副作用/不良反應",
+          "path": [
+            "副作用/不良反應"
+          ],
+          "content_text": "（依文獻記載）",
+          "content_html": "<p><strong>（依文獻記載）</strong></p>",
+          "search_text": "8\n副作用/不良反應\n（依文獻記載）",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": true
+          }
+        },
+        {
+          "id": "8.1",
+          "parent_id": "8",
+          "level": 2,
+          "number": "8.1",
+          "title": "臨床重要副作用/不良反應",
+          "title_html": "臨床重要副作用/不良反應",
+          "path": [
+            "副作用/不良反應",
+            "臨床重要副作用/不良反應"
+          ],
+          "content_text": "Clobetasol Propionate藥用頭皮洗劑0.5 mg/g的臨床試驗中，曾出現下列不良反應：灼燒感、針刺感、搔癢、水腫、毛囊炎、痤瘡、皮膚乾燥、刺激性皮膚炎、禿髮、蕁麻疹、皮膚萎縮、和毛細血管擴張。 下表描述於針對頭皮乾癬的第2期和第3期臨床試驗研究，曾出現於至少1%病人的不良反應情況。 身體系統大於1%之不良反應情況摘述 身體系統 Clobetasol Propionate 藥用頭皮洗劑 N=558 皮膚和附屬器官 49（8.8%） 皮膚不適 26（4.7%） 搔癢 3（0.5%） 全身 33（5.9%） 頭痛 10（1.8%） 依據上市後資料顯示，多數不良反應多屬於輕度至中度，與種族或性別無關，皮膚刺激的臨床徵候也不常見（0.5%）。所有臨床試驗中均無藥物相關的嚴重不良反應報告。 用藥後，若出現局部耐受不良徵狀，應暫時停用直到症狀解除為止 ; 若出現皮膚過敏徵狀，應立即停用。 以下根據身體系統及發生的絕對頻率，列出治療相關之不良反應 身體系統 發生率 不良反應 皮膚及皮下組織異常 常見（≧1/100 , <1/10） 少見（≧1/1000 , <1/100） 皮膚不適 面皰/毛囊炎 局部刺激 搔癢 蕁麻疹 微血管擴張 皮膚萎縮 眼睛異常常見（≧1/100 , <1/10）眼睛刺痛/灼熱 下列局部不良反應曾經報告於其它局部外用皮質類固醇，但不常見。如果使用封閉性敷料，特別是使用較高強度的皮質類固醇時，該等局部不良反應較為常見。不良反應係以發生率遞減的順序來列舉 : 色素沉著不足、口周圍皮膚炎、過敏性接觸性皮膚炎、繼發性感染、皮膚萎縮、條紋、和栗丘疹。 某些病人局部使用皮質類固醇經過全身性吸收，結果造成可逆性HPA軸抑制、庫欣氏症候群表徵、高血糖或糖尿。 長時間或大範圈使用強效皮質類固醇製劑可造成局部萎縮性變化，例如局部皮膚萎縮、皺紋、微血管擴張、紅斑、紫斑、接觸性皮膚炎 ; 於臉部塗抹超強效皮質類固醇可導致口圈皮膚炎、皮膚萎縮或玫瑰斑惡化。研發Clobetasol Propionate藥用頭皮洗劑0.5 mg/g時，曾進行特殊臨床試驗，利用超音波測量13位病人的皮膚厚度，評估皮膚萎縮情形。病人使用此藥用頭皮洗劑治療4週後，並未觀察到皮膚變薄的情形。 皮膚和皮下組織疾病-戒斷反應(頻率未知)：皮膚發紅，可能會蔓延超出初始治療區域，灼熱或刺痛感，搔癢，皮膚脫屑，滲膿。",
+          "content_html": "<p style=\"margin-left:1.0cm;\"><strong>Clobetasol Propionate藥用頭皮洗劑0.5 mg/g的臨床試驗中，曾出現下列不良反應：灼燒感、針刺感、搔癢、水腫、毛囊炎、痤瘡、皮膚乾燥、刺激性皮膚炎、禿髮、蕁麻疹、皮膚萎縮、和毛細血管擴張。</strong></p><p style=\"margin-left:1.0cm;\"><strong>下表描述於針對頭皮乾癬的第2期和第3期臨床試驗研究，曾出現於至少1%病人的不良反應情況。</strong></p><p style=\"margin-left:21.25pt;\">&nbsp;</p><p style=\"margin-left:127.6pt;\"><strong>身體系統大於1%之不良反應情況摘述</strong></p><figure class=\"table\"><table><tbody><tr><td style=\"border:1.0pt solid windowtext;height:10.6pt;padding:0cm;width:172.05pt;\"><p style=\"text-align:center;\"><strong>身體系統</strong></p></td><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:none;border-right-style:solid;border-top-style:solid;border-width:1.0pt;height:10.6pt;padding:0cm;width:167.75pt;\"><p style=\"text-align:center;\"><strong>Clobetasol Propionate&nbsp;藥用頭皮洗劑</strong></p><p style=\"text-align:center;\"><strong>N=558</strong></p></td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;height:8.05pt;padding:0cm;width:172.05pt;\"><p style=\"margin-left:7.2pt;\"><strong>&nbsp;皮膚和附屬器官</strong></p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;height:8.05pt;padding:0cm;width:167.75pt;\"><p style=\"text-align:center;\"><strong>49（8.8%）</strong></p></td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;height:4.0pt;padding:0cm;width:172.05pt;\"><p style=\"margin-left:7.2pt;\"><strong>&nbsp;皮膚不適</strong></p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;height:4.0pt;padding:0cm;width:167.75pt;\"><p style=\"text-align:center;\"><strong>26（4.7%）</strong></p></td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;height:7.7pt;padding:0cm;width:172.05pt;\"><p style=\"margin-left:7.2pt;\"><strong>&nbsp;搔癢</strong></p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;height:7.7pt;padding:0cm;width:167.75pt;\"><p style=\"text-align:center;\"><strong>3（0.5%）</strong></p></td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;height:3.6pt;padding:0cm;width:172.05pt;\"><p style=\"margin-left:7.2pt;\"><strong>&nbsp;全身</strong></p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;height:3.6pt;padding:0cm;width:167.75pt;\"><p style=\"text-align:center;\"><strong>33（5.9%）</strong></p></td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;height:2.15pt;padding:0cm;width:172.05pt;\"><p style=\"margin-left:7.2pt;\"><strong>&nbsp;頭痛</strong></p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;height:2.15pt;padding:0cm;width:167.75pt;\"><p style=\"text-align:center;\"><strong>10（1.8%）</strong></p></td></tr></tbody></table></figure><p style=\"margin-left:28.3pt;\">&nbsp;</p><p style=\"margin-left:28.3pt;\"><strong>依據上市後資料顯示，多數不良反應多屬於輕度至中度，與種族或性別無關，皮膚刺激的臨床徵候也不常見（0.5%）。所有臨床試驗中均無藥物相關的嚴重不良反應報告。</strong></p><p style=\"margin-left:28.3pt;\"><strong>用藥後，若出現局部耐受不良徵狀，應暫時停用直到症狀解除為止 ;&nbsp;若出現皮膚過敏徵狀，應立即停用。</strong></p><p style=\"margin-left:28.3pt;\"><strong>以下根據身體系統及發生的絕對頻率，列出治療相關之不良反應</strong></p><figure class=\"table\"><table><tbody><tr><td style=\"border:1.0pt solid windowtext;padding:0cm 5.4pt;vertical-align:top;width:109.0pt;\"><p style=\"text-align:center;\"><strong>身體系統</strong></p></td><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:none;border-right-style:solid;border-top-style:solid;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:110.75pt;\"><p style=\"text-align:center;\"><strong>發生率</strong></p></td><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:none;border-right-style:solid;border-top-style:solid;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:134.65pt;\"><p style=\"text-align:center;\"><strong>不良反應</strong></p></td></tr><tr><td style=\"border-bottom-style:none;border-left:1.0pt solid windowtext;border-right:1.0pt solid windowtext;border-top-style:none;height:66.25pt;padding:0cm 5.4pt;vertical-align:top;width:109.0pt;\"><p><strong>皮膚及皮下組織異常</strong></p><p>&nbsp;</p><p>&nbsp;</p><p>&nbsp;</p><p>&nbsp;</p><p>&nbsp;</p><p>&nbsp;</p></td><td style=\"border-bottom-style:none;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;height:66.25pt;padding:0cm 5.4pt;vertical-align:top;width:110.75pt;\"><p><strong>常見（≧1/100 , &lt;1/10）</strong></p><p><strong>少見（≧1/1000 , &lt;1/100）</strong></p><p>&nbsp;</p><p>&nbsp;</p><p>&nbsp;</p><p>&nbsp;</p></td><td style=\"border-bottom-style:none;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;height:66.25pt;padding:0cm 5.4pt;vertical-align:top;width:134.65pt;\"><p><strong>皮膚不適</strong></p><p><strong>面皰/毛囊炎</strong></p><p><strong>局部刺激</strong></p><p><strong>搔癢</strong></p><p><strong>蕁麻疹</strong></p><p><strong>微血管擴張</strong></p><p><strong>皮膚萎縮</strong></p></td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;height:12.15pt;padding:0cm 5.4pt;vertical-align:top;width:109.0pt;\"><strong>眼睛異常</strong></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;height:12.15pt;padding:0cm 5.4pt;vertical-align:top;width:110.75pt;\"><strong>常見（≧1/100 , &lt;1/10）</strong></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;height:12.15pt;padding:0cm 5.4pt;vertical-align:top;width:134.65pt;\"><strong>眼睛刺痛/灼熱</strong></td></tr></tbody></table></figure><p style=\"margin-left:28.3pt;\">&nbsp;</p><p style=\"margin-left:28.3pt;\"><strong>下列局部不良反應曾經報告於其它局部外用皮質類固醇，但不常見。如果使用封閉性敷料，特別是使用較高強度的皮質類固醇時，該等局部不良反應較為常見。不良反應係以發生率遞減的順序來列舉 :</strong></p><p style=\"margin-left:28.3pt;\"><strong>色素沉著不足、口周圍皮膚炎、過敏性接觸性皮膚炎、繼發性感染、皮膚萎縮、條紋、和栗丘疹。</strong></p><p style=\"margin-left:28.3pt;\"><strong>某些病人局部使用皮質類固醇經過全身性吸收，結果造成可逆性HPA軸抑制、庫欣氏症候群表徵、高血糖或糖尿。</strong></p><p style=\"margin-left:28.3pt;\"><strong>長時間或大範圈使用強效皮質類固醇製劑可造成局部萎縮性變化，例如局部皮膚萎縮、皺紋、微血管擴張、紅斑、紫斑、接觸性皮膚炎 ;&nbsp;於臉部塗抹超強效皮質類固醇可導致口圈皮膚炎、皮膚萎縮或玫瑰斑惡化。研發Clobetasol Propionate藥用頭皮洗劑0.5 mg/g時，曾進行特殊臨床試驗，利用超音波測量13位病人的皮膚厚度，評估皮膚萎縮情形。病人使用此藥用頭皮洗劑治療4週後，並未觀察到皮膚變薄的情形。</strong></p><p style=\"margin-left:28.3pt;\"><strong>皮膚和皮下組織疾病-戒斷反應(頻率未知)：皮膚發紅，可能會蔓延超出初始治療區域，灼熱或刺痛感，搔癢，皮膚脫屑，滲膿。</strong></p>",
+          "search_text": "8.1\n臨床重要副作用/不良反應\nClobetasol Propionate藥用頭皮洗劑0.5 mg/g的臨床試驗中，曾出現下列不良反應：灼燒感、針刺感、搔癢、水腫、毛囊炎、痤瘡、皮膚乾燥、刺激性皮膚炎、禿髮、蕁麻疹、皮膚萎縮、和毛細血管擴張。 下表描述於針對頭皮乾癬的第2期和第3期臨床試驗研究，曾出現於至少1%病人的不良反應情況。 身體系統大於1%之不良反應情況摘述 身體系統 Clobetasol Propionate 藥用頭皮洗劑 N=558 皮膚和附屬器官 49（8.8%） 皮膚不適 26（4.7%） 搔癢 3（0.5%） 全身 33（5.9%） 頭痛 10（1.8%） 依據上市後資料顯示，多數不良反應多屬於輕度至中度，與種族或性別無關，皮膚刺激的臨床徵候也不常見（0.5%）。所有臨床試驗中均無藥物相關的嚴重不良反應報告。 用藥後，若出現局部耐受不良徵狀，應暫時停用直到症狀解除為止 ; 若出現皮膚過敏徵狀，應立即停用。 以下根據身體系統及發生的絕對頻率，列出治療相關之不良反應 身體系統 發生率 不良反應 皮膚及皮下組織異常 常見（≧1/100 , <1/10） 少見（≧1/1000 , <1/100） 皮膚不適 面皰/毛囊炎 局部刺激 搔癢 蕁麻疹 微血管擴張 皮膚萎縮 眼睛異常常見（≧1/100 , <1/10）眼睛刺痛/灼熱 下列局部不良反應曾經報告於其它局部外用皮質類固醇，但不常見。如果使用封閉性敷料，特別是使用較高強度的皮質類固醇時，該等局部不良反應較為常見。不良反應係以發生率遞減的順序來列舉 : 色素沉著不足、口周圍皮膚炎、過敏性接觸性皮膚炎、繼發性感染、皮膚萎縮、條紋、和栗丘疹。 某些病人局部使用皮質類固醇經過全身性吸收，結果造成可逆性HPA軸抑制、庫欣氏症候群表徵、高血糖或糖尿。 長時間或大範圈使用強效皮質類固醇製劑可造成局部萎縮性變化，例如局部皮膚萎縮、皺紋、微血管擴張、紅斑、紫斑、接觸性皮膚炎 ; 於臉部塗抹超強效皮質類固醇可導致口圈皮膚炎、皮膚萎縮或玫瑰斑惡化。研發Clobetasol Propionate藥用頭皮洗劑0.5 mg/g時，曾進行特殊臨床試驗，利用超音波測量13位病人的皮膚厚度，評估皮膚萎縮情形。病人使用此藥用頭皮洗劑治療4週後，並未觀察到皮膚變薄的情形。 皮膚和皮下組織疾病-戒斷反應(頻率未知)：皮膚發紅，可能會蔓延超出初始治療區域，灼熱或刺痛感，搔癢，皮膚脫屑，滲膿。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "8.2",
+          "parent_id": "8",
+          "level": 2,
+          "number": "8.2",
+          "title": "臨床試驗經驗",
+          "title_html": "臨床試驗經驗",
+          "path": [
+            "副作用/不良反應",
+            "臨床試驗經驗"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "8.2\n臨床試驗經驗",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "8.3",
+          "parent_id": "8",
+          "level": 2,
+          "number": "8.3",
+          "title": "上市後經驗",
+          "title_html": "上市後經驗",
+          "path": [
+            "副作用/不良反應",
+            "上市後經驗"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "8.3\n上市後經驗",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "9",
+          "parent_id": null,
+          "level": 1,
+          "number": "9",
+          "title": "過量",
+          "title_html": "過量",
+          "path": [
+            "過量"
+          ],
+          "content_text": "（依文獻記載） 局部施用Clobetasol Propionate藥用頭皮洗劑0.5 mg/g，可能吸收至出現全身性影響的劑量（參考第5.1節）。",
+          "content_html": "<p><strong>（依文獻記載）</strong></p><p><strong>局部施用Clobetasol Propionate藥用頭皮洗劑0.5 mg/g，可能吸收至出現全身性影響的劑量（參考第5.1節）。</strong></p>",
+          "search_text": "9\n過量\n（依文獻記載） 局部施用Clobetasol Propionate藥用頭皮洗劑0.5 mg/g，可能吸收至出現全身性影響的劑量（參考第5.1節）。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": true
+          }
+        },
+        {
+          "id": "10",
+          "parent_id": null,
+          "level": 1,
+          "number": "10",
+          "title": "藥理特性",
+          "title_html": "藥理特性",
+          "path": [
+            "藥理特性"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "10\n藥理特性",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "10.1",
+          "parent_id": "10",
+          "level": 2,
+          "number": "10.1",
+          "title": "作用機轉",
+          "title_html": "作用機轉",
+          "path": [
+            "藥理特性",
+            "作用機轉"
+          ],
+          "content_text": "Clobetasol Propionate藥用頭皮洗劑0.5 mg/g含有Clobetasol Propionate屬於一種供局部皮膚使用的合成氟化皮質類固醇，該類固醇是由合成類固醇作為局部用抗發炎與抗搔癢劑主要的類別。Clobetasol Propionate的化學名為21-chloro-9-fluoro-11β,17-dihydroxy-16β-methyl-pregna-1,4-diene-3,20-dione 17-propionate. 具有化學結構式Clobetasol Propionate\nClobetasol Propionate分子量為466.97（CAS登錄號碼25122-46-7），分子式C25H32ClFO5，Clobetasol Propionate為白色至近白色結晶，無味粉末，不溶於水。",
+          "content_html": "<p style=\"margin-left:28.3pt;\">Clobetasol Propionate<span style=\"font-family:標楷體;\">藥用頭皮洗劑</span>0.5 mg/g<span style=\"font-family:標楷體;\">含有</span>Clobetasol Propionate<span style=\"font-family:標楷體;\">屬於一種供局部皮膚使用的合成氟化皮質類固醇，該類固醇是由合成類固醇作為局部用抗發炎與抗搔癢劑主要的類別。</span>Clobetasol Propionate<span style=\"font-family:標楷體;\">的化學名為</span>21-chloro-9-fluoro-11β,17-dihydroxy-16β-methyl-pregna-1,4-diene-3,20-dione 17-propionate.</p><p style=\"margin-left:28.3pt;\"><span style=\"font-family:標楷體;\">具有化學結構式</span>Clobetasol Propionate</p>\n<p>Clobetasol Propionate<span style=\"font-family:標楷體;\">分子量為</span>466.97<span style=\"font-family:標楷體;\">（</span>CAS<span style=\"font-family:標楷體;\">登錄號碼</span>25122-46-7<span style=\"font-family:標楷體;\">），分子式</span>C25H32ClFO5<span style=\"font-family:標楷體;\">，</span>Clobetasol Propionate<span style=\"font-family:標楷體;\">為白色至近白色結晶，無味粉末，不溶於水。</span></p>",
+          "search_text": "10.1\n作用機轉\nClobetasol Propionate藥用頭皮洗劑0.5 mg/g含有Clobetasol Propionate屬於一種供局部皮膚使用的合成氟化皮質類固醇，該類固醇是由合成類固醇作為局部用抗發炎與抗搔癢劑主要的類別。Clobetasol Propionate的化學名為21-chloro-9-fluoro-11β,17-dihydroxy-16β-methyl-pregna-1,4-diene-3,20-dione 17-propionate. 具有化學結構式Clobetasol Propionate\nClobetasol Propionate分子量為466.97（CAS登錄號碼25122-46-7），分子式C25H32ClFO5，Clobetasol Propionate為白色至近白色結晶，無味粉末，不溶於水。",
+          "images": [
+            {
+              "filename": "",
+              "encoding": "base64",
+              "encoded_characters": 41872
+            }
+          ],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "10.2",
+          "parent_id": "10",
+          "level": 2,
+          "number": "10.2",
+          "title": "藥效藥理特性",
+          "title_html": "藥效藥理特性",
+          "path": [
+            "藥理特性",
+            "藥效藥理特性"
+          ],
+          "content_text": "類似其它局部外用類固醇，Clobetasol Propionate藥用頭皮洗劑0.5 mg/g具有抗發炎、抗搔癢、和血管收縮性質，局部外用類固醇的抗發炎活性的作用機轉一般未明，但皮質類固醇係經由誘導磷脂酶A2（Phospolipase A2）抑制蛋白（合稱為脂皮質素（Lipocortins））來發揮作用，推定此類蛋白係經由抑制強力發炎媒介物質諸如前列腺素（Prostaglandins）和白三烯（Leukotrienes）的共通前驅物花生油酸（Arachidonic Acid）的釋放，來控制強力發炎媒介物質諸如前列腺素和白三烯的合成，花生油酸係藉磷脂酶A2而從細胞膜磷脂質釋放出。",
+          "content_html": "<p style=\"margin-left:1.0cm;\"><span style=\"font-family:標楷體;\">類似其它局部外用類固醇，</span>Clobetasol Propionate<span style=\"font-family:標楷體;\">藥用頭皮洗劑</span>0.5 mg/g<span style=\"font-family:標楷體;\">具有抗發炎、抗搔癢、和血管收縮性質，局部外用類固醇的抗發炎活性的作用機轉一般未明，但皮質類固醇係經由誘導磷脂酶</span>A2<span style=\"font-family:標楷體;\">（</span>Phospolipase A2<span style=\"font-family:標楷體;\">）抑制蛋白（合稱為脂皮質素（</span>Lipocortins<span style=\"font-family:標楷體;\">））來發揮作用，推定此類蛋白係經由抑制強力發炎媒介物質諸如前列腺素（</span>Prostaglandins<span style=\"font-family:標楷體;\">）和白三烯（</span>Leukotrienes<span style=\"font-family:標楷體;\">）的共通前驅物花生油酸（</span>Arachidonic Acid<span style=\"font-family:標楷體;\">）的釋放，來控制強力發炎媒介物質諸如前列腺素和白三烯的合成，花生油酸係藉磷脂酶</span>A2<span style=\"font-family:標楷體;\">而從細胞膜磷脂質釋放出。</span></p>",
+          "search_text": "10.2\n藥效藥理特性\n類似其它局部外用類固醇，Clobetasol Propionate藥用頭皮洗劑0.5 mg/g具有抗發炎、抗搔癢、和血管收縮性質，局部外用類固醇的抗發炎活性的作用機轉一般未明，但皮質類固醇係經由誘導磷脂酶A2（Phospolipase A2）抑制蛋白（合稱為脂皮質素（Lipocortins））來發揮作用，推定此類蛋白係經由抑制強力發炎媒介物質諸如前列腺素（Prostaglandins）和白三烯（Leukotrienes）的共通前驅物花生油酸（Arachidonic Acid）的釋放，來控制強力發炎媒介物質諸如前列腺素和白三烯的合成，花生油酸係藉磷脂酶A2而從細胞膜磷脂質釋放出。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "10.3",
+          "parent_id": "10",
+          "level": 2,
+          "number": "10.3",
+          "title": "臨床前安全性資料",
+          "title_html": "臨床前安全性資料",
+          "path": [
+            "藥理特性",
+            "臨床前安全性資料"
+          ],
+          "content_text": "詳見第5.5節。",
+          "content_html": "<p><span style=\"font-family:標楷體;\">詳見第</span>5.5<span style=\"font-family:標楷體;\">節。</span></p>",
+          "search_text": "10.3\n臨床前安全性資料\n詳見第5.5節。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "11",
+          "parent_id": null,
+          "level": 1,
+          "number": "11",
+          "title": "藥物動力學特性",
+          "title_html": "藥物動力學特性",
+          "path": [
+            "藥物動力學特性"
+          ],
+          "content_text": "（依文獻記載） 局部外用皮質類固醇的經皮吸收程度係由多項因素決定，決定因素包括賦形劑、表皮障壁的完好性、和封閉性，局部外用皮質類固醇可從正常完好的皮膚吸收，而當皮膚出現發炎及/或其它疾病病程時，可能增加經皮吸收。 由於施藥後的皮質類固醇血循環濃度通常低於可檢測限度，因此並無有關人類使用局部外用皮質類固醇的藥物動力學的相關資料，於此種情況下，使用包括下視丘-腦垂腺-腎上腺（HPA）軸測試、與局部血管收縮二者的藥效學，來作為評估全身系統和相對強度的替代之道。 於評估對HPA軸抑制的可能性的調查研究中，使用Clobetasol Propionate藥用頭皮洗劑0.5 mg/g，結果導致12位青少年病人中，有5位（42%）出現可驗證的HPA軸抑制現象（參考第5.1節）。 Clobetasol Propionate藥用頭皮洗劑0.5 mg/g於血管收縮的研究中，顯示Clobetasol Propionate屬強效皮質類固醇。",
+          "content_html": "<p style=\"margin-left:14.2pt;\"><span style=\"font-family:標楷體;\">（依文獻記載）</span></p><p style=\"margin-left:14.2pt;\"><span style=\"font-family:標楷體;\">局部外用皮質類固醇的經皮吸收程度係由多項因素決定，決定因素包括賦形劑、表皮障壁的完好性、和封閉性，局部外用皮質類固醇可從正常完好的皮膚吸收，而當皮膚出現發炎及</span>/<span style=\"font-family:標楷體;\">或其它疾病病程時，可能增加經皮吸收。</span></p><p style=\"margin-left:14.2pt;\"><span style=\"font-family:標楷體;\">由於施藥後的皮質類固醇血循環濃度通常低於可檢測限度，因此並無有關人類使用局部外用皮質類固醇的藥物動力學的相關資料，於此種情況下，使用包括下視丘</span>-<span style=\"font-family:標楷體;\">腦垂腺</span>-<span style=\"font-family:標楷體;\">腎上腺（</span>HPA<span style=\"font-family:標楷體;\">）軸測試、與局部血管收縮二者的藥效學，來作為評估全身系統和相對強度的替代之道。</span></p><p style=\"margin-left:14.2pt;\"><span style=\"font-family:標楷體;\">於評估對</span>HPA<span style=\"font-family:標楷體;\">軸抑制的可能性的調查研究中，使用</span>Clobetasol Propionate<span style=\"font-family:標楷體;\">藥用頭皮洗劑</span>0.5 mg/g<span style=\"font-family:標楷體;\">，結果導致</span>12<span style=\"font-family:標楷體;\">位青少年病人中，有</span>5<span style=\"font-family:標楷體;\">位（</span>42%<span style=\"font-family:標楷體;\">）出現可驗證的</span>HPA<span style=\"font-family:標楷體;\">軸抑制現象（參考第</span>5.1<span style=\"font-family:標楷體;\">節）。</span></p><p style=\"margin-left:14.2pt;\">Clobetasol Propionate<span style=\"font-family:標楷體;\">藥用頭皮洗劑</span>0.5 mg/g<span style=\"font-family:標楷體;\">於血管收縮的研究中，顯示</span>Clobetasol Propionate<span style=\"font-family:標楷體;\">屬強效皮質類固醇。</span></p>",
+          "search_text": "11\n藥物動力學特性\n（依文獻記載） 局部外用皮質類固醇的經皮吸收程度係由多項因素決定，決定因素包括賦形劑、表皮障壁的完好性、和封閉性，局部外用皮質類固醇可從正常完好的皮膚吸收，而當皮膚出現發炎及/或其它疾病病程時，可能增加經皮吸收。 由於施藥後的皮質類固醇血循環濃度通常低於可檢測限度，因此並無有關人類使用局部外用皮質類固醇的藥物動力學的相關資料，於此種情況下，使用包括下視丘-腦垂腺-腎上腺（HPA）軸測試、與局部血管收縮二者的藥效學，來作為評估全身系統和相對強度的替代之道。 於評估對HPA軸抑制的可能性的調查研究中，使用Clobetasol Propionate藥用頭皮洗劑0.5 mg/g，結果導致12位青少年病人中，有5位（42%）出現可驗證的HPA軸抑制現象（參考第5.1節）。 Clobetasol Propionate藥用頭皮洗劑0.5 mg/g於血管收縮的研究中，顯示Clobetasol Propionate屬強效皮質類固醇。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "12",
+          "parent_id": null,
+          "level": 1,
+          "number": "12",
+          "title": "臨床試驗資料",
+          "title_html": "臨床試驗資料",
+          "path": [
+            "臨床試驗資料"
+          ],
+          "content_text": "（依文獻記載） 已經於兩項臨床試驗，共290位患有中度頭皮乾癬至重度頭皮乾癬的病人，評估Clobetasol Propionate藥用頭皮洗劑0.5 mg/g的安全性與功效；兩項臨床試驗中，病人接受Clobetasol Propionate藥用頭皮洗劑0.5 mg/g或其所含之賦形劑治療。每日施用一次並等待15分鐘後，再讓藥用頭皮洗劑起泡且清洗去除，共經歷4週時間，療效研究結果顯示於下表。 Clobetasol Propionate藥用頭皮洗劑 n （%） 試驗A 試驗B 病人總數 95 99 成功率1 -於終點2 40 （42.1%） 28 （28.3%） 終點時頭皮乾癬參數清除（無）的病人 紅斑3 脫落鱗屑3 斑塊增厚3 17 （17.9%） 21 （22.1%） 35 （36.8%） 12 （12.1%） 15 （15.2%） 34 （34.3%） 1成功率係定義為：基於醫師使用Global Severity Scale來評估頭皮乾癬，評分0 至5分，評級屬0（清除）或1（最小）的病人比例。 2於治療期期間，對個體於四週或末次的觀察記錄（若無法取得後基準線資料，則採用基準線資料）。 3基於0至3分頭皮乾癬參數量，評分0（清除）的病人。",
+          "content_html": "<p style=\"margin-left:14.2pt;\"><span style=\"font-family:標楷體;\">（依文獻記載）</span></p><p style=\"margin-left:14.2pt;\"><span style=\"font-family:標楷體;\">已經於兩項臨床試驗，共</span>290<span style=\"font-family:標楷體;\">位患有中度頭皮乾癬至重度頭皮乾癬的病人，評估</span>Clobetasol Propionate<span style=\"font-family:標楷體;\">藥用頭皮洗劑</span>0.5 mg/g<span style=\"font-family:標楷體;\">的安全性與功效；兩項臨床試驗中，病人接受</span>Clobetasol Propionate<span style=\"font-family:標楷體;\">藥用頭皮洗劑</span>0.5 mg/g<span style=\"font-family:標楷體;\">或其所含之賦形劑治療。每日施用一次並等待</span>15<span style=\"font-family:標楷體;\">分鐘後，再讓藥用頭皮洗劑起泡且清洗去除，共經歷</span>4<span style=\"font-family:標楷體;\">週時間，療效研究結果顯示於下表。</span></p><figure class=\"table\" style=\"width:323.55pt;\"><table><tbody><tr><td style=\"border:1.0pt solid windowtext;padding:0cm 5.4pt;vertical-align:top;width:148.5pt;\">&nbsp;</td><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:none;border-right-style:solid;border-top-style:solid;border-width:1.0pt;padding:0cm 5.4pt;width:175.05pt;\" colspan=\"2\"><p style=\"text-align:center;\">Clobetasol Propionate<span style=\"font-family:標楷體;\">藥用頭皮洗劑</span></p><p style=\"text-align:center;\">n&nbsp;<span style=\"font-family:標楷體;\">（</span>%<span style=\"font-family:標楷體;\">）</span></p></td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:148.5pt;\">&nbsp;</td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:92.1pt;\"><p style=\"text-align:center;\"><span style=\"font-family:標楷體;\">試驗</span>A</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:82.95pt;\"><p style=\"text-align:center;\"><span style=\"font-family:標楷體;\">試驗</span>B</p></td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:148.5pt;\"><span style=\"font-family:標楷體;\">病人總數</span></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;width:92.1pt;\"><p style=\"text-align:center;\">95</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;width:82.95pt;\"><p style=\"text-align:center;\">99</p></td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:148.5pt;\"><p><span style=\"font-family:標楷體;\">成功率</span><sup>1</sup></p><p>-<span style=\"font-family:標楷體;\">於終點</span><sup>2</sup></p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:92.1pt;\"><p style=\"text-align:center;\">40&nbsp;<span style=\"font-family:標楷體;\">（</span>42.1%<span style=\"font-family:標楷體;\">）</span></p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:82.95pt;\"><p style=\"text-align:center;\">28&nbsp;<span style=\"font-family:標楷體;\">（</span>28.3%<span style=\"font-family:標楷體;\">）</span></p></td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:148.5pt;\"><p><span style=\"font-family:標楷體;\">終點時頭皮乾癬參數清除（無）的病人</span></p><p><span style=\"font-family:標楷體;\">紅斑</span><sup>3</sup></p><p><span style=\"font-family:標楷體;\">脫落鱗屑</span><sup>3</sup></p><p><span style=\"font-family:標楷體;\">斑塊增厚</span><sup>3</sup></p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:92.1pt;\"><p>&nbsp;</p><p style=\"text-align:center;\">17&nbsp;<span style=\"font-family:標楷體;\">（</span>17.9%<span style=\"font-family:標楷體;\">）</span></p><p style=\"text-align:center;\">21&nbsp;<span style=\"font-family:標楷體;\">（</span>22.1%<span style=\"font-family:標楷體;\">）</span></p><p style=\"text-align:center;\">35&nbsp;<span style=\"font-family:標楷體;\">（</span>36.8%<span style=\"font-family:標楷體;\">）</span></p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:82.95pt;\"><p>&nbsp;</p><p>&nbsp; &nbsp;12&nbsp;<span style=\"font-family:標楷體;\">（</span>12.1%<span style=\"font-family:標楷體;\">）</span></p><p style=\"text-align:center;\">15&nbsp;<span style=\"font-family:標楷體;\">（</span>15.2%<span style=\"font-family:標楷體;\">）</span></p><p style=\"text-align:center;\">34&nbsp;<span style=\"font-family:標楷體;\">（</span>34.3%<span style=\"font-family:標楷體;\">）</span></p></td></tr></tbody></table></figure><p style=\"margin-left:21.25pt;\"><sup>1</sup><span style=\"font-family:標楷體;\">成功率係定義為：基於醫師使用</span>Global Severity Scale<span style=\"font-family:標楷體;\">來評估頭皮乾癬，評分</span>0&nbsp;<span style=\"font-family:標楷體;\">至</span>5<span style=\"font-family:標楷體;\">分，評級屬</span>0<span style=\"font-family:標楷體;\">（清除）或</span>1<span style=\"font-family:標楷體;\">（最小）的病人比例。</span></p><p style=\"margin-left:21.25pt;\"><sup>2</sup><span style=\"font-family:標楷體;\">於治療期期間，對個體於四週或末次的觀察記錄（若無法取得後基準線資料，則採用基準線資料）。</span></p><p style=\"margin-left:21.25pt;\"><sup>3</sup><span style=\"font-family:標楷體;\">基於</span>0<span style=\"font-family:標楷體;\">至</span>3<span style=\"font-family:標楷體;\">分頭皮乾癬參數量，評分</span>0<span style=\"font-family:標楷體;\">（清除）的病人。</span></p>",
+          "search_text": "12\n臨床試驗資料\n（依文獻記載） 已經於兩項臨床試驗，共290位患有中度頭皮乾癬至重度頭皮乾癬的病人，評估Clobetasol Propionate藥用頭皮洗劑0.5 mg/g的安全性與功效；兩項臨床試驗中，病人接受Clobetasol Propionate藥用頭皮洗劑0.5 mg/g或其所含之賦形劑治療。每日施用一次並等待15分鐘後，再讓藥用頭皮洗劑起泡且清洗去除，共經歷4週時間，療效研究結果顯示於下表。 Clobetasol Propionate藥用頭皮洗劑 n （%） 試驗A 試驗B 病人總數 95 99 成功率1 -於終點2 40 （42.1%） 28 （28.3%） 終點時頭皮乾癬參數清除（無）的病人 紅斑3 脫落鱗屑3 斑塊增厚3 17 （17.9%） 21 （22.1%） 35 （36.8%） 12 （12.1%） 15 （15.2%） 34 （34.3%） 1成功率係定義為：基於醫師使用Global Severity Scale來評估頭皮乾癬，評分0 至5分，評級屬0（清除）或1（最小）的病人比例。 2於治療期期間，對個體於四週或末次的觀察記錄（若無法取得後基準線資料，則採用基準線資料）。 3基於0至3分頭皮乾癬參數量，評分0（清除）的病人。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "13",
+          "parent_id": null,
+          "level": 1,
+          "number": "13",
+          "title": "包裝及儲存",
+          "title_html": "包裝及儲存",
+          "path": [
+            "包裝及儲存"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "13\n包裝及儲存",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "13.1",
+          "parent_id": "13",
+          "level": 2,
+          "number": "13.1",
+          "title": "包裝",
+          "title_html": "包裝",
+          "path": [
+            "包裝及儲存",
+            "包裝"
+          ],
+          "content_text": "4000毫升以下塑膠瓶裝。",
+          "content_html": "<p>4000<span style=\"font-family:標楷體;\">毫升以下塑膠瓶裝。</span></p>",
+          "search_text": "13.1\n包裝\n4000毫升以下塑膠瓶裝。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "13.2",
+          "parent_id": "13",
+          "level": 2,
+          "number": "13.2",
+          "title": "效期",
+          "title_html": "效期",
+          "path": [
+            "包裝及儲存",
+            "效期"
+          ],
+          "content_text": "如外包裝所示。",
+          "content_html": "<p><span style=\"font-family:標楷體;\">如外包裝所示。</span></p>",
+          "search_text": "13.2\n效期\n如外包裝所示。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "13.3",
+          "parent_id": "13",
+          "level": 2,
+          "number": "13.3",
+          "title": "儲存條件",
+          "title_html": "儲存條件",
+          "path": [
+            "包裝及儲存",
+            "儲存條件"
+          ],
+          "content_text": "25℃以下避光貯存。使用前及使用後請保持瓶蓋緊閉。",
+          "content_html": "<p>25℃<span style=\"font-family:標楷體;\">以下避光貯存。使用前及使用後請保持瓶蓋緊閉。</span></p>",
+          "search_text": "13.3\n儲存條件\n25℃以下避光貯存。使用前及使用後請保持瓶蓋緊閉。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "13.4",
+          "parent_id": "13",
+          "level": 2,
+          "number": "13.4",
+          "title": "儲存注意事項",
+          "title_html": "儲存注意事項",
+          "path": [
+            "包裝及儲存",
+            "儲存注意事項"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "13.4\n儲存注意事項",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "14",
+          "parent_id": null,
+          "level": 1,
+          "number": "14",
+          "title": "病人使用須知",
+          "title_html": "病人使用須知",
+          "path": [
+            "病人使用須知"
+          ],
+          "content_text": "Clobetasol Propionate藥用頭皮洗劑0.5 mg/g為強效局部外用類固醇配方，因藥物可能強力抑制下視丘-腦垂腺-腎上腺（HPA）軸，因此藥物的治療限連續使用4週，每週總劑量不可超過50克（g）（50毫升（ml）或1.75流體盎斯（fl. oz.））（參考第3.1節）。 須指示病人使用Clobetasol Propionate藥用頭皮洗劑0.5 mg/g的時間越短越好，若期望效果已達到就可停藥（參考第5.1節）。 由於數值上顯示有高度HPA軸抑制作用，故Clobetasol Propionate藥用頭皮洗劑0.5 mg/g不推薦用於18歲以下的病人。若未滿 18 歲兒童及青少年必須使用Clobetasol Propionate藥用頭皮洗劑0.5 mg/g，建議應每週回診評估。（參考第6.4節）。 在定期的醫療監督下，病人可重複接受Clobetasol Propionate藥用頭皮洗劑0.5 mg/g之療程，防止病情惡化。 使用局部外用皮質類固醇的病人必須獲得下列資訊與指示： 本藥須依據醫師指示使用，使用時間不可以長於處方時間，限供外用，避免接觸眼部。 本藥不可使用於任何非適應症病徵。 除非醫師指示，否則當藥品塗擦於頭皮上時，頭皮部位不可使用淋浴帽或浴帽覆蓋，因而形成封閉情況。 若有任何局部或全身性不良反應，病人應即刻告知醫師。 如同其它皮質類固醇，一旦病情獲得控制，即應停藥，若使用4週仍未見病情有任何改善，請回診請教您的醫師。 病人於用藥後應洗手。 若計劃進行手術時，應告知醫師正在使用Clobetasol Propionate藥用頭皮洗劑0.5 mg/g。 每週Clobetasol Propionate藥用頭皮洗劑0.5 mg/g的用量不可超過50克（50毫升或1.75fl.oz.）",
+          "content_html": "<p style=\"margin-left:14.2pt;\">Clobetasol Propionate<span style=\"font-family:標楷體;\">藥用頭皮洗劑</span>0.5 mg/g<span style=\"font-family:標楷體;\">為強效局部外用類固醇配方，因藥物可能強力抑制下視丘</span>-<span style=\"font-family:標楷體;\">腦垂腺</span>-<span style=\"font-family:標楷體;\">腎上腺（</span>HPA<span style=\"font-family:標楷體;\">）軸，因此藥物的治療限連續使用</span>4<span style=\"font-family:標楷體;\">週，每週總劑量不可超過</span>50<span style=\"font-family:標楷體;\">克（</span>g<span style=\"font-family:標楷體;\">）（</span>50<span style=\"font-family:標楷體;\">毫升（</span>ml<span style=\"font-family:標楷體;\">）或</span>1.75<span style=\"font-family:標楷體;\">流體盎斯（</span>fl. oz.<span style=\"font-family:標楷體;\">））（參考第</span>3.1<span style=\"font-family:標楷體;\">節）。</span></p><p style=\"margin-left:14.2pt;\"><span style=\"font-family:標楷體;\">須指示病人使用</span>Clobetasol Propionate<span style=\"font-family:標楷體;\">藥用頭皮洗劑</span>0.5 mg/g<span style=\"font-family:標楷體;\">的時間越短越好，若期望效果已達到就可停藥（參考第</span>5.1<span style=\"font-family:標楷體;\">節）。</span></p><p style=\"margin-left:14.2pt;\"><span style=\"font-family:標楷體;\">由於數值上顯示有高度</span>HPA<span style=\"font-family:標楷體;\">軸抑制作用，故</span>Clobetasol Propionate<span style=\"font-family:標楷體;\">藥用頭皮洗劑</span>0.5 mg/g<span style=\"font-family:標楷體;\">不推薦用於</span>18<span style=\"font-family:標楷體;\">歲以下的病人。若未滿</span> 18&nbsp;<span style=\"font-family:標楷體;\">歲兒童及青少年必須使用</span>Clobetasol Propionate<span style=\"font-family:標楷體;\">藥用頭皮洗劑</span>0.5 mg/g<span style=\"font-family:標楷體;\">，建議應每週回診評估。（參考第</span>6.4<span style=\"font-family:標楷體;\">節）。</span></p><p style=\"margin-left:14.2pt;\"><span style=\"font-family:標楷體;\">在定期的醫療監督下，病人可重複接受</span>Clobetasol Propionate<span style=\"font-family:標楷體;\">藥用頭皮洗劑</span>0.5 mg/g<span style=\"font-family:標楷體;\">之療程，防止病情惡化。</span></p><p style=\"margin-left:14.15pt;\"><span style=\"font-family:標楷體;\">使用局部外用皮質類固醇的病人必須獲得下列資訊與指示：</span></p><ul><li><span style=\"font-family:標楷體;\">本藥須依據醫師指示使用，使用時間不可以長於處方時間，限供外用，避免接觸眼部。</span></li><li><span style=\"font-family:標楷體;\">本藥不可使用於任何非適應症病徵。</span></li><li><span style=\"font-family:標楷體;\">除非醫師指示，否則當藥品塗擦於頭皮上時，頭皮部位不可使用淋浴帽或浴帽覆蓋，因而形成封閉情況。</span></li><li><span style=\"font-family:標楷體;\">若有任何局部或全身性不良反應，病人應即刻告知醫師。</span></li><li><span style=\"font-family:標楷體;\">如同其它皮質類固醇，一旦病情獲得控制，即應停藥，若使用</span>4<span style=\"font-family:標楷體;\">週仍未見病情有任何改善，請回診請教您的醫師。</span></li><li><span style=\"font-family:標楷體;\">病人於用藥後應洗手。</span></li><li><span style=\"font-family:標楷體;\">若計劃進行手術時，應告知醫師正在使用</span>Clobetasol Propionate<span style=\"font-family:標楷體;\">藥用頭皮洗劑</span>0.5 mg/g<span style=\"font-family:標楷體;\">。</span></li><li><span style=\"font-family:標楷體;\">每週</span>Clobetasol Propionate<span style=\"font-family:標楷體;\">藥用頭皮洗劑</span>0.5 mg/g<span style=\"font-family:標楷體;\">的用量不可超過</span>50<span style=\"font-family:標楷體;\">克（</span>50<span style=\"font-family:標楷體;\">毫升或</span>1.75fl.oz.<span style=\"font-family:標楷體;\">）</span></li></ul>",
+          "search_text": "14\n病人使用須知\nClobetasol Propionate藥用頭皮洗劑0.5 mg/g為強效局部外用類固醇配方，因藥物可能強力抑制下視丘-腦垂腺-腎上腺（HPA）軸，因此藥物的治療限連續使用4週，每週總劑量不可超過50克（g）（50毫升（ml）或1.75流體盎斯（fl. oz.））（參考第3.1節）。 須指示病人使用Clobetasol Propionate藥用頭皮洗劑0.5 mg/g的時間越短越好，若期望效果已達到就可停藥（參考第5.1節）。 由於數值上顯示有高度HPA軸抑制作用，故Clobetasol Propionate藥用頭皮洗劑0.5 mg/g不推薦用於18歲以下的病人。若未滿 18 歲兒童及青少年必須使用Clobetasol Propionate藥用頭皮洗劑0.5 mg/g，建議應每週回診評估。（參考第6.4節）。 在定期的醫療監督下，病人可重複接受Clobetasol Propionate藥用頭皮洗劑0.5 mg/g之療程，防止病情惡化。 使用局部外用皮質類固醇的病人必須獲得下列資訊與指示： 本藥須依據醫師指示使用，使用時間不可以長於處方時間，限供外用，避免接觸眼部。 本藥不可使用於任何非適應症病徵。 除非醫師指示，否則當藥品塗擦於頭皮上時，頭皮部位不可使用淋浴帽或浴帽覆蓋，因而形成封閉情況。 若有任何局部或全身性不良反應，病人應即刻告知醫師。 如同其它皮質類固醇，一旦病情獲得控制，即應停藥，若使用4週仍未見病情有任何改善，請回診請教您的醫師。 病人於用藥後應洗手。 若計劃進行手術時，應告知醫師正在使用Clobetasol Propionate藥用頭皮洗劑0.5 mg/g。 每週Clobetasol Propionate藥用頭皮洗劑0.5 mg/g的用量不可超過50克（50毫升或1.75fl.oz.）",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "15",
+          "parent_id": null,
+          "level": 1,
+          "number": "15",
+          "title": "其他",
+          "title_html": "其他",
+          "path": [
+            "其他"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "15\n其他",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        }
+      ],
+      "full_text": "1\n性狀\n1.1\n有效成分及含量\nEach gm contains：Clobetasol 17-Propionate 0.5 mg\n1.2\n賦形劑\nSodium Lauryl Ether Sulfate、Cocamidopropyl Betaine、Cocamide Diethanolamine、Polyquaternium 10、Ethanol、Citric Acid Monohydrate、Sodium Chloride、Purified Water。\n1.3\n劑型\n洗髮劑。\n1.4\n藥品外觀\n透明無色粘稠溶液。\n2\n適應症\n局部性治療成人之中度頭皮乾癬。\n3\n用法及用量\n3.1\n用法用量\n每日一次，將小量（約7.5毫升）Clobetasol Propionate藥用頭皮洗劑0.5 mg/g以薄膜形式施用於乾頭皮（並非濕頭皮）上，僅限用於患部，並留置15分鐘後，再將藥用頭皮洗劑起泡並清洗去除。 從頭皮撥開毛髮，暴露出患部，將藥用頭皮洗劑瓶對準病灶位置上方，直接施用小量（約7.5毫升）Clobetasol Propionate藥用頭皮洗劑0.5 mg/g於病灶位置，讓藥品從瓶中自然流出（可溫和擠壓藥瓶）均勻推開，讓整個病灶部位都覆蓋有均勻薄膜，溫和按摩病灶部位，對其它病灶部位重複此種施藥過程。避免Clobetasol Propionate藥用頭皮洗劑0.5 mg/g接觸面部皮膚、眼部、或唇部 ; 一旦接觸時用清水徹底洗滌，施用Clobetasol Propionate藥用頭皮洗劑0.5 mg/g後請洗手。 讓藥用頭皮洗劑留置原位15分鐘，然後將整個頭皮和身體接觸到藥用頭皮洗劑部分（例如雙手、臉部、鼻、和肩膀）加水、起泡、且徹底清洗 ; 避免藥用頭皮洗劑接觸眼睛和嘴唇，儘量減少接觸身體的非患部皮膚區域。雖然無須額外的藥用頭皮洗劑來清洗頭髮，但若有所需，也可使用非含藥藥用洗髮精來洗髮。 治療以4週為限，如同其它皮質類固醇般，於病情獲得控制時，可減少使用次數 ; 此外，使用Clobetasol Propionate藥用頭皮洗劑0.5 mg/g 經過4週治療之後，病情仍然未能完全獲得控制，亦可使用強度較弱的局部外用皮質類固醇製劑來替代。若4週內病情未見任何改善，則必須重新診斷評估。 除非醫師指示，Clobetasol Propionate藥用頭皮洗劑0.5 mg/g不得合併封閉住敷料一起使用。\n3.2\n調製方式\n3.3\n特殊族群用法用量\n4\n禁忌\nClobetasol Propionate藥用頭皮洗劑0.5 mg/g禁用於對Clobetasol Propionate、其它皮質類固醇、或本製劑中的任一種成分過敏的病人。\n5\n警語及注意事項\n5.1\n警語/注意事項\n（依文獻記載） 限供外用，禁止使用於眼部 一般注意：Clobetasol Propionate乃強效局部外用皮質類固醇，於最低測試劑量仍然顯示可抑制下視丘-腦垂腺-腎上腺（HPA）軸。 局部外用皮質類固醇的全身性的吸收，可能產生可逆性HPA軸抑制作用，於停止治療後，可能出現糖皮質激素（Glucorticosteroid）缺乏現象；有些病人於治療中，經由局部外用皮質類固醇的全身性吸收，也可能出現庫欣氏症狀群（Cushing’s Syndrome）、高血糖和糖尿的表徵。 一般而言，長期持續使用皮質類固醇、使用封閉的頭巾、大範圍的使用或用於治療兒童均有較有可能引起全身反應。在這些情況下，應加強醫療監督，且定期評估病人是否出現下視丘-腦垂腺-腎上腺軸的機能抑制（HPA Axis Suppression），通常此類全身性作用會於治療停止後消除。然而，突然停藥可導致急性腎上腺功能不全，兒童特別容易出現此狀況。當停用局部外用皮質類固醇時，HPA軸的功能通常可迅速完全恢復；在少見的情況下可能出現糖皮質激素不足的徵象和症狀，需要經全身性補充皮質類固醇。 Clobetasol Propionate藥用頭皮洗劑0.5 mg/g不推薦用於18歲以下的病人，並嚴禁2歲以下之兒童使用。若未滿18歲兒童及青少年必須使用Clobetasol Propionate藥用頭皮洗劑0.5 mg/g，建議應每週回診評估。 當發生刺激現象時，應停用Clobetasol Propionate藥用頭皮洗劑0.5 mg/g，且給予適當治療；使用皮質類固醇所發生的過敏性接觸性皮膚炎，通常是藉著觀察無痊癒，而非觀察臨床惡化（如同大部分不含皮質類固醇的局部外用產品）作診斷，此項觀察須經過適當貼片試驗的證實。 當存在有皮膚感染的情況下，應使用適當抗黴菌劑或抗菌劑；如果未能即刻出現改善，則須停止使用Clobetasol Propionate藥用頭皮洗劑0.5 mg/g至感染獲得充分的控制為止。（參考第8.1節） 雖然Clobetasol Propionate藥用頭皮洗劑0.5 mg/g期望用來治療中度頭皮乾癬，但須注意身體的某些部位例如臉部、鼠蹊部、和腋窩於接受皮質類固醇治療後，比身體其它部位更容易出現萎縮性變化，Clobetasol Propionate藥用頭皮洗劑0.5 mg/g禁用於臉部、鼠蹊部、和腋窩。應避免Clobetasol Propionate藥用頭皮洗劑0.5 mg/g接觸眼睛和嘴唇。 一旦接觸時，徹底使用水清洗身體接觸過藥用頭皮洗劑的全部部位。 長期連續或不當使用局部皮質類固醇類藥品會導致停止治療後出現反彈性發作（局部類固醇戒斷反應）。嚴重反彈性發作範圍可能超出初始治療部位，其症狀可能以皮炎伴有強烈發紅、刺痛和灼熱感，特別使用於臉部和彎曲區域等較為嬌嫩皮膚部位時更容易發生。如果在治療成功後數天至數週內再次出現上述症狀，應懷疑可能為反彈性發作。另如需重新使用局部皮質類固醇類藥品，請謹慎評估其臨床效益與風險，或考慮改以其他治療方案替代。\n5.2\n藥物濫用及依賴性\n5.3\n操作機械能力\n5.4\n實驗室檢測\nCortrosyn刺激試驗有助於評估病人的 HPA 軸抑制現象。\n5.5\n其他注意事項\n致癌作用、致突變發生、生育力受損：尚未進行長期動物試驗來評估 Clobetasol Propionate 的致癌可能性。 依照體外試驗的結果，Clobetasol Propionate並未對中國倉鼠卵巢細胞（CHO細胞），造成染色體變異的增加，亦無代謝活化異常的情況；在小鼠口服投藥後的微核試驗，也呈現陰性反應。 尚未進行Clobetasol Propionate藥用頭皮洗劑0.5mg/g對生育力的影響的調查研究。\n6\n特殊族群注意事項\n6.1\n懷孕\n致畸胎作用：孕婦用藥類別C：實驗動物當接受以相對較低劑量濃度全身性投予皮質類固醇時，顯示皮質類固醇具有致畸胎作用，若干皮質類固醇於經皮施用於實驗動物也顯示具有致畸胎作用。 對大鼠進行Clobetasol Propionate使用皮膚的致畸胎作用研究，結果獲得引發母體毒性和胎兒影響的劑量係在每日0.05 mg/kg至0.5 mg/kg，此種劑量分別為人類使用Clobetasol Propionate藥用頭皮洗劑0.5 mg/g局部接觸的Clobetasol Propionate最大劑量的0.1倍至1.0倍左右。異常現象包括胎兒體重減少、臍帶疝氣、唇顎裂、骨骼骨化減少、和其它骨骼異常。 Clobetasol Propionate以0.1 mg/kg劑量，從懷孕第17日起皮下投予大鼠至產後21日，結果造成懷孕期的延長、胎鼠數目的減少、胎鼠於出生的死亡率增高、存活胎鼠開眼延遲，和毛髮長出的延遲。於0.05 mg/kg劑量，也觀察到胎鼠出生死亡率略微增高，0.05 mg/kg和0.1 mg/kg劑量分別為人類使用Clobetasol Propionate藥用頭皮洗劑0.5 mg/g時，暴露於Clobetasol Propionate局部最大劑量的0.1倍和0.2倍左右。 針對Clobetasol Propionate用於孕婦的致畸胎的可能性，尚未有充分且良好對照的研究，惟有於權衡利弊輕重，可能的效應大於對胚胎可能的風險時，才可於懷孕期使用Clobetasol Propionate藥用頭皮洗劑0.5 mg/g。\n6.2\n哺乳\n全身性投予皮質類固醇會出現於人類乳汁，可能抑制嬰兒的成長，干擾嬰兒內生性皮質類固醇的製造，或造成其它不良的影響。目前未知局部投予皮質類固醇，是否可能導致有足量的全身性吸收，因而在人類乳汁內產生可檢測數量；由於多項藥物都可能分泌於人類乳汁，因此哺乳婦使用Clobetasol Propionate藥用頭皮洗劑0.5 mg/g時應審慎。\n6.3\n有生育能力的女性與男性\n6.4\n小兒\n由於Clobetasol Propionate藥用頭皮洗劑0.5 mg/g具有強力HPA軸抑制作用，故不推薦用於18歲以下的病人，並嚴禁2歲以下兒童使用（參考第5.1節）。 Clobetasol Propionate藥用頭皮洗劑0. 5mg/g對HPA軸抑制作用的影響，係在一項12歲至17歲的青少年調查研究中進行評估，該項研究中，病人接受Clobetasol Propionate藥用頭皮洗劑0.5 mg/g治療，每日施用一次並等待15分鐘後，再讓藥用頭皮洗劑起泡且清洗去除，經4週後，12位接受評估的個體中，有5位出現HPA軸的抑制現象；五位出現HPA軸抑制的病人中，只有一位接受HPA軸的恢復試驗，該病人於兩週後恢復。 未曾對12歲以下的孩童進行調查研究，但因小兒科病人的皮膚表面積對身體質量比相對為較大，因此小兒科病人接受局部外用皮質類固醇治療時，比成人有更高的發生HPA軸抑制作用和庫欣氏症候群的風險；於治療期間和（或）於治療停藥後，也有較高的腎上腺機能不全的風險。局部外用皮質類固醇不當使用於嬰兒和兒童，曾經報告出現包括條紋等不良反應情況。 兒童使用局部外用皮質類固醇曾經報告出現HPA軸抑制、庫欣氏症候群、線性生長遲滯、體重增加延遲、和顱內高壓；兒童的腎上腺受抑制的表徵包括血漿皮質素濃度（Piasma Cortisol Levels）低，且對ACTH刺激不會發生反應；顱內高壓的表徵包括囪門鼓起、頭痛、和雙側視神經乳頭水腫。 由此Clobetasol Propionate藥用頭皮洗劑0.5 mg/g不推薦用於18歲以下病人，並嚴禁2歲以下兒童使用。若未滿18歲兒童及青少年必須使用Clobetasol Propionate藥用頭皮洗劑0.5 mg/g，建議應每週回診評估。\n6.5\n老年人\nClobetasol Propionate藥用頭皮洗劑0.5 mg/g的臨床研究並未含括65歲以上的病人，來判定老年病人的反應是否與年輕人不同；對老年病人的使用劑量須審慎選擇，通常由劑量範區的下限開始使用，因為老人可能有較高頻次會出現肝、腎、或心臟功能減低，和伴隨有其它疾病或需要其它藥物治療。\n6.6\n肝功能不全\n6.7\n腎功能不全\n6.8\n其他族群\n7\n交互作用\n目前尚無資訊。\n8\n副作用/不良反應\n（依文獻記載）\n8.1\n臨床重要副作用/不良反應\nClobetasol Propionate藥用頭皮洗劑0.5 mg/g的臨床試驗中，曾出現下列不良反應：灼燒感、針刺感、搔癢、水腫、毛囊炎、痤瘡、皮膚乾燥、刺激性皮膚炎、禿髮、蕁麻疹、皮膚萎縮、和毛細血管擴張。 下表描述於針對頭皮乾癬的第2期和第3期臨床試驗研究，曾出現於至少1%病人的不良反應情況。 身體系統大於1%之不良反應情況摘述 身體系統 Clobetasol Propionate 藥用頭皮洗劑 N=558 皮膚和附屬器官 49（8.8%） 皮膚不適 26（4.7%） 搔癢 3（0.5%） 全身 33（5.9%） 頭痛 10（1.8%） 依據上市後資料顯示，多數不良反應多屬於輕度至中度，與種族或性別無關，皮膚刺激的臨床徵候也不常見（0.5%）。所有臨床試驗中均無藥物相關的嚴重不良反應報告。 用藥後，若出現局部耐受不良徵狀，應暫時停用直到症狀解除為止 ; 若出現皮膚過敏徵狀，應立即停用。 以下根據身體系統及發生的絕對頻率，列出治療相關之不良反應 身體系統 發生率 不良反應 皮膚及皮下組織異常 常見（≧1/100 , <1/10） 少見（≧1/1000 , <1/100） 皮膚不適 面皰/毛囊炎 局部刺激 搔癢 蕁麻疹 微血管擴張 皮膚萎縮 眼睛異常常見（≧1/100 , <1/10）眼睛刺痛/灼熱 下列局部不良反應曾經報告於其它局部外用皮質類固醇，但不常見。如果使用封閉性敷料，特別是使用較高強度的皮質類固醇時，該等局部不良反應較為常見。不良反應係以發生率遞減的順序來列舉 : 色素沉著不足、口周圍皮膚炎、過敏性接觸性皮膚炎、繼發性感染、皮膚萎縮、條紋、和栗丘疹。 某些病人局部使用皮質類固醇經過全身性吸收，結果造成可逆性HPA軸抑制、庫欣氏症候群表徵、高血糖或糖尿。 長時間或大範圈使用強效皮質類固醇製劑可造成局部萎縮性變化，例如局部皮膚萎縮、皺紋、微血管擴張、紅斑、紫斑、接觸性皮膚炎 ; 於臉部塗抹超強效皮質類固醇可導致口圈皮膚炎、皮膚萎縮或玫瑰斑惡化。研發Clobetasol Propionate藥用頭皮洗劑0.5 mg/g時，曾進行特殊臨床試驗，利用超音波測量13位病人的皮膚厚度，評估皮膚萎縮情形。病人使用此藥用頭皮洗劑治療4週後，並未觀察到皮膚變薄的情形。 皮膚和皮下組織疾病-戒斷反應(頻率未知)：皮膚發紅，可能會蔓延超出初始治療區域，灼熱或刺痛感，搔癢，皮膚脫屑，滲膿。\n8.2\n臨床試驗經驗\n8.3\n上市後經驗\n9\n過量\n（依文獻記載） 局部施用Clobetasol Propionate藥用頭皮洗劑0.5 mg/g，可能吸收至出現全身性影響的劑量（參考第5.1節）。\n10\n藥理特性\n10.1\n作用機轉\nClobetasol Propionate藥用頭皮洗劑0.5 mg/g含有Clobetasol Propionate屬於一種供局部皮膚使用的合成氟化皮質類固醇，該類固醇是由合成類固醇作為局部用抗發炎與抗搔癢劑主要的類別。Clobetasol Propionate的化學名為21-chloro-9-fluoro-11β,17-dihydroxy-16β-methyl-pregna-1,4-diene-3,20-dione 17-propionate. 具有化學結構式Clobetasol Propionate\nClobetasol Propionate分子量為466.97（CAS登錄號碼25122-46-7），分子式C25H32ClFO5，Clobetasol Propionate為白色至近白色結晶，無味粉末，不溶於水。\n10.2\n藥效藥理特性\n類似其它局部外用類固醇，Clobetasol Propionate藥用頭皮洗劑0.5 mg/g具有抗發炎、抗搔癢、和血管收縮性質，局部外用類固醇的抗發炎活性的作用機轉一般未明，但皮質類固醇係經由誘導磷脂酶A2（Phospolipase A2）抑制蛋白（合稱為脂皮質素（Lipocortins））來發揮作用，推定此類蛋白係經由抑制強力發炎媒介物質諸如前列腺素（Prostaglandins）和白三烯（Leukotrienes）的共通前驅物花生油酸（Arachidonic Acid）的釋放，來控制強力發炎媒介物質諸如前列腺素和白三烯的合成，花生油酸係藉磷脂酶A2而從細胞膜磷脂質釋放出。\n10.3\n臨床前安全性資料\n詳見第5.5節。\n11\n藥物動力學特性\n（依文獻記載） 局部外用皮質類固醇的經皮吸收程度係由多項因素決定，決定因素包括賦形劑、表皮障壁的完好性、和封閉性，局部外用皮質類固醇可從正常完好的皮膚吸收，而當皮膚出現發炎及/或其它疾病病程時，可能增加經皮吸收。 由於施藥後的皮質類固醇血循環濃度通常低於可檢測限度，因此並無有關人類使用局部外用皮質類固醇的藥物動力學的相關資料，於此種情況下，使用包括下視丘-腦垂腺-腎上腺（HPA）軸測試、與局部血管收縮二者的藥效學，來作為評估全身系統和相對強度的替代之道。 於評估對HPA軸抑制的可能性的調查研究中，使用Clobetasol Propionate藥用頭皮洗劑0.5 mg/g，結果導致12位青少年病人中，有5位（42%）出現可驗證的HPA軸抑制現象（參考第5.1節）。 Clobetasol Propionate藥用頭皮洗劑0.5 mg/g於血管收縮的研究中，顯示Clobetasol Propionate屬強效皮質類固醇。\n12\n臨床試驗資料\n（依文獻記載） 已經於兩項臨床試驗，共290位患有中度頭皮乾癬至重度頭皮乾癬的病人，評估Clobetasol Propionate藥用頭皮洗劑0.5 mg/g的安全性與功效；兩項臨床試驗中，病人接受Clobetasol Propionate藥用頭皮洗劑0.5 mg/g或其所含之賦形劑治療。每日施用一次並等待15分鐘後，再讓藥用頭皮洗劑起泡且清洗去除，共經歷4週時間，療效研究結果顯示於下表。 Clobetasol Propionate藥用頭皮洗劑 n （%） 試驗A 試驗B 病人總數 95 99 成功率1 -於終點2 40 （42.1%） 28 （28.3%） 終點時頭皮乾癬參數清除（無）的病人 紅斑3 脫落鱗屑3 斑塊增厚3 17 （17.9%） 21 （22.1%） 35 （36.8%） 12 （12.1%） 15 （15.2%） 34 （34.3%） 1成功率係定義為：基於醫師使用Global Severity Scale來評估頭皮乾癬，評分0 至5分，評級屬0（清除）或1（最小）的病人比例。 2於治療期期間，對個體於四週或末次的觀察記錄（若無法取得後基準線資料，則採用基準線資料）。 3基於0至3分頭皮乾癬參數量，評分0（清除）的病人。\n13\n包裝及儲存\n13.1\n包裝\n4000毫升以下塑膠瓶裝。\n13.2\n效期\n如外包裝所示。\n13.3\n儲存條件\n25℃以下避光貯存。使用前及使用後請保持瓶蓋緊閉。\n13.4\n儲存注意事項\n14\n病人使用須知\nClobetasol Propionate藥用頭皮洗劑0.5 mg/g為強效局部外用類固醇配方，因藥物可能強力抑制下視丘-腦垂腺-腎上腺（HPA）軸，因此藥物的治療限連續使用4週，每週總劑量不可超過50克（g）（50毫升（ml）或1.75流體盎斯（fl. oz.））（參考第3.1節）。 須指示病人使用Clobetasol Propionate藥用頭皮洗劑0.5 mg/g的時間越短越好，若期望效果已達到就可停藥（參考第5.1節）。 由於數值上顯示有高度HPA軸抑制作用，故Clobetasol Propionate藥用頭皮洗劑0.5 mg/g不推薦用於18歲以下的病人。若未滿 18 歲兒童及青少年必須使用Clobetasol Propionate藥用頭皮洗劑0.5 mg/g，建議應每週回診評估。（參考第6.4節）。 在定期的醫療監督下，病人可重複接受Clobetasol Propionate藥用頭皮洗劑0.5 mg/g之療程，防止病情惡化。 使用局部外用皮質類固醇的病人必須獲得下列資訊與指示： 本藥須依據醫師指示使用，使用時間不可以長於處方時間，限供外用，避免接觸眼部。 本藥不可使用於任何非適應症病徵。 除非醫師指示，否則當藥品塗擦於頭皮上時，頭皮部位不可使用淋浴帽或浴帽覆蓋，因而形成封閉情況。 若有任何局部或全身性不良反應，病人應即刻告知醫師。 如同其它皮質類固醇，一旦病情獲得控制，即應停藥，若使用4週仍未見病情有任何改善，請回診請教您的醫師。 病人於用藥後應洗手。 若計劃進行手術時，應告知醫師正在使用Clobetasol Propionate藥用頭皮洗劑0.5 mg/g。 每週Clobetasol Propionate藥用頭皮洗劑0.5 mg/g的用量不可超過50克（50毫升或1.75fl.oz.）\n15\n其他",
+      "main_factories": [
+        {
+          "number": "1",
+          "name": "寶齡富錦生技股份有限公司平鎮廠",
+          "address": "桃園市平鎮區興隆路２６６號"
+        }
+      ],
+      "sub_factories": [],
+      "companies": [
+        {
+          "number": "1",
+          "name": "寶齡富錦生技股份有限公司",
+          "address": "台北市南港區園區街三號16樓"
+        }
+      ]
+    }
+  ]
+}

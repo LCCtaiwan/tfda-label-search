@@ -1,0 +1,917 @@
+{
+  "schema_version": 1,
+  "retrieved_at": "2026-11-30T18:59:00.259329+00:00",
+  "source": {
+    "provider": "衛生福利部食品藥物管理署",
+    "endpoint": "https://mcp.fda.gov.tw/Serv/Query.asmx/GetDrugDoc",
+    "query": {
+      "license": "",
+      "s_code": "",
+      "startdate": "2023/10/19",
+      "enddate": "2023/10/19"
+    }
+  },
+  "document_count": 1,
+  "invalid_xml_chars_removed": 0,
+  "documents": [
+    {
+      "id": "衛署藥輸字第021502號:3",
+      "source_kind": "tfda_structured_insert",
+      "license_no": "衛署藥輸字第021502號",
+      "matched_license_code": "",
+      "matched_nhi_code": "",
+      "drug_name_zh": "卡黴速停乳膏１％",
+      "drug_name_en": "CANESTEN 1% CREAM",
+      "drug_category": "醫師藥師藥劑生指示藥品",
+      "display_category": "",
+      "version": "3",
+      "approved_at": "2023-10-19",
+      "characteristics": {
+        "html": "<p>【產品說明】<br>1、本藥成分 Clotrimazole 於人體外及人體內皆具有廣效抗黴菌效果，包括皮膚真菌屬、酵母菌屬、黴菌等。除了抗黴菌效果，clotrimazole 也可以作用在葛蘭氏陽性細菌(Streptococci/Staphylococci/Gardnerella vaginalis) 及 葛 蘭 氏 陰 性 細 菌(Bacteroides)等。Clotrimazole 的作用形式主要為抑菌或是殺菌(依其在感染部位的濃度而定)。<br>2、本藥在依建議用量使用時，僅有極少量的 Clotrimazole 會透過完整或發炎的皮膚吸收進入人體血液循環，因此不太可能導致可預見的全身性反應或作用。</p>",
+        "text": "【產品說明】 1、本藥成分 Clotrimazole 於人體外及人體內皆具有廣效抗黴菌效果，包括皮膚真菌屬、酵母菌屬、黴菌等。除了抗黴菌效果，clotrimazole 也可以作用在葛蘭氏陽性細菌(Streptococci/Staphylococci/Gardnerella vaginalis) 及 葛 蘭 氏 陰 性 細 菌(Bacteroides)等。Clotrimazole 的作用形式主要為抑菌或是殺菌(依其在感染部位的濃度而定)。 2、本藥在依建議用量使用時，僅有極少量的 Clotrimazole 會透過完整或發炎的皮膚吸收進入人體血液循環，因此不太可能導致可預見的全身性反應或作用。"
+      },
+      "warning": {
+        "html": "",
+        "text": ""
+      },
+      "sections": [
+        {
+          "id": "1",
+          "parent_id": null,
+          "level": 1,
+          "number": "1",
+          "title": "成分",
+          "title_html": "成分",
+          "path": [
+            "成分"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "1\n成分",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.1",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.1",
+          "title": "有效成分及含量",
+          "title_html": "有效成分及含量",
+          "path": [
+            "成分",
+            "有效成分及含量"
+          ],
+          "content_text": "有效成分及含量:每公克乳膏含 10 毫克之 clotrimazole。",
+          "content_html": "<p style=\"margin-left:17.9pt;\"><span style=\"color:#353334;font-family:標楷體;\"><strong>有效成分及含量:每公克乳膏含&nbsp;10&nbsp;毫克之&nbsp;clotrimazole。</strong></span></p>",
+          "search_text": "1.1\n有效成分及含量\n有效成分及含量:每公克乳膏含 10 毫克之 clotrimazole。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.2",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.2",
+          "title": "其他成分(賦形劑)",
+          "title_html": "其他成分(賦形劑)",
+          "path": [
+            "成分",
+            "其他成分(賦形劑)"
+          ],
+          "content_text": "Purified water, benzyl alcohol, cetostearyl alcohol,polysorbate 60, octyldodecanol,sorbitan monostearate, cetyl palmitate",
+          "content_html": "<p><span style=\"color:#353334;font-family:標楷體;\">Purified&nbsp;water,&nbsp;benzyl&nbsp;alcohol, cetostearyl&nbsp;alcohol,polysorbate&nbsp;60,&nbsp;octyldodecanol,sorbitan&nbsp;monostearate,&nbsp;cetyl&nbsp;palmitate</span></p>",
+          "search_text": "1.2\n其他成分(賦形劑)\nPurified water, benzyl alcohol, cetostearyl alcohol,polysorbate 60, octyldodecanol,sorbitan monostearate, cetyl palmitate",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "2",
+          "parent_id": null,
+          "level": 1,
+          "number": "2",
+          "title": "用途(適應症)",
+          "title_html": "用途(適應症)",
+          "path": [
+            "用途(適應症)"
+          ],
+          "content_text": "治療皮膚表淺性黴菌感染，如足癬(香港腳)、股癬、汗斑。 念珠菌陰唇炎、念珠菌龜頭炎。",
+          "content_html": "<p><span style=\"color:#353334;font-family:標楷體;\">治療皮膚表淺性黴菌感染，如足癬(香港腳)、股癬、汗斑。</span></p><p><span style=\"color:#353334;font-family:標楷體;\">念珠菌陰唇炎、念珠菌龜頭炎。</span></p>",
+          "search_text": "2\n用途(適應症)\n治療皮膚表淺性黴菌感染，如足癬(香港腳)、股癬、汗斑。 念珠菌陰唇炎、念珠菌龜頭炎。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3",
+          "parent_id": null,
+          "level": 1,
+          "number": "3",
+          "title": "使用上注意事項",
+          "title_html": "使用上注意事項",
+          "path": [
+            "使用上注意事項"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3\n使用上注意事項",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": true
+          }
+        },
+        {
+          "id": "3.1",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.1",
+          "title": "有下列情形者，請勿使用",
+          "title_html": "有下列情形者，請勿使用",
+          "path": [
+            "使用上注意事項",
+            "有下列情形者，請勿使用"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.1\n有下列情形者，請勿使用",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.1.1",
+          "parent_id": "3.1",
+          "level": 3,
+          "number": "3.1.1",
+          "title": "對clotrimazole、cetostearl alcohol 或對Canesten 乳膏中的其他成分過敏者。",
+          "title_html": "對clotrimazole、cetostearl alcohol 或對Canesten 乳膏中的其他成分過敏者。",
+          "path": [
+            "使用上注意事項",
+            "有下列情形者，請勿使用",
+            "對clotrimazole、cetostearl alcohol 或對Canesten 乳膏中的其他成分過敏者。"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.1.1\n對clotrimazole、cetostearl alcohol 或對Canesten 乳膏中的其他成分過敏者。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.2",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.2",
+          "title": "有下列情形者，使用前請洽醫師診治",
+          "title_html": "有下列情形者，使用前請洽醫師診治",
+          "path": [
+            "使用上注意事項",
+            "有下列情形者，使用前請洽醫師診治"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.2\n有下列情形者，使用前請洽醫師診治",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.2.1",
+          "parent_id": "3.2",
+          "level": 3,
+          "number": "3.2.1",
+          "title": "深部皮膚組織感染。",
+          "title_html": "深部皮膚組織感染。",
+          "path": [
+            "使用上注意事項",
+            "有下列情形者，使用前請洽醫師診治",
+            "深部皮膚組織感染。"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.2.1\n深部皮膚組織感染。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.3",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.3",
+          "title": "有下列情形者，使用前請先諮詢醫師藥師藥劑生",
+          "title_html": "有下列情形者，使用前請先諮詢醫師藥師藥劑生",
+          "path": [
+            "使用上注意事項",
+            "有下列情形者，使用前請先諮詢醫師藥師藥劑生"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.3\n有下列情形者，使用前請先諮詢醫師藥師藥劑生",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.3.1",
+          "parent_id": "3.3",
+          "level": 3,
+          "number": "3.3.1",
+          "title": "兒童、孕婦、可能懷孕婦女及哺乳婦。",
+          "title_html": "兒童、孕婦、可能懷孕婦女及哺乳婦。",
+          "path": [
+            "使用上注意事項",
+            "有下列情形者，使用前請先諮詢醫師藥師藥劑生",
+            "兒童、孕婦、可能懷孕婦女及哺乳婦。"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.3.1\n兒童、孕婦、可能懷孕婦女及哺乳婦。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.3.2",
+          "parent_id": "3.3",
+          "level": 3,
+          "number": "3.3.2",
+          "title": "正在接受醫師治療。",
+          "title_html": "正在接受醫師治療。",
+          "path": [
+            "使用上注意事項",
+            "有下列情形者，使用前請先諮詢醫師藥師藥劑生",
+            "正在接受醫師治療。"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.3.2\n正在接受醫師治療。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.3.3",
+          "parent_id": "3.3",
+          "level": 3,
+          "number": "3.3.3",
+          "title": "患部在臉上。",
+          "title_html": "患部在臉上。",
+          "path": [
+            "使用上注意事項",
+            "有下列情形者，使用前請先諮詢醫師藥師藥劑生",
+            "患部在臉上。"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.3.3\n患部在臉上。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.3.4",
+          "parent_id": "3.3",
+          "level": 3,
+          "number": "3.3.4",
+          "title": "患部化膿。",
+          "title_html": "患部化膿。",
+          "path": [
+            "使用上注意事項",
+            "有下列情形者，使用前請先諮詢醫師藥師藥劑生",
+            "患部化膿。"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.3.4\n患部化膿。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.4",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.4",
+          "title": "其他使用上注意事項",
+          "title_html": "其他使用上注意事項",
+          "path": [
+            "使用上注意事項",
+            "其他使用上注意事項"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.4\n其他使用上注意事項",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.4.1",
+          "parent_id": "3.4",
+          "level": 3,
+          "number": "3.4.1",
+          "title": "為防止兒童誤食請妥善保管。",
+          "title_html": "為防止兒童誤食請妥善保管。",
+          "path": [
+            "使用上注意事項",
+            "其他使用上注意事項",
+            "為防止兒童誤食請妥善保管。"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.4.1\n為防止兒童誤食請妥善保管。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.4.2",
+          "parent_id": "3.4",
+          "level": 3,
+          "number": "3.4.2",
+          "title": "避免陽光直射。",
+          "title_html": "避免陽光直射。",
+          "path": [
+            "使用上注意事項",
+            "其他使用上注意事項",
+            "避免陽光直射。"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.4.2\n避免陽光直射。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.4.3",
+          "parent_id": "3.4",
+          "level": 3,
+          "number": "3.4.3",
+          "title": "勿超過建議使用量。",
+          "title_html": "勿超過建議使用量。",
+          "path": [
+            "使用上注意事項",
+            "其他使用上注意事項",
+            "勿超過建議使用量。"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.4.3\n勿超過建議使用量。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.4.4",
+          "parent_id": "3.4",
+          "level": 3,
+          "number": "3.4.4",
+          "title": "使用部位或周圍髒污時，請洗乾淨後再用藥。",
+          "title_html": "使用部位或周圍髒污時，請洗乾淨後再用藥。",
+          "path": [
+            "使用上注意事項",
+            "其他使用上注意事項",
+            "使用部位或周圍髒污時，請洗乾淨後再用藥。"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.4.4\n使用部位或周圍髒污時，請洗乾淨後再用藥。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.4.5",
+          "parent_id": "3.4",
+          "level": 3,
+          "number": "3.4.5",
+          "title": "使用本藥前後應徹底洗淨雙手。",
+          "title_html": "使用本藥前後應徹底洗淨雙手。",
+          "path": [
+            "使用上注意事項",
+            "其他使用上注意事項",
+            "使用本藥前後應徹底洗淨雙手。"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.4.5\n使用本藥前後應徹底洗淨雙手。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.4.6",
+          "parent_id": "3.4",
+          "level": 3,
+          "number": "3.4.6",
+          "title": "本藥限於皮膚外用不得內服，或使用於眼睛內，亦不得用於眼睛四周或黏膜(如口腔、 鼻腔等)，濕疹、浸潤、潰爛、龜裂或嚴重外傷的患部。",
+          "title_html": "本藥限於皮膚外用不得內服，或使用於眼睛內，亦不得用於眼睛四周或黏膜(如口腔、 鼻腔等)，濕疹、浸潤、潰爛、龜裂或嚴重外傷的患部。",
+          "path": [
+            "使用上注意事項",
+            "其他使用上注意事項",
+            "本藥限於皮膚外用不得內服，或使用於眼睛內，亦不得用於眼睛四周或黏膜(如口腔、 鼻腔等)，濕疹、浸潤、潰爛、龜裂或嚴重外傷的患部。"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.4.6\n本藥限於皮膚外用不得內服，或使用於眼睛內，亦不得用於眼睛四周或黏膜(如口腔、 鼻腔等)，濕疹、浸潤、潰爛、龜裂或嚴重外傷的患部。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.4.7",
+          "parent_id": "3.4",
+          "level": 3,
+          "number": "3.4.7",
+          "title": "請注意不要誤入眼睛。萬一誤入眼睛，請立刻以水或溫水沖洗，並立即前往眼科就醫。",
+          "title_html": "請注意不要誤入眼睛。萬一誤入眼睛，請立刻以水或溫水沖洗，並立即前往眼科就醫。",
+          "path": [
+            "使用上注意事項",
+            "其他使用上注意事項",
+            "請注意不要誤入眼睛。萬一誤入眼睛，請立刻以水或溫水沖洗，並立即前往眼科就醫。"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.4.7\n請注意不要誤入眼睛。萬一誤入眼睛，請立刻以水或溫水沖洗，並立即前往眼科就醫。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.4.8",
+          "parent_id": "3.4",
+          "level": 3,
+          "number": "3.4.8",
+          "title": "本藥勿使用於大面積之體表 (以使用者的兩手掌面積為參考)。",
+          "title_html": "本藥勿使用於大面積之體表   (以使用者的兩手掌面積為參考)。",
+          "path": [
+            "使用上注意事項",
+            "其他使用上注意事項",
+            "本藥勿使用於大面積之體表 (以使用者的兩手掌面積為參考)。"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.4.8\n本藥勿使用於大面積之體表 (以使用者的兩手掌面積為參考)。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.4.9",
+          "parent_id": "3.4",
+          "level": 3,
+          "number": "3.4.9",
+          "title": "使用後請保持塗抹部位透氣，勿密封，以免增加副作用。",
+          "title_html": "使用後請保持塗抹部位透氣，勿密封，以免增加副作用。",
+          "path": [
+            "使用上注意事項",
+            "其他使用上注意事項",
+            "使用後請保持塗抹部位透氣，勿密封，以免增加副作用。"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.4.9\n使用後請保持塗抹部位透氣，勿密封，以免增加副作用。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.4.10",
+          "parent_id": "3.4",
+          "level": 3,
+          "number": "3.4.10",
+          "title": "一般黴菌感染療程至少為 2 週，視感染的程度、部位而定。使用本藥須完成全部療程。",
+          "title_html": "一般黴菌感染療程至少為 2 週，視感染的程度、部位而定。使用本藥須完成全部療程。",
+          "path": [
+            "使用上注意事項",
+            "其他使用上注意事項",
+            "一般黴菌感染療程至少為 2 週，視感染的程度、部位而定。使用本藥須完成全部療程。"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.4.10\n一般黴菌感染療程至少為 2 週，視感染的程度、部位而定。使用本藥須完成全部療程。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.4.11",
+          "parent_id": "3.4",
+          "level": 3,
+          "number": "3.4.11",
+          "title": "念珠菌陰道炎可以經由性接觸而相互感染，所以性伴侶有念珠菌龜頭炎或包皮炎應 一起接受治療。",
+          "title_html": "念珠菌陰道炎可以經由性接觸而相互感染，所以性伴侶有念珠菌龜頭炎或包皮炎應 一起接受治療。",
+          "path": [
+            "使用上注意事項",
+            "其他使用上注意事項",
+            "念珠菌陰道炎可以經由性接觸而相互感染，所以性伴侶有念珠菌龜頭炎或包皮炎應 一起接受治療。"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.4.11\n念珠菌陰道炎可以經由性接觸而相互感染，所以性伴侶有念珠菌龜頭炎或包皮炎應 一起接受治療。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.4.12",
+          "parent_id": "3.4",
+          "level": 3,
+          "number": "3.4.12",
+          "title": "本藥塗抹在生殖器部位（女性：陰唇和外陰部附近；男性：包皮和龜頭）時，可能會降低乳膠產品例如保險套及避孕隔膜的有效性與安全性，這些作用為暫時性且只在治療期間發生。",
+          "title_html": "本藥塗抹在生殖器部位（女性：陰唇和外陰部附近；男性：包皮和龜頭）時，可能會降低乳膠產品例如保險套及避孕隔膜的有效性與安全性，這些作用為暫時性且只在治療期間發生。",
+          "path": [
+            "使用上注意事項",
+            "其他使用上注意事項",
+            "本藥塗抹在生殖器部位（女性：陰唇和外陰部附近；男性：包皮和龜頭）時，可能會降低乳膠產品例如保險套及避孕隔膜的有效性與安全性，這些作用為暫時性且只在治療期間發生。"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.4.12\n本藥塗抹在生殖器部位（女性：陰唇和外陰部附近；男性：包皮和龜頭）時，可能會降低乳膠產品例如保險套及避孕隔膜的有效性與安全性，這些作用為暫時性且只在治療期間發生。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.4.13",
+          "parent_id": "3.4",
+          "level": 3,
+          "number": "3.4.13",
+          "title": "經諮詢醫師藥師藥劑生後，如果將本藥局部使用在乳頭區域，餵乳前請洗淨乳房。",
+          "title_html": "經諮詢醫師藥師藥劑生後，如果將本藥局部使用在乳頭區域，餵乳前請洗淨乳房。",
+          "path": [
+            "使用上注意事項",
+            "其他使用上注意事項",
+            "經諮詢醫師藥師藥劑生後，如果將本藥局部使用在乳頭區域，餵乳前請洗淨乳房。"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.4.13\n經諮詢醫師藥師藥劑生後，如果將本藥局部使用在乳頭區域，餵乳前請洗淨乳房。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "4",
+          "parent_id": null,
+          "level": 1,
+          "number": "4",
+          "title": "用法用量",
+          "title_html": "用法用量",
+          "path": [
+            "用法用量"
+          ],
+          "content_text": "一天二次，塗於患部，兒童不宜使用。 為確保完全痊癒，即使症狀已消失，還是應依照療程如下： 皮癬菌病 (Dermatomycoses) 3-4 星期 紅癬 (Erythrasma) 2-4 星期 變色糠疹 (汗斑) (Pityriasis Versicolor) 1-3 星期 念珠菌陰唇炎、念珠菌龜頭炎 (Candida vulvitis, Candida balanitis) 1-2 星期 將乳膏薄薄塗抹於患部，並輕輕揉搓。擠用 0.5 公分左右的藥膏即足以治療約手掌大面 積的患部。",
+          "content_html": "<figure class=\"table\"><table><tbody><tr><td style=\"border:1.0pt solid #353334;height:26.9pt;padding:0cm;vertical-align:top;width:320.65pt;\"><p><span style=\"color:hsl(0,0%,0%);font-family:標楷體;\">一天二次，塗於患部，兒童不宜使用。</span></p><p><span style=\"color:hsl(0,0%,0%);font-family:標楷體;\">為確保完全痊癒，即使症狀已消失，還是應依照療程如下：</span></p></td><td style=\"border-bottom-style:solid;border-color:#353334;border-left-style:none;border-right-style:solid;border-top-style:solid;border-width:1.0pt;height:26.9pt;padding:0cm;vertical-align:top;width:86.65pt;\"><p style=\"margin-left:0cm;\">&nbsp;</p></td></tr><tr><td style=\"border-bottom-style:solid;border-color:#353334;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;height:15.95pt;padding:0cm;vertical-align:top;width:320.65pt;\"><span style=\"color:hsl(0,0%,0%);font-family:標楷體;\">皮癬菌病 (Dermatomycoses)</span></td><td style=\"border-bottom:1.0pt solid #353334;border-left-style:none;border-right:1.0pt solid #353334;border-top-style:none;height:15.95pt;padding:0cm;vertical-align:top;width:86.65pt;\"><p style=\"margin-left:0cm;text-align:right;\"><span style=\"color:hsl(0,0%,0%);font-family:標楷體;\">3-4 星期</span></p></td></tr><tr><td style=\"border-bottom-style:solid;border-color:#353334;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;height:15.8pt;padding:0cm;vertical-align:top;width:320.65pt;\"><span style=\"color:hsl(0,0%,0%);font-family:標楷體;\">紅癬 (Erythrasma)</span></td><td style=\"border-bottom:1.0pt solid #353334;border-left-style:none;border-right:1.0pt solid #353334;border-top-style:none;height:15.8pt;padding:0cm;vertical-align:top;width:86.65pt;\"><p style=\"margin-left:0cm;text-align:right;\"><span style=\"color:hsl(0,0%,0%);font-family:標楷體;\">2-4 星期</span></p></td></tr><tr><td style=\"border-bottom-style:solid;border-color:#353334;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;height:15.9pt;padding:0cm;vertical-align:top;width:320.65pt;\"><span style=\"color:hsl(0,0%,0%);font-family:標楷體;\">變色糠疹 (汗斑) (Pityriasis&nbsp;Versicolor)</span></td><td style=\"border-bottom:1.0pt solid #353334;border-left-style:none;border-right:1.0pt solid #353334;border-top-style:none;height:15.9pt;padding:0cm;vertical-align:top;width:86.65pt;\"><p style=\"margin-left:0cm;text-align:right;\"><span style=\"color:hsl(0,0%,0%);font-family:標楷體;\">1-3 星期</span></p></td></tr><tr><td style=\"border-bottom-style:solid;border-color:#353334;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;height:26.95pt;padding:0cm;vertical-align:top;width:320.65pt;\"><p><span style=\"color:hsl(0,0%,0%);font-family:標楷體;\">念珠菌陰唇炎、念珠菌龜頭炎&nbsp;(Candida&nbsp;vulvitis,&nbsp;Candida</span></p><p><span style=\"color:hsl(0,0%,0%);font-family:標楷體;\">balanitis)</span></p></td><td style=\"border-bottom:1.0pt solid #353334;border-left-style:none;border-right:1.0pt solid #353334;border-top-style:none;height:26.95pt;padding:0cm;vertical-align:top;width:86.65pt;\"><p style=\"margin-left:0cm;text-align:right;\"><span style=\"color:hsl(0,0%,0%);font-family:標楷體;\">1-2 星期</span></p></td></tr><tr><td style=\"border-bottom-style:solid;border-color:#353334;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;height:26.85pt;padding:0cm;vertical-align:top;width:407.3pt;\" colspan=\"2\"><p style=\"margin-left:3.55pt;\"><span style=\"color:hsl(0,0%,0%);font-family:標楷體;\">將乳膏薄薄塗抹於患部，並輕輕揉搓。擠用&nbsp;0.5&nbsp;公分左右的藥膏即足以治療約手掌大面</span></p><p style=\"margin-left:3.55pt;\"><span style=\"color:hsl(0,0%,0%);font-family:標楷體;\">積的患部。</span></p></td></tr></tbody></table></figure>",
+          "search_text": "4\n用法用量\n一天二次，塗於患部，兒童不宜使用。 為確保完全痊癒，即使症狀已消失，還是應依照療程如下： 皮癬菌病 (Dermatomycoses) 3-4 星期 紅癬 (Erythrasma) 2-4 星期 變色糠疹 (汗斑) (Pityriasis Versicolor) 1-3 星期 念珠菌陰唇炎、念珠菌龜頭炎 (Candida vulvitis, Candida balanitis) 1-2 星期 將乳膏薄薄塗抹於患部，並輕輕揉搓。擠用 0.5 公分左右的藥膏即足以治療約手掌大面 積的患部。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5",
+          "parent_id": null,
+          "level": 1,
+          "number": "5",
+          "title": "警語",
+          "title_html": "警語",
+          "path": [
+            "警語"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "5\n警語",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": true
+          }
+        },
+        {
+          "id": "5.2",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.1",
+          "title": "使用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生",
+          "title_html": "使用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生",
+          "path": [
+            "警語",
+            "使用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生"
+          ],
+          "content_text": "身體部位 副作用 皮膚 局部皮膚刺激及灼熱感。 過敏性皮膚炎。(例如:紅、腫、水泡、脫皮、搔癢等。)",
+          "content_html": "<figure class=\"table\"><table><tbody><tr><td style=\"border:1.0pt solid black;height:13.4pt;padding:0cm;vertical-align:top;width:70.85pt;\"><p style=\"margin-left:5.0pt;\"><span style=\"font-family:標楷體;\">身體部位</span></p></td><td style=\"border-bottom-style:solid;border-color:black;border-left-style:none;border-right-style:solid;border-top-style:solid;border-width:1.0pt;height:13.4pt;padding:0cm;vertical-align:top;width:315.55pt;\"><p style=\"margin-left:5.05pt;\">副作用</p></td></tr><tr><td style=\"border-bottom-style:solid;border-color:black;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;height:13.45pt;padding:0cm;vertical-align:top;width:70.85pt;\" rowspan=\"2\"><p style=\"margin-left:5.0pt;\"><span style=\"font-family:標楷體;\">皮膚</span></p></td><td style=\"border-bottom:1.0pt solid black;border-left-style:none;border-right:1.0pt solid black;border-top-style:none;height:13.45pt;padding:0cm;vertical-align:top;width:315.55pt;\"><p style=\"margin-left:5.05pt;\"><span style=\"font-family:標楷體;\">局部皮膚刺激及灼熱感。</span></p></td></tr><tr><td style=\"border-bottom:1.0pt solid black;border-left-style:none;border-right:1.0pt solid black;border-top-style:none;height:13.35pt;padding:0cm;vertical-align:top;width:315.55pt;\"><p style=\"margin-left:5.05pt;\"><span style=\"font-family:標楷體;\">過敏性皮膚炎。(例如:紅、腫、水泡、脫皮、搔癢等。)</span></p></td></tr></tbody></table></figure>",
+          "search_text": "5.1\n使用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生\n身體部位 副作用 皮膚 局部皮膚刺激及灼熱感。 過敏性皮膚炎。(例如:紅、腫、水泡、脫皮、搔癢等。)",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.4",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.2",
+          "title": "使用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治",
+          "title_html": "使用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治",
+          "path": [
+            "警語",
+            "使用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "5.2\n使用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.2.1",
+          "parent_id": "5.4",
+          "level": 3,
+          "number": "5.2.1",
+          "title": "若有任何不適情況產生。",
+          "title_html": "若有任何不適情況產生。",
+          "path": [
+            "警語",
+            "使用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治",
+            "若有任何不適情況產生。"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "5.2.1\n若有任何不適情況產生。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.2.2",
+          "parent_id": "5.4",
+          "level": 3,
+          "number": "5.2.2",
+          "title": "自覺狀況沒有改善或更惡化。",
+          "title_html": "自覺狀況沒有改善或更惡化。",
+          "path": [
+            "警語",
+            "使用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治",
+            "自覺狀況沒有改善或更惡化。"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "5.2.2\n自覺狀況沒有改善或更惡化。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.2.3",
+          "parent_id": "5.4",
+          "level": 3,
+          "number": "5.2.3",
+          "title": "經治療後，一般黴菌一星期、股癬和體癬二星期、足癬四星期症狀會改善，若症狀沒有 改善，或症狀有改善但停藥後病情又復發。",
+          "title_html": "經治療後，一般黴菌一星期、股癬和體癬二星期、足癬四星期症狀會改善，若症狀沒有 改善，或症狀有改善但停藥後病情又復發。",
+          "path": [
+            "警語",
+            "使用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治",
+            "經治療後，一般黴菌一星期、股癬和體癬二星期、足癬四星期症狀會改善，若症狀沒有 改善，或症狀有改善但停藥後病情又復發。"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "5.2.3\n經治療後，一般黴菌一星期、股癬和體癬二星期、足癬四星期症狀會改善，若症狀沒有 改善，或症狀有改善但停藥後病情又復發。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.2.4",
+          "parent_id": "5.4",
+          "level": 3,
+          "number": "5.2.4",
+          "title": "如下表所示。",
+          "title_html": "如下表所示。",
+          "path": [
+            "警語",
+            "使用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治",
+            "如下表所示。"
+          ],
+          "content_text": "身體部位副作用 皮膚水泡、接觸性皮膚炎、紅斑、感覺異常、脫皮、搔癢、出疹、蕁麻疹、皮膚刺痛、皮膚灼燒感 免疫系統疾病過敏反應、全身性過敏性反應, 血管性水腫 血管疾病暈厥、低血壓 呼吸道疾病呼吸困難 一般疾病及塗抹部位局部刺痛、局部反應、水腫、疼痛",
+          "content_html": "<figure class=\"table\"><table><tbody><tr><td style=\"border:1.0pt solid windowtext;padding:0cm 5.4pt;vertical-align:top;width:70.9pt;\"><strong>身體部位</strong></td><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:none;border-right-style:solid;border-top-style:solid;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:318.9pt;\"><strong>副作用</strong></td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:70.9pt;\"><span style=\"color:black;\"><strong>皮膚</strong></span></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:318.9pt;\"><span style=\"color:black;\"><strong>水泡、接觸性皮膚炎、紅斑、感覺異常、脫皮、搔癢、出疹、蕁麻疹、皮膚刺痛、皮膚灼燒感</strong></span></td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:70.9pt;\"><span style=\"color:black;\"><strong>免疫系統疾病</strong></span></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:318.9pt;\"><span style=\"color:black;\"><strong>過敏反應、全身性過敏性反應,&nbsp;血管性水腫</strong></span></td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:70.9pt;\"><span style=\"color:black;\"><strong>血管疾病</strong></span></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:318.9pt;\"><span style=\"color:black;\"><strong>暈厥、低血壓</strong></span></td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:70.9pt;\"><span style=\"color:black;\"><strong>呼吸道疾病</strong></span></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:318.9pt;\"><span style=\"color:black;\"><strong>呼吸困難</strong></span></td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:70.9pt;\"><span style=\"color:black;\"><strong>一般疾病及塗抹部位</strong></span></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:318.9pt;\"><span style=\"color:black;\"><strong>局部刺痛、局部反應、水腫、疼痛</strong></span></td></tr></tbody></table></figure>",
+          "search_text": "5.2.4\n如下表所示。\n身體部位副作用 皮膚水泡、接觸性皮膚炎、紅斑、感覺異常、脫皮、搔癢、出疹、蕁麻疹、皮膚刺痛、皮膚灼燒感 免疫系統疾病過敏反應、全身性過敏性反應, 血管性水腫 血管疾病暈厥、低血壓 呼吸道疾病呼吸困難 一般疾病及塗抹部位局部刺痛、局部反應、水腫、疼痛",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6",
+          "parent_id": null,
+          "level": 1,
+          "number": "6",
+          "title": "包裝",
+          "title_html": "包裝",
+          "path": [
+            "包裝"
+          ],
+          "content_text": "100 公克以下鋁管裝。",
+          "content_html": "<p><span style=\"color:#353334;font-family:標楷體;\">100&nbsp;公克以下鋁管裝。</span></p>",
+          "search_text": "6\n包裝\n100 公克以下鋁管裝。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "7",
+          "parent_id": null,
+          "level": 1,
+          "number": "7",
+          "title": "儲存",
+          "title_html": "儲存",
+          "path": [
+            "儲存"
+          ],
+          "content_text": "攝氏 30 度以下。",
+          "content_html": "<p><span style=\"color:#353334;font-family:標楷體;\">攝氏&nbsp;30 度以下。</span></p>",
+          "search_text": "7\n儲存\n攝氏 30 度以下。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "section-39",
+          "parent_id": null,
+          "level": 1,
+          "number": "",
+          "title": "電 話：(02) 8101-1000",
+          "title_html": "電 話：(02) 8101-1000",
+          "path": [
+            "電 話：(02) 8101-1000"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "電 話：(02) 8101-1000",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "section-40",
+          "parent_id": null,
+          "level": 1,
+          "number": "",
+          "title": "Canesten 1% Cream / CCDS 05 / TW06 / 11112 M.L.No.:361",
+          "title_html": "Canesten 1% Cream / CCDS 05 / TW06 / 11112 M.L.No.:361",
+          "path": [
+            "Canesten 1% Cream / CCDS 05 / TW06 / 11112 M.L.No.:361"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "Canesten 1% Cream / CCDS 05 / TW06 / 11112 M.L.No.:361",
+          "images": [
+            {
+              "filename": "",
+              "encoding": "base64",
+              "encoded_characters": 83520
+            }
+          ],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        }
+      ],
+      "full_text": "【產品說明】 1、本藥成分 Clotrimazole 於人體外及人體內皆具有廣效抗黴菌效果，包括皮膚真菌屬、酵母菌屬、黴菌等。除了抗黴菌效果，clotrimazole 也可以作用在葛蘭氏陽性細菌(Streptococci/Staphylococci/Gardnerella vaginalis) 及 葛 蘭 氏 陰 性 細 菌(Bacteroides)等。Clotrimazole 的作用形式主要為抑菌或是殺菌(依其在感染部位的濃度而定)。 2、本藥在依建議用量使用時，僅有極少量的 Clotrimazole 會透過完整或發炎的皮膚吸收進入人體血液循環，因此不太可能導致可預見的全身性反應或作用。\n1\n成分\n1.1\n有效成分及含量\n有效成分及含量:每公克乳膏含 10 毫克之 clotrimazole。\n1.2\n其他成分(賦形劑)\nPurified water, benzyl alcohol, cetostearyl alcohol,polysorbate 60, octyldodecanol,sorbitan monostearate, cetyl palmitate\n2\n用途(適應症)\n治療皮膚表淺性黴菌感染，如足癬(香港腳)、股癬、汗斑。 念珠菌陰唇炎、念珠菌龜頭炎。\n3\n使用上注意事項\n3.1\n有下列情形者，請勿使用\n3.1.1\n對clotrimazole、cetostearl alcohol 或對Canesten 乳膏中的其他成分過敏者。\n3.2\n有下列情形者，使用前請洽醫師診治\n3.2.1\n深部皮膚組織感染。\n3.3\n有下列情形者，使用前請先諮詢醫師藥師藥劑生\n3.3.1\n兒童、孕婦、可能懷孕婦女及哺乳婦。\n3.3.2\n正在接受醫師治療。\n3.3.3\n患部在臉上。\n3.3.4\n患部化膿。\n3.4\n其他使用上注意事項\n3.4.1\n為防止兒童誤食請妥善保管。\n3.4.2\n避免陽光直射。\n3.4.3\n勿超過建議使用量。\n3.4.4\n使用部位或周圍髒污時，請洗乾淨後再用藥。\n3.4.5\n使用本藥前後應徹底洗淨雙手。\n3.4.6\n本藥限於皮膚外用不得內服，或使用於眼睛內，亦不得用於眼睛四周或黏膜(如口腔、 鼻腔等)，濕疹、浸潤、潰爛、龜裂或嚴重外傷的患部。\n3.4.7\n請注意不要誤入眼睛。萬一誤入眼睛，請立刻以水或溫水沖洗，並立即前往眼科就醫。\n3.4.8\n本藥勿使用於大面積之體表 (以使用者的兩手掌面積為參考)。\n3.4.9\n使用後請保持塗抹部位透氣，勿密封，以免增加副作用。\n3.4.10\n一般黴菌感染療程至少為 2 週，視感染的程度、部位而定。使用本藥須完成全部療程。\n3.4.11\n念珠菌陰道炎可以經由性接觸而相互感染，所以性伴侶有念珠菌龜頭炎或包皮炎應 一起接受治療。\n3.4.12\n本藥塗抹在生殖器部位（女性：陰唇和外陰部附近；男性：包皮和龜頭）時，可能會降低乳膠產品例如保險套及避孕隔膜的有效性與安全性，這些作用為暫時性且只在治療期間發生。\n3.4.13\n經諮詢醫師藥師藥劑生後，如果將本藥局部使用在乳頭區域，餵乳前請洗淨乳房。\n4\n用法用量\n一天二次，塗於患部，兒童不宜使用。 為確保完全痊癒，即使症狀已消失，還是應依照療程如下： 皮癬菌病 (Dermatomycoses) 3-4 星期 紅癬 (Erythrasma) 2-4 星期 變色糠疹 (汗斑) (Pityriasis Versicolor) 1-3 星期 念珠菌陰唇炎、念珠菌龜頭炎 (Candida vulvitis, Candida balanitis) 1-2 星期 將乳膏薄薄塗抹於患部，並輕輕揉搓。擠用 0.5 公分左右的藥膏即足以治療約手掌大面 積的患部。\n5\n警語\n5.1\n使用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生\n身體部位 副作用 皮膚 局部皮膚刺激及灼熱感。 過敏性皮膚炎。(例如:紅、腫、水泡、脫皮、搔癢等。)\n5.2\n使用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治\n5.2.1\n若有任何不適情況產生。\n5.2.2\n自覺狀況沒有改善或更惡化。\n5.2.3\n經治療後，一般黴菌一星期、股癬和體癬二星期、足癬四星期症狀會改善，若症狀沒有 改善，或症狀有改善但停藥後病情又復發。\n5.2.4\n如下表所示。\n身體部位副作用 皮膚水泡、接觸性皮膚炎、紅斑、感覺異常、脫皮、搔癢、出疹、蕁麻疹、皮膚刺痛、皮膚灼燒感 免疫系統疾病過敏反應、全身性過敏性反應, 血管性水腫 血管疾病暈厥、低血壓 呼吸道疾病呼吸困難 一般疾病及塗抹部位局部刺痛、局部反應、水腫、疼痛\n6\n包裝\n100 公克以下鋁管裝。\n7\n儲存\n攝氏 30 度以下。\n電 話：(02) 8101-1000\nCanesten 1% Cream / CCDS 05 / TW06 / 11112 M.L.No.:361",
+      "main_factories": [
+        {
+          "number": "1",
+          "name": "ENCUBE ETHICALS PVT. LTD.",
+          "address": "PLOT NO. C-1, MADKAIM INDUSTRIAL ESTATE, MADKAIM, POST: MARDOL, PONDA, GOA-403 404, INDIA"
+        }
+      ],
+      "sub_factories": [],
+      "companies": [
+        {
+          "number": "1",
+          "name": "台灣拜耳股份有限公司",
+          "address": "台北市信義區信義路5段7號53樓"
+        }
+      ]
+    }
+  ]
+}

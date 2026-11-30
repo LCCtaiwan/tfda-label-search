@@ -1,0 +1,987 @@
+{
+  "schema_version": 1,
+  "retrieved_at": "2026-11-30T18:46:12.374558+00:00",
+  "source": {
+    "provider": "衛生福利部食品藥物管理署",
+    "endpoint": "https://mcp.fda.gov.tw/Serv/Query.asmx/GetDrugDoc",
+    "query": {
+      "license": "",
+      "s_code": "",
+      "startdate": "2023/03/07",
+      "enddate": "2023/03/07"
+    }
+  },
+  "document_count": 1,
+  "invalid_xml_chars_removed": 0,
+  "documents": [
+    {
+      "id": "衛署藥輸字第024154號:2",
+      "source_kind": "tfda_structured_insert",
+      "license_no": "衛署藥輸字第024154號",
+      "matched_license_code": "",
+      "matched_nhi_code": "",
+      "drug_name_zh": "\"菲尼斯\" 吩坦尼注射液0.05毫克/毫升",
+      "drug_name_en": "FENTANYL-FRESENIUS INJECTION 0.05 MG/ML",
+      "drug_category": "限由醫師使用",
+      "display_category": "",
+      "version": "2",
+      "approved_at": "2023-03-07",
+      "characteristics": {
+        "html": "",
+        "text": ""
+      },
+      "warning": {
+        "html": "",
+        "text": ""
+      },
+      "sections": [
+        {
+          "id": "1",
+          "parent_id": null,
+          "level": 1,
+          "number": "1",
+          "title": "性狀",
+          "title_html": "性狀",
+          "path": [
+            "性狀"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "1\n性狀",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.1",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.1",
+          "title": "有效成分及含量",
+          "title_html": "有效成分及含量",
+          "path": [
+            "性狀",
+            "有效成分及含量"
+          ],
+          "content_text": "吩坦尼注射液為無菌、不含防腐劑的靜脈注射用等張水溶液。 每毫升溶液含有 50 µg fentanyl（為fentanyl citrate）。",
+          "content_html": "<p><span style=\"font-family:標楷體;\">吩坦尼注射液為無菌、不含防腐劑的靜脈注射用等張水溶液。</span></p><p><span style=\"font-family:標楷體;\">每毫升溶液含有</span> 50 µg fentanyl<span style=\"font-family:標楷體;\">（為</span>fentanyl citrate<span style=\"font-family:標楷體;\">）。</span></p>",
+          "search_text": "1.1\n有效成分及含量\n吩坦尼注射液為無菌、不含防腐劑的靜脈注射用等張水溶液。 每毫升溶液含有 50 µg fentanyl（為fentanyl citrate）。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.2",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.2",
+          "title": "賦形劑",
+          "title_html": "賦形劑",
+          "path": [
+            "性狀",
+            "賦形劑"
+          ],
+          "content_text": "氯化鈉、注射用水。",
+          "content_html": "<p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">氯化鈉、注射用水。</span></p>",
+          "search_text": "1.2\n賦形劑\n氯化鈉、注射用水。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.3",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.3",
+          "title": "劑型",
+          "title_html": "劑型",
+          "path": [
+            "性狀",
+            "劑型"
+          ],
+          "content_text": "注射劑。",
+          "content_html": "<p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">注射劑。</span></p>",
+          "search_text": "1.3\n劑型\n注射劑。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.4",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.4",
+          "title": "藥品外觀",
+          "title_html": "藥品外觀",
+          "path": [
+            "性狀",
+            "藥品外觀"
+          ],
+          "content_text": "琥珀色安瓿中的溶液是清澈、無色。",
+          "content_html": "<p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">琥珀色安瓿中的溶液是清澈、無色。</span></p>",
+          "search_text": "1.4\n藥品外觀\n琥珀色安瓿中的溶液是清澈、無色。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "2",
+          "parent_id": null,
+          "level": 1,
+          "number": "2",
+          "title": "適應症",
+          "title_html": "適應症",
+          "path": [
+            "適應症"
+          ],
+          "content_text": "麻醉和麻醉前給藥，急性疼痛之緊急治療。 【說明】 吩坦尼可用於下列情況： • 全身或局部麻醉的麻醉止痛輔助劑。 • 與神經阻斷劑併用當做手術前用藥、麻醉誘導劑及維持全身和局部麻醉的輔助用藥。 • 某些高風險病人進行大手術時，可將吩坦尼與氧氣併用做為麻醉劑。",
+          "content_html": "<p><span style=\"font-family:標楷體;\">麻醉和麻醉前給藥，急性疼痛之緊急治療。</span></p><p><span style=\"font-family:標楷體;\">【說明】</span></p><p><span style=\"font-family:標楷體;\">吩坦尼可用於下列情況：</span></p><p>•&nbsp;<span style=\"font-family:標楷體;\">全身或局部麻醉的麻醉止痛輔助劑。</span></p><p>•&nbsp;<span style=\"font-family:標楷體;\">與神經阻斷劑併用當做手術前用藥、麻醉誘導劑及維持全身和局部麻醉的輔助用藥。</span></p><p>•&nbsp;<span style=\"font-family:標楷體;\">某些高風險病人進行大手術時，可將吩坦尼與氧氣併用做為麻醉劑。</span></p>",
+          "search_text": "2\n適應症\n麻醉和麻醉前給藥，急性疼痛之緊急治療。 【說明】 吩坦尼可用於下列情況： • 全身或局部麻醉的麻醉止痛輔助劑。 • 與神經阻斷劑併用當做手術前用藥、麻醉誘導劑及維持全身和局部麻醉的輔助用藥。 • 某些高風險病人進行大手術時，可將吩坦尼與氧氣併用做為麻醉劑。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3",
+          "parent_id": null,
+          "level": 1,
+          "number": "3",
+          "title": "用法及用量",
+          "title_html": "用法及用量",
+          "path": [
+            "用法及用量"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3\n用法及用量",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.1",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.1",
+          "title": "用法用量",
+          "title_html": "用法用量",
+          "path": [
+            "用法及用量",
+            "用法用量"
+          ],
+          "content_text": "本藥限由醫師使用。 吩坦尼的劑量宜根據病人年齡、體重、身體狀況、潛在疾病、是否併用其它藥物、手術及麻醉的種類而定。 應降低年老及虛弱病人的起始劑量。決定後續劑量時，要將病人對起始劑量的反應 列入考慮。 為了避免心跳過慢，建議在麻醉誘導期之前靜脈注射少量的抗膽鹼藥物。 做為全身麻醉止痛輔助劑： 低劑量：2 µg/kg 低劑量的吩坦尼最適合比較疼痛的小手術。 中劑量：2-20 µg/kg 當手術較複雜時，則需要比較高的劑量，其作用時間則視劑量而定。 高劑量：20-50 µg/kg 在進行時間較長的大手術時，身體的壓力反應對人體有害，將吩坦尼 20-50 µg/kg 與笑氣／氧氣併用顯示能減輕以上的壓力反應，手術使用此範圍的高劑量後，可能會有手術後的呼吸抑制現象，因此在術後應注意呼吸並密切觀察。 25-250 µg/kg（0.5-5 毫升）的輔助劑量可視需要彈性給予以延長作用時間至手術完成為止。 做為麻醉劑： 當減輕手術時的壓力反應非常重要時，可給予吩坦尼 50-100 µg/kg 並與氧氣及肌肉鬆弛劑併用。這種技術能提供麻醉作用而不需添加額外的麻醉劑。吩坦尼的這種使用方法常被用於開心手術及其他需要保護心肌免受缺氧之苦的重要手術。",
+          "content_html": "<p><span style=\"font-family:標楷體;\">本藥限由醫師使用。</span></p><p><span style=\"font-family:標楷體;\">吩坦尼的劑量宜根據病人年齡、體重、身體狀況、潛在疾病、是否併用其它藥物、手術及麻醉的種類而定。</span></p><p><span style=\"font-family:標楷體;\">應降低年老及虛弱病人的起始劑量。決定後續劑量時，要將病人對起始劑量的反應</span>&nbsp;<span style=\"font-family:標楷體;\">列入考慮。</span></p><p><span style=\"font-family:標楷體;\">為了避免心跳過慢，建議在麻醉誘導期之前靜脈注射少量的抗膽鹼藥物。</span></p><ul><li><span style=\"font-family:標楷體;\">做為全身麻醉止痛輔助劑：</span></li></ul><p style=\"margin-left:18.0pt;\"><span style=\"font-family:標楷體;\">低劑量：</span>2 µg/kg</p><p style=\"margin-left:18.0pt;\"><span style=\"font-family:標楷體;\">低劑量的吩坦尼最適合比較疼痛的小手術。</span></p><p style=\"margin-left:18.0pt;\"><span style=\"font-family:標楷體;\">中劑量：</span>2-20 µg/kg</p><p style=\"margin-left:18.0pt;\"><span style=\"font-family:標楷體;\">當手術較複雜時，則需要比較高的劑量，其作用時間則視劑量而定。</span></p><p style=\"margin-left:18.0pt;\"><span style=\"font-family:標楷體;\">高劑量：</span>20-50 µg/kg</p><p style=\"margin-left:18.0pt;\"><span style=\"font-family:標楷體;\">在進行時間較長的大手術時，身體的壓力反應對人體有害，將吩坦尼</span> 20-50 µg/kg&nbsp;<span style=\"font-family:標楷體;\">與笑氣／氧氣併用顯示能減輕以上的壓力反應，手術使用此範圍的高劑量後，可能會有手術後的呼吸抑制現象，因此在術後應注意呼吸並密切觀察。</span></p><p style=\"margin-left:18.0pt;\">25-250 µg/kg<span style=\"font-family:標楷體;\">（</span>0.5-5&nbsp;<span style=\"font-family:標楷體;\">毫升）的輔助劑量可視需要彈性給予以延長作用時間至手術完成為止。</span></p><ul><li><span style=\"font-family:標楷體;\">做為麻醉劑：</span></li></ul><p><span style=\"font-family:標楷體;\">當減輕手術時的壓力反應非常重要時，可給予吩坦尼</span> 50-100 µg/kg&nbsp;<span style=\"font-family:標楷體;\">並與氧氣及肌肉鬆弛劑併用。這種技術能提供麻醉作用而不需添加額外的麻醉劑。吩坦尼的這種使用方法常被用於開心手術及其他需要保護心肌免受缺氧之苦的重要手術。</span></p>",
+          "search_text": "3.1\n用法用量\n本藥限由醫師使用。 吩坦尼的劑量宜根據病人年齡、體重、身體狀況、潛在疾病、是否併用其它藥物、手術及麻醉的種類而定。 應降低年老及虛弱病人的起始劑量。決定後續劑量時，要將病人對起始劑量的反應 列入考慮。 為了避免心跳過慢，建議在麻醉誘導期之前靜脈注射少量的抗膽鹼藥物。 做為全身麻醉止痛輔助劑： 低劑量：2 µg/kg 低劑量的吩坦尼最適合比較疼痛的小手術。 中劑量：2-20 µg/kg 當手術較複雜時，則需要比較高的劑量，其作用時間則視劑量而定。 高劑量：20-50 µg/kg 在進行時間較長的大手術時，身體的壓力反應對人體有害，將吩坦尼 20-50 µg/kg 與笑氣／氧氣併用顯示能減輕以上的壓力反應，手術使用此範圍的高劑量後，可能會有手術後的呼吸抑制現象，因此在術後應注意呼吸並密切觀察。 25-250 µg/kg（0.5-5 毫升）的輔助劑量可視需要彈性給予以延長作用時間至手術完成為止。 做為麻醉劑： 當減輕手術時的壓力反應非常重要時，可給予吩坦尼 50-100 µg/kg 並與氧氣及肌肉鬆弛劑併用。這種技術能提供麻醉作用而不需添加額外的麻醉劑。吩坦尼的這種使用方法常被用於開心手術及其他需要保護心肌免受缺氧之苦的重要手術。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.2",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.2",
+          "title": "調製方式",
+          "title_html": "調製方式",
+          "path": [
+            "用法及用量",
+            "調製方式"
+          ],
+          "content_text": "本注射液不得與其它藥品混合。必要時，本品可與氯化鈉或葡萄糖靜脈輸注液混合。此稀釋液可裝於塑膠輸注容器中。調配後的24小時內要用完。",
+          "content_html": "<p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">本注射液不得與其它藥品混合。必要時，本品可與氯化鈉或葡萄糖靜脈輸注液混合。此稀釋液可裝於塑膠輸注容器中。調配後的</span>24<span style=\"font-family:標楷體;\">小時內要用完。</span></p>",
+          "search_text": "3.2\n調製方式\n本注射液不得與其它藥品混合。必要時，本品可與氯化鈉或葡萄糖靜脈輸注液混合。此稀釋液可裝於塑膠輸注容器中。調配後的24小時內要用完。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.3",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.3",
+          "title": "特殊族群用法用量",
+          "title_html": "特殊族群用法用量",
+          "path": [
+            "用法及用量",
+            "特殊族群用法用量"
+          ],
+          "content_text": "用於兒童： 對介於 2-12 歲兒童的麻醉引導及維持劑量應降低至 2-3 µg/kg。 用於老年或虛弱病人： 與其他鴉片類藥物相同，在老年人（> 65 歲）及虛弱病人之起始劑量應降低，在決定補充劑量時，應考慮到起始劑量之影響。",
+          "content_html": "<p><span style=\"font-family:標楷體;\"><strong>用於兒童：</strong></span></p><p><span style=\"font-family:標楷體;\">對介於</span> 2-12&nbsp;<span style=\"font-family:標楷體;\">歲兒童的麻醉引導及維持劑量應降低至</span> 2-3 µg/kg<span style=\"font-family:標楷體;\">。</span></p><p><span style=\"font-family:標楷體;\"><strong>用於老年或虛弱病人：</strong></span></p><p><span style=\"font-family:標楷體;\">與其他鴉片類藥物相同，在老年人（</span>&gt; 65 <span style=\"font-family:標楷體;\">歲）及虛弱病人之起始劑量應降低，在決定補充劑量時，應考慮到起始劑量之影響。</span></p>",
+          "search_text": "3.3\n特殊族群用法用量\n用於兒童： 對介於 2-12 歲兒童的麻醉引導及維持劑量應降低至 2-3 µg/kg。 用於老年或虛弱病人： 與其他鴉片類藥物相同，在老年人（> 65 歲）及虛弱病人之起始劑量應降低，在決定補充劑量時，應考慮到起始劑量之影響。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "4",
+          "parent_id": null,
+          "level": 1,
+          "number": "4",
+          "title": "禁忌",
+          "title_html": "禁忌",
+          "path": [
+            "禁忌"
+          ],
+          "content_text": "已知對本品任何成分或其他鴉片類藥物無法耐受者。",
+          "content_html": "<p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">已知對本品任何成分或其他鴉片類藥物無法耐受者。</span></p>",
+          "search_text": "4\n禁忌\n已知對本品任何成分或其他鴉片類藥物無法耐受者。",
+          "images": [],
+          "style": {
+            "border": true,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5",
+          "parent_id": null,
+          "level": 1,
+          "number": "5",
+          "title": "警語及注意事項",
+          "title_html": "警語及注意事項",
+          "path": [
+            "警語及注意事項"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "5\n警語及注意事項",
+          "images": [],
+          "style": {
+            "border": true,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.1",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.1",
+          "title": "警語/注意事項",
+          "title_html": "警語/注意事項",
+          "path": [
+            "警語及注意事項",
+            "警語/注意事項"
+          ],
+          "content_text": "呼吸抑制 如同所有的強效鴉片類藥物，呼吸抑制作用與劑量相關，專一性的鴉片類藥物拮抗劑可消除此作用，由於呼吸抑制作用會比鴉片類藥物拮抗劑的藥效持續更長的時間，因此追加劑量是可能是需要的。深度止痛常伴隨顯著的呼吸抑制作用，此作用可能會持續或復發於手術後階段。因此，仍要適度地觀察病人。人工呼吸器和鴉片類藥物拮抗劑要隨時備妥。麻醉時的換氣過度會改變病人對二氧化碳的反應，進而影響術後呼吸。 肌肉僵硬 吩坦尼所引起的肌肉僵硬也會發生於胸部肌肉，但可採取下列措施來避免：慢速靜脈注射（通常使用較低劑量便已足夠）、手術前給與 benzodiazepine 類藥物及使用肌肉鬆弛劑。 可能會發生非癲癇性（肌）陣攣運動。 心血管異常 如果病人未使用足量的抗膽鹼藥物或吩坦尼與非抑制迷走神經作用之肌肉鬆弛劑併用時，可能會發生心跳過慢和心臟收縮不全。可用 atropine 治療心跳過慢。鴉片類藥物會誘發低血壓（特別是低血容量的病人）。應採取適當的措施來維持動脈血壓穩定。 特殊給藥情況 腦內壓不穩定的病人要避免靜脈快速注射鴉片類藥物；此類病人平均動脈血壓的暫時性降低偶而會併發短時間的顱內灌流壓降低。 長期接受鴉片類藥物治療或曾濫用鴉片類藥物的病人會需要較高劑量的吩坦尼。建議要降低年老及虛弱病人的劑量。病人有下列情況：無法控制的低甲狀腺素血症、肺部疾病、呼吸儲量降低、酒精中毒、肝或腎功能不全，建議要謹慎調整吩坦尼的劑量。此類病人也需延長手術後的觀察時間。 與神經阻斷劑（Neuroleptics）的交互作用 若將吩坦尼與神經阻斷劑併用，醫護人員需熟悉每種藥品的特性（特別是作用時間的差異性）。併用這兩種藥物時，病人較易發生低血壓。神經阻斷劑引起的錐體外徑症狀可用抗帕金森症藥物來控制。 血清素症候群(serotonin syndrome) 將吩坦尼與其他會影響到血清素神經傳導系統的藥物併用時應謹慎。 曾有併用opioid 類藥品與作用於血清素系統之藥品，發生危及生命之血清素症候群之通報案例，在建議劑量範圍內使用亦可能發生。作用於血清素系統之藥品包括：選擇性血清素回收抑制劑(SSRIs)、血清素與正腎上腺素回收抑制劑(SNRIs)、三環抗憂鬱劑(TCAs)、triptan類藥品、5-HT3受體拮抗劑、mirtazapine、trazodone、tramadol、單胺氧化酶抑制劑(MAOIs)、linezolid及靜脈注射甲基藍(methylene blue)等。 血清素症候群之症狀可能包括精神狀態改變（如：躁動、幻覺、昏迷）、自律神經失調（如：心搏過速、血壓不穩、體溫過高）、神經肌肉系統異常（如：反射過度、協調困難、僵直），可能伴隨腸胃道症狀（如：噁心、嘔吐、腹瀉）。症狀通常發生於藥品併用後幾小時至幾天內，但也可能延後發生。若懷疑病人發生血清素症候群，應停用本藥。 腎上腺功能不全 曾有使用opioid類藥品發生腎上腺功能不全之通報案例，多數案例發生於使用opioid類藥品超過一個月後。腎上腺功能不全可能以非特異性的症狀表現，包括：噁心、嘔吐、厭食、疲倦、虛弱、眩暈及低血壓等。 若懷疑病人發生腎上腺功能不全，應盡速進行相關檢查，倘經確診，應停用原本的opioid類藥品並持續使用皮質類固醇治療，直至腎上腺功能恢復。另可嘗試使用其他不同成分之opioid類藥品，因有些案例於更換其他不同成分之opioid類藥品後，未再出現腎上腺功能不全之情形。惟依現有資訊尚無法認定，是否有特定opioid類藥品發生腎上腺功能不全的風險較高。 併用benzodiazepine類藥品或其他中樞神經系統抑制劑 Opioid類藥品與benzodiazepine類藥品或其他中樞神經系統抑制劑（包括酒精）併用，可能導致重度鎮靜（profound sedation）、呼吸抑制、昏迷及死亡之風險，故僅限於其他治療方式均無法達到預期效果時，方可考慮併用，且應使用最低有效劑量及最短治療時間，並嚴密監測病人是否有呼吸抑制及鎮靜等相關症狀。",
+          "content_html": "<p><span style=\"font-family:標楷體;\"><strong>呼吸抑制</strong></span></p><p><span style=\"font-family:標楷體;\">如同所有的強效鴉片類藥物，呼吸抑制作用與劑量相關，專一性的鴉片類藥物拮抗劑可消除此作用，由於呼吸抑制作用會比鴉片類藥物拮抗劑的藥效持續更長的時間，因此追加劑量是可能是需要的。深度止痛常伴隨顯著的呼吸抑制作用，此作用可能會持續或復發於手術後階段。因此，仍要適度地觀察病人。人工呼吸器和鴉片類藥物拮抗劑要隨時備妥。麻醉時的換氣過度會改變病人對二氧化碳的反應，進而影響術後呼吸。</span></p><p><span style=\"font-family:標楷體;\"><strong>肌肉僵硬</strong></span></p><p><span style=\"font-family:標楷體;\">吩坦尼所引起的肌肉僵硬也會發生於胸部肌肉，但可採取下列措施來避免：慢速靜脈注射（通常使用較低劑量便已足夠）、手術前給與</span> benzodiazepine&nbsp;<span style=\"font-family:標楷體;\">類藥物及使用肌肉鬆弛劑。</span></p><p><span style=\"font-family:標楷體;\">可能會發生非癲癇性（肌）陣攣運動。</span></p><p><span style=\"font-family:標楷體;\"><strong>心血管異常</strong></span></p><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">如果病人未使用足量的抗膽鹼藥物或吩坦尼與非抑制迷走神經作用之肌肉鬆弛劑併用時，可能會發生心跳過慢和心臟收縮不全。可用</span> atropine&nbsp;<span style=\"font-family:標楷體;\">治療心跳過慢。鴉片類藥物會誘發低血壓（特別是低血容量的病人）。應採取適當的措施來維持動脈血壓穩定。</span></p><p><span style=\"font-family:標楷體;\"><strong>特殊給藥情況</strong></span></p><p><span style=\"font-family:標楷體;\">腦內壓不穩定的病人要避免靜脈快速注射鴉片類藥物；此類病人平均動脈血壓的暫時性降低偶而會併發短時間的顱內灌流壓降低。</span></p><p><span style=\"font-family:標楷體;\">長期接受鴉片類藥物治療或曾濫用鴉片類藥物的病人會需要較高劑量的吩坦尼。建議要降低年老及虛弱病人的劑量。病人有下列情況：無法控制的低甲狀腺素血症、肺部疾病、呼吸儲量降低、酒精中毒、肝或腎功能不全，建議要謹慎調整吩坦尼的劑量。此類病人也需延長手術後的觀察時間。</span></p><p><span style=\"font-family:標楷體;\"><strong>與神經阻斷劑（</strong></span><strong>Neuroleptics</strong><span style=\"font-family:標楷體;\"><strong>）的交互作用</strong></span></p><p><span style=\"font-family:標楷體;\">若將吩坦尼與神經阻斷劑併用，醫護人員需熟悉每種藥品的特性（特別是作用時間的差異性）。併用這兩種藥物時，病人較易發生低血壓。神經阻斷劑引起的錐體外徑症狀可用抗帕金森症藥物來控制。</span></p><p><span style=\"font-family:標楷體;\"><strong>血清素症候群</strong></span><strong>(serotonin syndrome)</strong></p><p><span style=\"font-family:標楷體;\">將吩坦尼與其他會影響到血清素神經傳導系統的藥物併用時應謹慎。</span></p><p><span style=\"font-family:標楷體;\">曾有併用</span>opioid&nbsp;<span style=\"font-family:標楷體;\">類藥品與作用於血清素系統之藥品，發生危及生命之血清素症候群之通報案例，在建議劑量範圍內使用亦可能發生。作用於血清素系統之藥品包括：選擇性血清素回收抑制劑</span>(SSRIs)<span style=\"font-family:標楷體;\">、血清素與正腎上腺素回收抑制劑</span>(SNRIs)<span style=\"font-family:標楷體;\">、三環抗憂鬱劑</span>(TCAs)<span style=\"font-family:標楷體;\">、</span>triptan<span style=\"font-family:標楷體;\">類藥品、</span>5-HT3<span style=\"font-family:標楷體;\">受體拮抗劑、</span>mirtazapine<span style=\"font-family:標楷體;\">、</span>trazodone<span style=\"font-family:標楷體;\">、</span>tramadol<span style=\"font-family:標楷體;\">、單胺氧化酶抑制劑</span>(MAOIs)<span style=\"font-family:標楷體;\">、</span>linezolid<span style=\"font-family:標楷體;\">及靜脈注射甲基藍</span>(methylene blue)<span style=\"font-family:標楷體;\">等。</span></p><p><span style=\"font-family:標楷體;\">血清素症候群之症狀可能包括精神狀態改變（如：躁動、幻覺、昏迷）、自律神經失調（如：心搏過速、血壓不穩、體溫過高）、神經肌肉系統異常（如：反射過度、協調困難、僵直），可能伴隨腸胃道症狀（如：噁心、嘔吐、腹瀉）。症狀通常發生於藥品併用後幾小時至幾天內，但也可能延後發生。若懷疑病人發生血清素症候群，應停用本藥。</span><br><span style=\"font-family:標楷體;\"><strong>腎上腺功能不全</strong></span></p><p><span style=\"font-family:標楷體;\">曾有使用</span>opioid<span style=\"font-family:標楷體;\">類藥品發生腎上腺功能不全之通報案例，多數案例發生於使用</span>opioid<span style=\"font-family:標楷體;\">類藥品超過一個月後。腎上腺功能不全可能以非特異性的症狀表現，包括：噁心、嘔吐、厭食、疲倦、虛弱、眩暈及低血壓等。</span></p><p><span style=\"font-family:標楷體;\">若懷疑病人發生腎上腺功能不全，應盡速進行相關檢查，倘經確診，應停用原本的</span>opioid<span style=\"font-family:標楷體;\">類藥品並持續使用皮質類固醇治療，直至腎上腺功能恢復。另可嘗試使用其他不同成分之</span>opioid<span style=\"font-family:標楷體;\">類藥品，因有些案例於更換其他不同成分之</span>opioid<span style=\"font-family:標楷體;\">類藥品後，未再出現腎上腺功能不全之情形。惟依現有資訊尚無法認定，是否有特定</span>opioid<span style=\"font-family:標楷體;\">類藥品發生腎上腺功能不全的風險較高。</span></p><p><span style=\"font-family:標楷體;\"><strong>併用</strong></span><strong>benzodiazepine</strong><span style=\"font-family:標楷體;\"><strong>類藥品或其他中樞神經系統抑制劑</strong></span></p><p style=\"text-align:justify;\">Opioid<span style=\"font-family:標楷體;\">類藥品與</span>benzodiazepine<span style=\"font-family:標楷體;\">類藥品或其他中樞神經系統抑制劑（包括酒精）併用，可能導致重度鎮靜（</span>profound sedation<span style=\"font-family:標楷體;\">）、呼吸抑制、昏迷及死亡之風險，故僅限於其他治療方式均無法達到預期效果時，方可考慮併用，且應使用最低有效劑量及最短治療時間，並嚴密監測病人是否有呼吸抑制及鎮靜等相關症狀。</span></p>",
+          "search_text": "5.1\n警語/注意事項\n呼吸抑制 如同所有的強效鴉片類藥物，呼吸抑制作用與劑量相關，專一性的鴉片類藥物拮抗劑可消除此作用，由於呼吸抑制作用會比鴉片類藥物拮抗劑的藥效持續更長的時間，因此追加劑量是可能是需要的。深度止痛常伴隨顯著的呼吸抑制作用，此作用可能會持續或復發於手術後階段。因此，仍要適度地觀察病人。人工呼吸器和鴉片類藥物拮抗劑要隨時備妥。麻醉時的換氣過度會改變病人對二氧化碳的反應，進而影響術後呼吸。 肌肉僵硬 吩坦尼所引起的肌肉僵硬也會發生於胸部肌肉，但可採取下列措施來避免：慢速靜脈注射（通常使用較低劑量便已足夠）、手術前給與 benzodiazepine 類藥物及使用肌肉鬆弛劑。 可能會發生非癲癇性（肌）陣攣運動。 心血管異常 如果病人未使用足量的抗膽鹼藥物或吩坦尼與非抑制迷走神經作用之肌肉鬆弛劑併用時，可能會發生心跳過慢和心臟收縮不全。可用 atropine 治療心跳過慢。鴉片類藥物會誘發低血壓（特別是低血容量的病人）。應採取適當的措施來維持動脈血壓穩定。 特殊給藥情況 腦內壓不穩定的病人要避免靜脈快速注射鴉片類藥物；此類病人平均動脈血壓的暫時性降低偶而會併發短時間的顱內灌流壓降低。 長期接受鴉片類藥物治療或曾濫用鴉片類藥物的病人會需要較高劑量的吩坦尼。建議要降低年老及虛弱病人的劑量。病人有下列情況：無法控制的低甲狀腺素血症、肺部疾病、呼吸儲量降低、酒精中毒、肝或腎功能不全，建議要謹慎調整吩坦尼的劑量。此類病人也需延長手術後的觀察時間。 與神經阻斷劑（Neuroleptics）的交互作用 若將吩坦尼與神經阻斷劑併用，醫護人員需熟悉每種藥品的特性（特別是作用時間的差異性）。併用這兩種藥物時，病人較易發生低血壓。神經阻斷劑引起的錐體外徑症狀可用抗帕金森症藥物來控制。 血清素症候群(serotonin syndrome) 將吩坦尼與其他會影響到血清素神經傳導系統的藥物併用時應謹慎。 曾有併用opioid 類藥品與作用於血清素系統之藥品，發生危及生命之血清素症候群之通報案例，在建議劑量範圍內使用亦可能發生。作用於血清素系統之藥品包括：選擇性血清素回收抑制劑(SSRIs)、血清素與正腎上腺素回收抑制劑(SNRIs)、三環抗憂鬱劑(TCAs)、triptan類藥品、5-HT3受體拮抗劑、mirtazapine、trazodone、tramadol、單胺氧化酶抑制劑(MAOIs)、linezolid及靜脈注射甲基藍(methylene blue)等。 血清素症候群之症狀可能包括精神狀態改變（如：躁動、幻覺、昏迷）、自律神經失調（如：心搏過速、血壓不穩、體溫過高）、神經肌肉系統異常（如：反射過度、協調困難、僵直），可能伴隨腸胃道症狀（如：噁心、嘔吐、腹瀉）。症狀通常發生於藥品併用後幾小時至幾天內，但也可能延後發生。若懷疑病人發生血清素症候群，應停用本藥。 腎上腺功能不全 曾有使用opioid類藥品發生腎上腺功能不全之通報案例，多數案例發生於使用opioid類藥品超過一個月後。腎上腺功能不全可能以非特異性的症狀表現，包括：噁心、嘔吐、厭食、疲倦、虛弱、眩暈及低血壓等。 若懷疑病人發生腎上腺功能不全，應盡速進行相關檢查，倘經確診，應停用原本的opioid類藥品並持續使用皮質類固醇治療，直至腎上腺功能恢復。另可嘗試使用其他不同成分之opioid類藥品，因有些案例於更換其他不同成分之opioid類藥品後，未再出現腎上腺功能不全之情形。惟依現有資訊尚無法認定，是否有特定opioid類藥品發生腎上腺功能不全的風險較高。 併用benzodiazepine類藥品或其他中樞神經系統抑制劑 Opioid類藥品與benzodiazepine類藥品或其他中樞神經系統抑制劑（包括酒精）併用，可能導致重度鎮靜（profound sedation）、呼吸抑制、昏迷及死亡之風險，故僅限於其他治療方式均無法達到預期效果時，方可考慮併用，且應使用最低有效劑量及最短治療時間，並嚴密監測病人是否有呼吸抑制及鎮靜等相關症狀。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.2",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.2",
+          "title": "藥物濫用及依賴性",
+          "title_html": "藥物濫用及依賴性",
+          "path": [
+            "警語及注意事項",
+            "藥物濫用及依賴性"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "5.2\n藥物濫用及依賴性",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.3",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.3",
+          "title": "操作機械能力",
+          "title_html": "操作機械能力",
+          "path": [
+            "警語及注意事項",
+            "操作機械能力"
+          ],
+          "content_text": "投與吩坦尼後要等待充足的時間（至少 24 小時）才能駕駛或操作機械。",
+          "content_html": "<p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">投與吩坦尼後要等待充足的時間（至少</span> 24&nbsp;<span style=\"font-family:標楷體;\">小時）才能駕駛或操作機械。</span></p>",
+          "search_text": "5.3\n操作機械能力\n投與吩坦尼後要等待充足的時間（至少 24 小時）才能駕駛或操作機械。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.4",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.4",
+          "title": "實驗室檢測",
+          "title_html": "實驗室檢測",
+          "path": [
+            "警語及注意事項",
+            "實驗室檢測"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "5.4\n實驗室檢測",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.5",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.5",
+          "title": "其他注意事項",
+          "title_html": "其他注意事項",
+          "path": [
+            "警語及注意事項",
+            "其他注意事項"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "5.5\n其他注意事項",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6",
+          "parent_id": null,
+          "level": 1,
+          "number": "6",
+          "title": "特殊族群注意事項",
+          "title_html": "特殊族群注意事項",
+          "path": [
+            "特殊族群注意事項"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "6\n特殊族群注意事項",
+          "images": [],
+          "style": {
+            "border": true,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.1",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.1",
+          "title": "懷孕",
+          "title_html": "懷孕",
+          "path": [
+            "特殊族群注意事項",
+            "懷孕"
+          ],
+          "content_text": "未有關於懷孕婦女使用吩坦尼的充分數據。Fentanyl 在懷孕早期會穿過胎盤。動物試驗已顯示出某些生殖毒性（參閱【非臨床資訊】）。對人類的潛在風險仍未知。生產期間（包括剖腹生產）不建議使用（肌肉注射或靜脈注射）吩坦尼。因為fentanyl 會通過胎盤且可能抑制新生兒期的自主呼吸。若已投予吩坦尼，應立即備妥輔助呼吸設備，以供胎兒及母親需要時使用。鴉片類拮抗劑應隨時備妥供胎兒使用。",
+          "content_html": "<p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">未有關於懷孕婦女使用吩坦尼的充分數據。</span>Fentanyl <span style=\"font-family:標楷體;\">在懷孕早期會穿過胎盤。動物試驗已顯示出某些生殖毒性（參閱【非臨床資訊】）。對人類的潛在風險仍未知。生產期間（包括剖腹生產）不建議使用（肌肉注射或靜脈注射）吩坦尼。因為</span>fentanyl&nbsp;<span style=\"font-family:標楷體;\">會通過胎盤且可能抑制新生兒期的自主呼吸。若已投予吩坦尼，應立即備妥輔助呼吸設備，以供胎兒及母親需要時使用。鴉片類拮抗劑應隨時備妥供胎兒使用。</span></p>",
+          "search_text": "6.1\n懷孕\n未有關於懷孕婦女使用吩坦尼的充分數據。Fentanyl 在懷孕早期會穿過胎盤。動物試驗已顯示出某些生殖毒性（參閱【非臨床資訊】）。對人類的潛在風險仍未知。生產期間（包括剖腹生產）不建議使用（肌肉注射或靜脈注射）吩坦尼。因為fentanyl 會通過胎盤且可能抑制新生兒期的自主呼吸。若已投予吩坦尼，應立即備妥輔助呼吸設備，以供胎兒及母親需要時使用。鴉片類拮抗劑應隨時備妥供胎兒使用。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.2",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.2",
+          "title": "哺乳",
+          "title_html": "哺乳",
+          "path": [
+            "特殊族群注意事項",
+            "哺乳"
+          ],
+          "content_text": "Fentanyl 會排泄到人體乳汁中，因此投與本藥後的 24 小時內不建議授乳或使用擠出之乳汁。需考量在吩坦尼給藥後進行哺乳的利弊。",
+          "content_html": "<p style=\"text-align:justify;\">Fentanyl <span style=\"font-family:標楷體;\">會排泄到人體乳汁中，因此投與本藥後的</span> 24&nbsp;<span style=\"font-family:標楷體;\">小時內不建議授乳或使用擠出之乳汁。需考量在吩坦尼給藥後進行哺乳的利弊。</span></p>",
+          "search_text": "6.2\n哺乳\nFentanyl 會排泄到人體乳汁中，因此投與本藥後的 24 小時內不建議授乳或使用擠出之乳汁。需考量在吩坦尼給藥後進行哺乳的利弊。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.3",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.3",
+          "title": "有生育能力的女性與男性",
+          "title_html": "有生育能力的女性與男性",
+          "path": [
+            "特殊族群注意事項",
+            "有生育能力的女性與男性"
+          ],
+          "content_text": "沒有探討 fentanyl 對男性與女性的生育力的影響的臨床數據。在動物實驗，對雌鼠所做的某些測試顯示會m降低生育力。參閱10.3 臨床前安全性資料。",
+          "content_html": "<p><span style=\"font-family:標楷體;\">沒有探討</span> fentanyl&nbsp;<span style=\"font-family:標楷體;\">對男性與女性的生育力的影響的臨床數據。在動物實驗，對雌鼠所做的某些測試顯示會m降低生育力。參閱</span>10.3&nbsp;<span style=\"font-family:標楷體;\">臨床前安全性資料。</span></p>",
+          "search_text": "6.3\n有生育能力的女性與男性\n沒有探討 fentanyl 對男性與女性的生育力的影響的臨床數據。在動物實驗，對雌鼠所做的某些測試顯示會m降低生育力。參閱10.3 臨床前安全性資料。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.4",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.4",
+          "title": "小兒",
+          "title_html": "小兒",
+          "path": [
+            "特殊族群注意事項",
+            "小兒"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "6.4\n小兒",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.5",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.5",
+          "title": "老年人",
+          "title_html": "老年人",
+          "path": [
+            "特殊族群注意事項",
+            "老年人"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "6.5\n老年人",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.6",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.6",
+          "title": "肝功能不全",
+          "title_html": "肝功能不全",
+          "path": [
+            "特殊族群注意事項",
+            "肝功能不全"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "6.6\n肝功能不全",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.7",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.7",
+          "title": "腎功能不全",
+          "title_html": "腎功能不全",
+          "path": [
+            "特殊族群注意事項",
+            "腎功能不全"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "6.7\n腎功能不全",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.8",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.8",
+          "title": "其他族群",
+          "title_html": "其他族群",
+          "path": [
+            "特殊族群注意事項",
+            "其他族群"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "6.8\n其他族群",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "7",
+          "parent_id": null,
+          "level": 1,
+          "number": "7",
+          "title": "交互作用",
+          "title_html": "交互作用",
+          "path": [
+            "交互作用"
+          ],
+          "content_text": "其他藥物對 Fentanyl的影響 Barbiturates、benzodiazepines、神經阻斷劑、鹵化氣體及其他非選擇性中樞神經系統抑制劑（如酒精）會加強鴉片類藥物的呼吸抑制作用。若病人曾使用過此類藥物，應給與較一般劑量低的吩坦尼。 吩坦尼（一種高清除率的藥品）會迅速且廣泛地經由 CYP3A4 代謝。連續四天口服200 mg/ 天的 itraconazole（一種強效 CYP3A4 抑制劑）對靜脈投與吩坦尼的藥物動力學未有顯著影響。口服 ritonavir（一種最強效的 CYP3A4 抑制劑）會降低三分之二的吩坦尼靜脈投與清除率；然而，單次靜脈投與吩坦尼之最高血漿濃度並不會受到影響。Fluconazole 或 voriconazole 與 Fentanyl 併服可能會增加 fentanyl 的藥物暴露量。單次投與吩坦尼時，同時併用強效 CYP3A4 抑制劑，需給予特別的照護和觀察。長期治療時，可能須降低吩坦尼的劑量以避免 fentanyl 的蓄積而增加或延遲呼吸抑制的危險性。 單胺氧化酶抑制劑（Monoamine Oxidase Inhibitors, MAOI） 通常建議在接受任何手術或麻醉過程的前二個禮拜停用 MAOI 類藥物，因為曾有使用MAOI 類藥物與鴉片類藥物產生交互作用的報告。 血清素活性藥品 將 fentanyl 併用有血清素活性的藥物（例如：SSRIs、SNRIs、MAOIs）時，發生血清素症候群（一種可能會致命的症狀）的風險將會增加。 血清素活性藥物 (serotonergic drugs) 臨床影響併用血清素活性藥物可能因加成或協同藥效學作用而增加發生血清素症候群(一種可能危及生命的狀況)的風險。 介入處置需要併用時請仔細觀察病人，特別是在治療起始和調整劑量期間。若懷疑有血清素症候群時，請停用藥品。 範例選擇性血清素回收抑制劑 (SSRIs)、血清素與正腎上腺回收抑制劑(SNRI)、三環抗憂鬱劑 (TCAs)、triptan類藥品、5-HT3受體拮抗劑、mirtazapine、trazodone、tramadol、單胺氧化酶抑制劑(MAOIs)、linezolid及靜脈注射甲基藍(methylene blue)等。 Fentanyl對其他藥物的影響 投與吩坦尼後，應減少其他中樞神經系統抑制劑的劑量。 與吩坦尼併用時，etomidate 的總血漿清除率和分佈體積會減少 2 至 3 倍，但半衰期不變。併用吩坦尼和靜脈注射之 midazolam 會使 midazolam 的最終血漿半衰期延長並降低 midazolam 的血漿清除率。與吩坦尼併用時，可能需要降低這些藥物的劑量。",
+          "content_html": "<p><span style=\"font-family:標楷體;\"><strong>其他藥物對</strong></span><strong> Fentanyl</strong><span style=\"font-family:標楷體;\"><strong>的影響</strong></span></p><p>Barbiturates<span style=\"font-family:標楷體;\">、</span>benzodiazepines<span style=\"font-family:標楷體;\">、神經阻斷劑、鹵化氣體及其他非選擇性中樞神經系統抑制劑（如酒精）會加強鴉片類藥物的呼吸抑制作用。若病人曾使用過此類藥物，應給與較一般劑量低的吩坦尼。</span></p><p><span style=\"font-family:標楷體;\">吩坦尼（一種高清除率的藥品）會迅速且廣泛地經由</span> CYP3A4&nbsp;<span style=\"font-family:標楷體;\">代謝。連續四天口服</span>200 mg/ <span style=\"font-family:標楷體;\">天的</span> itraconazole<span style=\"font-family:標楷體;\">（一種強效</span> CYP3A4&nbsp;<span style=\"font-family:標楷體;\">抑制劑）對靜脈投與吩坦尼的藥物動力學未有顯著影響。口服</span> ritonavir<span style=\"font-family:標楷體;\">（一種最強效的</span> CYP3A4 <span style=\"font-family:標楷體;\">抑制劑）會降低三分之二的吩坦尼靜脈投與清除率；然而，單次靜脈投與吩坦尼之最高血漿濃度並不會受到影響。</span>Fluconazole&nbsp;<span style=\"font-family:標楷體;\">或</span> voriconazole&nbsp;<span style=\"font-family:標楷體;\">與</span> Fentanyl&nbsp;<span style=\"font-family:標楷體;\">併服可能會增加</span> fentanyl&nbsp;<span style=\"font-family:標楷體;\">的藥物暴露量。單次投與吩坦尼時，同時併用強效</span> CYP3A4&nbsp;<span style=\"font-family:標楷體;\">抑制劑，需給予特別的照護和觀察。長期治療時，可能須降低吩坦尼的劑量以避免</span> fentanyl&nbsp;<span style=\"font-family:標楷體;\">的蓄積而增加或延遲呼吸抑制的危險性。</span></p><p><span style=\"font-family:標楷體;\"><strong>單胺氧化酶抑制劑（</strong></span><strong>Monoamine Oxidase Inhibitors, MAOI</strong><span style=\"font-family:標楷體;\"><strong>）</strong></span></p><p><span style=\"font-family:標楷體;\">通常建議在接受任何手術或麻醉過程的前二個禮拜停用</span> MAOI&nbsp;<span style=\"font-family:標楷體;\">類藥物，因為曾有使用</span>MAOI&nbsp;<span style=\"font-family:標楷體;\">類藥物與鴉片類藥物產生交互作用的報告。</span></p><p><span style=\"font-family:標楷體;\"><strong>血清素活性藥品</strong></span></p><p><span style=\"font-family:標楷體;\">將</span> fentanyl&nbsp;<span style=\"font-family:標楷體;\">併用有血清素活性的藥物（例如：</span>SSRIs<span style=\"font-family:標楷體;\">、</span>SNRIs<span style=\"font-family:標楷體;\">、</span>MAOIs<span style=\"font-family:標楷體;\">）時，發生血清素症候群（一種可能會致命的症狀）的風險將會增加。</span></p><figure class=\"table\"><table><tbody><tr><td style=\"border:1.0pt solid windowtext;padding:0cm 5.4pt;vertical-align:top;width:414.8pt;\" colspan=\"2\"><span style=\"font-family:標楷體;\">血清素活性藥物</span> (serotonergic drugs)</td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:77.75pt;\"><span style=\"font-family:標楷體;\">臨床影響</span></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:337.05pt;\"><span style=\"font-family:標楷體;\">併用血清素活性藥物可能因加成或協同藥效學作用而增加發生血清素症候群</span>(<span style=\"font-family:標楷體;\">一種可能危及生命的狀況</span>)<span style=\"font-family:標楷體;\">的風險。</span></td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:77.75pt;\"><span style=\"font-family:標楷體;\">介入處置</span></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:337.05pt;\"><span style=\"font-family:標楷體;\">需要併用時請仔細觀察病人，特別是在治療起始和調整劑量期間。若懷疑有血清素症候群時，請停用藥品。</span></td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:77.75pt;\"><span style=\"font-family:標楷體;\">範例</span></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:337.05pt;\"><span style=\"font-family:標楷體;\">選擇性血清素回收抑制劑</span> (SSRIs)<span style=\"font-family:標楷體;\">、血清素與正腎上腺回收抑制劑</span>(SNRI)<span style=\"font-family:標楷體;\">、三環抗憂鬱劑</span> (TCAs)<span style=\"font-family:標楷體;\">、</span>triptan<span style=\"font-family:標楷體;\">類藥品、</span>5-HT3<span style=\"font-family:標楷體;\">受體拮抗劑、</span>mirtazapine<span style=\"font-family:標楷體;\">、</span>trazodone<span style=\"font-family:標楷體;\">、</span>tramadol<span style=\"font-family:標楷體;\">、單胺氧化酶抑制劑</span>(MAOIs)<span style=\"font-family:標楷體;\">、</span>linezolid<span style=\"font-family:標楷體;\">及靜脈注射甲基藍</span>(methylene blue)<span style=\"font-family:標楷體;\">等。</span></td></tr></tbody></table></figure><p><strong>Fentanyl</strong><span style=\"font-family:標楷體;\"><strong>對其他藥物的影響</strong></span></p><p><span style=\"font-family:標楷體;\">投與吩坦尼後，應減少其他中樞神經系統抑制劑的劑量。</span></p><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">與吩坦尼併用時，</span>etomidate&nbsp;<span style=\"font-family:標楷體;\">的總血漿清除率和分佈體積會減少</span> 2&nbsp;<span style=\"font-family:標楷體;\">至</span> 3&nbsp;<span style=\"font-family:標楷體;\">倍，但半衰期不變。併用吩坦尼和靜脈注射之</span> midazolam&nbsp;<span style=\"font-family:標楷體;\">會使</span> midazolam&nbsp;<span style=\"font-family:標楷體;\">的最終血漿半衰期延長並降低</span> midazolam&nbsp;<span style=\"font-family:標楷體;\">的血漿清除率。與吩坦尼併用時，可能需要降低這些藥物的劑量。</span></p>",
+          "search_text": "7\n交互作用\n其他藥物對 Fentanyl的影響 Barbiturates、benzodiazepines、神經阻斷劑、鹵化氣體及其他非選擇性中樞神經系統抑制劑（如酒精）會加強鴉片類藥物的呼吸抑制作用。若病人曾使用過此類藥物，應給與較一般劑量低的吩坦尼。 吩坦尼（一種高清除率的藥品）會迅速且廣泛地經由 CYP3A4 代謝。連續四天口服200 mg/ 天的 itraconazole（一種強效 CYP3A4 抑制劑）對靜脈投與吩坦尼的藥物動力學未有顯著影響。口服 ritonavir（一種最強效的 CYP3A4 抑制劑）會降低三分之二的吩坦尼靜脈投與清除率；然而，單次靜脈投與吩坦尼之最高血漿濃度並不會受到影響。Fluconazole 或 voriconazole 與 Fentanyl 併服可能會增加 fentanyl 的藥物暴露量。單次投與吩坦尼時，同時併用強效 CYP3A4 抑制劑，需給予特別的照護和觀察。長期治療時，可能須降低吩坦尼的劑量以避免 fentanyl 的蓄積而增加或延遲呼吸抑制的危險性。 單胺氧化酶抑制劑（Monoamine Oxidase Inhibitors, MAOI） 通常建議在接受任何手術或麻醉過程的前二個禮拜停用 MAOI 類藥物，因為曾有使用MAOI 類藥物與鴉片類藥物產生交互作用的報告。 血清素活性藥品 將 fentanyl 併用有血清素活性的藥物（例如：SSRIs、SNRIs、MAOIs）時，發生血清素症候群（一種可能會致命的症狀）的風險將會增加。 血清素活性藥物 (serotonergic drugs) 臨床影響併用血清素活性藥物可能因加成或協同藥效學作用而增加發生血清素症候群(一種可能危及生命的狀況)的風險。 介入處置需要併用時請仔細觀察病人，特別是在治療起始和調整劑量期間。若懷疑有血清素症候群時，請停用藥品。 範例選擇性血清素回收抑制劑 (SSRIs)、血清素與正腎上腺回收抑制劑(SNRI)、三環抗憂鬱劑 (TCAs)、triptan類藥品、5-HT3受體拮抗劑、mirtazapine、trazodone、tramadol、單胺氧化酶抑制劑(MAOIs)、linezolid及靜脈注射甲基藍(methylene blue)等。 Fentanyl對其他藥物的影響 投與吩坦尼後，應減少其他中樞神經系統抑制劑的劑量。 與吩坦尼併用時，etomidate 的總血漿清除率和分佈體積會減少 2 至 3 倍，但半衰期不變。併用吩坦尼和靜脈注射之 midazolam 會使 midazolam 的最終血漿半衰期延長並降低 midazolam 的血漿清除率。與吩坦尼併用時，可能需要降低這些藥物的劑量。",
+          "images": [],
+          "style": {
+            "border": true,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "8",
+          "parent_id": null,
+          "level": 1,
+          "number": "8",
+          "title": "副作用/不良反應",
+          "title_html": "副作用/不良反應",
+          "path": [
+            "副作用/不良反應"
+          ],
+          "content_text": "本節為不良反應。不良反應是基於對現有的不良事件資料進行綜合性評估後，認為與吩坦尼的使用具有合理相關性者。吩坦尼與不良反應之因果關係不能建立在個別情況下。此外，因為臨床試驗的執行條件迥異，某藥品臨床試驗觀察到的不良反應發生率不能與另一個藥品臨床試驗直接相比，這可能無法反映在臨床實務中觀察到的發生率。",
+          "content_html": "<p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">本節為不良反應。不良反應是基於對現有的不良事件資料進行綜合性評估後，認為與吩坦尼的使用具有合理相關性者。吩坦尼與不良反應之因果關係不能建立在個別情況下。此外，因為臨床試驗的執行條件迥異，某藥品臨床試驗觀察到的不良反應發生率不能與另一個藥品臨床試驗直接相比，這可能無法反映在臨床實務中觀察到的發生率。</span></p>",
+          "search_text": "8\n副作用/不良反應\n本節為不良反應。不良反應是基於對現有的不良事件資料進行綜合性評估後，認為與吩坦尼的使用具有合理相關性者。吩坦尼與不良反應之因果關係不能建立在個別情況下。此外，因為臨床試驗的執行條件迥異，某藥品臨床試驗觀察到的不良反應發生率不能與另一個藥品臨床試驗直接相比，這可能無法反映在臨床實務中觀察到的發生率。",
+          "images": [],
+          "style": {
+            "border": true,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "8.1",
+          "parent_id": "8",
+          "level": 2,
+          "number": "8.1",
+          "title": "臨床重要副作用/不良反應",
+          "title_html": "臨床重要副作用/不良反應",
+          "path": [
+            "副作用/不良反應",
+            "臨床重要副作用/不良反應"
+          ],
+          "content_text": "參見8.2臨床試驗經驗。",
+          "content_html": "<p><span style=\"font-family:標楷體;\">參見</span>8.2<span style=\"font-family:標楷體;\">臨床試驗經驗。</span></p>",
+          "search_text": "8.1\n臨床重要副作用/不良反應\n參見8.2臨床試驗經驗。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "8.2",
+          "parent_id": "8",
+          "level": 2,
+          "number": "8.2",
+          "title": "臨床試驗經驗",
+          "title_html": "臨床試驗經驗",
+          "path": [
+            "副作用/不良反應",
+            "臨床試驗經驗"
+          ],
+          "content_text": "血清素症候群(serotonin syndrome)：曾有併用opioid類藥品與作用於血清素系統之藥品引起血清素症候群之通報案例【參見警語及注意事項】。 以參加 20 個評估吩坦尼注射液作為麻醉劑之臨床試驗的 376 名受試者評估吩坦尼注射液的安全性。這些受試者用過至少一劑吩坦尼注射液，並以此提供安全性數據。在這些研究中，≥ 1% 接受吩坦尼注射液治療的受試者所通報之藥物不良反應(經研究者鑑定)列於表1。 表1. 在20個吩坦尼注射液的臨床試驗中，≥1%接受吩坦尼注射液治療的受試者所通報的藥物不良反應 系統/器官分類 不良反應 吩坦尼注射液 (n=376) % 神經系統異常 鎮靜 5.3 頭暈 3.7 運動障礙 3.2 眼睛異常 視覺障礙 1.9 心臟異常 心搏徐緩 6.1 心搏過速 4.0 心律不整 2.9 血管異常 低血壓 8.8 高血壓 8.8 靜脈疼痛 2.9 呼吸、胸和縱膈異常 呼吸暫停(Apnea) 3.5 支氣管痙攣 1.3 喉痙攣 1.3 胃腸異常 噁心 26.1 嘔吐 18.6 皮膚和皮下組織異常 過敏性皮膚炎 1.3 肌肉骨骼和結締組織異常 肌肉僵硬(或許會波及胸腔肌肉) 10.4 傷害、中毒和與醫療處置相關的併發症 術後精神混亂 1.9 麻醉神經併發症 1.1 在20個臨床試驗中，<1%接受吩坦尼注射液治療的受試者所發生之其他藥物不良反應列於表2。 表2. 在20個吩坦尼注射液的臨床試驗中，有<1%接受吩坦尼注射液治療的受試者通報的藥物不良反應 系統/器官分類 不良反應 精神異常 心情愉快 神經系統異常 頭痛 血管異常 血壓波動 靜脈炎 呼吸、胸和縱膈異常 打嗝 換氣過度 一般異常和使用部位狀況 寒顫 體溫過低 傷害、中毒和與醫療處置相關的併發症 術後躁動 與醫療處置相關的併發症 麻醉的呼吸道併發症",
+          "content_html": "<p><span style=\"font-family:標楷體;\">血清素症候群</span>(serotonin syndrome)<span style=\"font-family:標楷體;\">：曾有併用</span>opioid<span style=\"font-family:標楷體;\">類藥品與作用於血清素系統之藥品引起血清素症候群之通報案例【參見警語及注意事項】。</span><br><span style=\"font-family:標楷體;\">以參加</span> 20&nbsp;<span style=\"font-family:標楷體;\">個評估吩坦尼注射液作為麻醉劑之臨床試驗的</span> 376&nbsp;<span style=\"font-family:標楷體;\">名受試者評估吩坦尼注射液的安全性。這些受試者用過至少一劑吩坦尼注射液，並以此提供安全性數據。在這些研究中，</span>≥ 1%&nbsp;<span style=\"font-family:標楷體;\">接受吩坦尼注射液治療的受試者所通報之藥物不良反應</span>(<span style=\"font-family:標楷體;\">經研究者鑑定</span>)<span style=\"font-family:標楷體;\">列於表</span>1<span style=\"font-family:標楷體;\">。</span></p><p><span style=\"font-family:標楷體;\"><strong>表</strong></span><strong>1.&nbsp;</strong><span style=\"font-family:標楷體;\"><strong>在</strong></span><strong>20</strong><span style=\"font-family:標楷體;\"><strong>個吩坦尼注射液的臨床試驗中，</strong></span><strong>≥1%</strong><span style=\"font-family:標楷體;\"><strong>接受吩坦尼注射液治療的受試者所通報的藥物不良反應</strong></span></p><figure class=\"table\" style=\"width:87.14%;\"><table><tbody><tr><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right-style:none;border-top:1.0pt solid windowtext;padding:0cm 5.4pt;vertical-align:top;width:54.8%;\"><p><span style=\"font-family:標楷體;\"><strong>系統</strong></span><strong>/</strong><span style=\"font-family:標楷體;\"><strong>器官分類</strong></span></p><p style=\"margin-left:21.25pt;\"><span style=\"font-family:標楷體;\">不良反應</span></p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right-style:none;border-top:1.0pt solid windowtext;padding:0cm 5.4pt;vertical-align:top;width:45.2%;\"><p style=\"text-align:center;\"><span style=\"color:windowtext;font-family:標楷體;\"><strong>吩坦尼注射液</strong></span></p><p style=\"text-align:center;\"><span style=\"color:windowtext;\"><strong>(n=376)</strong></span></p><p style=\"text-align:center;\"><strong>%</strong></p></td></tr><tr><td style=\"padding:0cm 5.4pt;vertical-align:top;width:54.8%;\"><span style=\"font-family:標楷體;\"><strong>神經系統異常</strong></span></td><td style=\"padding:0cm 5.4pt;vertical-align:top;width:45.2%;\"><p style=\"text-align:center;\">&nbsp;</p></td></tr><tr><td style=\"padding:0cm 5.4pt;vertical-align:top;width:54.8%;\"><p style=\"margin-left:21.25pt;text-align:justify;\"><span style=\"color:windowtext;font-family:標楷體;\">鎮靜</span></p></td><td style=\"padding:0cm 5.4pt;vertical-align:top;width:45.2%;\"><p style=\"text-align:center;\"><span style=\"color:windowtext;\">5.3</span></p></td></tr><tr><td style=\"padding:0cm 5.4pt;vertical-align:top;width:54.8%;\"><p style=\"margin-left:21.25pt;text-align:justify;\"><span style=\"color:windowtext;font-family:標楷體;\">頭暈</span></p></td><td style=\"padding:0cm 5.4pt;vertical-align:top;width:45.2%;\"><p style=\"text-align:center;\"><span style=\"color:windowtext;\">3.7</span></p></td></tr><tr><td style=\"padding:0cm 5.4pt;vertical-align:top;width:54.8%;\"><p style=\"margin-left:21.25pt;text-align:justify;\"><span style=\"color:windowtext;font-family:標楷體;\">運動障礙</span></p></td><td style=\"padding:0cm 5.4pt;vertical-align:top;width:45.2%;\"><p style=\"text-align:center;\"><span style=\"color:windowtext;\">3.2</span></p></td></tr><tr><td style=\"padding:0cm 5.4pt;vertical-align:top;width:54.8%;\"><p style=\"text-align:justify;\"><span style=\"color:windowtext;font-family:標楷體;\"><strong>眼睛異常</strong></span></p></td><td style=\"padding:0cm 5.4pt;vertical-align:top;width:45.2%;\"><p style=\"text-align:center;\">&nbsp;</p></td></tr><tr><td style=\"padding:0cm 5.4pt;vertical-align:top;width:54.8%;\"><p style=\"margin-left:21.25pt;text-align:justify;\"><span style=\"color:windowtext;font-family:標楷體;\">視覺障礙</span></p></td><td style=\"padding:0cm 5.4pt;vertical-align:top;width:45.2%;\"><p style=\"text-align:center;\"><span style=\"color:windowtext;\">1.9</span></p></td></tr><tr><td style=\"padding:0cm 5.4pt;vertical-align:top;width:54.8%;\"><p style=\"text-align:justify;\"><span style=\"color:windowtext;font-family:標楷體;\"><strong>心臟異常</strong></span></p></td><td style=\"padding:0cm 5.4pt;vertical-align:top;width:45.2%;\"><p style=\"text-align:center;\">&nbsp;</p></td></tr><tr><td style=\"padding:0cm 5.4pt;vertical-align:top;width:54.8%;\"><p style=\"margin-left:21.25pt;text-align:justify;\"><span style=\"color:windowtext;font-family:標楷體;\">心搏徐緩</span></p></td><td style=\"padding:0cm 5.4pt;vertical-align:top;width:45.2%;\"><p style=\"text-align:center;\"><span style=\"color:windowtext;\">6.1</span></p></td></tr><tr><td style=\"padding:0cm 5.4pt;vertical-align:top;width:54.8%;\"><p style=\"margin-left:21.25pt;text-align:justify;\"><span style=\"color:windowtext;font-family:標楷體;\">心搏過速</span></p></td><td style=\"padding:0cm 5.4pt;vertical-align:top;width:45.2%;\"><p style=\"text-align:center;\"><span style=\"color:windowtext;\">4.0</span></p></td></tr><tr><td style=\"padding:0cm 5.4pt;vertical-align:top;width:54.8%;\"><p style=\"margin-left:21.25pt;text-align:justify;\"><span style=\"color:windowtext;font-family:標楷體;\">心律不整</span></p></td><td style=\"padding:0cm 5.4pt;vertical-align:top;width:45.2%;\"><p style=\"text-align:center;\"><span style=\"color:windowtext;\">2.9</span></p></td></tr><tr><td style=\"padding:0cm 5.4pt;vertical-align:top;width:54.8%;\"><p style=\"text-align:justify;\"><span style=\"color:windowtext;font-family:標楷體;\"><strong>血管異常</strong></span></p></td><td style=\"padding:0cm 5.4pt;vertical-align:top;width:45.2%;\"><p style=\"text-align:center;\">&nbsp;</p></td></tr><tr><td style=\"padding:0cm 5.4pt;vertical-align:top;width:54.8%;\"><p style=\"margin-left:21.25pt;text-align:justify;\"><span style=\"color:windowtext;font-family:標楷體;\">低血壓</span></p></td><td style=\"padding:0cm 5.4pt;vertical-align:top;width:45.2%;\"><p style=\"text-align:center;\"><span style=\"color:windowtext;\">8.8</span></p></td></tr><tr><td style=\"padding:0cm 5.4pt;vertical-align:top;width:54.8%;\"><p style=\"margin-left:21.25pt;text-align:justify;\"><span style=\"color:windowtext;font-family:標楷體;\">高血壓</span></p></td><td style=\"padding:0cm 5.4pt;vertical-align:top;width:45.2%;\"><p style=\"text-align:center;\"><span style=\"color:windowtext;\">8.8</span></p></td></tr><tr><td style=\"padding:0cm 5.4pt;vertical-align:top;width:54.8%;\"><p style=\"margin-left:21.25pt;text-align:justify;\"><span style=\"color:windowtext;font-family:標楷體;\">靜脈疼痛</span></p></td><td style=\"padding:0cm 5.4pt;vertical-align:top;width:45.2%;\"><p style=\"text-align:center;\"><span style=\"color:windowtext;\">2.9</span></p></td></tr><tr><td style=\"padding:0cm 5.4pt;vertical-align:top;width:54.8%;\"><p style=\"text-align:justify;\"><span style=\"color:windowtext;font-family:標楷體;\"><strong>呼吸、胸和縱膈異常</strong></span></p></td><td style=\"padding:0cm 5.4pt;vertical-align:top;width:45.2%;\"><p style=\"text-align:center;\">&nbsp;</p></td></tr><tr><td style=\"padding:0cm 5.4pt;vertical-align:top;width:54.8%;\"><p style=\"margin-left:21.25pt;text-align:justify;\"><span style=\"color:windowtext;font-family:標楷體;\">呼吸暫停</span><span style=\"color:windowtext;\">(Apnea)</span></p></td><td style=\"padding:0cm 5.4pt;vertical-align:top;width:45.2%;\"><p style=\"text-align:center;\"><span style=\"color:windowtext;\">3.5</span></p></td></tr><tr><td style=\"padding:0cm 5.4pt;vertical-align:top;width:54.8%;\"><p style=\"margin-left:21.25pt;text-align:justify;\"><span style=\"color:windowtext;font-family:標楷體;\">支氣管痙攣</span></p></td><td style=\"padding:0cm 5.4pt;vertical-align:top;width:45.2%;\"><p style=\"text-align:center;\"><span style=\"color:windowtext;\">1.3</span></p></td></tr><tr><td style=\"padding:0cm 5.4pt;vertical-align:top;width:54.8%;\"><p style=\"margin-left:21.25pt;text-align:justify;\"><span style=\"color:windowtext;font-family:標楷體;\">喉痙攣</span></p></td><td style=\"padding:0cm 5.4pt;vertical-align:top;width:45.2%;\"><p style=\"text-align:center;\"><span style=\"color:windowtext;\">1.3</span></p></td></tr><tr><td style=\"padding:0cm 5.4pt;vertical-align:top;width:54.8%;\"><p style=\"text-align:justify;\"><span style=\"color:windowtext;font-family:標楷體;\"><strong>胃腸異常</strong></span></p></td><td style=\"padding:0cm 5.4pt;vertical-align:top;width:45.2%;\"><p style=\"text-align:center;\">&nbsp;</p></td></tr><tr><td style=\"padding:0cm 5.4pt;vertical-align:top;width:54.8%;\"><p style=\"margin-left:21.25pt;text-align:justify;\"><span style=\"color:windowtext;font-family:標楷體;\">噁心</span></p></td><td style=\"padding:0cm 5.4pt;vertical-align:top;width:45.2%;\"><p style=\"text-align:center;\"><span style=\"color:windowtext;\">26.1</span></p></td></tr><tr><td style=\"padding:0cm 5.4pt;vertical-align:top;width:54.8%;\"><p style=\"margin-left:21.25pt;text-align:justify;\"><span style=\"color:windowtext;font-family:標楷體;\">嘔吐</span></p></td><td style=\"padding:0cm 5.4pt;vertical-align:top;width:45.2%;\"><p style=\"text-align:center;\"><span style=\"color:windowtext;\">18.6</span></p></td></tr><tr><td style=\"padding:0cm 5.4pt;vertical-align:top;width:54.8%;\"><p style=\"text-align:justify;\"><span style=\"color:windowtext;font-family:標楷體;\"><strong>皮膚和皮下組織異常</strong></span></p></td><td style=\"padding:0cm 5.4pt;vertical-align:top;width:45.2%;\"><p style=\"text-align:center;\">&nbsp;</p></td></tr><tr><td style=\"padding:0cm 5.4pt;vertical-align:top;width:54.8%;\"><p style=\"margin-left:21.25pt;text-align:justify;\"><span style=\"color:windowtext;font-family:標楷體;\">過敏性皮膚炎</span></p></td><td style=\"padding:0cm 5.4pt;vertical-align:top;width:45.2%;\"><p style=\"text-align:center;\"><span style=\"color:windowtext;\">1.3</span></p></td></tr><tr><td style=\"padding:0cm 5.4pt;vertical-align:top;width:54.8%;\"><p style=\"text-align:justify;\"><span style=\"color:windowtext;font-family:標楷體;\"><strong>肌肉骨骼和結締組織異常</strong></span></p></td><td style=\"padding:0cm 5.4pt;vertical-align:top;width:45.2%;\"><p style=\"text-align:center;\">&nbsp;</p></td></tr><tr><td style=\"padding:0cm 5.4pt;vertical-align:top;width:54.8%;\"><p style=\"margin-left:21.25pt;text-align:justify;\"><span style=\"color:windowtext;font-family:標楷體;\">肌肉僵硬</span><span style=\"color:windowtext;\">(</span><span style=\"color:windowtext;font-family:標楷體;\">或許會波及胸腔肌肉</span><span style=\"color:windowtext;\">)</span></p></td><td style=\"padding:0cm 5.4pt;vertical-align:top;width:45.2%;\"><p style=\"text-align:center;\"><span style=\"color:windowtext;\">10.4</span></p></td></tr><tr><td style=\"padding:0cm 5.4pt;vertical-align:top;width:54.8%;\"><p style=\"text-align:justify;\"><span style=\"color:windowtext;font-family:標楷體;\"><strong>傷害、中毒和與醫療處置相關的併發症</strong></span></p></td><td style=\"padding:0cm 5.4pt;vertical-align:top;width:45.2%;\"><p style=\"text-align:center;\">&nbsp;</p></td></tr><tr><td style=\"padding:0cm 5.4pt;vertical-align:top;width:54.8%;\"><p style=\"margin-left:21.25pt;text-align:justify;\"><span style=\"color:windowtext;font-family:標楷體;\">術後精神混亂</span></p></td><td style=\"padding:0cm 5.4pt;vertical-align:top;width:45.2%;\"><p style=\"text-align:center;\"><span style=\"color:windowtext;\">1.9</span></p></td></tr><tr><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right-style:none;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:54.8%;\"><p style=\"margin-left:21.25pt;text-align:justify;\"><span style=\"color:windowtext;font-family:標楷體;\">麻醉神經併發症</span></p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right-style:none;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:45.2%;\"><p style=\"text-align:center;\"><span style=\"color:windowtext;\">1.1</span></p></td></tr></tbody></table></figure><p><span style=\"font-family:標楷體;\">在</span>20<span style=\"font-family:標楷體;\">個臨床試驗中，</span>&lt;1%<span style=\"font-family:標楷體;\">接受吩坦尼注射液治療的受試者所發生之其他藥物不良反應列於<strong>表</strong></span><strong>2</strong><span style=\"font-family:標楷體;\">。</span></p><p><span style=\"font-family:標楷體;\"><strong>表</strong></span><strong>2.&nbsp;</strong><span style=\"font-family:標楷體;\"><strong>在</strong></span><strong>20</strong><span style=\"font-family:標楷體;\"><strong>個吩坦尼注射液的臨床試驗中，有</strong></span><strong>&lt;1%</strong><span style=\"font-family:標楷體;\"><strong>接受吩坦尼注射液治療的受試者通報的藥物不良反應</strong></span></p><figure class=\"table\" style=\"width:88.64%;\"><table><tbody><tr><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right-style:none;border-top:1.0pt solid windowtext;padding:0cm 5.4pt;vertical-align:top;width:100.0%;\"><p><span style=\"font-family:標楷體;\"><strong>系統</strong></span><strong>/</strong><span style=\"font-family:標楷體;\"><strong>器官分類</strong></span></p><p><span style=\"font-family:標楷體;\">不良反應</span></p></td></tr><tr><td style=\"padding:0cm 5.4pt;vertical-align:top;width:100.0%;\"><span style=\"font-family:標楷體;\"><strong>精神異常</strong></span></td></tr><tr><td style=\"padding:0cm 5.4pt;vertical-align:top;width:100.0%;\"><span style=\"font-family:標楷體;\">心情愉快</span></td></tr><tr><td style=\"padding:0cm 5.4pt;vertical-align:top;width:100.0%;\"><span style=\"font-family:標楷體;\"><strong>神經系統異常</strong></span></td></tr><tr><td style=\"padding:0cm 5.4pt;vertical-align:top;width:100.0%;\"><p style=\"text-align:justify;\"><span style=\"color:windowtext;font-family:標楷體;\">頭痛</span></p></td></tr><tr><td style=\"padding:0cm 5.4pt;vertical-align:top;width:100.0%;\"><p style=\"text-align:justify;\"><span style=\"color:windowtext;font-family:標楷體;\"><strong>血管異常</strong></span></p></td></tr><tr><td style=\"padding:0cm 5.4pt;vertical-align:top;width:100.0%;\"><p style=\"text-align:justify;\"><span style=\"color:windowtext;font-family:標楷體;\">血壓波動</span></p></td></tr><tr><td style=\"padding:0cm 5.4pt;vertical-align:top;width:100.0%;\"><p style=\"text-align:justify;\"><span style=\"color:windowtext;font-family:標楷體;\">靜脈炎</span></p></td></tr><tr><td style=\"padding:0cm 5.4pt;vertical-align:top;width:100.0%;\"><p style=\"text-align:justify;\"><span style=\"color:windowtext;font-family:標楷體;\"><strong>呼吸、胸和縱膈異常</strong></span></p></td></tr><tr><td style=\"padding:0cm 5.4pt;vertical-align:top;width:100.0%;\"><p style=\"text-align:justify;\"><span style=\"color:windowtext;font-family:標楷體;\">打嗝</span></p></td></tr><tr><td style=\"padding:0cm 5.4pt;vertical-align:top;width:100.0%;\"><p style=\"text-align:justify;\"><span style=\"color:windowtext;font-family:標楷體;\">換氣過度</span></p></td></tr><tr><td style=\"padding:0cm 5.4pt;vertical-align:top;width:100.0%;\"><span style=\"font-family:標楷體;\"><strong>一般異常和使用部位狀況</strong></span></td></tr><tr><td style=\"padding:0cm 5.4pt;vertical-align:top;width:100.0%;\"><p style=\"text-align:justify;\"><span style=\"color:windowtext;font-family:標楷體;\">寒顫</span></p></td></tr><tr><td style=\"padding:0cm 5.4pt;vertical-align:top;width:100.0%;\"><p style=\"text-align:justify;\"><span style=\"color:windowtext;font-family:標楷體;\">體溫過低</span></p></td></tr><tr><td style=\"padding:0cm 5.4pt;vertical-align:top;width:100.0%;\"><p style=\"text-align:justify;\"><span style=\"color:windowtext;font-family:標楷體;\"><strong>傷害、中毒和與醫療處置相關的併發症</strong></span></p></td></tr><tr><td style=\"padding:0cm 5.4pt;vertical-align:top;width:100.0%;\"><p style=\"text-align:justify;\"><span style=\"color:windowtext;font-family:標楷體;\">術後躁動</span></p></td></tr><tr><td style=\"padding:0cm 5.4pt;vertical-align:top;width:100.0%;\"><span style=\"font-family:標楷體;\">與醫療處置相關的併發症</span></td></tr><tr><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right-style:none;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:100.0%;\"><span style=\"font-family:標楷體;\">麻醉的呼吸道併發症</span></td></tr></tbody></table></figure><p>&nbsp;</p>",
+          "search_text": "8.2\n臨床試驗經驗\n血清素症候群(serotonin syndrome)：曾有併用opioid類藥品與作用於血清素系統之藥品引起血清素症候群之通報案例【參見警語及注意事項】。 以參加 20 個評估吩坦尼注射液作為麻醉劑之臨床試驗的 376 名受試者評估吩坦尼注射液的安全性。這些受試者用過至少一劑吩坦尼注射液，並以此提供安全性數據。在這些研究中，≥ 1% 接受吩坦尼注射液治療的受試者所通報之藥物不良反應(經研究者鑑定)列於表1。 表1. 在20個吩坦尼注射液的臨床試驗中，≥1%接受吩坦尼注射液治療的受試者所通報的藥物不良反應 系統/器官分類 不良反應 吩坦尼注射液 (n=376) % 神經系統異常 鎮靜 5.3 頭暈 3.7 運動障礙 3.2 眼睛異常 視覺障礙 1.9 心臟異常 心搏徐緩 6.1 心搏過速 4.0 心律不整 2.9 血管異常 低血壓 8.8 高血壓 8.8 靜脈疼痛 2.9 呼吸、胸和縱膈異常 呼吸暫停(Apnea) 3.5 支氣管痙攣 1.3 喉痙攣 1.3 胃腸異常 噁心 26.1 嘔吐 18.6 皮膚和皮下組織異常 過敏性皮膚炎 1.3 肌肉骨骼和結締組織異常 肌肉僵硬(或許會波及胸腔肌肉) 10.4 傷害、中毒和與醫療處置相關的併發症 術後精神混亂 1.9 麻醉神經併發症 1.1 在20個臨床試驗中，<1%接受吩坦尼注射液治療的受試者所發生之其他藥物不良反應列於表2。 表2. 在20個吩坦尼注射液的臨床試驗中，有<1%接受吩坦尼注射液治療的受試者通報的藥物不良反應 系統/器官分類 不良反應 精神異常 心情愉快 神經系統異常 頭痛 血管異常 血壓波動 靜脈炎 呼吸、胸和縱膈異常 打嗝 換氣過度 一般異常和使用部位狀況 寒顫 體溫過低 傷害、中毒和與醫療處置相關的併發症 術後躁動 與醫療處置相關的併發症 麻醉的呼吸道併發症",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "8.3",
+          "parent_id": "8",
+          "level": 2,
+          "number": "8.3",
+          "title": "上市後經驗",
+          "title_html": "上市後經驗",
+          "path": [
+            "副作用/不良反應",
+            "上市後經驗"
+          ],
+          "content_text": "吩坦尼注射液於上市後首次被認定為藥物不良反應的不良事件列於表3。表中所列之頻率係按照以下慣例： 很常見 ³1/10 常見 ³1/100 且 <1/10 不常見 ³1/1,000 且 <1/100 罕見 ³1/10,000 且 <1/1,000 極罕見 <1/10,000，包括個案報告 表3的藥物不良反應係依據主動通報比率依頻率分類來呈現。 表3. 吩坦尼注射液上市後使用經驗期間藉由頻率分類從主動通報比率找出的藥物不良反應 免疫系統異常 極罕見過敏(例如過敏性休克、全身過敏性反應、蕁麻疹) 神經系統異常 極罕見抽搐、喪失意識、肌陣攣 心臟異常 極罕見心跳停止 (見5. 警語及注意事項) 呼吸、胸和縱膈異常 極罕見呼吸抑制(見5. 警語及注意事項) 皮膚和皮下組織異常 極罕見搔癢 當抗精神病藥物與吩坦尼注射液併用時，可能會觀察到下列不良反應：寒顫和/或發抖、煩躁不安、手術後幻覺發作、錐體外徑症狀(見5. 警語及注意事項)。 雄性激素缺乏 曾有長期使用opioid類藥品發生雄性激素缺乏之通報案例。",
+          "content_html": "<p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">吩坦尼注射液於上市後首次被認定為藥物不良反應的不良事件列於表</span>3<span style=\"font-family:標楷體;\">。表中所列之頻率係按照以下慣例：</span></p><figure class=\"table\"><table><tbody><tr><td style=\"height:7.2pt;padding:0cm 5.4pt;width:85.7pt;\"><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">很常見</span></p></td><td style=\"height:7.2pt;padding:0cm 5.4pt;width:177.2pt;\"><p style=\"text-align:justify;\">³1/10&nbsp;</p></td></tr><tr><td style=\"height:7.2pt;padding:0cm 5.4pt;width:85.7pt;\"><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">常見</span></p></td><td style=\"height:7.2pt;padding:0cm 5.4pt;width:177.2pt;\"><p style=\"text-align:justify;\">³1/100&nbsp;<span style=\"font-family:標楷體;\">且</span> &lt;1/10&nbsp;</p></td></tr><tr><td style=\"height:7.2pt;padding:0cm 5.4pt;width:85.7pt;\"><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">不常見</span></p></td><td style=\"height:7.2pt;padding:0cm 5.4pt;width:177.2pt;\"><p style=\"text-align:justify;\">³1/1,000&nbsp;<span style=\"font-family:標楷體;\">且</span> &lt;1/100&nbsp;</p></td></tr><tr><td style=\"height:7.2pt;padding:0cm 5.4pt;width:85.7pt;\"><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">罕見</span></p></td><td style=\"height:7.2pt;padding:0cm 5.4pt;width:177.2pt;\"><p style=\"text-align:justify;\">³1/10,000&nbsp;<span style=\"font-family:標楷體;\">且</span> &lt;1/1,000 &nbsp;</p></td></tr><tr><td style=\"height:7.2pt;padding:0cm 5.4pt;width:85.7pt;\"><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">極罕見</span></p></td><td style=\"height:7.2pt;padding:0cm 5.4pt;width:177.2pt;\"><p style=\"text-align:justify;\">&lt;1/10,000<span style=\"font-family:標楷體;\">，包括個案報告</span></p></td></tr></tbody></table></figure><p><br><span style=\"color:windowtext;font-family:標楷體;\">表</span><span style=\"color:windowtext;\">3</span><span style=\"color:windowtext;font-family:標楷體;\">的藥物不良反應係依據主動通報比率依頻率分類來呈現。</span></p><p><span style=\"color:windowtext;font-family:標楷體;\"><strong>表</strong></span><span style=\"color:windowtext;\"><strong>3.&nbsp;</strong></span><span style=\"color:windowtext;font-family:標楷體;\"><strong>吩坦尼注射液上市後使用經驗期間藉由頻率分類從主動通報比率找出的藥物不良反應</strong></span></p><figure class=\"table\"><table><tbody><tr><td style=\"border-bottom-style:none;border-left-style:none;border-right-style:none;border-top:1.0pt solid black;height:6.65pt;padding:0cm 5.4pt;vertical-align:top;width:447.2pt;\" colspan=\"2\"><span style=\"font-family:標楷體;\"><strong>免疫系統異常</strong></span></td></tr><tr><td style=\"height:12.4pt;padding:0cm 5.4pt;vertical-align:top;width:135.35pt;\"><span style=\"font-family:標楷體;\">極罕見</span></td><td style=\"height:12.4pt;padding:0cm 5.4pt;vertical-align:top;width:11.0cm;\"><span style=\"font-family:標楷體;\">過敏</span>(<span style=\"font-family:標楷體;\">例如過敏性休克、全身過敏性反應、蕁麻疹</span>)</td></tr><tr><td style=\"height:6.65pt;padding:0cm 5.4pt;vertical-align:top;width:447.2pt;\" colspan=\"2\"><span style=\"font-family:標楷體;\"><strong>神經系統異常</strong></span></td></tr><tr><td style=\"height:12.4pt;padding:0cm 5.4pt;vertical-align:top;width:135.35pt;\"><span style=\"font-family:標楷體;\">極罕見</span></td><td style=\"height:12.4pt;padding:0cm 5.4pt;vertical-align:top;width:11.0cm;\"><span style=\"font-family:標楷體;\">抽搐、喪失意識、肌陣攣</span></td></tr><tr><td style=\"height:6.65pt;padding:0cm 5.4pt;vertical-align:top;width:447.2pt;\" colspan=\"2\"><span style=\"font-family:標楷體;\"><strong>心臟異常</strong></span></td></tr><tr><td style=\"height:6.65pt;padding:0cm 5.4pt;vertical-align:top;width:135.35pt;\"><span style=\"font-family:標楷體;\">極罕見</span></td><td style=\"height:6.65pt;padding:0cm 5.4pt;vertical-align:top;width:11.0cm;\"><span style=\"font-family:標楷體;\">心跳停止</span> (<span style=\"font-family:標楷體;\">見</span>5.&nbsp;<span style=\"font-family:標楷體;\">警語及注意事項</span>)&nbsp;</td></tr><tr><td style=\"height:6.65pt;padding:0cm 5.4pt;vertical-align:top;width:447.2pt;\" colspan=\"2\"><span style=\"font-family:標楷體;\"><strong>呼吸、胸和縱膈異常</strong></span></td></tr><tr><td style=\"height:18.15pt;padding:0cm 5.4pt;vertical-align:top;width:135.35pt;\"><span style=\"font-family:標楷體;\">極罕見</span></td><td style=\"height:18.15pt;padding:0cm 5.4pt;vertical-align:top;width:11.0cm;\"><span style=\"font-family:標楷體;\">呼吸抑制</span>(<span style=\"font-family:標楷體;\">見</span>5.&nbsp;<span style=\"font-family:標楷體;\">警語及注意事項</span>)</td></tr><tr><td style=\"height:6.65pt;padding:0cm 5.4pt;vertical-align:top;width:447.2pt;\" colspan=\"2\"><span style=\"font-family:標楷體;\"><strong>皮膚和皮下組織異常</strong></span></td></tr><tr><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right-style:none;border-top-style:none;height:6.65pt;padding:0cm 5.4pt;vertical-align:top;width:135.35pt;\"><span style=\"font-family:標楷體;\">極罕見</span></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right-style:none;border-top-style:none;height:6.65pt;padding:0cm 5.4pt;vertical-align:top;width:11.0cm;\"><span style=\"font-family:標楷體;\">搔癢</span></td></tr></tbody></table></figure><p><br><span style=\"color:windowtext;font-family:標楷體;\">當抗精神病藥物與吩坦尼注射液併用時，可能會觀察到下列不良反應：寒顫和</span><span style=\"color:windowtext;\">/</span><span style=\"color:windowtext;font-family:標楷體;\">或發抖、煩躁不安、手術後幻覺發作、錐體外徑症狀</span><span style=\"color:windowtext;\">(</span><span style=\"color:windowtext;font-family:標楷體;\">見</span><span style=\"color:windowtext;\">5.&nbsp;</span><span style=\"color:windowtext;font-family:標楷體;\">警語及注意事項</span><span style=\"color:windowtext;\">)</span><span style=\"color:windowtext;font-family:標楷體;\">。</span></p><p><span style=\"color:windowtext;font-family:標楷體;\"><strong>雄性激素缺乏</strong></span></p><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">曾有長期使用</span>opioid<span style=\"font-family:標楷體;\">類藥品發生雄性激素缺乏之通報案例。</span></p>",
+          "search_text": "8.3\n上市後經驗\n吩坦尼注射液於上市後首次被認定為藥物不良反應的不良事件列於表3。表中所列之頻率係按照以下慣例： 很常見 ³1/10 常見 ³1/100 且 <1/10 不常見 ³1/1,000 且 <1/100 罕見 ³1/10,000 且 <1/1,000 極罕見 <1/10,000，包括個案報告 表3的藥物不良反應係依據主動通報比率依頻率分類來呈現。 表3. 吩坦尼注射液上市後使用經驗期間藉由頻率分類從主動通報比率找出的藥物不良反應 免疫系統異常 極罕見過敏(例如過敏性休克、全身過敏性反應、蕁麻疹) 神經系統異常 極罕見抽搐、喪失意識、肌陣攣 心臟異常 極罕見心跳停止 (見5. 警語及注意事項) 呼吸、胸和縱膈異常 極罕見呼吸抑制(見5. 警語及注意事項) 皮膚和皮下組織異常 極罕見搔癢 當抗精神病藥物與吩坦尼注射液併用時，可能會觀察到下列不良反應：寒顫和/或發抖、煩躁不安、手術後幻覺發作、錐體外徑症狀(見5. 警語及注意事項)。 雄性激素缺乏 曾有長期使用opioid類藥品發生雄性激素缺乏之通報案例。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "9",
+          "parent_id": null,
+          "level": 1,
+          "number": "9",
+          "title": "過量",
+          "title_html": "過量",
+          "path": [
+            "過量"
+          ],
+          "content_text": "症狀與徵象 吩坦尼的過量主要表現為其藥理作用之延長。呼吸抑制的嚴重度由呼吸緩慢（bradypnea）至呼吸暫停（apnea），皆有可能發生。 治療 出現換氣不足或呼吸暫停（apnea）時，要給與病人氧氣並視情況幫助或控制病人的呼吸。必要時可依指示投予專一性的鴉片類藥物拮抗劑以緩解呼吸抑制作用。不排除採取更直接的因應措施。呼吸抑制現象可能會比拮抗劑的作用時間長，因此隨後可能需要再增加拮抗劑的劑量。 若呼吸抑制與肌肉僵硬有關，可能需要靜脈注射神經肌肉阻斷劑來幫助或控制呼吸。要仔細觀察病人的狀況；保持身體溫暖並攝取充足的液體。假如有嚴重或持續性的低血壓，應考慮血液容積過少的可能性，若發生可給予適當的液體輸注。",
+          "content_html": "<p><span style=\"font-family:標楷體;\"><strong>症狀與徵象</strong></span></p><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">吩坦尼的過量主要表現為其藥理作用之延長。呼吸抑制的嚴重度由呼吸緩慢（</span>bradypnea<span style=\"font-family:標楷體;\">）至呼吸暫停（</span>apnea<span style=\"font-family:標楷體;\">），皆有可能發生。</span></p><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\"><strong>治療</strong></span></p><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">出現換氣不足或呼吸暫停（</span>apnea<span style=\"font-family:標楷體;\">）時，要給與病人氧氣並視情況幫助或控制病人的呼吸。必要時可依指示投予專一性的鴉片類藥物拮抗劑以緩解呼吸抑制作用。不排除採取更直接的因應措施。呼吸抑制現象可能會比拮抗劑的作用時間長，因此隨後可能需要再增加拮抗劑的劑量。</span></p><p><span style=\"font-family:標楷體;\">若呼吸抑制與肌肉僵硬有關，可能需要靜脈注射神經肌肉阻斷劑來幫助或控制呼吸。要仔細觀察病人的狀況；保持身體溫暖並攝取充足的液體。假如有嚴重或持續性的低血壓，應考慮血液容積過少的可能性，若發生可給予適當的液體輸注。</span></p>",
+          "search_text": "9\n過量\n症狀與徵象 吩坦尼的過量主要表現為其藥理作用之延長。呼吸抑制的嚴重度由呼吸緩慢（bradypnea）至呼吸暫停（apnea），皆有可能發生。 治療 出現換氣不足或呼吸暫停（apnea）時，要給與病人氧氣並視情況幫助或控制病人的呼吸。必要時可依指示投予專一性的鴉片類藥物拮抗劑以緩解呼吸抑制作用。不排除採取更直接的因應措施。呼吸抑制現象可能會比拮抗劑的作用時間長，因此隨後可能需要再增加拮抗劑的劑量。 若呼吸抑制與肌肉僵硬有關，可能需要靜脈注射神經肌肉阻斷劑來幫助或控制呼吸。要仔細觀察病人的狀況；保持身體溫暖並攝取充足的液體。假如有嚴重或持續性的低血壓，應考慮血液容積過少的可能性，若發生可給予適當的液體輸注。",
+          "images": [],
+          "style": {
+            "border": true,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "10",
+          "parent_id": null,
+          "level": 1,
+          "number": "10",
+          "title": "藥理特性",
+          "title_html": "藥理特性",
+          "path": [
+            "藥理特性"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "10\n藥理特性",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "10.1",
+          "parent_id": "10",
+          "level": 2,
+          "number": "10.1",
+          "title": "作用機轉",
+          "title_html": "作用機轉",
+          "path": [
+            "藥理特性",
+            "作用機轉"
+          ],
+          "content_text": "Fentanyl 是一種強效的鴉片類止痛藥物。",
+          "content_html": "<p style=\"text-align:justify;\">Fentanyl&nbsp;<span style=\"font-family:標楷體;\">是一種強效的鴉片類止痛藥物。</span></p>",
+          "search_text": "10.1\n作用機轉\nFentanyl 是一種強效的鴉片類止痛藥物。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "10.2",
+          "parent_id": "10",
+          "level": 2,
+          "number": "10.2",
+          "title": "藥效藥理特性",
+          "title_html": "藥效藥理特性",
+          "path": [
+            "藥理特性",
+            "藥效藥理特性"
+          ],
+          "content_text": "【藥效學特性】 藥物治療分類：全身麻醉劑－鴉片類麻醉劑（ATC Code N01AH01）。 【藥理作用】 Fentanyl 是一種鴉片類止痛藥物，主要與 µ 型鴉片受體相互作用。 Fentanyl 可用做全身麻醉的止痛輔助或單獨當做麻醉劑使用。Fentanyl 在高劑量時能保持心臟的穩定性及緩和因壓力導致的體內荷爾蒙改變。100 µg（2.0 ml） fentanyl 的止痛作用約等於 10 mg 的 morphine。Fentanyl 作用迅速，但是最大止痛效果及呼吸抑制作用可能需要數分鐘才能達到。通常靜脈注射 100 µg fentanyl 能維持約 30 分鐘的止痛作用。其止痛深度與劑量成比例，因此可視手術過程的疼痛程度來調整劑量。如同其它的鴉片類藥物，吩坦尼會因劑量及注射速度的不同而引起肌肉僵硬、欣快感、縮瞳及心跳緩慢。檢測組織胺與皮膚風疹試驗試驗顯示吩坦尼在臨床上很少引起顯著的組織胺釋出。吩坦尼的所有作用，會被專一性的鴉片類拮抗劑消除。",
+          "content_html": "<p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">【藥效學特性】</span></p><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">藥物治療分類：全身麻醉劑－鴉片類麻醉劑（</span>ATC Code N01AH01<span style=\"font-family:標楷體;\">）。</span></p><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">【藥理作用】</span></p><p style=\"text-align:justify;\">Fentanyl&nbsp;<span style=\"font-family:標楷體;\">是一種鴉片類止痛藥物，主要與</span> µ&nbsp;<span style=\"font-family:標楷體;\">型鴉片受體相互作用。</span></p><p style=\"text-align:justify;\">Fentanyl&nbsp;<span style=\"font-family:標楷體;\">可用做全身麻醉的止痛輔助或單獨當做麻醉劑使用。</span>Fentanyl&nbsp;<span style=\"font-family:標楷體;\">在高劑量時能保持心臟的穩定性及緩和因壓力導致的體內荷爾蒙改變。</span>100 µg<span style=\"font-family:標楷體;\">（</span>2.0 ml<span style=\"font-family:標楷體;\">）</span> fentanyl&nbsp;<span style=\"font-family:標楷體;\">的止痛作用約等於</span> 10 mg&nbsp;<span style=\"font-family:標楷體;\">的</span> morphine<span style=\"font-family:標楷體;\">。</span>Fentanyl&nbsp;<span style=\"font-family:標楷體;\">作用迅速，但是最大止痛效果及呼吸抑制作用可能需要數分鐘才能達到。通常靜脈注射</span> 100 µg fentanyl&nbsp;<span style=\"font-family:標楷體;\">能維持約</span> 30&nbsp;<span style=\"font-family:標楷體;\">分鐘的止痛作用。其止痛深度與劑量成比例，因此可視手術過程的疼痛程度來調整劑量。如同其它的鴉片類藥物，吩坦尼會因劑量及注射速度的不同而引起肌肉僵硬、欣快感、縮瞳及心跳緩慢。檢測組織胺與皮膚風疹試驗試驗顯示吩坦尼在臨床上很少引起顯著的組織胺釋出。吩坦尼的所有作用，會被專一性的鴉片類拮抗劑消除。</span></p>",
+          "search_text": "10.2\n藥效藥理特性\n【藥效學特性】 藥物治療分類：全身麻醉劑－鴉片類麻醉劑（ATC Code N01AH01）。 【藥理作用】 Fentanyl 是一種鴉片類止痛藥物，主要與 µ 型鴉片受體相互作用。 Fentanyl 可用做全身麻醉的止痛輔助或單獨當做麻醉劑使用。Fentanyl 在高劑量時能保持心臟的穩定性及緩和因壓力導致的體內荷爾蒙改變。100 µg（2.0 ml） fentanyl 的止痛作用約等於 10 mg 的 morphine。Fentanyl 作用迅速，但是最大止痛效果及呼吸抑制作用可能需要數分鐘才能達到。通常靜脈注射 100 µg fentanyl 能維持約 30 分鐘的止痛作用。其止痛深度與劑量成比例，因此可視手術過程的疼痛程度來調整劑量。如同其它的鴉片類藥物，吩坦尼會因劑量及注射速度的不同而引起肌肉僵硬、欣快感、縮瞳及心跳緩慢。檢測組織胺與皮膚風疹試驗試驗顯示吩坦尼在臨床上很少引起顯著的組織胺釋出。吩坦尼的所有作用，會被專一性的鴉片類拮抗劑消除。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "10.3",
+          "parent_id": "10",
+          "level": 2,
+          "number": "10.3",
+          "title": "臨床前安全性資料",
+          "title_html": "臨床前安全性資料",
+          "path": [
+            "藥理特性",
+            "臨床前安全性資料"
+          ],
+          "content_text": "【非臨床資訊】 吩坦尼的安全範圍極廣。在大鼠，最低止痛濃度的 LD 50 / ED 50 比值是 281.8，相較於 morphine及 pethidine則分別是 69.5 和 4.8。 【致癌性及致突變性】 如同其它的鴉片類止痛劑，哺乳類細胞培養分析的體外試驗顯示 fentanyl 僅在細胞毒性濃度時具有遺傳突變作用且併有代謝活化。活體囓齒目研究及細菌分析未有證據顯示 fentanyl 具有遺傳突變性。在一個大鼠的兩年致癌性研究中，對雄性大鼠皮下注射高達 33 µg / kg / 天或對雌性大鼠皮下注射高達 100 µg / kg / 天的 fentanyl（此為雄性和雌性大鼠的最大耐受劑量）與腫瘤發生率的增加並無相關性。 【生殖毒性】 【生育力】 對雌鼠所做的某些測試顯示會降低生育力及增加胚胎死亡率。這些發現與母體毒性有關，而且不是藥物對發育中胚胎的直接作用。未有致畸胎作用的證據。",
+          "content_html": "<p><span style=\"font-family:標楷體;\">【非臨床資訊】</span></p><p><span style=\"font-family:標楷體;\">吩坦尼的安全範圍極廣。在大鼠，最低止痛濃度的</span> LD 50&nbsp; / ED 50&nbsp;<span style=\"font-family:標楷體;\">比值是</span> 281.8<span style=\"font-family:標楷體;\">，相較於</span> morphine<span style=\"font-family:標楷體;\">及</span> pethidine<span style=\"font-family:標楷體;\">則分別是</span> 69.5&nbsp;<span style=\"font-family:標楷體;\">和</span> 4.8<span style=\"font-family:標楷體;\">。</span></p><p><span style=\"font-family:標楷體;\">【致癌性及致突變性】</span></p><p><span style=\"font-family:標楷體;\">如同其它的鴉片類止痛劑，哺乳類細胞培養分析的體外試驗顯示</span> fentanyl&nbsp;<span style=\"font-family:標楷體;\">僅在細胞毒性濃度時具有遺傳突變作用且併有代謝活化。活體囓齒目研究及細菌分析未有證據顯示</span> fentanyl&nbsp;<span style=\"font-family:標楷體;\">具有遺傳突變性。在一個大鼠的兩年致癌性研究中，對雄性大鼠皮下注射高達</span> 33 µg / kg /&nbsp;<span style=\"font-family:標楷體;\">天或對雌性大鼠皮下注射高達</span> 100 µg / kg /&nbsp;<span style=\"font-family:標楷體;\">天的</span> fentanyl<span style=\"font-family:標楷體;\">（此為雄性和雌性大鼠的最大耐受劑量）與腫瘤發生率的增加並無相關性。</span></p><p><span style=\"font-family:標楷體;\">【生殖毒性】</span></p><p><span style=\"font-family:標楷體;\">【生育力】</span></p><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">對雌鼠所做的某些測試顯示會降低生育力及增加胚胎死亡率。這些發現與母體毒性有關，而且不是藥物對發育中胚胎的直接作用。未有致畸胎作用的證據。</span></p>",
+          "search_text": "10.3\n臨床前安全性資料\n【非臨床資訊】 吩坦尼的安全範圍極廣。在大鼠，最低止痛濃度的 LD 50 / ED 50 比值是 281.8，相較於 morphine及 pethidine則分別是 69.5 和 4.8。 【致癌性及致突變性】 如同其它的鴉片類止痛劑，哺乳類細胞培養分析的體外試驗顯示 fentanyl 僅在細胞毒性濃度時具有遺傳突變作用且併有代謝活化。活體囓齒目研究及細菌分析未有證據顯示 fentanyl 具有遺傳突變性。在一個大鼠的兩年致癌性研究中，對雄性大鼠皮下注射高達 33 µg / kg / 天或對雌性大鼠皮下注射高達 100 µg / kg / 天的 fentanyl（此為雄性和雌性大鼠的最大耐受劑量）與腫瘤發生率的增加並無相關性。 【生殖毒性】 【生育力】 對雌鼠所做的某些測試顯示會降低生育力及增加胚胎死亡率。這些發現與母體毒性有關，而且不是藥物對發育中胚胎的直接作用。未有致畸胎作用的證據。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "11",
+          "parent_id": null,
+          "level": 1,
+          "number": "11",
+          "title": "藥物動力學特性",
+          "title_html": "藥物動力學特性",
+          "path": [
+            "藥物動力學特性"
+          ],
+          "content_text": "分布 Fentanyl 的血漿濃度在靜脈注射後會迅速降低，初次分佈半衰期為 1 分鐘，再分佈半衰期為 18 分鐘，最終排除半衰期為 475 分鐘。Fentanyl 的 V c（中央腔室的分佈體積）為 13 公升，總 Vdss（穩定態的分佈體積）為 339 公升。血漿蛋白結合率為 84%。 代謝 Fentanyl 主要經由肝臟的 CYP3A4 迅速代謝，其主要代謝物為 norfentanyl，其清除率為 574 ml / min。 排除 約有75%的藥量在24小時內會經由尿液排出體外，只有10%是以原型藥由尿液排出。 【特殊族群】 兒科病人 Fentanyl 在新生兒的血漿蛋白結合率約為 62%（比成人低）。清除率和分佈體積在嬰兒和兒童則較高。這可能會導致吩坦尼的劑量需求增加。 成人燒傷病人 清除率增加達 44% 並伴隨著分佈體積增大，導致 fentanyl 的血漿濃度降低，可能需要增加吩坦尼的劑量。",
+          "content_html": "<p><span style=\"font-family:標楷體;\"><strong>分布</strong></span></p><p>Fentanyl&nbsp;<span style=\"font-family:標楷體;\">的血漿濃度在靜脈注射後會迅速降低，初次分佈半衰期為</span> 1&nbsp;<span style=\"font-family:標楷體;\">分鐘，再分佈半衰期為</span> 18&nbsp;<span style=\"font-family:標楷體;\">分鐘，最終排除半衰期為</span> 475&nbsp;<span style=\"font-family:標楷體;\">分鐘。</span>Fentanyl&nbsp;<span style=\"font-family:標楷體;\">的</span> V c<span style=\"font-family:標楷體;\">（中央腔室的分佈體積）為</span> 13&nbsp;<span style=\"font-family:標楷體;\">公升，總</span> Vdss<span style=\"font-family:標楷體;\">（穩定態的分佈體積）為</span> 339&nbsp;<span style=\"font-family:標楷體;\">公升。血漿蛋白結合率為</span> 84%<span style=\"font-family:標楷體;\">。</span></p><p><span style=\"font-family:標楷體;\"><strong>代謝</strong></span></p><p>Fentanyl&nbsp;<span style=\"font-family:標楷體;\">主要經由肝臟的</span> CYP3A4&nbsp;<span style=\"font-family:標楷體;\">迅速代謝，其主要代謝物為</span> norfentanyl<span style=\"font-family:標楷體;\">，其清除率為</span> 574 ml / min<span style=\"font-family:標楷體;\">。</span></p><p><span style=\"font-family:標楷體;\"><strong>排除</strong></span></p><p><span style=\"font-family:標楷體;\">約有</span>75%<span style=\"font-family:標楷體;\">的藥量在</span>24<span style=\"font-family:標楷體;\">小時內會經由尿液排出體外，只有</span>10%<span style=\"font-family:標楷體;\">是以原型藥由尿液排出。</span></p><p><span style=\"font-family:標楷體;\">【特殊族群】</span></p><p><span style=\"font-family:標楷體;\"><strong>兒科病人</strong></span></p><p>Fentanyl&nbsp;<span style=\"font-family:標楷體;\">在新生兒的血漿蛋白結合率約為</span> 62%<span style=\"font-family:標楷體;\">（比成人低）。清除率和分佈體積在嬰兒和兒童則較高。這可能會導致吩坦尼的劑量需求增加。</span></p><p><span style=\"font-family:標楷體;\"><strong>成人燒傷病人</strong></span></p><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">清除率增加達</span> 44%&nbsp;<span style=\"font-family:標楷體;\">並伴隨著分佈體積增大，導致</span> fentanyl&nbsp;<span style=\"font-family:標楷體;\">的血漿濃度降低，可能需要增加吩坦尼的劑量。</span></p>",
+          "search_text": "11\n藥物動力學特性\n分布 Fentanyl 的血漿濃度在靜脈注射後會迅速降低，初次分佈半衰期為 1 分鐘，再分佈半衰期為 18 分鐘，最終排除半衰期為 475 分鐘。Fentanyl 的 V c（中央腔室的分佈體積）為 13 公升，總 Vdss（穩定態的分佈體積）為 339 公升。血漿蛋白結合率為 84%。 代謝 Fentanyl 主要經由肝臟的 CYP3A4 迅速代謝，其主要代謝物為 norfentanyl，其清除率為 574 ml / min。 排除 約有75%的藥量在24小時內會經由尿液排出體外，只有10%是以原型藥由尿液排出。 【特殊族群】 兒科病人 Fentanyl 在新生兒的血漿蛋白結合率約為 62%（比成人低）。清除率和分佈體積在嬰兒和兒童則較高。這可能會導致吩坦尼的劑量需求增加。 成人燒傷病人 清除率增加達 44% 並伴隨著分佈體積增大，導致 fentanyl 的血漿濃度降低，可能需要增加吩坦尼的劑量。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "12",
+          "parent_id": null,
+          "level": 1,
+          "number": "12",
+          "title": "臨床試驗資料",
+          "title_html": "臨床試驗資料",
+          "path": [
+            "臨床試驗資料"
+          ],
+          "content_text": "「目前尚無資訊」。",
+          "content_html": "<p style=\"text-align:justify;\"><span style=\"color:#333333;font-family:標楷體;\">「目前尚無資訊」。</span></p>",
+          "search_text": "12\n臨床試驗資料\n「目前尚無資訊」。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "13",
+          "parent_id": null,
+          "level": 1,
+          "number": "13",
+          "title": "包裝及儲存",
+          "title_html": "包裝及儲存",
+          "path": [
+            "包裝及儲存"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "13\n包裝及儲存",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "13.1",
+          "parent_id": "13",
+          "level": 2,
+          "number": "13.1",
+          "title": "包裝",
+          "title_html": "包裝",
+          "path": [
+            "包裝及儲存",
+            "包裝"
+          ],
+          "content_text": "100 mcg, 2 ml安瓿，每盒10支裝 500 mcg, 10 ml安瓿，每盒5支裝",
+          "content_html": "<p style=\"text-align:justify;\">100 mcg, 2 ml<span style=\"font-family:標楷體;\">安瓿，每盒</span>10<span style=\"font-family:標楷體;\">支裝</span></p><p style=\"text-align:justify;\">500 mcg, 10 ml<span style=\"font-family:標楷體;\">安瓿，每盒</span>5<span style=\"font-family:標楷體;\">支裝</span></p>",
+          "search_text": "13.1\n包裝\n100 mcg, 2 ml安瓿，每盒10支裝 500 mcg, 10 ml安瓿，每盒5支裝",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "13.2",
+          "parent_id": "13",
+          "level": 2,
+          "number": "13.2",
+          "title": "效期",
+          "title_html": "效期",
+          "path": [
+            "包裝及儲存",
+            "效期"
+          ],
+          "content_text": "效期請參考外盒，調配後的24小時內要用完。",
+          "content_html": "<p style=\"text-align:justify;\"><span style=\"color:#333333;font-family:標楷體;\">效期請參考外盒，</span><span style=\"font-family:標楷體;\">調配後的</span>24<span style=\"font-family:標楷體;\">小時內要用完。</span></p>",
+          "search_text": "13.2\n效期\n效期請參考外盒，調配後的24小時內要用完。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "13.3",
+          "parent_id": "13",
+          "level": 2,
+          "number": "13.3",
+          "title": "儲存條件",
+          "title_html": "儲存條件",
+          "path": [
+            "包裝及儲存",
+            "儲存條件"
+          ],
+          "content_text": "避光，貯存於25℃以下",
+          "content_html": "<p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">避光，貯存於</span>25℃<span style=\"font-family:標楷體;\">以下</span></p><p style=\"text-align:justify;\">&nbsp;</p>",
+          "search_text": "13.3\n儲存條件\n避光，貯存於25℃以下",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "13.4",
+          "parent_id": "13",
+          "level": 2,
+          "number": "13.4",
+          "title": "儲存注意事項",
+          "title_html": "儲存注意事項",
+          "path": [
+            "包裝及儲存",
+            "儲存注意事項"
+          ],
+          "content_text": "置於孩童拿不到的地方。",
+          "content_html": "<p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">置於孩童拿不到的地方。</span></p>",
+          "search_text": "13.4\n儲存注意事項\n置於孩童拿不到的地方。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "14",
+          "parent_id": null,
+          "level": 1,
+          "number": "14",
+          "title": "病人使用須知",
+          "title_html": "病人使用須知",
+          "path": [
+            "病人使用須知"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "14\n病人使用須知",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "15",
+          "parent_id": null,
+          "level": 1,
+          "number": "15",
+          "title": "其他",
+          "title_html": "其他",
+          "path": [
+            "其他"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "15\n其他",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        }
+      ],
+      "full_text": "1\n性狀\n1.1\n有效成分及含量\n吩坦尼注射液為無菌、不含防腐劑的靜脈注射用等張水溶液。 每毫升溶液含有 50 µg fentanyl（為fentanyl citrate）。\n1.2\n賦形劑\n氯化鈉、注射用水。\n1.3\n劑型\n注射劑。\n1.4\n藥品外觀\n琥珀色安瓿中的溶液是清澈、無色。\n2\n適應症\n麻醉和麻醉前給藥，急性疼痛之緊急治療。 【說明】 吩坦尼可用於下列情況： • 全身或局部麻醉的麻醉止痛輔助劑。 • 與神經阻斷劑併用當做手術前用藥、麻醉誘導劑及維持全身和局部麻醉的輔助用藥。 • 某些高風險病人進行大手術時，可將吩坦尼與氧氣併用做為麻醉劑。\n3\n用法及用量\n3.1\n用法用量\n本藥限由醫師使用。 吩坦尼的劑量宜根據病人年齡、體重、身體狀況、潛在疾病、是否併用其它藥物、手術及麻醉的種類而定。 應降低年老及虛弱病人的起始劑量。決定後續劑量時，要將病人對起始劑量的反應 列入考慮。 為了避免心跳過慢，建議在麻醉誘導期之前靜脈注射少量的抗膽鹼藥物。 做為全身麻醉止痛輔助劑： 低劑量：2 µg/kg 低劑量的吩坦尼最適合比較疼痛的小手術。 中劑量：2-20 µg/kg 當手術較複雜時，則需要比較高的劑量，其作用時間則視劑量而定。 高劑量：20-50 µg/kg 在進行時間較長的大手術時，身體的壓力反應對人體有害，將吩坦尼 20-50 µg/kg 與笑氣／氧氣併用顯示能減輕以上的壓力反應，手術使用此範圍的高劑量後，可能會有手術後的呼吸抑制現象，因此在術後應注意呼吸並密切觀察。 25-250 µg/kg（0.5-5 毫升）的輔助劑量可視需要彈性給予以延長作用時間至手術完成為止。 做為麻醉劑： 當減輕手術時的壓力反應非常重要時，可給予吩坦尼 50-100 µg/kg 並與氧氣及肌肉鬆弛劑併用。這種技術能提供麻醉作用而不需添加額外的麻醉劑。吩坦尼的這種使用方法常被用於開心手術及其他需要保護心肌免受缺氧之苦的重要手術。\n3.2\n調製方式\n本注射液不得與其它藥品混合。必要時，本品可與氯化鈉或葡萄糖靜脈輸注液混合。此稀釋液可裝於塑膠輸注容器中。調配後的24小時內要用完。\n3.3\n特殊族群用法用量\n用於兒童： 對介於 2-12 歲兒童的麻醉引導及維持劑量應降低至 2-3 µg/kg。 用於老年或虛弱病人： 與其他鴉片類藥物相同，在老年人（> 65 歲）及虛弱病人之起始劑量應降低，在決定補充劑量時，應考慮到起始劑量之影響。\n4\n禁忌\n已知對本品任何成分或其他鴉片類藥物無法耐受者。\n5\n警語及注意事項\n5.1\n警語/注意事項\n呼吸抑制 如同所有的強效鴉片類藥物，呼吸抑制作用與劑量相關，專一性的鴉片類藥物拮抗劑可消除此作用，由於呼吸抑制作用會比鴉片類藥物拮抗劑的藥效持續更長的時間，因此追加劑量是可能是需要的。深度止痛常伴隨顯著的呼吸抑制作用，此作用可能會持續或復發於手術後階段。因此，仍要適度地觀察病人。人工呼吸器和鴉片類藥物拮抗劑要隨時備妥。麻醉時的換氣過度會改變病人對二氧化碳的反應，進而影響術後呼吸。 肌肉僵硬 吩坦尼所引起的肌肉僵硬也會發生於胸部肌肉，但可採取下列措施來避免：慢速靜脈注射（通常使用較低劑量便已足夠）、手術前給與 benzodiazepine 類藥物及使用肌肉鬆弛劑。 可能會發生非癲癇性（肌）陣攣運動。 心血管異常 如果病人未使用足量的抗膽鹼藥物或吩坦尼與非抑制迷走神經作用之肌肉鬆弛劑併用時，可能會發生心跳過慢和心臟收縮不全。可用 atropine 治療心跳過慢。鴉片類藥物會誘發低血壓（特別是低血容量的病人）。應採取適當的措施來維持動脈血壓穩定。 特殊給藥情況 腦內壓不穩定的病人要避免靜脈快速注射鴉片類藥物；此類病人平均動脈血壓的暫時性降低偶而會併發短時間的顱內灌流壓降低。 長期接受鴉片類藥物治療或曾濫用鴉片類藥物的病人會需要較高劑量的吩坦尼。建議要降低年老及虛弱病人的劑量。病人有下列情況：無法控制的低甲狀腺素血症、肺部疾病、呼吸儲量降低、酒精中毒、肝或腎功能不全，建議要謹慎調整吩坦尼的劑量。此類病人也需延長手術後的觀察時間。 與神經阻斷劑（Neuroleptics）的交互作用 若將吩坦尼與神經阻斷劑併用，醫護人員需熟悉每種藥品的特性（特別是作用時間的差異性）。併用這兩種藥物時，病人較易發生低血壓。神經阻斷劑引起的錐體外徑症狀可用抗帕金森症藥物來控制。 血清素症候群(serotonin syndrome) 將吩坦尼與其他會影響到血清素神經傳導系統的藥物併用時應謹慎。 曾有併用opioid 類藥品與作用於血清素系統之藥品，發生危及生命之血清素症候群之通報案例，在建議劑量範圍內使用亦可能發生。作用於血清素系統之藥品包括：選擇性血清素回收抑制劑(SSRIs)、血清素與正腎上腺素回收抑制劑(SNRIs)、三環抗憂鬱劑(TCAs)、triptan類藥品、5-HT3受體拮抗劑、mirtazapine、trazodone、tramadol、單胺氧化酶抑制劑(MAOIs)、linezolid及靜脈注射甲基藍(methylene blue)等。 血清素症候群之症狀可能包括精神狀態改變（如：躁動、幻覺、昏迷）、自律神經失調（如：心搏過速、血壓不穩、體溫過高）、神經肌肉系統異常（如：反射過度、協調困難、僵直），可能伴隨腸胃道症狀（如：噁心、嘔吐、腹瀉）。症狀通常發生於藥品併用後幾小時至幾天內，但也可能延後發生。若懷疑病人發生血清素症候群，應停用本藥。 腎上腺功能不全 曾有使用opioid類藥品發生腎上腺功能不全之通報案例，多數案例發生於使用opioid類藥品超過一個月後。腎上腺功能不全可能以非特異性的症狀表現，包括：噁心、嘔吐、厭食、疲倦、虛弱、眩暈及低血壓等。 若懷疑病人發生腎上腺功能不全，應盡速進行相關檢查，倘經確診，應停用原本的opioid類藥品並持續使用皮質類固醇治療，直至腎上腺功能恢復。另可嘗試使用其他不同成分之opioid類藥品，因有些案例於更換其他不同成分之opioid類藥品後，未再出現腎上腺功能不全之情形。惟依現有資訊尚無法認定，是否有特定opioid類藥品發生腎上腺功能不全的風險較高。 併用benzodiazepine類藥品或其他中樞神經系統抑制劑 Opioid類藥品與benzodiazepine類藥品或其他中樞神經系統抑制劑（包括酒精）併用，可能導致重度鎮靜（profound sedation）、呼吸抑制、昏迷及死亡之風險，故僅限於其他治療方式均無法達到預期效果時，方可考慮併用，且應使用最低有效劑量及最短治療時間，並嚴密監測病人是否有呼吸抑制及鎮靜等相關症狀。\n5.2\n藥物濫用及依賴性\n5.3\n操作機械能力\n投與吩坦尼後要等待充足的時間（至少 24 小時）才能駕駛或操作機械。\n5.4\n實驗室檢測\n5.5\n其他注意事項\n6\n特殊族群注意事項\n6.1\n懷孕\n未有關於懷孕婦女使用吩坦尼的充分數據。Fentanyl 在懷孕早期會穿過胎盤。動物試驗已顯示出某些生殖毒性（參閱【非臨床資訊】）。對人類的潛在風險仍未知。生產期間（包括剖腹生產）不建議使用（肌肉注射或靜脈注射）吩坦尼。因為fentanyl 會通過胎盤且可能抑制新生兒期的自主呼吸。若已投予吩坦尼，應立即備妥輔助呼吸設備，以供胎兒及母親需要時使用。鴉片類拮抗劑應隨時備妥供胎兒使用。\n6.2\n哺乳\nFentanyl 會排泄到人體乳汁中，因此投與本藥後的 24 小時內不建議授乳或使用擠出之乳汁。需考量在吩坦尼給藥後進行哺乳的利弊。\n6.3\n有生育能力的女性與男性\n沒有探討 fentanyl 對男性與女性的生育力的影響的臨床數據。在動物實驗，對雌鼠所做的某些測試顯示會m降低生育力。參閱10.3 臨床前安全性資料。\n6.4\n小兒\n6.5\n老年人\n6.6\n肝功能不全\n6.7\n腎功能不全\n6.8\n其他族群\n7\n交互作用\n其他藥物對 Fentanyl的影響 Barbiturates、benzodiazepines、神經阻斷劑、鹵化氣體及其他非選擇性中樞神經系統抑制劑（如酒精）會加強鴉片類藥物的呼吸抑制作用。若病人曾使用過此類藥物，應給與較一般劑量低的吩坦尼。 吩坦尼（一種高清除率的藥品）會迅速且廣泛地經由 CYP3A4 代謝。連續四天口服200 mg/ 天的 itraconazole（一種強效 CYP3A4 抑制劑）對靜脈投與吩坦尼的藥物動力學未有顯著影響。口服 ritonavir（一種最強效的 CYP3A4 抑制劑）會降低三分之二的吩坦尼靜脈投與清除率；然而，單次靜脈投與吩坦尼之最高血漿濃度並不會受到影響。Fluconazole 或 voriconazole 與 Fentanyl 併服可能會增加 fentanyl 的藥物暴露量。單次投與吩坦尼時，同時併用強效 CYP3A4 抑制劑，需給予特別的照護和觀察。長期治療時，可能須降低吩坦尼的劑量以避免 fentanyl 的蓄積而增加或延遲呼吸抑制的危險性。 單胺氧化酶抑制劑（Monoamine Oxidase Inhibitors, MAOI） 通常建議在接受任何手術或麻醉過程的前二個禮拜停用 MAOI 類藥物，因為曾有使用MAOI 類藥物與鴉片類藥物產生交互作用的報告。 血清素活性藥品 將 fentanyl 併用有血清素活性的藥物（例如：SSRIs、SNRIs、MAOIs）時，發生血清素症候群（一種可能會致命的症狀）的風險將會增加。 血清素活性藥物 (serotonergic drugs) 臨床影響併用血清素活性藥物可能因加成或協同藥效學作用而增加發生血清素症候群(一種可能危及生命的狀況)的風險。 介入處置需要併用時請仔細觀察病人，特別是在治療起始和調整劑量期間。若懷疑有血清素症候群時，請停用藥品。 範例選擇性血清素回收抑制劑 (SSRIs)、血清素與正腎上腺回收抑制劑(SNRI)、三環抗憂鬱劑 (TCAs)、triptan類藥品、5-HT3受體拮抗劑、mirtazapine、trazodone、tramadol、單胺氧化酶抑制劑(MAOIs)、linezolid及靜脈注射甲基藍(methylene blue)等。 Fentanyl對其他藥物的影響 投與吩坦尼後，應減少其他中樞神經系統抑制劑的劑量。 與吩坦尼併用時，etomidate 的總血漿清除率和分佈體積會減少 2 至 3 倍，但半衰期不變。併用吩坦尼和靜脈注射之 midazolam 會使 midazolam 的最終血漿半衰期延長並降低 midazolam 的血漿清除率。與吩坦尼併用時，可能需要降低這些藥物的劑量。\n8\n副作用/不良反應\n本節為不良反應。不良反應是基於對現有的不良事件資料進行綜合性評估後，認為與吩坦尼的使用具有合理相關性者。吩坦尼與不良反應之因果關係不能建立在個別情況下。此外，因為臨床試驗的執行條件迥異，某藥品臨床試驗觀察到的不良反應發生率不能與另一個藥品臨床試驗直接相比，這可能無法反映在臨床實務中觀察到的發生率。\n8.1\n臨床重要副作用/不良反應\n參見8.2臨床試驗經驗。\n8.2\n臨床試驗經驗\n血清素症候群(serotonin syndrome)：曾有併用opioid類藥品與作用於血清素系統之藥品引起血清素症候群之通報案例【參見警語及注意事項】。 以參加 20 個評估吩坦尼注射液作為麻醉劑之臨床試驗的 376 名受試者評估吩坦尼注射液的安全性。這些受試者用過至少一劑吩坦尼注射液，並以此提供安全性數據。在這些研究中，≥ 1% 接受吩坦尼注射液治療的受試者所通報之藥物不良反應(經研究者鑑定)列於表1。 表1. 在20個吩坦尼注射液的臨床試驗中，≥1%接受吩坦尼注射液治療的受試者所通報的藥物不良反應 系統/器官分類 不良反應 吩坦尼注射液 (n=376) % 神經系統異常 鎮靜 5.3 頭暈 3.7 運動障礙 3.2 眼睛異常 視覺障礙 1.9 心臟異常 心搏徐緩 6.1 心搏過速 4.0 心律不整 2.9 血管異常 低血壓 8.8 高血壓 8.8 靜脈疼痛 2.9 呼吸、胸和縱膈異常 呼吸暫停(Apnea) 3.5 支氣管痙攣 1.3 喉痙攣 1.3 胃腸異常 噁心 26.1 嘔吐 18.6 皮膚和皮下組織異常 過敏性皮膚炎 1.3 肌肉骨骼和結締組織異常 肌肉僵硬(或許會波及胸腔肌肉) 10.4 傷害、中毒和與醫療處置相關的併發症 術後精神混亂 1.9 麻醉神經併發症 1.1 在20個臨床試驗中，<1%接受吩坦尼注射液治療的受試者所發生之其他藥物不良反應列於表2。 表2. 在20個吩坦尼注射液的臨床試驗中，有<1%接受吩坦尼注射液治療的受試者通報的藥物不良反應 系統/器官分類 不良反應 精神異常 心情愉快 神經系統異常 頭痛 血管異常 血壓波動 靜脈炎 呼吸、胸和縱膈異常 打嗝 換氣過度 一般異常和使用部位狀況 寒顫 體溫過低 傷害、中毒和與醫療處置相關的併發症 術後躁動 與醫療處置相關的併發症 麻醉的呼吸道併發症\n8.3\n上市後經驗\n吩坦尼注射液於上市後首次被認定為藥物不良反應的不良事件列於表3。表中所列之頻率係按照以下慣例： 很常見 ³1/10 常見 ³1/100 且 <1/10 不常見 ³1/1,000 且 <1/100 罕見 ³1/10,000 且 <1/1,000 極罕見 <1/10,000，包括個案報告 表3的藥物不良反應係依據主動通報比率依頻率分類來呈現。 表3. 吩坦尼注射液上市後使用經驗期間藉由頻率分類從主動通報比率找出的藥物不良反應 免疫系統異常 極罕見過敏(例如過敏性休克、全身過敏性反應、蕁麻疹) 神經系統異常 極罕見抽搐、喪失意識、肌陣攣 心臟異常 極罕見心跳停止 (見5. 警語及注意事項) 呼吸、胸和縱膈異常 極罕見呼吸抑制(見5. 警語及注意事項) 皮膚和皮下組織異常 極罕見搔癢 當抗精神病藥物與吩坦尼注射液併用時，可能會觀察到下列不良反應：寒顫和/或發抖、煩躁不安、手術後幻覺發作、錐體外徑症狀(見5. 警語及注意事項)。 雄性激素缺乏 曾有長期使用opioid類藥品發生雄性激素缺乏之通報案例。\n9\n過量\n症狀與徵象 吩坦尼的過量主要表現為其藥理作用之延長。呼吸抑制的嚴重度由呼吸緩慢（bradypnea）至呼吸暫停（apnea），皆有可能發生。 治療 出現換氣不足或呼吸暫停（apnea）時，要給與病人氧氣並視情況幫助或控制病人的呼吸。必要時可依指示投予專一性的鴉片類藥物拮抗劑以緩解呼吸抑制作用。不排除採取更直接的因應措施。呼吸抑制現象可能會比拮抗劑的作用時間長，因此隨後可能需要再增加拮抗劑的劑量。 若呼吸抑制與肌肉僵硬有關，可能需要靜脈注射神經肌肉阻斷劑來幫助或控制呼吸。要仔細觀察病人的狀況；保持身體溫暖並攝取充足的液體。假如有嚴重或持續性的低血壓，應考慮血液容積過少的可能性，若發生可給予適當的液體輸注。\n10\n藥理特性\n10.1\n作用機轉\nFentanyl 是一種強效的鴉片類止痛藥物。\n10.2\n藥效藥理特性\n【藥效學特性】 藥物治療分類：全身麻醉劑－鴉片類麻醉劑（ATC Code N01AH01）。 【藥理作用】 Fentanyl 是一種鴉片類止痛藥物，主要與 µ 型鴉片受體相互作用。 Fentanyl 可用做全身麻醉的止痛輔助或單獨當做麻醉劑使用。Fentanyl 在高劑量時能保持心臟的穩定性及緩和因壓力導致的體內荷爾蒙改變。100 µg（2.0 ml） fentanyl 的止痛作用約等於 10 mg 的 morphine。Fentanyl 作用迅速，但是最大止痛效果及呼吸抑制作用可能需要數分鐘才能達到。通常靜脈注射 100 µg fentanyl 能維持約 30 分鐘的止痛作用。其止痛深度與劑量成比例，因此可視手術過程的疼痛程度來調整劑量。如同其它的鴉片類藥物，吩坦尼會因劑量及注射速度的不同而引起肌肉僵硬、欣快感、縮瞳及心跳緩慢。檢測組織胺與皮膚風疹試驗試驗顯示吩坦尼在臨床上很少引起顯著的組織胺釋出。吩坦尼的所有作用，會被專一性的鴉片類拮抗劑消除。\n10.3\n臨床前安全性資料\n【非臨床資訊】 吩坦尼的安全範圍極廣。在大鼠，最低止痛濃度的 LD 50 / ED 50 比值是 281.8，相較於 morphine及 pethidine則分別是 69.5 和 4.8。 【致癌性及致突變性】 如同其它的鴉片類止痛劑，哺乳類細胞培養分析的體外試驗顯示 fentanyl 僅在細胞毒性濃度時具有遺傳突變作用且併有代謝活化。活體囓齒目研究及細菌分析未有證據顯示 fentanyl 具有遺傳突變性。在一個大鼠的兩年致癌性研究中，對雄性大鼠皮下注射高達 33 µg / kg / 天或對雌性大鼠皮下注射高達 100 µg / kg / 天的 fentanyl（此為雄性和雌性大鼠的最大耐受劑量）與腫瘤發生率的增加並無相關性。 【生殖毒性】 【生育力】 對雌鼠所做的某些測試顯示會降低生育力及增加胚胎死亡率。這些發現與母體毒性有關，而且不是藥物對發育中胚胎的直接作用。未有致畸胎作用的證據。\n11\n藥物動力學特性\n分布 Fentanyl 的血漿濃度在靜脈注射後會迅速降低，初次分佈半衰期為 1 分鐘，再分佈半衰期為 18 分鐘，最終排除半衰期為 475 分鐘。Fentanyl 的 V c（中央腔室的分佈體積）為 13 公升，總 Vdss（穩定態的分佈體積）為 339 公升。血漿蛋白結合率為 84%。 代謝 Fentanyl 主要經由肝臟的 CYP3A4 迅速代謝，其主要代謝物為 norfentanyl，其清除率為 574 ml / min。 排除 約有75%的藥量在24小時內會經由尿液排出體外，只有10%是以原型藥由尿液排出。 【特殊族群】 兒科病人 Fentanyl 在新生兒的血漿蛋白結合率約為 62%（比成人低）。清除率和分佈體積在嬰兒和兒童則較高。這可能會導致吩坦尼的劑量需求增加。 成人燒傷病人 清除率增加達 44% 並伴隨著分佈體積增大，導致 fentanyl 的血漿濃度降低，可能需要增加吩坦尼的劑量。\n12\n臨床試驗資料\n「目前尚無資訊」。\n13\n包裝及儲存\n13.1\n包裝\n100 mcg, 2 ml安瓿，每盒10支裝 500 mcg, 10 ml安瓿，每盒5支裝\n13.2\n效期\n效期請參考外盒，調配後的24小時內要用完。\n13.3\n儲存條件\n避光，貯存於25℃以下\n13.4\n儲存注意事項\n置於孩童拿不到的地方。\n14\n病人使用須知\n15\n其他",
+      "main_factories": [
+        {
+          "number": "1",
+          "name": "Fresenius Kabi Manufacturing SA (Pty) Ltd",
+          "address": "6 GIBAUD ROAD KORSTEN PORT ELIZABETH SOUTH AFRICA"
+        }
+      ],
+      "sub_factories": [],
+      "companies": [
+        {
+          "number": "1",
+          "name": "衛生福利部食品藥物管理署管制藥品製藥工廠",
+          "address": "台北市南港區忠孝東路六段467號地下一層"
+        }
+      ]
+    }
+  ]
+}
