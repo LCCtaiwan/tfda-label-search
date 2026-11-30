@@ -478,3 +478,21 @@ node --test tests/*.test.mjs
 - 使用者驗收：尚未進行。未驗證：TFDA 真實慢回應／頻率、GitHub Actions 條件與原子 commit／push 的正式執行；沒有外連、部署或 Chromium 驗收。本輪所有修改保持未提交。
 
 修改檔：.github/workflows/refresh-data.yml；tools/inserts/tfda_structured.py；tools/pipeline/fetch_updates.py、sync_structured.py、state_manifest.py；tests/test_date_backfill.py、test_fetch_updates.py、test_inserts_structured.py、test_workflow_guards.py、新增 test_partial_progress.py；README.md、PROGRESS.md、CHANGELOG.md、docs/deployment.md、docs/data-state-branch.md、本紀錄。
+
+### 2026-12-01：C-034 XML 宣告誤擋與精確診斷
+
+- 接續 C-033 checkpoint。使用者提供 run 46462305512：2022-04-30..2022-05-09 收到 88,886 bytes、耗時 115 秒，被整份 payload 的 DOCTYPE／ENTITY 搜尋拒絕；欄位內嵌 HTML 是可能原因，未取得真實回應確認。機器 air；本輪未讀寫 `.git`、切分支、提交、推送或呼叫外部網路。
+- 移除全回應字串掃描，改以標準函式庫 Expat 單次解析接 ElementTree TreeBuilder，保留 namespace 與欄位文字。DefaultHandler 只在真正 `<!DOCTYPE` 語法 token 開頭拒絕，取得宣告起始 byte；CDATA 與跳脫文字走 CharacterDataHandler，不誤擋。停用 parameter entity parsing，另設 EntityDeclHandler／ExternalEntityRefHandler 拒絕；DTD 在讀取 subset 前已停止，自訂內部／外部實體均不展開。獨立 ENTITY 宣告屬 XML 語法錯誤，仍拒絕。
+- 宣告與 XML 語法錯誤的 APIResponseError 帶零起算 byte offset，以及最多 200 原始 bytes 的 context 範圍／總長度；bytes repr 跳脫控制字元，避免多行或巨大輸出。既有日期窗 logger 會記錄該訊息（維持 500 字元上限）；沒有放寬整窗驗證或改動游標流程。
+- 新增回歸測試：prolog DTD、內部 ENTITY、外部 SYSTEM 與獨立 ENTITY 拒絕；UTF-8／UTF-16 LE／BE 精確位置；CDATA／跳脫文字的 HTML 宣告與 namespace 原文保留；billion laughs 在建立 root／傳入文字前拒絕；第二份文件標籤錯配附精確位置、控制字元跳脫與短片段，舊輸出保留。日期窗整合確認先成功一窗後，下一窗含壞文件時只記兩次請求、不重試／拆窗、不保存該窗任何文件，游標停在失敗窗，log 有位置及片段。
+
+工具檢查（pass，全部離線）：
+
+```sh
+python3 -m unittest discover -s tests -p 'test_*.py'
+# 116 tests, OK
+node --test tests/*.test.mjs
+# 16 passed, 0 failed
+```
+
+- 自己檢查：使用 `/tmp/tfda-c034-before` 開工副本比對本輪檔案，未使用 Git；修改限解析器、兩份測試與 CHANGELOG／PROGRESS／本紀錄。使用者驗收與原日期窗的正式 TFDA／Actions 重跑未驗證；所有變更保留未提交。

@@ -22,6 +22,7 @@ from urllib.error import HTTPError, URLError
 from urllib.parse import urlencode, urlsplit
 from urllib.request import HTTPRedirectHandler, Request, build_opener
 import xml.etree.ElementTree as ET
+from xml.parsers import expat
 
 
 ENDPOINT = "https://mcp.fda.gov.tw/Serv/Query.asmx/GetDrugDoc"
@@ -365,16 +366,56 @@ def _parse_document(document: ET.Element, query: Query) -> dict:
     }
 
 
+def _xml_diagnostic(payload: bytes, offset: int) -> str:
+    # Bound the input excerpt; bytes repr escapes every control/non-ASCII byte.
+    start = max(0, offset - 100)
+    end = min(len(payload), start + 200)
+    return f"byte offset={offset}; context[{start}:{end}/{len(payload)}]={payload[start:end]!r}"
+
+
+def _parse_xml_root(payload: bytes) -> ET.Element:
+    builder = ET.TreeBuilder()
+    parser = expat.ParserCreate(namespace_separator="}")
+    parser.SetParamEntityParsing(expat.XML_PARAM_ENTITY_PARSING_NEVER)
+
+    def expanded_name(name: str) -> str:
+        return "{" + name if "}" in name else name
+
+    def reject_declaration(*_args):
+        raise APIResponseError(
+            "TFDA XML 含有不允許的實體宣告；"
+            + _xml_diagnostic(payload, parser.CurrentByteIndex)
+        )
+
+    def markup(token: str) -> None:
+        # Expat emits this token only for a real DTD, at its opening byte.
+        # CDATA/escaped text goes to CharacterDataHandler instead. Reject before
+        # reading the subset, so neither internal nor external entities expand.
+        if token == "<!DOCTYPE":
+            reject_declaration()
+
+    parser.DefaultHandler = markup
+    parser.EntityDeclHandler = reject_declaration
+    parser.ExternalEntityRefHandler = reject_declaration
+    parser.StartElementHandler = lambda tag, attrs: builder.start(
+        expanded_name(tag), {expanded_name(key): value for key, value in attrs.items()}
+    )
+    parser.EndElementHandler = lambda tag: builder.end(expanded_name(tag))
+    parser.CharacterDataHandler = builder.data
+    try:
+        parser.Parse(payload, True)
+    except expat.ExpatError as exc:
+        raise APIResponseError(
+            f"TFDA 回應不是有效 XML（{exc}）；"
+            + _xml_diagnostic(payload, parser.ErrorByteIndex)
+        ) from exc
+    return builder.close()
+
+
 def parse_xml(payload: bytes, query: Query, retrieved_at: str | None = None) -> dict:
     if len(payload) > MAX_RESPONSE_BYTES:
         raise APIResponseError("TFDA XML 超過 64 MiB 上限")
-    upper = payload.upper()
-    if b"<!DOCTYPE" in upper or b"<!ENTITY" in upper:
-        raise APIResponseError("TFDA XML 含有不允許的實體宣告")
-    try:
-        root = ET.fromstring(payload)
-    except ET.ParseError as exc:
-        raise APIResponseError("TFDA 回應不是有效 XML") from exc
+    root = _parse_xml_root(payload)
 
     root_name = _local_name(root.tag)
     if root_name.casefold() == "error":

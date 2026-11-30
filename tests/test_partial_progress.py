@@ -145,6 +145,30 @@ class PartialProgressTests(unittest.TestCase):
                                   max_windows=10, backfill=True, request_delay=0, fetch=lambda _: XML)
             self.assertIsNone(caught.exception.progress)
 
+    def test_malformed_document_fails_entire_window_and_logs_precise_position(self):
+        malformed = XML.replace(b"</ROOTDOCUMENT>", b"<DOCUMENT><INFO></DOCUMENT></ROOTDOCUMENT>")
+        offset = malformed.rindex(b"</DOCUMENT>") + 2
+        log = io.StringIO()
+        with tempfile.TemporaryDirectory() as directory, redirect_stdout(log):
+            output = Path(directory)
+            def fetch(query):
+                return EMPTY if query.start_date == "2026-09-01" else malformed
+            with self.assertRaisesRegex(UpdateBatchError, "不是有效 XML") as caught:
+                fetch_updates(ROOT / "tests/fixtures/pipeline_sources/licenses.raw", output,
+                              start_date=date(2026, 9, 1), through_date=date(2026, 9, 20),
+                              max_windows=10, backfill=True, request_delay=0, fetch=fetch)
+            self.assertEqual(caught.exception.progress["windows"], 1)
+            state = json.loads((output / "backfill-state.json").read_text())
+            self.assertEqual(state["next_date"], "2026-09-11")
+            self.assertFalse(list((output / "documents").rglob("*.json")))
+        events = [json.loads(line)["date_window"] for line in log.getvalue().splitlines()]
+        self.assertEqual(len(events), 2)  # Syntax errors do not retry or split.
+        self.assertEqual(events[-1]["start"], "2026-09-11")
+        self.assertEqual(events[-1]["response_bytes"], len(malformed))
+        self.assertIn(f"byte offset={offset};", events[-1]["message"])
+        self.assertIn("context[", events[-1]["message"])
+        self.assertLessEqual(len(events[-1]["message"]), 500)
+
 
 if __name__ == "__main__":
     unittest.main()

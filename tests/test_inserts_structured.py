@@ -5,6 +5,7 @@ import tempfile
 import unittest
 from unittest.mock import MagicMock, patch
 from urllib.error import HTTPError
+from xml.sax.saxutils import escape
 
 from tools.inserts.tfda_structured import (
     APIResponseError,
@@ -141,6 +142,79 @@ class StructuredInsertTests(unittest.TestCase):
         payload = "<Error><Message>請至少輸入一個查詢條件</Message></Error>".encode()
         with self.assertRaisesRegex(APIResponseError, "請至少輸入"):
             parse_xml(payload, Query(license_code="01016162"))
+
+    def test_document_declarations_are_rejected_with_opening_byte_offset(self):
+        declarations = (
+            '<!DOCTYPE ROOTDOCUMENT>',
+            '<!DOCTYPE ROOTDOCUMENT [<!ENTITY value "expanded">]>',
+            '<!DOCTYPE ROOTDOCUMENT SYSTEM "file:///must-not-be-read">',
+            '<!DOCTYPE ROOTDOCUMENT SYSTEM "https://example.invalid/<!DOCTYPE.dtd">',
+            '<!ENTITY value "expanded">',  # Invalid outside a DTD; still reject.
+        )
+        for declaration in declarations:
+            for encoding in ("utf-8", "utf-16-le", "utf-16-be"):
+                with self.subTest(declaration=declaration, encoding=encoding):
+                    source = '<?xml version="1.0"?>\n<!-- <!DOCTYPE decoy> -->\n'
+                    source += declaration + '<ROOTDOCUMENT/>'
+                    payload = source.encode(encoding)
+                    offset = payload.index(declaration.encode(encoding))
+                    with self.assertRaises(APIResponseError) as caught:
+                        parse_xml(payload, Query(start_date="2022-04-30", end_date="2022-05-09"))
+                    self.assertIn(f"byte offset={offset};", str(caught.exception))
+                    self.assertIn("context[", str(caught.exception))
+
+    def test_doctype_in_cdata_and_escaped_fields_is_preserved(self):
+        html = '<!DOCTYPE html><html><body><p>原文 &amp; evidence</p></body></html>'
+        original = '<![CDATA[<p>懷孕期間可能發生<strong>噁心</strong>。</p>]]>'
+        for field in (f'<![CDATA[{html}]]>', escape(html)):
+            for encoding in ("utf-8", "utf-16"):
+                with self.subTest(field=field, encoding=encoding):
+                    source = SAMPLE.decode().replace('encoding="UTF-8"', f'encoding="{encoding}"')
+                    source = source.replace(original, field)
+                    source = source.replace("測試藥品", "&lt;!DOCTYPE html&gt;")
+                    source = source.replace("<ROOTDOCUMENT>", '<ROOTDOCUMENT xmlns="urn:tfda:test">')
+                    source = source.replace("<DOCUMENT>", '<!-- <!DOCTYPE html> --><DOCUMENT>')
+                    document = parse_xml(source.encode(encoding), Query(license_code="01016162"))["documents"][0]
+                    self.assertEqual(document["drug_name_zh"], "<!DOCTYPE html>")
+                    self.assertEqual(document["sections"][1]["content_html"], html)
+                    self.assertEqual(document["sections"][1]["content_text"], "原文 & evidence")
+
+    def test_billion_laughs_is_rejected_before_expansion_or_root_building(self):
+        entities = ['<!ENTITY lol "lol">']
+        for level in range(1, 10):
+            reference = "lol" if level == 1 else f"lol{level - 1}"
+            entities.append(f'<!ENTITY lol{level} "' + f'&{reference};' * 10 + '">')
+        payload = ('<!DOCTYPE ROOTDOCUMENT [' + ''.join(entities)
+                   + ']><ROOTDOCUMENT>&lol9;</ROOTDOCUMENT>').encode()
+        builder = MagicMock()
+        with patch("tools.inserts.tfda_structured.ET.TreeBuilder", return_value=builder):
+            with self.assertRaisesRegex(APIResponseError, "不允許的實體宣告.*byte offset=0;"):
+                parse_xml(payload, Query(license_code="01016162"))
+        builder.start.assert_not_called()
+        builder.data.assert_not_called()
+        builder.close.assert_not_called()
+
+    def test_malformed_second_document_has_precise_bounded_diagnostic(self):
+        payload = SAMPLE.removesuffix(b"</ROOTDOCUMENT>") + b" " * 1000
+        payload += b"\n<DOCUMENT><INFO>\t\r\n</DOCUMENT></ROOTDOCUMENT>" + b" " * 1000
+        # Expat points at the mismatched element name, just after '</'.
+        offset = payload.index(b"</DOCUMENT>", len(SAMPLE)) + 2
+        with self.assertRaises(APIResponseError) as caught:
+            parse_xml(payload, Query(start_date="2022-04-30", end_date="2022-05-09"))
+        message = str(caught.exception)
+        self.assertIn("mismatched tag", message)
+        self.assertIn(f"byte offset={offset};", message)
+        self.assertIn(r"\t\r\n</DOCUMENT>", message)
+        self.assertNotIn("\n", message)
+        self.assertNotIn("\t", message)
+        self.assertLess(len(message), 1000)
+
+        with tempfile.TemporaryDirectory() as directory:
+            output = Path(directory) / "result.json"
+            output.write_text('{"old": true}\n')
+            with self.assertRaises(APIResponseError):
+                refresh(Query(license_code="01016162"), output, fetch=lambda _: payload)
+            self.assertEqual(output.read_text(), '{"old": true}\n')
 
     def test_targeted_empty_result_does_not_replace_previous_file(self):
         empty = b"<ROOTDOCUMENT></ROOTDOCUMENT>"
