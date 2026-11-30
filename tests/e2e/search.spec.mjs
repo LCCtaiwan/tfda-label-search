@@ -1,12 +1,21 @@
-import { expect, test } from "@playwright/test";
+import { expect as baseExpect, test } from "@playwright/test";
 import { verifyDeployment } from "../../scripts/verify-deployed.mjs";
+
+// Local traces include ~19s page creation and ~10s catalog + label loads.
+// Keep bounded retries, with room for browser setup inside the test budget.
+test.setTimeout(90_000);
+const expect = baseExpect.configure({ timeout: 15_000 });
 
 const license = "測試藥證字第000001號";
 const noLabel = "測試藥證字第000004號";
 async function search(page, q) {
+  if (!(await page.locator("#query").isVisible())) {
+    await page.locator("#search-panel > summary").click();
+  }
   await page.locator("#query").fill(q);
   await page.getByRole("button", { name: "查詢仿單" }).click();
-  await expect(page.locator("#status")).not.toHaveText(/查詢中|讀取中/u);
+  await expect(page).toHaveURL(url => url.searchParams.get("q") === q && !url.searchParams.has("license"));
+  await expect(page.locator("#status")).toHaveText(/^(?:找到 \d+ 張藥證，已顯示 \d+ 張。|已開啟仿單：.+|查無符合的藥證。.*|請輸入 2 到 100 個字元。)$/u);
 }
 
 test.beforeEach(async ({ page, context }) => {
@@ -17,6 +26,8 @@ test.beforeEach(async ({ page, context }) => {
   });
   await page.clock.setFixedTime("2026-09-16T08:00:00+08:00");
   await page.goto("/");
+  // The initial HTML is visible before the module installs submit handlers.
+  await expect(page.locator("#status")).toHaveText("請輸入至少 2 個字元的藥名、成分或代碼。");
 });
 
 test("一個查詢框，清單包含基本資料與涵蓋標籤，內文不參與查詢", async ({ page }) => {
@@ -52,6 +63,7 @@ test("q 單筆自動開仿單，藥名、代碼、全形及大小寫皆可查", 
 test("license 深連結有目錄、各章原文、版本日期及兩個指定外連", async ({ page }) => {
   await page.goto(`/?license=${encodeURIComponent(license)}`);
   await expect(page.locator(".label-version")).toHaveText("仿單版本：1｜仿單日期：2026-09-01");
+  await page.getByRole("link", { name: "全部章節", exact: true }).click();
   const toc = page.getByRole("navigation", { name: "仿單章節目錄" });
   await expect(toc.locator("a")).toHaveCount(3);
   await expect(page.locator(".original-text").nth(0)).toHaveText("懷孕期間使用前應諮詢醫療人員。");
@@ -62,6 +74,7 @@ test("license 深連結有目錄、各章原文、版本日期及兩個指定外
   await expect(page.getByRole("link", { name: "健保給付", exact: true }))
     .toHaveAttribute("href", "https://lcctaiwan.github.io/chemodrugstable-query/nhi/?q=A000000001");
   await toc.locator("a").nth(1).click();
+  await expect(page.locator("#section-2")).toHaveAttribute("open", "");
   await expect(page).toHaveURL(/#section-2$/u);
   await page.reload();
   await expect(page.locator("#section-2")).toBeInViewport();
@@ -88,31 +101,42 @@ test("清單、仿單與其他查詢之間可用瀏覽器上一頁及下一頁",
 test("沒有結構化仿單只顯示基本資料和食藥署連結，不請求內容檔", async ({ page }) => {
   const requests = [];
   page.on("request", request => requests.push(request.url()));
-  await page.goto(`/?license=${encodeURIComponent(noLabel)}`);
-  await expect(page.locator(".badge")).toHaveText("尚無結構化仿單（連食藥署）");
-  await expect(page.locator("#results article")).toContainText("丁測試口服液");
-  await expect(page.locator("#results .resource-links a")).toHaveCount(1);
-  await expect(page.locator(".label-section")).toHaveCount(0);
+  for (const width of [1280, 360]) {
+    await page.setViewportSize({ width, height: 844 });
+    await page.goto(`/?license=${encodeURIComponent(noLabel)}`);
+    await expect(page.locator("#status")).toHaveText("尚無結構化仿單，請至食藥署確認；不保證該頁有仿單。");
+    await expect(page.locator(".badge")).toHaveText("尚無結構化仿單（連食藥署）");
+    await expect(page.locator("#results article")).toContainText("丁測試口服液");
+    await expect(page.locator("#results .resource-links a")).toHaveCount(1);
+    await expect(page.locator(".label-section")).toHaveCount(0);
+    if (width === 1280) await expect(page.locator("#query")).toBeVisible();
+    else await expect(page.locator("#query")).toBeHidden();
+  }
   expect(requests.some(url => url.includes("data/documents/"))).toBe(false);
 });
 
 test("清單分批顯示且不重複藥證", async ({ page }) => {
-  await search(page, "容量測試藥品");
-  await expect(page.locator("#results article")).toHaveCount(50);
-  await page.getByRole("button", { name: "載入更多結果" }).click();
-  await expect(page.locator("#results article")).toHaveCount(100);
-  await page.getByRole("button", { name: "載入更多結果" }).click();
-  await expect(page.locator("#results article")).toHaveCount(110);
-  await expect(page.locator("#load-more")).toBeHidden();
-  const licenses = await page.locator(".license-number").allTextContents();
-  expect(new Set(licenses).size).toBe(110);
+  for (const width of [1280, 360]) {
+    await page.setViewportSize({ width, height: 844 });
+    await search(page, "容量測試藥品");
+    await expect(page.locator("#query")).toBeVisible();
+    await expect(page.locator("#results article")).toHaveCount(50);
+    await page.getByRole("button", { name: "載入更多結果" }).click();
+    await expect(page.locator("#results article")).toHaveCount(100);
+    await page.getByRole("button", { name: "載入更多結果" }).click();
+    await expect(page.locator("#results article")).toHaveCount(110);
+    await expect(page.locator("#load-more")).toBeHidden();
+    const licenses = await page.locator(".license-number").allTextContents();
+    expect(new Set(licenses).size).toBe(110);
+    await expect(page.locator("#status")).toHaveText("找到 110 張藥證，已顯示 110 張。");
+  }
 });
 
 test("手機清單和長仿單無橫向捲動且無 console error", async ({ page }) => {
   const errors = [];
   page.on("pageerror", error => errors.push(error.message));
   page.on("console", message => { if (message.type() === "error") errors.push(message.text()); });
-  for (const width of [320, 390]) {
+  for (const width of [320, 360, 390, 500]) {
     await page.setViewportSize({ width, height: 844 });
     await search(page, "測試");
     expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
@@ -201,4 +225,202 @@ test("發布 smoke 實際核對 q 與 license 兩個入口", async () => {
   expect(report.ready).toBe(true);
   expect(report.query_parameters).toEqual(["q", "license"]);
   expect(report.console_errors).toBe(0);
+});
+
+// Synthetic reader content only: no additional official requests or fixture changes.
+const referenceText = "…Herceptin IV與Herceptin SC相互轉換給藥的治療[見副作用/不良反應(8)]。 為了預防給藥錯誤… 建議起始劑量為4毫克/公斤，調整至4.5 mg或2.1倍。";
+const numberedText = `原文前言。2.1 轉移性乳癌\n保留原文與劑量 2.5 mg。(1) 第一項。 （1）第二項。1. 第三項。一、第四項。5.1 注意事項\n請依原文閱讀。\n\n最後一段。\n${referenceText}`;
+const readerSections = [
+  ["1", "適應症"], ["2", "用法及用量"], ["3", "禁忌"],
+  ["5", "警語及注意事項"], ["6", "特殊族群"],
+  ["6.1", "腎功能不全"], ["6.2", "肝功能不全"], ["7", "交互作用"],
+].map(([number, title], i) => ({ number, title, path: [],
+  content_text: i === 1 ? numberedText : `第${i}章原文。${"這是原文段落，用來驗證閱讀及章節跳轉位置。".repeat(35)}` }));
+
+async function mockReader(page) {
+  await page.route("**/data/documents/*.json", async route => {
+    const response = await route.fetch();
+    const doc = await response.json();
+    doc.sections = readerSections;
+    await route.fulfill({ response, json: doc });
+  });
+  await page.goto(`/?license=${encodeURIComponent(license)}`);
+  await expect(page.locator(".label-section")).toHaveCount(readerSections.length);
+}
+
+test("560px 以下仿單標題位於前 300px，免責全文留在 DOM 且可用鍵盤展開", async ({ page }) => {
+  await mockReader(page);
+  for (const width of [320, 360, 500, 560]) {
+    await page.setViewportSize({ width, height: 844 });
+    await page.goto(`/?license=${encodeURIComponent(license)}`);
+    await expect(page.locator(".quick-chapters")).toBeVisible();
+    const heading = await page.locator(".label-reader-header .drug-name").boundingBox();
+    expect(heading.y).toBeGreaterThanOrEqual(0);
+    expect(heading.y + heading.height).toBeLessThanOrEqual(300);
+    await expect(page.locator(".quick-chapters")).toBeInViewport();
+    await expect(page.locator("main > header .subtitle")).toBeHidden();
+    await expect(page.locator("#query")).toBeHidden();
+    expect(await page.locator(".notice").evaluate(node => node.open)).toBe(false);
+    await expect(page.locator(".notice > div")).toHaveText("本網站不是食藥署官方網站。搜尋命中不代表因果、適用、禁用、藥品可互換或符合健保給付；請勿輸入病人資料。");
+    const coverage = await page.locator(".coverage-compact").evaluate(node => ({
+      height: node.getBoundingClientRect().height, lineHeight: parseFloat(getComputedStyle(node).lineHeight),
+      fits: node.scrollWidth <= node.clientWidth,
+    }));
+    expect(coverage.height).toBeCloseTo(coverage.lineHeight, 0);
+    expect(coverage.fits).toBe(true);
+    expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
+  }
+  const noticeSummary = page.locator(".notice > summary");
+  await noticeSummary.focus();
+  await page.keyboard.press("Enter");
+  await expect(page.locator(".notice > div")).toBeVisible();
+  await page.keyboard.press("Space");
+  await expect(page.locator(".notice > div")).toBeHidden();
+  await page.locator("#search-panel > summary").focus();
+  await page.keyboard.press("Enter");
+  await expect(page.locator("#query")).toBeVisible();
+  await search(page, "TEST INGREDIENT");
+  await expect(page.locator("#results article")).toHaveCount(2);
+  await expect(page.locator("#query")).toBeVisible();
+  await page.goBack();
+  await expect(page.locator(".quick-chapters")).toBeVisible();
+  await expect(page.locator("#query")).toBeHidden();
+  await page.setViewportSize({ width: 1280, height: 844 });
+  await expect(page.locator("main > header .subtitle")).toBeVisible();
+  await expect(page.locator(".notice > div")).toBeVisible();
+  await expect(page.locator("#query")).toBeVisible();
+  await expect(page.locator(".notice > summary")).toBeHidden();
+  await expect(page.locator("#search-panel > summary")).toBeHidden();
+  await expect(page.locator(".coverage-full")).toBeVisible();
+});
+
+test("常用章節跳轉會展開、避開黏住的頁首，全部章節可開目錄", async ({ page }) => {
+  await mockReader(page);
+  const chips = page.getByRole("navigation", { name: "常用章節" });
+  await expect(chips.getByRole("link")).toHaveText(["適應症", "用法用量", "禁忌", "警語", "特殊族群", "交互作用", "全部章節"]);
+  await expect(page.locator(".label-section[open]")).toHaveCount(1);
+  await expect(page.locator("#section-2")).toHaveAttribute("open", "");
+  for (const width of [1280, 360, 500]) {
+    await page.setViewportSize({ width, height: 844 });
+    await chips.getByRole("link", { name: "警語", exact: true }).click();
+    await expect(page.locator("#section-4")).toHaveAttribute("open", "");
+    await expect(page).toHaveURL(/#section-4$/u);
+    const position = await page.evaluate(() => ({
+      target: document.querySelector("#section-4").getBoundingClientRect().top,
+      header: document.querySelector(".label-reader-header").getBoundingClientRect().bottom,
+    }));
+    expect(position.target).toBeGreaterThanOrEqual(position.header);
+    expect(position.target - position.header).toBeLessThan(40);
+    await page.locator("#section-4").evaluate(node => { node.open = false; });
+  }
+  await chips.getByRole("link", { name: "特殊族群", exact: true }).click();
+  for (const id of [5, 6, 7]) await expect(page.locator(`#section-${id}`)).toHaveAttribute("open", "");
+  await page.evaluate(() => window.scrollBy(0, 180));
+  expect(await page.locator(".label-reader-header").evaluate(node => node.getBoundingClientRect().top)).toBeCloseTo(0, 0);
+  await expect(chips).toBeInViewport();
+  await chips.getByRole("link", { name: "全部章節", exact: true }).click();
+  await expect(page.locator(".label-toc")).toHaveAttribute("open", "");
+  await expect(page.getByRole("navigation", { name: "仿單章節目錄" }).getByRole("link")).toHaveCount(8);
+});
+
+test("全部展開收合與原生 summary 鍵盤操作；收合的原文保留在 DOM", async ({ page }) => {
+  await mockReader(page);
+  await page.getByRole("button", { name: "全部展開", exact: true }).click();
+  await expect(page.locator(".label-section[open]")).toHaveCount(8);
+  await page.getByRole("button", { name: "全部收合", exact: true }).click();
+  await expect(page.locator(".label-section[open]")).toHaveCount(0);
+  const summary = page.locator("#section-3 > summary");
+  await summary.focus();
+  await page.keyboard.press("Enter");
+  await expect(page.locator("#section-3")).toHaveAttribute("open", "");
+  await page.keyboard.press("Space");
+  await expect(page.locator(".label-section[open]")).toHaveCount(0);
+  expect(await page.locator(".label-section").evaluateAll(nodes => nodes.every(node =>
+    node.tagName === "DETAILS" && node.firstElementChild.tagName === "SUMMARY"
+      && !node.querySelector(".original-text").hasAttribute("hidden")
+      && !node.querySelector("[aria-hidden=true], [inert]")))).toBe(true);
+  await expect(page.locator("#section-6 .original-text")).toHaveText(readerSections[5].content_text);
+});
+
+test("編號分段後可見原文的空白正規化與來源一致，DOM 更逐字相同", async ({ page }) => {
+  await mockReader(page);
+  const content = page.locator("#section-2 .original-text");
+  expect(await content.textContent()).toBe(numberedText);
+  expect((await content.innerText()).replace(/\s/gu, "")).toBe(numberedText.replace(/\s/gu, ""));
+  await expect(content.locator("h4")).toHaveText(["2.1 轉移性乳癌", "5.1 注意事項"]);
+  await expect(content.locator(".numbered-item strong")).toHaveText(["(1)", "（1）", "1.", "一、"]);
+  await expect(content.locator("p").filter({ hasText: "[見副作用/不良反應(8)]" })).toHaveText(referenceText);
+  await page.getByRole("button", { name: "全部展開", exact: true }).click();
+  for (let i = 0; i < readerSections.length; i++) {
+    expect(await page.locator(".original-text").nth(i).textContent()).toBe(readerSections[i].content_text);
+  }
+});
+
+test("360px 的明暗模式可讀、沒有橫捲；一般頁內文不超過 38em", async ({ page }) => {
+  await mockReader(page);
+  await page.getByRole("button", { name: "全部展開", exact: true }).click();
+  for (const colorScheme of ["light", "dark"]) {
+    await page.emulateMedia({ colorScheme });
+    for (const width of [360, 500, 1280]) {
+      await page.setViewportSize({ width, height: 844 });
+      const reading = await page.locator("#section-2 .original-text").evaluate(node => {
+        const style = getComputedStyle(node);
+        const background = getComputedStyle(node.closest("article")).backgroundColor;
+        function luminance(rgb) {
+          const [r, g, b] = rgb.match(/\d+/gu).slice(0, 3).map(v => {
+            const n = Number(v) / 255;
+            return n <= 0.04045 ? n / 12.92 : ((n + 0.055) / 1.055) ** 2.4;
+          });
+          return r * 0.2126 + g * 0.7152 + b * 0.0722;
+        }
+        const fg = luminance(style.color), bg = luminance(background);
+        return { size: parseFloat(style.fontSize), lineHeight: parseFloat(style.lineHeight),
+          width: node.getBoundingClientRect().width, contrast: (Math.max(fg, bg) + 0.05) / (Math.min(fg, bg) + 0.05),
+          overflow: document.documentElement.scrollWidth > innerWidth };
+      });
+      expect(reading.size).toBeGreaterThanOrEqual(16);
+      expect(reading.size).toBeLessThanOrEqual(17);
+      expect(reading.lineHeight / reading.size).toBeCloseTo(1.8);
+      expect(reading.width).toBeLessThanOrEqual(38 * reading.size);
+      expect(reading.contrast).toBeGreaterThanOrEqual(4.5);
+      expect(reading.overflow).toBe(false);
+    }
+  }
+});
+
+test("所有外連有新分頁與隔離屬性；清單內連結留在 iframe，上一頁可返回", async ({ page }) => {
+  for (const width of [1280, 360]) {
+    await page.setViewportSize({ width, height: 844 });
+    await page.goto(`/?license=${encodeURIComponent(license)}`);
+    await expect(page.locator("#status")).toHaveText(`已開啟仿單：${license}`);
+    const external = page.locator('a[href^="https://"]');
+    await expect(external).toHaveCount(6);
+    await expect(page.locator("footer a")).toHaveCount(4);
+    await expect(page.locator(".resource-links a")).toHaveCount(2);
+    for (const link of await external.all()) {
+      await expect(link).toHaveAttribute("target", "_blank");
+      await expect(link).toHaveAttribute("rel", "noopener noreferrer");
+    }
+  }
+  await page.setViewportSize({ width: 1280, height: 844 });
+  await page.goto("/");
+  await page.evaluate(() => {
+    const frame = document.createElement("iframe");
+    frame.title = "OE 仿單側欄";
+    frame.src = "/?q=TEST%20INGREDIENT";
+    frame.width = "360";
+    frame.height = "760";
+    document.body.prepend(frame);
+  });
+  const panel = page.frameLocator('iframe[title="OE 仿單側欄"]');
+  await expect(panel.locator("#results article")).toHaveCount(2);
+  const link = panel.getByRole("link", { name: "甲測試錠", exact: true });
+  await expect(link).not.toHaveAttribute("target");
+  await link.click();
+  await expect(panel.locator(".label-version")).toBeVisible();
+  expect(page.url()).toBe("http://127.0.0.1:4173/");
+  expect(await panel.locator("body").evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
+  // Browser history is shared with the child frame; this is the Back button action.
+  await page.evaluate(() => history.back());
+  await expect(panel.locator("#results article")).toHaveCount(2);
 });

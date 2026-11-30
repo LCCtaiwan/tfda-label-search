@@ -177,8 +177,16 @@ export async function verifyDeployment(options) {
         throw new Error(`${parameter} 沒有直接開啟指定藥證`);
       }
       if (document.document_path) {
-        await page.getByRole("navigation", { name: "仿單章節目錄" }).waitFor();
-        if (!await page.locator(".label-section .original-text").count()) throw new Error("沒有仿單章節原文");
+        await page.getByRole("link", { name: "全部章節", exact: true }).click();
+        const toc = page.getByRole("navigation", { name: "仿單章節目錄" });
+        await toc.waitFor();
+        const chapter = toc.getByRole("link").first();
+        const href = await chapter.getAttribute("href");
+        if (!/^#section-\d+$/u.test(href ?? "")) throw new Error("目錄缺少章節頁內連結");
+        await chapter.click();
+        await page.locator(`${href}[open] > summary`).waitFor();
+        const texts = await page.locator(".label-section .original-text").allTextContents();
+        if (!texts.some(text => text.trim())) throw new Error("沒有仿單章節原文");
       }
       if (await page.evaluate(() => document.documentElement.scrollWidth > innerWidth)) {
         throw new Error("手機頁面發生橫向捲動");

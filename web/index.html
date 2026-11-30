@@ -2,7 +2,7 @@
 <html lang="zh-TW">
   <head>
     <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
     <link rel="icon" href="data:,">
     <meta name="referrer" content="no-referrer">
     <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; connect-src 'self'; img-src 'self' data:; object-src 'none'; base-uri 'none'; form-action 'none'">
@@ -14,21 +14,25 @@
       <header>
         <p class="eyebrow">臺灣官方藥品資料查詢工具</p>
         <h1>TFDA仿單查詢</h1>
-        <p>用藥名、成分、許可證、健保碼或 ATC 找藥，再開啟仿單章節原文。</p>
+        <p class="subtitle">用藥名、成分、許可證、健保碼或 ATC 找藥，再開啟仿單章節原文。</p>
       </header>
 
-      <section class="notice" aria-label="使用限制">
-        本網站不是食藥署官方網站。搜尋命中不代表因果、適用、禁用、藥品可互換或符合健保給付；請勿輸入病人資料。
-      </section>
+      <details class="notice" aria-label="使用限制" open>
+        <summary>非官方網站・使用限制</summary>
+        <div>本網站不是食藥署官方網站。搜尋命中不代表因果、適用、禁用、藥品可互換或符合健保給付；請勿輸入病人資料。</div>
+      </details>
       <p id="freshness-warning" class="freshness-warning" role="alert" hidden></p>
 
       <p id="coverage-summary" class="coverage-banner">資料涵蓋：讀取中…</p>
-      <form id="search-form" novalidate>
-        <label for="query">藥品查詢</label>
-        <input id="query" name="q" autocomplete="off" maxlength="100" placeholder="輸入藥名、成分、藥證、健保碼或 ATC">
-        <button type="submit">查詢仿單</button>
-      </form>
-      <p class="query-hint">至少 2 個字元，不分英文大小寫與全半形。可複製網址分享。</p>
+      <details id="search-panel" open>
+        <summary>重新查詢</summary>
+        <form id="search-form" novalidate>
+          <label for="query">藥品查詢</label>
+          <input id="query" name="q" autocomplete="off" maxlength="100" placeholder="輸入藥名、成分、藥證、健保碼或 ATC">
+          <button type="submit">查詢仿單</button>
+        </form>
+        <p class="query-hint">至少 2 個字元，不分英文大小寫與全半形。可複製網址分享。</p>
+      </details>
       <p id="status" role="status">請輸入至少兩個中文字或兩個英文字母。</p>
       <section id="results" aria-label="搜尋結果"></section>
       <button id="load-more" class="load-more" type="button" hidden>載入更多結果</button>

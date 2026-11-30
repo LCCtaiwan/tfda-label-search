@@ -1,4 +1,5 @@
 import { decodeCatalog, lookup, normalized, officialUrl } from "./lookup.js";
+import { QUICK_CHAPTERS, sectionTitle, splitLabelText } from "./label-text.js";
 
 const form = document.querySelector("#search-form");
 const input = document.querySelector("#query");
@@ -8,11 +9,21 @@ const loadMoreButton = document.querySelector("#load-more");
 const dataVersion = document.querySelector("#data-version");
 const coverageSummary = document.querySelector("#coverage-summary");
 const freshnessWarning = document.querySelector("#freshness-warning");
+const notice = document.querySelector(".notice");
+const searchPanel = document.querySelector("#search-panel");
+const compactLayout = window.matchMedia("(max-width: 560px)");
 const MAX_DATA_AGE_DAYS = 14;
 let catalogPromise;
 let generation = 0;
 let matches = [];
 let shown = 0;
+let readerObserver;
+
+function updateCompactLayout() {
+  notice.open = !compactLayout.matches;
+  searchPanel.open = !compactLayout.matches || !document.body.classList.contains("reading-label");
+}
+compactLayout.addEventListener("change", updateCompactLayout);
 
 function element(tag, text, className) {
   const node = document.createElement(tag);
@@ -80,7 +91,13 @@ function showMore() {
 }
 
 async function showLabel(item, token) {
+  document.body.classList.add("reading-label");
+  updateCompactLayout();
   const article = basicInfo(item, false);
+  article.classList.add("label-view");
+  const readerHeader = element("header", undefined, "label-reader-header");
+  readerHeader.append(article.querySelector(".drug-name"));
+  article.prepend(readerHeader);
   const back = internalLink("返回查詢", new URLSearchParams());
   const links = element("p", undefined, "resource-links");
   links.append(externalLink("食藥署仿單頁", officialUrl(item.license_no)));
@@ -101,32 +118,90 @@ async function showLabel(item, token) {
   nhi.searchParams.set("q", item.nhi_codes[0] || item.drug_name_zh || item.drug_name_en);
   links.append(externalLink("健保給付", nhi.href));
   article.append(element("p", `仿單版本：${doc.version || "未提供"}｜仿單日期：${doc.approved_at || "未提供"}`, "label-version"));
+  const chips = element("nav", undefined, "quick-chapters");
+  chips.setAttribute("aria-label", "常用章節");
+  readerHeader.append(chips);
+  const toc = element("details", undefined, "label-toc");
+  toc.id = "label-toc";
+  toc.append(element("summary", "全部章節"));
   const nav = element("nav");
   nav.setAttribute("aria-label", "仿單章節目錄");
-  nav.append(element("h3", "章節目錄"));
   const list = element("ol");
   nav.append(list);
-  article.append(nav);
+  toc.append(nav);
+  const controls = element("div", undefined, "chapter-controls");
+  const expand = element("button", "全部展開");
+  const collapse = element("button", "全部收合");
+  expand.type = collapse.type = "button";
+  controls.append(expand, collapse);
+  article.append(controls, toc);
+  const chapters = [];
+  function jumpLink(text, blocks) {
+    const a = element("a", text);
+    a.href = `#${blocks[0].id}`;
+    a.addEventListener("click", event => {
+      if (event.button || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+      event.preventDefault();
+      blocks.forEach(block => { block.open = true; });
+      const url = new URL(location.href);
+      url.hash = blocks[0].id;
+      if (url.href !== location.href) history.pushState(null, "", url);
+      blocks[0].scrollIntoView({ block: "start" });
+      blocks[0].querySelector("summary").focus({ preventScroll: true });
+    });
+    return a;
+  }
   doc.sections.forEach((section, i) => {
     const id = `section-${i + 1}`;
-    const title = section.path?.length ? section.path.join(" › ") : [section.number, section.title].filter(Boolean).join(" ") || `章節 ${i + 1}`;
-    const a = element("a", title);
-    a.href = `#${id}`;
-    const li = element("li");
-    li.append(a);
-    list.append(li);
-    const block = element("section", undefined, "label-section");
+    const title = sectionTitle(section, i);
+    const block = element("details", undefined, "label-section");
     block.id = id;
-    block.append(element("h3", title), element("p", section.content_text || "", "original-text"));
+    block.open = QUICK_CHAPTERS[1].matches.test(title);
+    const summary = element("summary");
+    summary.append(element("h3", title));
+    const original = element("div", undefined, "original-text");
+    for (const part of splitLabelText(section.content_text || "")) {
+      const paragraph = element(part.heading ? "h4" : "p", undefined,
+        part.heading ? "original-subheading" : part.marker ? "numbered-item" : "");
+      if (part.marker && !part.heading) {
+        paragraph.append(element("strong", part.marker), document.createTextNode(part.text.slice(part.marker.length)));
+      } else paragraph.textContent = part.text;
+      original.append(paragraph);
+    }
+    block.append(summary, original);
+    const li = element("li");
+    li.append(jumpLink(title, [block]));
+    list.append(li);
+    chapters.push({ block, title });
     article.append(block);
   });
+  for (const chapter of QUICK_CHAPTERS) {
+    const blocks = chapters.filter(({ title }) => chapter.matches.test(title)).map(({ block }) => block);
+    if (blocks.length) chips.append(jumpLink(chapter.label, blocks));
+  }
+  chips.append(jumpLink("全部章節", [toc]));
+  expand.addEventListener("click", () => chapters.forEach(({ block }) => { block.open = true; }));
+  collapse.addEventListener("click", () => chapters.forEach(({ block }) => { block.open = false; }));
+  // Match scroll clearance to the real wrapped header, including iframe widths/zoom.
+  function measureHeader() {
+    article.style.setProperty("--reader-header-height", `${readerHeader.getBoundingClientRect().height + 16}px`);
+  }
+  measureHeader();
+  readerObserver = new ResizeObserver(measureHeader);
+  readerObserver.observe(readerHeader);
   status.textContent = `已開啟仿單：${item.license_no}`;
-  if (/^#section-\d+$/u.test(location.hash)) document.getElementById(location.hash.slice(1))?.scrollIntoView();
+  if (/^#(?:section-\d+|label-toc)$/u.test(location.hash)) {
+    const target = document.getElementById(location.hash.slice(1));
+    if (target) { target.open = true; target.scrollIntoView(); }
+  }
 }
 
 async function renderRoute() {
   const token = ++generation;
+  readerObserver?.disconnect();
   const params = new URLSearchParams(location.search);
+  document.body.classList.toggle("reading-label", params.has("license"));
+  updateCompactLayout();
   input.value = params.get("q") ?? "";
   results.replaceChildren();
   loadMoreButton.hidden = true;
@@ -239,11 +314,14 @@ Promise.all([
       ? manifest.dataset_sha256.slice(0, 12)
       : "未提供";
     dataVersion.textContent = `資料版本：${date}｜${count} 份｜指紋 ${fingerprint}`;
-    coverageSummary.textContent = [
+    const fullCoverage = element("span", [
       `逐步補齊中：已有結構化仿單 ${coverage.searchable_text_documents.toLocaleString("zh-TW")}／有效藥證 ${count}（${(coverage.document_count ? coverage.searchable_text_documents / coverage.document_count * 100 : 0).toFixed(2)}%）`,
       `最後更新：${date}`,
       `${coverage.metadata_only_documents.toLocaleString("zh-TW")} 份尚無結構化仿單（連食藥署仿單頁）`,
-    ].join("｜");
+    ].join("｜"), "coverage-full");
+    const compactCoverage = element("span", `仿單 ${coverage.searchable_text_documents.toLocaleString("zh-TW")}／${count}｜${date}`, "coverage-compact");
+    compactCoverage.setAttribute("aria-hidden", "true");
+    coverageSummary.replaceChildren(fullCoverage, compactCoverage);
   })
   .catch(() => {
     showFreshnessWarning("");
