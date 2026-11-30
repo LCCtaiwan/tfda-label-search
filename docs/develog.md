@@ -387,3 +387,13 @@ git diff --check
 - `deploy-pages.yml` 的 `actions/upload-pages-artifact` 加入 `retention-days: 7`，保留原 action SHA；部署手冊提醒上傳後 7 天內人工核准，逾期重新執行 **Build and approve TFDA Pages**。既有 workflow 測試只針對該上傳步驟檢查保留期限。
 - 工具檢查（全部離線）：`python3 -m unittest discover -s tests -p 'test_*.py' -v`：85 passed；`node --test tests/*.test.mjs`：12 passed；`node scripts/validate-synonyms.mjs config/synonyms.json`：通過（0 組正式 reviewed 同義詞）。
 - 自己檢查：以編輯前暫存副本核對本輪六個檔案差異；未更改其他 artifact 期限或核准政策。GitHub 人工核准、artifact 實際保存與 Pages 部署未驗證。
+
+### 2026-11-30：C-032 手動初次建庫支援 2000 張
+
+- 機器 air，接續 C-031；依使用者要求未操作 `.git`、查詢或切換分支、commit、推送、部署或呼叫官方 API。以編輯前暫存副本核對本輪差異，變更留在工作目錄。
+- `refresh-data.yml` 保留 5／25／50／100／500，新增手動 2000，預設仍為 25；refresh job 由 30 改為 150 分鐘。排程 `MAX_ITEMS` 仍固定 500，授權 expressions、共享 concurrency 與 `--request-delay 2` 不變。
+- 發現 `fetch_structured.fetch_batch` 原有 1000 張硬上限，改為 2000 並同步錯誤訊息。`sync_structured` 直接轉交上限，GetDrugDoc 沒有其他整批數量或總時間限制；每次 HTTP 請求仍逾時 45 秒、最多嘗試 3 次、回應最多 64 MiB，Retry-After 最長 60 秒。這些單次限制與網路延遲仍可能造成失敗或拉長時間，沒有放寬。
+- 新增離線測試：2001 張合成有效藥證、假空文件回應與假時鐘，首輪實際走完 2000 次逐藥證處理，確認每次開始相隔 2 秒、剩 1 張；次輪只處理剩餘 1 張，保存 2001 筆續傳狀態，無重複。另驗證 0／2001 上限拒絕；workflow 測試核對完整選項、150 分鐘、concurrency、參數傳遞及每個手動選項在排程均維持 500，授權真值表保留。
+- 工具檢查 pass：`python3 -m unittest discover -s tests -p 'test_*.py'`：87 passed，17.284 秒；`node --test tests/*.test.mjs`：12 passed，0 failed。未設定院內 secret 的測試依既有設計印出回退警告，無測試失敗。
+- 自己檢查 pass：差異僅含 workflow、下載器、兩份測試、部署手冊與三份必要進度紀錄。部署手冊明列約 8,100 張院內優先層、約 4–5 輪、請求間隔約 67 分鐘／每輪估約 70 分鐘及不得平行啟動；排程與授權保持原值。
+- 未驗證：GitHub runner 的 2000 張真實批次、官方 API 回應與實際總耗時；未進行使用者驗收。

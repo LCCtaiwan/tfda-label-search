@@ -71,8 +71,8 @@ def fetch_batch(
     recheck_no_document_days: int | None = 30,
     fetch: Callable[[Query], bytes] = fetch_xml,
 ) -> dict:
-    if not 1 <= max_items <= 1000:
-        raise ValueError("每批數量必須是 1 到 1000")
+    if not 1 <= max_items <= 2000:
+        raise ValueError("每批數量必須是 1 到 2000")
     if recheck_no_document_days is not None and not 1 <= recheck_no_document_days <= 365:
         raise ValueError("無仿單重查天數必須是 1 到 365")
     bundle = official.build_bundle("licenses", license_source.read_bytes(), allow_small=True)

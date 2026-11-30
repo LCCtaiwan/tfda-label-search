@@ -33,7 +33,7 @@ Required reviewer 的可用性取決於 repository 可見度與 GitHub 方案；
 
 1. 先設 `TFDA_API_CALLS_AUTHORIZED=true`、`TFDA_SCHEDULE_AUTHORIZED=false`。Actions → **Refresh TFDA data state** → Run workflow（選已審查分支）：`max_items=5`、`official_source_mode=refresh_all_nine`、`max_update_windows=1`、`authorization_ack=true`、`incremental_authorization_ack=false`。
 2. 查 run summary、來源預檢、`pending_licenses`、涵蓋數與 `data-state` commit。若只授權這次五張，結束立刻把 API variable 改回 `false`。
-3. 取得後續授權後，可手動選 `max_items=500`、`reuse_existing`、一個日期窗；手動仍要勾 `authorization_ack`。初次建庫中不需要增量勾選；準備進入日期增量時，另行授權後勾 `incremental_authorization_ack`。選項也保留 25／50／100。手動沿用過期或缺少 snapshot 會停止，須明確改選 `refresh_all_nine`，不會自行擴大下載。
+3. 取得後續授權後，可手動選 `max_items=500` 或 `2000`、`reuse_existing`、一個日期窗；手動仍要勾 `authorization_ack`。完整選項為 5／25／50／100／500／2000，預設仍為 25。2000 張用於接續完成院內優先層約 8,100 張藥證，約需 4–5 輪（依剩餘數量而定）；每次請求維持 2 秒間隔，光請求間隔約 67 分鐘，每輪估約 70 分鐘，回應較慢或重試會更久。refresh 工作逾時設為 150 分鐘。**每輪成功完成並確認 `data-state` 已保存後，再手動啟動下一輪，不要平行啟動多輪**；系統會跳過已完成的藥證並接續處理。初次建庫中不需要增量勾選；準備進入日期增量時，另行授權後勾 `incremental_authorization_ack`。手動沿用過期或缺少 snapshot 會停止，須明確改選 `refresh_all_nine`，不會自行擴大下載。每日排程仍固定 500 張。
 4. 確認發布兩個 variable 均為 `true`。Actions → **Build and approve TFDA Pages** → Run workflow：`app_ref=main`、`data_ref=data-state`（也可填已審查完整 SHA）。可邊建庫邊首次上線。
 5. 等 build 的單元、Chromium、來源／資料及發布檢查全綠，打開 run summary 的主管摘要與 `release-audit-<run id>`，核對兩個完整 SHA、涵蓋、官方資料日期、缺件與同義詞。
 6. 首次發布會停在 **`github-pages`**。使用者登入 GitHub，在該次 run 按 **Review deployments → 勾 github-pages → Approve and deploy**。有問題按 Reject。程式 SHA 改變及所有手動發布／回滾也走這個核准流程。`github-pages` artifact 上傳後保留 7 天，人工核准須在這 7 天內完成；逾期請重新執行 **Build and approve TFDA Pages**。

@@ -42,9 +42,12 @@ class WorkflowGuardTests(unittest.TestCase):
     def test_schedule_limits_and_authorization_truth_table(self):
         workflow = (ROOT / ".github/workflows/refresh-data.yml").read_text()
         self.assertIn('cron: "23 2 * * *"', workflow)
-        for choice in ("5", "25", "50", "100", "500"):
-            self.assertIn(f'          - "{choice}"', workflow)
+        choices = workflow.split('      max_items:\n', 1)[1].split('      official_source_mode:', 1)[0]
+        self.assertEqual(re.findall(r'          - "(\d+)"', choices), ["5", "25", "50", "100", "500", "2000"])
+        self.assertIn('    timeout-minutes: 150\n', workflow)
+        self.assertIn('group: tfda-data-state\n  cancel-in-progress: false', workflow)
         self.assertIn('--request-delay 2', workflow)
+        self.assertIn('--max-initial-items "$MAX_ITEMS"', workflow)
         guard = re.search(r"if: (vars.TFDA_API_CALLS_AUTHORIZED[^\n]+)", workflow)[1]
         incremental = re.search(r"INCREMENTAL_AUTHORIZATION: \$\{\{ (.+) \}\}", workflow)[1]
         max_items = re.search(r"MAX_ITEMS: \$\{\{ (.+) \}\}", workflow)[1]
@@ -71,7 +74,9 @@ class WorkflowGuardTests(unittest.TestCase):
                             }
                             self.assertEqual(evaluate(guard, values), not (api and (authorized if scheduled else ack)))
                             self.assertEqual(evaluate(incremental, values), 'authorized' if (authorized if scheduled else incremental_ack) else 'not_authorized')
-                            self.assertEqual(evaluate(max_items, values), '500' if scheduled else '5')
+                            for requested in ('5', '25', '50', '100', '500', '2000'):
+                                values['inputs.max_items'] = requested
+                                self.assertEqual(evaluate(max_items, values), '500' if scheduled else requested)
                             self.assertEqual(evaluate(max_windows, values), '1' if scheduled else '3')
 
     def test_automatic_deployment_is_pinned_and_only_reviewed_smoke_records_approval(self):

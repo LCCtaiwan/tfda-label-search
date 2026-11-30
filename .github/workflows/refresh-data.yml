@@ -16,6 +16,7 @@ on:
           - "50"
           - "100"
           - "500"
+          - "2000"
       official_source_mode:
         description: "九個批次來源：平常沿用已驗證 snapshot；第一次或需要更新時才全部重抓"
         required: true
@@ -54,7 +55,7 @@ concurrency:
 jobs:
   refresh:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 150
     env:
       MAX_ITEMS: ${{ github.event_name == 'schedule' && '500' || inputs.max_items }}
       MAX_UPDATE_WINDOWS: ${{ github.event_name == 'schedule' && '1' || inputs.max_update_windows }}
