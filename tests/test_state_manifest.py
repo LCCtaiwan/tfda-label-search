@@ -1,8 +1,10 @@
 import json
+from datetime import date
 from pathlib import Path
 import shutil
 import tempfile
 import unittest
+from unittest.mock import patch
 
 from tools.pipeline.official_snapshot import build_snapshot
 from tools.pipeline.static_release import SOURCE_ORDER, StaticReleaseError, active_catalog
@@ -288,6 +290,15 @@ class StateManifestTests(unittest.TestCase):
             path.write_text(json.dumps(state), encoding="utf-8")
             with self.assertRaises(StaticReleaseError):
                 summarize_incremental(path, "catalog")
+
+    def test_daily_cursor_lag_counts_unfinished_calendar_days(self):
+        with tempfile.TemporaryDirectory() as directory:
+            path = Path(directory) / "updates-state.json"
+            for next_day, expected in (("2026-09-13", 3), ("2026-09-15", 1), ("2026-09-16", 0)):
+                path.write_text(json.dumps({"schema_version": 1, "catalog_hash": "catalog",
+                                            "next_date": next_day}))
+                with patch("tools.pipeline.state_manifest.closed_through_date", return_value=date(2026, 9, 15)):
+                    self.assertEqual(summarize_incremental(path, "catalog")["incremental_lag_days"], expected)
 
 
 if __name__ == "__main__":

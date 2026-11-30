@@ -28,7 +28,7 @@ class PartialProgressTests(unittest.TestCase):
         args = ["sync_structured.py", "--license-source", str(official_dir / "raw/licenses.raw"),
                 "--output-dir", str(root / "structured"), "--report", str(report),
                 "--fetch-mode", "date_backfill", "--backfill-start-date", "2026-09-01",
-                "--through-date", "2026-10-01", "--max-backfill-windows", "10",
+                "--through-date", "2026-10-01", "--max-backfill-windows", "30",
                 "--max-update-windows", "3", "--request-delay", "0",
                 "--incremental-authorization", "authorized", *extra]
         def run(*args, **kwargs):
@@ -48,21 +48,28 @@ class PartialProgressTests(unittest.TestCase):
             root = Path(directory)
             official_dir = official_fixture(root)
             def fetch(query):
-                if query.start_date >= "2026-09-21":
+                if query.start_date >= "2026-09-03":
                     raise TimeoutError("read timed out")
                 return XML
             report, marker, report_path = self.run_failed_cli(root, official_dir, fetch)
             self.assertEqual(marker, "partial_progress=true\n")
             self.assertEqual(report["progress"]["windows"], 2)
-            self.assertEqual(report["progress"]["next_date"], "2026-09-21")
+            self.assertEqual(report["progress"]["next_date"], "2026-09-03")
             structured = root / "structured"
             with self.assertRaisesRegex(StaticReleaseError, "未解決錯誤"):
                 build_manifest(official_dir, structured, allow_small_fixtures=True)
             manifest = build_manifest(official_dir, structured, allow_small_fixtures=True,
                                       checkpoint_report=report_path)
             self.assertTrue(manifest["partial_progress"])
-            self.assertEqual(manifest["backfill_next_date"], "2026-09-21")
+            self.assertEqual(manifest["backfill_next_date"], "2026-09-03")
             self.assertEqual(manifest["downloaded_licenses"], 1)
+            # Even otherwise consistent evidence may only describe single days.
+            forged = json.loads(json.dumps(report))
+            forged["progress"]["window_results"][0]["start"] = "2026-08-31"
+            atomic_json(report_path, forged)
+            with self.assertRaisesRegex(StaticReleaseError, "進度證據"):
+                build_manifest(official_dir, structured, allow_small_fixtures=True, checkpoint_report=report_path)
+            atomic_json(report_path, report)
             # A marker is not a substitute for document or source validation.
             document = structured / "documents/51/51123456.json"
             saved = document.read_bytes()
@@ -75,18 +82,17 @@ class PartialProgressTests(unittest.TestCase):
             with self.assertRaises(StaticReleaseError):
                 build_manifest(official_dir, structured, allow_small_fixtures=True, checkpoint_report=report_path)
 
-    def test_incremental_failure_saves_completed_subwindows_and_rejects_forged_evidence(self):
+    def test_incremental_failure_saves_completed_days_and_rejects_forged_evidence(self):
         with tempfile.TemporaryDirectory() as directory:
             root = Path(directory)
             official_dir = official_fixture(root)
             structured = root / "structured"
             with redirect_stdout(io.StringIO()):
                 sync_structured(official_dir / "raw/licenses.raw", structured, fetch_mode="date_backfill",
-                                backfill_start_date=date(2026, 9, 1), through_date=date(2026, 9, 10),
+                                backfill_start_date=date(2026, 9, 1), through_date=date(2026, 9, 10), max_backfill_windows=30,
                                 allow_incremental=True, request_delay=0, fetch_incremental=lambda _: XML)
             def fetch(query):
-                # First 10-day window and its first five days time out. The first
-                # two single days complete before the third day persistently fails.
+                # Two single days complete before the third persistently fails.
                 if query.start_date == query.end_date and query.start_date in ("2026-09-11", "2026-09-12"):
                     return EMPTY
                 raise TimeoutError("read timed out")
@@ -142,7 +148,7 @@ class PartialProgressTests(unittest.TestCase):
                 with self.assertRaisesRegex(UpdateBatchError, "disk full") as caught:
                     fetch_updates(ROOT / "tests/fixtures/pipeline_sources/licenses.raw", output,
                                   start_date=date(2026, 9, 1), through_date=date(2026, 9, 20),
-                                  max_windows=10, backfill=True, request_delay=0, fetch=lambda _: XML)
+                                  max_windows=30, backfill=True, request_delay=0, fetch=lambda _: XML)
             self.assertIsNone(caught.exception.progress)
 
     def test_malformed_document_fails_entire_window_and_logs_precise_position(self):
@@ -156,14 +162,14 @@ class PartialProgressTests(unittest.TestCase):
             with self.assertRaisesRegex(UpdateBatchError, "不是有效 XML") as caught:
                 fetch_updates(ROOT / "tests/fixtures/pipeline_sources/licenses.raw", output,
                               start_date=date(2026, 9, 1), through_date=date(2026, 9, 20),
-                              max_windows=10, backfill=True, request_delay=0, fetch=fetch)
+                              max_windows=30, backfill=True, request_delay=0, fetch=fetch)
             self.assertEqual(caught.exception.progress["windows"], 1)
             state = json.loads((output / "backfill-state.json").read_text())
-            self.assertEqual(state["next_date"], "2026-09-11")
+            self.assertEqual(state["next_date"], "2026-09-02")
             self.assertFalse(list((output / "documents").rglob("*.json")))
         events = [json.loads(line)["date_window"] for line in log.getvalue().splitlines()]
         self.assertEqual(len(events), 2)  # Syntax errors do not retry or split.
-        self.assertEqual(events[-1]["start"], "2026-09-11")
+        self.assertEqual(events[-1]["start"], "2026-09-02")
         self.assertEqual(events[-1]["response_bytes"], len(malformed))
         self.assertIn(f"byte offset={offset};", events[-1]["message"])
         self.assertIn("context[", events[-1]["message"])

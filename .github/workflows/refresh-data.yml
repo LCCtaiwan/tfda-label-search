@@ -24,16 +24,16 @@ on:
         default: ""
         type: string
       max_backfill_windows:
-        description: "日期回補本輪最多幾個 10 日窗；每窗回應上限 64 MiB"
+        description: "日期回補本輪最多幾天（一天一窗）；每天回應上限 64 MiB"
         required: true
         default: "1"
         type: choice
         options:
           - "1"
-          - "10"
-          - "50"
-          - "200"
-          - "400"
+          - "30"
+          - "100"
+          - "300"
+          - "600"
       max_items:
         description: "初次建庫本輪最多逐張查幾張仿單；不限制日期增量回傳筆數"
         required: true
@@ -54,7 +54,7 @@ on:
           - "reuse_existing"
           - "refresh_all_nine"
       max_update_windows:
-        description: "增量本輪最多幾個 10 日窗；每窗回傳份數由 TFDA 決定"
+        description: "增量本輪最多幾天（一天一窗）；每天回傳份數由 TFDA 決定"
         required: true
         default: "1"
         type: choice
@@ -83,7 +83,7 @@ concurrency:
 jobs:
   refresh:
     runs-on: ubuntu-latest
-    timeout-minutes: 120
+    timeout-minutes: 330
     env:
       SCHEDULED_RUN: ${{ github.event_name == 'schedule' && 'true' || 'false' }}
       FETCH_MODE: ${{ github.event_name == 'schedule' && 'per_license' || inputs.fetch_mode }}
@@ -91,7 +91,7 @@ jobs:
       BACKFILL_SKIP_TO_DATE: ${{ github.event_name == 'workflow_dispatch' && inputs.backfill_skip_to_date || '' }}
       MAX_BACKFILL_WINDOWS: ${{ github.event_name == 'schedule' && '1' || inputs.max_backfill_windows }}
       MAX_ITEMS: ${{ github.event_name == 'schedule' && '500' || inputs.max_items }}
-      MAX_UPDATE_WINDOWS: ${{ github.event_name == 'schedule' && '1' || inputs.max_update_windows }}
+      MAX_UPDATE_WINDOWS: ${{ github.event_name == 'schedule' && '3' || inputs.max_update_windows }}
       INCREMENTAL_AUTHORIZATION: ${{ ((github.event_name == 'schedule' && vars.TFDA_SCHEDULE_AUTHORIZED == 'true') || (github.event_name == 'workflow_dispatch' && inputs.incremental_authorization_ack == true)) && 'authorized' || 'not_authorized' }}
     steps:
       - name: Initialize runner paths and snapshot ID

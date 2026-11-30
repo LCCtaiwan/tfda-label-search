@@ -10,7 +10,7 @@ Claude 先在 repository 設以下項目：
 - `github-pages` environment：Required reviewers 設 `LCCtaiwan`（使用者本人），**Prevent self-review 不勾選**，讓本人可核准自己發起的 run。
 - `github-pages-auto` environment：不設 reviewer 或 wait timer，允許預設分支部署；兩個 environment 都要允許 Pages。確認 Actions token 可正常寫入 `data-state`。
 
-第一次資料工作選 5 張、`refresh_all_nine`、一個日期窗，勾 `authorization_ack`，不勾 `incremental_authorization_ack`。手動後續 500 張可選 `reuse_existing`，仍要逐次勾本輪授權；若超過 14 天，明確改選 `refresh_all_nine`。初次完成後要進日期增量，必須另行勾選增量授權；一窗最多 10 日，回傳份數由官方決定。
+第一次資料工作選 5 張、`refresh_all_nine`、一個日期窗，勾 `authorization_ack`，不勾 `incremental_authorization_ack`。手動後續 500 張可選 `reuse_existing`，仍要逐次勾本輪授權；若超過 14 天，明確改選 `refresh_all_nine`。初次完成後要進日期增量，必須另行勾選增量授權；一天一窗，起訖日相同，回傳份數由官方決定。
 
 首次發布：Actions → `Build and approve TFDA Pages` → Run workflow，`app_ref=main`、`data_ref=data-state`。等待 build 全綠並出現 `github-pages` 待核准，再打開 run summary 的「TFDA Pages 主管核准摘要」及 `release-audit-<run id>`。請確認：
 
@@ -21,7 +21,7 @@ Claude 先在 repository 設以下項目：
 
 確認後，在 GitHub 該次 run 按 **Review deployments → 勾 github-pages → Approve and deploy**。異常或看不懂先按 Reject。部署後看 `deployment-smoke-<run id>` 的 `ready=true`，再確認 `record-approved-app` 成功；它會在 `data-state/approved-app.json` 留下核准 app SHA 與可追查 run ID，請勿手動修改。
 
-每日排程為臺灣 10:23（可能延後），固定 500 張初次查詢或一個增量日期窗、每 2 秒一次，缺少／過期 snapshot 才自動重抓九來源；要兩個 TFDA 授權變數都開啟。成功後，只有與最後人工核准相同 app SHA 才進 `github-pages-auto`；程式改變會再次請本人核准。停日更設 `TFDA_SCHEDULE_AUTHORIZED=false`；停發布設 `PUBLICATION_AUTHORIZED=false`。
+每日排程為臺灣 10:23（可能延後），固定 500 張初次查詢或最多追補 3 天增量、每 2 秒一次，缺少／過期 snapshot 才自動重抓九來源；要兩個 TFDA 授權變數都開啟。成功後，只有與最後人工核准相同 app SHA 才進 `github-pages-auto`；程式改變會再次請本人核准。停日更設 `TFDA_SCHEDULE_AUTHORIZED=false`；停發布設 `PUBLICATION_AUTHORIZED=false`。
 
 紅色資料過期警告、smoke 失敗或筆數異常時，先檢查 Actions；只重建舊資料不會解除過期。回滾用手動發布舊 app/data SHA，仍需本人核准。
 

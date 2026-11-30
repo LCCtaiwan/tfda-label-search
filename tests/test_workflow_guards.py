@@ -67,19 +67,19 @@ class WorkflowGuardTests(unittest.TestCase):
                                 'vars.TFDA_SCHEDULE_AUTHORIZED': str(authorized).lower(),
                                 'inputs.authorization_ack': ack,
                                 'inputs.incremental_authorization_ack': incremental_ack,
-                                'inputs.max_items': '5', 'inputs.max_update_windows': '3',
+                                'inputs.max_items': '5', 'inputs.max_update_windows': '2',
                             }
                             self.assertEqual(evaluate(guard, values), not (api and (authorized if scheduled else ack)))
                             self.assertEqual(evaluate(incremental, values), 'authorized' if (authorized if scheduled else incremental_ack) else 'not_authorized')
                             self.assertEqual(evaluate(max_items, values), '500' if scheduled else '5')
-                            self.assertEqual(evaluate(max_windows, values), '1' if scheduled else '3')
+                            self.assertEqual(evaluate(max_windows, values), '3' if scheduled else '2')
 
     def test_date_backfill_is_manual_bounded_authorized_and_atomically_committed(self):
         workflow = (ROOT / ".github/workflows/refresh-data.yml").read_text()
         self.assertIn('default: "per_license"', workflow)
         self.assertIn('          - "date_backfill"', workflow)
         block = workflow.split('      max_backfill_windows:', 1)[1].split('      max_items:', 1)[0]
-        self.assertEqual(re.findall(r'          - "(\d+)"', block), ["1", "10", "50", "200", "400"])
+        self.assertEqual(re.findall(r'          - "(\d+)"', block), ["1", "30", "100", "300", "600"])
         self.assertIn('backfill_start_date:', workflow)
         self.assertIn("github.event_name == 'schedule' && 'per_license' || inputs.fetch_mode", workflow)
         self.assertIn('--fetch-mode "$FETCH_MODE"', workflow)
@@ -93,7 +93,7 @@ class WorkflowGuardTests(unittest.TestCase):
 
     def test_partial_progress_requires_manifest_validation_and_keeps_job_failed(self):
         workflow = (ROOT / ".github/workflows/refresh-data.yml").read_text()
-        self.assertIn('timeout-minutes: 120', workflow)
+        self.assertIn('timeout-minutes: 330', workflow)
         validate = workflow.split('      - name: Validate and describe', 1)[1].split('      - name:', 1)[0]
         commit = workflow.split('      - name: Commit the complete', 1)[1].split('      - name:', 1)[0]
         self.assertIn("!cancelled() && (success() || steps.structured_sync.outputs.partial_progress == 'true')", validate)

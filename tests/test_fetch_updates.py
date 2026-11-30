@@ -34,6 +34,26 @@ def seed_initial_state(output: Path, *, no_document: str = "") -> None:
 
 
 class StructuredUpdateTests(unittest.TestCase):
+    def test_incremental_three_day_limit_and_catchup_cursor(self):
+        with tempfile.TemporaryDirectory() as directory:
+            output = Path(directory)
+            seed_initial_state(output)
+            for limit in (0, 4, 100):
+                with self.assertRaises(ValueError):
+                    fetch_updates(LICENSES, output, start_date=date(2026, 9, 1),
+                                  through_date=date(2026, 9, 5), max_windows=limit,
+                                  fetch=lambda _: self.fail("invalid limit must not request"))
+            calls = []
+            def fetch(query):
+                calls.append((query.start_date, query.end_date))
+                return b"<ROOTDOCUMENT/>"
+            report = fetch_updates(LICENSES, output, start_date=date(2026, 9, 1),
+                                   through_date=date(2026, 9, 5), max_windows=3,
+                                   request_delay=0, fetch=fetch)
+        self.assertEqual(calls, [(f"2026-09-{i:02}", f"2026-09-{i:02}") for i in (1, 2, 3)])
+        self.assertEqual(report["next_date"], "2026-09-04")
+        self.assertEqual(report["remaining_days"], 2)
+
     def test_incremental_update_refuses_incomplete_initial_build(self):
         with tempfile.TemporaryDirectory() as directory:
             output = Path(directory) / "structured"
@@ -54,7 +74,7 @@ class StructuredUpdateTests(unittest.TestCase):
                     fetch=lambda _query: UPDATE_XML.read_bytes(),
                 )
 
-    def test_ten_day_windows_resume_from_last_completed_day(self):
+    def test_one_day_windows_resume_from_last_completed_day(self):
         calls = []
 
         def fake_fetch(query):
@@ -84,10 +104,10 @@ class StructuredUpdateTests(unittest.TestCase):
             )
 
         self.assertFalse(first["complete"])
-        self.assertTrue(second["complete"])
+        self.assertFalse(second["complete"])
         self.assertEqual(calls, [
-            ("2026/09/01", "2026/09/10"),
-            ("2026/09/11", "2026/09/15"),
+            ("2026/09/01", "2026/09/01"),
+            ("2026/09/02", "2026/09/02"),
         ])
 
     @patch("tools.pipeline.fetch_updates.time.sleep")

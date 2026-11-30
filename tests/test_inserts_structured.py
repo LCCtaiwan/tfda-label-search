@@ -9,6 +9,8 @@ from xml.sax.saxutils import escape
 
 from tools.inserts.tfda_structured import (
     APIResponseError,
+    TFDAServerError,
+    OfficialRedirect,
     NoDocumentError,
     Query,
     QueryError,
@@ -57,7 +59,7 @@ SAMPLE = f"""<?xml version="1.0" encoding="UTF-8"?>
 
 class StructuredInsertTests(unittest.TestCase):
     def test_date_read_timeout_is_240_and_license_timeout_remains_45(self):
-        for query, timeout in ((Query(start_date="2026-09-01", end_date="2026-09-10"), 240),
+        for query, timeout in ((Query(start_date="2026-09-01", end_date="2026-09-01"), 240),
                                (Query(license_code="01016162"), 45)):
             opener = MagicMock()
             response = opener.open.return_value.__enter__.return_value
@@ -70,7 +72,7 @@ class StructuredInsertTests(unittest.TestCase):
             response.read.assert_called_once_with(64 * 1024 * 1024 + 1)
 
     def test_transport_date_retries_are_spaced_and_response_cap_still_applies(self):
-        query = Query(start_date="2026-09-01", end_date="2026-09-10")
+        query = Query(start_date="2026-09-01", end_date="2026-09-01")
         opener = MagicMock()
         response = opener.open.return_value.__enter__.return_value
         response.geturl.return_value = build_url(query)
@@ -106,14 +108,41 @@ class StructuredInsertTests(unittest.TestCase):
         for query in (
             Query(),
             Query(start_date="2026-09-01"),
+            Query(start_date="2026-09-01", end_date="2026-09-02"),
             Query(start_date="2026-09-01", end_date="2026-09-11"),
             Query(license_code="bad"),
         ):
             with self.assertRaises(QueryError):
                 query.normalized()
-        normalized = Query(start_date="2026-09-01", end_date="2026-09-10").normalized()
+        normalized = Query(start_date="2026-09-01", end_date="2026-09-01").normalized()
         self.assertEqual(normalized.start_date, "2026/09/01")
-        self.assertEqual(normalized.end_date, "2026/09/10")
+        self.assertEqual(normalized.end_date, "2026/09/01")
+
+    def test_html_error_prefixes_are_retryable_but_xml_html_fields_are_preserved(self):
+        for payload in (b"<!DOCTYPE html><html>error</html>", b" \n<HTML>busy</HTML>",
+                        b"\xef\xbb\xbf<html>error</html>", "<html>error</html>".encode("utf-16")):
+            with self.subTest(payload=payload), self.assertRaises(TFDAServerError):
+                parse_xml(payload, Query(start_date="2026-09-01", end_date="2026-09-01"))
+
+    def test_error_redirect_is_rejected_before_following_and_transport_retries(self):
+        url = "https://mcp.fda.gov.tw/index?aspxerrorpath=/Serv/Query.asmx/GetDrugDoc"
+        with self.assertRaisesRegex(TFDAServerError, "aspxerrorpath"):
+            OfficialRedirect().redirect_request(None, None, 302, "Found", {}, url)
+        query = Query(start_date="2026-09-01", end_date="2026-09-01")
+        opener = MagicMock()
+        response = opener.open.return_value.__enter__.return_value
+        response.headers = {}
+        for redirected in (False, True):
+            with self.subTest(redirected=redirected):
+                opener.open.reset_mock()
+                response.geturl.return_value = url if redirected else build_url(query)
+                response.read.return_value = b"<!doctype html><html>error</html>"
+                sleep = MagicMock()
+                with patch("tools.inserts.tfda_structured.build_opener", return_value=opener):
+                    with self.assertRaises(TFDAServerError):
+                        fetch_xml(query, sleep=sleep)
+                self.assertEqual(opener.open.call_count, 3)
+                self.assertEqual([call.args[0] for call in sleep.call_args_list], [2, 4])
 
     def test_nested_sections_keep_title_content_and_path(self):
         result = parse_xml(

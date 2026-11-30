@@ -91,7 +91,7 @@ class OfflineDeploymentTests(unittest.TestCase):
             report = sync_structured(
                 current / "raw/licenses.raw", structured, fetch_mode="date_backfill",
                 backfill_start_date=closed_through_date() - timedelta(days=20),
-                max_backfill_windows=10, through_date=closed_through_date(),
+                max_backfill_windows=30, through_date=closed_through_date(),
                 allow_incremental=True, request_delay=0,
                 fetch_initial=lambda _: self.fail("No per-license calls in date backfill"),
                 fetch_incremental=lambda _: (FIXTURES / "structured-51123456.xml").read_bytes(),

@@ -193,7 +193,7 @@ def validate_checkpoint_report(path: Path, structured_dir: Path) -> tuple[bool, 
         cursor = date.fromisoformat(state["next_date"])
         failed_end = date.fromisoformat(error["window_end"])
         if (state.get("last_error") != error or progress["next_date"] != cursor.isoformat()
-            or error["window_start"] != cursor.isoformat() or not 0 <= (failed_end - cursor).days <= 9):
+            or error["window_start"] != cursor.isoformat() or failed_end != cursor):
             raise ValueError("failed window differs from cursor")
         results = progress["window_results"]
         if progress["windows"] != len(results):
@@ -201,7 +201,7 @@ def validate_checkpoint_report(path: Path, structured_dir: Path) -> tuple[bool, 
         previous_end = None
         for result in results:
             start, end = date.fromisoformat(result["start"]), date.fromisoformat(result["end"])
-            if not 0 <= (end - start).days <= 9 or (previous_end and start != previous_end + timedelta(days=1)):
+            if end != start or (previous_end and start != previous_end + timedelta(days=1)):
                 raise ValueError("non-contiguous completed windows")
             previous_end = end
         if results:

@@ -496,3 +496,68 @@ node --test tests/*.test.mjs
 ```
 
 - 自己檢查：使用 `/tmp/tfda-c034-before` 開工副本比對本輪檔案，未使用 Git；修改限解析器、兩份測試與 CHANGELOG／PROGRESS／本紀錄。使用者驗收與原日期窗的正式 TFDA／Actions 重跑未驗證；所有變更保留未提交。
+
+### 2026-12-01：C-035 仿單閱讀與 OE 窄版側欄
+
+- Checkpoint：接續 C-034；已讀專案 AGENTS、README、SPEC 現行範圍、PROGRESS 及開發紀錄。`~/.machine-role=air`。依本輪明確限制，不查／修改 `.git`、切分支、commit、push 或連外；只改前端、前端測試與本輪允許的兩份文件。未更新 PROGRESS，未修改 pipeline、workflow 或其他專案。
+- 可驗證成果：一般頁及 360–500 px iframe 內容易閱讀；編號分段仍保留完整原文；章節可收合與跳轉，原本兩種 URL 查詢、返回、資料涵蓋與出處不變。
+- 設計：使用系統字型，正文 16–17 px／1.8 倍行高／最寬 38em；段落留白，章節 h3、小標 h4、原編號加粗。亮底深字與 prefers-color-scheme 深色變數分離；保留免責、涵蓋、資料日期與來源。窄版縮小卡片間距，藥名最多顯示兩行的高度並可捲動讀取全名；頁首藥名與可換行的常用章節按鈕 sticky，尊重 safe-area。
+- 原文：`web/label-text.js` 只算切點、切取原字串；2.1／5.1、(1)／（1）、1.／一、等另起段，短的獨立階層編號行成為小標。不重新組字、不使用 innerHTML；常見小數劑量與章節參照避免誤判。DOM textContent 逐字保留（包含原空白），可見文字忽略版面空白後與來源相同。
+- 操作：原生 details／summary 保留收合內文供瀏覽器尋找；用法用量預設展開，其餘收合。六類常用章節只在有對應原章名／路徑時出現，特殊族群也比對腎／肝功能標題；同類多章全部打開並跳第一章。「全部章節」開完整目錄；「全部展開／全部收合」控制原文章節。跳轉更新 hash、聚焦 summary；ResizeObserver 依真實頁首高度設定捲動留白。對外網址保留 target=_blank／rel=noopener noreferrer；內部連結維持同框 history。
+
+工具檢查（pass，離線）：
+
+```sh
+node --test tests/*.test.mjs
+# 20 passed, 0 failed；含新編號及既有真實／合成樣本逐字保留
+PYTHONDONTWRITEBYTECODE=1 python3 -m unittest discover -s tests -p 'test_*.py'
+# 116 tests, OK
+npm run prepare:e2e
+# 成功；114 張測試藥證、5,506 個測試章節
+npm_config_offline=true npm_config_update_notifier=false npx --no-install playwright test --list
+# 18 tests；只確認測試可載入，不代表互動通過
+```
+
+- 工具檢查（受阻／未驗證）：實際執行 `npm_config_offline=true npm_config_update_notifier=false npx --no-install playwright test`；既有 webServer 在 `127.0.0.1:4173` 的 socket.bind 得到 `PermissionError: [Errno 1] Operation not permitted`，exit 1，瀏覽器測試尚未開始。未繞過沙箱；不能宣稱 18 項 Chromium、瀏覽器尋找、iframe history、版面寬度、深色對比、console 或畫面截圖已通過。
+- 自己檢查：以 `/tmp/tfda-c035-before` 開工副本比對修改，未使用 Git。逐段檢查原文字節與 DOM 安全、同框導覽／hash、外連隔離、明暗 CSS 與窄版 scroll-margin；未做可視化審片，程式閱讀不等於視覺驗收。
+- 使用者驗收：尚未進行。未驗證／下一步：在允許本機伺服器的環境重跑 prepare:e2e 與 Playwright；在實際 OE Chrome 360／500 px 側欄確認章節跳轉、瀏覽器尋找及上一頁，檢查亮／暗兩版畫面。所有修改保持未提交。
+- 本輪來源修改：`web/app.js`、`web/styles.css`、`web/index.html`、新增 `web/label-text.js`；新增 `tests/label-text.test.mjs`、更新 `tests/e2e/search.spec.mjs`；`CHANGELOG.md`、本紀錄。prepare:e2e 另重建本機 generated `output/e2e`，不作為來源交付。
+
+
+### 2026-12-01：C-036 新版閱讀 smoke 與 TFDA 逐日更新
+
+- Checkpoint：接續 C-035 閱讀版與 C-034 XML 修正，讀取 AGENTS、README、SPEC、PROGRESS、相關部署與開發紀錄；`~/.machine-role=air`。依本輪明確要求未讀寫 `.git`、查／切分支、commit、push、部署或呼叫外部網路。使用 `/tmp/tfda-c036-before` 開工副本比對，沒有操作 Git；`web/*` 與 `tests/label-text.test.mjs` 本輪逐字未改，保留先前未提交設計。
+- 可驗證成果：新版目錄操作可供 E2E 與正式 smoke 共用；回補及增量逐日續跑，HTML／錯誤轉址重試耗盡後只保存先前成功日，失敗日不保存、不前移。
+- UI 判定：真實目錄仍是 details 內的 nav／ol／a，href 指到 section-N，點擊會展開 details、更新 hash 及聚焦 summary。問題是 getByRole 預設忽略收合 details 內的 nav。保留設計與可及性語意，修正測試先點常用章節的「全部章節」。正式 `verify-deployed.mjs` 在 q、license 入口各自打開目錄、核對 href、點章節並等 open summary，最後核對至少有一份非空原文。第一章可能只有標題，因此不以第一章原文區塊有沒有高度作成功條件。使用者描述的搜尋表單狀態可能來自外層測試 page；verifyDeployment 另開瀏覽器，不能僅據此認定 q 沒執行。此為程式閱讀結論，本輪未取得實際瀏覽器 trace。
+- 日期設計：Query 在發出請求前拒絕多日範圍；windows 固定逐日，backfill／incremental 共用，保留 schema、欄位名與既有 next_date，不需手動搬移游標。回補允許 1／30／100／300／600 天，增量允許 1–3 天，排程最多追補 3 天。refresh 時限 330 分鐘，600 ×（2＋15）秒約 170 分鐘，另留驗證保存餘裕；未保證大量 240 秒逾時重試仍在時限內完成。
+- 伺服器錯誤：新增 TFDAServerError；只檢查回應前綴（支援空白、BOM、大小寫、UTF-16），遇 <!DOCTYPE html 或 <html 即失敗；XML 欄位內 HTML 仍照 C-034 保留。官方轉址 handler 在跟隨 aspxerrorpath 前拒絕，最終 URL 也再檢查；非官方轉址仍拒絕。協調器最多三次，退避 2／4 秒並維持 limiter，transport attempts=1 避免重試相乘。64 MiB 長度／實讀保護與原 XML 安全檢查不變。一天完成即釋放解析文件及準備寫入資料，只保留統計與游標，避免跨天累積。
+- 完整性：移除 10→5→1 拆窗；checkpoint report 的失敗窗與成功窗必須起訖同日且連續，仍核對最後完成窗／游標／last_error 與九來源、文件、雜湊及容量。已有多日歷史 checkpoint 的 next_date 照原值接續，這個新限制僅用於本輪部分進度證據。lag 原本就按 next_date 至上一個臺灣完整日的未完成日數計算，保留公式與 14 天門檻，新增固定日期測試，主管摘要明示每日處理方式。
+- 實測依據：僅使用使用者提供的 GetDrugDoc 量測，沒有重查 API：三個單日樣本 6–23 份、8.6–23 MB、5.6–13.6 秒；2022-04-30..2022-05-09 多日窗約兩分鐘後回 HTTP 200 HTML 或 302 aspxerrorpath。部署手冊已標示量測來源，未當成本機驗證。
+
+工具檢查（pass，離線）：
+
+```sh
+python3 -m unittest discover -s tests -p 'test_*.py'
+# 120 tests, OK
+node --test tests/*.test.mjs
+# 20 passed, 0 failed
+npm run prepare:e2e
+# 114 張測試藥證、5,506 章，索引 16,076 bytes
+npm_config_offline=true npm_config_update_notifier=false npx --no-install playwright test --list
+# 18 tests，可載入不代表執行通過
+node --check scripts/verify-deployed.mjs
+node --check tests/e2e/search.spec.mjs
+# JS 語法通過
+```
+
+- 測試證據：1 天窗續跑／固定終點／完成切增量；所有回補選項及舊選項拒絕；3 天增量上限與剩餘日數；157 個空日成功後 HTML 連續三次錯誤，next_date=2022-04-30、最後完成日=2022-04-29，退避恰為 2／4 秒；HTML 後成功只寫一次；HTML／aspxerrorpath transport 重試與跟隨前拒絕；64 MiB 超限拒絕；損壞 XML 不重試；偽造多日 checkpoint 拒絕；文件／來源損壞仍不能保存。既有原文／DOCTYPE／實體安全測試全保留。
+- 另以 PyYAML BaseLoader 解析 3 份 workflow；替換 GitHub expression 為 placeholder 後 35 個 run block 全數 `bash -n` 通過。這是離線語法檢查，未執行 shell block 或 GitHub workflow。
+- 工具檢查（受阻／未驗證）：執行 `npm_config_offline=true npm_config_update_notifier=false npx --no-install playwright test`，webServer 於 `127.0.0.1:4173` socket.bind 回 PermissionError: [Errno 1] Operation not permitted，exit 1。18 項瀏覽器測試尚未開始；不能宣稱 q／license 正式 smoke、目錄互動、手機、console 或視覺通過。未繞過沙箱。
+- 自己檢查：與開工副本比對變更、逐段檢查收合目錄查找及逐日保存順序；前端原有差異完整保留。使用者驗收尚未進行；正式 TFDA／Actions／Pages 未驗證。下一步由 Claude 在可啟動 server 的環境重跑 prepare:e2e 與 Playwright，再另行授權正式小批／發布。
+
+本輪來源修改（全部未提交）：
+
+- smoke／E2E：`scripts/verify-deployed.mjs`、`tests/e2e/search.spec.mjs`。
+- pipeline：`tools/inserts/tfda_structured.py`、`tools/pipeline/fetch_updates.py`、`sync_structured.py`、`state_manifest.py`、`approval_summary.py`、`.github/workflows/refresh-data.yml`。
+- Python 測試：`tests/test_date_backfill.py`、`test_fetch_updates.py`、`test_inserts_structured.py`、`test_partial_progress.py`、`test_state_manifest.py`、`test_approval_summary.py`、`test_workflow_guards.py`、`test_offline_deployment.py`。
+- 文件：`README.md`、`PROGRESS.md`、`CHANGELOG.md`、`docs/deployment.md`、`docs/data-state-branch.md`、`docs/supervisor-guide.md`、本紀錄。prepare:e2e 另重建本機 generated `output/e2e`，不作來源交付。

@@ -28,9 +28,9 @@
 
 ## 日期回補與每日更新
 
-手動 refresh 新增 `fetch_mode=per_license | date_backfill`。`date_backfill` 首次指定 `backfill_start_date=YYYY-MM-DD`，每次查最多 10 天，每輪最多 **1、10、50、200 或 400** 個日期窗，請求間隔 2 秒。官方最早可用起始日與單窗實際回應量仍待 Claude 授權實測，本輪未呼叫 API。
+手動 refresh 新增 `fetch_mode=per_license | date_backfill`。`date_backfill` 首次指定 `backfill_start_date=YYYY-MM-DD`，每次只查一天（startdate=enddate），每輪最多 **1、30、100、300 或 600** 天，請求間隔 2 秒。依使用者提供的 GetDrugDoc 實測改為逐日；本輪未重查官方 API，最早可用起始日仍待確認。
 
-回補用 `structured/backfill-state.json` 記錄起始日、首次執行時的上一個臺灣完整日、下一個日期與完成狀態。終點固定，避免續跑時目標不斷後移；續跑起始日留白或沿用原日。每窗記錄回傳文件數、bytes 與秒數；日期 read timeout 240 秒（逐張 45 秒），逾時／5xx 最多再試兩次，仍逾時則依 5 日、1 日拆窗。所有請求含重試維持 2 秒間隔。依既有 `newest_document` 留下最新版本；未完成前不把沒看到的有效藥證提早標為無文件。完成後，沒有已知下載文件的有效藥證設為 `no_document`，建立／銜接 `updates-state.json`，後續從該日期做既有每日 10 日增量。已知較新仿單不會被舊窗覆蓋。
+回補用 `structured/backfill-state.json` 記錄起始日、首次執行時的上一個臺灣完整日、下一個日期與完成狀態。終點固定，避免續跑時目標不斷後移；續跑起始日留白或沿用原日。每窗記錄回傳文件數、bytes 與秒數；日期 read timeout 240 秒（逐張 45 秒），逾時／5xx／HTML 錯誤頁或 aspxerrorpath 轉址最多再試兩次，退避 2／4 秒；仍失敗就停在當日，不拆窗。所有請求含重試維持 2 秒間隔。依既有 `newest_document` 留下最新版本；未完成前不把沒看到的有效藥證提早標為無文件。完成後，沒有已知下載文件的有效藥證設為 `no_document`，建立／銜接 `updates-state.json`，後續從該日期做逐日增量（排程每輪最多追補 3 天）。已知較新仿單不會被舊窗覆蓋。
 
 排程遇到回補已完成時只跑增量；尚未完成時維持原逐張／增量行為。手動 `per_license` 保留作備案。日期回補不讀取院內清單、不做院內優先排序。單窗仍受 64 MiB 回應限制，超限明確失敗、不跳窗。後續日期窗失敗時，前面完整成功的窗經進度證據及原有完整性檢查後仍原子保存到 data-state；游標停在失敗子窗起日，整輪 exit 1，未解決錯誤仍阻止發布。可選 backfill_skip_to_date 只接受手動未完成回補向前跳日，狀態與 log 留下略過紀錄，留白不跳過。
 

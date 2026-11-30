@@ -19,7 +19,7 @@ import re
 import time
 from typing import Callable
 from urllib.error import HTTPError, URLError
-from urllib.parse import urlencode, urlsplit
+from urllib.parse import parse_qs, urlencode, urlsplit
 from urllib.request import HTTPRedirectHandler, Request, build_opener
 import xml.etree.ElementTree as ET
 from xml.parsers import expat
@@ -37,6 +37,10 @@ class QueryError(ValueError):
 
 class APIResponseError(RuntimeError):
     """TFDA returned an error or an unexpected response."""
+
+
+class TFDAServerError(APIResponseError):
+    """A retryable TFDA HTML error page or error redirect."""
 
 
 class NoDocumentError(APIResponseError):
@@ -77,9 +81,8 @@ class Query:
             end = _parse_date(end_date)
             if end < start:
                 raise QueryError("結束日期不能早於開始日期")
-            # TFDA examples define an inclusive window of at most 10 dates.
-            if (end - start).days > 9:
-                raise QueryError("官方 API 每次最多查詢 10 天")
+            if start != end:
+                raise QueryError("日期查詢一次只查一天，開始日期必須等於結束日期")
             start_date = start.strftime("%Y/%m/%d")
             end_date = end.strftime("%Y/%m/%d")
 
@@ -116,6 +119,8 @@ def _validate_official_url(url: str) -> str:
         or parsed.port not in (None, 443)
     ):
         raise APIResponseError("TFDA API 重新導向到非官方網址")
+    if any(key.casefold() == "aspxerrorpath" for key in parse_qs(parsed.query, keep_blank_values=True)):
+        raise TFDAServerError("TFDA 伺服器錯誤：重新導向至 aspxerrorpath")
     return url
 
 
@@ -164,12 +169,13 @@ def fetch_xml(
                 payload = response.read(MAX_RESPONSE_BYTES + 1)
             if len(payload) > MAX_RESPONSE_BYTES:
                 raise APIResponseError("TFDA API 回應超過 64 MiB 上限")
+            reject_html_error(payload)
             return payload
         except HTTPError as exc:
             if exc.code not in TRANSIENT_HTTP_CODES or attempt + 1 == attempts:
                 raise
             delay = retry_delay(exc, attempt + 1 if query.start_date else attempt)
-        except (TimeoutError, ConnectionError, URLError):
+        except (TimeoutError, ConnectionError, URLError, TFDAServerError):
             if attempt + 1 == attempts:
                 raise
             delay = float(2 ** (attempt + 1 if query.start_date else attempt))
@@ -412,9 +418,18 @@ def _parse_xml_root(payload: bytes) -> ET.Element:
     return builder.close()
 
 
+def reject_html_error(payload: bytes) -> None:
+    # Inspect only the response prefix; HTML inside XML fields remains valid.
+    encoding = "utf-16" if payload.startswith((b"\xff\xfe", b"\xfe\xff")) else "utf-8-sig"
+    prefix = payload[:512].decode(encoding, errors="replace").lstrip("\ufeff \t\r\n")
+    if re.match(r"(?:<!doctype\s+html\b|<html\b)", prefix, re.IGNORECASE):
+        raise TFDAServerError("TFDA 伺服器錯誤：回傳 HTML 錯誤頁，未取得 XML")
+
+
 def parse_xml(payload: bytes, query: Query, retrieved_at: str | None = None) -> dict:
     if len(payload) > MAX_RESPONSE_BYTES:
         raise APIResponseError("TFDA XML 超過 64 MiB 上限")
+    reject_html_error(payload)
     root = _parse_xml_root(payload)
 
     root_name = _local_name(root.tag)

@@ -9,19 +9,19 @@
 ### 手動日期回補
 
 1. 保留既有 TFDA 變數授權、九來源 snapshot 驗證與 14 天限制。第一次仍須 `refresh_all_nine`，之後可用已驗證 snapshot；本輪沒有正式 API 實測。
-2. 選 `fetch_mode=date_backfill`；首次填 `backfill_start_date=YYYY-MM-DD`，例如僅在已另行確認起始日後填入，不預設或猜官方最早日期。先選 `max_backfill_windows=1` 做授權實測，再依實際 bytes 決定 10／50／200／400。上限計算原本的十日窗，拆窗不額外消耗此上限；`window_results` 則逐筆列出實際成功的子窗。`max_items` 只管逐張模式，不限制日期回應份數。
+2. 選 `fetch_mode=date_backfill`；首次填 `backfill_start_date=YYYY-MM-DD`，不預設或猜官方最早日期。先選 `max_backfill_windows=1`，再依量測決定 30／100／300／600 天。參數名稱沿用 windows，但現在一天就是一窗，`startdate=enddate`；`window_results` 逐筆列出已完成日期。`max_items` 只管逐張模式，不限制每日回傳文件份數。
 3. 必須同時勾 `authorization_ack` 與 `incremental_authorization_ack`。仍需 `TFDA_API_CALLS_AUTHORIZED=true`；沒有完整授權就停止，不呼叫日期 API。日期窗可以一次回傳很多份，不能把「一窗」當「一張」。
-4. 每窗最多 10 個日曆日，日期查詢的 read timeout 為 **240 秒**，逐張仍為 **45 秒**。逾時或 HTTP 5xx 最多再試兩次，退避 2、4 秒；429／5xx 仍尊重 Retry-After（最多 60 秒）。所有原窗、子窗及重試都維持至少 2 秒間隔。三次仍逾時時，十日窗拆成最多 5 日窗，五日窗再拆成逐日；逐日仍逾時才失敗。持續 5xx、格式錯誤或超限則明確失敗，不當成空窗。每次請求 log 有起訖日、attempt、documents、response_bytes、elapsed_seconds；失敗時 documents 為 null，bytes 是已完整讀到的 bytes（讀取逾時無完整 payload 時為 0），另列錯誤。summary 的 window_results 保留成功子窗與統計。**64 MiB** 上限不變，超限不跳窗、不提高上限。job 時限由 30 分鐘調為 120 分鐘，容納 10→5→1 日各三次 240 秒的最壞逾時路徑。
+4. 日期回補與每日增量都只查一天（起訖日相同），逐日下載、解析與保存，不累積多日原始回應。日期 read timeout **240 秒**，逐張 **45 秒**。逾時、連線錯誤、429／5xx、HTML 錯誤頁（回應開頭 `<!DOCTYPE html` 或 `<html`）與 `aspxerrorpath` 轉址最多再試兩次，退避 2／4 秒；429／5xx 尊重 Retry-After（最多 60 秒）。所有請求含重試維持至少 2 秒間隔。重試耗盡就明確失敗該日，不拆窗、不當成空資料；其他 XML 格式錯誤與超限直接失敗。每次 log 保留起訖日、attempt、documents、response_bytes、elapsed_seconds 及錯誤；summary 保留成功日的 `window_results`。每個回應仍有 **64 MiB** 硬上限，超限不跳日、不提高上限。refresh job 時限 **330 分鐘**；600 天以每次約 2 秒間隔加 15 秒回應估計約 170 分鐘，保留驗證與保存餘裕；不是保證所有請求都逾時重試仍能完成。
 5. 游標存在 `structured/backfill-state.json`：`start_date`、`closed_through_date`、`next_date`、`complete`、最後完成窗／bytes。終點固定為第一次啟動時的臺灣上一個完整日；續跑起始日留白或與原值一致，不可悄悄改日跳過歷史。重抓官方 snapshot 會更新 catalog hash，不重設日期游標。若明確決定略過一段歷史，只在手動 date_backfill 填 backfill_skip_to_date=YYYY-MM-DD；必須尚未完成、嚴格晚於 next_date 且不超過固定終點。留白不跳過；同日、倒退、完成後、排程或逐張模式皆拒絕。狀態 cursor_skips 與 log／report 會記錄 from_date、to_date、recorded_at，略過的日期不能視為已查證無文件。
 6. 用既有 `newest_document` 選每張有效藥證最新仿單，舊窗不覆蓋較新版本；非有效藥證只記合計、不發布。回補過程不提早把未看到的藥證標成無仿單，也不讀取院內 Secret 或清單。
-7. 游標跨過固定終點後標 `complete=true`。無已知下載文件的有效藥證設 `no_document`；保留先前已下載的較新文件。同步建立／銜接 `updates-state.json`，不倒退既有增量游標。下一輪日期模式與排程走既有增量，追到當時最新的完整日；發布仍受既有增量 14 天限制。
-8. 成功窗（含子窗）先完整解析並選好各藥證版本，再寫文件、建庫狀態與游標。若後續請求失敗，CLI 仍 exit 1 並留下清楚錯誤；只有本輪已有成功窗或明確跳日、且失敗窗尚未寫入文件時，才輸出 partial_progress=true。workflow 據此繼續驗證及一次原子 commit／push 已完成進度，游標停在失敗子窗起日；structured-sync.json 留下本輪完成窗及錯誤，狀態保留 last_error，下一輪從該日續跑。沒有進度、文件寫入失敗或完整性驗證失敗時不提交。
+7. 游標跨過固定終點後標 `complete=true`。無已知下載文件的有效藥證設 `no_document`；保留先前已下載的較新文件。同步建立／銜接 `updates-state.json`，不倒退既有增量游標。下一輪日期模式與排程走既有增量，追到當時最新的完整日；發布仍受既有增量 14 天限制；落後天數是 next_date 至臺灣上一個完整日的未完成日數，不乘以窗長。
+8. 成功日先完整解析並選好各藥證版本，再寫文件、建庫狀態與游標。若後續請求失敗，CLI 仍 exit 1 並留下清楚錯誤；只有本輪已有成功窗或明確跳日、且失敗窗尚未寫入文件時，才輸出 partial_progress=true。workflow 據此繼續驗證及一次原子 commit／push 已完成進度，游標停在失敗日期；structured-sync.json 留下本輪完成窗及錯誤，狀態保留 last_error，下一輪從該日續跑。沒有進度、文件寫入失敗或完整性驗證失敗時不提交。
 
-部分進度只可用 --checkpoint-report 配合本輪報告驗證：必須核對連續完成窗、最後完成窗、失敗起日及 next_date；只有明確跳日但零成功窗時，另核對 cursor_skips。九來源、SHA／筆數、文件／downloaded 對應與 95 MiB 保護仍全部執行。這個選項只供保存進度，不能搭配發布預檢；一般發布仍拒絕 last_error。失敗的 refresh 不產生成功排程 provenance，也不觸發自動發布。人工取消或 job 被強制終止不保證執行保存步驟。
+部分進度只可用 --checkpoint-report 配合本輪報告驗證：必須核對每窗起訖同日、連續完成日、最後完成窗、失敗起日及 next_date；只有明確跳日但零成功窗時，另核對 cursor_skips。九來源、SHA／筆數、文件／downloaded 對應與 95 MiB 保護仍全部執行。這個選項只供保存進度，不能搭配發布預檢；一般發布仍拒絕 last_error。失敗的 refresh 不產生成功排程 provenance，也不觸發自動發布。人工取消或 job 被強制終止不保證執行保存步驟。
 
-排程不自動開始歷史回補：若回補尚未完成，保持既有 500 張逐張／一窗增量行為；已完成則只做增量，不走逐張或院內排序。手動 `fetch_mode=per_license` 仍是備案，可處理 pending 藥證；其他授權與首次／同版自動發布政策不變。若游標錯誤、遺失或不一致，停止檢查，不手改資料假裝完成。
+排程不自動開始歷史回補：若回補尚未完成，保持既有 500 張逐張／最多 3 天增量行為；已完成則只做增量，不走逐張或院內排序。手動 `fetch_mode=per_license` 仍是備案，可處理 pending 藥證；其他授權與首次／同版自動發布政策不變。若游標錯誤、遺失或不一致，停止檢查，不手改資料假裝完成。
 
-瀏覽器離線驗證：`node scripts/prepare-e2e.mjs` 後執行 `node node_modules/@playwright/test/cli.js test`，需本機可 bind 127.0.0.1 且已有 Chromium。本輪沙箱拒絕伺服器 bind，尚未執行 13 項 Chromium，需 Claude 在可用環境重跑；Node／Python 通過不等同視覺驗收。
+瀏覽器離線驗證：`node scripts/prepare-e2e.mjs` 後執行 `node node_modules/@playwright/test/cli.js test`，需本機可 bind 127.0.0.1 且已有 Chromium。本輪沙箱拒絕伺服器 bind，尚未執行 18 項 Chromium，需 Claude 在可用環境重跑；Node／Python 通過不等同視覺驗收。發布 smoke 也先點「全部章節」，再核對可見目錄、頁內連結及章節展開；`q` 與 `license` 都必須直開同一張藥證。
 
 
 ## 更新與發布
@@ -31,6 +31,8 @@
 資料完整性關卡仍包括九來源網址、SHA-256、原始／整理筆數、downloaded 仿單路徑及藥證一致、結構化文字來源、無 PDF／官方檔案備援連結、食藥署備援頁僅允許 `https://mcp.fda.gov.tw/im_detail_1/<編碼藥證>`、95 MiB 單檔保護、同義詞及發布權利／署名檢查。九來源 snapshot 必須不超過 14 天。初次建庫尚未完成且沒有增量游標時，允許先發布；一旦已有游標，就算有新增藥證尚未補完，也須通過游標格式、來源版本、無未解決錯誤及落後不超過 14 天。初次建庫完成卻沒有游標仍會停止，須再跑一次獲授權的增量更新。
 
 GitHub Actions cache 不是權威資料。`data-state` 只保存官方 raw、續傳狀態、結構化仿單及核准紀錄，不重複保存 normalized 資料；超過 95 MiB 先停下評估儲存方式，不能繞過保護。失敗不會用空資料覆蓋上一個已驗證版本。
+
+依使用者提供的 GetDrugDoc 實測：2024-03-05 為 9 份／8.6 MB／5.6 秒，2025-06-10 為 6 份／19 MB／8 秒，2026-11-20 為 23 份／23 MB／13.6 秒。2022-04-30..2022-05-09 的十日查詢約兩分鐘後回 HTML 錯誤頁（HTTP 200，或 302 至 aspxerrorpath），因此不再使用多日窗；這些是使用者量測，本輪沒有連外重測。
 
 ## Claude 一次性設定
 
@@ -68,7 +70,7 @@ Required reviewer 的可用性取決於 repository 可見度與 GitHub 方案；
 
 明確授權日更後，同時設 `TFDA_API_CALLS_AUTHORIZED=true`、`TFDA_SCHEDULE_AUTHORIZED=true`。每天 UTC `23 2 * * *`，即臺灣 **10:23** 執行（GitHub 排程可能延後）。排程取代手動勾選；缺任一授權都會在官方下載前停止。
 
-排程固定初次建庫上限 500 張、間隔 2 秒、日期增量最多一個 10 日窗。沿用九來源 snapshot，只有缺少或年齡超過既有 14 天限制時自動重抓全部九來源；重抓失敗不提交半套資料。其他損壞或格式錯誤照樣停止。逐張與日期增量仍分兩階段：初次完成的那輪先存 checkpoint，下一輪才開始增量；一個日期窗的文件份數由 TFDA 決定，不受 500 張限制。保留 Retry-After、限速及續傳狀態。
+排程固定初次建庫上限 500 張、間隔 2 秒、日期增量最多追補 3 天，每天獨立一窗。沿用九來源 snapshot，只有缺少或年齡超過既有 14 天限制時自動重抓全部九來源；重抓失敗不提交半套資料。其他損壞或格式錯誤照樣停止。逐張與日期增量仍分兩階段：初次完成的那輪先存 checkpoint，下一輪才開始增量；一天回傳的文件份數由 TFDA 決定，不受 500 張限制。保留 Retry-After、限速及續傳狀態。
 
 只有成功的 **scheduled** refresh 會觸發發布。refresh 保存小型 `scheduled-refresh-revisions` artifact（只有 run ID、event、app/data SHA），部署核對同 repository、預設分支、成功 schedule run、不可變 SHA，並讀取當前 `data-state` 的最後人工核准紀錄。**同一個已核准 app SHA** 且所有檢查通過，才走無 reviewer 的 **`github-pages-auto`**。首次、SHA 改變或核准紀錄缺少／損壞，改走 reviewer；來源證據不符則直接停止。手動 refresh 不會觸發自動發布；自動部署不改寫核准紀錄。
 

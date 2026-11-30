@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Fetch resumable TFDA structured-label updates in official 10-day windows."""
+"""Fetch resumable TFDA structured-label updates one calendar day at a time."""
 
 from __future__ import annotations
 
@@ -18,7 +18,7 @@ PROJECT_ROOT = Path(__file__).resolve().parents[2]
 if str(PROJECT_ROOT) not in sys.path:
     sys.path.insert(0, str(PROJECT_ROOT))
 
-from tools.inserts.tfda_structured import Query, fetch_xml, parse_xml, retry_delay
+from tools.inserts.tfda_structured import Query, TFDAServerError, fetch_xml, parse_xml, retry_delay
 from tools.pipeline.fetch_structured import RateLimiter, state_value
 from tools.pipeline.static_release import active_catalog, atomic_json, document_order, license_code
 from tools.sources import official
@@ -100,7 +100,7 @@ def windows(start: date, end: date, maximum: int) -> list[tuple[date, date]]:
     result = []
     cursor = start
     while cursor <= end and len(result) < maximum:
-        window_end = min(cursor + timedelta(days=9), end)
+        window_end = cursor
         result.append((cursor, window_end))
         cursor = window_end + timedelta(days=1)
     return result
@@ -128,7 +128,7 @@ def fetch_window(query: Query, fetch: Callable[[Query], bytes], limiter: RateLim
             parsed = parse_xml(payload, query)
         except Exception as error:
             elapsed = round(time.monotonic() - started, 3)
-            retryable = (is_timeout(error) or isinstance(error, (ConnectionError, URLError)))
+            retryable = (is_timeout(error) or isinstance(error, (ConnectionError, URLError, TFDAServerError)))
             if isinstance(error, HTTPError):
                 retryable = error.code == 429 or 500 <= error.code <= 599
             print(json.dumps({"date_window": {
@@ -162,11 +162,11 @@ def fetch_updates(
     backfill: bool = False,
     skip_to_date: date | None = None,
 ) -> dict:
-    maximum = 400 if backfill else 100
+    maximum = 600 if backfill else 3
     if not 1 <= max_windows <= maximum:
-        raise ValueError(f"每批日期區間必須是 1 到 {maximum}")
-    if backfill and max_windows not in (1, 10, 50, 200, 400):
-        raise ValueError("日期回補區間數必須是 1、10、50、200 或 400")
+        raise ValueError(f"每批日期查詢天數必須是 1 到 {maximum}")
+    if backfill and max_windows not in (1, 30, 100, 300, 600):
+        raise ValueError("日期回補天數必須是 1、30、100、300 或 600")
     if skip_to_date and not backfill:
         raise ValueError("skip_to_date 只允許未完成的日期回補")
     bundle = official.build_bundle("licenses", license_source.read_bytes(), allow_small=True)
@@ -223,23 +223,7 @@ def fetch_updates(
         query = Query(start_date=window_start.isoformat(), end_date=window_end.isoformat())
         writing = False
         try:
-            try:
-                parsed, response_bytes, elapsed = fetch_window(query, fetch, limiter)
-            except Exception as error:
-                if is_timeout(error) and window_start < window_end:
-                    step = 5 if (window_end - window_start).days >= 5 else 1
-                    parts = []
-                    part_start = window_start
-                    while part_start <= window_end:
-                        part_end = min(part_start + timedelta(days=step - 1), window_end)
-                        parts.append((part_start, part_end))
-                        part_start = part_end + timedelta(days=1)
-                    pending[0:0] = parts
-                    print(json.dumps({"date_window_split": {
-                        "start": query.start_date, "end": query.end_date, "days": step,
-                    }}), flush=True)
-                    continue
-                raise
+            parsed, response_bytes, elapsed = fetch_window(query, fetch, limiter)
             by_license: dict[str, list[dict]] = defaultdict(list)
             for document in parsed["documents"]:
                 number = document["license_no"]
@@ -285,6 +269,9 @@ def fetch_updates(
             report["window_results"].append(window_result)
             report["response_bytes"] += response_bytes
             report["windows"] += 1
+            # Keep only counters/checkpoints across days, not the previous XML's
+            # parsed documents while the next response is downloaded/parsed.
+            parsed = by_license = prepared = document = documents = latest = output = None
         except Exception as exc:
             state["last_error"] = {
                 "window_start": window_start.isoformat(),
@@ -299,7 +286,7 @@ def fetch_updates(
                 progress = {**report, "next_date": state["next_date"],
                             "failed_window": state["last_error"], "backfill": backfill}
             raise UpdateBatchError(
-                f"{window_start} 至 {window_end} 更新失敗；已完成 {report['windows']} 窗，"
+                f"{window_start} 更新失敗；已完成 {report['windows']} 天，"
                 f"續傳游標停在 {state['next_date']}：{exc}", progress=progress,
             ) from exc
 

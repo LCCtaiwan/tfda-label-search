@@ -234,6 +234,7 @@ def build_approval_summary(
 | Snapshot 年齡 | {snapshot_age} 天（門檻 ≤ {max_age_days}） |
 | 建庫狀態 | {'逐步補齊中（初次建庫未完成）' if not data_state['complete'] else '初次建庫已完成'} |
 | 增量落後 | {str(lag_days) + ' 天（門檻 ≤ ' + str(max_lag_days) + '）' if lag_days is not None else '初次建庫中，尚未建立增量游標'} |
+| 日期更新方式 | 一天一窗，起訖日相同；排程每輪最多追補 3 天；落後按未完成日數計算 |
 | 網站容量 | {site_bytes:,} bytes／900 MB 上限 |
 | 查詢索引 | {index_bytes:,} bytes／10 MB 上限 |
 | 每份結構化仿單平均 | {size.get('mean_structured_label_bytes', 0):,.0f} bytes（僅本批樣本） |

@@ -115,7 +115,7 @@ def sync_structured(
 
     if not allow_incremental:
         raise IncrementalAuthorizationError(
-            "下一步是 TFDA 日期增量查詢；10 日窗回傳的仿單份數由 TFDA 決定，"
+            "下一步是 TFDA 日期增量查詢；每日回傳的仿單份數由 TFDA 決定，"
             "必須另行明確授權"
         )
     report["phase"] = "incremental"
@@ -150,7 +150,7 @@ def main() -> None:
     parser.add_argument("--fetch-mode", choices=("per_license", "date_backfill"), default="per_license")
     parser.add_argument("--backfill-start-date", type=backfill_date, default=None)
     parser.add_argument("--backfill-skip-to-date", type=backfill_date, default=None)
-    parser.add_argument("--max-backfill-windows", type=int, choices=(1, 10, 50, 200, 400), default=1)
+    parser.add_argument("--max-backfill-windows", type=int, choices=(1, 30, 100, 300, 600), default=1)
     parser.add_argument("--max-initial-items", type=int, default=100)
     parser.add_argument("--max-update-windows", type=int, default=1)
     parser.add_argument(

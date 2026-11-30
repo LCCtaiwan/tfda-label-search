@@ -132,6 +132,7 @@ class ApprovalSummaryTests(unittest.TestCase):
             self.assertIn("尚無結構化仿單（連食藥署仿單頁） | 2", summary)
             self.assertNotIn("只有官方檔案", summary)
             self.assertIn("程式 commit", summary)
+            self.assertIn("一天一窗，起訖日相同", summary)
             self.assertIn("10,000 bytes／900 MB", summary)
             self.assertIn("請按 **Reject**", summary)
 
