@@ -148,6 +148,8 @@ class WorkflowGuardTests(unittest.TestCase):
         )
         self.assertIn("SUPERVISOR_APPROVAL_CONFIGURED == 'true'", workflow)
         self.assertIn("PUBLICATION_AUTHORIZED == 'true'", workflow)
+        pages_upload = workflow.split("uses: actions/upload-pages-artifact@", 1)[1].split("\n\n", 1)[0]
+        self.assertRegex(pages_upload, r"(?m)^          retention-days: 7$")
         self.assertIn("${{ runner.temp }}/publication-preflight.json", workflow)
         self.assertLess(
             workflow.index("release_preflight.py"),

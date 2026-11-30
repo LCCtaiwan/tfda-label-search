@@ -1,5 +1,10 @@
 # 進度
 
+## 目前停點：C-031（2026-11-30，Pages artifact 保留期限）
+
+- Pages 候選 artifact 明確保留 7 天；部署手冊提醒須於期限內人工核准，逾期重跑 **Build and approve TFDA Pages**，workflow 回歸測試已補斷言。
+- 工具檢查：離線 Python 85／85、Node 12／12、正式同義詞驗證通過。GitHub 核准與部署未驗證；未碰 `.git`、切分支、commit 或推送。
+
 ## 目前停點：C-030（2026-11-25，workflow 有效性修正）
 
 - 在 `air/structured-only` 修正 refresh 的 job-level env 使用不允許的 `runner.temp`：第一步改用 runner 環境變數，將 `APP_COPY`、`SNAPSHOT_ROOT`、`SNAPSHOT_ID` 寫入 `GITHUB_ENV`，後續引用不變。

@@ -380,3 +380,10 @@ git diff --check
 - 回歸測試實際執行第一步 shell（含空白暫存路徑），核對三個 GITHUB_ENV 值；掃描三份 workflow 的 job env／if，防止不允許的 context 再出現。
 - 工具檢查：`python3 -m unittest discover -s tests -p 'test_*.py'`：85 passed；`node --test tests/*.test.mjs`：12 passed。以本機 PyYAML BaseLoader 解析三份 YAML；替換 expression 為 placeholder 後，35 個 run block 通過 `bash -n`；`git diff --check` 通過。
 - 限制／未驗證：actionlint 不在 PATH 或常見安裝路徑，未安裝；context 可用性為離線人工審查，YAML／shell 檢查不等於 GitHub 驗收。本輪未做瀏覽器或使用者驗收；後續需在 GitHub 重跑確認 workflow 被接受。
+
+### 2026-11-30：C-031 Pages artifact 保留 7 天
+
+- 機器 air，接續 C-030；依本輪要求未讀寫 `.git`、切分支、commit、推送或部署。
+- `deploy-pages.yml` 的 `actions/upload-pages-artifact` 加入 `retention-days: 7`，保留原 action SHA；部署手冊提醒上傳後 7 天內人工核准，逾期重新執行 **Build and approve TFDA Pages**。既有 workflow 測試只針對該上傳步驟檢查保留期限。
+- 工具檢查（全部離線）：`python3 -m unittest discover -s tests -p 'test_*.py' -v`：85 passed；`node --test tests/*.test.mjs`：12 passed；`node scripts/validate-synonyms.mjs config/synonyms.json`：通過（0 組正式 reviewed 同義詞）。
+- 自己檢查：以編輯前暫存副本核對本輪六個檔案差異；未更改其他 artifact 期限或核准政策。GitHub 人工核准、artifact 實際保存與 Pages 部署未驗證。

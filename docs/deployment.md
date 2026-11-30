@@ -36,7 +36,7 @@ Required reviewer 的可用性取決於 repository 可見度與 GitHub 方案；
 3. 取得後續授權後，可手動選 `max_items=500`、`reuse_existing`、一個日期窗；手動仍要勾 `authorization_ack`。初次建庫中不需要增量勾選；準備進入日期增量時，另行授權後勾 `incremental_authorization_ack`。選項也保留 25／50／100。手動沿用過期或缺少 snapshot 會停止，須明確改選 `refresh_all_nine`，不會自行擴大下載。
 4. 確認發布兩個 variable 均為 `true`。Actions → **Build and approve TFDA Pages** → Run workflow：`app_ref=main`、`data_ref=data-state`（也可填已審查完整 SHA）。可邊建庫邊首次上線。
 5. 等 build 的單元、Chromium、來源／資料及發布檢查全綠，打開 run summary 的主管摘要與 `release-audit-<run id>`，核對兩個完整 SHA、涵蓋、官方資料日期、缺件與同義詞。
-6. 首次發布會停在 **`github-pages`**。使用者登入 GitHub，在該次 run 按 **Review deployments → 勾 github-pages → Approve and deploy**。有問題按 Reject。程式 SHA 改變及所有手動發布／回滾也走這個核准流程。
+6. 首次發布會停在 **`github-pages`**。使用者登入 GitHub，在該次 run 按 **Review deployments → 勾 github-pages → Approve and deploy**。有問題按 Reject。程式 SHA 改變及所有手動發布／回滾也走這個核准流程。`github-pages` artifact 上傳後保留 7 天，人工核准須在這 7 天內完成；逾期請重新執行 **Build and approve TFDA Pages**。
 7. 部署後執行既有手機 Chromium smoke：核對 release ID、app/data SHA、涵蓋目錄、資料時間，並用正式藥證深連結搜尋。查看 `deployment-smoke-<run id>` 的 `ready=true`。
 8. **人工核准的部署和 smoke 都成功後**，`record-approved-app` 才在 `data-state/approved-app.json` 寫入 app SHA、repository、`github-pages`、deployment run ID／attempt，並以獨立 commit 留證。到對應 run 可核對 environment 核准與 smoke。不要手動建立或修改這個檔；寫入失敗就仍視為待核准，下次手動發布重跑。它和 refresh 使用同一組 concurrency，避免互相覆寫。
 

@@ -224,3 +224,7 @@
 
 - 修正 refresh workflow 在 job-level env 使用 `runner.temp` 導致 GitHub 拒絕解析；改在第一步寫入執行路徑與 snapshot ID，保留後續引用。
 - 離線審查全部三份 workflow，新增環境初始化與 context 位置回歸測試；Python 85、Node 12 項通過，GitHub 線上執行待驗證。
+
+## C-031（2026-11-30）
+
+- Pages 候選 artifact 設定 `retention-days: 7`，避免等待人工核准時沿用預設 1 天期限；補上期限、逾期重跑提醒與 workflow 測試斷言。

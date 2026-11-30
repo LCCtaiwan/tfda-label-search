@@ -189,6 +189,7 @@ jobs:
         uses: actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9 # v5.0.0
         with:
           path: ${{ steps.release.outputs.site_path }}
+          retention-days: 7
 
   approval-lock:
     if: vars.SUPERVISOR_APPROVAL_CONFIGURED != 'true' || vars.PUBLICATION_AUTHORIZED != 'true'
