@@ -15,7 +15,7 @@ PROJECT_ROOT = Path(__file__).resolve().parents[2]
 if str(PROJECT_ROOT) not in sys.path:
     sys.path.insert(0, str(PROJECT_ROOT))
 
-from tools.pipeline.static_release import StaticReleaseError, atomic_json
+from tools.pipeline.static_release import StaticReleaseError, atomic_json, site_size_report
 
 
 ALLOWED_EVIDENCE_HOSTS = {"data.gov.tw", "www.fda.gov.tw", "mcp.fda.gov.tw"}
@@ -170,6 +170,7 @@ def run_preflight(policy_path: Path, site_root: Path, project_root: Path) -> dic
         "created_at": datetime.now(timezone.utc).isoformat(),
         "ready": True,
         "checks": checks,
+        "site_size": site_size_report(site_root),
         "policy_sha256": sha256(policy_path),
         "site_index_sha256": sha256(site_root / "index.html"),
     }

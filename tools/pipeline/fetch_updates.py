@@ -17,7 +17,7 @@ if str(PROJECT_ROOT) not in sys.path:
     sys.path.insert(0, str(PROJECT_ROOT))
 
 from tools.inserts.tfda_structured import Query, fetch_xml, parse_xml
-from tools.pipeline.fetch_structured import RateLimiter
+from tools.pipeline.fetch_structured import RateLimiter, state_value
 from tools.pipeline.static_release import active_catalog, atomic_json, document_order, license_code
 from tools.sources import official
 
@@ -49,6 +49,22 @@ def initial_state(output_dir: Path, catalog_hash: str, active: dict[str, dict]) 
     ]
     if pending:
         raise UpdateBatchError(f"初次逐藥證建庫尚有 {len(pending)} 張未完成")
+    return state
+
+
+def read_backfill_state(path: Path) -> dict | None:
+    if not path.is_file():
+        return None
+    try:
+        state = json.loads(path.read_text(encoding="utf-8"))
+        start, through, cursor = [date.fromisoformat(state[key]) for key in
+                                  ("start_date", "closed_through_date", "next_date")]
+        if (state.get("schema_version") != 1 or not isinstance(state.get("complete"), bool)
+            or start > through or cursor < start or cursor > through + timedelta(days=1)
+            or (state["complete"] and (cursor <= through or not state.get("completed_at") or state.get("last_error")))):
+            raise ValueError("inconsistent backfill state")
+    except (OSError, KeyError, TypeError, ValueError) as error:
+        raise UpdateBatchError("日期回補狀態格式或游標錯誤，停止呼叫 API") from error
     return state
 
 
@@ -93,36 +109,54 @@ def fetch_updates(
     max_windows: int = 1,
     request_delay: float = 2.0,
     fetch: Callable[[Query], bytes] = fetch_xml,
+    backfill: bool = False,
 ) -> dict:
-    if not 1 <= max_windows <= 100:
-        raise ValueError("每批日期區間必須是 1 到 100")
+    maximum = 200 if backfill else 100
+    if not 1 <= max_windows <= maximum:
+        raise ValueError(f"每批日期區間必須是 1 到 {maximum}")
+    if backfill and max_windows not in (1, 10, 50, 200):
+        raise ValueError("日期回補區間數必須是 1、10、50 或 200")
     bundle = official.build_bundle("licenses", license_source.read_bytes(), allow_small=True)
     active = active_catalog(bundle)
     output_dir.mkdir(parents=True, exist_ok=True)
-    build_state = initial_state(output_dir, bundle["content_hash"], active)
-    state_path = output_dir / "updates-state.json"
+    build_state = (state_value(output_dir / "state.json", bundle["content_hash"])
+                   if backfill else initial_state(output_dir, bundle["content_hash"], active))
+    state_path = output_dir / ("backfill-state.json" if backfill else "updates-state.json")
     if state_path.is_file():
-        state = json.loads(state_path.read_text(encoding="utf-8"))
+        state = read_backfill_state(state_path) if backfill else json.loads(state_path.read_text(encoding="utf-8"))
         if state.get("schema_version") != 1 or not state.get("next_date"):
-            raise UpdateBatchError("增量更新狀態檔格式錯誤")
+            raise UpdateBatchError("日期更新狀態檔格式錯誤")
         cursor = date.fromisoformat(state["next_date"])
+        if backfill:
+            if start_date and start_date.isoformat() != state.get("start_date"):
+                raise UpdateBatchError("回補起始日與既有游標不同；請沿用原起始日或留白續跑")
+            through_date = date.fromisoformat(state["closed_through_date"])
+            if state.get("complete") is True:
+                raise UpdateBatchError("日期回補已完成，請執行既有日期增量")
     elif start_date:
+        if backfill and start_date > through_date:
+            raise ValueError("回補起始日不可晚於上一個完整日")
         cursor = start_date
         state = {"schema_version": 1, "next_date": cursor.isoformat()}
+        if backfill:
+            state.update(start_date=cursor.isoformat(), closed_through_date=through_date.isoformat(), complete=False)
     else:
-        raise ValueError("第一次增量更新必須提供 start_date")
+        raise ValueError("第一次日期回補必須提供 backfill_start_date" if backfill else "第一次增量更新必須提供 start_date")
     state["catalog_hash"] = bundle["content_hash"]
     atomic_json(state_path, state)
-    build_state["incremental_initialized"] = True
+    if not backfill:
+        build_state["incremental_initialized"] = True
     atomic_json(output_dir / "state.json", build_state)
 
     limiter = RateLimiter(request_delay)
-    report = {"windows": 0, "documents": 0, "updated_licenses": 0, "ignored_inactive": 0}
+    report = {"windows": 0, "documents": 0, "updated_licenses": 0, "ignored_inactive": 0,
+              "response_bytes": 0, "window_results": []}
     for window_start, window_end in windows(cursor, through_date, max_windows):
         query = Query(start_date=window_start.isoformat(), end_date=window_end.isoformat())
         try:
             limiter.wait()
-            parsed = parse_xml(fetch(query), query)
+            payload = fetch(query)
+            parsed = parse_xml(payload, query)
             by_license: dict[str, list[dict]] = defaultdict(list)
             for document in parsed["documents"]:
                 number = document["license_no"]
@@ -148,6 +182,14 @@ def fetch_updates(
                 report["documents"] += len(documents)
                 report["updated_licenses"] += 1
             atomic_json(output_dir / "state.json", build_state)
+            window_result = {
+                "start": window_start.isoformat(), "end": window_end.isoformat(),
+                "documents": parsed["document_count"], "response_bytes": len(payload),
+            }
+            report["window_results"].append(window_result)
+            report["response_bytes"] += len(payload)
+            # Only official dates and aggregate counts; no formulary information.
+            print(json.dumps({"date_window": window_result}, ensure_ascii=False), flush=True)
         except Exception as exc:
             state["last_error"] = {
                 "window_start": window_start.isoformat(),
@@ -158,7 +200,7 @@ def fetch_updates(
             }
             atomic_json(state_path, state)
             raise UpdateBatchError(
-                f"{window_start} 至 {window_end} 更新失敗，續傳游標未前進"
+                f"{window_start} 至 {window_end} 更新失敗，續傳游標未前進：{exc}"
             ) from exc
         state.pop("last_error", None)
         state["next_date"] = (window_end + timedelta(days=1)).isoformat()
@@ -166,6 +208,7 @@ def fetch_updates(
             "start": window_start.isoformat(),
             "end": window_end.isoformat(),
             "completed_at": datetime.now(timezone.utc).isoformat(),
+            "documents": parsed["document_count"], "response_bytes": len(payload),
         }
         atomic_json(state_path, state)
         report["windows"] += 1
@@ -174,6 +217,29 @@ def fetch_updates(
     report["next_date"] = next_date.isoformat()
     report["complete"] = next_date > through_date
     report["remaining_days"] = max(0, (through_date - next_date).days + 1)
+    if backfill and report["complete"]:
+        # Preserve known downloaded labels even if outside this historical range.
+        for number, item in active.items():
+            if build_state["items"].get(number, {}).get("status") != "downloaded":
+                build_state["items"][number] = {
+                    "status": "no_document", "license_code": item["license_code"],
+                    "checked_at": datetime.now(timezone.utc).isoformat(),
+                }
+        updates_path = output_dir / "updates-state.json"
+        updates = json.loads(updates_path.read_text()) if updates_path.is_file() else {"schema_version": 1}
+        # Never move an existing incremental cursor backwards.
+        updates["next_date"] = max(updates.get("next_date", ""), next_date.isoformat())
+        updates["catalog_hash"] = bundle["content_hash"]
+        updates.pop("last_error", None)
+        if state.get("last_completed_window"):
+            updates["last_completed_window"] = state["last_completed_window"]
+        build_state["incremental_initialized"] = True
+        build_state["backfill_complete"] = True
+        atomic_json(output_dir / "state.json", build_state)
+        atomic_json(updates_path, updates)
+        state["complete"] = True
+        state["completed_at"] = datetime.now(timezone.utc).isoformat()
+        atomic_json(state_path, state)
     return report
 
 

@@ -5,6 +5,29 @@ on:
     - cron: "23 2 * * *" # 10:23 Asia/Taipei
   workflow_dispatch:
     inputs:
+      fetch_mode:
+        description: "逐張備案或日期回補；回補完成後自動只做增量"
+        required: true
+        default: "per_license"
+        type: choice
+        options:
+          - "per_license"
+          - "date_backfill"
+      backfill_start_date:
+        description: "首次日期回補的起始日 YYYY-MM-DD；續跑留白或沿用原日"
+        required: false
+        default: ""
+        type: string
+      max_backfill_windows:
+        description: "日期回補本輪最多幾個 10 日窗；每窗回應上限 64 MiB"
+        required: true
+        default: "1"
+        type: choice
+        options:
+          - "1"
+          - "10"
+          - "50"
+          - "200"
       max_items:
         description: "初次建庫本輪最多逐張查幾張仿單；不限制日期增量回傳筆數"
         required: true
@@ -34,12 +57,12 @@ on:
           - "2"
           - "3"
       authorization_ack:
-        description: "我確認本輪已獲准下載九來源及執行最多 max_items 次逐張仿單查詢"
+        description: "我確認本輪已獲准下載九來源及執行選定模式與數量的仿單查詢"
         required: true
         default: false
         type: boolean
       incremental_authorization_ack:
-        description: "若已進入增量：我另行獲准執行日期窗，且了解回傳可能超過 25 份"
+        description: "日期回補或增量：我另行獲准執行日期窗，且了解回傳可能超過 25 份"
         required: true
         default: false
         type: boolean
@@ -56,6 +79,10 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 30
     env:
+      SCHEDULED_RUN: ${{ github.event_name == 'schedule' && 'true' || 'false' }}
+      FETCH_MODE: ${{ github.event_name == 'schedule' && 'per_license' || inputs.fetch_mode }}
+      BACKFILL_START_DATE: ${{ github.event_name == 'schedule' && '' || inputs.backfill_start_date }}
+      MAX_BACKFILL_WINDOWS: ${{ github.event_name == 'schedule' && '1' || inputs.max_backfill_windows }}
       MAX_ITEMS: ${{ github.event_name == 'schedule' && '500' || inputs.max_items }}
       MAX_UPDATE_WINDOWS: ${{ github.event_name == 'schedule' && '1' || inputs.max_update_windows }}
       INCREMENTAL_AUTHORIZATION: ${{ ((github.event_name == 'schedule' && vars.TFDA_SCHEDULE_AUTHORIZED == 'true') || (github.event_name == 'workflow_dispatch' && inputs.incremental_authorization_ack == true)) && 'authorized' || 'not_authorized' }}
@@ -143,6 +170,10 @@ jobs:
           python3 "$APP_COPY/tools/pipeline/sync_structured.py"
           --license-source official/current/raw/licenses.raw
           --output-dir structured
+          --scheduled "$SCHEDULED_RUN"
+          --fetch-mode "$FETCH_MODE"
+          --backfill-start-date "$BACKFILL_START_DATE"
+          --max-backfill-windows "$MAX_BACKFILL_WINDOWS"
           --max-initial-items "$MAX_ITEMS"
           --max-update-windows "$MAX_UPDATE_WINDOWS"
           --incremental-authorization "$INCREMENTAL_AUTHORIZATION"

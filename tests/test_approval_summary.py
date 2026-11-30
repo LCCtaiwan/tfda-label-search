@@ -30,6 +30,7 @@ def evidence(root: Path) -> dict[str, Path]:
         "manifest": write(root / "manifest.json", {
             "schema_version": 1,
             "ready": True,
+            "site_size": {"site_total_bytes": 10000, "lookup_index_bytes": 1000, "mean_structured_label_bytes": 100},
             "release_id": "release-1",
             "app_revision": "a" * 40,
             "data_revision": "b" * 40,
@@ -58,6 +59,7 @@ def evidence(root: Path) -> dict[str, Path]:
         "preflight": write(root / "preflight.json", {
             "schema_version": 1,
             "ready": True,
+            "site_size": {"site_total_bytes": 10000, "lookup_index_bytes": 1000, "mean_structured_label_bytes": 100},
             "checks": [
                 "policy_review_current",
                 "official_open_data_verified",
@@ -130,7 +132,25 @@ class ApprovalSummaryTests(unittest.TestCase):
             self.assertIn("尚無結構化仿單（連食藥署仿單頁） | 2", summary)
             self.assertNotIn("只有官方檔案", summary)
             self.assertIn("程式 commit", summary)
+            self.assertIn("10,000 bytes／900 MB", summary)
             self.assertIn("請按 **Reject**", summary)
+
+    def test_site_size_evidence_must_match_and_stay_below_limits(self):
+        with tempfile.TemporaryDirectory() as directory:
+            files = evidence(Path(directory))
+            args = {f"{name}_path": path for name, path in files.items()}
+            preflight = json.loads(files["preflight"].read_text())
+            preflight["site_size"]["site_total_bytes"] += 1
+            write(files["preflight"], preflight)
+            with self.assertRaisesRegex(ApprovalSummaryError, "容量不一致"):
+                build_approval_summary(**args)
+            manifest = json.loads(files["manifest"].read_text())
+            preflight["site_size"]["site_total_bytes"] = 900_000_001
+            manifest["site_size"] = preflight["site_size"]
+            write(files["manifest"], manifest)
+            write(files["preflight"], preflight)
+            with self.assertRaisesRegex(ApprovalSummaryError, "超過 900 MB"):
+                build_approval_summary(**args)
 
     def test_rejects_mismatched_or_stale_evidence(self):
         with tempfile.TemporaryDirectory() as directory:

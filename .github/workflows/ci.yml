@@ -30,6 +30,6 @@ jobs:
       - name: Build fixture site
         run: >-
           npm run build --
-          --input tests/fixtures/pagefind-search-sample.json
+          --input tests/fixtures/lookup-sample.json
           --input tests/fixtures/structured-real-sample.json
           --output site

@@ -152,6 +152,30 @@ def summarize_incremental(path: Path, catalog_hash: str) -> dict:
     }
 
 
+def summarize_backfill(path: Path, build_state: dict) -> dict:
+    if not path.is_file():
+        if build_state.get("backfill_complete"):
+            raise StaticReleaseError("已完成的日期回補游標遺失")
+        return {"backfill_initialized": False, "backfill_complete": False}
+    state = json.loads(path.read_text(encoding="utf-8"))
+    try:
+        start = datetime.strptime(state["start_date"], "%Y-%m-%d").date()
+        through = datetime.strptime(state["closed_through_date"], "%Y-%m-%d").date()
+        cursor = datetime.strptime(state["next_date"], "%Y-%m-%d").date()
+    except (KeyError, TypeError, ValueError) as error:
+        raise StaticReleaseError("日期回補狀態日期錯誤") from error
+    complete = state.get("complete")
+    if (state.get("schema_version") != 1 or not isinstance(complete, bool)
+        or start > through or cursor < start or complete != (cursor > through)
+        or state.get("last_error")):
+        raise StaticReleaseError("日期回補狀態不一致或仍有未解決錯誤")
+    if bool(build_state.get("backfill_complete")) != complete:
+        raise StaticReleaseError("日期回補與建庫完成狀態不一致")
+    return {"backfill_initialized": True, "backfill_complete": complete,
+            "backfill_start_date": start.isoformat(), "backfill_next_date": cursor.isoformat(),
+            "backfill_closed_through_date": through.isoformat()}
+
+
 def build_manifest(
     official_dir: Path,
     structured_dir: Path,
@@ -183,6 +207,7 @@ def build_manifest(
     state = json.loads((structured_dir / "state.json").read_text(encoding="utf-8"))
     if state.get("catalog_hash") != license_bundle.get("content_hash"):
         raise StaticReleaseError("續傳狀態使用的藥證清單不是目前版本")
+    backfill = summarize_backfill(structured_dir / "backfill-state.json", state)
     documents = sorted((structured_dir / "documents").rglob("*.json"))
     validate_downloaded_documents(structured_dir, state, active)
     summary = summarize_state(state, active, documents)
@@ -232,6 +257,7 @@ def build_manifest(
         **payload,
         **summary,
         **incremental,
+        **backfill,
     }
 
 

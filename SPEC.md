@@ -1,3 +1,7 @@
+# 現行範圍說明（C-032）
+
+本文件保留早期全文搜尋設計紀錄；網站第 1、2 階段以已核准的 [查詢顯示版規格](docs/spec-lookup.html) 與 README 為準。Pagefind、全文與 AND／OR／NOT 不再實作。
+
 # TFDA仿單搜尋系統規格
 
 ## 目標

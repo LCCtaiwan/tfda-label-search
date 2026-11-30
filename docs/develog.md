@@ -387,3 +387,67 @@ git diff --check
 - `deploy-pages.yml` 的 `actions/upload-pages-artifact` 加入 `retention-days: 7`，保留原 action SHA；部署手冊提醒上傳後 7 天內人工核准，逾期重新執行 **Build and approve TFDA Pages**。既有 workflow 測試只針對該上傳步驟檢查保留期限。
 - 工具檢查（全部離線）：`python3 -m unittest discover -s tests -p 'test_*.py' -v`：85 passed；`node --test tests/*.test.mjs`：12 passed；`node scripts/validate-synonyms.mjs config/synonyms.json`：通過（0 組正式 reviewed 同義詞）。
 - 自己檢查：以編輯前暫存副本核對本輪六個檔案差異；未更改其他 artifact 期限或核准政策。GitHub 人工核准、artifact 實際保存與 Pages 部署未驗證。
+
+### 2026-11-30：C-032 查詢顯示版第 1、2 階段
+
+- 接續 C-031 本機 checkpoint；先讀核准的 `docs/spec-lookup.html`、AGENTS、README、PROGRESS、部署／既有開發紀錄。`~/.machine-role` 為 air。依使用者指定保留 `air/lookup-view`，沒有讀寫 `.git`、查分支、fetch／pull、切分支、commit、push、部署或任何外部網路／API 請求。使用者既有規格與其他專案不修改。本次只實作及離線驗證，Claude 負責後續驗收與獲授權的正式操作。
+- 可驗證成果：單一查詢框，2–100 個字元，NFKC 全半形及英文大小寫正規化；完整藥證／健保碼、藥名前綴、包含文字依序排名，同級依固定索引順序。`q` 為 OE 相容入口，單一藥證直接開啟；`license` 直接開啟並優先於 q。清單 50 張分批、有／無標籤；章節目錄與完整原文、版本與日期、TFDA im_detail_1、ChemoDrugStable 健保給付入口。無原文者只有基本資料與 TFDA 連結。History API 支援清單／仿單切換與上一頁／下一頁；不使用 innerHTML，動態資料一律作文字。
+- 資料決策：`catalog.json` schema 2 用 columns＋rows，不重複欄位名；只放清單／查詢所需七欄。只為有原文的藥證產生內容檔，不發布 search_text、HTML、PDF、價格與歷史事件；後兩者既有官方來源與格式驗證仍保留。舊同義詞審查仍供發布稽核，不作查詢擴詞。10,000,000 bytes 查詢索引關卡先硬擋，現有規模不需分片。900,000,000 bytes 網站關卡在 release 與 preflight 各自檢查；包含 release.json 自身，manifest／preflight／主管摘要交叉核對容量。整個候選版成功才切 active，超限測試確認保留舊版。
+- 日期決策：共用既有日期窗／newest_document／限速及 64 MiB 上限，另用 backfill-state 游標。終點固定為首次啟動時的臺灣上一個完整日，避免長回補一直追著新日期跑；完成後銜接既有增量補到最新完整日。不猜官方最早可用起始日。續跑起始日留白或沿用，格式／游標錯誤先停；完成前不提早標 no_document，完成後保留既有下載文件，其餘有效藥證設 no_document。排程完成後只做增量；未完成維持原行為，手動 per_license 保留 fallback。日期回補不呼叫院內排序，也不讀院內資料。
+- 原子邊界：程序每窗更新本機成功游標／錯誤，GitHub 維持整輪成功、驗證後一次 commit／push；失敗不提交，新 run 從上一個已提交批次重跑，可能重抓該失敗批次的成功窗。超限不能跳過，錯誤含日期窗與原因。授權 variables、兩個手動勾選、schedule 鎖、新鮮度、reviewer、同版自動部署政策都保留。
+
+工具檢查（pass，全部離線）：
+
+```sh
+python3 -m unittest discover -s tests -p 'test_*.py'
+# 99 tests, OK
+node --test tests/*.test.mjs
+# 16 passed, 0 failed
+node scripts/prepare-e2e.mjs
+# 114 張藥證、113 份有結構化原文；索引 16,076 bytes
+node node_modules/@playwright/test/cli.js test --list
+# 成功列出 13 個 Chromium 測試，不代表執行通過
+node --check web/app.js
+node --check web/lookup.js
+node --check scripts/build-lookup.mjs
+node --check scripts/verify-deployed.mjs
+node --check tests/e2e/search.spec.mjs
+# 語法通過
+```
+
+- PyYAML BaseLoader 解析 3 份 workflow；把 GitHub expression 替為 placeholder 後，35 個 run block 全數 `bash -n` 通過。這不是 actionlint 或 GitHub 線上驗證。
+- 新測試涵蓋排名／全半形／欄位限定、重複藥證與索引超限保留上一版、900 MB 實際邊界（稀疏暫存檔）、容量稽核不一致拒絕、日期授權、1／200 窗、續跑／固定終點、空窗、失敗游標、超大回應不跳窗、較新版本保留、非有效藥證、院內排序不被呼叫、完成後排程只增量、手動逐張 fallback、日期回補到完整 release／preflight／核准摘要。
+
+離線容量與建置（pass，非正式發布）：
+
+```sh
+node scripts/build-lookup.mjs \
+  --input output/authorized-real-20260916/release/releases/real-small-batch-20260916-v3/documents.json \
+  --output output/lookup-review/site
+# 22,494 張既有有效藥證、7 份原文、219 個章節
+# 索引 3,829,389 bytes；7 份仿單合計 43,902 bytes，平均 6,271.7 bytes
+# 網站總和 3,892,403 bytes；Pagefind 不存在，僅 7 個內容 JSON
+python3 tools/pipeline/static_release.py --release-id lookup-c032 \
+  --release-root output/lookup-fixture-release \
+  --source-dir tests/fixtures/pipeline_sources \
+  --structured tests/fixtures/structured-real-sample.json \
+  --app-revision aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa \
+  --data-revision bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb \
+  --allow-small-fixtures --activate
+# fixture release ready=true：2 張藥證、1 份有原文、網站 30,435 bytes
+# 此為合成／既有 fixture，SHA 是測試用字串，不是實際發布
+```
+
+- 以既有 7 份真實仿單平均大小推估：固定索引／程式約 3.85 MB ＋ 22,494 × 6,271.7 bytes，約 **144.9 MB**。僅小樣本估算，未取得長短代表性樣本或全量資料；正式上限仍看實際網站 bytes。單份 real-sample fixture 則 9,210 bytes。
+- 自己檢查：以開工前暫存副本比對來源差異（未用 git diff），檢查公開索引／原文檔不含 PDF／院內欄位／重複 search_text，原文只有 textContent，URL 由藥證產生；工作範圍限本 repo。Pagefind 套件從 package／lock 移除，原 build/test 改名，舊全文效能量測腳本移除；未清除既有 node_modules 或舊歷史輸出。
+- Chromium（未驗證）：實際執行 `node node_modules/@playwright/test/cli.js test`，webServer 於 `socket.bind` 被沙箱拒絕 `PermissionError: [Errno 1] Operation not permitted`；未啟動瀏覽器，13 項互動／手機／console／正式 smoke 不能宣稱通過。未繞過限制或以替代檢查冒充瀏覽器結果。Claude／使用者視覺及操作驗收尚未做。
+- 外部未驗證：官方最早日期、單窗真實大小、TFDA 頻率回覆、GitHub workflow／schedule／data-state 原子提交、reviewer、Pages、線上 smoke 與第 3 階段反向串接。正式 1 窗實測及發布仍交 Claude 另行取得授權後執行。
+
+本輪來源檔清單（不含本機 generated output）：
+
+- 前端：`web/app.js`、`web/index.html`、`web/styles.css`、新增 `web/lookup.js`。
+- 建置與 smoke：`package.json`、`package-lock.json`、`scripts/prepare-e2e.mjs`、`scripts/verify-deployed.mjs`；`scripts/build-pagefind.mjs` 改為 `scripts/build-lookup.mjs`；移除 `scripts/measure-search.mjs`。
+- Pipeline：`tools/pipeline/static_release.py`、`release_preflight.py`、`approval_summary.py`、`fetch_updates.py`、`sync_structured.py`、`state_manifest.py`。
+- Workflow：`.github/workflows/refresh-data.yml`、`ci.yml`；deploy-pages 本身政策未改。
+- 測試：`tests/pagefind-build.test.mjs` 改為 `tests/lookup-build.test.mjs`、新增 `tests/lookup.test.mjs`、`tests/test_date_backfill.py`；修改 `tests/deployed-smoke.test.mjs`、`tests/e2e/search.spec.mjs`、`tests/test_static_release.py`、`tests/test_approval_summary.py`、`tests/test_workflow_guards.py`、`tests/test_offline_deployment.py`。`tests/fixtures/pagefind-search-sample.json` 改名 `lookup-sample.json` 並補合成成分欄位。
+- 文件：`README.md`、`SPEC.md` 現行範圍註記、`PROGRESS.md`、`CHANGELOG.md`、`docs/deployment.md`、`docs/integration.md`、`docs/static-releases.md`、`docs/data-state-branch.md`、本開發紀錄。核准的 `docs/spec-lookup.html` 保持原樣。

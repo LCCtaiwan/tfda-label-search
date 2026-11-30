@@ -5,6 +5,7 @@ import path from "node:path";
 import process from "node:process";
 import { pathToFileURL } from "node:url";
 import { chromium } from "@playwright/test";
+import { decodeCatalog } from "../web/lookup.js";
 
 
 export function parseArgs(argv) {
@@ -84,19 +85,23 @@ export function assertCoverage(coverage, identityCoverage, catalog) {
   ];
   if (
     coverage?.schema_version !== 1
-    || catalog?.schema_version !== 1
-    || !Array.isArray(catalog.documents)
+    || catalog?.schema_version !== 2
+    || !Array.isArray(catalog.rows)
     || fields.some((field) => !Number.isInteger(coverage[field]) || coverage[field] < 0)
   ) {
     throw new Error("正式網站的涵蓋報告或藥品目錄格式錯誤");
   }
   if (
     coverage.document_count !== catalog.document_count
-    || catalog.document_count !== catalog.documents.length
+    || catalog.document_count !== catalog.rows.length
     || coverage.searchable_text_documents + coverage.metadata_only_documents
       !== coverage.document_count
   ) {
     throw new Error("正式網站的涵蓋報告與藥品目錄數量不一致");
+  }
+  const documents = decodeCatalog(catalog);
+  if (documents.filter(item => item.document_path).length !== coverage.searchable_text_documents) {
+    throw new Error("正式網站索引的仿單檔數與公開涵蓋報告不一致");
   }
   if (
     !identityCoverage
@@ -126,6 +131,7 @@ export async function verifyDeployment(options) {
   page.on("console", (message) => {
     if (message.type() === "error") consoleErrors.push(message.text());
   });
+  page.on("pageerror", error => consoleErrors.push(error.message));
   try {
     const response = await page.goto(target.href, { waitUntil: "networkidle", timeout: 30_000 });
     if (!response?.ok()) throw new Error(`首頁回應失敗：HTTP ${response?.status() ?? "unknown"}`);
@@ -154,25 +160,30 @@ export async function verifyDeployment(options) {
     if (!payload.footer.includes("政府資料開放授權條款-第1版")) {
       throw new Error("正式網站頁尾缺少授權聲明");
     }
-    const document = payload.catalog?.documents?.find((item) => item.license_no);
+    const documents = decodeCatalog(payload.catalog);
+    const document = documents.find(item => item.document_path) ?? documents[0];
     if (!document) throw new Error("正式網站目錄沒有可用藥證");
-
-    const deepLink = new URL(target.href);
-    deepLink.searchParams.set("q", document.license_no);
-    const deepLinkResponse = await page.goto(deepLink.href, {
-      waitUntil: "networkidle",
-      timeout: 30_000,
-    });
-    if (!deepLinkResponse?.ok()) {
-      throw new Error(`深連結首頁回應失敗：HTTP ${deepLinkResponse?.status() ?? "unknown"}`);
+    for (const parameter of ["q", "license"]) {
+      const deepLink = new URL(target.href);
+      deepLink.search = new URLSearchParams({ [parameter]: document.license_no }).toString();
+      const response = await page.goto(deepLink.href, { waitUntil: "networkidle", timeout: 30_000 });
+      if (!response?.ok()) throw new Error(`深連結 HTTP ${response?.status() ?? "unknown"}`);
+      if (parameter === "q" && await page.locator("#query").inputValue() !== document.license_no) {
+        throw new Error("正式網站沒有把 q 深連結帶入查詢欄");
+      }
+      await page.waitForFunction(() => /^(已開啟仿單|尚無結構化仿單，)/u.test(document.querySelector("#status")?.textContent ?? ""));
+      const rendered = page.locator("#results article");
+      if (await rendered.count() !== 1 || await rendered.getAttribute("data-license") !== document.license_no) {
+        throw new Error(`${parameter} 沒有直接開啟指定藥證`);
+      }
+      if (document.document_path) {
+        await page.getByRole("navigation", { name: "仿單章節目錄" }).waitFor();
+        if (!await page.locator(".label-section .original-text").count()) throw new Error("沒有仿單章節原文");
+      }
+      if (await page.evaluate(() => document.documentElement.scrollWidth > innerWidth)) {
+        throw new Error("手機頁面發生橫向捲動");
+      }
     }
-    await page.locator("#all-terms").waitFor();
-    if (await page.locator("#all-terms").inputValue() !== document.license_no) {
-      throw new Error("正式網站沒有把 q 深連結帶入 AND 欄");
-    }
-    await page.locator("#results article").first().waitFor({ timeout: 30_000 });
-    const resultCount = await page.locator("#results article").count();
-    if (resultCount < 1) throw new Error(`完整藥證搜尋沒有結果：${document.license_no}`);
     if (consoleErrors.length) throw new Error(`瀏覽器主控台錯誤：${consoleErrors.join("；")}`);
 
     const report = {
@@ -186,8 +197,8 @@ export async function verifyDeployment(options) {
       official_snapshot_id: payload.identity.official_snapshot_id,
       data_retrieved_at: payload.identity.data_retrieved_at,
       query: document.license_no,
-      query_parameter: "q",
-      result_count: resultCount,
+      query_parameters: ["q", "license"],
+      result_count: 1,
       coverage: {
         document_count: payload.coverage.document_count,
         searchable_text_documents: payload.coverage.searchable_text_documents,

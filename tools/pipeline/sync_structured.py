@@ -6,6 +6,7 @@ from __future__ import annotations
 import argparse
 from datetime import date
 import json
+import re
 from pathlib import Path
 import sys
 from typing import Callable
@@ -15,9 +16,10 @@ if str(PROJECT_ROOT) not in sys.path:
     sys.path.insert(0, str(PROJECT_ROOT))
 
 from tools.inserts.tfda_structured import Query, fetch_xml
-from tools.pipeline.fetch_structured import fetch_batch
-from tools.pipeline.fetch_updates import closed_through_date, fetch_updates
-from tools.pipeline.static_release import atomic_json
+from tools.pipeline.fetch_structured import fetch_batch, state_value
+from tools.pipeline.fetch_updates import closed_through_date, fetch_updates, read_backfill_state
+from tools.pipeline.static_release import active_catalog, atomic_json
+from tools.sources import official
 
 
 class IncrementalAuthorizationError(RuntimeError):
@@ -35,7 +37,44 @@ def sync_structured(
     through_date: date,
     fetch_initial: Callable[[Query], bytes] = fetch_xml,
     fetch_incremental: Callable[[Query], bytes] = fetch_xml,
+    fetch_mode: str = "per_license",
+    backfill_start_date: date | None = None,
+    max_backfill_windows: int = 1,
+    scheduled: bool = False,
 ) -> dict:
+    if fetch_mode not in ("per_license", "date_backfill"):
+        raise ValueError("fetch_mode 必須是 per_license 或 date_backfill")
+    backfill_path = output_dir / "backfill-state.json"
+    backfill = read_backfill_state(backfill_path)
+    state_path = output_dir / "state.json"
+    previous = json.loads(state_path.read_text()) if state_path.is_file() else {}
+    if previous.get("backfill_complete") and not (backfill and backfill.get("complete")):
+        raise ValueError("已完成的日期回補游標遺失或不一致")
+    if backfill and backfill["complete"] and not (output_dir / "updates-state.json").is_file():
+        raise ValueError("日期回補完成後的增量游標遺失")
+    if backfill and backfill["complete"] and (scheduled or fetch_mode == "date_backfill"):
+        if not allow_incremental:
+            raise IncrementalAuthorizationError("日期回補已完成，接續增量仍須另行明確授權")
+        bundle = official.build_bundle("licenses", license_source.read_bytes(), allow_small=True)
+        state = state_value(state_path, bundle["content_hash"])
+        for number, item in active_catalog(bundle).items():
+            state["items"].setdefault(number, {
+                "status": "no_document", "license_code": item["license_code"],
+                "checked_at": backfill["completed_at"],
+            })
+        atomic_json(state_path, state)
+        return {"schema_version": 1, "phase": "incremental", "incremental": fetch_updates(
+            license_source, output_dir, start_date=None, through_date=through_date,
+            max_windows=max_update_windows, request_delay=request_delay, fetch=fetch_incremental,
+        )}
+    if fetch_mode == "date_backfill":
+        if not allow_incremental:
+            raise IncrementalAuthorizationError("日期回補須另行明確授權；每窗回傳份數由 TFDA 決定")
+        return {"schema_version": 1, "phase": "date_backfill", "backfill": fetch_updates(
+            license_source, output_dir, start_date=backfill_start_date,
+            through_date=through_date, max_windows=max_backfill_windows,
+            request_delay=request_delay, fetch=fetch_incremental, backfill=True,
+        )}
     incremental_initialized = (output_dir / "updates-state.json").is_file()
     initial = fetch_batch(
         license_source,
@@ -87,10 +126,25 @@ def sync_structured(
     return report
 
 
+def backfill_date(value: str) -> date | None:
+    if not value:
+        return None
+    if not re.fullmatch(r"\d{4}-\d{2}-\d{2}", value):
+        raise argparse.ArgumentTypeError("backfill_start_date 必須是 YYYY-MM-DD")
+    try:
+        return date.fromisoformat(value)
+    except ValueError as error:
+        raise argparse.ArgumentTypeError("backfill_start_date 不是有效日期") from error
+
+
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--license-source", type=Path, required=True)
     parser.add_argument("--output-dir", type=Path, required=True)
+    parser.add_argument("--scheduled", choices=("true", "false"), default="false")
+    parser.add_argument("--fetch-mode", choices=("per_license", "date_backfill"), default="per_license")
+    parser.add_argument("--backfill-start-date", type=backfill_date, default=None)
+    parser.add_argument("--max-backfill-windows", type=int, choices=(1, 10, 50, 200), default=1)
     parser.add_argument("--max-initial-items", type=int, default=100)
     parser.add_argument("--max-update-windows", type=int, default=1)
     parser.add_argument(
@@ -105,6 +159,10 @@ def main() -> None:
     report = sync_structured(
         args.license_source,
         args.output_dir,
+        scheduled=args.scheduled == "true",
+        fetch_mode=args.fetch_mode,
+        backfill_start_date=args.backfill_start_date,
+        max_backfill_windows=args.max_backfill_windows,
         max_initial_items=args.max_initial_items,
         max_update_windows=args.max_update_windows,
         allow_incremental=args.incremental_authorization == "authorized",

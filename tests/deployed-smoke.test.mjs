@@ -1,5 +1,6 @@
 import assert from "node:assert/strict";
 import test from "node:test";
+import { CATALOG_COLUMNS } from "../web/lookup.js";
 
 import {
   assertCoverage,
@@ -72,9 +73,10 @@ test("deployment smoke requires catalog, public coverage and approved release to
     metadata_only_licenses: 1,
   };
   const catalog = {
-    schema_version: 1,
+    schema_version: 2, columns: CATALOG_COLUMNS,
     document_count: 4,
-    documents: Array.from({ length: 4 }, (_, index) => ({ record_id: String(index) })),
+    rows: Array.from({ length: 4 }, (_, index) => [String(index), "", "", [], [], [],
+      index < 3 ? `data/documents/${String(index).padStart(20, "0")}.json` : ""]),
   };
   assert.doesNotThrow(() => assertCoverage(coverage, identityCoverage, catalog));
   assert.throws(

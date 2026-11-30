@@ -4,6 +4,7 @@ from datetime import datetime
 from pathlib import Path
 import tempfile
 import unittest
+from unittest.mock import patch
 
 from tools.pipeline.official_snapshot import build_snapshot
 from tools.pipeline.static_release import (
@@ -110,7 +111,10 @@ class StaticReleaseTests(unittest.TestCase):
                 "https://mcp.fda.gov.tw/im_detail_1/"
                 "%E8%A1%9B%E9%83%A8%E8%97%A5%E8%A3%BD%E5%AD%97%E7%AC%AC123456%E8%99%9F",
             )
-            self.assertTrue((release / "site" / "pagefind" / "pagefind.js").is_file())
+            self.assertFalse((release / "site" / "pagefind").exists())
+            self.assertEqual(len(list((release / "site/data/documents").glob("*.json"))), 1)
+            self.assertLess(manifest["site_size"]["site_total_bytes"], 900_000_000)
+            self.assertEqual(manifest["site_size"]["site_total_bytes"], sum(p.stat().st_size for p in (release / "site").rglob("*") if p.is_file()))
             identity = json.loads(
                 (release / "site" / "data" / "release.json").read_text(encoding="utf-8")
             )
@@ -173,6 +177,29 @@ class StaticReleaseTests(unittest.TestCase):
             active = json.loads((release_root / "active.json").read_text(encoding="utf-8"))
             self.assertEqual(active["release_id"], "fixture-v1")
             self.assertFalse((release_root / "releases" / "fixture-v2").exists())
+
+    def test_oversized_site_blocks_activation_and_preserves_previous(self):
+        with tempfile.TemporaryDirectory() as directory:
+            release_root = Path(directory)
+            build_release(arguments(release_root, "good"))
+            with patch("tools.pipeline.static_release.SITE_LIMIT_BYTES", 1):
+                with self.assertRaisesRegex(StaticReleaseError, "超過 900 MB"):
+                    build_release(arguments(release_root, "too-large"))
+            self.assertEqual(json.loads((release_root / "active.json").read_text())["release_id"], "good")
+            self.assertFalse((release_root / "releases/too-large").exists())
+
+    def test_actual_900_mb_boundary_is_checked_without_reading_file_contents(self):
+        from tools.pipeline.static_release import SITE_LIMIT_BYTES, site_size_report
+        with tempfile.TemporaryDirectory() as directory:
+            site = Path(directory)
+            file = site / "large.bin"
+            with file.open("wb") as handle:
+                handle.truncate(SITE_LIMIT_BYTES)
+            self.assertEqual(site_size_report(site)["site_total_bytes"], SITE_LIMIT_BYTES)
+            with file.open("ab") as handle:
+                handle.write(b"x")
+            with self.assertRaisesRegex(StaticReleaseError, "900 MB"):
+                site_size_report(site)
 
     def test_completed_release_is_immutable(self):
         with tempfile.TemporaryDirectory() as directory:

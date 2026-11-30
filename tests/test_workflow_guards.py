@@ -74,6 +74,20 @@ class WorkflowGuardTests(unittest.TestCase):
                             self.assertEqual(evaluate(max_items, values), '500' if scheduled else '5')
                             self.assertEqual(evaluate(max_windows, values), '1' if scheduled else '3')
 
+    def test_date_backfill_is_manual_bounded_authorized_and_atomically_committed(self):
+        workflow = (ROOT / ".github/workflows/refresh-data.yml").read_text()
+        self.assertIn('default: "per_license"', workflow)
+        self.assertIn('          - "date_backfill"', workflow)
+        block = workflow.split('      max_backfill_windows:', 1)[1].split('      max_items:', 1)[0]
+        self.assertEqual(re.findall(r'          - "(\d+)"', block), ["1", "10", "50", "200"])
+        self.assertIn('backfill_start_date:', workflow)
+        self.assertIn("github.event_name == 'schedule' && 'per_license' || inputs.fetch_mode", workflow)
+        self.assertIn('--fetch-mode "$FETCH_MODE"', workflow)
+        self.assertIn('--backfill-start-date "$BACKFILL_START_DATE"', workflow)
+        self.assertIn('--max-backfill-windows "$MAX_BACKFILL_WINDOWS"', workflow)
+        self.assertLess(workflow.index('sync_structured.py'), workflow.index('git add README.md official structured'))
+        self.assertNotIn('continue-on-error', workflow)
+
     def test_automatic_deployment_is_pinned_and_only_reviewed_smoke_records_approval(self):
         workflow = (ROOT / ".github/workflows/deploy-pages.yml").read_text()
         self.assertIn('workflows: ["Refresh TFDA data state"]', workflow)

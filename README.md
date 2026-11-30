@@ -1,114 +1,62 @@
-# TFDA仿單搜尋
+# TFDA 仿單查詢
 
-這是一個獨立於 ChemoDrugStable 的臺灣官方藥品仿單搜尋專案。目標是讓藥師及其他醫療人員用任意中文或英文關鍵字、藥名、成分、藥證字號或健保碼，找到仿單命中章節、原文、版本、日期與官方來源。
+獨立於 ChemoDrugStable 的臺灣藥品仿單查詢網站。依中英文藥名、成分、許可證、健保碼或 ATC 找到藥證，再顯示結構化仿單各章原文。現行核准範圍見 [查詢顯示版規格](docs/spec-lookup.html)；原全文搜尋及 Pagefind 已移除。
 
-本專案使用 TFDA 與健保署公開資料，但不是衛生福利部、食藥署或健保署製作的官方網站。搜尋命中只表示官方資料提到該文字，不代表因果、適用、禁用、藥品可互換或符合健保給付。
+本網站不是食藥署官方網站。查到某張藥證不代表因果、適用、禁用、藥品可互換或符合健保給付。資料只使用可追溯的官方來源，不收集、處理或儲存病人資料。
 
-藥品若曾出現在回收、安全警示、風險管理或短缺資料，結果卡會另外折疊顯示這段歷史官方關聯。它不會混入仿單全文命中，也不代表目前仍處於該狀態；使用者必須點回 TFDA 資料集核對最新資料。
+## 網站使用
 
-有成功連接的健保品項會顯示支付價、有效期間、規格、劑型、藥商、給付章節與官方連結。這些欄位同樣只代表網站資料版本當時的紀錄；空白迄日不等於永久有效，支付價也不能當成現在價格。
+- 一個查詢框，至少 2、最多 100 個字元。不分英文大小寫與全半形；空白是藥名文字的一部分。
+- `?q=<文字>` 保留 OE 入口。精確藥證／健保碼優先，其次藥名前綴，再來是欄位包含文字；不搜尋仿單內文、不展開同義詞。
+- `?license=<許可證字號>` 直接開啟該藥證。`q` 只找到一張藥證時也直接開啟；清單與仿單切換支援瀏覽器上一頁／下一頁。
+- 清單包含中英文品名、藥證、成分、健保碼、ATC 與有／無結構化仿單標籤，每次顯示 50 張。
+- 仿單頁有章節目錄、各章原文、版本與日期，以及「食藥署仿單頁」與「健保給付」連結。尚無結構化文字時，只顯示基本資料及食藥署入口，不保證官方頁有仿單。
+- 保留頁首涵蓋率、實際資料日期、超過 14 天警告、免責及官方資料與授權署名。公開網站不產生 PDF 或檔案備援。
 
-## 使用者
+`chemodrugstable-query` 與 OE 本輪均未修改。健保給付連結只開啟既有 `https://lcctaiwan.github.io/chemodrugstable-query/nhi/?q=...`，不代表查到的藥符合給付；反向仿單串接屬第 3 階段，仍須另行確認。
 
-- 主要使用者：藥師及其他醫療人員。
-- 管理者：專案負責人，以及未來接手的主管或單位人員。
-- 不收集、處理或儲存病人資料。
+## 靜態資料與容量
 
-## 預定架構
+- GitHub Pages 提供公開網站；GitHub Actions 驗證官方 snapshot、更新仿單、建立不可變候選版。
+- `data/catalog.json` 是 schema 2 的精簡索引：欄位名稱只記一次，每列只含藥證、中英文名、成分名稱、健保碼、ATC、可選的仿單路徑。沒有重複 metadata、健保價格／歷史事件或仿單全文。
+- `data/documents/*.json` 只為有結構化原文的藥證產生，包含藥證、版本、日期、官方入口與章節原文；不重複儲存 `search_text`。
+- 查詢索引超過 **10,000,000 bytes** 時建置失敗，須先分片；目前既有 22,494 張藥證離線重建約 3.83 MB，無須分片。
+- 公開網站超過 **900,000,000 bytes（900 MB）** 時 release 與 publication preflight 都停止，不切換上一版。`release.json`、release manifest、preflight 及核准摘要均有網站、索引與平均每份仿單容量。
+- 目前 7 份既有真實仿單平均約 6.27 KB，網站約 3.89 MB；用此小樣本推估 22,494 份約 145 MB。這不是全量容量或醫療涵蓋率保證，正式發布以實際 byte 數為準。
 
-- GitHub Pages：公開查詢網站。
-- GitHub Actions：定期取得及驗證官方資料。
-- Pagefind：每份仿單建立一筆候選索引；命中後再由瀏覽器逐章精確比對。
-- TFDA 結構化電子仿單 API（`GetDrugDoc`）：唯一仿單內容來源。
-- TFDA 與健保署官方開放資料：藥證、成分、ATC、健保及安全資訊。
+九來源 raw、SHA、網址、筆數、downloaded 分片與藥證對應、涵蓋率及 14 天新鮮度檢查保留。安全事件與健保詳細資料仍經資料流程驗證，但本版公開查詢只呈現規格要求的基本欄位。舊的人工同義詞審查檔仍保留稽核，不參與查詢。
 
-Pagefind 已通過 1,000 與 5,000 份合成容量試驗；正式發布前仍需用長短不同的真實仿單驗證涵蓋率與搜尋品質。這之前不建立正式 Supabase 或 Cloudflare 資料庫。
+## 日期回補與每日更新
 
-結構化仿單更新分成兩段：先依有效藥證小批續傳建庫；完成後改用官方最多 10 日的日期窗補更新。日期游標只追到臺灣上一個完整日；初次建庫未完成可先上線，一旦有游標就不得落後超過 14 天，建庫完成卻無游標時先補跑授權增量。
+手動 refresh 新增 `fetch_mode=per_license | date_backfill`。`date_backfill` 首次指定 `backfill_start_date=YYYY-MM-DD`，每次查最多 10 天，每輪最多 **1、10、50 或 200** 個日期窗，請求間隔 2 秒。官方最早可用起始日與單窗實際回應量仍待 Claude 授權實測，本輪未呼叫 API。
 
-「每批 25 張」只限制初次逐藥證建庫。日期增量是一種不同查詢，一個 10 日窗回傳幾份由 TFDA 決定，可能超過 25 份；因此 workflow 另設預設關閉的增量授權勾選，手動沒有本輪明確授權就不呼叫日期 API；排程以 `TFDA_SCHEDULE_AUTHORIZED=true` 作獨立增量授權。
+回補用 `structured/backfill-state.json` 記錄起始日、首次執行時的上一個臺灣完整日、下一個日期與完成狀態。終點固定，避免續跑時目標不斷後移；續跑起始日留白或沿用原日。每窗記錄回傳文件數與 bytes，依既有 `newest_document` 留下最新版本；未完成前不把沒看到的有效藥證提早標為無文件。完成後，沒有已知下載文件的有效藥證設為 `no_document`，建立／銜接 `updates-state.json`，後續從該日期做既有每日 10 日增量。已知較新仿單不會被舊窗覆蓋。
 
-正式發布不只相信狀態檔的 `ready`。系統會重新解析九個官方 raw 檔，核對 snapshot 的來源網址、SHA-256 與筆數，並逐張確認 downloaded 仿單的分片檔與藥證內容完全對得上。
+排程遇到回補已完成時只跑增量；尚未完成時維持原逐張／增量行為。手動 `per_license` 保留作備案。日期回補不讀取院內清單、不做院內優先排序。單窗仍受 64 MiB 回應限制，超限明確失敗、不跳窗；整輪成功驗證後才原子提交 data-state，失敗不推送半套資料。
 
-九來源 snapshot 與已建立的結構化仿單增量在發布時各自都有 14 天門檻；任何一個過期都不能建立可部署候選版。網站上線後仍會每天重新計算並提示資料年齡。
+授權鎖不變：`TFDA_API_CALLS_AUTHORIZED=true`；手動必須勾 `authorization_ack`，日期回補與增量還要勾 `incremental_authorization_ack`；排程另需 `TFDA_SCHEDULE_AUTHORIZED=true`。完整操作見 [部署手冊](docs/deployment.md)。
 
-第一次資料建立會下載九個批次來源，之後逐批補仿單時預設沿用同一份已驗證 snapshot，不會每 25 張就重抓九個大型檔案。每次手動資料工作仍要勾選本輪 API 授權；沿用的 snapshot 也會在任何仿單 API 呼叫前重新驗證。
+## 本機離線驗證
 
-沿用 snapshot 時會同時檢查年齡。超過 14 天就會在零次仿單 API 請求時停止，手動時管理者必須改選 `refresh_all_nine`；排程則會在缺少或超過 14 天時自動重抓全部九來源；不會先打完 25 次才等部署階段發現資料太舊。
-
-## 與 ChemoDrugStable 的關係
-
-- `chemodrugstable-query` 繼續負責化療藥品調配、安定性與院內核對資料。
-- 本專案負責全臺藥品仿單、健保及官方安全資訊。
-- 兩個網站可用網址參數互相連結，但各自建置、更新及回滾。
-
-新網站接受 `q`（AND）、`any`（OR）與 `exclude`（NOT）網址參數，載入後會自動搜尋；完整格式與 ChemoDrugStable 串接邊界見 `docs/integration.md`。正式網址確定前不修改既有 ChemoDrugStable。
-
-## 本機執行
-
-需求：Python 3、Node.js 20 以上。
+需求：Python 3、Node.js 20 以上；已安裝的 Playwright 套件及 Chromium。首次安裝依賴／瀏覽器需要另外允許網路，本輪不執行。
 
 ```sh
-npm install --cache .npm-cache
-npm test
-npm run prepare:e2e
-npm run test:e2e
-npm run build -- \
-  --input tests/fixtures/pagefind-search-sample.json \
+python3 -m unittest discover -s tests -p 'test_*.py'
+node --test tests/*.test.mjs
+node scripts/build-lookup.mjs \
+  --input tests/fixtures/lookup-sample.json \
   --input tests/fixtures/structured-real-sample.json \
   --output site
-npm run serve
+node scripts/prepare-e2e.mjs
+node node_modules/@playwright/test/cli.js test
 ```
 
-第一次在本機跑端到端測試前，需先執行 `npx playwright install chromium`。GitHub CI 會自動安裝瀏覽器。
+瀏覽器測試只允許本機請求，涵蓋兩種深連結、原文、上一頁、手機寬度與錯誤顯示。若環境禁止啟動本機伺服器，應明列 Chromium 未執行，不以單元測試代替。
 
-開啟 `http://localhost:8000` 後，可以輸入任意 2–80 個字元的中文或英文文字，三欄合計最多 10 個詞。AND 欄每個詞都必須同時出現在同一章；OR 欄符合任一詞即可；NOT 欄會排除含有該詞的章節。結果每次顯示 50 筆，可按「載入更多結果」繼續查看；搜尋後可直接複製網址分享。
+## 發布與隱私
 
-目前已完成第一個小型可操作版本。先閱讀：
+每日臺灣 10:23（cron `23 2 * * *`）排程授權與同版自動發布政策保留。`SUPERVISOR_APPROVAL_CONFIGURED=true` 與 `PUBLICATION_AUTHORIZED=true` 才能發布；首次、手動及程式 SHA 改變走 `github-pages` 人工 reviewer，同一最後核准 app SHA 的成功排程更新才可走 `github-pages-auto`。部署 smoke 現在實際驗證 `q` 與 `license` 兩種入口、完整 SHA、涵蓋數量及手機寬度。
 
-- `SPEC.md`：已確認的成品範圍與成功條件。
-- `PROGRESS.md`：目前停點與下一步。
-- `docs/develog.md`：決策與驗證紀錄。
+可選 Secret `FORMULARY_CSV_URL` 只供逐張模式在記憶體排順序；網址、CSV、院內明細不得寫入資料、附件、release 或 log，只記合計。日期回補不使用它。不收集病人資料。更新失敗保留上一個已驗證版本；本機修改不代表已授權推送、部署或 API 實測。
 
-- `docs/migration-inventory.md`：從既有工作副本移植或重寫的範圍。
-- `docs/static-releases.md`：資料如何驗證、產生新版本，以及失敗時如何保留舊版。
-- `docs/official-sources.md`：官方 API 能做什麼、九組來源、授權與批次下載邊界。
-- `docs/publication-rights.md`：官方開放資料、結構化仿單及第三方程式的公開使用依據與排除範圍。
-- `docs/capacity-study.md`：1,000／5,000 份容量試驗、被淘汰的舊架構與瀏覽器結果。
-- `docs/synonyms.md`：人工同義詞的草稿、藥師審查、衝突檢查與發布方式。
-- `docs/integration.md`：`q`／`any`／`exclude` 深連結及與 ChemoDrugStable 的隔離串接方式。
-- `docs/deployment.md`：`data-state`、GitHub Pages、主管核准與回滾步驟。
-- `docs/supervisor-guide.md`：主管核准與部署後檢查小抄。
-- `docs/completion-audit.md`：逐項區分已證明、尚未證明與必須取得的外部授權。
-- `docs/official-file-probe.md`：保留的歷史抽查工具；目前發布流程不使用。
-
-`tests/fixtures/pagefind-search-sample.json` 是明確標示的合成測試資料；`structured-real-sample.json` 是一份既有的 TFDA API 實際回應解析結果。兩者都只用於本機驗證，尚未代表全量涵蓋率。
-
-小型不可變 release 的完整命令在 `docs/static-releases.md`。它會把藥證、成分、健保碼、ATC、安全資料、仿單章節與官方入口組成一個可直接開啟的靜態網站。
-
-正式網站會提供 `data/release.json`，可查到實際發布的程式、資料 commit、官方 snapshot 與真實資料擷取時間。Pages 部署完成後，`scripts/verify-deployed.mjs` 會用手機尺寸開啟正式網址、逐字核對兩個核准 SHA，再以正式目錄中的一張完整藥證搜尋一次。
-
-網站也會提供 `data/coverage.json`，涵蓋分類只有「有結構化仿單文字」與「尚無結構化仿單（連食藥署仿單頁）」。沒有結構化文字時仍可用藥名、藥證、成分或健保碼找到資料卡，但不能當成全文命中。
-
-網站每次開啟都會用臺灣日期重新計算資料年齡。官方資料超過 14 天、日期缺少或日期晚於今天時，頁面頂端會直接警告；不會拿較新的網站建置日期假裝官方資料也有更新。
-
-## 重要限制
-
-- 正式資料只使用可追溯的官方來源。
-- 仿單內容只使用 `GetDrugDoc` 結構化文字，不使用 PDF／圖片作內容或備援。
-- 尚無結構化文字時只顯示「食藥署仿單頁」，網址為 `https://mcp.fda.gov.tw/im_detail_1/<URL 編碼的許可證字號>`；不保證該頁有仿單。發布與搜尋資料不含 `pdf_urls` 或官方仿單檔案連結。
-- 更新失敗時保留上一個已驗證版本。
-- 未經另外明確授權，不推送、部署、建立付費資源或大量呼叫官方 API。
-- 日更及自動發布的授權、隱私與核准設定見下節；本機修改不等於已啟動 GitHub 工作。
-
-## 每日補齊與首次核准（C-029）
-
-不再要求 98% 涵蓋率才上線；完整性、來源、SHA／筆數、14 天新鮮度、無 PDF／只連指定食藥署仿單頁等關卡保留。網站顯示「逐步補齊中：已有結構化仿單 X／有效藥證 Y（Z%）」與最後更新日；`coverage.json` 保留。
-
-Claude 須在 repository 設 Variables：`TFDA_API_CALLS_AUTHORIZED=true`、`TFDA_SCHEDULE_AUTHORIZED=true`（初次五張試跑先設 false）、`SUPERVISOR_APPROVAL_CONFIGURED=true`、`PUBLICATION_AUTHORIZED=true`；可選 Secret `FORMULARY_CSV_URL`（HTTPS UTF-8 CSV，含 `藥名,ATC碼,狀態`，停用列忽略）。院內清單只在記憶體排順序，不寫資料、附件、release 或 log，只記層級合計；未設或失敗照原順序。
-
-Pages Source 選 GitHub Actions。`github-pages` environment 的 Required reviewers 加使用者本人 `LCCtaiwan`，Prevent self-review 不勾選；`github-pages-auto` environment 不設 reviewer／wait timer，允許預設分支。完整精確步驟見 [部署手冊](docs/deployment.md)。
-
-首次手動 refresh 選 5 張、`refresh_all_nine`、一窗，勾 API 授權但不勾增量授權；確認後可先發網站。手動執行 Pages（app_ref=main、data_ref=data-state），檢查摘要後由本人在 GitHub 按 Review deployments → github-pages → Approve and deploy。核准部署與 smoke 成功後，才由工作在 `data-state/approved-app.json` 留下 app SHA／run 證據。
-
-每日臺灣 10:23（cron `23 2 * * *`）需兩個 TFDA variable 同為 true，固定 500 張初次查詢或一個增量窗、2 秒間隔；snapshot 缺少或超過 14 天自動重抓。只有成功排程、同一已核准 app SHA、全部檢查通過才自動發布；首次、程式 SHA 改變與手動發布仍需 reviewer。停排程設 `TFDA_SCHEDULE_AUTHORIZED=false`；停發布設 `PUBLICATION_AUTHORIZED=false`。
+目前停點與限制見 [PROGRESS.md](PROGRESS.md)，決策及實際驗證見 [開發紀錄](docs/develog.md)。官方來源、公開授權及資料分支規則見 [official-sources](docs/official-sources.md)、[publication-rights](docs/publication-rights.md)、[data-state-branch](docs/data-state-branch.md)。

@@ -195,6 +195,14 @@ def build_approval_summary(
             raise ApprovalSummaryError("公開同義詞含未核准或格式錯誤的詞組")
         reviewed_terms += len(terms)
 
+    size = manifest.get("site_size")
+    if not isinstance(size, dict) or size != preflight.get("site_size"):
+        raise ApprovalSummaryError("release 與發布預檢的網站容量不一致或缺少容量報告")
+    site_bytes = integer(size.get("site_total_bytes"), "網站 bytes")
+    index_bytes = integer(size.get("lookup_index_bytes"), "查詢索引 bytes")
+    if site_bytes > 900_000_000 or index_bytes > 10_000_000:
+        raise ApprovalSummaryError("網站超過 900 MB 或查詢索引超過 10 MB")
+
     linkage = coverage.get("nhi_linkage")
     if not isinstance(linkage, dict):
         raise ApprovalSummaryError("coverage 缺少健保連接報告")
@@ -209,7 +217,7 @@ def build_approval_summary(
     if unresolved:
         warnings.append(f"有 {unresolved} 筆健保品項無法唯一連到有效藥證。")
     if not entries:
-        warnings.append("目前沒有正式核准的人工同義詞；基本關鍵字搜尋仍可使用。")
+        warnings.append("目前沒有正式核准的人工同義詞；查詢只比對藥品基本資料。")
     warning_lines = "\n".join(f"- 注意：{item}" for item in warnings) or "- 無額外警告。"
 
     summary = f"""# TFDA Pages 主管核准摘要
@@ -226,6 +234,9 @@ def build_approval_summary(
 | Snapshot 年齡 | {snapshot_age} 天（門檻 ≤ {max_age_days}） |
 | 建庫狀態 | {'逐步補齊中（初次建庫未完成）' if not data_state['complete'] else '初次建庫已完成'} |
 | 增量落後 | {str(lag_days) + ' 天（門檻 ≤ ' + str(max_lag_days) + '）' if lag_days is not None else '初次建庫中，尚未建立增量游標'} |
+| 網站容量 | {site_bytes:,} bytes／900 MB 上限 |
+| 查詢索引 | {index_bytes:,} bytes／10 MB 上限 |
+| 每份結構化仿單平均 | {size.get('mean_structured_label_bytes', 0):,.0f} bytes（僅本批樣本） |
 | 有效藥證 | {active} |
 | 有結構化仿單文字 | {structured}（{structured_coverage:.2%}，涵蓋率僅供揭露，不設發布下限） |
 | 尚無結構化仿單（連食藥署仿單頁） | {metadata_only} |

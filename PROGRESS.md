@@ -1,5 +1,23 @@
 # 進度
 
+## 目前停點：C-032（2026-11-30，查詢顯示版第 1、2 階段）
+
+- 機器 air；依使用者指定在 `air/lookup-view` 工作，未讀寫 `.git`、切分支、commit、推送、部署或呼叫外部網路／API。
+- 已依 `docs/spec-lookup.html` 實作查詢顯示版：單框基本資料查詢、`q` 單筆直開、`license` 深連結、章節目錄與原文、版本日期、指定官方及健保連結、瀏覽器上一頁／下一頁。Pagefind、全文布林 UI／依賴／建置／測試移除；公開索引改精簡欄位，無原文者沒有個別內容檔。
+- 日期回補可手動選 1／10／50／200 個十日窗、2 秒間隔、固定完整日終點、游標續跑、逐窗文件數與 bytes、64 MiB 明確拒絕。完成後銜接增量並標記未知藥證 no_document；排程只做增量，手動逐張仍可備案。保留授權、原子批次、完整性、自動發布及院內清單隱私規則。
+- 容量發布關卡：索引 ≤ 10 MB、網站 ≤ 900 MB（十進位）；manifest／preflight／核准摘要都有實際容量。既有 22,494 張藥證離線建置索引 3,829,389 bytes、網站 3,892,403 bytes；7 份真實仿單平均 6,272 bytes，以此小樣本推估全量約 145 MB，不能當全量保證。
+- 工具檢查：Python **99／99**、Node **16／16**、fixture release、本機既有資料重建、3 份 YAML／35 個 shell blocks、JS 語法均通過。完整證據在 `docs/develog.md` C-032。
+- **Chromium 未驗證**：13 項測試已更新且可列出，執行時本機 server bind 被沙箱拒絕 `PermissionError: [Errno 1] Operation not permitted`，未進入瀏覽器；不能宣稱手機／console／視覺通過。Claude／使用者驗收尚未做。
+
+### 下一步（C-032）
+
+1. Claude 審查未提交差異，在允許本機 server 的環境執行 13 項 Chromium，確認操作與手機畫面，再由使用者驗收。
+2. 另行授權後，在 GitHub Actions 用日期回補 **1 窗**量測官方可用起始日與實際 bytes；本輪沒有猜起始日或實測 API。
+3. 依實測決定 10／50／200 窗並續跑，核對 data-state／release 容量和 14 天關卡，再依既有首次 reviewer 流程發布及正式 smoke。
+4. 第 3 階段 ChemoDrugStable 反向串接仍未做，依規格須另行確認。
+
+## 以下為 C-031 以前的歷史停點（舊全文設計不再代表現況）
+
 ## 目前停點：C-031（2026-11-30，Pages artifact 保留期限）
 
 - Pages 候選 artifact 明確保留 7 天；部署手冊提醒須於期限內人工核准，逾期重跑 **Build and approve TFDA Pages**，workflow 回歸測試已補斷言。

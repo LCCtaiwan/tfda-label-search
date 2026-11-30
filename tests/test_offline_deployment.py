@@ -77,6 +77,47 @@ class OfflineDeploymentTests(unittest.TestCase):
             for document in json.loads(published)["documents"]:
                 self.assertTrue(document["official_url"].startswith("https://mcp.fda.gov.tw/im_detail_1/"))
 
+    def test_date_backfill_to_validated_release_and_approval_summary(self):
+        from tools.pipeline.fetch_updates import closed_through_date
+        from datetime import timedelta
+        specs = official.load_sources()
+        payloads = {specs[name]["url"]: (FIXTURES / "pipeline_sources" / f"{name}.raw").read_bytes()
+                    for name in SOURCE_ORDER}
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            build_snapshot(root / "snapshots", "backfill", download=lambda url: payloads[url], allow_small_fixtures=True)
+            current = root / "snapshots/snapshots/backfill"
+            structured = root / "structured"
+            report = sync_structured(
+                current / "raw/licenses.raw", structured, fetch_mode="date_backfill",
+                backfill_start_date=closed_through_date() - timedelta(days=20),
+                max_backfill_windows=10, through_date=closed_through_date(),
+                allow_incremental=True, request_delay=0,
+                fetch_initial=lambda _: self.fail("No per-license calls in date backfill"),
+                fetch_incremental=lambda _: (FIXTURES / "structured-51123456.xml").read_bytes(),
+            )
+            self.assertTrue(report["backfill"]["complete"])
+            state = build_manifest(current, structured, allow_small_fixtures=True,
+                                   require_incremental=True, max_incremental_lag_days=0)
+            self.assertTrue(state["backfill_complete"])
+            self.assertEqual(state["downloaded_licenses"], 1)
+            self.assertEqual(state["statuses"]["no_document"], 1)
+            build_release(Namespace(
+                release_id="backfill", release_root=root / "candidate", source_dir=current / "raw",
+                source_manifest=current / "manifest.json",
+                structured=list((structured / "documents").rglob("*.json")),
+                min_structured_coverage=0, app_revision="a" * 40, data_revision="b" * 40,
+                allow_small_fixtures=True, activate=False,
+            ))
+            release = root / "candidate/releases/backfill"
+            preflight = run_preflight(ROOT / "config/publication-policy.json", release / "site", ROOT)
+            (root / "state.json").write_text(json.dumps(state))
+            (root / "preflight.json").write_text(json.dumps(preflight))
+            summary = build_approval_summary(release / "manifest.json", release / "coverage.json",
+                root / "state.json", root / "preflight.json", release / "site/data/synonyms.json")
+            self.assertIn("網站容量", summary)
+            self.assertEqual(len(list((release / "site/data/documents").glob("*.json"))), 1)
+
     def test_data_state_to_validated_pages_candidate(self):
         specs = official.load_sources()
         source_dir = FIXTURES / "pipeline_sources"

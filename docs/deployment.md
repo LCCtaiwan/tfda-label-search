@@ -1,5 +1,27 @@
 # GitHub Pages 部署
 
+## C-032：查詢顯示版與日期回補
+
+現行 UI 規格以 [spec-lookup.html](spec-lookup.html) 為準：只用 `q` 查藥品基本資料，單筆直接開啟；新增 `license` 深連結，沒有全文搜尋或 AND／OR／NOT。Pagefind 套件、建置及其測試已移除；建置改為 `node scripts/build-lookup.mjs`。CI 及正式發布 smoke 已更新，smoke 會依實際索引優先選有仿單的藥證，檢查 `?q=` 與 `?license=` 均直接開啟、章節原文／目錄可見、390px 無橫向捲動與 console error。
+
+公開索引 `data/catalog.json` 是 schema 2：`columns` 配合 `rows`，只留藥證、中英文名、成分、健保碼、ATC、仿單路徑。無結構化文字者路徑為空，沒有個別 JSON。索引超過 **10 MB（10,000,000 bytes）** 建置失敗，先分片再發布。網站實際檔案總和超過 **900 MB（900,000,000 bytes）** 時候選版及 publication preflight 失敗，舊版不切換。`release-audit` 的 manifest／preflight 與主管摘要均列網站容量、索引容量及每份結構化仿單平均 bytes；平均值只代表本批資料，不能代替全量量測。只有 `site/` 上傳 Pages，raw、內部 documents bundle 不在公開網站。
+
+### 手動日期回補
+
+1. 保留既有 TFDA 變數授權、九來源 snapshot 驗證與 14 天限制。第一次仍須 `refresh_all_nine`，之後可用已驗證 snapshot；本輪沒有正式 API 實測。
+2. 選 `fetch_mode=date_backfill`；首次填 `backfill_start_date=YYYY-MM-DD`，例如僅在已另行確認起始日後填入，不預設或猜官方最早日期。先選 `max_backfill_windows=1` 做授權實測，再依實際 bytes 決定 10／50／200。`max_items` 只管逐張模式，不限制日期回應份數。
+3. 必須同時勾 `authorization_ack` 與 `incremental_authorization_ack`。仍需 `TFDA_API_CALLS_AUTHORIZED=true`；沒有完整授權就停止，不呼叫日期 API。日期窗可以一次回傳很多份，不能把「一窗」當「一張」。
+4. 每窗最多 10 個日曆日，維持 2 秒間隔及既有 Retry-After。summary 的 `window_results` 與逐窗 log 都有起訖日、回傳文件數與 `response_bytes`（含非有效藥證回應）。64 MiB 回應上限保留；超限會顯示日期窗及原因、游標不前進，不能默默跳過該窗。若實際單窗超限，停止交由維護者調整方案，不能提高上限硬抓。
+5. 游標存在 `structured/backfill-state.json`：`start_date`、`closed_through_date`、`next_date`、`complete`、最後完成窗／bytes。終點固定為第一次啟動時的臺灣上一個完整日；續跑起始日留白或與原值一致，不可悄悄改日跳過歷史。重抓官方 snapshot 會更新 catalog hash，不重設日期游標。
+6. 用既有 `newest_document` 選每張有效藥證最新仿單，舊窗不覆蓋較新版本；非有效藥證只記合計、不發布。回補過程不提早把未看到的藥證標成無仿單，也不讀取院內 Secret 或清單。
+7. 游標跨過固定終點後標 `complete=true`。無已知下載文件的有效藥證設 `no_document`；保留先前已下載的較新文件。同步建立／銜接 `updates-state.json`，不倒退既有增量游標。下一輪日期模式與排程走既有增量，追到當時最新的完整日；發布仍受既有增量 14 天限制。
+8. 整輪成功才執行既有 state manifest、原子 commit／push；任何一步失敗都不提交半套 data-state。程序內保留最後成功窗與錯誤便於查原因；GitHub 新一輪從**上一個已提交批次**續跑，失敗批次已抓的窗可能重抓，合併版本不重複。
+
+排程不自動開始歷史回補：若回補尚未完成，保持既有 500 張逐張／一窗增量行為；已完成則只做增量，不走逐張或院內排序。手動 `fetch_mode=per_license` 仍是備案，可處理 pending 藥證；其他授權與首次／同版自動發布政策不變。若游標錯誤、遺失或不一致，停止檢查，不手改資料假裝完成。
+
+瀏覽器離線驗證：`node scripts/prepare-e2e.mjs` 後執行 `node node_modules/@playwright/test/cli.js test`，需本機可 bind 127.0.0.1 且已有 Chromium。本輪沙箱拒絕伺服器 bind，尚未執行 13 項 Chromium，需 Claude 在可用環境重跑；Node／Python 通過不等同視覺驗收。
+
+
 ## 更新與發布
 
 `refresh-data.yml` 保存完整成功批次到 `data-state`；失敗不 push。`deploy-pages.yml` 讀取不可變的 app/data SHA，重驗來源、資料與網站後才發布。初次建庫未完成也可發布，不再要求 98% 結構化文字涵蓋率。網站顯示「逐步補齊中：已有結構化仿單 X／有效藥證 Y（Z%）」與官方資料最後更新日期，並保留 `coverage.json`。

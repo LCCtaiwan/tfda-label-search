@@ -4,121 +4,45 @@ import { mkdtemp, readFile, readdir, rm, stat, writeFile } from "node:fs/promise
 import os from "node:os";
 import path from "node:path";
 import test from "node:test";
+import { decodeCatalog, officialUrl } from "../web/lookup.js";
 
 const root = path.resolve(import.meta.dirname, "..");
 
-test("builds one searchable record per document without publishing raw HTML", async () => {
-  const temporaryRoot = await mkdtemp(path.join(os.tmpdir(), "tfda-pagefind-test-"));
+test("builds a compact lookup index and emits only structured label text", async () => {
+  const temporaryRoot = await mkdtemp(path.join(os.tmpdir(), "tfda-lookup-test-"));
   const output = path.join(temporaryRoot, "site");
-  const synonyms = path.join(temporaryRoot, "synonyms.json");
-
   try {
-    await writeFile(synonyms, JSON.stringify({
-      schema_version: 1,
-      entries: [
-        {
-          terms: ["孕期", "懷孕"],
-          reviewed: true,
-          reviewer: "自動測試",
-          reviewed_at: "2026-09-15",
-        },
-        { terms: ["草稿甲", "草稿乙"], reviewed: false },
-      ],
-    }), "utf8");
-    execFileSync(process.execPath, [
-      "scripts/build-pagefind.mjs",
-      "--input",
-      "tests/fixtures/pagefind-search-sample.json",
-      "--synonyms",
-      synonyms,
-      "--output",
-      output,
-    ], { cwd: root, stdio: "pipe" });
-
-    const manifest = JSON.parse(await readFile(path.join(output, "data", "manifest.json"), "utf8"));
+    execFileSync(process.execPath, ["scripts/build-lookup.mjs", "--input",
+      "tests/fixtures/lookup-sample.json", "--output", output], { cwd: root });
+    const manifest = JSON.parse(await readFile(path.join(output, "data/manifest.json"), "utf8"));
     assert.equal(manifest.document_count, 4);
-    assert.equal(manifest.section_count, 7);
-    assert.equal(manifest.record_count, 4);
-    assert.match(manifest.built_at, /^\d{4}-\d{2}-\d{2}T/u);
+    assert.equal(manifest.section_count, 6);
     assert.equal(manifest.data_retrieved_at, "2026-09-15T00:00:00Z");
     assert.match(manifest.dataset_sha256, /^[a-f0-9]{64}$/u);
-    assert.equal(manifest.source_inputs.length, 1);
-    const coverage = JSON.parse(await readFile(path.join(output, "data", "coverage.json"), "utf8"));
-    assert.deepEqual(coverage, {
-      schema_version: 1,
-      document_count: 4,
-      searchable_text_documents: 3,
-      metadata_only_documents: 1,
-    });
-    const publishedSynonyms = JSON.parse(
-      await readFile(path.join(output, "data", "synonyms.json"), "utf8"),
-    );
-    assert.equal(publishedSynonyms.entries.length, 1);
-    assert.deepEqual(publishedSynonyms.entries[0].terms, ["孕期", "懷孕"]);
-    assert.equal(publishedSynonyms.entries[0].reviewer, "自動測試");
-    assert.doesNotMatch(JSON.stringify(publishedSynonyms), /草稿/u);
-
-    const documents = await readdir(path.join(output, "data", "documents"));
-    assert.equal(documents.length, 4);
-    const catalog = JSON.parse(await readFile(path.join(output, "data", "catalog.json"), "utf8"));
-    assert.equal(catalog.document_count, 4);
-    assert.equal(catalog.documents.length, 4);
-    assert.ok(catalog.documents.every((item) => item.record_id && item.document_path));
-    assert.ok(catalog.documents.every((item) => item.meta.record_id === item.record_id));
-    const metadataOnly = catalog.documents.find(
-      (item) => item.license_no === "測試藥證字第000004號",
-    );
-    const fallbackDocument = JSON.parse(
-      await readFile(path.join(output, metadataOnly.document_path), "utf8"),
-    );
-    assert.equal(fallbackDocument.official_url,
-      `https://mcp.fda.gov.tw/im_detail_1/${encodeURIComponent(metadataOnly.license_no)}`);
-    assert.equal("pdf_urls" in fallbackDocument, false);
-    const eventDocumentMeta = catalog.documents.find(
-      (item) => item.license_no === "測試藥證字第000002號",
-    );
-    const eventDocument = JSON.parse(
-      await readFile(path.join(output, eventDocumentMeta.document_path), "utf8"),
-    );
-    assert.deepEqual(eventDocument.event_types, ["safety_alert"]);
-    assert.deepEqual(eventDocument.official_events, [{
-      event_type: "safety_alert",
-      published_on: "2026-09-01",
-      title: "TEST INGREDIENT",
-      status: "",
-      source_url: "https://data.fda.gov.tw/data/opendata/export/53/json",
-    }]);
-    const nhiDocumentMeta = catalog.documents.find(
-      (item) => item.license_no === "測試藥證字第000001號",
-    );
-    const nhiDocument = JSON.parse(
-      await readFile(path.join(output, nhiDocumentMeta.document_path), "utf8"),
-    );
-    assert.equal(nhiDocumentMeta.meta.nhi_codes, "A000000001");
-    assert.equal(nhiDocument.nhi_items.length, 2);
-    assert.deepEqual(nhiDocument.nhi_items[0], {
-      code: "A000000001",
-      atc_code: "A01AA01",
-      benefit_chapter: "1.1",
-      specification: "10 MG",
-      price: "1.5",
-      effective_from: "2026-01-01",
-      effective_until: "",
-      company: "測試藥商",
-      dosage_form: "TABLET",
-      item_url: "https://lmspiq.fda.gov.tw/web/DRPIQ/DRPIQ1000Result?licId=01000001",
-      rule_url: "https://info.nhi.gov.tw/rule",
-    });
-    assert.equal(nhiDocument.nhi_items[1].price, "1.4");
-    assert.equal(nhiDocument.nhi_items[1].effective_until, "2025-12-31");
-    for (const filename of documents) {
-      const payload = await readFile(path.join(output, "data", "documents", filename), "utf8");
-      assert.doesNotMatch(payload, /<img\b/iu);
-      assert.doesNotMatch(payload, /data:image\//iu);
-      assert.doesNotMatch(payload, /pdf_urls|official_file|\/test\/000004\.pdf/iu);
+    const coverage = JSON.parse(await readFile(path.join(output, "data/coverage.json"), "utf8"));
+    assert.deepEqual(coverage, { schema_version: 1, document_count: 4,
+      searchable_text_documents: 3, metadata_only_documents: 1 });
+    const serialized = await readFile(path.join(output, "data/catalog.json"), "utf8");
+    const catalog = decodeCatalog(JSON.parse(serialized));
+    assert.equal(catalog.length, 4);
+    assert.equal((await readdir(path.join(output, "data/documents"))).length, 3);
+    assert.equal(catalog.find(item => item.license_no === "測試藥證字第000004號").document_path, "");
+    assert.ok(Buffer.byteLength(serialized) < 10_000_000);
+    assert.equal(manifest.lookup_index_bytes, Buffer.byteLength(serialized));
+    assert.doesNotMatch(serialized, /nhi_items|price|official_events|search_text|record_id|meta"/u);
+    assert.deepEqual(catalog[0].nhi_codes, ["A000000001"]);
+    assert.deepEqual(catalog[0].atc_codes, ["A01AA01"]);
+    let bytes = 0;
+    for (const item of catalog.filter(item => item.document_path)) {
+      const raw = await readFile(path.join(output, item.document_path), "utf8");
+      const doc = JSON.parse(raw);
+      bytes += Buffer.byteLength(raw);
+      assert.equal(doc.license_no, item.license_no);
+      assert.equal(doc.official_url, officialUrl(item.license_no));
+      assert.doesNotMatch(raw, /search_text|content_html|pdf_urls|data:image|<img\b|nhi_items/u);
     }
-
-    assert.ok((await stat(path.join(output, "pagefind", "pagefind.js"))).isFile());
+    assert.equal(bytes, manifest.structured_label_bytes);
+    await assert.rejects(stat(path.join(output, "pagefind")), { code: "ENOENT" });
     assert.ok((await stat(path.join(output, ".tfda-label-search-generated"))).isFile());
   } finally {
     await rm(temporaryRoot, { recursive: true, force: true });
@@ -126,12 +50,12 @@ test("builds one searchable record per document without publishing raw HTML", as
 });
 
 test("ignores legacy file links and replaces untrusted official URLs with the license page", async () => {
-  const temporaryRoot = await mkdtemp(path.join(os.tmpdir(), "tfda-pagefind-url-test-"));
+  const temporaryRoot = await mkdtemp(path.join(os.tmpdir(), "tfda-lookup-url-test-"));
   const input = path.join(temporaryRoot, "input.json");
   const output = path.join(temporaryRoot, "site");
   try {
     const payload = JSON.parse(
-      await readFile(path.join(root, "tests/fixtures/pagefind-search-sample.json"), "utf8"),
+      await readFile(path.join(root, "tests/fixtures/lookup-sample.json"), "utf8"),
     );
     for (const doc of payload.documents) {
       doc.pdf_urls = ["https://example.com/not-official.pdf"];
@@ -144,10 +68,11 @@ test("ignores legacy file links and replaces untrusted official URLs with the li
     payload.documents[1].source_kind = "no_document";
     await writeFile(input, JSON.stringify(payload), "utf8");
     execFileSync(process.execPath, [
-      "scripts/build-pagefind.mjs", "--input", input, "--output", output,
+      "scripts/build-lookup.mjs", "--input", input, "--output", output,
     ], { cwd: root, stdio: "pipe" });
     const coverage = JSON.parse(await readFile(path.join(output, "data/coverage.json"), "utf8"));
     assert.equal(coverage.searchable_text_documents, 1);
+    assert.equal((await readdir(path.join(output, "data/documents"))).length, 1);
     assert.equal(coverage.metadata_only_documents, 3);
     for (const filename of await readdir(path.join(output, "data/documents"))) {
       const text = await readFile(path.join(output, "data/documents", filename), "utf8");
@@ -164,7 +89,7 @@ test("ignores legacy file links and replaces untrusted official URLs with the li
     payload.documents[0].source_kind = "pdf_text";
     await writeFile(input, JSON.stringify(payload), "utf8");
     assert.throws(() => execFileSync(process.execPath, [
-      "scripts/build-pagefind.mjs", "--input", input, "--output", output,
+      "scripts/build-lookup.mjs", "--input", input, "--output", output,
     ], { cwd: root, stdio: "pipe" }), (error) => {
       assert.match(error.stderr.toString(), /非結構化仿單來源/u);
       return true;
@@ -180,13 +105,13 @@ test("rejects an unknown event type or non-TFDA event source", async () => {
   const output = path.join(temporaryRoot, "site");
   try {
     const payload = JSON.parse(
-      await readFile(path.join(root, "tests/fixtures/pagefind-search-sample.json"), "utf8"),
+      await readFile(path.join(root, "tests/fixtures/lookup-sample.json"), "utf8"),
     );
     payload.documents[1].official_events[0].event_type = "unknown_event";
     await writeFile(input, JSON.stringify(payload), "utf8");
     assert.throws(
       () => execFileSync(process.execPath, [
-        "scripts/build-pagefind.mjs", "--input", input, "--output", output,
+        "scripts/build-lookup.mjs", "--input", input, "--output", output,
       ], { cwd: root, stdio: "pipe" }),
       (error) => {
         assert.match(error.stderr.toString(), /未知的 TFDA 事件類型/u);
@@ -199,7 +124,7 @@ test("rejects an unknown event type or non-TFDA event source", async () => {
     await writeFile(input, JSON.stringify(payload), "utf8");
     assert.throws(
       () => execFileSync(process.execPath, [
-        "scripts/build-pagefind.mjs", "--input", input, "--output", `${output}-second`,
+        "scripts/build-lookup.mjs", "--input", input, "--output", `${output}-second`,
       ], { cwd: root, stdio: "pipe" }),
       (error) => {
         assert.match(error.stderr.toString(), /不是 TFDA 開放資料 HTTPS 網址/u);
@@ -217,19 +142,19 @@ test("accepts a real-size shortage status but keeps a hard length limit", async 
   const output = path.join(temporaryRoot, "site");
   try {
     const payload = JSON.parse(
-      await readFile(path.join(root, "tests/fixtures/pagefind-search-sample.json"), "utf8"),
+      await readFile(path.join(root, "tests/fixtures/lookup-sample.json"), "utf8"),
     );
     payload.documents[1].official_events[0].status = "供".repeat(917);
     await writeFile(input, JSON.stringify(payload), "utf8");
     execFileSync(process.execPath, [
-      "scripts/build-pagefind.mjs", "--input", input, "--output", output,
+      "scripts/build-lookup.mjs", "--input", input, "--output", output,
     ], { cwd: root, stdio: "pipe" });
 
     payload.documents[1].official_events[0].status = "供".repeat(2001);
     await writeFile(input, JSON.stringify(payload), "utf8");
     assert.throws(
       () => execFileSync(process.execPath, [
-        "scripts/build-pagefind.mjs", "--input", input, "--output", `${output}-too-long`,
+        "scripts/build-lookup.mjs", "--input", input, "--output", `${output}-too-long`,
       ], { cwd: root, stdio: "pipe" }),
       (error) => {
         assert.match(error.stderr.toString(), /事件標題或狀態過長/u);
@@ -247,13 +172,13 @@ test("rejects invalid dates or non-official links in NHI items", async () => {
   const output = path.join(temporaryRoot, "site");
   try {
     const payload = JSON.parse(
-      await readFile(path.join(root, "tests/fixtures/pagefind-search-sample.json"), "utf8"),
+      await readFile(path.join(root, "tests/fixtures/lookup-sample.json"), "utf8"),
     );
     payload.documents[0].nhi_items[0].effective_from = "2026-02-30";
     await writeFile(input, JSON.stringify(payload), "utf8");
     assert.throws(
       () => execFileSync(process.execPath, [
-        "scripts/build-pagefind.mjs", "--input", input, "--output", output,
+        "scripts/build-lookup.mjs", "--input", input, "--output", output,
       ], { cwd: root, stdio: "pipe" }),
       (error) => {
         assert.match(error.stderr.toString(), /健保有效日期格式錯誤/u);
@@ -266,7 +191,7 @@ test("rejects invalid dates or non-official links in NHI items", async () => {
     await writeFile(input, JSON.stringify(payload), "utf8");
     assert.throws(
       () => execFileSync(process.execPath, [
-        "scripts/build-pagefind.mjs", "--input", input, "--output", `${output}-second`,
+        "scripts/build-lookup.mjs", "--input", input, "--output", `${output}-second`,
       ], { cwd: root, stdio: "pipe" }),
       (error) => {
         assert.match(error.stderr.toString(), /不是指定的官方 HTTPS 網址/u);
@@ -276,4 +201,26 @@ test("rejects invalid dates or non-official links in NHI items", async () => {
   } finally {
     await rm(temporaryRoot, { recursive: true, force: true });
   }
+});
+
+test("rejects oversized lookup data and duplicate licenses while preserving prior build", async () => {
+  const temporary = await mkdtemp(path.join(os.tmpdir(), "tfda-lookup-limit-"));
+  try {
+    const output = path.join(temporary, "site");
+    const input = path.join(temporary, "input.json");
+    const run = () => execFileSync(process.execPath, ["scripts/build-lookup.mjs", "--input", input, "--output", output], { cwd: root, stdio: "pipe" });
+    const payload = JSON.parse(await readFile("tests/fixtures/lookup-sample.json", "utf8"));
+    await writeFile(input, JSON.stringify(payload));
+    run();
+    const before = await readFile(path.join(output, "data/catalog.json"), "utf8");
+    payload.documents[0].drug_name_en = "A".repeat(10_000_000);
+    await writeFile(input, JSON.stringify(payload));
+    assert.throws(run, error => { assert.match(error.stderr.toString(), /超過 10 MB/u); return true; });
+    assert.equal(await readFile(path.join(output, "data/catalog.json"), "utf8"), before);
+    payload.documents[0].drug_name_en = "Alpha";
+    payload.documents[1].license_no = payload.documents[0].license_no;
+    await writeFile(input, JSON.stringify(payload));
+    assert.throws(run, error => { assert.match(error.stderr.toString(), /重複藥證/u); return true; });
+    assert.equal(await readFile(path.join(output, "data/catalog.json"), "utf8"), before);
+  } finally { await rm(temporary, { recursive: true, force: true }); }
 });

@@ -355,6 +355,33 @@ def tree_hash(root: Path) -> str:
     return digest.hexdigest()
 
 
+SITE_LIMIT_BYTES = 900_000_000
+LOOKUP_LIMIT_BYTES = 10_000_000
+
+
+def site_size_report(site: Path) -> dict:
+    total = sum(path.stat().st_size for path in site.rglob("*") if path.is_file())
+    if total > SITE_LIMIT_BYTES:
+        raise StaticReleaseError(
+            f"發布網站 {total:,} bytes 超過 900 MB ({SITE_LIMIT_BYTES:,} bytes)；"
+            "保留上一版，請先縮減網站容量"
+        )
+    index_path = site / "data" / "catalog.json"
+    index_bytes = index_path.stat().st_size if index_path.is_file() else 0
+    if index_bytes > LOOKUP_LIMIT_BYTES:
+        raise StaticReleaseError("精簡查詢索引超過 10 MB，請先分片再發布")
+    labels = list((site / "data" / "documents").rglob("*.json"))
+    label_bytes = sum(path.stat().st_size for path in labels)
+    return {
+        "site_total_bytes": total,
+        "site_limit_bytes": SITE_LIMIT_BYTES,
+        "lookup_index_bytes": index_bytes,
+        "structured_label_files": len(labels),
+        "structured_label_bytes": label_bytes,
+        "mean_structured_label_bytes": label_bytes / len(labels) if labels else 0,
+    }
+
+
 def build_release(args: argparse.Namespace) -> dict:
     if not re.fullmatch(r"[A-Za-z0-9][A-Za-z0-9._-]{0,63}", args.release_id):
         raise StaticReleaseError("release id 格式不安全")
@@ -437,14 +464,14 @@ def build_release(args: argparse.Namespace) -> dict:
         atomic_json(temporary / "coverage.json", {"schema_version": 1, **coverage})
 
         command = [
-            "node", "scripts/build-pagefind.mjs", "--input",
+            "node", "scripts/build-lookup.mjs", "--input",
             str(temporary / "documents.json"), "--output", str(temporary / "site"),
         ]
         completed = subprocess.run(
             command, cwd=PROJECT_ROOT, capture_output=True, text=True, timeout=600
         )
         if completed.returncode:
-            raise StaticReleaseError(f"Pagefind 建置失敗：{completed.stderr.strip()}")
+            raise StaticReleaseError(f"查詢網站建置失敗：{completed.stderr.strip()}")
 
         created_at = now_iso()
         identity = {
@@ -459,7 +486,16 @@ def build_release(args: argparse.Namespace) -> dict:
             "coverage": coverage,
             "source_hashes": {name: bundle["content_hash"] for name, bundle in bundles.items()},
         }
-        atomic_json(temporary / "site" / "data" / "release.json", identity)
+        identity_path = temporary / "site" / "data" / "release.json"
+        # Include release.json itself; repeat until its byte-count field stabilizes.
+        for _ in range(10):
+            atomic_json(identity_path, identity)
+            size = site_size_report(temporary / "site")
+            if identity.get("site_size") == size:
+                break
+            identity["site_size"] = size
+        else:
+            raise StaticReleaseError("網站容量稽核無法收斂")
         manifest = {
             **identity,
             "ready": True,
