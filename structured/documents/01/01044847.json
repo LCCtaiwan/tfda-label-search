@@ -1,0 +1,987 @@
+{
+  "schema_version": 1,
+  "retrieved_at": "2026-11-30T19:29:04.979191+00:00",
+  "source": {
+    "provider": "衛生福利部食品藥物管理署",
+    "endpoint": "https://mcp.fda.gov.tw/Serv/Query.asmx/GetDrugDoc",
+    "query": {
+      "license": "",
+      "s_code": "",
+      "startdate": "2024/07/05",
+      "enddate": "2024/07/05"
+    }
+  },
+  "document_count": 1,
+  "invalid_xml_chars_removed": 0,
+  "documents": [
+    {
+      "id": "衛署藥製字第044847號:4",
+      "source_kind": "tfda_structured_insert",
+      "license_no": "衛署藥製字第044847號",
+      "matched_license_code": "",
+      "matched_nhi_code": "",
+      "drug_name_zh": "\"南光\"去痛寧注射液",
+      "drug_name_en": "CHITONIN INJECTION \"N.K.\"",
+      "drug_category": "限由醫師使用",
+      "display_category": "",
+      "version": "4",
+      "approved_at": "2024-07-05",
+      "characteristics": {
+        "html": "",
+        "text": ""
+      },
+      "warning": {
+        "html": "<p><span style=\"font-family:標楷體;\"><strong>心血管栓塞事件：</strong></span></p><ol><li><span style=\"font-family:標楷體;\"><strong>NSAlDs藥品會增加發生嚴重心血管栓塞事件之風險，包括心肌梗塞和中風，且可能為致命的。此風險可能發生在使用該藥品的初期，且使用藥品的時間越長，風險越大。</strong></span></li><li><span style=\"font-family:標楷體;\"><strong>進行冠狀動脈繞道手術 (Coronary artery bypass graft, CABG)之後14天內禁用本藥。</strong></span></li></ol>",
+        "text": "心血管栓塞事件： NSAlDs藥品會增加發生嚴重心血管栓塞事件之風險，包括心肌梗塞和中風，且可能為致命的。此風險可能發生在使用該藥品的初期，且使用藥品的時間越長，風險越大。 進行冠狀動脈繞道手術 (Coronary artery bypass graft, CABG)之後14天內禁用本藥。"
+      },
+      "sections": [
+        {
+          "id": "1",
+          "parent_id": null,
+          "level": 1,
+          "number": "1",
+          "title": "性狀",
+          "title_html": "性狀",
+          "path": [
+            "性狀"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "1\n性狀",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.1",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.1",
+          "title": "有效成分及含量",
+          "title_html": "有效成分及含量",
+          "path": [
+            "性狀",
+            "有效成分及含量"
+          ],
+          "content_text": "Each mL contains: Sodium salicylate …… 20 mg Chondroitin sulfate sodium …… 10 mg",
+          "content_html": "<p>Each mL contains:</p><p>Sodium salicylate …… 20 mg</p><p>Chondroitin sulfate sodium …… 10 mg</p>",
+          "search_text": "1.1\n有效成分及含量\nEach mL contains: Sodium salicylate …… 20 mg Chondroitin sulfate sodium …… 10 mg",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.2",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.2",
+          "title": "賦形劑",
+          "title_html": "賦形劑",
+          "path": [
+            "性狀",
+            "賦形劑"
+          ],
+          "content_text": "Sodium bisulfite、sodium bromide、sodium hydroxide、hydrochloric acid、water for injection。",
+          "content_html": "<p>Sodium bisulfite、sodium bromide、sodium hydroxide、hydrochloric acid、water for injection。</p>",
+          "search_text": "1.2\n賦形劑\nSodium bisulfite、sodium bromide、sodium hydroxide、hydrochloric acid、water for injection。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.3",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.3",
+          "title": "劑型",
+          "title_html": "劑型",
+          "path": [
+            "性狀",
+            "劑型"
+          ],
+          "content_text": "注射劑。",
+          "content_html": "<p>注射劑。</p>",
+          "search_text": "1.3\n劑型\n注射劑。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.4",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.4",
+          "title": "藥品外觀",
+          "title_html": "藥品外觀",
+          "path": [
+            "性狀",
+            "藥品外觀"
+          ],
+          "content_text": "澄清透明至微黃液體。",
+          "content_html": "<p>澄清透明至微黃液體。</p>",
+          "search_text": "1.4\n藥品外觀\n澄清透明至微黃液體。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "2",
+          "parent_id": null,
+          "level": 1,
+          "number": "2",
+          "title": "適應症",
+          "title_html": "適應症",
+          "path": [
+            "適應症"
+          ],
+          "content_text": "老人性神經痛、急、慢性風濕症、腰痛、關節痛、肌肉痛。",
+          "content_html": "<p>老人性神經痛、急、慢性風濕症、腰痛、關節痛、肌肉痛。</p>",
+          "search_text": "2\n適應症\n老人性神經痛、急、慢性風濕症、腰痛、關節痛、肌肉痛。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3",
+          "parent_id": null,
+          "level": 1,
+          "number": "3",
+          "title": "用法及用量",
+          "title_html": "用法及用量",
+          "path": [
+            "用法及用量"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3\n用法及用量",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.1",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.1",
+          "title": "用法用量",
+          "title_html": "用法用量",
+          "path": [
+            "用法及用量",
+            "用法用量"
+          ],
+          "content_text": "通常成人一次20 mL，以一天一次3分鐘以上的速度緩緩投與於靜脈內。依年齡、症狀酌量增減。 適用上的注意 (1) 投與速度： 使用時，讓患者橫躺，並將20 mL以3分鐘以上的時間儘可能緩慢注射於靜脈中。 (2) 折斷安瓿時： 由於本劑的容器是使用one point cut ampoule，故是記號朝上往下折斷。另外，為了避免安瓿折斷時有異物混入，以酒精綿等擦拭後再折斷。",
+          "content_html": "<p>通常成人一次20 mL，以一天一次3分鐘以上的速度緩緩投與於靜脈內。依年齡、症狀酌量增減。</p><ul><li>適用上的注意</li></ul><p style=\"margin-left:40px;\">(1)&nbsp;投與速度：</p><p style=\"margin-left:40px;\">使用時，讓患者橫躺，並將20 mL以3分鐘以上的時間儘可能緩慢注射於靜脈中。</p><p style=\"margin-left:40px;\">(2)&nbsp;折斷安瓿時：</p><p style=\"margin-left:40px;\">由於本劑的容器是使用one point cut ampoule，故是記號朝上往下折斷。另外，為了避免安瓿折斷時有異物混入，以酒精綿等擦拭後再折斷。</p>",
+          "search_text": "3.1\n用法用量\n通常成人一次20 mL，以一天一次3分鐘以上的速度緩緩投與於靜脈內。依年齡、症狀酌量增減。 適用上的注意 (1) 投與速度： 使用時，讓患者橫躺，並將20 mL以3分鐘以上的時間儘可能緩慢注射於靜脈中。 (2) 折斷安瓿時： 由於本劑的容器是使用one point cut ampoule，故是記號朝上往下折斷。另外，為了避免安瓿折斷時有異物混入，以酒精綿等擦拭後再折斷。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.2",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.2",
+          "title": "調製方式",
+          "title_html": "調製方式",
+          "path": [
+            "用法及用量",
+            "調製方式"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.2\n調製方式",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.3",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.3",
+          "title": "特殊族群用法用量",
+          "title_html": "特殊族群用法用量",
+          "path": [
+            "用法及用量",
+            "特殊族群用法用量"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.3\n特殊族群用法用量",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "4",
+          "parent_id": null,
+          "level": 1,
+          "number": "4",
+          "title": "禁忌",
+          "title_html": "禁忌",
+          "path": [
+            "禁忌"
+          ],
+          "content_text": "不得對下列患者投與： (1) 以往曾對salicylate類化合物(aspirin等)、chondroitin sulfuric acid有過敏症的患者。 (2) 孕婦以及有懷孕可能的婦女。 (3) 進行冠狀動脈繞道手術(coronary artery bypass graft, CABG)之後14天內禁用本藥。",
+          "content_html": "<ul><li><span style=\"font-family:標楷體;\"><strong>不得對下列患者投與：</strong></span></li></ul><p style=\"margin-left:40px;\"><span style=\"font-family:標楷體;\"><strong>(1)&nbsp;以往曾對salicylate類化合物(aspirin等)、chondroitin sulfuric acid有過敏症的患者。</strong></span></p><p style=\"margin-left:40px;\"><span style=\"font-family:標楷體;\"><strong>(2)&nbsp;孕婦以及有懷孕可能的婦女。</strong></span></p><p style=\"margin-left:40px;\"><span style=\"font-family:標楷體;\"><strong>(3)&nbsp;進行冠狀動脈繞道手術(coronary artery bypass graft, CABG)之後14天內禁用本藥。</strong></span></p>",
+          "search_text": "4\n禁忌\n不得對下列患者投與： (1) 以往曾對salicylate類化合物(aspirin等)、chondroitin sulfuric acid有過敏症的患者。 (2) 孕婦以及有懷孕可能的婦女。 (3) 進行冠狀動脈繞道手術(coronary artery bypass graft, CABG)之後14天內禁用本藥。",
+          "images": [],
+          "style": {
+            "border": true,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5",
+          "parent_id": null,
+          "level": 1,
+          "number": "5",
+          "title": "警語及注意事項",
+          "title_html": "警語及注意事項",
+          "path": [
+            "警語及注意事項"
+          ],
+          "content_text": "<依文獻記載>",
+          "content_html": "<p><span style=\"font-family:標楷體;\"><strong>&lt;依文獻記載&gt;</strong></span></p>",
+          "search_text": "5\n警語及注意事項\n<依文獻記載>",
+          "images": [],
+          "style": {
+            "border": true,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.1",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.1",
+          "title": "警語/注意事項",
+          "title_html": "警語/注意事項",
+          "path": [
+            "警語及注意事項",
+            "警語/注意事項"
+          ],
+          "content_text": "懷孕30週以上之孕婦使用非類固醇抗發炎藥(NSAIDs)可能導致胎兒心臟導管過早閉合和肺動脈高壓，應避免使用。懷孕20週或以上之孕婦使用非類固醇抗發炎藥(NSAIDs)可能導致胎兒腎臟功能不全(fetal renal dysfunction)、羊水過少 (oligohydramnios)，甚至新生兒腎臟損傷(renal impairment)。若醫療專業人員認為病人有必要於孕期20至30週時使用非類固醇抗發炎藥，則應限制以最低有效劑量及最短期間治療。若治療時間超過 48 小時，醫療專業人員應考慮使用超音波監測羊水狀態。 警語 1. 心血管栓塞事件： 依據多項COX-2選擇性抑制劑及非選擇性NSAIDs之臨床試驗研究，發現使用該類藥品達三年，會增加嚴重心血管栓塞事件之風險，包括心肌梗塞和中風，且可能為致命的。惟依目前現有研究數據，無法證實各種NSAIDs藥品是否具有相似之心血管栓塞事件風險。且無論病人有無心血管疾病或相關危險因子，發生嚴重心血管栓塞事件之相對風險，具有相似程度的增加。但是，有心血管疾病或具相關危險因子者，因本身出現心臟病發作或中風的風險即較高，故使用該類藥品後發生嚴重心血管栓塞事件之絕對風險更高。另一些觀察性研究發現，剛開始使用該類藥品的幾周內，即可能出現嚴重心血管栓塞事件，而且隨著使用劑量增加，其心血管栓塞事件之風險亦隨之增加。 為減少該類藥品之心血管不良事件潛在風險，建議儘可能使用最短治療時間及最小有效劑量。且在用藥期間，醫療人員及病人應注意心血管不良事件之發生，即使在先前未曾出現心血管相關不良症狀。病人需要被告知嚴重心血管不良事件之症狀以及發生時之處理方式。 2.冠狀動脈繞道手術(CABG)後： 兩項大型臨床試驗研究顯示，於冠狀動脈繞道手術後10-14天內使用COX-2選擇性抑制劑藥品，其發生心肌梗塞及中風的情形增加。因此，進行冠狀動脈繞道手術之後14天內禁用本藥。 3. 最近發生心肌梗塞的病人： 觀察性研究顯示，在心肌梗塞後使用NSAIDs藥品，在用藥第一周時，出現再梗塞、心血管相關死亡及整體死亡率等情形皆增加。研究亦顯示，心肌梗塞後使用NSAIDs者，其第一年死亡率為20/100人/年，而未使用NSAIDs者之死亡率則為12/100人/年。雖然使用NSAIDs者第一年後之死亡率逐年下降，但其後4年內之死亡率仍相對較高。 因此，應避免使用本藥品於最近曾發生心肌梗塞的病人，除非經評估使用藥品之效益大於再發生心血管栓塞事件之風險。若本藥品使用於近期發生心肌梗塞的病人，應嚴密監視是否出現心肌缺血之症狀。 4. 心臟衰竭與水腫： 隨機分派研究結果顯示，使用COX-2選擇性抑制劑及非選擇性NSAIDs藥品治療的病人發生心臟衰竭住院的比例為安慰劑組的兩倍。且在觀察性研究亦發現，有心臟衰竭的病人使用該類藥品，其心肌梗塞、因為心臟衰竭住院及死亡等情形皆增加。 有些使用NSAIDs藥品的病人被觀察到有水分滯留及水腫等情形。因此使用本藥品可能會使一些藥品之心血管作用變得不明顯，例如diuretics、ACE inhibitors 或 angiotensin receptor blockers (ARBs)。 因此，應避免使用本藥品於嚴重心臟衰竭的病人，除非經評估使用之效益大於心臟衰竭惡化之風險。若本藥品使用於嚴重心臟衰竭的病人，應嚴密監視是否出現心臟衰竭惡化之症狀。 慎重投與(以下患者須慎重投與)： (1) 本人或雙親、兄弟中，有對其他的藥物過敏、蕁麻疹、支氣管氣喘、過敏性鼻炎和食物過敏等患者。 (2) 有肝臟以及腎障礙之患者[恐使肝臟或腎臟功能惡化之虞]。 (3) 有出血傾向之患者[恐會引起血小板機能異常之虞]。 (4) 有消化性潰瘍之患者[恐使消化性潰瘍惡化之虞]。 本劑在原則上不得對未滿15歲的水痘患者、流行性感冒患者投與，但在不得不投與的情況下，須慎重投與，並仔細觀察投與後患者的狀態。 由於本品會引發休克，故只在無法經口投與時，或必須緊急鎮痛的情況下才考慮投與。此外，使用本劑時希望能先作急救處置準備。 在發燒的幼兒、小孩以及高齡者或消耗性疾病的患者中，作用急劇發生，有出現體溫下降過度、虛脫、四肢冰冷等症狀。若必須對此類患者投與時，須十分注意投與後患者的狀態。 投與後的10分鐘內，須讓患者保持在安靜的狀態下，仔細的觀察。 避免長期連續使用。 對高齡者的投與—高齡者須特別注意副作用的發生，從少量開始投與並須一邊仔細的觀察患者的狀態。 對孕婦、產婦、授乳婦等地投與： (1)不得對懷孕或可能懷孕的孕婦人投與。在動物實驗中有報告指出sodium salicylate有造成畸形作用。 (2) 在對懷孕末期的大白鼠投與salicylate類製劑(aspirin)的實驗中，有報告指出會造成弱小胎兒的動脈管收縮。 適用上的注意： (1) 投與速度： 使用時，讓患者橫躺，並將20 mL以3分鐘以上的時間儘可能緩慢注射於靜脈中。 (2) 折斷安瓿時： 由於本劑的容器是使用one point cut ampoule，故是記號朝上往下折斷。另外，為了避免安瓿折斷時有異物混入，以酒精綿等擦拭後再折斷。",
+          "content_html": "<ul><li><span style=\"font-family:標楷體;\"><strong>懷孕30週以上之孕婦使用非類固醇抗發炎藥(NSAIDs)可能導致胎兒心臟導管過早閉合和肺動脈高壓，應避免使用。懷孕20週或以上之孕婦使用非類固醇抗發炎藥(NSAIDs)可能導致胎兒腎臟功能不全(fetal renal dysfunction)、羊水過少 (oligohydramnios)，甚至新生兒腎臟損傷(renal impairment)。若醫療專業人員認為病人有必要於孕期20至30週時使用非類固醇抗發炎藥，則應限制以最低有效劑量及最短期間治療。若治療時間超過 48&nbsp;小時，醫療專業人員應考慮使用超音波監測羊水狀態。</strong></span></li><li><span style=\"font-family:標楷體;\"><strong>警語</strong></span></li></ul><p style=\"margin-left:40px;\"><span style=\"font-family:標楷體;\"><strong>1. 心血管栓塞事件：</strong></span></p><p style=\"margin-left:80px;\"><span style=\"font-family:標楷體;\"><strong>依據多項COX-2選擇性抑制劑及非選擇性NSAIDs之臨床試驗研究，發現使用該類藥品達三年，會增加嚴重心血管栓塞事件之風險，包括心肌梗塞和中風，且可能為致命的。惟依目前現有研究數據，無法證實各種NSAIDs藥品是否具有相似之心血管栓塞事件風險。且無論病人有無心血管疾病或相關危險因子，發生嚴重心血管栓塞事件之相對風險，具有相似程度的增加。但是，有心血管疾病或具相關危險因子者，因本身出現心臟病發作或中風的風險即較高，故使用該類藥品後發生嚴重心血管栓塞事件之絕對風險更高。另一些觀察性研究發現，剛開始使用該類藥品的幾周內，即可能出現嚴重心血管栓塞事件，而且隨著使用劑量增加，其心血管栓塞事件之風險亦隨之增加。</strong></span></p><p style=\"margin-left:80px;\"><span style=\"font-family:標楷體;\"><strong>為減少該類藥品之心血管不良事件潛在風險，建議儘可能使用最短治療時間及最小有效劑量。且在用藥期間，醫療人員及病人應注意心血管不良事件之發生，即使在先前未曾出現心血管相關不良症狀。病人需要被告知嚴重心血管不良事件之症狀以及發生時之處理方式。</strong></span></p><p style=\"margin-left:40px;\"><span style=\"font-family:標楷體;\"><strong>2.冠狀動脈繞道手術(CABG)後：</strong></span></p><p style=\"margin-left:80px;\"><span style=\"font-family:標楷體;\"><strong>兩項大型臨床試驗研究顯示，於冠狀動脈繞道手術後10-14天內使用COX-2選擇性抑制劑藥品，其發生心肌梗塞及中風的情形增加。因此，進行冠狀動脈繞道手術之後14天內禁用本藥。</strong></span></p><p style=\"margin-left:40px;\"><span style=\"font-family:標楷體;\"><strong>3.&nbsp;最近發生心肌梗塞的病人：</strong></span></p><p style=\"margin-left:80px;\"><span style=\"font-family:標楷體;\"><strong>觀察性研究顯示，在心肌梗塞後使用NSAIDs藥品，在用藥第一周時，出現再梗塞、心血管相關死亡及整體死亡率等情形皆增加。研究亦顯示，心肌梗塞後使用NSAIDs者，其第一年死亡率為20/100人/年，而未使用NSAIDs者之死亡率則為12/100人/年。雖然使用NSAIDs者第一年後之死亡率逐年下降，但其後4年內之死亡率仍相對較高。</strong></span></p><p style=\"margin-left:80px;\"><span style=\"font-family:標楷體;\"><strong>因此，應避免使用本藥品於最近曾發生心肌梗塞的病人，除非經評估使用藥品之效益大於再發生心血管栓塞事件之風險。若本藥品使用於近期發生心肌梗塞的病人，應嚴密監視是否出現心肌缺血之症狀。</strong></span></p><p style=\"margin-left:40px;\"><span style=\"font-family:標楷體;\"><strong>4.&nbsp;心臟衰竭與水腫：</strong></span></p><p style=\"margin-left:80px;\"><span style=\"font-family:標楷體;\"><strong>隨機分派研究結果顯示，使用COX-2選擇性抑制劑及非選擇性NSAIDs藥品治療的病人發生心臟衰竭住院的比例為安慰劑組的兩倍。且在觀察性研究亦發現，有心臟衰竭的病人使用該類藥品，其心肌梗塞、因為心臟衰竭住院及死亡等情形皆增加。</strong></span></p><p style=\"margin-left:80px;\"><span style=\"font-family:標楷體;\"><strong>有些使用NSAIDs藥品的病人被觀察到有水分滯留及水腫等情形。因此使用本藥品可能會使一些藥品之心血管作用變得不明顯，例如diuretics、ACE inhibitors&nbsp;或 angiotensin receptor blockers (ARBs)。</strong></span></p><p style=\"margin-left:80px;\"><span style=\"font-family:標楷體;\"><strong>因此，應避免使用本藥品於嚴重心臟衰竭的病人，除非經評估使用之效益大於心臟衰竭惡化之風險。若本藥品使用於嚴重心臟衰竭的病人，應嚴密監視是否出現心臟衰竭惡化之症狀。</strong></span></p><ul><li><span style=\"font-family:標楷體;\"><strong>慎重投與(以下患者須慎重投與)：</strong></span></li></ul><p style=\"margin-left:40px;\"><span style=\"font-family:標楷體;\"><strong>(1)&nbsp;本人或雙親、兄弟中，有對其他的藥物過敏、蕁麻疹、支氣管氣喘、過敏性鼻炎和食物過敏等患者。</strong></span></p><p style=\"margin-left:40px;\"><span style=\"font-family:標楷體;\"><strong>(2)&nbsp;有肝臟以及腎障礙之患者[恐使肝臟或腎臟功能惡化之虞]。</strong></span></p><p style=\"margin-left:40px;\"><span style=\"font-family:標楷體;\"><strong>(3)&nbsp;有出血傾向之患者[恐會引起血小板機能異常之虞]。</strong></span></p><p style=\"margin-left:40px;\"><span style=\"font-family:標楷體;\"><strong>(4)&nbsp;有消化性潰瘍之患者[恐使消化性潰瘍惡化之虞]。</strong></span></p><ul><li><span style=\"font-family:標楷體;\"><strong>本劑在原則上不得對未滿15歲的水痘患者、流行性感冒患者投與，但在不得不投與的情況下，須慎重投與，並仔細觀察投與後患者的狀態。</strong></span></li><li><span style=\"font-family:標楷體;\"><strong>由於本品會引發休克，故只在無法經口投與時，或必須緊急鎮痛的情況下才考慮投與。此外，使用本劑時希望能先作急救處置準備。</strong></span></li><li><span style=\"font-family:標楷體;\"><strong>在發燒的幼兒、小孩以及高齡者或消耗性疾病的患者中，作用急劇發生，有出現體溫下降過度、虛脫、四肢冰冷等症狀。若必須對此類患者投與時，須十分注意投與後患者的狀態。</strong></span></li><li><span style=\"font-family:標楷體;\"><strong>投與後的10分鐘內，須讓患者保持在安靜的狀態下，仔細的觀察。</strong></span></li><li><span style=\"font-family:標楷體;\"><strong>避免長期連續使用。</strong></span></li><li><span style=\"font-family:標楷體;\"><strong>對高齡者的投與—高齡者須特別注意副作用的發生，從少量開始投與並須一邊仔細的觀察患者的狀態。</strong></span></li><li><span style=\"font-family:標楷體;\"><strong>對孕婦、產婦、授乳婦等地投與：</strong></span></li></ul><p style=\"margin-left:40px;\"><span style=\"font-family:標楷體;\"><strong>(1)不得對懷孕或可能懷孕的孕婦人投與。在動物實驗中有報告指出sodium salicylate有造成畸形作用。</strong></span></p><p style=\"margin-left:40px;\"><span style=\"font-family:標楷體;\"><strong>(2)&nbsp;在對懷孕末期的大白鼠投與salicylate類製劑(aspirin)的實驗中，有報告指出會造成弱小胎兒的動脈管收縮。</strong></span></p><ul><li><span style=\"font-family:標楷體;\"><strong>適用上的注意：</strong></span></li></ul><p style=\"margin-left:40px;\"><span style=\"font-family:標楷體;\"><strong>(1)&nbsp;投與速度：</strong></span></p><p style=\"margin-left:40px;\"><span style=\"font-family:標楷體;\"><strong>使用時，讓患者橫躺，並將20 mL以3分鐘以上的時間儘可能緩慢注射於靜脈中。</strong></span></p><p style=\"margin-left:40px;\"><span style=\"font-family:標楷體;\"><strong>(2)&nbsp;折斷安瓿時：</strong></span></p><p style=\"margin-left:40px;\"><span style=\"font-family:標楷體;\"><strong>由於本劑的容器是使用one point cut ampoule，故是記號朝上往下折斷。另外，為了避免安瓿折斷時有異物混入，以酒精綿等擦拭後再折斷。</strong></span></p>",
+          "search_text": "5.1\n警語/注意事項\n懷孕30週以上之孕婦使用非類固醇抗發炎藥(NSAIDs)可能導致胎兒心臟導管過早閉合和肺動脈高壓，應避免使用。懷孕20週或以上之孕婦使用非類固醇抗發炎藥(NSAIDs)可能導致胎兒腎臟功能不全(fetal renal dysfunction)、羊水過少 (oligohydramnios)，甚至新生兒腎臟損傷(renal impairment)。若醫療專業人員認為病人有必要於孕期20至30週時使用非類固醇抗發炎藥，則應限制以最低有效劑量及最短期間治療。若治療時間超過 48 小時，醫療專業人員應考慮使用超音波監測羊水狀態。 警語 1. 心血管栓塞事件： 依據多項COX-2選擇性抑制劑及非選擇性NSAIDs之臨床試驗研究，發現使用該類藥品達三年，會增加嚴重心血管栓塞事件之風險，包括心肌梗塞和中風，且可能為致命的。惟依目前現有研究數據，無法證實各種NSAIDs藥品是否具有相似之心血管栓塞事件風險。且無論病人有無心血管疾病或相關危險因子，發生嚴重心血管栓塞事件之相對風險，具有相似程度的增加。但是，有心血管疾病或具相關危險因子者，因本身出現心臟病發作或中風的風險即較高，故使用該類藥品後發生嚴重心血管栓塞事件之絕對風險更高。另一些觀察性研究發現，剛開始使用該類藥品的幾周內，即可能出現嚴重心血管栓塞事件，而且隨著使用劑量增加，其心血管栓塞事件之風險亦隨之增加。 為減少該類藥品之心血管不良事件潛在風險，建議儘可能使用最短治療時間及最小有效劑量。且在用藥期間，醫療人員及病人應注意心血管不良事件之發生，即使在先前未曾出現心血管相關不良症狀。病人需要被告知嚴重心血管不良事件之症狀以及發生時之處理方式。 2.冠狀動脈繞道手術(CABG)後： 兩項大型臨床試驗研究顯示，於冠狀動脈繞道手術後10-14天內使用COX-2選擇性抑制劑藥品，其發生心肌梗塞及中風的情形增加。因此，進行冠狀動脈繞道手術之後14天內禁用本藥。 3. 最近發生心肌梗塞的病人： 觀察性研究顯示，在心肌梗塞後使用NSAIDs藥品，在用藥第一周時，出現再梗塞、心血管相關死亡及整體死亡率等情形皆增加。研究亦顯示，心肌梗塞後使用NSAIDs者，其第一年死亡率為20/100人/年，而未使用NSAIDs者之死亡率則為12/100人/年。雖然使用NSAIDs者第一年後之死亡率逐年下降，但其後4年內之死亡率仍相對較高。 因此，應避免使用本藥品於最近曾發生心肌梗塞的病人，除非經評估使用藥品之效益大於再發生心血管栓塞事件之風險。若本藥品使用於近期發生心肌梗塞的病人，應嚴密監視是否出現心肌缺血之症狀。 4. 心臟衰竭與水腫： 隨機分派研究結果顯示，使用COX-2選擇性抑制劑及非選擇性NSAIDs藥品治療的病人發生心臟衰竭住院的比例為安慰劑組的兩倍。且在觀察性研究亦發現，有心臟衰竭的病人使用該類藥品，其心肌梗塞、因為心臟衰竭住院及死亡等情形皆增加。 有些使用NSAIDs藥品的病人被觀察到有水分滯留及水腫等情形。因此使用本藥品可能會使一些藥品之心血管作用變得不明顯，例如diuretics、ACE inhibitors 或 angiotensin receptor blockers (ARBs)。 因此，應避免使用本藥品於嚴重心臟衰竭的病人，除非經評估使用之效益大於心臟衰竭惡化之風險。若本藥品使用於嚴重心臟衰竭的病人，應嚴密監視是否出現心臟衰竭惡化之症狀。 慎重投與(以下患者須慎重投與)： (1) 本人或雙親、兄弟中，有對其他的藥物過敏、蕁麻疹、支氣管氣喘、過敏性鼻炎和食物過敏等患者。 (2) 有肝臟以及腎障礙之患者[恐使肝臟或腎臟功能惡化之虞]。 (3) 有出血傾向之患者[恐會引起血小板機能異常之虞]。 (4) 有消化性潰瘍之患者[恐使消化性潰瘍惡化之虞]。 本劑在原則上不得對未滿15歲的水痘患者、流行性感冒患者投與，但在不得不投與的情況下，須慎重投與，並仔細觀察投與後患者的狀態。 由於本品會引發休克，故只在無法經口投與時，或必須緊急鎮痛的情況下才考慮投與。此外，使用本劑時希望能先作急救處置準備。 在發燒的幼兒、小孩以及高齡者或消耗性疾病的患者中，作用急劇發生，有出現體溫下降過度、虛脫、四肢冰冷等症狀。若必須對此類患者投與時，須十分注意投與後患者的狀態。 投與後的10分鐘內，須讓患者保持在安靜的狀態下，仔細的觀察。 避免長期連續使用。 對高齡者的投與—高齡者須特別注意副作用的發生，從少量開始投與並須一邊仔細的觀察患者的狀態。 對孕婦、產婦、授乳婦等地投與： (1)不得對懷孕或可能懷孕的孕婦人投與。在動物實驗中有報告指出sodium salicylate有造成畸形作用。 (2) 在對懷孕末期的大白鼠投與salicylate類製劑(aspirin)的實驗中，有報告指出會造成弱小胎兒的動脈管收縮。 適用上的注意： (1) 投與速度： 使用時，讓患者橫躺，並將20 mL以3分鐘以上的時間儘可能緩慢注射於靜脈中。 (2) 折斷安瓿時： 由於本劑的容器是使用one point cut ampoule，故是記號朝上往下折斷。另外，為了避免安瓿折斷時有異物混入，以酒精綿等擦拭後再折斷。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.2",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.2",
+          "title": "藥物濫用及依賴性",
+          "title_html": "藥物濫用及依賴性",
+          "path": [
+            "警語及注意事項",
+            "藥物濫用及依賴性"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "5.2\n藥物濫用及依賴性",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.3",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.3",
+          "title": "操作機械能力",
+          "title_html": "操作機械能力",
+          "path": [
+            "警語及注意事項",
+            "操作機械能力"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "5.3\n操作機械能力",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.4",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.4",
+          "title": "實驗室檢測",
+          "title_html": "實驗室檢測",
+          "path": [
+            "警語及注意事項",
+            "實驗室檢測"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "5.4\n實驗室檢測",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.5",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.5",
+          "title": "其他注意事項",
+          "title_html": "其他注意事項",
+          "path": [
+            "警語及注意事項",
+            "其他注意事項"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "5.5\n其他注意事項",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6",
+          "parent_id": null,
+          "level": 1,
+          "number": "6",
+          "title": "特殊族群注意事項",
+          "title_html": "特殊族群注意事項",
+          "path": [
+            "特殊族群注意事項"
+          ],
+          "content_text": "<依文獻記載>",
+          "content_html": "<p><span style=\"font-family:標楷體;\"><strong>&lt;依文獻記載&gt;</strong></span></p>",
+          "search_text": "6\n特殊族群注意事項\n<依文獻記載>",
+          "images": [],
+          "style": {
+            "border": true,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.1",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.1",
+          "title": "懷孕",
+          "title_html": "懷孕",
+          "path": [
+            "特殊族群注意事項",
+            "懷孕"
+          ],
+          "content_text": "抑制前列腺素合成可能會影響懷孕和/或胚胎/胎兒發育。部分流行病學研究數據顯示，在懷孕早期使用前列腺素合成酶抑制劑會提高流產、心臟畸形之風險。動物實驗已證實使用前列腺素合成酶抑制劑會導致著床前/後胚胎損失率及胚胎/胎兒致死率增加；此外，曾有動物實驗報告指出，於器官形成期使用前列腺素合成酶抑制劑之動物，其胚胎畸形(包括心血管畸形)之發生率增加。 對孕婦、產婦、授乳婦等的投與： (1)不得對懷孕或可能懷孕的孕婦人投與。在動物實驗中有報告指出sodium salicylate有造成畸形作用。 (2) 在對懷孕末期的大白鼠投與salicylate類製劑(aspirin)的實驗中，有報告指出會造成弱小胎兒的動脈管收縮。",
+          "content_html": "<ul><li><span style=\"font-family:標楷體;\"><strong>抑制前列腺素合成可能會影響懷孕和/或胚胎/胎兒發育。部分流行病學研究數據顯示，在懷孕早期使用前列腺素合成酶抑制劑會提高流產、心臟畸形之風險。動物實驗已證實使用前列腺素合成酶抑制劑會導致著床前/後胚胎損失率及胚胎/胎兒致死率增加；此外，曾有動物實驗報告指出，於器官形成期使用前列腺素合成酶抑制劑之動物，其胚胎畸形(包括心血管畸形)之發生率增加。</strong></span></li><li><span style=\"font-family:標楷體;\"><strong>對孕婦、產婦、授乳婦等的投與：</strong></span></li></ul><p style=\"margin-left:40px;\"><span style=\"font-family:標楷體;\"><strong>(1)不得對懷孕或可能懷孕的孕婦人投與。在動物實驗中有報告指出sodium salicylate有造成畸形作用。</strong></span></p><p style=\"margin-left:40px;\"><span style=\"font-family:標楷體;\"><strong>(2)&nbsp;在對懷孕末期的大白鼠投與salicylate類製劑(aspirin)的實驗中，有報告指出會造成弱小胎兒的動脈管收縮。</strong></span></p>",
+          "search_text": "6.1\n懷孕\n抑制前列腺素合成可能會影響懷孕和/或胚胎/胎兒發育。部分流行病學研究數據顯示，在懷孕早期使用前列腺素合成酶抑制劑會提高流產、心臟畸形之風險。動物實驗已證實使用前列腺素合成酶抑制劑會導致著床前/後胚胎損失率及胚胎/胎兒致死率增加；此外，曾有動物實驗報告指出，於器官形成期使用前列腺素合成酶抑制劑之動物，其胚胎畸形(包括心血管畸形)之發生率增加。 對孕婦、產婦、授乳婦等的投與： (1)不得對懷孕或可能懷孕的孕婦人投與。在動物實驗中有報告指出sodium salicylate有造成畸形作用。 (2) 在對懷孕末期的大白鼠投與salicylate類製劑(aspirin)的實驗中，有報告指出會造成弱小胎兒的動脈管收縮。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.2",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.2",
+          "title": "哺乳",
+          "title_html": "哺乳",
+          "path": [
+            "特殊族群注意事項",
+            "哺乳"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "6.2\n哺乳",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.3",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.3",
+          "title": "有生育能力的女性與男性",
+          "title_html": "有生育能力的女性與男性",
+          "path": [
+            "特殊族群注意事項",
+            "有生育能力的女性與男性"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "6.3\n有生育能力的女性與男性",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.4",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.4",
+          "title": "小兒",
+          "title_html": "小兒",
+          "path": [
+            "特殊族群注意事項",
+            "小兒"
+          ],
+          "content_text": "本劑在原則上不得對未滿15歲的水痘患者、流行性感冒患者投與，但在不得不投與的情況下，須慎重投與，並仔細觀察投與後患者的狀態。 在發燒的幼兒、小孩以及高齡者或消耗性疾病的患者中，作用急劇發生，有出現體溫下降過度、虛脫、四肢冰冷等症狀。若必須對此類患者投與時，須十分注意投與後患者的狀態。",
+          "content_html": "<ul><li><span style=\"font-family:標楷體;\"><strong>本劑在原則上不得對未滿15歲的水痘患者、流行性感冒患者投與，但在不得不投與的情況下，須慎重投與，並仔細觀察投與後患者的狀態。</strong></span></li><li><span style=\"font-family:標楷體;\"><strong>在發燒的幼兒、小孩以及高齡者或消耗性疾病的患者中，作用急劇發生，有出現體溫下降過度、虛脫、四肢冰冷等症狀。若必須對此類患者投與時，須十分注意投與後患者的狀態。</strong></span></li></ul>",
+          "search_text": "6.4\n小兒\n本劑在原則上不得對未滿15歲的水痘患者、流行性感冒患者投與，但在不得不投與的情況下，須慎重投與，並仔細觀察投與後患者的狀態。 在發燒的幼兒、小孩以及高齡者或消耗性疾病的患者中，作用急劇發生，有出現體溫下降過度、虛脫、四肢冰冷等症狀。若必須對此類患者投與時，須十分注意投與後患者的狀態。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.5",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.5",
+          "title": "老年人",
+          "title_html": "老年人",
+          "path": [
+            "特殊族群注意事項",
+            "老年人"
+          ],
+          "content_text": "在發燒的幼兒、小孩以及高齡者或消耗性疾病的患者中，作用急劇發生，有出現體溫下降過度、虛脫、四肢冰冷等症狀。若必須對此類患者投與時，須十分注意投與後患者的狀態。 對高齡者的投與—高齡者須特別注意副作用的發生，從少量開始投與並須一邊仔細的觀察患者的狀態。",
+          "content_html": "<p><span style=\"font-family:標楷體;\"><strong>在發燒的幼兒、小孩以及高齡者或消耗性疾病的患者中，作用急劇發生，有出現體溫下降過度、虛脫、四肢冰冷等症狀。若必須對此類患者投與時，須十分注意投與後患者的狀態。</strong></span></p><p><span style=\"font-family:標楷體;\"><strong>對高齡者的投與—高齡者須特別注意副作用的發生，從少量開始投與並須一邊仔細的觀察患者的狀態。</strong></span></p>",
+          "search_text": "6.5\n老年人\n在發燒的幼兒、小孩以及高齡者或消耗性疾病的患者中，作用急劇發生，有出現體溫下降過度、虛脫、四肢冰冷等症狀。若必須對此類患者投與時，須十分注意投與後患者的狀態。 對高齡者的投與—高齡者須特別注意副作用的發生，從少量開始投與並須一邊仔細的觀察患者的狀態。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.6",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.6",
+          "title": "肝功能不全",
+          "title_html": "肝功能不全",
+          "path": [
+            "特殊族群注意事項",
+            "肝功能不全"
+          ],
+          "content_text": "慎重投與(以下患者須慎重投與)： 有肝臟以及腎障礙之患者[恐使肝臟或腎臟功能惡化之虞]。",
+          "content_html": "<p><span style=\"font-family:標楷體;\"><strong>慎重投與(以下患者須慎重投與)：</strong></span></p><p><span style=\"font-family:標楷體;\"><strong>有肝臟以及腎障礙之患者[恐使肝臟或腎臟功能惡化之虞]。</strong></span></p>",
+          "search_text": "6.6\n肝功能不全\n慎重投與(以下患者須慎重投與)： 有肝臟以及腎障礙之患者[恐使肝臟或腎臟功能惡化之虞]。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.7",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.7",
+          "title": "腎功能不全",
+          "title_html": "腎功能不全",
+          "path": [
+            "特殊族群注意事項",
+            "腎功能不全"
+          ],
+          "content_text": "慎重投與(以下患者須慎重投與)： 有肝臟以及腎障礙之患者[恐使肝臟或腎臟功能惡化之虞]。",
+          "content_html": "<p><span style=\"font-family:標楷體;\"><strong>慎重投與(以下患者須慎重投與)：</strong></span></p><p><span style=\"font-family:標楷體;\"><strong>有肝臟以及腎障礙之患者[恐使肝臟或腎臟功能惡化之虞]。</strong></span></p>",
+          "search_text": "6.7\n腎功能不全\n慎重投與(以下患者須慎重投與)： 有肝臟以及腎障礙之患者[恐使肝臟或腎臟功能惡化之虞]。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.8",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.8",
+          "title": "其他族群",
+          "title_html": "其他族群",
+          "path": [
+            "特殊族群注意事項",
+            "其他族群"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "6.8\n其他族群",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "7",
+          "parent_id": null,
+          "level": 1,
+          "number": "7",
+          "title": "交互作用",
+          "title_html": "交互作用",
+          "path": [
+            "交互作用"
+          ],
+          "content_text": "<依文獻記載> 藥品交互作用： 合併使用的注意事項 藥劑名等臨床症狀/處理方法機轉/危險因子 Coumarin類抗凝血劑 (warfarin) 由於會增強coumarin類抗凝血劑的作用，故須減量並做慎重的投與。Salicylate製劑(aspirin等)有抑制血小板凝集的出血作用，此外，會和與血漿蛋白結合的coumarin類抗凝血劑置換，使其從這些藥劑中游離。 糖尿病用劑 (胰島素製劑及tolbutamide等) 由於會增強糖尿病用劑的作用，故須減量並做慎重的投與。Salicylate酸製劑(aspirin等)會和與血漿蛋白結合的糖尿病用劑置換，使其從這些藥劑中游離。",
+          "content_html": "<p><span style=\"font-family:標楷體;\"><strong>&lt;依文獻記載&gt;</strong></span></p><p><span style=\"font-family:標楷體;\"><strong>藥品交互作用：</strong></span></p><p><span style=\"font-family:標楷體;\"><strong>合併使用的注意事項</strong></span></p><figure class=\"table\"><table><tbody><tr><td style=\"border:1.0pt solid windowtext;padding:0cm 5.4pt;vertical-align:top;width:97.55pt;\"><span style=\"font-family:標楷體;\"><strong>藥劑名等</strong></span></td><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:none;border-right-style:solid;border-top-style:solid;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:127.6pt;\"><span style=\"font-family:標楷體;\"><strong>臨床症狀/處理方法</strong></span></td><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:none;border-right-style:solid;border-top-style:solid;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:192.95pt;\"><span style=\"font-family:標楷體;\"><strong>機轉/危險因子</strong></span></td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:97.55pt;\"><p><span style=\"font-family:標楷體;\"><strong>Coumarin類抗凝血劑</strong></span></p><p><span style=\"font-family:標楷體;\"><strong>(warfarin)</strong></span></p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:127.6pt;\"><span style=\"font-family:標楷體;\"><strong>由於會增強coumarin類抗凝血劑的作用，故須減量並做慎重的投與。</strong></span></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:192.95pt;\"><span style=\"font-family:標楷體;\"><strong>Salicylate製劑(aspirin等)有抑制血小板凝集的出血作用，此外，會和與血漿蛋白結合的coumarin類抗凝血劑置換，使其從這些藥劑中游離。</strong></span></td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:97.55pt;\"><p><span style=\"font-family:標楷體;\"><strong>糖尿病用劑</strong></span></p><p><span style=\"font-family:標楷體;\"><strong>(胰島素製劑及tolbutamide等)</strong></span></p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:127.6pt;\"><span style=\"font-family:標楷體;\"><strong>由於會增強糖尿病用劑的作用，故須減量並做慎重的投與。</strong></span></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:192.95pt;\"><span style=\"font-family:標楷體;\"><strong>Salicylate酸製劑(aspirin等)會和與血漿蛋白結合的糖尿病用劑置換，使其從這些藥劑中游離。</strong></span></td></tr></tbody></table></figure>",
+          "search_text": "7\n交互作用\n<依文獻記載> 藥品交互作用： 合併使用的注意事項 藥劑名等臨床症狀/處理方法機轉/危險因子 Coumarin類抗凝血劑 (warfarin) 由於會增強coumarin類抗凝血劑的作用，故須減量並做慎重的投與。Salicylate製劑(aspirin等)有抑制血小板凝集的出血作用，此外，會和與血漿蛋白結合的coumarin類抗凝血劑置換，使其從這些藥劑中游離。 糖尿病用劑 (胰島素製劑及tolbutamide等) 由於會增強糖尿病用劑的作用，故須減量並做慎重的投與。Salicylate酸製劑(aspirin等)會和與血漿蛋白結合的糖尿病用劑置換，使其從這些藥劑中游離。",
+          "images": [],
+          "style": {
+            "border": true,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "8",
+          "parent_id": null,
+          "level": 1,
+          "number": "8",
+          "title": "副作用/不良反應",
+          "title_html": "副作用/不良反應",
+          "path": [
+            "副作用/不良反應"
+          ],
+          "content_text": "<依文獻記載>",
+          "content_html": "<p><span style=\"font-family:標楷體;\"><strong>&lt;依文獻記載&gt;</strong></span></p>",
+          "search_text": "8\n副作用/不良反應\n<依文獻記載>",
+          "images": [],
+          "style": {
+            "border": true,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "8.1",
+          "parent_id": "8",
+          "level": 2,
+          "number": "8.1",
+          "title": "臨床重要副作用/不良反應",
+          "title_html": "臨床重要副作用/不良反應",
+          "path": [
+            "副作用/不良反應",
+            "臨床重要副作用/不良反應"
+          ],
+          "content_text": "重大的副作用： 休克(頻率不明)：因為會引起休克，故須仔細觀察，若有出現胸口苦悶、血壓低下、顏面蒼白、脈搏異常、呼吸困難等症狀時，立刻終止投與並做適當的處理。 皮膚粘膜眼症候群(Stevens-Johnson症候群)，紅皮症(剝脫性皮膚炎)(兩者皆頻率不明)：因為會出現皮膚粘膜眼症候群(Stevens-Johnson症候群)，紅皮症(剝脫性皮膚炎)等，須仔細觀察，在發生此類症狀時，須終止投與並做適當處理。 再生不良貧血(頻率不明)：因會出現再生不良性貧血，須仔細觀察。若發生此類症狀時，須終止投與並做適當處理。 其他的副作用： 頻率 種類 頻率不明 過敏症注1)出疹，浮腫，鼻炎症狀，黏膜炎等 血液注1)白血球減少，血小板減少，貧血等 精神神經系注2)耳鳴，聽力困難，暈眩 肝臟注1)黃疸，GOT，GPT，AI-P的上昇 腎臟注1)腎障害 消化器胃痛，食慾不振，噁心，嘔吐，消化管出血 注射部位血管痛，麻痺感，皮膚發紅，搔癢感，腫脹等 注1)此情況下須終止投與。 注2)此情況下須做減量或停止用藥等適當處置。",
+          "content_html": "<ul><li><span style=\"font-family:標楷體;\"><strong>重大的副作用：</strong></span></li></ul><ol><li><span style=\"font-family:標楷體;\"><strong>休克(頻率不明)：因為會引起休克，故須仔細觀察，若有出現胸口苦悶、血壓低下、顏面蒼白、脈搏異常、呼吸困難等症狀時，立刻終止投與並做適當的處理。</strong></span></li><li><span style=\"font-family:標楷體;\"><strong>皮膚粘膜眼症候群(Stevens-Johnson症候群)，紅皮症(剝脫性皮膚炎)(兩者皆頻率不明)：因為會出現皮膚粘膜眼症候群(Stevens-Johnson症候群)，紅皮症(剝脫性皮膚炎)等，須仔細觀察，在發生此類症狀時，須終止投與並做適當處理。</strong></span></li><li><span style=\"font-family:標楷體;\"><strong>再生不良貧血(頻率不明)：因會出現再生不良性貧血，須仔細觀察。若發生此類症狀時，須終止投與並做適當處理。</strong></span></li></ol><ul><li><span style=\"font-family:標楷體;\"><strong>其他的副作用：</strong></span></li></ul><figure class=\"table\"><table><tbody><tr><td style=\"border:1.0pt solid windowtext;padding:0cm 5.4pt;vertical-align:top;width:93.95pt;\"><p style=\"text-align:right;\"><span style=\"font-family:標楷體;\"><strong>頻率</strong></span></p><p><span style=\"font-family:標楷體;\"><strong>種類</strong></span></p></td><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:none;border-right-style:solid;border-top-style:solid;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:248.05pt;\"><span style=\"font-family:標楷體;\"><strong>頻率不明</strong></span></td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:93.95pt;\"><span style=\"font-family:標楷體;\"><strong>過敏症<sup>注1)</sup></strong></span></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:248.05pt;\"><span style=\"font-family:標楷體;\"><strong>出疹，浮腫，鼻炎症狀，黏膜炎等</strong></span></td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:93.95pt;\"><span style=\"font-family:標楷體;\"><strong>血液<sup>注1)</sup></strong></span></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:248.05pt;\"><span style=\"font-family:標楷體;\"><strong>白血球減少，血小板減少，貧血等</strong></span></td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:93.95pt;\"><span style=\"font-family:標楷體;\"><strong>精神神經系<sup>注2)</sup></strong></span></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:248.05pt;\"><span style=\"font-family:標楷體;\"><strong>耳鳴，聽力困難，暈眩</strong></span></td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:93.95pt;\"><span style=\"font-family:標楷體;\"><strong>肝臟<sup>注1)</sup></strong></span></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:248.05pt;\"><span style=\"font-family:標楷體;\"><strong>黃疸，GOT，GPT，AI-P的上昇</strong></span></td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:93.95pt;\"><span style=\"font-family:標楷體;\"><strong>腎臟<sup>注1)</sup></strong></span></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:248.05pt;\"><span style=\"font-family:標楷體;\"><strong>腎障害</strong></span></td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:93.95pt;\"><span style=\"font-family:標楷體;\"><strong>消化器</strong></span></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:248.05pt;\"><span style=\"font-family:標楷體;\"><strong>胃痛，食慾不振，噁心，嘔吐，消化管出血</strong></span></td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:93.95pt;\"><span style=\"font-family:標楷體;\"><strong>注射部位</strong></span></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:248.05pt;\"><span style=\"font-family:標楷體;\"><strong>血管痛，麻痺感，皮膚發紅，搔癢感，腫脹等</strong></span></td></tr></tbody></table></figure><p><span style=\"font-family:標楷體;\"><strong>注1)此情況下須終止投與。</strong></span></p><p><span style=\"font-family:標楷體;\"><strong>注2)此情況下須做減量或停止用藥等適當處置。</strong></span></p>",
+          "search_text": "8.1\n臨床重要副作用/不良反應\n重大的副作用： 休克(頻率不明)：因為會引起休克，故須仔細觀察，若有出現胸口苦悶、血壓低下、顏面蒼白、脈搏異常、呼吸困難等症狀時，立刻終止投與並做適當的處理。 皮膚粘膜眼症候群(Stevens-Johnson症候群)，紅皮症(剝脫性皮膚炎)(兩者皆頻率不明)：因為會出現皮膚粘膜眼症候群(Stevens-Johnson症候群)，紅皮症(剝脫性皮膚炎)等，須仔細觀察，在發生此類症狀時，須終止投與並做適當處理。 再生不良貧血(頻率不明)：因會出現再生不良性貧血，須仔細觀察。若發生此類症狀時，須終止投與並做適當處理。 其他的副作用： 頻率 種類 頻率不明 過敏症注1)出疹，浮腫，鼻炎症狀，黏膜炎等 血液注1)白血球減少，血小板減少，貧血等 精神神經系注2)耳鳴，聽力困難，暈眩 肝臟注1)黃疸，GOT，GPT，AI-P的上昇 腎臟注1)腎障害 消化器胃痛，食慾不振，噁心，嘔吐，消化管出血 注射部位血管痛，麻痺感，皮膚發紅，搔癢感，腫脹等 注1)此情況下須終止投與。 注2)此情況下須做減量或停止用藥等適當處置。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "8.2",
+          "parent_id": "8",
+          "level": 2,
+          "number": "8.2",
+          "title": "臨床試驗經驗",
+          "title_html": "臨床試驗經驗",
+          "path": [
+            "副作用/不良反應",
+            "臨床試驗經驗"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "8.2\n臨床試驗經驗",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "8.3",
+          "parent_id": "8",
+          "level": 2,
+          "number": "8.3",
+          "title": "上市後經驗",
+          "title_html": "上市後經驗",
+          "path": [
+            "副作用/不良反應",
+            "上市後經驗"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "8.3\n上市後經驗",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "9",
+          "parent_id": null,
+          "level": 1,
+          "number": "9",
+          "title": "過量",
+          "title_html": "過量",
+          "path": [
+            "過量"
+          ],
+          "content_text": "目前尚無資訊",
+          "content_html": "<p><span style=\"font-family:標楷體;\"><strong>目前尚無資訊</strong></span></p>",
+          "search_text": "9\n過量\n目前尚無資訊",
+          "images": [],
+          "style": {
+            "border": true,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "10",
+          "parent_id": null,
+          "level": 1,
+          "number": "10",
+          "title": "藥理特性",
+          "title_html": "藥理特性",
+          "path": [
+            "藥理特性"
+          ],
+          "content_text": "<依文獻記載>",
+          "content_html": "<p>&lt;依文獻記載&gt;</p>",
+          "search_text": "10\n藥理特性\n<依文獻記載>",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "10.1",
+          "parent_id": "10",
+          "level": 2,
+          "number": "10.1",
+          "title": "作用機轉",
+          "title_html": "作用機轉",
+          "path": [
+            "藥理特性",
+            "作用機轉"
+          ],
+          "content_text": "藥理作用 使用acetic acid-stress method來探討鎮痛作用的結果，因投與本劑所產生的抑制率，與配合成分單獨投與群集對照群相比較，發現有明顯的差異，而且有發現因sodium salicylate及chondroitin sodium sulfate相配合所造成的相乘效果。",
+          "content_html": "<p>藥理作用</p><p>使用acetic acid-stress method來探討鎮痛作用的結果，因投與本劑所產生的抑制率，與配合成分單獨投與群集對照群相比較，發現有明顯的差異，而且有發現因sodium salicylate及chondroitin sodium sulfate相配合所造成的相乘效果。</p>",
+          "search_text": "10.1\n作用機轉\n藥理作用 使用acetic acid-stress method來探討鎮痛作用的結果，因投與本劑所產生的抑制率，與配合成分單獨投與群集對照群相比較，發現有明顯的差異，而且有發現因sodium salicylate及chondroitin sodium sulfate相配合所造成的相乘效果。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "10.2",
+          "parent_id": "10",
+          "level": 2,
+          "number": "10.2",
+          "title": "藥效藥理特性",
+          "title_html": "藥效藥理特性",
+          "path": [
+            "藥理特性",
+            "藥效藥理特性"
+          ],
+          "content_text": "目前尚無資訊。",
+          "content_html": "<p><span style=\"font-family:標楷體;\"><strong>目前尚無資訊</strong></span>。</p>",
+          "search_text": "10.2\n藥效藥理特性\n目前尚無資訊。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "10.3",
+          "parent_id": "10",
+          "level": 2,
+          "number": "10.3",
+          "title": "臨床前安全性資料",
+          "title_html": "臨床前安全性資料",
+          "path": [
+            "藥理特性",
+            "臨床前安全性資料"
+          ],
+          "content_text": "目前尚無資訊。",
+          "content_html": "<p><span style=\"font-family:標楷體;\"><strong>目前尚無資訊。</strong></span></p>",
+          "search_text": "10.3\n臨床前安全性資料\n目前尚無資訊。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "11",
+          "parent_id": null,
+          "level": 1,
+          "number": "11",
+          "title": "藥物動力學特性",
+          "title_html": "藥物動力學特性",
+          "path": [
+            "藥物動力學特性"
+          ],
+          "content_text": "目前尚無資訊。",
+          "content_html": "<p><span style=\"font-family:標楷體;\"><strong>目前尚無資訊。</strong></span></p>",
+          "search_text": "11\n藥物動力學特性\n目前尚無資訊。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "12",
+          "parent_id": null,
+          "level": 1,
+          "number": "12",
+          "title": "臨床試驗資料",
+          "title_html": "臨床試驗資料",
+          "path": [
+            "臨床試驗資料"
+          ],
+          "content_text": "目前尚無資訊。",
+          "content_html": "<p><span style=\"font-family:標楷體;\"><strong>目前尚無資訊。</strong></span></p>",
+          "search_text": "12\n臨床試驗資料\n目前尚無資訊。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "13",
+          "parent_id": null,
+          "level": 1,
+          "number": "13",
+          "title": "包裝及儲存",
+          "title_html": "包裝及儲存",
+          "path": [
+            "包裝及儲存"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "13\n包裝及儲存",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "13.1",
+          "parent_id": "13",
+          "level": 2,
+          "number": "13.1",
+          "title": "包裝",
+          "title_html": "包裝",
+          "path": [
+            "包裝及儲存",
+            "包裝"
+          ],
+          "content_text": "10 mL、20 mL安瓿裝，100支以下盒裝。",
+          "content_html": "<p>10 mL、20 mL安瓿裝，100支以下盒裝。</p>",
+          "search_text": "13.1\n包裝\n10 mL、20 mL安瓿裝，100支以下盒裝。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "13.2",
+          "parent_id": "13",
+          "level": 2,
+          "number": "13.2",
+          "title": "效期",
+          "title_html": "效期",
+          "path": [
+            "包裝及儲存",
+            "效期"
+          ],
+          "content_text": "如外包裝所示。",
+          "content_html": "<p>如外包裝所示。</p>",
+          "search_text": "13.2\n效期\n如外包裝所示。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "13.3",
+          "parent_id": "13",
+          "level": 2,
+          "number": "13.3",
+          "title": "儲存條件",
+          "title_html": "儲存條件",
+          "path": [
+            "包裝及儲存",
+            "儲存條件"
+          ],
+          "content_text": "本品應於室溫下陰涼處儲存。",
+          "content_html": "<p>本品應於室溫下陰涼處儲存。</p>",
+          "search_text": "13.3\n儲存條件\n本品應於室溫下陰涼處儲存。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "13.4",
+          "parent_id": "13",
+          "level": 2,
+          "number": "13.4",
+          "title": "儲存注意事項",
+          "title_html": "儲存注意事項",
+          "path": [
+            "包裝及儲存",
+            "儲存注意事項"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "13.4\n儲存注意事項",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "14",
+          "parent_id": null,
+          "level": 1,
+          "number": "14",
+          "title": "病人使用須知",
+          "title_html": "病人使用須知",
+          "path": [
+            "病人使用須知"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "14\n病人使用須知",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "15",
+          "parent_id": null,
+          "level": 1,
+          "number": "15",
+          "title": "其他",
+          "title_html": "其他",
+          "path": [
+            "其他"
+          ],
+          "content_text": "版次：070124-04",
+          "content_html": "<p>版次：070124-04</p>",
+          "search_text": "15\n其他\n版次：070124-04",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        }
+      ],
+      "full_text": "心血管栓塞事件： NSAlDs藥品會增加發生嚴重心血管栓塞事件之風險，包括心肌梗塞和中風，且可能為致命的。此風險可能發生在使用該藥品的初期，且使用藥品的時間越長，風險越大。 進行冠狀動脈繞道手術 (Coronary artery bypass graft, CABG)之後14天內禁用本藥。\n1\n性狀\n1.1\n有效成分及含量\nEach mL contains: Sodium salicylate …… 20 mg Chondroitin sulfate sodium …… 10 mg\n1.2\n賦形劑\nSodium bisulfite、sodium bromide、sodium hydroxide、hydrochloric acid、water for injection。\n1.3\n劑型\n注射劑。\n1.4\n藥品外觀\n澄清透明至微黃液體。\n2\n適應症\n老人性神經痛、急、慢性風濕症、腰痛、關節痛、肌肉痛。\n3\n用法及用量\n3.1\n用法用量\n通常成人一次20 mL，以一天一次3分鐘以上的速度緩緩投與於靜脈內。依年齡、症狀酌量增減。 適用上的注意 (1) 投與速度： 使用時，讓患者橫躺，並將20 mL以3分鐘以上的時間儘可能緩慢注射於靜脈中。 (2) 折斷安瓿時： 由於本劑的容器是使用one point cut ampoule，故是記號朝上往下折斷。另外，為了避免安瓿折斷時有異物混入，以酒精綿等擦拭後再折斷。\n3.2\n調製方式\n3.3\n特殊族群用法用量\n4\n禁忌\n不得對下列患者投與： (1) 以往曾對salicylate類化合物(aspirin等)、chondroitin sulfuric acid有過敏症的患者。 (2) 孕婦以及有懷孕可能的婦女。 (3) 進行冠狀動脈繞道手術(coronary artery bypass graft, CABG)之後14天內禁用本藥。\n5\n警語及注意事項\n<依文獻記載>\n5.1\n警語/注意事項\n懷孕30週以上之孕婦使用非類固醇抗發炎藥(NSAIDs)可能導致胎兒心臟導管過早閉合和肺動脈高壓，應避免使用。懷孕20週或以上之孕婦使用非類固醇抗發炎藥(NSAIDs)可能導致胎兒腎臟功能不全(fetal renal dysfunction)、羊水過少 (oligohydramnios)，甚至新生兒腎臟損傷(renal impairment)。若醫療專業人員認為病人有必要於孕期20至30週時使用非類固醇抗發炎藥，則應限制以最低有效劑量及最短期間治療。若治療時間超過 48 小時，醫療專業人員應考慮使用超音波監測羊水狀態。 警語 1. 心血管栓塞事件： 依據多項COX-2選擇性抑制劑及非選擇性NSAIDs之臨床試驗研究，發現使用該類藥品達三年，會增加嚴重心血管栓塞事件之風險，包括心肌梗塞和中風，且可能為致命的。惟依目前現有研究數據，無法證實各種NSAIDs藥品是否具有相似之心血管栓塞事件風險。且無論病人有無心血管疾病或相關危險因子，發生嚴重心血管栓塞事件之相對風險，具有相似程度的增加。但是，有心血管疾病或具相關危險因子者，因本身出現心臟病發作或中風的風險即較高，故使用該類藥品後發生嚴重心血管栓塞事件之絕對風險更高。另一些觀察性研究發現，剛開始使用該類藥品的幾周內，即可能出現嚴重心血管栓塞事件，而且隨著使用劑量增加，其心血管栓塞事件之風險亦隨之增加。 為減少該類藥品之心血管不良事件潛在風險，建議儘可能使用最短治療時間及最小有效劑量。且在用藥期間，醫療人員及病人應注意心血管不良事件之發生，即使在先前未曾出現心血管相關不良症狀。病人需要被告知嚴重心血管不良事件之症狀以及發生時之處理方式。 2.冠狀動脈繞道手術(CABG)後： 兩項大型臨床試驗研究顯示，於冠狀動脈繞道手術後10-14天內使用COX-2選擇性抑制劑藥品，其發生心肌梗塞及中風的情形增加。因此，進行冠狀動脈繞道手術之後14天內禁用本藥。 3. 最近發生心肌梗塞的病人： 觀察性研究顯示，在心肌梗塞後使用NSAIDs藥品，在用藥第一周時，出現再梗塞、心血管相關死亡及整體死亡率等情形皆增加。研究亦顯示，心肌梗塞後使用NSAIDs者，其第一年死亡率為20/100人/年，而未使用NSAIDs者之死亡率則為12/100人/年。雖然使用NSAIDs者第一年後之死亡率逐年下降，但其後4年內之死亡率仍相對較高。 因此，應避免使用本藥品於最近曾發生心肌梗塞的病人，除非經評估使用藥品之效益大於再發生心血管栓塞事件之風險。若本藥品使用於近期發生心肌梗塞的病人，應嚴密監視是否出現心肌缺血之症狀。 4. 心臟衰竭與水腫： 隨機分派研究結果顯示，使用COX-2選擇性抑制劑及非選擇性NSAIDs藥品治療的病人發生心臟衰竭住院的比例為安慰劑組的兩倍。且在觀察性研究亦發現，有心臟衰竭的病人使用該類藥品，其心肌梗塞、因為心臟衰竭住院及死亡等情形皆增加。 有些使用NSAIDs藥品的病人被觀察到有水分滯留及水腫等情形。因此使用本藥品可能會使一些藥品之心血管作用變得不明顯，例如diuretics、ACE inhibitors 或 angiotensin receptor blockers (ARBs)。 因此，應避免使用本藥品於嚴重心臟衰竭的病人，除非經評估使用之效益大於心臟衰竭惡化之風險。若本藥品使用於嚴重心臟衰竭的病人，應嚴密監視是否出現心臟衰竭惡化之症狀。 慎重投與(以下患者須慎重投與)： (1) 本人或雙親、兄弟中，有對其他的藥物過敏、蕁麻疹、支氣管氣喘、過敏性鼻炎和食物過敏等患者。 (2) 有肝臟以及腎障礙之患者[恐使肝臟或腎臟功能惡化之虞]。 (3) 有出血傾向之患者[恐會引起血小板機能異常之虞]。 (4) 有消化性潰瘍之患者[恐使消化性潰瘍惡化之虞]。 本劑在原則上不得對未滿15歲的水痘患者、流行性感冒患者投與，但在不得不投與的情況下，須慎重投與，並仔細觀察投與後患者的狀態。 由於本品會引發休克，故只在無法經口投與時，或必須緊急鎮痛的情況下才考慮投與。此外，使用本劑時希望能先作急救處置準備。 在發燒的幼兒、小孩以及高齡者或消耗性疾病的患者中，作用急劇發生，有出現體溫下降過度、虛脫、四肢冰冷等症狀。若必須對此類患者投與時，須十分注意投與後患者的狀態。 投與後的10分鐘內，須讓患者保持在安靜的狀態下，仔細的觀察。 避免長期連續使用。 對高齡者的投與—高齡者須特別注意副作用的發生，從少量開始投與並須一邊仔細的觀察患者的狀態。 對孕婦、產婦、授乳婦等地投與： (1)不得對懷孕或可能懷孕的孕婦人投與。在動物實驗中有報告指出sodium salicylate有造成畸形作用。 (2) 在對懷孕末期的大白鼠投與salicylate類製劑(aspirin)的實驗中，有報告指出會造成弱小胎兒的動脈管收縮。 適用上的注意： (1) 投與速度： 使用時，讓患者橫躺，並將20 mL以3分鐘以上的時間儘可能緩慢注射於靜脈中。 (2) 折斷安瓿時： 由於本劑的容器是使用one point cut ampoule，故是記號朝上往下折斷。另外，為了避免安瓿折斷時有異物混入，以酒精綿等擦拭後再折斷。\n5.2\n藥物濫用及依賴性\n5.3\n操作機械能力\n5.4\n實驗室檢測\n5.5\n其他注意事項\n6\n特殊族群注意事項\n<依文獻記載>\n6.1\n懷孕\n抑制前列腺素合成可能會影響懷孕和/或胚胎/胎兒發育。部分流行病學研究數據顯示，在懷孕早期使用前列腺素合成酶抑制劑會提高流產、心臟畸形之風險。動物實驗已證實使用前列腺素合成酶抑制劑會導致著床前/後胚胎損失率及胚胎/胎兒致死率增加；此外，曾有動物實驗報告指出，於器官形成期使用前列腺素合成酶抑制劑之動物，其胚胎畸形(包括心血管畸形)之發生率增加。 對孕婦、產婦、授乳婦等的投與： (1)不得對懷孕或可能懷孕的孕婦人投與。在動物實驗中有報告指出sodium salicylate有造成畸形作用。 (2) 在對懷孕末期的大白鼠投與salicylate類製劑(aspirin)的實驗中，有報告指出會造成弱小胎兒的動脈管收縮。\n6.2\n哺乳\n6.3\n有生育能力的女性與男性\n6.4\n小兒\n本劑在原則上不得對未滿15歲的水痘患者、流行性感冒患者投與，但在不得不投與的情況下，須慎重投與，並仔細觀察投與後患者的狀態。 在發燒的幼兒、小孩以及高齡者或消耗性疾病的患者中，作用急劇發生，有出現體溫下降過度、虛脫、四肢冰冷等症狀。若必須對此類患者投與時，須十分注意投與後患者的狀態。\n6.5\n老年人\n在發燒的幼兒、小孩以及高齡者或消耗性疾病的患者中，作用急劇發生，有出現體溫下降過度、虛脫、四肢冰冷等症狀。若必須對此類患者投與時，須十分注意投與後患者的狀態。 對高齡者的投與—高齡者須特別注意副作用的發生，從少量開始投與並須一邊仔細的觀察患者的狀態。\n6.6\n肝功能不全\n慎重投與(以下患者須慎重投與)： 有肝臟以及腎障礙之患者[恐使肝臟或腎臟功能惡化之虞]。\n6.7\n腎功能不全\n慎重投與(以下患者須慎重投與)： 有肝臟以及腎障礙之患者[恐使肝臟或腎臟功能惡化之虞]。\n6.8\n其他族群\n7\n交互作用\n<依文獻記載> 藥品交互作用： 合併使用的注意事項 藥劑名等臨床症狀/處理方法機轉/危險因子 Coumarin類抗凝血劑 (warfarin) 由於會增強coumarin類抗凝血劑的作用，故須減量並做慎重的投與。Salicylate製劑(aspirin等)有抑制血小板凝集的出血作用，此外，會和與血漿蛋白結合的coumarin類抗凝血劑置換，使其從這些藥劑中游離。 糖尿病用劑 (胰島素製劑及tolbutamide等) 由於會增強糖尿病用劑的作用，故須減量並做慎重的投與。Salicylate酸製劑(aspirin等)會和與血漿蛋白結合的糖尿病用劑置換，使其從這些藥劑中游離。\n8\n副作用/不良反應\n<依文獻記載>\n8.1\n臨床重要副作用/不良反應\n重大的副作用： 休克(頻率不明)：因為會引起休克，故須仔細觀察，若有出現胸口苦悶、血壓低下、顏面蒼白、脈搏異常、呼吸困難等症狀時，立刻終止投與並做適當的處理。 皮膚粘膜眼症候群(Stevens-Johnson症候群)，紅皮症(剝脫性皮膚炎)(兩者皆頻率不明)：因為會出現皮膚粘膜眼症候群(Stevens-Johnson症候群)，紅皮症(剝脫性皮膚炎)等，須仔細觀察，在發生此類症狀時，須終止投與並做適當處理。 再生不良貧血(頻率不明)：因會出現再生不良性貧血，須仔細觀察。若發生此類症狀時，須終止投與並做適當處理。 其他的副作用： 頻率 種類 頻率不明 過敏症注1)出疹，浮腫，鼻炎症狀，黏膜炎等 血液注1)白血球減少，血小板減少，貧血等 精神神經系注2)耳鳴，聽力困難，暈眩 肝臟注1)黃疸，GOT，GPT，AI-P的上昇 腎臟注1)腎障害 消化器胃痛，食慾不振，噁心，嘔吐，消化管出血 注射部位血管痛，麻痺感，皮膚發紅，搔癢感，腫脹等 注1)此情況下須終止投與。 注2)此情況下須做減量或停止用藥等適當處置。\n8.2\n臨床試驗經驗\n8.3\n上市後經驗\n9\n過量\n目前尚無資訊\n10\n藥理特性\n<依文獻記載>\n10.1\n作用機轉\n藥理作用 使用acetic acid-stress method來探討鎮痛作用的結果，因投與本劑所產生的抑制率，與配合成分單獨投與群集對照群相比較，發現有明顯的差異，而且有發現因sodium salicylate及chondroitin sodium sulfate相配合所造成的相乘效果。\n10.2\n藥效藥理特性\n目前尚無資訊。\n10.3\n臨床前安全性資料\n目前尚無資訊。\n11\n藥物動力學特性\n目前尚無資訊。\n12\n臨床試驗資料\n目前尚無資訊。\n13\n包裝及儲存\n13.1\n包裝\n10 mL、20 mL安瓿裝，100支以下盒裝。\n13.2\n效期\n如外包裝所示。\n13.3\n儲存條件\n本品應於室溫下陰涼處儲存。\n13.4\n儲存注意事項\n14\n病人使用須知\n15\n其他\n版次：070124-04",
+      "main_factories": [
+        {
+          "number": "1",
+          "name": "南光化學製藥股份有限公司",
+          "address": "台南市新化區中山路1001、1001之1號"
+        }
+      ],
+      "sub_factories": [],
+      "companies": [
+        {
+          "number": "1",
+          "name": "南光化學製藥股份有限公司",
+          "address": "臺南市新化區中山路1001號、1001-1號"
+        }
+      ]
+    }
+  ]
+}

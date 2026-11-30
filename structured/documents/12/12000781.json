@@ -1,23 +1,24 @@
 {
   "schema_version": 1,
-  "retrieved_at": "2026-11-25T18:46:14.754499+00:00",
+  "retrieved_at": "2026-11-30T19:42:51.705106+00:00",
   "source": {
     "provider": "衛生福利部食品藥物管理署",
     "endpoint": "https://mcp.fda.gov.tw/Serv/Query.asmx/GetDrugDoc",
     "query": {
-      "license": "12000781",
+      "license": "",
       "s_code": "",
-      "startdate": "",
-      "enddate": ""
+      "startdate": "2024/10/08",
+      "enddate": "2024/10/08"
     }
   },
   "document_count": 1,
+  "invalid_xml_chars_removed": 0,
   "documents": [
     {
       "id": "內衛藥製字第000781號:3",
       "source_kind": "tfda_structured_insert",
       "license_no": "內衛藥製字第000781號",
-      "matched_license_code": "12000781",
+      "matched_license_code": "",
       "matched_nhi_code": "",
       "drug_name_zh": "\"強生\"安樂平錠",
       "drug_name_en": "HALOPIN TABLETS \"JOHNSON\"",

@@ -1,0 +1,993 @@
+{
+  "schema_version": 1,
+  "retrieved_at": "2026-11-30T20:05:30.079414+00:00",
+  "source": {
+    "provider": "衛生福利部食品藥物管理署",
+    "endpoint": "https://mcp.fda.gov.tw/Serv/Query.asmx/GetDrugDoc",
+    "query": {
+      "license": "",
+      "s_code": "",
+      "startdate": "2025/04/21",
+      "enddate": "2025/04/21"
+    }
+  },
+  "document_count": 1,
+  "invalid_xml_chars_removed": 0,
+  "documents": [
+    {
+      "id": "衛署藥輸字第025387號:3",
+      "source_kind": "tfda_structured_insert",
+      "license_no": "衛署藥輸字第025387號",
+      "matched_license_code": "",
+      "matched_nhi_code": "",
+      "drug_name_zh": "補利壽B0血液過濾及血液透析液",
+      "drug_name_en": "Prismasol B0,solution for haemofiltration and haemodialysis",
+      "drug_category": "限由醫師使用",
+      "display_category": "",
+      "version": "3",
+      "approved_at": "2025-04-21",
+      "characteristics": {
+        "html": "",
+        "text": ""
+      },
+      "warning": {
+        "html": "",
+        "text": ""
+      },
+      "sections": [
+        {
+          "id": "1",
+          "parent_id": null,
+          "level": 1,
+          "number": "1",
+          "title": "性狀",
+          "title_html": "性狀",
+          "path": [
+            "性狀"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "1\n性狀",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.1",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.1",
+          "title": "有效成分及含量",
+          "title_html": "有效成分及含量",
+          "path": [
+            "性狀",
+            "有效成分及含量"
+          ],
+          "content_text": "混合前主成份 每1000毫升電解質溶液(A小袋)含: 活性物質: Calcium Chloride, 2 H2O 5.145克 Magnesium chloride, 6 H2O 2.033克 Lactic acid 5.4克 每1000 毫升緩衝液(B大袋)含: 活性物質: Sodium hydrogen carbonate 3.09克 Sodium chloride 6.45克 混合後主成份 混合小袋及大袋後之混合後離子組成為: 單位 單位 毫摩爾/升 毫當量/升 Calcium Ca2+ 1.75 3.50 Magnesium Mg2+ 0.5 1.0 Sodium Na+ 140 140 Chloride Cl- 109.5 109.5 Lactate 3 3 Hydrogen carbonate HCO3- 32 32 滲透壓理論值為 287 mOsm/l",
+          "content_html": "<p>混合前主成份</p><p>每1000毫升電解質溶液(A小袋)含:</p><p>活性物質:</p><p>Calcium Chloride, 2 H2O &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 5.145克</p><p>Magnesium chloride, 6 H2O &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2.033克</p><p>Lactic acid &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &nbsp;5.4克</p><p>每1000&nbsp;毫升緩衝液(B大袋)含:</p><p>活性物質:</p><p>Sodium hydrogen carbonate &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 3.09克</p><p>Sodium chloride &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;6.45克</p><p>混合後主成份</p><p>混合小袋及大袋後之混合後離子組成為:</p><p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 單位 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 單位</p><p><u>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 毫摩爾/升 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 毫當量/升</u></p><p>Calcium Ca2+ &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 1.75 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 3.50</p><p>Magnesium Mg2+ &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 0.5 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 1.0</p><p>Sodium Na+ &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 140 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 140</p><p>Chloride Cl- &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &nbsp; &nbsp; &nbsp; 109.5 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &nbsp; 109.5</p><p>Lactate &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &nbsp; 3&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 3</p><p>Hydrogen carbonate HCO3-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &nbsp;32&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 32</p><p>滲透壓理論值為 287 mOsm/l</p>",
+          "search_text": "1.1\n有效成分及含量\n混合前主成份 每1000毫升電解質溶液(A小袋)含: 活性物質: Calcium Chloride, 2 H2O 5.145克 Magnesium chloride, 6 H2O 2.033克 Lactic acid 5.4克 每1000 毫升緩衝液(B大袋)含: 活性物質: Sodium hydrogen carbonate 3.09克 Sodium chloride 6.45克 混合後主成份 混合小袋及大袋後之混合後離子組成為: 單位 單位 毫摩爾/升 毫當量/升 Calcium Ca2+ 1.75 3.50 Magnesium Mg2+ 0.5 1.0 Sodium Na+ 140 140 Chloride Cl- 109.5 109.5 Lactate 3 3 Hydrogen carbonate HCO3- 32 32 滲透壓理論值為 287 mOsm/l",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.2",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.2",
+          "title": "賦形劑",
+          "title_html": "賦形劑",
+          "path": [
+            "性狀",
+            "賦形劑"
+          ],
+          "content_text": "A小袋： 注射用水 B大袋： 注射用水、二氧化碳",
+          "content_html": "<p>A小袋：</p><p>注射用水</p><p>B大袋：</p><p>注射用水、二氧化碳</p>",
+          "search_text": "1.2\n賦形劑\nA小袋： 注射用水 B大袋： 注射用水、二氧化碳",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.3",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.3",
+          "title": "劑型",
+          "title_html": "劑型",
+          "path": [
+            "性狀",
+            "劑型"
+          ],
+          "content_text": "透析用液劑。 混合後之溶液呈透明無色狀。",
+          "content_html": "<p><strong>透析用液劑。</strong></p><p>混合後之溶液呈透明無色狀。</p>",
+          "search_text": "1.3\n劑型\n透析用液劑。 混合後之溶液呈透明無色狀。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.4",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.4",
+          "title": "藥品外觀",
+          "title_html": "藥品外觀",
+          "path": [
+            "性狀",
+            "藥品外觀"
+          ],
+          "content_text": "補利壽B0血液過濾及血液透析包含兩個袋子，小袋(A小袋)包含電解質溶液而大袋(B大袋)包含緩衝液。",
+          "content_html": "<p>補利壽B0血液過濾及血液透析包含兩個袋子，小袋(A小袋)包含電解質溶液而大袋(B大袋)包含緩衝液。</p><p>&nbsp;</p>",
+          "search_text": "1.4\n藥品外觀\n補利壽B0血液過濾及血液透析包含兩個袋子，小袋(A小袋)包含電解質溶液而大袋(B大袋)包含緩衝液。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "2",
+          "parent_id": null,
+          "level": 1,
+          "number": "2",
+          "title": "適應症",
+          "title_html": "適應症",
+          "path": [
+            "適應症"
+          ],
+          "content_text": "連續性血液過濾或連續性血液透析過濾所使用的補充液，連續性血液透析或連續性血液透析過濾所使用之透析液。",
+          "content_html": "<p>連續性血液過濾或連續性血液透析過濾所使用的補充液，連續性血液透析或連續性血液透析過濾所使用之透析液。</p>",
+          "search_text": "2\n適應症\n連續性血液過濾或連續性血液透析過濾所使用的補充液，連續性血液透析或連續性血液透析過濾所使用之透析液。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3",
+          "parent_id": null,
+          "level": 1,
+          "number": "3",
+          "title": "用法及用量",
+          "title_html": "用法及用量",
+          "path": [
+            "用法及用量"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3\n用法及用量",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.1",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.1",
+          "title": "用法用量",
+          "title_html": "用法用量",
+          "path": [
+            "用法及用量",
+            "用法用量"
+          ],
+          "content_text": "適用之補利壽B0量取決於電解質的血液濃度、酸鹼平衡、液體平衡和病人的整體臨床狀況補充液和/或透析液的使用量也將取決於治療所需的強度(劑量)。補充液應僅由具重症照護醫學和CRRT(連續腎病替代治療)經驗的醫生開立醫囑並由其確定使用(劑量、輸注速率和累積量)。 一般血液過濾及血液透析過濾治療中補充液的使用流速為: 成人: 500 – 3000 ml/hour 一般連續性血液透析治療中透析液(透析液)的使用流速為: 成人: 500 – 2500 ml/hour 成人一般的流量約為2000至2500毫升/小時，相當於日流量約48至60升。",
+          "content_html": "<p>適用之補利壽B0量取決於電解質的血液濃度、酸鹼平衡、液體平衡和病人的整體臨床狀況補充液和/或透析液的使用量也將取決於治療所需的強度(劑量)。補充液應僅由具重症照護醫學和CRRT(連續腎病替代治療)經驗的醫生開立醫囑並由其確定使用(劑量、輸注速率和累積量)。</p><p>&nbsp;</p><p>一般血液過濾及血液透析過濾治療中補充液的使用流速為:</p><p>成人: 500 – 3000 ml/hour</p><p>&nbsp;</p><p>一般連續性血液透析治療中透析液(透析液)的使用流速為:</p><p>成人: 500 – 2500 ml/hour</p><p>&nbsp;</p><p>成人一般的流量約為2000至2500毫升/小時，相當於日流量約48至60升。</p>",
+          "search_text": "3.1\n用法用量\n適用之補利壽B0量取決於電解質的血液濃度、酸鹼平衡、液體平衡和病人的整體臨床狀況補充液和/或透析液的使用量也將取決於治療所需的強度(劑量)。補充液應僅由具重症照護醫學和CRRT(連續腎病替代治療)經驗的醫生開立醫囑並由其確定使用(劑量、輸注速率和累積量)。 一般血液過濾及血液透析過濾治療中補充液的使用流速為: 成人: 500 – 3000 ml/hour 一般連續性血液透析治療中透析液(透析液)的使用流速為: 成人: 500 – 2500 ml/hour 成人一般的流量約為2000至2500毫升/小時，相當於日流量約48至60升。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.2",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.2",
+          "title": "調製方式",
+          "title_html": "調製方式",
+          "path": [
+            "用法及用量",
+            "調製方式"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.2\n調製方式",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.3",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.3",
+          "title": "特殊族群用法用量",
+          "title_html": "特殊族群用法用量",
+          "path": [
+            "用法及用量",
+            "特殊族群用法用量"
+          ],
+          "content_text": "老年族群 臨床研究和經驗的證據顯示，老年族群的使用與安全性或藥效的差異無關。 兒童族群： 血液過濾和血液透析過濾治療的補充液以及連續性血液透析的透析液(透析液)的流速範圍為： • 兒童(從新生兒至18歲青少年)： 1000至2000 mL/h/1.73 m2。 流速可能需要最高至4,000 mL/h/1.73 m2，特別是較年幼兒童(≤10 kg)。兒童族群的絕對流速(單位mL/h)應一般不超過成人的最高流速。 使用方法 靜脈使用和血液透析治療。 補利壽B0作為補充液時是在血液過濾或血液透析過濾前(稀釋前)或(稀釋後)後，注入體外循環機中。 如需使用前藥品重組的說明，請參閱第15.1 節。",
+          "content_html": "<p>老年族群</p><p>臨床研究和經驗的證據顯示，老年族群的使用與安全性或藥效的差異無關。</p><p>&nbsp;</p><p>兒童族群：</p><p>血液過濾和血液透析過濾治療的補充液以及連續性血液透析的透析液(透析液)的流速範圍為：</p><p>•&nbsp;兒童(從新生兒至18歲青少年)：</p><p>1000至2000 mL/h/1.73 m2。</p><p>流速可能需要最高至4,000 mL/h/1.73 m2，特別是較年幼兒童(≤10 kg)。兒童族群的絕對流速(單位mL/h)應一般不超過成人的最高流速。</p><p>&nbsp;</p><p><strong>使用方法</strong></p><p>靜脈使用和血液透析治療。</p><p>補利壽B0作為補充液時是在血液過濾或血液透析過濾前(稀釋前)或(稀釋後)後，注入體外循環機中。</p><p>&nbsp;</p><p>如需使用前藥品重組的說明，請參閱第15.1&nbsp;節。</p>",
+          "search_text": "3.3\n特殊族群用法用量\n老年族群 臨床研究和經驗的證據顯示，老年族群的使用與安全性或藥效的差異無關。 兒童族群： 血液過濾和血液透析過濾治療的補充液以及連續性血液透析的透析液(透析液)的流速範圍為： • 兒童(從新生兒至18歲青少年)： 1000至2000 mL/h/1.73 m2。 流速可能需要最高至4,000 mL/h/1.73 m2，特別是較年幼兒童(≤10 kg)。兒童族群的絕對流速(單位mL/h)應一般不超過成人的最高流速。 使用方法 靜脈使用和血液透析治療。 補利壽B0作為補充液時是在血液過濾或血液透析過濾前(稀釋前)或(稀釋後)後，注入體外循環機中。 如需使用前藥品重組的說明，請參閱第15.1 節。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "4",
+          "parent_id": null,
+          "level": 1,
+          "number": "4",
+          "title": "禁忌",
+          "title_html": "禁忌",
+          "path": [
+            "禁忌"
+          ],
+          "content_text": "對第1.2節列出的活性物質或任何賦形劑過敏。",
+          "content_html": "<p><i><strong>對第1.2節列出的活性物質或任何賦形劑過敏。</strong></i></p>",
+          "search_text": "4\n禁忌\n對第1.2節列出的活性物質或任何賦形劑過敏。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": true
+          }
+        },
+        {
+          "id": "5",
+          "parent_id": null,
+          "level": 1,
+          "number": "5",
+          "title": "警語及注意事項",
+          "title_html": "警語及注意事項",
+          "path": [
+            "警語及注意事項"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "5\n警語及注意事項",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": true
+          }
+        },
+        {
+          "id": "5.1",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.1",
+          "title": "警語/注意事項",
+          "title_html": "警語/注意事項",
+          "path": [
+            "警語及注意事項",
+            "警語/注意事項"
+          ],
+          "content_text": "警告： 補充液補利壽B0不含鉀。血液透析和/或血液透析治療之前和其間，需監控血鉀濃度。使用前，必須將電解質溶液與緩衝液混合，取得適用血液過濾/血液透析過濾/連續性血液透析的最後溶液。 僅可搭配適當的體外腎臟替代設備使用。 由於該溶液不含葡萄糖，因此給藥可能導致低血糖。應定期監控血糖值。 補利壽 B0 含碳酸氫鹽（碳酸氫鹽）和乳酸鹽（碳酸氫鹽前體），可能影響病人的酸鹼平衡。如果使用溶液治療期間，發生代謝性鹼中毒或惡化，則可能 需要降低給藥率或停止給藥。 使用受污染的血液過濾溶液可會導致敗血症休克和致命病況。 使用的注意事項: 可加熱補利壽B0至37°C，提升病人舒適度。使用前應先加熱溶液，然後再利用乾熱法復原。不應在水中或微波爐中加熱溶液。在溶液和容器允許的情況下，給藥前應視覺檢查溶液顆粒物質和變色狀況。除非溶液透明且密封完好，否則不要使用。 治療前和治療過程中，應全程密切監控電解質和酸鹼平衡。 可將最高達1.2mmol/L的磷酸鹽加到溶液中。如果加入磷酸鉀，則總鉀濃度不應超過4 mEq/L (4 mmol/L)。可能需要補充鉀。 整個治療過程中，應監控病人的血液動力學狀態和液體平衡，並根據需要修正。 兒童族群： 兒童使用本藥物時無特定警告和注意事項。",
+          "content_html": "<p><i><strong>警告：</strong></i></p><p><i><strong>補充液補利壽B0不含鉀。血液透析和/或血液透析治療之前和其間，需監控血鉀濃度。使用前，必須將電解質溶液與緩衝液混合，取得適用血液過濾/血液透析過濾/連續性血液透析的最後溶液。</strong></i></p><p>&nbsp;</p><p><i><strong>僅可搭配適當的體外腎臟替代設備使用。</strong></i></p><p>&nbsp;</p><p><i><strong>由於該溶液不含葡萄糖，因此給藥可能導致低血糖。應定期監控血糖值。</strong></i></p><p>&nbsp;</p><p><i><strong>補利壽 B0&nbsp;含碳酸氫鹽（碳酸氫鹽）和乳酸鹽（碳酸氫鹽前體），可能影響病人的酸鹼平衡。如果使用溶液治療期間，發生代謝性鹼中毒或惡化，則可能</strong></i></p><p><i><strong>需要降低給藥率或停止給藥。</strong></i></p><p>&nbsp;</p><p><i><strong>使用受污染的血液過濾溶液可會導致敗血症休克和致命病況。</strong></i></p><p>&nbsp;</p><p><i><strong>使用的注意事項:</strong></i></p><p><i><strong>可加熱補利壽B0至37°C，提升病人舒適度。使用前應先加熱溶液，然後再利用乾熱法復原。不應在水中或微波爐中加熱溶液。在溶液和容器允許的情況下，給藥前應視覺檢查溶液顆粒物質和變色狀況。除非溶液透明且密封完好，否則不要使用。</strong></i></p><p>&nbsp;</p><p><i><strong>治療前和治療過程中，應全程密切監控電解質和酸鹼平衡。</strong></i></p><p>&nbsp;</p><p><i><strong>可將最高達1.2mmol/L的磷酸鹽加到溶液中。如果加入磷酸鉀，則總鉀濃度不應超過4 mEq/L (4 mmol/L)。可能需要補充鉀。</strong></i></p><p>&nbsp;</p><p><i><strong>整個治療過程中，應監控病人的血液動力學狀態和液體平衡，並根據需要修正。</strong></i></p><p>&nbsp;</p><p><i><strong>兒童族群：</strong></i></p><p><i><strong>兒童使用本藥物時無特定警告和注意事項。</strong></i></p>",
+          "search_text": "5.1\n警語/注意事項\n警告： 補充液補利壽B0不含鉀。血液透析和/或血液透析治療之前和其間，需監控血鉀濃度。使用前，必須將電解質溶液與緩衝液混合，取得適用血液過濾/血液透析過濾/連續性血液透析的最後溶液。 僅可搭配適當的體外腎臟替代設備使用。 由於該溶液不含葡萄糖，因此給藥可能導致低血糖。應定期監控血糖值。 補利壽 B0 含碳酸氫鹽（碳酸氫鹽）和乳酸鹽（碳酸氫鹽前體），可能影響病人的酸鹼平衡。如果使用溶液治療期間，發生代謝性鹼中毒或惡化，則可能 需要降低給藥率或停止給藥。 使用受污染的血液過濾溶液可會導致敗血症休克和致命病況。 使用的注意事項: 可加熱補利壽B0至37°C，提升病人舒適度。使用前應先加熱溶液，然後再利用乾熱法復原。不應在水中或微波爐中加熱溶液。在溶液和容器允許的情況下，給藥前應視覺檢查溶液顆粒物質和變色狀況。除非溶液透明且密封完好，否則不要使用。 治療前和治療過程中，應全程密切監控電解質和酸鹼平衡。 可將最高達1.2mmol/L的磷酸鹽加到溶液中。如果加入磷酸鉀，則總鉀濃度不應超過4 mEq/L (4 mmol/L)。可能需要補充鉀。 整個治療過程中，應監控病人的血液動力學狀態和液體平衡，並根據需要修正。 兒童族群： 兒童使用本藥物時無特定警告和注意事項。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.2",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.2",
+          "title": "藥物濫用及依賴性",
+          "title_html": "藥物濫用及依賴性",
+          "path": [
+            "警語及注意事項",
+            "藥物濫用及依賴性"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "5.2\n藥物濫用及依賴性",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.3",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.3",
+          "title": "操作機械能力",
+          "title_html": "操作機械能力",
+          "path": [
+            "警語及注意事項",
+            "操作機械能力"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "5.3\n操作機械能力",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.4",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.4",
+          "title": "實驗室檢測",
+          "title_html": "實驗室檢測",
+          "path": [
+            "警語及注意事項",
+            "實驗室檢測"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "5.4\n實驗室檢測",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.5",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.5",
+          "title": "其他注意事項",
+          "title_html": "其他注意事項",
+          "path": [
+            "警語及注意事項",
+            "其他注意事項"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "5.5\n其他注意事項",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6",
+          "parent_id": null,
+          "level": 1,
+          "number": "6",
+          "title": "特殊族群注意事項",
+          "title_html": "特殊族群注意事項",
+          "path": [
+            "特殊族群注意事項"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "6\n特殊族群注意事項",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": true
+          }
+        },
+        {
+          "id": "6.1",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.1",
+          "title": "懷孕",
+          "title_html": "懷孕",
+          "path": [
+            "特殊族群注意事項",
+            "懷孕"
+          ],
+          "content_text": "目前針對孕婦或哺乳中婦女使用補利壽B0並無足夠資料，孕婦或哺乳中婦女使用補利壽B0前應先由醫師進行風險及益處的評估。",
+          "content_html": "<p><i><strong>目前針對孕婦或哺乳中婦女使用補利壽B0並無足夠資料，孕婦或哺乳中婦女使用補利壽B0前應先由醫師進行風險及益處的評估。</strong></i></p><p>&nbsp;</p>",
+          "search_text": "6.1\n懷孕\n目前針對孕婦或哺乳中婦女使用補利壽B0並無足夠資料，孕婦或哺乳中婦女使用補利壽B0前應先由醫師進行風險及益處的評估。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.2",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.2",
+          "title": "哺乳",
+          "title_html": "哺乳",
+          "path": [
+            "特殊族群注意事項",
+            "哺乳"
+          ],
+          "content_text": "目前針對孕婦或哺乳中婦女使用補利壽B0並無足夠資料，孕婦或哺乳中婦女使用補利壽B0前應先由醫師進行風險及益處的評估。",
+          "content_html": "<p><i><strong>目前針對孕婦或哺乳中婦女使用補利壽B0並無足夠資料，孕婦或哺乳中婦女使用補利壽B0前應先由醫師進行風險及益處的評估。</strong></i></p><p>&nbsp;</p>",
+          "search_text": "6.2\n哺乳\n目前針對孕婦或哺乳中婦女使用補利壽B0並無足夠資料，孕婦或哺乳中婦女使用補利壽B0前應先由醫師進行風險及益處的評估。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.3",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.3",
+          "title": "有生育能力的女性與男性",
+          "title_html": "有生育能力的女性與男性",
+          "path": [
+            "特殊族群注意事項",
+            "有生育能力的女性與男性"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "6.3\n有生育能力的女性與男性",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.4",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.4",
+          "title": "小兒",
+          "title_html": "小兒",
+          "path": [
+            "特殊族群注意事項",
+            "小兒"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "6.4\n小兒",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.5",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.5",
+          "title": "老年人",
+          "title_html": "老年人",
+          "path": [
+            "特殊族群注意事項",
+            "老年人"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "6.5\n老年人",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.6",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.6",
+          "title": "肝功能不全",
+          "title_html": "肝功能不全",
+          "path": [
+            "特殊族群注意事項",
+            "肝功能不全"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "6.6\n肝功能不全",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.7",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.7",
+          "title": "腎功能不全",
+          "title_html": "腎功能不全",
+          "path": [
+            "特殊族群注意事項",
+            "腎功能不全"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "6.7\n腎功能不全",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.8",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.8",
+          "title": "其他族群",
+          "title_html": "其他族群",
+          "path": [
+            "特殊族群注意事項",
+            "其他族群"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "6.8\n其他族群",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "7",
+          "parent_id": null,
+          "level": 1,
+          "number": "7",
+          "title": "交互作用",
+          "title_html": "交互作用",
+          "path": [
+            "交互作用"
+          ],
+          "content_text": "可透析/可過濾之藥物在血液中的濃度可能會在治療過程中降低。如有需要，應提供矯正性的治療，使透析治療過程中流失的藥物達到其理想的血中濃度。 透過血液過濾和血液透析液的正確劑量和精確監控，可避免因電解質和/或酸鹼失衡而與其他藥物的交互作用。 然而，下列的交互作用是可以預期的： • 低血鉀時會增加洋地黃引起心律不整的風險。 • 維生素Ｄ或維生素D類似物含鈣藥物(例如接受檸檬酸鹽抗凝並以碳酸鈣作為磷酸鹽結合劑的CRRT病人為維持鈣穩定而服用氯化鈣或葡萄糖酸鈣)會增加高血鈣症的風險。 • CRRT 溶液或治療期間給予的其他液體內含額外的碳酸氫鈉(或其他緩衝源）可能會增加代謝性鹼中毒的風險。 不相容性 在沒有相容性實驗下，本產品不能與其他藥品混合。 醫師有責任藉由檢視最終顏色變化和／或沉澱現象，不可溶物質或結晶來判斷欲添加藥品與補利壽B0是否不相容。請務必參考欲添加藥品之使用指導。 在添加藥品前，請確認該藥品在補利壽B0的pH值下(混合後組成物之pH值為7.0到8.5)在水中是可以溶解及穩定的。 可相容的藥品必須加入混合後的組成物中，且須馬上使用。",
+          "content_html": "<p><i><strong>可透析/可過濾之藥物在血液中的濃度可能會在治療過程中降低。如有需要，應提供矯正性的治療，使透析治療過程中流失的藥物達到其理想的血中濃度。</strong></i></p><p>&nbsp;</p><p><i><strong>透過血液過濾和血液透析液的正確劑量和精確監控，可避免因電解質和/或酸鹼失衡而與其他藥物的交互作用。</strong></i></p><p>&nbsp;</p><p><i><strong>然而，下列的交互作用是可以預期的：</strong></i></p><p><i><strong>•&nbsp;低血鉀時會增加洋地黃引起心律不整的風險。</strong></i></p><p>&nbsp;</p><p><i><strong>•&nbsp;維生素Ｄ或維生素D類似物含鈣藥物(例如接受檸檬酸鹽抗凝並以碳酸鈣作為磷酸鹽結合劑的CRRT病人為維持鈣穩定而服用氯化鈣或葡萄糖酸鈣)會增加高血鈣症的風險。</strong></i></p><p><i><strong>• CRRT&nbsp;溶液或治療期間給予的其他液體內含額外的碳酸氫鈉(或其他緩衝源）可能會增加代謝性鹼中毒的風險。</strong></i></p><p>&nbsp;</p><p><i><strong>不相容性</strong></i></p><p><i><strong>在沒有相容性實驗下，本產品不能與其他藥品混合。</strong></i></p><p><i><strong>醫師有責任藉由檢視最終顏色變化和／或沉澱現象，不可溶物質或結晶來判斷欲添加藥品與補利壽B0是否不相容。請務必參考欲添加藥品之使用指導。</strong></i></p><p>&nbsp;</p><p><i><strong>在添加藥品前，請確認該藥品在補利壽B0的pH值下(混合後組成物之pH值為7.0到8.5)在水中是可以溶解及穩定的。</strong></i></p><p><i><strong>可相容的藥品必須加入混合後的組成物中，且須馬上使用。</strong></i></p>",
+          "search_text": "7\n交互作用\n可透析/可過濾之藥物在血液中的濃度可能會在治療過程中降低。如有需要，應提供矯正性的治療，使透析治療過程中流失的藥物達到其理想的血中濃度。 透過血液過濾和血液透析液的正確劑量和精確監控，可避免因電解質和/或酸鹼失衡而與其他藥物的交互作用。 然而，下列的交互作用是可以預期的： • 低血鉀時會增加洋地黃引起心律不整的風險。 • 維生素Ｄ或維生素D類似物含鈣藥物(例如接受檸檬酸鹽抗凝並以碳酸鈣作為磷酸鹽結合劑的CRRT病人為維持鈣穩定而服用氯化鈣或葡萄糖酸鈣)會增加高血鈣症的風險。 • CRRT 溶液或治療期間給予的其他液體內含額外的碳酸氫鈉(或其他緩衝源）可能會增加代謝性鹼中毒的風險。 不相容性 在沒有相容性實驗下，本產品不能與其他藥品混合。 醫師有責任藉由檢視最終顏色變化和／或沉澱現象，不可溶物質或結晶來判斷欲添加藥品與補利壽B0是否不相容。請務必參考欲添加藥品之使用指導。 在添加藥品前，請確認該藥品在補利壽B0的pH值下(混合後組成物之pH值為7.0到8.5)在水中是可以溶解及穩定的。 可相容的藥品必須加入混合後的組成物中，且須馬上使用。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": true
+          }
+        },
+        {
+          "id": "8",
+          "parent_id": null,
+          "level": 1,
+          "number": "8",
+          "title": "副作用/不良反應",
+          "title_html": "副作用/不良反應",
+          "path": [
+            "副作用/不良反應"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "8\n副作用/不良反應",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": true
+          }
+        },
+        {
+          "id": "8.1",
+          "parent_id": "8",
+          "level": 2,
+          "number": "8.1",
+          "title": "臨床重要副作用/不良反應",
+          "title_html": "臨床重要副作用/不良反應",
+          "path": [
+            "副作用/不良反應",
+            "臨床重要副作用/不良反應"
+          ],
+          "content_text": "可能會發生一些與透析治療有關的副作用，如: • 電解質失衡，例如：低磷酸鹽血症、低血鉀症 • 酸鹼平衡 失調 • 體液失調 • 低血壓 • 噁心 • 嘔吐 • 肌肉痙攣。 因為本溶液不含鉀，應特別注意低血鉀的病人（請參閱第5.1節使用警告與注意事項）。 如果有任何副作用或此單張未提及的副作用發生，請立刻告知醫師或護士或藥師。",
+          "content_html": "<p><i><strong>可能會發生一些與透析治療有關的副作用，如:</strong></i></p><p><i><strong>•&nbsp;電解質失衡，例如：低磷酸鹽血症、低血鉀症</strong></i></p><p><i><strong>•&nbsp;酸鹼平衡&nbsp;失調</strong></i></p><p><i><strong>•&nbsp;體液失調</strong></i></p><p><i><strong>•&nbsp;低血壓</strong></i></p><p><i><strong>•&nbsp;噁心</strong></i></p><p><i><strong>•&nbsp;嘔吐</strong></i></p><p><i><strong>•&nbsp;肌肉痙攣。</strong></i></p><p>&nbsp;</p><p><i><strong>因為本溶液不含鉀，應特別注意低血鉀的病人（請參閱第5.1節使用警告與注意事項）。</strong></i></p><p><i><strong>如果有任何副作用或此單張未提及的副作用發生，請立刻告知醫師或護士或藥師。</strong></i></p>",
+          "search_text": "8.1\n臨床重要副作用/不良反應\n可能會發生一些與透析治療有關的副作用，如: • 電解質失衡，例如：低磷酸鹽血症、低血鉀症 • 酸鹼平衡 失調 • 體液失調 • 低血壓 • 噁心 • 嘔吐 • 肌肉痙攣。 因為本溶液不含鉀，應特別注意低血鉀的病人（請參閱第5.1節使用警告與注意事項）。 如果有任何副作用或此單張未提及的副作用發生，請立刻告知醫師或護士或藥師。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "8.2",
+          "parent_id": "8",
+          "level": 2,
+          "number": "8.2",
+          "title": "臨床試驗經驗",
+          "title_html": "臨床試驗經驗",
+          "path": [
+            "副作用/不良反應",
+            "臨床試驗經驗"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "8.2\n臨床試驗經驗",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "8.3",
+          "parent_id": "8",
+          "level": 2,
+          "number": "8.3",
+          "title": "上市後經驗",
+          "title_html": "上市後經驗",
+          "path": [
+            "副作用/不良反應",
+            "上市後經驗"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "8.3\n上市後經驗",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "9",
+          "parent_id": null,
+          "level": 1,
+          "number": "9",
+          "title": "過量",
+          "title_html": "過量",
+          "path": [
+            "過量"
+          ],
+          "content_text": "只要正確的進行治療且密切監控病人的液體平衡、電解質及酸鹼平衡便不會發生補利壽B0補充液過量的情形。如果發生血容量過高或低血容量異常，應立即矯正。 如果出現電解質失衡和酸鹼平衡異常（如代謝性鹼中毒、低磷血症、低血鉀症等），應立即停止用藥。沒有藥物過量的特定解毒劑。可透過治療期間密切監控和適當補充，將風險降至最低（見第 5.1 節）。 過量會有嚴重的後果，如鬱血性心臟衰竭、電解質或酸鹼失調。",
+          "content_html": "<p><i><strong>只要正確的進行治療且密切監控病人的液體平衡、電解質及酸鹼平衡便不會發生補利壽B0補充液過量的情形。如果發生血容量過高或低血容量異常，應立即矯正。</strong></i></p><p>&nbsp;</p><p><i><strong>如果出現電解質失衡和酸鹼平衡異常（如代謝性鹼中毒、低磷血症、低血鉀症等），應立即停止用藥。沒有藥物過量的特定解毒劑。可透過治療期間密切監控和適當補充，將風險降至最低（見第 5.1&nbsp;節）。</strong></i></p><p>&nbsp;</p><p><i><strong>過量會有嚴重的後果，如鬱血性心臟衰竭、電解質或酸鹼失調。</strong></i></p>",
+          "search_text": "9\n過量\n只要正確的進行治療且密切監控病人的液體平衡、電解質及酸鹼平衡便不會發生補利壽B0補充液過量的情形。如果發生血容量過高或低血容量異常，應立即矯正。 如果出現電解質失衡和酸鹼平衡異常（如代謝性鹼中毒、低磷血症、低血鉀症等），應立即停止用藥。沒有藥物過量的特定解毒劑。可透過治療期間密切監控和適當補充，將風險降至最低（見第 5.1 節）。 過量會有嚴重的後果，如鬱血性心臟衰竭、電解質或酸鹼失調。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": true
+          }
+        },
+        {
+          "id": "10",
+          "parent_id": null,
+          "level": 1,
+          "number": "10",
+          "title": "藥理特性",
+          "title_html": "藥理特性",
+          "path": [
+            "藥理特性"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "10\n藥理特性",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "10.1",
+          "parent_id": "10",
+          "level": 2,
+          "number": "10.1",
+          "title": "作用機轉",
+          "title_html": "作用機轉",
+          "path": [
+            "藥理特性",
+            "作用機轉"
+          ],
+          "content_text": "目前尚無資訊",
+          "content_html": "<p>目前尚無資訊</p>",
+          "search_text": "10.1\n作用機轉\n目前尚無資訊",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "10.2",
+          "parent_id": "10",
+          "level": 2,
+          "number": "10.2",
+          "title": "藥效藥理特性",
+          "title_html": "藥效藥理特性",
+          "path": [
+            "藥理特性",
+            "藥效藥理特性"
+          ],
+          "content_text": "藥理治療群:血液過濾液 ATC code: B05ZB 補利壽B0是沒有藥理活性的。鈉、鈣、鎂及氯離子的濃度與血漿中生理的濃度類似。本溶液是用來取代在血液過濾中移除的水及電解質或是在血液透析過濾或連續性血液透析中作為合適的交換媒介。 重碳酸鹽是作為鹼性緩衝溶液。",
+          "content_html": "<p>藥理治療群:血液過濾液</p><p>ATC code: B05ZB</p><p>補利壽B0是沒有藥理活性的。鈉、鈣、鎂及氯離子的濃度與血漿中生理的濃度類似。本溶液是用來取代在血液過濾中移除的水及電解質或是在血液透析過濾或連續性血液透析中作為合適的交換媒介。</p><p>&nbsp;</p><p>重碳酸鹽是作為鹼性緩衝溶液。</p>",
+          "search_text": "10.2\n藥效藥理特性\n藥理治療群:血液過濾液 ATC code: B05ZB 補利壽B0是沒有藥理活性的。鈉、鈣、鎂及氯離子的濃度與血漿中生理的濃度類似。本溶液是用來取代在血液過濾中移除的水及電解質或是在血液透析過濾或連續性血液透析中作為合適的交換媒介。 重碳酸鹽是作為鹼性緩衝溶液。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "10.3",
+          "parent_id": "10",
+          "level": 2,
+          "number": "10.3",
+          "title": "臨床前安全性資料",
+          "title_html": "臨床前安全性資料",
+          "path": [
+            "藥理特性",
+            "臨床前安全性資料"
+          ],
+          "content_text": "無關。本產品中的活性物質是沒有藥理活性的，而且濃度是與生理血漿中的濃度類似。",
+          "content_html": "<p>無關。本產品中的活性物質是沒有藥理活性的，而且濃度是與生理血漿中的濃度類似。</p>",
+          "search_text": "10.3\n臨床前安全性資料\n無關。本產品中的活性物質是沒有藥理活性的，而且濃度是與生理血漿中的濃度類似。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "11",
+          "parent_id": null,
+          "level": 1,
+          "number": "11",
+          "title": "藥物動力學特性",
+          "title_html": "藥物動力學特性",
+          "path": [
+            "藥物動力學特性"
+          ],
+          "content_text": "無關。本產品中的活性物質是沒有藥理活性的，而且濃度是與生理血漿中的濃度類似。",
+          "content_html": "<p>無關。本產品中的活性物質是沒有藥理活性的，而且濃度是與生理血漿中的濃度類似。</p>",
+          "search_text": "11\n藥物動力學特性\n無關。本產品中的活性物質是沒有藥理活性的，而且濃度是與生理血漿中的濃度類似。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "12",
+          "parent_id": null,
+          "level": 1,
+          "number": "12",
+          "title": "臨床試驗資料",
+          "title_html": "臨床試驗資料",
+          "path": [
+            "臨床試驗資料"
+          ],
+          "content_text": "目前尚無資訊",
+          "content_html": "<p>目前尚無資訊</p>",
+          "search_text": "12\n臨床試驗資料\n目前尚無資訊",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "13",
+          "parent_id": null,
+          "level": 1,
+          "number": "13",
+          "title": "包裝及儲存",
+          "title_html": "包裝及儲存",
+          "path": [
+            "包裝及儲存"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "13\n包裝及儲存",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "13.1",
+          "parent_id": "13",
+          "level": 2,
+          "number": "13.1",
+          "title": "包裝",
+          "title_html": "包裝",
+          "path": [
+            "包裝及儲存",
+            "包裝"
+          ],
+          "content_text": "容器材質為polyolefine (polypropylene based, multilayer laminates)材質，且容器為兩袋裝(250毫升+4750毫升)。容器內的兩袋由一可撕開式封口分開。 Ｂ大袋(4750毫升)備有一注射口供需添加至混合後溶液的藥品使用，且另備有一luer式接頭以將液袋與適用的補充液/透析液迴路管連接。 液袋由多層共聚物製成之透明外袋所包覆。",
+          "content_html": "<p>容器材質為polyolefine (polypropylene based, multilayer laminates)材質，且容器為兩袋裝(250毫升+4750毫升)。容器內的兩袋由一可撕開式封口分開。</p><p>Ｂ大袋(4750毫升)備有一注射口供需添加至混合後溶液的藥品使用，且另備有一luer式接頭以將液袋與適用的補充液/透析液迴路管連接。</p><p>液袋由多層共聚物製成之透明外袋所包覆。</p>",
+          "search_text": "13.1\n包裝\n容器材質為polyolefine (polypropylene based, multilayer laminates)材質，且容器為兩袋裝(250毫升+4750毫升)。容器內的兩袋由一可撕開式封口分開。 Ｂ大袋(4750毫升)備有一注射口供需添加至混合後溶液的藥品使用，且另備有一luer式接頭以將液袋與適用的補充液/透析液迴路管連接。 液袋由多層共聚物製成之透明外袋所包覆。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "13.2",
+          "parent_id": "13",
+          "level": 2,
+          "number": "13.2",
+          "title": "效期",
+          "title_html": "效期",
+          "path": [
+            "包裝及儲存",
+            "效期"
+          ],
+          "content_text": "保存期限請詳見標籤和包裝袋，如超過補利壽B0保存期限請勿使用。 混合後的組成物在使用中的化學及物理穩定性已經過24小時+22℃的測試。從微生物的觀點，混合後的溶液在開封後(即連接至迴路管)且有碳酸氫鹽產生後，應馬上使用。使用中保存的次數及使用前的狀態皆為使用者的責任且一般包含治療時間不能超過24小時。",
+          "content_html": "<p>保存期限請詳見標籤和包裝袋，如超過補利壽B0保存期限請勿使用。</p><p>混合後的組成物在使用中的化學及物理穩定性已經過24小時+22℃的測試。從微生物的觀點，混合後的溶液在開封後(即連接至迴路管)且有碳酸氫鹽產生後，應馬上使用。使用中保存的次數及使用前的狀態皆為使用者的責任且一般包含治療時間不能超過24小時。</p>",
+          "search_text": "13.2\n效期\n保存期限請詳見標籤和包裝袋，如超過補利壽B0保存期限請勿使用。 混合後的組成物在使用中的化學及物理穩定性已經過24小時+22℃的測試。從微生物的觀點，混合後的溶液在開封後(即連接至迴路管)且有碳酸氫鹽產生後，應馬上使用。使用中保存的次數及使用前的狀態皆為使用者的責任且一般包含治療時間不能超過24小時。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "13.3",
+          "parent_id": "13",
+          "level": 2,
+          "number": "13.3",
+          "title": "儲存條件",
+          "title_html": "儲存條件",
+          "path": [
+            "包裝及儲存",
+            "儲存條件"
+          ],
+          "content_text": "存放於+30℃以下，勿冷藏或冷凍。 每一箱包含2袋。",
+          "content_html": "<p>存放於+30℃以下，勿冷藏或冷凍。</p><p>每一箱包含2袋。</p>",
+          "search_text": "13.3\n儲存條件\n存放於+30℃以下，勿冷藏或冷凍。 每一箱包含2袋。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "13.4",
+          "parent_id": "13",
+          "level": 2,
+          "number": "13.4",
+          "title": "儲存注意事項",
+          "title_html": "儲存注意事項",
+          "path": [
+            "包裝及儲存",
+            "儲存注意事項"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "13.4\n儲存注意事項",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "14",
+          "parent_id": null,
+          "level": 1,
+          "number": "14",
+          "title": "病人使用須知",
+          "title_html": "病人使用須知",
+          "path": [
+            "病人使用須知"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "14\n病人使用須知",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "15",
+          "parent_id": null,
+          "level": 1,
+          "number": "15",
+          "title": "其他",
+          "title_html": "其他",
+          "path": [
+            "其他"
+          ],
+          "content_text": "在供病人使用前，請先撕開封口以將電解質溶液加入緩衝液中。 病人使用的全程需採無菌技術。 僅在溶液透明清澈、密封完整且封口未破且包覆完整時才可使用。 用力壓住袋子，測試是否有洩漏。如發生洩漏，請立即棄置溶液，因為已無法保證其無菌狀態。 大袋有注射口，方便重組溶液後可能需添加的其他必要的藥物。 在添加物質或藥物前，請確認在補利壽B0中可溶解及穩定且其pH值範圍適當(混合後組成物之pH值為7.0到8.5)。 添加劑可能不相容。請務必參考欲添加藥品之使用指導和相關文獻。添加後，如果變色和/或出現沉澱物、無法溶解複合物或晶體，請勿使用。 倒入添加劑時，請確實攪拌溶液。 添加劑的加入及混合，一律必須在將溶液袋連接到體外迴路前進行。 以一可撕開式封口分開兩袋，請遵循下列的使用指導： I.在使用前才將外袋移除並將兩袋溶液混合。雙手拿小袋並擠壓小袋，直到兩袋間的封口出現裂縫。 II.雙手擠壓大袋，直到兩袋間的封口完全打開。 III.搖晃液袋以確保大小袋內的溶液完全混合。現在即可使用溶液並懸掛在器材上。 IV.透析液或補充液迴路管可連接至兩個中任一個開口。 IV.a 如果使用luer式接頭，以無菌技術旋轉拉開以移除蓋子，按壓並旋轉，將透析液迴路管的公luer式接頭連接至袋上的母luer式接頭。確保接頭卡至定位並旋緊。現在接頭已打開。請確認液體流動順暢。(參見下圖IV.a)。當透析或置換管路與luer式接頭分離時，接頭將閉鎖，而且溶液會停止流動。Luer式接頭為無針頭可擦拭型(swababble)端口。 IV.b 如果使用注射口，請先移除可折蓋。再將穿刺針穿過橡膠片。請確認液體 流動順暢。注射口為可擦拭端口。 混合後的溶液應馬上使用。如果沒有馬上使用，在將電解質溶液加入緩衝液後，混合後的溶液需要在24小時內使用(包含治療時間)。 混合後的溶液僅供單次使用。使用後立即丟棄任何未使用的溶液。",
+          "content_html": "<p>在供病人使用前，請先撕開封口以將電解質溶液加入緩衝液中。</p><p>&nbsp;</p><p>病人使用的全程需採無菌技術。</p><p>&nbsp;</p><p>僅在溶液透明清澈、密封完整且封口未破且包覆完整時才可使用。</p><p>&nbsp;</p><p>用力壓住袋子，測試是否有洩漏。如發生洩漏，請立即棄置溶液，因為已無法保證其無菌狀態。</p><p>&nbsp;</p><p>大袋有注射口，方便重組溶液後可能需添加的其他必要的藥物。</p><p>&nbsp;</p><p>在添加物質或藥物前，請確認在補利壽B0中可溶解及穩定且其pH值範圍適當(混合後組成物之pH值為7.0到8.5)。</p><p>&nbsp;</p><p>添加劑可能不相容。請務必參考欲添加藥品之使用指導和相關文獻。添加後，如果變色和/或出現沉澱物、無法溶解複合物或晶體，請勿使用。</p><p>&nbsp;</p><p>倒入添加劑時，請確實攪拌溶液。</p><p>添加劑的加入及混合，一律必須在將溶液袋連接到體外迴路前進行。</p><p>&nbsp;</p><p>以一可撕開式封口分開兩袋，請遵循下列的使用指導：</p><p>&nbsp;</p><p>I.在使用前才將外袋移除並將兩袋溶液混合。雙手拿小袋並擠壓小袋，直到兩袋間的封口出現裂縫。</p><p>II.雙手擠壓大袋，直到兩袋間的封口完全打開。</p><p>III.搖晃液袋以確保大小袋內的溶液完全混合。現在即可使用溶液並懸掛在器材上。</p><p>IV.透析液或補充液迴路管可連接至兩個中任一個開口。</p><p>IV.a&nbsp;如果使用luer式接頭，以無菌技術旋轉拉開以移除蓋子，按壓並旋轉，將透析液迴路管的公luer式接頭連接至袋上的母luer式接頭。確保接頭卡至定位並旋緊。現在接頭已打開。請確認液體流動順暢。(參見下圖IV.a)。當透析或置換管路與luer式接頭分離時，接頭將閉鎖，而且溶液會停止流動。Luer式接頭為無針頭可擦拭型(swababble)端口。</p><p>IV.b&nbsp;如果使用注射口，請先移除可折蓋。再將穿刺針穿過橡膠片。請確認液體&nbsp;流動順暢。<span style=\"color:Black;\">注射口為可擦拭端口。</span></p><p>&nbsp;</p><p>混合後的溶液應馬上使用。如果沒有馬上使用，在將電解質溶液加入緩衝液後，混合後的溶液需要在24小時內使用(包含治療時間)。</p><p>&nbsp;</p><p>混合後的溶液僅供單次使用。使用後立即丟棄任何未使用的溶液。</p><p>&nbsp;</p>",
+          "search_text": "15\n其他\n在供病人使用前，請先撕開封口以將電解質溶液加入緩衝液中。 病人使用的全程需採無菌技術。 僅在溶液透明清澈、密封完整且封口未破且包覆完整時才可使用。 用力壓住袋子，測試是否有洩漏。如發生洩漏，請立即棄置溶液，因為已無法保證其無菌狀態。 大袋有注射口，方便重組溶液後可能需添加的其他必要的藥物。 在添加物質或藥物前，請確認在補利壽B0中可溶解及穩定且其pH值範圍適當(混合後組成物之pH值為7.0到8.5)。 添加劑可能不相容。請務必參考欲添加藥品之使用指導和相關文獻。添加後，如果變色和/或出現沉澱物、無法溶解複合物或晶體，請勿使用。 倒入添加劑時，請確實攪拌溶液。 添加劑的加入及混合，一律必須在將溶液袋連接到體外迴路前進行。 以一可撕開式封口分開兩袋，請遵循下列的使用指導： I.在使用前才將外袋移除並將兩袋溶液混合。雙手拿小袋並擠壓小袋，直到兩袋間的封口出現裂縫。 II.雙手擠壓大袋，直到兩袋間的封口完全打開。 III.搖晃液袋以確保大小袋內的溶液完全混合。現在即可使用溶液並懸掛在器材上。 IV.透析液或補充液迴路管可連接至兩個中任一個開口。 IV.a 如果使用luer式接頭，以無菌技術旋轉拉開以移除蓋子，按壓並旋轉，將透析液迴路管的公luer式接頭連接至袋上的母luer式接頭。確保接頭卡至定位並旋緊。現在接頭已打開。請確認液體流動順暢。(參見下圖IV.a)。當透析或置換管路與luer式接頭分離時，接頭將閉鎖，而且溶液會停止流動。Luer式接頭為無針頭可擦拭型(swababble)端口。 IV.b 如果使用注射口，請先移除可折蓋。再將穿刺針穿過橡膠片。請確認液體 流動順暢。注射口為可擦拭端口。 混合後的溶液應馬上使用。如果沒有馬上使用，在將電解質溶液加入緩衝液後，混合後的溶液需要在24小時內使用(包含治療時間)。 混合後的溶液僅供單次使用。使用後立即丟棄任何未使用的溶液。",
+          "images": [
+            {
+              "filename": "",
+              "encoding": "base64",
+              "encoded_characters": 89100
+            }
+          ],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        }
+      ],
+      "full_text": "1\n性狀\n1.1\n有效成分及含量\n混合前主成份 每1000毫升電解質溶液(A小袋)含: 活性物質: Calcium Chloride, 2 H2O 5.145克 Magnesium chloride, 6 H2O 2.033克 Lactic acid 5.4克 每1000 毫升緩衝液(B大袋)含: 活性物質: Sodium hydrogen carbonate 3.09克 Sodium chloride 6.45克 混合後主成份 混合小袋及大袋後之混合後離子組成為: 單位 單位 毫摩爾/升 毫當量/升 Calcium Ca2+ 1.75 3.50 Magnesium Mg2+ 0.5 1.0 Sodium Na+ 140 140 Chloride Cl- 109.5 109.5 Lactate 3 3 Hydrogen carbonate HCO3- 32 32 滲透壓理論值為 287 mOsm/l\n1.2\n賦形劑\nA小袋： 注射用水 B大袋： 注射用水、二氧化碳\n1.3\n劑型\n透析用液劑。 混合後之溶液呈透明無色狀。\n1.4\n藥品外觀\n補利壽B0血液過濾及血液透析包含兩個袋子，小袋(A小袋)包含電解質溶液而大袋(B大袋)包含緩衝液。\n2\n適應症\n連續性血液過濾或連續性血液透析過濾所使用的補充液，連續性血液透析或連續性血液透析過濾所使用之透析液。\n3\n用法及用量\n3.1\n用法用量\n適用之補利壽B0量取決於電解質的血液濃度、酸鹼平衡、液體平衡和病人的整體臨床狀況補充液和/或透析液的使用量也將取決於治療所需的強度(劑量)。補充液應僅由具重症照護醫學和CRRT(連續腎病替代治療)經驗的醫生開立醫囑並由其確定使用(劑量、輸注速率和累積量)。 一般血液過濾及血液透析過濾治療中補充液的使用流速為: 成人: 500 – 3000 ml/hour 一般連續性血液透析治療中透析液(透析液)的使用流速為: 成人: 500 – 2500 ml/hour 成人一般的流量約為2000至2500毫升/小時，相當於日流量約48至60升。\n3.2\n調製方式\n3.3\n特殊族群用法用量\n老年族群 臨床研究和經驗的證據顯示，老年族群的使用與安全性或藥效的差異無關。 兒童族群： 血液過濾和血液透析過濾治療的補充液以及連續性血液透析的透析液(透析液)的流速範圍為： • 兒童(從新生兒至18歲青少年)： 1000至2000 mL/h/1.73 m2。 流速可能需要最高至4,000 mL/h/1.73 m2，特別是較年幼兒童(≤10 kg)。兒童族群的絕對流速(單位mL/h)應一般不超過成人的最高流速。 使用方法 靜脈使用和血液透析治療。 補利壽B0作為補充液時是在血液過濾或血液透析過濾前(稀釋前)或(稀釋後)後，注入體外循環機中。 如需使用前藥品重組的說明，請參閱第15.1 節。\n4\n禁忌\n對第1.2節列出的活性物質或任何賦形劑過敏。\n5\n警語及注意事項\n5.1\n警語/注意事項\n警告： 補充液補利壽B0不含鉀。血液透析和/或血液透析治療之前和其間，需監控血鉀濃度。使用前，必須將電解質溶液與緩衝液混合，取得適用血液過濾/血液透析過濾/連續性血液透析的最後溶液。 僅可搭配適當的體外腎臟替代設備使用。 由於該溶液不含葡萄糖，因此給藥可能導致低血糖。應定期監控血糖值。 補利壽 B0 含碳酸氫鹽（碳酸氫鹽）和乳酸鹽（碳酸氫鹽前體），可能影響病人的酸鹼平衡。如果使用溶液治療期間，發生代謝性鹼中毒或惡化，則可能 需要降低給藥率或停止給藥。 使用受污染的血液過濾溶液可會導致敗血症休克和致命病況。 使用的注意事項: 可加熱補利壽B0至37°C，提升病人舒適度。使用前應先加熱溶液，然後再利用乾熱法復原。不應在水中或微波爐中加熱溶液。在溶液和容器允許的情況下，給藥前應視覺檢查溶液顆粒物質和變色狀況。除非溶液透明且密封完好，否則不要使用。 治療前和治療過程中，應全程密切監控電解質和酸鹼平衡。 可將最高達1.2mmol/L的磷酸鹽加到溶液中。如果加入磷酸鉀，則總鉀濃度不應超過4 mEq/L (4 mmol/L)。可能需要補充鉀。 整個治療過程中，應監控病人的血液動力學狀態和液體平衡，並根據需要修正。 兒童族群： 兒童使用本藥物時無特定警告和注意事項。\n5.2\n藥物濫用及依賴性\n5.3\n操作機械能力\n5.4\n實驗室檢測\n5.5\n其他注意事項\n6\n特殊族群注意事項\n6.1\n懷孕\n目前針對孕婦或哺乳中婦女使用補利壽B0並無足夠資料，孕婦或哺乳中婦女使用補利壽B0前應先由醫師進行風險及益處的評估。\n6.2\n哺乳\n目前針對孕婦或哺乳中婦女使用補利壽B0並無足夠資料，孕婦或哺乳中婦女使用補利壽B0前應先由醫師進行風險及益處的評估。\n6.3\n有生育能力的女性與男性\n6.4\n小兒\n6.5\n老年人\n6.6\n肝功能不全\n6.7\n腎功能不全\n6.8\n其他族群\n7\n交互作用\n可透析/可過濾之藥物在血液中的濃度可能會在治療過程中降低。如有需要，應提供矯正性的治療，使透析治療過程中流失的藥物達到其理想的血中濃度。 透過血液過濾和血液透析液的正確劑量和精確監控，可避免因電解質和/或酸鹼失衡而與其他藥物的交互作用。 然而，下列的交互作用是可以預期的： • 低血鉀時會增加洋地黃引起心律不整的風險。 • 維生素Ｄ或維生素D類似物含鈣藥物(例如接受檸檬酸鹽抗凝並以碳酸鈣作為磷酸鹽結合劑的CRRT病人為維持鈣穩定而服用氯化鈣或葡萄糖酸鈣)會增加高血鈣症的風險。 • CRRT 溶液或治療期間給予的其他液體內含額外的碳酸氫鈉(或其他緩衝源）可能會增加代謝性鹼中毒的風險。 不相容性 在沒有相容性實驗下，本產品不能與其他藥品混合。 醫師有責任藉由檢視最終顏色變化和／或沉澱現象，不可溶物質或結晶來判斷欲添加藥品與補利壽B0是否不相容。請務必參考欲添加藥品之使用指導。 在添加藥品前，請確認該藥品在補利壽B0的pH值下(混合後組成物之pH值為7.0到8.5)在水中是可以溶解及穩定的。 可相容的藥品必須加入混合後的組成物中，且須馬上使用。\n8\n副作用/不良反應\n8.1\n臨床重要副作用/不良反應\n可能會發生一些與透析治療有關的副作用，如: • 電解質失衡，例如：低磷酸鹽血症、低血鉀症 • 酸鹼平衡 失調 • 體液失調 • 低血壓 • 噁心 • 嘔吐 • 肌肉痙攣。 因為本溶液不含鉀，應特別注意低血鉀的病人（請參閱第5.1節使用警告與注意事項）。 如果有任何副作用或此單張未提及的副作用發生，請立刻告知醫師或護士或藥師。\n8.2\n臨床試驗經驗\n8.3\n上市後經驗\n9\n過量\n只要正確的進行治療且密切監控病人的液體平衡、電解質及酸鹼平衡便不會發生補利壽B0補充液過量的情形。如果發生血容量過高或低血容量異常，應立即矯正。 如果出現電解質失衡和酸鹼平衡異常（如代謝性鹼中毒、低磷血症、低血鉀症等），應立即停止用藥。沒有藥物過量的特定解毒劑。可透過治療期間密切監控和適當補充，將風險降至最低（見第 5.1 節）。 過量會有嚴重的後果，如鬱血性心臟衰竭、電解質或酸鹼失調。\n10\n藥理特性\n10.1\n作用機轉\n目前尚無資訊\n10.2\n藥效藥理特性\n藥理治療群:血液過濾液 ATC code: B05ZB 補利壽B0是沒有藥理活性的。鈉、鈣、鎂及氯離子的濃度與血漿中生理的濃度類似。本溶液是用來取代在血液過濾中移除的水及電解質或是在血液透析過濾或連續性血液透析中作為合適的交換媒介。 重碳酸鹽是作為鹼性緩衝溶液。\n10.3\n臨床前安全性資料\n無關。本產品中的活性物質是沒有藥理活性的，而且濃度是與生理血漿中的濃度類似。\n11\n藥物動力學特性\n無關。本產品中的活性物質是沒有藥理活性的，而且濃度是與生理血漿中的濃度類似。\n12\n臨床試驗資料\n目前尚無資訊\n13\n包裝及儲存\n13.1\n包裝\n容器材質為polyolefine (polypropylene based, multilayer laminates)材質，且容器為兩袋裝(250毫升+4750毫升)。容器內的兩袋由一可撕開式封口分開。 Ｂ大袋(4750毫升)備有一注射口供需添加至混合後溶液的藥品使用，且另備有一luer式接頭以將液袋與適用的補充液/透析液迴路管連接。 液袋由多層共聚物製成之透明外袋所包覆。\n13.2\n效期\n保存期限請詳見標籤和包裝袋，如超過補利壽B0保存期限請勿使用。 混合後的組成物在使用中的化學及物理穩定性已經過24小時+22℃的測試。從微生物的觀點，混合後的溶液在開封後(即連接至迴路管)且有碳酸氫鹽產生後，應馬上使用。使用中保存的次數及使用前的狀態皆為使用者的責任且一般包含治療時間不能超過24小時。\n13.3\n儲存條件\n存放於+30℃以下，勿冷藏或冷凍。 每一箱包含2袋。\n13.4\n儲存注意事項\n14\n病人使用須知\n15\n其他\n在供病人使用前，請先撕開封口以將電解質溶液加入緩衝液中。 病人使用的全程需採無菌技術。 僅在溶液透明清澈、密封完整且封口未破且包覆完整時才可使用。 用力壓住袋子，測試是否有洩漏。如發生洩漏，請立即棄置溶液，因為已無法保證其無菌狀態。 大袋有注射口，方便重組溶液後可能需添加的其他必要的藥物。 在添加物質或藥物前，請確認在補利壽B0中可溶解及穩定且其pH值範圍適當(混合後組成物之pH值為7.0到8.5)。 添加劑可能不相容。請務必參考欲添加藥品之使用指導和相關文獻。添加後，如果變色和/或出現沉澱物、無法溶解複合物或晶體，請勿使用。 倒入添加劑時，請確實攪拌溶液。 添加劑的加入及混合，一律必須在將溶液袋連接到體外迴路前進行。 以一可撕開式封口分開兩袋，請遵循下列的使用指導： I.在使用前才將外袋移除並將兩袋溶液混合。雙手拿小袋並擠壓小袋，直到兩袋間的封口出現裂縫。 II.雙手擠壓大袋，直到兩袋間的封口完全打開。 III.搖晃液袋以確保大小袋內的溶液完全混合。現在即可使用溶液並懸掛在器材上。 IV.透析液或補充液迴路管可連接至兩個中任一個開口。 IV.a 如果使用luer式接頭，以無菌技術旋轉拉開以移除蓋子，按壓並旋轉，將透析液迴路管的公luer式接頭連接至袋上的母luer式接頭。確保接頭卡至定位並旋緊。現在接頭已打開。請確認液體流動順暢。(參見下圖IV.a)。當透析或置換管路與luer式接頭分離時，接頭將閉鎖，而且溶液會停止流動。Luer式接頭為無針頭可擦拭型(swababble)端口。 IV.b 如果使用注射口，請先移除可折蓋。再將穿刺針穿過橡膠片。請確認液體 流動順暢。注射口為可擦拭端口。 混合後的溶液應馬上使用。如果沒有馬上使用，在將電解質溶液加入緩衝液後，混合後的溶液需要在24小時內使用(包含治療時間)。 混合後的溶液僅供單次使用。使用後立即丟棄任何未使用的溶液。",
+      "main_factories": [
+        {
+          "number": "1",
+          "name": "Bieffe Medital S.p.A.",
+          "address": "VIA STELVIO 94 IT-23035 SONDALO(SO), ITALY"
+        }
+      ],
+      "sub_factories": [],
+      "companies": [
+        {
+          "number": "1",
+          "name": "萬益特醫療用品股份有限公司",
+          "address": "台北市信義區忠孝東路5段68號20樓A1室"
+        }
+      ]
+    }
+  ]
+}

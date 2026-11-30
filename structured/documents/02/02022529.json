@@ -1,0 +1,987 @@
+{
+  "schema_version": 1,
+  "retrieved_at": "2026-11-30T19:48:42.749126+00:00",
+  "source": {
+    "provider": "衛生福利部食品藥物管理署",
+    "endpoint": "https://mcp.fda.gov.tw/Serv/Query.asmx/GetDrugDoc",
+    "query": {
+      "license": "",
+      "s_code": "",
+      "startdate": "2024/11/26",
+      "enddate": "2024/11/26"
+    }
+  },
+  "document_count": 1,
+  "invalid_xml_chars_removed": 0,
+  "documents": [
+    {
+      "id": "衛署藥輸字第022529號:5",
+      "source_kind": "tfda_structured_insert",
+      "license_no": "衛署藥輸字第022529號",
+      "matched_license_code": "",
+      "matched_nhi_code": "",
+      "drug_name_zh": "得立顯注射劑",
+      "drug_name_en": "DOTAREM INJECTION",
+      "drug_category": "限由醫師使用",
+      "display_category": "",
+      "version": "5",
+      "approved_at": "2024-11-26",
+      "characteristics": {
+        "html": "",
+        "text": ""
+      },
+      "warning": {
+        "html": "<p><span style=\"color:#0D0D0D;\"><u>警語</u></span></p><p><span style=\"color:#0D0D0D;\">(1) 對於排除含gadolinium成分顯影劑不佳之病人，可能增加病人發生腎生性之全身性纖維病變（NSF）之風險。</span></p><p><span style=\"color:#0D0D0D;\">(2) 本藥品使用於慢性嚴重腎臟疾病（GFR&lt;30mL/min/1.73m<sup>2</sup>）或急性腎損傷之病人，其發生NSF之風險達到最高。</span></p><p><span style=\"color:#0D0D0D;\">(3) 使用本藥品前應檢視病人腎臟功能情形，至少檢視病人3個月內之serum creatinine檢測結果，並評估病人是否有急性腎損傷或其他可能降低腎臟功能之情形（如大於60歲、高血壓、糖尿病）。</span></p>",
+        "text": "警語 (1) 對於排除含gadolinium成分顯影劑不佳之病人，可能增加病人發生腎生性之全身性纖維病變（NSF）之風險。 (2) 本藥品使用於慢性嚴重腎臟疾病（GFR<30mL/min/1.73m2）或急性腎損傷之病人，其發生NSF之風險達到最高。 (3) 使用本藥品前應檢視病人腎臟功能情形，至少檢視病人3個月內之serum creatinine檢測結果，並評估病人是否有急性腎損傷或其他可能降低腎臟功能之情形（如大於60歲、高血壓、糖尿病）。"
+      },
+      "sections": [
+        {
+          "id": "1",
+          "parent_id": null,
+          "level": 1,
+          "number": "1",
+          "title": "性狀",
+          "title_html": "性狀",
+          "path": [
+            "性狀"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "1\n性狀",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.1",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.1",
+          "title": "有效成分及含量",
+          "title_html": "有效成分及含量",
+          "path": [
+            "性狀",
+            "有效成分及含量"
+          ],
+          "content_text": "每100毫升溶液 Gadoteric acid*…………………………27.932公克 相當於DOTA……………………………20.246公克 相當於gadolinium oxide ………………9.062公克 *Gadoteric acid: 為 1, 4, 7, 10 tetraazacyclododecane-N,N’,N’’,N’’’ tetraacetic acid. 的gadolinium 錯化物 顯影劑濃度 : 0.5毫莫耳/毫升。 賦形劑完整表列, 見1.2節。",
+          "content_html": "<p style=\"text-align:justify;\"><span style=\"color:#0D0D0D;\">每100毫升溶液</span></p><p><span style=\"color:#0D0D0D;\">Gadoteric acid*…………………………27.932公克</span></p><p><span style=\"color:#0D0D0D;\">相當於DOTA……………………………20.246公克</span></p><p><span style=\"color:#0D0D0D;\">相當於gadolinium oxide&nbsp;………………9.062公克</span></p><p>&nbsp;</p><p><span style=\"color:#0D0D0D;\">*Gadoteric acid:&nbsp;為&nbsp;1, 4, 7, 10 tetraazacyclododecane-N,N’,N’’,N’’’ tetraacetic acid.&nbsp;的gadolinium&nbsp;錯化物</span></p><p><span style=\"color:#0D0D0D;\">顯影劑濃度&nbsp;: 0.5毫莫耳/毫升。</span></p><p><span style=\"color:#0D0D0D;\">賦形劑完整表列,&nbsp;見1.2節。</span></p>",
+          "search_text": "1.1\n有效成分及含量\n每100毫升溶液 Gadoteric acid*…………………………27.932公克 相當於DOTA……………………………20.246公克 相當於gadolinium oxide ………………9.062公克 *Gadoteric acid: 為 1, 4, 7, 10 tetraazacyclododecane-N,N’,N’’,N’’’ tetraacetic acid. 的gadolinium 錯化物 顯影劑濃度 : 0.5毫莫耳/毫升。 賦形劑完整表列, 見1.2節。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.2",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.2",
+          "title": "賦形劑",
+          "title_html": "賦形劑",
+          "path": [
+            "性狀",
+            "賦形劑"
+          ],
+          "content_text": "Meglumine, 注射用水.",
+          "content_html": "<p style=\"text-align:justify;\"><span style=\"color:#0D0D0D;\">Meglumine,&nbsp;注射用水.</span></p>",
+          "search_text": "1.2\n賦形劑\nMeglumine, 注射用水.",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.3",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.3",
+          "title": "劑型",
+          "title_html": "劑型",
+          "path": [
+            "性狀",
+            "劑型"
+          ],
+          "content_text": "注射劑。",
+          "content_html": "<p style=\"text-align:justify;\"><span style=\"color:#0D0D0D;\">注射劑。</span></p>",
+          "search_text": "1.3\n劑型\n注射劑。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.4",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.4",
+          "title": "藥品外觀",
+          "title_html": "藥品外觀",
+          "path": [
+            "性狀",
+            "藥品外觀"
+          ],
+          "content_text": "注射用溶液於小瓶及預裝注射針筒。 澄清、無色至淡黃色溶液。 滲透壓 : 1350 mOsm/公斤 水 於20℃粘度：3.2厘泊 (mPa．S) 於37℃粘度：2.0厘泊 (mPa．S) 酸鹼度 : 6.5至8.0",
+          "content_html": "<p style=\"text-align:justify;\"><span style=\"color:#0D0D0D;\">注射用溶液於小瓶及預裝注射針筒。</span></p><p style=\"text-align:justify;\"><span style=\"color:#0D0D0D;\">澄清、無色至淡黃色溶液。</span></p><p style=\"text-align:justify;\"><span style=\"color:#0D0D0D;\">滲透壓&nbsp;: 1350 mOsm/公斤 水</span></p><p><span style=\"color:#0D0D0D;\">於20℃粘度：3.2厘泊 (mPa．S)</span></p><p><span style=\"color:#0D0D0D;\">於37℃粘度：2.0厘泊 (mPa．S)</span></p><p><span style=\"color:#0D0D0D;\">酸鹼度&nbsp;: 6.5至8.0</span></p>",
+          "search_text": "1.4\n藥品外觀\n注射用溶液於小瓶及預裝注射針筒。 澄清、無色至淡黃色溶液。 滲透壓 : 1350 mOsm/公斤 水 於20℃粘度：3.2厘泊 (mPa．S) 於37℃粘度：2.0厘泊 (mPa．S) 酸鹼度 : 6.5至8.0",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "2",
+          "parent_id": null,
+          "level": 1,
+          "number": "2",
+          "title": "適應症",
+          "title_html": "適應症",
+          "path": [
+            "適應症"
+          ],
+          "content_text": "核磁共振影像： ─神經放射學(neuroradiology)：脊椎及周圍組織的腫瘤，顱內腫瘤。 ─腹部放射學(abdominal radiology)：原發性及續發性腫瘤； ─骨及軟組織之原發性腫瘤； ─全身其他部位及血管攝影。",
+          "content_html": "<p><span style=\"color:#0D0D0D;\">核磁共振影像：</span></p><p><span style=\"color:#0D0D0D;\">─神經放射學(neuroradiology)：脊椎及周圍組織的腫瘤，顱內腫瘤。</span></p><p><span style=\"color:#0D0D0D;\">─腹部放射學(abdominal radiology)：原發性及續發性腫瘤；</span></p><p><span style=\"color:#0D0D0D;\">─骨及軟組織之原發性腫瘤；</span></p><p><span style=\"color:#0D0D0D;\">─全身其他部位及血管攝影。</span></p>",
+          "search_text": "2\n適應症\n核磁共振影像： ─神經放射學(neuroradiology)：脊椎及周圍組織的腫瘤，顱內腫瘤。 ─腹部放射學(abdominal radiology)：原發性及續發性腫瘤； ─骨及軟組織之原發性腫瘤； ─全身其他部位及血管攝影。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3",
+          "parent_id": null,
+          "level": 1,
+          "number": "3",
+          "title": "用法及用量",
+          "title_html": "用法及用量",
+          "path": [
+            "用法及用量"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3\n用法及用量",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.1",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.1",
+          "title": "用法用量",
+          "title_html": "用法用量",
+          "path": [
+            "用法及用量",
+            "用法用量"
+          ],
+          "content_text": "限靜脈注射 建議劑量為大人，小孩及嬰幼兒 0.1 mmol/kg, 即每公斤體重0.2ml。 於部分神經放射學檢查時，可使用0.2 mmol/kg, 即每公斤體重0.4ml的劑量注射第二劑。 部分區域的血管攝影時，可使用0.1 mmol/kg, 即每公斤體重0.2ml的劑量注射第二劑。 給藥方式 限靜脈注射 如果狀況允許，血管內施打顯影劑應在病人躺臥情況下完成。給藥後，應至少觀察半小時，因為臨床經驗顯示大部分不良反應發生在這段時間內。 兒科族群(0-18歲) 建議依據所給予gadoteric acid的總量優先使用適合該體積的單次使用注射器，以便有精準的注射量。 新生兒和嬰兒，所需的劑量應該經由人工注射。",
+          "content_html": "<p style=\"text-align:justify;\"><span style=\"color:#0D0D0D;\">限靜脈注射</span></p><p><span style=\"color:#0D0D0D;\">建議劑量為大人，小孩及嬰幼兒 0.1 mmol/kg,&nbsp;即每公斤體重0.2ml。</span></p><p><span style=\"color:#0D0D0D;\">於部分神經放射學檢查時，可使用0.2 mmol/kg,&nbsp;即每公斤體重0.4ml的劑量注射第二劑。</span></p><p><span style=\"color:#0D0D0D;\">部分區域的血管攝影時，可使用0.1 mmol/kg,&nbsp;即每公斤體重0.2ml的劑量注射第二劑。</span></p><p style=\"text-align:justify;\">&nbsp;</p><p style=\"text-align:justify;\"><span style=\"color:#0D0D0D;\"><i><strong>給藥方式</strong></i></span></p><p style=\"text-align:justify;\"><span style=\"color:#0D0D0D;\">限靜脈注射</span></p><p style=\"text-align:justify;\">&nbsp;</p><p style=\"text-align:justify;\"><span style=\"color:#0D0D0D;\">如果狀況允許，血管內施打顯影劑應在病人躺臥情況下完成。給藥後，應至少觀察半小時，因為臨床經驗顯示大部分不良反應發生在這段時間內。</span></p><p style=\"text-align:justify;\">&nbsp;</p><p style=\"text-align:justify;\"><span style=\"color:#0D0D0D;\"><u>兒科族群(0-18歲)</u></span></p><p style=\"text-align:justify;\"><span style=\"color:#0D0D0D;\">建議依據所給予gadoteric acid的總量優先使用適合該體積的單次使用注射器，以便有精準的注射量。</span></p><p style=\"text-align:justify;\"><span style=\"color:#0D0D0D;\">新生兒和嬰兒，所需的劑量應該經由人工注射。</span></p>",
+          "search_text": "3.1\n用法用量\n限靜脈注射 建議劑量為大人，小孩及嬰幼兒 0.1 mmol/kg, 即每公斤體重0.2ml。 於部分神經放射學檢查時，可使用0.2 mmol/kg, 即每公斤體重0.4ml的劑量注射第二劑。 部分區域的血管攝影時，可使用0.1 mmol/kg, 即每公斤體重0.2ml的劑量注射第二劑。 給藥方式 限靜脈注射 如果狀況允許，血管內施打顯影劑應在病人躺臥情況下完成。給藥後，應至少觀察半小時，因為臨床經驗顯示大部分不良反應發生在這段時間內。 兒科族群(0-18歲) 建議依據所給予gadoteric acid的總量優先使用適合該體積的單次使用注射器，以便有精準的注射量。 新生兒和嬰兒，所需的劑量應該經由人工注射。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.2",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.2",
+          "title": "調製方式",
+          "title_html": "調製方式",
+          "path": [
+            "用法及用量",
+            "調製方式"
+          ],
+          "content_text": "不相容性 由於缺乏相容性研究, 本品不應與其他藥品混合.",
+          "content_html": "<p style=\"text-align:justify;\"><span style=\"color:#0D0D0D;\"><strong><u>不相容性</u></strong></span></p><p style=\"text-align:justify;\"><span style=\"color:#0D0D0D;\">由於缺乏相容性研究,&nbsp;本品不應與其他藥品混合.</span></p>",
+          "search_text": "3.2\n調製方式\n不相容性 由於缺乏相容性研究, 本品不應與其他藥品混合.",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.3",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.3",
+          "title": "特殊族群用法用量",
+          "title_html": "特殊族群用法用量",
+          "path": [
+            "用法及用量",
+            "特殊族群用法用量"
+          ],
+          "content_text": "腎臟功能不全 使用Dotarem於重度腎功能不全（GFR<30mL/min/1.73m2）及正處肝移植期間的病人，應先謹慎評估（見5.1節）。 如果必須使用Dotarem, 每公斤體重的注射劑量不可超過0.1 mmol/kg. 每次掃描之注射不可超過一次. 由於缺乏重覆給藥的資訊, Dotarem不可重覆給藥, 除非已間隔至少七日. 兒科 使用於小於2歲之兒童請謹慎小心。 四週內的新生兒及一年內的嬰兒因腎功能未成熟，應先謹慎評估後才可使用Dotarem, 而且每公斤體重的注射劑量不可超過0.1mmol/kg，每次掃描之注射不可超過一次。 由於缺乏重複給藥的資訊，Dotarem不可重複給藥，除非已間隔至少七日。 針對血管攝影之適應症：由於療效及安全性資訊不足，因此不建議使用Dotarem於小於18歲的病人。 老年人（65歲及以上）不須考慮劑量調整. 用於老年病人應謹慎（見5.1節）",
+          "content_html": "<p style=\"margin-left:0cm;text-align:justify;\"><span style=\"color:black;font-family:標楷體;\"><u>腎臟功能不全</u></span></p><p style=\"margin-left:0cm;text-align:justify;\"><span style=\"color:black;font-family:標楷體;\">使用</span><span style=\"color:black;\">Dotarem</span><span style=\"color:black;font-family:標楷體;\">於重度腎功能不全（</span><span style=\"color:black;\">GFR&lt;30mL/min/1.73m<sup>2</sup></span><span style=\"color:black;font-family:標楷體;\">）及正處肝移植期間的病人，應先謹慎評估（見</span><span style=\"color:black;\">5.1</span><span style=\"color:black;font-family:標楷體;\">節）。</span></p><p style=\"margin-left:0cm;text-align:justify;\"><span style=\"color:black;font-family:標楷體;\">如果必須使用</span><span style=\"color:black;\">Dotarem,&nbsp;</span><span style=\"color:black;font-family:標楷體;\">每公斤體重的注射劑量不可超過</span><span style=\"color:black;\">0.1 mmol/kg.&nbsp;</span><span style=\"color:black;font-family:標楷體;\">每次掃描之注射不可超過一次</span><span style=\"color:black;\">.&nbsp;</span><span style=\"color:black;font-family:標楷體;\">由於缺乏重覆給藥的資訊</span><span style=\"color:black;\">, Dotarem</span><span style=\"color:black;font-family:標楷體;\">不可重覆給藥</span><span style=\"color:black;\">,&nbsp;</span><span style=\"color:black;font-family:標楷體;\">除非已間隔至少七日</span><span style=\"color:black;\">.&nbsp;</span></p><p style=\"margin-left:0cm;text-align:justify;\"><span style=\"color:black;font-family:標楷體;\"><u>兒科</u></span></p><p style=\"margin-left:0cm;text-align:justify;\"><span style=\"color:black;font-family:標楷體;\">使用於小於</span><span style=\"color:black;\">2</span><span style=\"color:black;font-family:標楷體;\">歲之兒童請謹慎小心。</span></p><p style=\"margin-left:0cm;text-align:justify;\"><span style=\"color:black;font-family:標楷體;\">四週內的新生兒及一年內的嬰兒因腎功能未成熟，應先謹慎評估後才可使用</span><span style=\"color:black;\">Dotarem,</span></p><p style=\"margin-left:0cm;text-align:justify;\"><span style=\"color:black;font-family:標楷體;\">而且每公斤體重的注射劑量不可超過</span><span style=\"color:black;\">0.1mmol/kg</span><span style=\"color:black;font-family:標楷體;\">，每次掃描之注射不可超過一次。</span></p><p style=\"margin-left:0cm;text-align:justify;\"><span style=\"color:black;font-family:標楷體;\">由於缺乏重複給藥的資訊，</span><span style=\"color:black;\">Dotarem</span><span style=\"color:black;font-family:標楷體;\">不可重複給藥，除非已間隔至少七日。</span></p><p style=\"margin-left:0cm;text-align:justify;\"><span style=\"color:black;\">&nbsp;</span></p><p style=\"margin-left:0cm;text-align:justify;\"><span style=\"color:black;font-family:標楷體;\">針對血管攝影之適應症：由於療效及安全性資訊不足，因此不建議使用</span><span style=\"color:black;\">Dotarem</span><span style=\"color:black;font-family:標楷體;\">於小於</span><span style=\"color:black;\">18</span><span style=\"color:black;font-family:標楷體;\">歲的病人。</span></p><p style=\"margin-left:0cm;text-align:justify;\"><span style=\"color:black;\">&nbsp;</span></p><p style=\"margin-left:0cm;text-align:justify;\"><span style=\"color:black;font-family:標楷體;\">老年人（</span><span style=\"color:black;\">65</span><span style=\"color:black;font-family:標楷體;\">歲及以上）不須考慮劑量調整</span><span style=\"color:black;\">.&nbsp;</span><span style=\"color:black;font-family:標楷體;\">用於老年病人應謹慎（見</span><span style=\"color:black;\">5.1</span><span style=\"color:black;font-family:標楷體;\">節）</span></p>",
+          "search_text": "3.3\n特殊族群用法用量\n腎臟功能不全 使用Dotarem於重度腎功能不全（GFR<30mL/min/1.73m2）及正處肝移植期間的病人，應先謹慎評估（見5.1節）。 如果必須使用Dotarem, 每公斤體重的注射劑量不可超過0.1 mmol/kg. 每次掃描之注射不可超過一次. 由於缺乏重覆給藥的資訊, Dotarem不可重覆給藥, 除非已間隔至少七日. 兒科 使用於小於2歲之兒童請謹慎小心。 四週內的新生兒及一年內的嬰兒因腎功能未成熟，應先謹慎評估後才可使用Dotarem, 而且每公斤體重的注射劑量不可超過0.1mmol/kg，每次掃描之注射不可超過一次。 由於缺乏重複給藥的資訊，Dotarem不可重複給藥，除非已間隔至少七日。 針對血管攝影之適應症：由於療效及安全性資訊不足，因此不建議使用Dotarem於小於18歲的病人。 老年人（65歲及以上）不須考慮劑量調整. 用於老年病人應謹慎（見5.1節）",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "4",
+          "parent_id": null,
+          "level": 1,
+          "number": "4",
+          "title": "禁忌",
+          "title_html": "禁忌",
+          "path": [
+            "禁忌"
+          ],
+          "content_text": "─曾對 gadoteric acid 或gadolinium 造影劑或meglumine有過敏史的病人。 ─對磁振造影檢查有禁忌者，如：帶心律調整器者、帶血管夾者。",
+          "content_html": "<p style=\"text-align:justify;\"><span style=\"color:#0D0D0D;\">─曾對 gadoteric acid&nbsp;或gadolinium&nbsp;造影劑或meglumine有過敏史的病人。</span></p><p style=\"text-align:justify;\"><span style=\"color:#0D0D0D;\">─對磁振造影檢查有禁忌者，如：帶心律調整器者、帶血管夾者。</span></p>",
+          "search_text": "4\n禁忌\n─曾對 gadoteric acid 或gadolinium 造影劑或meglumine有過敏史的病人。 ─對磁振造影檢查有禁忌者，如：帶心律調整器者、帶血管夾者。",
+          "images": [],
+          "style": {
+            "border": true,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5",
+          "parent_id": null,
+          "level": 1,
+          "number": "5",
+          "title": "警語及注意事項",
+          "title_html": "警語及注意事項",
+          "path": [
+            "警語及注意事項"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "5\n警語及注意事項",
+          "images": [],
+          "style": {
+            "border": true,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.1",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.1",
+          "title": "警語/注意事項",
+          "title_html": "警語/注意事項",
+          "path": [
+            "警語及注意事項",
+            "警語/注意事項"
+          ],
+          "content_text": "使用前應謹慎評估其臨床效益及風險，並使用最低有效劑量。 Gadoteric acid不得由脊髓注射使用。曾有脊髓腔內使用導致嚴重、危及生命和致命的案例被通報，主要表現為神經系統反應（例如昏迷、腦病變、癲癇發作）。Gadoteric acid必須限制其使用途徑為靜脈注射。外滲可能導致局部部位無法耐受的反應，需一般局部護理。 應採取MRI檢查之常規預防措施，如排除起搏器、鐵磁性血管夾、輸液泵、神經刺激器、人工耳蝸植入物或疑似體內金屬異物，尤其在眼部。 NSF曾發生於對含gadolinium顯影劑排除不佳之病人，尤其是使用該類藥品高於建議劑量或重複給藥之情形，其風險增加。 Gadolinium腦部沉積 目前有證據指出在多次給予GBCAs (含gadolinium顯影劑) 後，gadolinium沉積於腦部。在腎功能正常的病人多次給予GBCAs後，觀察到腦部於非施打顯影劑T1加權影像信號強度增加。多次暴露於GBCAs後，在腦組織中檢測到gadolinium，特別是在齒狀核和蒼白球中。且有證據指出在重複使用線性結構顯影劑後gadolinium沉積高於重複使用環狀結構顯影劑。 目前gadolinium在腦中蓄積的臨床意義仍不清楚，但為了降低gadolinium在腦部蓄積的潛在風險，建議在使用重複劑量前使用最低有效劑量並進行仔細的風險效益評估。 高度敏感性 如同其他含gadolinium的顯影劑皆可能引起或大或小的過敏反應,甚至可能危及生命(詳見 8.1 不良反應)。高度敏感性反應可能是過敏性 (嚴重的情形為過敏性反應）或非過敏性的本質。該反應可能是立即的 (短於60分鐘）或延遲的(長達7天)。過敏性反應是立即的, 且可能是致命的，該反應與劑量無關, 可能會發生於產品的第一次給藥, 且經常是不可預測的。 不論給藥劑量, 都有高度敏感的風險。 病人先前投予含gadolinium磁振造影顯影劑時已經發生過敏, 於同產品的再次投予甚至不同產品給藥時, 有較高發生過敏反應的風險. 因此應視為高風險病人。 注射gadoteric acid可能會加劇先前已有的氣喘症狀. 在無法以治療控制的氣喘病人, gadoteric acid的投予決定, 需要事前小心的評估風險/效益比。 與含碘顯影劑相同, 在使乙型阻斷劑的病人, 尤其是氣喘病人, 過敏反應可能會加重且較難治療。使用乙型致效劑治療過敏反應的標準療法對這些病人可能無效. 注射顯影劑前，仔細詢問病人的過敏史(如：海鮮過敏、枯草熱、蕁麻疹)、對顯影劑的敏感性及支氣管氣喘，因為這些病人對顯影劑發生不良反應機率較高，可考慮給予皮質類固醇和或抗組織胺藥物作為前置用藥。 檢查期間，需要醫生監督。如果發生過敏反應，顯影劑的給藥必須立即停止，必要時應採取特定的治療方法。因此在整個檢查期間應保持靜脈通路。為了立即採取緊急措施，應準備好適當的藥物（如腎上腺素和抗組胺藥）、氣管導管和呼吸器。",
+          "content_html": "<p style=\"text-align:justify;\"><span style=\"color:#0D0D0D;\">使用前應謹慎評估其臨床效益及風險，並使用最低有效劑量。</span></p><p><span style=\"color:#0D0D0D;\">Gadoteric acid</span><span style=\"color:#0D0D0D;font-family:標楷體;\">不得由脊髓注射使用。曾有脊髓腔內使用導致嚴重、危及生命和致命的案例被通報，主要表現為神經系統反應（例如昏迷、腦病變、癲癇發作）。</span><span style=\"color:#0D0D0D;\">Gadoteric acid</span><span style=\"color:#0D0D0D;font-family:標楷體;\">必須限制其使用途徑為靜脈注射。外滲可能導致局部部位無法耐受的反應，需一般局部護理。</span></p><p><span style=\"color:#0D0D0D;\">應採取MRI檢查之常規預防措施，如排除起搏器、鐵磁性血管夾、輸液泵、神經刺激器、人工耳蝸植入物或疑似體內金屬異物，尤其在眼部。</span></p><p><span style=\"color:#0D0D0D;\">NSF曾發生於對含gadolinium顯影劑排除不佳之病人，尤其是使用該類藥品高於建議劑量或重複給藥之情形，其風險增加。</span></p><p><span style=\"color:#0D0D0D;\"><strong><u>Gadolinium腦部沉積</u></strong></span></p><p><span style=\"color:#0D0D0D;\">目前有證據指出在多次給予GBCAs (含gadolinium顯影劑)&nbsp;後，gadolinium沉積於腦部。在腎功能正常的病人多次給予GBCAs後，觀察到腦部於非施打顯影劑T1加權影像信號強度增加。多次暴露於GBCAs後，在腦組織中檢測到gadolinium，特別是在齒狀核和蒼白球中。且有證據指出在重複使用線性結構顯影劑後gadolinium沉積高於重複使用環狀結構顯影劑。</span></p><p><span style=\"color:#0D0D0D;\">目前gadolinium在腦中蓄積的臨床意義仍不清楚，但為了降低gadolinium在腦部蓄積的潛在風險，建議在使用重複劑量前使用最低有效劑量並進行仔細的風險效益評估。</span></p><p><strong><u>高度敏感性</u></strong></p><ul><li><span style=\"color:#0D0D0D;\">&nbsp;如同其他含gadolinium的顯影劑皆可能引起或大或小的過敏反應,甚至可能危及生命(詳見 8.1&nbsp;不良反應)。高度敏感性反應可能是過敏性 (嚴重的情形為過敏性反應）或非過敏性的本質。該反應可能是立即的 (短於60分鐘）或延遲的(長達7天)。過敏性反應是立即的,&nbsp;且可能是致命的，該反應與劑量無關,&nbsp;可能會發生於產品的第一次給藥,&nbsp;且經常是不可預測的。</span></li><li><span style=\"color:#0D0D0D;\">&nbsp;不論給藥劑量,&nbsp;都有高度敏感的風險。</span></li><li><span style=\"color:#0D0D0D;\">&nbsp;病人先前投予含gadolinium磁振造影顯影劑時已經發生過敏,&nbsp;於同產品的再次投予甚至不同產品給藥時,&nbsp;有較高發生過敏反應的風險.&nbsp;因此應視為高風險病人。</span></li><li><span style=\"color:#0D0D0D;\">&nbsp;注射gadoteric acid可能會加劇先前已有的氣喘症狀. 在無法以治療控制的氣喘病人,&nbsp;gadoteric acid的投予決定,&nbsp;需要事前小心的評估風險/效益比。</span></li><li><span style=\"color:#0D0D0D;\">&nbsp;與含碘顯影劑相同,&nbsp;在使乙型阻斷劑的病人,&nbsp;尤其是氣喘病人,&nbsp;過敏反應可能會加重且較難治療。使用乙型致效劑治療過敏反應的標準療法對這些病人可能無效.&nbsp;</span></li><li><span style=\"color:#0D0D0D;\">&nbsp;注射顯影劑前，仔細詢問病人的過敏史(如：海鮮過敏、枯草熱、蕁麻疹)、對顯影劑的敏感性及支氣管氣喘，因為這些病人對顯影劑發生不良反應機率較高，可考慮給予皮質類固醇和或抗組織胺藥物作為前置用藥。</span></li><li><span style=\"color:#0D0D0D;\">&nbsp;檢查期間，需要醫生監督。如果發生過敏反應，顯影劑的給藥必須立即停止，必要時應採取特定的治療方法。因此在整個檢查期間應保持靜脈通路。為了立即採取緊急措施，應準備好適當的藥物（如腎上腺素和抗組胺藥）、氣管導管和呼吸器。</span></li></ul>",
+          "search_text": "5.1\n警語/注意事項\n使用前應謹慎評估其臨床效益及風險，並使用最低有效劑量。 Gadoteric acid不得由脊髓注射使用。曾有脊髓腔內使用導致嚴重、危及生命和致命的案例被通報，主要表現為神經系統反應（例如昏迷、腦病變、癲癇發作）。Gadoteric acid必須限制其使用途徑為靜脈注射。外滲可能導致局部部位無法耐受的反應，需一般局部護理。 應採取MRI檢查之常規預防措施，如排除起搏器、鐵磁性血管夾、輸液泵、神經刺激器、人工耳蝸植入物或疑似體內金屬異物，尤其在眼部。 NSF曾發生於對含gadolinium顯影劑排除不佳之病人，尤其是使用該類藥品高於建議劑量或重複給藥之情形，其風險增加。 Gadolinium腦部沉積 目前有證據指出在多次給予GBCAs (含gadolinium顯影劑) 後，gadolinium沉積於腦部。在腎功能正常的病人多次給予GBCAs後，觀察到腦部於非施打顯影劑T1加權影像信號強度增加。多次暴露於GBCAs後，在腦組織中檢測到gadolinium，特別是在齒狀核和蒼白球中。且有證據指出在重複使用線性結構顯影劑後gadolinium沉積高於重複使用環狀結構顯影劑。 目前gadolinium在腦中蓄積的臨床意義仍不清楚，但為了降低gadolinium在腦部蓄積的潛在風險，建議在使用重複劑量前使用最低有效劑量並進行仔細的風險效益評估。 高度敏感性 如同其他含gadolinium的顯影劑皆可能引起或大或小的過敏反應,甚至可能危及生命(詳見 8.1 不良反應)。高度敏感性反應可能是過敏性 (嚴重的情形為過敏性反應）或非過敏性的本質。該反應可能是立即的 (短於60分鐘）或延遲的(長達7天)。過敏性反應是立即的, 且可能是致命的，該反應與劑量無關, 可能會發生於產品的第一次給藥, 且經常是不可預測的。 不論給藥劑量, 都有高度敏感的風險。 病人先前投予含gadolinium磁振造影顯影劑時已經發生過敏, 於同產品的再次投予甚至不同產品給藥時, 有較高發生過敏反應的風險. 因此應視為高風險病人。 注射gadoteric acid可能會加劇先前已有的氣喘症狀. 在無法以治療控制的氣喘病人, gadoteric acid的投予決定, 需要事前小心的評估風險/效益比。 與含碘顯影劑相同, 在使乙型阻斷劑的病人, 尤其是氣喘病人, 過敏反應可能會加重且較難治療。使用乙型致效劑治療過敏反應的標準療法對這些病人可能無效. 注射顯影劑前，仔細詢問病人的過敏史(如：海鮮過敏、枯草熱、蕁麻疹)、對顯影劑的敏感性及支氣管氣喘，因為這些病人對顯影劑發生不良反應機率較高，可考慮給予皮質類固醇和或抗組織胺藥物作為前置用藥。 檢查期間，需要醫生監督。如果發生過敏反應，顯影劑的給藥必須立即停止，必要時應採取特定的治療方法。因此在整個檢查期間應保持靜脈通路。為了立即採取緊急措施，應準備好適當的藥物（如腎上腺素和抗組胺藥）、氣管導管和呼吸器。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.2",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.2",
+          "title": "藥物濫用及依賴性",
+          "title_html": "藥物濫用及依賴性",
+          "path": [
+            "警語及注意事項",
+            "藥物濫用及依賴性"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "5.2\n藥物濫用及依賴性",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.3",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.3",
+          "title": "操作機械能力",
+          "title_html": "操作機械能力",
+          "path": [
+            "警語及注意事項",
+            "操作機械能力"
+          ],
+          "content_text": "對駕駛和使用機器能力的影響並無進行試驗。在駕駛車輛或操作機器時，病人應考慮到可能會有噁心的狀況發生。",
+          "content_html": "<p><span style=\"color:#0D0D0D;\">對駕駛和使用機器能力的影響並無進行試驗。在駕駛車輛或操作機器時，病人應考慮到可能會有噁心的狀況發生。</span></p>",
+          "search_text": "5.3\n操作機械能力\n對駕駛和使用機器能力的影響並無進行試驗。在駕駛車輛或操作機器時，病人應考慮到可能會有噁心的狀況發生。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.4",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.4",
+          "title": "實驗室檢測",
+          "title_html": "實驗室檢測",
+          "path": [
+            "警語及注意事項",
+            "實驗室檢測"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "5.4\n實驗室檢測",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.5",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.5",
+          "title": "其他注意事項",
+          "title_html": "其他注意事項",
+          "path": [
+            "警語及注意事項",
+            "其他注意事項"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "5.5\n其他注意事項",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6",
+          "parent_id": null,
+          "level": 1,
+          "number": "6",
+          "title": "特殊族群注意事項",
+          "title_html": "特殊族群注意事項",
+          "path": [
+            "特殊族群注意事項"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "6\n特殊族群注意事項",
+          "images": [],
+          "style": {
+            "border": true,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.1",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.1",
+          "title": "懷孕",
+          "title_html": "懷孕",
+          "path": [
+            "特殊族群注意事項",
+            "懷孕"
+          ],
+          "content_text": "關於孕婦使用含gadolinium顯影劑（包括gadoteric acid）的數據有限。Gadolinium可以穿過胎盤。目前尚不清楚接觸gadolinium是否與胎兒的不良影響有關。動物試驗無直接或間接證據顯示有生殖毒性(見10.3節). GBCAs穿過人胎盤並導致胎兒暴露和gadolinium殘留，但關於GBCAs與不利胎兒結果之間關聯性人類數據仍有限和不確定。除非臨床情況必須使用Gadoteric acid，否則不應使用於懷孕婦女。",
+          "content_html": "<p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">關於孕婦使用含</span>gadolinium<span style=\"font-family:標楷體;\">顯影劑（包括</span>gadoteric acid<span style=\"font-family:標楷體;\">）的數據有限。</span>Gadolinium<span style=\"font-family:標楷體;\">可以穿過胎盤。目前尚不清楚接觸</span>gadolinium<span style=\"font-family:標楷體;\">是否與胎兒的不良影響有關。</span><span style=\"color:#0D0D0D;\">動物試驗無直接或間接證據顯示有生殖毒性(見10.3節).</span><span style=\"color:black;\"> GBCAs穿過人胎盤並導致胎兒暴露和gadolinium殘留，但關於GBCAs與不利胎兒結果之間關聯性人類數據仍有限和不確定。</span><span style=\"color:#0D0D0D;\">除非臨床情況必須使用Gadoteric acid，否則不應使用於懷孕婦女。</span></p>",
+          "search_text": "6.1\n懷孕\n關於孕婦使用含gadolinium顯影劑（包括gadoteric acid）的數據有限。Gadolinium可以穿過胎盤。目前尚不清楚接觸gadolinium是否與胎兒的不良影響有關。動物試驗無直接或間接證據顯示有生殖毒性(見10.3節). GBCAs穿過人胎盤並導致胎兒暴露和gadolinium殘留，但關於GBCAs與不利胎兒結果之間關聯性人類數據仍有限和不確定。除非臨床情況必須使用Gadoteric acid，否則不應使用於懷孕婦女。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.2",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.2",
+          "title": "哺乳",
+          "title_html": "哺乳",
+          "path": [
+            "特殊族群注意事項",
+            "哺乳"
+          ],
+          "content_text": "目前尚未有DOTAREM是否會從哺乳期母親乳汁排出的人類研究。GBCAs用於哺乳母親有限的案例報告顯示0.01％至0.04％母體gadolinium劑量會在排出至人類母乳中。由於許多藥物都經乳汁排出，所以當DOTAREM用於哺乳女性時應謹慎。 含gadolinium顯影劑會有極少量由乳汁排出 (見10.3節), 於臨床劑量, 因為乳汁中含量極少且腸胃吸收不佳. 醫師及哺乳的婦女應決定注射後是否繼續哺乳或停止24小時.",
+          "content_html": "<p><span style=\"color:#0D0D0D;\">目前尚未有DOTAREM是否會從哺乳期母親乳汁排出的人類研究。GBCAs用於哺乳母親有限的案例報告顯示0.01％至0.04％母體gadolinium劑量會在排出至人類母乳中。由於許多藥物都經乳汁排出，所以當DOTAREM用於哺乳女性時應謹慎。</span></p><p><span style=\"color:#0D0D0D;\">含gadolinium顯影劑會有極少量由乳汁排出&nbsp;(見10.3節),&nbsp;於臨床劑量,&nbsp;因為乳汁中含量極少且腸胃吸收不佳.&nbsp;醫師及哺乳的婦女應決定注射後是否繼續哺乳或停止24小時.</span></p>",
+          "search_text": "6.2\n哺乳\n目前尚未有DOTAREM是否會從哺乳期母親乳汁排出的人類研究。GBCAs用於哺乳母親有限的案例報告顯示0.01％至0.04％母體gadolinium劑量會在排出至人類母乳中。由於許多藥物都經乳汁排出，所以當DOTAREM用於哺乳女性時應謹慎。 含gadolinium顯影劑會有極少量由乳汁排出 (見10.3節), 於臨床劑量, 因為乳汁中含量極少且腸胃吸收不佳. 醫師及哺乳的婦女應決定注射後是否繼續哺乳或停止24小時.",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.3",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.3",
+          "title": "有生育能力的女性與男性",
+          "title_html": "有生育能力的女性與男性",
+          "path": [
+            "特殊族群注意事項",
+            "有生育能力的女性與男性"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "6.3\n有生育能力的女性與男性",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.4",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.4",
+          "title": "小兒",
+          "title_html": "小兒",
+          "path": [
+            "特殊族群注意事項",
+            "小兒"
+          ],
+          "content_text": "四週內的新生兒及一年內的嬰兒因為腎功能未成熟, 應先謹慎評估後才可使用gadoteric acid。",
+          "content_html": "<p style=\"text-align:justify;\"><span style=\"color:#0D0D0D;\">四週內的新生兒及一年內的嬰兒因為腎功能未成熟,&nbsp;應先謹慎評估後才可使用gadoteric acid。</span></p>",
+          "search_text": "6.4\n小兒\n四週內的新生兒及一年內的嬰兒因為腎功能未成熟, 應先謹慎評估後才可使用gadoteric acid。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.5",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.5",
+          "title": "老年人",
+          "title_html": "老年人",
+          "path": [
+            "特殊族群注意事項",
+            "老年人"
+          ],
+          "content_text": "年長者對於使用gadoteric acid後腎清除率可能受損, 對65歲及以上的病人做腎功能篩檢特別重要。",
+          "content_html": "<p style=\"text-align:justify;\"><span style=\"color:#0D0D0D;\">年長者對於使用gadoteric acid後腎清除率可能受損,&nbsp;對65歲及以上的病人做腎功能篩檢特別重要。</span></p>",
+          "search_text": "6.5\n老年人\n年長者對於使用gadoteric acid後腎清除率可能受損, 對65歲及以上的病人做腎功能篩檢特別重要。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.6",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.6",
+          "title": "肝功能不全",
+          "title_html": "肝功能不全",
+          "path": [
+            "特殊族群注意事項",
+            "肝功能不全"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "6.6\n肝功能不全",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.7",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.7",
+          "title": "腎功能不全",
+          "title_html": "腎功能不全",
+          "path": [
+            "特殊族群注意事項",
+            "腎功能不全"
+          ],
+          "content_text": "注射gadoteric acid之前, 建議對所有病人以檢驗數據作腎功能篩檢。 有報告指出急性或慢性重度腎功能不全的病人（GFR<30mL/min/1.73m2）, 使用含gadolinium顯影劑與腎性之全身性纖維病變（nephrogenic systemic fibrosis, NSF）有關。肝移植的病人風險更高，因為此一族群急性腎臟衰竭的發生率高。由於NSF可能發生於使用gadoteric acid, 因此使用Dotarem於重度腎功能不全及肝移植期間的病人，應先謹慎評估臨床效益/風險、此診斷資訊的必需性且無法經由無顯影增強的MRI取得。 注射gadoteric acid後立即血液透析可能有助於身體移除gadoteric acid，沒有證據支持沒有接受血液透析的病人可以血液透析預防或治療NSF.",
+          "content_html": "<p><span style=\"color:#0D0D0D;\">注射gadoteric acid之前,&nbsp;建議對所有病人以檢驗數據作腎功能篩檢。</span></p><p><span style=\"color:#0D0D0D;\">有報告指出急性或慢性重度腎功能不全的病人（GFR&lt;30mL/min/1.73m<sup>2</sup>）,&nbsp;使用含gadolinium顯影劑與腎性之全身性纖維病變（nephrogenic systemic fibrosis, NSF）有關。肝移植的病人風險更高，因為此一族群急性腎臟衰竭的發生率高。由於NSF可能發生於使用gadoteric acid,&nbsp;因此使用Dotarem於重度腎功能不全及肝移植期間的病人，應先謹慎評估臨床效益/風險、此診斷資訊的必需性且無法經由無顯影增強的MRI取得。</span></p><p><span style=\"color:#0D0D0D;\">注射gadoteric acid後立即血液透析可能有助於身體移除gadoteric acid，沒有證據支持沒有接受血液透析的病人可以血液透析預防或治療NSF.</span></p>",
+          "search_text": "6.7\n腎功能不全\n注射gadoteric acid之前, 建議對所有病人以檢驗數據作腎功能篩檢。 有報告指出急性或慢性重度腎功能不全的病人（GFR<30mL/min/1.73m2）, 使用含gadolinium顯影劑與腎性之全身性纖維病變（nephrogenic systemic fibrosis, NSF）有關。肝移植的病人風險更高，因為此一族群急性腎臟衰竭的發生率高。由於NSF可能發生於使用gadoteric acid, 因此使用Dotarem於重度腎功能不全及肝移植期間的病人，應先謹慎評估臨床效益/風險、此診斷資訊的必需性且無法經由無顯影增強的MRI取得。 注射gadoteric acid後立即血液透析可能有助於身體移除gadoteric acid，沒有證據支持沒有接受血液透析的病人可以血液透析預防或治療NSF.",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.8",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.8",
+          "title": "其他族群",
+          "title_html": "其他族群",
+          "path": [
+            "特殊族群注意事項",
+            "其他族群"
+          ],
+          "content_text": "中樞神經病變 與其他含gadolinium的顯影劑一樣，癲癇發作閾值低的病人需要特別的預防措施。應採取之預防措施，例如密切監測。用以治療癲癇的任何設備和藥物必須事先準備好。",
+          "content_html": "<p><span style=\"color:#0D0D0D;\"><strong><u>中樞神經病變</u></strong></span></p><p style=\"text-align:justify;\"><span style=\"color:#0D0D0D;\">與其他含gadolinium的顯影劑一樣，癲癇發作閾值低的病人需要特別的預防措施。應採取之預防措施，例如密切監測。用以治療癲癇的任何設備和藥物必須事先準備好。</span></p>",
+          "search_text": "6.8\n其他族群\n中樞神經病變 與其他含gadolinium的顯影劑一樣，癲癇發作閾值低的病人需要特別的預防措施。應採取之預防措施，例如密切監測。用以治療癲癇的任何設備和藥物必須事先準備好。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "7",
+          "parent_id": null,
+          "level": 1,
+          "number": "7",
+          "title": "交互作用",
+          "title_html": "交互作用",
+          "path": [
+            "交互作用"
+          ],
+          "content_text": "尚未有與其他藥物的交互作用的報告，無藥物交互作用的正式試驗。 需注意之併用藥物 β-受體阻斷劑, 血管收縮物質, 血管緊張素轉換酶抑制劑, 血管緊張素受體拮抗劑: 前述藥物降低心血管對血壓異常代償機制的效果. 注射含gadolinium顯影劑前, 放射師應了解前述事項, 並於身邊準備急救設備.",
+          "content_html": "<p style=\"text-align:justify;\"><span style=\"color:#0D0D0D;\">尚未有與其他藥物的交互作用的報告，無藥物交互作用的正式試驗。</span></p><p style=\"text-align:justify;\">&nbsp;</p><p style=\"text-align:justify;\"><span style=\"color:#0D0D0D;\"><strong><u>需注意之併用藥物</u></strong></span></p><p style=\"text-align:justify;\"><span style=\"color:#0D0D0D;\">β-受體阻斷劑,&nbsp;血管收縮物質,&nbsp;血管緊張素轉換酶抑制劑,&nbsp;血管緊張素受體拮抗劑:&nbsp;前述藥物降低心血管對血壓異常代償機制的效果.&nbsp;注射含gadolinium顯影劑前,&nbsp;放射師應了解前述事項,&nbsp;並於身邊準備急救設備.</span></p>",
+          "search_text": "7\n交互作用\n尚未有與其他藥物的交互作用的報告，無藥物交互作用的正式試驗。 需注意之併用藥物 β-受體阻斷劑, 血管收縮物質, 血管緊張素轉換酶抑制劑, 血管緊張素受體拮抗劑: 前述藥物降低心血管對血壓異常代償機制的效果. 注射含gadolinium顯影劑前, 放射師應了解前述事項, 並於身邊準備急救設備.",
+          "images": [],
+          "style": {
+            "border": true,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "8",
+          "parent_id": null,
+          "level": 1,
+          "number": "8",
+          "title": "副作用/不良反應",
+          "title_html": "副作用/不良反應",
+          "path": [
+            "副作用/不良反應"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "8\n副作用/不良反應",
+          "images": [],
+          "style": {
+            "border": true,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "8.1",
+          "parent_id": "8",
+          "level": 2,
+          "number": "8.1",
+          "title": "臨床重要副作用/不良反應",
+          "title_html": "臨床重要副作用/不良反應",
+          "path": [
+            "副作用/不良反應",
+            "臨床重要副作用/不良反應"
+          ],
+          "content_text": "使用gadoteric acid的副作用通常是輕至中度且為短暫性，最常見的不良反應是注射部位的反應、噁心和頭痛。 臨床試驗中不良反應最常見的是噁心、頭痛、注射部位疼痛、冷熱感、低血壓、嗜睡、頭暈、燒灼感、皮疹、虛弱、味覺障礙和高血壓之不常見（≥1/ 1000〜<1 / 100）相關不良事件。 上市後，使用gadoteric acid最常被報告的不良反應是噁心，嘔吐，搔癢和過敏反應。 常見的過敏反應為皮膚反應, 可為局部、擴大或全身。 這些反應最常是立即發生(注射中或注射後一小時內), 有時是延遲發生 (注射後一小時至數日), 以皮膚反應表現。 立即反應可包含單一或數個連續或同時發生的作用, 通常是皮膚、呼吸道、胃腸、關節及/或心血管反應。 每個徵兆可能是即將發生休克的警訊，且極少數會致命。 部分單獨的NSF案件已被報告與gadoteric acid 有關，其中多與其他含gadolinium顯影劑併用有關 (見5.1節) 不良反應在下表中以系統器官(SOC)分類, 並依頻率表示如下 : 非常常見 (≥1/10), 常見 (≥1/100, <1/10), 不常見(≥1/1000, <1/100), 罕見 (≥1/10000, <1/1000), 非常罕見 (<1/10000), 不明 (依現有的資料, 無法評估)。所提供的數據是來自包含2822位病人的臨床試驗，或來自涵蓋185,500位病人的觀察性研究。 系統器官分類頻率 : 不良反應 免疫系統失調 不常見 : 過敏性反應, 非常罕見：過敏反應，類過敏性反應 精神失調 罕見：焦慮 非常罕見: 不安 神經系統疾病 不常見 :頭痛、眩暈、嗜睡、感覺異常（包括灼熱感） 罕見：暈厥前期 非常罕見：昏迷、驚厥、暈厥、嗅覺倒錯、震顫 眼睛疾病 罕見：眼皮腫 非常罕見 : 結膜炎、眼充血、視力模糊、淚分泌增加 心臟疾病 罕見：心悸 非常罕見 : 心跳過速、心臟停止、心率不整、心跳過緩 血管疾病 不常見 : 低血壓, 高血壓 非常罕見：血管擴張, 蒼白 呼吸, 胸與縱隔疾病 罕見：打噴嚏 非常罕見 : 咳嗽、呼吸困難、鼻塞、呼吸停止、支氣管痙攣, 喉部痙攣、咽部水腫、喉嚨乾、肺水腫 胃腸道疾病 不常見 : 噁心、腹痛 罕見：嘔吐、腹瀉、腹痛、唾液分泌過多 皮膚及皮下組織疾病 不常見：紅疹 罕見 : 蕁麻疹、搔癢、多汗 非常罕見 : 濕疹,血管性水腫、紅斑 未知 : 腎性之全身性纖維病變 骨骼肌及結締組織疾病非常罕見 : 肌肉痙攣、肌肉無力、後背痛 一般疾病和給藥部位狀況 不常見 : 感覺熱、感冒、注射部位反應(外滲、疼痛、不適、水腫、發炎、寒冷) 罕見：胸痛、發冷 非常罕見 : 不舒服、胸悶不適、發熱、臉部水腫、注射部位壞死(外滲情況下)、表層靜脈炎 檢查數值非常罕見 : 氧飽和下降 下列不良反應曾出現於使用其他靜脈注射磁振造影劑的報告： 系統器官分類頻率 : 不良反應 血液及淋巴系統失調溶血 精神失調混淆 眼睛疾病暫時失明, 眼睛痛 耳及內耳迷路疾病耳鳴, 耳痛 呼吸, 胸與縱隔疾病氣喘 胃腸道疾病口乾 皮膚及皮下組織疾病大皰性皮膚炎 腎及泌尿疾病尿失禁腎小管壞死急性腎衰竭 檢查數值心電圖PR區間延長, 血鐵增加, 血膽紅素增加, 血清鐵蛋白增加, 肝功能檢驗異常 兒童的不良反應 與使用gadoteric acid 而發生於兒童的不良事件不常見. 可能發生的不良事件與成人相同. 臨床試驗和上市後研究考量了兒科病人的安全性，與成人相比，gadoteric acid的安全性在兒童中沒有顯示任何特異性。大多數反應是消化道症狀或過敏症狀。 通報疑似不良反應 藥品授權後通報可疑的不良反應很重要，它可以持續監測藥品的效益/風險平衡。醫療專業人員被要求透過國家藥品安全監督管理局網站通報任何可疑之不良反應。",
+          "content_html": "<p><span style=\"color:#0D0D0D;\">使用gadoteric acid的副作用通常是輕至中度且為短暫性，最常見的不良反應是注射部位的反應、噁心和頭痛。</span></p><p><span style=\"color:#0D0D0D;\">臨床試驗中不良反應最常見的是噁心、頭痛、注射部位疼痛、冷熱感、低血壓、嗜睡、頭暈、燒灼感、皮疹、虛弱、味覺障礙和高血壓之不常見（≥1/ 1000〜&lt;1 / 100）相關不良事件。</span></p><p><span style=\"color:#0D0D0D;\">上市後，使用gadoteric acid最常被報告的不良反應是噁心，嘔吐，搔癢和過敏反應。</span></p><p><span style=\"color:#0D0D0D;\">常見的過敏反應為皮膚反應,&nbsp;可為局部、擴大或全身。</span></p><p><span style=\"color:#0D0D0D;\">這些反應最常是立即發生(注射中或注射後一小時內),&nbsp;有時是延遲發生 (注射後一小時至數日),&nbsp;以皮膚反應表現。</span></p><p><span style=\"color:#0D0D0D;\">立即反應可包含單一或數個連續或同時發生的作用,&nbsp;通常是皮膚、呼吸道、胃腸、關節及/或心血管反應。 每個徵兆可能是即將發生休克的警訊，且極少數會致命。</span></p><p><span style=\"color:#0D0D0D;\">部分單獨的NSF案件已被報告與gadoteric acid&nbsp;有關，其中多與其他含gadolinium顯影劑併用有關&nbsp;(見5.1節)</span></p><p><span style=\"color:#0D0D0D;\">不良反應在下表中以系統器官(SOC)分類,&nbsp;並依頻率表示如下&nbsp;:&nbsp;非常常見 (≥1/10),&nbsp;常見 (≥1/100, &lt;1/10),&nbsp;不常見(≥1/1000, &lt;1/100),&nbsp;罕見 (≥1/10000, &lt;1/1000),&nbsp;非常罕見 (&lt;1/10000),&nbsp;不明 (依現有的資料,&nbsp;無法評估)。所提供的數據是來自包含2822位病人的臨床試驗，或來自涵蓋185,500位病人的觀察性研究。</span></p><figure class=\"table\"><table><tbody><tr><td style=\"border:1.0pt solid windowtext;padding:0cm 5.4pt;vertical-align:top;width:3.0cm;\"><span style=\"color:#0D0D0D;\">系統器官分類</span></td><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:none;border-right-style:solid;border-top-style:solid;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:297.7pt;\"><span style=\"color:#0D0D0D;\">頻率&nbsp;:&nbsp;不良反應</span></td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:3.0cm;\"><span style=\"color:#0D0D0D;\">免疫系統失調</span></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:297.7pt;\"><p><span style=\"color:#0D0D0D;\">不常見&nbsp;:&nbsp;過敏性反應,&nbsp;</span></p><p><span style=\"color:#0D0D0D;\">非常罕見：過敏反應，類過敏性反應</span></p></td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:3.0cm;\"><span style=\"color:#0D0D0D;\">精神失調</span></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:297.7pt;\"><p><span style=\"color:#0D0D0D;\">罕見：焦慮</span></p><p><span style=\"color:#0D0D0D;\">非常罕見:&nbsp;不安</span></p></td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:3.0cm;\"><span style=\"color:#0D0D0D;\">神經系統疾病</span></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:297.7pt;\"><p><span style=\"color:#0D0D0D;\">不常見 :頭痛、眩暈、嗜睡、感覺異常（包括灼熱感）</span></p><p><span style=\"color:#0D0D0D;\">罕見：暈厥前期</span></p><p><span style=\"color:#0D0D0D;\">非常罕見：昏迷、驚厥、暈厥、嗅覺倒錯、震顫</span></p></td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:3.0cm;\"><span style=\"color:#0D0D0D;\">眼睛疾病</span></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:297.7pt;\"><p><span style=\"color:#0D0D0D;\">罕見：眼皮腫</span></p><p><span style=\"color:#0D0D0D;\">非常罕見&nbsp;:&nbsp;結膜炎、眼充血、視力模糊、淚分泌增加</span></p></td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:3.0cm;\"><span style=\"color:#0D0D0D;\">心臟疾病</span></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:297.7pt;\"><p><span style=\"color:#0D0D0D;\">罕見：心悸</span></p><p><span style=\"color:#0D0D0D;\">非常罕見&nbsp; :&nbsp;心跳過速、心臟停止、心率不整、心跳過緩</span></p></td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:3.0cm;\"><span style=\"color:#0D0D0D;\">血管疾病</span></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:297.7pt;\"><p><span style=\"color:#0D0D0D;\">不常見&nbsp;:&nbsp;低血壓,&nbsp;高血壓</span></p><p><span style=\"color:#0D0D0D;\">非常罕見：血管擴張,&nbsp;蒼白</span></p></td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:3.0cm;\"><span style=\"color:#0D0D0D;\">呼吸,&nbsp;胸與縱隔疾病</span></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:297.7pt;\"><p><span style=\"color:#0D0D0D;\">罕見：打噴嚏</span></p><p><span style=\"color:#0D0D0D;\">非常罕見&nbsp;:&nbsp;咳嗽、呼吸困難、鼻塞、呼吸停止、支氣管痙攣,&nbsp;喉部痙攣、咽部水腫、喉嚨乾、肺水腫</span></p></td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:3.0cm;\"><span style=\"color:#0D0D0D;\">胃腸道疾病</span></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:297.7pt;\"><p><span style=\"color:#0D0D0D;\">不常見&nbsp;:&nbsp;噁心、腹痛</span></p><p><span style=\"color:#0D0D0D;\">罕見：嘔吐、腹瀉、腹痛、唾液分泌過多</span></p></td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;height:64.6pt;padding:0cm 5.4pt;vertical-align:top;width:3.0cm;\"><span style=\"color:#0D0D0D;\">皮膚及皮下組織疾病</span></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;height:64.6pt;padding:0cm 5.4pt;vertical-align:top;width:297.7pt;\"><p><span style=\"color:#0D0D0D;\">不常見：紅疹</span></p><p><span style=\"color:#0D0D0D;\">罕見&nbsp;:&nbsp;蕁麻疹、搔癢、多汗</span></p><p><span style=\"color:#0D0D0D;\">非常罕見&nbsp;:&nbsp;濕疹,血管性水腫、紅斑</span></p><p><span style=\"color:#0D0D0D;\">未知&nbsp;:&nbsp;腎性之全身性纖維病變</span></p></td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:3.0cm;\"><span style=\"color:#0D0D0D;\">骨骼肌及結締組織疾病</span></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:297.7pt;\"><span style=\"color:#0D0D0D;\">非常罕見&nbsp;:&nbsp;肌肉痙攣、肌肉無力、後背痛</span></td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:3.0cm;\"><span style=\"color:#0D0D0D;\">一般疾病和給藥部位狀況</span></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:297.7pt;\"><p><span style=\"color:#0D0D0D;\">不常見 &nbsp;:&nbsp;感覺熱、感冒、注射部位反應(外滲、疼痛、不適、水腫、發炎、寒冷)</span></p><p><span style=\"color:#0D0D0D;\">罕見：胸痛、發冷</span></p><p><span style=\"color:#0D0D0D;\">非常罕見&nbsp; :&nbsp;不舒服、胸悶不適、發熱、臉部水腫、注射部位壞死(外滲情況下)、表層靜脈炎</span></p></td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:3.0cm;\"><span style=\"color:#0D0D0D;\">檢查數值</span></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:297.7pt;\"><span style=\"color:#0D0D0D;\">非常罕見&nbsp; :&nbsp;氧飽和下降</span></td></tr></tbody></table></figure><p><span style=\"color:#0D0D0D;\">下列不良反應曾出現於使用其他靜脈注射磁振造影劑的報告：</span></p><figure class=\"table\"><table><tbody><tr><td style=\"border:1.0pt solid windowtext;padding:0cm 5.4pt;vertical-align:top;width:3.0cm;\"><span style=\"color:#0D0D0D;\">系統器官分類</span></td><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:none;border-right-style:solid;border-top-style:solid;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:297.7pt;\"><span style=\"color:#0D0D0D;\">頻率&nbsp;:&nbsp;不良反應</span></td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:3.0cm;\"><span style=\"color:#0D0D0D;\">血液及淋巴系統失調</span></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:297.7pt;\"><span style=\"color:#0D0D0D;\">溶血</span></td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:3.0cm;\"><span style=\"color:#0D0D0D;\">精神失調</span></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:297.7pt;\"><span style=\"color:#0D0D0D;\">混淆</span></td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:3.0cm;\"><span style=\"color:#0D0D0D;\">眼睛疾病</span></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:297.7pt;\"><span style=\"color:#0D0D0D;\">暫時失明,&nbsp;眼睛痛</span></td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:3.0cm;\"><span style=\"color:#0D0D0D;\">耳及內耳迷路疾病</span></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:297.7pt;\"><span style=\"color:#0D0D0D;\">耳鳴,&nbsp;耳痛</span></td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:3.0cm;\"><span style=\"color:#0D0D0D;\">呼吸,&nbsp;胸與縱隔疾病</span></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:297.7pt;\"><span style=\"color:#0D0D0D;\">氣喘</span></td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:3.0cm;\"><span style=\"color:#0D0D0D;\">胃腸道疾病</span></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:297.7pt;\"><span style=\"color:#0D0D0D;\">口乾</span></td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:3.0cm;\"><span style=\"color:#0D0D0D;\">皮膚及皮下組織疾病</span></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:297.7pt;\"><span style=\"color:#0D0D0D;\">大皰性皮膚炎</span></td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:3.0cm;\"><span style=\"color:#0D0D0D;\">腎及泌尿疾病</span></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:297.7pt;\"><span style=\"color:#0D0D0D;\">尿失禁腎小管壞死急性腎衰竭</span></td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:3.0cm;\"><span style=\"color:#0D0D0D;\">檢查數值</span></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:297.7pt;\"><span style=\"color:#0D0D0D;\">心電圖PR區間延長,&nbsp;血鐵增加,&nbsp;血膽紅素增加,&nbsp;血清鐵蛋白增加,&nbsp;肝功能檢驗異常</span></td></tr></tbody></table></figure><p style=\"text-align:justify;\">&nbsp;</p><p style=\"text-align:justify;\"><span style=\"color:#0D0D0D;\"><strong><u>兒童的不良反應</u></strong></span></p><p style=\"text-align:justify;\"><span style=\"color:#0D0D0D;\">與使用gadoteric acid&nbsp;而發生於兒童的不良事件不常見.&nbsp;可能發生的不良事件與成人相同.&nbsp;</span></p><p style=\"text-align:justify;\"><span style=\"color:#0D0D0D;\">臨床試驗和上市後研究考量了兒科病人的安全性，與成人相比，gadoteric acid的安全性在兒童中沒有顯示任何特異性。大多數反應是消化道症狀或過敏症狀。</span></p><p style=\"text-align:justify;\">&nbsp;</p><p style=\"text-align:justify;\"><span style=\"color:#0D0D0D;\"><u>通報疑似不良反應</u></span></p><p style=\"text-align:justify;\"><span style=\"color:#0D0D0D;\">藥品授權後通報可疑的不良反應很重要，它可以持續監測藥品的效益/風險平衡。醫療專業人員被要求透過國家藥品安全監督管理局網站通報任何可疑之不良反應。</span></p>",
+          "search_text": "8.1\n臨床重要副作用/不良反應\n使用gadoteric acid的副作用通常是輕至中度且為短暫性，最常見的不良反應是注射部位的反應、噁心和頭痛。 臨床試驗中不良反應最常見的是噁心、頭痛、注射部位疼痛、冷熱感、低血壓、嗜睡、頭暈、燒灼感、皮疹、虛弱、味覺障礙和高血壓之不常見（≥1/ 1000〜<1 / 100）相關不良事件。 上市後，使用gadoteric acid最常被報告的不良反應是噁心，嘔吐，搔癢和過敏反應。 常見的過敏反應為皮膚反應, 可為局部、擴大或全身。 這些反應最常是立即發生(注射中或注射後一小時內), 有時是延遲發生 (注射後一小時至數日), 以皮膚反應表現。 立即反應可包含單一或數個連續或同時發生的作用, 通常是皮膚、呼吸道、胃腸、關節及/或心血管反應。 每個徵兆可能是即將發生休克的警訊，且極少數會致命。 部分單獨的NSF案件已被報告與gadoteric acid 有關，其中多與其他含gadolinium顯影劑併用有關 (見5.1節) 不良反應在下表中以系統器官(SOC)分類, 並依頻率表示如下 : 非常常見 (≥1/10), 常見 (≥1/100, <1/10), 不常見(≥1/1000, <1/100), 罕見 (≥1/10000, <1/1000), 非常罕見 (<1/10000), 不明 (依現有的資料, 無法評估)。所提供的數據是來自包含2822位病人的臨床試驗，或來自涵蓋185,500位病人的觀察性研究。 系統器官分類頻率 : 不良反應 免疫系統失調 不常見 : 過敏性反應, 非常罕見：過敏反應，類過敏性反應 精神失調 罕見：焦慮 非常罕見: 不安 神經系統疾病 不常見 :頭痛、眩暈、嗜睡、感覺異常（包括灼熱感） 罕見：暈厥前期 非常罕見：昏迷、驚厥、暈厥、嗅覺倒錯、震顫 眼睛疾病 罕見：眼皮腫 非常罕見 : 結膜炎、眼充血、視力模糊、淚分泌增加 心臟疾病 罕見：心悸 非常罕見 : 心跳過速、心臟停止、心率不整、心跳過緩 血管疾病 不常見 : 低血壓, 高血壓 非常罕見：血管擴張, 蒼白 呼吸, 胸與縱隔疾病 罕見：打噴嚏 非常罕見 : 咳嗽、呼吸困難、鼻塞、呼吸停止、支氣管痙攣, 喉部痙攣、咽部水腫、喉嚨乾、肺水腫 胃腸道疾病 不常見 : 噁心、腹痛 罕見：嘔吐、腹瀉、腹痛、唾液分泌過多 皮膚及皮下組織疾病 不常見：紅疹 罕見 : 蕁麻疹、搔癢、多汗 非常罕見 : 濕疹,血管性水腫、紅斑 未知 : 腎性之全身性纖維病變 骨骼肌及結締組織疾病非常罕見 : 肌肉痙攣、肌肉無力、後背痛 一般疾病和給藥部位狀況 不常見 : 感覺熱、感冒、注射部位反應(外滲、疼痛、不適、水腫、發炎、寒冷) 罕見：胸痛、發冷 非常罕見 : 不舒服、胸悶不適、發熱、臉部水腫、注射部位壞死(外滲情況下)、表層靜脈炎 檢查數值非常罕見 : 氧飽和下降 下列不良反應曾出現於使用其他靜脈注射磁振造影劑的報告： 系統器官分類頻率 : 不良反應 血液及淋巴系統失調溶血 精神失調混淆 眼睛疾病暫時失明, 眼睛痛 耳及內耳迷路疾病耳鳴, 耳痛 呼吸, 胸與縱隔疾病氣喘 胃腸道疾病口乾 皮膚及皮下組織疾病大皰性皮膚炎 腎及泌尿疾病尿失禁腎小管壞死急性腎衰竭 檢查數值心電圖PR區間延長, 血鐵增加, 血膽紅素增加, 血清鐵蛋白增加, 肝功能檢驗異常 兒童的不良反應 與使用gadoteric acid 而發生於兒童的不良事件不常見. 可能發生的不良事件與成人相同. 臨床試驗和上市後研究考量了兒科病人的安全性，與成人相比，gadoteric acid的安全性在兒童中沒有顯示任何特異性。大多數反應是消化道症狀或過敏症狀。 通報疑似不良反應 藥品授權後通報可疑的不良反應很重要，它可以持續監測藥品的效益/風險平衡。醫療專業人員被要求透過國家藥品安全監督管理局網站通報任何可疑之不良反應。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "8.2",
+          "parent_id": "8",
+          "level": 2,
+          "number": "8.2",
+          "title": "臨床試驗經驗",
+          "title_html": "臨床試驗經驗",
+          "path": [
+            "副作用/不良反應",
+            "臨床試驗經驗"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "8.2\n臨床試驗經驗",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "8.3",
+          "parent_id": "8",
+          "level": 2,
+          "number": "8.3",
+          "title": "上市後經驗",
+          "title_html": "上市後經驗",
+          "path": [
+            "副作用/不良反應",
+            "上市後經驗"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "8.3\n上市後經驗",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "9",
+          "parent_id": null,
+          "level": 1,
+          "number": "9",
+          "title": "過量",
+          "title_html": "過量",
+          "path": [
+            "過量"
+          ],
+          "content_text": "無過量使用的經驗. 如果使用高劑量, 須補充水及電解質的流失. 監測腎功能至少三天。 Gadoteric acid可用血液透析移除. 但是沒有證據顯示血液透析適合用於預防NSF.",
+          "content_html": "<p style=\"text-align:justify;\"><span style=\"color:#0D0D0D;\">無過量使用的經驗.</span></p><p style=\"text-align:justify;\"><span style=\"color:#0D0D0D;\">如果使用高劑量,&nbsp;須補充水及電解質的流失.&nbsp;監測腎功能至少三天。</span></p><p><span style=\"color:#0D0D0D;\">Gadoteric acid可用血液透析移除.&nbsp;但是沒有證據顯示血液透析適合用於預防NSF.</span></p>",
+          "search_text": "9\n過量\n無過量使用的經驗. 如果使用高劑量, 須補充水及電解質的流失. 監測腎功能至少三天。 Gadoteric acid可用血液透析移除. 但是沒有證據顯示血液透析適合用於預防NSF.",
+          "images": [],
+          "style": {
+            "border": true,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "10",
+          "parent_id": null,
+          "level": 1,
+          "number": "10",
+          "title": "藥理特性",
+          "title_html": "藥理特性",
+          "path": [
+            "藥理特性"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "10\n藥理特性",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "10.1",
+          "parent_id": "10",
+          "level": 2,
+          "number": "10.1",
+          "title": "作用機轉",
+          "title_html": "作用機轉",
+          "path": [
+            "藥理特性",
+            "作用機轉"
+          ],
+          "content_text": "藥理治療屬性 : 順磁性磁振造影劑, ATC代碼 : V08 CA02",
+          "content_html": "<p style=\"text-align:justify;\"><span style=\"color:#0D0D0D;\">藥理治療屬性&nbsp;:&nbsp;順磁性磁振造影劑,&nbsp;ATC代碼&nbsp;:&nbsp;V08 CA02</span>&nbsp;</p>",
+          "search_text": "10.1\n作用機轉\n藥理治療屬性 : 順磁性磁振造影劑, ATC代碼 : V08 CA02",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "10.2",
+          "parent_id": "10",
+          "level": 2,
+          "number": "10.2",
+          "title": "藥效藥理特性",
+          "title_html": "藥效藥理特性",
+          "path": [
+            "藥理特性",
+            "藥效藥理特性"
+          ],
+          "content_text": "Gadoteric acid 具順磁性而增強磁振造影的對比. 無特定藥效學活性且為生理惰性。",
+          "content_html": "<p><span style=\"color:#0D0D0D;\">Gadoteric acid&nbsp;具順磁性而增強磁振造影的對比.&nbsp;無特定藥效學活性且為生理惰性。</span></p>",
+          "search_text": "10.2\n藥效藥理特性\nGadoteric acid 具順磁性而增強磁振造影的對比. 無特定藥效學活性且為生理惰性。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "10.3",
+          "parent_id": "10",
+          "level": 2,
+          "number": "10.3",
+          "title": "臨床前安全性資料",
+          "title_html": "臨床前安全性資料",
+          "path": [
+            "藥理特性",
+            "臨床前安全性資料"
+          ],
+          "content_text": "得自傳統的藥理學安全性, 單劑量和重複劑量毒理學, 基因毒性及生殖和發育毒性研究的非臨床動物資料顯示對試驗動物族群無特殊風險. 對小鼠及大鼠靜脈注射的急性毒性試驗顯示, 副作用 (癲癇, 暫時呼吸疾病) 僅在遠較人類劑量高時產生。 給與gadoteric acid 臨床每日建議劑量15倍共28日, 除可逆性遠端腎小管細胞空泡外, 無誘發其他顯著影響。 動物試驗發現僅有可忽略的量 (小於投藥的1%) 之gadoteric acid分泌於母乳中。於小鼠及兔, 未顯示致畸胎作用。試劑中未顯示致突變效果。",
+          "content_html": "<p style=\"text-align:justify;\"><span style=\"color:#0D0D0D;\">得自傳統的藥理學安全性,&nbsp;單劑量和重複劑量毒理學,&nbsp;基因毒性及生殖和發育毒性研究的非臨床動物資料顯示對試驗動物族群無特殊風險.&nbsp;對小鼠及大鼠靜脈注射的急性毒性試驗顯示,&nbsp;副作用 (癲癇,&nbsp;暫時呼吸疾病)&nbsp;僅在遠較人類劑量高時產生。</span><br><span style=\"color:#0D0D0D;\">給與gadoteric acid&nbsp;臨床每日建議劑量15倍共28日,&nbsp;除可逆性遠端腎小管細胞空泡外,&nbsp;無誘發其他顯著影響。</span></p><p style=\"text-align:justify;\"><span style=\"color:#0D0D0D;\">動物試驗發現僅有可忽略的量 (小於投藥的1%)&nbsp;之gadoteric acid分泌於母乳中。於小鼠及兔,&nbsp;未顯示致畸胎作用。試劑中未顯示致突變效果。</span></p>",
+          "search_text": "10.3\n臨床前安全性資料\n得自傳統的藥理學安全性, 單劑量和重複劑量毒理學, 基因毒性及生殖和發育毒性研究的非臨床動物資料顯示對試驗動物族群無特殊風險. 對小鼠及大鼠靜脈注射的急性毒性試驗顯示, 副作用 (癲癇, 暫時呼吸疾病) 僅在遠較人類劑量高時產生。 給與gadoteric acid 臨床每日建議劑量15倍共28日, 除可逆性遠端腎小管細胞空泡外, 無誘發其他顯著影響。 動物試驗發現僅有可忽略的量 (小於投藥的1%) 之gadoteric acid分泌於母乳中。於小鼠及兔, 未顯示致畸胎作用。試劑中未顯示致突變效果。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "11",
+          "parent_id": null,
+          "level": 1,
+          "number": "11",
+          "title": "藥物動力學特性",
+          "title_html": "藥物動力學特性",
+          "path": [
+            "藥物動力學特性"
+          ],
+          "content_text": "靜脈注射後, gadoteric acid 主要分佈於細胞外液，不與血漿白蛋白結合。 目前有證據指出，在重複給予gadolinium顯影劑（GBCAs）後，gadolinium沉積於腦部，儘管gadolinium進入大腦的確切機制尚未確定。 腎功能正常的病人，血漿半衰期約90分鐘，gadoteric acid以原型由腎絲球過濾排除。 腎功能不全的病人, 血漿清除會延遲。 少量的gadoteric acid 由乳汁排除且可通過胎盤。",
+          "content_html": "<p style=\"text-align:justify;\"><span style=\"color:#0D0D0D;\">靜脈注射後, gadoteric acid&nbsp;主要分佈於細胞外液，不與血漿白蛋白結合。</span></p><p style=\"text-align:justify;\"><span style=\"color:#0D0D0D;\">目前有證據指出，在重複給予gadolinium顯影劑（GBCAs）後，gadolinium沉積於腦部，儘管gadolinium進入大腦的確切機制尚未確定。</span></p><p style=\"text-align:justify;\"><span style=\"color:#0D0D0D;\">腎功能正常的病人，血漿半衰期約90分鐘，gadoteric acid以原型由腎絲球過濾排除。</span></p><p style=\"text-align:justify;\"><span style=\"color:#0D0D0D;\">腎功能不全的病人,&nbsp;血漿清除會延遲。</span></p><p><span style=\"color:#0D0D0D;\">少量的gadoteric acid&nbsp;由乳汁排除且可通過胎盤。</span></p>",
+          "search_text": "11\n藥物動力學特性\n靜脈注射後, gadoteric acid 主要分佈於細胞外液，不與血漿白蛋白結合。 目前有證據指出，在重複給予gadolinium顯影劑（GBCAs）後，gadolinium沉積於腦部，儘管gadolinium進入大腦的確切機制尚未確定。 腎功能正常的病人，血漿半衰期約90分鐘，gadoteric acid以原型由腎絲球過濾排除。 腎功能不全的病人, 血漿清除會延遲。 少量的gadoteric acid 由乳汁排除且可通過胎盤。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "12",
+          "parent_id": null,
+          "level": 1,
+          "number": "12",
+          "title": "臨床試驗資料",
+          "title_html": "臨床試驗資料",
+          "path": [
+            "臨床試驗資料"
+          ],
+          "content_text": "目前尚無資訊。",
+          "content_html": "<p>目前尚無資訊。</p>",
+          "search_text": "12\n臨床試驗資料\n目前尚無資訊。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "13",
+          "parent_id": null,
+          "level": 1,
+          "number": "13",
+          "title": "包裝及儲存",
+          "title_html": "包裝及儲存",
+          "path": [
+            "包裝及儲存"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "13\n包裝及儲存",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "13.1",
+          "parent_id": "13",
+          "level": 2,
+          "number": "13.1",
+          "title": "包裝",
+          "title_html": "包裝",
+          "path": [
+            "包裝及儲存",
+            "包裝"
+          ],
+          "content_text": "預裝針筒 : 15ml 及20ml, I型玻璃同時具不含latex彈性體密封。 II 型玻璃小瓶 10, 15, 20, 60, 100 ml. 以橡皮塞封閉. III 型玻璃安瓿 5 ml.",
+          "content_html": "<p style=\"text-align:justify;\"><span style=\"color:#0D0D0D;\">預裝針筒&nbsp;: 15ml&nbsp;及20ml,&nbsp; I型玻璃同時具不含latex彈性體密封。</span></p><p style=\"text-align:justify;\"><span style=\"color:#0D0D0D;\">II&nbsp;型玻璃小瓶 10, 15, 20, 60, 100 ml.&nbsp;以橡皮塞封閉.</span></p><p style=\"text-align:justify;\"><span style=\"color:#0D0D0D;\">III&nbsp;型玻璃安瓿 5 ml.</span></p>",
+          "search_text": "13.1\n包裝\n預裝針筒 : 15ml 及20ml, I型玻璃同時具不含latex彈性體密封。 II 型玻璃小瓶 10, 15, 20, 60, 100 ml. 以橡皮塞封閉. III 型玻璃安瓿 5 ml.",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "13.2",
+          "parent_id": "13",
+          "level": 2,
+          "number": "13.2",
+          "title": "效期",
+          "title_html": "效期",
+          "path": [
+            "包裝及儲存",
+            "效期"
+          ],
+          "content_text": "3年",
+          "content_html": "<p style=\"text-align:justify;\"><span style=\"color:#0D0D0D;\">3年</span></p>",
+          "search_text": "13.2\n效期\n3年",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "13.3",
+          "parent_id": "13",
+          "level": 2,
+          "number": "13.3",
+          "title": "儲存條件",
+          "title_html": "儲存條件",
+          "path": [
+            "包裝及儲存",
+            "儲存條件"
+          ],
+          "content_text": "儲存於30℃下 預裝針筒 : 不可冷凍 小瓶 : 無特殊儲存注意事項.",
+          "content_html": "<p style=\"text-align:justify;\"><span style=\"color:#0D0D0D;\">儲存於30℃下</span></p><p style=\"text-align:justify;\"><span style=\"color:#0D0D0D;\">預裝針筒&nbsp;:&nbsp;不可冷凍</span></p><p style=\"text-align:justify;\"><span style=\"color:#0D0D0D;\">小瓶&nbsp;:&nbsp;無特殊儲存注意事項.</span></p>",
+          "search_text": "13.3\n儲存條件\n儲存於30℃下 預裝針筒 : 不可冷凍 小瓶 : 無特殊儲存注意事項.",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "13.4",
+          "parent_id": "13",
+          "level": 2,
+          "number": "13.4",
+          "title": "儲存注意事項",
+          "title_html": "儲存注意事項",
+          "path": [
+            "包裝及儲存",
+            "儲存注意事項"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "13.4\n儲存注意事項",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "14",
+          "parent_id": null,
+          "level": 1,
+          "number": "14",
+          "title": "病人使用須知",
+          "title_html": "病人使用須知",
+          "path": [
+            "病人使用須知"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "14\n病人使用須知",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "15",
+          "parent_id": null,
+          "level": 1,
+          "number": "15",
+          "title": "其他",
+          "title_html": "其他",
+          "path": [
+            "其他"
+          ],
+          "content_text": "丟棄與其它處理的特別注意事項 預裝針筒 : 向針筒轉動活塞桿檢查使用所須劑量注射。 玻璃小瓶 : 準備附針的針筒. 移除塑膠蓋. 用酒精棉清潔塞子後, 用針刺穿塞子，抽取所須劑量後以靜脈注射。 所附標籤應貼於病歷以便正確記錄所用之造影劑，使用劑量亦應記錄，若使用電子病歷記錄，則應將產品名稱、批號和劑量輸入病歷。 任何未使用完的產品或廢料應根據當地的法規進行丟棄處置。",
+          "content_html": "<p style=\"text-align:justify;\"><span style=\"color:#0D0D0D;\"><strong><u>丟棄與其它處理的特別注意事項</u></strong></span></p><p style=\"text-align:justify;\"><span style=\"color:#0D0D0D;\">預裝針筒&nbsp;:&nbsp;向針筒轉動活塞桿檢查使用所須劑量注射。</span></p><p style=\"text-align:justify;\"><span style=\"color:#0D0D0D;\">玻璃小瓶&nbsp;:&nbsp;準備附針的針筒.&nbsp;移除塑膠蓋.&nbsp;用酒精棉清潔塞子後,&nbsp;用針刺穿塞子，抽取所須劑量後以靜脈注射。</span></p><p style=\"text-align:justify;\"><span style=\"color:#0D0D0D;\">所附標籤應貼於病歷以便正確記錄所用之造影劑，使用劑量亦應記錄，若使用電子病歷記錄，則應將產品名稱、批號和劑量輸入病歷。</span></p><p style=\"text-align:justify;\"><span style=\"color:#0D0D0D;\">任何未使用完的產品或廢料應根據當地的法規進行丟棄處置。</span></p>",
+          "search_text": "15\n其他\n丟棄與其它處理的特別注意事項 預裝針筒 : 向針筒轉動活塞桿檢查使用所須劑量注射。 玻璃小瓶 : 準備附針的針筒. 移除塑膠蓋. 用酒精棉清潔塞子後, 用針刺穿塞子，抽取所須劑量後以靜脈注射。 所附標籤應貼於病歷以便正確記錄所用之造影劑，使用劑量亦應記錄，若使用電子病歷記錄，則應將產品名稱、批號和劑量輸入病歷。 任何未使用完的產品或廢料應根據當地的法規進行丟棄處置。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        }
+      ],
+      "full_text": "警語 (1) 對於排除含gadolinium成分顯影劑不佳之病人，可能增加病人發生腎生性之全身性纖維病變（NSF）之風險。 (2) 本藥品使用於慢性嚴重腎臟疾病（GFR<30mL/min/1.73m2）或急性腎損傷之病人，其發生NSF之風險達到最高。 (3) 使用本藥品前應檢視病人腎臟功能情形，至少檢視病人3個月內之serum creatinine檢測結果，並評估病人是否有急性腎損傷或其他可能降低腎臟功能之情形（如大於60歲、高血壓、糖尿病）。\n1\n性狀\n1.1\n有效成分及含量\n每100毫升溶液 Gadoteric acid*…………………………27.932公克 相當於DOTA……………………………20.246公克 相當於gadolinium oxide ………………9.062公克 *Gadoteric acid: 為 1, 4, 7, 10 tetraazacyclododecane-N,N’,N’’,N’’’ tetraacetic acid. 的gadolinium 錯化物 顯影劑濃度 : 0.5毫莫耳/毫升。 賦形劑完整表列, 見1.2節。\n1.2\n賦形劑\nMeglumine, 注射用水.\n1.3\n劑型\n注射劑。\n1.4\n藥品外觀\n注射用溶液於小瓶及預裝注射針筒。 澄清、無色至淡黃色溶液。 滲透壓 : 1350 mOsm/公斤 水 於20℃粘度：3.2厘泊 (mPa．S) 於37℃粘度：2.0厘泊 (mPa．S) 酸鹼度 : 6.5至8.0\n2\n適應症\n核磁共振影像： ─神經放射學(neuroradiology)：脊椎及周圍組織的腫瘤，顱內腫瘤。 ─腹部放射學(abdominal radiology)：原發性及續發性腫瘤； ─骨及軟組織之原發性腫瘤； ─全身其他部位及血管攝影。\n3\n用法及用量\n3.1\n用法用量\n限靜脈注射 建議劑量為大人，小孩及嬰幼兒 0.1 mmol/kg, 即每公斤體重0.2ml。 於部分神經放射學檢查時，可使用0.2 mmol/kg, 即每公斤體重0.4ml的劑量注射第二劑。 部分區域的血管攝影時，可使用0.1 mmol/kg, 即每公斤體重0.2ml的劑量注射第二劑。 給藥方式 限靜脈注射 如果狀況允許，血管內施打顯影劑應在病人躺臥情況下完成。給藥後，應至少觀察半小時，因為臨床經驗顯示大部分不良反應發生在這段時間內。 兒科族群(0-18歲) 建議依據所給予gadoteric acid的總量優先使用適合該體積的單次使用注射器，以便有精準的注射量。 新生兒和嬰兒，所需的劑量應該經由人工注射。\n3.2\n調製方式\n不相容性 由於缺乏相容性研究, 本品不應與其他藥品混合.\n3.3\n特殊族群用法用量\n腎臟功能不全 使用Dotarem於重度腎功能不全（GFR<30mL/min/1.73m2）及正處肝移植期間的病人，應先謹慎評估（見5.1節）。 如果必須使用Dotarem, 每公斤體重的注射劑量不可超過0.1 mmol/kg. 每次掃描之注射不可超過一次. 由於缺乏重覆給藥的資訊, Dotarem不可重覆給藥, 除非已間隔至少七日. 兒科 使用於小於2歲之兒童請謹慎小心。 四週內的新生兒及一年內的嬰兒因腎功能未成熟，應先謹慎評估後才可使用Dotarem, 而且每公斤體重的注射劑量不可超過0.1mmol/kg，每次掃描之注射不可超過一次。 由於缺乏重複給藥的資訊，Dotarem不可重複給藥，除非已間隔至少七日。 針對血管攝影之適應症：由於療效及安全性資訊不足，因此不建議使用Dotarem於小於18歲的病人。 老年人（65歲及以上）不須考慮劑量調整. 用於老年病人應謹慎（見5.1節）\n4\n禁忌\n─曾對 gadoteric acid 或gadolinium 造影劑或meglumine有過敏史的病人。 ─對磁振造影檢查有禁忌者，如：帶心律調整器者、帶血管夾者。\n5\n警語及注意事項\n5.1\n警語/注意事項\n使用前應謹慎評估其臨床效益及風險，並使用最低有效劑量。 Gadoteric acid不得由脊髓注射使用。曾有脊髓腔內使用導致嚴重、危及生命和致命的案例被通報，主要表現為神經系統反應（例如昏迷、腦病變、癲癇發作）。Gadoteric acid必須限制其使用途徑為靜脈注射。外滲可能導致局部部位無法耐受的反應，需一般局部護理。 應採取MRI檢查之常規預防措施，如排除起搏器、鐵磁性血管夾、輸液泵、神經刺激器、人工耳蝸植入物或疑似體內金屬異物，尤其在眼部。 NSF曾發生於對含gadolinium顯影劑排除不佳之病人，尤其是使用該類藥品高於建議劑量或重複給藥之情形，其風險增加。 Gadolinium腦部沉積 目前有證據指出在多次給予GBCAs (含gadolinium顯影劑) 後，gadolinium沉積於腦部。在腎功能正常的病人多次給予GBCAs後，觀察到腦部於非施打顯影劑T1加權影像信號強度增加。多次暴露於GBCAs後，在腦組織中檢測到gadolinium，特別是在齒狀核和蒼白球中。且有證據指出在重複使用線性結構顯影劑後gadolinium沉積高於重複使用環狀結構顯影劑。 目前gadolinium在腦中蓄積的臨床意義仍不清楚，但為了降低gadolinium在腦部蓄積的潛在風險，建議在使用重複劑量前使用最低有效劑量並進行仔細的風險效益評估。 高度敏感性 如同其他含gadolinium的顯影劑皆可能引起或大或小的過敏反應,甚至可能危及生命(詳見 8.1 不良反應)。高度敏感性反應可能是過敏性 (嚴重的情形為過敏性反應）或非過敏性的本質。該反應可能是立即的 (短於60分鐘）或延遲的(長達7天)。過敏性反應是立即的, 且可能是致命的，該反應與劑量無關, 可能會發生於產品的第一次給藥, 且經常是不可預測的。 不論給藥劑量, 都有高度敏感的風險。 病人先前投予含gadolinium磁振造影顯影劑時已經發生過敏, 於同產品的再次投予甚至不同產品給藥時, 有較高發生過敏反應的風險. 因此應視為高風險病人。 注射gadoteric acid可能會加劇先前已有的氣喘症狀. 在無法以治療控制的氣喘病人, gadoteric acid的投予決定, 需要事前小心的評估風險/效益比。 與含碘顯影劑相同, 在使乙型阻斷劑的病人, 尤其是氣喘病人, 過敏反應可能會加重且較難治療。使用乙型致效劑治療過敏反應的標準療法對這些病人可能無效. 注射顯影劑前，仔細詢問病人的過敏史(如：海鮮過敏、枯草熱、蕁麻疹)、對顯影劑的敏感性及支氣管氣喘，因為這些病人對顯影劑發生不良反應機率較高，可考慮給予皮質類固醇和或抗組織胺藥物作為前置用藥。 檢查期間，需要醫生監督。如果發生過敏反應，顯影劑的給藥必須立即停止，必要時應採取特定的治療方法。因此在整個檢查期間應保持靜脈通路。為了立即採取緊急措施，應準備好適當的藥物（如腎上腺素和抗組胺藥）、氣管導管和呼吸器。\n5.2\n藥物濫用及依賴性\n5.3\n操作機械能力\n對駕駛和使用機器能力的影響並無進行試驗。在駕駛車輛或操作機器時，病人應考慮到可能會有噁心的狀況發生。\n5.4\n實驗室檢測\n5.5\n其他注意事項\n6\n特殊族群注意事項\n6.1\n懷孕\n關於孕婦使用含gadolinium顯影劑（包括gadoteric acid）的數據有限。Gadolinium可以穿過胎盤。目前尚不清楚接觸gadolinium是否與胎兒的不良影響有關。動物試驗無直接或間接證據顯示有生殖毒性(見10.3節). GBCAs穿過人胎盤並導致胎兒暴露和gadolinium殘留，但關於GBCAs與不利胎兒結果之間關聯性人類數據仍有限和不確定。除非臨床情況必須使用Gadoteric acid，否則不應使用於懷孕婦女。\n6.2\n哺乳\n目前尚未有DOTAREM是否會從哺乳期母親乳汁排出的人類研究。GBCAs用於哺乳母親有限的案例報告顯示0.01％至0.04％母體gadolinium劑量會在排出至人類母乳中。由於許多藥物都經乳汁排出，所以當DOTAREM用於哺乳女性時應謹慎。 含gadolinium顯影劑會有極少量由乳汁排出 (見10.3節), 於臨床劑量, 因為乳汁中含量極少且腸胃吸收不佳. 醫師及哺乳的婦女應決定注射後是否繼續哺乳或停止24小時.\n6.3\n有生育能力的女性與男性\n6.4\n小兒\n四週內的新生兒及一年內的嬰兒因為腎功能未成熟, 應先謹慎評估後才可使用gadoteric acid。\n6.5\n老年人\n年長者對於使用gadoteric acid後腎清除率可能受損, 對65歲及以上的病人做腎功能篩檢特別重要。\n6.6\n肝功能不全\n6.7\n腎功能不全\n注射gadoteric acid之前, 建議對所有病人以檢驗數據作腎功能篩檢。 有報告指出急性或慢性重度腎功能不全的病人（GFR<30mL/min/1.73m2）, 使用含gadolinium顯影劑與腎性之全身性纖維病變（nephrogenic systemic fibrosis, NSF）有關。肝移植的病人風險更高，因為此一族群急性腎臟衰竭的發生率高。由於NSF可能發生於使用gadoteric acid, 因此使用Dotarem於重度腎功能不全及肝移植期間的病人，應先謹慎評估臨床效益/風險、此診斷資訊的必需性且無法經由無顯影增強的MRI取得。 注射gadoteric acid後立即血液透析可能有助於身體移除gadoteric acid，沒有證據支持沒有接受血液透析的病人可以血液透析預防或治療NSF.\n6.8\n其他族群\n中樞神經病變 與其他含gadolinium的顯影劑一樣，癲癇發作閾值低的病人需要特別的預防措施。應採取之預防措施，例如密切監測。用以治療癲癇的任何設備和藥物必須事先準備好。\n7\n交互作用\n尚未有與其他藥物的交互作用的報告，無藥物交互作用的正式試驗。 需注意之併用藥物 β-受體阻斷劑, 血管收縮物質, 血管緊張素轉換酶抑制劑, 血管緊張素受體拮抗劑: 前述藥物降低心血管對血壓異常代償機制的效果. 注射含gadolinium顯影劑前, 放射師應了解前述事項, 並於身邊準備急救設備.\n8\n副作用/不良反應\n8.1\n臨床重要副作用/不良反應\n使用gadoteric acid的副作用通常是輕至中度且為短暫性，最常見的不良反應是注射部位的反應、噁心和頭痛。 臨床試驗中不良反應最常見的是噁心、頭痛、注射部位疼痛、冷熱感、低血壓、嗜睡、頭暈、燒灼感、皮疹、虛弱、味覺障礙和高血壓之不常見（≥1/ 1000〜<1 / 100）相關不良事件。 上市後，使用gadoteric acid最常被報告的不良反應是噁心，嘔吐，搔癢和過敏反應。 常見的過敏反應為皮膚反應, 可為局部、擴大或全身。 這些反應最常是立即發生(注射中或注射後一小時內), 有時是延遲發生 (注射後一小時至數日), 以皮膚反應表現。 立即反應可包含單一或數個連續或同時發生的作用, 通常是皮膚、呼吸道、胃腸、關節及/或心血管反應。 每個徵兆可能是即將發生休克的警訊，且極少數會致命。 部分單獨的NSF案件已被報告與gadoteric acid 有關，其中多與其他含gadolinium顯影劑併用有關 (見5.1節) 不良反應在下表中以系統器官(SOC)分類, 並依頻率表示如下 : 非常常見 (≥1/10), 常見 (≥1/100, <1/10), 不常見(≥1/1000, <1/100), 罕見 (≥1/10000, <1/1000), 非常罕見 (<1/10000), 不明 (依現有的資料, 無法評估)。所提供的數據是來自包含2822位病人的臨床試驗，或來自涵蓋185,500位病人的觀察性研究。 系統器官分類頻率 : 不良反應 免疫系統失調 不常見 : 過敏性反應, 非常罕見：過敏反應，類過敏性反應 精神失調 罕見：焦慮 非常罕見: 不安 神經系統疾病 不常見 :頭痛、眩暈、嗜睡、感覺異常（包括灼熱感） 罕見：暈厥前期 非常罕見：昏迷、驚厥、暈厥、嗅覺倒錯、震顫 眼睛疾病 罕見：眼皮腫 非常罕見 : 結膜炎、眼充血、視力模糊、淚分泌增加 心臟疾病 罕見：心悸 非常罕見 : 心跳過速、心臟停止、心率不整、心跳過緩 血管疾病 不常見 : 低血壓, 高血壓 非常罕見：血管擴張, 蒼白 呼吸, 胸與縱隔疾病 罕見：打噴嚏 非常罕見 : 咳嗽、呼吸困難、鼻塞、呼吸停止、支氣管痙攣, 喉部痙攣、咽部水腫、喉嚨乾、肺水腫 胃腸道疾病 不常見 : 噁心、腹痛 罕見：嘔吐、腹瀉、腹痛、唾液分泌過多 皮膚及皮下組織疾病 不常見：紅疹 罕見 : 蕁麻疹、搔癢、多汗 非常罕見 : 濕疹,血管性水腫、紅斑 未知 : 腎性之全身性纖維病變 骨骼肌及結締組織疾病非常罕見 : 肌肉痙攣、肌肉無力、後背痛 一般疾病和給藥部位狀況 不常見 : 感覺熱、感冒、注射部位反應(外滲、疼痛、不適、水腫、發炎、寒冷) 罕見：胸痛、發冷 非常罕見 : 不舒服、胸悶不適、發熱、臉部水腫、注射部位壞死(外滲情況下)、表層靜脈炎 檢查數值非常罕見 : 氧飽和下降 下列不良反應曾出現於使用其他靜脈注射磁振造影劑的報告： 系統器官分類頻率 : 不良反應 血液及淋巴系統失調溶血 精神失調混淆 眼睛疾病暫時失明, 眼睛痛 耳及內耳迷路疾病耳鳴, 耳痛 呼吸, 胸與縱隔疾病氣喘 胃腸道疾病口乾 皮膚及皮下組織疾病大皰性皮膚炎 腎及泌尿疾病尿失禁腎小管壞死急性腎衰竭 檢查數值心電圖PR區間延長, 血鐵增加, 血膽紅素增加, 血清鐵蛋白增加, 肝功能檢驗異常 兒童的不良反應 與使用gadoteric acid 而發生於兒童的不良事件不常見. 可能發生的不良事件與成人相同. 臨床試驗和上市後研究考量了兒科病人的安全性，與成人相比，gadoteric acid的安全性在兒童中沒有顯示任何特異性。大多數反應是消化道症狀或過敏症狀。 通報疑似不良反應 藥品授權後通報可疑的不良反應很重要，它可以持續監測藥品的效益/風險平衡。醫療專業人員被要求透過國家藥品安全監督管理局網站通報任何可疑之不良反應。\n8.2\n臨床試驗經驗\n8.3\n上市後經驗\n9\n過量\n無過量使用的經驗. 如果使用高劑量, 須補充水及電解質的流失. 監測腎功能至少三天。 Gadoteric acid可用血液透析移除. 但是沒有證據顯示血液透析適合用於預防NSF.\n10\n藥理特性\n10.1\n作用機轉\n藥理治療屬性 : 順磁性磁振造影劑, ATC代碼 : V08 CA02\n10.2\n藥效藥理特性\nGadoteric acid 具順磁性而增強磁振造影的對比. 無特定藥效學活性且為生理惰性。\n10.3\n臨床前安全性資料\n得自傳統的藥理學安全性, 單劑量和重複劑量毒理學, 基因毒性及生殖和發育毒性研究的非臨床動物資料顯示對試驗動物族群無特殊風險. 對小鼠及大鼠靜脈注射的急性毒性試驗顯示, 副作用 (癲癇, 暫時呼吸疾病) 僅在遠較人類劑量高時產生。 給與gadoteric acid 臨床每日建議劑量15倍共28日, 除可逆性遠端腎小管細胞空泡外, 無誘發其他顯著影響。 動物試驗發現僅有可忽略的量 (小於投藥的1%) 之gadoteric acid分泌於母乳中。於小鼠及兔, 未顯示致畸胎作用。試劑中未顯示致突變效果。\n11\n藥物動力學特性\n靜脈注射後, gadoteric acid 主要分佈於細胞外液，不與血漿白蛋白結合。 目前有證據指出，在重複給予gadolinium顯影劑（GBCAs）後，gadolinium沉積於腦部，儘管gadolinium進入大腦的確切機制尚未確定。 腎功能正常的病人，血漿半衰期約90分鐘，gadoteric acid以原型由腎絲球過濾排除。 腎功能不全的病人, 血漿清除會延遲。 少量的gadoteric acid 由乳汁排除且可通過胎盤。\n12\n臨床試驗資料\n目前尚無資訊。\n13\n包裝及儲存\n13.1\n包裝\n預裝針筒 : 15ml 及20ml, I型玻璃同時具不含latex彈性體密封。 II 型玻璃小瓶 10, 15, 20, 60, 100 ml. 以橡皮塞封閉. III 型玻璃安瓿 5 ml.\n13.2\n效期\n3年\n13.3\n儲存條件\n儲存於30℃下 預裝針筒 : 不可冷凍 小瓶 : 無特殊儲存注意事項.\n13.4\n儲存注意事項\n14\n病人使用須知\n15\n其他\n丟棄與其它處理的特別注意事項 預裝針筒 : 向針筒轉動活塞桿檢查使用所須劑量注射。 玻璃小瓶 : 準備附針的針筒. 移除塑膠蓋. 用酒精棉清潔塞子後, 用針刺穿塞子，抽取所須劑量後以靜脈注射。 所附標籤應貼於病歷以便正確記錄所用之造影劑，使用劑量亦應記錄，若使用電子病歷記錄，則應將產品名稱、批號和劑量輸入病歷。 任何未使用完的產品或廢料應根據當地的法規進行丟棄處置。",
+      "main_factories": [
+        {
+          "number": "1",
+          "name": "GUERBET",
+          "address": "16-24 RUE JEAN CHAPTAL 93600 AULNAY-SOUS-BOIS FRANCE (POST BOX):BP 57400 95943 ROISSY CDG CEDEX FRANCE"
+        }
+      ],
+      "sub_factories": [],
+      "companies": [
+        {
+          "number": "1",
+          "name": "台灣古爾貝特股份有限公司",
+          "address": "臺北市中山區民權東路三段35號16樓"
+        }
+      ]
+    }
+  ]
+}

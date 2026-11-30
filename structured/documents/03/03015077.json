@@ -1,0 +1,735 @@
+{
+  "schema_version": 1,
+  "retrieved_at": "2026-11-30T20:33:49.813868+00:00",
+  "source": {
+    "provider": "衛生福利部食品藥物管理署",
+    "endpoint": "https://mcp.fda.gov.tw/Serv/Query.asmx/GetDrugDoc",
+    "query": {
+      "license": "",
+      "s_code": "",
+      "startdate": "2025/09/26",
+      "enddate": "2025/09/26"
+    }
+  },
+  "document_count": 1,
+  "invalid_xml_chars_removed": 0,
+  "documents": [
+    {
+      "id": "衛署成製字第015077號:4",
+      "source_kind": "tfda_structured_insert",
+      "license_no": "衛署成製字第015077號",
+      "matched_license_code": "",
+      "matched_nhi_code": "",
+      "drug_name_zh": "\"惠生\"甘油浣腸液",
+      "drug_name_en": "Glycerin Enema \"H.S\"",
+      "drug_category": "成藥",
+      "display_category": "",
+      "version": "4",
+      "approved_at": "2025-09-26",
+      "characteristics": {
+        "html": "",
+        "text": ""
+      },
+      "warning": {
+        "html": "",
+        "text": ""
+      },
+      "sections": [
+        {
+          "id": "1",
+          "parent_id": null,
+          "level": 1,
+          "number": "1",
+          "title": "成分",
+          "title_html": "成分",
+          "path": [
+            "成分"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "1\n成分",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.1",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.1",
+          "title": "有效成分及含量",
+          "title_html": "有效成分及含量",
+          "path": [
+            "成分",
+            "有效成分及含量"
+          ],
+          "content_text": "有效成分及含量(每毫升含有)： Glycerin………………………………………150 mg Sodium Chloride ……………………………150 mg",
+          "content_html": "<p style=\"margin-left:32.9pt;\"><span style=\"font-family:標楷體;\"><strong>有效成分及含量(每毫升含有)：</strong></span></p><p style=\"margin-left:35.4pt;text-align:justify;\"><span style=\"font-family:標楷體;\"><strong>Glycerin………………………………………150 mg</strong></span></p><p style=\"margin-left:35.65pt;text-align:justify;\"><span style=\"font-family:標楷體;\"><strong>Sodium Chloride ……………………………150 mg</strong></span></p>",
+          "search_text": "1.1\n有效成分及含量\n有效成分及含量(每毫升含有)： Glycerin………………………………………150 mg Sodium Chloride ……………………………150 mg",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.2",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.2",
+          "title": "其他成分(賦形劑)",
+          "title_html": "其他成分(賦形劑)",
+          "path": [
+            "成分",
+            "其他成分(賦形劑)"
+          ],
+          "content_text": "Methyl Paraben、Sodium Benzoate、Purified Water",
+          "content_html": "<p style=\"margin-left:35.4pt;text-align:justify;\"><span style=\"font-family:標楷體;\">Methyl Paraben、Sodium Benzoate、Purified Water</span></p>",
+          "search_text": "1.2\n其他成分(賦形劑)\nMethyl Paraben、Sodium Benzoate、Purified Water",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "2",
+          "parent_id": null,
+          "level": 1,
+          "number": "2",
+          "title": "用途(適應症)",
+          "title_html": "用途(適應症)",
+          "path": [
+            "用途(適應症)"
+          ],
+          "content_text": "緩解便祕。",
+          "content_html": "<p><span style=\"font-family:標楷體;\">緩解便祕。</span></p>",
+          "search_text": "2\n用途(適應症)\n緩解便祕。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3",
+          "parent_id": null,
+          "level": 1,
+          "number": "3",
+          "title": "使用上注意事項",
+          "title_html": "使用上注意事項",
+          "path": [
+            "使用上注意事項"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3\n使用上注意事項",
+          "images": [],
+          "style": {
+            "border": true,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.1",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.1",
+          "title": "有下列情形者，請勿使用",
+          "title_html": "有下列情形者，請勿使用",
+          "path": [
+            "使用上注意事項",
+            "有下列情形者，請勿使用"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.1\n有下列情形者，請勿使用",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.1.1",
+          "parent_id": "3.1",
+          "level": 3,
+          "number": "3.1.1",
+          "title": "曾因本藥成分引起過敏的人。",
+          "title_html": "曾因本藥成分引起過敏的人。",
+          "path": [
+            "使用上注意事項",
+            "有下列情形者，請勿使用",
+            "曾因本藥成分引起過敏的人。"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.1.1\n曾因本藥成分引起過敏的人。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.1.2",
+          "parent_id": "3.1",
+          "level": 3,
+          "number": "3.1.2",
+          "title": "胃腸道阻塞、腹痛、嘔吐、噁心的人。",
+          "title_html": "胃腸道阻塞、腹痛、嘔吐、噁心的人。",
+          "path": [
+            "使用上注意事項",
+            "有下列情形者，請勿使用",
+            "胃腸道阻塞、腹痛、嘔吐、噁心的人。"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.1.2\n胃腸道阻塞、腹痛、嘔吐、噁心的人。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.2",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.2",
+          "title": "有下列情形者，使用前請洽醫師診治",
+          "title_html": "有下列情形者，使用前請洽醫師診治",
+          "path": [
+            "使用上注意事項",
+            "有下列情形者，使用前請洽醫師診治"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.2\n有下列情形者，使用前請洽醫師診治",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.2.1",
+          "parent_id": "3.2",
+          "level": 3,
+          "number": "3.2.1",
+          "title": "3歲以下。",
+          "title_html": "3歲以下。",
+          "path": [
+            "使用上注意事項",
+            "有下列情形者，使用前請洽醫師診治",
+            "3歲以下。"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.2.1\n3歲以下。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.3",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.3",
+          "title": "有下列情形者，使用前請先諮詢醫師藥師藥劑生",
+          "title_html": "有下列情形者，使用前請先諮詢醫師藥師藥劑生",
+          "path": [
+            "使用上注意事項",
+            "有下列情形者，使用前請先諮詢醫師藥師藥劑生"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.3\n有下列情形者，使用前請先諮詢醫師藥師藥劑生",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.3.1",
+          "parent_id": "3.3",
+          "level": 3,
+          "number": "3.3.1",
+          "title": "孕婦、可能懷孕婦女及哺乳婦。",
+          "title_html": "孕婦、可能懷孕婦女及哺乳婦。",
+          "path": [
+            "使用上注意事項",
+            "有下列情形者，使用前請先諮詢醫師藥師藥劑生",
+            "孕婦、可能懷孕婦女及哺乳婦。"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.3.1\n孕婦、可能懷孕婦女及哺乳婦。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.3.2",
+          "parent_id": "3.3",
+          "level": 3,
+          "number": "3.3.2",
+          "title": "連續使用一星期以上。",
+          "title_html": "連續使用一星期以上。",
+          "path": [
+            "使用上注意事項",
+            "有下列情形者，使用前請先諮詢醫師藥師藥劑生",
+            "連續使用一星期以上。"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.3.2\n連續使用一星期以上。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.3.3",
+          "parent_id": "3.3",
+          "level": 3,
+          "number": "3.3.3",
+          "title": "併用其他瀉劑。",
+          "title_html": "併用其他瀉劑。",
+          "path": [
+            "使用上注意事項",
+            "有下列情形者，使用前請先諮詢醫師藥師藥劑生",
+            "併用其他瀉劑。"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.3.3\n併用其他瀉劑。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.4",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.4",
+          "title": "其他使用上注意事項",
+          "title_html": "其他使用上注意事項",
+          "path": [
+            "使用上注意事項",
+            "其他使用上注意事項"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.4\n其他使用上注意事項",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.4.1",
+          "parent_id": "3.4",
+          "level": 3,
+          "number": "3.4.1",
+          "title": "為防止兒童誤食請妥善保管。",
+          "title_html": "為防止兒童誤食請妥善保管。",
+          "path": [
+            "使用上注意事項",
+            "其他使用上注意事項",
+            "為防止兒童誤食請妥善保管。"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.4.1\n為防止兒童誤食請妥善保管。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.4.2",
+          "parent_id": "3.4",
+          "level": 3,
+          "number": "3.4.2",
+          "title": "避免陽光直射。",
+          "title_html": "避免陽光直射。",
+          "path": [
+            "使用上注意事項",
+            "其他使用上注意事項",
+            "避免陽光直射。"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.4.2\n避免陽光直射。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.4.3",
+          "parent_id": "3.4",
+          "level": 3,
+          "number": "3.4.3",
+          "title": "勿超過建議使用量。",
+          "title_html": "勿超過建議使用量。",
+          "path": [
+            "使用上注意事項",
+            "其他使用上注意事項",
+            "勿超過建議使用量。"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.4.3\n勿超過建議使用量。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.4.4",
+          "parent_id": "3.4",
+          "level": 3,
+          "number": "3.4.4",
+          "title": "本藥不應長期使用，一旦排便正常，即應停藥。應儘量以含纖維飲食，充分攝取水份及運動來改善便祕。",
+          "title_html": "本藥不應長期使用，一旦排便正常，即應停藥。應儘量以含纖維飲食，充分攝取水份及運動來改善便祕。",
+          "path": [
+            "使用上注意事項",
+            "其他使用上注意事項",
+            "本藥不應長期使用，一旦排便正常，即應停藥。應儘量以含纖維飲食，充分攝取水份及運動來改善便祕。"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.4.4\n本藥不應長期使用，一旦排便正常，即應停藥。應儘量以含纖維飲食，充分攝取水份及運動來改善便祕。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.4.5",
+          "parent_id": "3.4",
+          "level": 3,
+          "number": "3.4.5",
+          "title": "本藥使用期間可能會有腹瀉發生。",
+          "title_html": "本藥使用期間可能會有腹瀉發生。",
+          "path": [
+            "使用上注意事項",
+            "其他使用上注意事項",
+            "本藥使用期間可能會有腹瀉發生。"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.4.5\n本藥使用期間可能會有腹瀉發生。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.4.6",
+          "parent_id": "3.4",
+          "level": 3,
+          "number": "3.4.6",
+          "title": "本藥可能會造成直腸刺激感、腹部不適。",
+          "title_html": "本藥可能會造成直腸刺激感、腹部不適。",
+          "path": [
+            "使用上注意事項",
+            "其他使用上注意事項",
+            "本藥可能會造成直腸刺激感、腹部不適。"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.4.6\n本藥可能會造成直腸刺激感、腹部不適。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "4",
+          "parent_id": null,
+          "level": 1,
+          "number": "4",
+          "title": "用法用量",
+          "title_html": "用法用量",
+          "path": [
+            "用法用量"
+          ],
+          "content_text": "年齡每日使用次數 成人及6歲以上1次，1粒（20 mL）。 3歲以上未滿6歲1次，1/2粒（10 mL）。 3歲以下請洽醫師診治，不宜自行使用。 用法：將一劑注入直腸內，使用時應注意管口插入角度，並小心緩慢推入，以避免刺傷肛門。未見效果時可再注入一劑，一天最多可使用二劑。使用後之剩餘液需丟棄，不宜留存。",
+          "content_html": "<figure class=\"table\" style=\"width:257.8pt;\"><table><tbody><tr><td style=\"border:1.0pt solid black;padding:0cm 5.4pt;vertical-align:top;width:87.7pt;\"><span style=\"font-family:標楷體;\">年齡</span></td><td style=\"border-bottom-style:solid;border-color:black;border-left-style:none;border-right-style:solid;border-top-style:solid;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:6.0cm;\"><span style=\"font-family:標楷體;\">每日使用次數</span></td></tr><tr><td style=\"border-bottom-style:solid;border-color:black;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:87.7pt;\"><span style=\"font-family:標楷體;\">成人及6歲以上</span></td><td style=\"border-bottom:1.0pt solid black;border-left-style:none;border-right:1.0pt solid black;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:6.0cm;\"><span style=\"font-family:標楷體;\">1次，1粒（20 mL）。</span></td></tr><tr><td style=\"border-bottom-style:solid;border-color:black;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:87.7pt;\"><span style=\"font-family:標楷體;\">3歲以上未滿6歲</span></td><td style=\"border-bottom:1.0pt solid black;border-left-style:none;border-right:1.0pt solid black;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:6.0cm;\"><span style=\"font-family:標楷體;\">1次，1/2粒（10 mL）。</span></td></tr><tr><td style=\"border-bottom-style:solid;border-color:black;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:87.7pt;\"><span style=\"font-family:標楷體;\">3歲以下</span></td><td style=\"border-bottom:1.0pt solid black;border-left-style:none;border-right:1.0pt solid black;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:6.0cm;\"><span style=\"font-family:標楷體;\">請洽醫師診治，不宜自行使用。</span></td></tr><tr><td style=\"border-bottom-style:solid;border-color:black;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:257.8pt;\" colspan=\"2\"><p style=\"margin-left:30.2pt;\"><span style=\"font-family:標楷體;\">用法：將一劑注入直腸內，使用時應注意管口插入角度，並小心緩慢推入，以避免刺傷肛門。未見效果時可再注入一劑，一天最多可使用二劑。使用後之剩餘液需丟棄，不宜留存。</span></p></td></tr></tbody></table></figure>",
+          "search_text": "4\n用法用量\n年齡每日使用次數 成人及6歲以上1次，1粒（20 mL）。 3歲以上未滿6歲1次，1/2粒（10 mL）。 3歲以下請洽醫師診治，不宜自行使用。 用法：將一劑注入直腸內，使用時應注意管口插入角度，並小心緩慢推入，以避免刺傷肛門。未見效果時可再注入一劑，一天最多可使用二劑。使用後之剩餘液需丟棄，不宜留存。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5",
+          "parent_id": null,
+          "level": 1,
+          "number": "5",
+          "title": "警語",
+          "title_html": "警語",
+          "path": [
+            "警語"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "5\n警語",
+          "images": [],
+          "style": {
+            "border": true,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.1",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.1",
+          "title": "使用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生",
+          "title_html": "使用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生",
+          "path": [
+            "警語",
+            "使用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生"
+          ],
+          "content_text": "身體部位 副作用 胃腸道腹瀉持續不止或更嚴重",
+          "content_html": "<figure class=\"table\" style=\"width:247.8pt;\"><table><tbody><tr><td style=\"border:1.0pt solid black;padding:0cm 5.4pt;vertical-align:top;width:58.8pt;\"><span style=\"font-family:標楷體;\">身體部位</span></td><td style=\"border-bottom-style:solid;border-color:black;border-left-style:none;border-right-style:solid;border-top-style:solid;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:189.0pt;\"><p style=\"margin-left:-.45pt;\"><span style=\"font-family:標楷體;\">副作用</span></p></td></tr><tr><td style=\"border-bottom-style:solid;border-color:black;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:58.8pt;\"><span style=\"font-family:標楷體;\">胃腸道</span></td><td style=\"border-bottom:1.0pt solid black;border-left-style:none;border-right:1.0pt solid black;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:189.0pt;\"><span style=\"font-family:標楷體;\">腹瀉持續不止或更嚴重</span></td></tr></tbody></table></figure>",
+          "search_text": "5.1\n使用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生\n身體部位 副作用 胃腸道腹瀉持續不止或更嚴重",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.2",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.2",
+          "title": "使用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治",
+          "title_html": "使用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治",
+          "path": [
+            "警語",
+            "使用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "5.2\n使用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.2.1",
+          "parent_id": "5.2",
+          "level": 3,
+          "number": "5.2.1",
+          "title": "有任何不適情況產生。",
+          "title_html": "有任何不適情況產生。",
+          "path": [
+            "警語",
+            "使用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治",
+            "有任何不適情況產生。"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "5.2.1\n有任何不適情況產生。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.2.2",
+          "parent_id": "5.2",
+          "level": 3,
+          "number": "5.2.2",
+          "title": "有血便及自發性腸道出血狀況（糞便顏色與平常不同，呈鮮紅色或黑色）。",
+          "title_html": "有血便及自發性腸道出血狀況（糞便顏色與平常不同，呈鮮紅色或黑色）。",
+          "path": [
+            "警語",
+            "使用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治",
+            "有血便及自發性腸道出血狀況（糞便顏色與平常不同，呈鮮紅色或黑色）。"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "5.2.2\n有血便及自發性腸道出血狀況（糞便顏色與平常不同，呈鮮紅色或黑色）。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.2.3",
+          "parent_id": "5.2",
+          "level": 3,
+          "number": "5.2.3",
+          "title": "使用一星期後無效。",
+          "title_html": "使用一星期後無效。",
+          "path": [
+            "警語",
+            "使用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治",
+            "使用一星期後無效。"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "5.2.3\n使用一星期後無效。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6",
+          "parent_id": null,
+          "level": 1,
+          "number": "6",
+          "title": "包裝",
+          "title_html": "包裝",
+          "path": [
+            "包裝"
+          ],
+          "content_text": "2 - 25粒塑膠容器裝（每粒20毫升）。",
+          "content_html": "<p><span style=\"font-family:標楷體;\">2 - 25粒塑膠容器裝（每粒20毫升）。</span></p>",
+          "search_text": "6\n包裝\n2 - 25粒塑膠容器裝（每粒20毫升）。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "7",
+          "parent_id": null,
+          "level": 1,
+          "number": "7",
+          "title": "儲存方式",
+          "title_html": "儲存方式",
+          "path": [
+            "儲存方式"
+          ],
+          "content_text": "25℃以下儲存。",
+          "content_html": "<p><span style=\"font-family:標楷體;\">25℃以下儲存。</span></p>",
+          "search_text": "7\n儲存方式\n25℃以下儲存。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "8",
+          "parent_id": null,
+          "level": 1,
+          "number": "8",
+          "title": "類別",
+          "title_html": "類別",
+          "path": [
+            "類別"
+          ],
+          "content_text": "成藥。",
+          "content_html": "<p><span style=\"font-family:標楷體;\">成藥。</span></p>",
+          "search_text": "8\n類別\n成藥。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "9",
+          "parent_id": null,
+          "level": 1,
+          "number": "9",
+          "title": "諮詢專線",
+          "title_html": "諮詢專線",
+          "path": [
+            "諮詢專線"
+          ],
+          "content_text": "0800-030999",
+          "content_html": "<p>0800-030999</p>",
+          "search_text": "9\n諮詢專線\n0800-030999",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        }
+      ],
+      "full_text": "1\n成分\n1.1\n有效成分及含量\n有效成分及含量(每毫升含有)： Glycerin………………………………………150 mg Sodium Chloride ……………………………150 mg\n1.2\n其他成分(賦形劑)\nMethyl Paraben、Sodium Benzoate、Purified Water\n2\n用途(適應症)\n緩解便祕。\n3\n使用上注意事項\n3.1\n有下列情形者，請勿使用\n3.1.1\n曾因本藥成分引起過敏的人。\n3.1.2\n胃腸道阻塞、腹痛、嘔吐、噁心的人。\n3.2\n有下列情形者，使用前請洽醫師診治\n3.2.1\n3歲以下。\n3.3\n有下列情形者，使用前請先諮詢醫師藥師藥劑生\n3.3.1\n孕婦、可能懷孕婦女及哺乳婦。\n3.3.2\n連續使用一星期以上。\n3.3.3\n併用其他瀉劑。\n3.4\n其他使用上注意事項\n3.4.1\n為防止兒童誤食請妥善保管。\n3.4.2\n避免陽光直射。\n3.4.3\n勿超過建議使用量。\n3.4.4\n本藥不應長期使用，一旦排便正常，即應停藥。應儘量以含纖維飲食，充分攝取水份及運動來改善便祕。\n3.4.5\n本藥使用期間可能會有腹瀉發生。\n3.4.6\n本藥可能會造成直腸刺激感、腹部不適。\n4\n用法用量\n年齡每日使用次數 成人及6歲以上1次，1粒（20 mL）。 3歲以上未滿6歲1次，1/2粒（10 mL）。 3歲以下請洽醫師診治，不宜自行使用。 用法：將一劑注入直腸內，使用時應注意管口插入角度，並小心緩慢推入，以避免刺傷肛門。未見效果時可再注入一劑，一天最多可使用二劑。使用後之剩餘液需丟棄，不宜留存。\n5\n警語\n5.1\n使用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生\n身體部位 副作用 胃腸道腹瀉持續不止或更嚴重\n5.2\n使用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治\n5.2.1\n有任何不適情況產生。\n5.2.2\n有血便及自發性腸道出血狀況（糞便顏色與平常不同，呈鮮紅色或黑色）。\n5.2.3\n使用一星期後無效。\n6\n包裝\n2 - 25粒塑膠容器裝（每粒20毫升）。\n7\n儲存方式\n25℃以下儲存。\n8\n類別\n成藥。\n9\n諮詢專線\n0800-030999",
+      "main_factories": [
+        {
+          "number": "1",
+          "name": "健康化學製藥股份有限公司",
+          "address": "台中市大甲區日南里幼四路12號"
+        }
+      ],
+      "sub_factories": [],
+      "companies": [
+        {
+          "number": "1",
+          "name": "惠生藥業股份有限公司",
+          "address": "彰化縣和美鎮和西里平等路100號"
+        }
+      ]
+    }
+  ]
+}

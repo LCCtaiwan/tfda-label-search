@@ -1,0 +1,987 @@
+{
+  "schema_version": 1,
+  "retrieved_at": "2026-11-30T19:33:01.416963+00:00",
+  "source": {
+    "provider": "衛生福利部食品藥物管理署",
+    "endpoint": "https://mcp.fda.gov.tw/Serv/Query.asmx/GetDrugDoc",
+    "query": {
+      "license": "",
+      "s_code": "",
+      "startdate": "2024/07/30",
+      "enddate": "2024/07/30"
+    }
+  },
+  "document_count": 1,
+  "invalid_xml_chars_removed": 0,
+  "documents": [
+    {
+      "id": "衛署藥製字第049146號:4",
+      "source_kind": "tfda_structured_insert",
+      "license_no": "衛署藥製字第049146號",
+      "matched_license_code": "",
+      "matched_nhi_code": "",
+      "drug_name_zh": "〝南光〞莫比克錠 15 毫克",
+      "drug_name_en": "Mopik Tablets 15 mg 〝N.K.〞",
+      "drug_category": "須由醫師處方使用",
+      "display_category": "",
+      "version": "4",
+      "approved_at": "2024-07-30",
+      "characteristics": {
+        "html": "",
+        "text": ""
+      },
+      "warning": {
+        "html": "<p style=\"text-align:justify;\">特殊警語</p><p style=\"text-align:justify;\"><span style=\"font-family:細明體;\">心血管栓塞事件：</span></p><ol><li style=\"text-align:justify;\">NSAIDs&nbsp;<span style=\"font-family:細明體;\">藥品會增加發生嚴重心血管栓塞事件之風險，包括心肌梗塞和中風，且可能為致命的。此風險可能發生在使用該類藥品的初期，且使用藥品的時間越長，風險越大。</span></li><li style=\"text-align:justify;\"><span style=\"font-family:細明體;\">進行冠狀動脈繞道手術</span> (Coronary artery bypass graft，CABG)&nbsp;<span style=\"font-family:細明體;\">之後</span>14<span style=\"font-family:細明體;\">天內禁用本藥。</span></li></ol>",
+        "text": "特殊警語 心血管栓塞事件： NSAIDs 藥品會增加發生嚴重心血管栓塞事件之風險，包括心肌梗塞和中風，且可能為致命的。此風險可能發生在使用該類藥品的初期，且使用藥品的時間越長，風險越大。 進行冠狀動脈繞道手術 (Coronary artery bypass graft，CABG) 之後14天內禁用本藥。"
+      },
+      "sections": [
+        {
+          "id": "1",
+          "parent_id": null,
+          "level": 1,
+          "number": "1",
+          "title": "性狀",
+          "title_html": "性狀",
+          "path": [
+            "性狀"
+          ],
+          "content_text": "非類固醇抗炎劑",
+          "content_html": "<p style=\"margin-left:7.1pt;\">非類固醇抗炎劑</p>",
+          "search_text": "1\n性狀\n非類固醇抗炎劑",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.1",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.1",
+          "title": "有效成分及含量",
+          "title_html": "有效成分及含量",
+          "path": [
+            "性狀",
+            "有效成分及含量"
+          ],
+          "content_text": "每錠含4-hydroxy-2-methyl-N-(5-methyl-2-thiazolyl)-2H-1,2-benzothiazine-3-carboxamide-1,1-dioxide（=meloxicam）15毫克",
+          "content_html": "<p><span style=\"color:windowtext;\">每錠含4-hydroxy-2-methyl-N-(5-methyl-2-thiazolyl)-2H-1,2-benzothiazine-</span>3-carboxamide-1,1-dioxide（=meloxicam）15毫克</p>",
+          "search_text": "1.1\n有效成分及含量\n每錠含4-hydroxy-2-methyl-N-(5-methyl-2-thiazolyl)-2H-1,2-benzothiazine-3-carboxamide-1,1-dioxide（=meloxicam）15毫克",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.2",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.2",
+          "title": "賦形劑",
+          "title_html": "賦形劑",
+          "path": [
+            "性狀",
+            "賦形劑"
+          ],
+          "content_text": "Microcrystalline Cellulose、Lactose Monohydrate、Crospovidone、Sodium Citrate、Povidone、Magnesium Stearate。",
+          "content_html": "<p style=\"margin-left:7.1pt;text-align:justify;\">Microcrystalline Cellulose、Lactose Monohydrate、Crospovidone、Sodium Citrate、Povidone、Magnesium Stearate。</p>",
+          "search_text": "1.2\n賦形劑\nMicrocrystalline Cellulose、Lactose Monohydrate、Crospovidone、Sodium Citrate、Povidone、Magnesium Stearate。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.3",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.3",
+          "title": "劑型",
+          "title_html": "劑型",
+          "path": [
+            "性狀",
+            "劑型"
+          ],
+          "content_text": "錠劑",
+          "content_html": "<p>錠劑</p>",
+          "search_text": "1.3\n劑型\n錠劑",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.4",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.4",
+          "title": "藥品外觀",
+          "title_html": "藥品外觀",
+          "path": [
+            "性狀",
+            "藥品外觀"
+          ],
+          "content_text": "黃色圓形錠劑，一面刻有「NK477」，另一面無刻字。",
+          "content_html": "<p>黃色圓形錠劑，一面刻有「NK477」，另一面無刻字。</p>",
+          "search_text": "1.4\n藥品外觀\n黃色圓形錠劑，一面刻有「NK477」，另一面無刻字。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "2",
+          "parent_id": null,
+          "level": 1,
+          "number": "2",
+          "title": "適應症",
+          "title_html": "適應症",
+          "path": [
+            "適應症"
+          ],
+          "content_text": "類風濕性關節炎、骨關節炎及僵直性脊椎炎之症狀治療。 幼年型類風濕性關節炎(JRA)病患(體重≧60公斤)之症狀治療。",
+          "content_html": "<p style=\"margin-left:-.1pt;\"><span style=\"color:windowtext;\">類風濕性關節炎、骨關節炎及僵直性脊椎炎之症狀治療。</span></p><p style=\"margin-left:-.1pt;\">幼年型類風濕性關節炎(JRA)病患(體重≧60公斤)之症狀治療。</p>",
+          "search_text": "2\n適應症\n類風濕性關節炎、骨關節炎及僵直性脊椎炎之症狀治療。 幼年型類風濕性關節炎(JRA)病患(體重≧60公斤)之症狀治療。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3",
+          "parent_id": null,
+          "level": 1,
+          "number": "3",
+          "title": "用法及用量",
+          "title_html": "用法及用量",
+          "path": [
+            "用法及用量"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3\n用法及用量",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.1",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.1",
+          "title": "用法用量",
+          "title_html": "用法用量",
+          "path": [
+            "用法及用量",
+            "用法用量"
+          ],
+          "content_text": "不良反應可能因劑量和治療時間增長而增加，所以應儘量縮短治療時間並使用最低的有效劑量。 疼痛性骨關節炎、類風濕性關節炎以及僵直性脊椎炎 Meloxicam之成人每日總劑量應以單一劑量投與；無論何種劑型其每日最大劑量為15 mg。 骨關節炎︰每日7.5毫克，需要時可增加劑量至每日15毫克。 類風濕性關節炎︰每日15毫克，可依據實際治療效果減少至每日7.5毫克。 僵直性脊椎炎︰每日15毫克，可依據實際治療效果減少至每日7.5毫克。 幼年型類風濕性關節炎 每日7.5毫克1錠用於體重≧60公斤的病患。 投予高於每日建議劑量並無額外效益(請見12.臨床試驗) Meloxicam錠劑可提供的劑量不適用於體重未滿60公斤的病患。",
+          "content_html": "<p style=\"margin-left:7.1pt;\"><strong>不良反應可能因劑量和治療時間增長而增加，所以應儘量縮短治療時間並使用最低的有效劑量。</strong></p><p style=\"margin-left:6.95pt;\"><strong><u>疼痛性骨關節炎、類風濕性關節炎以及僵直性脊椎炎</u></strong></p><p style=\"margin-left:6.95pt;\">Meloxicam之成人每日總劑量應以單一劑量投與；無論何種劑型其每日最大劑量為15 mg。</p><p style=\"margin-left:5.65pt;\"><strong>骨關節炎︰</strong>每日7.5毫克，需要時可增加劑量至每日15毫克。</p><p style=\"margin-left:5.65pt;\"><strong>類風濕性關節炎︰</strong>每日15毫克，可依據實際治療效果減少至每日7.5毫克。</p><p style=\"margin-left:5.65pt;\"><strong>僵直性脊椎炎︰</strong>每日15毫克，可依據實際治療效果減少至每日7.5毫克。</p><p style=\"margin-left:5.65pt;\"><strong><u>幼年型類風濕性關節炎</u></strong></p><p style=\"margin-left:5.65pt;\">每日7.5毫克1錠用於體重≧60公斤的病患。</p><p style=\"margin-left:5.65pt;\">投予高於每日建議劑量並無額外效益(請見12.臨床試驗)</p><p style=\"margin-left:5.65pt;\">Meloxicam錠劑可提供的劑量不適用於體重未滿60公斤的病患。</p><p style=\"margin-left:5.65pt;\">&nbsp;</p>",
+          "search_text": "3.1\n用法用量\n不良反應可能因劑量和治療時間增長而增加，所以應儘量縮短治療時間並使用最低的有效劑量。 疼痛性骨關節炎、類風濕性關節炎以及僵直性脊椎炎 Meloxicam之成人每日總劑量應以單一劑量投與；無論何種劑型其每日最大劑量為15 mg。 骨關節炎︰每日7.5毫克，需要時可增加劑量至每日15毫克。 類風濕性關節炎︰每日15毫克，可依據實際治療效果減少至每日7.5毫克。 僵直性脊椎炎︰每日15毫克，可依據實際治療效果減少至每日7.5毫克。 幼年型類風濕性關節炎 每日7.5毫克1錠用於體重≧60公斤的病患。 投予高於每日建議劑量並無額外效益(請見12.臨床試驗) Meloxicam錠劑可提供的劑量不適用於體重未滿60公斤的病患。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.2",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.2",
+          "title": "調製方式",
+          "title_html": "調製方式",
+          "path": [
+            "用法及用量",
+            "調製方式"
+          ],
+          "content_text": "Mopik 錠劑與水或其他液體及食物同時吞服。 關於攪碎藥錠混合於食物或液體的作用，目前並無充分資訊。",
+          "content_html": "<p style=\"margin-left:7.05pt;text-align:justify;\">Mopik&nbsp;錠劑與水或其他液體及食物同時吞服。</p><p style=\"margin-left:7.1pt;text-align:justify;\">關於攪碎藥錠混合於食物或液體的作用，目前並無充分資訊。</p>",
+          "search_text": "3.2\n調製方式\nMopik 錠劑與水或其他液體及食物同時吞服。 關於攪碎藥錠混合於食物或液體的作用，目前並無充分資訊。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.3",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.3",
+          "title": "特殊族群用法用量",
+          "title_html": "特殊族群用法用量",
+          "path": [
+            "用法及用量",
+            "特殊族群用法用量"
+          ],
+          "content_text": "較可能發生不良反應之病人，例如：有腸胃道疾病之病史、或有心血管疾病之危險因子，治療之起始劑量應為每日7.5毫克(請見5.警語及注意事項)。 具輕度或中度腎功能不全(即肌氨酸酐廓清率大於25 ml/min)之病人不需減低劑量。Meloxicam禁用於未做透析之嚴重腎功能不全病人(請見4.禁忌)。腎衰竭末期進行血液透析之病人：每日最大劑量不可超過7.5毫克。",
+          "content_html": "<p style=\"margin-left:5.65pt;\">較可能發生不良反應之病人，例如：有腸胃道疾病之病史、或有心血管疾病之危險因子，治療之起始劑量應為每日7.5毫克(請見5.警語及注意事項)。</p><p style=\"margin-left:5.65pt;\">具輕度或中度腎功能不全(即肌氨酸酐廓清率大於25 ml/min)之病人不需減低劑量。Meloxicam禁用於未做透析之嚴重腎功能不全病人(請見4.禁忌)。腎衰竭末期進行血液透析之病人：每日最大劑量不可超過7.5毫克。</p>",
+          "search_text": "3.3\n特殊族群用法用量\n較可能發生不良反應之病人，例如：有腸胃道疾病之病史、或有心血管疾病之危險因子，治療之起始劑量應為每日7.5毫克(請見5.警語及注意事項)。 具輕度或中度腎功能不全(即肌氨酸酐廓清率大於25 ml/min)之病人不需減低劑量。Meloxicam禁用於未做透析之嚴重腎功能不全病人(請見4.禁忌)。腎衰竭末期進行血液透析之病人：每日最大劑量不可超過7.5毫克。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "4",
+          "parent_id": null,
+          "level": 1,
+          "number": "4",
+          "title": "禁忌",
+          "title_html": "禁忌",
+          "path": [
+            "禁忌"
+          ],
+          "content_text": "- 對meloxicam及其任何賦形劑已知會過敏者。 - 使用acetyl salicylic acid或其他非類固醇抗發炎藥物(NSAIDs) 後曾出現氣喘症候、鼻息肉、血管水腫或蕁麻疹之病人，因為可能產生交叉過敏。 - 冠狀動脈繞道手術(CABG)手術期前中後的疼痛(peri-oper ative pain)。 - 活動性或近期有胃腸道潰瘍或穿孔（潰瘍/穿孔）。 - 活動性發炎性腸道疾病［克隆氏病(Crohn’s Disease)或潰瘍性結腸炎］。 - 嚴重肝功能不全。 - 嚴重腎功能不全而未做透析。 - 明顯胃腸道出血，近期有腦血管出血或已確立的全身性出血疾病。 - 嚴重無法控制之心衰竭。 - 懷孕或授乳婦。 - 因罕見遺傳疾病不適合使用本藥之賦形劑時（請見5.警語及注意事項），應避免使用本藥。 - 進行冠狀動脈繞道手術(Coronary artery bypass graft，CABG) 之後 14 天內禁用本藥。",
+          "content_html": "<p style=\"margin-left:7.1pt;\"><strong>-&nbsp;對meloxicam及其任何賦形劑已知會過敏者。</strong></p><p style=\"margin-left:7.1pt;\"><strong>-&nbsp;使用acetyl salicylic acid或其他非類固醇抗發炎藥物(NSAIDs)</strong>&nbsp;<strong>後曾出現氣喘症候、鼻息肉、血管水腫或蕁麻疹之病人，因為可能產生交叉過敏。</strong></p><p style=\"margin-left:7.1pt;\"><strong>-&nbsp;冠狀動脈繞道手術(CABG)手術期前中後的疼痛(peri-oper ative pain)。</strong></p><p style=\"margin-left:7.1pt;\"><strong>-&nbsp;活動性或近期有胃腸道潰瘍或穿孔（潰瘍/穿孔）。</strong></p><p style=\"margin-left:7.1pt;\"><strong>-&nbsp;活動性發炎性腸道疾病［克隆氏病(Crohn’s Disease)或潰瘍性結腸炎］。</strong></p><p style=\"margin-left:7.1pt;\"><strong>-&nbsp;嚴重肝功能不全。</strong></p><p style=\"margin-left:7.1pt;\"><strong>-&nbsp;嚴重腎功能不全而未做透析。</strong></p><p style=\"margin-left:7.1pt;\"><strong>-&nbsp;明顯胃腸道出血，近期有腦血管出血或已確立的全身性出血疾病。</strong></p><p style=\"margin-left:7.05pt;\"><strong>-&nbsp;嚴重無法控制之心衰竭。</strong></p><p style=\"margin-left:7.05pt;\"><strong>-&nbsp;懷孕或授乳婦。</strong></p><p style=\"margin-left:7.05pt;\"><strong>-&nbsp;因罕見遺傳疾病不適合使用本藥之賦形劑時（請見5.警語及注意事項），應避免使用本藥。</strong></p><p><strong>-&nbsp;進行冠狀動脈繞道手術(Coronary artery bypass graft，CABG) &nbsp;之後 14&nbsp;天內禁用本藥。</strong></p>",
+          "search_text": "4\n禁忌\n- 對meloxicam及其任何賦形劑已知會過敏者。 - 使用acetyl salicylic acid或其他非類固醇抗發炎藥物(NSAIDs) 後曾出現氣喘症候、鼻息肉、血管水腫或蕁麻疹之病人，因為可能產生交叉過敏。 - 冠狀動脈繞道手術(CABG)手術期前中後的疼痛(peri-oper ative pain)。 - 活動性或近期有胃腸道潰瘍或穿孔（潰瘍/穿孔）。 - 活動性發炎性腸道疾病［克隆氏病(Crohn’s Disease)或潰瘍性結腸炎］。 - 嚴重肝功能不全。 - 嚴重腎功能不全而未做透析。 - 明顯胃腸道出血，近期有腦血管出血或已確立的全身性出血疾病。 - 嚴重無法控制之心衰竭。 - 懷孕或授乳婦。 - 因罕見遺傳疾病不適合使用本藥之賦形劑時（請見5.警語及注意事項），應避免使用本藥。 - 進行冠狀動脈繞道手術(Coronary artery bypass graft，CABG) 之後 14 天內禁用本藥。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": true
+          }
+        },
+        {
+          "id": "5",
+          "parent_id": null,
+          "level": 1,
+          "number": "5",
+          "title": "警語及注意事項",
+          "title_html": "警語及注意事項",
+          "path": [
+            "警語及注意事項"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "5\n警語及注意事項",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": true
+          }
+        },
+        {
+          "id": "5.1",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.1",
+          "title": "警語/注意事項",
+          "title_html": "警語/注意事項",
+          "path": [
+            "警語及注意事項",
+            "警語/注意事項"
+          ],
+          "content_text": "胃腸作用 與其他 NSAIDs 相同，無論病人有無發生警告症狀或曾患有嚴重腸胃疾病，在治療期間任何時間都有可能發生胃腸出血、潰瘍或穿孔，甚至有致死的危險性，通常發生在年老者會較為嚴重。 對曾患腸胃疾病應謹慎。應監視已有胃腸症狀的病人，病人若發生腸胃道潰瘍或出血時應停藥。 皮膚反應 使用meloxicam 曾有少數的病人發生嚴重的皮膚反應，其中某些為致死性，包括剝落性皮膚炎、史帝文生-強生氏症候群(Stevens-Johnson syndrome)和毒性表皮壞死性溶解。病人在治療初期出現這些反應的危險性最高，大部分病例是在治療的第一個月內出現這類反應。以Meloxicam治療的病人，一出現皮疹、黏膜損害或任何其他的過敏徵兆，應立即停藥。 心血管作用 所有 NSAIDs (包括 COX-2 選擇性與非選擇性抑制劑)可能會增加嚴重心血管血栓事件、心肌梗塞及中風的危險性，有些可能會致死。危險性會隨使用期間的增長而增加。對於罹患心血管疾病或具心血管疾病之危險因子的病患可能具有較高的危險性。 本藥品之類似藥品曾發生心血管嚴重副作用，國人長期使用本藥品之安全性尚未建立。患有心血管病變等高危險群病人，應特別謹慎使用。 心血管栓塞事件 依據多項COX-2 選擇性抑制劑及非選擇性NSAIDs 之臨床試驗研究，發現使用該類藥品達三年，會增加嚴重心血管栓塞事件之風險，包括心肌梗塞和中風，且可能為致命的。惟依目前現有研究數據，無法證實各種NSAIDs 藥品是否具有相似之心血管栓塞事件風險。且無論病人有無心血管疾病或相關危險因子，發生嚴重心血管栓塞事件之相對風險，具有相似程度的增加。但是，有心血管疾病或具相關危險因子者，因本身出現心臟病發作或中風的風險即較高，故使用該類藥品後發生嚴重心血管栓塞事件之絕對風險更高。另一些觀察性研究發現，剛開始使用該類藥品的幾周內，即可能出現嚴重心血管栓塞事件，而且隨著使用劑量增加，其心血管栓塞事件之風險亦隨之增加。 為減少該類藥品之心血管不良事件潛在風險，建議儘可能使用最短治療時間及最小有效劑量。且在用藥期間，醫療人員及病人應注意心血管不良事件之發生，即使在先前未曾出現心血管相關不良症狀。病人需要被告知嚴重心血管不良事件之症狀以及發生時之處理方式。 冠狀動脈繞道手術(CABG)後 兩項大型臨床試驗研究顯示，於冠狀動脈繞道手術後10-14天內使用COX-2 選擇性抑制劑藥品，其發生心肌梗塞及中風的情形增加。因此，進行冠狀動脈繞道手術之後14天內禁用本藥。 最近發生心肌梗塞的病人 觀察性研究顯示，在心肌梗塞後使用 NSAIDs 藥品，在用藥第一周時，出現再梗塞、心血管相關死亡及整體死亡率等情形皆增加。研究亦顯示，心肌梗塞後使用NSAIDs 者，其第一年死亡率為20/100 人/年，而未使用NSAIDs 者之死亡率則為12/100人/年。雖然使用NSAIDs 者第一年後之死亡率逐年下降，但其後4年內之死亡率仍相對較高。 因此，應避免使用本藥品於最近曾發生心肌梗塞的病人，除非經評估使用藥品之效益大於再發生心血管栓塞事件之風險。若本藥品使用於近期發生心肌梗塞的病人，應嚴密監視是否出現心肌缺血之症狀。 心臟衰竭與水腫 隨機分派研究結果顯示，使用 COX-2 選擇性抑制劑及非選擇性 NSAIDs藥品治療的病人發生心臟衰竭住院的比例為安慰劑組的兩倍。且在觀察性研究亦發現，有心臟衰竭的病人使用該類藥品，其心肌梗塞、因為心臟衰竭住院及死亡等情形皆增加。 有些使用NSAIDs 藥品的病人被觀察到有水分滯留及水腫等情形。因此使用本藥品可能會使一些藥品之心血管作用變得不明顯，例如 diuretics、ACE inhibitors 或angiotensin receptor blockers (ARBs)。 因此，應避免使用本藥品於嚴重心臟衰竭的病人，除非經評估使用之效益大於心臟衰竭惡化之風險。若本藥品使用於嚴重心臟衰竭的病人，應嚴密監視是否出現心臟衰竭惡化之症狀。 高血壓 NSAID類藥物(包括Meloxicam)會引起高血壓或使既有的高血壓惡化，且任一情況都可能會提高出現心血管事件的發生率。使用血管收縮素轉化酶(ACE)抑制劑、thiazide利尿劑或環利尿劑的病患，同時使用NSAID類藥物，可能會干擾前述療法的反應(參見7.交互作用)。應在展開NSAID治療及整個療程期間監控血壓(BP)。 腎臟作用 NSAIDs可抑制腎的前列腺素合成，此前列腺素與維持腎灌注有關。當病人腎血流及血液體積減少，若再使用任何 NSAIDs，可能促使腎代償不全，但其特性為只要停藥，即可恢復成未治療前之狀態。 年長者、脫水病人、患有充血性心衰竭、肝硬化、腎病症候群及腎疾病、併用利尿劑、血管收縮素轉化酶抑制劑(ACE inhibitor)或血管收縮素 II 接受器拮抗劑(angiotensin II receptor antagonist)，或所動的手術其過程會使血容積過少的病人，極有可能發生這樣的危險性。所以這類病人在治療開始，必須小心監視其排尿量及腎功能。對極少數的病例中，NSAIDs 可能造成間質性腎炎、腎絲球性腎炎、腎髓質壞死或腎病症候群。 腎衰竭末期進行血液透析之病患，Meloxicam 之劑量不可超過7.5毫克，而對於輕度或中度腎功能不全 (即肌氨酸酐廓清率大於25 mL/min)之患者不須減低劑量。 高血鉀 在使用NSAID類藥物的病患中，甚至是某些無腎功能不全者，都曾發現血清鉀濃度升高的情形，包括高血鉀症。在腎功能正常的病患中，這些作用是因為低腎素醛固酮分泌不足而造成。 水分滯留與水腫 使用NSAIDs 可能誘發鈉、鉀及水分滯留及干擾利尿劑的利鈉作用，對容易罹患心衰竭或高血壓患者之病情可能加重或惡化。對具這類危險性的病人，應給予臨床監測。 懷孕 懷孕30週以上之孕婦使用非類固醇抗發炎藥 (NSAIDs)可能導致胎兒心臟導管過早閉合和肺動脈高壓，應避免使用。懷孕20週或以上之孕婦使用非類固醇抗發炎藥 (NSAIDs)可能導致胎兒腎臟功能不全(fetal renal dysfunction)、羊水過少 (oligohydramnios)，甚至新生兒腎臟損傷 (renal impairment)。若醫療專業人員認為病人有必要於孕期20至30週時使用非類固醇抗發炎藥，則應限制以最低有效劑量及最短期間治療。若治療時間超過48小時，醫療專業人員應考慮使用超音波監測羊水狀態。 生育能力受損 Meloxicam和其他抑制環氧化酶/前列腺素合成的藥物相同，會讓生殖能力受損，所以準備懷孕的婦女不建議使用。因此，受孕困難或將接受生殖能力檢查的婦女，應考慮停用meloxicam。 半乳糖不耐症 Meloxicam錠劑7.5毫克每日建議最大劑量含有80毫克的乳糖(lactose)。 具半乳糖不耐症之罕見遺傳性情況(如半乳糖血症)患者，禁用本藥。 Meloxicam錠劑15毫克每日建議最大劑量含有76毫克的乳糖(lactose)。 具半乳糖不耐症之罕見遺傳性情況(如半乳糖血症)患者，禁用本藥。 發炎與發燒的遮蔽作用 Meloxicam的藥理活性會降低發炎情況(可能也包含發燒)，可能會降低透過症狀診斷感染的情況。 檢驗數據監測 由於接受長期NSAID治療的病患在嚴重腸胃道出血、肝毒性與腎損傷發生時可能不會有警示症狀或徵象，應考慮對病人定期監測全血細胞計數(CBC)與血清生化檢查(請見5.警語及注意事項)。 有關需要特別注意之藥物交互作用(請見7.交互作用)。",
+          "content_html": "<p style=\"text-align:justify;\"><strong><u>胃腸作用</u></strong></p><p style=\"text-align:justify;\"><strong>與其他 NSAIDs&nbsp;相同，無論病人有無發生警告症狀或曾患有嚴重腸胃疾病，在治療期間任何時間都有可能發生胃腸出血、潰瘍或穿孔，甚至有致死的危險性，通常發生在年老者會較為嚴重。</strong></p><p style=\"text-align:justify;\"><strong>對曾患腸胃疾病應謹慎。應監視已有胃腸症狀的病人，病人若發生腸胃道潰瘍或出血時應停藥。</strong></p><p style=\"text-align:justify;\"><strong><u>皮膚反應</u></strong></p><p style=\"text-align:justify;\"><strong>使用meloxicam 曾有少數的病人發生嚴重的皮膚反應，其中某些為致死性，包括剝落性皮膚炎、史帝文生-強生氏症候群(Stevens-Johnson syndrome)和毒性表皮壞死性溶解。病人在治療初期出現這些反應的危險性最高，大部分病例是在治療的第一個月內出現這類反應。以Meloxicam治療的病人，一出現皮疹、黏膜損害或任何其他的過敏徵兆，應立即停藥。</strong></p><p style=\"text-align:justify;\"><strong><u>心血管作用</u></strong></p><p style=\"text-align:justify;\"><strong>所有 NSAIDs (包括 COX-2&nbsp;選擇性與非選擇性抑制劑)可能會增加嚴重心血管血栓事件、心肌梗塞及中風的危險性，有些可能會致死。危險性會隨使用期間的增長而增加。對於罹患心血管疾病或具心血管疾病之危險因子的病患可能具有較高的危險性。</strong></p><p style=\"text-align:justify;\"><strong>本藥品之類似藥品曾發生心血管嚴重副作用，國人長期使用本藥品之安全性尚未建立。患有心血管病變等高危險群病人，應特別謹慎使用。</strong></p><p style=\"text-align:justify;\"><strong><u>心血管栓塞事件</u></strong></p><p style=\"text-align:justify;\"><strong>依據多項COX-2 選擇性抑制劑及非選擇性NSAIDs&nbsp;之臨床試驗研究，發現使用該類藥品達三年，會增加嚴重心血管栓塞事件之風險，包括心肌梗塞和中風，且可能為致命的。惟依目前現有研究數據，無法證實各種NSAIDs&nbsp;藥品是否具有相似之心血管栓塞事件風險。且無論病人有無心血管疾病或相關危險因子，發生嚴重心血管栓塞事件之相對風險，具有相似程度的增加。但是，有心血管疾病或具相關危險因子者，因本身出現心臟病發作或中風的風險即較高，故使用該類藥品後發生嚴重心血管栓塞事件之絕對風險更高。另一些觀察性研究發現，剛開始使用該類藥品的幾周內，即可能出現嚴重心血管栓塞事件，而且隨著使用劑量增加，其心血管栓塞事件之風險亦隨之增加。</strong></p><p style=\"text-align:justify;\"><strong>為減少該類藥品之心血管不良事件潛在風險，建議儘可能使用最短治療時間及最小有效劑量。且在用藥期間，醫療人員及病人應注意心血管不良事件之發生，即使在先前未曾出現心血管相關不良症狀。病人需要被告知嚴重心血管不良事件之症狀以及發生時之處理方式。</strong></p><p style=\"text-align:justify;\"><strong><u>冠狀動脈繞道手術(CABG)後</u></strong></p><p style=\"text-align:justify;\"><strong>兩項大型臨床試驗研究顯示，於冠狀動脈繞道手術後10-14天內使用COX-2&nbsp;選擇性抑制劑藥品，其發生心肌梗塞及中風的情形增加。因此，進行冠狀動脈繞道手術之後14天內禁用本藥。</strong></p><p><strong><u>最近發生心肌梗塞的病人</u></strong></p><p><strong>觀察性研究顯示，在心肌梗塞後使用 NSAIDs&nbsp;藥品，在用藥第一周時，出現再梗塞、心血管相關死亡及整體死亡率等情形皆增加。研究亦顯示，心肌梗塞後使用NSAIDs&nbsp;者，其第一年死亡率為20/100&nbsp;人/年，而未使用NSAIDs 者之死亡率則為12/100人/年。雖然使用NSAIDs 者第一年後之死亡率逐年下降，但其後4年內之死亡率仍相對較高。</strong></p><p><strong>因此，應避免使用本藥品於最近曾發生心肌梗塞的病人，除非經評估使用藥品之效益大於再發生心血管栓塞事件之風險。若本藥品使用於近期發生心肌梗塞的病人，應嚴密監視是否出現心肌缺血之症狀。</strong></p><p><strong><u>心臟衰竭與水腫</u></strong></p><p style=\"text-align:justify;\"><strong>隨機分派研究結果顯示，使用 COX-2&nbsp;選擇性抑制劑及非選擇性 NSAIDs藥品治療的病人發生心臟衰竭住院的比例為安慰劑組的兩倍。且在觀察性研究亦發現，有心臟衰竭的病人使用該類藥品，其心肌梗塞、因為心臟衰竭住院及死亡等情形皆增加。</strong></p><p style=\"text-align:justify;\"><strong>有些使用NSAIDs&nbsp;藥品的病人被觀察到有水分滯留及水腫等情形。因此使用本藥品可能會使一些藥品之心血管作用變得不明顯，例如 diuretics、ACE inhibitors&nbsp;或angiotensin &nbsp;receptor blockers (ARBs)。</strong></p><p style=\"text-align:justify;\"><strong>因此，應避免使用本藥品於嚴重心臟衰竭的病人，除非經評估使用之效益大於心臟衰竭惡化之風險。若本藥品使用於嚴重心臟衰竭的病人，應嚴密監視是否出現心臟衰竭惡化之症狀。</strong></p><p style=\"text-align:justify;\"><strong><u>高血壓</u></strong></p><p style=\"text-align:justify;\"><strong>NSAID類藥物(包括Meloxicam)會引起高血壓或使既有的高血壓惡化，且任一情況都可能會提高出現心血管事件的發生率。使用血管收縮素轉化酶(ACE)抑制劑、thiazide利尿劑或環利尿劑的病患，同時使用NSAID類藥物，可能會干擾前述療法的反應(參見7.交互作用)。應在展開NSAID治療及整個療程期間監控血壓(BP)。</strong></p><p style=\"text-align:justify;\"><strong><u>腎臟作用</u></strong></p><p style=\"text-align:justify;\"><strong>NSAIDs可抑制腎的前列腺素合成，此前列腺素與維持腎灌注有關。當病人腎血流及血液體積減少，若再使用任何 NSAIDs，可能促使腎代償不全，但其特性為只要停藥，即可恢復成未治療前之狀態。</strong></p><p style=\"text-align:justify;\"><strong>年長者、脫水病人、患有充血性心衰竭、肝硬化、腎病症候群及腎疾病、併用利尿劑、血管收縮素轉化酶抑制劑(ACE inhibitor)或血管收縮素 II&nbsp;接受器拮抗劑(angiotensin II receptor antagonist)，或所動的手術其過程會使血容積過少的病人，極有可能發生這樣的危險性。所以這類病人在治療開始，必須小心監視其排尿量及腎功能。對極少數的病例中，NSAIDs&nbsp;可能造成間質性腎炎、腎絲球性腎炎、腎髓質壞死或腎病症候群。</strong></p><p style=\"text-align:justify;\"><strong>腎衰竭末期進行血液透析之病患，Meloxicam&nbsp;之劑量不可超過7.5毫克，而對於輕度或中度腎功能不全 (即肌氨酸酐廓清率大於25 mL/min)之患者不須減低劑量。</strong></p><p style=\"text-align:justify;\"><strong><u>高血鉀</u></strong></p><p style=\"text-align:justify;\"><strong>在使用NSAID類藥物的病患中，甚至是某些無腎功能不全者，都曾發現血清鉀濃度升高的情形，包括高血鉀症。在腎功能正常的病患中，這些作用是因為低腎素醛固酮分泌不足而造成。</strong></p><p style=\"text-align:justify;\"><strong><u>水分滯留與水腫</u></strong></p><p style=\"text-align:justify;\"><strong>使用NSAIDs&nbsp;可能誘發鈉、鉀及水分滯留及干擾利尿劑的利鈉作用，對容易罹患心衰竭或高血壓患者之病情可能加重或惡化。對具這類危險性的病人，應給予臨床監測。</strong></p><p style=\"text-align:justify;\"><strong><u>懷孕</u></strong></p><p style=\"text-align:justify;\"><strong>懷孕30週以上之孕婦使用非類固醇抗發炎藥 (NSAIDs)可能導致胎兒心臟導管過早閉合和肺動脈高壓</strong><span style=\"font-family:標楷體;\"><strong>，</strong></span><strong>應避免使用</strong><span style=\"font-family:標楷體;\"><strong>。</strong></span><strong>懷孕20週或以上之孕婦使用非類固醇抗發炎藥 (NSAIDs)可能導致胎兒腎臟功能不全(fetal renal dysfunction)</strong><span style=\"font-family:標楷體;\"><strong>、</strong></span><strong>羊水過少 (oligohydramnios)</strong><span style=\"font-family:標楷體;\"><strong>，</strong></span><strong>甚至新生兒腎臟損傷 (renal impairment)。若醫療專業人員認為病人有必要於孕期20至30週時使用非類固醇抗發炎藥</strong><span style=\"font-family:標楷體;\"><strong>，</strong></span><strong>則應限制以最低有效劑量及最短期間治療</strong><span style=\"font-family:標楷體;\"><strong>。</strong></span><strong>若治療時間超過48小時</strong><span style=\"font-family:標楷體;\"><strong>，</strong></span><strong>醫療專業人員應考慮使用超音波監測羊水狀態</strong><span style=\"font-family:標楷體;\"><strong>。</strong></span></p><p style=\"text-align:justify;\"><strong><u>生育能力受損</u></strong></p><p style=\"text-align:justify;\"><strong>Meloxicam和其他抑制環氧化酶/前列腺素合成的藥物相同，會讓生殖能力受損，所以準備懷孕的婦女不建議使用。因此，受孕困難或將接受生殖能力檢查的婦女，應考慮停用meloxicam。</strong></p><p style=\"text-align:justify;\"><strong><u>半乳糖不耐症</u></strong></p><p style=\"text-align:justify;\"><strong>Meloxicam錠劑7.5毫克每日建議最大劑量含有80毫克的乳糖(lactose)。</strong></p><p style=\"text-align:justify;\"><strong>具半乳糖不耐症之罕見遺傳性情況(如半乳糖血症)患者，禁用本藥。</strong></p><p style=\"text-align:justify;\"><strong>Meloxicam錠劑15毫克每日建議最大劑量含有76毫克的乳糖(lactose)。</strong></p><p style=\"text-align:justify;\"><strong>具半乳糖不耐症之罕見遺傳性情況(如半乳糖血症)患者，禁用本藥。</strong></p><p style=\"text-align:justify;\"><strong><u>發炎與發燒的遮蔽作用</u></strong></p><p style=\"text-align:justify;\"><strong>Meloxicam的藥理活性會降低發炎情況(可能也包含發燒)，可能會降低透過症狀診斷感染的情況。</strong></p><p style=\"text-align:justify;\"><strong><u>檢驗數據監測</u></strong></p><p style=\"text-align:justify;\"><strong>由於接受長期NSAID治療的病患在嚴重腸胃道出血、肝毒性與腎損傷發生時可能不會有警示症狀或徵象，應考慮對病人定期監測全血細胞計數(CBC)與血清生化檢查(請見5.警語及注意事項)。</strong></p><p style=\"text-align:justify;\"><strong>有關需要特別注意之藥物交互作用(請見7.交互作用)。</strong></p>",
+          "search_text": "5.1\n警語/注意事項\n胃腸作用 與其他 NSAIDs 相同，無論病人有無發生警告症狀或曾患有嚴重腸胃疾病，在治療期間任何時間都有可能發生胃腸出血、潰瘍或穿孔，甚至有致死的危險性，通常發生在年老者會較為嚴重。 對曾患腸胃疾病應謹慎。應監視已有胃腸症狀的病人，病人若發生腸胃道潰瘍或出血時應停藥。 皮膚反應 使用meloxicam 曾有少數的病人發生嚴重的皮膚反應，其中某些為致死性，包括剝落性皮膚炎、史帝文生-強生氏症候群(Stevens-Johnson syndrome)和毒性表皮壞死性溶解。病人在治療初期出現這些反應的危險性最高，大部分病例是在治療的第一個月內出現這類反應。以Meloxicam治療的病人，一出現皮疹、黏膜損害或任何其他的過敏徵兆，應立即停藥。 心血管作用 所有 NSAIDs (包括 COX-2 選擇性與非選擇性抑制劑)可能會增加嚴重心血管血栓事件、心肌梗塞及中風的危險性，有些可能會致死。危險性會隨使用期間的增長而增加。對於罹患心血管疾病或具心血管疾病之危險因子的病患可能具有較高的危險性。 本藥品之類似藥品曾發生心血管嚴重副作用，國人長期使用本藥品之安全性尚未建立。患有心血管病變等高危險群病人，應特別謹慎使用。 心血管栓塞事件 依據多項COX-2 選擇性抑制劑及非選擇性NSAIDs 之臨床試驗研究，發現使用該類藥品達三年，會增加嚴重心血管栓塞事件之風險，包括心肌梗塞和中風，且可能為致命的。惟依目前現有研究數據，無法證實各種NSAIDs 藥品是否具有相似之心血管栓塞事件風險。且無論病人有無心血管疾病或相關危險因子，發生嚴重心血管栓塞事件之相對風險，具有相似程度的增加。但是，有心血管疾病或具相關危險因子者，因本身出現心臟病發作或中風的風險即較高，故使用該類藥品後發生嚴重心血管栓塞事件之絕對風險更高。另一些觀察性研究發現，剛開始使用該類藥品的幾周內，即可能出現嚴重心血管栓塞事件，而且隨著使用劑量增加，其心血管栓塞事件之風險亦隨之增加。 為減少該類藥品之心血管不良事件潛在風險，建議儘可能使用最短治療時間及最小有效劑量。且在用藥期間，醫療人員及病人應注意心血管不良事件之發生，即使在先前未曾出現心血管相關不良症狀。病人需要被告知嚴重心血管不良事件之症狀以及發生時之處理方式。 冠狀動脈繞道手術(CABG)後 兩項大型臨床試驗研究顯示，於冠狀動脈繞道手術後10-14天內使用COX-2 選擇性抑制劑藥品，其發生心肌梗塞及中風的情形增加。因此，進行冠狀動脈繞道手術之後14天內禁用本藥。 最近發生心肌梗塞的病人 觀察性研究顯示，在心肌梗塞後使用 NSAIDs 藥品，在用藥第一周時，出現再梗塞、心血管相關死亡及整體死亡率等情形皆增加。研究亦顯示，心肌梗塞後使用NSAIDs 者，其第一年死亡率為20/100 人/年，而未使用NSAIDs 者之死亡率則為12/100人/年。雖然使用NSAIDs 者第一年後之死亡率逐年下降，但其後4年內之死亡率仍相對較高。 因此，應避免使用本藥品於最近曾發生心肌梗塞的病人，除非經評估使用藥品之效益大於再發生心血管栓塞事件之風險。若本藥品使用於近期發生心肌梗塞的病人，應嚴密監視是否出現心肌缺血之症狀。 心臟衰竭與水腫 隨機分派研究結果顯示，使用 COX-2 選擇性抑制劑及非選擇性 NSAIDs藥品治療的病人發生心臟衰竭住院的比例為安慰劑組的兩倍。且在觀察性研究亦發現，有心臟衰竭的病人使用該類藥品，其心肌梗塞、因為心臟衰竭住院及死亡等情形皆增加。 有些使用NSAIDs 藥品的病人被觀察到有水分滯留及水腫等情形。因此使用本藥品可能會使一些藥品之心血管作用變得不明顯，例如 diuretics、ACE inhibitors 或angiotensin receptor blockers (ARBs)。 因此，應避免使用本藥品於嚴重心臟衰竭的病人，除非經評估使用之效益大於心臟衰竭惡化之風險。若本藥品使用於嚴重心臟衰竭的病人，應嚴密監視是否出現心臟衰竭惡化之症狀。 高血壓 NSAID類藥物(包括Meloxicam)會引起高血壓或使既有的高血壓惡化，且任一情況都可能會提高出現心血管事件的發生率。使用血管收縮素轉化酶(ACE)抑制劑、thiazide利尿劑或環利尿劑的病患，同時使用NSAID類藥物，可能會干擾前述療法的反應(參見7.交互作用)。應在展開NSAID治療及整個療程期間監控血壓(BP)。 腎臟作用 NSAIDs可抑制腎的前列腺素合成，此前列腺素與維持腎灌注有關。當病人腎血流及血液體積減少，若再使用任何 NSAIDs，可能促使腎代償不全，但其特性為只要停藥，即可恢復成未治療前之狀態。 年長者、脫水病人、患有充血性心衰竭、肝硬化、腎病症候群及腎疾病、併用利尿劑、血管收縮素轉化酶抑制劑(ACE inhibitor)或血管收縮素 II 接受器拮抗劑(angiotensin II receptor antagonist)，或所動的手術其過程會使血容積過少的病人，極有可能發生這樣的危險性。所以這類病人在治療開始，必須小心監視其排尿量及腎功能。對極少數的病例中，NSAIDs 可能造成間質性腎炎、腎絲球性腎炎、腎髓質壞死或腎病症候群。 腎衰竭末期進行血液透析之病患，Meloxicam 之劑量不可超過7.5毫克，而對於輕度或中度腎功能不全 (即肌氨酸酐廓清率大於25 mL/min)之患者不須減低劑量。 高血鉀 在使用NSAID類藥物的病患中，甚至是某些無腎功能不全者，都曾發現血清鉀濃度升高的情形，包括高血鉀症。在腎功能正常的病患中，這些作用是因為低腎素醛固酮分泌不足而造成。 水分滯留與水腫 使用NSAIDs 可能誘發鈉、鉀及水分滯留及干擾利尿劑的利鈉作用，對容易罹患心衰竭或高血壓患者之病情可能加重或惡化。對具這類危險性的病人，應給予臨床監測。 懷孕 懷孕30週以上之孕婦使用非類固醇抗發炎藥 (NSAIDs)可能導致胎兒心臟導管過早閉合和肺動脈高壓，應避免使用。懷孕20週或以上之孕婦使用非類固醇抗發炎藥 (NSAIDs)可能導致胎兒腎臟功能不全(fetal renal dysfunction)、羊水過少 (oligohydramnios)，甚至新生兒腎臟損傷 (renal impairment)。若醫療專業人員認為病人有必要於孕期20至30週時使用非類固醇抗發炎藥，則應限制以最低有效劑量及最短期間治療。若治療時間超過48小時，醫療專業人員應考慮使用超音波監測羊水狀態。 生育能力受損 Meloxicam和其他抑制環氧化酶/前列腺素合成的藥物相同，會讓生殖能力受損，所以準備懷孕的婦女不建議使用。因此，受孕困難或將接受生殖能力檢查的婦女，應考慮停用meloxicam。 半乳糖不耐症 Meloxicam錠劑7.5毫克每日建議最大劑量含有80毫克的乳糖(lactose)。 具半乳糖不耐症之罕見遺傳性情況(如半乳糖血症)患者，禁用本藥。 Meloxicam錠劑15毫克每日建議最大劑量含有76毫克的乳糖(lactose)。 具半乳糖不耐症之罕見遺傳性情況(如半乳糖血症)患者，禁用本藥。 發炎與發燒的遮蔽作用 Meloxicam的藥理活性會降低發炎情況(可能也包含發燒)，可能會降低透過症狀診斷感染的情況。 檢驗數據監測 由於接受長期NSAID治療的病患在嚴重腸胃道出血、肝毒性與腎損傷發生時可能不會有警示症狀或徵象，應考慮對病人定期監測全血細胞計數(CBC)與血清生化檢查(請見5.警語及注意事項)。 有關需要特別注意之藥物交互作用(請見7.交互作用)。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.2",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.2",
+          "title": "藥物濫用及依賴性",
+          "title_html": "藥物濫用及依賴性",
+          "path": [
+            "警語及注意事項",
+            "藥物濫用及依賴性"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "5.2\n藥物濫用及依賴性",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.3",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.3",
+          "title": "操作機械能力",
+          "title_html": "操作機械能力",
+          "path": [
+            "警語及注意事項",
+            "操作機械能力"
+          ],
+          "content_text": "對開車與機器操作能力的影響 尚未針對本藥是否會影響開車與機器操作的能力進行研究。不過，應告知病患，他們在接受meloxicam 注射液治療期間可能出現視覺障礙包括視力模糊、頭昏、嗜睡、眩暈及其他中樞神經系統等不良副作用。因此，開車與機器操作時應特別謹慎。病患若發生這些副作用，務必避免開車或機器操作等有潛在危險性的工作。",
+          "content_html": "<p><strong><u>對開車與機器操作能力的影響</u></strong></p><p><strong>尚未針對本藥是否會影響開車與機器操作的能力進行研究。不過，應告知病患，他們在接受meloxicam&nbsp;注射液治療期間可能出現視覺障礙包括視力模糊、頭昏、嗜睡、眩暈及其他中樞神經系統等不良副作用。因此，開車與機器操作時應特別謹慎。病患若發生這些副作用，務必避免開車或機器操作等有潛在危險性的工作。</strong></p>",
+          "search_text": "5.3\n操作機械能力\n對開車與機器操作能力的影響 尚未針對本藥是否會影響開車與機器操作的能力進行研究。不過，應告知病患，他們在接受meloxicam 注射液治療期間可能出現視覺障礙包括視力模糊、頭昏、嗜睡、眩暈及其他中樞神經系統等不良副作用。因此，開車與機器操作時應特別謹慎。病患若發生這些副作用，務必避免開車或機器操作等有潛在危險性的工作。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.4",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.4",
+          "title": "實驗室檢測",
+          "title_html": "實驗室檢測",
+          "path": [
+            "警語及注意事項",
+            "實驗室檢測"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "5.4\n實驗室檢測",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.5",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.5",
+          "title": "其他注意事項",
+          "title_html": "其他注意事項",
+          "path": [
+            "警語及注意事項",
+            "其他注意事項"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "5.5\n其他注意事項",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6",
+          "parent_id": null,
+          "level": 1,
+          "number": "6",
+          "title": "特殊族群注意事項",
+          "title_html": "特殊族群注意事項",
+          "path": [
+            "特殊族群注意事項"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "6\n特殊族群注意事項",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": true
+          }
+        },
+        {
+          "id": "6.1",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.1",
+          "title": "懷孕",
+          "title_html": "懷孕",
+          "path": [
+            "特殊族群注意事項",
+            "懷孕"
+          ],
+          "content_text": "懷孕期間禁用 meloxicam。 抑制前列腺素合成，對懷孕及/或胚胎的成長有不良影響。流行病學研究發現，在懷孕初期使用前列腺素生成抑制劑會增加流產、心臟畸形和腹裂畸形(gastrochisis)的危險。心臟畸形的絕對危險由小於 1%增加至近 1.5%。其危險性會隨治療的劑量和時間增加而增加。在臨床前研究，給予前列腺素生成抑制劑增加著床前後的失敗率及胚胎的死亡。 此外，在臨床前研究中，有報告指出在器官生成期給予前列腺素生成抑制劑，會增加各種畸形的機會，包括心臟血管系統。 在懷孕第三期，前列腺素生成抑制劑可能對胎兒造成： - 心肺毒性（動脈導管提前關閉及肺高壓） - 腎功能不全，可能進展成併有 oligo-hydroamniosis 之腎衰竭；對懷孕末期的婦女及新生兒則可能會導致： - 出血時間可能延長，即使在很低的劑量亦可能出現抗凝集作用。 - 抑制子宮收縮造成生產延遲或生產時間延長 抑制前列腺素合成可能會影響懷孕和/或胚胎/胎兒發育。部分流行病學研究數據顯示，在懷孕早期使用前列腺素合成酶抑制劑會提高流產、心臟畸形之風險。動物實驗已證實使用前列腺素合成酶抑制劑會導致著床前/後胚胎損失率及胚胎/胎兒致死率增加；此外，曾有動物實驗報告指出，於器官形成期使用前列腺素合成酶抑制劑之動物，其胚胎畸形 (包括心血管畸形)之發生率增加。",
+          "content_html": "<p style=\"margin-left:7.1pt;\"><strong>懷孕期間禁用 meloxicam。</strong></p><p style=\"margin-left:7.1pt;\"><strong>抑制前列腺素合成，對懷孕及/或胚胎的成長有不良影響。流行病學研究發現，在懷孕初期使用前列腺素生成抑制劑會增加流產、心臟畸形和腹裂畸形(gastrochisis)的危險。心臟畸形的絕對危險由小於 1%增加至近 1.5%。其危險性會隨治療的劑量和時間增加而增加。在臨床前研究，給予前列腺素生成抑制劑增加著床前後的失敗率及胚胎的死亡。</strong></p><p style=\"margin-left:7.1pt;\"><strong>此外，在臨床前研究中，有報告指出在器官生成期給予前列腺素生成抑制劑，會增加各種畸形的機會，包括心臟血管系統。</strong></p><p style=\"margin-left:7.1pt;\"><strong>在懷孕第三期，前列腺素生成抑制劑可能對胎兒造成：</strong></p><p style=\"margin-left:7.1pt;\"><strong>-&nbsp;心肺毒性（動脈導管提前關閉及肺高壓）</strong></p><p style=\"margin-left:7.1pt;\"><strong>-&nbsp;腎功能不全，可能進展成併有 oligo-hydroamniosis&nbsp;之腎衰竭；對懷孕末期的婦女及新生兒則可能會導致：</strong></p><p style=\"margin-left:7.1pt;\"><strong>-&nbsp;出血時間可能延長，即使在很低的劑量亦可能出現抗凝集作用。</strong></p><p style=\"margin-left:7.1pt;\"><strong>-&nbsp;抑制子宮收縮造成生產延遲或生產時間延長</strong></p><p style=\"margin-left:7.1pt;\"><span style=\"background-color:White;\"><strong>抑制前列腺素合成可能會影響懷孕和/或胚胎/胎兒發育。部分流行病學研究數據顯示，在懷孕早期使用前列腺素合成酶抑制劑會提高流產、心臟畸形之風險。動物實驗已證實使用前列腺素合成酶抑制劑會導致著床前/後胚胎損失率及胚胎/胎兒致死率增加；此外，曾有動物實驗報告指出，於器官形成期使用前列腺素合成酶抑制劑之動物，其胚胎畸形 (包括心血管畸形)之發生率增加。</strong></span></p>",
+          "search_text": "6.1\n懷孕\n懷孕期間禁用 meloxicam。 抑制前列腺素合成，對懷孕及/或胚胎的成長有不良影響。流行病學研究發現，在懷孕初期使用前列腺素生成抑制劑會增加流產、心臟畸形和腹裂畸形(gastrochisis)的危險。心臟畸形的絕對危險由小於 1%增加至近 1.5%。其危險性會隨治療的劑量和時間增加而增加。在臨床前研究，給予前列腺素生成抑制劑增加著床前後的失敗率及胚胎的死亡。 此外，在臨床前研究中，有報告指出在器官生成期給予前列腺素生成抑制劑，會增加各種畸形的機會，包括心臟血管系統。 在懷孕第三期，前列腺素生成抑制劑可能對胎兒造成： - 心肺毒性（動脈導管提前關閉及肺高壓） - 腎功能不全，可能進展成併有 oligo-hydroamniosis 之腎衰竭；對懷孕末期的婦女及新生兒則可能會導致： - 出血時間可能延長，即使在很低的劑量亦可能出現抗凝集作用。 - 抑制子宮收縮造成生產延遲或生產時間延長 抑制前列腺素合成可能會影響懷孕和/或胚胎/胎兒發育。部分流行病學研究數據顯示，在懷孕早期使用前列腺素合成酶抑制劑會提高流產、心臟畸形之風險。動物實驗已證實使用前列腺素合成酶抑制劑會導致著床前/後胚胎損失率及胚胎/胎兒致死率增加；此外，曾有動物實驗報告指出，於器官形成期使用前列腺素合成酶抑制劑之動物，其胚胎畸形 (包括心血管畸形)之發生率增加。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.2",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.2",
+          "title": "哺乳",
+          "title_html": "哺乳",
+          "path": [
+            "特殊族群注意事項",
+            "哺乳"
+          ],
+          "content_text": "雖然目前尚無 meloxicam 的直接相關資料，然而由於已知 NSAIDs 類藥物會分泌到母乳中，因此授乳的婦女禁忌使用。",
+          "content_html": "<p><strong>雖然目前尚無 meloxicam&nbsp;的直接相關資料，然而由於已知 NSAIDs&nbsp;類藥物會分泌到母乳中，因此授乳的婦女禁忌使用。</strong></p>",
+          "search_text": "6.2\n哺乳\n雖然目前尚無 meloxicam 的直接相關資料，然而由於已知 NSAIDs 類藥物會分泌到母乳中，因此授乳的婦女禁忌使用。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.3",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.3",
+          "title": "有生育能力的女性與男性",
+          "title_html": "有生育能力的女性與男性",
+          "path": [
+            "特殊族群注意事項",
+            "有生育能力的女性與男性"
+          ],
+          "content_text": "Meloxicam 和其他抑制環氧化酶/前列腺素的藥物相同，可能導致生殖能力受損，所以準備懷孕的婦女不建議使用。Meloxicam 可能延遲排卵。因此，受孕困難或將接受生殖能力檢查的婦女，應考慮停用meloxicam。",
+          "content_html": "<p style=\"margin-left:7.1pt;\"><strong>Meloxicam&nbsp;和其他抑制環氧化酶/前列腺素的藥物相同，可能導致生殖能力受損，所以準備懷孕的婦女不建議使用。Meloxicam&nbsp;可能延遲排卵。因此，受孕困難或將接受生殖能力檢查的婦女，應考慮停用meloxicam。</strong></p>",
+          "search_text": "6.3\n有生育能力的女性與男性\nMeloxicam 和其他抑制環氧化酶/前列腺素的藥物相同，可能導致生殖能力受損，所以準備懷孕的婦女不建議使用。Meloxicam 可能延遲排卵。因此，受孕困難或將接受生殖能力檢查的婦女，應考慮停用meloxicam。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.4",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.4",
+          "title": "小兒",
+          "title_html": "小兒",
+          "path": [
+            "特殊族群注意事項",
+            "小兒"
+          ],
+          "content_text": "在一項包含36名兒童的試驗中，共有18名接受0.25 mg/kg BW口服懸液劑型的兒童進行動力學量測。低齡組(年齡2至6歲，n=7)的最高血漿濃度Cmax (-34%)以及AUC0-∞ (-28%)傾向低於高齡組(年齡7至14歲，n=11)，而經過體重標準化的廓清率傾向於低齡組較高。相較於成人既有數據的比較指出，血漿濃度至少在高齡組兒童和成人之間為相近。兩組的血漿排除半衰期(13 h)相近，並傾向少於成人的結果(15-20 h)。",
+          "content_html": "<p style=\"text-align:justify;\"><span style=\"color:Black;\"><strong>在一項包含36名兒童的試驗中，共有18名接受0.25 mg/kg BW口服懸液劑型的兒童進行動力學量測。低齡組(年齡2至6歲，n=7)的最高血漿濃度Cmax (-34%)以及AUC0-∞ (-28%)傾向低於高齡組(年齡7至14歲，n=11)，而經過體重標準化的廓清率傾向於低齡組較高。相較於成人既有數據的比較指出，血漿濃度至少在高齡組兒童和成人之間為相近。兩組的血漿排除半衰期(13 h)相近，並傾向少於成人的結果(15-20 h)。</strong></span></p>",
+          "search_text": "6.4\n小兒\n在一項包含36名兒童的試驗中，共有18名接受0.25 mg/kg BW口服懸液劑型的兒童進行動力學量測。低齡組(年齡2至6歲，n=7)的最高血漿濃度Cmax (-34%)以及AUC0-∞ (-28%)傾向低於高齡組(年齡7至14歲，n=11)，而經過體重標準化的廓清率傾向於低齡組較高。相較於成人既有數據的比較指出，血漿濃度至少在高齡組兒童和成人之間為相近。兩組的血漿排除半衰期(13 h)相近，並傾向少於成人的結果(15-20 h)。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.5",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.5",
+          "title": "老年人",
+          "title_html": "老年人",
+          "path": [
+            "特殊族群注意事項",
+            "老年人"
+          ],
+          "content_text": "虛弱或衰弱的病人，其對副作用之耐受性欠佳，所以這類病人須小心監護。與其他 NSAIDs 相同，meloxicam 治療年老者須謹慎，因年老者比較容易罹患腎、肝或心臟功能損害。 男性老年人表現出與年輕男性相似的平均藥物動力學參數。女性老年人則比年輕男性及女性有較高的 AUC 值及較長的排除半衰期。老年人在穩定狀態時的平均血漿廓清率較年輕人稍低。",
+          "content_html": "<p style=\"text-align:justify;\"><span style=\"color:Black;\"><strong>虛弱或衰弱的病人，其對副作用之耐受性欠佳，所以這類病人須小心監護。與其他 NSAIDs&nbsp;相同，meloxicam&nbsp;治療年老者須謹慎，因年老者比較容易罹患腎、肝或心臟功能損害。</strong></span></p><p style=\"text-align:justify;\"><span style=\"color:Black;\"><strong>男性老年人表現出與年輕男性相似的平均藥物動力學參數。女性老年人則比年輕男性及女性有較高的 AUC&nbsp;值及較長的排除半衰期。老年人在穩定狀態時的平均血漿廓清率較年輕人稍低。</strong></span></p>",
+          "search_text": "6.5\n老年人\n虛弱或衰弱的病人，其對副作用之耐受性欠佳，所以這類病人須小心監護。與其他 NSAIDs 相同，meloxicam 治療年老者須謹慎，因年老者比較容易罹患腎、肝或心臟功能損害。 男性老年人表現出與年輕男性相似的平均藥物動力學參數。女性老年人則比年輕男性及女性有較高的 AUC 值及較長的排除半衰期。老年人在穩定狀態時的平均血漿廓清率較年輕人稍低。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.6",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.6",
+          "title": "肝功能不全",
+          "title_html": "肝功能不全",
+          "path": [
+            "特殊族群注意事項",
+            "肝功能不全"
+          ],
+          "content_text": "肝臟作用 與大多數其他 NSAIDs 相同，已有報告顯示在血清中氨轉換酶(transaminases)或其他肝功能指數偶而會升高。大多數病人這些數值比正常值小幅且短暫性的升高，若不正常值大幅且持續時，應停藥且做檢查。此外，曾有報告出現罕見可能致命的嚴重肝損傷，包括猛暴性肝炎、肝壞死和肝功能衰竭案例出現。應告知病人肝毒性的警語和症狀(例如，噁心、疲勞、嗜睡、腹瀉、瘙癢、黃疸、右上腹壓痛和“類流感”症狀)。對於輕度或中度肝功能不全的患者不須調整劑量。對臨床上穩定的肝硬化患者，其劑量無須減低。 肝功能不全病人 肝功能不全，不會對meloxicam的藥物動力學有實質的影響。中度腎功能不全病人有顯著較高的藥物清除率。在腎衰竭末期病人可觀察到蛋白結合率降低。在腎衰竭末期，因分佈體積增加造成游離的 meloxicam 濃度較高。",
+          "content_html": "<p><span style=\"color:Black;\"><strong>肝臟作用</strong></span></p><p><span style=\"color:Black;\"><strong>與大多數其他 NSAIDs&nbsp;相同，已有報告顯示在血清中氨轉換酶(transaminases)或其他肝功能指數偶而會升高。大多數病人這些數值比正常值小幅且短暫性的升高，若不正常值大幅且持續時，應停藥且做檢查。此外，曾有報告出現罕見可能致命的嚴重肝損傷，包括猛暴性肝炎、肝壞死和肝功能衰竭案例出現。應告知病人肝毒性的警語和症狀(例如，噁心、疲勞、嗜睡、腹瀉、瘙癢、黃疸、右上腹壓痛和“類流感”症狀)。對於輕度或中度肝功能不全的患者不須調整劑量。對臨床上穩定的肝硬化患者，其劑量無須減低。</strong></span></p><p><span style=\"color:Black;\"><strong>肝功能不全病人</strong></span></p><p><span style=\"color:Black;\"><strong>肝功能不全，不會對meloxicam的藥物動力學有實質的影響。中度腎功能不全病人有顯著較高的藥物清除率。在腎衰竭末期病人可觀察到蛋白結合率降低。在腎衰竭末期，因分佈體積增加造成游離的 meloxicam&nbsp;濃度較高。</strong></span></p>",
+          "search_text": "6.6\n肝功能不全\n肝臟作用 與大多數其他 NSAIDs 相同，已有報告顯示在血清中氨轉換酶(transaminases)或其他肝功能指數偶而會升高。大多數病人這些數值比正常值小幅且短暫性的升高，若不正常值大幅且持續時，應停藥且做檢查。此外，曾有報告出現罕見可能致命的嚴重肝損傷，包括猛暴性肝炎、肝壞死和肝功能衰竭案例出現。應告知病人肝毒性的警語和症狀(例如，噁心、疲勞、嗜睡、腹瀉、瘙癢、黃疸、右上腹壓痛和“類流感”症狀)。對於輕度或中度肝功能不全的患者不須調整劑量。對臨床上穩定的肝硬化患者，其劑量無須減低。 肝功能不全病人 肝功能不全，不會對meloxicam的藥物動力學有實質的影響。中度腎功能不全病人有顯著較高的藥物清除率。在腎衰竭末期病人可觀察到蛋白結合率降低。在腎衰竭末期，因分佈體積增加造成游離的 meloxicam 濃度較高。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.7",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.7",
+          "title": "腎功能不全",
+          "title_html": "腎功能不全",
+          "path": [
+            "特殊族群注意事項",
+            "腎功能不全"
+          ],
+          "content_text": "腎功能不全病人 輕度腎功能不全，不會對meloxicam的藥物動力學有實質的影響。中度腎功能不全病人有顯著較高的藥物清除率。在腎衰竭末期病人可觀察到蛋白結合率降低。在腎衰竭末期，因分佈體積增加造成游離的 meloxicam 濃度較高。",
+          "content_html": "<p style=\"text-align:justify;\"><span style=\"color:Black;\"><strong>腎功能不全病人</strong></span></p><p style=\"text-align:justify;\"><span style=\"color:Black;\"><strong>輕度腎功能不全，不會對meloxicam的藥物動力學有實質的影響。中度腎功能不全病人有顯著較高的藥物清除率。在腎衰竭末期病人可觀察到蛋白結合率降低。在腎衰竭末期，因分佈體積增加造成游離的 meloxicam&nbsp;濃度較高。</strong></span></p>",
+          "search_text": "6.7\n腎功能不全\n腎功能不全病人 輕度腎功能不全，不會對meloxicam的藥物動力學有實質的影響。中度腎功能不全病人有顯著較高的藥物清除率。在腎衰竭末期病人可觀察到蛋白結合率降低。在腎衰竭末期，因分佈體積增加造成游離的 meloxicam 濃度較高。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.8",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.8",
+          "title": "其他族群",
+          "title_html": "其他族群",
+          "path": [
+            "特殊族群注意事項",
+            "其他族群"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "6.8\n其他族群",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "7",
+          "parent_id": null,
+          "level": 1,
+          "number": "7",
+          "title": "交互作用",
+          "title_html": "交互作用",
+          "path": [
+            "交互作用"
+          ],
+          "content_text": "【依文獻記載】 - 其他的前列腺素合成酶抑制劑(PSI)包括糖質皮質素和水楊酸類 ［salicylates (acetylsalicylic acid)］：併用前列腺素合成酶抑制劑(PSIs) 會因加乘作用而增加胃腸道潰瘍和出血的危險，故不建議併用，也不建議 meloxicam和其他 NSAIDs併用。 健康受試者併用aspirin(1000 mg 一天三次)，會增加meloxicam 的濃度時間曲線下面積 AUC(10%)和最高血漿濃度 Cmax （24%）。此交互作用的臨床重要性仍未知。 - 口服抗凝血劑、全身性作用的heparin、血栓溶解劑：會增加出血之危險性。若併用無法避免，應密切監視它們對於凝血功能之影響。 - 抗血小板劑與選擇性血清素再回收抑制劑(SSRIs)：會經由抑制血小板功能而增加出血的危險。 - 鋰：曾有報告顯示 NSAIDs可增加鋰的血漿濃度，（經由減少鋰的腎臟排出），使其可能達到中毒的濃度。故不建議併用鋰和NSAIDs。如果必須併用時，在開始使用、劑量調整及停用meloxicam 期間，須密切 監測鋰的血漿濃度。 - Methotrexate：NSAIDs會減少 methotrexate 的腎小管分泌，因而增加methotrexate 之血中濃度。因此，使用高劑量methotrexate（每週劑量大於 15 mg/週）的病患，不建議併用 NSAIDs。對於使用低劑量methotrexate的患者，特別是腎功能不全的病患，也須考慮併用NSAIDs和methotrexate 造成的交互作用所帶來的風險。如須併用，則應監測血球計數和腎功能。若在3天之內前後服用 NSAIDs 與 methotrexate，須特別小心methotrexate 的血漿濃度可能上升而造成毒性的增加。雖然methotrexate（15 mg/週）的藥物動力學沒有因併用 meloxicam 而受大幅影響，仍需注意 methotrexate 的血液毒性可能因併用NSAIDs而增強。 - 避孕：曾有報告顯示NSAIDs會降低子宮避孕器的效能，但仍需更進一步確認。 - 利尿劑：使用NSAIDs，對脫水的病患可能引起急性腎功能不全，病人併用 meloxicam與利尿劑時，在開始治療前應充分補充水分並且監視腎功能。 - 抗高血壓劑(如：β拮抗劑、ACE抑制劑、血管擴張劑、利尿劑)：已有報告顯示併用NSAIDs治療期間，因NSAIDs會抑制使血管擴張的前列腺素而會減低抗高血壓劑之作用。 - NSAIDs和血管收縮素 II 接受器拮抗劑(angiotensin II Receptor Antagonists)及血管收縮素轉化酶抑制劑(ACE inhibitors)，會產生協同作用，而使腎小球濾過減少。對腎臟已受損的病患，此作用可能會導致急性 腎衰竭。 - Chloestyramine 在胃腸道會與 meloxicam 結合，而使 meloxicam 排除加速。 - Cyclosporin 之腎毒性可能因 NSAIDs 對腎前列腺素之作用而增加。併用治療期間，應檢查腎功能。 - Pemetrexed:當meloxicam與pemetrexed併用於肌氨酸酐廓清率介於45至79 ml/min之病人時，於投與pemetrexed前5天，投與當天，至投與後二天的期間，應暫停給與meloxicam。若必需併用時，應嚴密監測病患，特別是骨髓抑制及腸胃道不良反應。當病人之肌氨酸酐廓清率低於45 ml/min時，不建議併用meloxicam與pemetrexed。 Meloxicam 幾乎全由肝臟代謝排除，其中2/3經由 Cytochrome P450 代謝(大部分經CYP 2C9，少部分經CYP 3A4)，1/3經由其他途徑例如過氧化酶氧化作用。當 meloxicam 與其他已知會抑制或經由 CYP 2C9 及/或 CYP 3A4 代謝的藥物併用時，須考慮到產生藥物動力學交互作用的可能性。併用如口服抗糖尿病藥物(sulphonylurea類、nateglinide)時預期會經由CYP 2C9發生交互作用，造成這類藥物以及meloxicam的血漿濃度升高。對於同步使用meloxicam與sulphonylurea類或nateglinide藥物的病患，應小心監控低血糖狀況。 meloxicam與制酸劑、cimetidine、digoxin及 furosemide 併用，並未有相關的藥物動力學上之交互作用被發現。",
+          "content_html": "<p><strong>【依文獻記載】</strong></p><p><strong>-&nbsp;其他的前列腺素合成酶抑制劑(PSI)包括糖質皮質素和水楊酸類</strong></p><p style=\"margin-left:7.1pt;\"><strong>［salicylates (acetylsalicylic acid)］：併用前列腺素合成酶抑制劑(PSIs)&nbsp;會因加乘作用而增加胃腸道潰瘍和出血的危險，故不建議併用，也不建議 meloxicam和其他 NSAIDs併用。</strong></p><p style=\"margin-left:7.1pt;\"><strong>健康受試者併用aspirin(1000 mg 一天三次)，會增加meloxicam&nbsp;的濃度時間曲線下面積 AUC(10%)和最高血漿濃度 C<sub>max </sub>（24%）。此交互作用的臨床重要性仍未知。</strong></p><p style=\"margin-left:7.05pt;\"><strong>-&nbsp;口服抗凝血劑、全身性作用的heparin、血栓溶解劑：會增加出血之危險性。若併用無法避免，應密切監視它們對於凝血功能之影響。</strong></p><p style=\"margin-left:7.05pt;\"><strong>-&nbsp;抗血小板劑與選擇性血清素再回收抑制劑(SSRIs)：會經由抑制血小板功能而增加出血的危險。</strong></p><p style=\"margin-left:7.05pt;\"><strong>-&nbsp;鋰：曾有報告顯示 NSAIDs可增加鋰的血漿濃度，（經由減少鋰的腎臟排出），使其可能達到中毒的濃度。故不建議併用鋰和NSAIDs。如果必須併用時，在開始使用、劑量調整及停用meloxicam&nbsp;期間，須密切</strong></p><p style=\"margin-left:7.05pt;\"><strong>&nbsp;監測鋰的血漿濃度。</strong></p><p style=\"margin-left:7.05pt;\"><strong>- Methotrexate：NSAIDs會減少 methotrexate&nbsp;的腎小管分泌，因而增加methotrexate&nbsp;之血中濃度。因此，使用高劑量methotrexate（每週劑量大於 15 mg/週）的病患，不建議併用 NSAIDs。對於使用低劑量methotrexate的患者，特別是腎功能不全的病患，也須考慮併用NSAIDs和methotrexate&nbsp;造成的交互作用所帶來的風險。如須併用，則應監測血球計數和腎功能。若在3天之內前後服用 NSAIDs&nbsp;與 methotrexate，須特別小心methotrexate&nbsp;的血漿濃度可能上升而造成毒性的增加。雖然methotrexate（15 mg/週）的藥物動力學沒有因併用 meloxicam&nbsp;而受大幅影響，仍需注意 methotrexate&nbsp;的血液毒性可能因併用NSAIDs而增強。</strong></p><p style=\"margin-left:7.05pt;\"><strong>-&nbsp;避孕：曾有報告顯示NSAIDs會降低子宮避孕器的效能，但仍需更進一步確認。</strong></p><p style=\"margin-left:7.05pt;\"><strong>-&nbsp;利尿劑：使用NSAIDs，對脫水的病患可能引起急性腎功能不全，病人併用 meloxicam與利尿劑時，在開始治療前應充分補充水分並且監視腎功能。</strong></p><p style=\"margin-left:7.05pt;\"><strong>-&nbsp;抗高血壓劑(如：β拮抗劑、ACE抑制劑、血管擴張劑、利尿劑)：已有報告顯示併用NSAIDs治療期間，因NSAIDs會抑制使血管擴張的前列腺素而會減低抗高血壓劑之作用。</strong></p><p style=\"margin-left:7.05pt;\"><strong>- NSAIDs和血管收縮素 II&nbsp;接受器拮抗劑(angiotensin II Receptor Antagonists)及血管收縮素轉化酶抑制劑(ACE inhibitors)，會產生協同作用，而使腎小球濾過減少。對腎臟已受損的病患，此作用可能會導致急性</strong></p><p style=\"margin-left:7.05pt;\"><strong>&nbsp;腎衰竭。</strong></p><p style=\"margin-left:7.05pt;\"><strong>- Chloestyramine&nbsp;在胃腸道會與 meloxicam&nbsp;結合，而使 meloxicam&nbsp;排除加速。</strong></p><p style=\"margin-left:7.05pt;\"><strong>- Cyclosporin&nbsp;之腎毒性可能因 NSAIDs&nbsp;對腎前列腺素之作用而增加。併用治療期間，應檢查腎功能。</strong></p><p style=\"margin-left:7.05pt;\"><strong>- Pemetrexed:當meloxicam與pemetrexed併用於肌氨酸酐廓清率介於45至79 ml/min之病人時，於投與pemetrexed前5天，投與當天，至投與後二天的期間，應暫停給與meloxicam。若必需併用時，應嚴密監測病患，特別是骨髓抑制及腸胃道不良反應。當病人之肌氨酸酐廓清率低於45 ml/min時，不建議併用meloxicam與pemetrexed。</strong></p><p style=\"margin-left:6.95pt;\"><strong>Meloxicam&nbsp;幾乎全由肝臟代謝排除，其中2/3經由 Cytochrome P450&nbsp;代謝(大部分經CYP 2C9，少部分經CYP 3A4)，1/3經由其他途徑例如過氧化酶氧化作用。當 meloxicam&nbsp;與其他已知會抑制或經由 CYP 2C9&nbsp;及/或 CYP 3A4&nbsp;代謝的藥物併用時，須考慮到產生藥物動力學交互作用的可能性。併用如口服抗糖尿病藥物(sulphonylurea類、nateglinide)時預期會經由CYP 2C9發生交互作用，造成這類藥物以及meloxicam的血漿濃度升高。對於同步使用meloxicam與sulphonylurea類或nateglinide藥物的病患，應小心監控低血糖狀況。</strong></p><p style=\"margin-left:6.95pt;\"><strong>meloxicam與制酸劑、cimetidine、digoxin及 furosemide&nbsp;併用，並未有相關的藥物動力學上之交互作用被發現。</strong></p>",
+          "search_text": "7\n交互作用\n【依文獻記載】 - 其他的前列腺素合成酶抑制劑(PSI)包括糖質皮質素和水楊酸類 ［salicylates (acetylsalicylic acid)］：併用前列腺素合成酶抑制劑(PSIs) 會因加乘作用而增加胃腸道潰瘍和出血的危險，故不建議併用，也不建議 meloxicam和其他 NSAIDs併用。 健康受試者併用aspirin(1000 mg 一天三次)，會增加meloxicam 的濃度時間曲線下面積 AUC(10%)和最高血漿濃度 Cmax （24%）。此交互作用的臨床重要性仍未知。 - 口服抗凝血劑、全身性作用的heparin、血栓溶解劑：會增加出血之危險性。若併用無法避免，應密切監視它們對於凝血功能之影響。 - 抗血小板劑與選擇性血清素再回收抑制劑(SSRIs)：會經由抑制血小板功能而增加出血的危險。 - 鋰：曾有報告顯示 NSAIDs可增加鋰的血漿濃度，（經由減少鋰的腎臟排出），使其可能達到中毒的濃度。故不建議併用鋰和NSAIDs。如果必須併用時，在開始使用、劑量調整及停用meloxicam 期間，須密切 監測鋰的血漿濃度。 - Methotrexate：NSAIDs會減少 methotrexate 的腎小管分泌，因而增加methotrexate 之血中濃度。因此，使用高劑量methotrexate（每週劑量大於 15 mg/週）的病患，不建議併用 NSAIDs。對於使用低劑量methotrexate的患者，特別是腎功能不全的病患，也須考慮併用NSAIDs和methotrexate 造成的交互作用所帶來的風險。如須併用，則應監測血球計數和腎功能。若在3天之內前後服用 NSAIDs 與 methotrexate，須特別小心methotrexate 的血漿濃度可能上升而造成毒性的增加。雖然methotrexate（15 mg/週）的藥物動力學沒有因併用 meloxicam 而受大幅影響，仍需注意 methotrexate 的血液毒性可能因併用NSAIDs而增強。 - 避孕：曾有報告顯示NSAIDs會降低子宮避孕器的效能，但仍需更進一步確認。 - 利尿劑：使用NSAIDs，對脫水的病患可能引起急性腎功能不全，病人併用 meloxicam與利尿劑時，在開始治療前應充分補充水分並且監視腎功能。 - 抗高血壓劑(如：β拮抗劑、ACE抑制劑、血管擴張劑、利尿劑)：已有報告顯示併用NSAIDs治療期間，因NSAIDs會抑制使血管擴張的前列腺素而會減低抗高血壓劑之作用。 - NSAIDs和血管收縮素 II 接受器拮抗劑(angiotensin II Receptor Antagonists)及血管收縮素轉化酶抑制劑(ACE inhibitors)，會產生協同作用，而使腎小球濾過減少。對腎臟已受損的病患，此作用可能會導致急性 腎衰竭。 - Chloestyramine 在胃腸道會與 meloxicam 結合，而使 meloxicam 排除加速。 - Cyclosporin 之腎毒性可能因 NSAIDs 對腎前列腺素之作用而增加。併用治療期間，應檢查腎功能。 - Pemetrexed:當meloxicam與pemetrexed併用於肌氨酸酐廓清率介於45至79 ml/min之病人時，於投與pemetrexed前5天，投與當天，至投與後二天的期間，應暫停給與meloxicam。若必需併用時，應嚴密監測病患，特別是骨髓抑制及腸胃道不良反應。當病人之肌氨酸酐廓清率低於45 ml/min時，不建議併用meloxicam與pemetrexed。 Meloxicam 幾乎全由肝臟代謝排除，其中2/3經由 Cytochrome P450 代謝(大部分經CYP 2C9，少部分經CYP 3A4)，1/3經由其他途徑例如過氧化酶氧化作用。當 meloxicam 與其他已知會抑制或經由 CYP 2C9 及/或 CYP 3A4 代謝的藥物併用時，須考慮到產生藥物動力學交互作用的可能性。併用如口服抗糖尿病藥物(sulphonylurea類、nateglinide)時預期會經由CYP 2C9發生交互作用，造成這類藥物以及meloxicam的血漿濃度升高。對於同步使用meloxicam與sulphonylurea類或nateglinide藥物的病患，應小心監控低血糖狀況。 meloxicam與制酸劑、cimetidine、digoxin及 furosemide 併用，並未有相關的藥物動力學上之交互作用被發現。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": true
+          }
+        },
+        {
+          "id": "8",
+          "parent_id": null,
+          "level": 1,
+          "number": "8",
+          "title": "副作用/不良反應",
+          "title_html": "副作用/不良反應",
+          "path": [
+            "副作用/不良反應"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "8\n副作用/不良反應",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": true
+          }
+        },
+        {
+          "id": "8.1",
+          "parent_id": "8",
+          "level": 2,
+          "number": "8.1",
+          "title": "臨床重要副作用/不良反應",
+          "title_html": "臨床重要副作用/不良反應",
+          "path": [
+            "副作用/不良反應",
+            "臨床重要副作用/不良反應"
+          ],
+          "content_text": "曾有報告顯示，以下之不良事件可能與使用meloxicam 有關。可能因使用meloxicam 而發生的藥物不良反應，也已可從產品上市後之追蹤報告顯示出。 血液及淋巴系統障礙 血球計數不正常(包括白血球分類計數)、白血球過少、血小板過少、貧血。 與有潛在性骨髓毒性的藥物併用，尤其是 methotrexate，是造成血球減少的易發因子。 免疫系統障礙 過敏反應、類過敏反應、其他的立即性過敏。 精神障礙 混亂、失去方向感、情緒改變。 神經系統障礙 眩暈、嗜睡、頭痛。 眼睛障礙 視覺障礙包括視力模糊、結膜炎。 耳及迷路之障礙 昡暈、耳鳴。 心臟障礙 心悸。 血管障礙 血壓上升、潮紅。 呼吸、胸及縱膈障礙 對 aspirin 或其他 NSAIDs 過敏者可能引起氣喘發作。 胃腸障礙 胃腸穿孔、隱藏性或肉眼可見之胃腸出血、胃及十二指腸潰瘍、結腸炎、胃炎、食道炎、口腔炎、腹痛、消化不良、腹瀉、噁心、嘔吐、便秘、脹氣、打嗝。 胃腸出血、潰瘍或穿孔可能有潛在致命的危險性。 肝膽障礙 肝炎、肝功能指數異常(轉胺酶或膽色素上升) 皮膚及皮下組織障礙 毒性表皮壞死溶解、史帝文生-強生氏症候群 (Stevens-Johnson syndrome)、血管性水腫、皮膚炎、水皰反應、多形紅斑、皮疹、光敏感反應、搔癢。 腎臟及泌尿障礙 急性腎衰竭、腎功能指數不正常(血清肌氨酸酐及/或尿素增加)。 使用 NSAIDs可能與排尿障礙包括急性尿滯留。 生殖系統及乳房疾患 女性不孕、排卵延遲。 一般障礙及投與部位的狀況 水腫 小兒族群 在三項臨床試驗中有387名少關節型與多關節型病程幼年型類風濕性關節炎病患接受每日劑量範圍介於0.125至0.375 mg/kg的meloxicam治療。這些試驗包含有兩項12週、多中心、雙盲、隨機分配之第三期試驗(其一有12周開放性延伸期，另一則有40週延伸期)，以及一項為期1年的開放性第二期PK試驗。這些meloxicam兒童試驗中觀察到的不良事件，在性質上與成人臨床試驗經驗觀察到的結果相近，僅是在發生頻率有所差異。不過下列最常見的不良事件如腹痛、嘔吐、腹瀉、頭痛以及發熱在兒童試驗的發生頻率高於成人試驗。皮疹發生於七名(<2%)接受meloxicam治療的病患。試驗期間未發現非預期不良事件。不良事件未顯示有年齡層或性別等亞群效應。",
+          "content_html": "<p style=\"margin-left:7.1pt;text-align:justify;\"><strong>曾有報告顯示，以下之不良事件可能與使用meloxicam&nbsp;有關。可能因使用meloxicam&nbsp;而發生的藥物不良反應，也已可從產品上市後之追蹤報告顯示出。</strong></p><p style=\"margin-left:7.1pt;text-align:justify;\"><strong><u>血液及淋巴系統障礙</u></strong></p><p style=\"margin-left:7.1pt;text-align:justify;\"><strong>血球計數不正常(包括白血球分類計數)、白血球過少、血小板過少、貧血。</strong></p><p style=\"margin-left:7.1pt;text-align:justify;\"><strong>與有潛在性骨髓毒性的藥物併用，尤其是 methotrexate，是造成血球減少的易發因子。</strong></p><p style=\"margin-left:7.1pt;text-align:justify;\"><strong><u>免疫系統障礙</u></strong></p><p style=\"margin-left:7.1pt;text-align:justify;\"><strong>過敏反應、類過敏反應、其他的立即性過敏。</strong></p><p style=\"margin-left:7.1pt;text-align:justify;\"><strong><u>精神障礙</u></strong></p><p style=\"margin-left:7.1pt;text-align:justify;\"><strong>混亂、失去方向感、情緒改變。</strong></p><p style=\"margin-left:7.1pt;text-align:justify;\"><strong><u>神經系統障礙</u></strong></p><p style=\"margin-left:7.1pt;text-align:justify;\"><strong>眩暈、嗜睡、頭痛。</strong></p><p style=\"margin-left:7.1pt;text-align:justify;\"><strong><u>眼睛障礙</u></strong></p><p style=\"margin-left:7.1pt;text-align:justify;\"><strong>視覺障礙包括視力模糊、結膜炎。</strong></p><p style=\"margin-left:7.1pt;text-align:justify;\"><strong><u>耳及迷路之障礙</u></strong></p><p style=\"margin-left:7.1pt;text-align:justify;\"><strong>昡暈、耳鳴。</strong></p><p style=\"margin-left:7.1pt;text-align:justify;\"><strong><u>心臟障礙</u></strong></p><p style=\"margin-left:7.1pt;text-align:justify;\"><strong>心悸。</strong></p><p style=\"margin-left:7.1pt;text-align:justify;\"><strong><u>血管障礙</u></strong></p><p style=\"margin-left:7.1pt;text-align:justify;\"><strong>血壓上升、潮紅。</strong></p><p style=\"text-align:justify;\"><strong><u>呼吸、胸及縱膈障礙</u></strong></p><p style=\"text-align:justify;\"><strong>對 aspirin&nbsp;或其他 NSAIDs&nbsp;過敏者可能引起氣喘發作。</strong></p><p style=\"text-align:justify;\"><strong><u>胃腸障礙</u></strong></p><p style=\"text-align:justify;\"><strong>胃腸穿孔、隱藏性或肉眼可見之胃腸出血、胃及十二指腸潰瘍、結腸炎、胃炎、食道炎、口腔炎、腹痛、消化不良、腹瀉、噁心、嘔吐、便秘、脹氣、打嗝。</strong></p><p style=\"text-align:justify;\"><strong>胃腸出血、潰瘍或穿孔可能有潛在致命的危險性。</strong></p><p style=\"text-align:justify;\"><strong><u>肝膽障礙</u></strong></p><p style=\"text-align:justify;\"><strong>肝炎、肝功能指數異常(轉胺酶或膽色素上升)&nbsp;</strong></p><p style=\"text-align:justify;\"><strong><u>皮膚及皮下組織障礙</u></strong></p><p style=\"text-align:justify;\"><strong>毒性表皮壞死溶解、史帝文生-強生氏症候群 (Stevens-Johnson syndrome)、血管性水腫、皮膚炎、水皰反應、多形紅斑、皮疹、光敏感反應、搔癢。</strong></p><p style=\"text-align:justify;\"><strong><u>腎臟及泌尿障礙</u></strong></p><p style=\"text-align:justify;\"><strong>急性腎衰竭、腎功能指數不正常(血清肌氨酸酐及/或尿素增加)。</strong></p><p style=\"text-align:justify;\"><strong>使用 NSAIDs可能與排尿障礙包括急性尿滯留。</strong></p><p style=\"text-align:justify;\"><strong><u>生殖系統及乳房疾患</u></strong></p><p style=\"text-align:justify;\"><strong>女性不孕、排卵延遲。</strong></p><p style=\"text-align:justify;\"><strong><u>一般障礙及投與部位的狀況</u></strong></p><p style=\"text-align:justify;\"><strong>水腫</strong></p><p style=\"text-align:justify;\"><strong><u>小兒族群</u></strong></p><p style=\"text-align:justify;\"><strong>在三項臨床試驗中有387名少關節型與多關節型病程幼年型類風濕性關節炎病患接受每日劑量範圍介於0.125至0.375 mg/kg的meloxicam治療。這些試驗包含有兩項12週、多中心、雙盲、隨機分配之第三期試驗(其一有12周開放性延伸期，另一則有40週延伸期)，以及一項為期1年的開放性第二期PK試驗。這些meloxicam兒童試驗中觀察到的不良事件，在性質上與成人臨床試驗經驗觀察到的結果相近，僅是在發生頻率有所差異。不過下列最常見的不良事件如腹痛、嘔吐、腹瀉、頭痛以及發熱在兒童試驗的發生頻率高於成人試驗。皮疹發生於七名(&lt;2%)接受meloxicam治療的病患。試驗期間未發現非預期不良事件。不良事件未顯示有年齡層或性別等亞群效應。</strong></p>",
+          "search_text": "8.1\n臨床重要副作用/不良反應\n曾有報告顯示，以下之不良事件可能與使用meloxicam 有關。可能因使用meloxicam 而發生的藥物不良反應，也已可從產品上市後之追蹤報告顯示出。 血液及淋巴系統障礙 血球計數不正常(包括白血球分類計數)、白血球過少、血小板過少、貧血。 與有潛在性骨髓毒性的藥物併用，尤其是 methotrexate，是造成血球減少的易發因子。 免疫系統障礙 過敏反應、類過敏反應、其他的立即性過敏。 精神障礙 混亂、失去方向感、情緒改變。 神經系統障礙 眩暈、嗜睡、頭痛。 眼睛障礙 視覺障礙包括視力模糊、結膜炎。 耳及迷路之障礙 昡暈、耳鳴。 心臟障礙 心悸。 血管障礙 血壓上升、潮紅。 呼吸、胸及縱膈障礙 對 aspirin 或其他 NSAIDs 過敏者可能引起氣喘發作。 胃腸障礙 胃腸穿孔、隱藏性或肉眼可見之胃腸出血、胃及十二指腸潰瘍、結腸炎、胃炎、食道炎、口腔炎、腹痛、消化不良、腹瀉、噁心、嘔吐、便秘、脹氣、打嗝。 胃腸出血、潰瘍或穿孔可能有潛在致命的危險性。 肝膽障礙 肝炎、肝功能指數異常(轉胺酶或膽色素上升) 皮膚及皮下組織障礙 毒性表皮壞死溶解、史帝文生-強生氏症候群 (Stevens-Johnson syndrome)、血管性水腫、皮膚炎、水皰反應、多形紅斑、皮疹、光敏感反應、搔癢。 腎臟及泌尿障礙 急性腎衰竭、腎功能指數不正常(血清肌氨酸酐及/或尿素增加)。 使用 NSAIDs可能與排尿障礙包括急性尿滯留。 生殖系統及乳房疾患 女性不孕、排卵延遲。 一般障礙及投與部位的狀況 水腫 小兒族群 在三項臨床試驗中有387名少關節型與多關節型病程幼年型類風濕性關節炎病患接受每日劑量範圍介於0.125至0.375 mg/kg的meloxicam治療。這些試驗包含有兩項12週、多中心、雙盲、隨機分配之第三期試驗(其一有12周開放性延伸期，另一則有40週延伸期)，以及一項為期1年的開放性第二期PK試驗。這些meloxicam兒童試驗中觀察到的不良事件，在性質上與成人臨床試驗經驗觀察到的結果相近，僅是在發生頻率有所差異。不過下列最常見的不良事件如腹痛、嘔吐、腹瀉、頭痛以及發熱在兒童試驗的發生頻率高於成人試驗。皮疹發生於七名(<2%)接受meloxicam治療的病患。試驗期間未發現非預期不良事件。不良事件未顯示有年齡層或性別等亞群效應。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "8.2",
+          "parent_id": "8",
+          "level": 2,
+          "number": "8.2",
+          "title": "臨床試驗經驗",
+          "title_html": "臨床試驗經驗",
+          "path": [
+            "副作用/不良反應",
+            "臨床試驗經驗"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "8.2\n臨床試驗經驗",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "8.3",
+          "parent_id": "8",
+          "level": 2,
+          "number": "8.3",
+          "title": "上市後經驗",
+          "title_html": "上市後經驗",
+          "path": [
+            "副作用/不良反應",
+            "上市後經驗"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "8.3\n上市後經驗",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "9",
+          "parent_id": null,
+          "level": 1,
+          "number": "9",
+          "title": "過量",
+          "title_html": "過量",
+          "path": [
+            "過量"
+          ],
+          "content_text": "尚未有已知之解毒劑，萬一發生過量，應以胃排空或一般支持療法處理。由臨床試驗已知 cholestyramine 可以加速 meloxicam 的排泄。",
+          "content_html": "<p style=\"text-align:justify;\"><strong>尚未有已知之解毒劑，萬一發生過量，應以胃排空或一般支持療法處理。由臨床試驗已知 cholestyramine&nbsp;可以加速 meloxicam&nbsp;的排泄。</strong></p>",
+          "search_text": "9\n過量\n尚未有已知之解毒劑，萬一發生過量，應以胃排空或一般支持療法處理。由臨床試驗已知 cholestyramine 可以加速 meloxicam 的排泄。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": true
+          }
+        },
+        {
+          "id": "10",
+          "parent_id": null,
+          "level": 1,
+          "number": "10",
+          "title": "藥理特性",
+          "title_html": "藥理特性",
+          "path": [
+            "藥理特性"
+          ],
+          "content_text": "【依文獻記載】",
+          "content_html": "<p><strong>【依文獻記載】</strong></p>",
+          "search_text": "10\n藥理特性\n【依文獻記載】",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "10.1",
+          "parent_id": "10",
+          "level": 2,
+          "number": "10.1",
+          "title": "作用機轉",
+          "title_html": "作用機轉",
+          "path": [
+            "藥理特性",
+            "作用機轉"
+          ],
+          "content_text": "Meloxicam為－enolic acid類之非類固醇抗發炎劑non-steroidal anti-inflammatory drug(NSAID)，具有抗發炎、鎮痛及解熱作用。在所有發炎的標準模型中，Meloxicam顯示具有強力的抗發炎作用。 對上述效果，其共同的作用機轉是meloxicam抑制引起發炎的介質前列腺素的生合成。",
+          "content_html": "<p>Meloxicam為－enolic acid類之非類固醇抗發炎劑non-steroidal anti-inflammatory drug(NSAID)，具有抗發炎、鎮痛及解熱作用。在所有發炎的標準模型中，Meloxicam顯示具有強力的抗發炎作用。</p><p>對上述效果，其共同的作用機轉是meloxicam抑制引起發炎的介質前列腺素的生合成。</p>",
+          "search_text": "10.1\n作用機轉\nMeloxicam為－enolic acid類之非類固醇抗發炎劑non-steroidal anti-inflammatory drug(NSAID)，具有抗發炎、鎮痛及解熱作用。在所有發炎的標準模型中，Meloxicam顯示具有強力的抗發炎作用。 對上述效果，其共同的作用機轉是meloxicam抑制引起發炎的介質前列腺素的生合成。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "10.2",
+          "parent_id": "10",
+          "level": 2,
+          "number": "10.2",
+          "title": "藥效藥理特性",
+          "title_html": "藥效藥理特性",
+          "path": [
+            "藥理特性",
+            "藥效藥理特性"
+          ],
+          "content_text": "在大鼠關節炎實驗模型中，比較致潰瘍劑量與抗發炎之有效劑量，證實Meloxicam在動物比各種典型的NSAID具有更好的療效安全指數。在體內，Meloxicam抑制發炎部位前列腺素合成比在胃黏膜或腎臟部位作用強。 這些差異被認為與COX-1相比更能選擇性抑制COX-2有關，抑制COX-2可達到NSAIDs的治療效果，而抑制COX-1則可能產生胃及腎臟副作用。在試管內與活體外測試系統中皆證實，meloxicam具有COX-2的選擇性抑制作用，分析人類的全血試驗發現，meloxicam在試管內可選擇性的抑制COX-2。在活體外，因其抑制脂多醣類（lipopolysaccharide）所刺激之PGE2生合成（經由COX-2）的作用大於凝血時thromboxane之生合成（經由COX-1）的作用，證實meloxicam（7.5及15mg）對COX-2有更大的抑制效果。這些作用與劑量有相關性。活體外之實驗證實，在建議劑量下，meloxicam不會影響血小板凝集或出血時間；而indomethacine、diclofenac、ibuprofen與naproxen則會明顯抑制血小板凝集並延長出血時間。",
+          "content_html": "<p style=\"text-align:justify;\">在大鼠關節炎實驗模型中，比較致潰瘍劑量與抗發炎之有效劑量，證實Meloxicam在動物比各種典型的NSAID具有更好的療效安全指數。在體內，Meloxicam抑制發炎部位前列腺素合成比在胃黏膜或腎臟部位作用強。</p><p style=\"text-align:justify;\">這些差異被認為與COX-1相比更能選擇性抑制COX-2有關，抑制COX-2可達到NSAIDs的治療效果，而抑制COX-1則可能產生胃及腎臟副作用。在試管內與活體外測試系統中皆證實，meloxicam具有COX-2的選擇性抑制作用，分析人類的全血試驗發現，meloxicam在試管內可選擇性的抑制COX-2。在活體外，因其抑制脂多醣類（lipopolysaccharide）所刺激之PGE2生合成（經由COX-2）的作用大於凝血時thromboxane之生合成（經由COX-1）的作用，證實meloxicam（7.5及15mg）對COX-2有更大的抑制效果。這些作用與劑量有相關性。活體外之實驗證實，在建議劑量下，meloxicam不會影響血小板凝集或出血時間；而indomethacine、diclofenac、ibuprofen與naproxen則會明顯抑制血小板凝集並延長出血時間。</p>",
+          "search_text": "10.2\n藥效藥理特性\n在大鼠關節炎實驗模型中，比較致潰瘍劑量與抗發炎之有效劑量，證實Meloxicam在動物比各種典型的NSAID具有更好的療效安全指數。在體內，Meloxicam抑制發炎部位前列腺素合成比在胃黏膜或腎臟部位作用強。 這些差異被認為與COX-1相比更能選擇性抑制COX-2有關，抑制COX-2可達到NSAIDs的治療效果，而抑制COX-1則可能產生胃及腎臟副作用。在試管內與活體外測試系統中皆證實，meloxicam具有COX-2的選擇性抑制作用，分析人類的全血試驗發現，meloxicam在試管內可選擇性的抑制COX-2。在活體外，因其抑制脂多醣類（lipopolysaccharide）所刺激之PGE2生合成（經由COX-2）的作用大於凝血時thromboxane之生合成（經由COX-1）的作用，證實meloxicam（7.5及15mg）對COX-2有更大的抑制效果。這些作用與劑量有相關性。活體外之實驗證實，在建議劑量下，meloxicam不會影響血小板凝集或出血時間；而indomethacine、diclofenac、ibuprofen與naproxen則會明顯抑制血小板凝集並延長出血時間。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "10.3",
+          "parent_id": "10",
+          "level": 2,
+          "number": "10.3",
+          "title": "臨床前安全性資料",
+          "title_html": "臨床前安全性資料",
+          "path": [
+            "藥理特性",
+            "臨床前安全性資料"
+          ],
+          "content_text": "毒物學 由一廣泛的毒物學研究，確認 meloxicam 具有可接受的安全指數。 口服的 LD50 值在雌性大鼠為98 mg/kg 左右，在迷你猪大於800mg/kg。靜脈注射之 LD50 值在大鼠為 52 mg/kg，迷你猪為 100 – 200mg/kg。毒性之主要徵兆包括減少運動能力、貧血及發紺。大部分的死亡是由於胃潰瘍及續發之穿孔導致的腹膜炎。 大鼠及迷你豬之重複劑量毒性研究中顯示，腸胃潰瘍及糜爛與長期研究中之腎乳頭壞死等為 NSAIDs 特有的變化。大鼠與迷你豬口服劑量分別為1mg/kg 與3mg/kg 以上時，可觀察到腸胃副作用。當大鼠與迷你豬的靜脈注射劑量分別為0.4mg/kg 與9mg/kg 時，會使腸胃有傷口。 使用劑量達0.6 mg/kg 以上，或終生使用才會發生腎乳頭壞死。 在生殖毒性研究中，大鼠的口服劑量達4 mg/kg 而兔子達80mg/kg 時並未產生畸胎。在大鼠的口服生殖試驗中顯示，在母體毒性劑量為1mg/公斤或更高時會造成排卵減少、抑制著床及胚胎毒性（再吸收增加）。 動物試驗時的劑量是臨床使用劑量(7.5-15 mg)的 10 到 5 倍(以 75公斤的人來計算)。前面已敘述過，使用任何前列腺素生成抑制劑會在懷孕末期對胎兒產生毒性。動物試驗顯示meloxicam可在哺乳大鼠的乳汁中被發現。 在Ames test，the host mediated assay，mammalian gene mutation assay(V79/HPRT)研究中，meloxicam 無致突變反應。對人類淋巴細胞所作之染色體異常分析(chromosomal aberration assay)與老鼠骨髓核仁測試(mouse bone marrow micronucleus test)顯示，meloxicam 不會造成分裂異常反應。 致癌性研究中，大鼠劑量達 0.8 mg/kg 及小鼠劑量達 8mg/kg 時，未顯示有致癌的潛在性。在這些研究中，meloxicam 對軟骨沒有作用(chondroneutral)，也就是說長期使用meloxicam 不會損害關節軟骨。 在小鼠及天竺鼠的試驗中，meloxicam 並未誘發免疫反應。一些試驗可證明 meloxicam 比舊的 NSAIDs 較少發生光毒性，但與 piroxicam 及tenoxicam 類似。 Meloxicam 局部耐受性研究顯示，所試驗的各種使用途徑：靜脈注射、肌肉注射、直腸、皮膚及眼睛均具良好的耐受性。",
+          "content_html": "<p style=\"text-align:justify;\"><u>毒物學</u></p><p style=\"text-align:justify;\">由一廣泛的毒物學研究，確認 meloxicam&nbsp;具有可接受的安全指數。</p><p style=\"text-align:justify;\">口服的 LD50&nbsp;值在雌性大鼠為98 mg/kg&nbsp;左右，在迷你猪大於800mg/kg。靜脈注射之 LD50&nbsp;值在大鼠為 52 mg/kg，迷你猪為 100 – 200mg/kg。毒性之主要徵兆包括減少運動能力、貧血及發紺。大部分的死亡是由於胃潰瘍及續發之穿孔導致的腹膜炎。</p><p style=\"text-align:justify;\">大鼠及迷你豬之重複劑量毒性研究中顯示，腸胃潰瘍及糜爛與長期研究中之腎乳頭壞死等為 NSAIDs&nbsp;特有的變化。大鼠與迷你豬口服劑量分別為1mg/kg&nbsp;與3mg/kg&nbsp;以上時，可觀察到腸胃副作用。當大鼠與迷你豬的靜脈注射劑量分別為0.4mg/kg&nbsp;與9mg/kg&nbsp;時，會使腸胃有傷口。</p><p style=\"text-align:justify;\">使用劑量達0.6 mg/kg&nbsp;以上，或終生使用才會發生腎乳頭壞死。</p><p style=\"text-align:justify;\">在生殖毒性研究中，大鼠的口服劑量達4 mg/kg&nbsp;而兔子達80mg/kg&nbsp;時並未產生畸胎。在大鼠的口服生殖試驗中顯示，在母體毒性劑量為1mg/公斤或更高時會造成排卵減少、抑制著床及胚胎毒性（再吸收增加）。</p><p style=\"text-align:justify;\">動物試驗時的劑量是臨床使用劑量(7.5-15 mg)的 10&nbsp;到 5&nbsp;倍(以 75公斤的人來計算)。前面已敘述過，使用任何前列腺素生成抑制劑會在懷孕末期對胎兒產生毒性。動物試驗顯示meloxicam可在哺乳大鼠的乳汁中被發現。</p><p style=\"text-align:justify;\">在Ames test，the host mediated assay，mammalian gene mutation assay(V79/HPRT)研究中，meloxicam&nbsp;無致突變反應。對人類淋巴細胞所作之染色體異常分析(chromosomal aberration assay)與老鼠骨髓核仁測試(mouse bone marrow micronucleus test)顯示，meloxicam&nbsp;不會造成分裂異常反應。</p><p style=\"text-align:justify;\">致癌性研究中，大鼠劑量達 0.8 mg/kg&nbsp;及小鼠劑量達 8mg/kg&nbsp;時，未顯示有致癌的潛在性。在這些研究中，meloxicam&nbsp;對軟骨沒有作用(chondroneutral)，也就是說長期使用meloxicam&nbsp;不會損害關節軟骨。</p><p style=\"text-align:justify;\">在小鼠及天竺鼠的試驗中，meloxicam&nbsp;並未誘發免疫反應。一些試驗可證明 meloxicam&nbsp;比舊的 NSAIDs&nbsp;較少發生光毒性，但與 piroxicam&nbsp;及tenoxicam&nbsp;類似。</p><p style=\"text-align:justify;\">Meloxicam&nbsp;局部耐受性研究顯示，所試驗的各種使用途徑：靜脈注射、肌肉注射、直腸、皮膚及眼睛均具良好的耐受性。</p>",
+          "search_text": "10.3\n臨床前安全性資料\n毒物學 由一廣泛的毒物學研究，確認 meloxicam 具有可接受的安全指數。 口服的 LD50 值在雌性大鼠為98 mg/kg 左右，在迷你猪大於800mg/kg。靜脈注射之 LD50 值在大鼠為 52 mg/kg，迷你猪為 100 – 200mg/kg。毒性之主要徵兆包括減少運動能力、貧血及發紺。大部分的死亡是由於胃潰瘍及續發之穿孔導致的腹膜炎。 大鼠及迷你豬之重複劑量毒性研究中顯示，腸胃潰瘍及糜爛與長期研究中之腎乳頭壞死等為 NSAIDs 特有的變化。大鼠與迷你豬口服劑量分別為1mg/kg 與3mg/kg 以上時，可觀察到腸胃副作用。當大鼠與迷你豬的靜脈注射劑量分別為0.4mg/kg 與9mg/kg 時，會使腸胃有傷口。 使用劑量達0.6 mg/kg 以上，或終生使用才會發生腎乳頭壞死。 在生殖毒性研究中，大鼠的口服劑量達4 mg/kg 而兔子達80mg/kg 時並未產生畸胎。在大鼠的口服生殖試驗中顯示，在母體毒性劑量為1mg/公斤或更高時會造成排卵減少、抑制著床及胚胎毒性（再吸收增加）。 動物試驗時的劑量是臨床使用劑量(7.5-15 mg)的 10 到 5 倍(以 75公斤的人來計算)。前面已敘述過，使用任何前列腺素生成抑制劑會在懷孕末期對胎兒產生毒性。動物試驗顯示meloxicam可在哺乳大鼠的乳汁中被發現。 在Ames test，the host mediated assay，mammalian gene mutation assay(V79/HPRT)研究中，meloxicam 無致突變反應。對人類淋巴細胞所作之染色體異常分析(chromosomal aberration assay)與老鼠骨髓核仁測試(mouse bone marrow micronucleus test)顯示，meloxicam 不會造成分裂異常反應。 致癌性研究中，大鼠劑量達 0.8 mg/kg 及小鼠劑量達 8mg/kg 時，未顯示有致癌的潛在性。在這些研究中，meloxicam 對軟骨沒有作用(chondroneutral)，也就是說長期使用meloxicam 不會損害關節軟骨。 在小鼠及天竺鼠的試驗中，meloxicam 並未誘發免疫反應。一些試驗可證明 meloxicam 比舊的 NSAIDs 較少發生光毒性，但與 piroxicam 及tenoxicam 類似。 Meloxicam 局部耐受性研究顯示，所試驗的各種使用途徑：靜脈注射、肌肉注射、直腸、皮膚及眼睛均具良好的耐受性。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "11",
+          "parent_id": null,
+          "level": 1,
+          "number": "11",
+          "title": "藥物動力學特性",
+          "title_html": "藥物動力學特性",
+          "path": [
+            "藥物動力學特性"
+          ],
+          "content_text": "【依文獻記載】 吸收 Meloxicam在腸胃道中的吸收良好，口服後的絕對生體可用率高達約90%。 錠劑、口服懸液劑和膠囊具生體相等性。 給予單一劑量的meloxicam後，懸液劑在2小時內而固體口服劑型(膠囊和錠劑)在5 - 6小時內可達中位數最高血漿濃度。 與食物同時服用或使用無機鹽類制酸劑，口服meloxicam的吸收程度並不會改變。當治療劑量在7.5 mg至15 mg時以口服投予後，會呈現劑量線性。 給予多次劑量後，血漿濃度在3至5天內可達穩定狀態。 每日一次的劑量，其平均血漿濃度的波峰與波谷僅有微小之波動，服用劑量在7.5毫克時為0.4-1.0µg/mL，在15毫克時則為0.8 - 2.0µg/mL（相對應為穩定狀態下之最低血漿濃度Cmin與最高血漿濃度Cmax）。 Meloxicam在穩定狀態時，其錠劑、膠囊和口服懸液劑分別在5到6小時達平均最高血漿濃度。 分佈 Meloxicam 的血漿蛋白結合率很高，主要和白蛋白結合（99%）。 Meloxicam 能滲透到關節滑液，其濃度接近血漿濃度的一半。 分佈體積低，即肌肉注射或靜脈注射後約為 11 L，並有 7 - 20%的個體差異。 Meloxicam (7.5 to 15 mg)口服劑量多次投予後的分佈體積約為 16 L，變異係數範圍為 11-32 %。 代謝 Meloxicam 主要由肝臟代謝。 在尿液中可測得其四個不具藥理活性的代謝物。最主要的代謝物為 5'-carboxymeloxicam(佔總劑量的60%)，是由中間代謝物 5'-hydroxymethylmeloxicam 氧化而生成。此中間代謝物亦有少量直接排泄(佔總劑量的 9%)，在體外研究顯示 CYP 2C9 在此代謝過程中佔有很重要的地位，而 CYP 3A4 同質異構酵素(isoenzyme)的作用較少。另外兩種代謝物可能與病人的過氧化酶活性有關，分別為總投與劑量的 16%及 4%。 排除 Meloxicam 主要以代謝物的型態排除，經由尿液或糞便排除的量相當。 僅有少於 5%的每日劑量以原型於糞便中排除，而極少量原型於尿中排出。在口服、肌肉注射及靜脈注射後之平均排除半衰期在 13 及 25 小時之間變動。 口服單一劑量、靜脈或直腸投予後之血漿廓清率約為7 - 12mL/min。",
+          "content_html": "<p><strong>【依文獻記載】</strong></p><p style=\"text-align:justify;\"><strong><u>吸收</u></strong></p><p style=\"text-align:justify;\">Meloxicam在腸胃道中的吸收良好，口服後的絕對生體可用率高達約90%。</p><p style=\"text-align:justify;\">錠劑、口服懸液劑和膠囊具生體相等性。</p><p style=\"text-align:justify;\">給予單一劑量的meloxicam後，懸液劑在2小時內而固體口服劑型(膠囊和錠劑)在5 - 6小時內可達中位數最高血漿濃度。</p><p style=\"text-align:justify;\">與食物同時服用或使用無機鹽類制酸劑，口服meloxicam的吸收程度並不會改變。當治療劑量在7.5 mg至15 mg時以口服投予後，會呈現劑量線性。</p><p style=\"text-align:justify;\">給予多次劑量後，血漿濃度在3至5天內可達穩定狀態。</p><p style=\"text-align:justify;\">每日一次的劑量，其平均血漿濃度的波峰與波谷僅有微小之波動，服用劑量在7.5毫克時為0.4-1.0µg/mL，在15毫克時則為0.8 - 2.0µg/mL（相對應為穩定狀態下之最低血漿濃度C<sub>min</sub>與最高血漿濃度C<sub>max</sub>）。</p><p style=\"text-align:justify;\">Meloxicam在穩定狀態時，其錠劑、膠囊和口服懸液劑分別在5到6小時達平均最高血漿濃度。</p><p><strong><u>分佈</u></strong></p><p>Meloxicam&nbsp;的血漿蛋白結合率很高，主要和白蛋白結合（99%）。</p><p>Meloxicam&nbsp;能滲透到關節滑液，其濃度接近血漿濃度的一半。</p><p>分佈體積低，即肌肉注射或靜脈注射後約為 11 L，並有 7 - 20%的個體差異。</p><p>Meloxicam (7.5 to 15 mg)口服劑量多次投予後的分佈體積約為 16 L，變異係數範圍為 11-32 %。</p><p><strong><u>代謝</u></strong></p><p>Meloxicam&nbsp;主要由肝臟代謝。</p><p>在尿液中可測得其四個不具藥理活性的代謝物。最主要的代謝物為 5'-carboxymeloxicam(佔總劑量的60%)，是由中間代謝物 5'-hydroxymethylmeloxicam&nbsp;氧化而生成。此中間代謝物亦有少量直接排泄(佔總劑量的 9%)，在體外研究顯示 CYP 2C9&nbsp;在此代謝過程中佔有很重要的地位，而 CYP 3A4&nbsp;同質異構酵素(isoenzyme)的作用較少。另外兩種代謝物可能與病人的過氧化酶活性有關，分別為總投與劑量的 16%及 4%。</p><p><strong><u>排除</u></strong></p><p>Meloxicam&nbsp;主要以代謝物的型態排除，經由尿液或糞便排除的量相當。</p><p>僅有少於 5%的每日劑量以原型於糞便中排除，而極少量原型於尿中排出。在口服、肌肉注射及靜脈注射後之平均排除半衰期在 13&nbsp;及 25&nbsp;小時之間變動。</p><p>口服單一劑量、靜脈或直腸投予後之血漿廓清率約為7 - 12mL/min。</p>",
+          "search_text": "11\n藥物動力學特性\n【依文獻記載】 吸收 Meloxicam在腸胃道中的吸收良好，口服後的絕對生體可用率高達約90%。 錠劑、口服懸液劑和膠囊具生體相等性。 給予單一劑量的meloxicam後，懸液劑在2小時內而固體口服劑型(膠囊和錠劑)在5 - 6小時內可達中位數最高血漿濃度。 與食物同時服用或使用無機鹽類制酸劑，口服meloxicam的吸收程度並不會改變。當治療劑量在7.5 mg至15 mg時以口服投予後，會呈現劑量線性。 給予多次劑量後，血漿濃度在3至5天內可達穩定狀態。 每日一次的劑量，其平均血漿濃度的波峰與波谷僅有微小之波動，服用劑量在7.5毫克時為0.4-1.0µg/mL，在15毫克時則為0.8 - 2.0µg/mL（相對應為穩定狀態下之最低血漿濃度Cmin與最高血漿濃度Cmax）。 Meloxicam在穩定狀態時，其錠劑、膠囊和口服懸液劑分別在5到6小時達平均最高血漿濃度。 分佈 Meloxicam 的血漿蛋白結合率很高，主要和白蛋白結合（99%）。 Meloxicam 能滲透到關節滑液，其濃度接近血漿濃度的一半。 分佈體積低，即肌肉注射或靜脈注射後約為 11 L，並有 7 - 20%的個體差異。 Meloxicam (7.5 to 15 mg)口服劑量多次投予後的分佈體積約為 16 L，變異係數範圍為 11-32 %。 代謝 Meloxicam 主要由肝臟代謝。 在尿液中可測得其四個不具藥理活性的代謝物。最主要的代謝物為 5'-carboxymeloxicam(佔總劑量的60%)，是由中間代謝物 5'-hydroxymethylmeloxicam 氧化而生成。此中間代謝物亦有少量直接排泄(佔總劑量的 9%)，在體外研究顯示 CYP 2C9 在此代謝過程中佔有很重要的地位，而 CYP 3A4 同質異構酵素(isoenzyme)的作用較少。另外兩種代謝物可能與病人的過氧化酶活性有關，分別為總投與劑量的 16%及 4%。 排除 Meloxicam 主要以代謝物的型態排除，經由尿液或糞便排除的量相當。 僅有少於 5%的每日劑量以原型於糞便中排除，而極少量原型於尿中排出。在口服、肌肉注射及靜脈注射後之平均排除半衰期在 13 及 25 小時之間變動。 口服單一劑量、靜脈或直腸投予後之血漿廓清率約為7 - 12mL/min。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "12",
+          "parent_id": null,
+          "level": 1,
+          "number": "12",
+          "title": "臨床試驗資料",
+          "title_html": "臨床試驗資料",
+          "path": [
+            "臨床試驗資料"
+          ],
+          "content_text": "【依文獻記載】 在臨床試驗中，與其他NSAIDs相比，meloxicam(7.5mg及15mg)較少發生腸胃道副作用，由於消化不良、嘔吐、噁心與腹部疼痛等副作用發生報告頻率低。Meloxicam引起上腸胃道穿孔、潰瘍與出血發生機率低且與劑量有關。 目前尚無一實驗設計，樣本大到足以統計證實meloxicam與其他NSAIDs在臨床上造成上腸胃道穿孔、阻塞或出血的發生率具有顯著差異。但將35個以meloxicam治療骨關節炎、風濕性關節炎與僵直性脊椎炎病人的臨床試驗數據收集分析，病人服用meloxicam的時間從三週至一年(大部分病人服用一個月)，這些臨床試驗均包括已有腸胃道穿孔、潰瘍或出血病史的病人。根據以獨立盲性的方式，回溯檢閱臨床上出現明顯上腸胃道穿孔、阻塞或出血(三者簡稱POB)的發生率，下表為分析結果。 由BI臨床試驗比較meloxicam7.5毫克及15毫克與diclofenac piroxicam造成POB的累積危險率(Kaplan-Meier estimates)。 治療 日劑量 治療期 (天) 治療中期 病人數 治療期間 發生POBs 危險率(%) 95% 信賴區間 Meloxicam 7.5毫克 1 - < 30 9636 20.020.00-0.05 30 - < 91 551 10.050.00-0.13 15毫克 1 - < 30 2785 30.120.00-0.25 30 - < 91 1683 50.400.12-0.69 91 - < 182 1090 10.500.16-0.83 182 - < 365 642 00.50 Diclofenac 100毫克 1 - < 30 5110 70.140.04-0.24 30 - < 91 493 20.550.00-1.13 Piroxicam 20毫克 1 - < 30 5071 10 0.20 0.07-0.32 30 - < 9153261.110.35-1.86 小兒族群 過去曾在兩項為期12週的雙盲、平行分組、活性對照試驗中，以年齡2歲以上的少關節/多關節病程幼年型類風濕性關節炎病患為對象，評估使用meloxicam治療這些病患的症狀。 這兩個試驗都包含三個組別，分別是：naproxen以及meloxicam的兩種劑量。兩試驗中，meloxicam劑量組起始於每日每公斤0.125毫克(最高7.5毫克)或每日每公斤0.25毫克(最高15毫克)，而naproxen組起始劑量為於每日每公斤10毫克。其中一個試驗在12週給藥期間全程採用上述劑量，而另一個試驗於4週後劑量調升至meloxicam為每日每公斤0.25毫克與每日每公斤0.375毫克(最高22.5毫克)，以及naproxen為每日每公斤15毫克。療效分析採用美國風濕病醫學會兒童改善30%指標(ACR Pediatric 30 responder)有反應者定義；該指標結合了父母與主持人評估結果、發病關節數與活動範圍受限的關節數，以及紅血球沉降速率。兩試驗全部三組的有反應者佔比相近，而meloxicam兩劑量組之間則未觀察到差異。",
+          "content_html": "<p style=\"text-align:justify;\"><strong>【依文獻記載】</strong></p><p style=\"text-align:justify;\">在臨床試驗中，與其他NSAIDs相比，meloxicam(7.5mg及15mg)較少發生腸胃道副作用，由於消化不良、嘔吐、噁心與腹部疼痛等副作用發生報告頻率低。Meloxicam引起上腸胃道穿孔、潰瘍與出血發生機率低且與劑量有關。</p><p style=\"text-align:justify;\">目前尚無一實驗設計，樣本大到足以統計證實meloxicam與其他NSAIDs在臨床上造成上腸胃道穿孔、阻塞或出血的發生率具有顯著差異。但將35個以meloxicam治療骨關節炎、風濕性關節炎與僵直性脊椎炎病人的臨床試驗數據收集分析，病人服用meloxicam的時間從三週至一年(大部分病人服用一個月)，這些臨床試驗均包括已有腸胃道穿孔、潰瘍或出血病史的病人。根據以獨立盲性的方式，回溯檢閱臨床上出現明顯上腸胃道穿孔、阻塞或出血(三者簡稱POB)的發生率，下表為分析結果。</p><p>由BI臨床試驗比較meloxicam7.5毫克及15毫克與diclofenac piroxicam造成POB的累積危險率(Kaplan-Meier estimates)。</p><figure class=\"table\"><table><tbody><tr><td style=\"border-bottom-color:windowtext;border-left-color:black;border-right-color:black;border-style:solid;border-top-color:black;border-width:1.0pt;padding:0cm 5.4pt;width:42.55pt;\"><p style=\"text-align:justify;\">治療</p><p style=\"text-align:justify;\">日劑量</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid black;border-top:1.0pt solid black;padding:0cm 5.4pt;vertical-align:top;width:49.6pt;\"><p>治療期</p><p>(天)</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid black;border-top:1.0pt solid black;padding:0cm 5.4pt;vertical-align:top;width:35.45pt;\"><p style=\"margin-left:-3.6pt;\">治療中期</p><p style=\"margin-left:-3.6pt;\">病人數</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid black;border-top:1.0pt solid black;padding:0cm 5.4pt;vertical-align:top;width:35.45pt;\"><p style=\"margin-left:-3.6pt;\">治療期間</p><p style=\"margin-left:-3.6pt;\">發生POBs</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid black;border-top:1.0pt solid black;padding:0cm 5.4pt;vertical-align:top;width:35.4pt;\"><p style=\"margin-left:-3.55pt;\">危險率(%)</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid black;border-top:1.0pt solid black;padding:0cm 5.4pt;vertical-align:top;width:49.65pt;\"><p>95%</p><p>信賴區間</p></td></tr><tr><td style=\"border-bottom-style:none;border-left:1.0pt solid windowtext;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:42.55pt;\"><p style=\"margin-left:-3.6pt;\">Meloxicam</p></td><td style=\"border-bottom-style:none;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:49.6pt;\">&nbsp;</td><td style=\"border-bottom-style:none;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:35.45pt;\">&nbsp;</td><td style=\"border-bottom-style:none;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:35.45pt;\">&nbsp;</td><td style=\"border-bottom-style:none;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:35.4pt;\">&nbsp;</td><td style=\"border-bottom-style:none;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:49.65pt;\">&nbsp;</td></tr><tr><td style=\"border-bottom-style:none;border-left:1.0pt solid windowtext;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:42.55pt;\">7.5毫克</td><td style=\"border-bottom-style:none;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:49.6pt;\"><figure class=\"table\"><table><tbody><tr><td style=\"height:3.25pt;padding:0cm 5.4pt;vertical-align:top;width:40.85pt;\"><p style=\"text-align:justify;\">1 - &lt; 30&nbsp;</p></td></tr></tbody></table></figure><p style=\"text-align:justify;\">&nbsp;</p></td><td style=\"border-bottom-style:none;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:35.45pt;\"><p style=\"text-align:justify;\">9636</p></td><td style=\"border-bottom-style:none;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:35.45pt;\">2</td><td style=\"border-bottom-style:none;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:35.4pt;\">0.02</td><td style=\"border-bottom-style:none;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:49.65pt;\">0.00-0.05</td></tr><tr><td style=\"border-bottom-style:none;border-left:1.0pt solid windowtext;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:42.55pt;\">&nbsp;</td><td style=\"border-bottom-style:none;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:49.6pt;\"><figure class=\"table\"><table><tbody><tr><td style=\"height:3.25pt;padding:0cm 5.4pt;vertical-align:top;width:65.05pt;\"><p style=\"margin-left:-6.0pt;text-align:justify;\">&nbsp;30 - &lt; 91&nbsp;</p></td></tr></tbody></table></figure><p style=\"text-align:justify;\">&nbsp;</p></td><td style=\"border-bottom-style:none;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:35.45pt;\"><p style=\"text-align:justify;\">551</p></td><td style=\"border-bottom-style:none;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:35.45pt;\">1</td><td style=\"border-bottom-style:none;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:35.4pt;\">0.05</td><td style=\"border-bottom-style:none;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:49.65pt;\">0.00-0.13</td></tr><tr><td style=\"border-bottom-style:none;border-left:1.0pt solid windowtext;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:42.55pt;\">15毫克</td><td style=\"border-bottom-style:none;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:49.6pt;\"><figure class=\"table\"><table><tbody><tr><td style=\"height:3.25pt;padding:0cm 5.4pt;vertical-align:top;width:40.85pt;\"><p style=\"text-align:justify;\">1 - &lt; 30&nbsp;</p></td></tr></tbody></table></figure><p style=\"text-align:justify;\">&nbsp;</p></td><td style=\"border-bottom-style:none;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:35.45pt;\"><p style=\"text-align:justify;\">2785</p></td><td style=\"border-bottom-style:none;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:35.45pt;\">3</td><td style=\"border-bottom-style:none;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:35.4pt;\">0.12</td><td style=\"border-bottom-style:none;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:49.65pt;\">0.00-0.25</td></tr><tr><td style=\"border-bottom-style:none;border-left:1.0pt solid windowtext;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:42.55pt;\">&nbsp;</td><td style=\"border-bottom-style:none;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:49.6pt;\"><p style=\"text-align:justify;\">&nbsp;30 - &lt; 91</p></td><td style=\"border-bottom-style:none;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:35.45pt;\"><p style=\"text-align:justify;\">1683</p></td><td style=\"border-bottom-style:none;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:35.45pt;\">5</td><td style=\"border-bottom-style:none;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:35.4pt;\">0.40</td><td style=\"border-bottom-style:none;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:49.65pt;\">0.12-0.69</td></tr><tr><td style=\"border-bottom-style:none;border-left:1.0pt solid windowtext;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:42.55pt;\">&nbsp;</td><td style=\"border-bottom-style:none;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:49.6pt;\"><p style=\"text-align:justify;\">&nbsp;91 - &lt; 182</p></td><td style=\"border-bottom-style:none;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:35.45pt;\"><p style=\"text-align:justify;\">1090</p></td><td style=\"border-bottom-style:none;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:35.45pt;\">1</td><td style=\"border-bottom-style:none;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:35.4pt;\">0.50</td><td style=\"border-bottom-style:none;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:49.65pt;\">0.16-0.83</td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:42.55pt;\">&nbsp;</td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:49.6pt;\"><p style=\"text-align:justify;\">182 - &lt; 365</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:35.45pt;\"><p style=\"text-align:justify;\">642</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:35.45pt;\">0</td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:35.4pt;\">0.50</td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:49.65pt;\">&nbsp;</td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;width:42.55pt;\" rowspan=\"3\"><p style=\"margin-left:-3.6pt;text-align:justify;\">Diclofenac</p><p style=\"text-align:justify;\">100毫克</p></td><td style=\"border-bottom-style:none;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:49.6pt;\"><p style=\"text-align:justify;\">&nbsp;</p></td><td style=\"border-bottom-style:none;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:35.45pt;\"><p style=\"text-align:justify;\">&nbsp;</p></td><td style=\"border-bottom-style:none;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:35.45pt;\">&nbsp;</td><td style=\"border-bottom-style:none;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:35.4pt;\">&nbsp;</td><td style=\"border-bottom-style:none;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:49.65pt;\">&nbsp;</td></tr><tr><td style=\"border-bottom-style:none;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:49.6pt;\"><p style=\"text-align:justify;\">&nbsp; 1 - &lt; 30</p></td><td style=\"border-bottom-style:none;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:35.45pt;\"><p style=\"text-align:justify;\">5110</p></td><td style=\"border-bottom-style:none;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:35.45pt;\">7</td><td style=\"border-bottom-style:none;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:35.4pt;\">0.14</td><td style=\"border-bottom-style:none;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:49.65pt;\">0.04-0.24</td></tr><tr><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:49.6pt;\">30 - &lt; 91</td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:35.45pt;\"><p style=\"text-align:justify;\">493</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:35.45pt;\">2</td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:35.4pt;\">0.55</td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:49.65pt;\">0.00-1.13</td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;width:42.55pt;\" rowspan=\"2\"><p style=\"margin-left:-3.6pt;text-align:justify;\">Piroxicam</p><p style=\"text-align:justify;\">20毫克</p></td><td style=\"border-bottom-style:none;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:49.6pt;\"><p>&nbsp;</p><p>&nbsp; 1 - &lt; 30</p></td><td style=\"border-bottom-style:none;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:35.45pt;\"><p style=\"text-align:justify;\">&nbsp;</p><p style=\"text-align:justify;\">5071</p></td><td style=\"border-bottom-style:none;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:35.45pt;\"><p>&nbsp;</p><p>10</p></td><td style=\"border-bottom-style:none;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:35.4pt;\"><p>&nbsp;</p><p>0.20</p></td><td style=\"border-bottom-style:none;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:49.65pt;\"><p>&nbsp;</p><p>0.07-0.32</p></td></tr><tr><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:49.6pt;\">30 - &lt; 91</td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:35.45pt;\">532</td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:35.45pt;\">6</td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:35.4pt;\">1.11</td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:49.65pt;\">0.35-1.86</td></tr></tbody></table></figure><p>小兒族群</p><p>過去曾在兩項為期12週的雙盲、平行分組、活性對照試驗中，以年齡2歲以上的少關節/多關節病程幼年型類風濕性關節炎病患為對象，評估使用meloxicam治療這些病患的症狀。</p><p>這兩個試驗都包含三個組別，分別是：naproxen以及meloxicam的兩種劑量。兩試驗中，meloxicam劑量組起始於每日每公斤0.125毫克(最高7.5毫克)或每日每公斤0.25毫克(最高15毫克)，而naproxen組起始劑量為於每日每公斤10毫克。其中一個試驗在12週給藥期間全程採用上述劑量，而另一個試驗於4週後劑量調升至meloxicam為每日每公斤0.25毫克與每日每公斤0.375毫克(最高22.5毫克)，以及naproxen為每日每公斤15毫克。療效分析採用美國風濕病醫學會兒童改善30%指標(ACR Pediatric 30 responder)有反應者定義；該指標結合了父母與主持人評估結果、發病關節數與活動範圍受限的關節數，以及紅血球沉降速率。兩試驗全部三組的有反應者佔比相近，而meloxicam兩劑量組之間則未觀察到差異。</p>",
+          "search_text": "12\n臨床試驗資料\n【依文獻記載】 在臨床試驗中，與其他NSAIDs相比，meloxicam(7.5mg及15mg)較少發生腸胃道副作用，由於消化不良、嘔吐、噁心與腹部疼痛等副作用發生報告頻率低。Meloxicam引起上腸胃道穿孔、潰瘍與出血發生機率低且與劑量有關。 目前尚無一實驗設計，樣本大到足以統計證實meloxicam與其他NSAIDs在臨床上造成上腸胃道穿孔、阻塞或出血的發生率具有顯著差異。但將35個以meloxicam治療骨關節炎、風濕性關節炎與僵直性脊椎炎病人的臨床試驗數據收集分析，病人服用meloxicam的時間從三週至一年(大部分病人服用一個月)，這些臨床試驗均包括已有腸胃道穿孔、潰瘍或出血病史的病人。根據以獨立盲性的方式，回溯檢閱臨床上出現明顯上腸胃道穿孔、阻塞或出血(三者簡稱POB)的發生率，下表為分析結果。 由BI臨床試驗比較meloxicam7.5毫克及15毫克與diclofenac piroxicam造成POB的累積危險率(Kaplan-Meier estimates)。 治療 日劑量 治療期 (天) 治療中期 病人數 治療期間 發生POBs 危險率(%) 95% 信賴區間 Meloxicam 7.5毫克 1 - < 30 9636 20.020.00-0.05 30 - < 91 551 10.050.00-0.13 15毫克 1 - < 30 2785 30.120.00-0.25 30 - < 91 1683 50.400.12-0.69 91 - < 182 1090 10.500.16-0.83 182 - < 365 642 00.50 Diclofenac 100毫克 1 - < 30 5110 70.140.04-0.24 30 - < 91 493 20.550.00-1.13 Piroxicam 20毫克 1 - < 30 5071 10 0.20 0.07-0.32 30 - < 9153261.110.35-1.86 小兒族群 過去曾在兩項為期12週的雙盲、平行分組、活性對照試驗中，以年齡2歲以上的少關節/多關節病程幼年型類風濕性關節炎病患為對象，評估使用meloxicam治療這些病患的症狀。 這兩個試驗都包含三個組別，分別是：naproxen以及meloxicam的兩種劑量。兩試驗中，meloxicam劑量組起始於每日每公斤0.125毫克(最高7.5毫克)或每日每公斤0.25毫克(最高15毫克)，而naproxen組起始劑量為於每日每公斤10毫克。其中一個試驗在12週給藥期間全程採用上述劑量，而另一個試驗於4週後劑量調升至meloxicam為每日每公斤0.25毫克與每日每公斤0.375毫克(最高22.5毫克)，以及naproxen為每日每公斤15毫克。療效分析採用美國風濕病醫學會兒童改善30%指標(ACR Pediatric 30 responder)有反應者定義；該指標結合了父母與主持人評估結果、發病關節數與活動範圍受限的關節數，以及紅血球沉降速率。兩試驗全部三組的有反應者佔比相近，而meloxicam兩劑量組之間則未觀察到差異。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "13",
+          "parent_id": null,
+          "level": 1,
+          "number": "13",
+          "title": "包裝及儲存",
+          "title_html": "包裝及儲存",
+          "path": [
+            "包裝及儲存"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "13\n包裝及儲存",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "13.1",
+          "parent_id": "13",
+          "level": 2,
+          "number": "13.1",
+          "title": "包裝",
+          "title_html": "包裝",
+          "path": [
+            "包裝及儲存",
+            "包裝"
+          ],
+          "content_text": "2~1000粒塑膠瓶裝、鋁箔盒裝。",
+          "content_html": "<p>2~1000粒塑膠瓶裝、鋁箔盒裝。</p>",
+          "search_text": "13.1\n包裝\n2~1000粒塑膠瓶裝、鋁箔盒裝。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "13.2",
+          "parent_id": "13",
+          "level": 2,
+          "number": "13.2",
+          "title": "效期",
+          "title_html": "效期",
+          "path": [
+            "包裝及儲存",
+            "效期"
+          ],
+          "content_text": "本品在超過包裝上所標示的有效日期(EXP)之後即不可再使用。",
+          "content_html": "<p style=\"margin-left:.05pt;\">本品在超過包裝上所標示的有效日期(EXP)之後即不可再使用。</p>",
+          "search_text": "13.2\n效期\n本品在超過包裝上所標示的有效日期(EXP)之後即不可再使用。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "13.3",
+          "parent_id": "13",
+          "level": 2,
+          "number": "13.3",
+          "title": "儲存條件",
+          "title_html": "儲存條件",
+          "path": [
+            "包裝及儲存",
+            "儲存條件"
+          ],
+          "content_text": "本品應於25℃以下陰涼處貯存。",
+          "content_html": "<p>本品應於25℃以下陰涼處貯存。</p>",
+          "search_text": "13.3\n儲存條件\n本品應於25℃以下陰涼處貯存。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "13.4",
+          "parent_id": "13",
+          "level": 2,
+          "number": "13.4",
+          "title": "儲存注意事項",
+          "title_html": "儲存注意事項",
+          "path": [
+            "包裝及儲存",
+            "儲存注意事項"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "13.4\n儲存注意事項",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "14",
+          "parent_id": null,
+          "level": 1,
+          "number": "14",
+          "title": "病人使用須知",
+          "title_html": "病人使用須知",
+          "path": [
+            "病人使用須知"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "14\n病人使用須知",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "15",
+          "parent_id": null,
+          "level": 1,
+          "number": "15",
+          "title": "其他",
+          "title_html": "其他",
+          "path": [
+            "其他"
+          ],
+          "content_text": "版次：062624-05",
+          "content_html": "<p>版次：062624-05</p>",
+          "search_text": "15\n其他\n版次：062624-05",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        }
+      ],
+      "full_text": "特殊警語 心血管栓塞事件： NSAIDs 藥品會增加發生嚴重心血管栓塞事件之風險，包括心肌梗塞和中風，且可能為致命的。此風險可能發生在使用該類藥品的初期，且使用藥品的時間越長，風險越大。 進行冠狀動脈繞道手術 (Coronary artery bypass graft，CABG) 之後14天內禁用本藥。\n1\n性狀\n非類固醇抗炎劑\n1.1\n有效成分及含量\n每錠含4-hydroxy-2-methyl-N-(5-methyl-2-thiazolyl)-2H-1,2-benzothiazine-3-carboxamide-1,1-dioxide（=meloxicam）15毫克\n1.2\n賦形劑\nMicrocrystalline Cellulose、Lactose Monohydrate、Crospovidone、Sodium Citrate、Povidone、Magnesium Stearate。\n1.3\n劑型\n錠劑\n1.4\n藥品外觀\n黃色圓形錠劑，一面刻有「NK477」，另一面無刻字。\n2\n適應症\n類風濕性關節炎、骨關節炎及僵直性脊椎炎之症狀治療。 幼年型類風濕性關節炎(JRA)病患(體重≧60公斤)之症狀治療。\n3\n用法及用量\n3.1\n用法用量\n不良反應可能因劑量和治療時間增長而增加，所以應儘量縮短治療時間並使用最低的有效劑量。 疼痛性骨關節炎、類風濕性關節炎以及僵直性脊椎炎 Meloxicam之成人每日總劑量應以單一劑量投與；無論何種劑型其每日最大劑量為15 mg。 骨關節炎︰每日7.5毫克，需要時可增加劑量至每日15毫克。 類風濕性關節炎︰每日15毫克，可依據實際治療效果減少至每日7.5毫克。 僵直性脊椎炎︰每日15毫克，可依據實際治療效果減少至每日7.5毫克。 幼年型類風濕性關節炎 每日7.5毫克1錠用於體重≧60公斤的病患。 投予高於每日建議劑量並無額外效益(請見12.臨床試驗) Meloxicam錠劑可提供的劑量不適用於體重未滿60公斤的病患。\n3.2\n調製方式\nMopik 錠劑與水或其他液體及食物同時吞服。 關於攪碎藥錠混合於食物或液體的作用，目前並無充分資訊。\n3.3\n特殊族群用法用量\n較可能發生不良反應之病人，例如：有腸胃道疾病之病史、或有心血管疾病之危險因子，治療之起始劑量應為每日7.5毫克(請見5.警語及注意事項)。 具輕度或中度腎功能不全(即肌氨酸酐廓清率大於25 ml/min)之病人不需減低劑量。Meloxicam禁用於未做透析之嚴重腎功能不全病人(請見4.禁忌)。腎衰竭末期進行血液透析之病人：每日最大劑量不可超過7.5毫克。\n4\n禁忌\n- 對meloxicam及其任何賦形劑已知會過敏者。 - 使用acetyl salicylic acid或其他非類固醇抗發炎藥物(NSAIDs) 後曾出現氣喘症候、鼻息肉、血管水腫或蕁麻疹之病人，因為可能產生交叉過敏。 - 冠狀動脈繞道手術(CABG)手術期前中後的疼痛(peri-oper ative pain)。 - 活動性或近期有胃腸道潰瘍或穿孔（潰瘍/穿孔）。 - 活動性發炎性腸道疾病［克隆氏病(Crohn’s Disease)或潰瘍性結腸炎］。 - 嚴重肝功能不全。 - 嚴重腎功能不全而未做透析。 - 明顯胃腸道出血，近期有腦血管出血或已確立的全身性出血疾病。 - 嚴重無法控制之心衰竭。 - 懷孕或授乳婦。 - 因罕見遺傳疾病不適合使用本藥之賦形劑時（請見5.警語及注意事項），應避免使用本藥。 - 進行冠狀動脈繞道手術(Coronary artery bypass graft，CABG) 之後 14 天內禁用本藥。\n5\n警語及注意事項\n5.1\n警語/注意事項\n胃腸作用 與其他 NSAIDs 相同，無論病人有無發生警告症狀或曾患有嚴重腸胃疾病，在治療期間任何時間都有可能發生胃腸出血、潰瘍或穿孔，甚至有致死的危險性，通常發生在年老者會較為嚴重。 對曾患腸胃疾病應謹慎。應監視已有胃腸症狀的病人，病人若發生腸胃道潰瘍或出血時應停藥。 皮膚反應 使用meloxicam 曾有少數的病人發生嚴重的皮膚反應，其中某些為致死性，包括剝落性皮膚炎、史帝文生-強生氏症候群(Stevens-Johnson syndrome)和毒性表皮壞死性溶解。病人在治療初期出現這些反應的危險性最高，大部分病例是在治療的第一個月內出現這類反應。以Meloxicam治療的病人，一出現皮疹、黏膜損害或任何其他的過敏徵兆，應立即停藥。 心血管作用 所有 NSAIDs (包括 COX-2 選擇性與非選擇性抑制劑)可能會增加嚴重心血管血栓事件、心肌梗塞及中風的危險性，有些可能會致死。危險性會隨使用期間的增長而增加。對於罹患心血管疾病或具心血管疾病之危險因子的病患可能具有較高的危險性。 本藥品之類似藥品曾發生心血管嚴重副作用，國人長期使用本藥品之安全性尚未建立。患有心血管病變等高危險群病人，應特別謹慎使用。 心血管栓塞事件 依據多項COX-2 選擇性抑制劑及非選擇性NSAIDs 之臨床試驗研究，發現使用該類藥品達三年，會增加嚴重心血管栓塞事件之風險，包括心肌梗塞和中風，且可能為致命的。惟依目前現有研究數據，無法證實各種NSAIDs 藥品是否具有相似之心血管栓塞事件風險。且無論病人有無心血管疾病或相關危險因子，發生嚴重心血管栓塞事件之相對風險，具有相似程度的增加。但是，有心血管疾病或具相關危險因子者，因本身出現心臟病發作或中風的風險即較高，故使用該類藥品後發生嚴重心血管栓塞事件之絕對風險更高。另一些觀察性研究發現，剛開始使用該類藥品的幾周內，即可能出現嚴重心血管栓塞事件，而且隨著使用劑量增加，其心血管栓塞事件之風險亦隨之增加。 為減少該類藥品之心血管不良事件潛在風險，建議儘可能使用最短治療時間及最小有效劑量。且在用藥期間，醫療人員及病人應注意心血管不良事件之發生，即使在先前未曾出現心血管相關不良症狀。病人需要被告知嚴重心血管不良事件之症狀以及發生時之處理方式。 冠狀動脈繞道手術(CABG)後 兩項大型臨床試驗研究顯示，於冠狀動脈繞道手術後10-14天內使用COX-2 選擇性抑制劑藥品，其發生心肌梗塞及中風的情形增加。因此，進行冠狀動脈繞道手術之後14天內禁用本藥。 最近發生心肌梗塞的病人 觀察性研究顯示，在心肌梗塞後使用 NSAIDs 藥品，在用藥第一周時，出現再梗塞、心血管相關死亡及整體死亡率等情形皆增加。研究亦顯示，心肌梗塞後使用NSAIDs 者，其第一年死亡率為20/100 人/年，而未使用NSAIDs 者之死亡率則為12/100人/年。雖然使用NSAIDs 者第一年後之死亡率逐年下降，但其後4年內之死亡率仍相對較高。 因此，應避免使用本藥品於最近曾發生心肌梗塞的病人，除非經評估使用藥品之效益大於再發生心血管栓塞事件之風險。若本藥品使用於近期發生心肌梗塞的病人，應嚴密監視是否出現心肌缺血之症狀。 心臟衰竭與水腫 隨機分派研究結果顯示，使用 COX-2 選擇性抑制劑及非選擇性 NSAIDs藥品治療的病人發生心臟衰竭住院的比例為安慰劑組的兩倍。且在觀察性研究亦發現，有心臟衰竭的病人使用該類藥品，其心肌梗塞、因為心臟衰竭住院及死亡等情形皆增加。 有些使用NSAIDs 藥品的病人被觀察到有水分滯留及水腫等情形。因此使用本藥品可能會使一些藥品之心血管作用變得不明顯，例如 diuretics、ACE inhibitors 或angiotensin receptor blockers (ARBs)。 因此，應避免使用本藥品於嚴重心臟衰竭的病人，除非經評估使用之效益大於心臟衰竭惡化之風險。若本藥品使用於嚴重心臟衰竭的病人，應嚴密監視是否出現心臟衰竭惡化之症狀。 高血壓 NSAID類藥物(包括Meloxicam)會引起高血壓或使既有的高血壓惡化，且任一情況都可能會提高出現心血管事件的發生率。使用血管收縮素轉化酶(ACE)抑制劑、thiazide利尿劑或環利尿劑的病患，同時使用NSAID類藥物，可能會干擾前述療法的反應(參見7.交互作用)。應在展開NSAID治療及整個療程期間監控血壓(BP)。 腎臟作用 NSAIDs可抑制腎的前列腺素合成，此前列腺素與維持腎灌注有關。當病人腎血流及血液體積減少，若再使用任何 NSAIDs，可能促使腎代償不全，但其特性為只要停藥，即可恢復成未治療前之狀態。 年長者、脫水病人、患有充血性心衰竭、肝硬化、腎病症候群及腎疾病、併用利尿劑、血管收縮素轉化酶抑制劑(ACE inhibitor)或血管收縮素 II 接受器拮抗劑(angiotensin II receptor antagonist)，或所動的手術其過程會使血容積過少的病人，極有可能發生這樣的危險性。所以這類病人在治療開始，必須小心監視其排尿量及腎功能。對極少數的病例中，NSAIDs 可能造成間質性腎炎、腎絲球性腎炎、腎髓質壞死或腎病症候群。 腎衰竭末期進行血液透析之病患，Meloxicam 之劑量不可超過7.5毫克，而對於輕度或中度腎功能不全 (即肌氨酸酐廓清率大於25 mL/min)之患者不須減低劑量。 高血鉀 在使用NSAID類藥物的病患中，甚至是某些無腎功能不全者，都曾發現血清鉀濃度升高的情形，包括高血鉀症。在腎功能正常的病患中，這些作用是因為低腎素醛固酮分泌不足而造成。 水分滯留與水腫 使用NSAIDs 可能誘發鈉、鉀及水分滯留及干擾利尿劑的利鈉作用，對容易罹患心衰竭或高血壓患者之病情可能加重或惡化。對具這類危險性的病人，應給予臨床監測。 懷孕 懷孕30週以上之孕婦使用非類固醇抗發炎藥 (NSAIDs)可能導致胎兒心臟導管過早閉合和肺動脈高壓，應避免使用。懷孕20週或以上之孕婦使用非類固醇抗發炎藥 (NSAIDs)可能導致胎兒腎臟功能不全(fetal renal dysfunction)、羊水過少 (oligohydramnios)，甚至新生兒腎臟損傷 (renal impairment)。若醫療專業人員認為病人有必要於孕期20至30週時使用非類固醇抗發炎藥，則應限制以最低有效劑量及最短期間治療。若治療時間超過48小時，醫療專業人員應考慮使用超音波監測羊水狀態。 生育能力受損 Meloxicam和其他抑制環氧化酶/前列腺素合成的藥物相同，會讓生殖能力受損，所以準備懷孕的婦女不建議使用。因此，受孕困難或將接受生殖能力檢查的婦女，應考慮停用meloxicam。 半乳糖不耐症 Meloxicam錠劑7.5毫克每日建議最大劑量含有80毫克的乳糖(lactose)。 具半乳糖不耐症之罕見遺傳性情況(如半乳糖血症)患者，禁用本藥。 Meloxicam錠劑15毫克每日建議最大劑量含有76毫克的乳糖(lactose)。 具半乳糖不耐症之罕見遺傳性情況(如半乳糖血症)患者，禁用本藥。 發炎與發燒的遮蔽作用 Meloxicam的藥理活性會降低發炎情況(可能也包含發燒)，可能會降低透過症狀診斷感染的情況。 檢驗數據監測 由於接受長期NSAID治療的病患在嚴重腸胃道出血、肝毒性與腎損傷發生時可能不會有警示症狀或徵象，應考慮對病人定期監測全血細胞計數(CBC)與血清生化檢查(請見5.警語及注意事項)。 有關需要特別注意之藥物交互作用(請見7.交互作用)。\n5.2\n藥物濫用及依賴性\n5.3\n操作機械能力\n對開車與機器操作能力的影響 尚未針對本藥是否會影響開車與機器操作的能力進行研究。不過，應告知病患，他們在接受meloxicam 注射液治療期間可能出現視覺障礙包括視力模糊、頭昏、嗜睡、眩暈及其他中樞神經系統等不良副作用。因此，開車與機器操作時應特別謹慎。病患若發生這些副作用，務必避免開車或機器操作等有潛在危險性的工作。\n5.4\n實驗室檢測\n5.5\n其他注意事項\n6\n特殊族群注意事項\n6.1\n懷孕\n懷孕期間禁用 meloxicam。 抑制前列腺素合成，對懷孕及/或胚胎的成長有不良影響。流行病學研究發現，在懷孕初期使用前列腺素生成抑制劑會增加流產、心臟畸形和腹裂畸形(gastrochisis)的危險。心臟畸形的絕對危險由小於 1%增加至近 1.5%。其危險性會隨治療的劑量和時間增加而增加。在臨床前研究，給予前列腺素生成抑制劑增加著床前後的失敗率及胚胎的死亡。 此外，在臨床前研究中，有報告指出在器官生成期給予前列腺素生成抑制劑，會增加各種畸形的機會，包括心臟血管系統。 在懷孕第三期，前列腺素生成抑制劑可能對胎兒造成： - 心肺毒性（動脈導管提前關閉及肺高壓） - 腎功能不全，可能進展成併有 oligo-hydroamniosis 之腎衰竭；對懷孕末期的婦女及新生兒則可能會導致： - 出血時間可能延長，即使在很低的劑量亦可能出現抗凝集作用。 - 抑制子宮收縮造成生產延遲或生產時間延長 抑制前列腺素合成可能會影響懷孕和/或胚胎/胎兒發育。部分流行病學研究數據顯示，在懷孕早期使用前列腺素合成酶抑制劑會提高流產、心臟畸形之風險。動物實驗已證實使用前列腺素合成酶抑制劑會導致著床前/後胚胎損失率及胚胎/胎兒致死率增加；此外，曾有動物實驗報告指出，於器官形成期使用前列腺素合成酶抑制劑之動物，其胚胎畸形 (包括心血管畸形)之發生率增加。\n6.2\n哺乳\n雖然目前尚無 meloxicam 的直接相關資料，然而由於已知 NSAIDs 類藥物會分泌到母乳中，因此授乳的婦女禁忌使用。\n6.3\n有生育能力的女性與男性\nMeloxicam 和其他抑制環氧化酶/前列腺素的藥物相同，可能導致生殖能力受損，所以準備懷孕的婦女不建議使用。Meloxicam 可能延遲排卵。因此，受孕困難或將接受生殖能力檢查的婦女，應考慮停用meloxicam。\n6.4\n小兒\n在一項包含36名兒童的試驗中，共有18名接受0.25 mg/kg BW口服懸液劑型的兒童進行動力學量測。低齡組(年齡2至6歲，n=7)的最高血漿濃度Cmax (-34%)以及AUC0-∞ (-28%)傾向低於高齡組(年齡7至14歲，n=11)，而經過體重標準化的廓清率傾向於低齡組較高。相較於成人既有數據的比較指出，血漿濃度至少在高齡組兒童和成人之間為相近。兩組的血漿排除半衰期(13 h)相近，並傾向少於成人的結果(15-20 h)。\n6.5\n老年人\n虛弱或衰弱的病人，其對副作用之耐受性欠佳，所以這類病人須小心監護。與其他 NSAIDs 相同，meloxicam 治療年老者須謹慎，因年老者比較容易罹患腎、肝或心臟功能損害。 男性老年人表現出與年輕男性相似的平均藥物動力學參數。女性老年人則比年輕男性及女性有較高的 AUC 值及較長的排除半衰期。老年人在穩定狀態時的平均血漿廓清率較年輕人稍低。\n6.6\n肝功能不全\n肝臟作用 與大多數其他 NSAIDs 相同，已有報告顯示在血清中氨轉換酶(transaminases)或其他肝功能指數偶而會升高。大多數病人這些數值比正常值小幅且短暫性的升高，若不正常值大幅且持續時，應停藥且做檢查。此外，曾有報告出現罕見可能致命的嚴重肝損傷，包括猛暴性肝炎、肝壞死和肝功能衰竭案例出現。應告知病人肝毒性的警語和症狀(例如，噁心、疲勞、嗜睡、腹瀉、瘙癢、黃疸、右上腹壓痛和“類流感”症狀)。對於輕度或中度肝功能不全的患者不須調整劑量。對臨床上穩定的肝硬化患者，其劑量無須減低。 肝功能不全病人 肝功能不全，不會對meloxicam的藥物動力學有實質的影響。中度腎功能不全病人有顯著較高的藥物清除率。在腎衰竭末期病人可觀察到蛋白結合率降低。在腎衰竭末期，因分佈體積增加造成游離的 meloxicam 濃度較高。\n6.7\n腎功能不全\n腎功能不全病人 輕度腎功能不全，不會對meloxicam的藥物動力學有實質的影響。中度腎功能不全病人有顯著較高的藥物清除率。在腎衰竭末期病人可觀察到蛋白結合率降低。在腎衰竭末期，因分佈體積增加造成游離的 meloxicam 濃度較高。\n6.8\n其他族群\n7\n交互作用\n【依文獻記載】 - 其他的前列腺素合成酶抑制劑(PSI)包括糖質皮質素和水楊酸類 ［salicylates (acetylsalicylic acid)］：併用前列腺素合成酶抑制劑(PSIs) 會因加乘作用而增加胃腸道潰瘍和出血的危險，故不建議併用，也不建議 meloxicam和其他 NSAIDs併用。 健康受試者併用aspirin(1000 mg 一天三次)，會增加meloxicam 的濃度時間曲線下面積 AUC(10%)和最高血漿濃度 Cmax （24%）。此交互作用的臨床重要性仍未知。 - 口服抗凝血劑、全身性作用的heparin、血栓溶解劑：會增加出血之危險性。若併用無法避免，應密切監視它們對於凝血功能之影響。 - 抗血小板劑與選擇性血清素再回收抑制劑(SSRIs)：會經由抑制血小板功能而增加出血的危險。 - 鋰：曾有報告顯示 NSAIDs可增加鋰的血漿濃度，（經由減少鋰的腎臟排出），使其可能達到中毒的濃度。故不建議併用鋰和NSAIDs。如果必須併用時，在開始使用、劑量調整及停用meloxicam 期間，須密切 監測鋰的血漿濃度。 - Methotrexate：NSAIDs會減少 methotrexate 的腎小管分泌，因而增加methotrexate 之血中濃度。因此，使用高劑量methotrexate（每週劑量大於 15 mg/週）的病患，不建議併用 NSAIDs。對於使用低劑量methotrexate的患者，特別是腎功能不全的病患，也須考慮併用NSAIDs和methotrexate 造成的交互作用所帶來的風險。如須併用，則應監測血球計數和腎功能。若在3天之內前後服用 NSAIDs 與 methotrexate，須特別小心methotrexate 的血漿濃度可能上升而造成毒性的增加。雖然methotrexate（15 mg/週）的藥物動力學沒有因併用 meloxicam 而受大幅影響，仍需注意 methotrexate 的血液毒性可能因併用NSAIDs而增強。 - 避孕：曾有報告顯示NSAIDs會降低子宮避孕器的效能，但仍需更進一步確認。 - 利尿劑：使用NSAIDs，對脫水的病患可能引起急性腎功能不全，病人併用 meloxicam與利尿劑時，在開始治療前應充分補充水分並且監視腎功能。 - 抗高血壓劑(如：β拮抗劑、ACE抑制劑、血管擴張劑、利尿劑)：已有報告顯示併用NSAIDs治療期間，因NSAIDs會抑制使血管擴張的前列腺素而會減低抗高血壓劑之作用。 - NSAIDs和血管收縮素 II 接受器拮抗劑(angiotensin II Receptor Antagonists)及血管收縮素轉化酶抑制劑(ACE inhibitors)，會產生協同作用，而使腎小球濾過減少。對腎臟已受損的病患，此作用可能會導致急性 腎衰竭。 - Chloestyramine 在胃腸道會與 meloxicam 結合，而使 meloxicam 排除加速。 - Cyclosporin 之腎毒性可能因 NSAIDs 對腎前列腺素之作用而增加。併用治療期間，應檢查腎功能。 - Pemetrexed:當meloxicam與pemetrexed併用於肌氨酸酐廓清率介於45至79 ml/min之病人時，於投與pemetrexed前5天，投與當天，至投與後二天的期間，應暫停給與meloxicam。若必需併用時，應嚴密監測病患，特別是骨髓抑制及腸胃道不良反應。當病人之肌氨酸酐廓清率低於45 ml/min時，不建議併用meloxicam與pemetrexed。 Meloxicam 幾乎全由肝臟代謝排除，其中2/3經由 Cytochrome P450 代謝(大部分經CYP 2C9，少部分經CYP 3A4)，1/3經由其他途徑例如過氧化酶氧化作用。當 meloxicam 與其他已知會抑制或經由 CYP 2C9 及/或 CYP 3A4 代謝的藥物併用時，須考慮到產生藥物動力學交互作用的可能性。併用如口服抗糖尿病藥物(sulphonylurea類、nateglinide)時預期會經由CYP 2C9發生交互作用，造成這類藥物以及meloxicam的血漿濃度升高。對於同步使用meloxicam與sulphonylurea類或nateglinide藥物的病患，應小心監控低血糖狀況。 meloxicam與制酸劑、cimetidine、digoxin及 furosemide 併用，並未有相關的藥物動力學上之交互作用被發現。\n8\n副作用/不良反應\n8.1\n臨床重要副作用/不良反應\n曾有報告顯示，以下之不良事件可能與使用meloxicam 有關。可能因使用meloxicam 而發生的藥物不良反應，也已可從產品上市後之追蹤報告顯示出。 血液及淋巴系統障礙 血球計數不正常(包括白血球分類計數)、白血球過少、血小板過少、貧血。 與有潛在性骨髓毒性的藥物併用，尤其是 methotrexate，是造成血球減少的易發因子。 免疫系統障礙 過敏反應、類過敏反應、其他的立即性過敏。 精神障礙 混亂、失去方向感、情緒改變。 神經系統障礙 眩暈、嗜睡、頭痛。 眼睛障礙 視覺障礙包括視力模糊、結膜炎。 耳及迷路之障礙 昡暈、耳鳴。 心臟障礙 心悸。 血管障礙 血壓上升、潮紅。 呼吸、胸及縱膈障礙 對 aspirin 或其他 NSAIDs 過敏者可能引起氣喘發作。 胃腸障礙 胃腸穿孔、隱藏性或肉眼可見之胃腸出血、胃及十二指腸潰瘍、結腸炎、胃炎、食道炎、口腔炎、腹痛、消化不良、腹瀉、噁心、嘔吐、便秘、脹氣、打嗝。 胃腸出血、潰瘍或穿孔可能有潛在致命的危險性。 肝膽障礙 肝炎、肝功能指數異常(轉胺酶或膽色素上升) 皮膚及皮下組織障礙 毒性表皮壞死溶解、史帝文生-強生氏症候群 (Stevens-Johnson syndrome)、血管性水腫、皮膚炎、水皰反應、多形紅斑、皮疹、光敏感反應、搔癢。 腎臟及泌尿障礙 急性腎衰竭、腎功能指數不正常(血清肌氨酸酐及/或尿素增加)。 使用 NSAIDs可能與排尿障礙包括急性尿滯留。 生殖系統及乳房疾患 女性不孕、排卵延遲。 一般障礙及投與部位的狀況 水腫 小兒族群 在三項臨床試驗中有387名少關節型與多關節型病程幼年型類風濕性關節炎病患接受每日劑量範圍介於0.125至0.375 mg/kg的meloxicam治療。這些試驗包含有兩項12週、多中心、雙盲、隨機分配之第三期試驗(其一有12周開放性延伸期，另一則有40週延伸期)，以及一項為期1年的開放性第二期PK試驗。這些meloxicam兒童試驗中觀察到的不良事件，在性質上與成人臨床試驗經驗觀察到的結果相近，僅是在發生頻率有所差異。不過下列最常見的不良事件如腹痛、嘔吐、腹瀉、頭痛以及發熱在兒童試驗的發生頻率高於成人試驗。皮疹發生於七名(<2%)接受meloxicam治療的病患。試驗期間未發現非預期不良事件。不良事件未顯示有年齡層或性別等亞群效應。\n8.2\n臨床試驗經驗\n8.3\n上市後經驗\n9\n過量\n尚未有已知之解毒劑，萬一發生過量，應以胃排空或一般支持療法處理。由臨床試驗已知 cholestyramine 可以加速 meloxicam 的排泄。\n10\n藥理特性\n【依文獻記載】\n10.1\n作用機轉\nMeloxicam為－enolic acid類之非類固醇抗發炎劑non-steroidal anti-inflammatory drug(NSAID)，具有抗發炎、鎮痛及解熱作用。在所有發炎的標準模型中，Meloxicam顯示具有強力的抗發炎作用。 對上述效果，其共同的作用機轉是meloxicam抑制引起發炎的介質前列腺素的生合成。\n10.2\n藥效藥理特性\n在大鼠關節炎實驗模型中，比較致潰瘍劑量與抗發炎之有效劑量，證實Meloxicam在動物比各種典型的NSAID具有更好的療效安全指數。在體內，Meloxicam抑制發炎部位前列腺素合成比在胃黏膜或腎臟部位作用強。 這些差異被認為與COX-1相比更能選擇性抑制COX-2有關，抑制COX-2可達到NSAIDs的治療效果，而抑制COX-1則可能產生胃及腎臟副作用。在試管內與活體外測試系統中皆證實，meloxicam具有COX-2的選擇性抑制作用，分析人類的全血試驗發現，meloxicam在試管內可選擇性的抑制COX-2。在活體外，因其抑制脂多醣類（lipopolysaccharide）所刺激之PGE2生合成（經由COX-2）的作用大於凝血時thromboxane之生合成（經由COX-1）的作用，證實meloxicam（7.5及15mg）對COX-2有更大的抑制效果。這些作用與劑量有相關性。活體外之實驗證實，在建議劑量下，meloxicam不會影響血小板凝集或出血時間；而indomethacine、diclofenac、ibuprofen與naproxen則會明顯抑制血小板凝集並延長出血時間。\n10.3\n臨床前安全性資料\n毒物學 由一廣泛的毒物學研究，確認 meloxicam 具有可接受的安全指數。 口服的 LD50 值在雌性大鼠為98 mg/kg 左右，在迷你猪大於800mg/kg。靜脈注射之 LD50 值在大鼠為 52 mg/kg，迷你猪為 100 – 200mg/kg。毒性之主要徵兆包括減少運動能力、貧血及發紺。大部分的死亡是由於胃潰瘍及續發之穿孔導致的腹膜炎。 大鼠及迷你豬之重複劑量毒性研究中顯示，腸胃潰瘍及糜爛與長期研究中之腎乳頭壞死等為 NSAIDs 特有的變化。大鼠與迷你豬口服劑量分別為1mg/kg 與3mg/kg 以上時，可觀察到腸胃副作用。當大鼠與迷你豬的靜脈注射劑量分別為0.4mg/kg 與9mg/kg 時，會使腸胃有傷口。 使用劑量達0.6 mg/kg 以上，或終生使用才會發生腎乳頭壞死。 在生殖毒性研究中，大鼠的口服劑量達4 mg/kg 而兔子達80mg/kg 時並未產生畸胎。在大鼠的口服生殖試驗中顯示，在母體毒性劑量為1mg/公斤或更高時會造成排卵減少、抑制著床及胚胎毒性（再吸收增加）。 動物試驗時的劑量是臨床使用劑量(7.5-15 mg)的 10 到 5 倍(以 75公斤的人來計算)。前面已敘述過，使用任何前列腺素生成抑制劑會在懷孕末期對胎兒產生毒性。動物試驗顯示meloxicam可在哺乳大鼠的乳汁中被發現。 在Ames test，the host mediated assay，mammalian gene mutation assay(V79/HPRT)研究中，meloxicam 無致突變反應。對人類淋巴細胞所作之染色體異常分析(chromosomal aberration assay)與老鼠骨髓核仁測試(mouse bone marrow micronucleus test)顯示，meloxicam 不會造成分裂異常反應。 致癌性研究中，大鼠劑量達 0.8 mg/kg 及小鼠劑量達 8mg/kg 時，未顯示有致癌的潛在性。在這些研究中，meloxicam 對軟骨沒有作用(chondroneutral)，也就是說長期使用meloxicam 不會損害關節軟骨。 在小鼠及天竺鼠的試驗中，meloxicam 並未誘發免疫反應。一些試驗可證明 meloxicam 比舊的 NSAIDs 較少發生光毒性，但與 piroxicam 及tenoxicam 類似。 Meloxicam 局部耐受性研究顯示，所試驗的各種使用途徑：靜脈注射、肌肉注射、直腸、皮膚及眼睛均具良好的耐受性。\n11\n藥物動力學特性\n【依文獻記載】 吸收 Meloxicam在腸胃道中的吸收良好，口服後的絕對生體可用率高達約90%。 錠劑、口服懸液劑和膠囊具生體相等性。 給予單一劑量的meloxicam後，懸液劑在2小時內而固體口服劑型(膠囊和錠劑)在5 - 6小時內可達中位數最高血漿濃度。 與食物同時服用或使用無機鹽類制酸劑，口服meloxicam的吸收程度並不會改變。當治療劑量在7.5 mg至15 mg時以口服投予後，會呈現劑量線性。 給予多次劑量後，血漿濃度在3至5天內可達穩定狀態。 每日一次的劑量，其平均血漿濃度的波峰與波谷僅有微小之波動，服用劑量在7.5毫克時為0.4-1.0µg/mL，在15毫克時則為0.8 - 2.0µg/mL（相對應為穩定狀態下之最低血漿濃度Cmin與最高血漿濃度Cmax）。 Meloxicam在穩定狀態時，其錠劑、膠囊和口服懸液劑分別在5到6小時達平均最高血漿濃度。 分佈 Meloxicam 的血漿蛋白結合率很高，主要和白蛋白結合（99%）。 Meloxicam 能滲透到關節滑液，其濃度接近血漿濃度的一半。 分佈體積低，即肌肉注射或靜脈注射後約為 11 L，並有 7 - 20%的個體差異。 Meloxicam (7.5 to 15 mg)口服劑量多次投予後的分佈體積約為 16 L，變異係數範圍為 11-32 %。 代謝 Meloxicam 主要由肝臟代謝。 在尿液中可測得其四個不具藥理活性的代謝物。最主要的代謝物為 5'-carboxymeloxicam(佔總劑量的60%)，是由中間代謝物 5'-hydroxymethylmeloxicam 氧化而生成。此中間代謝物亦有少量直接排泄(佔總劑量的 9%)，在體外研究顯示 CYP 2C9 在此代謝過程中佔有很重要的地位，而 CYP 3A4 同質異構酵素(isoenzyme)的作用較少。另外兩種代謝物可能與病人的過氧化酶活性有關，分別為總投與劑量的 16%及 4%。 排除 Meloxicam 主要以代謝物的型態排除，經由尿液或糞便排除的量相當。 僅有少於 5%的每日劑量以原型於糞便中排除，而極少量原型於尿中排出。在口服、肌肉注射及靜脈注射後之平均排除半衰期在 13 及 25 小時之間變動。 口服單一劑量、靜脈或直腸投予後之血漿廓清率約為7 - 12mL/min。\n12\n臨床試驗資料\n【依文獻記載】 在臨床試驗中，與其他NSAIDs相比，meloxicam(7.5mg及15mg)較少發生腸胃道副作用，由於消化不良、嘔吐、噁心與腹部疼痛等副作用發生報告頻率低。Meloxicam引起上腸胃道穿孔、潰瘍與出血發生機率低且與劑量有關。 目前尚無一實驗設計，樣本大到足以統計證實meloxicam與其他NSAIDs在臨床上造成上腸胃道穿孔、阻塞或出血的發生率具有顯著差異。但將35個以meloxicam治療骨關節炎、風濕性關節炎與僵直性脊椎炎病人的臨床試驗數據收集分析，病人服用meloxicam的時間從三週至一年(大部分病人服用一個月)，這些臨床試驗均包括已有腸胃道穿孔、潰瘍或出血病史的病人。根據以獨立盲性的方式，回溯檢閱臨床上出現明顯上腸胃道穿孔、阻塞或出血(三者簡稱POB)的發生率，下表為分析結果。 由BI臨床試驗比較meloxicam7.5毫克及15毫克與diclofenac piroxicam造成POB的累積危險率(Kaplan-Meier estimates)。 治療 日劑量 治療期 (天) 治療中期 病人數 治療期間 發生POBs 危險率(%) 95% 信賴區間 Meloxicam 7.5毫克 1 - < 30 9636 20.020.00-0.05 30 - < 91 551 10.050.00-0.13 15毫克 1 - < 30 2785 30.120.00-0.25 30 - < 91 1683 50.400.12-0.69 91 - < 182 1090 10.500.16-0.83 182 - < 365 642 00.50 Diclofenac 100毫克 1 - < 30 5110 70.140.04-0.24 30 - < 91 493 20.550.00-1.13 Piroxicam 20毫克 1 - < 30 5071 10 0.20 0.07-0.32 30 - < 9153261.110.35-1.86 小兒族群 過去曾在兩項為期12週的雙盲、平行分組、活性對照試驗中，以年齡2歲以上的少關節/多關節病程幼年型類風濕性關節炎病患為對象，評估使用meloxicam治療這些病患的症狀。 這兩個試驗都包含三個組別，分別是：naproxen以及meloxicam的兩種劑量。兩試驗中，meloxicam劑量組起始於每日每公斤0.125毫克(最高7.5毫克)或每日每公斤0.25毫克(最高15毫克)，而naproxen組起始劑量為於每日每公斤10毫克。其中一個試驗在12週給藥期間全程採用上述劑量，而另一個試驗於4週後劑量調升至meloxicam為每日每公斤0.25毫克與每日每公斤0.375毫克(最高22.5毫克)，以及naproxen為每日每公斤15毫克。療效分析採用美國風濕病醫學會兒童改善30%指標(ACR Pediatric 30 responder)有反應者定義；該指標結合了父母與主持人評估結果、發病關節數與活動範圍受限的關節數，以及紅血球沉降速率。兩試驗全部三組的有反應者佔比相近，而meloxicam兩劑量組之間則未觀察到差異。\n13\n包裝及儲存\n13.1\n包裝\n2~1000粒塑膠瓶裝、鋁箔盒裝。\n13.2\n效期\n本品在超過包裝上所標示的有效日期(EXP)之後即不可再使用。\n13.3\n儲存條件\n本品應於25℃以下陰涼處貯存。\n13.4\n儲存注意事項\n14\n病人使用須知\n15\n其他\n版次：062624-05",
+      "main_factories": [
+        {
+          "number": "1",
+          "name": "南光化學製藥股份有限公司",
+          "address": "台南市新化區中山路1001號、1001之1號"
+        }
+      ],
+      "sub_factories": [],
+      "companies": [
+        {
+          "number": "1",
+          "name": "南光化學製藥股份有限公司",
+          "address": "台南市新化區全興里中山路1001號、1001之1號"
+        }
+      ]
+    }
+  ]
+}

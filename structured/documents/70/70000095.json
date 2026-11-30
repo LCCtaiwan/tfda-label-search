@@ -1,0 +1,999 @@
+{
+  "schema_version": 1,
+  "retrieved_at": "2026-11-30T19:27:43.371496+00:00",
+  "source": {
+    "provider": "衛生福利部食品藥物管理署",
+    "endpoint": "https://mcp.fda.gov.tw/Serv/Query.asmx/GetDrugDoc",
+    "query": {
+      "license": "",
+      "s_code": "",
+      "startdate": "2024/06/27",
+      "enddate": "2024/06/27"
+    }
+  },
+  "document_count": 1,
+  "invalid_xml_chars_removed": 0,
+  "documents": [
+    {
+      "id": "衛部罕藥輸字第000095號:5",
+      "source_kind": "tfda_structured_insert",
+      "license_no": "衛部罕藥輸字第000095號",
+      "matched_license_code": "",
+      "matched_nhi_code": "",
+      "drug_name_zh": "瑞維安口服液",
+      "drug_name_en": "RAVICTI Oral Liquid",
+      "drug_category": "須由醫師處方使用",
+      "display_category": "",
+      "version": "5",
+      "approved_at": "2024-06-27",
+      "characteristics": {
+        "html": "",
+        "text": ""
+      },
+      "warning": {
+        "html": "",
+        "text": ""
+      },
+      "sections": [
+        {
+          "id": "1",
+          "parent_id": null,
+          "level": 1,
+          "number": "1",
+          "title": "性狀",
+          "title_html": "性狀",
+          "path": [
+            "性狀"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "1\n性狀",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.1",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.1",
+          "title": "有效成分及含量",
+          "title_html": "有效成分及含量",
+          "path": [
+            "性狀",
+            "有效成分及含量"
+          ],
+          "content_text": "每毫升液體內含有1.1 公克苯丁酸甘油酯(Glycerol phenylbutyrate)。 這相當於密度為1.1 公克/毫升。 有效成分(Glycerol phenylbutyrate) 性狀: 外觀: 透明、無色至淡黃色之液體。 化學名稱: Propane-1,2,3-tryl tris(4-phenylbutanoate) 化學結構:\n分子式: C33H38O6 分子量: 530.67",
+          "content_html": "<p style=\"margin-left:54.0pt;\">每毫升液體內含有1.1&nbsp;公克苯丁酸甘油酯(Glycerol phenylbutyrate)。</p><p style=\"margin-left:54.0pt;\">這相當於密度為1.1&nbsp;公克/毫升。</p><p style=\"margin-left:54.0pt;\">有效成分(Glycerol phenylbutyrate)&nbsp;性狀:</p><p style=\"margin-left:54.0pt;\">外觀:&nbsp;透明、無色至淡黃色之液體。</p><p style=\"margin-left:54.0pt;\">化學名稱:&nbsp;Propane-1,2,3-tryl tris(4-phenylbutanoate)</p><p>化學結構:</p>\n<p style=\"margin-left:54.0pt;\">分子式:&nbsp;C<sub>33</sub>H<sub>38</sub>O<sub>6</sub></p><p style=\"margin-left:54.0pt;\">分子量:&nbsp;530.67</p>",
+          "search_text": "1.1\n有效成分及含量\n每毫升液體內含有1.1 公克苯丁酸甘油酯(Glycerol phenylbutyrate)。 這相當於密度為1.1 公克/毫升。 有效成分(Glycerol phenylbutyrate) 性狀: 外觀: 透明、無色至淡黃色之液體。 化學名稱: Propane-1,2,3-tryl tris(4-phenylbutanoate) 化學結構:\n分子式: C33H38O6 分子量: 530.67",
+          "images": [
+            {
+              "filename": "",
+              "encoding": "base64",
+              "encoded_characters": 12948
+            }
+          ],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.2",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.2",
+          "title": "賦形劑",
+          "title_html": "賦形劑",
+          "path": [
+            "性狀",
+            "賦形劑"
+          ],
+          "content_text": "無添加賦形劑。",
+          "content_html": "<p style=\"margin-left:54.0pt;\">無添加賦形劑。</p>",
+          "search_text": "1.2\n賦形劑\n無添加賦形劑。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.3",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.3",
+          "title": "劑型",
+          "title_html": "劑型",
+          "path": [
+            "性狀",
+            "劑型"
+          ],
+          "content_text": "口服液。",
+          "content_html": "<p style=\"margin-left:54.0pt;\">口服液。</p>",
+          "search_text": "1.3\n劑型\n口服液。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.4",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.4",
+          "title": "藥品外觀",
+          "title_html": "藥品外觀",
+          "path": [
+            "性狀",
+            "藥品外觀"
+          ],
+          "content_text": "透明、無色至淡黃色之液體。",
+          "content_html": "<p style=\"margin-left:54.0pt;\">透明、無色至淡黃色之液體。</p>",
+          "search_text": "1.4\n藥品外觀\n透明、無色至淡黃色之液體。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "2",
+          "parent_id": null,
+          "level": 1,
+          "number": "2",
+          "title": "適應症",
+          "title_html": "適應症",
+          "path": [
+            "適應症"
+          ],
+          "content_text": "本品用於不能藉由限制蛋白質的攝入和/或單純補充氨基酸控制的尿素循環代謝異常（Urea Cycle Disorders; UCDs）病人的長期輔助治療，包括carbamoyl phosphate synthetase(CPS) I缺乏症、鳥胺酸氨甲醯基轉移酶(ornithine carbamoyltransferase（OTC）)缺乏症、argininosuccinate synthetase（ASS）缺乏症、argininosuccinate lyase（ASL）缺乏症、arginase （ARG）I 缺乏症和 ornithine translocase缺失引起之高鳥胺酸血症-高氨血症-高瓜胺酸血症症候群（hyperornithinaemia-hyperammonaemia homocitrullinuria syndrome ; HHH）。 使用限制: 服用本品時，必須限制飲食中的蛋白質，某些情況下還應添加膳食補充劑（例如必需氨基酸、精氨酸(arginine)、瓜氨酸(citrulline)、無蛋白熱量補充劑）。 本品不得使用於急性高氨血症(acute hyperammonemia)之控制。",
+          "content_html": "<p style=\"margin-left:36.0pt;\">本品用於不能藉由限制蛋白質的攝入和/或單純補充氨基酸控制的尿素循環代謝異常（Urea Cycle Disorders;&nbsp;UCDs）病人的長期輔助治療，包括carbamoyl phosphate synthetase(CPS) I缺乏症、鳥胺酸氨甲醯基轉移酶(ornithine carbamoyltransferase（OTC）)缺乏症、argininosuccinate synthetase（ASS）缺乏症、argininosuccinate lyase（ASL）缺乏症、arginase&nbsp;（ARG）I&nbsp;缺乏症和 ornithine translocase缺失引起之高鳥胺酸血症-高氨血症-高瓜胺酸血症症候群（hyperornithinaemia-hyperammonaemia homocitrullinuria syndrome ; HHH）。</p><p style=\"margin-left:36.0pt;\">使用限制:</p><ol><li style=\"text-align:justify;\">服用本品時，必須限制飲食中的蛋白質，某些情況下還應添加膳食補充劑（例如必需氨基酸、精氨酸(arginine)、瓜氨酸(citrulline)、無蛋白熱量補充劑）。</li><li style=\"text-align:justify;\">本品不得使用於急性高氨血症(acute hyperammonemia)之控制。</li></ol>",
+          "search_text": "2\n適應症\n本品用於不能藉由限制蛋白質的攝入和/或單純補充氨基酸控制的尿素循環代謝異常（Urea Cycle Disorders; UCDs）病人的長期輔助治療，包括carbamoyl phosphate synthetase(CPS) I缺乏症、鳥胺酸氨甲醯基轉移酶(ornithine carbamoyltransferase（OTC）)缺乏症、argininosuccinate synthetase（ASS）缺乏症、argininosuccinate lyase（ASL）缺乏症、arginase （ARG）I 缺乏症和 ornithine translocase缺失引起之高鳥胺酸血症-高氨血症-高瓜胺酸血症症候群（hyperornithinaemia-hyperammonaemia homocitrullinuria syndrome ; HHH）。 使用限制: 服用本品時，必須限制飲食中的蛋白質，某些情況下還應添加膳食補充劑（例如必需氨基酸、精氨酸(arginine)、瓜氨酸(citrulline)、無蛋白熱量補充劑）。 本品不得使用於急性高氨血症(acute hyperammonemia)之控制。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3",
+          "parent_id": null,
+          "level": 1,
+          "number": "3",
+          "title": "用法及用量",
+          "title_html": "用法及用量",
+          "path": [
+            "用法及用量"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3\n用法及用量",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.1",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.1",
+          "title": "用法用量",
+          "title_html": "用法用量",
+          "path": [
+            "用法及用量",
+            "用法用量"
+          ],
+          "content_text": "本品應當由治療尿素循環代謝異常(UCDs)症經驗豐富的醫師開立處方。 本品必須配合膳食蛋白限制，有時候必須配合飲食補充劑（例如必需氨基酸、精氨酸(arginine)、瓜氨酸(citrulline)、無蛋白熱量補充劑），這取決於促進生長發育所需的每日膳食蛋白攝入量。 應根據個別病人的蛋白質耐受性和所需的每日膳食蛋白攝入量來調整日劑量。 未進行原位肝移植的病人可能需要終身使用本品治療。\n成人和兒童 未使用過苯丁酸類藥物治療的病人與從苯丁酸鈉或注射苯乙酸鈉/苯甲酸鈉(sodium phenylacetate/sodium benzoate)換為本品的病人，這兩種病人的建議劑量不一樣。 應依據體表面積{從4.5 ml/m2/day至11.2 ml/m2/day（或5.3 g/m2/day至12.4 g/m2/day）不等}來換算本品的每日建議劑量，且需考慮以下因素： 總日劑量應等分，並隨每次進食或餵食時一起服用（例如，每日3至6次）。對於2歲以下的病人，應將每次劑量無條件進位至接近0.1 ml (be rounded up to the nearest 0.1 ml)，2歲及以上的病人無條件進位至接近0.5 ml (be rounded up to the nearest 0.5 ml)。 未使用過苯丁酸類藥物病人的建議起始劑量 體表面積（BSA）＜1.3 m2的病人：8.5 ml/m2/day（9.4 g/m2/day） BSA≥1.3 m2的病人：7 ml/m2/day（8 g/m2/day） 從苯丁酸鈉轉換為本品病人的初始劑量 從苯丁酸鈉轉換為本品病人接受的本品劑量應包含相同量的苯丁酸。換算如下： 本品的總日劑量（ml）=苯丁酸鈉錠劑的總日劑量（g）×0.86 本品的總日劑量（ml）=苯丁酸鈉粉劑的總日劑量（g）×0.81 從注射苯乙酸鈉/苯甲酸鈉轉換為本品病人的初始劑量 從苯乙酸鈉/苯甲酸鈉換為本品病人在血氨濃度獲得穩定控制後，應以較高每日建議劑量（11.2 ml/m2/day）來治療，並監測血氨濃度，做為後續劑量調整指引。 血氨濃度穩定不再有高血氨的病人在24小時內接受8.5 ml/m2/day-11.2 ml/m2/day治療的建議每日給藥計畫如下： 第1階段：100%劑量的苯乙酸鈉/苯甲酸鈉和50%劑量的本品，4-8小時； 第2階段：50%劑量的苯乙酸鈉/苯甲酸鈉和100%劑量的本品，4-8小時； 第3階段：停止苯乙酸鈉/苯甲酸鈉用藥，按照餵食給藥計畫給完本品全部劑量，4-8小時。 本年齡層的藥效學和藥物動力學特性資料參見第10.2節和第11節。\n成人和兒童的劑量調整和監測 每日劑量應根據病人的尿素合成能力估計值（如有）、蛋白耐受性和促進生長發育所需的每日膳食蛋白攝入量個別調整。膳食蛋白的含氮量約占總重量的16％。鑒於約47％的膳食氮是以廢物形式排出，且約70％的4-苯丁酸（PBA）劑量將轉化為尿苯乙醯穀氨醯胺（urinary phenylacetylglutamine; U-PAGN），若所有廢氮均被苯丁酸甘油酯代謝，並以苯乙醯穀氨醯胺（phenylacetylglutamine; PAGN）形式排泄，則在24小時內苯丁酸甘油酯的初始估計劑量為每24小時每克攝入膳食蛋白量需要0.6 ml苯丁酸甘油酯。 依據血氨濃度進行調整 應調整苯丁酸甘油酯的劑量，使等於或大於6歲的病人空腹血氨濃度低於正常值上限（ULN）的一半。至於嬰兒和幼兒（一般是指6歲以下）常因頻繁餵食而無法測得空腹氨濃度，因此清晨首次測得的氨濃度應保持在ULN以下。 依據尿苯乙醯穀氨醯胺(urinary phenylacetylglutamine; U-PAGN)濃度進行調整 測量U-PAGN有助於苯丁酸甘油酯劑量調整以及評估遵囑性。在24小時內排出的每克U-PAGN包含從1.4 g膳食蛋白中產生的廢氮。如果U-PAGN的排泄量不足以包含每日膳食蛋白的攝入量且空腹氨濃度大於建議ULN的一半，則應上調苯丁酸甘油酯的劑量。調整劑量應考慮未包含的膳食蛋白的量，根據24-h U-PAGN濃度和攝入膳食蛋白的克數估算所需的苯丁酸甘油酯劑量。 U-PAGN濃度依照年齡與BSA值區分成三群，應各自達一定濃度，若發現Spot U-PAGN濃度比以下設定值低，表示可能給藥不當及/或病人遵囑性差： 2歲以下病人：9,000微克(mcg)/ml ≥2歲，且BSA≤1.3的病人：7,000微克(mcg)/ml ≥2歲，且BSA＞1.3的病人：5,000微克(mcg)/ml 當Spot U-PAGN濃度較以上設定值低時，需評估藥物遵囑性及/或給藥途徑的有效性（例如，以管餵食），考慮提高有按時服藥病人的苯丁酸甘油酯劑量，以達到最佳氨濃度（即2歲以下病人空腹時血氨濃度控制在正常值範圍內，大於2歲病人則控制空腹時血氨濃度到低於ULN的一半）。 依據血漿中乙酸苯酯(phenylacetate)和苯乙醯穀氨醯胺(phenylacetylglutamine)濃度進行調整 在無高氨血症或併存疾病(intercurrent illness)不良反應的情況下，出現嘔吐、噁心、頭痛、嗜睡、意識模糊或思睡的症狀可能是苯乙酸（PAA）中毒的跡象（參見第5.1節“PAA神經毒性”）。因此，測量血漿中PAA和PAGN濃度有助於劑量調整。在無PAA蓄積的病人中，觀察到血漿PAA與PAGN（單位均為：mcg/ml）之比值通常小於1。在PAA/PAGN比值大於2.5的病人中，由於接合反應 (conjugation reaction) 的飽和，即使血漿PAA濃度增加，進一步增加苯丁酸甘油酯劑量可能也不會增加PAGN的生成。在這種情況下，每日總劑量不變，增加日給藥頻率可能會降低血漿PAA濃度和PAA/PAGN比值。改變苯丁酸甘油酯劑量時，必須密切監測氨濃度。 N-乙醯谷氨酸合成酶（N-acetylglutamate synthase; NAGS）和CITRIN（瓜氨酸血症2型）缺乏症 尚未確定本品治療N-乙醯谷氨酸合成酶（NAGS）和CITRIN（瓜氨酸血症2型）缺乏症病人的安全性和有效性。 藥物漏服 一旦發現藥物漏服，就應儘快補服。但如果成人在2小時內、兒童在30分鐘內將給予下一次用藥，應略過漏服的劑量，按照原定的計畫給藥。切勿為了補服漏掉的1劑而服用雙倍劑量。\n給藥方法 口服或胃腸道用藥。 本品應與餐食同服，通過口服注射器直接送入口中。本品不得加入或攪拌到大量的其他流質中，因為苯丁酸甘油酯比水重，這可能會導致給藥不完全。相容性研究參見第7節。本品可加入少量蘋果醬、番茄醬或南瓜泥中，如果保存在室溫（25℃）中，應在2小時內使用。本品可與藥物製劑（Cyclinex-1、Cyclinex-2、UCD-1、UCD-2、Polycose、Pro Phree和瓜氨酸）混合，如果在25℃保存，應在2小時內使用，如果冷藏保存，應在24小時內使用。 應告知病人，可從藥局購入有衛⽣福利部認證標誌的口服注射器，並與瓶內的適配器匹配，注射器大小應適用於處方規定的給藥量（參見第15節）。 按下瓶蓋並向左扭轉\\打開本品瓶。將口服注射器的頭插入適配器中，將瓶子倒置(此時口服注射器仍插入適配器中)。用注射器抽取處方規定的藥量。輕彈口服注射器清除氣泡，確保量取正確的藥量。吞服注射器中的藥液，或將口服注射器與胃造口管或鼻胃管相連。每日可使用同一個口服注射器給予所有劑量。兩次給藥間隔期間一定要讓口服注射器保持清潔乾燥狀態。每日給藥間隔期間不可沖洗口服注射器，因為水會使苯丁酸甘油酯降解。用後蓋緊瓶蓋。每日最後一次給藥後，將口服注射器扔掉。 對於無法口服藥品的病人，也可通過TFDA核准醫療級矽膠鼻胃管或胃造口管給予本品。 更多關於給藥方法和相容性/使用中穩定性試驗的資訊，參見第15節。 鼻胃管或胃造口管給藥 數項體外研究評估了通過鼻胃管、鼻空腸管或胃造口管給藥後回收劑量占總給藥劑量的百分比，結果顯示若給藥劑量≥1 ml，則回收劑量百分比>99%，給藥劑量0.5 ml時，回收劑量百分比為70%。不管病人是否有插鼻胃管及/或胃造口管，只要病人能吞服流質就應口服給藥。對於無法吞服流質的病人，可使用鼻胃管或胃造口管給予本品，具體操作如下： 應使用口服注射器從瓶中抽出處方劑量的本品。 口服注射器的尖端應置於胃造口管/鼻胃管尖端上。 壓按口服注射器的推桿，將本品推入管中。 給藥後用10 ml水或醫用配方液體沖洗管路，沖洗液應充分排乾。 不建議使用鼻胃管、胃造口管或鼻空腸管給予≤0.5 ml劑量，因為給藥後的藥物回收量很少。",
+          "content_html": "<p style=\"margin-left:54.0pt;text-align:justify;\">本品應當由治療尿素循環代謝異常(UCDs)症經驗豐富的醫師開立處方。</p><p style=\"margin-left:54.0pt;text-align:justify;\">本品必須配合膳食蛋白限制，有時候必須配合飲食補充劑（例如必需氨基酸、精氨酸(arginine)、瓜氨酸(citrulline)、無蛋白熱量補充劑），這取決於促進生長發育所需的每日膳食蛋白攝入量。</p><p style=\"margin-left:54.0pt;text-align:justify;\">應根據個別病人的蛋白質耐受性和所需的每日膳食蛋白攝入量來調整日劑量。</p><p style=\"margin-left:54.0pt;text-align:justify;\">未進行原位肝移植的病人可能需要終身使用本品治療。</p>\n<p style=\"margin-left:54.0pt;text-align:justify;\"><i><u>成人和兒童</u></i></p><p style=\"margin-left:54.0pt;text-align:justify;\">未使用過苯丁酸類藥物治療的病人與從苯丁酸鈉或注射苯乙酸鈉/苯甲酸鈉(sodium phenylacetate/sodium benzoate)換為本品的病人，這兩種病人的建議劑量不一樣。</p><p style=\"margin-left:54.0pt;text-align:justify;\">&nbsp;</p><p style=\"margin-left:54.0pt;text-align:justify;\">應依據體表面積{從4.5 ml/m<sup>2</sup>/day至11.2 ml/m<sup>2</sup>/day（或5.3 g/m<sup>2</sup>/day至12.4 g/m<sup>2</sup>/day）不等}來換算本品的每日建議劑量，且需考慮以下因素：</p><p style=\"margin-left:54.0pt;text-align:justify;\">&nbsp;</p><p style=\"margin-left:54.0pt;text-align:justify;\">總日劑量應等分，並隨每次進食或餵食時一起服用（例如，每日3至6次）。對於2歲以下的病人，應將每次劑量無條件進位至接近0.1 ml (be rounded up to the nearest 0.1 ml)，2歲及以上的病人無條件進位至接近0.5 ml (be rounded up to the nearest 0.5 ml)。</p><p style=\"margin-left:54.0pt;text-align:justify;\">&nbsp;</p><p style=\"margin-left:54.0pt;text-align:justify;\"><i><u>未使用過苯丁酸類藥物病人的建議起始劑量</u></i></p><p style=\"margin-left:54.0pt;text-align:justify;\">體表面積（BSA）＜1.3 m<sup>2</sup>的病人：8.5 ml/m<sup>2</sup>/day（9.4 g/m<sup>2</sup>/day）</p><p style=\"margin-left:54.0pt;text-align:justify;\">BSA≥1.3 m<sup>2</sup>的病人：7 ml/m<sup>2</sup>/day（8 g/m<sup>2</sup>/day）</p><p style=\"margin-left:54.0pt;text-align:justify;\">&nbsp;</p><p style=\"margin-left:54.0pt;text-align:justify;\"><i><u>從苯丁酸鈉轉換為本品病人的初始劑量</u></i></p><p style=\"margin-left:54.0pt;text-align:justify;\">從苯丁酸鈉轉換為本品病人接受的本品劑量應包含相同量的苯丁酸。換算如下：</p><p style=\"margin-left:54.0pt;text-align:justify;\">本品的總日劑量（ml）=苯丁酸鈉錠劑的總日劑量（g）×0.86</p><p style=\"margin-left:54.0pt;text-align:justify;\">本品的總日劑量（ml）=苯丁酸鈉粉劑的總日劑量（g）×0.81</p><p style=\"margin-left:54.0pt;text-align:justify;\">&nbsp;</p><p style=\"margin-left:54.0pt;text-align:justify;\"><i><u>從注射苯乙酸鈉/苯甲酸鈉轉換為本品病人的初始劑量</u></i></p><p style=\"margin-left:54.0pt;text-align:justify;\">&nbsp;</p><p style=\"margin-left:54.0pt;text-align:justify;\">從苯乙酸鈉/苯甲酸鈉換為本品病人在血氨濃度獲得穩定控制後，應以較高每日建議劑量（11.2 ml/m<sup>2</sup>/day）來治療，並監測血氨濃度，做為後續劑量調整指引。</p><p style=\"margin-left:54.0pt;text-align:justify;\">&nbsp;</p><p style=\"margin-left:54.0pt;text-align:justify;\">血氨濃度穩定不再有高血氨的病人在24小時內接受8.5 ml/m<sup>2</sup>/day-11.2 ml/m<sup>2</sup>/day治療的建議每日給藥計畫如下：</p><p style=\"margin-left:54.0pt;text-align:justify;\">&nbsp;</p><p style=\"margin-left:54.0pt;text-align:justify;\">第1階段：100%劑量的苯乙酸鈉/苯甲酸鈉和50%劑量的本品，4-8小時；</p><p style=\"margin-left:54.0pt;text-align:justify;\">第2階段：50%劑量的苯乙酸鈉/苯甲酸鈉和100%劑量的本品，4-8小時；</p><p style=\"margin-left:54.0pt;text-align:justify;\">第3階段：停止苯乙酸鈉/苯甲酸鈉用藥，按照餵食給藥計畫給完本品全部劑量，4-8小時。</p><p style=\"margin-left:54.0pt;text-align:justify;\">&nbsp;</p><p style=\"margin-left:54.0pt;text-align:justify;\">本年齡層的藥效學和藥物動力學特性資料參見<span style=\"color:black;\">第10.2節和第11節。</span></p>\n<p style=\"margin-left:54.0pt;text-align:justify;\"><span style=\"color:black;\"><i><u>成人和兒童的劑量調整和監測</u></i></span></p><p style=\"margin-left:54.0pt;text-align:justify;\"><span style=\"color:black;\">每日劑量應根據病人的尿素合成能力估計值（如有）、蛋白耐受性和促進生長發育所需的每日膳食蛋白攝入量個別調整。膳食蛋白的含氮量約占總重量的16％。鑒於約47％的膳食氮是以廢物形式排出，且約70％的4-苯丁酸（PBA）劑量將轉化為尿苯乙醯穀氨醯胺（urinary phenylacetylglutamine; U-PAGN），若所有廢氮均被苯丁酸甘油酯代謝，並以苯乙醯穀氨醯胺（phenylacetylglutamine; PAGN）形式排泄，則在24小時內苯丁酸甘油酯的初始估計劑量為每24小時每克攝入膳食蛋白量需要0.6 ml苯丁酸甘油酯。</span></p><p style=\"margin-left:54.0pt;text-align:justify;\">&nbsp;</p><p style=\"margin-left:54.0pt;text-align:justify;\"><span style=\"color:black;\"><i><u>依據血氨濃度進行調整&nbsp;</u></i></span></p><p style=\"margin-left:54.0pt;text-align:justify;\"><span style=\"color:black;\">應調整苯丁酸甘油酯的劑量，使等於或大於6歲的病人空腹血氨濃度低於正常值上限（ULN）的一半。至於嬰兒和幼兒（一般是指6歲以下）常因頻繁餵食而無法測得空腹氨濃度，因此清晨首次測得的氨濃度應保持在ULN以下。</span></p><p style=\"margin-left:54.0pt;text-align:justify;\">&nbsp;</p><p style=\"margin-left:54.0pt;text-align:justify;\"><span style=\"color:black;\"><i><u>依據尿苯乙醯穀氨醯胺(urinary phenylacetylglutamine; U-PAGN)濃度進行調整</u></i></span></p><p style=\"margin-left:54.0pt;text-align:justify;\"><span style=\"color:black;\">測量U-PAGN有助於苯丁酸甘油酯劑量調整以及評估遵囑性。在24小時內排出的每克U-PAGN包含從1.4 g膳食蛋白中產生的廢氮。如果U-PAGN的排泄量不足以包含每日膳食蛋白的攝入量且空腹氨濃度大於建議ULN的一半，則應上調苯丁酸甘油酯的劑量。調整劑量應考慮未包含的膳食蛋白的量，根據24-h U-PAGN濃度和攝入膳食蛋白的克數估算所需的苯丁酸甘油酯劑量。</span></p><p style=\"margin-left:54.0pt;text-align:justify;\">&nbsp;</p><p style=\"margin-left:54.0pt;text-align:justify;\"><span style=\"color:black;\">U-PAGN濃度依照年齡與BSA值區分成三群，應各自達一定濃度，若發現Spot&nbsp;U-PAGN濃度比以下設定值低，表示可能給藥不當及/或病人遵囑性差：</span></p><p style=\"margin-left:54.0pt;text-align:justify;\">&nbsp;</p><p style=\"margin-left:54.0pt;text-align:justify;\"><span style=\"color:black;\">2歲以下病人：9,000微克(mcg)/ml</span></p><p style=\"margin-left:54.0pt;text-align:justify;\">≥2歲，且BSA≤1.3的病人：7,000微克(mcg)/ml</p><p style=\"margin-left:54.0pt;text-align:justify;\"><span style=\"color:black;\">≥2歲，且BSA＞1.3的病人：5,000微克(mcg)/ml</span></p><p style=\"margin-left:54.0pt;text-align:justify;\">&nbsp;</p><p style=\"margin-left:54.0pt;text-align:justify;\"><span style=\"color:black;\">當Spot&nbsp;U-PAGN濃度較以上設定值低時，需評估藥物遵囑性及/或給藥途徑的有效性（例如，以管餵食），考慮提高有按時服藥病人的苯丁酸甘油酯劑量，以達到最佳氨濃度（即2歲以下病人空腹時血氨濃度控制在正常值範圍內，大於2歲病人則控制空腹時血氨濃度到低於ULN的一半）。</span></p><p style=\"margin-left:54.0pt;text-align:justify;\">&nbsp;</p><p style=\"margin-left:54.0pt;\"><span style=\"color:black;\"><i><u>依據血漿中乙酸苯酯(phenylacetate)和苯乙醯穀氨醯胺(phenylacetylglutamine)濃度進行調整</u></i></span></p><p style=\"margin-left:54.0pt;\"><span style=\"color:black;\">在無高氨血症或併存疾病(intercurrent illness)不良反應的情況下，出現嘔吐、噁心、頭痛、嗜睡、意識模糊或思睡的症狀可能是苯乙酸（PAA）中毒的跡象（參見第5.1節“PAA神經毒性”）。因此，測量血漿中PAA和PAGN濃度有助於劑量調整。在無PAA蓄積的病人中，觀察到血漿PAA與PAGN（單位均為：mcg/ml）之比值通常小於1。在PAA/PAGN比值大於2.5的病人中，由於接合反應 (conjugation reaction)&nbsp;的飽和，即使血漿PAA濃度增加，進一步增加苯丁酸甘油酯劑量可能也不會增加PAGN的生成。在這種情況下，</span>每日總劑量不變，<span style=\"color:black;\">增加日給藥頻率可能會降低血漿PAA濃度和PAA/PAGN比值。改變苯丁酸甘油酯劑量時，必須密切監測氨濃度。</span></p><p style=\"margin-left:54.0pt;\">&nbsp;</p><p style=\"margin-left:54.0pt;\"><span style=\"color:black;\"><i><u>N-乙醯谷氨酸合成酶（N-acetylglutamate synthase; NAGS）和CITRIN（瓜氨酸血症2型）缺乏症</u></i></span></p><p style=\"margin-left:54.0pt;\"><span style=\"color:black;\">尚未確定本品治療N-乙醯谷氨酸合成酶（NAGS）和CITRIN（瓜氨酸血症2型）缺乏症病人的安全性和有效性。</span></p><p style=\"margin-left:54.0pt;\">&nbsp;</p><p style=\"margin-left:54.0pt;\"><span style=\"color:black;\"><u>藥物漏服</u></span></p><p style=\"margin-left:54.0pt;\"><span style=\"color:black;\">一旦發現藥物漏服，就應儘快補服。但如果成人在2小時內、兒童在30分鐘內將給予下一次用藥，應略過漏服的劑量，按照原定的計畫給藥。切勿為了補服漏掉的1劑而服用雙倍劑量。</span></p>\n<p style=\"margin-left:54.0pt;\"><span style=\"color:black;\"><u>給藥方法</u></span></p><p style=\"margin-left:54.0pt;\">&nbsp;</p><p style=\"margin-left:54.0pt;\"><span style=\"color:black;\">口服或胃腸道用藥。</span></p><p style=\"margin-left:54.0pt;\">&nbsp;</p><p style=\"margin-left:54.0pt;\"><span style=\"color:black;\">本品應與餐食同服，通過口服注射器直接送入口中。本品不得加入或攪拌到大量的其他流質中，因為苯丁酸甘油酯比水重，這可能會導致給藥不完全。相容性研究參見第7節。本品可加入少量蘋果醬、番茄醬或南瓜泥中，如果保存在室溫（25℃）中，應在2小時內使用。本品可與藥物製劑（Cyclinex-1、Cyclinex-2、UCD-1、UCD-2、Polycose、Pro Phree和瓜氨酸）混合，如果在25℃保存，應在2小時內使用，如果冷藏保存，應在24小時內使用。</span></p><p style=\"margin-left:54.0pt;\">&nbsp;</p><p style=\"margin-left:54.0pt;\"><span style=\"color:black;\">應告知病人，可從藥局購入有衛⽣福利部認證標誌的口服注射器，並與瓶內的適配器匹配，注射器大小應適用於處方規定的給藥量（參見第15節）。</span></p><p style=\"margin-left:54.0pt;\">&nbsp;</p><p style=\"margin-left:54.0pt;\"><span style=\"background-color:white;color:black;\">按下瓶蓋並向左扭轉\\打開本品瓶。將口服注射器的頭插入適配器中，將瓶子倒置(此時口服注射器仍插入適配器中)。用注射器抽取處方規定的藥量。輕彈口服注射器清除氣泡，確保量取正確的藥量。吞服注射器中的藥液，或將口服注射器與胃造口管或鼻胃管相連。每日可使用同一個口服注射器給予所有劑量。兩次給藥間隔期間一定要讓口服注射器保持清潔乾燥狀態。每日給藥間隔期間不可沖洗口服注射器，因為水會使苯丁酸甘油酯降解。用後蓋緊瓶蓋。每日最後一次給藥後，將口服注射器扔掉。</span></p><p style=\"margin-left:54.0pt;\">&nbsp;</p><p style=\"margin-left:54.0pt;\"><span style=\"background-color:white;color:black;\">對於無法口服藥品的病人，也可通過TFDA核准醫療級矽膠鼻胃管或胃造口管給予本品。</span></p><p style=\"margin-left:54.0pt;\">&nbsp;</p><p style=\"margin-left:54.0pt;\"><span style=\"background-color:white;color:black;\">更多關於給藥方法和相容性/使用中穩定性試驗的資訊，參見第15節。</span></p><p style=\"margin-left:54.0pt;\">&nbsp;</p><p style=\"margin-left:54.0pt;\"><span style=\"background-color:white;color:black;\"><i><u>鼻胃管或胃造口管給藥</u></i></span></p><p style=\"margin-left:54.0pt;\"><span style=\"background-color:white;color:black;\">數項體外研究評估了通過鼻胃管、鼻空腸管或胃造口管給藥後回收劑量占總給藥劑量的百分比，結果顯示若給藥劑量≥1 ml，則回收劑量百分比&gt;99%，給藥劑量0.5 ml時，回收劑量百分比為70%。不管病人是否有插鼻胃管及/或胃造口管，只要病人能吞服流質就應口服給藥。對於無法吞服流質的病人，可使用鼻胃管或胃造口管給予本品，具體操作如下：</span></p><p style=\"margin-left:54.0pt;\">&nbsp;</p><p style=\"margin-left:54.0pt;\">應使用口服注射器從瓶中抽出處方劑量的本品。</p><p style=\"margin-left:54.0pt;\">口服注射器的尖端應置於胃造口管/鼻胃管尖端上。</p><p style=\"margin-left:54.0pt;\">壓按口服注射器的推桿，將本品推入管中。</p><p style=\"margin-left:54.0pt;\">給藥後用10 ml水或醫用配方液體沖洗管路，沖洗液應充分排乾。</p><p style=\"margin-left:54.0pt;\">&nbsp;</p><p style=\"margin-left:54.0pt;\"><span style=\"background-color:white;color:black;\">不建議使用鼻胃管、胃造口管或鼻空腸管給予≤0.5 ml劑量，因為給藥後的藥物回收量很少。</span></p>",
+          "search_text": "3.1\n用法用量\n本品應當由治療尿素循環代謝異常(UCDs)症經驗豐富的醫師開立處方。 本品必須配合膳食蛋白限制，有時候必須配合飲食補充劑（例如必需氨基酸、精氨酸(arginine)、瓜氨酸(citrulline)、無蛋白熱量補充劑），這取決於促進生長發育所需的每日膳食蛋白攝入量。 應根據個別病人的蛋白質耐受性和所需的每日膳食蛋白攝入量來調整日劑量。 未進行原位肝移植的病人可能需要終身使用本品治療。\n成人和兒童 未使用過苯丁酸類藥物治療的病人與從苯丁酸鈉或注射苯乙酸鈉/苯甲酸鈉(sodium phenylacetate/sodium benzoate)換為本品的病人，這兩種病人的建議劑量不一樣。 應依據體表面積{從4.5 ml/m2/day至11.2 ml/m2/day（或5.3 g/m2/day至12.4 g/m2/day）不等}來換算本品的每日建議劑量，且需考慮以下因素： 總日劑量應等分，並隨每次進食或餵食時一起服用（例如，每日3至6次）。對於2歲以下的病人，應將每次劑量無條件進位至接近0.1 ml (be rounded up to the nearest 0.1 ml)，2歲及以上的病人無條件進位至接近0.5 ml (be rounded up to the nearest 0.5 ml)。 未使用過苯丁酸類藥物病人的建議起始劑量 體表面積（BSA）＜1.3 m2的病人：8.5 ml/m2/day（9.4 g/m2/day） BSA≥1.3 m2的病人：7 ml/m2/day（8 g/m2/day） 從苯丁酸鈉轉換為本品病人的初始劑量 從苯丁酸鈉轉換為本品病人接受的本品劑量應包含相同量的苯丁酸。換算如下： 本品的總日劑量（ml）=苯丁酸鈉錠劑的總日劑量（g）×0.86 本品的總日劑量（ml）=苯丁酸鈉粉劑的總日劑量（g）×0.81 從注射苯乙酸鈉/苯甲酸鈉轉換為本品病人的初始劑量 從苯乙酸鈉/苯甲酸鈉換為本品病人在血氨濃度獲得穩定控制後，應以較高每日建議劑量（11.2 ml/m2/day）來治療，並監測血氨濃度，做為後續劑量調整指引。 血氨濃度穩定不再有高血氨的病人在24小時內接受8.5 ml/m2/day-11.2 ml/m2/day治療的建議每日給藥計畫如下： 第1階段：100%劑量的苯乙酸鈉/苯甲酸鈉和50%劑量的本品，4-8小時； 第2階段：50%劑量的苯乙酸鈉/苯甲酸鈉和100%劑量的本品，4-8小時； 第3階段：停止苯乙酸鈉/苯甲酸鈉用藥，按照餵食給藥計畫給完本品全部劑量，4-8小時。 本年齡層的藥效學和藥物動力學特性資料參見第10.2節和第11節。\n成人和兒童的劑量調整和監測 每日劑量應根據病人的尿素合成能力估計值（如有）、蛋白耐受性和促進生長發育所需的每日膳食蛋白攝入量個別調整。膳食蛋白的含氮量約占總重量的16％。鑒於約47％的膳食氮是以廢物形式排出，且約70％的4-苯丁酸（PBA）劑量將轉化為尿苯乙醯穀氨醯胺（urinary phenylacetylglutamine; U-PAGN），若所有廢氮均被苯丁酸甘油酯代謝，並以苯乙醯穀氨醯胺（phenylacetylglutamine; PAGN）形式排泄，則在24小時內苯丁酸甘油酯的初始估計劑量為每24小時每克攝入膳食蛋白量需要0.6 ml苯丁酸甘油酯。 依據血氨濃度進行調整 應調整苯丁酸甘油酯的劑量，使等於或大於6歲的病人空腹血氨濃度低於正常值上限（ULN）的一半。至於嬰兒和幼兒（一般是指6歲以下）常因頻繁餵食而無法測得空腹氨濃度，因此清晨首次測得的氨濃度應保持在ULN以下。 依據尿苯乙醯穀氨醯胺(urinary phenylacetylglutamine; U-PAGN)濃度進行調整 測量U-PAGN有助於苯丁酸甘油酯劑量調整以及評估遵囑性。在24小時內排出的每克U-PAGN包含從1.4 g膳食蛋白中產生的廢氮。如果U-PAGN的排泄量不足以包含每日膳食蛋白的攝入量且空腹氨濃度大於建議ULN的一半，則應上調苯丁酸甘油酯的劑量。調整劑量應考慮未包含的膳食蛋白的量，根據24-h U-PAGN濃度和攝入膳食蛋白的克數估算所需的苯丁酸甘油酯劑量。 U-PAGN濃度依照年齡與BSA值區分成三群，應各自達一定濃度，若發現Spot U-PAGN濃度比以下設定值低，表示可能給藥不當及/或病人遵囑性差： 2歲以下病人：9,000微克(mcg)/ml ≥2歲，且BSA≤1.3的病人：7,000微克(mcg)/ml ≥2歲，且BSA＞1.3的病人：5,000微克(mcg)/ml 當Spot U-PAGN濃度較以上設定值低時，需評估藥物遵囑性及/或給藥途徑的有效性（例如，以管餵食），考慮提高有按時服藥病人的苯丁酸甘油酯劑量，以達到最佳氨濃度（即2歲以下病人空腹時血氨濃度控制在正常值範圍內，大於2歲病人則控制空腹時血氨濃度到低於ULN的一半）。 依據血漿中乙酸苯酯(phenylacetate)和苯乙醯穀氨醯胺(phenylacetylglutamine)濃度進行調整 在無高氨血症或併存疾病(intercurrent illness)不良反應的情況下，出現嘔吐、噁心、頭痛、嗜睡、意識模糊或思睡的症狀可能是苯乙酸（PAA）中毒的跡象（參見第5.1節“PAA神經毒性”）。因此，測量血漿中PAA和PAGN濃度有助於劑量調整。在無PAA蓄積的病人中，觀察到血漿PAA與PAGN（單位均為：mcg/ml）之比值通常小於1。在PAA/PAGN比值大於2.5的病人中，由於接合反應 (conjugation reaction) 的飽和，即使血漿PAA濃度增加，進一步增加苯丁酸甘油酯劑量可能也不會增加PAGN的生成。在這種情況下，每日總劑量不變，增加日給藥頻率可能會降低血漿PAA濃度和PAA/PAGN比值。改變苯丁酸甘油酯劑量時，必須密切監測氨濃度。 N-乙醯谷氨酸合成酶（N-acetylglutamate synthase; NAGS）和CITRIN（瓜氨酸血症2型）缺乏症 尚未確定本品治療N-乙醯谷氨酸合成酶（NAGS）和CITRIN（瓜氨酸血症2型）缺乏症病人的安全性和有效性。 藥物漏服 一旦發現藥物漏服，就應儘快補服。但如果成人在2小時內、兒童在30分鐘內將給予下一次用藥，應略過漏服的劑量，按照原定的計畫給藥。切勿為了補服漏掉的1劑而服用雙倍劑量。\n給藥方法 口服或胃腸道用藥。 本品應與餐食同服，通過口服注射器直接送入口中。本品不得加入或攪拌到大量的其他流質中，因為苯丁酸甘油酯比水重，這可能會導致給藥不完全。相容性研究參見第7節。本品可加入少量蘋果醬、番茄醬或南瓜泥中，如果保存在室溫（25℃）中，應在2小時內使用。本品可與藥物製劑（Cyclinex-1、Cyclinex-2、UCD-1、UCD-2、Polycose、Pro Phree和瓜氨酸）混合，如果在25℃保存，應在2小時內使用，如果冷藏保存，應在24小時內使用。 應告知病人，可從藥局購入有衛⽣福利部認證標誌的口服注射器，並與瓶內的適配器匹配，注射器大小應適用於處方規定的給藥量（參見第15節）。 按下瓶蓋並向左扭轉\\打開本品瓶。將口服注射器的頭插入適配器中，將瓶子倒置(此時口服注射器仍插入適配器中)。用注射器抽取處方規定的藥量。輕彈口服注射器清除氣泡，確保量取正確的藥量。吞服注射器中的藥液，或將口服注射器與胃造口管或鼻胃管相連。每日可使用同一個口服注射器給予所有劑量。兩次給藥間隔期間一定要讓口服注射器保持清潔乾燥狀態。每日給藥間隔期間不可沖洗口服注射器，因為水會使苯丁酸甘油酯降解。用後蓋緊瓶蓋。每日最後一次給藥後，將口服注射器扔掉。 對於無法口服藥品的病人，也可通過TFDA核准醫療級矽膠鼻胃管或胃造口管給予本品。 更多關於給藥方法和相容性/使用中穩定性試驗的資訊，參見第15節。 鼻胃管或胃造口管給藥 數項體外研究評估了通過鼻胃管、鼻空腸管或胃造口管給藥後回收劑量占總給藥劑量的百分比，結果顯示若給藥劑量≥1 ml，則回收劑量百分比>99%，給藥劑量0.5 ml時，回收劑量百分比為70%。不管病人是否有插鼻胃管及/或胃造口管，只要病人能吞服流質就應口服給藥。對於無法吞服流質的病人，可使用鼻胃管或胃造口管給予本品，具體操作如下： 應使用口服注射器從瓶中抽出處方劑量的本品。 口服注射器的尖端應置於胃造口管/鼻胃管尖端上。 壓按口服注射器的推桿，將本品推入管中。 給藥後用10 ml水或醫用配方液體沖洗管路，沖洗液應充分排乾。 不建議使用鼻胃管、胃造口管或鼻空腸管給予≤0.5 ml劑量，因為給藥後的藥物回收量很少。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.2",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.2",
+          "title": "調製方式",
+          "title_html": "調製方式",
+          "path": [
+            "用法及用量",
+            "調製方式"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.2\n調製方式",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.3",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.3",
+          "title": "特殊族群用法用量",
+          "title_html": "特殊族群用法用量",
+          "path": [
+            "用法及用量",
+            "特殊族群用法用量"
+          ],
+          "content_text": "懷孕和哺乳 苯丁酸甘油酯不應在懷孕和哺乳女性中使用，除非該病人的臨床病情需要使用苯丁酸甘油酯治療。 有生育能力的女性與男性 育齡女性/男性在使用苯丁酸甘油酯治療時必須採取有效的避孕措施。 小兒 兒童病人與成人病人的用法用量相同。 老年人 應謹慎選擇老年病人的劑量，通常從劑量範圍的下限開始。 肝功能不全 對於輕度、中度或重度肝功能不全的成人和兒童病人，應以建議劑量範圍的下限（4.5 ml/m2/day）作為起始劑量，並維持在能夠控制病人氨濃度所必須的最低劑量濃度。 腎功能不全 針對腎功能不全的UCDs病人的起始用藥及維持劑量應盡以能控制住血氨濃度所需最小劑量開始，重度腎功能不全病人應慎用本品。",
+          "content_html": "<p style=\"margin-left:54.0pt;\"><span style=\"color:black;\"><i><u>懷孕和哺乳</u></i></span></p><p style=\"margin-left:54.0pt;\"><span style=\"background-color:white;color:black;\">苯丁酸甘油酯不應在懷孕和哺乳女性中使用，除非該病人的臨床病情需要使用苯丁酸甘油酯治療。</span></p><p style=\"margin-left:54.0pt;\">&nbsp;</p><p style=\"margin-left:54.0pt;\"><span style=\"background-color:white;color:black;\"><i><u>有生育能力的女性與男性</u></i></span></p><p style=\"margin-left:54.0pt;\"><span style=\"color:black;\">育齡</span><span style=\"background-color:white;color:black;\">女性/男性在使用苯丁酸甘油酯治療時必須採取有效的避孕措施。</span></p><p style=\"margin-left:54.0pt;\">&nbsp;</p><p style=\"margin-left:54.0pt;\"><span style=\"background-color:white;color:black;\"><i><u>小兒</u></i></span></p><p style=\"margin-left:54.0pt;\"><span style=\"background-color:white;color:black;\">兒童病人與成人病人的用法用量相同。</span></p><p style=\"margin-left:54.0pt;\">&nbsp;</p><p style=\"margin-left:54.0pt;\"><span style=\"color:black;\"><i><u>老年人</u></i></span></p><p style=\"margin-left:54.0pt;\">應謹慎選擇老年病人的劑量，通常從劑量範圍的下限開始。</p><p style=\"margin-left:54.0pt;\">&nbsp;</p><p style=\"margin-left:54.0pt;\"><span style=\"color:black;\"><i><u>肝功能不全</u></i></span></p><p style=\"margin-left:54.0pt;\">對於輕度、中度或重度肝功能不全的成人和兒童病人，應以建議劑量範圍的下限（4.5 ml/m<sup>2</sup>/day）作為起始劑量，並維持在能夠控制病人氨濃度所必須的最低劑量濃度。</p><p style=\"margin-left:54.0pt;\">&nbsp;</p><p style=\"margin-left:54.0pt;\"><span style=\"color:black;\"><i><u>腎功能不全</u></i></span></p><p style=\"margin-left:54.0pt;\">針對腎功能不全的UCDs病人的起始用藥及維持劑量應盡以能控制住血氨濃度所需最小劑量開始，重度腎功能不全病人應慎用本品。</p>",
+          "search_text": "3.3\n特殊族群用法用量\n懷孕和哺乳 苯丁酸甘油酯不應在懷孕和哺乳女性中使用，除非該病人的臨床病情需要使用苯丁酸甘油酯治療。 有生育能力的女性與男性 育齡女性/男性在使用苯丁酸甘油酯治療時必須採取有效的避孕措施。 小兒 兒童病人與成人病人的用法用量相同。 老年人 應謹慎選擇老年病人的劑量，通常從劑量範圍的下限開始。 肝功能不全 對於輕度、中度或重度肝功能不全的成人和兒童病人，應以建議劑量範圍的下限（4.5 ml/m2/day）作為起始劑量，並維持在能夠控制病人氨濃度所必須的最低劑量濃度。 腎功能不全 針對腎功能不全的UCDs病人的起始用藥及維持劑量應盡以能控制住血氨濃度所需最小劑量開始，重度腎功能不全病人應慎用本品。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "4",
+          "parent_id": null,
+          "level": 1,
+          "number": "4",
+          "title": "禁忌",
+          "title_html": "禁忌",
+          "path": [
+            "禁忌"
+          ],
+          "content_text": "對苯丁酸甘油酯過敏者禁用。 禁用於治療急性高氨血症，因為採取更快速降低血氨濃度的干預措施對於急性高氨血症治療至關重要。",
+          "content_html": "<p style=\"margin-left:36.0pt;\"><strong>對苯丁酸甘油酯過敏者禁用。</strong></p><p style=\"margin-left:36.0pt;\"><span style=\"color:black;\"><strong>禁用於治療急性高氨血症</strong></span><strong>，因為採取更快速降低血氨濃度的干預措施對於急性高氨血症治療至關重要</strong><span style=\"color:black;\"><strong>。</strong></span></p>",
+          "search_text": "4\n禁忌\n對苯丁酸甘油酯過敏者禁用。 禁用於治療急性高氨血症，因為採取更快速降低血氨濃度的干預措施對於急性高氨血症治療至關重要。",
+          "images": [],
+          "style": {
+            "border": true,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5",
+          "parent_id": null,
+          "level": 1,
+          "number": "5",
+          "title": "警語及注意事項",
+          "title_html": "警語及注意事項",
+          "path": [
+            "警語及注意事項"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "5\n警語及注意事項",
+          "images": [],
+          "style": {
+            "border": true,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.1",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.1",
+          "title": "警語/注意事項",
+          "title_html": "警語/注意事項",
+          "path": [
+            "警語及注意事項",
+            "警語/注意事項"
+          ],
+          "content_text": "有些病人即使正在接受苯丁酸甘油酯治療，也會出現急性高氨血症(包括高血氨腦病變)。 胰腺功能不全或腸吸收不良病人的苯丁酸吸收下降 胰腺外分泌酶在小腸內水解苯丁酸甘油酯，將其活性成分苯丁酸與甘油分離。這一過程使苯丁酸被吸收到血液循環中。胰腺酶低或胰腺酶缺乏或導致脂肪吸收不良的腸道病可能會導致苯丁酸甘油酯的分解下降或不分解及/或導致苯丁酸的吸收下降或不吸收，還會導致血氨的控制下降。對於胰腺功能不全或腸吸收不良的病人，應密切監測氨濃度。 神經毒性 曾有報告顯示，以靜脈注射PAA的癌症病人，其神經毒性（例如噁心、嘔吐、嗜睡）的可逆性臨床表現與499-1,285 mcg/ml的苯乙酸濃度相關。雖然UCDs病人的臨床試驗未發現同樣現象，但氨濃度正常或偏低的病人（特別是＜2月齡的兒童）有不明原因嗜睡、意識模糊、噁心和困倦，應懷疑PAA濃度高。 在沒有高氨或其他不良反應的情況下，如果有嘔吐、噁心、頭痛、嗜睡、意識模糊或思睡的症狀，則測量血漿PAA和血漿PAA/PAGN比值，如果PAA濃度超過500 mcg/L，並且血漿PAA/PAGN比值超過2.5，則應考慮降低苯丁酸甘油酯劑量或增加給藥次數。 其他藥物對氨的潛在影響 皮質類固醇 使用皮質類固醇可能導致身體蛋白質分解和血漿氨濃度升高。如果合併使用皮質類固醇和苯丁酸甘油酯，需密切監測氨濃度。 Valproic acid 與 haloperidol Valproic acid 與 haloperidol可能會誘導高氨血症。如果UCDs病人必須使用Valproic acid 與 haloperidol，需密切監測氨濃度。 Probenecid Probenecid可能會抑制苯丁酸甘油酯代謝物（包括PAGN）的腎排泄。",
+          "content_html": "<p style=\"margin-left:54.0pt;\"><span style=\"color:black;\"><strong>有些病人即使正在接受苯丁酸甘油酯治療，也會出現急性高氨血症(包括高血氨腦病變)。</strong></span></p><p style=\"margin-left:54.0pt;\">&nbsp;</p><p style=\"margin-left:54.0pt;\"><span style=\"color:black;\"><strong><u>胰腺功能不全或腸吸收不良病人的苯丁酸吸收下降</u></strong></span></p><p style=\"margin-left:54.0pt;\">&nbsp;</p><p style=\"margin-left:54.0pt;\"><span style=\"color:black;\"><strong>胰腺外分泌酶在小腸內水解苯丁酸甘油酯，將其活性成分苯丁酸與甘油分離。這一過程使苯丁酸被吸收到血液循環中。胰腺酶低或胰腺酶缺乏或導致脂肪吸收不良的腸道病可能會導致苯丁酸甘油酯的分解下降或不分解及/或導致苯丁酸的吸收下降或不吸收，還會導致血氨的控制下降。對於胰腺功能不全或腸吸收不良的病人，應密切監測氨濃度。</strong></span></p><p style=\"margin-left:54.0pt;\">&nbsp;</p><p style=\"margin-left:54.0pt;\"><span style=\"color:black;\"><strong><u>神經毒性</u></strong></span></p><p style=\"margin-left:54.0pt;\">&nbsp;</p><p style=\"margin-left:54.0pt;\"><span style=\"color:black;\"><strong>曾有報告顯示，以靜脈注射PAA的癌症病人，其神經毒性（例如噁心、嘔吐、嗜睡）的可逆性臨床表現與499-1,285 mcg/ml的苯乙酸濃度相關。雖然UCDs病人的臨床試驗未發現同樣現象，但氨濃度正常或偏低的病人（特別是＜2月齡的兒童）有不明原因嗜睡、意識模糊、噁心和困倦，應懷疑PAA濃度高。</strong></span></p><p style=\"margin-left:54.0pt;\">&nbsp;</p><p style=\"margin-left:54.0pt;\"><span style=\"color:black;\"><strong>在沒有高氨或其他不良反應的情況下，如果有嘔吐、噁心、頭痛、嗜睡、意識模糊或思睡的症狀，則測量血漿PAA和血漿PAA/PAGN比值，如果PAA濃度超過500 mcg/L，並且血漿PAA/PAGN比值超過2.5，則應考慮降低苯丁酸甘油酯劑量或增加給藥次數。</strong></span></p><p style=\"margin-left:54.0pt;\">&nbsp;</p><p style=\"margin-left:54.0pt;\"><span style=\"color:black;\"><strong><u>其他藥物對氨的潛在影響</u></strong></span></p><p style=\"margin-left:54.0pt;\">&nbsp;</p><p style=\"margin-left:54.0pt;\"><span style=\"color:black;\"><i><strong><u>皮質類固醇</u></strong></i></span></p><p style=\"margin-left:54.0pt;\"><span style=\"color:black;\"><strong>使用皮質類固醇可能導致身體蛋白質分解和血漿氨濃度升高。如果合併使用皮質類固醇和苯丁酸甘油酯，需密切監測氨濃度。</strong></span></p><p style=\"margin-left:54.0pt;\">&nbsp;</p><p style=\"margin-left:54.0pt;\"><span style=\"color:black;\"><i><strong><u>Valproic acid&nbsp;與 haloperidol</u></strong></i></span></p><p style=\"margin-left:54.0pt;\"><span style=\"color:black;\"><strong>Valproic acid 與 haloperidol可能會誘導高氨血症。如果UCDs病人必須使用Valproic acid&nbsp;與 haloperidol，需密切監測氨濃度。</strong></span></p><p style=\"margin-left:54.0pt;\">&nbsp;</p><p style=\"margin-left:54.0pt;\"><span style=\"color:black;\"><i><strong><u>Probenecid</u></strong></i></span></p><p style=\"margin-left:54.0pt;\"><span style=\"color:black;\"><strong>Probenecid可能會抑制苯丁酸甘油酯代謝物（包括PAGN）的腎排泄。</strong></span></p>",
+          "search_text": "5.1\n警語/注意事項\n有些病人即使正在接受苯丁酸甘油酯治療，也會出現急性高氨血症(包括高血氨腦病變)。 胰腺功能不全或腸吸收不良病人的苯丁酸吸收下降 胰腺外分泌酶在小腸內水解苯丁酸甘油酯，將其活性成分苯丁酸與甘油分離。這一過程使苯丁酸被吸收到血液循環中。胰腺酶低或胰腺酶缺乏或導致脂肪吸收不良的腸道病可能會導致苯丁酸甘油酯的分解下降或不分解及/或導致苯丁酸的吸收下降或不吸收，還會導致血氨的控制下降。對於胰腺功能不全或腸吸收不良的病人，應密切監測氨濃度。 神經毒性 曾有報告顯示，以靜脈注射PAA的癌症病人，其神經毒性（例如噁心、嘔吐、嗜睡）的可逆性臨床表現與499-1,285 mcg/ml的苯乙酸濃度相關。雖然UCDs病人的臨床試驗未發現同樣現象，但氨濃度正常或偏低的病人（特別是＜2月齡的兒童）有不明原因嗜睡、意識模糊、噁心和困倦，應懷疑PAA濃度高。 在沒有高氨或其他不良反應的情況下，如果有嘔吐、噁心、頭痛、嗜睡、意識模糊或思睡的症狀，則測量血漿PAA和血漿PAA/PAGN比值，如果PAA濃度超過500 mcg/L，並且血漿PAA/PAGN比值超過2.5，則應考慮降低苯丁酸甘油酯劑量或增加給藥次數。 其他藥物對氨的潛在影響 皮質類固醇 使用皮質類固醇可能導致身體蛋白質分解和血漿氨濃度升高。如果合併使用皮質類固醇和苯丁酸甘油酯，需密切監測氨濃度。 Valproic acid 與 haloperidol Valproic acid 與 haloperidol可能會誘導高氨血症。如果UCDs病人必須使用Valproic acid 與 haloperidol，需密切監測氨濃度。 Probenecid Probenecid可能會抑制苯丁酸甘油酯代謝物（包括PAGN）的腎排泄。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.2",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.2",
+          "title": "藥物濫用及依賴性",
+          "title_html": "藥物濫用及依賴性",
+          "path": [
+            "警語及注意事項",
+            "藥物濫用及依賴性"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "5.2\n藥物濫用及依賴性",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.3",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.3",
+          "title": "操作機械能力",
+          "title_html": "操作機械能力",
+          "path": [
+            "警語及注意事項",
+            "操作機械能力"
+          ],
+          "content_text": "由於使用苯丁酸甘油酯治療可能會引起頭暈或各種頭痛，本品可能會嚴重影響病人開車和使用機器的能力（參見第8節）。病人在出現這些不良反應時，不可開車或操作機器。",
+          "content_html": "<p style=\"margin-left:54.0pt;\"><span style=\"color:black;\"><strong>由於使用苯丁酸甘油酯治療可能會引起頭暈或各種頭痛，本品可能會嚴重影響病人開車和使用機器的能力（參見第8節）。病人在出現這些不良反應時，不可開車或操作機器。</strong></span></p>",
+          "search_text": "5.3\n操作機械能力\n由於使用苯丁酸甘油酯治療可能會引起頭暈或各種頭痛，本品可能會嚴重影響病人開車和使用機器的能力（參見第8節）。病人在出現這些不良反應時，不可開車或操作機器。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.4",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.4",
+          "title": "實驗室檢測",
+          "title_html": "實驗室檢測",
+          "path": [
+            "警語及注意事項",
+            "實驗室檢測"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "5.4\n實驗室檢測",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.5",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.5",
+          "title": "其他注意事項",
+          "title_html": "其他注意事項",
+          "path": [
+            "警語及注意事項",
+            "其他注意事項"
+          ],
+          "content_text": "每日劑量應根據個別病人的尿素合成能力估計值（如有）、氨基酸特徵、蛋白耐受性和促進生長發育所需的每日膳食蛋白攝入量個別調整。可能需要額外給予氨基酸補充製劑使必需氨基酸和支鏈氨基酸維持在正常範圍內。再依據血漿氨、穀氨醯胺、U-PAGN及/或血漿PAA和PAGN以及血漿PAA/PAGN比值的監測作進一步的劑量調整（參見第3.1節）。",
+          "content_html": "<p style=\"margin-left:54.0pt;\"><span style=\"color:black;\"><strong>每日劑量應根據個別病人的尿素合成能力估計值（如有）、氨基酸特徵、蛋白耐受性和促進生長發育所需的每日膳食蛋白攝入量個別調整。可能需要額外給予氨基酸補充製劑使必需氨基酸和支鏈氨基酸維持在正常範圍內。再依據血漿氨、穀氨醯胺、U-PAGN及/或血漿PAA和PAGN以及血漿PAA/PAGN比值的監測作進一步的劑量調整（參見第3.1節）。</strong></span></p>",
+          "search_text": "5.5\n其他注意事項\n每日劑量應根據個別病人的尿素合成能力估計值（如有）、氨基酸特徵、蛋白耐受性和促進生長發育所需的每日膳食蛋白攝入量個別調整。可能需要額外給予氨基酸補充製劑使必需氨基酸和支鏈氨基酸維持在正常範圍內。再依據血漿氨、穀氨醯胺、U-PAGN及/或血漿PAA和PAGN以及血漿PAA/PAGN比值的監測作進一步的劑量調整（參見第3.1節）。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6",
+          "parent_id": null,
+          "level": 1,
+          "number": "6",
+          "title": "特殊族群注意事項",
+          "title_html": "特殊族群注意事項",
+          "path": [
+            "特殊族群注意事項"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "6\n特殊族群注意事項",
+          "images": [],
+          "style": {
+            "border": true,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.1",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.1",
+          "title": "懷孕",
+          "title_html": "懷孕",
+          "path": [
+            "特殊族群注意事項",
+            "懷孕"
+          ],
+          "content_text": "動物研究顯示本品具有生殖毒性。不過，孕婦使用苯丁酸甘油酯的資料很少。 苯丁酸甘油酯不應在妊娠期間或未使用避孕措施的育齡女性中使用，除非該病人的臨床病情需要使用苯丁酸甘油酯治療。 動物試驗數據 在器官發生過程的胚胎-胎兒發育試驗中，雌性大鼠(懷孕第7天到17天)每天口服給予0.3, 0.65, 0.9 g/kg/day，在0.3 g/kg/day(以合併PBA及PAA的AUC為基礎換算，相當於最高成人人體建議劑量6.87ml/m2/day的1.9倍)時，並未觀察到對胚胎-胎兒的影響。在≧0.65 g/kg/day(以合併PBA及PAA的AUC為基礎換算，相當於最高成人人體建議劑量6.87ml/m2/day的5.7倍)的劑量下，觀察到母體毒性及對胚胎-胎兒發育的不良影響，包括胎兒體重減輕和頸肋畸形。 在另一項器官發生過程的胚胎-胎兒發育試驗中，雌性兔子(懷孕第7天到19天)每天口服給予最高達0.35 g/kg/day (以合併PBA及PAA的AUC為基礎換算，相當於最高成人人體建議劑量6.87 ml/m2/day的2.7倍)的劑量，觀察到母體毒性，但未觀察到對胚胎-胎兒的影響。 在產前/產後發育毒性試驗中，雌性大鼠(懷孕第7天到產後第20天)每天口服給予最高達0.9 g/kg/day(以合併PBA及PAA的AUC為基礎換算，相當於最高成人人體建議劑量6.87ml/m2/day的8.5倍)，並未觀察到產後92天的子代的任何發育異常。",
+          "content_html": "<p style=\"margin-left:54.0pt;\"><span style=\"color:black;\"><strong>動物研究顯示本品具有生殖毒性。不過，孕婦使用苯丁酸甘油酯的資料很少。</strong></span></p><p style=\"margin-left:54.0pt;\"><span style=\"color:black;\"><strong>苯丁酸甘油酯不應在妊娠期間或未使用避孕措施的育齡女性中使用，除非該病人的臨床病情需要使用苯丁酸甘油酯治療。</strong></span></p><p style=\"margin-left:54.0pt;\"><span style=\"color:black;\"><strong>動物試驗數據</strong></span></p><p style=\"margin-left:54.0pt;\"><span style=\"color:black;\"><strong>在器官發生過程的胚胎-胎兒發育試驗中，雌性大鼠(懷孕第7天到17天)每天口服給予0.3, 0.65, 0.9 g/kg/day，在0.3 g/kg/day(以合併PBA及PAA的AUC為基礎換算，相當於最高成人人體建議劑量6.87ml/m<sup>2</sup>/day的1.9倍)時，並未觀察到對胚胎-胎兒的影響。在≧0.65 g/kg/day(以合併PBA及PAA的AUC為基礎換算，相當於最高成人人體建議劑量6.87ml/m<sup>2</sup>/day的5.7倍)的劑量下，觀察到母體毒性及對胚胎-胎兒發育的不良影響，包括胎兒體重減輕和頸肋畸形。</strong></span></p><p style=\"margin-left:54.0pt;\"><span style=\"color:black;\"><strong>在另一項器官發生過程的胚胎-胎兒發育試驗中，雌性兔子(懷孕第7天到19天)每天口服給予最高達0.35 g/kg/day (以合併PBA及PAA的AUC為基礎換算，相當於最高成人人體建議劑量6.87 ml/m<sup>2</sup>/day的2.7倍)的劑量，觀察到母體毒性，但未觀察到對胚胎-胎兒的影響。</strong></span></p><p style=\"margin-left:54.0pt;\"><span style=\"color:black;\"><strong>在產前/產後發育毒性試驗中，雌性大鼠(懷孕第7天到產後第20天)每天口服給予最高達0.9 g/kg/day(以合併PBA及PAA的AUC為基礎換算，相當於最高成人人體建議劑量6.87ml/m2/day的8.5倍)，並未觀察到產後92天的子代的任何發育異常。</strong></span></p>",
+          "search_text": "6.1\n懷孕\n動物研究顯示本品具有生殖毒性。不過，孕婦使用苯丁酸甘油酯的資料很少。 苯丁酸甘油酯不應在妊娠期間或未使用避孕措施的育齡女性中使用，除非該病人的臨床病情需要使用苯丁酸甘油酯治療。 動物試驗數據 在器官發生過程的胚胎-胎兒發育試驗中，雌性大鼠(懷孕第7天到17天)每天口服給予0.3, 0.65, 0.9 g/kg/day，在0.3 g/kg/day(以合併PBA及PAA的AUC為基礎換算，相當於最高成人人體建議劑量6.87ml/m2/day的1.9倍)時，並未觀察到對胚胎-胎兒的影響。在≧0.65 g/kg/day(以合併PBA及PAA的AUC為基礎換算，相當於最高成人人體建議劑量6.87ml/m2/day的5.7倍)的劑量下，觀察到母體毒性及對胚胎-胎兒發育的不良影響，包括胎兒體重減輕和頸肋畸形。 在另一項器官發生過程的胚胎-胎兒發育試驗中，雌性兔子(懷孕第7天到19天)每天口服給予最高達0.35 g/kg/day (以合併PBA及PAA的AUC為基礎換算，相當於最高成人人體建議劑量6.87 ml/m2/day的2.7倍)的劑量，觀察到母體毒性，但未觀察到對胚胎-胎兒的影響。 在產前/產後發育毒性試驗中，雌性大鼠(懷孕第7天到產後第20天)每天口服給予最高達0.9 g/kg/day(以合併PBA及PAA的AUC為基礎換算，相當於最高成人人體建議劑量6.87ml/m2/day的8.5倍)，並未觀察到產後92天的子代的任何發育異常。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.2",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.2",
+          "title": "哺乳",
+          "title_html": "哺乳",
+          "path": [
+            "特殊族群注意事項",
+            "哺乳"
+          ],
+          "content_text": "尚不清楚苯丁酸甘油酯或其代謝物是否會分泌至母乳中。因此無法排除本品對新生兒/嬰兒具有風險。應權衡以母奶餵養嬰兒或母親接受苯丁酸甘油酯治療，何者得到的益處較大，據此決定該停止餵奶還是該停藥/放棄治療。",
+          "content_html": "<p style=\"margin-left:54.0pt;\"><span style=\"color:black;\"><strong>尚不清楚苯丁酸甘油酯或其代謝物是否會分泌至母乳中。因此無法排除本品對新生兒/嬰兒具有風險。應權衡以母奶餵養嬰兒或母親接受苯丁酸甘油酯治療，何者得到的益處較大，據此決定該停止餵奶還是該停藥/放棄治療。</strong></span></p>",
+          "search_text": "6.2\n哺乳\n尚不清楚苯丁酸甘油酯或其代謝物是否會分泌至母乳中。因此無法排除本品對新生兒/嬰兒具有風險。應權衡以母奶餵養嬰兒或母親接受苯丁酸甘油酯治療，何者得到的益處較大，據此決定該停止餵奶還是該停藥/放棄治療。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.3",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.3",
+          "title": "有生育能力的女性與男性",
+          "title_html": "有生育能力的女性與男性",
+          "path": [
+            "特殊族群注意事項",
+            "有生育能力的女性與男性"
+          ],
+          "content_text": "目前尚無人體生育力數據。有關本品對大鼠生育力的影響，請參見章節10.3。 育齡女性在使用本品時，應採取避孕措施。",
+          "content_html": "<p style=\"margin-left:54.0pt;\"><strong>目前尚無人體生育力數據。有關本品對大鼠生育力的影響，請參見章節10.3。&nbsp;</strong></p><p style=\"margin-left:54.0pt;\"><strong>育齡女性在使用本品時，應採取避孕措施。</strong></p><p style=\"margin-left:54.0pt;\">&nbsp;</p>",
+          "search_text": "6.3\n有生育能力的女性與男性\n目前尚無人體生育力數據。有關本品對大鼠生育力的影響，請參見章節10.3。 育齡女性在使用本品時，應採取避孕措施。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.4",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.4",
+          "title": "小兒",
+          "title_html": "小兒",
+          "path": [
+            "特殊族群注意事項",
+            "小兒"
+          ],
+          "content_text": "兒童病人與成人病人的用法用量相同。 幼齡動物試驗 在幼齡動物試驗中，對大鼠(產後第2天到成熟後交配和懷孕期間)每天給予0.65, 0.9, 1.2 g/kg/day，觀察到雄鼠及雌鼠體重呈劑量依賴性下降分別為16%及12%。在≧ 0.65 g/kg/day(以合併PBA及PAA的AUC為基礎換算，相當於最高成人人體建議劑量6.87ml/m2/day的2.6倍) 的劑量下，觀察到生育力受損(懷孕大鼠的數量下降達25%)及胚胎毒性(再吸收增加)。在0.9 g/kg/day(以合併PBA及PAA的AUC為基礎換算，相當於最高成人人體建議劑量6.87ml/m2/day的3倍) 的劑量下，觀察到每胎所生隻仔數減少。",
+          "content_html": "<p style=\"margin-left:54.0pt;\"><strong>兒童病人與成人病人的用法用量相同。</strong></p><p style=\"margin-left:54.0pt;\"><strong>幼齡動物試驗</strong></p><p style=\"margin-left:54.0pt;\"><strong>在幼齡動物試驗中，對大鼠(產後第2天到成熟後交配和懷孕期間)每天給予0.65, 0.9, 1.2 g/kg/day，觀察到雄鼠及雌鼠體重呈劑量依賴性下降分別為16%及12%。在</strong><span style=\"color:black;\"><strong>≧&nbsp;0.65 g/kg/day(以合併PBA及PAA的AUC為基礎換算，相當於最高成人人體建議劑量6.87ml/m<sup>2</sup>/day的2.6倍)&nbsp;的劑量下，觀察到生育力受損(懷孕大鼠的數量下降達25%)及胚胎毒性(再吸收增加)。在0.9 g/kg/day(以合併PBA及PAA的AUC為基礎換算，相當於最高成人人體建議劑量6.87ml/m<sup>2</sup>/day的3倍)&nbsp;的劑量下，觀察到每胎所生隻仔數減少。</strong></span></p>",
+          "search_text": "6.4\n小兒\n兒童病人與成人病人的用法用量相同。 幼齡動物試驗 在幼齡動物試驗中，對大鼠(產後第2天到成熟後交配和懷孕期間)每天給予0.65, 0.9, 1.2 g/kg/day，觀察到雄鼠及雌鼠體重呈劑量依賴性下降分別為16%及12%。在≧ 0.65 g/kg/day(以合併PBA及PAA的AUC為基礎換算，相當於最高成人人體建議劑量6.87ml/m2/day的2.6倍) 的劑量下，觀察到生育力受損(懷孕大鼠的數量下降達25%)及胚胎毒性(再吸收增加)。在0.9 g/kg/day(以合併PBA及PAA的AUC為基礎換算，相當於最高成人人體建議劑量6.87ml/m2/day的3倍) 的劑量下，觀察到每胎所生隻仔數減少。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.5",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.5",
+          "title": "老年人",
+          "title_html": "老年人",
+          "path": [
+            "特殊族群注意事項",
+            "老年人"
+          ],
+          "content_text": "本品臨床試驗中 ≥65歲的受試者數量不足，無法判斷老年人對藥物的反應是否與較年輕的受試者不同。一般而言，由於老年病人發生肝、腎或心臟功能變差以及伴有其他疾病或合併使用其他藥品的情形較年輕人多，應謹慎選擇老年病人的劑量(通常從劑量範圍的下限開始)。",
+          "content_html": "<p style=\"margin-left:54.0pt;\"><strong>本品臨床試驗中 ≥65歲的受試者數量不足，無法判斷老年人對藥物的反應是否與較年輕的受試者不同。一般而言，由於老年病人發生肝、腎或心臟功能變差以及伴有其他疾病或合併使用其他藥品的情形較年輕人多，應謹慎選擇老年病人的劑量(通常從劑量範圍的下限開始)。</strong></p>",
+          "search_text": "6.5\n老年人\n本品臨床試驗中 ≥65歲的受試者數量不足，無法判斷老年人對藥物的反應是否與較年輕的受試者不同。一般而言，由於老年病人發生肝、腎或心臟功能變差以及伴有其他疾病或合併使用其他藥品的情形較年輕人多，應謹慎選擇老年病人的劑量(通常從劑量範圍的下限開始)。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.6",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.6",
+          "title": "肝功能不全",
+          "title_html": "肝功能不全",
+          "path": [
+            "特殊族群注意事項",
+            "肝功能不全"
+          ],
+          "content_text": "由於PAA在肝臟中會轉化成PAGN，重度肝功能不全病人的轉化能力可能變差，並且血漿PAA濃度和血漿PAA/PAGN比值可能較高。因此，對於輕度、中度或重度肝功能不全的成人和兒童病人，應以建議劑量範圍的下限（4.5 ml/m2/d）作為起始劑量，並維持在能夠控制病人氨濃度所必須的最低劑量濃度。血漿PAA/PAGN比值大於2.5表示PAA轉化成PAGN的能力可能達到飽和，此時需要減少給藥劑量及/或增加日給藥頻率。血漿中PAA/PAGN比值可用於劑量監測（參見第11節）。",
+          "content_html": "<p style=\"margin-left:54.0pt;\"><strong>由於PAA在肝臟中會轉化成PAGN，重度肝功能不全病人的轉化能力可能變差，並且血漿PAA濃度和血漿PAA/PAGN比值可能較高。因此，對於輕度、中度或重度肝功能不全的成人和兒童病人，應以建議劑量範圍的下限（4.5 ml/m<sup>2</sup>/d）作為起始劑量，並維持在能夠控制病人氨濃度所必須的最低劑量濃度。血漿PAA/PAGN比值大於2.5表示PAA轉化成PAGN的能力可能達到飽和，此時需要減少給藥劑量及/或增加日給藥頻率。血漿中PAA/PAGN比值可用於劑量監測（參見第11節）。</strong></p>",
+          "search_text": "6.6\n肝功能不全\n由於PAA在肝臟中會轉化成PAGN，重度肝功能不全病人的轉化能力可能變差，並且血漿PAA濃度和血漿PAA/PAGN比值可能較高。因此，對於輕度、中度或重度肝功能不全的成人和兒童病人，應以建議劑量範圍的下限（4.5 ml/m2/d）作為起始劑量，並維持在能夠控制病人氨濃度所必須的最低劑量濃度。血漿PAA/PAGN比值大於2.5表示PAA轉化成PAGN的能力可能達到飽和，此時需要減少給藥劑量及/或增加日給藥頻率。血漿中PAA/PAGN比值可用於劑量監測（參見第11節）。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.7",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.7",
+          "title": "腎功能不全",
+          "title_html": "腎功能不全",
+          "path": [
+            "特殊族群注意事項",
+            "腎功能不全"
+          ],
+          "content_text": "未對腎功能不全的UCDs病人進行任何試驗；苯丁酸甘油酯用於腎功能不全病人的安全性不詳。腎功能不全病人的起始用藥及維持劑量應盡以能控制住血氨濃度所需最小劑量開始。重度腎功能不全病人應慎用本品。",
+          "content_html": "<p style=\"margin-left:54.0pt;\"><strong>未對腎功能不全的UCDs病人進行任何試驗；苯丁酸甘油酯用於腎功能不全病人的安全性不詳。腎功能不全病人的起始用藥及維持劑量應盡以能控制住血氨濃度所需最小劑量開始。重度腎功能不全病人應慎用本品。</strong></p>",
+          "search_text": "6.7\n腎功能不全\n未對腎功能不全的UCDs病人進行任何試驗；苯丁酸甘油酯用於腎功能不全病人的安全性不詳。腎功能不全病人的起始用藥及維持劑量應盡以能控制住血氨濃度所需最小劑量開始。重度腎功能不全病人應慎用本品。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.8",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.8",
+          "title": "其他族群",
+          "title_html": "其他族群",
+          "path": [
+            "特殊族群注意事項",
+            "其他族群"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "6.8\n其他族群",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "7",
+          "parent_id": null,
+          "level": 1,
+          "number": "7",
+          "title": "交互作用",
+          "title_html": "交互作用",
+          "path": [
+            "交互作用"
+          ],
+          "content_text": "併用已知會抑制脂肪酶(lipase)的藥品應特別小心，因為苯丁酸甘油酯會被消化性脂肪酶水解為苯丁酸和甘油。這可能使藥物與脂肪酶抑制劑以及藥物與胰腺酶替代療法(pancreatic enzyme replacement therapies)中包含的脂肪酶產生交互作用而使風險增加。 可能對CYP2D6同功酶具有潛在作用，接受CYP2D6 受質類藥物治療的病人應慎用。 苯丁酸甘油酯及/或其代謝物PAA和PBA在體內是CYP3A4的弱誘導劑。苯丁酸甘油酯的體內暴露量會導致midazolam的全身藥物暴露量下降約32%，並提高midazolam的1-羥基代謝物的暴露量，這顯示苯丁酸甘油酯的藥物穩定狀態給藥會造成CYP3A4的誘導作用。苯丁酸甘油酯作為CYP3A4誘導劑與主要由CYP3A4途徑代謝的藥品之間可能有交互作用。因此，與苯丁酸甘油酯併用後，這類藥物（包括屬於該酶受質的口服避孕藥）的療效及/或其代謝物濃度可能下降，無法保證完全治療作用。 其他藥品可能會影響氨濃度，例如皮質類固醇、valproic acid、haloperidol和probenecid，參見第5節。 曾以人體試驗中研究苯丁酸甘油酯對細胞色素P450（CYP）2C9同功酶的作用以及是否與celecoxib有潛在交互作用，結果並未觀察到有藥物交互作用。 尚無苯丁酸甘油酯對其他CYP同功酶的人體藥物交互作用試驗，故無法排除苯丁酸甘油酯對其他CYP同功酶是否有作用。 相容性研究證明，苯丁酸甘油酯併用下列食物和營養補充劑具有化學和物理使用穩定性：蘋果醬、番茄醬、南瓜泥和UCDs病人經常使用的5種製劑（Cyclinex-1、Cyclinex-2、UCD-1、UCD-2、Polycose、Pro Phree和瓜氨酸）（參見第3節）。",
+          "content_html": "<p style=\"margin-left:36.0pt;\"><strong>併用已知會抑制脂肪酶(lipase)的藥品應特別小心，因為苯丁酸甘油酯會被消化性脂肪酶水解為苯丁酸和甘油。這可能使藥物與脂肪酶抑制劑以及藥物與胰腺酶替代療法(pancreatic enzyme replacement therapies)中包含的脂肪酶產生交互作用而使風險增加。</strong></p><p style=\"margin-left:36.0pt;\">&nbsp;</p><p style=\"margin-left:36.0pt;\"><strong>可能對CYP2D6同功酶具有潛在作用，接受CYP2D6 受質類藥物治療的病人應慎用。</strong></p><p style=\"margin-left:36.0pt;\">&nbsp;</p><p style=\"margin-left:36.0pt;\"><strong>苯丁酸甘油酯及/或其代謝物PAA和PBA在體內是CYP3A4的弱誘導劑。苯丁酸甘油酯的體內暴露量會導致midazolam的全身藥物暴露量下降約32%，並提高midazolam的1-羥基代謝物的暴露量，這顯示苯丁酸甘油酯的藥物穩定狀態給藥會造成CYP3A4的誘導作用。苯丁酸甘油酯作為CYP3A4誘導劑與主要由CYP3A4途徑代謝的藥品之間可能有交互作用。因此，與苯丁酸甘油酯併用後，這類藥物（包括屬於該酶受質的口服避孕藥）的療效及/或其代謝物濃度可能下降，無法保證完全治療作用。</strong></p><p style=\"margin-left:36.0pt;\">&nbsp;</p><p style=\"margin-left:36.0pt;\"><strong>其他藥品可能會影響氨濃度，例如皮質類固醇、valproic acid、haloperidol和probenecid，參見第5節。</strong></p><p style=\"margin-left:36.0pt;\">&nbsp;</p><p style=\"margin-left:36.0pt;\"><strong>曾以人體試驗中研究苯丁酸甘油酯對細胞色素P450（CYP）2C9同功酶的作用以及是否與celecoxib有潛在交互作用，結果並未觀察到有藥物交互作用。</strong></p><p style=\"margin-left:36.0pt;\">&nbsp;</p><p style=\"margin-left:36.0pt;\"><strong>尚無苯丁酸甘油酯對其他CYP同功酶的人體藥物交互作用試驗，故無法排除苯丁酸甘油酯對其他CYP同功酶是否有作用。</strong></p><p style=\"margin-left:36.0pt;\">&nbsp;</p><p style=\"margin-left:36.0pt;\"><strong>相容性研究證明，苯丁酸甘油酯併用下列食物和營養補充劑具有化學和物理使用穩定性：蘋果醬、番茄醬、南瓜泥和UCDs病人經常使用的5種製劑（Cyclinex-1、Cyclinex-2、UCD-1、UCD-2、Polycose、Pro Phree和瓜氨酸）（參見第3節）。</strong></p>",
+          "search_text": "7\n交互作用\n併用已知會抑制脂肪酶(lipase)的藥品應特別小心，因為苯丁酸甘油酯會被消化性脂肪酶水解為苯丁酸和甘油。這可能使藥物與脂肪酶抑制劑以及藥物與胰腺酶替代療法(pancreatic enzyme replacement therapies)中包含的脂肪酶產生交互作用而使風險增加。 可能對CYP2D6同功酶具有潛在作用，接受CYP2D6 受質類藥物治療的病人應慎用。 苯丁酸甘油酯及/或其代謝物PAA和PBA在體內是CYP3A4的弱誘導劑。苯丁酸甘油酯的體內暴露量會導致midazolam的全身藥物暴露量下降約32%，並提高midazolam的1-羥基代謝物的暴露量，這顯示苯丁酸甘油酯的藥物穩定狀態給藥會造成CYP3A4的誘導作用。苯丁酸甘油酯作為CYP3A4誘導劑與主要由CYP3A4途徑代謝的藥品之間可能有交互作用。因此，與苯丁酸甘油酯併用後，這類藥物（包括屬於該酶受質的口服避孕藥）的療效及/或其代謝物濃度可能下降，無法保證完全治療作用。 其他藥品可能會影響氨濃度，例如皮質類固醇、valproic acid、haloperidol和probenecid，參見第5節。 曾以人體試驗中研究苯丁酸甘油酯對細胞色素P450（CYP）2C9同功酶的作用以及是否與celecoxib有潛在交互作用，結果並未觀察到有藥物交互作用。 尚無苯丁酸甘油酯對其他CYP同功酶的人體藥物交互作用試驗，故無法排除苯丁酸甘油酯對其他CYP同功酶是否有作用。 相容性研究證明，苯丁酸甘油酯併用下列食物和營養補充劑具有化學和物理使用穩定性：蘋果醬、番茄醬、南瓜泥和UCDs病人經常使用的5種製劑（Cyclinex-1、Cyclinex-2、UCD-1、UCD-2、Polycose、Pro Phree和瓜氨酸）（參見第3節）。",
+          "images": [],
+          "style": {
+            "border": true,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "8",
+          "parent_id": null,
+          "level": 1,
+          "number": "8",
+          "title": "副作用/不良反應",
+          "title_html": "副作用/不良反應",
+          "path": [
+            "副作用/不良反應"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "8\n副作用/不良反應",
+          "images": [],
+          "style": {
+            "border": true,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "8.1",
+          "parent_id": "8",
+          "level": 2,
+          "number": "8.1",
+          "title": "臨床重要副作用/不良反應",
+          "title_html": "臨床重要副作用/不良反應",
+          "path": [
+            "副作用/不良反應",
+            "臨床重要副作用/不良反應"
+          ],
+          "content_text": "以下不良反應乃依照系統器官分類和出現頻率列表。出現頻率定義為：非常常見（≥1/10）、常見（≥1/100且＜1/10）；不常見（≥1/1,000且＜1/100）；罕見（≥1/10,000且＜1/1,000）；非常罕見（＜1/10,000）；不詳（根據現有資料無法進行估計）。在每個頻率組內，按嚴重性降冪列示不良反應。 由單一病人所報告的任何不良反應被歸類為不常見。由於UCDs族群人口很稀少，且藥品安全性族群資料庫較小（114人），因此，尚不清楚罕見和非常罕見的不良反應發生率。 表1.不良反應 系統器官分類 頻率 不良反應 各類感染疾病 不常見 胃腸病毒感染 內分泌系統疾病 不常見 甲狀腺功能低下 代謝及營養類疾病 常見 食慾增加或減退 不常見 低白蛋白血症、低鉀血症 精神病類 常見 厭食 各類神經系統疾病 常見 頭暈、頭痛和震顫 不常見 味覺障礙、困倦、感覺異常、精神運動功能亢進、嗜睡、言語障礙 不常見 意識模糊狀態、心情抑鬱 心臟器官疾病 不常見 心室性心搏過速 血管疾病 不常見 熱潮紅 呼吸系統、胸及縱隔疾病 不常見 發音困難、流鼻血、鼻塞、口咽疼痛、咽喉刺激 胃腸系統疾病 常見 胃腸脹氣、腹瀉、嘔吐、噁心、腹痛、消化不良、腹脹、便秘、口腔不適、乾嘔 不常見 腹部不適、糞便異常、口乾、打嗝、緊急排便感、上腹痛和/或下腹部痛、排便疼痛、脂肪痢、口腔黏膜炎 肝膽系統疾病 不常見 膽囊痛 皮膚及皮下組織類疾病 常見 皮膚氣味異常、痤瘡 不常見 脫髮、多汗、皮疹瘙癢 各種肌肉骨骼及結締組織疾病 不常見 背痛、關節腫脹、肌肉痙攣、肢體疼痛、足底筋膜炎 腎臟及泌尿系統疾病 不常見 膀胱痛 生殖系統及乳腺疾病 常見 子宮出血 不常見 閉經和月經不規則 全身性疾病及給藥部位反應 常見 疲乏，周邊水腫 不常見 飢餓、發熱 各類檢查 常見 天門冬氨酸氨基轉移酶升高、丙氨酸氨基轉移酶升高、陰離子間隙升高、淋巴細胞計數下降、維生素D下降 不常見 血鉀升高、血甘油三酯升高、心電圖異常、低密度脂蛋白升高、凝血酶原時間延長、白細胞計數升高、體重增加、體重減少\n兒童族群 以苯丁酸甘油酯長期治療下，兒童病人報告的不良反應比成年病人多，包括上腹痛（3/49名兒童[6.1%] 比 1/51名成人[2.0%]）和陰離子間隙升高（2/49名兒童[4.1%] 比 0/51名成人[0%]）。 另外一項長期（24個月）、無對照、開放標籤之臨床試驗評估了16名2月齡以下的UCDs病人和10名2月齡至＜2歲的UCDs兒科病人接受本品治療的安全性。2月齡以下病人的中位暴露時長為10個月（從2個月到20個月不等），2月齡至＜2歲病人的中位暴露時長為9個月（從0.2個月到20.3個月不等）。不良反應摘要如下表。 表2. 2 月齡以下病人的不良反應列表 系統器官分類 首選術語 總計 (16人) 血液及淋巴系統疾病 2 (12.5%) 貧血 1 (6.3%) 血小板增多症 1 (6.3%) 代謝及營養類疾病 1 (6.3%) 攝食量減少 1 (6.3%) 胃腸系統疾病 3 (18.8%) 腹瀉 2 (12.5%) 便秘 1 (6.3%) 胃腸脹氣 1 (6.3%) 胃食道逆流 1 (6.3%) 皮膚及皮下組織類疾病 3(18.8%) 皮疹 3(18.8%) 各類檢查 4 (25%) 氨基酸濃度降低 1 (6.3%) γ-谷氨醯轉移酶升高 1 (6.3%) 肝酶升高 1 (6.3%) 轉氨酶升高 1 (6.3%) 表3. 2 月齡至＜2歲病人的不良反應列表 系統器官分類 首選術語 總計 (10人) 胃腸系統疾病 2 (20%) 便秘 1 (10%) 腹瀉 1 (10%) 皮膚及皮下組織類疾病 2 (20%) 濕疹 1 (10%) 指甲起脊 1 (10%) 皮疹 1 (10%)",
+          "content_html": "<p style=\"margin-left:36.0pt;\"><strong>以下不良反應乃依照系統器官分類和出現頻率列表。出現頻率定義為：非常常見（≥1/10）、常見（≥1/100且＜1/10）；不常見（≥1/1,000且＜1/100）；罕見（≥1/10,000且＜1/1,000）；非常罕見（＜1/10,000）；不詳（根據現有資料無法進行估計）。在每個頻率組內，按嚴重性降冪列示不良反應。</strong></p><p style=\"margin-left:36.0pt;\">&nbsp;</p><p style=\"margin-left:36.0pt;\"><strong>由單一病人所報告的任何不良反應被歸類為不常見。由於UCDs族群人口很稀少，且藥品安全性族群資料庫較小（114人），因此，尚不清楚罕見和非常罕見的不良反應發生率。</strong></p><p style=\"margin-left:36.0pt;\">&nbsp;</p><p style=\"margin-left:36.0pt;\">&nbsp;</p><p style=\"margin-left:36.0pt;\"><strong>表1.不良反應</strong></p><p style=\"margin-left:36.0pt;\">&nbsp;</p><figure class=\"table\"><table><tbody><tr><td style=\"border:1.0pt solid black;height:20.2pt;padding:0cm 5.4pt;width:151.65pt;\"><strong>系統器官分類</strong></td><td style=\"border-bottom-style:solid;border-color:black;border-left-style:none;border-right-style:solid;border-top-style:solid;border-width:1.0pt;height:20.2pt;padding:0cm 5.4pt;width:103.4pt;\"><p style=\"text-align:center;\"><strong>頻率</strong></p></td><td style=\"border-bottom-style:solid;border-color:black;border-left-style:none;border-right-style:solid;border-top-style:solid;border-width:1.0pt;height:20.2pt;padding:0cm 5.4pt;width:197.95pt;\"><p style=\"text-align:center;\"><strong>不良反應</strong></p></td></tr><tr><td style=\"border-bottom-style:solid;border-color:black;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:151.65pt;\"><span style=\"color:black;\"><strong>各類感染疾病</strong></span></td><td style=\"border-bottom:1.0pt solid black;border-left-style:none;border-right:1.0pt solid black;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:103.4pt;\"><p style=\"text-align:center;\"><span style=\"color:black;\"><strong>不常見</strong></span></p></td><td style=\"border-bottom:1.0pt solid black;border-left-style:none;border-right:1.0pt solid black;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:197.95pt;\"><span style=\"color:black;\"><strong>胃腸病毒感染</strong></span></td></tr><tr><td style=\"border-bottom-style:solid;border-color:black;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:151.65pt;\"><strong>內分泌系統疾病</strong></td><td style=\"border-bottom:1.0pt solid black;border-left-style:none;border-right:1.0pt solid black;border-top-style:none;padding:0cm 5.4pt;width:103.4pt;\"><p style=\"text-align:center;\"><strong>不常見</strong></p></td><td style=\"border-bottom:1.0pt solid black;border-left-style:none;border-right:1.0pt solid black;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:197.95pt;\"><strong>甲狀腺功能低下</strong></td></tr><tr><td style=\"border-bottom-style:solid;border-color:black;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:151.65pt;\" rowspan=\"2\"><strong>代謝及營養類疾病</strong></td><td style=\"border-bottom:1.0pt solid black;border-left-style:none;border-right:1.0pt solid black;border-top-style:none;padding:0cm 5.4pt;width:103.4pt;\"><p style=\"text-align:center;\"><strong>常見</strong></p></td><td style=\"border-bottom:1.0pt solid black;border-left-style:none;border-right:1.0pt solid black;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:197.95pt;\"><strong>食慾增加或減退</strong></td></tr><tr><td style=\"border-bottom:1.0pt solid black;border-left-style:none;border-right:1.0pt solid black;border-top-style:none;padding:0cm 5.4pt;width:103.4pt;\"><p style=\"text-align:center;\"><strong>不常見</strong></p></td><td style=\"border-bottom:1.0pt solid black;border-left-style:none;border-right:1.0pt solid black;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:197.95pt;\"><span style=\"color:black;\"><strong>低白蛋白血症、低鉀血症</strong></span></td></tr><tr><td style=\"border-bottom-style:solid;border-color:black;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:151.65pt;\"><strong>精神病類</strong></td><td style=\"border-bottom:1.0pt solid black;border-left-style:none;border-right:1.0pt solid black;border-top-style:none;padding:0cm 5.4pt;width:103.4pt;\"><p style=\"text-align:center;\"><strong>常見</strong></p></td><td style=\"border-bottom:1.0pt solid black;border-left-style:none;border-right:1.0pt solid black;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:197.95pt;\"><strong>厭食</strong></td></tr><tr><td style=\"border-bottom-style:solid;border-color:black;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:151.65pt;\" rowspan=\"3\"><strong>各類神經系統疾病</strong></td><td style=\"border-bottom:1.0pt solid black;border-left-style:none;border-right:1.0pt solid black;border-top-style:none;padding:0cm 5.4pt;width:103.4pt;\"><p style=\"text-align:center;\"><strong>常見</strong></p></td><td style=\"border-bottom:1.0pt solid black;border-left-style:none;border-right:1.0pt solid black;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:197.95pt;\"><strong>頭暈、頭痛和震顫</strong></td></tr><tr><td style=\"border-bottom:1.0pt solid black;border-left-style:none;border-right:1.0pt solid black;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:103.4pt;\"><p style=\"text-align:center;\"><strong>不常見</strong></p></td><td style=\"border-bottom:1.0pt solid black;border-left-style:none;border-right:1.0pt solid black;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:197.95pt;\"><strong>味覺障礙、困倦、感覺異常、精神運動功能亢進、嗜睡、言語障礙</strong></td></tr><tr><td style=\"border-bottom:1.0pt solid black;border-left-style:none;border-right:1.0pt solid black;border-top-style:none;padding:0cm 5.4pt;width:103.4pt;\"><p style=\"text-align:center;\"><strong>不常見</strong></p></td><td style=\"border-bottom:1.0pt solid black;border-left-style:none;border-right:1.0pt solid black;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:197.95pt;\"><strong>意識模糊狀態、心情抑鬱</strong></td></tr><tr><td style=\"border-bottom-style:solid;border-color:black;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:151.65pt;\"><strong>心臟器官疾病</strong></td><td style=\"border-bottom:1.0pt solid black;border-left-style:none;border-right:1.0pt solid black;border-top-style:none;padding:0cm 5.4pt;width:103.4pt;\"><p style=\"text-align:center;\"><strong>不常見</strong></p></td><td style=\"border-bottom:1.0pt solid black;border-left-style:none;border-right:1.0pt solid black;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:197.95pt;\"><strong>心室性心搏過速</strong></td></tr><tr><td style=\"border-bottom-style:solid;border-color:black;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:151.65pt;\"><strong>血管疾病</strong></td><td style=\"border-bottom:1.0pt solid black;border-left-style:none;border-right:1.0pt solid black;border-top-style:none;padding:0cm 5.4pt;width:103.4pt;\"><p style=\"text-align:center;\"><strong>不常見</strong></p></td><td style=\"border-bottom:1.0pt solid black;border-left-style:none;border-right:1.0pt solid black;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:197.95pt;\"><strong>熱潮紅</strong></td></tr><tr><td style=\"border-bottom-style:solid;border-color:black;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:151.65pt;\"><strong>呼吸系統、胸及縱隔疾病</strong></td><td style=\"border-bottom:1.0pt solid black;border-left-style:none;border-right:1.0pt solid black;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:103.4pt;\"><p style=\"text-align:center;\"><strong>不常見</strong></p></td><td style=\"border-bottom:1.0pt solid black;border-left-style:none;border-right:1.0pt solid black;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:197.95pt;\"><strong>發音困難、流鼻血、鼻塞、口咽疼痛、咽喉刺激</strong></td></tr><tr><td style=\"border-bottom-style:solid;border-color:black;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;height:10.9pt;padding:0cm 5.4pt;vertical-align:top;width:151.65pt;\" rowspan=\"2\"><strong>胃腸系統疾病</strong></td><td style=\"border-bottom:1.0pt solid black;border-left-style:none;border-right:1.0pt solid black;border-top-style:none;height:10.9pt;padding:0cm 5.4pt;vertical-align:top;width:103.4pt;\"><p style=\"text-align:center;\"><strong>常見</strong></p></td><td style=\"border-bottom:1.0pt solid black;border-left-style:none;border-right:1.0pt solid black;border-top-style:none;height:10.9pt;padding:0cm 5.4pt;vertical-align:top;width:197.95pt;\"><strong>胃腸脹氣、腹瀉、嘔吐、噁心、腹痛、消化不良、腹脹、便秘、口腔不適、乾嘔&nbsp;</strong></td></tr><tr><td style=\"border-bottom:1.0pt solid black;border-left-style:none;border-right:1.0pt solid black;border-top-style:none;height:10.85pt;padding:0cm 5.4pt;vertical-align:top;width:103.4pt;\"><p style=\"text-align:center;\"><strong>不常見</strong></p></td><td style=\"border-bottom:1.0pt solid black;border-left-style:none;border-right:1.0pt solid black;border-top-style:none;height:10.85pt;padding:0cm 5.4pt;vertical-align:top;width:197.95pt;\"><strong>腹部不適、糞便異常、口乾、打嗝、緊急排便感、上腹痛和/或下腹部痛、排便疼痛、脂肪痢、口腔黏膜炎</strong></td></tr><tr><td style=\"border-bottom-style:solid;border-color:black;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:151.65pt;\"><strong>肝膽系統疾病</strong></td><td style=\"border-bottom:1.0pt solid black;border-left-style:none;border-right:1.0pt solid black;border-top-style:none;padding:0cm 5.4pt;width:103.4pt;\"><p style=\"text-align:center;\"><strong>不常見</strong></p></td><td style=\"border-bottom:1.0pt solid black;border-left-style:none;border-right:1.0pt solid black;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:197.95pt;\"><strong>膽囊痛</strong></td></tr><tr><td style=\"border-bottom-style:solid;border-color:black;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:151.65pt;\" rowspan=\"2\"><strong>皮膚及皮下組織類疾病</strong></td><td style=\"border-bottom:1.0pt solid black;border-left-style:none;border-right:1.0pt solid black;border-top-style:none;padding:0cm 5.4pt;width:103.4pt;\"><p style=\"text-align:center;\"><strong>常見</strong></p></td><td style=\"border-bottom:1.0pt solid black;border-left-style:none;border-right:1.0pt solid black;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:197.95pt;\"><strong>皮膚氣味異常、痤瘡&nbsp;</strong></td></tr><tr><td style=\"border-bottom:1.0pt solid black;border-left-style:none;border-right:1.0pt solid black;border-top-style:none;padding:0cm 5.4pt;width:103.4pt;\"><p style=\"text-align:center;\"><strong>不常見</strong></p></td><td style=\"border-bottom:1.0pt solid black;border-left-style:none;border-right:1.0pt solid black;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:197.95pt;\"><strong>脫髮、多汗、皮疹瘙癢</strong></td></tr><tr><td style=\"border-bottom-style:solid;border-color:black;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:151.65pt;\"><strong>各種肌肉骨骼及結締組織疾病</strong></td><td style=\"border-bottom:1.0pt solid black;border-left-style:none;border-right:1.0pt solid black;border-top-style:none;padding:0cm 5.4pt;width:103.4pt;\"><p style=\"text-align:center;\"><strong>不常見</strong></p></td><td style=\"border-bottom:1.0pt solid black;border-left-style:none;border-right:1.0pt solid black;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:197.95pt;\"><strong>背痛、關節腫脹、肌肉痙攣、肢體疼痛、足底筋膜炎</strong></td></tr><tr><td style=\"border-bottom-style:solid;border-color:black;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:151.65pt;\"><strong>腎臟及泌尿系統疾病</strong></td><td style=\"border-bottom:1.0pt solid black;border-left-style:none;border-right:1.0pt solid black;border-top-style:none;padding:0cm 5.4pt;width:103.4pt;\"><p style=\"text-align:center;\"><strong>不常見</strong></p></td><td style=\"border-bottom:1.0pt solid black;border-left-style:none;border-right:1.0pt solid black;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:197.95pt;\"><strong>膀胱痛</strong></td></tr><tr><td style=\"border-bottom-style:solid;border-color:black;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:151.65pt;\" rowspan=\"2\"><strong>生殖系統及乳腺疾病</strong></td><td style=\"border-bottom:1.0pt solid black;border-left-style:none;border-right:1.0pt solid black;border-top-style:none;padding:0cm 5.4pt;width:103.4pt;\"><p style=\"text-align:center;\"><strong>常見</strong></p></td><td style=\"border-bottom:1.0pt solid black;border-left-style:none;border-right:1.0pt solid black;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:197.95pt;\"><strong>子宮出血</strong></td></tr><tr><td style=\"border-bottom:1.0pt solid black;border-left-style:none;border-right:1.0pt solid black;border-top-style:none;padding:0cm 5.4pt;width:103.4pt;\"><p style=\"text-align:center;\"><strong>不常見</strong></p></td><td style=\"border-bottom:1.0pt solid black;border-left-style:none;border-right:1.0pt solid black;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:197.95pt;\"><strong>閉經和月經不規則&nbsp;</strong></td></tr><tr><td style=\"border-bottom-style:solid;border-color:black;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;height:10.85pt;padding:0cm 5.4pt;vertical-align:top;width:151.65pt;\" rowspan=\"2\"><strong>全身性疾病及給藥部位反應</strong></td><td style=\"border-bottom:1.0pt solid black;border-left-style:none;border-right:1.0pt solid black;border-top-style:none;height:10.85pt;padding:0cm 5.4pt;width:103.4pt;\"><p style=\"text-align:center;\"><strong>常見</strong></p></td><td style=\"border-bottom:1.0pt solid black;border-left-style:none;border-right:1.0pt solid black;border-top-style:none;height:10.85pt;padding:0cm 5.4pt;vertical-align:top;width:197.95pt;\"><strong>疲乏，周邊水腫&nbsp;</strong></td></tr><tr><td style=\"border-bottom:1.0pt solid black;border-left-style:none;border-right:1.0pt solid black;border-top-style:none;height:10.85pt;padding:0cm 5.4pt;width:103.4pt;\"><p style=\"text-align:center;\"><strong>不常見</strong></p></td><td style=\"border-bottom:1.0pt solid black;border-left-style:none;border-right:1.0pt solid black;border-top-style:none;height:10.85pt;padding:0cm 5.4pt;vertical-align:top;width:197.95pt;\"><strong>飢餓、發熱</strong></td></tr><tr><td style=\"border-bottom-style:solid;border-color:black;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:151.65pt;\" rowspan=\"2\"><strong>各類檢查</strong></td><td style=\"border-bottom:1.0pt solid black;border-left-style:none;border-right:1.0pt solid black;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:103.4pt;\"><p style=\"text-align:center;\"><strong>常見</strong></p></td><td style=\"border-bottom:1.0pt solid black;border-left-style:none;border-right:1.0pt solid black;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:197.95pt;\"><strong>天門冬氨酸氨基轉移酶升高、丙氨酸氨基轉移酶升高、陰離子間隙升高、淋巴細胞計數下降、維生素D下降&nbsp;</strong></td></tr><tr><td style=\"border-bottom:1.0pt solid black;border-left-style:none;border-right:1.0pt solid black;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:103.4pt;\"><p style=\"text-align:center;\"><strong>不常見</strong></p></td><td style=\"border-bottom:1.0pt solid black;border-left-style:none;border-right:1.0pt solid black;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:197.95pt;\"><strong>血鉀升高、血甘油三酯升高、心電圖異常、低密度脂蛋白升高、凝血酶原時間延長、白細胞計數升高、體重增加、體重減少</strong></td></tr></tbody></table></figure><p style=\"margin-left:36.0pt;\">&nbsp;</p><p style=\"margin-left:36.0pt;\">&nbsp;</p>\n<p style=\"margin-left:36.0pt;\">&nbsp;</p><p style=\"margin-left:36.0pt;\"><strong><u>兒童族群</u></strong></p><p style=\"margin-left:36.0pt;\">&nbsp;</p><p style=\"margin-left:36.0pt;\"><strong>以苯丁酸甘油酯長期治療下，兒童病人報告的不良反應比成年病人多，包括上腹痛（3/49名兒童[6.1%]&nbsp;比 1/51名成人[2.0%]）和陰離子間隙升高（2/49名兒童[4.1%]&nbsp;比 0/51名成人[0%]）。</strong></p><p style=\"margin-left:36.0pt;\">&nbsp;</p><p style=\"margin-left:36.0pt;\"><strong>另外一項長期（24個月）、無對照、開放標籤之臨床試驗評估了16名2月齡以下的UCDs病人和10名2月齡至＜2歲的UCDs兒科病人接受本品治療的安全性。2月齡以下病人的中位暴露時長為10個月（從2個月到20個月不等），2月齡至＜2歲病人的中位暴露時長為9個月（從0.2個月到20.3個月不等）。不良反應摘要如下表。</strong></p><p style=\"margin-left:36.0pt;\">&nbsp;</p><p style=\"margin-left:36.0pt;\">&nbsp;</p><p style=\"margin-left:36.0pt;\"><strong>表2. 2 月齡以下病人的不良反應列表</strong></p><figure class=\"table\"><table><tbody><tr><td style=\"border-bottom-style:solid;border-color:black;border-left-style:solid;border-right-style:none;border-top-style:solid;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:251.5pt;\"><p style=\"margin-left:36.0pt;\"><strong>系統器官分類</strong></p><p style=\"margin-left:64.35pt;\">首選術語</p></td><td style=\"border:1.0pt solid black;padding:0cm 5.4pt;vertical-align:top;width:201.95pt;\"><p style=\"margin-left:36.0pt;text-align:center;\"><strong>總計</strong></p><p style=\"margin-left:36.0pt;text-align:center;\"><strong>(16人)</strong></p></td></tr><tr><td style=\"border-bottom:1.0pt solid black;border-left:1.0pt solid black;border-right-style:none;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:251.5pt;\"><p style=\"margin-left:36.0pt;\"><strong><u>血液及淋巴系統疾病</u></strong></p></td><td style=\"border-bottom-style:solid;border-color:black;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:201.95pt;\"><p style=\"margin-left:36.0pt;text-align:center;\"><strong>2 (12.5%)</strong></p></td></tr><tr><td style=\"border-bottom:1.0pt solid black;border-left:1.0pt solid black;border-right-style:none;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:251.5pt;\"><p style=\"margin-left:64.35pt;\">貧血</p></td><td style=\"border-bottom-style:solid;border-color:black;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:201.95pt;\"><p style=\"margin-left:36.0pt;text-align:center;\">1 (6.3%)&nbsp;</p></td></tr><tr><td style=\"border-bottom:1.0pt solid black;border-left:1.0pt solid black;border-right-style:none;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:251.5pt;\"><p style=\"margin-left:64.35pt;\">血小板增多症</p></td><td style=\"border-bottom-style:solid;border-color:black;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:201.95pt;\"><p style=\"margin-left:36.0pt;text-align:center;\">1 (6.3%)&nbsp;</p></td></tr><tr><td style=\"border-bottom:1.0pt solid black;border-left:1.0pt solid black;border-right-style:none;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:251.5pt;\"><p style=\"margin-left:36.0pt;\"><strong><u>代謝及營養類疾病</u></strong></p></td><td style=\"border-bottom-style:solid;border-color:black;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:201.95pt;\"><p style=\"margin-left:36.0pt;text-align:center;\"><strong>1 (6.3%)</strong></p></td></tr><tr><td style=\"border-bottom:1.0pt solid black;border-left:1.0pt solid black;border-right-style:none;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:251.5pt;\"><p style=\"margin-left:65.45pt;\">攝食量減少</p></td><td style=\"border-bottom-style:solid;border-color:black;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:201.95pt;\"><p style=\"margin-left:36.0pt;text-align:center;\">1 (6.3%)</p></td></tr><tr><td style=\"border-bottom:1.0pt solid black;border-left:1.0pt solid black;border-right-style:none;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:251.5pt;\"><p style=\"margin-left:36.0pt;\"><strong><u>胃腸系統疾病</u></strong></p></td><td style=\"border-bottom-style:solid;border-color:black;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:201.95pt;\"><p style=\"margin-left:36.0pt;text-align:center;\"><strong>3 (18.8%)</strong></p></td></tr><tr><td style=\"border-bottom:1.0pt solid black;border-left:1.0pt solid black;border-right-style:none;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:251.5pt;\"><p style=\"margin-left:64.35pt;\">腹瀉</p></td><td style=\"border-bottom-style:solid;border-color:black;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:201.95pt;\"><p style=\"margin-left:36.0pt;text-align:center;\">2 (12.5%)</p></td></tr><tr><td style=\"border-bottom:1.0pt solid black;border-left:1.0pt solid black;border-right-style:none;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:251.5pt;\"><p style=\"margin-left:64.35pt;\">便秘&nbsp;</p></td><td style=\"border-bottom-style:solid;border-color:black;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:201.95pt;\"><p style=\"margin-left:36.0pt;text-align:center;\">1 (6.3%)&nbsp;</p></td></tr><tr><td style=\"border-bottom:1.0pt solid black;border-left:1.0pt solid black;border-right-style:none;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:251.5pt;\"><p style=\"margin-left:64.35pt;\">胃腸脹氣</p></td><td style=\"border-bottom-style:solid;border-color:black;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:201.95pt;\"><p style=\"margin-left:36.0pt;text-align:center;\">1 (6.3%)</p></td></tr><tr><td style=\"border-bottom:1.0pt solid black;border-left:1.0pt solid black;border-right-style:none;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:251.5pt;\"><p style=\"margin-left:64.35pt;\">胃食道逆流</p></td><td style=\"border-bottom-style:solid;border-color:black;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:201.95pt;\"><p style=\"margin-left:36.0pt;text-align:center;\">1 (6.3%)</p></td></tr><tr><td style=\"border-bottom:1.0pt solid black;border-left:1.0pt solid black;border-right-style:none;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:251.5pt;\"><p style=\"margin-left:36.0pt;\"><strong><u>皮膚及皮下組織類疾病</u></strong></p></td><td style=\"border-bottom-style:solid;border-color:black;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:201.95pt;\"><p style=\"margin-left:36.0pt;text-align:center;\"><strong>3(18.8%)</strong></p></td></tr><tr><td style=\"border-bottom:1.0pt solid black;border-left:1.0pt solid black;border-right-style:none;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:251.5pt;\"><p style=\"margin-left:64.35pt;\">皮疹</p></td><td style=\"border-bottom-style:solid;border-color:black;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:201.95pt;\"><p style=\"margin-left:36.0pt;text-align:center;\">3(18.8%)</p></td></tr><tr><td style=\"border-bottom:1.0pt solid black;border-left:1.0pt solid black;border-right-style:none;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:251.5pt;\"><p style=\"margin-left:30.0pt;\"><strong>&nbsp; <u>各類檢查</u></strong></p></td><td style=\"border-bottom-style:solid;border-color:black;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:201.95pt;\"><p style=\"margin-left:36.0pt;text-align:center;\"><strong>4 (25%)</strong></p></td></tr><tr><td style=\"border-bottom:1.0pt solid black;border-left:1.0pt solid black;border-right-style:none;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:251.5pt;\"><p style=\"margin-left:64.35pt;\">氨基酸濃度降低</p></td><td style=\"border-bottom-style:solid;border-color:black;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:201.95pt;\"><p style=\"margin-left:36.0pt;text-align:center;\">1 (6.3%)</p></td></tr><tr><td style=\"border-bottom:1.0pt solid black;border-left:1.0pt solid black;border-right-style:none;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:251.5pt;\"><p style=\"margin-left:64.35pt;\">γ-谷氨醯轉移酶升高</p></td><td style=\"border-bottom-style:solid;border-color:black;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:201.95pt;\"><p style=\"margin-left:36.0pt;text-align:center;\">1 (6.3%)</p></td></tr><tr><td style=\"border-bottom:1.0pt solid black;border-left:1.0pt solid black;border-right-style:none;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:251.5pt;\"><p style=\"margin-left:64.35pt;\">肝酶升高</p></td><td style=\"border-bottom-style:solid;border-color:black;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:201.95pt;\"><p style=\"margin-left:36.0pt;text-align:center;\">1 (6.3%)</p></td></tr><tr><td style=\"border-bottom:1.0pt solid black;border-left:1.0pt solid black;border-right-style:none;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:251.5pt;\"><p style=\"margin-left:64.35pt;\">轉氨酶升高</p></td><td style=\"border-bottom-style:solid;border-color:black;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:201.95pt;\"><p style=\"margin-left:36.0pt;text-align:center;\">1 (6.3%)</p></td></tr></tbody></table></figure><p style=\"margin-left:72.0pt;\">&nbsp;</p><p style=\"margin-left:72.0pt;\"><strong>表3.&nbsp;</strong>2 &nbsp;<strong>月齡至＜2歲病人的不良反應列表</strong></p><figure class=\"table\"><table><tbody><tr><td style=\"border-bottom-style:solid;border-color:black;border-left-style:solid;border-right-style:none;border-top-style:solid;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:256.2pt;\"><p style=\"margin-left:36.0pt;\"><strong>系統器官分類</strong></p><p style=\"margin-left:64.35pt;\"><strong>首選術語</strong></p></td><td style=\"border:1.0pt solid black;padding:0cm 5.4pt;vertical-align:top;width:208.55pt;\"><p style=\"margin-left:36.0pt;text-align:center;\"><strong>總計</strong></p><p style=\"margin-left:36.0pt;text-align:center;\"><strong>(10人)</strong></p></td></tr><tr><td style=\"border-bottom:1.0pt solid black;border-left:1.0pt solid black;border-right-style:none;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:256.2pt;\"><p style=\"margin-left:36.0pt;\"><strong><u>胃腸系統疾病</u></strong></p></td><td style=\"border-bottom-style:solid;border-color:black;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:208.55pt;\"><p style=\"margin-left:36.0pt;text-align:center;\"><strong>2 (20%)</strong></p></td></tr><tr><td style=\"border-bottom:1.0pt solid black;border-left:1.0pt solid black;border-right-style:none;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:256.2pt;\"><p style=\"margin-left:64.35pt;\">便秘</p></td><td style=\"border-bottom-style:solid;border-color:black;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:208.55pt;\"><p style=\"margin-left:36.0pt;text-align:center;\">1 (10%)</p></td></tr><tr><td style=\"border-bottom:1.0pt solid black;border-left:1.0pt solid black;border-right-style:none;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:256.2pt;\"><p style=\"margin-left:64.35pt;\">腹瀉</p></td><td style=\"border-bottom-style:solid;border-color:black;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:208.55pt;\"><p style=\"margin-left:36.0pt;text-align:center;\">1 (10%)</p></td></tr><tr><td style=\"border-bottom:1.0pt solid black;border-left:1.0pt solid black;border-right-style:none;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:256.2pt;\"><p style=\"margin-left:36.0pt;\"><strong><u>皮膚及皮下組織類疾病</u></strong></p></td><td style=\"border-bottom-style:solid;border-color:black;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:208.55pt;\"><p style=\"margin-left:36.0pt;text-align:center;\"><strong>2 (20%)</strong></p></td></tr><tr><td style=\"border-bottom:1.0pt solid black;border-left:1.0pt solid black;border-right-style:none;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:256.2pt;\"><p style=\"margin-left:64.35pt;\">濕疹</p></td><td style=\"border-bottom-style:solid;border-color:black;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:208.55pt;\"><p style=\"margin-left:36.0pt;text-align:center;\">1 (10%)</p></td></tr><tr><td style=\"border-bottom:1.0pt solid black;border-left:1.0pt solid black;border-right-style:none;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:256.2pt;\"><p style=\"margin-left:64.35pt;\">指甲起脊</p></td><td style=\"border-bottom-style:solid;border-color:black;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:208.55pt;\"><p style=\"margin-left:36.0pt;text-align:center;\">1 (10%)</p></td></tr><tr><td style=\"border-bottom:1.0pt solid black;border-left:1.0pt solid black;border-right-style:none;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:256.2pt;\"><p style=\"margin-left:64.35pt;\">皮疹</p></td><td style=\"border-bottom-style:solid;border-color:black;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:208.55pt;\"><p style=\"margin-left:36.0pt;text-align:center;\">1 (10%)</p></td></tr></tbody></table></figure><p>&nbsp;</p>",
+          "search_text": "8.1\n臨床重要副作用/不良反應\n以下不良反應乃依照系統器官分類和出現頻率列表。出現頻率定義為：非常常見（≥1/10）、常見（≥1/100且＜1/10）；不常見（≥1/1,000且＜1/100）；罕見（≥1/10,000且＜1/1,000）；非常罕見（＜1/10,000）；不詳（根據現有資料無法進行估計）。在每個頻率組內，按嚴重性降冪列示不良反應。 由單一病人所報告的任何不良反應被歸類為不常見。由於UCDs族群人口很稀少，且藥品安全性族群資料庫較小（114人），因此，尚不清楚罕見和非常罕見的不良反應發生率。 表1.不良反應 系統器官分類 頻率 不良反應 各類感染疾病 不常見 胃腸病毒感染 內分泌系統疾病 不常見 甲狀腺功能低下 代謝及營養類疾病 常見 食慾增加或減退 不常見 低白蛋白血症、低鉀血症 精神病類 常見 厭食 各類神經系統疾病 常見 頭暈、頭痛和震顫 不常見 味覺障礙、困倦、感覺異常、精神運動功能亢進、嗜睡、言語障礙 不常見 意識模糊狀態、心情抑鬱 心臟器官疾病 不常見 心室性心搏過速 血管疾病 不常見 熱潮紅 呼吸系統、胸及縱隔疾病 不常見 發音困難、流鼻血、鼻塞、口咽疼痛、咽喉刺激 胃腸系統疾病 常見 胃腸脹氣、腹瀉、嘔吐、噁心、腹痛、消化不良、腹脹、便秘、口腔不適、乾嘔 不常見 腹部不適、糞便異常、口乾、打嗝、緊急排便感、上腹痛和/或下腹部痛、排便疼痛、脂肪痢、口腔黏膜炎 肝膽系統疾病 不常見 膽囊痛 皮膚及皮下組織類疾病 常見 皮膚氣味異常、痤瘡 不常見 脫髮、多汗、皮疹瘙癢 各種肌肉骨骼及結締組織疾病 不常見 背痛、關節腫脹、肌肉痙攣、肢體疼痛、足底筋膜炎 腎臟及泌尿系統疾病 不常見 膀胱痛 生殖系統及乳腺疾病 常見 子宮出血 不常見 閉經和月經不規則 全身性疾病及給藥部位反應 常見 疲乏，周邊水腫 不常見 飢餓、發熱 各類檢查 常見 天門冬氨酸氨基轉移酶升高、丙氨酸氨基轉移酶升高、陰離子間隙升高、淋巴細胞計數下降、維生素D下降 不常見 血鉀升高、血甘油三酯升高、心電圖異常、低密度脂蛋白升高、凝血酶原時間延長、白細胞計數升高、體重增加、體重減少\n兒童族群 以苯丁酸甘油酯長期治療下，兒童病人報告的不良反應比成年病人多，包括上腹痛（3/49名兒童[6.1%] 比 1/51名成人[2.0%]）和陰離子間隙升高（2/49名兒童[4.1%] 比 0/51名成人[0%]）。 另外一項長期（24個月）、無對照、開放標籤之臨床試驗評估了16名2月齡以下的UCDs病人和10名2月齡至＜2歲的UCDs兒科病人接受本品治療的安全性。2月齡以下病人的中位暴露時長為10個月（從2個月到20個月不等），2月齡至＜2歲病人的中位暴露時長為9個月（從0.2個月到20.3個月不等）。不良反應摘要如下表。 表2. 2 月齡以下病人的不良反應列表 系統器官分類 首選術語 總計 (16人) 血液及淋巴系統疾病 2 (12.5%) 貧血 1 (6.3%) 血小板增多症 1 (6.3%) 代謝及營養類疾病 1 (6.3%) 攝食量減少 1 (6.3%) 胃腸系統疾病 3 (18.8%) 腹瀉 2 (12.5%) 便秘 1 (6.3%) 胃腸脹氣 1 (6.3%) 胃食道逆流 1 (6.3%) 皮膚及皮下組織類疾病 3(18.8%) 皮疹 3(18.8%) 各類檢查 4 (25%) 氨基酸濃度降低 1 (6.3%) γ-谷氨醯轉移酶升高 1 (6.3%) 肝酶升高 1 (6.3%) 轉氨酶升高 1 (6.3%) 表3. 2 月齡至＜2歲病人的不良反應列表 系統器官分類 首選術語 總計 (10人) 胃腸系統疾病 2 (20%) 便秘 1 (10%) 腹瀉 1 (10%) 皮膚及皮下組織類疾病 2 (20%) 濕疹 1 (10%) 指甲起脊 1 (10%) 皮疹 1 (10%)",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "8.2",
+          "parent_id": "8",
+          "level": 2,
+          "number": "8.2",
+          "title": "臨床試驗經驗",
+          "title_html": "臨床試驗經驗",
+          "path": [
+            "副作用/不良反應",
+            "臨床試驗經驗"
+          ],
+          "content_text": "4項短期臨床試驗和3項長期臨床試驗中，評估了具有CPS、OTC、ASS、ASL、ARG或HHH缺乏症的114名UCDs病人{65名成人和49名兒童(2月齡至17歲)}之藥物暴露不良反應，其中90名病人完成12個月治療（中位暴露時長 = 51周）。 治療開始時，可能發生腹痛、噁心、腹瀉及/或頭痛；隨著治療繼續，這些反應通常會在數日內消失。苯丁酸甘油酯治療期間最常見（＞5%）的不良反應報告包括腹瀉、胃腸脹氣和頭痛（各8.8%）；食慾下降（7.0%）、嘔吐（6.1%）；以及疲乏、噁心和皮膚氣味異常（各5.3%）。 一項臨床試驗評估了其他不良反應，研究納入了16名2月齡以下的UCDs病人。中位暴露時間為10個月（從2個月至20個月不等）。",
+          "content_html": "<p style=\"margin-left:36.0pt;\"><strong>4項短期臨床試驗和3項長期臨床試驗中，評估了具有CPS、OTC、ASS、ASL、ARG或HHH缺乏症的114名UCDs病人{65名成人和49名兒童(2月齡至17歲)}之藥物暴露不良反應，其中90名病人完成12個月治療（中位暴露時長 = 51周）。</strong></p><p style=\"margin-left:36.0pt;\">&nbsp;</p><p style=\"margin-left:36.0pt;\"><strong>治療開始時，可能發生腹痛、噁心、腹瀉及/或頭痛；隨著治療繼續，這些反應通常會在數日內消失。苯丁酸甘油酯治療期間最常見（＞5%）的不良反應報告包括腹瀉、胃腸脹氣和頭痛（各8.8%）；食慾下降（7.0%）、嘔吐（6.1%）；以及疲乏、噁心和皮膚氣味異常（各5.3%）。</strong></p><p style=\"margin-left:36.0pt;\"><strong>一項臨床試驗評估了其他不良反應，研究納入了16名2月齡以下的UCDs病人。中位暴露時間為10個月（從2個月至20個月不等）。</strong></p>",
+          "search_text": "8.2\n臨床試驗經驗\n4項短期臨床試驗和3項長期臨床試驗中，評估了具有CPS、OTC、ASS、ASL、ARG或HHH缺乏症的114名UCDs病人{65名成人和49名兒童(2月齡至17歲)}之藥物暴露不良反應，其中90名病人完成12個月治療（中位暴露時長 = 51周）。 治療開始時，可能發生腹痛、噁心、腹瀉及/或頭痛；隨著治療繼續，這些反應通常會在數日內消失。苯丁酸甘油酯治療期間最常見（＞5%）的不良反應報告包括腹瀉、胃腸脹氣和頭痛（各8.8%）；食慾下降（7.0%）、嘔吐（6.1%）；以及疲乏、噁心和皮膚氣味異常（各5.3%）。 一項臨床試驗評估了其他不良反應，研究納入了16名2月齡以下的UCDs病人。中位暴露時間為10個月（從2個月至20個月不等）。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "8.3",
+          "parent_id": "8",
+          "level": 2,
+          "number": "8.3",
+          "title": "上市後經驗",
+          "title_html": "上市後經驗",
+          "path": [
+            "副作用/不良反應",
+            "上市後經驗"
+          ],
+          "content_text": "藥品核准後，通報疑似不良反應很重要。這有利於持續監測藥品的獲益/風險平衡。醫護專業人員應向全國不良反應通報系統報告任何疑似不良反應。",
+          "content_html": "<p style=\"margin-left:36.0pt;\"><span style=\"color:black;\"><strong>藥品核准後，通報疑似不良反應很重要。這有利於持續監測藥品的獲益/風險平衡。醫護專業人員應向全國不良反應通報系統報告任何疑似不良反應。</strong></span></p>",
+          "search_text": "8.3\n上市後經驗\n藥品核准後，通報疑似不良反應很重要。這有利於持續監測藥品的獲益/風險平衡。醫護專業人員應向全國不良反應通報系統報告任何疑似不良反應。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "9",
+          "parent_id": null,
+          "level": 1,
+          "number": "9",
+          "title": "過量",
+          "title_html": "過量",
+          "path": [
+            "過量"
+          ],
+          "content_text": "苯丁酸甘油酯的活性代謝物PAA與神經毒性的病徵和症狀相關（參見第5節），用藥過量病人體內會累積PAA。在用藥過量的情況下應中止藥品，並監測病人是否出現不良反應的任何病徵或症狀。",
+          "content_html": "<p style=\"margin-left:36.0pt;\"><span style=\"color:black;\"><strong>苯丁酸甘油酯的活性代謝物PAA與神經毒性的病徵和症狀相關（參見第5節），用藥過量病人體內會累積PAA。在用藥過量的情況下應中止藥品，並監測病人是否出現不良反應的任何病徵或症狀。</strong></span></p>",
+          "search_text": "9\n過量\n苯丁酸甘油酯的活性代謝物PAA與神經毒性的病徵和症狀相關（參見第5節），用藥過量病人體內會累積PAA。在用藥過量的情況下應中止藥品，並監測病人是否出現不良反應的任何病徵或症狀。",
+          "images": [],
+          "style": {
+            "border": true,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "10",
+          "parent_id": null,
+          "level": 1,
+          "number": "10",
+          "title": "藥理特性",
+          "title_html": "藥理特性",
+          "path": [
+            "藥理特性"
+          ],
+          "content_text": "藥理分類：其他消化道及代謝類製劑，各種消化道及代謝類製劑，ATC代碼A16AX09。",
+          "content_html": "<p style=\"margin-left:36.0pt;\"><span style=\"color:black;\">藥理分類：其他消化道及代謝類製劑，各種消化道及代謝類製劑，ATC代碼A16AX09。</span></p>",
+          "search_text": "10\n藥理特性\n藥理分類：其他消化道及代謝類製劑，各種消化道及代謝類製劑，ATC代碼A16AX09。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "10.1",
+          "parent_id": "10",
+          "level": 2,
+          "number": "10.1",
+          "title": "作用機轉",
+          "title_html": "作用機轉",
+          "path": [
+            "藥理特性",
+            "作用機轉"
+          ],
+          "content_text": "苯丁酸甘油酯是一種氮結合劑。它是一個含有3個PBA分子(連結在甘油主鍵)的甘油三酯。 UCDs是遺傳性疾病，缺乏從氨（NH3，NH4+）合成尿素所必需的酶或轉運蛋白。這些酶或轉運蛋白的缺乏導致病人的血液和大腦中累積毒性濃度的氨。苯丁酸甘油酯經胰腺酶(pancreatic lipase)水解產生PBA，PBA經β氧化轉化為PAA，PAA是苯丁酸甘油酯的活性成分。PAA在肝臟和腎臟內通過乙醯化結合穀氨醯胺（含有2分子氮），形成PAGN，然後經腎臟排泄。如尿素一樣，PAGN含有2分子氮，為廢氮排泄提供了替代途徑。",
+          "content_html": "<p style=\"margin-left:54.0pt;\"><span style=\"color:black;\">苯丁酸甘油酯是一種氮結合劑。它是一個含有3個PBA分子(連結在甘油主鍵)的甘油三酯。</span></p><p style=\"margin-left:54.0pt;\">&nbsp;</p><p style=\"margin-left:54.0pt;\"><span style=\"color:black;\">UCDs是遺傳性疾病，缺乏從氨（NH<sub>3</sub>，NH<sub>4</sub><sup>+</sup>）合成尿素所必需的酶或轉運蛋白。這些酶或轉運蛋白的缺乏導致病人的血液和大腦中累積毒性濃度的氨。苯丁酸甘油酯經胰腺酶(pancreatic lipase)水解產生PBA，PBA經β氧化轉化為PAA，PAA是苯丁酸甘油酯的活性成分。PAA在肝臟和腎臟內通過乙醯化結合穀氨醯胺（含有2分子氮），形成PAGN，然後經腎臟排泄。如尿素一樣，PAGN含有2分子氮，為廢氮排泄提供了替代途徑。</span></p>",
+          "search_text": "10.1\n作用機轉\n苯丁酸甘油酯是一種氮結合劑。它是一個含有3個PBA分子(連結在甘油主鍵)的甘油三酯。 UCDs是遺傳性疾病，缺乏從氨（NH3，NH4+）合成尿素所必需的酶或轉運蛋白。這些酶或轉運蛋白的缺乏導致病人的血液和大腦中累積毒性濃度的氨。苯丁酸甘油酯經胰腺酶(pancreatic lipase)水解產生PBA，PBA經β氧化轉化為PAA，PAA是苯丁酸甘油酯的活性成分。PAA在肝臟和腎臟內通過乙醯化結合穀氨醯胺（含有2分子氮），形成PAGN，然後經腎臟排泄。如尿素一樣，PAGN含有2分子氮，為廢氮排泄提供了替代途徑。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "10.2",
+          "parent_id": "10",
+          "level": 2,
+          "number": "10.2",
+          "title": "藥效藥理特性",
+          "title_html": "藥效藥理特性",
+          "path": [
+            "藥理特性",
+            "藥效藥理特性"
+          ],
+          "content_text": "藥理學 以病人從苯丁酸鈉轉換為苯丁酸甘油酯的數項試驗匯總分析顯示，苯丁酸甘油酯與苯丁酸鈉治療期間，氨AUC0-24h分別為774.11和991.19 [(micromol/L)*h]（n=80，幾何平均值比為0.84；95%信賴區間為0.740，0.949）。 心臟電生理學 (Cardiac electrophysiology) 一項隨機、包含安慰劑和活性對照組（moxifloxacin 400 mg）、分為4個治療組的交叉試驗評估了57名健康受試者接受苯丁酸甘油酯13.2 g/day和19.8 g/day （分別約為每日最高建議劑量的69%和104%）多次給藥對QTc間期的作用。根據苯丁酸甘油酯的個體校正方法（QTcI）的最大安慰劑調整、基線校正QTc，單側95% CI的上限低於10 ms，苯丁酸甘油酯沒有QT/QTc延長作用。因活性對照組moxifloxacin具有明顯延長QTc的作用，依此確認測定分析具有靈敏度。",
+          "content_html": "<p style=\"margin-left:54.0pt;\"><span style=\"color:black;\"><i><u>藥理學</u></i></span></p><p style=\"margin-left:54.0pt;\"><span style=\"color:black;\">以病人從苯丁酸鈉轉換為苯丁酸甘油酯的數項試驗匯總分析顯示，苯丁酸甘油酯與苯丁酸鈉治療期間，氨AUC<sub>0-24h</sub>分別為774.11和991.19 [(micromol/L)*h]（n=80，幾何平均值比為0.84；95%信賴區間為0.740，0.949）。</span></p><p style=\"margin-left:54.0pt;\">&nbsp;</p><p style=\"margin-left:54.0pt;\"><span style=\"color:black;\"><i><u>心臟電生理學 (Cardiac electrophysiology)</u></i></span></p><p style=\"margin-left:54.0pt;\"><span style=\"color:black;\">一項隨機、包含安慰劑和活性對照組（moxifloxacin 400 mg）、分為4個治療組的交叉試驗評估了57名健康受試者接受苯丁酸甘油酯13.2 g/day和19.8 g/day&nbsp;（分別約為每日最高建議劑量的69%和104%）多次給藥對QTc間期的作用。根據苯丁酸甘油酯的個體校正方法（QTcI）的最大安慰劑調整、基線校正QTc，單側95% CI的上限低於10 ms，苯丁酸甘油酯沒有QT/QTc延長作用。因活性對照組moxifloxacin具有明顯延長QTc的作用，依此確認測定分析具有靈敏度。</span></p>",
+          "search_text": "10.2\n藥效藥理特性\n藥理學 以病人從苯丁酸鈉轉換為苯丁酸甘油酯的數項試驗匯總分析顯示，苯丁酸甘油酯與苯丁酸鈉治療期間，氨AUC0-24h分別為774.11和991.19 [(micromol/L)*h]（n=80，幾何平均值比為0.84；95%信賴區間為0.740，0.949）。 心臟電生理學 (Cardiac electrophysiology) 一項隨機、包含安慰劑和活性對照組（moxifloxacin 400 mg）、分為4個治療組的交叉試驗評估了57名健康受試者接受苯丁酸甘油酯13.2 g/day和19.8 g/day （分別約為每日最高建議劑量的69%和104%）多次給藥對QTc間期的作用。根據苯丁酸甘油酯的個體校正方法（QTcI）的最大安慰劑調整、基線校正QTc，單側95% CI的上限低於10 ms，苯丁酸甘油酯沒有QT/QTc延長作用。因活性對照組moxifloxacin具有明顯延長QTc的作用，依此確認測定分析具有靈敏度。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "10.3",
+          "parent_id": "10",
+          "level": 2,
+          "number": "10.3",
+          "title": "臨床前安全性資料",
+          "title_html": "臨床前安全性資料",
+          "path": [
+            "藥理特性",
+            "臨床前安全性資料"
+          ],
+          "content_text": "基因毒性 苯丁酸甘油酯(Glycerol phenylbutyrate)在體外(細菌基因突變、哺乳類細胞染色體變異)及體內(大鼠骨髓微核)試驗中結果為陰性。 致癌性 在2年致癌性試驗中，對雄性及雌性大鼠每天分別口服給予0.65及0.9 g/kg/day(以合併PBA及PAA的AUC為基礎換算，相當於最高成人人體建議劑量6.87 ml/m2/day的4.7及8.4倍; 或相當於最高小兒建議劑量 7.45 ml/m2/day的3 及5.5倍) 的劑量下，觀察到胰腺腺泡細胞腺瘤、上皮癌以及腺瘤或上皮癌合併的發生率升高，且具有統計學顯著差異。另外在雌性大鼠中下也觀察到甲狀腺濾泡細胞腺瘤、甲狀腺濾泡細胞癌及合併腺瘤/癌，腎上腺皮質合併腺瘤/癌，頸部神經鞘瘤、子宮內膜間質息肉及合併息肉/肉瘤的發生率升高。 在26週致癌試驗中， 對Tg.rasH2小鼠每天口服給予最高達1 g/kg/day，並未觀察到任何致癌性。 生育力受損 在一項生育力試驗中，對大鼠每天口服給予0.65, 0.9, 1.2 g/kg/day，在1.2 g/kg/day (以合併PBA及PAA的血漿藥物濃度-時間曲線下面積 [AUC]為基礎換算，相當於最高成人人體建議劑量6.87ml/m2/day的7倍)時，觀察到母體毒性、雄性生殖力受損、及無法存活的胚胎數量變高。",
+          "content_html": "<p style=\"margin-left:54.0pt;\"><span style=\"color:black;\">基因毒性</span></p><p style=\"margin-left:54.0pt;\"><span style=\"color:black;\">苯丁酸甘油酯</span>(Glycerol phenylbutyrate)在體外(細菌基因突變、哺乳類細胞染色體變異)及體內(大鼠骨髓微核)試驗中結果為陰性。</p><p style=\"margin-left:54.0pt;\">&nbsp;</p><p style=\"margin-left:54.0pt;\"><span style=\"color:black;\"><u>致癌性</u></span></p><p style=\"margin-left:54.0pt;\"><span style=\"color:black;\">在2年致癌性試驗中，對雄性及雌性大鼠每天分別口服給予0.65及0.9 g/kg/day(以合併PBA及PAA的AUC為基礎換算，相當於最高成人人體建議劑量6.87 ml/m<sup>2</sup>/day的4.7及8.4倍;&nbsp;或相當於最高小兒建議劑量 7.45 ml/m<sup>2</sup>/day的3&nbsp;及5.5倍)&nbsp;的劑量下，觀察到胰腺腺泡細胞腺瘤、上皮癌以及腺瘤或上皮癌合併的發生率升高，且具有統計學顯著差異。另外在雌性大鼠中下也觀察到甲狀腺濾泡細胞腺瘤、甲狀腺濾泡細胞癌及合併腺瘤/癌，腎上腺皮質合併腺瘤/癌，頸部神經鞘瘤、子宮內膜間質息肉及合併息肉/肉瘤的發生率升高。</span></p><p style=\"margin-left:54.0pt;\">在26週致癌試驗中， 對Tg.rasH2小鼠每天口服給予最高達1 g/kg/day，並未觀察到任何致癌性。</p><p style=\"margin-left:54.0pt;\">&nbsp;</p><p style=\"margin-left:54.0pt;\"><span style=\"color:black;\"><u>生育力受損</u></span></p><p style=\"margin-left:54.0pt;\"><span style=\"color:black;\">在一項生育力試驗中，對大鼠每天口服給予0.65, 0.9, 1.2 g/kg/day，在1.2 g/kg/day (以合併PBA及PAA的血漿藥物濃度-時間曲線下面積 [AUC]為基礎換算，相當於最高成人人體建議劑量6.87ml/m<sup>2</sup>/day的7倍)時，觀察到母體毒性、雄性生殖力受損、及無法存活的胚胎數量變高。</span></p>",
+          "search_text": "10.3\n臨床前安全性資料\n基因毒性 苯丁酸甘油酯(Glycerol phenylbutyrate)在體外(細菌基因突變、哺乳類細胞染色體變異)及體內(大鼠骨髓微核)試驗中結果為陰性。 致癌性 在2年致癌性試驗中，對雄性及雌性大鼠每天分別口服給予0.65及0.9 g/kg/day(以合併PBA及PAA的AUC為基礎換算，相當於最高成人人體建議劑量6.87 ml/m2/day的4.7及8.4倍; 或相當於最高小兒建議劑量 7.45 ml/m2/day的3 及5.5倍) 的劑量下，觀察到胰腺腺泡細胞腺瘤、上皮癌以及腺瘤或上皮癌合併的發生率升高，且具有統計學顯著差異。另外在雌性大鼠中下也觀察到甲狀腺濾泡細胞腺瘤、甲狀腺濾泡細胞癌及合併腺瘤/癌，腎上腺皮質合併腺瘤/癌，頸部神經鞘瘤、子宮內膜間質息肉及合併息肉/肉瘤的發生率升高。 在26週致癌試驗中， 對Tg.rasH2小鼠每天口服給予最高達1 g/kg/day，並未觀察到任何致癌性。 生育力受損 在一項生育力試驗中，對大鼠每天口服給予0.65, 0.9, 1.2 g/kg/day，在1.2 g/kg/day (以合併PBA及PAA的血漿藥物濃度-時間曲線下面積 [AUC]為基礎換算，相當於最高成人人體建議劑量6.87ml/m2/day的7倍)時，觀察到母體毒性、雄性生殖力受損、及無法存活的胚胎數量變高。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "11",
+          "parent_id": null,
+          "level": 1,
+          "number": "11",
+          "title": "藥物動力學特性",
+          "title_html": "藥物動力學特性",
+          "path": [
+            "藥物動力學特性"
+          ],
+          "content_text": "吸收 苯丁酸甘油酯是PBA的前驅藥物(pro-drug)。口服後，胰腺酶在消化道內將PBA從甘油主鏈上釋放出來。苯丁酸甘油酯中的PBA經由β-氧化作用進一步轉化為PAA。 健康空腹成人受試者單次口服2.9 ml/m2劑量的苯丁酸甘油酯後，PBA、PAA和PAGN分別在2 h、4 h和4 h後達到最高血中濃度。單次給予苯丁酸甘油酯後，在22名受試者中，15名受試者在第一個給藥後採樣時間（0.25 h）可定量檢測PBA的藥物血中濃度。PBA、PAA和PAGN的平均最高濃度（Cmax）分別為37.0 mcg/ml、14.9 mcg/ml和30.2 mcg/ml。健康受試者的血漿中測不到未分解的苯丁酸甘油酯。 PAA、PBA和PAGN在健康受試者體內的全身暴露量隨劑量增加而升高。給予4 ml苯丁酸甘油酯3日（一日三次[TID]）後，PBA和PAA的平均Cmax和AUC分別為66 mcg/ml和930 mcg•h/ml以及28 mcg/ml和942 mcg•h/ml。在同一試驗中，給予6 ml苯丁酸甘油酯3日（TID）後，PBA和PAA的平均Cmax和AUC分別為100 mcg/ml和1,400 mcg•h/ml以及65 mcg/ml和2,064 mcg•h/ml。 在接受多劑量苯丁酸甘油酯治療的UCDs成年病人中，PBA、PAA和PAGN分別在一日內首次給藥後的8 h、12 h和10 h達到穩定狀態最高血中濃度（Cmax,ss）。UCDs病人的血漿中測不到未分解的苯丁酸甘油酯。 群體藥物動力學模型和給藥劑量模擬結果顯示，口服苯丁酸甘油酯後，PBA進入血液循環的速度較苯丁酸鈉約慢70-75%，此模型同時顯示體表面積是影響PAA清除率變異性的最顯著協變量。 分佈 在體外，14C標記的代謝物PBA和PAA於人體血漿蛋白結合程度分別為80.6%至98.0%（超過1-250 mcg/ml）和37.1%至65.6%（超過5-500 mcg/ml）。PAGN的蛋白結合率為7%至12%，未觀察到濃度效應。 生物轉化 口服給藥後，胰腺酶水解苯丁酸甘油酯並釋出PBA。PBA經過β氧化作用形成PAA，PAA在肝臟和腎臟內通過酶苯乙醯輔酶A：L-穀氨醯胺-N-乙醯轉移酶與穀氨醯胺結合，形成PAGN。PAGN隨後從尿液排出。 隨著劑量提高和肝功能不全的嚴重程度提高，血漿PAA/PAGN比值提高，顯示PAA與穀氨醯胺形成PAGN的接合作用達到飽和。 健康受試者給予4 ml、6 ml和9 ml三日（每日3次）後，PAA與PAGN的平均AUC0-23h比值分別為1、1.25和1.6。一項單獨試驗顯示，在肝功能不全（Child-Pugh B和C）病人中，給藥劑量6 ml和9 ml（每日兩次）的所有病人，其PAA/PAGN比值的平均值範圍為0.96至1.28，給藥劑量9 ml（每日兩次）的病人則為1.18至3.19。 在體外實驗中，脂酶對苯丁酸甘油酯的活性按照降冪排序如下：胰腺甘油三酯脂肪酶(pancreatic triglyceride lipase)、羧酸酯脂肪酶(carboxyl ester lipase)和胰脂肪酶相關蛋白2 (paceatic lipase-related protein 2)。此外，苯丁酸甘油酯在體外會被人血漿中的酯酶水解。在這些體外實驗中，苯丁酸甘油酯完全消失不會產生等莫耳當量的PBA，表示有單酯或雙酯代謝物形成。但尚未研究在人體中是否有單酯或雙酯的形成。 排除 在穩定狀態時，成人UCDs病人與兒童UCDs病人體內以PAGN形式排除的劑量占給藥PBA的平均（SD）百分比分別約為68.9%（17.2）和66.4%（23.9）。PAA和PBA是次要尿液代謝產物，占PBA給藥劑量的百分比＜1%。\n特殊族群 肝功能不全 一項針對臨床代償性肝硬化和肝性腦病變（Child-Pugh B 和C）病人所作的試驗顯示，6 ml苯丁酸甘油酯（每日兩次）給藥後，PAA的平均Cmax為144 mcg/ml（範圍：14-358 mcg/ml），9 ml苯丁酸甘油酯（每日兩次）給藥後，PAA的平均Cmax為292 mcg/ml（範圍：57-655 mcg/ml）。給予6 ml（每日兩次）的所有病人的PAA/PAGN比值的平均值範圍為0.96-1.28，給予9 ml（每日兩次）的病人為1.18-3.19。多次給藥後，PAA濃度＞200 mcg/L，且PAA/PAGN血漿濃度比值高於2.5。 綜合這些數據顯示，重度肝功能不全病人將PAA轉化為PAGN的能力受損，血漿PAA/PAGN比值＞2.5被認為是具有PAA濃度升高風險的病人。 腎功能不全 尚未研究苯丁酸甘油酯在腎功能不全（包括終末期腎臟疾病（ESRD）或接受血液透析）病人體內的藥物動力學。 性別 在健康成人受試者中，觀察到所有代謝物均有性別差異效應，在給藥劑量濃度下，女性體內所有代謝物的血中濃度通常高於男性。給予4 ml和6 ml（每日三次）3日後，女性受試者體內PAA的平均Cmax較男性受試者分別高出51%和120%。女性PAA的劑量歸一化平均AUC0-23h較男性高出108%。但無論病人性別如何，都必須根據個別UCDs病人的特定代謝需求和殘留酶活性調整給藥劑量。 兒童族群 群體藥物動力學模型和給藥模擬結果顯示，體表面積是影響PAA清除率變異性的最顯著協變量。對於年齡≤2歲、3-5歲、6-11歲和12-17歲的UCDs病人，PAA清除率分別為7.1 L/h、10.9 L/h、16.4 L/h和24.4 L/h。在2月齡以下的16名嬰兒UCDs病人中，PAA清除率為3.8 L/h。7名嬰兒病人（2月齡至＜2歲）接受本品治療12個月，治療期間的PAA、PBA和PAGN濃度未提高，這些病人的PAA、PBA和PAGN總體中位濃度與較大年齡組兒童觀察到的濃度相似。 出生至＜2月齡UCDs病人的PAA/PAGN的平均峰值比（平均值：1.65；範圍0.14-7.07）高於2月齡至＜2歲的UCDs病人（平均值0.59；範圍0.17-1.21）。＜2月齡受試者中未見PAA毒性。",
+          "content_html": "<p style=\"margin-left:36.0pt;\"><span style=\"color:black;\"><u>吸收</u></span></p><p style=\"margin-left:36.0pt;\">&nbsp;</p><p style=\"margin-left:36.0pt;\"><span style=\"color:black;\">苯丁酸甘油酯是PBA的前驅藥物(pro-drug)。口服後，胰腺酶在消化道內將PBA從甘油主鏈上釋放出來。苯丁酸甘油酯中的PBA經由β-氧化作用進一步轉化為PAA。</span></p><p style=\"margin-left:36.0pt;\">&nbsp;</p><p style=\"margin-left:36.0pt;\"><span style=\"color:black;\">健康空腹成人受試者單次口服2.9 ml/m<sup>2</sup>劑量的苯丁酸甘油酯後，PBA、PAA和PAGN分別在2 h、4 h和4 h後達到最高血中濃度。單次給予苯丁酸甘油酯後，在22名受試者中，15名受試者在第一個給藥後採樣時間（0.25 h）可定量檢測PBA的藥物血中濃度。PBA、PAA和PAGN的平均最高濃度（C<sub>max</sub>）分別為37.0 mcg/ml、14.9 mcg/ml和30.2 mcg/ml。健康受試者的血漿中測不到未分解的苯丁酸甘油酯。</span></p><p style=\"margin-left:36.0pt;\">&nbsp;</p><p style=\"margin-left:36.0pt;\"><span style=\"color:black;\">PAA、PBA和PAGN在健康受試者體內的全身暴露量隨劑量增加而升高。給予4 ml苯丁酸甘油酯3日（一日三次[TID]）後，PBA和PAA的平均C<sub>max</sub>和AUC分別為66 mcg/ml和930 mcg•h/ml以及28 mcg/ml和942 mcg•h/ml。在同一試驗中，給予6 ml苯丁酸甘油酯3日（TID）後，PBA和PAA的平均C<sub>max</sub>和AUC分別為100 mcg/ml和1,400 mcg•h/ml以及65 mcg/ml和2,064 mcg•h/ml。</span></p><p style=\"margin-left:36.0pt;\">&nbsp;</p><p style=\"margin-left:36.0pt;\"><span style=\"color:black;\">在接受多劑量苯丁酸甘油酯治療的UCDs成年病人中，PBA、PAA和PAGN分別在一日內首次給藥後的8 h、12 h和10 h達到穩定狀態最高血中濃度（C<sub>max,ss</sub>）。UCDs病人的血漿中測不到未分解的苯丁酸甘油酯。</span></p><p style=\"margin-left:36.0pt;\">&nbsp;</p><p style=\"margin-left:36.0pt;\"><span style=\"color:black;\">群體藥物動力學模型和給藥劑量模擬結果顯示，口服苯丁酸甘油酯後，PBA進入血液循環的速度較苯丁酸鈉約慢70-75%，此模型同時顯示體表面積是影響PAA清除率變異性的最顯著協變量。</span></p><p style=\"margin-left:36.0pt;\">&nbsp;</p><p style=\"margin-left:36.0pt;\"><span style=\"color:black;\"><u>分佈</u></span></p><p style=\"margin-left:36.0pt;\"><span style=\"color:black;\">在<i>體外</i>，<sup>14</sup>C標記的代謝物PBA和PAA於人體血漿蛋白結合程度分別為80.6%至98.0%（超過1-250 mcg/ml）和37.1%至65.6%（超過5-500 mcg/ml）。PAGN的蛋白結合率為7%至12%，未觀察到濃度效應。</span></p><p style=\"margin-left:36.0pt;\">&nbsp;</p><p style=\"margin-left:36.0pt;\"><span style=\"color:black;\"><u>生物轉化</u></span></p><p style=\"margin-left:36.0pt;\"><span style=\"color:black;\">口服給藥後，胰腺酶水解苯丁酸甘油酯並釋出PBA。PBA經過β氧化作用形成PAA，PAA在肝臟和腎臟內通過酶苯乙醯輔酶A：L-穀氨醯胺-N-乙醯轉移酶與穀氨醯胺結合，形成PAGN。PAGN隨後從尿液排出。</span></p><p style=\"margin-left:36.0pt;\">&nbsp;</p><p style=\"margin-left:36.0pt;\"><span style=\"color:black;\">隨著劑量提高和肝功能不全的嚴重程度提高，血漿PAA/PAGN比值提高，顯示PAA與穀氨醯胺形成PAGN的接合作用達到飽和。</span></p><p style=\"margin-left:36.0pt;\">&nbsp;</p><p style=\"margin-left:36.0pt;\"><span style=\"color:black;\">健康受試者給予4 ml、6 ml和9 ml三日（每日3次）後，PAA與PAGN的平均AUC<sub>0-23h</sub>比值分別為1、1.25和1.6。一項單獨試驗顯示，在肝功能不全（Child-Pugh B和C）病人中，給藥劑量6 ml和9 ml（每日兩次）的所有病人，其PAA/PAGN比值的平均值範圍為0.96至1.28，給藥劑量9 ml（每日兩次）的病人則為1.18至3.19。</span></p><p style=\"margin-left:36.0pt;\">&nbsp;</p><p style=\"margin-left:36.0pt;\"><span style=\"color:black;\">在<i>體外</i>實驗中，脂酶對苯丁酸甘油酯的活性按照降冪排序如下：胰腺甘油三酯脂肪酶(pancreatic triglyceride lipase)、羧酸酯脂肪酶(carboxyl ester lipase)和胰脂肪酶相關蛋白2 (paceatic lipase-related protein 2)。此外，苯丁酸甘油酯在<i>體外</i>會被人血漿中的酯酶水解。在這些<i>體外</i>實驗中，苯丁酸甘油酯完全消失不會產生等莫耳當量的PBA，表示有單酯或雙酯代謝物形成。但尚未研究在人體中是否有單酯或雙酯的形成。</span></p><p style=\"margin-left:36.0pt;\">&nbsp;</p><p style=\"margin-left:36.0pt;\"><span style=\"color:black;\"><u>排除</u></span></p><p style=\"margin-left:36.0pt;\"><span style=\"color:black;\">在穩定狀態時，成人UCDs病人與兒童UCDs病人體內以PAGN形式排除的劑量占給藥PBA的平均（SD）百分比分別約為68.9%（17.2）和66.4%（23.9）。PAA和PBA是次要尿液代謝產物，占PBA給藥劑量的百分比＜1%。</span></p>\n<p style=\"margin-left:36.0pt;\"><span style=\"color:black;\"><u>特殊族群</u></span></p><p style=\"margin-left:36.0pt;\">&nbsp;</p><p style=\"margin-left:36.0pt;\"><span style=\"color:black;\"><i><u>肝功能不全</u></i></span></p><p style=\"margin-left:36.0pt;\"><span style=\"color:black;\">一項針對臨床代償性肝硬化和肝性腦病變（Child-Pugh B&nbsp;和C）病人所作的試驗顯示，6 ml苯丁酸甘油酯（每日兩次）給藥後，PAA的平均C<sub>max</sub>為144 mcg/ml（範圍：14-358 mcg/ml），9 ml苯丁酸甘油酯（每日兩次）給藥後，PAA的平均C<sub>max</sub>為292 mcg/ml（範圍：57-655 mcg/ml）。給予6 ml（每日兩次）的所有病人的PAA/PAGN比值的平均值範圍為0.96-1.28，給予9 ml（每日兩次）的病人為1.18-3.19。多次給藥後，PAA濃度＞200 mcg/L，且PAA/PAGN血漿濃度比值高於2.5。</span></p><p style=\"margin-left:36.0pt;\">&nbsp;</p><p style=\"margin-left:36.0pt;\"><span style=\"color:black;\">綜合這些數據顯示，重度肝功能不全病人將PAA轉化為PAGN的能力受損，血漿PAA/PAGN比值＞2.5被認為是具有PAA濃度升高風險的病人。</span></p><p style=\"margin-left:36.0pt;\">&nbsp;</p><p style=\"margin-left:36.0pt;\"><span style=\"color:black;\"><i><u>腎功能不全</u></i></span></p><p style=\"margin-left:36.0pt;\"><span style=\"color:black;\">尚未研究苯丁酸甘油酯在腎功能不全（包括終末期腎臟疾病（ESRD）或接受血液透析）病人體內的藥物動力學。</span></p><p style=\"margin-left:36.0pt;\">&nbsp;</p><p style=\"margin-left:36.0pt;\"><span style=\"color:black;\"><i><u>性別</u></i></span></p><p style=\"margin-left:36.0pt;\"><span style=\"color:black;\">在健康成人受試者中，觀察到所有代謝物均有性別差異效應，在給藥劑量濃度下，女性體內所有代謝物的血中濃度通常高於男性。給予4 ml和6 ml（每日三次）3日後，女性受試者體內PAA的平均C<sub>max</sub>較男性受試者分別高出51%和120%。女性PAA的劑量歸一化平均AUC<sub>0-23h</sub>較男性高出108%。但無論病人性別如何，都必須根據個別UCDs病人的特定代謝需求和殘留酶活性調整給藥劑量。</span></p><p style=\"margin-left:36.0pt;\">&nbsp;</p><p style=\"margin-left:36.0pt;\"><span style=\"color:black;\"><i><u>兒童族群</u></i></span></p><p style=\"margin-left:36.0pt;\"><span style=\"color:black;\">群體藥物動力學模型和給藥模擬結果顯示，體表面積是影響PAA清除率變異性的最顯著協變量。對於年齡≤2歲、3-5歲、6-11歲和12-17歲的UCDs病人，PAA清除率分別為7.1 L/h、10.9 L/h、16.4 L/h和24.4 L/h。在2月齡以下的16名嬰兒UCDs病人中，PAA清除率為3.8 L/h。7名嬰兒病人（2月齡至＜2歲）接受本品治療12個月，治療期間的PAA、PBA和PAGN濃度未提高，這些病人的PAA、PBA和PAGN總體中位濃度與較大年齡組兒童觀察到的濃度相似。</span></p><p style=\"margin-left:36.0pt;\">&nbsp;</p><p style=\"margin-left:36.0pt;\"><span style=\"color:black;\">出生至＜2月齡UCDs病人的PAA/PAGN的平均峰值比（平均值：1.65；範圍0.14-7.07）高於2月齡至＜2歲的UCDs病人（平均值0.59；範圍0.17-1.21）。＜2月齡受試者中未見PAA毒性。</span></p>",
+          "search_text": "11\n藥物動力學特性\n吸收 苯丁酸甘油酯是PBA的前驅藥物(pro-drug)。口服後，胰腺酶在消化道內將PBA從甘油主鏈上釋放出來。苯丁酸甘油酯中的PBA經由β-氧化作用進一步轉化為PAA。 健康空腹成人受試者單次口服2.9 ml/m2劑量的苯丁酸甘油酯後，PBA、PAA和PAGN分別在2 h、4 h和4 h後達到最高血中濃度。單次給予苯丁酸甘油酯後，在22名受試者中，15名受試者在第一個給藥後採樣時間（0.25 h）可定量檢測PBA的藥物血中濃度。PBA、PAA和PAGN的平均最高濃度（Cmax）分別為37.0 mcg/ml、14.9 mcg/ml和30.2 mcg/ml。健康受試者的血漿中測不到未分解的苯丁酸甘油酯。 PAA、PBA和PAGN在健康受試者體內的全身暴露量隨劑量增加而升高。給予4 ml苯丁酸甘油酯3日（一日三次[TID]）後，PBA和PAA的平均Cmax和AUC分別為66 mcg/ml和930 mcg•h/ml以及28 mcg/ml和942 mcg•h/ml。在同一試驗中，給予6 ml苯丁酸甘油酯3日（TID）後，PBA和PAA的平均Cmax和AUC分別為100 mcg/ml和1,400 mcg•h/ml以及65 mcg/ml和2,064 mcg•h/ml。 在接受多劑量苯丁酸甘油酯治療的UCDs成年病人中，PBA、PAA和PAGN分別在一日內首次給藥後的8 h、12 h和10 h達到穩定狀態最高血中濃度（Cmax,ss）。UCDs病人的血漿中測不到未分解的苯丁酸甘油酯。 群體藥物動力學模型和給藥劑量模擬結果顯示，口服苯丁酸甘油酯後，PBA進入血液循環的速度較苯丁酸鈉約慢70-75%，此模型同時顯示體表面積是影響PAA清除率變異性的最顯著協變量。 分佈 在體外，14C標記的代謝物PBA和PAA於人體血漿蛋白結合程度分別為80.6%至98.0%（超過1-250 mcg/ml）和37.1%至65.6%（超過5-500 mcg/ml）。PAGN的蛋白結合率為7%至12%，未觀察到濃度效應。 生物轉化 口服給藥後，胰腺酶水解苯丁酸甘油酯並釋出PBA。PBA經過β氧化作用形成PAA，PAA在肝臟和腎臟內通過酶苯乙醯輔酶A：L-穀氨醯胺-N-乙醯轉移酶與穀氨醯胺結合，形成PAGN。PAGN隨後從尿液排出。 隨著劑量提高和肝功能不全的嚴重程度提高，血漿PAA/PAGN比值提高，顯示PAA與穀氨醯胺形成PAGN的接合作用達到飽和。 健康受試者給予4 ml、6 ml和9 ml三日（每日3次）後，PAA與PAGN的平均AUC0-23h比值分別為1、1.25和1.6。一項單獨試驗顯示，在肝功能不全（Child-Pugh B和C）病人中，給藥劑量6 ml和9 ml（每日兩次）的所有病人，其PAA/PAGN比值的平均值範圍為0.96至1.28，給藥劑量9 ml（每日兩次）的病人則為1.18至3.19。 在體外實驗中，脂酶對苯丁酸甘油酯的活性按照降冪排序如下：胰腺甘油三酯脂肪酶(pancreatic triglyceride lipase)、羧酸酯脂肪酶(carboxyl ester lipase)和胰脂肪酶相關蛋白2 (paceatic lipase-related protein 2)。此外，苯丁酸甘油酯在體外會被人血漿中的酯酶水解。在這些體外實驗中，苯丁酸甘油酯完全消失不會產生等莫耳當量的PBA，表示有單酯或雙酯代謝物形成。但尚未研究在人體中是否有單酯或雙酯的形成。 排除 在穩定狀態時，成人UCDs病人與兒童UCDs病人體內以PAGN形式排除的劑量占給藥PBA的平均（SD）百分比分別約為68.9%（17.2）和66.4%（23.9）。PAA和PBA是次要尿液代謝產物，占PBA給藥劑量的百分比＜1%。\n特殊族群 肝功能不全 一項針對臨床代償性肝硬化和肝性腦病變（Child-Pugh B 和C）病人所作的試驗顯示，6 ml苯丁酸甘油酯（每日兩次）給藥後，PAA的平均Cmax為144 mcg/ml（範圍：14-358 mcg/ml），9 ml苯丁酸甘油酯（每日兩次）給藥後，PAA的平均Cmax為292 mcg/ml（範圍：57-655 mcg/ml）。給予6 ml（每日兩次）的所有病人的PAA/PAGN比值的平均值範圍為0.96-1.28，給予9 ml（每日兩次）的病人為1.18-3.19。多次給藥後，PAA濃度＞200 mcg/L，且PAA/PAGN血漿濃度比值高於2.5。 綜合這些數據顯示，重度肝功能不全病人將PAA轉化為PAGN的能力受損，血漿PAA/PAGN比值＞2.5被認為是具有PAA濃度升高風險的病人。 腎功能不全 尚未研究苯丁酸甘油酯在腎功能不全（包括終末期腎臟疾病（ESRD）或接受血液透析）病人體內的藥物動力學。 性別 在健康成人受試者中，觀察到所有代謝物均有性別差異效應，在給藥劑量濃度下，女性體內所有代謝物的血中濃度通常高於男性。給予4 ml和6 ml（每日三次）3日後，女性受試者體內PAA的平均Cmax較男性受試者分別高出51%和120%。女性PAA的劑量歸一化平均AUC0-23h較男性高出108%。但無論病人性別如何，都必須根據個別UCDs病人的特定代謝需求和殘留酶活性調整給藥劑量。 兒童族群 群體藥物動力學模型和給藥模擬結果顯示，體表面積是影響PAA清除率變異性的最顯著協變量。對於年齡≤2歲、3-5歲、6-11歲和12-17歲的UCDs病人，PAA清除率分別為7.1 L/h、10.9 L/h、16.4 L/h和24.4 L/h。在2月齡以下的16名嬰兒UCDs病人中，PAA清除率為3.8 L/h。7名嬰兒病人（2月齡至＜2歲）接受本品治療12個月，治療期間的PAA、PBA和PAGN濃度未提高，這些病人的PAA、PBA和PAGN總體中位濃度與較大年齡組兒童觀察到的濃度相似。 出生至＜2月齡UCDs病人的PAA/PAGN的平均峰值比（平均值：1.65；範圍0.14-7.07）高於2月齡至＜2歲的UCDs病人（平均值0.59；範圍0.17-1.21）。＜2月齡受試者中未見PAA毒性。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "12",
+          "parent_id": null,
+          "level": 1,
+          "number": "12",
+          "title": "臨床試驗資料",
+          "title_html": "臨床試驗資料",
+          "path": [
+            "臨床試驗資料"
+          ],
+          "content_text": "UCDs成年人的臨床試驗 活性藥物對照、4週、不劣性、盲性交叉試驗（試驗1） 一項隨機、雙盲、活性藥物對照、交叉、不劣性試驗（試驗1）比較了等效劑量的苯丁酸甘油酯與苯丁酸鈉的療效，病人進入試驗前是以苯丁酸鈉來治療UCDs，評估這些病人的24小時靜脈血氨濃度。病人必須經由酶、生化或基因檢查確診為UCDs（包括CPS、OTC或ASS缺乏症）。收納時病人不可以有高氨血症的臨床表現，且不可使用已知會提高氨濃度（例如丙戊酸，vaproic acid）、提高蛋白質分解代謝（例如皮質類固醇）或顯著影響腎臟清除（例如probenecid）的藥品。 苯丁酸甘油酯治療後氨的24小時AUC與苯丁酸鈉相比具有不劣性。本分析評估了44名病人。苯丁酸甘油酯與苯丁酸鈉穩態給藥期間，靜脈血氨的平均24小時AUC分別為866 micromol/L*h和977 micromol/L*h（44人，幾何平均值比為0.91；95%信賴區間0.799，1.034）。 成人的開放標籤無對照延伸試驗 一項長期（12個月）、無對照、開放標籤試驗（試驗2），用於評估12個月時間內的每月氨控制和高氨血症危象情況。共納入51名成人（CPS、OTC、ASS、ASL、ARG缺乏症和HHH症候群），除 6名病人外，所有病人均從苯丁酸鈉轉換為等效劑量的苯丁酸甘油酯，每個月監測靜脈血氨濃度。試驗2的病人以苯丁酸甘油酯長期治療，其平均空腹靜脈血氨值落在正常限值（從6 至30 micromol/L不等）內。51名參加試驗2的成年病人中有7名病人（14%）在苯丁酸甘油酯治療期間共報告10例高氨血症危象，相較之下，有9名病人（18%）在進入試驗前的12個月內共報告15例危象，在此期間，這9名病人一直接受苯丁酸鈉治療。\n兒童族群 兒童UCDs病人的臨床試驗 兩項固定序列、開放標籤、苯丁酸鈉轉換為等效劑量苯丁酸甘油酯的試驗（試驗3和試驗4）評估了2月齡至17歲的兒童（OTC、ASS、ASL和ARG缺乏症）接受苯丁酸甘油酯治療的有效性。試驗3為期14日，試驗4為期10日。 在這兩項兒科試驗中，苯丁酸甘油酯的氨控制與苯丁酸鈉相比具有不劣性。兒童短期試驗（試驗3和試驗4）的匯總分析顯示，轉換為苯丁酸甘油酯後的血漿氨顯著降低；苯丁酸甘油酯與苯丁酸鈉治療期間的氨AUC0-24h分別為626.79和871.72 (micromol/L)*h（26人，幾何平均值比為0.79；95%信賴區間為0.647，0.955）。 苯丁酸甘油酯治療後，平均血液穀氨醯胺濃度也較苯丁酸鈉治療後降低45.2 ± 142.94 micromol/L，差異無顯著性（p=0.135，配對t-test；p=0.114，Wilcoxon signed-rank test）。 兒童病人的開放標籤、非對照、延伸試驗 共有3項長期（12個月）、非對照、開放標籤的試驗（同時收納成年病人的試驗2；以及試驗3和試驗4的延伸期）評估了12個月內的每月氨控制和高氮血症危象。總共收納49名2月齡至17歲的OTC、ASS、ASL或ARG缺乏症兒童，除1名兒童外，所有兒童均從苯丁酸鈉轉換為苯丁酸甘油酯。病人在苯丁酸甘油酯的長期治療期間，平均空腹靜脈血氨值落在正常範圍（17-25 micromol/L）內。49名參與延伸試驗的病人中有12名（25%）在苯丁酸甘油酯治療期間共報告17例高氨血症危象，相較之下，有21名病人（43%）在進入試驗前的12個月內共報告38例危象，在此期間，這些病人一直接受苯丁酸鈉治療。 一項開放標籤的長期試驗（試驗5）評估了兒科UCDs病人的氨控制。試驗共收納45名兒童UCDs病人，年齡從1歲至17歲不等，這些病人完成了試驗2以及試驗3和試驗4的安全性延伸期。參與試驗的時間為從0.2年至5.9年不等，至少每6個月監測一次靜脈血氨濃度。試驗5中以苯丁酸甘油酯長期治療（24個月）的兒童，其平均靜脈血氨值落在正常範圍（15-25 micromol/L）內。45名參加苯丁酸甘油酯的開放標籤治療試驗兒童中，有11名病人（24%）共報告22例高氨血症危象。 另外一項長期（24個月）、非對照、開放標籤臨床試驗評估了16名2月齡以下的UCDs病人和10名2月齡至＜2歲的兒科病人接受本品治療的安全性。 2月齡以下嬰兒用藥 16名2月齡以下的兒科UCDs病人參加一項長期（24個月）、非對照、開放標籤試驗，其中10名病人從苯丁酸鈉換為本品、3名病人從未接受治療、另外3名病人在開始接受本品治療後，逐漸停止靜脈給予苯甲酸鈉和苯乙酸鈉。所有病人均在3日內成功轉換為接受本品治療，成功轉換定義為沒有高氨血症的病徵和症狀，且靜脈血氨值低於100 micromol/L。以苯丁酸甘油酯長期治療的2月齡以下小兒病人，其的平均歸一化靜脈血氨值落在正常限值範圍（35-94 micromol/L）內。 5名（50%）＜1月齡的受試者（均為嚴重，但非致命性）和1名（16.7%）1-2月齡的受試者（非嚴重）報告了高氨血症，這與新生兒期被診斷出較嚴重疾病類型一致。5名＜1月齡受試者中有4名，其可能的危險因素包括感染因素、基線時的高氨血症危象和漏服。另2名受試者（1名＜1月齡，1名1-2月齡）未報告有誘因或漏服問題。給予3名＜1月齡受試者進行劑量調整。 2月齡至2歲以下幼兒用藥 共10名兒科UCDs病人（2月齡至＜2歲）參加一項長期（24個月）、非對照、開放標籤試驗，其中6名病人從苯丁酸鈉換為本品、1名病人從苯丁酸鈉和苯甲酸鈉換為本品、2名病人從未接受治療，另外1名病人在開始接受本品治療後，逐漸停止靜脈給予苯甲酸鈉和苯乙酸鈉。 9名病人在4日內成功轉換為本品治療，然後觀察3日，共7日，成功轉換定義為無高氨血症的病徵和症狀，且靜脈血氨值低於100 micromol/L。另外一名病人在給藥第3日出現高氨血症，在第4日放置空腸管後出現手術併發症（腸穿孔和腹膜炎）。該病人在第6日出現高氨血症危象，隨後死於與藥品無關的腹膜炎引發敗血症。雖然有2名病人的第7日氨值分別為150 micromol/L和111 micromol/L，但這2名病人均沒有高氨血症的相關病徵和症狀。 3名病人共報告7例高氨血症危象，定義為具有符合高氨血症的病徵和症狀（例如頻發嘔吐、噁心、頭痛、困倦、躁動不安、具攻擊性及/或嗜睡），伴有高靜脈血氨濃度並需要醫療處置。嘔吐、上呼吸道感染、胃腸炎、熱量攝入減少或無明確誘發事件（3例事件）也可能引發高氨血症危象。另有1名病人出現一次靜脈血氨濃度超過100 micromol/L，未伴有高氨血症危象。 ADR總結於第8節。 治療後幾乎無法恢復原有之神經系統損傷，有些病人的神經系統持續惡化。",
+          "content_html": "<p style=\"margin-left:36.0pt;\"><span style=\"color:black;\"><i><u>UCDs成年人的臨床試驗</u></i></span></p><p style=\"margin-left:36.0pt;\"><span style=\"color:black;\"><i>活性藥物對照、4週、不劣性、盲性交叉試驗（試驗1）</i></span></p><p style=\"margin-left:36.0pt;\"><span style=\"color:black;\">一項隨機、雙盲、活性藥物對照、交叉、不劣性試驗（試驗1）比較了等效劑量的苯丁酸甘油酯與苯丁酸鈉的療效，病人進入試驗前是以苯丁酸鈉來治療UCDs，評估這些病人的24小時靜脈血氨濃度。病人必須經由酶、生化或基因檢查確診為UCDs（包括CPS、OTC或ASS缺乏症）。收納時病人不可以有高氨血症的臨床表現，且不可使用已知會提高氨濃度（例如丙戊酸，vaproic acid）、提高蛋白質分解代謝（例如皮質類固醇）或顯著影響腎臟清除（例如probenecid）的藥品。</span></p><p style=\"margin-left:36.0pt;\">&nbsp;</p><p style=\"margin-left:36.0pt;\"><span style=\"color:black;\">苯丁酸甘油酯治療後氨的24小時AUC與苯丁酸鈉相比具有不劣性。本分析評估了44名病人。苯丁酸甘油酯與苯丁酸鈉穩態給藥期間，靜脈血氨的平均24小時AUC分別為866 micromol/L*h和977 micromol/L*h（44人，幾何平均值比為0.91；95%信賴區間0.799，1.034）。</span></p><p style=\"margin-left:36.0pt;\"><span style=\"color:black;\"><i><u>成人的開放標籤無對照延伸試驗</u></i></span></p><p style=\"margin-left:36.0pt;\"><span style=\"color:black;\">一項長期（12個月）、無對照、開放標籤試驗（試驗2），用於評估12個月時間內的每月氨控制和高氨血症危象情況。共納入51名成人（CPS、OTC、ASS、ASL、ARG缺乏症和HHH</span>症候群<span style=\"color:black;\">），除 6名病人外，所有病人均從苯丁酸鈉轉換為等效劑量的苯丁酸甘油酯，每個月監測靜脈血氨濃度。試驗2的病人以苯丁酸甘油酯長期治療，其平均空腹靜脈血氨值落在正常限值（從6&nbsp;至30 micromol/L不等）內。51名參加試驗2的成年病人中有7名病人（14%）在苯丁酸甘油酯治療期間共報告10例高氨血症危象，相較之下，有9名病人（18%）在進入試驗前的12個月內共報告15例危象，在此期間，這9名病人一直接受苯丁酸鈉治療。</span></p>\n<p style=\"margin-left:36.0pt;\"><span style=\"color:black;\"><u>兒童族群</u></span></p><p style=\"margin-left:36.0pt;\">&nbsp;</p><p style=\"margin-left:36.0pt;\"><span style=\"color:black;\"><i><u>兒童UCDs病人的臨床試驗</u></i></span></p><p style=\"margin-left:36.0pt;\"><span style=\"color:black;\">兩項固定序列、開放標籤、苯丁酸鈉轉換為等效劑量苯丁酸甘油酯的試驗（試驗3和試驗4）評估了2月齡至17歲的兒童（OTC、ASS、ASL和ARG缺乏症）接受苯丁酸甘油酯治療的有效性。試驗3為期14日，試驗4為期10日。</span></p><p style=\"margin-left:36.0pt;\">&nbsp;</p><p style=\"margin-left:36.0pt;\"><span style=\"color:black;\">在這兩項兒科試驗中，苯丁酸甘油酯的氨控制與苯丁酸鈉相比具有不劣性。兒童短期試驗（試驗3和試驗4）的匯總分析顯示，轉換為苯丁酸甘油酯後的血漿氨顯著降低；苯丁酸甘油酯與苯丁酸鈉治療期間的氨AUC<sub>0-24h</sub>分別為626.79和871.72 (micromol/L)*h（26人，幾何平均值比為0.79；95%信賴區間為0.647，0.955）。</span></p><p style=\"margin-left:36.0pt;\">&nbsp;</p><p style=\"margin-left:36.0pt;\"><span style=\"color:black;\">苯丁酸甘油酯治療後，平均血液穀氨醯胺濃度也較苯丁酸鈉治療後降低45.2 ± 142.94 micromol/L，差異無顯著性（p=0.135，配對t-test；p=0.114，Wilcoxon signed-rank test）。</span></p><p style=\"margin-left:36.0pt;\">&nbsp;</p><p style=\"margin-left:36.0pt;\"><span style=\"color:black;\"><i><u>兒童病人的開放標籤、非對照、延伸試驗</u></i></span></p><p style=\"margin-left:36.0pt;\"><span style=\"color:black;\">共有3項長期（12個月）、非對照、開放標籤的試驗（同時收納成年病人的試驗2；以及試驗3和試驗4的延伸期）評估了12個月內的每月氨控制和高氮血症危象。總共收納49名2月齡至17歲的OTC、ASS、ASL或ARG缺乏症兒童，除1名兒童外，所有兒童均從苯丁酸鈉轉換為苯丁酸甘油酯。病人在苯丁酸甘油酯的長期治療期間，平均空腹靜脈血氨值落在正常範圍（17-25 micromol/L）內。49名參與延伸試驗的病人中有12名（25%）在苯丁酸甘油酯治療期間共報告17例高氨血症危象，相較之下，有21名病人（43%）在進入試驗前的12個月內共報告38例危象，在此期間，這些病人一直接受苯丁酸鈉治療。</span></p><p style=\"margin-left:36.0pt;\">&nbsp;</p><p style=\"margin-left:36.0pt;\"><span style=\"color:black;\">一項開放標籤的長期試驗（試驗5）評估了兒科UCDs病人的氨控制。試驗共收納45名兒童UCDs病人，年齡從1歲至17歲不等，這些病人完成了試驗2以及試驗3和試驗4的安全性延伸期。參與試驗的時間為從0.2年至5.9年不等，至少每6個月監測一次靜脈血氨濃度。試驗5中以苯丁酸甘油酯長期治療（24個月）的兒童，其平均靜脈血氨值落在正常範圍（15-25 micromol/L）內。45名參加苯丁酸甘油酯的開放標籤治療試驗兒童中，有11名病人（24%）共報告22例高氨血症危象。</span></p><p style=\"margin-left:36.0pt;\">&nbsp;</p><p style=\"margin-left:36.0pt;\"><span style=\"color:black;\">另外一項長期（24個月）、非對照、開放標籤臨床試驗評估了16名2月齡以下的UCDs病人和10名2月齡至＜2歲的兒科病人接受本品治療的安全性。</span></p><p style=\"margin-left:36.0pt;\">&nbsp;</p><p style=\"margin-left:36.0pt;\"><span style=\"color:black;\"><i><u>2月齡以下嬰兒用藥</u></i></span></p><p style=\"margin-left:36.0pt;\"><span style=\"color:black;\">16名2月齡以下的兒科UCDs病人參加一項長期（24個月）、非對照、開放標籤試驗，其中10名病人從苯丁酸鈉換為本品、3名病人從未接受治療、另外3名病人在開始接受本品治療後，逐漸停止靜脈給予苯甲酸鈉和苯乙酸鈉。所有病人均在3日內成功轉換為接受本品治療，成功轉換定義為沒有高氨血症的病徵和症狀，且靜脈血氨值低於100 micromol/L。以苯丁酸甘油酯長期治療的2月齡以下小兒病人</span>，其的平均歸一化靜脈血<span style=\"color:black;\">氨值落在正常限值範圍（35-94 micromol/L）內。</span></p><p style=\"margin-left:36.0pt;\">&nbsp;</p><p style=\"margin-left:36.0pt;\"><span style=\"color:black;\">5名（50%）＜1月齡的受試者（均為嚴重，但非致命性）和1名（16.7%）1-2月齡的受試者（非嚴重）報告了高氨血症，這與新生兒期被診斷出較嚴重疾病類型一致。5名＜1月齡受試者中有4名，其可能的危險因素包括感染因素、基線時的高氨血症危象和漏服。另2名受試者（1名＜1月齡，1名1-2月齡）未報告有誘因或漏服問題。給予3名＜1月齡受試者進行劑量調整。</span></p><p style=\"margin-left:36.0pt;\">&nbsp;</p><p style=\"margin-left:36.0pt;\"><span style=\"color:black;\"><i><u>2月齡至2歲以下幼兒用藥</u></i></span></p><p style=\"margin-left:36.0pt;\"><span style=\"color:black;\">共10名兒科UCDs病人（2月齡至＜2歲）參加一項長期（24個月）、非對照、開放標籤試驗，其中6名病人從苯丁酸鈉換為本品、1名病人從苯丁酸鈉和苯甲酸鈉換為本品、2名病人從未接受治療，另外1名病人在開始接受本品治療後，逐漸停止靜脈給予苯甲酸鈉和苯乙酸鈉。</span></p><p style=\"margin-left:36.0pt;\">&nbsp;</p><p style=\"margin-left:36.0pt;\"><span style=\"color:black;\">9名病人在4日內成功轉換為本品治療，然後觀察3日，共7日，成功轉換定義為無高氨血症的病徵和症狀，且靜脈血氨值低於100 micromol/L。另外一名病人在給藥第3日出現高氨血症，在第4日放置空腸管後出現手術併發症（腸穿孔和腹膜炎）。該病人在第6日出現高氨血症危象，隨後死於與藥品無關的腹膜炎引發敗血症。雖然有2名病人的第7日氨值分別為150 micromol/L和111 micromol/L，但這2名病人均沒有高氨血症的相關病徵和症狀。</span></p><p style=\"margin-left:36.0pt;\">&nbsp;</p><p style=\"margin-left:36.0pt;\"><span style=\"color:black;\">3名病人共報告7例高氨血症危象，定義為具有符合高氨血症的病徵和症狀（例如頻發嘔吐、噁心、頭痛、困倦、躁動不安、具攻擊性及/或嗜睡），伴有高靜脈血氨濃度並需要醫療處置。嘔吐、上呼吸道感染、胃腸炎、熱量攝入減少或無明確誘發事件（3例事件）也可能引發高氨血症危象。另有1名病人出現一次靜脈血氨濃度超過100 micromol/L，未伴有高氨血症危象。</span></p><p style=\"margin-left:36.0pt;\">&nbsp;</p><p style=\"margin-left:36.0pt;\"><span style=\"color:black;\">ADR總結於第8節。</span></p><p style=\"margin-left:36.0pt;\"><span style=\"color:black;\">治療後幾乎無法恢復原有之神經系統損傷，有些病人的神經系統持續惡化。</span></p>",
+          "search_text": "12\n臨床試驗資料\nUCDs成年人的臨床試驗 活性藥物對照、4週、不劣性、盲性交叉試驗（試驗1） 一項隨機、雙盲、活性藥物對照、交叉、不劣性試驗（試驗1）比較了等效劑量的苯丁酸甘油酯與苯丁酸鈉的療效，病人進入試驗前是以苯丁酸鈉來治療UCDs，評估這些病人的24小時靜脈血氨濃度。病人必須經由酶、生化或基因檢查確診為UCDs（包括CPS、OTC或ASS缺乏症）。收納時病人不可以有高氨血症的臨床表現，且不可使用已知會提高氨濃度（例如丙戊酸，vaproic acid）、提高蛋白質分解代謝（例如皮質類固醇）或顯著影響腎臟清除（例如probenecid）的藥品。 苯丁酸甘油酯治療後氨的24小時AUC與苯丁酸鈉相比具有不劣性。本分析評估了44名病人。苯丁酸甘油酯與苯丁酸鈉穩態給藥期間，靜脈血氨的平均24小時AUC分別為866 micromol/L*h和977 micromol/L*h（44人，幾何平均值比為0.91；95%信賴區間0.799，1.034）。 成人的開放標籤無對照延伸試驗 一項長期（12個月）、無對照、開放標籤試驗（試驗2），用於評估12個月時間內的每月氨控制和高氨血症危象情況。共納入51名成人（CPS、OTC、ASS、ASL、ARG缺乏症和HHH症候群），除 6名病人外，所有病人均從苯丁酸鈉轉換為等效劑量的苯丁酸甘油酯，每個月監測靜脈血氨濃度。試驗2的病人以苯丁酸甘油酯長期治療，其平均空腹靜脈血氨值落在正常限值（從6 至30 micromol/L不等）內。51名參加試驗2的成年病人中有7名病人（14%）在苯丁酸甘油酯治療期間共報告10例高氨血症危象，相較之下，有9名病人（18%）在進入試驗前的12個月內共報告15例危象，在此期間，這9名病人一直接受苯丁酸鈉治療。\n兒童族群 兒童UCDs病人的臨床試驗 兩項固定序列、開放標籤、苯丁酸鈉轉換為等效劑量苯丁酸甘油酯的試驗（試驗3和試驗4）評估了2月齡至17歲的兒童（OTC、ASS、ASL和ARG缺乏症）接受苯丁酸甘油酯治療的有效性。試驗3為期14日，試驗4為期10日。 在這兩項兒科試驗中，苯丁酸甘油酯的氨控制與苯丁酸鈉相比具有不劣性。兒童短期試驗（試驗3和試驗4）的匯總分析顯示，轉換為苯丁酸甘油酯後的血漿氨顯著降低；苯丁酸甘油酯與苯丁酸鈉治療期間的氨AUC0-24h分別為626.79和871.72 (micromol/L)*h（26人，幾何平均值比為0.79；95%信賴區間為0.647，0.955）。 苯丁酸甘油酯治療後，平均血液穀氨醯胺濃度也較苯丁酸鈉治療後降低45.2 ± 142.94 micromol/L，差異無顯著性（p=0.135，配對t-test；p=0.114，Wilcoxon signed-rank test）。 兒童病人的開放標籤、非對照、延伸試驗 共有3項長期（12個月）、非對照、開放標籤的試驗（同時收納成年病人的試驗2；以及試驗3和試驗4的延伸期）評估了12個月內的每月氨控制和高氮血症危象。總共收納49名2月齡至17歲的OTC、ASS、ASL或ARG缺乏症兒童，除1名兒童外，所有兒童均從苯丁酸鈉轉換為苯丁酸甘油酯。病人在苯丁酸甘油酯的長期治療期間，平均空腹靜脈血氨值落在正常範圍（17-25 micromol/L）內。49名參與延伸試驗的病人中有12名（25%）在苯丁酸甘油酯治療期間共報告17例高氨血症危象，相較之下，有21名病人（43%）在進入試驗前的12個月內共報告38例危象，在此期間，這些病人一直接受苯丁酸鈉治療。 一項開放標籤的長期試驗（試驗5）評估了兒科UCDs病人的氨控制。試驗共收納45名兒童UCDs病人，年齡從1歲至17歲不等，這些病人完成了試驗2以及試驗3和試驗4的安全性延伸期。參與試驗的時間為從0.2年至5.9年不等，至少每6個月監測一次靜脈血氨濃度。試驗5中以苯丁酸甘油酯長期治療（24個月）的兒童，其平均靜脈血氨值落在正常範圍（15-25 micromol/L）內。45名參加苯丁酸甘油酯的開放標籤治療試驗兒童中，有11名病人（24%）共報告22例高氨血症危象。 另外一項長期（24個月）、非對照、開放標籤臨床試驗評估了16名2月齡以下的UCDs病人和10名2月齡至＜2歲的兒科病人接受本品治療的安全性。 2月齡以下嬰兒用藥 16名2月齡以下的兒科UCDs病人參加一項長期（24個月）、非對照、開放標籤試驗，其中10名病人從苯丁酸鈉換為本品、3名病人從未接受治療、另外3名病人在開始接受本品治療後，逐漸停止靜脈給予苯甲酸鈉和苯乙酸鈉。所有病人均在3日內成功轉換為接受本品治療，成功轉換定義為沒有高氨血症的病徵和症狀，且靜脈血氨值低於100 micromol/L。以苯丁酸甘油酯長期治療的2月齡以下小兒病人，其的平均歸一化靜脈血氨值落在正常限值範圍（35-94 micromol/L）內。 5名（50%）＜1月齡的受試者（均為嚴重，但非致命性）和1名（16.7%）1-2月齡的受試者（非嚴重）報告了高氨血症，這與新生兒期被診斷出較嚴重疾病類型一致。5名＜1月齡受試者中有4名，其可能的危險因素包括感染因素、基線時的高氨血症危象和漏服。另2名受試者（1名＜1月齡，1名1-2月齡）未報告有誘因或漏服問題。給予3名＜1月齡受試者進行劑量調整。 2月齡至2歲以下幼兒用藥 共10名兒科UCDs病人（2月齡至＜2歲）參加一項長期（24個月）、非對照、開放標籤試驗，其中6名病人從苯丁酸鈉換為本品、1名病人從苯丁酸鈉和苯甲酸鈉換為本品、2名病人從未接受治療，另外1名病人在開始接受本品治療後，逐漸停止靜脈給予苯甲酸鈉和苯乙酸鈉。 9名病人在4日內成功轉換為本品治療，然後觀察3日，共7日，成功轉換定義為無高氨血症的病徵和症狀，且靜脈血氨值低於100 micromol/L。另外一名病人在給藥第3日出現高氨血症，在第4日放置空腸管後出現手術併發症（腸穿孔和腹膜炎）。該病人在第6日出現高氨血症危象，隨後死於與藥品無關的腹膜炎引發敗血症。雖然有2名病人的第7日氨值分別為150 micromol/L和111 micromol/L，但這2名病人均沒有高氨血症的相關病徵和症狀。 3名病人共報告7例高氨血症危象，定義為具有符合高氨血症的病徵和症狀（例如頻發嘔吐、噁心、頭痛、困倦、躁動不安、具攻擊性及/或嗜睡），伴有高靜脈血氨濃度並需要醫療處置。嘔吐、上呼吸道感染、胃腸炎、熱量攝入減少或無明確誘發事件（3例事件）也可能引發高氨血症危象。另有1名病人出現一次靜脈血氨濃度超過100 micromol/L，未伴有高氨血症危象。 ADR總結於第8節。 治療後幾乎無法恢復原有之神經系統損傷，有些病人的神經系統持續惡化。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "13",
+          "parent_id": null,
+          "level": 1,
+          "number": "13",
+          "title": "包裝及儲存",
+          "title_html": "包裝及儲存",
+          "path": [
+            "包裝及儲存"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "13\n包裝及儲存",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "13.1",
+          "parent_id": "13",
+          "level": 2,
+          "number": "13.1",
+          "title": "包裝",
+          "title_html": "包裝",
+          "path": [
+            "包裝及儲存",
+            "包裝"
+          ],
+          "content_text": "透明III型玻璃瓶，含適配器的高密度聚乙烯（HDPE）兒童安全蓋。 每瓶含25 ml口服液。 包裝規格：1瓶。",
+          "content_html": "<p style=\"margin-left:54.0pt;\"><span style=\"color:black;\">透明III型玻璃瓶，含適配器的高密度聚乙烯（HDPE）兒童安全蓋。</span></p><p style=\"margin-left:54.0pt;\"><span style=\"color:black;\">每瓶含25 ml口服液。</span></p><p style=\"margin-left:54.0pt;\"><span style=\"color:black;\">包裝規格：1瓶。</span></p>",
+          "search_text": "13.1\n包裝\n透明III型玻璃瓶，含適配器的高密度聚乙烯（HDPE）兒童安全蓋。 每瓶含25 ml口服液。 包裝規格：1瓶。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "13.2",
+          "parent_id": "13",
+          "level": 2,
+          "number": "13.2",
+          "title": "效期",
+          "title_html": "效期",
+          "path": [
+            "包裝及儲存",
+            "效期"
+          ],
+          "content_text": "見外盒包裝 首次打開瓶子後，藥品必須在14日內使用，即使未使用完，也必須丟掉瓶子和內容物。",
+          "content_html": "<p style=\"margin-left:54.0pt;\">見外盒包裝</p><p style=\"margin-left:54.0pt;text-align:justify;\"><span style=\"color:black;\">首次打開瓶子後，藥品必須在14日內使用，即使未使用完，也必須丟掉瓶子和內容物。</span></p>",
+          "search_text": "13.2\n效期\n見外盒包裝 首次打開瓶子後，藥品必須在14日內使用，即使未使用完，也必須丟掉瓶子和內容物。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "13.3",
+          "parent_id": "13",
+          "level": 2,
+          "number": "13.3",
+          "title": "儲存條件",
+          "title_html": "儲存條件",
+          "path": [
+            "包裝及儲存",
+            "儲存條件"
+          ],
+          "content_text": "25 ℃以下儲存。",
+          "content_html": "<p style=\"margin-left:54.0pt;\">25 ℃以下儲存。</p>",
+          "search_text": "13.3\n儲存條件\n25 ℃以下儲存。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "13.4",
+          "parent_id": "13",
+          "level": 2,
+          "number": "13.4",
+          "title": "儲存注意事項",
+          "title_html": "儲存注意事項",
+          "path": [
+            "包裝及儲存",
+            "儲存注意事項"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "13.4\n儲存注意事項",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "14",
+          "parent_id": null,
+          "level": 1,
+          "number": "14",
+          "title": "病人使用須知",
+          "title_html": "病人使用須知",
+          "path": [
+            "病人使用須知"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "14\n病人使用須知",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "15",
+          "parent_id": null,
+          "level": 1,
+          "number": "15",
+          "title": "其他",
+          "title_html": "其他",
+          "path": [
+            "其他"
+          ],
+          "content_text": "丟棄處置和其他注意事項 任何未用完的藥品或廢棄醫材都應按照當地法規處置。 建議病人根據醫囑處方量，到藥局購買有衛生福利部核准、大小合適、與瓶內適配器匹配的口服注射器。 每日使用一個口服注射器。每日給藥間隔不應沖洗口服注射器，因為水會引起苯丁酸甘油酯降解。每日最後一次給藥後應將口服注射器丟掉 。 已證明苯丁酸甘油酯與醫療級矽膠鼻胃管、胃造廔口管和鼻腸管具有化學相容性。體外實驗評估了通過鼻胃管或胃造廔口管給藥後回收劑量占總給藥劑量的百分比，結果顯示給藥劑量＞1 ml和0.5 ml的劑量回收率分別為＞99%和70%。因此，建議鼻胃管、胃造廔口管和鼻腸管僅用於給藥劑量>1 ml。如果需要使用此類鼻胃管、胃造廔口管和鼻腸管給予≤0.5 ml劑量，應考慮給藥的藥物回收率偏低。",
+          "content_html": "<p style=\"margin-left:36.0pt;\"><u>丟棄處置和其他注意事項</u></p><p style=\"margin-left:36.0pt;\">任何未用完的藥品或廢棄醫材都應按照當地法規處置。</p><p style=\"margin-left:36.0pt;\">建議病人根據醫囑處方量，到藥局購買有衛生福利部核准、大小合適、與瓶內適配器匹配的口服注射器。</p><p style=\"margin-left:36.0pt;\">每日使用一個口服注射器。每日給藥間隔不應沖洗口服注射器，因為水會引起苯丁酸甘油酯降解。每日最後一次給藥後應將口服注射器丟掉&nbsp;。</p><p style=\"margin-left:36.0pt;\">已證明苯丁酸甘油酯與醫療級矽膠鼻胃管、胃造廔口管和鼻腸管具有化學相容性。<i>體外</i>實驗評估了通過鼻胃管或胃造廔口管給藥後回收劑量占總給藥劑量的百分比，結果顯示給藥劑量＞1 ml和0.5 ml的劑量回收率分別為＞99%和70%。因此，建議鼻胃管、胃造廔口管和鼻腸管僅用於給藥劑量<u>&gt;</u>1 ml。如果需要使用此類鼻胃管、胃造廔口管和鼻腸管給予≤0.5 ml劑量，應考慮給藥的藥物回收率偏低。</p>",
+          "search_text": "15\n其他\n丟棄處置和其他注意事項 任何未用完的藥品或廢棄醫材都應按照當地法規處置。 建議病人根據醫囑處方量，到藥局購買有衛生福利部核准、大小合適、與瓶內適配器匹配的口服注射器。 每日使用一個口服注射器。每日給藥間隔不應沖洗口服注射器，因為水會引起苯丁酸甘油酯降解。每日最後一次給藥後應將口服注射器丟掉 。 已證明苯丁酸甘油酯與醫療級矽膠鼻胃管、胃造廔口管和鼻腸管具有化學相容性。體外實驗評估了通過鼻胃管或胃造廔口管給藥後回收劑量占總給藥劑量的百分比，結果顯示給藥劑量＞1 ml和0.5 ml的劑量回收率分別為＞99%和70%。因此，建議鼻胃管、胃造廔口管和鼻腸管僅用於給藥劑量>1 ml。如果需要使用此類鼻胃管、胃造廔口管和鼻腸管給予≤0.5 ml劑量，應考慮給藥的藥物回收率偏低。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        }
+      ],
+      "full_text": "1\n性狀\n1.1\n有效成分及含量\n每毫升液體內含有1.1 公克苯丁酸甘油酯(Glycerol phenylbutyrate)。 這相當於密度為1.1 公克/毫升。 有效成分(Glycerol phenylbutyrate) 性狀: 外觀: 透明、無色至淡黃色之液體。 化學名稱: Propane-1,2,3-tryl tris(4-phenylbutanoate) 化學結構:\n分子式: C33H38O6 分子量: 530.67\n1.2\n賦形劑\n無添加賦形劑。\n1.3\n劑型\n口服液。\n1.4\n藥品外觀\n透明、無色至淡黃色之液體。\n2\n適應症\n本品用於不能藉由限制蛋白質的攝入和/或單純補充氨基酸控制的尿素循環代謝異常（Urea Cycle Disorders; UCDs）病人的長期輔助治療，包括carbamoyl phosphate synthetase(CPS) I缺乏症、鳥胺酸氨甲醯基轉移酶(ornithine carbamoyltransferase（OTC）)缺乏症、argininosuccinate synthetase（ASS）缺乏症、argininosuccinate lyase（ASL）缺乏症、arginase （ARG）I 缺乏症和 ornithine translocase缺失引起之高鳥胺酸血症-高氨血症-高瓜胺酸血症症候群（hyperornithinaemia-hyperammonaemia homocitrullinuria syndrome ; HHH）。 使用限制: 服用本品時，必須限制飲食中的蛋白質，某些情況下還應添加膳食補充劑（例如必需氨基酸、精氨酸(arginine)、瓜氨酸(citrulline)、無蛋白熱量補充劑）。 本品不得使用於急性高氨血症(acute hyperammonemia)之控制。\n3\n用法及用量\n3.1\n用法用量\n本品應當由治療尿素循環代謝異常(UCDs)症經驗豐富的醫師開立處方。 本品必須配合膳食蛋白限制，有時候必須配合飲食補充劑（例如必需氨基酸、精氨酸(arginine)、瓜氨酸(citrulline)、無蛋白熱量補充劑），這取決於促進生長發育所需的每日膳食蛋白攝入量。 應根據個別病人的蛋白質耐受性和所需的每日膳食蛋白攝入量來調整日劑量。 未進行原位肝移植的病人可能需要終身使用本品治療。\n成人和兒童 未使用過苯丁酸類藥物治療的病人與從苯丁酸鈉或注射苯乙酸鈉/苯甲酸鈉(sodium phenylacetate/sodium benzoate)換為本品的病人，這兩種病人的建議劑量不一樣。 應依據體表面積{從4.5 ml/m2/day至11.2 ml/m2/day（或5.3 g/m2/day至12.4 g/m2/day）不等}來換算本品的每日建議劑量，且需考慮以下因素： 總日劑量應等分，並隨每次進食或餵食時一起服用（例如，每日3至6次）。對於2歲以下的病人，應將每次劑量無條件進位至接近0.1 ml (be rounded up to the nearest 0.1 ml)，2歲及以上的病人無條件進位至接近0.5 ml (be rounded up to the nearest 0.5 ml)。 未使用過苯丁酸類藥物病人的建議起始劑量 體表面積（BSA）＜1.3 m2的病人：8.5 ml/m2/day（9.4 g/m2/day） BSA≥1.3 m2的病人：7 ml/m2/day（8 g/m2/day） 從苯丁酸鈉轉換為本品病人的初始劑量 從苯丁酸鈉轉換為本品病人接受的本品劑量應包含相同量的苯丁酸。換算如下： 本品的總日劑量（ml）=苯丁酸鈉錠劑的總日劑量（g）×0.86 本品的總日劑量（ml）=苯丁酸鈉粉劑的總日劑量（g）×0.81 從注射苯乙酸鈉/苯甲酸鈉轉換為本品病人的初始劑量 從苯乙酸鈉/苯甲酸鈉換為本品病人在血氨濃度獲得穩定控制後，應以較高每日建議劑量（11.2 ml/m2/day）來治療，並監測血氨濃度，做為後續劑量調整指引。 血氨濃度穩定不再有高血氨的病人在24小時內接受8.5 ml/m2/day-11.2 ml/m2/day治療的建議每日給藥計畫如下： 第1階段：100%劑量的苯乙酸鈉/苯甲酸鈉和50%劑量的本品，4-8小時； 第2階段：50%劑量的苯乙酸鈉/苯甲酸鈉和100%劑量的本品，4-8小時； 第3階段：停止苯乙酸鈉/苯甲酸鈉用藥，按照餵食給藥計畫給完本品全部劑量，4-8小時。 本年齡層的藥效學和藥物動力學特性資料參見第10.2節和第11節。\n成人和兒童的劑量調整和監測 每日劑量應根據病人的尿素合成能力估計值（如有）、蛋白耐受性和促進生長發育所需的每日膳食蛋白攝入量個別調整。膳食蛋白的含氮量約占總重量的16％。鑒於約47％的膳食氮是以廢物形式排出，且約70％的4-苯丁酸（PBA）劑量將轉化為尿苯乙醯穀氨醯胺（urinary phenylacetylglutamine; U-PAGN），若所有廢氮均被苯丁酸甘油酯代謝，並以苯乙醯穀氨醯胺（phenylacetylglutamine; PAGN）形式排泄，則在24小時內苯丁酸甘油酯的初始估計劑量為每24小時每克攝入膳食蛋白量需要0.6 ml苯丁酸甘油酯。 依據血氨濃度進行調整 應調整苯丁酸甘油酯的劑量，使等於或大於6歲的病人空腹血氨濃度低於正常值上限（ULN）的一半。至於嬰兒和幼兒（一般是指6歲以下）常因頻繁餵食而無法測得空腹氨濃度，因此清晨首次測得的氨濃度應保持在ULN以下。 依據尿苯乙醯穀氨醯胺(urinary phenylacetylglutamine; U-PAGN)濃度進行調整 測量U-PAGN有助於苯丁酸甘油酯劑量調整以及評估遵囑性。在24小時內排出的每克U-PAGN包含從1.4 g膳食蛋白中產生的廢氮。如果U-PAGN的排泄量不足以包含每日膳食蛋白的攝入量且空腹氨濃度大於建議ULN的一半，則應上調苯丁酸甘油酯的劑量。調整劑量應考慮未包含的膳食蛋白的量，根據24-h U-PAGN濃度和攝入膳食蛋白的克數估算所需的苯丁酸甘油酯劑量。 U-PAGN濃度依照年齡與BSA值區分成三群，應各自達一定濃度，若發現Spot U-PAGN濃度比以下設定值低，表示可能給藥不當及/或病人遵囑性差： 2歲以下病人：9,000微克(mcg)/ml ≥2歲，且BSA≤1.3的病人：7,000微克(mcg)/ml ≥2歲，且BSA＞1.3的病人：5,000微克(mcg)/ml 當Spot U-PAGN濃度較以上設定值低時，需評估藥物遵囑性及/或給藥途徑的有效性（例如，以管餵食），考慮提高有按時服藥病人的苯丁酸甘油酯劑量，以達到最佳氨濃度（即2歲以下病人空腹時血氨濃度控制在正常值範圍內，大於2歲病人則控制空腹時血氨濃度到低於ULN的一半）。 依據血漿中乙酸苯酯(phenylacetate)和苯乙醯穀氨醯胺(phenylacetylglutamine)濃度進行調整 在無高氨血症或併存疾病(intercurrent illness)不良反應的情況下，出現嘔吐、噁心、頭痛、嗜睡、意識模糊或思睡的症狀可能是苯乙酸（PAA）中毒的跡象（參見第5.1節“PAA神經毒性”）。因此，測量血漿中PAA和PAGN濃度有助於劑量調整。在無PAA蓄積的病人中，觀察到血漿PAA與PAGN（單位均為：mcg/ml）之比值通常小於1。在PAA/PAGN比值大於2.5的病人中，由於接合反應 (conjugation reaction) 的飽和，即使血漿PAA濃度增加，進一步增加苯丁酸甘油酯劑量可能也不會增加PAGN的生成。在這種情況下，每日總劑量不變，增加日給藥頻率可能會降低血漿PAA濃度和PAA/PAGN比值。改變苯丁酸甘油酯劑量時，必須密切監測氨濃度。 N-乙醯谷氨酸合成酶（N-acetylglutamate synthase; NAGS）和CITRIN（瓜氨酸血症2型）缺乏症 尚未確定本品治療N-乙醯谷氨酸合成酶（NAGS）和CITRIN（瓜氨酸血症2型）缺乏症病人的安全性和有效性。 藥物漏服 一旦發現藥物漏服，就應儘快補服。但如果成人在2小時內、兒童在30分鐘內將給予下一次用藥，應略過漏服的劑量，按照原定的計畫給藥。切勿為了補服漏掉的1劑而服用雙倍劑量。\n給藥方法 口服或胃腸道用藥。 本品應與餐食同服，通過口服注射器直接送入口中。本品不得加入或攪拌到大量的其他流質中，因為苯丁酸甘油酯比水重，這可能會導致給藥不完全。相容性研究參見第7節。本品可加入少量蘋果醬、番茄醬或南瓜泥中，如果保存在室溫（25℃）中，應在2小時內使用。本品可與藥物製劑（Cyclinex-1、Cyclinex-2、UCD-1、UCD-2、Polycose、Pro Phree和瓜氨酸）混合，如果在25℃保存，應在2小時內使用，如果冷藏保存，應在24小時內使用。 應告知病人，可從藥局購入有衛⽣福利部認證標誌的口服注射器，並與瓶內的適配器匹配，注射器大小應適用於處方規定的給藥量（參見第15節）。 按下瓶蓋並向左扭轉\\打開本品瓶。將口服注射器的頭插入適配器中，將瓶子倒置(此時口服注射器仍插入適配器中)。用注射器抽取處方規定的藥量。輕彈口服注射器清除氣泡，確保量取正確的藥量。吞服注射器中的藥液，或將口服注射器與胃造口管或鼻胃管相連。每日可使用同一個口服注射器給予所有劑量。兩次給藥間隔期間一定要讓口服注射器保持清潔乾燥狀態。每日給藥間隔期間不可沖洗口服注射器，因為水會使苯丁酸甘油酯降解。用後蓋緊瓶蓋。每日最後一次給藥後，將口服注射器扔掉。 對於無法口服藥品的病人，也可通過TFDA核准醫療級矽膠鼻胃管或胃造口管給予本品。 更多關於給藥方法和相容性/使用中穩定性試驗的資訊，參見第15節。 鼻胃管或胃造口管給藥 數項體外研究評估了通過鼻胃管、鼻空腸管或胃造口管給藥後回收劑量占總給藥劑量的百分比，結果顯示若給藥劑量≥1 ml，則回收劑量百分比>99%，給藥劑量0.5 ml時，回收劑量百分比為70%。不管病人是否有插鼻胃管及/或胃造口管，只要病人能吞服流質就應口服給藥。對於無法吞服流質的病人，可使用鼻胃管或胃造口管給予本品，具體操作如下： 應使用口服注射器從瓶中抽出處方劑量的本品。 口服注射器的尖端應置於胃造口管/鼻胃管尖端上。 壓按口服注射器的推桿，將本品推入管中。 給藥後用10 ml水或醫用配方液體沖洗管路，沖洗液應充分排乾。 不建議使用鼻胃管、胃造口管或鼻空腸管給予≤0.5 ml劑量，因為給藥後的藥物回收量很少。\n3.2\n調製方式\n3.3\n特殊族群用法用量\n懷孕和哺乳 苯丁酸甘油酯不應在懷孕和哺乳女性中使用，除非該病人的臨床病情需要使用苯丁酸甘油酯治療。 有生育能力的女性與男性 育齡女性/男性在使用苯丁酸甘油酯治療時必須採取有效的避孕措施。 小兒 兒童病人與成人病人的用法用量相同。 老年人 應謹慎選擇老年病人的劑量，通常從劑量範圍的下限開始。 肝功能不全 對於輕度、中度或重度肝功能不全的成人和兒童病人，應以建議劑量範圍的下限（4.5 ml/m2/day）作為起始劑量，並維持在能夠控制病人氨濃度所必須的最低劑量濃度。 腎功能不全 針對腎功能不全的UCDs病人的起始用藥及維持劑量應盡以能控制住血氨濃度所需最小劑量開始，重度腎功能不全病人應慎用本品。\n4\n禁忌\n對苯丁酸甘油酯過敏者禁用。 禁用於治療急性高氨血症，因為採取更快速降低血氨濃度的干預措施對於急性高氨血症治療至關重要。\n5\n警語及注意事項\n5.1\n警語/注意事項\n有些病人即使正在接受苯丁酸甘油酯治療，也會出現急性高氨血症(包括高血氨腦病變)。 胰腺功能不全或腸吸收不良病人的苯丁酸吸收下降 胰腺外分泌酶在小腸內水解苯丁酸甘油酯，將其活性成分苯丁酸與甘油分離。這一過程使苯丁酸被吸收到血液循環中。胰腺酶低或胰腺酶缺乏或導致脂肪吸收不良的腸道病可能會導致苯丁酸甘油酯的分解下降或不分解及/或導致苯丁酸的吸收下降或不吸收，還會導致血氨的控制下降。對於胰腺功能不全或腸吸收不良的病人，應密切監測氨濃度。 神經毒性 曾有報告顯示，以靜脈注射PAA的癌症病人，其神經毒性（例如噁心、嘔吐、嗜睡）的可逆性臨床表現與499-1,285 mcg/ml的苯乙酸濃度相關。雖然UCDs病人的臨床試驗未發現同樣現象，但氨濃度正常或偏低的病人（特別是＜2月齡的兒童）有不明原因嗜睡、意識模糊、噁心和困倦，應懷疑PAA濃度高。 在沒有高氨或其他不良反應的情況下，如果有嘔吐、噁心、頭痛、嗜睡、意識模糊或思睡的症狀，則測量血漿PAA和血漿PAA/PAGN比值，如果PAA濃度超過500 mcg/L，並且血漿PAA/PAGN比值超過2.5，則應考慮降低苯丁酸甘油酯劑量或增加給藥次數。 其他藥物對氨的潛在影響 皮質類固醇 使用皮質類固醇可能導致身體蛋白質分解和血漿氨濃度升高。如果合併使用皮質類固醇和苯丁酸甘油酯，需密切監測氨濃度。 Valproic acid 與 haloperidol Valproic acid 與 haloperidol可能會誘導高氨血症。如果UCDs病人必須使用Valproic acid 與 haloperidol，需密切監測氨濃度。 Probenecid Probenecid可能會抑制苯丁酸甘油酯代謝物（包括PAGN）的腎排泄。\n5.2\n藥物濫用及依賴性\n5.3\n操作機械能力\n由於使用苯丁酸甘油酯治療可能會引起頭暈或各種頭痛，本品可能會嚴重影響病人開車和使用機器的能力（參見第8節）。病人在出現這些不良反應時，不可開車或操作機器。\n5.4\n實驗室檢測\n5.5\n其他注意事項\n每日劑量應根據個別病人的尿素合成能力估計值（如有）、氨基酸特徵、蛋白耐受性和促進生長發育所需的每日膳食蛋白攝入量個別調整。可能需要額外給予氨基酸補充製劑使必需氨基酸和支鏈氨基酸維持在正常範圍內。再依據血漿氨、穀氨醯胺、U-PAGN及/或血漿PAA和PAGN以及血漿PAA/PAGN比值的監測作進一步的劑量調整（參見第3.1節）。\n6\n特殊族群注意事項\n6.1\n懷孕\n動物研究顯示本品具有生殖毒性。不過，孕婦使用苯丁酸甘油酯的資料很少。 苯丁酸甘油酯不應在妊娠期間或未使用避孕措施的育齡女性中使用，除非該病人的臨床病情需要使用苯丁酸甘油酯治療。 動物試驗數據 在器官發生過程的胚胎-胎兒發育試驗中，雌性大鼠(懷孕第7天到17天)每天口服給予0.3, 0.65, 0.9 g/kg/day，在0.3 g/kg/day(以合併PBA及PAA的AUC為基礎換算，相當於最高成人人體建議劑量6.87ml/m2/day的1.9倍)時，並未觀察到對胚胎-胎兒的影響。在≧0.65 g/kg/day(以合併PBA及PAA的AUC為基礎換算，相當於最高成人人體建議劑量6.87ml/m2/day的5.7倍)的劑量下，觀察到母體毒性及對胚胎-胎兒發育的不良影響，包括胎兒體重減輕和頸肋畸形。 在另一項器官發生過程的胚胎-胎兒發育試驗中，雌性兔子(懷孕第7天到19天)每天口服給予最高達0.35 g/kg/day (以合併PBA及PAA的AUC為基礎換算，相當於最高成人人體建議劑量6.87 ml/m2/day的2.7倍)的劑量，觀察到母體毒性，但未觀察到對胚胎-胎兒的影響。 在產前/產後發育毒性試驗中，雌性大鼠(懷孕第7天到產後第20天)每天口服給予最高達0.9 g/kg/day(以合併PBA及PAA的AUC為基礎換算，相當於最高成人人體建議劑量6.87ml/m2/day的8.5倍)，並未觀察到產後92天的子代的任何發育異常。\n6.2\n哺乳\n尚不清楚苯丁酸甘油酯或其代謝物是否會分泌至母乳中。因此無法排除本品對新生兒/嬰兒具有風險。應權衡以母奶餵養嬰兒或母親接受苯丁酸甘油酯治療，何者得到的益處較大，據此決定該停止餵奶還是該停藥/放棄治療。\n6.3\n有生育能力的女性與男性\n目前尚無人體生育力數據。有關本品對大鼠生育力的影響，請參見章節10.3。 育齡女性在使用本品時，應採取避孕措施。\n6.4\n小兒\n兒童病人與成人病人的用法用量相同。 幼齡動物試驗 在幼齡動物試驗中，對大鼠(產後第2天到成熟後交配和懷孕期間)每天給予0.65, 0.9, 1.2 g/kg/day，觀察到雄鼠及雌鼠體重呈劑量依賴性下降分別為16%及12%。在≧ 0.65 g/kg/day(以合併PBA及PAA的AUC為基礎換算，相當於最高成人人體建議劑量6.87ml/m2/day的2.6倍) 的劑量下，觀察到生育力受損(懷孕大鼠的數量下降達25%)及胚胎毒性(再吸收增加)。在0.9 g/kg/day(以合併PBA及PAA的AUC為基礎換算，相當於最高成人人體建議劑量6.87ml/m2/day的3倍) 的劑量下，觀察到每胎所生隻仔數減少。\n6.5\n老年人\n本品臨床試驗中 ≥65歲的受試者數量不足，無法判斷老年人對藥物的反應是否與較年輕的受試者不同。一般而言，由於老年病人發生肝、腎或心臟功能變差以及伴有其他疾病或合併使用其他藥品的情形較年輕人多，應謹慎選擇老年病人的劑量(通常從劑量範圍的下限開始)。\n6.6\n肝功能不全\n由於PAA在肝臟中會轉化成PAGN，重度肝功能不全病人的轉化能力可能變差，並且血漿PAA濃度和血漿PAA/PAGN比值可能較高。因此，對於輕度、中度或重度肝功能不全的成人和兒童病人，應以建議劑量範圍的下限（4.5 ml/m2/d）作為起始劑量，並維持在能夠控制病人氨濃度所必須的最低劑量濃度。血漿PAA/PAGN比值大於2.5表示PAA轉化成PAGN的能力可能達到飽和，此時需要減少給藥劑量及/或增加日給藥頻率。血漿中PAA/PAGN比值可用於劑量監測（參見第11節）。\n6.7\n腎功能不全\n未對腎功能不全的UCDs病人進行任何試驗；苯丁酸甘油酯用於腎功能不全病人的安全性不詳。腎功能不全病人的起始用藥及維持劑量應盡以能控制住血氨濃度所需最小劑量開始。重度腎功能不全病人應慎用本品。\n6.8\n其他族群\n7\n交互作用\n併用已知會抑制脂肪酶(lipase)的藥品應特別小心，因為苯丁酸甘油酯會被消化性脂肪酶水解為苯丁酸和甘油。這可能使藥物與脂肪酶抑制劑以及藥物與胰腺酶替代療法(pancreatic enzyme replacement therapies)中包含的脂肪酶產生交互作用而使風險增加。 可能對CYP2D6同功酶具有潛在作用，接受CYP2D6 受質類藥物治療的病人應慎用。 苯丁酸甘油酯及/或其代謝物PAA和PBA在體內是CYP3A4的弱誘導劑。苯丁酸甘油酯的體內暴露量會導致midazolam的全身藥物暴露量下降約32%，並提高midazolam的1-羥基代謝物的暴露量，這顯示苯丁酸甘油酯的藥物穩定狀態給藥會造成CYP3A4的誘導作用。苯丁酸甘油酯作為CYP3A4誘導劑與主要由CYP3A4途徑代謝的藥品之間可能有交互作用。因此，與苯丁酸甘油酯併用後，這類藥物（包括屬於該酶受質的口服避孕藥）的療效及/或其代謝物濃度可能下降，無法保證完全治療作用。 其他藥品可能會影響氨濃度，例如皮質類固醇、valproic acid、haloperidol和probenecid，參見第5節。 曾以人體試驗中研究苯丁酸甘油酯對細胞色素P450（CYP）2C9同功酶的作用以及是否與celecoxib有潛在交互作用，結果並未觀察到有藥物交互作用。 尚無苯丁酸甘油酯對其他CYP同功酶的人體藥物交互作用試驗，故無法排除苯丁酸甘油酯對其他CYP同功酶是否有作用。 相容性研究證明，苯丁酸甘油酯併用下列食物和營養補充劑具有化學和物理使用穩定性：蘋果醬、番茄醬、南瓜泥和UCDs病人經常使用的5種製劑（Cyclinex-1、Cyclinex-2、UCD-1、UCD-2、Polycose、Pro Phree和瓜氨酸）（參見第3節）。\n8\n副作用/不良反應\n8.1\n臨床重要副作用/不良反應\n以下不良反應乃依照系統器官分類和出現頻率列表。出現頻率定義為：非常常見（≥1/10）、常見（≥1/100且＜1/10）；不常見（≥1/1,000且＜1/100）；罕見（≥1/10,000且＜1/1,000）；非常罕見（＜1/10,000）；不詳（根據現有資料無法進行估計）。在每個頻率組內，按嚴重性降冪列示不良反應。 由單一病人所報告的任何不良反應被歸類為不常見。由於UCDs族群人口很稀少，且藥品安全性族群資料庫較小（114人），因此，尚不清楚罕見和非常罕見的不良反應發生率。 表1.不良反應 系統器官分類 頻率 不良反應 各類感染疾病 不常見 胃腸病毒感染 內分泌系統疾病 不常見 甲狀腺功能低下 代謝及營養類疾病 常見 食慾增加或減退 不常見 低白蛋白血症、低鉀血症 精神病類 常見 厭食 各類神經系統疾病 常見 頭暈、頭痛和震顫 不常見 味覺障礙、困倦、感覺異常、精神運動功能亢進、嗜睡、言語障礙 不常見 意識模糊狀態、心情抑鬱 心臟器官疾病 不常見 心室性心搏過速 血管疾病 不常見 熱潮紅 呼吸系統、胸及縱隔疾病 不常見 發音困難、流鼻血、鼻塞、口咽疼痛、咽喉刺激 胃腸系統疾病 常見 胃腸脹氣、腹瀉、嘔吐、噁心、腹痛、消化不良、腹脹、便秘、口腔不適、乾嘔 不常見 腹部不適、糞便異常、口乾、打嗝、緊急排便感、上腹痛和/或下腹部痛、排便疼痛、脂肪痢、口腔黏膜炎 肝膽系統疾病 不常見 膽囊痛 皮膚及皮下組織類疾病 常見 皮膚氣味異常、痤瘡 不常見 脫髮、多汗、皮疹瘙癢 各種肌肉骨骼及結締組織疾病 不常見 背痛、關節腫脹、肌肉痙攣、肢體疼痛、足底筋膜炎 腎臟及泌尿系統疾病 不常見 膀胱痛 生殖系統及乳腺疾病 常見 子宮出血 不常見 閉經和月經不規則 全身性疾病及給藥部位反應 常見 疲乏，周邊水腫 不常見 飢餓、發熱 各類檢查 常見 天門冬氨酸氨基轉移酶升高、丙氨酸氨基轉移酶升高、陰離子間隙升高、淋巴細胞計數下降、維生素D下降 不常見 血鉀升高、血甘油三酯升高、心電圖異常、低密度脂蛋白升高、凝血酶原時間延長、白細胞計數升高、體重增加、體重減少\n兒童族群 以苯丁酸甘油酯長期治療下，兒童病人報告的不良反應比成年病人多，包括上腹痛（3/49名兒童[6.1%] 比 1/51名成人[2.0%]）和陰離子間隙升高（2/49名兒童[4.1%] 比 0/51名成人[0%]）。 另外一項長期（24個月）、無對照、開放標籤之臨床試驗評估了16名2月齡以下的UCDs病人和10名2月齡至＜2歲的UCDs兒科病人接受本品治療的安全性。2月齡以下病人的中位暴露時長為10個月（從2個月到20個月不等），2月齡至＜2歲病人的中位暴露時長為9個月（從0.2個月到20.3個月不等）。不良反應摘要如下表。 表2. 2 月齡以下病人的不良反應列表 系統器官分類 首選術語 總計 (16人) 血液及淋巴系統疾病 2 (12.5%) 貧血 1 (6.3%) 血小板增多症 1 (6.3%) 代謝及營養類疾病 1 (6.3%) 攝食量減少 1 (6.3%) 胃腸系統疾病 3 (18.8%) 腹瀉 2 (12.5%) 便秘 1 (6.3%) 胃腸脹氣 1 (6.3%) 胃食道逆流 1 (6.3%) 皮膚及皮下組織類疾病 3(18.8%) 皮疹 3(18.8%) 各類檢查 4 (25%) 氨基酸濃度降低 1 (6.3%) γ-谷氨醯轉移酶升高 1 (6.3%) 肝酶升高 1 (6.3%) 轉氨酶升高 1 (6.3%) 表3. 2 月齡至＜2歲病人的不良反應列表 系統器官分類 首選術語 總計 (10人) 胃腸系統疾病 2 (20%) 便秘 1 (10%) 腹瀉 1 (10%) 皮膚及皮下組織類疾病 2 (20%) 濕疹 1 (10%) 指甲起脊 1 (10%) 皮疹 1 (10%)\n8.2\n臨床試驗經驗\n4項短期臨床試驗和3項長期臨床試驗中，評估了具有CPS、OTC、ASS、ASL、ARG或HHH缺乏症的114名UCDs病人{65名成人和49名兒童(2月齡至17歲)}之藥物暴露不良反應，其中90名病人完成12個月治療（中位暴露時長 = 51周）。 治療開始時，可能發生腹痛、噁心、腹瀉及/或頭痛；隨著治療繼續，這些反應通常會在數日內消失。苯丁酸甘油酯治療期間最常見（＞5%）的不良反應報告包括腹瀉、胃腸脹氣和頭痛（各8.8%）；食慾下降（7.0%）、嘔吐（6.1%）；以及疲乏、噁心和皮膚氣味異常（各5.3%）。 一項臨床試驗評估了其他不良反應，研究納入了16名2月齡以下的UCDs病人。中位暴露時間為10個月（從2個月至20個月不等）。\n8.3\n上市後經驗\n藥品核准後，通報疑似不良反應很重要。這有利於持續監測藥品的獲益/風險平衡。醫護專業人員應向全國不良反應通報系統報告任何疑似不良反應。\n9\n過量\n苯丁酸甘油酯的活性代謝物PAA與神經毒性的病徵和症狀相關（參見第5節），用藥過量病人體內會累積PAA。在用藥過量的情況下應中止藥品，並監測病人是否出現不良反應的任何病徵或症狀。\n10\n藥理特性\n藥理分類：其他消化道及代謝類製劑，各種消化道及代謝類製劑，ATC代碼A16AX09。\n10.1\n作用機轉\n苯丁酸甘油酯是一種氮結合劑。它是一個含有3個PBA分子(連結在甘油主鍵)的甘油三酯。 UCDs是遺傳性疾病，缺乏從氨（NH3，NH4+）合成尿素所必需的酶或轉運蛋白。這些酶或轉運蛋白的缺乏導致病人的血液和大腦中累積毒性濃度的氨。苯丁酸甘油酯經胰腺酶(pancreatic lipase)水解產生PBA，PBA經β氧化轉化為PAA，PAA是苯丁酸甘油酯的活性成分。PAA在肝臟和腎臟內通過乙醯化結合穀氨醯胺（含有2分子氮），形成PAGN，然後經腎臟排泄。如尿素一樣，PAGN含有2分子氮，為廢氮排泄提供了替代途徑。\n10.2\n藥效藥理特性\n藥理學 以病人從苯丁酸鈉轉換為苯丁酸甘油酯的數項試驗匯總分析顯示，苯丁酸甘油酯與苯丁酸鈉治療期間，氨AUC0-24h分別為774.11和991.19 [(micromol/L)*h]（n=80，幾何平均值比為0.84；95%信賴區間為0.740，0.949）。 心臟電生理學 (Cardiac electrophysiology) 一項隨機、包含安慰劑和活性對照組（moxifloxacin 400 mg）、分為4個治療組的交叉試驗評估了57名健康受試者接受苯丁酸甘油酯13.2 g/day和19.8 g/day （分別約為每日最高建議劑量的69%和104%）多次給藥對QTc間期的作用。根據苯丁酸甘油酯的個體校正方法（QTcI）的最大安慰劑調整、基線校正QTc，單側95% CI的上限低於10 ms，苯丁酸甘油酯沒有QT/QTc延長作用。因活性對照組moxifloxacin具有明顯延長QTc的作用，依此確認測定分析具有靈敏度。\n10.3\n臨床前安全性資料\n基因毒性 苯丁酸甘油酯(Glycerol phenylbutyrate)在體外(細菌基因突變、哺乳類細胞染色體變異)及體內(大鼠骨髓微核)試驗中結果為陰性。 致癌性 在2年致癌性試驗中，對雄性及雌性大鼠每天分別口服給予0.65及0.9 g/kg/day(以合併PBA及PAA的AUC為基礎換算，相當於最高成人人體建議劑量6.87 ml/m2/day的4.7及8.4倍; 或相當於最高小兒建議劑量 7.45 ml/m2/day的3 及5.5倍) 的劑量下，觀察到胰腺腺泡細胞腺瘤、上皮癌以及腺瘤或上皮癌合併的發生率升高，且具有統計學顯著差異。另外在雌性大鼠中下也觀察到甲狀腺濾泡細胞腺瘤、甲狀腺濾泡細胞癌及合併腺瘤/癌，腎上腺皮質合併腺瘤/癌，頸部神經鞘瘤、子宮內膜間質息肉及合併息肉/肉瘤的發生率升高。 在26週致癌試驗中， 對Tg.rasH2小鼠每天口服給予最高達1 g/kg/day，並未觀察到任何致癌性。 生育力受損 在一項生育力試驗中，對大鼠每天口服給予0.65, 0.9, 1.2 g/kg/day，在1.2 g/kg/day (以合併PBA及PAA的血漿藥物濃度-時間曲線下面積 [AUC]為基礎換算，相當於最高成人人體建議劑量6.87ml/m2/day的7倍)時，觀察到母體毒性、雄性生殖力受損、及無法存活的胚胎數量變高。\n11\n藥物動力學特性\n吸收 苯丁酸甘油酯是PBA的前驅藥物(pro-drug)。口服後，胰腺酶在消化道內將PBA從甘油主鏈上釋放出來。苯丁酸甘油酯中的PBA經由β-氧化作用進一步轉化為PAA。 健康空腹成人受試者單次口服2.9 ml/m2劑量的苯丁酸甘油酯後，PBA、PAA和PAGN分別在2 h、4 h和4 h後達到最高血中濃度。單次給予苯丁酸甘油酯後，在22名受試者中，15名受試者在第一個給藥後採樣時間（0.25 h）可定量檢測PBA的藥物血中濃度。PBA、PAA和PAGN的平均最高濃度（Cmax）分別為37.0 mcg/ml、14.9 mcg/ml和30.2 mcg/ml。健康受試者的血漿中測不到未分解的苯丁酸甘油酯。 PAA、PBA和PAGN在健康受試者體內的全身暴露量隨劑量增加而升高。給予4 ml苯丁酸甘油酯3日（一日三次[TID]）後，PBA和PAA的平均Cmax和AUC分別為66 mcg/ml和930 mcg•h/ml以及28 mcg/ml和942 mcg•h/ml。在同一試驗中，給予6 ml苯丁酸甘油酯3日（TID）後，PBA和PAA的平均Cmax和AUC分別為100 mcg/ml和1,400 mcg•h/ml以及65 mcg/ml和2,064 mcg•h/ml。 在接受多劑量苯丁酸甘油酯治療的UCDs成年病人中，PBA、PAA和PAGN分別在一日內首次給藥後的8 h、12 h和10 h達到穩定狀態最高血中濃度（Cmax,ss）。UCDs病人的血漿中測不到未分解的苯丁酸甘油酯。 群體藥物動力學模型和給藥劑量模擬結果顯示，口服苯丁酸甘油酯後，PBA進入血液循環的速度較苯丁酸鈉約慢70-75%，此模型同時顯示體表面積是影響PAA清除率變異性的最顯著協變量。 分佈 在體外，14C標記的代謝物PBA和PAA於人體血漿蛋白結合程度分別為80.6%至98.0%（超過1-250 mcg/ml）和37.1%至65.6%（超過5-500 mcg/ml）。PAGN的蛋白結合率為7%至12%，未觀察到濃度效應。 生物轉化 口服給藥後，胰腺酶水解苯丁酸甘油酯並釋出PBA。PBA經過β氧化作用形成PAA，PAA在肝臟和腎臟內通過酶苯乙醯輔酶A：L-穀氨醯胺-N-乙醯轉移酶與穀氨醯胺結合，形成PAGN。PAGN隨後從尿液排出。 隨著劑量提高和肝功能不全的嚴重程度提高，血漿PAA/PAGN比值提高，顯示PAA與穀氨醯胺形成PAGN的接合作用達到飽和。 健康受試者給予4 ml、6 ml和9 ml三日（每日3次）後，PAA與PAGN的平均AUC0-23h比值分別為1、1.25和1.6。一項單獨試驗顯示，在肝功能不全（Child-Pugh B和C）病人中，給藥劑量6 ml和9 ml（每日兩次）的所有病人，其PAA/PAGN比值的平均值範圍為0.96至1.28，給藥劑量9 ml（每日兩次）的病人則為1.18至3.19。 在體外實驗中，脂酶對苯丁酸甘油酯的活性按照降冪排序如下：胰腺甘油三酯脂肪酶(pancreatic triglyceride lipase)、羧酸酯脂肪酶(carboxyl ester lipase)和胰脂肪酶相關蛋白2 (paceatic lipase-related protein 2)。此外，苯丁酸甘油酯在體外會被人血漿中的酯酶水解。在這些體外實驗中，苯丁酸甘油酯完全消失不會產生等莫耳當量的PBA，表示有單酯或雙酯代謝物形成。但尚未研究在人體中是否有單酯或雙酯的形成。 排除 在穩定狀態時，成人UCDs病人與兒童UCDs病人體內以PAGN形式排除的劑量占給藥PBA的平均（SD）百分比分別約為68.9%（17.2）和66.4%（23.9）。PAA和PBA是次要尿液代謝產物，占PBA給藥劑量的百分比＜1%。\n特殊族群 肝功能不全 一項針對臨床代償性肝硬化和肝性腦病變（Child-Pugh B 和C）病人所作的試驗顯示，6 ml苯丁酸甘油酯（每日兩次）給藥後，PAA的平均Cmax為144 mcg/ml（範圍：14-358 mcg/ml），9 ml苯丁酸甘油酯（每日兩次）給藥後，PAA的平均Cmax為292 mcg/ml（範圍：57-655 mcg/ml）。給予6 ml（每日兩次）的所有病人的PAA/PAGN比值的平均值範圍為0.96-1.28，給予9 ml（每日兩次）的病人為1.18-3.19。多次給藥後，PAA濃度＞200 mcg/L，且PAA/PAGN血漿濃度比值高於2.5。 綜合這些數據顯示，重度肝功能不全病人將PAA轉化為PAGN的能力受損，血漿PAA/PAGN比值＞2.5被認為是具有PAA濃度升高風險的病人。 腎功能不全 尚未研究苯丁酸甘油酯在腎功能不全（包括終末期腎臟疾病（ESRD）或接受血液透析）病人體內的藥物動力學。 性別 在健康成人受試者中，觀察到所有代謝物均有性別差異效應，在給藥劑量濃度下，女性體內所有代謝物的血中濃度通常高於男性。給予4 ml和6 ml（每日三次）3日後，女性受試者體內PAA的平均Cmax較男性受試者分別高出51%和120%。女性PAA的劑量歸一化平均AUC0-23h較男性高出108%。但無論病人性別如何，都必須根據個別UCDs病人的特定代謝需求和殘留酶活性調整給藥劑量。 兒童族群 群體藥物動力學模型和給藥模擬結果顯示，體表面積是影響PAA清除率變異性的最顯著協變量。對於年齡≤2歲、3-5歲、6-11歲和12-17歲的UCDs病人，PAA清除率分別為7.1 L/h、10.9 L/h、16.4 L/h和24.4 L/h。在2月齡以下的16名嬰兒UCDs病人中，PAA清除率為3.8 L/h。7名嬰兒病人（2月齡至＜2歲）接受本品治療12個月，治療期間的PAA、PBA和PAGN濃度未提高，這些病人的PAA、PBA和PAGN總體中位濃度與較大年齡組兒童觀察到的濃度相似。 出生至＜2月齡UCDs病人的PAA/PAGN的平均峰值比（平均值：1.65；範圍0.14-7.07）高於2月齡至＜2歲的UCDs病人（平均值0.59；範圍0.17-1.21）。＜2月齡受試者中未見PAA毒性。\n12\n臨床試驗資料\nUCDs成年人的臨床試驗 活性藥物對照、4週、不劣性、盲性交叉試驗（試驗1） 一項隨機、雙盲、活性藥物對照、交叉、不劣性試驗（試驗1）比較了等效劑量的苯丁酸甘油酯與苯丁酸鈉的療效，病人進入試驗前是以苯丁酸鈉來治療UCDs，評估這些病人的24小時靜脈血氨濃度。病人必須經由酶、生化或基因檢查確診為UCDs（包括CPS、OTC或ASS缺乏症）。收納時病人不可以有高氨血症的臨床表現，且不可使用已知會提高氨濃度（例如丙戊酸，vaproic acid）、提高蛋白質分解代謝（例如皮質類固醇）或顯著影響腎臟清除（例如probenecid）的藥品。 苯丁酸甘油酯治療後氨的24小時AUC與苯丁酸鈉相比具有不劣性。本分析評估了44名病人。苯丁酸甘油酯與苯丁酸鈉穩態給藥期間，靜脈血氨的平均24小時AUC分別為866 micromol/L*h和977 micromol/L*h（44人，幾何平均值比為0.91；95%信賴區間0.799，1.034）。 成人的開放標籤無對照延伸試驗 一項長期（12個月）、無對照、開放標籤試驗（試驗2），用於評估12個月時間內的每月氨控制和高氨血症危象情況。共納入51名成人（CPS、OTC、ASS、ASL、ARG缺乏症和HHH症候群），除 6名病人外，所有病人均從苯丁酸鈉轉換為等效劑量的苯丁酸甘油酯，每個月監測靜脈血氨濃度。試驗2的病人以苯丁酸甘油酯長期治療，其平均空腹靜脈血氨值落在正常限值（從6 至30 micromol/L不等）內。51名參加試驗2的成年病人中有7名病人（14%）在苯丁酸甘油酯治療期間共報告10例高氨血症危象，相較之下，有9名病人（18%）在進入試驗前的12個月內共報告15例危象，在此期間，這9名病人一直接受苯丁酸鈉治療。\n兒童族群 兒童UCDs病人的臨床試驗 兩項固定序列、開放標籤、苯丁酸鈉轉換為等效劑量苯丁酸甘油酯的試驗（試驗3和試驗4）評估了2月齡至17歲的兒童（OTC、ASS、ASL和ARG缺乏症）接受苯丁酸甘油酯治療的有效性。試驗3為期14日，試驗4為期10日。 在這兩項兒科試驗中，苯丁酸甘油酯的氨控制與苯丁酸鈉相比具有不劣性。兒童短期試驗（試驗3和試驗4）的匯總分析顯示，轉換為苯丁酸甘油酯後的血漿氨顯著降低；苯丁酸甘油酯與苯丁酸鈉治療期間的氨AUC0-24h分別為626.79和871.72 (micromol/L)*h（26人，幾何平均值比為0.79；95%信賴區間為0.647，0.955）。 苯丁酸甘油酯治療後，平均血液穀氨醯胺濃度也較苯丁酸鈉治療後降低45.2 ± 142.94 micromol/L，差異無顯著性（p=0.135，配對t-test；p=0.114，Wilcoxon signed-rank test）。 兒童病人的開放標籤、非對照、延伸試驗 共有3項長期（12個月）、非對照、開放標籤的試驗（同時收納成年病人的試驗2；以及試驗3和試驗4的延伸期）評估了12個月內的每月氨控制和高氮血症危象。總共收納49名2月齡至17歲的OTC、ASS、ASL或ARG缺乏症兒童，除1名兒童外，所有兒童均從苯丁酸鈉轉換為苯丁酸甘油酯。病人在苯丁酸甘油酯的長期治療期間，平均空腹靜脈血氨值落在正常範圍（17-25 micromol/L）內。49名參與延伸試驗的病人中有12名（25%）在苯丁酸甘油酯治療期間共報告17例高氨血症危象，相較之下，有21名病人（43%）在進入試驗前的12個月內共報告38例危象，在此期間，這些病人一直接受苯丁酸鈉治療。 一項開放標籤的長期試驗（試驗5）評估了兒科UCDs病人的氨控制。試驗共收納45名兒童UCDs病人，年齡從1歲至17歲不等，這些病人完成了試驗2以及試驗3和試驗4的安全性延伸期。參與試驗的時間為從0.2年至5.9年不等，至少每6個月監測一次靜脈血氨濃度。試驗5中以苯丁酸甘油酯長期治療（24個月）的兒童，其平均靜脈血氨值落在正常範圍（15-25 micromol/L）內。45名參加苯丁酸甘油酯的開放標籤治療試驗兒童中，有11名病人（24%）共報告22例高氨血症危象。 另外一項長期（24個月）、非對照、開放標籤臨床試驗評估了16名2月齡以下的UCDs病人和10名2月齡至＜2歲的兒科病人接受本品治療的安全性。 2月齡以下嬰兒用藥 16名2月齡以下的兒科UCDs病人參加一項長期（24個月）、非對照、開放標籤試驗，其中10名病人從苯丁酸鈉換為本品、3名病人從未接受治療、另外3名病人在開始接受本品治療後，逐漸停止靜脈給予苯甲酸鈉和苯乙酸鈉。所有病人均在3日內成功轉換為接受本品治療，成功轉換定義為沒有高氨血症的病徵和症狀，且靜脈血氨值低於100 micromol/L。以苯丁酸甘油酯長期治療的2月齡以下小兒病人，其的平均歸一化靜脈血氨值落在正常限值範圍（35-94 micromol/L）內。 5名（50%）＜1月齡的受試者（均為嚴重，但非致命性）和1名（16.7%）1-2月齡的受試者（非嚴重）報告了高氨血症，這與新生兒期被診斷出較嚴重疾病類型一致。5名＜1月齡受試者中有4名，其可能的危險因素包括感染因素、基線時的高氨血症危象和漏服。另2名受試者（1名＜1月齡，1名1-2月齡）未報告有誘因或漏服問題。給予3名＜1月齡受試者進行劑量調整。 2月齡至2歲以下幼兒用藥 共10名兒科UCDs病人（2月齡至＜2歲）參加一項長期（24個月）、非對照、開放標籤試驗，其中6名病人從苯丁酸鈉換為本品、1名病人從苯丁酸鈉和苯甲酸鈉換為本品、2名病人從未接受治療，另外1名病人在開始接受本品治療後，逐漸停止靜脈給予苯甲酸鈉和苯乙酸鈉。 9名病人在4日內成功轉換為本品治療，然後觀察3日，共7日，成功轉換定義為無高氨血症的病徵和症狀，且靜脈血氨值低於100 micromol/L。另外一名病人在給藥第3日出現高氨血症，在第4日放置空腸管後出現手術併發症（腸穿孔和腹膜炎）。該病人在第6日出現高氨血症危象，隨後死於與藥品無關的腹膜炎引發敗血症。雖然有2名病人的第7日氨值分別為150 micromol/L和111 micromol/L，但這2名病人均沒有高氨血症的相關病徵和症狀。 3名病人共報告7例高氨血症危象，定義為具有符合高氨血症的病徵和症狀（例如頻發嘔吐、噁心、頭痛、困倦、躁動不安、具攻擊性及/或嗜睡），伴有高靜脈血氨濃度並需要醫療處置。嘔吐、上呼吸道感染、胃腸炎、熱量攝入減少或無明確誘發事件（3例事件）也可能引發高氨血症危象。另有1名病人出現一次靜脈血氨濃度超過100 micromol/L，未伴有高氨血症危象。 ADR總結於第8節。 治療後幾乎無法恢復原有之神經系統損傷，有些病人的神經系統持續惡化。\n13\n包裝及儲存\n13.1\n包裝\n透明III型玻璃瓶，含適配器的高密度聚乙烯（HDPE）兒童安全蓋。 每瓶含25 ml口服液。 包裝規格：1瓶。\n13.2\n效期\n見外盒包裝 首次打開瓶子後，藥品必須在14日內使用，即使未使用完，也必須丟掉瓶子和內容物。\n13.3\n儲存條件\n25 ℃以下儲存。\n13.4\n儲存注意事項\n14\n病人使用須知\n15\n其他\n丟棄處置和其他注意事項 任何未用完的藥品或廢棄醫材都應按照當地法規處置。 建議病人根據醫囑處方量，到藥局購買有衛生福利部核准、大小合適、與瓶內適配器匹配的口服注射器。 每日使用一個口服注射器。每日給藥間隔不應沖洗口服注射器，因為水會引起苯丁酸甘油酯降解。每日最後一次給藥後應將口服注射器丟掉 。 已證明苯丁酸甘油酯與醫療級矽膠鼻胃管、胃造廔口管和鼻腸管具有化學相容性。體外實驗評估了通過鼻胃管或胃造廔口管給藥後回收劑量占總給藥劑量的百分比，結果顯示給藥劑量＞1 ml和0.5 ml的劑量回收率分別為＞99%和70%。因此，建議鼻胃管、胃造廔口管和鼻腸管僅用於給藥劑量>1 ml。如果需要使用此類鼻胃管、胃造廔口管和鼻腸管給予≤0.5 ml劑量，應考慮給藥的藥物回收率偏低。",
+      "main_factories": [
+        {
+          "number": "1",
+          "name": "UNIMEDIC AB",
+          "address": "STORJORDENVAGEN 2, MATFORS, 864 31, SWEDEN"
+        }
+      ],
+      "sub_factories": [
+        {
+          "number": "1",
+          "name": "新昱物流股份有限公司",
+          "address": "桃園市大園區大觀路207巷5號"
+        }
+      ],
+      "companies": [
+        {
+          "number": "1",
+          "name": "運和生技有限公司",
+          "address": "臺北市中正區重慶南路1段57號9樓之10"
+        }
+      ]
+    }
+  ]
+}

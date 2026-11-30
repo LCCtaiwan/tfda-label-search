@@ -1,0 +1,543 @@
+{
+  "schema_version": 1,
+  "retrieved_at": "2026-11-30T20:05:30.079414+00:00",
+  "source": {
+    "provider": "衛生福利部食品藥物管理署",
+    "endpoint": "https://mcp.fda.gov.tw/Serv/Query.asmx/GetDrugDoc",
+    "query": {
+      "license": "",
+      "s_code": "",
+      "startdate": "2025/04/21",
+      "enddate": "2025/04/21"
+    }
+  },
+  "document_count": 1,
+  "invalid_xml_chars_removed": 0,
+  "documents": [
+    {
+      "id": "衛署藥製字第038646號:5",
+      "source_kind": "tfda_structured_insert",
+      "license_no": "衛署藥製字第038646號",
+      "matched_license_code": "",
+      "matched_nhi_code": "",
+      "drug_name_zh": "\"信東\"淨菸經皮吸收戒菸貼片2.08毫克/平方公分（尼古丁）",
+      "drug_name_en": "SMOKFREE NICOTINE TDDS 2.08 MG/CM2 (NICOTINE)",
+      "drug_category": "醫師藥師藥劑生指示藥品",
+      "display_category": "",
+      "version": "5",
+      "approved_at": "2025-04-21",
+      "characteristics": {
+        "html": "<p style=\"margin-left:-3.6pt;text-align:justify;\"><strong>藥品說明</strong></p><p><span style=\"font-family:標楷體;\">本藥含有尼古丁成分。</span></p>",
+        "text": "藥品說明 本藥含有尼古丁成分。"
+      },
+      "warning": {
+        "html": "",
+        "text": ""
+      },
+      "sections": [
+        {
+          "id": "1",
+          "parent_id": null,
+          "level": 1,
+          "number": "1",
+          "title": "成分",
+          "title_html": "成分",
+          "path": [
+            "成分"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "1\n成分",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.1",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.1",
+          "title": "有效成分及含量",
+          "title_html": "有效成分及含量",
+          "path": [
+            "成分",
+            "有效成分及含量"
+          ],
+          "content_text": "每 5cm2的“淨菸”中含有10.4mg的尼古丁。 每10cm2的“淨菸”中含有20.8mg的尼古丁。 每15cm2的“淨菸”中含有31.2mg的尼古丁。",
+          "content_html": "<p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\"><strong>每 5cm<sup>2</sup>的“淨菸”中含有10.4mg的尼古丁。</strong></span></p><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\"><strong>每10cm<sup>2</sup>的“淨菸”中含有20.8mg的尼古丁。</strong></span></p><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\"><strong>每15cm<sup>2</sup>的“淨菸”中含有31.2mg的尼古丁。</strong></span></p>",
+          "search_text": "1.1\n有效成分及含量\n每 5cm2的“淨菸”中含有10.4mg的尼古丁。 每10cm2的“淨菸”中含有20.8mg的尼古丁。 每15cm2的“淨菸”中含有31.2mg的尼古丁。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.2",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.2",
+          "title": "其他成分(賦形劑)",
+          "title_html": "其他成分(賦形劑)",
+          "path": [
+            "成分",
+            "其他成分(賦形劑)"
+          ],
+          "content_text": "Methyl Salicylate、Isopropyl Myristate、Butylated Hydroxytoluene、Polyacrylate Solution。",
+          "content_html": "<p><span style=\"font-family:標楷體;\">Methyl Salicylate、Isopropyl Myristate、Butylated Hydroxytoluene、Polyacrylate Solution。</span></p>",
+          "search_text": "1.2\n其他成分(賦形劑)\nMethyl Salicylate、Isopropyl Myristate、Butylated Hydroxytoluene、Polyacrylate Solution。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "2",
+          "parent_id": null,
+          "level": 1,
+          "number": "2",
+          "title": "用途(適應症)",
+          "title_html": "用途(適應症)",
+          "path": [
+            "用途(適應症)"
+          ],
+          "content_text": "幫助戒菸。",
+          "content_html": "<p><span style=\"font-family:標楷體;\">幫助戒菸。</span></p>",
+          "search_text": "2\n用途(適應症)\n幫助戒菸。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3",
+          "parent_id": null,
+          "level": 1,
+          "number": "3",
+          "title": "使用上注意事項",
+          "title_html": "使用上注意事項",
+          "path": [
+            "使用上注意事項"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3\n使用上注意事項",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": true
+          }
+        },
+        {
+          "id": "3.1",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.1",
+          "title": "有下列情形者，請勿使用",
+          "title_html": "有下列情形者，請勿使用",
+          "path": [
+            "使用上注意事項",
+            "有下列情形者，請勿使用"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.1\n有下列情形者，請勿使用",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.1.1",
+          "parent_id": "3.1",
+          "level": 3,
+          "number": "3.1.1",
+          "title": "曾因本藥成分引起過敏的人。",
+          "title_html": "曾因本藥成分引起過敏的人。",
+          "path": [
+            "使用上注意事項",
+            "有下列情形者，請勿使用",
+            "曾因本藥成分引起過敏的人。"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.1.1\n曾因本藥成分引起過敏的人。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.1.2",
+          "parent_id": "3.1",
+          "level": 3,
+          "number": "3.1.2",
+          "title": "孕婦。",
+          "title_html": "孕婦。",
+          "path": [
+            "使用上注意事項",
+            "有下列情形者，請勿使用",
+            "孕婦。"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.1.2\n孕婦。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.1.3",
+          "parent_id": "3.1",
+          "level": 3,
+          "number": "3.1.3",
+          "title": "曾經對阿斯匹靈或水楊酸有過敏或敏感現象的人。",
+          "title_html": "曾經對阿斯匹靈或水楊酸有過敏或敏感現象的人。",
+          "path": [
+            "使用上注意事項",
+            "有下列情形者，請勿使用",
+            "曾經對阿斯匹靈或水楊酸有過敏或敏感現象的人。"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.1.3\n曾經對阿斯匹靈或水楊酸有過敏或敏感現象的人。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.2",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.2",
+          "title": "有下列情形者，使用前請洽醫師診治",
+          "title_html": "有下列情形者，使用前請洽醫師診治",
+          "path": [
+            "使用上注意事項",
+            "有下列情形者，使用前請洽醫師診治"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.2\n有下列情形者，使用前請洽醫師診治",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.2.1",
+          "parent_id": "3.2",
+          "level": 3,
+          "number": "3.2.1",
+          "title": "有心臟疾病的人。",
+          "title_html": "有心臟疾病的人。",
+          "path": [
+            "使用上注意事項",
+            "有下列情形者，使用前請洽醫師診治",
+            "有心臟疾病的人。"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.2.1\n有心臟疾病的人。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.3",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.3",
+          "title": "有下列情形者，使用前請先諮詢醫師藥師藥劑生",
+          "title_html": "有下列情形者，使用前請先諮詢醫師藥師藥劑生",
+          "path": [
+            "使用上注意事項",
+            "有下列情形者，使用前請先諮詢醫師藥師藥劑生"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.3\n有下列情形者，使用前請先諮詢醫師藥師藥劑生",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.3.1",
+          "parent_id": "3.3",
+          "level": 3,
+          "number": "3.3.1",
+          "title": "可能懷孕婦女以及哺乳婦。",
+          "title_html": "可能懷孕婦女以及哺乳婦。",
+          "path": [
+            "使用上注意事項",
+            "有下列情形者，使用前請先諮詢醫師藥師藥劑生",
+            "可能懷孕婦女以及哺乳婦。"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.3.1\n可能懷孕婦女以及哺乳婦。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.3.2",
+          "parent_id": "3.3",
+          "level": 3,
+          "number": "3.3.2",
+          "title": "首次使用。",
+          "title_html": "首次使用。",
+          "path": [
+            "使用上注意事項",
+            "有下列情形者，使用前請先諮詢醫師藥師藥劑生",
+            "首次使用。"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.3.2\n首次使用。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.4",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.4",
+          "title": "其他使用上注意事項",
+          "title_html": "其他使用上注意事項",
+          "path": [
+            "使用上注意事項",
+            "其他使用上注意事項"
+          ],
+          "content_text": "3.4.1上市後經驗顯示，使用尼古丁替代療法後產生藥物依賴性的通報案例中，多數使用者超過了建議的使用時間，且部分案例存在使用方法錯誤的情形。 3.4.2當使用本藥時，絕對禁止吸菸，以免造成尼古丁過量而發生中毒現象。 3.4.3使用本藥不宜超過三個月，因為有可能因過長時間吸收貼劑中的尼古丁而造成對尼古丁成癮。 3.4.4因為尼古丁具揮發性，若打開後放置太久將失去其效力(strength)，故由鋁箔袋中取出本藥後，需即刻使用，否則請將本藥保存在鋁箔袋中。 3.4.5本貼片膚色底層為鋁箔材質，若貼片使用期間需要進行磁振造影(Magnetic Resonance Imaging, MRI)掃描檢查時，請於檢查前撕去本貼片，以避免於MRI掃描過程中因過熱而造成皮膚灼傷。 3.4.6當使用完本藥後，必須將其對摺後丟棄，以免讓孩童拿去玩耍。 3.4.7當您使用完本藥之後，請馬上用清水洗手。 3.4.8請至少一星期內都不要再將本藥貼在您已經貼過的部位，並且請勿將同一貼片貼超過24小時。 3.4.9水分對本藥並不會構成傷害，故洗手或洗澡時可不必撕下，但不可用力擦洗貼有本藥之部位，以免脫落。 3.4.10若本藥不慎脫落時，您可以馬上換貼一塊新的，然後在您平常更換本藥的時間撕下。 3.4.11當您首次使用本藥時，若皮膚發生輕微的發癢、發熱或刺痛現象是正常的，此症狀應於1小時內就會消失。在您撕去本藥後，原先貼有本藥的皮膚可能會稍微紅腫，於一天後紅腫即應消失。",
+          "content_html": "<p style=\"text-align:justify;\"><span style=\"color:black;\">3.4.1上市後經驗顯示，使用尼古丁替代療法後產生藥物依賴性的通報案例中，多數使用者超過了建議的使用時間，且部分案例存在使用方法錯誤的情形。</span></p><p style=\"text-align:justify;\">3.4.2當使用本藥時，絕對禁止吸菸，以免造成尼古丁過量而發生中毒現象。</p><p style=\"text-align:justify;\">3.4.3使用本藥不宜超過三個月，因為有可能因過長時間吸收貼劑中的尼古丁而造成對尼古丁成癮。</p><p style=\"text-align:justify;\">3.4.4因為尼古丁具揮發性，若打開後放置太久將失去其效力<strong>(strength)</strong>，故由鋁箔袋中取出本藥後，需即刻使用，否則請將本藥保存在鋁箔袋中。</p><p style=\"text-align:justify;\">3.4.5本貼片膚色底層為鋁箔材質，若貼片使用期間需要進行磁振造影<strong>(Magnetic Resonance Imaging, MRI)</strong>掃描檢查時，請於檢查前撕去本貼片，以避免於MRI掃描過程中因過熱而造成皮膚灼傷。</p><p style=\"text-align:justify;\">3.4.6當使用完本藥後，必須將其對摺後丟棄，以免讓孩童拿去玩耍。</p><p style=\"text-align:justify;\">3.4.7當您使用完本藥之後，請馬上用清水洗手。</p><p style=\"text-align:justify;\">3.4.8請至少一星期內都不要再將本藥貼在您已經貼過的部位，並且請勿將同一貼片貼超過24小時。</p><p style=\"text-align:justify;\">3.4.9水分對本藥並不會構成傷害，故洗手或洗澡時可不必撕下，但不可用力擦洗貼有本藥之部位，以免脫落。</p><p style=\"text-align:justify;\">3.4.10若本藥不慎脫落時，您可以馬上換貼一塊新的，然後在您平常更換本藥的時間撕下。</p><p style=\"text-align:justify;\">3.4.11當您首次使用本藥時，若皮膚發生輕微的發癢、發熱或刺痛現象是正常的，此症狀應於1小時內就會消失。在您撕去本藥後，原先貼有本藥的皮膚可能會稍微紅腫，於一天後紅腫即應消失。</p>",
+          "search_text": "3.4\n其他使用上注意事項\n3.4.1上市後經驗顯示，使用尼古丁替代療法後產生藥物依賴性的通報案例中，多數使用者超過了建議的使用時間，且部分案例存在使用方法錯誤的情形。 3.4.2當使用本藥時，絕對禁止吸菸，以免造成尼古丁過量而發生中毒現象。 3.4.3使用本藥不宜超過三個月，因為有可能因過長時間吸收貼劑中的尼古丁而造成對尼古丁成癮。 3.4.4因為尼古丁具揮發性，若打開後放置太久將失去其效力(strength)，故由鋁箔袋中取出本藥後，需即刻使用，否則請將本藥保存在鋁箔袋中。 3.4.5本貼片膚色底層為鋁箔材質，若貼片使用期間需要進行磁振造影(Magnetic Resonance Imaging, MRI)掃描檢查時，請於檢查前撕去本貼片，以避免於MRI掃描過程中因過熱而造成皮膚灼傷。 3.4.6當使用完本藥後，必須將其對摺後丟棄，以免讓孩童拿去玩耍。 3.4.7當您使用完本藥之後，請馬上用清水洗手。 3.4.8請至少一星期內都不要再將本藥貼在您已經貼過的部位，並且請勿將同一貼片貼超過24小時。 3.4.9水分對本藥並不會構成傷害，故洗手或洗澡時可不必撕下，但不可用力擦洗貼有本藥之部位，以免脫落。 3.4.10若本藥不慎脫落時，您可以馬上換貼一塊新的，然後在您平常更換本藥的時間撕下。 3.4.11當您首次使用本藥時，若皮膚發生輕微的發癢、發熱或刺痛現象是正常的，此症狀應於1小時內就會消失。在您撕去本藥後，原先貼有本藥的皮膚可能會稍微紅腫，於一天後紅腫即應消失。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "4",
+          "parent_id": null,
+          "level": 1,
+          "number": "4",
+          "title": "用法用量",
+          "title_html": "用法用量",
+          "path": [
+            "用法用量"
+          ],
+          "content_text": "本藥雖有助於戒菸者消除菸癮，但除使用本藥戒菸外，個人戒菸的意志力亦很重要。 本藥經皮吸收戒菸貼片的使用劑量如下表所示： 週數 貼劑大小 健康戒菸者 特殊戒菸者✻ 2-8週 15 cm2×1 12.5 mg/day ─ 2-4週 10 cm2×1 8.3 mg/day 8.3 mg/day 2-4週 5 cm2×1 4.2 mg/day 4.2 mg/day ✻體重低於45.5kg的人、每天吸菸量少於10支者、患有心臟血管疾病者。 4.1使用說明 4.1.1使用方法 4.1.1.1依箭頭指示 \"撕開處\" 將鋁箔袋撕開，取出方型膚色貼片。 4.1.1.2透明塑膠襯墊中央波浪紋面朝上，從中央扳開塑膠襯墊。 4.1.1.3左手固定貼片，右手先撕開一邊襯墊，並將膚色面朝上。 4.1.1.4內有粘膠部份，貼在頸部以下至腰部，乾燥、乾淨無毛髮處，如手臂、胸部或腹部。固定一部分貼片，再撕開另一邊襯墊，用力壓住10秒。 4.1.1.5貼24小時後，請取下貼片對摺後丟棄，每天需更換黏貼部位。",
+          "content_html": "<p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">本藥雖有助於戒菸者消除菸癮，但除使用本藥戒菸外，個人戒菸的意志力亦很重要。</span></p><p><span style=\"font-family:標楷體;\">本藥經皮吸收戒菸貼片的使用劑量如下表所示：</span></p><figure class=\"table\"><table><tbody><tr><td style=\"border:1.0pt solid black;height:11.35pt;padding:0cm 5.4pt;width:53.45pt;\"><p style=\"text-align:center;\"><span style=\"font-family:標楷體;\">週數</span></p></td><td style=\"border-bottom-style:solid;border-color:black;border-left-style:none;border-right-style:solid;border-top-style:solid;border-width:1.0pt;height:11.35pt;padding:0cm 5.4pt;width:58.25pt;\"><p style=\"text-align:center;\"><span style=\"font-family:標楷體;\">貼劑大小</span></p></td><td style=\"border-bottom-style:solid;border-color:black;border-left-style:none;border-right-style:solid;border-top-style:solid;border-width:1.0pt;height:11.35pt;padding:0cm 5.4pt;width:58.3pt;\"><p style=\"text-align:center;\"><span style=\"font-family:標楷體;\">健康戒菸者</span></p></td><td style=\"border-bottom-style:solid;border-color:black;border-left-style:none;border-right-style:solid;border-top-style:solid;border-width:1.0pt;height:11.35pt;padding:0cm 5.4pt;width:58.3pt;\"><p style=\"text-align:center;\"><span style=\"font-family:標楷體;\">特殊戒菸者</span><strong>✻</strong></p></td></tr><tr><td style=\"border-bottom-style:solid;border-color:black;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;height:11.35pt;padding:0cm 5.4pt;width:53.45pt;\"><p style=\"text-align:center;\"><span style=\"font-family:標楷體;\">2-8週</span></p></td><td style=\"border-bottom:1.0pt solid black;border-left-style:none;border-right:1.0pt solid black;border-top-style:none;height:11.35pt;padding:0cm 5.4pt;width:58.25pt;\"><p style=\"text-align:center;\"><span style=\"font-family:標楷體;\">15 cm<sup>2</sup>×1</span></p></td><td style=\"border-bottom:1.0pt solid black;border-left-style:none;border-right:1.0pt solid black;border-top-style:none;height:11.35pt;padding:0cm 5.4pt;width:58.3pt;\"><p style=\"text-align:center;\"><span style=\"font-family:標楷體;\">12.5 mg/day</span></p></td><td style=\"border-bottom:1.0pt solid black;border-left-style:none;border-right:1.0pt solid black;border-top-style:none;height:11.35pt;padding:0cm 5.4pt;width:58.3pt;\"><p style=\"text-align:center;\"><span style=\"font-family:標楷體;\">─</span></p></td></tr><tr><td style=\"border-bottom-style:solid;border-color:black;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;height:11.35pt;padding:0cm 5.4pt;width:53.45pt;\"><p style=\"text-align:center;\"><span style=\"font-family:標楷體;\">2-4週</span></p></td><td style=\"border-bottom:1.0pt solid black;border-left-style:none;border-right:1.0pt solid black;border-top-style:none;height:11.35pt;padding:0cm 5.4pt;width:58.25pt;\"><p style=\"text-align:center;\"><span style=\"font-family:標楷體;\">10 cm<sup>2</sup>×1</span></p></td><td style=\"border-bottom:1.0pt solid black;border-left-style:none;border-right:1.0pt solid black;border-top-style:none;height:11.35pt;padding:0cm 5.4pt;width:58.3pt;\"><p style=\"text-align:center;\"><span style=\"font-family:標楷體;\">8.3 mg/day</span></p></td><td style=\"border-bottom:1.0pt solid black;border-left-style:none;border-right:1.0pt solid black;border-top-style:none;height:11.35pt;padding:0cm 5.4pt;width:58.3pt;\"><p style=\"text-align:center;\"><span style=\"font-family:標楷體;\">8.3 mg/day</span></p></td></tr><tr><td style=\"border-bottom-style:solid;border-color:black;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;height:11.35pt;padding:0cm 5.4pt;width:53.45pt;\"><p style=\"text-align:center;\"><span style=\"font-family:標楷體;\">2-4週</span></p></td><td style=\"border-bottom:1.0pt solid black;border-left-style:none;border-right:1.0pt solid black;border-top-style:none;height:11.35pt;padding:0cm 5.4pt;width:58.25pt;\"><p style=\"text-align:center;\"><span style=\"font-family:標楷體;\">5 cm<sup>2</sup>×1</span></p></td><td style=\"border-bottom:1.0pt solid black;border-left-style:none;border-right:1.0pt solid black;border-top-style:none;height:11.35pt;padding:0cm 5.4pt;width:58.3pt;\"><p style=\"text-align:center;\"><span style=\"font-family:標楷體;\">4.2 mg/day</span></p></td><td style=\"border-bottom:1.0pt solid black;border-left-style:none;border-right:1.0pt solid black;border-top-style:none;height:11.35pt;padding:0cm 5.4pt;width:58.3pt;\"><p style=\"text-align:center;\"><span style=\"font-family:標楷體;\">4.2 mg/day</span></p></td></tr></tbody></table></figure><p style=\"text-align:justify;\"><strong>✻</strong><span style=\"font-family:標楷體;\">體重低於45.5kg的人、每天吸菸量少於10支者、患有心臟血管疾病者。</span></p><p style=\"margin-left:-3.6pt;text-align:justify;\"><span style=\"font-family:標楷體;\"><strong>4.1使用說明</strong></span></p><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">4.1.1使用方法</span></p><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">4.1.1.1依箭頭指示 \"撕開處\"&nbsp;將鋁箔袋撕開，取出方型膚色貼片。</span></p><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">4.1.1.2透明塑膠襯墊中央波浪紋面朝上，從中央扳開塑膠襯墊。</span></p><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">4.1.1.3左手固定貼片，右手先撕開一邊襯墊，並將膚色面朝上。</span></p><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">4.1.1.4內有粘膠部份，貼在頸部以下至腰部，乾燥、乾淨無毛髮處，如手臂、胸部或腹部。固定一部分貼片，再撕開另一邊襯墊，用力壓住10秒。</span></p><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">4.1.1.5貼24小時後，請取下貼片對摺後丟棄，每天需更換黏貼部位。</span></p>",
+          "search_text": "4\n用法用量\n本藥雖有助於戒菸者消除菸癮，但除使用本藥戒菸外，個人戒菸的意志力亦很重要。 本藥經皮吸收戒菸貼片的使用劑量如下表所示： 週數 貼劑大小 健康戒菸者 特殊戒菸者✻ 2-8週 15 cm2×1 12.5 mg/day ─ 2-4週 10 cm2×1 8.3 mg/day 8.3 mg/day 2-4週 5 cm2×1 4.2 mg/day 4.2 mg/day ✻體重低於45.5kg的人、每天吸菸量少於10支者、患有心臟血管疾病者。 4.1使用說明 4.1.1使用方法 4.1.1.1依箭頭指示 \"撕開處\" 將鋁箔袋撕開，取出方型膚色貼片。 4.1.1.2透明塑膠襯墊中央波浪紋面朝上，從中央扳開塑膠襯墊。 4.1.1.3左手固定貼片，右手先撕開一邊襯墊，並將膚色面朝上。 4.1.1.4內有粘膠部份，貼在頸部以下至腰部，乾燥、乾淨無毛髮處，如手臂、胸部或腹部。固定一部分貼片，再撕開另一邊襯墊，用力壓住10秒。 4.1.1.5貼24小時後，請取下貼片對摺後丟棄，每天需更換黏貼部位。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5",
+          "parent_id": null,
+          "level": 1,
+          "number": "5",
+          "title": "警語",
+          "title_html": "警語",
+          "path": [
+            "警語"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "5\n警語",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": true
+          }
+        },
+        {
+          "id": "5.1",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.1",
+          "title": "使用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生",
+          "title_html": "使用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生",
+          "path": [
+            "警語",
+            "使用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生"
+          ],
+          "content_text": "身體部位副作用 皮膚較常發生皮膚紅腫或刺痛感，但在短時間內，此症狀即可消失。 神經系統戒菸後的症狀：神經質、易怒、不安、憂慮、睡眠不安定、注意力不集中、食慾及體重增加、頭痛、肌肉痛、便秘及疲勞等。",
+          "content_html": "<figure class=\"table\"><table><tbody><tr><td style=\"border:1.0pt solid black;height:11.35pt;padding:0cm 5.4pt;width:49.65pt;\"><span style=\"font-family:標楷體;\"><strong>身體部位</strong></span></td><td style=\"border-bottom-style:solid;border-color:black;border-left-style:none;border-right-style:solid;border-top-style:solid;border-width:1.0pt;height:11.35pt;padding:0cm 5.4pt;width:177.15pt;\"><span style=\"font-family:標楷體;\"><strong>副作用</strong></span></td></tr><tr><td style=\"border-bottom-style:solid;border-color:black;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;height:11.35pt;padding:0cm 5.4pt;width:49.65pt;\"><span style=\"font-family:標楷體;\"><strong>皮膚</strong></span></td><td style=\"border-bottom:1.0pt solid black;border-left-style:none;border-right:1.0pt solid black;border-top-style:none;height:11.35pt;padding:0cm 5.4pt;width:177.15pt;\"><span style=\"font-family:標楷體;\"><strong>較常發生皮膚紅腫或刺痛感，但在短時間內，此症狀即可消失。</strong></span></td></tr><tr><td style=\"border-bottom-style:solid;border-color:black;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;height:11.35pt;padding:0cm 5.4pt;width:49.65pt;\"><span style=\"font-family:標楷體;\"><strong>神經系統</strong></span></td><td style=\"border-bottom:1.0pt solid black;border-left-style:none;border-right:1.0pt solid black;border-top-style:none;height:11.35pt;padding:0cm 5.4pt;width:177.15pt;\"><span style=\"font-family:標楷體;\"><strong>戒菸後的症狀：神經質、易怒、不安、憂慮、睡眠不安定、注意力不集中、食慾及體重增加、頭痛、肌肉痛、便秘及疲勞等。</strong></span></td></tr></tbody></table></figure>",
+          "search_text": "5.1\n使用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生\n身體部位副作用 皮膚較常發生皮膚紅腫或刺痛感，但在短時間內，此症狀即可消失。 神經系統戒菸後的症狀：神經質、易怒、不安、憂慮、睡眠不安定、注意力不集中、食慾及體重增加、頭痛、肌肉痛、便秘及疲勞等。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.2",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.2",
+          "title": "使用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治",
+          "title_html": "使用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治",
+          "path": [
+            "警語",
+            "使用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治"
+          ],
+          "content_text": "5.2.1藥物濫用及依賴性：尼古丁替代療法產生濫用傾向較吸菸低。使用尼古丁替代療法可能會產生藥物依賴性，但相較於吸菸導致的依賴性，風險較低且容易戒除。為避免依賴性的產生，完成尼古丁替代療法後應逐漸減少用量，若出現潛在依賴情形，應及時諮詢醫師。 5.2.2血壓上升、心跳加快、心絞痛。 5.2.3有上述之外其他不舒服的狀況發生。",
+          "content_html": "<p style=\"text-align:justify;\">5.2.1藥物濫用及依賴性：尼古丁替代療法產生濫用傾向較吸菸低。使用尼古丁替代療法可能會產生藥物依賴性，但相較於吸菸導致的依賴性，風險較低且容易戒除。為避免依賴性的產生，完成尼古丁替代療法後應逐漸減少用量，若出現潛在依賴情形，應及時諮詢醫師。</p><p style=\"text-align:justify;\">5.2.2血壓上升、心跳加快、心絞痛。</p><p style=\"text-align:justify;\">5.2.3有上述之外其他不舒服的狀況發生。</p>",
+          "search_text": "5.2\n使用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治\n5.2.1藥物濫用及依賴性：尼古丁替代療法產生濫用傾向較吸菸低。使用尼古丁替代療法可能會產生藥物依賴性，但相較於吸菸導致的依賴性，風險較低且容易戒除。為避免依賴性的產生，完成尼古丁替代療法後應逐漸減少用量，若出現潛在依賴情形，應及時諮詢醫師。 5.2.2血壓上升、心跳加快、心絞痛。 5.2.3有上述之外其他不舒服的狀況發生。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6",
+          "parent_id": null,
+          "level": 1,
+          "number": "6",
+          "title": "包裝",
+          "title_html": "包裝",
+          "path": [
+            "包裝"
+          ],
+          "content_text": "5、10、15平方公分／片，100片以下盒裝。",
+          "content_html": "<p><span style=\"font-family:標楷體;\">5、10、15平方公分／片，100片以下盒裝。</span></p>",
+          "search_text": "6\n包裝\n5、10、15平方公分／片，100片以下盒裝。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "7",
+          "parent_id": null,
+          "level": 1,
+          "number": "7",
+          "title": "類別",
+          "title_html": "類別",
+          "path": [
+            "類別"
+          ],
+          "content_text": "醫師藥師藥劑生指示藥品。",
+          "content_html": "<p><span style=\"font-family:標楷體;\">醫師藥師藥劑生指示藥品。</span></p>",
+          "search_text": "7\n類別\n醫師藥師藥劑生指示藥品。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "8",
+          "parent_id": null,
+          "level": 1,
+          "number": "8",
+          "title": "保存條件",
+          "title_html": "保存條件",
+          "path": [
+            "保存條件"
+          ],
+          "content_text": "因為戒菸貼劑對熱敏感，故請將本藥儲存於25℃以下。本戒菸貼劑若出現輕微的褪色情形，對貼劑品質無嚴重影響，請安心使用。切記，在夏天的太陽照射下，車內的溫度可能遠高於30℃。",
+          "content_html": "<p><span style=\"font-family:標楷體;\">因為戒菸貼劑對熱敏感，故請將本藥儲存於25℃以下。本戒菸貼劑若出現輕微的褪色情形，對貼劑品質無嚴重影響，請安心使用。切記，在夏天的太陽照射下，車內的溫度可能遠高於30℃。</span></p>",
+          "search_text": "8\n保存條件\n因為戒菸貼劑對熱敏感，故請將本藥儲存於25℃以下。本戒菸貼劑若出現輕微的褪色情形，對貼劑品質無嚴重影響，請安心使用。切記，在夏天的太陽照射下，車內的溫度可能遠高於30℃。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "9",
+          "parent_id": null,
+          "level": 1,
+          "number": "9",
+          "title": "諮詢專線",
+          "title_html": "諮詢專線",
+          "path": [
+            "諮詢專線"
+          ],
+          "content_text": "0800-231525",
+          "content_html": "<p>0800-231525</p>",
+          "search_text": "9\n諮詢專線\n0800-231525",
+          "images": [
+            {
+              "filename": "",
+              "encoding": "base64",
+              "encoded_characters": 279848
+            }
+          ],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        }
+      ],
+      "full_text": "藥品說明 本藥含有尼古丁成分。\n1\n成分\n1.1\n有效成分及含量\n每 5cm2的“淨菸”中含有10.4mg的尼古丁。 每10cm2的“淨菸”中含有20.8mg的尼古丁。 每15cm2的“淨菸”中含有31.2mg的尼古丁。\n1.2\n其他成分(賦形劑)\nMethyl Salicylate、Isopropyl Myristate、Butylated Hydroxytoluene、Polyacrylate Solution。\n2\n用途(適應症)\n幫助戒菸。\n3\n使用上注意事項\n3.1\n有下列情形者，請勿使用\n3.1.1\n曾因本藥成分引起過敏的人。\n3.1.2\n孕婦。\n3.1.3\n曾經對阿斯匹靈或水楊酸有過敏或敏感現象的人。\n3.2\n有下列情形者，使用前請洽醫師診治\n3.2.1\n有心臟疾病的人。\n3.3\n有下列情形者，使用前請先諮詢醫師藥師藥劑生\n3.3.1\n可能懷孕婦女以及哺乳婦。\n3.3.2\n首次使用。\n3.4\n其他使用上注意事項\n3.4.1上市後經驗顯示，使用尼古丁替代療法後產生藥物依賴性的通報案例中，多數使用者超過了建議的使用時間，且部分案例存在使用方法錯誤的情形。 3.4.2當使用本藥時，絕對禁止吸菸，以免造成尼古丁過量而發生中毒現象。 3.4.3使用本藥不宜超過三個月，因為有可能因過長時間吸收貼劑中的尼古丁而造成對尼古丁成癮。 3.4.4因為尼古丁具揮發性，若打開後放置太久將失去其效力(strength)，故由鋁箔袋中取出本藥後，需即刻使用，否則請將本藥保存在鋁箔袋中。 3.4.5本貼片膚色底層為鋁箔材質，若貼片使用期間需要進行磁振造影(Magnetic Resonance Imaging, MRI)掃描檢查時，請於檢查前撕去本貼片，以避免於MRI掃描過程中因過熱而造成皮膚灼傷。 3.4.6當使用完本藥後，必須將其對摺後丟棄，以免讓孩童拿去玩耍。 3.4.7當您使用完本藥之後，請馬上用清水洗手。 3.4.8請至少一星期內都不要再將本藥貼在您已經貼過的部位，並且請勿將同一貼片貼超過24小時。 3.4.9水分對本藥並不會構成傷害，故洗手或洗澡時可不必撕下，但不可用力擦洗貼有本藥之部位，以免脫落。 3.4.10若本藥不慎脫落時，您可以馬上換貼一塊新的，然後在您平常更換本藥的時間撕下。 3.4.11當您首次使用本藥時，若皮膚發生輕微的發癢、發熱或刺痛現象是正常的，此症狀應於1小時內就會消失。在您撕去本藥後，原先貼有本藥的皮膚可能會稍微紅腫，於一天後紅腫即應消失。\n4\n用法用量\n本藥雖有助於戒菸者消除菸癮，但除使用本藥戒菸外，個人戒菸的意志力亦很重要。 本藥經皮吸收戒菸貼片的使用劑量如下表所示： 週數 貼劑大小 健康戒菸者 特殊戒菸者✻ 2-8週 15 cm2×1 12.5 mg/day ─ 2-4週 10 cm2×1 8.3 mg/day 8.3 mg/day 2-4週 5 cm2×1 4.2 mg/day 4.2 mg/day ✻體重低於45.5kg的人、每天吸菸量少於10支者、患有心臟血管疾病者。 4.1使用說明 4.1.1使用方法 4.1.1.1依箭頭指示 \"撕開處\" 將鋁箔袋撕開，取出方型膚色貼片。 4.1.1.2透明塑膠襯墊中央波浪紋面朝上，從中央扳開塑膠襯墊。 4.1.1.3左手固定貼片，右手先撕開一邊襯墊，並將膚色面朝上。 4.1.1.4內有粘膠部份，貼在頸部以下至腰部，乾燥、乾淨無毛髮處，如手臂、胸部或腹部。固定一部分貼片，再撕開另一邊襯墊，用力壓住10秒。 4.1.1.5貼24小時後，請取下貼片對摺後丟棄，每天需更換黏貼部位。\n5\n警語\n5.1\n使用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生\n身體部位副作用 皮膚較常發生皮膚紅腫或刺痛感，但在短時間內，此症狀即可消失。 神經系統戒菸後的症狀：神經質、易怒、不安、憂慮、睡眠不安定、注意力不集中、食慾及體重增加、頭痛、肌肉痛、便秘及疲勞等。\n5.2\n使用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治\n5.2.1藥物濫用及依賴性：尼古丁替代療法產生濫用傾向較吸菸低。使用尼古丁替代療法可能會產生藥物依賴性，但相較於吸菸導致的依賴性，風險較低且容易戒除。為避免依賴性的產生，完成尼古丁替代療法後應逐漸減少用量，若出現潛在依賴情形，應及時諮詢醫師。 5.2.2血壓上升、心跳加快、心絞痛。 5.2.3有上述之外其他不舒服的狀況發生。\n6\n包裝\n5、10、15平方公分／片，100片以下盒裝。\n7\n類別\n醫師藥師藥劑生指示藥品。\n8\n保存條件\n因為戒菸貼劑對熱敏感，故請將本藥儲存於25℃以下。本戒菸貼劑若出現輕微的褪色情形，對貼劑品質無嚴重影響，請安心使用。切記，在夏天的太陽照射下，車內的溫度可能遠高於30℃。\n9\n諮詢專線\n0800-231525",
+      "main_factories": [
+        {
+          "number": "1",
+          "name": "信東生技股份有限公司",
+          "address": "桃園市桃園區介壽路２２號"
+        }
+      ],
+      "sub_factories": [],
+      "companies": [
+        {
+          "number": "1",
+          "name": "信東生技股份有限公司",
+          "address": "桃園市桃園區介壽路２２號"
+        }
+      ]
+    }
+  ]
+}

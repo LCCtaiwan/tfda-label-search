@@ -1,0 +1,993 @@
+{
+  "schema_version": 1,
+  "retrieved_at": "2026-11-30T20:40:27.344673+00:00",
+  "source": {
+    "provider": "衛生福利部食品藥物管理署",
+    "endpoint": "https://mcp.fda.gov.tw/Serv/Query.asmx/GetDrugDoc",
+    "query": {
+      "license": "",
+      "s_code": "",
+      "startdate": "2025/11/06",
+      "enddate": "2025/11/06"
+    }
+  },
+  "document_count": 1,
+  "invalid_xml_chars_removed": 0,
+  "documents": [
+    {
+      "id": "衛署藥輸字第016998號:4",
+      "source_kind": "tfda_structured_insert",
+      "license_no": "衛署藥輸字第016998號",
+      "matched_license_code": "",
+      "matched_nhi_code": "",
+      "drug_name_zh": "康癲能軟膠囊500毫克",
+      "drug_name_en": "CONVULEX 500MG CAPSULES",
+      "drug_category": "須由醫師處方使用",
+      "display_category": "",
+      "version": "4",
+      "approved_at": "2025-11-06",
+      "characteristics": {
+        "html": "",
+        "text": ""
+      },
+      "warning": {
+        "html": "<p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\"><strong>【特殊警語】</strong></span></p><p><span style=\"font-family:標楷體;\"><strong>使用本品可能會導致重大的先天性畸形，特別是神經管畸形（如：脊柱裂</strong></span><strong>, spina bifida</strong><span style=\"font-family:標楷體;\"><strong>），且可能會導致胎兒智商下降，因此，本品禁用於懷孕婦女偏頭痛之預防且應僅限用於無法以其他藥物控制症狀，或有其它原因無法使用其他藥物治療之孕婦。</strong></span></p>",
+        "text": "【特殊警語】 使用本品可能會導致重大的先天性畸形，特別是神經管畸形（如：脊柱裂, spina bifida），且可能會導致胎兒智商下降，因此，本品禁用於懷孕婦女偏頭痛之預防且應僅限用於無法以其他藥物控制症狀，或有其它原因無法使用其他藥物治療之孕婦。"
+      },
+      "sections": [
+        {
+          "id": "1",
+          "parent_id": null,
+          "level": 1,
+          "number": "1",
+          "title": "性狀",
+          "title_html": "性狀",
+          "path": [
+            "性狀"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "1\n性狀",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.1",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.1",
+          "title": "有效成分及含量",
+          "title_html": "有效成分及含量",
+          "path": [
+            "性狀",
+            "有效成分及含量"
+          ],
+          "content_text": "150mg：每粒含Valproic acid 150mg 300mg：每粒含Valproic acid 300mg 500mg：每粒含Valproic acid 500mg",
+          "content_html": "<p style=\"margin-left:0cm;text-align:justify;\">150mg<span style=\"font-family:標楷體;\">：每粒含</span>Valproic acid 150mg</p><p style=\"margin-left:0cm;text-align:justify;\">300mg<span style=\"font-family:標楷體;\">：每粒含</span>Valproic acid 300mg</p><p style=\"margin-left:0cm;text-align:justify;\">500mg<span style=\"font-family:標楷體;\">：每粒含</span>Valproic acid 500mg</p>",
+          "search_text": "1.1\n有效成分及含量\n150mg：每粒含Valproic acid 150mg 300mg：每粒含Valproic acid 300mg 500mg：每粒含Valproic acid 500mg",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.2",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.2",
+          "title": "賦形劑",
+          "title_html": "賦形劑",
+          "path": [
+            "性狀",
+            "賦形劑"
+          ],
+          "content_text": "Karion 83, glycerol 85%, gelatine, titanium dioxide (E 171), ferric oxide red (E 172), hydrochloric acid, shellac, ferric oxide black (E 172), methacrylic acid-ethylacrylate copolymer (1:1) dispersion 30%, triethyl citrate, Macrogol 6000, glycerol monostearate 45-55 type II",
+          "content_html": "<p style=\"margin-left:0cm;text-align:justify;\">Karion 83, glycerol 85%, gelatine, titanium dioxide (E 171), ferric oxide red (E 172), hydrochloric acid, shellac, ferric oxide black (E 172), methacrylic acid-ethylacrylate copolymer (1:1) dispersion 30%, triethyl citrate, Macrogol 6000, glycerol monostearate 45-55 type II</p><p>&nbsp;</p>",
+          "search_text": "1.2\n賦形劑\nKarion 83, glycerol 85%, gelatine, titanium dioxide (E 171), ferric oxide red (E 172), hydrochloric acid, shellac, ferric oxide black (E 172), methacrylic acid-ethylacrylate copolymer (1:1) dispersion 30%, triethyl citrate, Macrogol 6000, glycerol monostearate 45-55 type II",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.3",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.3",
+          "title": "劑型",
+          "title_html": "劑型",
+          "path": [
+            "性狀",
+            "劑型"
+          ],
+          "content_text": "腸溶軟膠囊劑",
+          "content_html": "<p>腸溶軟膠囊劑</p>",
+          "search_text": "1.3\n劑型\n腸溶軟膠囊劑",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.4",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.4",
+          "title": "藥品外觀",
+          "title_html": "藥品外觀",
+          "path": [
+            "性狀",
+            "藥品外觀"
+          ],
+          "content_text": "150mg：本藥品為紅橙色橢圓形軟膠囊，一面印有「150」灰色字樣。 300mg：本藥品為紅橙色橢圓形軟膠囊，一面印有「300」灰色字樣。 500mg：本藥品為紅橙色橢圓形軟膠囊，一面印有「500」灰色字樣。",
+          "content_html": "<p>150mg：本藥品為紅橙色橢圓形軟膠囊，一面印有「150」灰色字樣。<br>300mg：本藥品為紅橙色橢圓形軟膠囊，一面印有「300」灰色字樣。<br>500mg：本藥品為紅橙色橢圓形軟膠囊，一面印有「500」灰色字樣。</p>",
+          "search_text": "1.4\n藥品外觀\n150mg：本藥品為紅橙色橢圓形軟膠囊，一面印有「150」灰色字樣。 300mg：本藥品為紅橙色橢圓形軟膠囊，一面印有「300」灰色字樣。 500mg：本藥品為紅橙色橢圓形軟膠囊，一面印有「500」灰色字樣。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "2",
+          "parent_id": null,
+          "level": 1,
+          "number": "2",
+          "title": "適應症",
+          "title_html": "適應症",
+          "path": [
+            "適應症"
+          ],
+          "content_text": "癲癇： 150mg & 300mg：癲癎之大發作、小發作、混合型及顳葉癲癎。 500mg：癲癎症及其他痲癎伴隨之性格行動障害。 躁鬱症： 躁症或急性躁期躁鬱症之治療。 偏頭痛： 偏頭痛之預防: 於國外進行之臨床試驗，結果並不完全一致，有些顯示本品具有預防偏頭痛之效果，有些則無。在我國所執行之臨床試驗，無法支持valproic acid對於我國之偏頭痛病人有預防發作之效果(詳請參見【 8.2 臨床試驗經驗】)",
+          "content_html": "<p style=\"margin-left:0cm;text-align:justify;\"><span style=\"font-family:標楷體;\"><u>癲癇：</u></span></p><p style=\"margin-left:0cm;text-align:justify;\">150mg &amp; 300mg<span style=\"font-family:標楷體;\">：癲癎之大發作、小發作、混合型及顳葉癲癎。</span></p><p style=\"margin-left:0cm;text-align:justify;\">500mg<span style=\"font-family:標楷體;\">：癲癎症及其他痲癎伴隨之性格行動障害。</span></p><p style=\"margin-left:0cm;text-align:justify;\"><span style=\"font-family:標楷體;\"><u>躁鬱症：</u></span></p><p style=\"margin-left:0cm;text-align:justify;\"><span style=\"font-family:標楷體;\">躁症或急性躁期躁鬱症之治療。</span></p><p style=\"margin-left:0cm;text-align:justify;\"><span style=\"font-family:標楷體;\"><u>偏頭痛：</u></span></p><p style=\"margin-left:0cm;text-align:justify;\"><span style=\"font-family:標楷體;\">偏頭痛之預防</span>:</p><p style=\"margin-left:0cm;text-align:justify;\"><span style=\"font-family:標楷體;\">於國外進行之臨床試驗，結果並不完全一致，有些顯示本品具有預防偏頭痛之效果，有些則無。在我國所執行之臨床試驗，無法支持</span>valproic acid<span style=\"font-family:標楷體;\">對於我國之偏頭痛病人有預防發作之效果</span>(<span style=\"font-family:標楷體;\">詳請參見【</span> <strong>8.2&nbsp;</strong><span style=\"font-family:標楷體;\"><strong>臨床試驗經驗】</strong></span>)</p><p>&nbsp;</p><p>&nbsp;</p>",
+          "search_text": "2\n適應症\n癲癇： 150mg & 300mg：癲癎之大發作、小發作、混合型及顳葉癲癎。 500mg：癲癎症及其他痲癎伴隨之性格行動障害。 躁鬱症： 躁症或急性躁期躁鬱症之治療。 偏頭痛： 偏頭痛之預防: 於國外進行之臨床試驗，結果並不完全一致，有些顯示本品具有預防偏頭痛之效果，有些則無。在我國所執行之臨床試驗，無法支持valproic acid對於我國之偏頭痛病人有預防發作之效果(詳請參見【 8.2 臨床試驗經驗】)",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3",
+          "parent_id": null,
+          "level": 1,
+          "number": "3",
+          "title": "用法及用量",
+          "title_html": "用法及用量",
+          "path": [
+            "用法及用量"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3\n用法及用量",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.1",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.1",
+          "title": "用法用量",
+          "title_html": "用法用量",
+          "path": [
+            "用法及用量",
+            "用法用量"
+          ],
+          "content_text": "本藥須由醫師處方使用 考量使用本品可能有使孩童智商降低、發生神經管缺陷及其他嚴重先天性畸形之風險，且該等風險可能發生懷孕早期，故除非必要使用，否則不應使用於具生育能力或有懷孕可能之婦女。並禁用於預防懷孕婦女之偏頭痛。 癲癇： 起始劑量15mg/kg/day，每星期增加5~10mg/kg，直到癲癎發作控制為止，一般劑量30mg/kg/day。飯中或飯後配合足量之液體服用且不得咀嚼。 (1) 150mg：一般用於兒童 7.5~14kg：每天服用1~3粒 14~21kg：每天服用2~4粒 21~32kg：每天服用4~6粒 (2) 300mg：一般用於青少年或成人 14~21kg：每天服用1~2粒 21~32kg：每天服用2~3粒 32~50kg：每天服用3~5粒 (3) 500mg：用於曾以本品治療過而需要較高劑量之病人或在睡前服用以維持療效至清晨。 32~50kg：每天服用1~3粒 50~90kg：每天服用3~5粒 一日劑量建議分成數次服用，在以valproic acid單一治療時，一日劑量可以在晚上一次投予。在開始投予前所使用之其他抗癲癎藥物應逐漸減少其用量。 躁鬱症：(限成人) 建議起始劑量為每天500 ~ 1000mg，分成數次服用。 依病情嚴重程度，可增加劑量至一天1500mg。 可視主成分在血漿中的濃度，逐漸增加劑量。 偏頭痛：(限成人) 以日劑量300mg開始給藥，然後再逐漸增加劑量。 一般在劑量500~ 1000mg/day範圍內病情可獲得有效的控制。 每日一次, 每次500mg。 有些病人可能需用到每天1000 mg。然而國內臨床試驗，未能顯示確切之「療效－劑量」相關性(亦即使用較高劑量，未必有較佳之療效)。",
+          "content_html": "<p>本藥須由醫師處方使用<br>考量使用本品可能有使孩童智商降低、發生神經管缺陷及其他嚴重先天性畸形之風險，且該等風險可能發生懷孕早期，故除非必要使用，否則不應使用於具生育能力或有懷孕可能之婦女。並禁用於預防懷孕婦女之偏頭痛。</p><p><u>癲癇</u>：<br>起始劑量15mg/kg/day，每星期增加5~10mg/kg，直到癲癎發作控制為止，一般劑量30mg/kg/day。飯中或飯後配合足量之液體服用且不得咀嚼。<br>(1) 150mg：一般用於兒童<br>&nbsp; &nbsp; &nbsp;7.5~14kg：每天服用1~3粒<br>&nbsp; &nbsp; &nbsp;14~21kg：每天服用2~4粒<br>&nbsp; &nbsp; &nbsp;21~32kg：每天服用4~6粒<br>(2) 300mg：一般用於青少年或成人<br>&nbsp; &nbsp; &nbsp;14~21kg：每天服用1~2粒<br>&nbsp; &nbsp; &nbsp;21~32kg：每天服用2~3粒<br>&nbsp; &nbsp; &nbsp;32~50kg：每天服用3~5粒<br>(3) 500mg：用於曾以本品治療過而需要較高劑量之病人或在睡前服用以維持療效至清晨。<br>&nbsp; &nbsp; &nbsp;32~50kg：每天服用1~3粒<br>&nbsp; &nbsp; &nbsp;50~90kg：每天服用3~5粒<br>一日劑量建議分成數次服用，在以valproic acid單一治療時，一日劑量可以在晚上一次投予。在開始投予前所使用之其他抗癲癎藥物應逐漸減少其用量。<br><u>躁鬱症</u>：(限成人)<br>建議起始劑量為每天500 ~ 1000mg，分成數次服用。<br>依病情嚴重程度，可增加劑量至一天1500mg。<br>可視主成分在血漿中的濃度，逐漸增加劑量。<br><u>偏頭痛</u>：(限成人)<br>以日劑量300mg開始給藥，然後再逐漸增加劑量。<br>一般在劑量500~ 1000mg/day範圍內病情可獲得有效的控制。<br>每日一次, 每次500mg。<br><strong>有些病人可能需用到每天1000 mg。然而國內臨床試驗，未能顯示確切之「療效－劑量」相關性(亦即使用較高劑量，未必有較佳之療效)。</strong><br>&nbsp;</p>",
+          "search_text": "3.1\n用法用量\n本藥須由醫師處方使用 考量使用本品可能有使孩童智商降低、發生神經管缺陷及其他嚴重先天性畸形之風險，且該等風險可能發生懷孕早期，故除非必要使用，否則不應使用於具生育能力或有懷孕可能之婦女。並禁用於預防懷孕婦女之偏頭痛。 癲癇： 起始劑量15mg/kg/day，每星期增加5~10mg/kg，直到癲癎發作控制為止，一般劑量30mg/kg/day。飯中或飯後配合足量之液體服用且不得咀嚼。 (1) 150mg：一般用於兒童 7.5~14kg：每天服用1~3粒 14~21kg：每天服用2~4粒 21~32kg：每天服用4~6粒 (2) 300mg：一般用於青少年或成人 14~21kg：每天服用1~2粒 21~32kg：每天服用2~3粒 32~50kg：每天服用3~5粒 (3) 500mg：用於曾以本品治療過而需要較高劑量之病人或在睡前服用以維持療效至清晨。 32~50kg：每天服用1~3粒 50~90kg：每天服用3~5粒 一日劑量建議分成數次服用，在以valproic acid單一治療時，一日劑量可以在晚上一次投予。在開始投予前所使用之其他抗癲癎藥物應逐漸減少其用量。 躁鬱症：(限成人) 建議起始劑量為每天500 ~ 1000mg，分成數次服用。 依病情嚴重程度，可增加劑量至一天1500mg。 可視主成分在血漿中的濃度，逐漸增加劑量。 偏頭痛：(限成人) 以日劑量300mg開始給藥，然後再逐漸增加劑量。 一般在劑量500~ 1000mg/day範圍內病情可獲得有效的控制。 每日一次, 每次500mg。 有些病人可能需用到每天1000 mg。然而國內臨床試驗，未能顯示確切之「療效－劑量」相關性(亦即使用較高劑量，未必有較佳之療效)。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.2",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.2",
+          "title": "調製方式",
+          "title_html": "調製方式",
+          "path": [
+            "用法及用量",
+            "調製方式"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.2\n調製方式",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.3",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.3",
+          "title": "特殊族群用法用量",
+          "title_html": "特殊族群用法用量",
+          "path": [
+            "用法及用量",
+            "特殊族群用法用量"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.3\n特殊族群用法用量",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "4",
+          "parent_id": null,
+          "level": 1,
+          "number": "4",
+          "title": "禁忌",
+          "title_html": "禁忌",
+          "path": [
+            "禁忌"
+          ],
+          "content_text": "(依文獻記載)\n對valproic acid過敏，肝或胰臟功能障礙病人。 本品禁用於以下情況: ●治療癲癇 ■在懷孕狀態下，除非沒有適合的替代療法。 ■具有生育能力的婦女，除非能確實履行避孕計畫。 ●治療躁鬱症 ■在懷孕狀態下 ■具有生育能力的婦女，除非能確實履行避孕計畫。 下列病人應小心使用本品 －懷孕婦女偏頭痛之預防 －有肝胰疾病史或骨髓傷害 －增加出血傾向 －腎功能障礙 －先天性酶缺陷 －嚴重痲癎發作 －智力發展遲緩兒童 －腦部損傷 －2歲以下兒童(因為他們特別容易造成對肝臟的損害) －建議服藥期間不要授乳",
+          "content_html": "<p><strong>(依文獻記載)</strong></p>\n<p>對valproic acid過敏，肝或胰臟功能障礙病人。</p><p>本品禁用於以下情況:&nbsp;<br>●治療癲癇&nbsp;<br>&nbsp; &nbsp;■在懷孕狀態下，除非沒有適合的替代療法。&nbsp;<br>&nbsp; &nbsp;■具有生育能力的婦女，除非能確實履行避孕計畫。&nbsp;<br>●治療躁鬱症&nbsp;<br>&nbsp; &nbsp;■在懷孕狀態下&nbsp;<br>&nbsp; &nbsp;■具有生育能力的婦女，除非能確實履行避孕計畫。</p><p>&nbsp;</p><p>下列病人應小心使用本品<br><strong>－懷孕婦女偏頭痛之預防</strong><br>－有肝胰疾病史或骨髓傷害<br>－增加出血傾向<br>－腎功能障礙<br>－先天性酶缺陷<br>－嚴重痲癎發作<br>－智力發展遲緩兒童<br>－腦部損傷<br>－2歲以下兒童(因為他們特別容易造成對肝臟的損害)<br>－建議服藥期間不要授乳<br>&nbsp;</p>",
+          "search_text": "4\n禁忌\n(依文獻記載)\n對valproic acid過敏，肝或胰臟功能障礙病人。 本品禁用於以下情況: ●治療癲癇 ■在懷孕狀態下，除非沒有適合的替代療法。 ■具有生育能力的婦女，除非能確實履行避孕計畫。 ●治療躁鬱症 ■在懷孕狀態下 ■具有生育能力的婦女，除非能確實履行避孕計畫。 下列病人應小心使用本品 －懷孕婦女偏頭痛之預防 －有肝胰疾病史或骨髓傷害 －增加出血傾向 －腎功能障礙 －先天性酶缺陷 －嚴重痲癎發作 －智力發展遲緩兒童 －腦部損傷 －2歲以下兒童(因為他們特別容易造成對肝臟的損害) －建議服藥期間不要授乳",
+          "images": [],
+          "style": {
+            "border": true,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5",
+          "parent_id": null,
+          "level": 1,
+          "number": "5",
+          "title": "警語及注意事項",
+          "title_html": "警語及注意事項",
+          "path": [
+            "警語及注意事項"
+          ],
+          "content_text": "(依文獻記載)",
+          "content_html": "<p><strong>(依文獻記載)</strong></p>",
+          "search_text": "5\n警語及注意事項\n(依文獻記載)",
+          "images": [],
+          "style": {
+            "border": true,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.1",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.1",
+          "title": "警語/注意事項",
+          "title_html": "警語/注意事項",
+          "path": [
+            "警語及注意事項",
+            "警語/注意事項"
+          ],
+          "content_text": "( 1 ). 本品使用於孕婦可能傷害胎兒，依據國外資料顯示，孕婦使用本品可能造成胎兒神經管缺陷和其他結構異常（例如：顱面缺陷、心血管畸形，且畸形可能涉及全身各個系統）。使用本品治療相較於單一使用其他抗癲癇藥品治療的婦女，其所生嬰兒發生先天畸形之比率高出約四倍。另，有證據顯示，於一般人群中，在懷孕前以及於懷孕的頭三個月補充葉酸，可降低胎兒發生先天性神經管缺陷的風險。 ( 2 ). 使用本品可能導致孩童有較低的智商。流行病學研究顯示，懷孕期間使用本品治療之婦女，比起使用其他抗癲癇藥品或未使用癲癇藥品之婦女，其孩童有較低的認知測驗分數。一篇於美國及英國進行之大型前瞻性世代研究中發現，懷孕期間使用valproate治療之母親，其孩童(n=62) 比起單一使用其他抗癲癇藥品母親之孩童，於6歲時有較低的智商[valproate：97 (95% C.I. 94-101); lamotrigine：108 (95% C.I.105-110); carbamazepine：105 (95% C.I. 102-108); phenytoin：108 (95% C.I. 104-112)。但因該研究之婦女於整個懷孕期間皆使用抗癲癇藥物，故尚無法評估特定懷孕期間使用抗癲癇藥品與孩童智商下降風險之關聯性。雖然所有研究均有其限制，但證據仍支持使用valproate可能導致胎兒智商的下降。在動物實驗中，懷孕時使用valproate所造成之後代畸形(神經行為缺陷)，與人類相似。故對於有生育能力或有計畫懷孕之女性皆不應使用本品，除非使用其他治療皆無法有效控制症狀，或有其他原因無發法接受其他治療方法，於該等情況下，使用本品之治療效益可能仍大於風險。 ( 3 ). 考量本品有造成孩童智商下降及發生重大先天畸形(含先天性神經管缺陷)的風險，且該等風險可能發生於懷孕早期，故除非必要使用，否則不應使用於具生育能力或有懷孕可能性之婦女，特別是被使用在不會伴有永久性傷害或死亡(例如偏頭痛) 的情況下，女性在使用本品時應有效避孕。而對於有計畫懷孕的婦女，應告知使用本品之風險與治療效益，並考慮使用其他替代療法。 ( 4 ). 為避免癲癇發作，正接受本品治療者不應突然中斷使用，因其可能誘發癲癇重積狀態，並導致孕產婦或胎兒缺氧之生命威脅。有證據顯示，在一般族群中，受孕前及懷孕頭三個月補缺葉酸，可降低發生先天性神經管缺陷的風險。雖然目前尚未瞭解使用本品治療的婦女是否可藉由補充葉酸來降低胎兒發生神經管缺陷或智商下降的風險，仍建議於受孕前和懷孕期間應膳食補充葉酸。 ( 5 ). 高血氨症：使用valproic acid可能導致高血氨症，且肝功能檢查結果可能呈現正常。病人如有不明原因嗜睡、嘔吐或精神狀態異常，須懷疑為高血氨腦病變症狀，應考慮測量血氨濃度。若血氨增加，應停用valproic acid。當高血氨症開始出現。應當儘快採取適當治療措施，同時應檢查病人是否患有尿素循環障礙。較常見的是無症狀之高血氨症，這時需要密切監測血氨濃度。若血氨持續增加，應考慮停用valproic acid。 ( 6 ). 高血氨症及併用topiramate之相關腦病變：併用topiramate和valproic acid對單獨使用任一種藥物具耐受性的病人發生併有或不併有腦病變之高血氨症有關。高血氨腦病變的臨床症狀包括意識或認知能力的變化、嗜睡和嘔吐。在大多數的情況下，當停用兩種藥中任一種，症狀可得到緩和。此不良反應並非因藥物動力學間的影響所引起，若病人有先天性代謝障礙或肝粒線體活動障礙，可能增加高血氨症（併有或不併有腦病變）的風險。雖缺乏相關研究，topiramate和valproic acid的交互作用可能會加劇或呈現出敏感者本身已有的缺陷。病人如有原因不明的嗜睡、嘔吐或心智狀態變化的症狀，應考慮測量血氨濃度來判斷是否為高血氨腦病變。 ( 7 ). 男性病人： 一項歐洲回溯性觀察研究發現，父親在母親受孕前3個月內使用valproate ，相對於使用lamotrigine或levetiracetam之父親，其生育之孩童發生神經發育障礙風險增加。 作為預防性措施，處方醫師應告知男性病人此潛在風險，使用valproate治療期間與停藥後3個月內，該病人與其女性伴侶應採取有效之避孕手段，且在此期間不應捐贈精子。 處方醫師應定期評估男性病人使用valproate治療之適當性。若男性病人計畫生育，應考慮合適之替代治療方案。應個別考量不同案例之情況，建議尋求熟悉治療癲癇、躁鬱症或偏頭痛之專科醫師之建議。",
+          "content_html": "<p><strong>( 1 ). 本品使用於孕婦可能傷害胎兒，依據國外資料顯示，孕婦使用本品可能造成胎兒神經管缺陷和其他結構異常（例如：顱面缺陷、心血管畸形，且畸形可能涉及全身各個系統）。使用本品治療相較於單一使用其他抗癲癇藥品治療的婦女，其所生嬰兒發生先天畸形之比率高出約四倍。另，有證據顯示，於一般人群中，在懷孕前以及於懷孕的頭三個月補充葉酸，可降低胎兒發生先天性神經管缺陷的風險。</strong><br><strong>( 2 ). 使用本品可能導致孩童有較低的智商。流行病學研究顯示，懷孕期間使用本品治療之婦女，比起使用其他抗癲癇藥品或未使用癲癇藥品之婦女，其孩童有較低的認知測驗分數。一篇於美國及英國進行之大型前瞻性世代研究中發現，懷孕期間使用valproate治療之母親，其孩童(n=62) 比起單一使用其他抗癲癇藥品母親之孩童，於6歲時有較低的智商[valproate：97 (95% C.I. 94-101); lamotrigine：108 (95% C.I.105-110); carbamazepine：105 (95% C.I. 102-108); phenytoin：108 (95% C.I. 104-112)。但因該研究之婦女於整個懷孕期間皆使用抗癲癇藥物，故尚無法評估特定懷孕期間使用抗癲癇藥品與孩童智商下降風險之關聯性。雖然所有研究均有其限制，但證據仍支持使用valproate可能導致胎兒智商的下降。在動物實驗中，懷孕時使用valproate所造成之後代畸形(神經行為缺陷)，與人類相似。故對於有生育能力或有計畫懷孕之女性皆不應使用本品，除非使用其他治療皆無法有效控制症狀，或有其他原因無發法接受其他治療方法，於該等情況下，使用本品之治療效益可能仍大於風險。</strong><br><strong>( 3 ). 考量本品有造成孩童智商下降及發生重大先天畸形(含先天性神經管缺陷)的風險，且該等風險可能發生於懷孕早期，故除非必要使用，否則不應使用於具生育能力或有懷孕可能性之婦女，特別是被使用在不會伴有永久性傷害或死亡(例如偏頭痛) 的情況下，女性在使用本品時應有效避孕。而對於有計畫懷孕的婦女，應告知使用本品之風險與治療效益，並考慮使用其他替代療法。</strong></p><p><strong>( 4 ). 為避免癲癇發作，正接受本品治療者不應突然中斷使用，因其可能誘發癲癇重積狀態，並導致孕產婦或胎兒缺氧之生命威脅。有證據顯示，在一般族群中，受孕前及懷孕頭三個月補缺葉酸，可降低發生先天性神經管缺陷的風險。雖然目前尚未瞭解使用本品治療的婦女是否可藉由補充葉酸來降低胎兒發生神經管缺陷或智商下降的風險，仍建議於受孕前和懷孕期間應膳食補充葉酸。</strong><br><strong>( 5 ). 高血氨症：使用valproic acid可能導致高血氨症，且肝功能檢查結果可能呈現正常。病人如有不明原因嗜睡、嘔吐或精神狀態異常，須懷疑為高血氨腦病變症狀，應考慮測量血氨濃度。若血氨增加，應停用valproic acid。當高血氨症開始出現。應當儘快採取適當治療措施，同時應檢查病人是否患有尿素循環障礙。較常見的是無症狀之高血氨症，這時需要密切監測血氨濃度。若血氨持續增加，應考慮停用valproic acid。</strong><br><strong>( 6 ). 高血氨症及併用topiramate之相關腦病變：併用topiramate和valproic acid對單獨使用任一種藥物具耐受性的病人發生併有或不併有腦病變之高血氨症有關。高血氨腦病變的臨床症狀包括意識或認知能力的變化、嗜睡和嘔吐。在大多數的情況下，當停用兩種藥中任一種，症狀可得到緩和。此不良反應並非因藥物動力學間的影響所引起，若病人有先天性代謝障礙或肝粒線體活動障礙，可能增加高血氨症（併有或不併有腦病變）的風險。雖缺乏相關研究，topiramate和valproic acid的交互作用可能會加劇或呈現出敏感者本身已有的缺陷。病人如有原因不明的嗜睡、嘔吐或心智狀態變化的症狀，應考慮測量血氨濃度來判斷是否為高血氨腦病變。</strong><br><strong>( 7 ). 男性病人：</strong><br><strong>一項歐洲回溯性觀察研究發現，父親在母親受孕前3個月內使用valproate ，相對於使用lamotrigine或levetiracetam之父親，其生育之孩童發生神經發育障礙風險增加。</strong><br><strong>作為預防性措施，處方醫師應告知男性病人此潛在風險，使用valproate治療期間與停藥後3個月內，該病人與其女性伴侶應採取有效之避孕手段，且在此期間不應捐贈精子。</strong><br><strong>處方醫師應定期評估男性病人使用valproate治療之適當性。若男性病人計畫生育，應考慮合適之替代治療方案。應個別考量不同案例之情況，建議尋求熟悉治療癲癇、躁鬱症或偏頭痛之專科醫師之建議。</strong><br>&nbsp;</p>",
+          "search_text": "5.1\n警語/注意事項\n( 1 ). 本品使用於孕婦可能傷害胎兒，依據國外資料顯示，孕婦使用本品可能造成胎兒神經管缺陷和其他結構異常（例如：顱面缺陷、心血管畸形，且畸形可能涉及全身各個系統）。使用本品治療相較於單一使用其他抗癲癇藥品治療的婦女，其所生嬰兒發生先天畸形之比率高出約四倍。另，有證據顯示，於一般人群中，在懷孕前以及於懷孕的頭三個月補充葉酸，可降低胎兒發生先天性神經管缺陷的風險。 ( 2 ). 使用本品可能導致孩童有較低的智商。流行病學研究顯示，懷孕期間使用本品治療之婦女，比起使用其他抗癲癇藥品或未使用癲癇藥品之婦女，其孩童有較低的認知測驗分數。一篇於美國及英國進行之大型前瞻性世代研究中發現，懷孕期間使用valproate治療之母親，其孩童(n=62) 比起單一使用其他抗癲癇藥品母親之孩童，於6歲時有較低的智商[valproate：97 (95% C.I. 94-101); lamotrigine：108 (95% C.I.105-110); carbamazepine：105 (95% C.I. 102-108); phenytoin：108 (95% C.I. 104-112)。但因該研究之婦女於整個懷孕期間皆使用抗癲癇藥物，故尚無法評估特定懷孕期間使用抗癲癇藥品與孩童智商下降風險之關聯性。雖然所有研究均有其限制，但證據仍支持使用valproate可能導致胎兒智商的下降。在動物實驗中，懷孕時使用valproate所造成之後代畸形(神經行為缺陷)，與人類相似。故對於有生育能力或有計畫懷孕之女性皆不應使用本品，除非使用其他治療皆無法有效控制症狀，或有其他原因無發法接受其他治療方法，於該等情況下，使用本品之治療效益可能仍大於風險。 ( 3 ). 考量本品有造成孩童智商下降及發生重大先天畸形(含先天性神經管缺陷)的風險，且該等風險可能發生於懷孕早期，故除非必要使用，否則不應使用於具生育能力或有懷孕可能性之婦女，特別是被使用在不會伴有永久性傷害或死亡(例如偏頭痛) 的情況下，女性在使用本品時應有效避孕。而對於有計畫懷孕的婦女，應告知使用本品之風險與治療效益，並考慮使用其他替代療法。 ( 4 ). 為避免癲癇發作，正接受本品治療者不應突然中斷使用，因其可能誘發癲癇重積狀態，並導致孕產婦或胎兒缺氧之生命威脅。有證據顯示，在一般族群中，受孕前及懷孕頭三個月補缺葉酸，可降低發生先天性神經管缺陷的風險。雖然目前尚未瞭解使用本品治療的婦女是否可藉由補充葉酸來降低胎兒發生神經管缺陷或智商下降的風險，仍建議於受孕前和懷孕期間應膳食補充葉酸。 ( 5 ). 高血氨症：使用valproic acid可能導致高血氨症，且肝功能檢查結果可能呈現正常。病人如有不明原因嗜睡、嘔吐或精神狀態異常，須懷疑為高血氨腦病變症狀，應考慮測量血氨濃度。若血氨增加，應停用valproic acid。當高血氨症開始出現。應當儘快採取適當治療措施，同時應檢查病人是否患有尿素循環障礙。較常見的是無症狀之高血氨症，這時需要密切監測血氨濃度。若血氨持續增加，應考慮停用valproic acid。 ( 6 ). 高血氨症及併用topiramate之相關腦病變：併用topiramate和valproic acid對單獨使用任一種藥物具耐受性的病人發生併有或不併有腦病變之高血氨症有關。高血氨腦病變的臨床症狀包括意識或認知能力的變化、嗜睡和嘔吐。在大多數的情況下，當停用兩種藥中任一種，症狀可得到緩和。此不良反應並非因藥物動力學間的影響所引起，若病人有先天性代謝障礙或肝粒線體活動障礙，可能增加高血氨症（併有或不併有腦病變）的風險。雖缺乏相關研究，topiramate和valproic acid的交互作用可能會加劇或呈現出敏感者本身已有的缺陷。病人如有原因不明的嗜睡、嘔吐或心智狀態變化的症狀，應考慮測量血氨濃度來判斷是否為高血氨腦病變。 ( 7 ). 男性病人： 一項歐洲回溯性觀察研究發現，父親在母親受孕前3個月內使用valproate ，相對於使用lamotrigine或levetiracetam之父親，其生育之孩童發生神經發育障礙風險增加。 作為預防性措施，處方醫師應告知男性病人此潛在風險，使用valproate治療期間與停藥後3個月內，該病人與其女性伴侶應採取有效之避孕手段，且在此期間不應捐贈精子。 處方醫師應定期評估男性病人使用valproate治療之適當性。若男性病人計畫生育，應考慮合適之替代治療方案。應個別考量不同案例之情況，建議尋求熟悉治療癲癇、躁鬱症或偏頭痛之專科醫師之建議。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.2",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.2",
+          "title": "藥物濫用及依賴性",
+          "title_html": "藥物濫用及依賴性",
+          "path": [
+            "警語及注意事項",
+            "藥物濫用及依賴性"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "5.2\n藥物濫用及依賴性",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.3",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.3",
+          "title": "操作機械能力",
+          "title_html": "操作機械能力",
+          "path": [
+            "警語及注意事項",
+            "操作機械能力"
+          ],
+          "content_text": "本品可能影響開車的反應性及能力。 尤其是併用酒精或是在治療初期，會對開車及操作機器能力造成影響 服用本藥期間，應避免飲酒。",
+          "content_html": "<p style=\"margin-left:0cm;text-align:justify;\"><span style=\"color:black;font-family:標楷體;\">本品可能影響開車的反應性及能力。</span></p><p style=\"margin-left:0cm;text-align:justify;\"><span style=\"color:black;font-family:標楷體;\">尤其是併用酒精或是在治療初期，會對開車及操作機器能力造成影響　服用本藥期間，應避免飲酒。</span></p><p>&nbsp;</p>",
+          "search_text": "5.3\n操作機械能力\n本品可能影響開車的反應性及能力。 尤其是併用酒精或是在治療初期，會對開車及操作機器能力造成影響 服用本藥期間，應避免飲酒。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.4",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.4",
+          "title": "實驗室檢測",
+          "title_html": "實驗室檢測",
+          "path": [
+            "警語及注意事項",
+            "實驗室檢測"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "5.4\n實驗室檢測",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.5",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.5",
+          "title": "其他注意事項",
+          "title_html": "其他注意事項",
+          "path": [
+            "警語及注意事項",
+            "其他注意事項"
+          ],
+          "content_text": "病人開始或停止服用Valproic acid皆應遵循醫師囑咐。 治療期間須定期檢測肝、胰、腎功能及凝血狀態和valproic acid的血中濃度。 假如有下列症狀或副作用發生(特別是會影響到肝或胰臟：不明腹痛、嘔吐、缺乏食慾、高燒、衰弱、定向力障礙、缺乏驅動力、痙攣、無知覺、短暫的發疹、肝臟腫大、黃疸、腹水、呼吸沉重、中樞神經系統傷害、凝血障礙) ，應立刻告知醫生。 如果懷孕應立刻通知醫師。在服用本藥階段，如須使用其他藥物應先告訴醫生。 在進行所有的外科或是牙科手術前應告知醫師你正在服用Valproic acid。 將本品妥善放在兒童拿不到的地方。",
+          "content_html": "<p style=\"margin-left:0cm;text-align:justify;\"><span style=\"color:black;font-family:標楷體;\">病人開始或停止服用</span><span style=\"color:black;\">Valproic acid</span><span style=\"color:black;font-family:標楷體;\">皆應遵循醫師囑咐。</span></p><p style=\"margin-left:0cm;text-align:justify;\"><span style=\"color:black;font-family:標楷體;\">治療期間須定期檢測肝、胰、腎功能及凝血狀態和</span><span style=\"color:black;\">valproic acid</span><span style=\"color:black;font-family:標楷體;\">的血中濃度。</span></p><p style=\"margin-left:0cm;text-align:justify;\"><span style=\"color:black;font-family:標楷體;\">假如有下列症狀或副作用發生</span><span style=\"color:black;\">(</span><span style=\"color:black;font-family:標楷體;\">特別是會影響到肝或胰臟：不明腹痛、嘔吐、缺乏食慾、高燒、衰弱、定向力障礙、缺乏驅動力、痙攣、無知覺、短暫的發疹、肝臟腫大、黃疸、腹水、呼吸沉重、中樞神經系統傷害、凝血障礙</span><span style=\"color:black;\">)&nbsp;</span><span style=\"color:black;font-family:標楷體;\">，應立刻告知醫生。</span></p><p style=\"margin-left:0cm;text-align:justify;\"><span style=\"color:black;font-family:標楷體;\">如果懷孕應立刻通知醫師。在服用本藥階段，如須使用其他藥物應先告訴醫生。</span></p><p style=\"margin-left:0cm;text-align:justify;\"><span style=\"color:black;font-family:標楷體;\">在進行所有的外科或是牙科手術前應告知醫師你正在服用</span><span style=\"color:black;\">Valproic acid</span><span style=\"color:black;font-family:標楷體;\">。</span></p><p style=\"margin-left:0cm;text-align:justify;\"><span style=\"color:black;font-family:標楷體;\">將本品妥善放在兒童拿不到的地方。</span></p>",
+          "search_text": "5.5\n其他注意事項\n病人開始或停止服用Valproic acid皆應遵循醫師囑咐。 治療期間須定期檢測肝、胰、腎功能及凝血狀態和valproic acid的血中濃度。 假如有下列症狀或副作用發生(特別是會影響到肝或胰臟：不明腹痛、嘔吐、缺乏食慾、高燒、衰弱、定向力障礙、缺乏驅動力、痙攣、無知覺、短暫的發疹、肝臟腫大、黃疸、腹水、呼吸沉重、中樞神經系統傷害、凝血障礙) ，應立刻告知醫生。 如果懷孕應立刻通知醫師。在服用本藥階段，如須使用其他藥物應先告訴醫生。 在進行所有的外科或是牙科手術前應告知醫師你正在服用Valproic acid。 將本品妥善放在兒童拿不到的地方。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6",
+          "parent_id": null,
+          "level": 1,
+          "number": "6",
+          "title": "特殊族群注意事項",
+          "title_html": "特殊族群注意事項",
+          "path": [
+            "特殊族群注意事項"
+          ],
+          "content_text": "(依文獻記載)",
+          "content_html": "<p><strong>(依文獻記載)</strong></p>",
+          "search_text": "6\n特殊族群注意事項\n(依文獻記載)",
+          "images": [],
+          "style": {
+            "border": true,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.1",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.1",
+          "title": "懷孕",
+          "title_html": "懷孕",
+          "path": [
+            "特殊族群注意事項",
+            "懷孕"
+          ],
+          "content_text": "( 1 ). 預防懷孕婦女偏頭痛之懷孕用藥分級（Pregnancy Category）:X。 ( 2 ). 考量使用本品可能有造成孩童智商降低、神經管缺陷及其他致命性的不良反應風險，且該等風險可能發生於懷孕早期，故除非必要使用，否則本品不應使用於具生育能力或有懷孕可能性之婦女，特別是被使用在不會伴有永久性傷害或死亡（例如偏頭痛）的情況下。 ( 3 ). 本品禁用於懷孕婦女偏頭痛之預防。且對於有生育能力或有計畫懷孕之女性皆不應使用本品。 ( 4 ). 男性以及父親於母親受孕前3個月內使用valproate治療，其後代潛在神經發育障礙風險： 歐洲一項回溯性觀察研究顯示，在母親受孕前3個月內單獨使用valproate治療之父親，相對於使用lamotrigine或levetiracetam之父親，其孩童(0到11歲)發生神經發育障礙風險增加(pooled adjusted hazard ratio: 1.50, 95% CI: 1.09-2.07)；valproate 組發生神經發育障礙之調整累積風險介於4.0% 至5.6%，lamotrigine/levetiracetam組則為2.3%至3.2%。該研究規模不足以確認valproate與特定神經發育障礙亞型之關聯性，研究限制包含各組間藥物使用情形與追蹤時間不同，及其他潛在之干擾因子。Valproate組之孩童平均追蹤歲數為5.0至9.2歲，而lamotrigine/levetiracetam組為4.8至6.6歲。雖然父親於母親受孕前3個月內使用valproate治療之孩童神經發育障礙風險可能增加，但尚未證實該風險與使用valproate治療之因果關係。除此之外，該研究並未評估父親於母親受孕前停用valproate超過3個月，即在未暴露於valproate之下進行精子生成後，所生之孩童之神經發育障礙風險。 作為預防性措施，處方醫師應告知男性病人此潛在風險，使用valproate治療期間與停藥後3個月內，該病人與其女性伴侶應採取有效之避孕手段，且在這段期間不應捐贈精子。 處方醫師應定期評估男性病人使用valproate治療之適當性。若男性病人計畫生育，應考慮合適之替代治療方案。應個別考量不同案例之情況，建議尋求熟悉治療癲癇、躁鬱症或偏頭痛之專科醫師之建議。",
+          "content_html": "<p><strong>( 1 ). 預防懷孕婦女偏頭痛之懷孕用藥分級（Pregnancy Category）:X。</strong><br><strong>( 2 ). 考量使用本品可能有造成孩童智商降低、神經管缺陷及其他致命性的不良反應風險，且該等風險可能發生於懷孕早期，故除非必要使用，否則本品不應使用於具生育能力或有懷孕可能性之婦女，特別是被使用在不會伴有永久性傷害或死亡（例如偏頭痛）的情況下。</strong><br><strong>( 3 ). 本品禁用於懷孕婦女偏頭痛之預防。且對於有生育能力或有計畫懷孕之女性皆不應使用本品。</strong><br><strong>( 4 ). 男性以及父親於母親受孕前3個月內使用valproate治療，其後代潛在神經發育障礙風險：</strong></p><p style=\"margin-left:40px;\">歐洲一項回溯性觀察研究顯示，在母親受孕前3個月內單獨使用valproate治療之父親，相對於使用lamotrigine或levetiracetam之父親，其孩童(0到11歲)發生神經發育障礙風險增加(pooled adjusted hazard ratio: 1.50, 95% CI: 1.09-2.07)；valproate 組發生神經發育障礙之調整累積風險介於4.0% 至5.6%，lamotrigine/levetiracetam組則為2.3%至3.2%。該研究規模不足以確認valproate與特定神經發育障礙亞型之關聯性，研究限制包含各組間藥物使用情形與追蹤時間不同，及其他潛在之干擾因子。Valproate組之孩童平均追蹤歲數為5.0至9.2歲，而lamotrigine/levetiracetam組為4.8至6.6歲。雖然父親於母親受孕前3個月內使用valproate治療之孩童神經發育障礙風險可能增加，但尚未證實該風險與使用valproate治療之因果關係。除此之外，該研究並未評估父親於母親受孕前停用valproate超過3個月，即在未暴露於valproate之下進行精子生成後，所生之孩童之神經發育障礙風險。<br>作為預防性措施，處方醫師應告知男性病人此潛在風險，使用valproate治療期間與停藥後3個月內，該病人與其女性伴侶應採取有效之避孕手段，且在這段期間不應捐贈精子。<br>處方醫師應定期評估男性病人使用valproate治療之適當性。若男性病人計畫生育，應考慮合適之替代治療方案。應個別考量不同案例之情況，建議尋求熟悉治療癲癇、躁鬱症或偏頭痛之專科醫師之建議。<br>&nbsp;</p>",
+          "search_text": "6.1\n懷孕\n( 1 ). 預防懷孕婦女偏頭痛之懷孕用藥分級（Pregnancy Category）:X。 ( 2 ). 考量使用本品可能有造成孩童智商降低、神經管缺陷及其他致命性的不良反應風險，且該等風險可能發生於懷孕早期，故除非必要使用，否則本品不應使用於具生育能力或有懷孕可能性之婦女，特別是被使用在不會伴有永久性傷害或死亡（例如偏頭痛）的情況下。 ( 3 ). 本品禁用於懷孕婦女偏頭痛之預防。且對於有生育能力或有計畫懷孕之女性皆不應使用本品。 ( 4 ). 男性以及父親於母親受孕前3個月內使用valproate治療，其後代潛在神經發育障礙風險： 歐洲一項回溯性觀察研究顯示，在母親受孕前3個月內單獨使用valproate治療之父親，相對於使用lamotrigine或levetiracetam之父親，其孩童(0到11歲)發生神經發育障礙風險增加(pooled adjusted hazard ratio: 1.50, 95% CI: 1.09-2.07)；valproate 組發生神經發育障礙之調整累積風險介於4.0% 至5.6%，lamotrigine/levetiracetam組則為2.3%至3.2%。該研究規模不足以確認valproate與特定神經發育障礙亞型之關聯性，研究限制包含各組間藥物使用情形與追蹤時間不同，及其他潛在之干擾因子。Valproate組之孩童平均追蹤歲數為5.0至9.2歲，而lamotrigine/levetiracetam組為4.8至6.6歲。雖然父親於母親受孕前3個月內使用valproate治療之孩童神經發育障礙風險可能增加，但尚未證實該風險與使用valproate治療之因果關係。除此之外，該研究並未評估父親於母親受孕前停用valproate超過3個月，即在未暴露於valproate之下進行精子生成後，所生之孩童之神經發育障礙風險。 作為預防性措施，處方醫師應告知男性病人此潛在風險，使用valproate治療期間與停藥後3個月內，該病人與其女性伴侶應採取有效之避孕手段，且在這段期間不應捐贈精子。 處方醫師應定期評估男性病人使用valproate治療之適當性。若男性病人計畫生育，應考慮合適之替代治療方案。應個別考量不同案例之情況，建議尋求熟悉治療癲癇、躁鬱症或偏頭痛之專科醫師之建議。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.2",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.2",
+          "title": "哺乳",
+          "title_html": "哺乳",
+          "path": [
+            "特殊族群注意事項",
+            "哺乳"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "6.2\n哺乳",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.3",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.3",
+          "title": "有生育能力的女性與男性",
+          "title_html": "有生育能力的女性與男性",
+          "path": [
+            "特殊族群注意事項",
+            "有生育能力的女性與男性"
+          ],
+          "content_text": "曾有使用valproate的女性發生停經、多囊性卵巢和睪固酮升高之案例報告。 男性使用valproate亦可能使生育能力受損，部分案例停用至少3個月valproate 治療可能逆轉生育障礙，少數案例顯示降低劑量可能改善生育功能，但部分案例未知男性生育障礙是否可逆。",
+          "content_html": "<p>曾有使用valproate的女性發生停經、多囊性卵巢和睪固酮升高之案例報告。<br>男性使用valproate亦可能使生育能力受損，部分案例停用至少3個月valproate 治療可能逆轉生育障礙，少數案例顯示降低劑量可能改善生育功能，但部分案例未知男性生育障礙是否可逆。<br>&nbsp;</p>",
+          "search_text": "6.3\n有生育能力的女性與男性\n曾有使用valproate的女性發生停經、多囊性卵巢和睪固酮升高之案例報告。 男性使用valproate亦可能使生育能力受損，部分案例停用至少3個月valproate 治療可能逆轉生育障礙，少數案例顯示降低劑量可能改善生育功能，但部分案例未知男性生育障礙是否可逆。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.4",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.4",
+          "title": "小兒",
+          "title_html": "小兒",
+          "path": [
+            "特殊族群注意事項",
+            "小兒"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "6.4\n小兒",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.5",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.5",
+          "title": "老年人",
+          "title_html": "老年人",
+          "path": [
+            "特殊族群注意事項",
+            "老年人"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "6.5\n老年人",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.6",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.6",
+          "title": "肝功能不全",
+          "title_html": "肝功能不全",
+          "path": [
+            "特殊族群注意事項",
+            "肝功能不全"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "6.6\n肝功能不全",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.7",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.7",
+          "title": "腎功能不全",
+          "title_html": "腎功能不全",
+          "path": [
+            "特殊族群注意事項",
+            "腎功能不全"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "6.7\n腎功能不全",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.8",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.8",
+          "title": "其他族群",
+          "title_html": "其他族群",
+          "path": [
+            "特殊族群注意事項",
+            "其他族群"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "6.8\n其他族群",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "7",
+          "parent_id": null,
+          "level": 1,
+          "number": "7",
+          "title": "交互作用",
+          "title_html": "交互作用",
+          "path": [
+            "交互作用"
+          ],
+          "content_text": "(依文獻記載)\nTopiramate: 併用valproic acid與topiramate可能發生併有或不併有腦病變之高血氨症。 如果正在服用其他的鎮痙攣藥(phenytoin、primidone、phenobarbital、diazepam、clonazepam、ethosuximide、carbamazepine、felbamate、lamotrigine)，須嚴格遵循醫師指示和臨床監測。 某些藥品的鎮靜效果(例如抗神經病劑和抗憂鬱劑)以及酒精，會受valproic acid強化。 本品會加強血小皮凝集抑制劑(acetylsalicylic acid、anticoagulant、heparin)作用。 如和具有解熱效果之水楊酸類藥品(salicylates)併用，valproic acid的副作用會增加。 合併投予有肝毒性的藥物，會增加valproic acid在肝臟的不良反應。 與避孕藥的交互作用則尚不清楚。 糖尿病人在進行尿液之ketone試驗時，可能會顯示錯誤的陽性反應。",
+          "content_html": "<p><strong>(依文獻記載)</strong></p>\n<p style=\"margin-left:0cm;text-align:justify;\"><span style=\"color:black;\">Topiramate: </span><span style=\"color:black;font-family:標楷體;\">併用</span><span style=\"color:black;\">valproic acid</span><span style=\"color:black;font-family:標楷體;\">與</span><span style=\"color:black;\">topiramate</span><span style=\"color:black;font-family:標楷體;\">可能發生併有或不併有腦病變之高血氨症。</span><span style=\"color:black;\">&nbsp;</span></p><p style=\"margin-left:0cm;text-align:justify;\"><span style=\"color:black;font-family:標楷體;\">如果正在服用其他的鎮痙攣藥</span><span style=\"color:black;\">(phenytoin</span><span style=\"color:black;font-family:標楷體;\">、</span><span style=\"color:black;\">primidone</span><span style=\"color:black;font-family:標楷體;\">、</span><span style=\"color:black;\">phenobarbital</span><span style=\"color:black;font-family:標楷體;\">、</span><span style=\"color:black;\">diazepam</span><span style=\"color:black;font-family:標楷體;\">、</span><span style=\"color:black;\">clonazepam</span><span style=\"color:black;font-family:標楷體;\">、</span><span style=\"color:black;\">ethosuximide</span><span style=\"color:black;font-family:標楷體;\">、</span><span style=\"color:black;\">carbamazepine</span><span style=\"color:black;font-family:標楷體;\">、</span><span style=\"color:black;\">felbamate</span><span style=\"color:black;font-family:標楷體;\">、</span><span style=\"color:black;\">lamotrigine)</span><span style=\"color:black;font-family:標楷體;\">，須嚴格遵循醫師指示和臨床監測。</span></p><p style=\"margin-left:0cm;text-align:justify;\"><span style=\"color:black;font-family:標楷體;\">某些藥品的鎮靜效果</span><span style=\"color:black;\">(</span><span style=\"color:black;font-family:標楷體;\">例如抗神經病劑和抗憂鬱劑</span><span style=\"color:black;\">)</span><span style=\"color:black;font-family:標楷體;\">以及酒精，會受</span><span style=\"color:black;\">valproic acid</span><span style=\"color:black;font-family:標楷體;\">強化。</span></p><p style=\"margin-left:0cm;text-align:justify;\"><span style=\"color:black;font-family:標楷體;\">本品會加強血小皮凝集抑制劑</span><span style=\"color:black;\">(acetylsalicylic acid</span><span style=\"color:black;font-family:標楷體;\">、</span><span style=\"color:black;\">anticoagulant</span><span style=\"color:black;font-family:標楷體;\">、</span><span style=\"color:black;\">heparin)</span><span style=\"color:black;font-family:標楷體;\">作用。</span></p><p style=\"margin-left:0cm;text-align:justify;\"><span style=\"color:black;font-family:標楷體;\">如和具有解熱效果之水楊酸類藥品</span><span style=\"color:black;\">(salicylates)</span><span style=\"color:black;font-family:標楷體;\">併用，</span><span style=\"color:black;\">valproic acid</span><span style=\"color:black;font-family:標楷體;\">的副作用會增加。</span></p><p style=\"margin-left:0cm;text-align:justify;\"><span style=\"color:black;font-family:標楷體;\">合併投予有肝毒性的藥物，會增加</span><span style=\"color:black;\">valproic acid</span><span style=\"color:black;font-family:標楷體;\">在肝臟的不良反應。</span></p><p style=\"margin-left:0cm;text-align:justify;\"><span style=\"color:black;font-family:標楷體;\">與避孕藥的交互作用則尚不清楚。</span></p><p style=\"margin-left:0cm;text-align:justify;\"><span style=\"color:black;font-family:標楷體;\">糖尿病人在進行尿液之</span><span style=\"color:black;\">ketone</span><span style=\"color:black;font-family:標楷體;\">試驗時，可能會顯示錯誤的陽性反應。</span></p>",
+          "search_text": "7\n交互作用\n(依文獻記載)\nTopiramate: 併用valproic acid與topiramate可能發生併有或不併有腦病變之高血氨症。 如果正在服用其他的鎮痙攣藥(phenytoin、primidone、phenobarbital、diazepam、clonazepam、ethosuximide、carbamazepine、felbamate、lamotrigine)，須嚴格遵循醫師指示和臨床監測。 某些藥品的鎮靜效果(例如抗神經病劑和抗憂鬱劑)以及酒精，會受valproic acid強化。 本品會加強血小皮凝集抑制劑(acetylsalicylic acid、anticoagulant、heparin)作用。 如和具有解熱效果之水楊酸類藥品(salicylates)併用，valproic acid的副作用會增加。 合併投予有肝毒性的藥物，會增加valproic acid在肝臟的不良反應。 與避孕藥的交互作用則尚不清楚。 糖尿病人在進行尿液之ketone試驗時，可能會顯示錯誤的陽性反應。",
+          "images": [],
+          "style": {
+            "border": true,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "8",
+          "parent_id": null,
+          "level": 1,
+          "number": "8",
+          "title": "副作用/不良反應",
+          "title_html": "副作用/不良反應",
+          "path": [
+            "副作用/不良反應"
+          ],
+          "content_text": "(依文獻記載)",
+          "content_html": "<p><strong>(依文獻記載)</strong></p>",
+          "search_text": "8\n副作用/不良反應\n(依文獻記載)",
+          "images": [],
+          "style": {
+            "border": true,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "8.1",
+          "parent_id": "8",
+          "level": 2,
+          "number": "8.1",
+          "title": "臨床重要副作用/不良反應",
+          "title_html": "臨床重要副作用/不良反應",
+          "path": [
+            "副作用/不良反應",
+            "臨床重要副作用/不良反應"
+          ],
+          "content_text": "本品之耐受性良好 常見的副作用有噁心、嘔吐、食慾不振等，通常在治療初期發生，但調整劑量或在飯中、飯後服用即可消失。食慾增加、體重增加、胃痛、胃痙攣、腹瀉和便秘等副作用亦曾被報導過。 罕見的副作用包括高血氨症、疲倦、頭暈、頭痛、抑鬱、攻擊、不自主運動、活動過度、痙攣、協調障礙、震顫、語言障礙、眼球震顫和複視等。精神混亂、意識錯亂和無知覺的情況可單獨發生。 血球計數的改變，凝固障礙(更易導致淤斑或瘀血)，和極少的貧血及造血機能障礙病例被報告。 極少皮膚過敏反應發生。偶爾會掉髮，但此為短暫現象，並不須因此中斷治療。 極罕見的病例有嚴重肝損害或胰臟炎。2歲以下的小孩患病時，其發生危及生命的肝損害風險會明顯增加。 在最初治療的六個月須特別注意下列徵狀：不明腹痛、噁心、嘔吐、缺乏食慾、疲倦、衰弱、黃疸、腹水、中樞神經系統損害；如果發生這些情況、您必須立刻諮詢您的醫師以便採取適當的措施。 Reye-like症候群(高燒、嚴重嘔吐、定向力障礙、缺乏驅動力、痙攣、短暫發疹、肝臟增大、呼吸沉重、血液凝固障礙)的發生亦曾被報告過。水腫、經痛及溢乳也極罕見。 有發生任何說明書未提及之反應，請告知您的醫師或藥劑師。 生殖系統及乳房疾病： 罕見：男性不孕症",
+          "content_html": "<p>本品之耐受性良好<br>常見的副作用有噁心、嘔吐、食慾不振等，通常在治療初期發生，但調整劑量或在飯中、飯後服用即可消失。食慾增加、體重增加、胃痛、胃痙攣、腹瀉和便秘等副作用亦曾被報導過。<br>罕見的副作用包括高血氨症、疲倦、頭暈、頭痛、抑鬱、攻擊、不自主運動、活動過度、痙攣、協調障礙、震顫、語言障礙、眼球震顫和複視等。精神混亂、意識錯亂和無知覺的情況可單獨發生。<br>血球計數的改變，凝固障礙(更易導致淤斑或瘀血)，和極少的貧血及造血機能障礙病例被報告。<br>極少皮膚過敏反應發生。偶爾會掉髮，但此為短暫現象，並不須因此中斷治療。<br>極罕見的病例有嚴重肝損害或胰臟炎。2歲以下的小孩患病時，其發生危及生命的肝損害風險會明顯增加。<br>在最初治療的六個月須特別注意下列徵狀：不明腹痛、噁心、嘔吐、缺乏食慾、疲倦、衰弱、黃疸、腹水、中樞神經系統損害；如果發生這些情況、您必須立刻諮詢您的醫師以便採取適當的措施。<br>Reye-like症候群(高燒、嚴重嘔吐、定向力障礙、缺乏驅動力、痙攣、短暫發疹、肝臟增大、呼吸沉重、血液凝固障礙)的發生亦曾被報告過。水腫、經痛及溢乳也極罕見。<br>有發生任何說明書未提及之反應，請告知您的醫師或藥劑師。<br><strong>生殖系統及乳房疾病：</strong><br>罕見：男性不孕症</p>",
+          "search_text": "8.1\n臨床重要副作用/不良反應\n本品之耐受性良好 常見的副作用有噁心、嘔吐、食慾不振等，通常在治療初期發生，但調整劑量或在飯中、飯後服用即可消失。食慾增加、體重增加、胃痛、胃痙攣、腹瀉和便秘等副作用亦曾被報導過。 罕見的副作用包括高血氨症、疲倦、頭暈、頭痛、抑鬱、攻擊、不自主運動、活動過度、痙攣、協調障礙、震顫、語言障礙、眼球震顫和複視等。精神混亂、意識錯亂和無知覺的情況可單獨發生。 血球計數的改變，凝固障礙(更易導致淤斑或瘀血)，和極少的貧血及造血機能障礙病例被報告。 極少皮膚過敏反應發生。偶爾會掉髮，但此為短暫現象，並不須因此中斷治療。 極罕見的病例有嚴重肝損害或胰臟炎。2歲以下的小孩患病時，其發生危及生命的肝損害風險會明顯增加。 在最初治療的六個月須特別注意下列徵狀：不明腹痛、噁心、嘔吐、缺乏食慾、疲倦、衰弱、黃疸、腹水、中樞神經系統損害；如果發生這些情況、您必須立刻諮詢您的醫師以便採取適當的措施。 Reye-like症候群(高燒、嚴重嘔吐、定向力障礙、缺乏驅動力、痙攣、短暫發疹、肝臟增大、呼吸沉重、血液凝固障礙)的發生亦曾被報告過。水腫、經痛及溢乳也極罕見。 有發生任何說明書未提及之反應，請告知您的醫師或藥劑師。 生殖系統及乳房疾病： 罕見：男性不孕症",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "8.2",
+          "parent_id": "8",
+          "level": 2,
+          "number": "8.2",
+          "title": "臨床試驗經驗",
+          "title_html": "臨床試驗經驗",
+          "path": [
+            "副作用/不良反應",
+            "臨床試驗經驗"
+          ],
+          "content_text": "於國外進行之臨床試驗，有些顯示用藥組可逹到與控制組具統計上顯著之差異，然其effect size不大；有些則無法顯示兩組間有顯著之療效差異。於我國執行之臨床試驗無法支持valproic acid對於我國之偏頭痛病人有預防發作之效果。 一項於國外進行之隨機分配，雙盲對照臨床試驗，收錄有107位受試者。用藥組有70人，placebo組則有37人。收錄之偏頭痛之病人必須在收錄前之三個月，每個月至少有兩次發作，且不能是已經使用過兩種預防性治療而皆無效者。沒有頭痛之偏頭痛，或是伴有每月發作達15天以上之緊張性頭痛之病人，則皆在排除之列。經4週之劑量調整期將最低血中藥物濃度調至約70-120 mg/L後，再持續治療8週。結果用藥組之平均用藥是1087 mg/day，平均血中濃度是66 mg/L。而用藥組及控制組之每4週頭痛次數，分別降至3.5及5.7次(P<0.05，基礎大約皆為6次)。 一項於國外進行之隨機分配，雙盲對照臨床試驗，收錄有237位受試者。用藥組有122人，placebo組則有115人。收錄之偏頭痛病人與前一試驗大致相若，但將上述之排除已經使用過兩種預防性治療而皆無效者，改為排除已使用過valproic acid者。結果在12週之治療後，用藥組及控制組之每4週頭痛次數，分別P值低1.2及0.6次(P<0.05，基礎值大約皆為4.2次)。 一項於國外進行之隨機分配，雙盲對照臨床試驗，收錄有176位受試者。用藥組共分3個劑量(500, 1000及1500 mg/day，所得之平均血中濃度各為39.6，62.5及72.5 mg/L)。最後結果可見控制組與上述3個用藥次分組之每4週頭痛次數，分別為4.5、3.3、3.0及3.3次。顯示valproic acid之預防偏頭痛之作用，似乎不具有顯著之劑量相關性（500-1500 mg/day或血中濃度39.6-72.5mg/L）。而且與上述237位受試者之臨床試驗結果相似的是，其預防偏頭痛發作之effect size並不大(依據這兩個試驗結果，使用valproic acid後，其每4週頭痛次數，約只比使用placebo者減少0.6-1.2次）。 一項於國內進行之隨機分配，雙盲對照臨床試驗，收錄74位受試者。 有35位接受Laxymig ER 500mg，一天一次的治療；有39位接受安慰劑治療。收錄之偏頭痛病人必須在收錄前之3個月，每個月至少有2次發作；排除已經使用過三種以上偏頭痛預防性治療藥物無效者、曾使用過valproic acid者以及每個月發作達15天以上之頭痛病人。偏頭痛發作之基礎值在用藥組為每個月2.79次，控制組為3.37次，經過12週的治療後，偏頭痛發作之次數在用藥組與控制組分別為每個月1.54次與1.86次；與基礎值相比，平均每個月減少的次數在用藥組為1.25次，控制組為1.51次(P>0.05)。此一結果，可能因試驗樣本數未經統計正式計算，其結果僅顯示用藥組偏頭痛發作次數有減少之趨勢，但未達統計上顯著，本試驗結果無法支技valproic acid預防國人偏頭痛之預防療效。",
+          "content_html": "<p>於國外進行之臨床試驗，有些顯示用藥組可逹到與控制組具統計上顯著之差異，然其effect size不大；有些則無法顯示兩組間有顯著之療效差異。於我國執行之臨床試驗無法支持valproic acid對於我國之偏頭痛病人有預防發作之效果。<br>一項於國外進行之隨機分配，雙盲對照臨床試驗，收錄有107位受試者。用藥組有70人，placebo組則有37人。收錄之偏頭痛之病人必須在收錄前之三個月，每個月至少有兩次發作，且不能是已經使用過兩種預防性治療而皆無效者。沒有頭痛之偏頭痛，或是伴有每月發作達15天以上之緊張性頭痛之病人，則皆在排除之列。經4週之劑量調整期將最低血中藥物濃度調至約70-120 mg/L後，再持續治療8週。結果用藥組之平均用藥是1087 mg/day，平均血中濃度是66 mg/L。而用藥組及控制組之每4週頭痛次數，分別降至3.5及5.7次(P&lt;0.05，基礎大約皆為6次)。<br>一項於國外進行之隨機分配，雙盲對照臨床試驗，收錄有237位受試者。用藥組有122人，placebo組則有115人。收錄之偏頭痛病人與前一試驗大致相若，但將上述之排除已經使用過兩種預防性治療而皆無效者，改為排除已使用過valproic acid者。結果在12週之治療後，用藥組及控制組之每4週頭痛次數，分別P值低1.2及0.6次(P&lt;0.05，基礎值大約皆為4.2次)。<br>一項於國外進行之隨機分配，雙盲對照臨床試驗，收錄有176位受試者。用藥組共分3個劑量(500, 1000及1500 mg/day，所得之平均血中濃度各為39.6，62.5及72.5 mg/L)。最後結果可見控制組與上述3個用藥次分組之每4週頭痛次數，分別為4.5、3.3、3.0及3.3次。顯示valproic acid之預防偏頭痛之作用，似乎不具有顯著之劑量相關性（500-1500 mg/day或血中濃度39.6-72.5mg/L）。而且與上述237位受試者之臨床試驗結果相似的是，其預防偏頭痛發作之effect size並不大(依據這兩個試驗結果，使用valproic acid後，其每4週頭痛次數，約只比使用placebo者減少0.6-1.2次）。<br>一項於國內進行之隨機分配，雙盲對照臨床試驗，收錄74位受試者。<br>有35位接受Laxymig ER 500mg，一天一次的治療；有39位接受安慰劑治療。收錄之偏頭痛病人必須在收錄前之3個月，每個月至少有2次發作；排除已經使用過三種以上偏頭痛預防性治療藥物無效者、曾使用過valproic acid者以及每個月發作達15天以上之頭痛病人。偏頭痛發作之基礎值在用藥組為每個月2.79次，控制組為3.37次，經過12週的治療後，偏頭痛發作之次數在用藥組與控制組分別為每個月1.54次與1.86次；與基礎值相比，平均每個月減少的次數在用藥組為1.25次，控制組為1.51次(P&gt;0.05)。此一結果，可能因試驗樣本數未經統計正式計算，其結果僅顯示用藥組偏頭痛發作次數有減少之趨勢，但未達統計上顯著，本試驗結果無法支技valproic acid預防國人偏頭痛之預防療效。<br>&nbsp;</p>",
+          "search_text": "8.2\n臨床試驗經驗\n於國外進行之臨床試驗，有些顯示用藥組可逹到與控制組具統計上顯著之差異，然其effect size不大；有些則無法顯示兩組間有顯著之療效差異。於我國執行之臨床試驗無法支持valproic acid對於我國之偏頭痛病人有預防發作之效果。 一項於國外進行之隨機分配，雙盲對照臨床試驗，收錄有107位受試者。用藥組有70人，placebo組則有37人。收錄之偏頭痛之病人必須在收錄前之三個月，每個月至少有兩次發作，且不能是已經使用過兩種預防性治療而皆無效者。沒有頭痛之偏頭痛，或是伴有每月發作達15天以上之緊張性頭痛之病人，則皆在排除之列。經4週之劑量調整期將最低血中藥物濃度調至約70-120 mg/L後，再持續治療8週。結果用藥組之平均用藥是1087 mg/day，平均血中濃度是66 mg/L。而用藥組及控制組之每4週頭痛次數，分別降至3.5及5.7次(P<0.05，基礎大約皆為6次)。 一項於國外進行之隨機分配，雙盲對照臨床試驗，收錄有237位受試者。用藥組有122人，placebo組則有115人。收錄之偏頭痛病人與前一試驗大致相若，但將上述之排除已經使用過兩種預防性治療而皆無效者，改為排除已使用過valproic acid者。結果在12週之治療後，用藥組及控制組之每4週頭痛次數，分別P值低1.2及0.6次(P<0.05，基礎值大約皆為4.2次)。 一項於國外進行之隨機分配，雙盲對照臨床試驗，收錄有176位受試者。用藥組共分3個劑量(500, 1000及1500 mg/day，所得之平均血中濃度各為39.6，62.5及72.5 mg/L)。最後結果可見控制組與上述3個用藥次分組之每4週頭痛次數，分別為4.5、3.3、3.0及3.3次。顯示valproic acid之預防偏頭痛之作用，似乎不具有顯著之劑量相關性（500-1500 mg/day或血中濃度39.6-72.5mg/L）。而且與上述237位受試者之臨床試驗結果相似的是，其預防偏頭痛發作之effect size並不大(依據這兩個試驗結果，使用valproic acid後，其每4週頭痛次數，約只比使用placebo者減少0.6-1.2次）。 一項於國內進行之隨機分配，雙盲對照臨床試驗，收錄74位受試者。 有35位接受Laxymig ER 500mg，一天一次的治療；有39位接受安慰劑治療。收錄之偏頭痛病人必須在收錄前之3個月，每個月至少有2次發作；排除已經使用過三種以上偏頭痛預防性治療藥物無效者、曾使用過valproic acid者以及每個月發作達15天以上之頭痛病人。偏頭痛發作之基礎值在用藥組為每個月2.79次，控制組為3.37次，經過12週的治療後，偏頭痛發作之次數在用藥組與控制組分別為每個月1.54次與1.86次；與基礎值相比，平均每個月減少的次數在用藥組為1.25次，控制組為1.51次(P>0.05)。此一結果，可能因試驗樣本數未經統計正式計算，其結果僅顯示用藥組偏頭痛發作次數有減少之趨勢，但未達統計上顯著，本試驗結果無法支技valproic acid預防國人偏頭痛之預防療效。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "8.3",
+          "parent_id": "8",
+          "level": 2,
+          "number": "8.3",
+          "title": "上市後經驗",
+          "title_html": "上市後經驗",
+          "path": [
+            "副作用/不良反應",
+            "上市後經驗"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "8.3\n上市後經驗",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "9",
+          "parent_id": null,
+          "level": 1,
+          "number": "9",
+          "title": "過量",
+          "title_html": "過量",
+          "path": [
+            "過量"
+          ],
+          "content_text": "(依文獻記載)\n急性的藥物過量會導致昏迷和呼吸抑制。需要症狀療法。 投予naloxone為解毒劑有不錯的效果。",
+          "content_html": "<p><strong>(依文獻記載)</strong></p>\n<p>急性的藥物過量會導致昏迷和呼吸抑制。需要症狀療法。<br>投予naloxone為解毒劑有不錯的效果。</p>",
+          "search_text": "9\n過量\n(依文獻記載)\n急性的藥物過量會導致昏迷和呼吸抑制。需要症狀療法。 投予naloxone為解毒劑有不錯的效果。",
+          "images": [],
+          "style": {
+            "border": true,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "10",
+          "parent_id": null,
+          "level": 1,
+          "number": "10",
+          "title": "藥理特性",
+          "title_html": "藥理特性",
+          "path": [
+            "藥理特性"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "10\n藥理特性",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "10.1",
+          "parent_id": "10",
+          "level": 2,
+          "number": "10.1",
+          "title": "作用機轉",
+          "title_html": "作用機轉",
+          "path": [
+            "藥理特性",
+            "作用機轉"
+          ],
+          "content_text": "本品的主成分valproic acid可用於治療各種癲癎發作；此外，亦可有效且快速的治療躁鬱症病人的急性躁症。在當成預防用藥來使用，本品可減少躁狂及抑鬱期的次數和劇烈程度；除此之外，valproic acid亦有預防偏頭痛的效用。主成分只有在小腸內才會自膠囊釋放，並經由肝臟及腎臟排出。",
+          "content_html": "<p style=\"margin-left:0cm;text-align:justify;\"><span style=\"color:black;font-family:標楷體;\">本品的主成分</span><span style=\"color:black;\">valproic acid</span><span style=\"color:black;font-family:標楷體;\">可用於治療各種癲癎發作；此外，亦可有效且快速的治療躁鬱症病人的急性躁症。在當成預防用藥來使用，本品可減少躁狂及抑鬱期的次數和劇烈程度；除此之外，</span><span style=\"color:black;\">valproic acid</span><span style=\"color:black;font-family:標楷體;\">亦有預防偏頭痛的效用。主成分只有在小腸內才會自膠囊釋放，並經由肝臟及腎臟排出。</span></p><p>&nbsp;</p>",
+          "search_text": "10.1\n作用機轉\n本品的主成分valproic acid可用於治療各種癲癎發作；此外，亦可有效且快速的治療躁鬱症病人的急性躁症。在當成預防用藥來使用，本品可減少躁狂及抑鬱期的次數和劇烈程度；除此之外，valproic acid亦有預防偏頭痛的效用。主成分只有在小腸內才會自膠囊釋放，並經由肝臟及腎臟排出。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "10.2",
+          "parent_id": "10",
+          "level": 2,
+          "number": "10.2",
+          "title": "藥效藥理特性",
+          "title_html": "藥效藥理特性",
+          "path": [
+            "藥理特性",
+            "藥效藥理特性"
+          ],
+          "content_text": "目前尚無資訊",
+          "content_html": "<p><span style=\"color:black;font-family:標楷體;\">目前尚無資訊</span></p>",
+          "search_text": "10.2\n藥效藥理特性\n目前尚無資訊",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "10.3",
+          "parent_id": "10",
+          "level": 2,
+          "number": "10.3",
+          "title": "臨床前安全性資料",
+          "title_html": "臨床前安全性資料",
+          "path": [
+            "藥理特性",
+            "臨床前安全性資料"
+          ],
+          "content_text": "目前尚無資訊",
+          "content_html": "<p><span style=\"color:black;font-family:標楷體;\">目前尚無資訊</span></p>",
+          "search_text": "10.3\n臨床前安全性資料\n目前尚無資訊",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "11",
+          "parent_id": null,
+          "level": 1,
+          "number": "11",
+          "title": "藥物動力學特性",
+          "title_html": "藥物動力學特性",
+          "path": [
+            "藥物動力學特性"
+          ],
+          "content_text": "目前尚無資訊",
+          "content_html": "<p style=\"margin-left:0cm;text-align:justify;\"><span style=\"color:black;font-family:標楷體;\">目前尚無資訊</span></p>",
+          "search_text": "11\n藥物動力學特性\n目前尚無資訊",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "12",
+          "parent_id": null,
+          "level": 1,
+          "number": "12",
+          "title": "臨床試驗資料",
+          "title_html": "臨床試驗資料",
+          "path": [
+            "臨床試驗資料"
+          ],
+          "content_text": "目前尚無資訊",
+          "content_html": "<p style=\"margin-left:0cm;text-align:justify;\"><span style=\"color:black;font-family:標楷體;\">目前尚無資訊</span></p>",
+          "search_text": "12\n臨床試驗資料\n目前尚無資訊",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "13",
+          "parent_id": null,
+          "level": 1,
+          "number": "13",
+          "title": "包裝及儲存",
+          "title_html": "包裝及儲存",
+          "path": [
+            "包裝及儲存"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "13\n包裝及儲存",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "13.1",
+          "parent_id": "13",
+          "level": 2,
+          "number": "13.1",
+          "title": "包裝",
+          "title_html": "包裝",
+          "path": [
+            "包裝及儲存",
+            "包裝"
+          ],
+          "content_text": "150mg：100粒盒裝。 300mg：100粒盒裝。 500mg：100粒盒裝。",
+          "content_html": "<p style=\"margin-left:0cm;text-align:justify;\"><span style=\"color:black;\">150mg</span><span style=\"color:black;font-family:標楷體;\">：</span><span style=\"color:black;\">100</span><span style=\"color:black;font-family:標楷體;\">粒盒裝。</span></p><p style=\"margin-left:0cm;text-align:justify;\"><span style=\"color:black;\">300mg</span><span style=\"color:black;font-family:標楷體;\">：</span><span style=\"color:black;\">100</span><span style=\"color:black;font-family:標楷體;\">粒盒裝。</span></p><p style=\"margin-left:0cm;text-align:justify;\"><span style=\"color:black;\">500mg</span><span style=\"color:black;font-family:標楷體;\">：</span><span style=\"color:black;\">100</span><span style=\"color:black;font-family:標楷體;\">粒盒裝。</span></p>",
+          "search_text": "13.1\n包裝\n150mg：100粒盒裝。 300mg：100粒盒裝。 500mg：100粒盒裝。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "13.2",
+          "parent_id": "13",
+          "level": 2,
+          "number": "13.2",
+          "title": "效期",
+          "title_html": "效期",
+          "path": [
+            "包裝及儲存",
+            "效期"
+          ],
+          "content_text": "如外包裝所示。",
+          "content_html": "<p style=\"margin-left:0cm;text-align:justify;\"><span style=\"color:black;font-family:標楷體;\">如外包裝所示。</span></p>",
+          "search_text": "13.2\n效期\n如外包裝所示。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "13.3",
+          "parent_id": "13",
+          "level": 2,
+          "number": "13.3",
+          "title": "儲存條件",
+          "title_html": "儲存條件",
+          "path": [
+            "包裝及儲存",
+            "儲存條件"
+          ],
+          "content_text": "室溫貯存(不可超過25℃，不須冷臟) 、避光。",
+          "content_html": "<p style=\"margin-left:0cm;text-align:justify;\"><span style=\"color:black;font-family:標楷體;\">室溫貯存</span><span style=\"color:black;\">(</span><span style=\"color:black;font-family:標楷體;\">不可超過</span><span style=\"color:black;\">25℃</span><span style=\"color:black;font-family:標楷體;\">，不須冷臟</span><span style=\"color:black;\">)&nbsp;</span><span style=\"color:black;font-family:標楷體;\">、避光。</span></p>",
+          "search_text": "13.3\n儲存條件\n室溫貯存(不可超過25℃，不須冷臟) 、避光。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "13.4",
+          "parent_id": "13",
+          "level": 2,
+          "number": "13.4",
+          "title": "儲存注意事項",
+          "title_html": "儲存注意事項",
+          "path": [
+            "包裝及儲存",
+            "儲存注意事項"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "13.4\n儲存注意事項",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "14",
+          "parent_id": null,
+          "level": 1,
+          "number": "14",
+          "title": "病人使用須知",
+          "title_html": "病人使用須知",
+          "path": [
+            "病人使用須知"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "14\n病人使用須知",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "15",
+          "parent_id": null,
+          "level": 1,
+          "number": "15",
+          "title": "其他",
+          "title_html": "其他",
+          "path": [
+            "其他"
+          ],
+          "content_text": "共用仿單許可證資訊 康癲能軟膠囊150公絲衛署藥輸第016904號 康癲能軟膠囊300公絲衛署藥輸第016898號 康癲能軟膠囊500毫克衛署藥輸第016998號",
+          "content_html": "<p style=\"margin-left:0cm;text-align:justify;\"><span style=\"color:black;font-family:標楷體;\">共用仿單許可證資訊</span></p><figure class=\"table\" style=\"height:500px;width:500px;\"><table style=\"border-color:Black;border-style:inset;\"><tbody><tr><td style=\"border-color:Black;border-style:inset;\"><span style=\"color:black;font-family:標楷體;\">康癲能軟膠囊</span><span style=\"color:black;\">150</span><span style=\"color:black;font-family:標楷體;\">公絲</span></td><td><span style=\"color:black;font-family:標楷體;\">衛署藥輸第</span><span style=\"color:black;\">016904</span><span style=\"color:black;font-family:標楷體;\">號</span></td></tr><tr><td style=\"border-color:Black;border-style:inset;\"><span style=\"color:black;font-family:標楷體;\">康癲能軟膠囊</span><span style=\"color:black;\">300</span><span style=\"color:black;font-family:標楷體;\">公絲</span></td><td style=\"border-color:Black;border-style:inset;\"><span style=\"color:black;font-family:標楷體;\">衛署藥輸第</span><span style=\"color:black;\">016898</span><span style=\"color:black;font-family:標楷體;\">號</span></td></tr><tr><td><span style=\"color:black;font-family:標楷體;\">康癲能軟膠囊</span><span style=\"color:black;\">500</span><span style=\"color:black;font-family:標楷體;\">毫克</span></td><td style=\"border-color:Black;border-style:inset;\"><span style=\"color:black;font-family:標楷體;\">衛署藥輸第</span><span style=\"color:black;\">016998</span><span style=\"color:black;font-family:標楷體;\">號</span></td></tr></tbody></table></figure><p style=\"margin-left:0cm;text-align:justify;\">&nbsp;</p><p style=\"margin-left:0cm;text-align:justify;\">&nbsp;</p><p>&nbsp;</p>",
+          "search_text": "15\n其他\n共用仿單許可證資訊 康癲能軟膠囊150公絲衛署藥輸第016904號 康癲能軟膠囊300公絲衛署藥輸第016898號 康癲能軟膠囊500毫克衛署藥輸第016998號",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        }
+      ],
+      "full_text": "【特殊警語】 使用本品可能會導致重大的先天性畸形，特別是神經管畸形（如：脊柱裂, spina bifida），且可能會導致胎兒智商下降，因此，本品禁用於懷孕婦女偏頭痛之預防且應僅限用於無法以其他藥物控制症狀，或有其它原因無法使用其他藥物治療之孕婦。\n1\n性狀\n1.1\n有效成分及含量\n150mg：每粒含Valproic acid 150mg 300mg：每粒含Valproic acid 300mg 500mg：每粒含Valproic acid 500mg\n1.2\n賦形劑\nKarion 83, glycerol 85%, gelatine, titanium dioxide (E 171), ferric oxide red (E 172), hydrochloric acid, shellac, ferric oxide black (E 172), methacrylic acid-ethylacrylate copolymer (1:1) dispersion 30%, triethyl citrate, Macrogol 6000, glycerol monostearate 45-55 type II\n1.3\n劑型\n腸溶軟膠囊劑\n1.4\n藥品外觀\n150mg：本藥品為紅橙色橢圓形軟膠囊，一面印有「150」灰色字樣。 300mg：本藥品為紅橙色橢圓形軟膠囊，一面印有「300」灰色字樣。 500mg：本藥品為紅橙色橢圓形軟膠囊，一面印有「500」灰色字樣。\n2\n適應症\n癲癇： 150mg & 300mg：癲癎之大發作、小發作、混合型及顳葉癲癎。 500mg：癲癎症及其他痲癎伴隨之性格行動障害。 躁鬱症： 躁症或急性躁期躁鬱症之治療。 偏頭痛： 偏頭痛之預防: 於國外進行之臨床試驗，結果並不完全一致，有些顯示本品具有預防偏頭痛之效果，有些則無。在我國所執行之臨床試驗，無法支持valproic acid對於我國之偏頭痛病人有預防發作之效果(詳請參見【 8.2 臨床試驗經驗】)\n3\n用法及用量\n3.1\n用法用量\n本藥須由醫師處方使用 考量使用本品可能有使孩童智商降低、發生神經管缺陷及其他嚴重先天性畸形之風險，且該等風險可能發生懷孕早期，故除非必要使用，否則不應使用於具生育能力或有懷孕可能之婦女。並禁用於預防懷孕婦女之偏頭痛。 癲癇： 起始劑量15mg/kg/day，每星期增加5~10mg/kg，直到癲癎發作控制為止，一般劑量30mg/kg/day。飯中或飯後配合足量之液體服用且不得咀嚼。 (1) 150mg：一般用於兒童 7.5~14kg：每天服用1~3粒 14~21kg：每天服用2~4粒 21~32kg：每天服用4~6粒 (2) 300mg：一般用於青少年或成人 14~21kg：每天服用1~2粒 21~32kg：每天服用2~3粒 32~50kg：每天服用3~5粒 (3) 500mg：用於曾以本品治療過而需要較高劑量之病人或在睡前服用以維持療效至清晨。 32~50kg：每天服用1~3粒 50~90kg：每天服用3~5粒 一日劑量建議分成數次服用，在以valproic acid單一治療時，一日劑量可以在晚上一次投予。在開始投予前所使用之其他抗癲癎藥物應逐漸減少其用量。 躁鬱症：(限成人) 建議起始劑量為每天500 ~ 1000mg，分成數次服用。 依病情嚴重程度，可增加劑量至一天1500mg。 可視主成分在血漿中的濃度，逐漸增加劑量。 偏頭痛：(限成人) 以日劑量300mg開始給藥，然後再逐漸增加劑量。 一般在劑量500~ 1000mg/day範圍內病情可獲得有效的控制。 每日一次, 每次500mg。 有些病人可能需用到每天1000 mg。然而國內臨床試驗，未能顯示確切之「療效－劑量」相關性(亦即使用較高劑量，未必有較佳之療效)。\n3.2\n調製方式\n3.3\n特殊族群用法用量\n4\n禁忌\n(依文獻記載)\n對valproic acid過敏，肝或胰臟功能障礙病人。 本品禁用於以下情況: ●治療癲癇 ■在懷孕狀態下，除非沒有適合的替代療法。 ■具有生育能力的婦女，除非能確實履行避孕計畫。 ●治療躁鬱症 ■在懷孕狀態下 ■具有生育能力的婦女，除非能確實履行避孕計畫。 下列病人應小心使用本品 －懷孕婦女偏頭痛之預防 －有肝胰疾病史或骨髓傷害 －增加出血傾向 －腎功能障礙 －先天性酶缺陷 －嚴重痲癎發作 －智力發展遲緩兒童 －腦部損傷 －2歲以下兒童(因為他們特別容易造成對肝臟的損害) －建議服藥期間不要授乳\n5\n警語及注意事項\n(依文獻記載)\n5.1\n警語/注意事項\n( 1 ). 本品使用於孕婦可能傷害胎兒，依據國外資料顯示，孕婦使用本品可能造成胎兒神經管缺陷和其他結構異常（例如：顱面缺陷、心血管畸形，且畸形可能涉及全身各個系統）。使用本品治療相較於單一使用其他抗癲癇藥品治療的婦女，其所生嬰兒發生先天畸形之比率高出約四倍。另，有證據顯示，於一般人群中，在懷孕前以及於懷孕的頭三個月補充葉酸，可降低胎兒發生先天性神經管缺陷的風險。 ( 2 ). 使用本品可能導致孩童有較低的智商。流行病學研究顯示，懷孕期間使用本品治療之婦女，比起使用其他抗癲癇藥品或未使用癲癇藥品之婦女，其孩童有較低的認知測驗分數。一篇於美國及英國進行之大型前瞻性世代研究中發現，懷孕期間使用valproate治療之母親，其孩童(n=62) 比起單一使用其他抗癲癇藥品母親之孩童，於6歲時有較低的智商[valproate：97 (95% C.I. 94-101); lamotrigine：108 (95% C.I.105-110); carbamazepine：105 (95% C.I. 102-108); phenytoin：108 (95% C.I. 104-112)。但因該研究之婦女於整個懷孕期間皆使用抗癲癇藥物，故尚無法評估特定懷孕期間使用抗癲癇藥品與孩童智商下降風險之關聯性。雖然所有研究均有其限制，但證據仍支持使用valproate可能導致胎兒智商的下降。在動物實驗中，懷孕時使用valproate所造成之後代畸形(神經行為缺陷)，與人類相似。故對於有生育能力或有計畫懷孕之女性皆不應使用本品，除非使用其他治療皆無法有效控制症狀，或有其他原因無發法接受其他治療方法，於該等情況下，使用本品之治療效益可能仍大於風險。 ( 3 ). 考量本品有造成孩童智商下降及發生重大先天畸形(含先天性神經管缺陷)的風險，且該等風險可能發生於懷孕早期，故除非必要使用，否則不應使用於具生育能力或有懷孕可能性之婦女，特別是被使用在不會伴有永久性傷害或死亡(例如偏頭痛) 的情況下，女性在使用本品時應有效避孕。而對於有計畫懷孕的婦女，應告知使用本品之風險與治療效益，並考慮使用其他替代療法。 ( 4 ). 為避免癲癇發作，正接受本品治療者不應突然中斷使用，因其可能誘發癲癇重積狀態，並導致孕產婦或胎兒缺氧之生命威脅。有證據顯示，在一般族群中，受孕前及懷孕頭三個月補缺葉酸，可降低發生先天性神經管缺陷的風險。雖然目前尚未瞭解使用本品治療的婦女是否可藉由補充葉酸來降低胎兒發生神經管缺陷或智商下降的風險，仍建議於受孕前和懷孕期間應膳食補充葉酸。 ( 5 ). 高血氨症：使用valproic acid可能導致高血氨症，且肝功能檢查結果可能呈現正常。病人如有不明原因嗜睡、嘔吐或精神狀態異常，須懷疑為高血氨腦病變症狀，應考慮測量血氨濃度。若血氨增加，應停用valproic acid。當高血氨症開始出現。應當儘快採取適當治療措施，同時應檢查病人是否患有尿素循環障礙。較常見的是無症狀之高血氨症，這時需要密切監測血氨濃度。若血氨持續增加，應考慮停用valproic acid。 ( 6 ). 高血氨症及併用topiramate之相關腦病變：併用topiramate和valproic acid對單獨使用任一種藥物具耐受性的病人發生併有或不併有腦病變之高血氨症有關。高血氨腦病變的臨床症狀包括意識或認知能力的變化、嗜睡和嘔吐。在大多數的情況下，當停用兩種藥中任一種，症狀可得到緩和。此不良反應並非因藥物動力學間的影響所引起，若病人有先天性代謝障礙或肝粒線體活動障礙，可能增加高血氨症（併有或不併有腦病變）的風險。雖缺乏相關研究，topiramate和valproic acid的交互作用可能會加劇或呈現出敏感者本身已有的缺陷。病人如有原因不明的嗜睡、嘔吐或心智狀態變化的症狀，應考慮測量血氨濃度來判斷是否為高血氨腦病變。 ( 7 ). 男性病人： 一項歐洲回溯性觀察研究發現，父親在母親受孕前3個月內使用valproate ，相對於使用lamotrigine或levetiracetam之父親，其生育之孩童發生神經發育障礙風險增加。 作為預防性措施，處方醫師應告知男性病人此潛在風險，使用valproate治療期間與停藥後3個月內，該病人與其女性伴侶應採取有效之避孕手段，且在此期間不應捐贈精子。 處方醫師應定期評估男性病人使用valproate治療之適當性。若男性病人計畫生育，應考慮合適之替代治療方案。應個別考量不同案例之情況，建議尋求熟悉治療癲癇、躁鬱症或偏頭痛之專科醫師之建議。\n5.2\n藥物濫用及依賴性\n5.3\n操作機械能力\n本品可能影響開車的反應性及能力。 尤其是併用酒精或是在治療初期，會對開車及操作機器能力造成影響 服用本藥期間，應避免飲酒。\n5.4\n實驗室檢測\n5.5\n其他注意事項\n病人開始或停止服用Valproic acid皆應遵循醫師囑咐。 治療期間須定期檢測肝、胰、腎功能及凝血狀態和valproic acid的血中濃度。 假如有下列症狀或副作用發生(特別是會影響到肝或胰臟：不明腹痛、嘔吐、缺乏食慾、高燒、衰弱、定向力障礙、缺乏驅動力、痙攣、無知覺、短暫的發疹、肝臟腫大、黃疸、腹水、呼吸沉重、中樞神經系統傷害、凝血障礙) ，應立刻告知醫生。 如果懷孕應立刻通知醫師。在服用本藥階段，如須使用其他藥物應先告訴醫生。 在進行所有的外科或是牙科手術前應告知醫師你正在服用Valproic acid。 將本品妥善放在兒童拿不到的地方。\n6\n特殊族群注意事項\n(依文獻記載)\n6.1\n懷孕\n( 1 ). 預防懷孕婦女偏頭痛之懷孕用藥分級（Pregnancy Category）:X。 ( 2 ). 考量使用本品可能有造成孩童智商降低、神經管缺陷及其他致命性的不良反應風險，且該等風險可能發生於懷孕早期，故除非必要使用，否則本品不應使用於具生育能力或有懷孕可能性之婦女，特別是被使用在不會伴有永久性傷害或死亡（例如偏頭痛）的情況下。 ( 3 ). 本品禁用於懷孕婦女偏頭痛之預防。且對於有生育能力或有計畫懷孕之女性皆不應使用本品。 ( 4 ). 男性以及父親於母親受孕前3個月內使用valproate治療，其後代潛在神經發育障礙風險： 歐洲一項回溯性觀察研究顯示，在母親受孕前3個月內單獨使用valproate治療之父親，相對於使用lamotrigine或levetiracetam之父親，其孩童(0到11歲)發生神經發育障礙風險增加(pooled adjusted hazard ratio: 1.50, 95% CI: 1.09-2.07)；valproate 組發生神經發育障礙之調整累積風險介於4.0% 至5.6%，lamotrigine/levetiracetam組則為2.3%至3.2%。該研究規模不足以確認valproate與特定神經發育障礙亞型之關聯性，研究限制包含各組間藥物使用情形與追蹤時間不同，及其他潛在之干擾因子。Valproate組之孩童平均追蹤歲數為5.0至9.2歲，而lamotrigine/levetiracetam組為4.8至6.6歲。雖然父親於母親受孕前3個月內使用valproate治療之孩童神經發育障礙風險可能增加，但尚未證實該風險與使用valproate治療之因果關係。除此之外，該研究並未評估父親於母親受孕前停用valproate超過3個月，即在未暴露於valproate之下進行精子生成後，所生之孩童之神經發育障礙風險。 作為預防性措施，處方醫師應告知男性病人此潛在風險，使用valproate治療期間與停藥後3個月內，該病人與其女性伴侶應採取有效之避孕手段，且在這段期間不應捐贈精子。 處方醫師應定期評估男性病人使用valproate治療之適當性。若男性病人計畫生育，應考慮合適之替代治療方案。應個別考量不同案例之情況，建議尋求熟悉治療癲癇、躁鬱症或偏頭痛之專科醫師之建議。\n6.2\n哺乳\n6.3\n有生育能力的女性與男性\n曾有使用valproate的女性發生停經、多囊性卵巢和睪固酮升高之案例報告。 男性使用valproate亦可能使生育能力受損，部分案例停用至少3個月valproate 治療可能逆轉生育障礙，少數案例顯示降低劑量可能改善生育功能，但部分案例未知男性生育障礙是否可逆。\n6.4\n小兒\n6.5\n老年人\n6.6\n肝功能不全\n6.7\n腎功能不全\n6.8\n其他族群\n7\n交互作用\n(依文獻記載)\nTopiramate: 併用valproic acid與topiramate可能發生併有或不併有腦病變之高血氨症。 如果正在服用其他的鎮痙攣藥(phenytoin、primidone、phenobarbital、diazepam、clonazepam、ethosuximide、carbamazepine、felbamate、lamotrigine)，須嚴格遵循醫師指示和臨床監測。 某些藥品的鎮靜效果(例如抗神經病劑和抗憂鬱劑)以及酒精，會受valproic acid強化。 本品會加強血小皮凝集抑制劑(acetylsalicylic acid、anticoagulant、heparin)作用。 如和具有解熱效果之水楊酸類藥品(salicylates)併用，valproic acid的副作用會增加。 合併投予有肝毒性的藥物，會增加valproic acid在肝臟的不良反應。 與避孕藥的交互作用則尚不清楚。 糖尿病人在進行尿液之ketone試驗時，可能會顯示錯誤的陽性反應。\n8\n副作用/不良反應\n(依文獻記載)\n8.1\n臨床重要副作用/不良反應\n本品之耐受性良好 常見的副作用有噁心、嘔吐、食慾不振等，通常在治療初期發生，但調整劑量或在飯中、飯後服用即可消失。食慾增加、體重增加、胃痛、胃痙攣、腹瀉和便秘等副作用亦曾被報導過。 罕見的副作用包括高血氨症、疲倦、頭暈、頭痛、抑鬱、攻擊、不自主運動、活動過度、痙攣、協調障礙、震顫、語言障礙、眼球震顫和複視等。精神混亂、意識錯亂和無知覺的情況可單獨發生。 血球計數的改變，凝固障礙(更易導致淤斑或瘀血)，和極少的貧血及造血機能障礙病例被報告。 極少皮膚過敏反應發生。偶爾會掉髮，但此為短暫現象，並不須因此中斷治療。 極罕見的病例有嚴重肝損害或胰臟炎。2歲以下的小孩患病時，其發生危及生命的肝損害風險會明顯增加。 在最初治療的六個月須特別注意下列徵狀：不明腹痛、噁心、嘔吐、缺乏食慾、疲倦、衰弱、黃疸、腹水、中樞神經系統損害；如果發生這些情況、您必須立刻諮詢您的醫師以便採取適當的措施。 Reye-like症候群(高燒、嚴重嘔吐、定向力障礙、缺乏驅動力、痙攣、短暫發疹、肝臟增大、呼吸沉重、血液凝固障礙)的發生亦曾被報告過。水腫、經痛及溢乳也極罕見。 有發生任何說明書未提及之反應，請告知您的醫師或藥劑師。 生殖系統及乳房疾病： 罕見：男性不孕症\n8.2\n臨床試驗經驗\n於國外進行之臨床試驗，有些顯示用藥組可逹到與控制組具統計上顯著之差異，然其effect size不大；有些則無法顯示兩組間有顯著之療效差異。於我國執行之臨床試驗無法支持valproic acid對於我國之偏頭痛病人有預防發作之效果。 一項於國外進行之隨機分配，雙盲對照臨床試驗，收錄有107位受試者。用藥組有70人，placebo組則有37人。收錄之偏頭痛之病人必須在收錄前之三個月，每個月至少有兩次發作，且不能是已經使用過兩種預防性治療而皆無效者。沒有頭痛之偏頭痛，或是伴有每月發作達15天以上之緊張性頭痛之病人，則皆在排除之列。經4週之劑量調整期將最低血中藥物濃度調至約70-120 mg/L後，再持續治療8週。結果用藥組之平均用藥是1087 mg/day，平均血中濃度是66 mg/L。而用藥組及控制組之每4週頭痛次數，分別降至3.5及5.7次(P<0.05，基礎大約皆為6次)。 一項於國外進行之隨機分配，雙盲對照臨床試驗，收錄有237位受試者。用藥組有122人，placebo組則有115人。收錄之偏頭痛病人與前一試驗大致相若，但將上述之排除已經使用過兩種預防性治療而皆無效者，改為排除已使用過valproic acid者。結果在12週之治療後，用藥組及控制組之每4週頭痛次數，分別P值低1.2及0.6次(P<0.05，基礎值大約皆為4.2次)。 一項於國外進行之隨機分配，雙盲對照臨床試驗，收錄有176位受試者。用藥組共分3個劑量(500, 1000及1500 mg/day，所得之平均血中濃度各為39.6，62.5及72.5 mg/L)。最後結果可見控制組與上述3個用藥次分組之每4週頭痛次數，分別為4.5、3.3、3.0及3.3次。顯示valproic acid之預防偏頭痛之作用，似乎不具有顯著之劑量相關性（500-1500 mg/day或血中濃度39.6-72.5mg/L）。而且與上述237位受試者之臨床試驗結果相似的是，其預防偏頭痛發作之effect size並不大(依據這兩個試驗結果，使用valproic acid後，其每4週頭痛次數，約只比使用placebo者減少0.6-1.2次）。 一項於國內進行之隨機分配，雙盲對照臨床試驗，收錄74位受試者。 有35位接受Laxymig ER 500mg，一天一次的治療；有39位接受安慰劑治療。收錄之偏頭痛病人必須在收錄前之3個月，每個月至少有2次發作；排除已經使用過三種以上偏頭痛預防性治療藥物無效者、曾使用過valproic acid者以及每個月發作達15天以上之頭痛病人。偏頭痛發作之基礎值在用藥組為每個月2.79次，控制組為3.37次，經過12週的治療後，偏頭痛發作之次數在用藥組與控制組分別為每個月1.54次與1.86次；與基礎值相比，平均每個月減少的次數在用藥組為1.25次，控制組為1.51次(P>0.05)。此一結果，可能因試驗樣本數未經統計正式計算，其結果僅顯示用藥組偏頭痛發作次數有減少之趨勢，但未達統計上顯著，本試驗結果無法支技valproic acid預防國人偏頭痛之預防療效。\n8.3\n上市後經驗\n9\n過量\n(依文獻記載)\n急性的藥物過量會導致昏迷和呼吸抑制。需要症狀療法。 投予naloxone為解毒劑有不錯的效果。\n10\n藥理特性\n10.1\n作用機轉\n本品的主成分valproic acid可用於治療各種癲癎發作；此外，亦可有效且快速的治療躁鬱症病人的急性躁症。在當成預防用藥來使用，本品可減少躁狂及抑鬱期的次數和劇烈程度；除此之外，valproic acid亦有預防偏頭痛的效用。主成分只有在小腸內才會自膠囊釋放，並經由肝臟及腎臟排出。\n10.2\n藥效藥理特性\n目前尚無資訊\n10.3\n臨床前安全性資料\n目前尚無資訊\n11\n藥物動力學特性\n目前尚無資訊\n12\n臨床試驗資料\n目前尚無資訊\n13\n包裝及儲存\n13.1\n包裝\n150mg：100粒盒裝。 300mg：100粒盒裝。 500mg：100粒盒裝。\n13.2\n效期\n如外包裝所示。\n13.3\n儲存條件\n室溫貯存(不可超過25℃，不須冷臟) 、避光。\n13.4\n儲存注意事項\n14\n病人使用須知\n15\n其他\n共用仿單許可證資訊 康癲能軟膠囊150公絲衛署藥輸第016904號 康癲能軟膠囊300公絲衛署藥輸第016898號 康癲能軟膠囊500毫克衛署藥輸第016998號",
+      "main_factories": [
+        {
+          "number": "1",
+          "name": "CATALENT GERMANY EBERBACH GMBH",
+          "address": "GAMMELSBACHER STRASSE 2, 69412 EBERBACH, GERMANY"
+        }
+      ],
+      "sub_factories": [
+        {
+          "number": "1",
+          "name": "G.L. Pharma GmbH",
+          "address": "Industriestrasse 1, A-8502 Lannach, Austria"
+        }
+      ],
+      "companies": [
+        {
+          "number": "1",
+          "name": "吉富貿易有限公司",
+          "address": "台北市內湖區行愛路77巷69號7樓"
+        }
+      ]
+    }
+  ]
+}

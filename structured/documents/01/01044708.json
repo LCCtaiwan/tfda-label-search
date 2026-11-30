@@ -1,0 +1,392 @@
+{
+  "schema_version": 1,
+  "retrieved_at": "2026-11-30T19:57:41.982016+00:00",
+  "source": {
+    "provider": "衛生福利部食品藥物管理署",
+    "endpoint": "https://mcp.fda.gov.tw/Serv/Query.asmx/GetDrugDoc",
+    "query": {
+      "license": "",
+      "s_code": "",
+      "startdate": "2025/02/18",
+      "enddate": "2025/02/18"
+    }
+  },
+  "document_count": 1,
+  "invalid_xml_chars_removed": 0,
+  "documents": [
+    {
+      "id": "衛署藥製字第044708號:4",
+      "source_kind": "tfda_structured_insert",
+      "license_no": "衛署藥製字第044708號",
+      "matched_license_code": "",
+      "matched_nhi_code": "",
+      "drug_name_zh": "嘉林止痛加強錠",
+      "drug_name_en": "Pain-free extra tablets C.L.",
+      "drug_category": "醫師藥師藥劑生指示藥品",
+      "display_category": "",
+      "version": "4",
+      "approved_at": "2025-02-18",
+      "characteristics": {
+        "html": "",
+        "text": ""
+      },
+      "warning": {
+        "html": "",
+        "text": ""
+      },
+      "sections": [
+        {
+          "id": "1",
+          "parent_id": null,
+          "level": 1,
+          "number": "1",
+          "title": "成分",
+          "title_html": "成分",
+          "path": [
+            "成分"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "1\n成分",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.1",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.1",
+          "title": "有效成分及含量",
+          "title_html": "有效成分及含量",
+          "path": [
+            "成分",
+            "有效成分及含量"
+          ],
+          "content_text": "每錠含 有效成分及含量： Acetaminophen………………………………………………… 500mg Caffeine Anhydrous…………………………………………… 65mg",
+          "content_html": "<p><span style=\"font-family:標楷體;\">每錠含</span></p><p><span style=\"font-family:標楷體;\"><strong>有效成分及含量：</strong></span></p><p><strong>Acetaminophen</strong><span style=\"font-family:標楷體;\"><strong>…………………………………………………</strong></span><strong>&nbsp;500mg</strong></p><p><strong>Caffeine Anhydrous</strong><span style=\"font-family:標楷體;\"><strong>……………………………………………</strong></span><strong> &nbsp;65mg</strong></p>",
+          "search_text": "1.1\n有效成分及含量\n每錠含 有效成分及含量： Acetaminophen………………………………………………… 500mg Caffeine Anhydrous…………………………………………… 65mg",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.2",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.2",
+          "title": "其他成分(賦形劑)",
+          "title_html": "其他成分(賦形劑)",
+          "path": [
+            "成分",
+            "其他成分(賦形劑)"
+          ],
+          "content_text": "Starch Pregelatinized、Sodium Starch Glycolate、Magnesium Stearate、Water Purified",
+          "content_html": "<p>Starch Pregelatinized<span style=\"font-family:標楷體;\">、</span>Sodium Starch Glycolate<span style=\"font-family:標楷體;\">、</span>Magnesium Stearate<span style=\"font-family:標楷體;\">、</span>Water Purified</p>",
+          "search_text": "1.2\n其他成分(賦形劑)\nStarch Pregelatinized、Sodium Starch Glycolate、Magnesium Stearate、Water Purified",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "2",
+          "parent_id": null,
+          "level": 1,
+          "number": "2",
+          "title": "用途(適應症)",
+          "title_html": "用途(適應症)",
+          "path": [
+            "用途(適應症)"
+          ],
+          "content_text": "退燒、止痛(緩解頭痛、牙痛、咽喉痛、關節痛、神經痛、肌肉酸痛、月經痛)。",
+          "content_html": "<p><span style=\"font-family:標楷體;\">退燒、止痛(緩解頭痛、牙痛、咽喉痛、關節痛、神經痛、肌肉酸痛、月經痛)。</span></p>",
+          "search_text": "2\n用途(適應症)\n退燒、止痛(緩解頭痛、牙痛、咽喉痛、關節痛、神經痛、肌肉酸痛、月經痛)。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3",
+          "parent_id": null,
+          "level": 1,
+          "number": "3",
+          "title": "使用上注意事項",
+          "title_html": "使用上注意事項",
+          "path": [
+            "使用上注意事項"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3\n使用上注意事項",
+          "images": [],
+          "style": {
+            "border": true,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.1",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.1",
+          "title": "有下列情形者，請勿使用",
+          "title_html": "有下列情形者，請勿使用",
+          "path": [
+            "使用上注意事項",
+            "有下列情形者，請勿使用"
+          ],
+          "content_text": "3.1.1曾因本藥成分引起過敏的人。",
+          "content_html": "<p><i><strong>&nbsp;3.1.1</strong></i><span style=\"font-family:標楷體;\"><i><strong>曾因本藥成分引起過敏的人。</strong></i></span></p>",
+          "search_text": "3.1\n有下列情形者，請勿使用\n3.1.1曾因本藥成分引起過敏的人。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.2",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.2",
+          "title": "有下列情形者，使用前請洽醫師診治",
+          "title_html": "有下列情形者，使用前請洽醫師診治",
+          "path": [
+            "使用上注意事項",
+            "有下列情形者，使用前請洽醫師診治"
+          ],
+          "content_text": "3.2.1 12歲以下。 3.2.2成人連續服用本藥超過7天，症狀未緩解的人。 3.2.3有肝臟疾病的人。",
+          "content_html": "<p><i><strong>3.2.1</strong></i><span style=\"font-family:標楷體;\"><i><strong>&nbsp;</strong></i></span><i><strong>12</strong></i><span style=\"font-family:標楷體;\"><i><strong>歲以下。</strong></i></span></p><p><i><strong>3.2.2</strong></i><span style=\"font-family:標楷體;\"><i><strong>成人連續服用本藥超過</strong></i></span><i><strong>7</strong></i><span style=\"font-family:標楷體;\"><i><strong>天，症狀未緩解的人。</strong></i></span></p><p><i><strong>3.2.3</strong></i><span style=\"font-family:標楷體;\"><i><strong>有肝臟疾病的人。</strong></i></span></p>",
+          "search_text": "3.2\n有下列情形者，使用前請洽醫師診治\n3.2.1 12歲以下。 3.2.2成人連續服用本藥超過7天，症狀未緩解的人。 3.2.3有肝臟疾病的人。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.3",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.3",
+          "title": "有下列情形者，使用前請先諮詢醫師藥師藥劑生",
+          "title_html": "有下列情形者，使用前請先諮詢醫師藥師藥劑生",
+          "path": [
+            "使用上注意事項",
+            "有下列情形者，使用前請先諮詢醫師藥師藥劑生"
+          ],
+          "content_text": "3.3.1孕婦、可能懷孕婦女及哺乳婦。 3.3.2同時服用含Acetaminophen成分之止痛、退燒或綜合感冒等藥品。",
+          "content_html": "<p><i><strong>3.3.1</strong></i><span style=\"font-family:標楷體;\"><i><strong>孕婦、可能懷孕婦女及哺乳婦。</strong></i></span></p><p><i><strong>3.3.2</strong></i><span style=\"font-family:標楷體;\"><i><strong>同時服用含</strong></i></span><i><strong>Acetaminophen</strong></i><span style=\"font-family:標楷體;\"><i><strong>成分之止痛、退燒或綜合感冒等藥品。</strong></i></span></p>",
+          "search_text": "3.3\n有下列情形者，使用前請先諮詢醫師藥師藥劑生\n3.3.1孕婦、可能懷孕婦女及哺乳婦。 3.3.2同時服用含Acetaminophen成分之止痛、退燒或綜合感冒等藥品。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.4",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.4",
+          "title": "其他使用上注意事項",
+          "title_html": "其他使用上注意事項",
+          "path": [
+            "使用上注意事項",
+            "其他使用上注意事項"
+          ],
+          "content_text": "3.4.1為防止兒童誤食請妥善保管。 3.4.2避免陽光直射。 3.4.3勿超過建議使用量。 3.4.4服用過量的Acetaminophen可能是因為想要更快或更強的止痛效果，或是在不知道及未注意的情況下重複服用含Acetaminophen成分的藥品，但是每天服用Acetaminophen超過4000毫克(mg)會發生肝臟損害。 3.4.5酒精警語:不得併服含酒精飲料，因為Acetaminophen(Paracetamol)有急性肝衰竭的風險。 3.4.6避免再服用含咖啡因藥品、飲品，過多的咖啡因會引起神經緊張，興奮與失眠，且常會引起心搏過速。為避免造成依賴性及肝腎傷害，不可長期使用。",
+          "content_html": "<p><i><strong>3.4.1</strong></i><span style=\"font-family:標楷體;\"><i><strong>為防止兒童誤食請妥善保管。</strong></i></span></p><p><i><strong>3.4.2</strong></i><span style=\"font-family:標楷體;\"><i><strong>避免陽光直射。</strong></i></span></p><p><i><strong>3.4.3</strong></i><span style=\"font-family:標楷體;\"><i><strong>勿超過建議使用量。</strong></i></span></p><p><i><strong>3.4.4</strong></i><span style=\"font-family:標楷體;\"><i><strong>服用過量的</strong></i></span><i><strong>Acetaminophen</strong></i><span style=\"font-family:標楷體;\"><i><strong>可能是因為想要更快或更強的止痛效果，或是在不知道及未注意的情況下重複服用含</strong></i></span><i><strong>Acetaminophen</strong></i><span style=\"font-family:標楷體;\"><i><strong>成分的藥品，但是每天服用</strong></i></span><i><strong>Acetaminophen</strong></i><span style=\"font-family:標楷體;\"><i><strong>超過</strong></i></span><i><strong>4000</strong></i><span style=\"font-family:標楷體;\"><i><strong>毫克</strong></i></span><i><strong>(mg)</strong></i><span style=\"font-family:標楷體;\"><i><strong>會發生肝臟損害。</strong></i></span></p><p><i><strong>3.4.5</strong></i><span style=\"font-family:標楷體;\"><i><strong>酒精警語</strong></i></span><i><strong>:</strong></i><span style=\"font-family:標楷體;\"><i><strong>不得併服含酒精飲料，因為</strong></i></span><i><strong>Acetaminophen(Paracetamol)</strong></i><span style=\"font-family:標楷體;\"><i><strong>有急性肝衰竭的風險。</strong></i></span></p><p><i><strong>3.4.6</strong></i><span style=\"font-family:標楷體;\"><i><strong>避免再服用含咖啡因藥品、飲品，過多的咖啡因會引起神經緊張，興奮與失眠，且常會引起心搏過速。為避免造成依賴性及肝腎傷害，不可長期使用。</strong></i></span></p>",
+          "search_text": "3.4\n其他使用上注意事項\n3.4.1為防止兒童誤食請妥善保管。 3.4.2避免陽光直射。 3.4.3勿超過建議使用量。 3.4.4服用過量的Acetaminophen可能是因為想要更快或更強的止痛效果，或是在不知道及未注意的情況下重複服用含Acetaminophen成分的藥品，但是每天服用Acetaminophen超過4000毫克(mg)會發生肝臟損害。 3.4.5酒精警語:不得併服含酒精飲料，因為Acetaminophen(Paracetamol)有急性肝衰竭的風險。 3.4.6避免再服用含咖啡因藥品、飲品，過多的咖啡因會引起神經緊張，興奮與失眠，且常會引起心搏過速。為避免造成依賴性及肝腎傷害，不可長期使用。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "4",
+          "parent_id": null,
+          "level": 1,
+          "number": "4",
+          "title": "用法用量",
+          "title_html": "用法用量",
+          "path": [
+            "用法用量"
+          ],
+          "content_text": "年齡 用量 成人及12歲以上 每次1錠，發燒或需要時服用，若症狀持續，則每4 ~ 6小時可重複服用，每24小時內不可超過4次。 12歲以下 請洽醫師診治。",
+          "content_html": "<figure class=\"table\"><table><tbody><tr><td style=\"border:1.0pt solid windowtext;height:7.05pt;padding:0cm 5.4pt;width:89.2pt;\"><p style=\"text-align:center;\"><span style=\"color:black;font-family:標楷體;\">年齡</span></p></td><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:none;border-right-style:solid;border-top-style:solid;border-width:1.0pt;height:7.05pt;padding:0cm 5.4pt;width:242.2pt;\"><p style=\"text-align:center;\"><span style=\"color:black;font-family:標楷體;\">用量</span></p></td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;height:21.6pt;padding:0cm 5.4pt;width:89.2pt;\"><p style=\"margin-left:0cm;text-align:center;\"><span style=\"color:black;font-family:標楷體;\">成人及</span><span style=\"color:black;\">12</span><span style=\"color:black;font-family:標楷體;\">歲以上</span></p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;height:21.6pt;padding:0cm 5.4pt;width:242.2pt;\"><p style=\"margin-left:0cm;\"><span style=\"color:black;font-family:標楷體;\">每次</span><span style=\"color:black;\">1</span><span style=\"color:black;font-family:標楷體;\">錠，發燒或需要時服用，若症狀持續，則每</span><span style=\"color:black;\">4 ~ 6</span><span style=\"color:black;font-family:標楷體;\">小時可重複服用，每</span><span style=\"color:black;\">24</span><span style=\"color:black;font-family:標楷體;\">小時內不可超過</span><span style=\"color:black;\">4</span><span style=\"color:black;font-family:標楷體;\">次。</span></p></td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;height:11.35pt;padding:0cm 5.4pt;width:89.2pt;\"><p style=\"text-align:center;\"><span style=\"color:black;\">12</span><span style=\"color:black;font-family:標楷體;\">歲以下</span></p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;height:11.35pt;padding:0cm 5.4pt;width:242.2pt;\"><span style=\"color:black;font-family:標楷體;\">請洽醫師診治。</span></td></tr></tbody></table></figure><p>&nbsp;</p>",
+          "search_text": "4\n用法用量\n年齡 用量 成人及12歲以上 每次1錠，發燒或需要時服用，若症狀持續，則每4 ~ 6小時可重複服用，每24小時內不可超過4次。 12歲以下 請洽醫師診治。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5",
+          "parent_id": null,
+          "level": 1,
+          "number": "5",
+          "title": "警語",
+          "title_html": "警語",
+          "path": [
+            "警語"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "5\n警語",
+          "images": [],
+          "style": {
+            "border": true,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.1",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.1",
+          "title": "使用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生",
+          "title_html": "使用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生",
+          "path": [
+            "警語",
+            "使用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生"
+          ],
+          "content_text": "身體部位副作用 皮膚發疹、發紅。 消化器官噁心、嘔吐、食慾不振。 神經系統頭暈、耳鳴。",
+          "content_html": "<figure class=\"table\"><table><tbody><tr><td style=\"border:1.0pt solid windowtext;height:11.35pt;padding:0cm 5.4pt;vertical-align:top;width:2.0cm;\"><span style=\"font-family:標楷體;\"><i><strong>身體部位</strong></i></span></td><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:none;border-right-style:solid;border-top-style:solid;border-width:1.0pt;height:11.35pt;padding:0cm 5.4pt;vertical-align:top;width:4.0cm;\"><span style=\"font-family:標楷體;\"><i><strong>副作用</strong></i></span></td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;height:11.35pt;padding:0cm 5.4pt;vertical-align:top;width:2.0cm;\"><span style=\"font-family:標楷體;\"><i><strong>皮膚</strong></i></span></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;height:11.35pt;padding:0cm 5.4pt;vertical-align:top;width:4.0cm;\"><span style=\"font-family:標楷體;\"><i><strong>發疹、發紅。</strong></i></span></td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;height:11.35pt;padding:0cm 5.4pt;vertical-align:top;width:2.0cm;\"><span style=\"font-family:標楷體;\"><i><strong>消化器官</strong></i></span></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;height:11.35pt;padding:0cm 5.4pt;vertical-align:top;width:4.0cm;\"><span style=\"font-family:標楷體;\"><i><strong>噁心、嘔吐、食慾不振。</strong></i></span></td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;height:11.35pt;padding:0cm 5.4pt;vertical-align:top;width:2.0cm;\"><span style=\"font-family:標楷體;\"><i><strong>神經系統</strong></i></span></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;height:11.35pt;padding:0cm 5.4pt;vertical-align:top;width:4.0cm;\"><span style=\"font-family:標楷體;\"><i><strong>頭暈、耳鳴。</strong></i></span></td></tr></tbody></table></figure>",
+          "search_text": "5.1\n使用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生\n身體部位副作用 皮膚發疹、發紅。 消化器官噁心、嘔吐、食慾不振。 神經系統頭暈、耳鳴。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.2",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.2",
+          "title": "使用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治",
+          "title_html": "使用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治",
+          "path": [
+            "警語",
+            "使用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治"
+          ],
+          "content_text": "5.2.1若有任何不適情況產生。 5.2.2服用本藥3天後，發燒、疼痛症狀未見改善。 5.2.3使用過量〔每日超過4000毫克(mg)(相當於本藥8錠)〕，或使用後出現下列症狀:胃腸道不適、厭食、噁心、嘔吐、蒼白及出汗等。 5.2.4有過敏情形，例如：臉、口及喉嚨腫脹、呼吸困難、蕁麻疹、皮疹或其他皮膚過敏、搔癢以及嘔吐。",
+          "content_html": "<p><i><strong>5.2.1</strong></i><span style=\"font-family:標楷體;\"><i><strong>若有任何不適情況產生。</strong></i></span></p><p><i><strong>5.2.2</strong></i><span style=\"font-family:標楷體;\"><i><strong>服用本藥</strong></i></span><i><strong>3</strong></i><span style=\"font-family:標楷體;\"><i><strong>天後，發燒、疼痛症狀未見改善。</strong></i></span></p><p><i><strong>5.2.3</strong></i><span style=\"font-family:標楷體;\"><i><strong>使用過量〔每日超過</strong></i></span><i><strong>4000</strong></i><span style=\"font-family:標楷體;\"><i><strong>毫克(mg)(相當於本藥</strong></i></span><i><strong>8</strong></i><span style=\"font-family:標楷體;\"><i><strong>錠)〕，或使用後出現下列症狀:胃腸道不適、厭食、噁心、嘔吐、蒼白及出汗等。</strong></i></span></p><p><i><strong>5.2.4</strong></i><span style=\"font-family:標楷體;\"><i><strong>有過敏情形，例如：臉、口及喉嚨腫脹、呼吸困難、蕁麻疹、皮疹或其他皮膚過敏、搔癢以及嘔吐。</strong></i></span></p>",
+          "search_text": "5.2\n使用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治\n5.2.1若有任何不適情況產生。 5.2.2服用本藥3天後，發燒、疼痛症狀未見改善。 5.2.3使用過量〔每日超過4000毫克(mg)(相當於本藥8錠)〕，或使用後出現下列症狀:胃腸道不適、厭食、噁心、嘔吐、蒼白及出汗等。 5.2.4有過敏情形，例如：臉、口及喉嚨腫脹、呼吸困難、蕁麻疹、皮疹或其他皮膚過敏、搔癢以及嘔吐。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6",
+          "parent_id": null,
+          "level": 1,
+          "number": "6",
+          "title": "包裝",
+          "title_html": "包裝",
+          "path": [
+            "包裝"
+          ],
+          "content_text": "2~1000錠PTP鋁箔盒裝及塑膠瓶裝。",
+          "content_html": "<p>2~1000<span style=\"font-family:標楷體;\">錠</span>PTP<span style=\"font-family:標楷體;\">鋁箔盒裝及塑膠瓶裝。</span></p>",
+          "search_text": "6\n包裝\n2~1000錠PTP鋁箔盒裝及塑膠瓶裝。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "7",
+          "parent_id": null,
+          "level": 1,
+          "number": "7",
+          "title": "儲存方式",
+          "title_html": "儲存方式",
+          "path": [
+            "儲存方式"
+          ],
+          "content_text": "25℃以下避光儲存。",
+          "content_html": "<p>25℃<span style=\"font-family:標楷體;\">以下避光儲存。</span></p>",
+          "search_text": "7\n儲存方式\n25℃以下避光儲存。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "嘉林止痛加強錠",
+          "parent_id": "7",
+          "level": 2,
+          "number": "嘉林止痛加強錠",
+          "title": "QRcode",
+          "title_html": "QRcode",
+          "path": [
+            "儲存方式",
+            "QRcode"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "嘉林止痛加強錠\nQRcode",
+          "images": [
+            {
+              "filename": "",
+              "encoding": "base64",
+              "encoded_characters": 130996
+            }
+          ],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        }
+      ],
+      "full_text": "1\n成分\n1.1\n有效成分及含量\n每錠含 有效成分及含量： Acetaminophen………………………………………………… 500mg Caffeine Anhydrous…………………………………………… 65mg\n1.2\n其他成分(賦形劑)\nStarch Pregelatinized、Sodium Starch Glycolate、Magnesium Stearate、Water Purified\n2\n用途(適應症)\n退燒、止痛(緩解頭痛、牙痛、咽喉痛、關節痛、神經痛、肌肉酸痛、月經痛)。\n3\n使用上注意事項\n3.1\n有下列情形者，請勿使用\n3.1.1曾因本藥成分引起過敏的人。\n3.2\n有下列情形者，使用前請洽醫師診治\n3.2.1 12歲以下。 3.2.2成人連續服用本藥超過7天，症狀未緩解的人。 3.2.3有肝臟疾病的人。\n3.3\n有下列情形者，使用前請先諮詢醫師藥師藥劑生\n3.3.1孕婦、可能懷孕婦女及哺乳婦。 3.3.2同時服用含Acetaminophen成分之止痛、退燒或綜合感冒等藥品。\n3.4\n其他使用上注意事項\n3.4.1為防止兒童誤食請妥善保管。 3.4.2避免陽光直射。 3.4.3勿超過建議使用量。 3.4.4服用過量的Acetaminophen可能是因為想要更快或更強的止痛效果，或是在不知道及未注意的情況下重複服用含Acetaminophen成分的藥品，但是每天服用Acetaminophen超過4000毫克(mg)會發生肝臟損害。 3.4.5酒精警語:不得併服含酒精飲料，因為Acetaminophen(Paracetamol)有急性肝衰竭的風險。 3.4.6避免再服用含咖啡因藥品、飲品，過多的咖啡因會引起神經緊張，興奮與失眠，且常會引起心搏過速。為避免造成依賴性及肝腎傷害，不可長期使用。\n4\n用法用量\n年齡 用量 成人及12歲以上 每次1錠，發燒或需要時服用，若症狀持續，則每4 ~ 6小時可重複服用，每24小時內不可超過4次。 12歲以下 請洽醫師診治。\n5\n警語\n5.1\n使用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生\n身體部位副作用 皮膚發疹、發紅。 消化器官噁心、嘔吐、食慾不振。 神經系統頭暈、耳鳴。\n5.2\n使用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治\n5.2.1若有任何不適情況產生。 5.2.2服用本藥3天後，發燒、疼痛症狀未見改善。 5.2.3使用過量〔每日超過4000毫克(mg)(相當於本藥8錠)〕，或使用後出現下列症狀:胃腸道不適、厭食、噁心、嘔吐、蒼白及出汗等。 5.2.4有過敏情形，例如：臉、口及喉嚨腫脹、呼吸困難、蕁麻疹、皮疹或其他皮膚過敏、搔癢以及嘔吐。\n6\n包裝\n2~1000錠PTP鋁箔盒裝及塑膠瓶裝。\n7\n儲存方式\n25℃以下避光儲存。\n嘉林止痛加強錠\nQRcode",
+      "main_factories": [
+        {
+          "number": "1",
+          "name": "利達製藥股份有限公司",
+          "address": "臺中市大甲區岷山里中山路一段906號"
+        }
+      ],
+      "sub_factories": [],
+      "companies": [
+        {
+          "number": "1",
+          "name": "嘉林藥品有限公司",
+          "address": "新北市三重區新北大道二段139巷29號1樓至4樓及31號1樓、2樓、4樓"
+        }
+      ]
+    }
+  ]
+}

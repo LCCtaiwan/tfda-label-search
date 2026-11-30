@@ -1,23 +1,24 @@
 {
   "schema_version": 1,
-  "retrieved_at": "2026-11-25T18:57:19.153786+00:00",
+  "retrieved_at": "2026-11-30T20:29:46.891240+00:00",
   "source": {
     "provider": "衛生福利部食品藥物管理署",
     "endpoint": "https://mcp.fda.gov.tw/Serv/Query.asmx/GetDrugDoc",
     "query": {
-      "license": "22000002",
+      "license": "",
       "s_code": "",
-      "startdate": "",
-      "enddate": ""
+      "startdate": "2025/09/11",
+      "enddate": "2025/09/11"
     }
   },
   "document_count": 1,
+  "invalid_xml_chars_removed": 0,
   "documents": [
     {
       "id": "衛署罕菌疫輸字第000002號:5",
       "source_kind": "tfda_structured_insert",
       "license_no": "衛署罕菌疫輸字第000002號",
-      "matched_license_code": "22000002",
+      "matched_license_code": "",
       "matched_nhi_code": "",
       "drug_name_zh": "立比扶注射劑  44MCG",
       "drug_name_en": "REBIF 44 MICROGRAMS",

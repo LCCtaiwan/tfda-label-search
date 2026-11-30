@@ -1,23 +1,24 @@
 {
   "schema_version": 1,
-  "retrieved_at": "2026-11-25T18:55:40.867459+00:00",
+  "retrieved_at": "2026-11-30T20:35:27.460032+00:00",
   "source": {
     "provider": "衛生福利部食品藥物管理署",
     "endpoint": "https://mcp.fda.gov.tw/Serv/Query.asmx/GetDrugDoc",
     "query": {
-      "license": "12013307",
+      "license": "",
       "s_code": "",
-      "startdate": "",
-      "enddate": ""
+      "startdate": "2025/10/07",
+      "enddate": "2025/10/07"
     }
   },
   "document_count": 1,
+  "invalid_xml_chars_removed": 0,
   "documents": [
     {
       "id": "內衛藥製字第013307號:2",
       "source_kind": "tfda_structured_insert",
       "license_no": "內衛藥製字第013307號",
-      "matched_license_code": "12013307",
+      "matched_license_code": "",
       "matched_nhi_code": "",
       "drug_name_zh": "\"人生\"鹽酸麻黃素片",
       "drug_name_en": "EPHEDRINUM TABLETS",

@@ -1,0 +1,987 @@
+{
+  "schema_version": 1,
+  "retrieved_at": "2026-11-30T20:09:32.341750+00:00",
+  "source": {
+    "provider": "衛生福利部食品藥物管理署",
+    "endpoint": "https://mcp.fda.gov.tw/Serv/Query.asmx/GetDrugDoc",
+    "query": {
+      "license": "",
+      "s_code": "",
+      "startdate": "2025/05/15",
+      "enddate": "2025/05/15"
+    }
+  },
+  "document_count": 1,
+  "invalid_xml_chars_removed": 0,
+  "documents": [
+    {
+      "id": "衛署藥製字第047687號:3",
+      "source_kind": "tfda_structured_insert",
+      "license_no": "衛署藥製字第047687號",
+      "matched_license_code": "",
+      "matched_nhi_code": "",
+      "drug_name_zh": "漢伏醣膜衣錠850毫克",
+      "drug_name_en": "Henformin F.C. Tablet 850mg",
+      "drug_category": "須由醫師處方使用",
+      "display_category": "",
+      "version": "3",
+      "approved_at": "2025-05-15",
+      "characteristics": {
+        "html": "",
+        "text": ""
+      },
+      "warning": {
+        "html": "",
+        "text": ""
+      },
+      "sections": [
+        {
+          "id": "1",
+          "parent_id": null,
+          "level": 1,
+          "number": "1",
+          "title": "性狀",
+          "title_html": "性狀",
+          "path": [
+            "性狀"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "1\n性狀",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.1",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.1",
+          "title": "有效成分及含量",
+          "title_html": "有效成分及含量",
+          "path": [
+            "性狀",
+            "有效成分及含量"
+          ],
+          "content_text": "Metformin Hydrochloride，每膜衣錠含Metformin Hydrochloride 850mg。",
+          "content_html": "<p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">Metformin Hydrochloride，每膜衣錠含Metformin Hydrochloride 850mg。</span></p>",
+          "search_text": "1.1\n有效成分及含量\nMetformin Hydrochloride，每膜衣錠含Metformin Hydrochloride 850mg。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.2",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.2",
+          "title": "賦形劑",
+          "title_html": "賦形劑",
+          "path": [
+            "性狀",
+            "賦形劑"
+          ],
+          "content_text": "錠劑：Copovidone、Magnesium Stearate、Primojel、PVP。 膜衣：HPMC、PEG6000、Titanium Dioxide。",
+          "content_html": "<p><span style=\"font-family:標楷體;\">錠劑：Copovidone、Magnesium Stearate、Primojel、PVP。</span></p><p><span style=\"font-family:標楷體;\">膜衣：HPMC、PEG6000、Titanium Dioxide。</span></p>",
+          "search_text": "1.2\n賦形劑\n錠劑：Copovidone、Magnesium Stearate、Primojel、PVP。 膜衣：HPMC、PEG6000、Titanium Dioxide。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.3",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.3",
+          "title": "劑型",
+          "title_html": "劑型",
+          "path": [
+            "性狀",
+            "劑型"
+          ],
+          "content_text": "膜衣錠。",
+          "content_html": "<p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">膜衣錠。</span></p>",
+          "search_text": "1.3\n劑型\n膜衣錠。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.4",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.4",
+          "title": "藥品外觀",
+          "title_html": "藥品外觀",
+          "path": [
+            "性狀",
+            "藥品外觀"
+          ],
+          "content_text": "白色橢圓形，一面刻有「850」字樣，另一面刻有「Ｓ」字樣。",
+          "content_html": "<p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">白色橢圓形，一面刻有「850」字樣，另一面刻有「Ｓ」字樣。</span></p>",
+          "search_text": "1.4\n藥品外觀\n白色橢圓形，一面刻有「850」字樣，另一面刻有「Ｓ」字樣。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "2",
+          "parent_id": null,
+          "level": 1,
+          "number": "2",
+          "title": "適應症",
+          "title_html": "適應症",
+          "path": [
+            "適應症"
+          ],
+          "content_text": "糖尿病。 說明： 作為飲食治療失效的輔助治療。Henformin 850mg為biguanide類的口服降血糖藥物，用於非胰島素依賴型(第二類型)糖尿病，有時也可適用於因胰島素所引起的糖尿病。",
+          "content_html": "<p><span style=\"font-family:標楷體;\">糖尿病。</span></p><p><span style=\"font-family:標楷體;\">說明：</span></p><p><span style=\"font-family:標楷體;\">作為飲食治療失效的輔助治療。Henformin 850mg為biguanide類的口服降血糖藥物，用於非胰島素依賴型(第二類型)糖尿病，有時也可適用於因胰島素所引起的糖尿病。</span></p>",
+          "search_text": "2\n適應症\n糖尿病。 說明： 作為飲食治療失效的輔助治療。Henformin 850mg為biguanide類的口服降血糖藥物，用於非胰島素依賴型(第二類型)糖尿病，有時也可適用於因胰島素所引起的糖尿病。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3",
+          "parent_id": null,
+          "level": 1,
+          "number": "3",
+          "title": "用法及用量",
+          "title_html": "用法及用量",
+          "path": [
+            "用法及用量"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3\n用法及用量",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.1",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.1",
+          "title": "用法用量",
+          "title_html": "用法用量",
+          "path": [
+            "用法及用量",
+            "用法用量"
+          ],
+          "content_text": "服用劑量的多寡將視病人血糖值而定，建議每日最大劑量為3000mg。通常每日服用一至三次，每次服用一錠。本品須由醫師處方使用。 投予方式 口服。 服用藥物的時間與頻率 本品請於用餐時或飯後服用。整錠吞服，請勿咀嚼。例如：每日服用劑量是二錠，早餐服用一錠，晚餐再服用一錠。在任何情況下均須遵守醫師處方的規定。 治療療程 本品請務必每日服用，除非有醫師特別指示，否則請勿中斷服藥。 忘記服藥的處理 請依照原有服藥時間服藥。但勿將劑量加倍。",
+          "content_html": "<p><span style=\"font-family:標楷體;\">服用劑量的多寡將視病人血糖值而定，建議每日最大劑量為3000mg。通常每日服用一至三次，每次服用一錠。本品須由醫師處方使用。</span></p><p><span style=\"font-family:標楷體;\"><u>投予方式</u></span></p><p><span style=\"font-family:標楷體;\">口服。</span></p><p><span style=\"font-family:標楷體;\"><u>服用藥物的時間與頻率</u></span></p><p><span style=\"font-family:標楷體;\">本品請於用餐時或飯後服用。整錠吞服，請勿咀嚼。例如：每日服用劑量是二錠，早餐服用一錠，晚餐再服用一錠。在任何情況下均須遵守醫師處方的規定。</span></p><p><span style=\"font-family:標楷體;\"><u>治療療程</u></span></p><p><span style=\"font-family:標楷體;\">本品請務必每日服用，除非有醫師特別指示，否則請勿中斷服藥。</span></p><p><span style=\"font-family:標楷體;\"><u>忘記服藥的處理</u></span></p><p><span style=\"font-family:標楷體;\">請依照原有服藥時間服藥。但勿將劑量加倍。</span></p>",
+          "search_text": "3.1\n用法用量\n服用劑量的多寡將視病人血糖值而定，建議每日最大劑量為3000mg。通常每日服用一至三次，每次服用一錠。本品須由醫師處方使用。 投予方式 口服。 服用藥物的時間與頻率 本品請於用餐時或飯後服用。整錠吞服，請勿咀嚼。例如：每日服用劑量是二錠，早餐服用一錠，晚餐再服用一錠。在任何情況下均須遵守醫師處方的規定。 治療療程 本品請務必每日服用，除非有醫師特別指示，否則請勿中斷服藥。 忘記服藥的處理 請依照原有服藥時間服藥。但勿將劑量加倍。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.2",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.2",
+          "title": "調製方式",
+          "title_html": "調製方式",
+          "path": [
+            "用法及用量",
+            "調製方式"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.2\n調製方式",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.3",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.3",
+          "title": "特殊族群用法用量",
+          "title_html": "特殊族群用法用量",
+          "path": [
+            "用法及用量",
+            "特殊族群用法用量"
+          ],
+          "content_text": "80歲以上老年病人不建議開始服用；用於治療80歲以下之老年病人時，應特別謹慎；腎絲球體過濾率(eGFR)介於30-45 mL/min/1.73m2應減量使用。",
+          "content_html": "<p><span style=\"font-family:標楷體;\">80歲以上老年病人不建議開始服用；用於治療80歲以下之老年病人時，應特別謹慎；腎絲球體過濾率(eGFR)介於30-45 mL/min/1.73m<sup>2</sup>應減量使用。</span></p>",
+          "search_text": "3.3\n特殊族群用法用量\n80歲以上老年病人不建議開始服用；用於治療80歲以下之老年病人時，應特別謹慎；腎絲球體過濾率(eGFR)介於30-45 mL/min/1.73m2應減量使用。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "4",
+          "parent_id": null,
+          "level": 1,
+          "number": "4",
+          "title": "禁忌",
+          "title_html": "禁忌",
+          "path": [
+            "禁忌"
+          ],
+          "content_text": "《依文獻記載》\n對metformin或本藥品之任一成分過敏者。 急慢性代謝性酸中毒（含糖尿病酮酸中毒者）。 腎絲球體過濾率（eGFR）小於30mL/min/1.73m2。",
+          "content_html": "<p><span style=\"font-family:標楷體;\">《依文獻記載》</span></p>\n<ol><li><span style=\"font-family:標楷體;\">對metformin或本藥品之任一成分過敏者。</span></li><li><span style=\"font-family:標楷體;\">急慢性代謝性酸中毒（含糖尿病酮酸中毒者）。</span></li><li><span style=\"font-family:標楷體;\">腎絲球體過濾率（eGFR）小於30mL/min/1.73m<sup>2</sup>。</span></li></ol>",
+          "search_text": "4\n禁忌\n《依文獻記載》\n對metformin或本藥品之任一成分過敏者。 急慢性代謝性酸中毒（含糖尿病酮酸中毒者）。 腎絲球體過濾率（eGFR）小於30mL/min/1.73m2。",
+          "images": [],
+          "style": {
+            "border": true,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5",
+          "parent_id": null,
+          "level": 1,
+          "number": "5",
+          "title": "警語及注意事項",
+          "title_html": "警語及注意事項",
+          "path": [
+            "警語及注意事項"
+          ],
+          "content_text": "《依文獻記載》",
+          "content_html": "<p><span style=\"font-family:標楷體;\">《依文獻記載》</span></p>",
+          "search_text": "5\n警語及注意事項\n《依文獻記載》",
+          "images": [],
+          "style": {
+            "border": true,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.1",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.1",
+          "title": "警語/注意事項",
+          "title_html": "警語/注意事項",
+          "path": [
+            "警語及注意事項",
+            "警語/注意事項"
+          ],
+          "content_text": "在治療期間可能會出現嘔吐、伴有肌肉痙攣的腹痛、嚴重性疲勞與全身性身體不適、這些是因為糖尿病(糖尿性酮酸中毒或乳酸中毒)已出現嚴重不穩定的現象。這時需要特殊治療。若有此現象者，請立即停藥並請教醫師。 醫師會定期安排病人作臨床上的檢驗，測定血中creatinine濃度以檢查腎臟功能。因為口服糖尿病藥物大體上都是經由腎臟排除，故每日宜攝入至少1.5公升液體。 有些疾病或藥物(corticosteroids、口服避孕藥、部份的利尿劑)可能會造成較嚴重或稍微嚴重的糖尿病情不穩定，這時需暫時以胰島素來治療。如病人正在接受其它治療，或遭受到病毒感染如：流行性感冒、呼吸道感染或泌尿道感染時；請務必告知醫師。 如病人即將接受碘化物顯影劑的放射性診斷如：靜脈尿路攝影或血管放射線攝影，醫師將會要求病人在接受該項攝影之前及攝影進行中停止本品的服用。唯當確定腎功能已完全正常時才能恢復本品的使用。 若病人是在住院中接受臨床診斷、手術或是併發症的治療如：心臟疾病，請務必讓醫師知道您正在接受本品的治療。 避免過度攝入酒精性飲料。 若有任何問題，請立即請教醫師或藥師。 放射性影像檢查使用顯影劑 在放射性影像檢查中，接受metformin治療的病人以血管注射含碘顯影劑可能導致腎功能急速下降而發生乳酸中毒。若病人的eGFR介於30-60mL/min/1.73 m2、或具有肝臟疾病病史、酗酒、心臟衰竭、或將經由動脈投予含碘顯影劑，應在檢查時或檢查前暫時停用本品。在造影程序48小時後重新評估eGFR，確認病人的腎功能穩定後才能重新開始使用本品。 缺氧狀態 在metformin相關的乳酸中毒上市後案例中，有數件發生於急性鬱血性心臟衰竭的情況(尤其是伴隨器官灌流不足和低血氧症時)。心血管虛脫(休克)、急性心肌梗塞、敗血症和其他可能的低血氧情況，皆可能增加乳酸中毒的風險，亦可能引起腎前性氮血症。若病人發生這類事件，請停用本品。 過量酒精攝取 酒精會影響metformin對乳酸代謝的作用，而可能增加metformin相關的乳酸中毒風險。應提醒病人在接受本品治療的期間，不可過量飲酒。 手術和其他醫療程序 由於進行手術或其他醫療程序期間禁食和禁水可能使血容量不足、低血壓和腎功能不全的風險增加，當病人被限制食物和液體的攝取時，應暫時停用本品。",
+          "content_html": "<p><span style=\"font-family:標楷體;\">在治療期間可能會出現嘔吐、伴有肌肉痙攣的腹痛、嚴重性疲勞與全身性身體不適、這些是因為糖尿病(糖尿性酮酸中毒或乳酸中毒)已出現嚴重不穩定的現象。這時需要特殊治療。若有此現象者，請立即停藥並請教醫師。</span></p><p>&nbsp;</p><p><span style=\"font-family:標楷體;\">醫師會定期安排病人作臨床上的檢驗，測定血中creatinine濃度以檢查腎臟功能。因為口服糖尿病藥物大體上都是經由腎臟排除，故每日宜攝入至少1.5公升液體。</span></p><p>&nbsp;</p><p><span style=\"font-family:標楷體;\">有些疾病或藥物(corticosteroids、口服避孕藥、部份的利尿劑)可能會造成較嚴重或稍微嚴重的糖尿病情不穩定，這時需暫時以胰島素來治療。如病人正在接受其它治療，或遭受到病毒感染如：流行性感冒、呼吸道感染或泌尿道感染時；請務必告知醫師。</span></p><p>&nbsp;</p><p><span style=\"font-family:標楷體;\">如病人即將接受碘化物顯影劑的放射性診斷如：靜脈尿路攝影或血管放射線攝影，醫師將會要求病人在接受該項攝影之前及攝影進行中停止本品的服用。唯當確定腎功能已完全正常時才能恢復本品的使用。</span></p><p>&nbsp;</p><p><span style=\"font-family:標楷體;\">若病人是在住院中接受臨床診斷、手術或是併發症的治療如：心臟疾病，請務必讓醫師知道您正在接受本品的治療。</span></p><p>&nbsp;</p><p><span style=\"font-family:標楷體;\">避免過度攝入酒精性飲料。</span></p><p>&nbsp;</p><p><span style=\"font-family:標楷體;\">若有任何問題，請立即請教醫師或藥師。</span></p><p>&nbsp;</p><p><span style=\"font-family:標楷體;\"><u>放射性影像檢查使用顯影劑</u></span></p><p><span style=\"font-family:標楷體;\">在放射性影像檢查中，接受metformin治療的病人以血管注射含碘顯影劑可能導致腎功能急速下降而發生乳酸中毒。若病人的eGFR介於30-60mL/min/1.73 m<sup>2</sup>、或具有肝臟疾病病史、酗酒、心臟衰竭、或將經由動脈投予含碘顯影劑，應在檢查時或檢查前暫時停用本品。在造影程序48小時後重新評估eGFR，確認病人的腎功能穩定後才能重新開始使用本品。</span></p><p><span style=\"font-family:標楷體;\"><u>缺氧狀態</u></span></p><p><span style=\"font-family:標楷體;\">在metformin相關的乳酸中毒上市後案例中，有數件發生於急性鬱血性心臟衰竭的情況(尤其是伴隨器官灌流不足和低血氧症時)。心血管虛脫(休克)、急性心肌梗塞、敗血症和其他可能的低血氧情況，皆可能增加乳酸中毒的風險，亦可能引起腎前性氮血症。若病人發生這類事件，請停用本品。</span></p><p><span style=\"font-family:標楷體;\"><u>過量酒精攝取</u></span></p><p><span style=\"font-family:標楷體;\">酒精會影響metformin對乳酸代謝的作用，而可能增加metformin相關的乳酸中毒風險。應提醒病人在接受本品治療的期間，不可過量飲酒。</span></p><p><span style=\"font-family:標楷體;\"><u>手術和其他醫療程序</u></span></p><p><span style=\"font-family:標楷體;\">由於進行手術或其他醫療程序期間禁食和禁水可能使血容量不足、低血壓和腎功能不全的風險增加，當病人被限制食物和液體的攝取時，應暫時停用本品。</span></p>",
+          "search_text": "5.1\n警語/注意事項\n在治療期間可能會出現嘔吐、伴有肌肉痙攣的腹痛、嚴重性疲勞與全身性身體不適、這些是因為糖尿病(糖尿性酮酸中毒或乳酸中毒)已出現嚴重不穩定的現象。這時需要特殊治療。若有此現象者，請立即停藥並請教醫師。 醫師會定期安排病人作臨床上的檢驗，測定血中creatinine濃度以檢查腎臟功能。因為口服糖尿病藥物大體上都是經由腎臟排除，故每日宜攝入至少1.5公升液體。 有些疾病或藥物(corticosteroids、口服避孕藥、部份的利尿劑)可能會造成較嚴重或稍微嚴重的糖尿病情不穩定，這時需暫時以胰島素來治療。如病人正在接受其它治療，或遭受到病毒感染如：流行性感冒、呼吸道感染或泌尿道感染時；請務必告知醫師。 如病人即將接受碘化物顯影劑的放射性診斷如：靜脈尿路攝影或血管放射線攝影，醫師將會要求病人在接受該項攝影之前及攝影進行中停止本品的服用。唯當確定腎功能已完全正常時才能恢復本品的使用。 若病人是在住院中接受臨床診斷、手術或是併發症的治療如：心臟疾病，請務必讓醫師知道您正在接受本品的治療。 避免過度攝入酒精性飲料。 若有任何問題，請立即請教醫師或藥師。 放射性影像檢查使用顯影劑 在放射性影像檢查中，接受metformin治療的病人以血管注射含碘顯影劑可能導致腎功能急速下降而發生乳酸中毒。若病人的eGFR介於30-60mL/min/1.73 m2、或具有肝臟疾病病史、酗酒、心臟衰竭、或將經由動脈投予含碘顯影劑，應在檢查時或檢查前暫時停用本品。在造影程序48小時後重新評估eGFR，確認病人的腎功能穩定後才能重新開始使用本品。 缺氧狀態 在metformin相關的乳酸中毒上市後案例中，有數件發生於急性鬱血性心臟衰竭的情況(尤其是伴隨器官灌流不足和低血氧症時)。心血管虛脫(休克)、急性心肌梗塞、敗血症和其他可能的低血氧情況，皆可能增加乳酸中毒的風險，亦可能引起腎前性氮血症。若病人發生這類事件，請停用本品。 過量酒精攝取 酒精會影響metformin對乳酸代謝的作用，而可能增加metformin相關的乳酸中毒風險。應提醒病人在接受本品治療的期間，不可過量飲酒。 手術和其他醫療程序 由於進行手術或其他醫療程序期間禁食和禁水可能使血容量不足、低血壓和腎功能不全的風險增加，當病人被限制食物和液體的攝取時，應暫時停用本品。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.2",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.2",
+          "title": "藥物濫用及依賴性",
+          "title_html": "藥物濫用及依賴性",
+          "path": [
+            "警語及注意事項",
+            "藥物濫用及依賴性"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "5.2\n藥物濫用及依賴性",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.3",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.3",
+          "title": "操作機械能力",
+          "title_html": "操作機械能力",
+          "path": [
+            "警語及注意事項",
+            "操作機械能力"
+          ],
+          "content_text": "單獨使用本品並不會出現低血糖現象，因此，服用本品後開車或操作機器不會有特別的危險性。",
+          "content_html": "<p><span style=\"font-family:標楷體;\">單獨使用本品並不會出現低血糖現象，因此，服用本品後開車或操作機器不會有特別的危險性。</span></p>",
+          "search_text": "5.3\n操作機械能力\n單獨使用本品並不會出現低血糖現象，因此，服用本品後開車或操作機器不會有特別的危險性。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.4",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.4",
+          "title": "實驗室檢測",
+          "title_html": "實驗室檢測",
+          "path": [
+            "警語及注意事項",
+            "實驗室檢測"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "5.4\n實驗室檢測",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.5",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.5",
+          "title": "其他注意事項",
+          "title_html": "其他注意事項",
+          "path": [
+            "警語及注意事項",
+            "其他注意事項"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "5.5\n其他注意事項",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6",
+          "parent_id": null,
+          "level": 1,
+          "number": "6",
+          "title": "特殊族群注意事項",
+          "title_html": "特殊族群注意事項",
+          "path": [
+            "特殊族群注意事項"
+          ],
+          "content_text": "《依文獻記載》",
+          "content_html": "<p><span style=\"font-family:標楷體;\">《依文獻記載》</span></p>",
+          "search_text": "6\n特殊族群注意事項\n《依文獻記載》",
+          "images": [],
+          "style": {
+            "border": true,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.1",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.1",
+          "title": "懷孕",
+          "title_html": "懷孕",
+          "path": [
+            "特殊族群注意事項",
+            "懷孕"
+          ],
+          "content_text": "懷孕期間糖尿病的治療應以胰島素為主。 服用本品期間若發現已懷孕，應以胰島素來取代本品。請告知醫師懷孕事實，以便在治療上作些必要性改變。如欲作懷孕的打算，也請告知醫師。",
+          "content_html": "<p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">懷孕期間糖尿病的治療應以胰島素為主。</span></p><p><span style=\"font-family:標楷體;\">服用本品期間若發現已懷孕，應以胰島素來取代本品。請告知醫師懷孕事實，以便在治療上作些必要性改變。如欲作懷孕的打算，也請告知醫師。</span></p>",
+          "search_text": "6.1\n懷孕\n懷孕期間糖尿病的治療應以胰島素為主。 服用本品期間若發現已懷孕，應以胰島素來取代本品。請告知醫師懷孕事實，以便在治療上作些必要性改變。如欲作懷孕的打算，也請告知醫師。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.2",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.2",
+          "title": "哺乳",
+          "title_html": "哺乳",
+          "path": [
+            "特殊族群注意事項",
+            "哺乳"
+          ],
+          "content_text": "原則上如果已懷孕或正處於授乳期間，在服用藥物前應先將該情形告知醫師或藥師。",
+          "content_html": "<p><span style=\"font-family:標楷體;\">原則上如果已懷孕或正處於授乳期間，在服用藥物前應先將該情形告知醫師或藥師。</span></p>",
+          "search_text": "6.2\n哺乳\n原則上如果已懷孕或正處於授乳期間，在服用藥物前應先將該情形告知醫師或藥師。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.3",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.3",
+          "title": "有生育能力的女性與男性",
+          "title_html": "有生育能力的女性與男性",
+          "path": [
+            "特殊族群注意事項",
+            "有生育能力的女性與男性"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "6.3\n有生育能力的女性與男性",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.4",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.4",
+          "title": "小兒",
+          "title_html": "小兒",
+          "path": [
+            "特殊族群注意事項",
+            "小兒"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "6.4\n小兒",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.5",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.5",
+          "title": "老年人",
+          "title_html": "老年人",
+          "path": [
+            "特殊族群注意事項",
+            "老年人"
+          ],
+          "content_text": "65歲以上族群 與metformin相關的乳酸中毒風險會隨著年齡而增加，因年長病人出現肝臟、腎臟、或心臟功能不全的可能性較年輕病人高。本品用於年長病人時應更頻繁進行腎功能評估。",
+          "content_html": "<p><span style=\"font-family:標楷體;\"><u>65歲以上族群</u></span></p><p><span style=\"font-family:標楷體;\">與metformin相關的乳酸中毒風險會隨著年齡而增加，因年長病人出現肝臟、腎臟、或心臟功能不全的可能性較年輕病人高。本品用於年長病人時應更頻繁進行腎功能評估。</span></p>",
+          "search_text": "6.5\n老年人\n65歲以上族群 與metformin相關的乳酸中毒風險會隨著年齡而增加，因年長病人出現肝臟、腎臟、或心臟功能不全的可能性較年輕病人高。本品用於年長病人時應更頻繁進行腎功能評估。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.6",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.6",
+          "title": "肝功能不全",
+          "title_html": "肝功能不全",
+          "path": [
+            "特殊族群注意事項",
+            "肝功能不全"
+          ],
+          "content_text": "曾有肝功能不全的病人使用metformin後發生乳酸中毒，這可能是因為肝功能不全會明顯降低乳酸的清除而導致血中乳酸濃度增加。因此，本品避免使用於臨床或實驗診斷上顯示具有肝臟疾病的病人。",
+          "content_html": "<p><span style=\"font-family:標楷體;\">曾有肝功能不全的病人使用metformin後發生乳酸中毒，這可能是因為肝功能不全會明顯降低乳酸的清除而導致血中乳酸濃度增加。因此，本品避免使用於臨床或實驗診斷上顯示具有肝臟疾病的病人。</span></p>",
+          "search_text": "6.6\n肝功能不全\n曾有肝功能不全的病人使用metformin後發生乳酸中毒，這可能是因為肝功能不全會明顯降低乳酸的清除而導致血中乳酸濃度增加。因此，本品避免使用於臨床或實驗診斷上顯示具有肝臟疾病的病人。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.7",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.7",
+          "title": "腎功能不全",
+          "title_html": "腎功能不全",
+          "path": [
+            "特殊族群注意事項",
+            "腎功能不全"
+          ],
+          "content_text": "在metformin相關的乳酸中毒上市後案例中，主要都是發生在嚴重腎功能不全的病人。因metformin主要經由腎臟排除，其在體內堆積和乳酸中毒的風險會隨著腎功能不全的嚴重程度而增加。 在開始metformin治療前，應檢測病人的腎功能(eGFR)。本品禁用於eGFR<30mL/min/1.73 m2的病人。使用本品應定期監測病人的腎功能，尤其是具有乳酸中毒相關風險因子者應更頻繁監測腎功能。",
+          "content_html": "<p><span style=\"font-family:標楷體;\">在metformin相關的乳酸中毒上市後案例中，主要都是發生在嚴重腎功能不全的病人。因metformin主要經由腎臟排除，其在體內堆積和乳酸中毒的風險會隨著腎功能不全的嚴重程度而增加。</span></p><p><span style=\"font-family:標楷體;\">在開始metformin治療前，應檢測病人的腎功能(eGFR)。本品禁用於eGFR&lt;30mL/min/1.73 m<sup>2</sup>的病人。使用本品應定期監測病人的腎功能，尤其是具有乳酸中毒相關風險因子者應更頻繁監測腎功能。</span></p>",
+          "search_text": "6.7\n腎功能不全\n在metformin相關的乳酸中毒上市後案例中，主要都是發生在嚴重腎功能不全的病人。因metformin主要經由腎臟排除，其在體內堆積和乳酸中毒的風險會隨著腎功能不全的嚴重程度而增加。 在開始metformin治療前，應檢測病人的腎功能(eGFR)。本品禁用於eGFR<30mL/min/1.73 m2的病人。使用本品應定期監測病人的腎功能，尤其是具有乳酸中毒相關風險因子者應更頻繁監測腎功能。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.8",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.8",
+          "title": "其他族群",
+          "title_html": "其他族群",
+          "path": [
+            "特殊族群注意事項",
+            "其他族群"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "6.8\n其他族群",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "7",
+          "parent_id": null,
+          "level": 1,
+          "number": "7",
+          "title": "交互作用",
+          "title_html": "交互作用",
+          "path": [
+            "交互作用"
+          ],
+          "content_text": "《依文獻記載》\n為避免有些藥物、利尿劑、口服避孕藥或酒精之間可能產生的交互作用，病人應告知醫師或藥師目前所接受藥物治療的情形。 藥品交互作用 Metformin與特定藥品併用時可能增加乳酸中毒的風險，例如併用會降低腎功能、導致顯著的血液動力學變化、干擾酸鹼平衡或增加metformin堆積的藥品。因此，當併用藥品時應考慮更頻繁地進行監測病人。",
+          "content_html": "<p><span style=\"background-color:rgb(255,255,255);color:rgb(51,51,51);font-family:標楷體;\">《依文獻記載》</span></p>\n<p><span style=\"font-family:標楷體;\">為避免有些藥物、利尿劑、口服避孕藥或酒精之間可能產生的交互作用，病人應告知醫師或藥師目前所接受藥物治療的情形。</span></p><p><span style=\"font-family:標楷體;\"><u>藥品交互作用</u></span></p><p><span style=\"font-family:標楷體;\">Metformin與特定藥品併用時可能增加乳酸中毒的風險，例如併用會降低腎功能、導致顯著的血液動力學變化、干擾酸鹼平衡或增加metformin堆積的藥品。因此，當併用藥品時應考慮更頻繁地進行監測病人。</span></p>",
+          "search_text": "7\n交互作用\n《依文獻記載》\n為避免有些藥物、利尿劑、口服避孕藥或酒精之間可能產生的交互作用，病人應告知醫師或藥師目前所接受藥物治療的情形。 藥品交互作用 Metformin與特定藥品併用時可能增加乳酸中毒的風險，例如併用會降低腎功能、導致顯著的血液動力學變化、干擾酸鹼平衡或增加metformin堆積的藥品。因此，當併用藥品時應考慮更頻繁地進行監測病人。",
+          "images": [],
+          "style": {
+            "border": true,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "8",
+          "parent_id": null,
+          "level": 1,
+          "number": "8",
+          "title": "副作用/不良反應",
+          "title_html": "副作用/不良反應",
+          "path": [
+            "副作用/不良反應"
+          ],
+          "content_text": "《依文獻記載》",
+          "content_html": "<p><span style=\"background-color:rgb(255,255,255);color:rgb(51,51,51);font-family:標楷體;\">《依文獻記載》</span></p>",
+          "search_text": "8\n副作用/不良反應\n《依文獻記載》",
+          "images": [],
+          "style": {
+            "border": true,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "8.1",
+          "parent_id": "8",
+          "level": 2,
+          "number": "8.1",
+          "title": "臨床重要副作用/不良反應",
+          "title_html": "臨床重要副作用/不良反應",
+          "path": [
+            "副作用/不良反應",
+            "臨床重要副作用/不良反應"
+          ],
+          "content_text": "有些病人在服藥或多或少會有不舒服的反應。 於治療之初，特別是服藥並非在用餐時較可能會出現胃腸方面的不適(噁心、嘔吐、腹瀉)。這種現象通常是暫時性的，會持續約10天，只要在用餐時或飯後服用本品，該副作用會減少。如果這種症狀仍然持續著，請停藥並儘速告知醫師。 嘔吐、伴有肌肉痙攣的腹痛、嚴重性疲勞與全身性身體不適，這些可能是因為糖尿病(糖尿性酮酸中毒或乳酸中毒)已出現嚴重不穩定的現象。這時需要特殊治療。若有此現象者，請立即停藥並請教醫師。 若出現本仿單未記載之不良反應時請告知醫師。",
+          "content_html": "<ul><li><span style=\"font-family:標楷體;\">有些病人在服藥或多或少會有不舒服的反應。</span></li><li><span style=\"font-family:標楷體;\">於治療之初，特別是服藥並非在用餐時較可能會出現胃腸方面的不適(噁心、嘔吐、腹瀉)。這種現象通常是暫時性的，會持續約10天，只要在用餐時或飯後服用本品，該副作用會減少。如果這種症狀仍然持續著，請停藥並儘速告知醫師。</span></li><li><span style=\"font-family:標楷體;\">嘔吐、伴有肌肉痙攣的腹痛、嚴重性疲勞與全身性身體不適，這些可能是因為糖尿病(糖尿性酮酸中毒或乳酸中毒)已出現嚴重不穩定的現象。這時需要特殊治療。若有此現象者，請立即停藥並請教醫師。</span></li><li><span style=\"font-family:標楷體;\">若出現本仿單未記載之不良反應時請告知醫師。</span></li></ul>",
+          "search_text": "8.1\n臨床重要副作用/不良反應\n有些病人在服藥或多或少會有不舒服的反應。 於治療之初，特別是服藥並非在用餐時較可能會出現胃腸方面的不適(噁心、嘔吐、腹瀉)。這種現象通常是暫時性的，會持續約10天，只要在用餐時或飯後服用本品，該副作用會減少。如果這種症狀仍然持續著，請停藥並儘速告知醫師。 嘔吐、伴有肌肉痙攣的腹痛、嚴重性疲勞與全身性身體不適，這些可能是因為糖尿病(糖尿性酮酸中毒或乳酸中毒)已出現嚴重不穩定的現象。這時需要特殊治療。若有此現象者，請立即停藥並請教醫師。 若出現本仿單未記載之不良反應時請告知醫師。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "8.2",
+          "parent_id": "8",
+          "level": 2,
+          "number": "8.2",
+          "title": "臨床試驗經驗",
+          "title_html": "臨床試驗經驗",
+          "path": [
+            "副作用/不良反應",
+            "臨床試驗經驗"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "8.2\n臨床試驗經驗",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "8.3",
+          "parent_id": "8",
+          "level": 2,
+          "number": "8.3",
+          "title": "上市後經驗",
+          "title_html": "上市後經驗",
+          "path": [
+            "副作用/不良反應",
+            "上市後經驗"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "8.3\n上市後經驗",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "9",
+          "parent_id": null,
+          "level": 1,
+          "number": "9",
+          "title": "過量",
+          "title_html": "過量",
+          "path": [
+            "過量"
+          ],
+          "content_text": "目前尚無資訊。",
+          "content_html": "<p><span style=\"font-family:標楷體;\">目前尚無資訊。</span></p>",
+          "search_text": "9\n過量\n目前尚無資訊。",
+          "images": [],
+          "style": {
+            "border": true,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "10",
+          "parent_id": null,
+          "level": 1,
+          "number": "10",
+          "title": "藥理特性",
+          "title_html": "藥理特性",
+          "path": [
+            "藥理特性"
+          ],
+          "content_text": "《依文獻記載》",
+          "content_html": "<p>《依文獻記載》</p>",
+          "search_text": "10\n藥理特性\n《依文獻記載》",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "10.1",
+          "parent_id": "10",
+          "level": 2,
+          "number": "10.1",
+          "title": "作用機轉",
+          "title_html": "作用機轉",
+          "path": [
+            "藥理特性",
+            "作用機轉"
+          ],
+          "content_text": "目前尚無資訊。",
+          "content_html": "<p><span style=\"font-family:標楷體;\">目前尚無資訊。</span></p>",
+          "search_text": "10.1\n作用機轉\n目前尚無資訊。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "10.2",
+          "parent_id": "10",
+          "level": 2,
+          "number": "10.2",
+          "title": "藥效藥理特性",
+          "title_html": "藥效藥理特性",
+          "path": [
+            "藥理特性",
+            "藥效藥理特性"
+          ],
+          "content_text": "藥理分類：口服降血糖劑，ATC code：A10B02。",
+          "content_html": "<p><span style=\"font-family:標楷體;\">藥理分類：口服降血糖劑，ATC code：A10B02。</span></p>",
+          "search_text": "10.2\n藥效藥理特性\n藥理分類：口服降血糖劑，ATC code：A10B02。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "10.3",
+          "parent_id": "10",
+          "level": 2,
+          "number": "10.3",
+          "title": "臨床前安全性資料",
+          "title_html": "臨床前安全性資料",
+          "path": [
+            "藥理特性",
+            "臨床前安全性資料"
+          ],
+          "content_text": "目前尚無資訊。",
+          "content_html": "<p><span style=\"font-family:標楷體;\">目前尚無資訊。</span></p>",
+          "search_text": "10.3\n臨床前安全性資料\n目前尚無資訊。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "11",
+          "parent_id": null,
+          "level": 1,
+          "number": "11",
+          "title": "藥物動力學特性",
+          "title_html": "藥物動力學特性",
+          "path": [
+            "藥物動力學特性"
+          ],
+          "content_text": "目前尚無資訊。",
+          "content_html": "<p><span style=\"font-family:標楷體;\">目前尚無資訊。</span></p>",
+          "search_text": "11\n藥物動力學特性\n目前尚無資訊。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "12",
+          "parent_id": null,
+          "level": 1,
+          "number": "12",
+          "title": "臨床試驗資料",
+          "title_html": "臨床試驗資料",
+          "path": [
+            "臨床試驗資料"
+          ],
+          "content_text": "目前尚無資訊。",
+          "content_html": "<p><span style=\"font-family:標楷體;\">目前尚無資訊。</span></p>",
+          "search_text": "12\n臨床試驗資料\n目前尚無資訊。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "13",
+          "parent_id": null,
+          "level": 1,
+          "number": "13",
+          "title": "包裝及儲存",
+          "title_html": "包裝及儲存",
+          "path": [
+            "包裝及儲存"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "13\n包裝及儲存",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "13.1",
+          "parent_id": "13",
+          "level": 2,
+          "number": "13.1",
+          "title": "包裝",
+          "title_html": "包裝",
+          "path": [
+            "包裝及儲存",
+            "包裝"
+          ],
+          "content_text": "2-1000錠鋁箔盒裝、塑膠瓶裝。",
+          "content_html": "<p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">2-1000錠鋁箔盒裝、塑膠瓶裝。</span></p>",
+          "search_text": "13.1\n包裝\n2-1000錠鋁箔盒裝、塑膠瓶裝。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "13.2",
+          "parent_id": "13",
+          "level": 2,
+          "number": "13.2",
+          "title": "效期",
+          "title_html": "效期",
+          "path": [
+            "包裝及儲存",
+            "效期"
+          ],
+          "content_text": "若保存時間已超過標示在藥盒上的期限就不能再使用本品。",
+          "content_html": "<p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">若保存時間已超過標示在藥盒上的期限就不能再使用本品。</span></p>",
+          "search_text": "13.2\n效期\n若保存時間已超過標示在藥盒上的期限就不能再使用本品。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "13.3",
+          "parent_id": "13",
+          "level": 2,
+          "number": "13.3",
+          "title": "儲存條件",
+          "title_html": "儲存條件",
+          "path": [
+            "包裝及儲存",
+            "儲存條件"
+          ],
+          "content_text": "請貯存於25℃以下。",
+          "content_html": "<p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">請貯存於25℃以下。</span></p>",
+          "search_text": "13.3\n儲存條件\n請貯存於25℃以下。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "13.4",
+          "parent_id": "13",
+          "level": 2,
+          "number": "13.4",
+          "title": "儲存注意事項",
+          "title_html": "儲存注意事項",
+          "path": [
+            "包裝及儲存",
+            "儲存注意事項"
+          ],
+          "content_text": "遠離小孩伸手可及之處。",
+          "content_html": "<p><span style=\"font-family:標楷體;\">遠離小孩伸手可及之處。</span></p>",
+          "search_text": "13.4\n儲存注意事項\n遠離小孩伸手可及之處。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "14",
+          "parent_id": null,
+          "level": 1,
+          "number": "14",
+          "title": "病人使用須知",
+          "title_html": "病人使用須知",
+          "path": [
+            "病人使用須知"
+          ],
+          "content_text": "常識 本品須由醫師處方，它是用來治療糖尿病。這種疾病的特色是高血糖，即血中出現過高的糖份。當血糖值超出某一種程度時尿液也會出現糖份。 糖尿病有二種情形： 最常見的一型是需要以口服藥物治療(口服降血糖劑)。 另一型是需要注射胰島素。 注射胰島素與口服糖尿病藥物彼此間是無法互換的，所以對病人作醫學方面上的檢驗以確定糖尿病的類型是有必要的。 注意：糖尿病病人的飲食需嚴格遵照醫師的建議。",
+          "content_html": "<p><span style=\"font-family:標楷體;\"><u>常識</u></span></p><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">本品須由醫師處方，它是用來治療糖尿病。這種疾病的特色是高血糖，即血中出現過高的糖份。當血糖值超出某一種程度時尿液也會出現糖份。</span></p><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">糖尿病有二種情形：</span></p><ul><li style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">最常見的一型是需要以口服藥物治療(口服降血糖劑)。</span></li><li style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">另一型是需要注射胰島素。</span></li></ul><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">注射胰島素與口服糖尿病藥物彼此間是無法互換的，所以對病人作醫學方面上的檢驗以確定糖尿病的類型是有必要的。</span></p><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">注意：糖尿病病人的飲食需嚴格遵照醫師的建議。</span></p>",
+          "search_text": "14\n病人使用須知\n常識 本品須由醫師處方，它是用來治療糖尿病。這種疾病的特色是高血糖，即血中出現過高的糖份。當血糖值超出某一種程度時尿液也會出現糖份。 糖尿病有二種情形： 最常見的一型是需要以口服藥物治療(口服降血糖劑)。 另一型是需要注射胰島素。 注射胰島素與口服糖尿病藥物彼此間是無法互換的，所以對病人作醫學方面上的檢驗以確定糖尿病的類型是有必要的。 注意：糖尿病病人的飲食需嚴格遵照醫師的建議。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "15",
+          "parent_id": null,
+          "level": 1,
+          "number": "15",
+          "title": "其他",
+          "title_html": "其他",
+          "path": [
+            "其他"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "15\n其他",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        }
+      ],
+      "full_text": "1\n性狀\n1.1\n有效成分及含量\nMetformin Hydrochloride，每膜衣錠含Metformin Hydrochloride 850mg。\n1.2\n賦形劑\n錠劑：Copovidone、Magnesium Stearate、Primojel、PVP。 膜衣：HPMC、PEG6000、Titanium Dioxide。\n1.3\n劑型\n膜衣錠。\n1.4\n藥品外觀\n白色橢圓形，一面刻有「850」字樣，另一面刻有「Ｓ」字樣。\n2\n適應症\n糖尿病。 說明： 作為飲食治療失效的輔助治療。Henformin 850mg為biguanide類的口服降血糖藥物，用於非胰島素依賴型(第二類型)糖尿病，有時也可適用於因胰島素所引起的糖尿病。\n3\n用法及用量\n3.1\n用法用量\n服用劑量的多寡將視病人血糖值而定，建議每日最大劑量為3000mg。通常每日服用一至三次，每次服用一錠。本品須由醫師處方使用。 投予方式 口服。 服用藥物的時間與頻率 本品請於用餐時或飯後服用。整錠吞服，請勿咀嚼。例如：每日服用劑量是二錠，早餐服用一錠，晚餐再服用一錠。在任何情況下均須遵守醫師處方的規定。 治療療程 本品請務必每日服用，除非有醫師特別指示，否則請勿中斷服藥。 忘記服藥的處理 請依照原有服藥時間服藥。但勿將劑量加倍。\n3.2\n調製方式\n3.3\n特殊族群用法用量\n80歲以上老年病人不建議開始服用；用於治療80歲以下之老年病人時，應特別謹慎；腎絲球體過濾率(eGFR)介於30-45 mL/min/1.73m2應減量使用。\n4\n禁忌\n《依文獻記載》\n對metformin或本藥品之任一成分過敏者。 急慢性代謝性酸中毒（含糖尿病酮酸中毒者）。 腎絲球體過濾率（eGFR）小於30mL/min/1.73m2。\n5\n警語及注意事項\n《依文獻記載》\n5.1\n警語/注意事項\n在治療期間可能會出現嘔吐、伴有肌肉痙攣的腹痛、嚴重性疲勞與全身性身體不適、這些是因為糖尿病(糖尿性酮酸中毒或乳酸中毒)已出現嚴重不穩定的現象。這時需要特殊治療。若有此現象者，請立即停藥並請教醫師。 醫師會定期安排病人作臨床上的檢驗，測定血中creatinine濃度以檢查腎臟功能。因為口服糖尿病藥物大體上都是經由腎臟排除，故每日宜攝入至少1.5公升液體。 有些疾病或藥物(corticosteroids、口服避孕藥、部份的利尿劑)可能會造成較嚴重或稍微嚴重的糖尿病情不穩定，這時需暫時以胰島素來治療。如病人正在接受其它治療，或遭受到病毒感染如：流行性感冒、呼吸道感染或泌尿道感染時；請務必告知醫師。 如病人即將接受碘化物顯影劑的放射性診斷如：靜脈尿路攝影或血管放射線攝影，醫師將會要求病人在接受該項攝影之前及攝影進行中停止本品的服用。唯當確定腎功能已完全正常時才能恢復本品的使用。 若病人是在住院中接受臨床診斷、手術或是併發症的治療如：心臟疾病，請務必讓醫師知道您正在接受本品的治療。 避免過度攝入酒精性飲料。 若有任何問題，請立即請教醫師或藥師。 放射性影像檢查使用顯影劑 在放射性影像檢查中，接受metformin治療的病人以血管注射含碘顯影劑可能導致腎功能急速下降而發生乳酸中毒。若病人的eGFR介於30-60mL/min/1.73 m2、或具有肝臟疾病病史、酗酒、心臟衰竭、或將經由動脈投予含碘顯影劑，應在檢查時或檢查前暫時停用本品。在造影程序48小時後重新評估eGFR，確認病人的腎功能穩定後才能重新開始使用本品。 缺氧狀態 在metformin相關的乳酸中毒上市後案例中，有數件發生於急性鬱血性心臟衰竭的情況(尤其是伴隨器官灌流不足和低血氧症時)。心血管虛脫(休克)、急性心肌梗塞、敗血症和其他可能的低血氧情況，皆可能增加乳酸中毒的風險，亦可能引起腎前性氮血症。若病人發生這類事件，請停用本品。 過量酒精攝取 酒精會影響metformin對乳酸代謝的作用，而可能增加metformin相關的乳酸中毒風險。應提醒病人在接受本品治療的期間，不可過量飲酒。 手術和其他醫療程序 由於進行手術或其他醫療程序期間禁食和禁水可能使血容量不足、低血壓和腎功能不全的風險增加，當病人被限制食物和液體的攝取時，應暫時停用本品。\n5.2\n藥物濫用及依賴性\n5.3\n操作機械能力\n單獨使用本品並不會出現低血糖現象，因此，服用本品後開車或操作機器不會有特別的危險性。\n5.4\n實驗室檢測\n5.5\n其他注意事項\n6\n特殊族群注意事項\n《依文獻記載》\n6.1\n懷孕\n懷孕期間糖尿病的治療應以胰島素為主。 服用本品期間若發現已懷孕，應以胰島素來取代本品。請告知醫師懷孕事實，以便在治療上作些必要性改變。如欲作懷孕的打算，也請告知醫師。\n6.2\n哺乳\n原則上如果已懷孕或正處於授乳期間，在服用藥物前應先將該情形告知醫師或藥師。\n6.3\n有生育能力的女性與男性\n6.4\n小兒\n6.5\n老年人\n65歲以上族群 與metformin相關的乳酸中毒風險會隨著年齡而增加，因年長病人出現肝臟、腎臟、或心臟功能不全的可能性較年輕病人高。本品用於年長病人時應更頻繁進行腎功能評估。\n6.6\n肝功能不全\n曾有肝功能不全的病人使用metformin後發生乳酸中毒，這可能是因為肝功能不全會明顯降低乳酸的清除而導致血中乳酸濃度增加。因此，本品避免使用於臨床或實驗診斷上顯示具有肝臟疾病的病人。\n6.7\n腎功能不全\n在metformin相關的乳酸中毒上市後案例中，主要都是發生在嚴重腎功能不全的病人。因metformin主要經由腎臟排除，其在體內堆積和乳酸中毒的風險會隨著腎功能不全的嚴重程度而增加。 在開始metformin治療前，應檢測病人的腎功能(eGFR)。本品禁用於eGFR<30mL/min/1.73 m2的病人。使用本品應定期監測病人的腎功能，尤其是具有乳酸中毒相關風險因子者應更頻繁監測腎功能。\n6.8\n其他族群\n7\n交互作用\n《依文獻記載》\n為避免有些藥物、利尿劑、口服避孕藥或酒精之間可能產生的交互作用，病人應告知醫師或藥師目前所接受藥物治療的情形。 藥品交互作用 Metformin與特定藥品併用時可能增加乳酸中毒的風險，例如併用會降低腎功能、導致顯著的血液動力學變化、干擾酸鹼平衡或增加metformin堆積的藥品。因此，當併用藥品時應考慮更頻繁地進行監測病人。\n8\n副作用/不良反應\n《依文獻記載》\n8.1\n臨床重要副作用/不良反應\n有些病人在服藥或多或少會有不舒服的反應。 於治療之初，特別是服藥並非在用餐時較可能會出現胃腸方面的不適(噁心、嘔吐、腹瀉)。這種現象通常是暫時性的，會持續約10天，只要在用餐時或飯後服用本品，該副作用會減少。如果這種症狀仍然持續著，請停藥並儘速告知醫師。 嘔吐、伴有肌肉痙攣的腹痛、嚴重性疲勞與全身性身體不適，這些可能是因為糖尿病(糖尿性酮酸中毒或乳酸中毒)已出現嚴重不穩定的現象。這時需要特殊治療。若有此現象者，請立即停藥並請教醫師。 若出現本仿單未記載之不良反應時請告知醫師。\n8.2\n臨床試驗經驗\n8.3\n上市後經驗\n9\n過量\n目前尚無資訊。\n10\n藥理特性\n《依文獻記載》\n10.1\n作用機轉\n目前尚無資訊。\n10.2\n藥效藥理特性\n藥理分類：口服降血糖劑，ATC code：A10B02。\n10.3\n臨床前安全性資料\n目前尚無資訊。\n11\n藥物動力學特性\n目前尚無資訊。\n12\n臨床試驗資料\n目前尚無資訊。\n13\n包裝及儲存\n13.1\n包裝\n2-1000錠鋁箔盒裝、塑膠瓶裝。\n13.2\n效期\n若保存時間已超過標示在藥盒上的期限就不能再使用本品。\n13.3\n儲存條件\n請貯存於25℃以下。\n13.4\n儲存注意事項\n遠離小孩伸手可及之處。\n14\n病人使用須知\n常識 本品須由醫師處方，它是用來治療糖尿病。這種疾病的特色是高血糖，即血中出現過高的糖份。當血糖值超出某一種程度時尿液也會出現糖份。 糖尿病有二種情形： 最常見的一型是需要以口服藥物治療(口服降血糖劑)。 另一型是需要注射胰島素。 注射胰島素與口服糖尿病藥物彼此間是無法互換的，所以對病人作醫學方面上的檢驗以確定糖尿病的類型是有必要的。 注意：糖尿病病人的飲食需嚴格遵照醫師的建議。\n15\n其他",
+      "main_factories": [
+        {
+          "number": "1",
+          "name": "旭能醫藥生技股份有限公司",
+          "address": "苗栗縣竹南鎮科研路25號"
+        }
+      ],
+      "sub_factories": [],
+      "companies": [
+        {
+          "number": "1",
+          "name": "旭能醫藥生技股份有限公司",
+          "address": "苗栗縣竹南鎮科研路25號"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,365 @@
+{
+  "schema_version": 1,
+  "retrieved_at": "2026-11-30T19:33:21.650171+00:00",
+  "source": {
+    "provider": "衛生福利部食品藥物管理署",
+    "endpoint": "https://mcp.fda.gov.tw/Serv/Query.asmx/GetDrugDoc",
+    "query": {
+      "license": "",
+      "s_code": "",
+      "startdate": "2024/08/02",
+      "enddate": "2024/08/02"
+    }
+  },
+  "document_count": 1,
+  "invalid_xml_chars_removed": 0,
+  "documents": [
+    {
+      "id": "衛部藥製字第061827號:1",
+      "source_kind": "tfda_structured_insert",
+      "license_no": "衛部藥製字第061827號",
+      "matched_license_code": "",
+      "matched_nhi_code": "",
+      "drug_name_zh": "安制菌殺菌水溶液 2%",
+      "drug_name_en": "Anti-G Antiseptic Solution 2%",
+      "drug_category": "醫師藥師藥劑生指示藥品",
+      "display_category": "",
+      "version": "1",
+      "approved_at": "2024-08-02",
+      "characteristics": {
+        "html": "",
+        "text": ""
+      },
+      "warning": {
+        "html": "",
+        "text": ""
+      },
+      "sections": [
+        {
+          "id": "1",
+          "parent_id": null,
+          "level": 1,
+          "number": "1",
+          "title": "成分",
+          "title_html": "成分",
+          "path": [
+            "成分"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "1\n成分",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.1",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.1",
+          "title": "有效成分及含量",
+          "title_html": "有效成分及含量",
+          "path": [
+            "成分",
+            "有效成分及含量"
+          ],
+          "content_text": "Each mL contains: Chlorhexidine Gluconate 20% Solution………0.1mL (eq to Chlorhexidine Gluconate 20mg)",
+          "content_html": "<p>Each mL contains:<br>Chlorhexidine Gluconate 20% Solution………0.1mL<br>(eq to Chlorhexidine Gluconate 20mg)</p>",
+          "search_text": "1.1\n有效成分及含量\nEach mL contains: Chlorhexidine Gluconate 20% Solution………0.1mL (eq to Chlorhexidine Gluconate 20mg)",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.2",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.2",
+          "title": "其他成分(賦形劑)",
+          "title_html": "其他成分(賦形劑)",
+          "path": [
+            "成分",
+            "其他成分(賦形劑)"
+          ],
+          "content_text": "Purified Water。",
+          "content_html": "<p>Purified Water。</p>",
+          "search_text": "1.2\n其他成分(賦形劑)\nPurified Water。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "2",
+          "parent_id": null,
+          "level": 1,
+          "number": "2",
+          "title": "用途(適應症)",
+          "title_html": "用途(適應症)",
+          "path": [
+            "用途(適應症)"
+          ],
+          "content_text": "手術前手部消毒、病房手部消毒、病人手術前皮膚消毒。",
+          "content_html": "<p>手術前手部消毒、病房手部消毒、病人手術前皮膚消毒。</p>",
+          "search_text": "2\n用途(適應症)\n手術前手部消毒、病房手部消毒、病人手術前皮膚消毒。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3",
+          "parent_id": null,
+          "level": 1,
+          "number": "3",
+          "title": "使用上注意事項",
+          "title_html": "使用上注意事項",
+          "path": [
+            "使用上注意事項"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3\n使用上注意事項",
+          "images": [],
+          "style": {
+            "border": true,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.1",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.1",
+          "title": "有下列情形者，請勿使用",
+          "title_html": "有下列情形者，請勿使用",
+          "path": [
+            "使用上注意事項",
+            "有下列情形者，請勿使用"
+          ],
+          "content_text": "(1)曾因本藥成分引起過敏的人。",
+          "content_html": "<p>(1)曾因本藥成分引起過敏的人。</p>",
+          "search_text": "3.1\n有下列情形者，請勿使用\n(1)曾因本藥成分引起過敏的人。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.2",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.2",
+          "title": "有下列情形者，使用前請洽醫師診治",
+          "title_html": "有下列情形者，使用前請洽醫師診治",
+          "path": [
+            "使用上注意事項",
+            "有下列情形者，使用前請洽醫師診治"
+          ],
+          "content_text": "(1)3歲以下。 (2)有深部皮膚組織感染或大面積傷口、動物咬傷、嚴重燒燙傷。",
+          "content_html": "<p>(1)3歲以下。<br>(2)有深部皮膚組織感染或大面積傷口、動物咬傷、嚴重燒燙傷。</p>",
+          "search_text": "3.2\n有下列情形者，使用前請洽醫師診治\n(1)3歲以下。 (2)有深部皮膚組織感染或大面積傷口、動物咬傷、嚴重燒燙傷。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.3",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.3",
+          "title": "有下列情形者，使用前請先諮詢醫師藥師藥劑生",
+          "title_html": "有下列情形者，使用前請先諮詢醫師藥師藥劑生",
+          "path": [
+            "使用上注意事項",
+            "有下列情形者，使用前請先諮詢醫師藥師藥劑生"
+          ],
+          "content_text": "(1)兒童、孕婦、可能懷孕婦女及哺乳婦。",
+          "content_html": "<p>(1)兒童、孕婦、可能懷孕婦女及哺乳婦。</p>",
+          "search_text": "3.3\n有下列情形者，使用前請先諮詢醫師藥師藥劑生\n(1)兒童、孕婦、可能懷孕婦女及哺乳婦。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.4",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.4",
+          "title": "其他使用上注意事項",
+          "title_html": "其他使用上注意事項",
+          "path": [
+            "使用上注意事項",
+            "其他使用上注意事項"
+          ],
+          "content_text": "(1)為防止兒童誤食請妥善保管。 (2)避免陽光直射。 (3)勿超過建議使用量或使用次數。 (4)使用部位或其周圍髒污時，請洗乾淨後再用藥。 (5)使用本藥前後應徹底洗淨雙手。 (6)本藥限於外用不得內服，亦不得用於眼睛四周或黏膜(如口腔、鼻腔、陰道、陰囊、外陰部等)，濕疹，浸潤、潰爛、龜裂或嚴重外傷的患部。 (7)請注意不要誤入眼睛。萬一誤入眼睛，請立刻以水或溫水沖洗，並立即前往眼科就醫。 (8)本藥勿使用於大面積之體表(以使用者的兩個手掌面積為參考)。 (9)使用後請保持塗抹部位透氣，勿密封，以免增加副作用。 (10)避免接觸外耳道，尤其耳膜破裂時進入中耳，有造成耳聾之虞。 (11)若有非離子界面活性劑及陰離子等物質存在(如氯離子、碘化鉀)會降低Chlorhexidine效用，而導致抗菌能力下降，請勿與此類產品併用。",
+          "content_html": "<p>(1)為防止兒童誤食請妥善保管。<br>(2)避免陽光直射。<br>(3)勿超過建議使用量或使用次數。<br>(4)使用部位或其周圍髒污時，請洗乾淨後再用藥。<br>(5)使用本藥前後應徹底洗淨雙手。<br>(6)本藥限於外用不得內服，亦不得用於眼睛四周或黏膜(如口腔、鼻腔、陰道、陰囊、外陰部等)，濕疹，浸潤、潰爛、龜裂或嚴重外傷的患部。<br>(7)請注意不要誤入眼睛。萬一誤入眼睛，請立刻以水或溫水沖洗，並立即前往眼科就醫。<br>(8)本藥勿使用於大面積之體表(以使用者的兩個手掌面積為參考)。<br>(9)使用後請保持塗抹部位透氣，勿密封，以免增加副作用。<br>(10)避免接觸外耳道，尤其耳膜破裂時進入中耳，有造成耳聾之虞。<br>(11)若有非離子界面活性劑及陰離子等物質存在(如氯離子、碘化鉀)會降低Chlorhexidine效用，而導致抗菌能力下降，請勿與此類產品併用。</p>",
+          "search_text": "3.4\n其他使用上注意事項\n(1)為防止兒童誤食請妥善保管。 (2)避免陽光直射。 (3)勿超過建議使用量或使用次數。 (4)使用部位或其周圍髒污時，請洗乾淨後再用藥。 (5)使用本藥前後應徹底洗淨雙手。 (6)本藥限於外用不得內服，亦不得用於眼睛四周或黏膜(如口腔、鼻腔、陰道、陰囊、外陰部等)，濕疹，浸潤、潰爛、龜裂或嚴重外傷的患部。 (7)請注意不要誤入眼睛。萬一誤入眼睛，請立刻以水或溫水沖洗，並立即前往眼科就醫。 (8)本藥勿使用於大面積之體表(以使用者的兩個手掌面積為參考)。 (9)使用後請保持塗抹部位透氣，勿密封，以免增加副作用。 (10)避免接觸外耳道，尤其耳膜破裂時進入中耳，有造成耳聾之虞。 (11)若有非離子界面活性劑及陰離子等物質存在(如氯離子、碘化鉀)會降低Chlorhexidine效用，而導致抗菌能力下降，請勿與此類產品併用。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "4",
+          "parent_id": null,
+          "level": 1,
+          "number": "4",
+          "title": "用法用量",
+          "title_html": "用法用量",
+          "path": [
+            "用法用量"
+          ],
+          "content_text": "使用時不用稀釋。皮膚消毒抗菌用-塗抹適量於皮膚上，待乾燥。",
+          "content_html": "<p>使用時不用稀釋。皮膚消毒抗菌用-塗抹適量於皮膚上，待乾燥。</p>",
+          "search_text": "4\n用法用量\n使用時不用稀釋。皮膚消毒抗菌用-塗抹適量於皮膚上，待乾燥。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5",
+          "parent_id": null,
+          "level": 1,
+          "number": "5",
+          "title": "警語",
+          "title_html": "警語",
+          "path": [
+            "警語"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "5\n警語",
+          "images": [],
+          "style": {
+            "border": true,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.1",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.1",
+          "title": "服用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生",
+          "title_html": "服用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生",
+          "path": [
+            "警語",
+            "服用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生"
+          ],
+          "content_text": "身體部位副作用 皮膚刺激感、皮膚敏感、過敏性反應。",
+          "content_html": "<figure class=\"table\"><table><tbody><tr><td>身體部位</td><td>副作用</td></tr><tr><td>皮膚</td><td>刺激感、皮膚敏感、過敏性反應。</td></tr></tbody></table></figure>",
+          "search_text": "5.1\n服用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生\n身體部位副作用 皮膚刺激感、皮膚敏感、過敏性反應。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.2",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.2",
+          "title": "服用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治",
+          "title_html": "服用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治",
+          "path": [
+            "警語",
+            "服用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治"
+          ],
+          "content_text": "(1)若有上述外之其他不適情況產生。 (2)使用7天後，自覺狀況沒有改善或更惡化。",
+          "content_html": "<p>(1)若有上述外之其他不適情況產生。<br>(2)使用7天後，自覺狀況沒有改善或更惡化。</p>",
+          "search_text": "5.2\n服用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治\n(1)若有上述外之其他不適情況產生。 (2)使用7天後，自覺狀況沒有改善或更惡化。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6",
+          "parent_id": null,
+          "level": 1,
+          "number": "6",
+          "title": "包裝",
+          "title_html": "包裝",
+          "path": [
+            "包裝"
+          ],
+          "content_text": "20mL及4000mL HDPE塑膠瓶裝。",
+          "content_html": "<p>20mL及4000mL HDPE塑膠瓶裝。</p>",
+          "search_text": "6\n包裝\n20mL及4000mL HDPE塑膠瓶裝。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "7",
+          "parent_id": null,
+          "level": 1,
+          "number": "7",
+          "title": "儲存方式",
+          "title_html": "儲存方式",
+          "path": [
+            "儲存方式"
+          ],
+          "content_text": "儲存於30℃以下。",
+          "content_html": "<p>儲存於30℃以下。</p>",
+          "search_text": "7\n儲存方式\n儲存於30℃以下。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        }
+      ],
+      "full_text": "1\n成分\n1.1\n有效成分及含量\nEach mL contains: Chlorhexidine Gluconate 20% Solution………0.1mL (eq to Chlorhexidine Gluconate 20mg)\n1.2\n其他成分(賦形劑)\nPurified Water。\n2\n用途(適應症)\n手術前手部消毒、病房手部消毒、病人手術前皮膚消毒。\n3\n使用上注意事項\n3.1\n有下列情形者，請勿使用\n(1)曾因本藥成分引起過敏的人。\n3.2\n有下列情形者，使用前請洽醫師診治\n(1)3歲以下。 (2)有深部皮膚組織感染或大面積傷口、動物咬傷、嚴重燒燙傷。\n3.3\n有下列情形者，使用前請先諮詢醫師藥師藥劑生\n(1)兒童、孕婦、可能懷孕婦女及哺乳婦。\n3.4\n其他使用上注意事項\n(1)為防止兒童誤食請妥善保管。 (2)避免陽光直射。 (3)勿超過建議使用量或使用次數。 (4)使用部位或其周圍髒污時，請洗乾淨後再用藥。 (5)使用本藥前後應徹底洗淨雙手。 (6)本藥限於外用不得內服，亦不得用於眼睛四周或黏膜(如口腔、鼻腔、陰道、陰囊、外陰部等)，濕疹，浸潤、潰爛、龜裂或嚴重外傷的患部。 (7)請注意不要誤入眼睛。萬一誤入眼睛，請立刻以水或溫水沖洗，並立即前往眼科就醫。 (8)本藥勿使用於大面積之體表(以使用者的兩個手掌面積為參考)。 (9)使用後請保持塗抹部位透氣，勿密封，以免增加副作用。 (10)避免接觸外耳道，尤其耳膜破裂時進入中耳，有造成耳聾之虞。 (11)若有非離子界面活性劑及陰離子等物質存在(如氯離子、碘化鉀)會降低Chlorhexidine效用，而導致抗菌能力下降，請勿與此類產品併用。\n4\n用法用量\n使用時不用稀釋。皮膚消毒抗菌用-塗抹適量於皮膚上，待乾燥。\n5\n警語\n5.1\n服用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生\n身體部位副作用 皮膚刺激感、皮膚敏感、過敏性反應。\n5.2\n服用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治\n(1)若有上述外之其他不適情況產生。 (2)使用7天後，自覺狀況沒有改善或更惡化。\n6\n包裝\n20mL及4000mL HDPE塑膠瓶裝。\n7\n儲存方式\n儲存於30℃以下。",
+      "main_factories": [
+        {
+          "number": "1",
+          "name": "醫強科技股份有限公司",
+          "address": "屏東縣長治鄉德和村農園路27號"
+        }
+      ],
+      "sub_factories": [],
+      "companies": [
+        {
+          "number": "1",
+          "name": "國韶實業股份有限公司",
+          "address": "高雄市左營區大中二路232號"
+        }
+      ]
+    }
+  ]
+}

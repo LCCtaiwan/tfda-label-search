@@ -1,23 +1,24 @@
 {
   "schema_version": 1,
-  "retrieved_at": "2026-11-25T18:58:03.722832+00:00",
+  "retrieved_at": "2026-11-30T20:08:22.436342+00:00",
   "source": {
     "provider": "衛生福利部食品藥物管理署",
     "endpoint": "https://mcp.fda.gov.tw/Serv/Query.asmx/GetDrugDoc",
     "query": {
-      "license": "09000089",
+      "license": "",
       "s_code": "",
-      "startdate": "",
-      "enddate": ""
+      "startdate": "2025/05/07",
+      "enddate": "2025/05/07"
     }
   },
   "document_count": 1,
+  "invalid_xml_chars_removed": 0,
   "documents": [
     {
       "id": "衛署菌疫製字第000089號:5",
       "source_kind": "tfda_structured_insert",
       "license_no": "衛署菌疫製字第000089號",
-      "matched_license_code": "09000089",
+      "matched_license_code": "",
       "matched_nhi_code": "",
       "drug_name_zh": "\"國光\" 明礬沉澱破傷風類毒素",
       "drug_name_en": "TETANUS TOXOID ALUM PRECIPITATED \"KUO KWANG\"",

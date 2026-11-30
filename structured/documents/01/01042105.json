@@ -1,0 +1,365 @@
+{
+  "schema_version": 1,
+  "retrieved_at": "2026-11-30T20:31:18.778943+00:00",
+  "source": {
+    "provider": "衛生福利部食品藥物管理署",
+    "endpoint": "https://mcp.fda.gov.tw/Serv/Query.asmx/GetDrugDoc",
+    "query": {
+      "license": "",
+      "s_code": "",
+      "startdate": "2025/09/18",
+      "enddate": "2025/09/18"
+    }
+  },
+  "document_count": 1,
+  "invalid_xml_chars_removed": 0,
+  "documents": [
+    {
+      "id": "衛署藥製字第042105號:2",
+      "source_kind": "tfda_structured_insert",
+      "license_no": "衛署藥製字第042105號",
+      "matched_license_code": "",
+      "matched_nhi_code": "",
+      "drug_name_zh": "金黴素外用軟膏30 毫克/公克（氯四環素）",
+      "drug_name_en": "AUREOMYCIN OINTMENT 30MG/G (CHLORTETRACYCLINE)",
+      "drug_category": "醫師藥師藥劑生指示藥品",
+      "display_category": "",
+      "version": "2",
+      "approved_at": "2025-09-18",
+      "characteristics": {
+        "html": "<p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">金黴素外用軟膏，以羊毛脂、石蠟為基質，每公克中含有鹽酸氯四環素</span>30<span style=\"font-family:標楷體;\">毫克。金黴素是用途最廣的抗生素之一，為多種革蘭氏陽性菌、革蘭氏陰性菌、以及立克次氏體屬</span> (<span style=\"font-family:標楷體;\">斑疹傷寒病原體</span>)&nbsp;<span style=\"font-family:標楷體;\">、濾過性病毒和類似濾過性病毒的感染，均有效。本軟膏係專供局部外用。</span></p>",
+        "text": "金黴素外用軟膏，以羊毛脂、石蠟為基質，每公克中含有鹽酸氯四環素30毫克。金黴素是用途最廣的抗生素之一，為多種革蘭氏陽性菌、革蘭氏陰性菌、以及立克次氏體屬 (斑疹傷寒病原體) 、濾過性病毒和類似濾過性病毒的感染，均有效。本軟膏係專供局部外用。"
+      },
+      "warning": {
+        "html": "",
+        "text": ""
+      },
+      "sections": [
+        {
+          "id": "1",
+          "parent_id": null,
+          "level": 1,
+          "number": "1",
+          "title": "成分",
+          "title_html": "成分",
+          "path": [
+            "成分"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "1\n成分",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.1",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.1",
+          "title": "有效成分及含量",
+          "title_html": "有效成分及含量",
+          "path": [
+            "成分",
+            "有效成分及含量"
+          ],
+          "content_text": "每公克中含有鹽酸氯四環素30毫克。",
+          "content_html": "<p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\"><strong>每公克中含有鹽酸氯四環素</strong></span><strong>30</strong><span style=\"font-family:標楷體;\"><strong>毫克。</strong></span></p><p style=\"text-align:justify;\">&nbsp;</p>",
+          "search_text": "1.1\n有效成分及含量\n每公克中含有鹽酸氯四環素30毫克。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.2",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.2",
+          "title": "其他成分(賦形劑)",
+          "title_html": "其他成分(賦形劑)",
+          "path": [
+            "成分",
+            "其他成分(賦形劑)"
+          ],
+          "content_text": "Lanolin anhydrous、white petrolatum及mineral oil light。",
+          "content_html": "<p>Lanolin anhydrous<span style=\"font-family:標楷體;\">、</span>white petrolatum<span style=\"font-family:標楷體;\">及</span>mineral oil light<span style=\"font-family:標楷體;\">。</span></p>",
+          "search_text": "1.2\n其他成分(賦形劑)\nLanolin anhydrous、white petrolatum及mineral oil light。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "2",
+          "parent_id": null,
+          "level": 1,
+          "number": "2",
+          "title": "用途(適應症)",
+          "title_html": "用途(適應症)",
+          "path": [
+            "用途(適應症)"
+          ],
+          "content_text": "急救、預防及減緩皮膚刀傷、刮傷、燙傷之感染。",
+          "content_html": "<p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">急救、預防及減緩皮膚刀傷、刮傷、燙傷之感染。</span></p>",
+          "search_text": "2\n用途(適應症)\n急救、預防及減緩皮膚刀傷、刮傷、燙傷之感染。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3",
+          "parent_id": null,
+          "level": 1,
+          "number": "3",
+          "title": "使用上注意事項",
+          "title_html": "使用上注意事項",
+          "path": [
+            "使用上注意事項"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3\n使用上注意事項",
+          "images": [],
+          "style": {
+            "border": true,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.1",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.1",
+          "title": "有下列情形者，請勿使用",
+          "title_html": "有下列情形者，請勿使用",
+          "path": [
+            "使用上注意事項",
+            "有下列情形者，請勿使用"
+          ],
+          "content_text": "曾因本藥成分引起過敏的人。",
+          "content_html": "<ul><li style=\"text-align:justify;\"><span style=\"font-family:標楷體;\"><strong>曾因本藥成分引起過敏的人。</strong></span></li></ul>",
+          "search_text": "3.1\n有下列情形者，請勿使用\n曾因本藥成分引起過敏的人。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.2",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.2",
+          "title": "有下列情形者，使用前請洽醫師診治",
+          "title_html": "有下列情形者，使用前請洽醫師診治",
+          "path": [
+            "使用上注意事項",
+            "有下列情形者，使用前請洽醫師診治"
+          ],
+          "content_text": "使用於大面積之體表或皮膚深部感染。",
+          "content_html": "<ul><li style=\"text-align:justify;\"><span style=\"font-family:標楷體;\"><strong>使用於大面積之體表或皮膚深部感染。</strong></span></li></ul>",
+          "search_text": "3.2\n有下列情形者，使用前請洽醫師診治\n使用於大面積之體表或皮膚深部感染。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.3",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.3",
+          "title": "有下列情形者，使用前請先諮詢醫師藥師藥劑生",
+          "title_html": "有下列情形者，使用前請先諮詢醫師藥師藥劑生",
+          "path": [
+            "使用上注意事項",
+            "有下列情形者，使用前請先諮詢醫師藥師藥劑生"
+          ],
+          "content_text": "兒童、孕婦、可能懷孕婦女及哺乳婦。",
+          "content_html": "<ul><li style=\"text-align:justify;\"><span style=\"font-family:標楷體;\"><strong>兒童、孕婦、可能懷孕婦女及哺乳婦。</strong></span></li></ul>",
+          "search_text": "3.3\n有下列情形者，使用前請先諮詢醫師藥師藥劑生\n兒童、孕婦、可能懷孕婦女及哺乳婦。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.4",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.4",
+          "title": "其他使用上注意事項",
+          "title_html": "其他使用上注意事項",
+          "path": [
+            "使用上注意事項",
+            "其他使用上注意事項"
+          ],
+          "content_text": "為防止兒童誤食請妥善保管。 避免陽光直射，宜保存於陰涼的地方。 勿超過建議使用量。 塗抹本藥後應徹底洗淨雙手後，再戴隱形眼鏡。 本藥限於皮膚外用不得內服，或使用於眼睛內，亦不得使用於眼睛四周或黏膜。 本藥勿使用於大面積之體表(以使用者的兩手掌面積為參考)或皮膚深部感染。 使用後請勿覆蓋，以免增加副作用。 使用抗生素，有時可能導致人體內某些對抗生素無感應性的微生物過分繁殖，故必須隨時注意患者。在治療期間，如果發現新的感染，應採取適當措施。 長期使用本藥，有可能引起繼發性感染(在抵抗力減弱的情形下，被另一種新的病菌感染)。 如果本藥膏沾染衣物，可用市售清潔劑高溫洗滌，即可去除污漬。",
+          "content_html": "<ol><li style=\"text-align:justify;\"><span style=\"font-family:標楷體;\"><strong>為防止兒童誤食請妥善保管。</strong></span></li><li style=\"text-align:justify;\"><span style=\"font-family:標楷體;\"><strong>避免陽光直射，宜保存於陰涼的地方。</strong></span></li><li style=\"text-align:justify;\"><span style=\"font-family:標楷體;\"><strong>勿超過建議使用量。</strong></span></li><li style=\"text-align:justify;\"><span style=\"font-family:標楷體;\"><strong>塗抹本藥後應徹底洗淨雙手後，再戴隱形眼鏡。</strong></span></li><li style=\"text-align:justify;\"><span style=\"font-family:標楷體;\"><strong>本藥限於皮膚外用不得內服，或使用於眼睛內，亦不得使用於眼睛四周或黏膜。</strong></span></li><li style=\"text-align:justify;\"><span style=\"font-family:標楷體;\"><strong>本藥勿使用於大面積之體表</strong></span><strong>(</strong><span style=\"font-family:標楷體;\"><strong>以使用者的兩手掌面積為參考</strong></span><strong>)</strong><span style=\"font-family:標楷體;\"><strong>或皮膚深部感染。</strong></span></li><li style=\"text-align:justify;\"><span style=\"font-family:標楷體;\"><strong>使用後請勿覆蓋，以免增加副作用。</strong></span></li><li style=\"text-align:justify;\"><span style=\"font-family:標楷體;\"><strong>使用抗生素，有時可能導致人體內某些對抗生素無感應性的微生物過分繁殖，故必須隨時注意患者。在治療期間，如果發現新的感染，應採取適當措施。</strong></span></li><li style=\"text-align:justify;\"><span style=\"font-family:標楷體;\"><strong>長期使用本藥，有可能引起繼發性感染</strong></span><strong>(</strong><span style=\"font-family:標楷體;\"><strong>在抵抗力減弱的情形下，被另一種新的病菌感染</strong></span><strong>)</strong><span style=\"font-family:標楷體;\"><strong>。</strong></span></li><li style=\"text-align:justify;\"><span style=\"font-family:標楷體;\"><strong>如果本藥膏沾染衣物，可用市售清潔劑高溫洗滌，即可去除污漬。</strong></span></li></ol>",
+          "search_text": "3.4\n其他使用上注意事項\n為防止兒童誤食請妥善保管。 避免陽光直射，宜保存於陰涼的地方。 勿超過建議使用量。 塗抹本藥後應徹底洗淨雙手後，再戴隱形眼鏡。 本藥限於皮膚外用不得內服，或使用於眼睛內，亦不得使用於眼睛四周或黏膜。 本藥勿使用於大面積之體表(以使用者的兩手掌面積為參考)或皮膚深部感染。 使用後請勿覆蓋，以免增加副作用。 使用抗生素，有時可能導致人體內某些對抗生素無感應性的微生物過分繁殖，故必須隨時注意患者。在治療期間，如果發現新的感染，應採取適當措施。 長期使用本藥，有可能引起繼發性感染(在抵抗力減弱的情形下，被另一種新的病菌感染)。 如果本藥膏沾染衣物，可用市售清潔劑高溫洗滌，即可去除污漬。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "4",
+          "parent_id": null,
+          "level": 1,
+          "number": "4",
+          "title": "用法用量",
+          "title_html": "用法用量",
+          "path": [
+            "用法用量"
+          ],
+          "content_text": "次數 每日2~4次，或依病情需要縮短塗用間隔時間。 方式 塗於患部。遇嚴重或頑強感染須連續使用多日，或同時口服鹽酸氯四環素膠囊以加強治療效果。對輕微感染，在四十八小時內即可見效。",
+          "content_html": "<figure class=\"table\" style=\"width:480.3pt;\"><table><tbody><tr><td style=\"border:1.0pt solid windowtext;padding:0cm 5.4pt;vertical-align:top;width:62.1pt;\"><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\"><strong>次數</strong></span></p></td><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:none;border-right-style:solid;border-top-style:solid;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:418.2pt;\"><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">每日</span>2~4<span style=\"font-family:標楷體;\">次，或依病情需要縮短塗用間隔時間。</span></p></td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:62.1pt;\"><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\"><strong>方式</strong></span></p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:418.2pt;\"><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">塗於患部。遇嚴重或頑強感染須連續使用多日，或同時口服鹽酸氯四環素膠囊以加強治療效果。對輕微感染，在四十八小時內即可見效。</span></p></td></tr></tbody></table></figure>",
+          "search_text": "4\n用法用量\n次數 每日2~4次，或依病情需要縮短塗用間隔時間。 方式 塗於患部。遇嚴重或頑強感染須連續使用多日，或同時口服鹽酸氯四環素膠囊以加強治療效果。對輕微感染，在四十八小時內即可見效。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5",
+          "parent_id": null,
+          "level": 1,
+          "number": "5",
+          "title": "警語",
+          "title_html": "警語",
+          "path": [
+            "警語"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "5\n警語",
+          "images": [],
+          "style": {
+            "border": true,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.1",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.1",
+          "title": "服用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生",
+          "title_html": "服用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生",
+          "path": [
+            "警語",
+            "服用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生"
+          ],
+          "content_text": "部位 副作用 皮膚 過敏性皮膚炎、繼發性感染、固定型藥物疹",
+          "content_html": "<figure class=\"table\" style=\"width:303.1pt;\"><table><tbody><tr><td style=\"border:1.0pt solid windowtext;padding:0cm 5.4pt;vertical-align:top;width:62.1pt;\"><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\"><strong>部位</strong></span></p></td><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:none;border-right-style:solid;border-top-style:solid;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:241.0pt;\"><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\"><strong>副作用</strong></span></p></td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:62.1pt;\"><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\"><strong>皮膚</strong></span></p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:241.0pt;\"><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\"><strong>過敏性皮膚炎、繼發性感染、固定型藥物疹</strong></span></p></td></tr></tbody></table></figure>",
+          "search_text": "5.1\n服用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生\n部位 副作用 皮膚 過敏性皮膚炎、繼發性感染、固定型藥物疹",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.2",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.2",
+          "title": "服用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治",
+          "title_html": "服用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治",
+          "path": [
+            "警語",
+            "服用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治"
+          ],
+          "content_text": "使用後自覺狀況未改善或更惡化。",
+          "content_html": "<ul><li style=\"text-align:justify;\"><span style=\"font-family:標楷體;\"><strong>使用後自覺狀況未改善或更惡化。</strong></span></li></ul>",
+          "search_text": "5.2\n服用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治\n使用後自覺狀況未改善或更惡化。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6",
+          "parent_id": null,
+          "level": 1,
+          "number": "6",
+          "title": "包裝",
+          "title_html": "包裝",
+          "path": [
+            "包裝"
+          ],
+          "content_text": "5公克軟管裝。",
+          "content_html": "<p>5<span style=\"font-family:標楷體;\">公克軟管裝。</span></p>",
+          "search_text": "6\n包裝\n5公克軟管裝。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "7",
+          "parent_id": null,
+          "level": 1,
+          "number": "7",
+          "title": "儲存方式",
+          "title_html": "儲存方式",
+          "path": [
+            "儲存方式"
+          ],
+          "content_text": "貯存於25℃以下。 版本：MoH 20160308-4",
+          "content_html": "<p><span style=\"font-family:標楷體;\">貯存於</span>25℃<span style=\"font-family:標楷體;\">以下。</span></p><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\"><strong>版本：</strong></span>MoH 20160308-4</p>",
+          "search_text": "7\n儲存方式\n貯存於25℃以下。 版本：MoH 20160308-4",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        }
+      ],
+      "full_text": "金黴素外用軟膏，以羊毛脂、石蠟為基質，每公克中含有鹽酸氯四環素30毫克。金黴素是用途最廣的抗生素之一，為多種革蘭氏陽性菌、革蘭氏陰性菌、以及立克次氏體屬 (斑疹傷寒病原體) 、濾過性病毒和類似濾過性病毒的感染，均有效。本軟膏係專供局部外用。\n1\n成分\n1.1\n有效成分及含量\n每公克中含有鹽酸氯四環素30毫克。\n1.2\n其他成分(賦形劑)\nLanolin anhydrous、white petrolatum及mineral oil light。\n2\n用途(適應症)\n急救、預防及減緩皮膚刀傷、刮傷、燙傷之感染。\n3\n使用上注意事項\n3.1\n有下列情形者，請勿使用\n曾因本藥成分引起過敏的人。\n3.2\n有下列情形者，使用前請洽醫師診治\n使用於大面積之體表或皮膚深部感染。\n3.3\n有下列情形者，使用前請先諮詢醫師藥師藥劑生\n兒童、孕婦、可能懷孕婦女及哺乳婦。\n3.4\n其他使用上注意事項\n為防止兒童誤食請妥善保管。 避免陽光直射，宜保存於陰涼的地方。 勿超過建議使用量。 塗抹本藥後應徹底洗淨雙手後，再戴隱形眼鏡。 本藥限於皮膚外用不得內服，或使用於眼睛內，亦不得使用於眼睛四周或黏膜。 本藥勿使用於大面積之體表(以使用者的兩手掌面積為參考)或皮膚深部感染。 使用後請勿覆蓋，以免增加副作用。 使用抗生素，有時可能導致人體內某些對抗生素無感應性的微生物過分繁殖，故必須隨時注意患者。在治療期間，如果發現新的感染，應採取適當措施。 長期使用本藥，有可能引起繼發性感染(在抵抗力減弱的情形下，被另一種新的病菌感染)。 如果本藥膏沾染衣物，可用市售清潔劑高溫洗滌，即可去除污漬。\n4\n用法用量\n次數 每日2~4次，或依病情需要縮短塗用間隔時間。 方式 塗於患部。遇嚴重或頑強感染須連續使用多日，或同時口服鹽酸氯四環素膠囊以加強治療效果。對輕微感染，在四十八小時內即可見效。\n5\n警語\n5.1\n服用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生\n部位 副作用 皮膚 過敏性皮膚炎、繼發性感染、固定型藥物疹\n5.2\n服用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治\n使用後自覺狀況未改善或更惡化。\n6\n包裝\n5公克軟管裝。\n7\n儲存方式\n貯存於25℃以下。 版本：MoH 20160308-4",
+      "main_factories": [
+        {
+          "number": "1",
+          "name": "聯亞藥業股份有限公司新竹廠",
+          "address": "新竹縣湖口鄉中興村光復北路45號"
+        }
+      ],
+      "sub_factories": [],
+      "companies": [
+        {
+          "number": "1",
+          "name": "輝瑞大藥廠股份有限公司",
+          "address": "台北市信義區松仁路100號42、43樓"
+        }
+      ]
+    }
+  ]
+}

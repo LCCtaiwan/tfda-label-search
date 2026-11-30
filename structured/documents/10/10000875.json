@@ -1,23 +1,24 @@
 {
   "schema_version": 1,
-  "retrieved_at": "2026-11-25T19:00:17.347909+00:00",
+  "retrieved_at": "2026-11-30T20:19:37.142919+00:00",
   "source": {
     "provider": "衛生福利部食品藥物管理署",
     "endpoint": "https://mcp.fda.gov.tw/Serv/Query.asmx/GetDrugDoc",
     "query": {
-      "license": "10000875",
+      "license": "",
       "s_code": "",
-      "startdate": "",
-      "enddate": ""
+      "startdate": "2025/07/25",
+      "enddate": "2025/07/25"
     }
   },
   "document_count": 1,
+  "invalid_xml_chars_removed": 0,
   "documents": [
     {
       "id": "衛署菌疫輸字第000875號:2",
       "source_kind": "tfda_structured_insert",
       "license_no": "衛署菌疫輸字第000875號",
-      "matched_license_code": "10000875",
+      "matched_license_code": "",
       "matched_nhi_code": "",
       "drug_name_zh": "容可曼針筒裝注射劑 5000 國際單位",
       "drug_name_en": "Recormon solution for injection in pre-filled syringe 5000IU",

@@ -1,0 +1,625 @@
+{
+  "schema_version": 1,
+  "retrieved_at": "2026-11-30T19:36:45.075861+00:00",
+  "source": {
+    "provider": "衛生福利部食品藥物管理署",
+    "endpoint": "https://mcp.fda.gov.tw/Serv/Query.asmx/GetDrugDoc",
+    "query": {
+      "license": "",
+      "s_code": "",
+      "startdate": "2024/08/27",
+      "enddate": "2024/08/27"
+    }
+  },
+  "document_count": 1,
+  "invalid_xml_chars_removed": 0,
+  "documents": [
+    {
+      "id": "衛部成製字第017229號:2",
+      "source_kind": "tfda_structured_insert",
+      "license_no": "衛部成製字第017229號",
+      "matched_license_code": "",
+      "matched_nhi_code": "",
+      "drug_name_zh": "”仙台”潔競殺菌消毒液",
+      "drug_name_en": "Jie Jing Sterilizing liquid \"Sentai\"",
+      "drug_category": "乙類成藥",
+      "display_category": "",
+      "version": "2",
+      "approved_at": "2024-08-27",
+      "characteristics": {
+        "html": "<p><span style=\"color:black;\">【產品說明】</span></p><p><span style=\"color:black;\">1.免用水即可瞬間揮別90%以上手部、醫療及食品器械有害之細菌，溫和不殘留。</span></p><p><span style=\"color:black;\">2.可用於用餐前後、戶外活動、餵食嬰幼兒前、搭乘交通工具、進出醫院診所以及如廁前後，以防手部細菌感染。</span></p><p><span style=\"color:black;\">3.雙手沖洗後，再搭配使用，效果更佳。</span></p><p><span style=\"color:black;\">4.可有效減少汗水，避免汗味，保持身體乾爽。</span></p>",
+        "text": "【產品說明】 1.免用水即可瞬間揮別90%以上手部、醫療及食品器械有害之細菌，溫和不殘留。 2.可用於用餐前後、戶外活動、餵食嬰幼兒前、搭乘交通工具、進出醫院診所以及如廁前後，以防手部細菌感染。 3.雙手沖洗後，再搭配使用，效果更佳。 4.可有效減少汗水，避免汗味，保持身體乾爽。"
+      },
+      "warning": {
+        "html": "",
+        "text": ""
+      },
+      "sections": [
+        {
+          "id": "1",
+          "parent_id": null,
+          "level": 1,
+          "number": "1",
+          "title": "成分",
+          "title_html": "成分",
+          "path": [
+            "成分"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "1\n成分",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.1",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.1",
+          "title": "有效成分及含量",
+          "title_html": "有效成分及含量",
+          "path": [
+            "成分",
+            "有效成分及含量"
+          ],
+          "content_text": "Each ml contains : Ethyl Alcohol 95%........0.79ml (equivalent to Ethanol…0.75ml)",
+          "content_html": "<p>Each ml contains :<br>Ethyl Alcohol 95%........0.79ml<br>(equivalent to Ethanol…0.75ml)</p>",
+          "search_text": "1.1\n有效成分及含量\nEach ml contains : Ethyl Alcohol 95%........0.79ml (equivalent to Ethanol…0.75ml)",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.2",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.2",
+          "title": "其他成分(賦形劑)",
+          "title_html": "其他成分(賦形劑)",
+          "path": [
+            "成分",
+            "其他成分(賦形劑)"
+          ],
+          "content_text": "Purified Water",
+          "content_html": "<p>Purified Water</p>",
+          "search_text": "1.2\n其他成分(賦形劑)\nPurified Water",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "2",
+          "parent_id": null,
+          "level": 1,
+          "number": "2",
+          "title": "用途(適應症)",
+          "title_html": "用途(適應症)",
+          "path": [
+            "用途(適應症)"
+          ],
+          "content_text": "肌膚及手部清潔、消毒、抗菌。",
+          "content_html": "<p>肌膚及手部清潔、消毒、抗菌。</p>",
+          "search_text": "2\n用途(適應症)\n肌膚及手部清潔、消毒、抗菌。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3",
+          "parent_id": null,
+          "level": 1,
+          "number": "3",
+          "title": "使用上注意事項",
+          "title_html": "使用上注意事項",
+          "path": [
+            "使用上注意事項"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3\n使用上注意事項",
+          "images": [],
+          "style": {
+            "border": true,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.1",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.1",
+          "title": "有下列情形者，請勿使用",
+          "title_html": "有下列情形者，請勿使用",
+          "path": [
+            "使用上注意事項",
+            "有下列情形者，請勿使用"
+          ],
+          "content_text": "曾因本成分引起過敏的人。",
+          "content_html": "<p>曾因本成分引起過敏的人。</p>",
+          "search_text": "3.1\n有下列情形者，請勿使用\n曾因本成分引起過敏的人。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.2",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.2",
+          "title": "有下列情形者，使用前請洽醫師診治",
+          "title_html": "有下列情形者，使用前請洽醫師診治",
+          "path": [
+            "使用上注意事項",
+            "有下列情形者，使用前請洽醫師診治"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.2\n有下列情形者，使用前請洽醫師診治",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.3",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.3",
+          "title": "有下列情形者，使用前請先諮詢醫師藥師藥劑生",
+          "title_html": "有下列情形者，使用前請先諮詢醫師藥師藥劑生",
+          "path": [
+            "使用上注意事項",
+            "有下列情形者，使用前請先諮詢醫師藥師藥劑生"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.3\n有下列情形者，使用前請先諮詢醫師藥師藥劑生",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.4",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.2",
+          "title": "其他使用上注意事項",
+          "title_html": "其他使用上注意事項",
+          "path": [
+            "使用上注意事項",
+            "其他使用上注意事項"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.2\n其他使用上注意事項",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.2.1",
+          "parent_id": "3.4",
+          "level": 3,
+          "number": "3.2.1",
+          "title": "避免陽光直射。",
+          "title_html": "避免陽光直射。",
+          "path": [
+            "使用上注意事項",
+            "其他使用上注意事項",
+            "避免陽光直射。"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.2.1\n避免陽光直射。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.2.2",
+          "parent_id": "3.4",
+          "level": 3,
+          "number": "3.2.2",
+          "title": "含高濃度酒精，請遠離火源。",
+          "title_html": "含高濃度酒精，請遠離火源。",
+          "path": [
+            "使用上注意事項",
+            "其他使用上注意事項",
+            "含高濃度酒精，請遠離火源。"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.2.2\n含高濃度酒精，請遠離火源。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.2.3",
+          "parent_id": "3.4",
+          "level": 3,
+          "number": "3.2.3",
+          "title": "使用時請避開眼睛。",
+          "title_html": "使用時請避開眼睛。",
+          "path": [
+            "使用上注意事項",
+            "其他使用上注意事項",
+            "使用時請避開眼睛。"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.2.3\n使用時請避開眼睛。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.2.4",
+          "parent_id": "3.4",
+          "level": 3,
+          "number": "3.2.4",
+          "title": "有傷口處之手指、皮膚、嘴唇等黏膜部位，使用時出現紅腫或搔癢等異常，或過敏、刺激時請停止使用。",
+          "title_html": "有傷口處之手指、皮膚、嘴唇等黏膜部位，使用時出現紅腫或搔癢等異常，或過敏、刺激時請停止使用。",
+          "path": [
+            "使用上注意事項",
+            "其他使用上注意事項",
+            "有傷口處之手指、皮膚、嘴唇等黏膜部位，使用時出現紅腫或搔癢等異常，或過敏、刺激時請停止使用。"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.2.4\n有傷口處之手指、皮膚、嘴唇等黏膜部位，使用時出現紅腫或搔癢等異常，或過敏、刺激時請停止使用。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.2.5",
+          "parent_id": "3.4",
+          "level": 3,
+          "number": "3.2.5",
+          "title": "為防止兒童誤食，請妥善保管。",
+          "title_html": "為防止兒童誤食，請妥善保管。",
+          "path": [
+            "使用上注意事項",
+            "其他使用上注意事項",
+            "為防止兒童誤食，請妥善保管。"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.2.5\n為防止兒童誤食，請妥善保管。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.2.6",
+          "parent_id": "3.4",
+          "level": 3,
+          "number": "3.2.6",
+          "title": "不可内服。",
+          "title_html": "不可内服。",
+          "path": [
+            "使用上注意事項",
+            "其他使用上注意事項",
+            "不可内服。"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.2.6\n不可内服。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.2.7",
+          "parent_id": "3.4",
+          "level": 3,
+          "number": "3.2.7",
+          "title": "危害成分：乙醇。",
+          "title_html": "危害成分：乙醇。",
+          "path": [
+            "使用上注意事項",
+            "其他使用上注意事項",
+            "危害成分：乙醇。"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.2.7\n危害成分：乙醇。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.2.8",
+          "parent_id": "3.4",
+          "level": 3,
+          "number": "3.2.8",
+          "title": "危害警告訊息：造成嚴重眼睛剌激、高度易燃和蒸氣。",
+          "title_html": "危害警告訊息：造成嚴重眼睛剌激、高度易燃和蒸氣。",
+          "path": [
+            "使用上注意事項",
+            "其他使用上注意事項",
+            "危害警告訊息：造成嚴重眼睛剌激、高度易燃和蒸氣。"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.2.8\n危害警告訊息：造成嚴重眼睛剌激、高度易燃和蒸氣。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.2.9",
+          "parent_id": "3.4",
+          "level": 3,
+          "number": "3.2.9",
+          "title": "危害防範措施：緊蓋容器、戴眼罩/護面罩、遠離引火源一禁止吸菸、若與眼睛接觸，立刻以大量的水洗滌後洽詢醫療。",
+          "title_html": "危害防範措施：緊蓋容器、戴眼罩/護面罩、遠離引火源一禁止吸菸、若與眼睛接觸，立刻以大量的水洗滌後洽詢醫療。",
+          "path": [
+            "使用上注意事項",
+            "其他使用上注意事項",
+            "危害防範措施：緊蓋容器、戴眼罩/護面罩、遠離引火源一禁止吸菸、若與眼睛接觸，立刻以大量的水洗滌後洽詢醫療。"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.2.9\n危害防範措施：緊蓋容器、戴眼罩/護面罩、遠離引火源一禁止吸菸、若與眼睛接觸，立刻以大量的水洗滌後洽詢醫療。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "4",
+          "parent_id": null,
+          "level": 1,
+          "number": "4",
+          "title": "用法用量",
+          "title_html": "用法用量",
+          "path": [
+            "用法用量"
+          ],
+          "content_text": "用量 用法 取適量 (約1ml) 1.直接於手中搓揉至乾即可達到清潔效果。 2.若有明顯汙垢，可用紙巾沾取適量本品擦拭。",
+          "content_html": "<figure class=\"table\" style=\"height:auto !important;width:256.933px;\"><table style=\"background-color:transparent;\"><thead><tr><th style=\"background-color:white;border:1pt solid black;height:20.1pt;padding:0cm 0.5pt;vertical-align:bottom;width:43.6pt;\"><p style=\"margin-left:!important;\">用量</p></th><th style=\"background-color:white;border-bottom-style:solid;border-color:black;border-left-style:none;border-right-style:solid;border-top-style:solid;border-width:1pt;height:20.1pt;padding:0cm 0.5pt;vertical-align:bottom;width:148.3pt;\"><p style=\"margin-left:!important;\">用法</p></th></tr></thead><tbody><tr><td style=\"background-color:white;border-bottom-style:solid;border-color:black;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1pt;height:91.45pt;padding:0cm 0.5pt;width:43.6pt;\"><p>取適量</p><p>(約1ml)</p></td><td style=\"background-color:white;border-bottom:1pt solid black;border-left-style:none;border-right:1pt solid black;border-top-style:none;height:91.45pt;padding:0cm 0.5pt;vertical-align:top;width:148.3pt;\"><p style=\"margin-left:!important;\">1.直接於手中搓揉至乾即可達到清潔效果。</p><p>2.若有明顯汙垢，可用紙巾沾取適量本品擦拭。</p></td></tr></tbody></table></figure>",
+          "search_text": "4\n用法用量\n用量 用法 取適量 (約1ml) 1.直接於手中搓揉至乾即可達到清潔效果。 2.若有明顯汙垢，可用紙巾沾取適量本品擦拭。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5",
+          "parent_id": null,
+          "level": 1,
+          "number": "5",
+          "title": "警語",
+          "title_html": "警語",
+          "path": [
+            "警語"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "5\n警語",
+          "images": [],
+          "style": {
+            "border": true,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.1",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.1",
+          "title": "服用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生",
+          "title_html": "服用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生",
+          "path": [
+            "警語",
+            "服用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "5.1\n服用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.2",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.1",
+          "title": "服用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治",
+          "title_html": "服用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治",
+          "path": [
+            "警語",
+            "服用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "5.1\n服用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.1.1",
+          "parent_id": "5.2",
+          "level": 3,
+          "number": "5.1.1",
+          "title": "出現皮膚過敏或其他不適情況發生。",
+          "title_html": "出現皮膚過敏或其他不適情況發生。",
+          "path": [
+            "警語",
+            "服用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治",
+            "出現皮膚過敏或其他不適情況發生。"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "5.1.1\n出現皮膚過敏或其他不適情況發生。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6",
+          "parent_id": null,
+          "level": 1,
+          "number": "6",
+          "title": "包裝",
+          "title_html": "包裝",
+          "path": [
+            "包裝"
+          ],
+          "content_text": "500毫升HDPE塑膠瓶裝。",
+          "content_html": "<p>500毫升HDPE塑膠瓶裝。</p>",
+          "search_text": "6\n包裝\n500毫升HDPE塑膠瓶裝。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "7",
+          "parent_id": null,
+          "level": 1,
+          "number": "7",
+          "title": "儲存方式",
+          "title_html": "儲存方式",
+          "path": [
+            "儲存方式"
+          ],
+          "content_text": "置於通風良好處，儲存於25℃以下。",
+          "content_html": "<p>置於通風良好處，儲存於25℃以下。</p>",
+          "search_text": "7\n儲存方式\n置於通風良好處，儲存於25℃以下。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "8",
+          "parent_id": null,
+          "level": 1,
+          "number": "8",
+          "title": "類別",
+          "title_html": "類別",
+          "path": [
+            "類別"
+          ],
+          "content_text": "乙類成藥",
+          "content_html": "<p>乙類成藥</p>",
+          "search_text": "8\n類別\n乙類成藥",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "9",
+          "parent_id": null,
+          "level": 1,
+          "number": "9",
+          "title": "不得使用族群",
+          "title_html": "不得使用族群",
+          "path": [
+            "不得使用族群"
+          ],
+          "content_text": "曾因本成分引起過敏的人",
+          "content_html": "<p>曾因本成分引起過敏的人</p>",
+          "search_text": "9\n不得使用族群\n曾因本成分引起過敏的人",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        }
+      ],
+      "full_text": "【產品說明】 1.免用水即可瞬間揮別90%以上手部、醫療及食品器械有害之細菌，溫和不殘留。 2.可用於用餐前後、戶外活動、餵食嬰幼兒前、搭乘交通工具、進出醫院診所以及如廁前後，以防手部細菌感染。 3.雙手沖洗後，再搭配使用，效果更佳。 4.可有效減少汗水，避免汗味，保持身體乾爽。\n1\n成分\n1.1\n有效成分及含量\nEach ml contains : Ethyl Alcohol 95%........0.79ml (equivalent to Ethanol…0.75ml)\n1.2\n其他成分(賦形劑)\nPurified Water\n2\n用途(適應症)\n肌膚及手部清潔、消毒、抗菌。\n3\n使用上注意事項\n3.1\n有下列情形者，請勿使用\n曾因本成分引起過敏的人。\n3.2\n有下列情形者，使用前請洽醫師診治\n3.3\n有下列情形者，使用前請先諮詢醫師藥師藥劑生\n3.2\n其他使用上注意事項\n3.2.1\n避免陽光直射。\n3.2.2\n含高濃度酒精，請遠離火源。\n3.2.3\n使用時請避開眼睛。\n3.2.4\n有傷口處之手指、皮膚、嘴唇等黏膜部位，使用時出現紅腫或搔癢等異常，或過敏、刺激時請停止使用。\n3.2.5\n為防止兒童誤食，請妥善保管。\n3.2.6\n不可内服。\n3.2.7\n危害成分：乙醇。\n3.2.8\n危害警告訊息：造成嚴重眼睛剌激、高度易燃和蒸氣。\n3.2.9\n危害防範措施：緊蓋容器、戴眼罩/護面罩、遠離引火源一禁止吸菸、若與眼睛接觸，立刻以大量的水洗滌後洽詢醫療。\n4\n用法用量\n用量 用法 取適量 (約1ml) 1.直接於手中搓揉至乾即可達到清潔效果。 2.若有明顯汙垢，可用紙巾沾取適量本品擦拭。\n5\n警語\n5.1\n服用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生\n5.1\n服用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治\n5.1.1\n出現皮膚過敏或其他不適情況發生。\n6\n包裝\n500毫升HDPE塑膠瓶裝。\n7\n儲存方式\n置於通風良好處，儲存於25℃以下。\n8\n類別\n乙類成藥\n9\n不得使用族群\n曾因本成分引起過敏的人",
+      "main_factories": [
+        {
+          "number": "1",
+          "name": "仙台藥品工業股份有限公司",
+          "address": "台南市新營區嘉芳里新工路35號A棟、35之1號"
+        }
+      ],
+      "sub_factories": [],
+      "companies": [
+        {
+          "number": "1",
+          "name": "仙台藥品工業股份有限公司",
+          "address": "台南市新營區嘉芳里新工路35號A棟、35之1號"
+        }
+      ]
+    }
+  ]
+}

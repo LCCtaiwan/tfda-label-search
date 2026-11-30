@@ -1,0 +1,736 @@
+{
+  "schema_version": 1,
+  "retrieved_at": "2026-11-30T19:58:30.854418+00:00",
+  "source": {
+    "provider": "衛生福利部食品藥物管理署",
+    "endpoint": "https://mcp.fda.gov.tw/Serv/Query.asmx/GetDrugDoc",
+    "query": {
+      "license": "",
+      "s_code": "",
+      "startdate": "2025/02/20",
+      "enddate": "2025/02/20"
+    }
+  },
+  "document_count": 1,
+  "invalid_xml_chars_removed": 0,
+  "documents": [
+    {
+      "id": "衛署藥製字第039712號:3",
+      "source_kind": "tfda_structured_insert",
+      "license_no": "衛署藥製字第039712號",
+      "matched_license_code": "",
+      "matched_nhi_code": "",
+      "drug_name_zh": "均隆驅風油消炎鎮痛水性貼布（可多普洛菲）",
+      "drug_name_en": "KWAN LOONG MEDICATED OIL PAIN RELIEVING PATCH (KETOPROFEN)",
+      "drug_category": "醫師藥師藥劑生指示藥品",
+      "display_category": "",
+      "version": "3",
+      "approved_at": "2025-02-20",
+      "characteristics": {
+        "html": "<p style=\"text-align:justify;\">本劑含非類固醇之鎮痛消炎劑Ketoprofen，可解除多種肌肉及骨骼系統所引起的疼痛及腫脹。使用時本劑貼在患處，可直接由皮膚滲透進入肌肉、骨骼、關節等處而有療效</p><p style=\"text-align:justify;\">&nbsp;</p>",
+        "text": "本劑含非類固醇之鎮痛消炎劑Ketoprofen，可解除多種肌肉及骨骼系統所引起的疼痛及腫脹。使用時本劑貼在患處，可直接由皮膚滲透進入肌肉、骨骼、關節等處而有療效"
+      },
+      "warning": {
+        "html": "",
+        "text": ""
+      },
+      "sections": [
+        {
+          "id": "1",
+          "parent_id": null,
+          "level": 1,
+          "number": "1",
+          "title": "成分",
+          "title_html": "成分",
+          "path": [
+            "成分"
+          ],
+          "content_text": "每14g (10cm×14cm)中含有",
+          "content_html": "<p>每14g (10cm×14cm)中含有</p>",
+          "search_text": "1\n成分\n每14g (10cm×14cm)中含有",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.1",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.1",
+          "title": "有效成分及含量",
+          "title_html": "有效成分及含量",
+          "path": [
+            "成分",
+            "有效成分及含量"
+          ],
+          "content_text": "Ketoprofen ………………….…………………….…………………….……………… 30 mg",
+          "content_html": "<p>Ketoprofen ………………….…………………….…………………….……………… 30 mg</p>",
+          "search_text": "1.1\n有效成分及含量\nKetoprofen ………………….…………………….…………………….……………… 30 mg",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.2",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.2",
+          "title": "其他成分(賦形劑)",
+          "title_html": "其他成分(賦形劑)",
+          "path": [
+            "成分",
+            "其他成分(賦形劑)"
+          ],
+          "content_text": "Purified Water、Glycerin、PVA Solution、Sorbitol Solution、Sodium Polyacrylate、Kaolin、Nikasol TS-620、Carboxymethylcellulose Sodium、L-Menthol、Sodium Polyacrylate Starch、Ethanol、Tween 80、Nonion OP-80R、Isopropyl Myristate、Titanium Dioxide、Tartaric Acid、Aerosil 200",
+          "content_html": "<p>Purified Water<span style=\"font-family:標楷體;\">、</span>Glycerin<span style=\"font-family:標楷體;\">、</span>PVA Solution<span style=\"font-family:標楷體;\">、</span>Sorbitol Solution<span style=\"font-family:標楷體;\">、</span>Sodium Polyacrylate<span style=\"font-family:標楷體;\">、</span>Kaolin<span style=\"font-family:標楷體;\">、</span>Nikasol TS-620<span style=\"font-family:標楷體;\">、</span>Carboxymethylcellulose Sodium<span style=\"font-family:標楷體;\">、</span>L-Menthol<span style=\"font-family:標楷體;\">、</span>Sodium Polyacrylate Starch<span style=\"font-family:標楷體;\">、</span>Ethanol<span style=\"font-family:標楷體;\">、</span>Tween 80<span style=\"font-family:標楷體;\">、</span>Nonion OP-80R<span style=\"font-family:標楷體;\">、</span>Isopropyl Myristate<span style=\"font-family:標楷體;\">、</span>Titanium Dioxide<span style=\"font-family:標楷體;\">、</span>Tartaric Acid<span style=\"font-family:標楷體;\">、</span>Aerosil 200</p>",
+          "search_text": "1.2\n其他成分(賦形劑)\nPurified Water、Glycerin、PVA Solution、Sorbitol Solution、Sodium Polyacrylate、Kaolin、Nikasol TS-620、Carboxymethylcellulose Sodium、L-Menthol、Sodium Polyacrylate Starch、Ethanol、Tween 80、Nonion OP-80R、Isopropyl Myristate、Titanium Dioxide、Tartaric Acid、Aerosil 200",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "2",
+          "parent_id": null,
+          "level": 1,
+          "number": "2",
+          "title": "用途(適應症)",
+          "title_html": "用途(適應症)",
+          "path": [
+            "用途(適應症)"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "2\n用途(適應症)",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "section-5",
+          "parent_id": "2",
+          "level": 2,
+          "number": "",
+          "title": "變形性關節炎、肩關節周圍炎、腱鞘炎、腱周圍炎、上腕骨上髁炎、筋肉痛、外傷之腫脹疼痛等上述疾患及症狀之鎮痛消炎",
+          "title_html": "變形性關節炎、肩關節周圍炎、腱鞘炎、腱周圍炎、上腕骨上髁炎、筋肉痛、外傷之腫脹疼痛等上述疾患及症狀之鎮痛消炎",
+          "path": [
+            "用途(適應症)",
+            "變形性關節炎、肩關節周圍炎、腱鞘炎、腱周圍炎、上腕骨上髁炎、筋肉痛、外傷之腫脹疼痛等上述疾患及症狀之鎮痛消炎"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "變形性關節炎、肩關節周圍炎、腱鞘炎、腱周圍炎、上腕骨上髁炎、筋肉痛、外傷之腫脹疼痛等上述疾患及症狀之鎮痛消炎",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3",
+          "parent_id": null,
+          "level": 1,
+          "number": "3",
+          "title": "使用上注意事項",
+          "title_html": "使用上注意事項",
+          "path": [
+            "使用上注意事項"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3\n使用上注意事項",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": true
+          }
+        },
+        {
+          "id": "3.1",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.1",
+          "title": "有下列情形者，請勿使用",
+          "title_html": "有下列情形者，請勿使用",
+          "path": [
+            "使用上注意事項",
+            "有下列情形者，請勿使用"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.1\n有下列情形者，請勿使用",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "section-8",
+          "parent_id": "3.1",
+          "level": 3,
+          "number": "",
+          "title": "曾因本藥成份引起過敏的人",
+          "title_html": "曾因本藥成份引起過敏的人",
+          "path": [
+            "使用上注意事項",
+            "有下列情形者，請勿使用",
+            "曾因本藥成份引起過敏的人"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "曾因本藥成份引起過敏的人",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.2",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.2",
+          "title": "有下列情形者，使用前請洽醫師診治",
+          "title_html": "有下列情形者，使用前請洽醫師診治",
+          "path": [
+            "使用上注意事項",
+            "有下列情形者，使用前請洽醫師診治"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.2\n有下列情形者，使用前請洽醫師診治",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "section-10",
+          "parent_id": "3.2",
+          "level": 3,
+          "number": "",
+          "title": "懷孕20週以上之孕婦(請參見【警語】)",
+          "title_html": "懷孕20週以上之孕婦(請參見【警語】)",
+          "path": [
+            "使用上注意事項",
+            "有下列情形者，使用前請洽醫師診治",
+            "懷孕20週以上之孕婦(請參見【警語】)"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "懷孕20週以上之孕婦(請參見【警語】)",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.3",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.3",
+          "title": "有下列情形者，使用前請先諮詢醫師藥師藥劑生",
+          "title_html": "有下列情形者，使用前請先諮詢醫師藥師藥劑生",
+          "path": [
+            "使用上注意事項",
+            "有下列情形者，使用前請先諮詢醫師藥師藥劑生"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.3\n有下列情形者，使用前請先諮詢醫師藥師藥劑生",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "a.",
+          "parent_id": "3.3",
+          "level": 3,
+          "number": "a.",
+          "title": "孕婦、可能懷孕婦女及哺乳婦",
+          "title_html": "孕婦、可能懷孕婦女及哺乳婦",
+          "path": [
+            "使用上注意事項",
+            "有下列情形者，使用前請先諮詢醫師藥師藥劑生",
+            "孕婦、可能懷孕婦女及哺乳婦"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "a.\n孕婦、可能懷孕婦女及哺乳婦",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "b.",
+          "parent_id": "3.3",
+          "level": 3,
+          "number": "b.",
+          "title": "2歲以下兒童",
+          "title_html": "2歲以下兒童",
+          "path": [
+            "使用上注意事項",
+            "有下列情形者，使用前請先諮詢醫師藥師藥劑生",
+            "2歲以下兒童"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "b.\n2歲以下兒童",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "c.",
+          "parent_id": "3.3",
+          "level": 3,
+          "number": "c.",
+          "title": "曾對藥品或化妝品有過敏症狀(皮膚起疹子、紅斑、搔癢等)",
+          "title_html": "曾對藥品或化妝品有過敏症狀(皮膚起疹子、紅斑、搔癢等)",
+          "path": [
+            "使用上注意事項",
+            "有下列情形者，使用前請先諮詢醫師藥師藥劑生",
+            "曾對藥品或化妝品有過敏症狀(皮膚起疹子、紅斑、搔癢等)"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "c.\n曾對藥品或化妝品有過敏症狀(皮膚起疹子、紅斑、搔癢等)",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "d",
+          "parent_id": "3.3",
+          "level": 3,
+          "number": "d",
+          "title": "懷孕未滿20週之孕婦及可能懷孕婦女(請參見【警語】)",
+          "title_html": "懷孕未滿20週之孕婦及可能懷孕婦女(請參見【警語】)",
+          "path": [
+            "使用上注意事項",
+            "有下列情形者，使用前請先諮詢醫師藥師藥劑生",
+            "懷孕未滿20週之孕婦及可能懷孕婦女(請參見【警語】)"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "d\n懷孕未滿20週之孕婦及可能懷孕婦女(請參見【警語】)",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.4",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.4",
+          "title": "其他使用上注意事項",
+          "title_html": "其他使用上注意事項",
+          "path": [
+            "使用上注意事項",
+            "其他使用上注意事項"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.4\n其他使用上注意事項",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "a.",
+          "parent_id": "3.4",
+          "level": 3,
+          "number": "a.",
+          "title": "請勿用於眼睛四周有黏膜的地方(如眼睛、生殖道)、出現紅疹或有搔癢的地方、傷口處",
+          "title_html": "請勿用於眼睛四周有黏膜的地方(如眼睛、生殖道)、出現紅疹或有搔癢的地方、傷口處",
+          "path": [
+            "使用上注意事項",
+            "其他使用上注意事項",
+            "請勿用於眼睛四周有黏膜的地方(如眼睛、生殖道)、出現紅疹或有搔癢的地方、傷口處"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "a.\n請勿用於眼睛四周有黏膜的地方(如眼睛、生殖道)、出現紅疹或有搔癢的地方、傷口處",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "b.",
+          "parent_id": "3.4",
+          "level": 3,
+          "number": "b.",
+          "title": "嚴守使用方法",
+          "title_html": "嚴守使用方法",
+          "path": [
+            "使用上注意事項",
+            "其他使用上注意事項",
+            "嚴守使用方法"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "b.\n嚴守使用方法",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "c.",
+          "parent_id": "3.4",
+          "level": 3,
+          "number": "c.",
+          "title": "本藥品必須置於兒童(12歲以下)拿不到的地方",
+          "title_html": "本藥品必須置於兒童(12歲以下)拿不到的地方",
+          "path": [
+            "使用上注意事項",
+            "其他使用上注意事項",
+            "本藥品必須置於兒童(12歲以下)拿不到的地方"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "c.\n本藥品必須置於兒童(12歲以下)拿不到的地方",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "d.",
+          "parent_id": "3.4",
+          "level": 3,
+          "number": "d.",
+          "title": "兒童(12歲以下)必須在成人的協助下使用",
+          "title_html": "兒童(12歲以下)必須在成人的協助下使用",
+          "path": [
+            "使用上注意事項",
+            "其他使用上注意事項",
+            "兒童(12歲以下)必須在成人的協助下使用"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "d.\n兒童(12歲以下)必須在成人的協助下使用",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "e.",
+          "parent_id": "3.4",
+          "level": 3,
+          "number": "e.",
+          "title": "為了確保品質，未使用之貼片應置於袋內，並將拉鍊密閉",
+          "title_html": "為了確保品質，未使用之貼片應置於袋內，並將拉鍊密閉",
+          "path": [
+            "使用上注意事項",
+            "其他使用上注意事項",
+            "為了確保品質，未使用之貼片應置於袋內，並將拉鍊密閉"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "e.\n為了確保品質，未使用之貼片應置於袋內，並將拉鍊密閉",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "f.",
+          "parent_id": "3.4",
+          "level": 3,
+          "number": "f.",
+          "title": "避免陽光直射，保存在室內乾燥的地方",
+          "title_html": "避免陽光直射，保存在室內乾燥的地方",
+          "path": [
+            "使用上注意事項",
+            "其他使用上注意事項",
+            "避免陽光直射，保存在室內乾燥的地方"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "f.\n避免陽光直射，保存在室內乾燥的地方",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "4",
+          "parent_id": null,
+          "level": 1,
+          "number": "4",
+          "title": "用法用量",
+          "title_html": "用法用量",
+          "path": [
+            "用法用量"
+          ],
+          "content_text": "用法 用量 切割成適當大小，剝去表面薄紙貼於患部使用 流汗時，請先將患部擦乾，再貼上 於關節等易脫落之部位，可用黏著性膠帶或伸縮繃帶固定 依患部情況給予適當增減使用，次數通常一日1次。 貼於患部，慢性疾患或疼痛嚴重的人可一日換貼2~3次",
+          "content_html": "<p style=\"text-align:center;\">&nbsp;</p><figure class=\"table\"><table style=\"border-style:solid;\"><tbody><tr><td style=\"border:1.0pt solid Grey;height:13.55pt;padding:0cm 5.4pt;vertical-align:top;width:218.05pt;\"><p style=\"margin-left:0cm;\">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 用法</p></td><td style=\"border-style:solid;\">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;用量</td></tr><tr><td style=\"border:1.0pt solid black;height:40pt;padding:0cm 5.4pt;vertical-align:top;width:250px;\"><ol><li style=\"text-align:justify;\">切割成適當大小，剝去表面薄紙貼於患部使用</li><li style=\"text-align:justify;\">流汗時，請先將患部擦乾，再貼上</li><li style=\"text-align:justify;\">於關節等易脫落之部位，可用黏著性膠帶或伸縮繃帶固定</li></ol></td><td style=\"border-style:solid;height:45px;vertical-align:top;width:230px;\"><p>依患部情況給予適當增減使用，次數通常一日1次。</p><p>貼於患部，慢性疾患或疼痛嚴重的人可一日換貼2~3次</p></td></tr></tbody></table></figure>",
+          "search_text": "4\n用法用量\n用法 用量 切割成適當大小，剝去表面薄紙貼於患部使用 流汗時，請先將患部擦乾，再貼上 於關節等易脫落之部位，可用黏著性膠帶或伸縮繃帶固定 依患部情況給予適當增減使用，次數通常一日1次。 貼於患部，慢性疾患或疼痛嚴重的人可一日換貼2~3次",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5",
+          "parent_id": null,
+          "level": 1,
+          "number": "5",
+          "title": "警語",
+          "title_html": "警語",
+          "path": [
+            "警語"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "5\n警語",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": true
+          }
+        },
+        {
+          "id": "5.1",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.1",
+          "title": "使用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生",
+          "title_html": "使用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生",
+          "path": [
+            "警語",
+            "使用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生"
+          ],
+          "content_text": "身體部位 副作用 皮膚 偶有搔癢、灼熱感、局部發紅、過敏性皮膚炎",
+          "content_html": "<p>&nbsp;</p><figure class=\"table\" style=\"float:left;\"><table style=\"border-style:solid;\"><tbody><tr><td style=\"background-color:#D9D9D9;border-style:solid;padding:0cm 5.4pt;text-align:center;vertical-align:top;width:159.1pt;\"><p style=\"margin-left:0cm;text-align:center;\"><i><strong>身體部位</strong></i></p></td><td style=\"background-color:#D9D9D9;border-style:solid;padding:0cm 5.4pt;vertical-align:top;width:223.05pt;\"><p style=\"margin-left:0cm;text-align:center;\"><i><strong>副作用</strong></i></p></td></tr><tr><td style=\"border-style:solid;padding:0cm 5.4pt;vertical-align:top;width:159.1pt;\"><p style=\"margin-left:0cm;text-align:center;\"><i><strong>皮膚</strong></i></p></td><td style=\"border-style:solid;padding:0cm 5.4pt;vertical-align:top;width:223.05pt;\"><p style=\"margin-left:0cm;text-align:center;\"><i><strong>偶有搔癢、灼熱感、局部發紅、過敏性皮膚炎</strong></i></p></td></tr></tbody></table></figure><p>&nbsp;</p>",
+          "search_text": "5.1\n使用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生\n身體部位 副作用 皮膚 偶有搔癢、灼熱感、局部發紅、過敏性皮膚炎",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.2",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.2",
+          "title": "使用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治",
+          "title_html": "使用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治",
+          "path": [
+            "警語",
+            "使用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "5.2\n使用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "a.",
+          "parent_id": "5.2",
+          "level": 3,
+          "number": "a.",
+          "title": "若有上述外之其他不適情況產生",
+          "title_html": "若有上述外之其他不適情況產生",
+          "path": [
+            "警語",
+            "使用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治",
+            "若有上述外之其他不適情況產生"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "a.\n若有上述外之其他不適情況產生",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "b.",
+          "parent_id": "5.2",
+          "level": 3,
+          "number": "b.",
+          "title": "自覺狀況沒有改善或更惡化",
+          "title_html": "自覺狀況沒有改善或更惡化",
+          "path": [
+            "警語",
+            "使用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治",
+            "自覺狀況沒有改善或更惡化"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "b.\n自覺狀況沒有改善或更惡化",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.3",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.3",
+          "title": "非類固醇抗發炎藥（NSAIDS）可能會影響懷孕和/或胚胎/胎兒發育。",
+          "title_html": "非類固醇抗發炎藥（NSAIDS）可能會影響懷孕和/或胚胎/胎兒發育。",
+          "path": [
+            "警語",
+            "非類固醇抗發炎藥（NSAIDS）可能會影響懷孕和/或胚胎/胎兒發育。"
+          ],
+          "content_text": "用於懷孕30週以上之孕婦可能導致胎兒心臟導管過早閉合和肺動脈高壓；用於懷孕20週以上之孕婦可能導致胎兒腎臟功能不全、羊水過少，甚至新生兒腎臟損傷；在懷孕早期使用則可能提高流產、心贓畸形之風險，故請遵循以下建議： 懷孕30週以上之孕婦，應避免使用 懷孕20至30週之孕婦，用藥前須經醫師確認有使用必要，並以最低有效劑量及最短期間治療；若治療時間超過48小時，可能需要以超音波監測羊水狀態 懷孕未滿20週之孕婦及可能懷孕婦女，使用前請先諮詢醫師藥師藥劑生",
+          "content_html": "<p style=\"text-align:justify;\"><i><strong>用於懷孕30週以上之孕婦可能導致胎兒心臟導管過早閉合和肺動脈高壓；用於懷孕20週以上之孕婦可能導致胎兒腎臟功能不全、羊水過少，甚至新生兒腎臟損傷；在懷孕早期使用則可能提高流產、心贓畸形之風險，故請遵循以下建議：</strong></i></p><ul><li style=\"text-align:justify;\"><i><strong>懷孕30週以上之孕婦，應避免使用</strong></i></li><li style=\"text-align:justify;\"><i><strong>懷孕20至30週之孕婦，用藥前須經醫師確認有使用必要，並以最低有效劑量及最短期間治療；若治療時間超過48小時，可能需要以超音波監測羊水狀態</strong></i></li><li style=\"text-align:justify;\"><i><strong>懷孕未滿20週之孕婦及可能懷孕婦女，使用前請先諮詢醫師藥師藥劑生</strong></i></li></ul>",
+          "search_text": "5.3\n非類固醇抗發炎藥（NSAIDS）可能會影響懷孕和/或胚胎/胎兒發育。\n用於懷孕30週以上之孕婦可能導致胎兒心臟導管過早閉合和肺動脈高壓；用於懷孕20週以上之孕婦可能導致胎兒腎臟功能不全、羊水過少，甚至新生兒腎臟損傷；在懷孕早期使用則可能提高流產、心贓畸形之風險，故請遵循以下建議： 懷孕30週以上之孕婦，應避免使用 懷孕20至30週之孕婦，用藥前須經醫師確認有使用必要，並以最低有效劑量及最短期間治療；若治療時間超過48小時，可能需要以超音波監測羊水狀態 懷孕未滿20週之孕婦及可能懷孕婦女，使用前請先諮詢醫師藥師藥劑生",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6",
+          "parent_id": null,
+          "level": 1,
+          "number": "6",
+          "title": "包裝",
+          "title_html": "包裝",
+          "path": [
+            "包裝"
+          ],
+          "content_text": "14g（10cm×14cm）×（1~10）片/鋁箔袋裝",
+          "content_html": "<p>14g（10cm×14cm）×（1~10）片/鋁箔袋裝</p><p>&nbsp;</p><p>&nbsp;</p><p>&nbsp;</p>",
+          "search_text": "6\n包裝\n14g（10cm×14cm）×（1~10）片/鋁箔袋裝",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "7",
+          "parent_id": null,
+          "level": 1,
+          "number": "7",
+          "title": "儲存方式",
+          "title_html": "儲存方式",
+          "path": [
+            "儲存方式"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "7\n儲存方式",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "section-32",
+          "parent_id": "7",
+          "level": 2,
+          "number": "",
+          "title": "本品應處於30℃以下",
+          "title_html": "本品應處於30℃以下",
+          "path": [
+            "儲存方式",
+            "本品應處於30℃以下"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "本品應處於30℃以下",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        }
+      ],
+      "full_text": "本劑含非類固醇之鎮痛消炎劑Ketoprofen，可解除多種肌肉及骨骼系統所引起的疼痛及腫脹。使用時本劑貼在患處，可直接由皮膚滲透進入肌肉、骨骼、關節等處而有療效\n1\n成分\n每14g (10cm×14cm)中含有\n1.1\n有效成分及含量\nKetoprofen ………………….…………………….…………………….……………… 30 mg\n1.2\n其他成分(賦形劑)\nPurified Water、Glycerin、PVA Solution、Sorbitol Solution、Sodium Polyacrylate、Kaolin、Nikasol TS-620、Carboxymethylcellulose Sodium、L-Menthol、Sodium Polyacrylate Starch、Ethanol、Tween 80、Nonion OP-80R、Isopropyl Myristate、Titanium Dioxide、Tartaric Acid、Aerosil 200\n2\n用途(適應症)\n變形性關節炎、肩關節周圍炎、腱鞘炎、腱周圍炎、上腕骨上髁炎、筋肉痛、外傷之腫脹疼痛等上述疾患及症狀之鎮痛消炎\n3\n使用上注意事項\n3.1\n有下列情形者，請勿使用\n曾因本藥成份引起過敏的人\n3.2\n有下列情形者，使用前請洽醫師診治\n懷孕20週以上之孕婦(請參見【警語】)\n3.3\n有下列情形者，使用前請先諮詢醫師藥師藥劑生\na.\n孕婦、可能懷孕婦女及哺乳婦\nb.\n2歲以下兒童\nc.\n曾對藥品或化妝品有過敏症狀(皮膚起疹子、紅斑、搔癢等)\nd\n懷孕未滿20週之孕婦及可能懷孕婦女(請參見【警語】)\n3.4\n其他使用上注意事項\na.\n請勿用於眼睛四周有黏膜的地方(如眼睛、生殖道)、出現紅疹或有搔癢的地方、傷口處\nb.\n嚴守使用方法\nc.\n本藥品必須置於兒童(12歲以下)拿不到的地方\nd.\n兒童(12歲以下)必須在成人的協助下使用\ne.\n為了確保品質，未使用之貼片應置於袋內，並將拉鍊密閉\nf.\n避免陽光直射，保存在室內乾燥的地方\n4\n用法用量\n用法 用量 切割成適當大小，剝去表面薄紙貼於患部使用 流汗時，請先將患部擦乾，再貼上 於關節等易脫落之部位，可用黏著性膠帶或伸縮繃帶固定 依患部情況給予適當增減使用，次數通常一日1次。 貼於患部，慢性疾患或疼痛嚴重的人可一日換貼2~3次\n5\n警語\n5.1\n使用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生\n身體部位 副作用 皮膚 偶有搔癢、灼熱感、局部發紅、過敏性皮膚炎\n5.2\n使用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治\na.\n若有上述外之其他不適情況產生\nb.\n自覺狀況沒有改善或更惡化\n5.3\n非類固醇抗發炎藥（NSAIDS）可能會影響懷孕和/或胚胎/胎兒發育。\n用於懷孕30週以上之孕婦可能導致胎兒心臟導管過早閉合和肺動脈高壓；用於懷孕20週以上之孕婦可能導致胎兒腎臟功能不全、羊水過少，甚至新生兒腎臟損傷；在懷孕早期使用則可能提高流產、心贓畸形之風險，故請遵循以下建議： 懷孕30週以上之孕婦，應避免使用 懷孕20至30週之孕婦，用藥前須經醫師確認有使用必要，並以最低有效劑量及最短期間治療；若治療時間超過48小時，可能需要以超音波監測羊水狀態 懷孕未滿20週之孕婦及可能懷孕婦女，使用前請先諮詢醫師藥師藥劑生\n6\n包裝\n14g（10cm×14cm）×（1~10）片/鋁箔袋裝\n7\n儲存方式\n本品應處於30℃以下",
+      "main_factories": [
+        {
+          "number": "1",
+          "name": "得生製藥股份有限公司二廠",
+          "address": "臺南市永康區環工路四十二之一號"
+        }
+      ],
+      "sub_factories": [],
+      "companies": [
+        {
+          "number": "1",
+          "name": "回春堂製藥廠股份有限公司",
+          "address": "桃園市新屋區社子里中興路988號"
+        }
+      ]
+    }
+  ]
+}

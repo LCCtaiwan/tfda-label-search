@@ -1,0 +1,987 @@
+{
+  "schema_version": 1,
+  "retrieved_at": "2026-11-30T19:17:53.757283+00:00",
+  "source": {
+    "provider": "衛生福利部食品藥物管理署",
+    "endpoint": "https://mcp.fda.gov.tw/Serv/Query.asmx/GetDrugDoc",
+    "query": {
+      "license": "",
+      "s_code": "",
+      "startdate": "2024/04/23",
+      "enddate": "2024/04/23"
+    }
+  },
+  "document_count": 1,
+  "invalid_xml_chars_removed": 0,
+  "documents": [
+    {
+      "id": "衛署藥製字第037682號:4",
+      "source_kind": "tfda_structured_insert",
+      "license_no": "衛署藥製字第037682號",
+      "matched_license_code": "",
+      "matched_nhi_code": "",
+      "drug_name_zh": "\"仙台\"能保身錠250毫克(那普洛仙)",
+      "drug_name_en": "NAPUSIN TABLETS 250MG (NAPROXEN)",
+      "drug_category": "須由醫師處方使用",
+      "display_category": "",
+      "version": "4",
+      "approved_at": "2024-04-23",
+      "characteristics": {
+        "html": "",
+        "text": ""
+      },
+      "warning": {
+        "html": "<p style=\"margin-left:6.0pt;\"><span style=\"font-family:細明體;\">心血管栓塞事件：</span>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</p><p style=\"margin-left:6.0pt;\">1.NSAIDs<span style=\"font-family:細明體;\">藥品會增加發生嚴重心血管栓塞事件之風險，</span>&nbsp;<span style=\"font-family:細明體;\">包括心肌梗塞和中風，且可能為致命的。</span></p><p style=\"margin-left:6.0pt;\"><span style=\"font-family:細明體;\">&nbsp; 此風險可能發生在使用該類藥品的初期，且使用藥品的時間越長，風險越大。</span></p><p style=\"margin-left:6.0pt;\">2.<span style=\"font-family:細明體;\">進行冠狀動脈繞道手術（</span>Coronary artery bypass graft, CABG<span style=\"font-family:細明體;\">）之後</span>14<span style=\"font-family:細明體;\">天內禁用本藥。</span></p>",
+        "text": "心血管栓塞事件： 1.NSAIDs藥品會增加發生嚴重心血管栓塞事件之風險， 包括心肌梗塞和中風，且可能為致命的。 此風險可能發生在使用該類藥品的初期，且使用藥品的時間越長，風險越大。 2.進行冠狀動脈繞道手術（Coronary artery bypass graft, CABG）之後14天內禁用本藥。"
+      },
+      "sections": [
+        {
+          "id": "1",
+          "parent_id": null,
+          "level": 1,
+          "number": "1",
+          "title": "性狀",
+          "title_html": "性狀",
+          "path": [
+            "性狀"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "1\n性狀",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.1",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.1",
+          "title": "有效成分及含量",
+          "title_html": "有效成分及含量",
+          "path": [
+            "性狀",
+            "有效成分及含量"
+          ],
+          "content_text": "每錠含有 Naproxen…………250mg",
+          "content_html": "<p><span style=\"font-family:細明體;\">每錠含有</span></p><p>Naproxen…………250mg</p>",
+          "search_text": "1.1\n有效成分及含量\n每錠含有 Naproxen…………250mg",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.2",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.2",
+          "title": "賦形劑",
+          "title_html": "賦形劑",
+          "path": [
+            "性狀",
+            "賦形劑"
+          ],
+          "content_text": "Lactose、Potato Starch、Calcium CMC、Sodium Starch Glycolate、Magnesium Stearate、Potato Starch ( for paste )、Talc",
+          "content_html": "<p>Lactose、Potato Starch、Calcium CMC、Sodium Starch Glycolate、Magnesium Stearate、Potato Starch ( for paste )、Talc</p>",
+          "search_text": "1.2\n賦形劑\nLactose、Potato Starch、Calcium CMC、Sodium Starch Glycolate、Magnesium Stearate、Potato Starch ( for paste )、Talc",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.3",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.3",
+          "title": "劑型",
+          "title_html": "劑型",
+          "path": [
+            "性狀",
+            "劑型"
+          ],
+          "content_text": "口服劑型",
+          "content_html": "<p>口服劑型</p>",
+          "search_text": "1.3\n劑型\n口服劑型",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.4",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.4",
+          "title": "藥品外觀",
+          "title_html": "藥品外觀",
+          "path": [
+            "性狀",
+            "藥品外觀"
+          ],
+          "content_text": "白色之裸錠，刻字SENTAIPHARMA 501。",
+          "content_html": "<p><span style=\"font-family:標楷體;\">白色之裸錠，刻字</span>SENTAIPHARMA 501<span style=\"font-family:標楷體;\">。</span></p>",
+          "search_text": "1.4\n藥品外觀\n白色之裸錠，刻字SENTAIPHARMA 501。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "2",
+          "parent_id": null,
+          "level": 1,
+          "number": "2",
+          "title": "適應症",
+          "title_html": "適應症",
+          "path": [
+            "適應症"
+          ],
+          "content_text": "急慢性風濕關節炎、關節局部腫脹，強直性脊椎關節炎，脊椎炎，椎關節炎，關節周圍炎，上腕肩胛骨炎及骨骼肌不適之粘液囊炎，腱鞘炎之消炎、鎮痛、解熱。",
+          "content_html": "<p><span style=\"font-family:細明體;\">急慢性風濕關節炎、關節局部腫脹，強直性脊椎關節炎，脊椎炎，椎關節炎，關節周圍炎，上腕肩胛骨炎及骨骼肌不適之粘液囊炎，腱鞘炎之消炎、鎮痛、解熱。</span></p>",
+          "search_text": "2\n適應症\n急慢性風濕關節炎、關節局部腫脹，強直性脊椎關節炎，脊椎炎，椎關節炎，關節周圍炎，上腕肩胛骨炎及骨骼肌不適之粘液囊炎，腱鞘炎之消炎、鎮痛、解熱。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3",
+          "parent_id": null,
+          "level": 1,
+          "number": "3",
+          "title": "用法及用量",
+          "title_html": "用法及用量",
+          "path": [
+            "用法及用量"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3\n用法及用量",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.1",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.1",
+          "title": "用法用量",
+          "title_html": "用法用量",
+          "path": [
+            "用法及用量",
+            "用法用量"
+          ],
+          "content_text": "本藥須由醫師處方使用。 一般劑量每次一～二錠，一天兩次。 五歲以上之年少型風濕性關節炎，每公斤體重服用本品5mg，一天兩次，在嚴重疼痛（如：月經困難）之開始劑量為二錠，以後每隔6或8小時用一錠。急性痛風開始劑量為三錠，以後每隔8小時服用一錠。",
+          "content_html": "<p><span style=\"font-family:細明體;\">本藥須由醫師處方使用。</span></p><p>一般劑量每次一～二錠<span style=\"font-family:細明體;\">，一天兩次。</span></p><p><span style=\"font-family:細明體;\">五歲以上之年少型風濕性關節炎，每公斤體重服用本品</span>5mg<span style=\"font-family:細明體;\">，一天兩次，在嚴重疼痛（如：月經困難）之開始劑量為二錠，以後每隔</span>6<span style=\"font-family:細明體;\">或</span>8<span style=\"font-family:細明體;\">小時用一錠。急性痛風開始劑量為三錠，以後每隔</span>8<span style=\"font-family:細明體;\">小時服用一錠。</span></p>",
+          "search_text": "3.1\n用法用量\n本藥須由醫師處方使用。 一般劑量每次一～二錠，一天兩次。 五歲以上之年少型風濕性關節炎，每公斤體重服用本品5mg，一天兩次，在嚴重疼痛（如：月經困難）之開始劑量為二錠，以後每隔6或8小時用一錠。急性痛風開始劑量為三錠，以後每隔8小時服用一錠。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.2",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.2",
+          "title": "調製方式",
+          "title_html": "調製方式",
+          "path": [
+            "用法及用量",
+            "調製方式"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.2\n調製方式",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.3",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.3",
+          "title": "特殊族群用法用量",
+          "title_html": "特殊族群用法用量",
+          "path": [
+            "用法及用量",
+            "特殊族群用法用量"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.3\n特殊族群用法用量",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "4",
+          "parent_id": null,
+          "level": 1,
+          "number": "4",
+          "title": "禁忌",
+          "title_html": "禁忌",
+          "path": [
+            "禁忌"
+          ],
+          "content_text": "進行冠狀動脈繞道手術Coronary artery bypass graft, CABG）之後14天內禁用本藥。 對本製劑過敏者或曾由Aspirin或其他種非類固醇消炎劑引發氣喘、鼻炎、蕁麻疹者，最好改用其他類製劑。",
+          "content_html": "<p>進行冠狀動脈繞道手術Coronary artery bypass graft, CABG<span style=\"font-family:細明體;\">）之後</span>14<span style=\"font-family:細明體;\">天內禁用本藥。</span></p><p><span style=\"font-family:細明體;\">對本製劑過敏者或曾由</span>Aspirin<span style=\"font-family:細明體;\">或其他種非類固醇消炎劑引發氣喘、鼻炎、蕁麻疹者，最好改用其他類製劑。</span></p>",
+          "search_text": "4\n禁忌\n進行冠狀動脈繞道手術Coronary artery bypass graft, CABG）之後14天內禁用本藥。 對本製劑過敏者或曾由Aspirin或其他種非類固醇消炎劑引發氣喘、鼻炎、蕁麻疹者，最好改用其他類製劑。",
+          "images": [],
+          "style": {
+            "border": true,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5",
+          "parent_id": null,
+          "level": 1,
+          "number": "5",
+          "title": "警語及注意事項",
+          "title_html": "警語及注意事項",
+          "path": [
+            "警語及注意事項"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "5\n警語及注意事項",
+          "images": [],
+          "style": {
+            "border": true,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.1",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.1",
+          "title": "警語/注意事項",
+          "title_html": "警語/注意事項",
+          "path": [
+            "警語及注意事項",
+            "警語/注意事項"
+          ],
+          "content_text": "1.心血管栓塞事件： 依據多項COX-2選擇性抑制劑及非選擇性NSAIDs之臨床試驗研究，發現使用該類藥品達三年，會增加嚴重心血管栓塞事件之風險，包括心肌梗塞和中風，且可能為致命的。惟依目前現有研究數據，無法證實各種NSAIDs藥品是否具有相似之心血管栓塞事件風險。且無論病人有無心血管疾病或相關危險因子，發生嚴重心血管栓塞事件之相對風險，具有相似程度的增加。但是，有心血管疾病或具相關危險因子者，因本身出現心臟病發作或中風的風險即較高，故使用該類藥品後發生嚴重心血管栓塞事件之絕對風險更高。另ㄧ些觀察性研究發現，剛開始使用該類藥品的幾周內，即可能出現嚴重心血管栓塞事件，而且隨著使用劑量增加，其心血管栓塞事件之風險亦隨之增加。 為減少該類藥品之心血管不良事件潛在風險，建議儘可能使用最短治療時間及最小有效劑量。且在用藥期間，醫療人員及病人應注意心血管不良事件之發生，即使在先前未曾出現心血管相關不良症狀。病人需要被告知嚴重心血管不良事件之症狀即發生時之處理方式。 2.冠狀動脈繞道手術（CABG）後： 兩項大型臨床試驗研究顯示，於冠狀動脈繞道手術後10-14天內使用COX-2選擇性抑制劑藥品，其發生心肌梗塞及中風的情形增加。因此，進行冠狀動脈繞道手術之後14天內禁用本藥。 3.最近發生心肌梗塞的病人： 觀察性研究顯示，在心肌梗塞後使用NSAIDs藥品，在用藥第一周時，出現再梗塞、心血管相關死亡及整體死亡率等情形皆增加。研究亦顯示，心肌梗塞後使用NSAIDs者，其第一年死亡率為20/100 人/年，而未使用NSAIDs者之死亡率則為12/100 人/年。雖然使用NSAIDs者第一年後之死亡率逐年下降，但其後四年內之死亡率仍相對較高。 因此，應避免使用本藥品於最近曾發生心肌梗塞的病人，除非經評估使用藥品之效益大於再發生心血管栓塞事件之風險。若本藥品使用於近期發生心肌梗塞的病人，應嚴密監視是否出現心肌缺血之症狀。 4.心臟衰竭與水腫： 隨機分派研究結果顯示，使用COX-2選擇性抑制劑及非選擇性NSAIDs藥品治療的病人發生心臟衰竭住院的比例為安慰劑組的兩倍。且在觀察性研究亦發現，有心臟衰竭的病人使用該類藥品，其心肌梗塞、因為心臟衰竭住院及死亡等情形皆增加。 有些使用NSAIDs藥品的病人被觀察到有水分滯留及水腫等情形。因此使用本藥品可能會使一些藥品之心血管作用變得不明顯，例如diuretics、ACE inhibitors或angiotensin receptor blockers(ARBs)。 因此，應避免使用本藥品於嚴重心臟衰竭的病人，除非經評估使用之效益大於心臟衰竭惡化之風險。若本藥品使用於嚴重心臟衰竭的病人， 應嚴密監視是否出現心臟衰竭惡化之症狀。 5.本劑與金鹽藥物： 本劑與金鹽藥物合用效果更佳。Aspirin會增進本劑之排泄速率，故不適併用。孩童之安全，有效劑量資料尚未完整。本劑效果不因病患之年齡，性別，病況與病程而異。 6.「懷孕30週以上之孕婦使用非類固醇抗發炎藥（NSAIDs）可能導致胎兒心臟導管過早閉合和肺動脈高壓，應避免使用。懷孕20週或以上之孕婦使用非類固醇抗發炎藥（NSAIDs）可能導致胎兒腎臟功能不全（fetal renal dysfunction） 羊水過少（oligohydramnios），甚至新生兒腎臟損傷（renal impairment）。若醫療專業人員認為病人有必要於孕期20至30週時使用非類固醇抗發炎藥，則應限制以最低有效劑量及最短期間治療。若治療時間超過48小時，醫療專業人員應考慮使用超音波監測羊水狀態。」",
+          "content_html": "<p><span style=\"font-family:細明體;\">1.心血管栓塞事件：</span></p><p><span style=\"font-family:細明體;\">依據多項</span>COX-2<span style=\"font-family:細明體;\">選擇性抑制劑及非選擇性</span>NSAIDs<span style=\"font-family:細明體;\">之臨床試驗研究，發現使用該類藥品達三年，會增加嚴重心血管栓塞事件之風險，包括心肌梗塞和中風，且可能為致命的。惟依目前現有研究數據，無法證實各種</span>NSAIDs<span style=\"font-family:細明體;\">藥品是否具有相似之心血管栓塞事件風險。且無論病人有無心血管疾病或相關危險因子，發生嚴重心血管栓塞事件之相對風險，具有相似程度的增加。但是，有心血管疾病或具相關危險因子者，因本身出現心臟病發作或中風的風險即較高，故使用該類藥品後發生嚴重心血管栓塞事件之絕對風險更高。另ㄧ些觀察性研究發現，剛開始使用該類藥品的幾周內，即可能出現嚴重心血管栓塞事件，而且隨著使用劑量增加，其心血管栓塞事件之風險亦隨之增加。</span></p><p>&nbsp; &nbsp;&nbsp;<span style=\"font-family:細明體;\">為減少該類藥品之心血管不良事件潛在風險，建議儘可能使用最短治療時間及最小有效劑量。且在用藥期間，醫療人員及病人應注意心血管不良事件之發生，即使在先前未曾出現心血管相關不良症狀。病人需要被告知嚴重心血管不良事件之症狀即發生時之處理方式。</span></p><p><span style=\"font-family:細明體;\">2.冠狀動脈繞道手術（</span>CABG<span style=\"font-family:細明體;\">）後：</span></p><p><span style=\"font-family:細明體;\">兩項大型臨床試驗研究顯示，於冠狀動脈繞道手術後</span>10-14<span style=\"font-family:細明體;\">天內使用</span>COX-2<span style=\"font-family:細明體;\">選擇性抑制劑藥品，其發生心肌梗塞及中風的情形增加。因此，進行冠狀動脈繞道手術之後</span>14<span style=\"font-family:細明體;\">天內禁用本藥。</span></p><p><span style=\"font-family:細明體;\">3.最近發生心肌梗塞的病人：</span></p><p><span style=\"font-family:細明體;\">觀察性研究顯示，在心肌梗塞後使用</span>NSAIDs<span style=\"font-family:細明體;\">藥品，在用藥第一周時，出現再梗塞、心血管相關死亡及整體死亡率等情形皆增加。研究亦顯示，心肌梗塞後使用</span>NSAIDs<span style=\"font-family:細明體;\">者，其第一年死亡率為</span>20/100&nbsp;<span style=\"font-family:細明體;\">人</span>/<span style=\"font-family:細明體;\">年，而未使用</span>NSAIDs<span style=\"font-family:細明體;\">者之死亡率則為</span>12/100&nbsp;<span style=\"font-family:細明體;\">人</span>/<span style=\"font-family:細明體;\">年。雖然使用</span>NSAIDs<span style=\"font-family:細明體;\">者第一年後之死亡率逐年下降，但其後四年內之死亡率仍相對較高。</span></p><p><span style=\"font-family:細明體;\">因此，應避免使用本藥品於最近曾發生心肌梗塞的病人，除非經評估使用藥品之效益大於再發生心血管栓塞事件之風險。若本藥品使用於近期發生心肌梗塞的病人，應嚴密監視是否出現心肌缺血之症狀。</span></p><p><span style=\"font-family:細明體;\">4.心臟衰竭與水腫：</span></p><p><span style=\"font-family:細明體;\">隨機分派研究結果顯示，使用</span>COX-2<span style=\"font-family:細明體;\">選擇性抑制劑及非選擇性</span>NSAIDs<span style=\"font-family:細明體;\">藥品治療的病人發生心臟衰竭住院的比例為安慰劑組的兩倍。且在觀察性研究亦發現，有心臟衰竭的病人使用該類藥品，其心肌梗塞、因為心臟衰竭住院及死亡等情形皆增加。</span></p><p><span style=\"font-family:細明體;\">有些使用</span>NSAIDs<span style=\"font-family:細明體;\">藥品的病人被觀察到有水分滯留及水腫等情形。因此使用本藥品可能會使一些藥品之心血管作用變得不明顯，例如</span>diuretics<span style=\"font-family:細明體;\">、</span>ACE inhibitors<span style=\"font-family:細明體;\">或</span>angiotensin receptor blockers(ARBs)<span style=\"font-family:細明體;\">。</span></p><p><span style=\"font-family:細明體;\">因此，應避免使用本藥品於嚴重心臟衰竭的病人，除非經評估使用之效益大於心臟衰竭惡化之風險。若本藥品使用於嚴重心臟衰竭的病人，</span>&nbsp;<span style=\"font-family:細明體;\">應嚴密監視是否出現心臟衰竭惡化之症狀。</span></p><p><span style=\"font-family:細明體;\">5.本劑與金鹽藥物：</span></p><p><span style=\"font-family:細明體;\">本劑與金鹽藥物合用效果更佳。</span>Aspirin<span style=\"font-family:細明體;\">會增進本劑之排泄速率，故不適併用。孩童之安全，有效劑量資料尚未完整。本劑效果不因病患之年齡，性別，病況與病程而異。</span></p><p><span style=\"font-family:細明體;\">6.</span><span style=\"color:black;\">「懷孕30週以上之孕婦使用非類固醇抗發炎藥（NSAIDs）可能導致胎兒心臟導管過早閉合和肺動脈高壓，應避免使用。懷孕20週或以上之孕婦使用非類固醇抗發炎藥（NSAIDs）可能導致胎兒腎臟功能不全（fetal renal dysfunction）&nbsp;羊水過少（oligohydramnios），甚至新生兒腎臟損傷（renal impairment）。若醫療專業人員認為病人有必要於孕期20至30週時使用非類固醇抗發炎藥，則應限制以最低有效劑量及最短期間治療。若治療時間超過48小時，醫療專業人員應考慮使用超音波監測羊水狀態。」</span></p>",
+          "search_text": "5.1\n警語/注意事項\n1.心血管栓塞事件： 依據多項COX-2選擇性抑制劑及非選擇性NSAIDs之臨床試驗研究，發現使用該類藥品達三年，會增加嚴重心血管栓塞事件之風險，包括心肌梗塞和中風，且可能為致命的。惟依目前現有研究數據，無法證實各種NSAIDs藥品是否具有相似之心血管栓塞事件風險。且無論病人有無心血管疾病或相關危險因子，發生嚴重心血管栓塞事件之相對風險，具有相似程度的增加。但是，有心血管疾病或具相關危險因子者，因本身出現心臟病發作或中風的風險即較高，故使用該類藥品後發生嚴重心血管栓塞事件之絕對風險更高。另ㄧ些觀察性研究發現，剛開始使用該類藥品的幾周內，即可能出現嚴重心血管栓塞事件，而且隨著使用劑量增加，其心血管栓塞事件之風險亦隨之增加。 為減少該類藥品之心血管不良事件潛在風險，建議儘可能使用最短治療時間及最小有效劑量。且在用藥期間，醫療人員及病人應注意心血管不良事件之發生，即使在先前未曾出現心血管相關不良症狀。病人需要被告知嚴重心血管不良事件之症狀即發生時之處理方式。 2.冠狀動脈繞道手術（CABG）後： 兩項大型臨床試驗研究顯示，於冠狀動脈繞道手術後10-14天內使用COX-2選擇性抑制劑藥品，其發生心肌梗塞及中風的情形增加。因此，進行冠狀動脈繞道手術之後14天內禁用本藥。 3.最近發生心肌梗塞的病人： 觀察性研究顯示，在心肌梗塞後使用NSAIDs藥品，在用藥第一周時，出現再梗塞、心血管相關死亡及整體死亡率等情形皆增加。研究亦顯示，心肌梗塞後使用NSAIDs者，其第一年死亡率為20/100 人/年，而未使用NSAIDs者之死亡率則為12/100 人/年。雖然使用NSAIDs者第一年後之死亡率逐年下降，但其後四年內之死亡率仍相對較高。 因此，應避免使用本藥品於最近曾發生心肌梗塞的病人，除非經評估使用藥品之效益大於再發生心血管栓塞事件之風險。若本藥品使用於近期發生心肌梗塞的病人，應嚴密監視是否出現心肌缺血之症狀。 4.心臟衰竭與水腫： 隨機分派研究結果顯示，使用COX-2選擇性抑制劑及非選擇性NSAIDs藥品治療的病人發生心臟衰竭住院的比例為安慰劑組的兩倍。且在觀察性研究亦發現，有心臟衰竭的病人使用該類藥品，其心肌梗塞、因為心臟衰竭住院及死亡等情形皆增加。 有些使用NSAIDs藥品的病人被觀察到有水分滯留及水腫等情形。因此使用本藥品可能會使一些藥品之心血管作用變得不明顯，例如diuretics、ACE inhibitors或angiotensin receptor blockers(ARBs)。 因此，應避免使用本藥品於嚴重心臟衰竭的病人，除非經評估使用之效益大於心臟衰竭惡化之風險。若本藥品使用於嚴重心臟衰竭的病人， 應嚴密監視是否出現心臟衰竭惡化之症狀。 5.本劑與金鹽藥物： 本劑與金鹽藥物合用效果更佳。Aspirin會增進本劑之排泄速率，故不適併用。孩童之安全，有效劑量資料尚未完整。本劑效果不因病患之年齡，性別，病況與病程而異。 6.「懷孕30週以上之孕婦使用非類固醇抗發炎藥（NSAIDs）可能導致胎兒心臟導管過早閉合和肺動脈高壓，應避免使用。懷孕20週或以上之孕婦使用非類固醇抗發炎藥（NSAIDs）可能導致胎兒腎臟功能不全（fetal renal dysfunction） 羊水過少（oligohydramnios），甚至新生兒腎臟損傷（renal impairment）。若醫療專業人員認為病人有必要於孕期20至30週時使用非類固醇抗發炎藥，則應限制以最低有效劑量及最短期間治療。若治療時間超過48小時，醫療專業人員應考慮使用超音波監測羊水狀態。」",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.2",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.2",
+          "title": "藥物濫用及依賴性",
+          "title_html": "藥物濫用及依賴性",
+          "path": [
+            "警語及注意事項",
+            "藥物濫用及依賴性"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "5.2\n藥物濫用及依賴性",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.3",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.3",
+          "title": "操作機械能力",
+          "title_html": "操作機械能力",
+          "path": [
+            "警語及注意事項",
+            "操作機械能力"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "5.3\n操作機械能力",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.4",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.4",
+          "title": "實驗室檢測",
+          "title_html": "實驗室檢測",
+          "path": [
+            "警語及注意事項",
+            "實驗室檢測"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "5.4\n實驗室檢測",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.5",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.5",
+          "title": "其他注意事項",
+          "title_html": "其他注意事項",
+          "path": [
+            "警語及注意事項",
+            "其他注意事項"
+          ],
+          "content_text": "1.有嚴重消化性潰瘍者，注意使用。 2.孕婦，授乳婦之安全性資料尚未十分完全，斟酌使用。孕婦或產婦服用，懷孕期會延長，生產開始進行後，分娩會延長。 3.本製劑能通過胎盤障礙，乳婦乳中含量約為血漿中含量之1％。 4.和蛋白質有親和力，而可能取代其他藥物與蛋白之固著，導致藥物的交互反應。理論上，製劑本身同樣地也會被取代，當病患服用Bishydroxycouma-rin或Wafarin（抗凝血藥物），再服本劑會更延長血凝時間。服用Hydantoin（抗癲癇藥物），Sulfonamide（磺胺要），Sulfonylurea（降血糖藥物之一類）等皆須防止藥物中毒。 5.本劑會減少血小板之凝聚和延長血凝時間，作凝血試驗時須留意。其消炎鎮痛解熱效用可能隱蔽受感染之癥兆，使用前詳察受感染之情形。 6.病人服用本劑可能增加血中第17位置生酮化類固醇（17-Ketogenic Steroids）的量，作定量分析時，該藥物或其代謝物與間一雙硝基苯（m-Dini-trobenzene）有交互反應。雖然第17位羥基皮質類固醇（17-Hydroxycorticosteroid）的測定（Porter-Silber Test）並不被影響，最好作腎上腺功能試驗前三天（72小時）暫時停用本製劑。",
+          "content_html": "<p><span style=\"font-family:細明體;\">1.有嚴重消化性潰瘍者，注意使用。</span></p><p><span style=\"font-family:細明體;\">2.孕婦，授乳婦之安全性資料尚未十分完全，斟酌使用。孕婦或產婦服用，懷孕期會延長，生產開始進行後，分娩會延長。</span></p><p><span style=\"font-family:細明體;\">3.本製劑能通過胎盤障礙，乳婦乳中含量約為血漿中含量之</span>1<span style=\"font-family:細明體;\">％。</span></p><p><span style=\"font-family:細明體;\">4.和蛋白質有親和力，而可能取代其他藥物與蛋白之固著，導致藥物的交互反應。理論上，製劑本身同樣地也會被取代，當病患服用</span>Bishydroxycouma-rin<span style=\"font-family:細明體;\">或</span>Wafarin<span style=\"font-family:細明體;\">（抗凝血藥物），再服本劑會更延長血凝時間。服用</span>Hydantoin<span style=\"font-family:細明體;\">（抗癲癇藥物），</span>Sulfonamide<span style=\"font-family:細明體;\">（磺胺要），</span>Sulfonylurea<span style=\"font-family:細明體;\">（降血糖藥物之一類）等皆須防止藥物中毒。</span></p><p><span style=\"font-family:細明體;\">5.本劑會減少血小板之凝聚和延長血凝時間，作凝血試驗時須留意。其消炎鎮痛解熱效用可能隱蔽受感染之癥兆，使用前詳察受感染之情形。</span></p><p><span style=\"font-family:細明體;\">6.病人服用本劑可能增加血中第</span>17<span style=\"font-family:細明體;\">位置生酮化類固醇（</span>17-Ketogenic Steroids<span style=\"font-family:細明體;\">）的量，作定量分析時，該藥物或其代謝物與間一雙硝基苯（</span>m-Dini-trobenzene<span style=\"font-family:細明體;\">）有交互反應。雖然第</span>17<span style=\"font-family:細明體;\">位羥基皮質類固醇（</span>17-Hydroxycorticosteroid<span style=\"font-family:細明體;\">）的測定（</span>Porter-Silber Test<span style=\"font-family:細明體;\">）並不被影響，最好作腎上腺功能試驗前三天（</span>72<span style=\"font-family:細明體;\">小時）暫時停用本製劑。</span></p>",
+          "search_text": "5.5\n其他注意事項\n1.有嚴重消化性潰瘍者，注意使用。 2.孕婦，授乳婦之安全性資料尚未十分完全，斟酌使用。孕婦或產婦服用，懷孕期會延長，生產開始進行後，分娩會延長。 3.本製劑能通過胎盤障礙，乳婦乳中含量約為血漿中含量之1％。 4.和蛋白質有親和力，而可能取代其他藥物與蛋白之固著，導致藥物的交互反應。理論上，製劑本身同樣地也會被取代，當病患服用Bishydroxycouma-rin或Wafarin（抗凝血藥物），再服本劑會更延長血凝時間。服用Hydantoin（抗癲癇藥物），Sulfonamide（磺胺要），Sulfonylurea（降血糖藥物之一類）等皆須防止藥物中毒。 5.本劑會減少血小板之凝聚和延長血凝時間，作凝血試驗時須留意。其消炎鎮痛解熱效用可能隱蔽受感染之癥兆，使用前詳察受感染之情形。 6.病人服用本劑可能增加血中第17位置生酮化類固醇（17-Ketogenic Steroids）的量，作定量分析時，該藥物或其代謝物與間一雙硝基苯（m-Dini-trobenzene）有交互反應。雖然第17位羥基皮質類固醇（17-Hydroxycorticosteroid）的測定（Porter-Silber Test）並不被影響，最好作腎上腺功能試驗前三天（72小時）暫時停用本製劑。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6",
+          "parent_id": null,
+          "level": 1,
+          "number": "6",
+          "title": "特殊族群注意事項",
+          "title_html": "特殊族群注意事項",
+          "path": [
+            "特殊族群注意事項"
+          ],
+          "content_text": "「抑制前列腺素合成可能會影響懷孕和/或胚胎/胎兒發育。部分流行病學研究數據顯示，在懷孕早期使用前列腺素合成酶抑制劑會提高流產、心臟畸形之風險。動物實驗已證實使用前列腺素合成酶抑制劑會導致著床前/後胚胎損失率及胚胎/胎兒致死率增加；此外，曾有動物實驗報告指出，於器官形成期使用前列腺素合成酶抑制劑之動物，其胚胎畸形（包括心血管畸形）之發生率增加。」",
+          "content_html": "<p><span style=\"color:black;\">「抑制前列腺素合成可能會影響懷孕和/或胚胎/胎兒發育。部分流行病學研究數據顯示，在懷孕早期使用前列腺素合成酶抑制劑會提高流產、心臟畸形之風險。動物實驗已證實使用前列腺素合成酶抑制劑會導致著床前/後胚胎損失率及胚胎/胎兒致死率增加；此外，曾有動物實驗報告指出，於器官形成期使用前列腺素合成酶抑制劑之動物，其胚胎畸形（包括心血管畸形）之發生率增加。」</span></p>",
+          "search_text": "6\n特殊族群注意事項\n「抑制前列腺素合成可能會影響懷孕和/或胚胎/胎兒發育。部分流行病學研究數據顯示，在懷孕早期使用前列腺素合成酶抑制劑會提高流產、心臟畸形之風險。動物實驗已證實使用前列腺素合成酶抑制劑會導致著床前/後胚胎損失率及胚胎/胎兒致死率增加；此外，曾有動物實驗報告指出，於器官形成期使用前列腺素合成酶抑制劑之動物，其胚胎畸形（包括心血管畸形）之發生率增加。」",
+          "images": [],
+          "style": {
+            "border": true,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.1",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.1",
+          "title": "懷孕",
+          "title_html": "懷孕",
+          "path": [
+            "特殊族群注意事項",
+            "懷孕"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "6.1\n懷孕",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.2",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.2",
+          "title": "哺乳",
+          "title_html": "哺乳",
+          "path": [
+            "特殊族群注意事項",
+            "哺乳"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "6.2\n哺乳",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.3",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.3",
+          "title": "有生育能力的女性與男性",
+          "title_html": "有生育能力的女性與男性",
+          "path": [
+            "特殊族群注意事項",
+            "有生育能力的女性與男性"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "6.3\n有生育能力的女性與男性",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.4",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.4",
+          "title": "小兒",
+          "title_html": "小兒",
+          "path": [
+            "特殊族群注意事項",
+            "小兒"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "6.4\n小兒",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.5",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.5",
+          "title": "老年人",
+          "title_html": "老年人",
+          "path": [
+            "特殊族群注意事項",
+            "老年人"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "6.5\n老年人",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.6",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.6",
+          "title": "肝功能不全",
+          "title_html": "肝功能不全",
+          "path": [
+            "特殊族群注意事項",
+            "肝功能不全"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "6.6\n肝功能不全",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.7",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.7",
+          "title": "腎功能不全",
+          "title_html": "腎功能不全",
+          "path": [
+            "特殊族群注意事項",
+            "腎功能不全"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "6.7\n腎功能不全",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.8",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.8",
+          "title": "其他族群",
+          "title_html": "其他族群",
+          "path": [
+            "特殊族群注意事項",
+            "其他族群"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "6.8\n其他族群",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "7",
+          "parent_id": null,
+          "level": 1,
+          "number": "7",
+          "title": "交互作用",
+          "title_html": "交互作用",
+          "path": [
+            "交互作用"
+          ],
+          "content_text": "合用coumarin類抗凝血劑，可能增加出血風險。",
+          "content_html": "<p>合用coumarin類抗凝血劑，可能增加出血風險。</p>",
+          "search_text": "7\n交互作用\n合用coumarin類抗凝血劑，可能增加出血風險。",
+          "images": [],
+          "style": {
+            "border": true,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "8",
+          "parent_id": null,
+          "level": 1,
+          "number": "8",
+          "title": "副作用/不良反應",
+          "title_html": "副作用/不良反應",
+          "path": [
+            "副作用/不良反應"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "8\n副作用/不良反應",
+          "images": [],
+          "style": {
+            "border": true,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "8.1",
+          "parent_id": "8",
+          "level": 2,
+          "number": "8.1",
+          "title": "臨床重要副作用/不良反應",
+          "title_html": "臨床重要副作用/不良反應",
+          "path": [
+            "副作用/不良反應",
+            "臨床重要副作用/不良反應"
+          ],
+          "content_text": "副作用罕見亦或輕微。下列所述皆非絕對之副作用。 腸胃道–發生機率依序如下：胃灼熱，噁心，食慾不振，腹痛，便秘，下痢，嘔吐，黑便，胃腸出血最罕見。 中樞神經系–發生機率依序如下：頭痛，嗜眠，眩暈，眼花，頭昏，意志不能集中，抑鬱。 皮膚症狀–發生機率依序如下：搔癢，皮膚疹，流汗，瘀斑，紅疹，蕁麻疹，紫斑。 心臟血管系–發生機率依序如下：水腫，心悸，呼吸困難。 感覺異常–發生機率依序如下：耳鳴，視力模糊，重聽。 口渴約1/100的機會，其他罕見者：血管神經性水腫，血小板減少症，黃疸等。",
+          "content_html": "<p>副作用罕見亦或輕微。下列所述皆非絕對之副作用。</p><ol><li>腸胃道–發生機率依序如下：胃灼熱<span style=\"font-family:細明體;\">，噁心，食慾不振，腹痛，便秘，下痢，嘔吐，黑便，胃腸出血最罕見。</span></li><li><span style=\"font-family:細明體;\">中樞神經系</span>–發生機率依序如下：頭痛<span style=\"font-family:細明體;\">，嗜眠，眩暈，眼花，頭昏，意志不能集中，抑鬱。</span></li><li><span style=\"font-family:細明體;\">皮膚症狀</span>–發生機率依序如下：搔癢<span style=\"font-family:細明體;\">，皮膚疹，流汗，瘀斑，紅疹，蕁麻疹，紫斑。</span></li><li><span style=\"font-family:細明體;\">心臟血管系</span>–發生機率依序如下：水腫<span style=\"font-family:細明體;\">，心悸，呼吸困難。</span></li><li><span style=\"font-family:細明體;\">感覺異常</span>–發生機率依序如下：耳鳴<span style=\"font-family:細明體;\">，視力模糊，重聽。</span></li><li><span style=\"font-family:細明體;\">口渴約</span>1/100<span style=\"font-family:細明體;\">的機會，其他罕見者：血管神經性水腫，血小板減少症，黃疸等。</span></li></ol>",
+          "search_text": "8.1\n臨床重要副作用/不良反應\n副作用罕見亦或輕微。下列所述皆非絕對之副作用。 腸胃道–發生機率依序如下：胃灼熱，噁心，食慾不振，腹痛，便秘，下痢，嘔吐，黑便，胃腸出血最罕見。 中樞神經系–發生機率依序如下：頭痛，嗜眠，眩暈，眼花，頭昏，意志不能集中，抑鬱。 皮膚症狀–發生機率依序如下：搔癢，皮膚疹，流汗，瘀斑，紅疹，蕁麻疹，紫斑。 心臟血管系–發生機率依序如下：水腫，心悸，呼吸困難。 感覺異常–發生機率依序如下：耳鳴，視力模糊，重聽。 口渴約1/100的機會，其他罕見者：血管神經性水腫，血小板減少症，黃疸等。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "8.2",
+          "parent_id": "8",
+          "level": 2,
+          "number": "8.2",
+          "title": "臨床試驗經驗",
+          "title_html": "臨床試驗經驗",
+          "path": [
+            "副作用/不良反應",
+            "臨床試驗經驗"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "8.2\n臨床試驗經驗",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "8.3",
+          "parent_id": "8",
+          "level": 2,
+          "number": "8.3",
+          "title": "上市後經驗",
+          "title_html": "上市後經驗",
+          "path": [
+            "副作用/不良反應",
+            "上市後經驗"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "8.3\n上市後經驗",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "9",
+          "parent_id": null,
+          "level": 1,
+          "number": "9",
+          "title": "過量",
+          "title_html": "過量",
+          "path": [
+            "過量"
+          ],
+          "content_text": "洗胃，進行支持療法，服用5公克活性炭，可減低藥物之吸收，急性中毒時可使用Phenobarbital解毒。",
+          "content_html": "<p><span style=\"font-family:細明體;\">洗胃，進行支持療法，服用</span>5<span style=\"font-family:細明體;\">公克活性炭，可減低藥物之吸收，急性中毒時可使用</span>Phenobarbital<span style=\"font-family:細明體;\">解毒。</span></p>",
+          "search_text": "9\n過量\n洗胃，進行支持療法，服用5公克活性炭，可減低藥物之吸收，急性中毒時可使用Phenobarbital解毒。",
+          "images": [],
+          "style": {
+            "border": true,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "10",
+          "parent_id": null,
+          "level": 1,
+          "number": "10",
+          "title": "藥理特性",
+          "title_html": "藥理特性",
+          "path": [
+            "藥理特性"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "10\n藥理特性",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "10.1",
+          "parent_id": "10",
+          "level": 2,
+          "number": "10.1",
+          "title": "作用機轉",
+          "title_html": "作用機轉",
+          "path": [
+            "藥理特性",
+            "作用機轉"
+          ],
+          "content_text": "目前尚無資訊。",
+          "content_html": "<p>目前尚無資訊。</p>",
+          "search_text": "10.1\n作用機轉\n目前尚無資訊。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "10.2",
+          "parent_id": "10",
+          "level": 2,
+          "number": "10.2",
+          "title": "藥效藥理特性",
+          "title_html": "藥效藥理特性",
+          "path": [
+            "藥理特性",
+            "藥效藥理特性"
+          ],
+          "content_text": "目前尚無資訊。",
+          "content_html": "<p>目前尚無資訊。</p>",
+          "search_text": "10.2\n藥效藥理特性\n目前尚無資訊。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "10.3",
+          "parent_id": "10",
+          "level": 2,
+          "number": "10.3",
+          "title": "臨床前安全性資料",
+          "title_html": "臨床前安全性資料",
+          "path": [
+            "藥理特性",
+            "臨床前安全性資料"
+          ],
+          "content_text": "目前尚無資訊。",
+          "content_html": "<p>目前尚無資訊。</p>",
+          "search_text": "10.3\n臨床前安全性資料\n目前尚無資訊。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "11",
+          "parent_id": null,
+          "level": 1,
+          "number": "11",
+          "title": "藥物動力學特性",
+          "title_html": "藥物動力學特性",
+          "path": [
+            "藥物動力學特性"
+          ],
+          "content_text": "目前尚無資訊。",
+          "content_html": "<p>目前尚無資訊。</p>",
+          "search_text": "11\n藥物動力學特性\n目前尚無資訊。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "12",
+          "parent_id": null,
+          "level": 1,
+          "number": "12",
+          "title": "臨床試驗資料",
+          "title_html": "臨床試驗資料",
+          "path": [
+            "臨床試驗資料"
+          ],
+          "content_text": "本劑具消炎，鎮痛，解熱作用，可消除患者之關節腫脹，減輕痛楚，縮短晨間僵臥時間，緩和病況，增進身體肢節活動性。對腎上腺切除者亦有消炎效果，因此其作用並不經由腦下垂體與腎上腺軸間。能抑制前列腺素合成酸，尚有許多作用模式未詳。懷孕末期服用本劑對延長分娩與難產有關。可能游於抑制前列腺素合成導致子宮收縮無力。 口服由腸胃道吸收，服用一次，2～4小時內可達最高血中濃度，連服4～5次後就達「穩定態」。達治療基準時，它與血清蛋白的結合達99％以上。約99％由尿中排出，排泄速率與從血漿中消失速率ㄧ致。",
+          "content_html": "<p><span style=\"font-family:細明體;\">本劑具消炎，鎮痛，解熱作用，可消除患者之關節腫脹，減輕痛楚，縮短晨間僵臥時間，緩和病況，增進身體肢節活動性。對腎上腺切除者亦有消炎效果，因此其作用並不經由腦下垂體與腎上腺軸間。能抑制前列腺素合成酸，尚有許多作用模式未詳。懷孕末期服用本劑對延長分娩與難產有關。可能游於抑制前列腺素合成導致子宮收縮無力。</span></p><p><span style=\"font-family:細明體;\">口服由腸胃道吸收，服用一次，</span>2<span style=\"font-family:細明體;\">～</span>4<span style=\"font-family:細明體;\">小時內可達最高血中濃度，連服</span>4<span style=\"font-family:細明體;\">～</span>5<span style=\"font-family:細明體;\">次後就達「穩定態」。達治療基準時，它與血清蛋白的結合達</span>99<span style=\"font-family:細明體;\">％以上。約</span>99<span style=\"font-family:細明體;\">％由尿中排出，排泄速率與從血漿中消失速率ㄧ致。</span></p>",
+          "search_text": "12\n臨床試驗資料\n本劑具消炎，鎮痛，解熱作用，可消除患者之關節腫脹，減輕痛楚，縮短晨間僵臥時間，緩和病況，增進身體肢節活動性。對腎上腺切除者亦有消炎效果，因此其作用並不經由腦下垂體與腎上腺軸間。能抑制前列腺素合成酸，尚有許多作用模式未詳。懷孕末期服用本劑對延長分娩與難產有關。可能游於抑制前列腺素合成導致子宮收縮無力。 口服由腸胃道吸收，服用一次，2～4小時內可達最高血中濃度，連服4～5次後就達「穩定態」。達治療基準時，它與血清蛋白的結合達99％以上。約99％由尿中排出，排泄速率與從血漿中消失速率ㄧ致。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "13",
+          "parent_id": null,
+          "level": 1,
+          "number": "13",
+          "title": "包裝及儲存",
+          "title_html": "包裝及儲存",
+          "path": [
+            "包裝及儲存"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "13\n包裝及儲存",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "13.1",
+          "parent_id": "13",
+          "level": 2,
+          "number": "13.1",
+          "title": "包裝",
+          "title_html": "包裝",
+          "path": [
+            "包裝及儲存",
+            "包裝"
+          ],
+          "content_text": "4～1000錠塑膠瓶裝。",
+          "content_html": "<p>4<span style=\"font-family:細明體;\">～</span>1000<span style=\"font-family:細明體;\">錠塑膠瓶裝。</span></p>",
+          "search_text": "13.1\n包裝\n4～1000錠塑膠瓶裝。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "13.2",
+          "parent_id": "13",
+          "level": 2,
+          "number": "13.2",
+          "title": "效期",
+          "title_html": "效期",
+          "path": [
+            "包裝及儲存",
+            "效期"
+          ],
+          "content_text": "如外包裝所示。",
+          "content_html": "<p>如外包裝所示。</p>",
+          "search_text": "13.2\n效期\n如外包裝所示。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "13.3",
+          "parent_id": "13",
+          "level": 2,
+          "number": "13.3",
+          "title": "儲存條件",
+          "title_html": "儲存條件",
+          "path": [
+            "包裝及儲存",
+            "儲存條件"
+          ],
+          "content_text": "25℃以下貯存避光。",
+          "content_html": "<p>2<span style=\"font-family:細明體;\">5℃以下貯存避光。</span></p>",
+          "search_text": "13.3\n儲存條件\n25℃以下貯存避光。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "13.4",
+          "parent_id": "13",
+          "level": 2,
+          "number": "13.4",
+          "title": "儲存注意事項",
+          "title_html": "儲存注意事項",
+          "path": [
+            "包裝及儲存",
+            "儲存注意事項"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "13.4\n儲存注意事項",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "14",
+          "parent_id": null,
+          "level": 1,
+          "number": "14",
+          "title": "病人使用須知",
+          "title_html": "病人使用須知",
+          "path": [
+            "病人使用須知"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "14\n病人使用須知",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "15",
+          "parent_id": null,
+          "level": 1,
+          "number": "15",
+          "title": "其他",
+          "title_html": "其他",
+          "path": [
+            "其他"
+          ],
+          "content_text": "本製劑為非類固醇消炎劑，屬於芳香乙酸類衍生藥物，為一種全身性抗炎劑。實驗證明其抗炎作用與鎮痛作用為同類製劑之數倍。口服吸收迅速，血漿中半生期10～17小時，可有效地解除風濕性關節炎症狀。 【特色】 本製劑屬非類固醇藥物，抗風濕效果強，副作用較Aspirin,Indomethacin,Phenylbutazone為低。 解除痛楚與發炎。 改善功能活動性–能改善風濕病人生活態，如晨間僵臥，抓握強度，走路爬樓梯時間，傾仰角，並減輕痛楚。 作用迅速–腸胃道吸收快，因此對急性突發關節炎尤具療效，能迅速發揮強鎮痛消炎效果。 作用持久–藥量低，一日只服兩次。",
+          "content_html": "<p>本製劑為非類固醇消炎劑<span style=\"font-family:細明體;\">，屬於芳香乙酸類衍生藥物，為一種全身性抗炎劑。實驗證明其抗炎作用與鎮痛作用為同類製劑之數倍。口服吸收迅速，血漿中半生期</span>10<span style=\"font-family:細明體;\">～</span>17<span style=\"font-family:細明體;\">小時，可有效地解除風濕性關節炎症狀。</span></p><p><span style=\"font-family:細明體;\">【特色】</span></p><ol style=\"list-style-type:decimal;\"><li>本製劑屬非類固醇藥物<span style=\"font-family:細明體;\">，抗風濕效果強，副作用較</span>Aspirin,Indomethacin,Phenylbutazone<span style=\"font-family:細明體;\">為低。</span></li><li><span style=\"font-family:細明體;\">解除痛楚與發炎。</span></li><li><span style=\"font-family:細明體;\">改善功能活動性</span>–<span style=\"font-family:細明體;\">能改善風濕病人生活態，如晨間僵臥，抓握強度，走路爬樓梯時間，傾仰角，並減輕痛楚。</span></li><li><span style=\"font-family:細明體;\">作用迅速</span>–<span style=\"font-family:細明體;\">腸胃道吸收快，因此對急性突發關節炎尤具療效，能迅速發揮強鎮痛消炎效果。</span></li><li><span style=\"font-family:細明體;\">作用持久</span>–<span style=\"font-family:細明體;\">藥量低，一日只服兩次。</span></li></ol><p>&nbsp;</p>",
+          "search_text": "15\n其他\n本製劑為非類固醇消炎劑，屬於芳香乙酸類衍生藥物，為一種全身性抗炎劑。實驗證明其抗炎作用與鎮痛作用為同類製劑之數倍。口服吸收迅速，血漿中半生期10～17小時，可有效地解除風濕性關節炎症狀。 【特色】 本製劑屬非類固醇藥物，抗風濕效果強，副作用較Aspirin,Indomethacin,Phenylbutazone為低。 解除痛楚與發炎。 改善功能活動性–能改善風濕病人生活態，如晨間僵臥，抓握強度，走路爬樓梯時間，傾仰角，並減輕痛楚。 作用迅速–腸胃道吸收快，因此對急性突發關節炎尤具療效，能迅速發揮強鎮痛消炎效果。 作用持久–藥量低，一日只服兩次。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        }
+      ],
+      "full_text": "心血管栓塞事件： 1.NSAIDs藥品會增加發生嚴重心血管栓塞事件之風險， 包括心肌梗塞和中風，且可能為致命的。 此風險可能發生在使用該類藥品的初期，且使用藥品的時間越長，風險越大。 2.進行冠狀動脈繞道手術（Coronary artery bypass graft, CABG）之後14天內禁用本藥。\n1\n性狀\n1.1\n有效成分及含量\n每錠含有 Naproxen…………250mg\n1.2\n賦形劑\nLactose、Potato Starch、Calcium CMC、Sodium Starch Glycolate、Magnesium Stearate、Potato Starch ( for paste )、Talc\n1.3\n劑型\n口服劑型\n1.4\n藥品外觀\n白色之裸錠，刻字SENTAIPHARMA 501。\n2\n適應症\n急慢性風濕關節炎、關節局部腫脹，強直性脊椎關節炎，脊椎炎，椎關節炎，關節周圍炎，上腕肩胛骨炎及骨骼肌不適之粘液囊炎，腱鞘炎之消炎、鎮痛、解熱。\n3\n用法及用量\n3.1\n用法用量\n本藥須由醫師處方使用。 一般劑量每次一～二錠，一天兩次。 五歲以上之年少型風濕性關節炎，每公斤體重服用本品5mg，一天兩次，在嚴重疼痛（如：月經困難）之開始劑量為二錠，以後每隔6或8小時用一錠。急性痛風開始劑量為三錠，以後每隔8小時服用一錠。\n3.2\n調製方式\n3.3\n特殊族群用法用量\n4\n禁忌\n進行冠狀動脈繞道手術Coronary artery bypass graft, CABG）之後14天內禁用本藥。 對本製劑過敏者或曾由Aspirin或其他種非類固醇消炎劑引發氣喘、鼻炎、蕁麻疹者，最好改用其他類製劑。\n5\n警語及注意事項\n5.1\n警語/注意事項\n1.心血管栓塞事件： 依據多項COX-2選擇性抑制劑及非選擇性NSAIDs之臨床試驗研究，發現使用該類藥品達三年，會增加嚴重心血管栓塞事件之風險，包括心肌梗塞和中風，且可能為致命的。惟依目前現有研究數據，無法證實各種NSAIDs藥品是否具有相似之心血管栓塞事件風險。且無論病人有無心血管疾病或相關危險因子，發生嚴重心血管栓塞事件之相對風險，具有相似程度的增加。但是，有心血管疾病或具相關危險因子者，因本身出現心臟病發作或中風的風險即較高，故使用該類藥品後發生嚴重心血管栓塞事件之絕對風險更高。另ㄧ些觀察性研究發現，剛開始使用該類藥品的幾周內，即可能出現嚴重心血管栓塞事件，而且隨著使用劑量增加，其心血管栓塞事件之風險亦隨之增加。 為減少該類藥品之心血管不良事件潛在風險，建議儘可能使用最短治療時間及最小有效劑量。且在用藥期間，醫療人員及病人應注意心血管不良事件之發生，即使在先前未曾出現心血管相關不良症狀。病人需要被告知嚴重心血管不良事件之症狀即發生時之處理方式。 2.冠狀動脈繞道手術（CABG）後： 兩項大型臨床試驗研究顯示，於冠狀動脈繞道手術後10-14天內使用COX-2選擇性抑制劑藥品，其發生心肌梗塞及中風的情形增加。因此，進行冠狀動脈繞道手術之後14天內禁用本藥。 3.最近發生心肌梗塞的病人： 觀察性研究顯示，在心肌梗塞後使用NSAIDs藥品，在用藥第一周時，出現再梗塞、心血管相關死亡及整體死亡率等情形皆增加。研究亦顯示，心肌梗塞後使用NSAIDs者，其第一年死亡率為20/100 人/年，而未使用NSAIDs者之死亡率則為12/100 人/年。雖然使用NSAIDs者第一年後之死亡率逐年下降，但其後四年內之死亡率仍相對較高。 因此，應避免使用本藥品於最近曾發生心肌梗塞的病人，除非經評估使用藥品之效益大於再發生心血管栓塞事件之風險。若本藥品使用於近期發生心肌梗塞的病人，應嚴密監視是否出現心肌缺血之症狀。 4.心臟衰竭與水腫： 隨機分派研究結果顯示，使用COX-2選擇性抑制劑及非選擇性NSAIDs藥品治療的病人發生心臟衰竭住院的比例為安慰劑組的兩倍。且在觀察性研究亦發現，有心臟衰竭的病人使用該類藥品，其心肌梗塞、因為心臟衰竭住院及死亡等情形皆增加。 有些使用NSAIDs藥品的病人被觀察到有水分滯留及水腫等情形。因此使用本藥品可能會使一些藥品之心血管作用變得不明顯，例如diuretics、ACE inhibitors或angiotensin receptor blockers(ARBs)。 因此，應避免使用本藥品於嚴重心臟衰竭的病人，除非經評估使用之效益大於心臟衰竭惡化之風險。若本藥品使用於嚴重心臟衰竭的病人， 應嚴密監視是否出現心臟衰竭惡化之症狀。 5.本劑與金鹽藥物： 本劑與金鹽藥物合用效果更佳。Aspirin會增進本劑之排泄速率，故不適併用。孩童之安全，有效劑量資料尚未完整。本劑效果不因病患之年齡，性別，病況與病程而異。 6.「懷孕30週以上之孕婦使用非類固醇抗發炎藥（NSAIDs）可能導致胎兒心臟導管過早閉合和肺動脈高壓，應避免使用。懷孕20週或以上之孕婦使用非類固醇抗發炎藥（NSAIDs）可能導致胎兒腎臟功能不全（fetal renal dysfunction） 羊水過少（oligohydramnios），甚至新生兒腎臟損傷（renal impairment）。若醫療專業人員認為病人有必要於孕期20至30週時使用非類固醇抗發炎藥，則應限制以最低有效劑量及最短期間治療。若治療時間超過48小時，醫療專業人員應考慮使用超音波監測羊水狀態。」\n5.2\n藥物濫用及依賴性\n5.3\n操作機械能力\n5.4\n實驗室檢測\n5.5\n其他注意事項\n1.有嚴重消化性潰瘍者，注意使用。 2.孕婦，授乳婦之安全性資料尚未十分完全，斟酌使用。孕婦或產婦服用，懷孕期會延長，生產開始進行後，分娩會延長。 3.本製劑能通過胎盤障礙，乳婦乳中含量約為血漿中含量之1％。 4.和蛋白質有親和力，而可能取代其他藥物與蛋白之固著，導致藥物的交互反應。理論上，製劑本身同樣地也會被取代，當病患服用Bishydroxycouma-rin或Wafarin（抗凝血藥物），再服本劑會更延長血凝時間。服用Hydantoin（抗癲癇藥物），Sulfonamide（磺胺要），Sulfonylurea（降血糖藥物之一類）等皆須防止藥物中毒。 5.本劑會減少血小板之凝聚和延長血凝時間，作凝血試驗時須留意。其消炎鎮痛解熱效用可能隱蔽受感染之癥兆，使用前詳察受感染之情形。 6.病人服用本劑可能增加血中第17位置生酮化類固醇（17-Ketogenic Steroids）的量，作定量分析時，該藥物或其代謝物與間一雙硝基苯（m-Dini-trobenzene）有交互反應。雖然第17位羥基皮質類固醇（17-Hydroxycorticosteroid）的測定（Porter-Silber Test）並不被影響，最好作腎上腺功能試驗前三天（72小時）暫時停用本製劑。\n6\n特殊族群注意事項\n「抑制前列腺素合成可能會影響懷孕和/或胚胎/胎兒發育。部分流行病學研究數據顯示，在懷孕早期使用前列腺素合成酶抑制劑會提高流產、心臟畸形之風險。動物實驗已證實使用前列腺素合成酶抑制劑會導致著床前/後胚胎損失率及胚胎/胎兒致死率增加；此外，曾有動物實驗報告指出，於器官形成期使用前列腺素合成酶抑制劑之動物，其胚胎畸形（包括心血管畸形）之發生率增加。」\n6.1\n懷孕\n6.2\n哺乳\n6.3\n有生育能力的女性與男性\n6.4\n小兒\n6.5\n老年人\n6.6\n肝功能不全\n6.7\n腎功能不全\n6.8\n其他族群\n7\n交互作用\n合用coumarin類抗凝血劑，可能增加出血風險。\n8\n副作用/不良反應\n8.1\n臨床重要副作用/不良反應\n副作用罕見亦或輕微。下列所述皆非絕對之副作用。 腸胃道–發生機率依序如下：胃灼熱，噁心，食慾不振，腹痛，便秘，下痢，嘔吐，黑便，胃腸出血最罕見。 中樞神經系–發生機率依序如下：頭痛，嗜眠，眩暈，眼花，頭昏，意志不能集中，抑鬱。 皮膚症狀–發生機率依序如下：搔癢，皮膚疹，流汗，瘀斑，紅疹，蕁麻疹，紫斑。 心臟血管系–發生機率依序如下：水腫，心悸，呼吸困難。 感覺異常–發生機率依序如下：耳鳴，視力模糊，重聽。 口渴約1/100的機會，其他罕見者：血管神經性水腫，血小板減少症，黃疸等。\n8.2\n臨床試驗經驗\n8.3\n上市後經驗\n9\n過量\n洗胃，進行支持療法，服用5公克活性炭，可減低藥物之吸收，急性中毒時可使用Phenobarbital解毒。\n10\n藥理特性\n10.1\n作用機轉\n目前尚無資訊。\n10.2\n藥效藥理特性\n目前尚無資訊。\n10.3\n臨床前安全性資料\n目前尚無資訊。\n11\n藥物動力學特性\n目前尚無資訊。\n12\n臨床試驗資料\n本劑具消炎，鎮痛，解熱作用，可消除患者之關節腫脹，減輕痛楚，縮短晨間僵臥時間，緩和病況，增進身體肢節活動性。對腎上腺切除者亦有消炎效果，因此其作用並不經由腦下垂體與腎上腺軸間。能抑制前列腺素合成酸，尚有許多作用模式未詳。懷孕末期服用本劑對延長分娩與難產有關。可能游於抑制前列腺素合成導致子宮收縮無力。 口服由腸胃道吸收，服用一次，2～4小時內可達最高血中濃度，連服4～5次後就達「穩定態」。達治療基準時，它與血清蛋白的結合達99％以上。約99％由尿中排出，排泄速率與從血漿中消失速率ㄧ致。\n13\n包裝及儲存\n13.1\n包裝\n4～1000錠塑膠瓶裝。\n13.2\n效期\n如外包裝所示。\n13.3\n儲存條件\n25℃以下貯存避光。\n13.4\n儲存注意事項\n14\n病人使用須知\n15\n其他\n本製劑為非類固醇消炎劑，屬於芳香乙酸類衍生藥物，為一種全身性抗炎劑。實驗證明其抗炎作用與鎮痛作用為同類製劑之數倍。口服吸收迅速，血漿中半生期10～17小時，可有效地解除風濕性關節炎症狀。 【特色】 本製劑屬非類固醇藥物，抗風濕效果強，副作用較Aspirin,Indomethacin,Phenylbutazone為低。 解除痛楚與發炎。 改善功能活動性–能改善風濕病人生活態，如晨間僵臥，抓握強度，走路爬樓梯時間，傾仰角，並減輕痛楚。 作用迅速–腸胃道吸收快，因此對急性突發關節炎尤具療效，能迅速發揮強鎮痛消炎效果。 作用持久–藥量低，一日只服兩次。",
+      "main_factories": [
+        {
+          "number": "1",
+          "name": "仙台藥品工業股份有限公司",
+          "address": "台南市新營區嘉芳里新工路35號A棟、35之1號"
+        }
+      ],
+      "sub_factories": [],
+      "companies": [
+        {
+          "number": "1",
+          "name": "仙台藥品工業股份有限公司",
+          "address": "台南市新營區嘉芳里新工路35號A棟、35之1號"
+        }
+      ]
+    }
+  ]
+}

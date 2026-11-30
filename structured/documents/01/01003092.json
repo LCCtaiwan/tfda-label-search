@@ -1,0 +1,521 @@
+{
+  "schema_version": 1,
+  "retrieved_at": "2026-11-30T19:21:56.277281+00:00",
+  "source": {
+    "provider": "衛生福利部食品藥物管理署",
+    "endpoint": "https://mcp.fda.gov.tw/Serv/Query.asmx/GetDrugDoc",
+    "query": {
+      "license": "",
+      "s_code": "",
+      "startdate": "2024/05/23",
+      "enddate": "2024/05/23"
+    }
+  },
+  "document_count": 1,
+  "invalid_xml_chars_removed": 0,
+  "documents": [
+    {
+      "id": "衛署藥製字第003092號:3",
+      "source_kind": "tfda_structured_insert",
+      "license_no": "衛署藥製字第003092號",
+      "matched_license_code": "",
+      "matched_nhi_code": "",
+      "drug_name_zh": "阿斯必林錠500毫克",
+      "drug_name_en": "ASPIRIN TABLETS 500MG",
+      "drug_category": "醫師藥師藥劑生指示藥品",
+      "display_category": "",
+      "version": "3",
+      "approved_at": "2024-05-23",
+      "characteristics": {
+        "html": "<p>本劑是以鎮痛、解熱之Salicylates中的Aspirin製成，它能促使末梢血管血流量增加，使體溫下降而產生解熱效果。</p>",
+        "text": "本劑是以鎮痛、解熱之Salicylates中的Aspirin製成，它能促使末梢血管血流量增加，使體溫下降而產生解熱效果。"
+      },
+      "warning": {
+        "html": "",
+        "text": ""
+      },
+      "sections": [
+        {
+          "id": "1",
+          "parent_id": null,
+          "level": 1,
+          "number": "1",
+          "title": "成分",
+          "title_html": "成分",
+          "path": [
+            "成分"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "1\n成分",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.1",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.1",
+          "title": "有效成分及含量",
+          "title_html": "有效成分及含量",
+          "path": [
+            "成分",
+            "有效成分及含量"
+          ],
+          "content_text": "每錠中含有： 有效成份及含量：………………..Aspirin 500mg",
+          "content_html": "<p style=\"margin-left:42.55pt;text-align:justify;\"><strong>每錠中含有：</strong></p><p><strong>有效成份及含量：………………..Aspirin 500mg</strong></p>",
+          "search_text": "1.1\n有效成分及含量\n每錠中含有： 有效成份及含量：………………..Aspirin 500mg",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.2",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.2",
+          "title": "其他成分(賦形劑)",
+          "title_html": "其他成分(賦形劑)",
+          "path": [
+            "成分",
+            "其他成分(賦形劑)"
+          ],
+          "content_text": "Cellulose Microcrystalline、Corn Starch Dried、Calcium Carboxymethylcellulose",
+          "content_html": "<p>Cellulose Microcrystalline、Corn Starch Dried、Calcium Carboxymethylcellulose</p>",
+          "search_text": "1.2\n其他成分(賦形劑)\nCellulose Microcrystalline、Corn Starch Dried、Calcium Carboxymethylcellulose",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "2",
+          "parent_id": null,
+          "level": 1,
+          "number": "2",
+          "title": "用途(適應症)",
+          "title_html": "用途(適應症)",
+          "path": [
+            "用途(適應症)"
+          ],
+          "content_text": "退燒、止痛（緩解頭痛、牙痛、咽喉痛、關節痛、神經痛、肌肉酸痛、月經痛）",
+          "content_html": "<p>退燒、止痛（緩解頭痛、牙痛、咽喉痛、關節痛、神經痛、肌肉酸痛、月經痛）</p>",
+          "search_text": "2\n用途(適應症)\n退燒、止痛（緩解頭痛、牙痛、咽喉痛、關節痛、神經痛、肌肉酸痛、月經痛）",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3",
+          "parent_id": null,
+          "level": 1,
+          "number": "3",
+          "title": "使用上注意事項",
+          "title_html": "使用上注意事項",
+          "path": [
+            "使用上注意事項"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3\n使用上注意事項",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": true
+          }
+        },
+        {
+          "id": "3.1",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.1",
+          "title": "有下列情形者，請勿使用",
+          "title_html": "有下列情形者，請勿使用",
+          "path": [
+            "使用上注意事項",
+            "有下列情形者，請勿使用"
+          ],
+          "content_text": "3.1.1 懷孕第1、2期婦女：除非醫師藥師藥劑生指示，不得自行使用。 3.1.2 懷孕第3期婦女：不得使用。 3.1.3 不得併服含酒精飲料，因可能造成胃出血。 3.1.4 本藥不得使用於12歲以下兒童，亦不得使用於18歲以下兒童及青少年之水痘或流行性感冒症狀之解除。因其可能與一種罕見而嚴重之疾病-雷氏症候群（Reye's Syndrome）有相關性。 3.1.5 蠶豆症（6-磷酸葡萄糖脫氫酶缺乏症，Glucose-6-Phosphate Dehydrogenase Deficiency)患者，不得服用本藥。",
+          "content_html": "<p>3.1.1 懷孕第1、2期婦女：除非醫師藥師藥劑生指示，不得自行使用。<br>3.1.2 懷孕第3期婦女：不得使用。<br>3.1.3 不得併服含酒精飲料，因可能造成胃出血。<br>3.1.4 本藥不得使用於12歲以下兒童，亦不得使用於18歲以下兒童及青少年之水痘或流行性感冒症狀之解除。因其可能與一種罕見而嚴重之疾病-雷氏症候群（Reye's Syndrome）有相關性。<br>3.1.5 蠶豆症（6-磷酸葡萄糖脫氫酶缺乏症，Glucose-6-Phosphate Dehydrogenase Deficiency)患者，不得服用本藥。</p>",
+          "search_text": "3.1\n有下列情形者，請勿使用\n3.1.1 懷孕第1、2期婦女：除非醫師藥師藥劑生指示，不得自行使用。 3.1.2 懷孕第3期婦女：不得使用。 3.1.3 不得併服含酒精飲料，因可能造成胃出血。 3.1.4 本藥不得使用於12歲以下兒童，亦不得使用於18歲以下兒童及青少年之水痘或流行性感冒症狀之解除。因其可能與一種罕見而嚴重之疾病-雷氏症候群（Reye's Syndrome）有相關性。 3.1.5 蠶豆症（6-磷酸葡萄糖脫氫酶缺乏症，Glucose-6-Phosphate Dehydrogenase Deficiency)患者，不得服用本藥。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.2",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.2",
+          "title": "有下列情形者，使用前請洽醫師診治",
+          "title_html": "有下列情形者，使用前請洽醫師診治",
+          "path": [
+            "使用上注意事項",
+            "有下列情形者，使用前請洽醫師診治"
+          ],
+          "content_text": "3.2.1 懷孕20週以上之孕婦。（請參見【警語】）",
+          "content_html": "<p>3.2.1 懷孕20週以上之孕婦。（請參見【警語】）</p>",
+          "search_text": "3.2\n有下列情形者，使用前請洽醫師診治\n3.2.1 懷孕20週以上之孕婦。（請參見【警語】）",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.3",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.3",
+          "title": "有下列情形者，使用前請先諮詢醫師藥師藥劑生",
+          "title_html": "有下列情形者，使用前請先諮詢醫師藥師藥劑生",
+          "path": [
+            "使用上注意事項",
+            "有下列情形者，使用前請先諮詢醫師藥師藥劑生"
+          ],
+          "content_text": "3.3.1 懷孕未滿20週之孕婦及可能懷孕婦女。（請参見【警語】）",
+          "content_html": "<p>3.3.1 懷孕未滿20週之孕婦及可能懷孕婦女。（請参見【警語】）</p>",
+          "search_text": "3.3\n有下列情形者，使用前請先諮詢醫師藥師藥劑生\n3.3.1 懷孕未滿20週之孕婦及可能懷孕婦女。（請参見【警語】）",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.4",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.4",
+          "title": "其他使用上注意事項",
+          "title_html": "其他使用上注意事項",
+          "path": [
+            "使用上注意事項",
+            "其他使用上注意事項"
+          ],
+          "content_text": "3.4.1 本藥含Aspirin，應注意下列事項： (1) 酒精警語：若每日喝三杯或更多之酒精性飲料，請詢問醫師是否能服用本藥，因為Aspirin可能造成胃出血。 (2) 除非有醫師藥師藥劑生指示，曾有消化性潰瘍或使用抗凝血劑之息者，不得服用本藥。 (3) 可能引起胃膀不適、胃腸出血、皮膚出疹、出血傾向、氣喘、耳嗚等不適症狀。 3.4.2 為防止兒童誤食請妥善保管。 3.4.3 避免陽光直射，宜保存於陰涼之處。 3.4.4 除非有醫師藥師藥劑生指示，孕婦及授乳婦不建議自行使用。 3.4.5 勿超過建議劑量，若有不適情況產生，應停止使用並請教醫師藥師藥劑生。 3.4.6 不得併服含酒精飲料。",
+          "content_html": "<p>3.4.1 本藥含Aspirin，應注意下列事項：&nbsp;<br>&nbsp; (1) 酒精警語：若每日喝三杯或更多之酒精性飲料，請詢問醫師是否能服用本藥，因為Aspirin可能造成胃出血。<br>&nbsp; (2) 除非有醫師藥師藥劑生指示，曾有消化性潰瘍或使用抗凝血劑之息者，不得服用本藥。<br>&nbsp; (3) 可能引起胃膀不適、胃腸出血、皮膚出疹、出血傾向、氣喘、耳嗚等不適症狀。<br>3.4.2 為防止兒童誤食請妥善保管。<br>3.4.3 避免陽光直射，宜保存於陰涼之處。<br>3.4.4 除非有醫師藥師藥劑生指示，孕婦及授乳婦不建議自行使用。<br>3.4.5 勿超過建議劑量，若有不適情況產生，應停止使用並請教醫師藥師藥劑生。<br>3.4.6 不得併服含酒精飲料。</p>",
+          "search_text": "3.4\n其他使用上注意事項\n3.4.1 本藥含Aspirin，應注意下列事項： (1) 酒精警語：若每日喝三杯或更多之酒精性飲料，請詢問醫師是否能服用本藥，因為Aspirin可能造成胃出血。 (2) 除非有醫師藥師藥劑生指示，曾有消化性潰瘍或使用抗凝血劑之息者，不得服用本藥。 (3) 可能引起胃膀不適、胃腸出血、皮膚出疹、出血傾向、氣喘、耳嗚等不適症狀。 3.4.2 為防止兒童誤食請妥善保管。 3.4.3 避免陽光直射，宜保存於陰涼之處。 3.4.4 除非有醫師藥師藥劑生指示，孕婦及授乳婦不建議自行使用。 3.4.5 勿超過建議劑量，若有不適情況產生，應停止使用並請教醫師藥師藥劑生。 3.4.6 不得併服含酒精飲料。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "4",
+          "parent_id": null,
+          "level": 1,
+          "number": "4",
+          "title": "用法用量",
+          "title_html": "用法用量",
+          "path": [
+            "用法用量"
+          ],
+          "content_text": "發燒或需要時服用，若症狀持續，則每4-6小時可重複服用。 每24小時內不可超過3次。 飯後半小時內服用為宜。 成人每次1錠，12歲以上適用成人劑量。",
+          "content_html": "<figure class=\"table\"><table><tbody><tr><td style=\"border-bottom-color:windowtext;border-left-color:windowtext;border-right-color:windowtext;border-style:solid;border-top-color:#231F20;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:410.85pt;\"><p style=\"margin-left:0cm;text-align:justify;\">發燒或需要時服用，若症狀持續，則每4-6小時可重複服用。</p></td></tr><tr><td style=\"border-bottom:1.0pt solid #231F20;border-left:1.0pt solid windowtext;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:410.85pt;\"><p style=\"text-align:justify;\">每24小時內不可超過3次。</p></td></tr><tr><td style=\"border-bottom:1.0pt solid #231F20;border-left:1.0pt solid windowtext;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:410.85pt;\"><p style=\"margin-left:0cm;text-align:justify;\">飯後半小時內服用為宜。</p></td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:410.85pt;\"><p style=\"margin-left:0cm;text-align:justify;\">成人每次1錠，12歲以上適用成人劑量。</p></td></tr></tbody></table></figure>",
+          "search_text": "4\n用法用量\n發燒或需要時服用，若症狀持續，則每4-6小時可重複服用。 每24小時內不可超過3次。 飯後半小時內服用為宜。 成人每次1錠，12歲以上適用成人劑量。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5",
+          "parent_id": null,
+          "level": 1,
+          "number": "5",
+          "title": "警語",
+          "title_html": "警語",
+          "path": [
+            "警語"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "5\n警語",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": true
+          }
+        },
+        {
+          "id": "5.1",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.1",
+          "title": "服用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生",
+          "title_html": "服用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生",
+          "path": [
+            "警語",
+            "服用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生"
+          ],
+          "content_text": "皮膚 皮膚出疹。 消化系統 胃腸不適、腸胃出血。 其他 頭暈、耳鳴。",
+          "content_html": "<figure class=\"table\"><table><tbody><tr><td style=\"border-bottom-color:windowtext;border-left-color:windowtext;border-right-color:#231F20;border-style:solid;border-top-color:windowtext;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:71.4pt;\"><p style=\"margin-left:0cm;\"><span style=\"font-family:標楷體;\"><strong>皮膚</strong></span></p></td><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:none;border-right-style:solid;border-top-style:solid;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:189.0pt;\"><p style=\"margin-left:0cm;\"><span style=\"font-family:標楷體;\"><strong>皮膚出疹。</strong></span></p></td></tr><tr><td style=\"border-bottom:1.0pt solid #231F20;border-left:1.0pt solid windowtext;border-right:1.0pt solid #231F20;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:71.4pt;\"><p style=\"margin-left:0cm;\"><span style=\"font-family:標楷體;\"><strong>消化系統</strong></span></p></td><td style=\"border-bottom:1.0pt solid #231F20;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:189.0pt;\"><p style=\"margin-left:0cm;\"><span style=\"font-family:標楷體;\"><strong>胃腸不適、腸胃出血。</strong></span></p></td></tr><tr><td style=\"border-bottom:1.0pt solid windowtext;border-left:1.0pt solid windowtext;border-right:1.0pt solid #231F20;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:71.4pt;\"><p style=\"margin-left:0cm;\"><span style=\"font-family:標楷體;\"><strong>其他</strong></span></p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:189.0pt;\"><p style=\"margin-left:0cm;\"><span style=\"font-family:標楷體;\"><strong>頭暈、耳鳴。</strong></span></p></td></tr></tbody></table></figure>",
+          "search_text": "5.1\n服用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生\n皮膚 皮膚出疹。 消化系統 胃腸不適、腸胃出血。 其他 頭暈、耳鳴。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.2",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.2",
+          "title": "服用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治",
+          "title_html": "服用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治",
+          "path": [
+            "警語",
+            "服用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "5.2\n服用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.2.1",
+          "parent_id": "5.2",
+          "level": 3,
+          "number": "5.2.1",
+          "title": "服用後，若有發疹、發紅、噁心、嘔吐、食慾不振、頭暈、耳鳴等症狀時，應停藥並就醫。",
+          "title_html": "服用後，若有發疹、發紅、噁心、嘔吐、食慾不振、頭暈、耳鳴等症狀時，應停藥並就醫。",
+          "path": [
+            "警語",
+            "服用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治",
+            "服用後，若有發疹、發紅、噁心、嘔吐、食慾不振、頭暈、耳鳴等症狀時，應停藥並就醫。"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "5.2.1\n服用後，若有發疹、發紅、噁心、嘔吐、食慾不振、頭暈、耳鳴等症狀時，應停藥並就醫。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.2.2",
+          "parent_id": "5.2",
+          "level": 3,
+          "number": "5.2.2",
+          "title": "除非有醫師藥師藥劑生指示，曾經因藥物引起過敏症狀者不得使用。",
+          "title_html": "除非有醫師藥師藥劑生指示，曾經因藥物引起過敏症狀者不得使用。",
+          "path": [
+            "警語",
+            "服用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治",
+            "除非有醫師藥師藥劑生指示，曾經因藥物引起過敏症狀者不得使用。"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "5.2.2\n除非有醫師藥師藥劑生指示，曾經因藥物引起過敏症狀者不得使用。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.2.3",
+          "parent_id": "5.2",
+          "level": 3,
+          "number": "5.2.3",
+          "title": "服用本類製劑三天後，發燒、疼痛症狀未見改善，應停藥就醫。",
+          "title_html": "服用本類製劑三天後，發燒、疼痛症狀未見改善，應停藥就醫。",
+          "path": [
+            "警語",
+            "服用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治",
+            "服用本類製劑三天後，發燒、疼痛症狀未見改善，應停藥就醫。"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "5.2.3\n服用本類製劑三天後，發燒、疼痛症狀未見改善，應停藥就醫。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.2.4",
+          "parent_id": "5.2",
+          "level": 3,
+          "number": "5.2.4",
+          "title": "成人不得連續服用本類製劑超過7天，小孩不得超過3天，視情形需要，繼續服用本類製劑前，請洽醫師。",
+          "title_html": "成人不得連續服用本類製劑超過7天，小孩不得超過3天，視情形需要，繼續服用本類製劑前，請洽醫師。",
+          "path": [
+            "警語",
+            "服用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治",
+            "成人不得連續服用本類製劑超過7天，小孩不得超過3天，視情形需要，繼續服用本類製劑前，請洽醫師。"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "5.2.4\n成人不得連續服用本類製劑超過7天，小孩不得超過3天，視情形需要，繼續服用本類製劑前，請洽醫師。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.2.5",
+          "parent_id": "5.2",
+          "level": 3,
+          "number": "5.2.5",
+          "title": "非類固醇抗發炎藥(NSAIDs)可能會影響懷孕和/或胚胎/胎兒發育。",
+          "title_html": "非類固醇抗發炎藥(NSAIDs)可能會影響懷孕和/或胚胎/胎兒發育。",
+          "path": [
+            "警語",
+            "服用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治",
+            "非類固醇抗發炎藥(NSAIDs)可能會影響懷孕和/或胚胎/胎兒發育。"
+          ],
+          "content_text": "用於懷孕30週以上之孕婦可能導致胎兒心臟導管過早閉合和肺動脈高壓；用於懷孕20週以上之孕婦可能導致胎兒腎臟功能不全、羊水過少，甚至新生兒腎臟損傷：在懷孕早期使用則可能提高流產、心臟畸形之風險，故請遵循以下建議： 懷孕30週以上之孕婦，應避免使用。 懷孕20至30週之孕婦，用藥前須經醫師確認有使用必要，並以最低有效劑量及最短期間治療：若治療時間超過48小時，可能需要以超音波監測羊水狀態。 懷孕未滿20週之孕婦及可能懷孕婦女，使用前請先諮詢醫師藥師藥劑生。",
+          "content_html": "<p style=\"margin-left:78.0pt;\"><span style=\"font-family:標楷體;\"><strong>用於懷孕</strong></span><strong>30</strong><span style=\"font-family:標楷體;\"><strong>週以上之孕婦可能導致胎兒心臟導管過早閉合和肺動脈高壓；用於懷孕</strong></span><strong>20</strong><span style=\"font-family:標楷體;\"><strong>週以上之孕婦可能導致胎兒腎臟功能不全、羊水過少，甚至新生兒腎臟損傷：在懷孕早期使用則可能提高流產、心臟畸形之風險，故請遵循以下建議：</strong></span></p><ul><li><span style=\"font-family:標楷體;\"><strong>懷孕</strong></span><strong>30</strong><span style=\"font-family:標楷體;\"><strong>週以上之孕婦，應避免使用。</strong></span></li><li><span style=\"font-family:標楷體;\"><strong>懷孕</strong></span><strong>20</strong><span style=\"font-family:標楷體;\"><strong>至</strong></span><strong>30</strong><span style=\"font-family:標楷體;\"><strong>週之孕婦，用藥前須經醫師確認有使用必要，並以最低有效劑量及最短期間治療：若治療時間超過</strong></span><strong>48</strong><span style=\"font-family:標楷體;\"><strong>小時，可能需要以超音波監測羊水狀態。</strong></span></li><li><span style=\"font-family:標楷體;\"><strong>懷孕未滿</strong></span><strong>20</strong><span style=\"font-family:標楷體;\"><strong>週之孕婦及可能懷孕婦女，使用前請先諮詢醫師藥師藥劑生。</strong></span></li></ul>",
+          "search_text": "5.2.5\n非類固醇抗發炎藥(NSAIDs)可能會影響懷孕和/或胚胎/胎兒發育。\n用於懷孕30週以上之孕婦可能導致胎兒心臟導管過早閉合和肺動脈高壓；用於懷孕20週以上之孕婦可能導致胎兒腎臟功能不全、羊水過少，甚至新生兒腎臟損傷：在懷孕早期使用則可能提高流產、心臟畸形之風險，故請遵循以下建議： 懷孕30週以上之孕婦，應避免使用。 懷孕20至30週之孕婦，用藥前須經醫師確認有使用必要，並以最低有效劑量及最短期間治療：若治療時間超過48小時，可能需要以超音波監測羊水狀態。 懷孕未滿20週之孕婦及可能懷孕婦女，使用前請先諮詢醫師藥師藥劑生。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6",
+          "parent_id": null,
+          "level": 1,
+          "number": "6",
+          "title": "包裝",
+          "title_html": "包裝",
+          "path": [
+            "包裝"
+          ],
+          "content_text": "2~1000錠塑膠罐裝。",
+          "content_html": "<p>2~1000錠塑膠罐裝。</p>",
+          "search_text": "6\n包裝\n2~1000錠塑膠罐裝。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "7",
+          "parent_id": null,
+          "level": 1,
+          "number": "7",
+          "title": "儲存方式",
+          "title_html": "儲存方式",
+          "path": [
+            "儲存方式"
+          ],
+          "content_text": "請貯存於25℃以下及孩童伸手不及之處。",
+          "content_html": "<p>請貯存於25℃以下及孩童伸手不及之處。</p>",
+          "search_text": "7\n儲存方式\n請貯存於25℃以下及孩童伸手不及之處。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "8",
+          "parent_id": null,
+          "level": 1,
+          "number": "8",
+          "title": "類別",
+          "title_html": "類別",
+          "path": [
+            "類別"
+          ],
+          "content_text": "醫師藥師藥劑生指示藥品",
+          "content_html": "<p>醫師藥師藥劑生指示藥品</p>",
+          "search_text": "8\n類別\n醫師藥師藥劑生指示藥品",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "9",
+          "parent_id": null,
+          "level": 1,
+          "number": "9",
+          "title": "諮詢專線",
+          "title_html": "諮詢專線",
+          "path": [
+            "諮詢專線"
+          ],
+          "content_text": "0800-388-100",
+          "content_html": "<p>0800-388-100</p>",
+          "search_text": "9\n諮詢專線\n0800-388-100",
+          "images": [
+            {
+              "filename": "",
+              "encoding": "base64",
+              "encoded_characters": 90676
+            }
+          ],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        }
+      ],
+      "full_text": "本劑是以鎮痛、解熱之Salicylates中的Aspirin製成，它能促使末梢血管血流量增加，使體溫下降而產生解熱效果。\n1\n成分\n1.1\n有效成分及含量\n每錠中含有： 有效成份及含量：………………..Aspirin 500mg\n1.2\n其他成分(賦形劑)\nCellulose Microcrystalline、Corn Starch Dried、Calcium Carboxymethylcellulose\n2\n用途(適應症)\n退燒、止痛（緩解頭痛、牙痛、咽喉痛、關節痛、神經痛、肌肉酸痛、月經痛）\n3\n使用上注意事項\n3.1\n有下列情形者，請勿使用\n3.1.1 懷孕第1、2期婦女：除非醫師藥師藥劑生指示，不得自行使用。 3.1.2 懷孕第3期婦女：不得使用。 3.1.3 不得併服含酒精飲料，因可能造成胃出血。 3.1.4 本藥不得使用於12歲以下兒童，亦不得使用於18歲以下兒童及青少年之水痘或流行性感冒症狀之解除。因其可能與一種罕見而嚴重之疾病-雷氏症候群（Reye's Syndrome）有相關性。 3.1.5 蠶豆症（6-磷酸葡萄糖脫氫酶缺乏症，Glucose-6-Phosphate Dehydrogenase Deficiency)患者，不得服用本藥。\n3.2\n有下列情形者，使用前請洽醫師診治\n3.2.1 懷孕20週以上之孕婦。（請參見【警語】）\n3.3\n有下列情形者，使用前請先諮詢醫師藥師藥劑生\n3.3.1 懷孕未滿20週之孕婦及可能懷孕婦女。（請参見【警語】）\n3.4\n其他使用上注意事項\n3.4.1 本藥含Aspirin，應注意下列事項： (1) 酒精警語：若每日喝三杯或更多之酒精性飲料，請詢問醫師是否能服用本藥，因為Aspirin可能造成胃出血。 (2) 除非有醫師藥師藥劑生指示，曾有消化性潰瘍或使用抗凝血劑之息者，不得服用本藥。 (3) 可能引起胃膀不適、胃腸出血、皮膚出疹、出血傾向、氣喘、耳嗚等不適症狀。 3.4.2 為防止兒童誤食請妥善保管。 3.4.3 避免陽光直射，宜保存於陰涼之處。 3.4.4 除非有醫師藥師藥劑生指示，孕婦及授乳婦不建議自行使用。 3.4.5 勿超過建議劑量，若有不適情況產生，應停止使用並請教醫師藥師藥劑生。 3.4.6 不得併服含酒精飲料。\n4\n用法用量\n發燒或需要時服用，若症狀持續，則每4-6小時可重複服用。 每24小時內不可超過3次。 飯後半小時內服用為宜。 成人每次1錠，12歲以上適用成人劑量。\n5\n警語\n5.1\n服用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生\n皮膚 皮膚出疹。 消化系統 胃腸不適、腸胃出血。 其他 頭暈、耳鳴。\n5.2\n服用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治\n5.2.1\n服用後，若有發疹、發紅、噁心、嘔吐、食慾不振、頭暈、耳鳴等症狀時，應停藥並就醫。\n5.2.2\n除非有醫師藥師藥劑生指示，曾經因藥物引起過敏症狀者不得使用。\n5.2.3\n服用本類製劑三天後，發燒、疼痛症狀未見改善，應停藥就醫。\n5.2.4\n成人不得連續服用本類製劑超過7天，小孩不得超過3天，視情形需要，繼續服用本類製劑前，請洽醫師。\n5.2.5\n非類固醇抗發炎藥(NSAIDs)可能會影響懷孕和/或胚胎/胎兒發育。\n用於懷孕30週以上之孕婦可能導致胎兒心臟導管過早閉合和肺動脈高壓；用於懷孕20週以上之孕婦可能導致胎兒腎臟功能不全、羊水過少，甚至新生兒腎臟損傷：在懷孕早期使用則可能提高流產、心臟畸形之風險，故請遵循以下建議： 懷孕30週以上之孕婦，應避免使用。 懷孕20至30週之孕婦，用藥前須經醫師確認有使用必要，並以最低有效劑量及最短期間治療：若治療時間超過48小時，可能需要以超音波監測羊水狀態。 懷孕未滿20週之孕婦及可能懷孕婦女，使用前請先諮詢醫師藥師藥劑生。\n6\n包裝\n2~1000錠塑膠罐裝。\n7\n儲存方式\n請貯存於25℃以下及孩童伸手不及之處。\n8\n類別\n醫師藥師藥劑生指示藥品\n9\n諮詢專線\n0800-388-100",
+      "main_factories": [
+        {
+          "number": "1",
+          "name": "優良化學製藥股份有限公司",
+          "address": "新竹縣湖口鄉中興村光復路10號"
+        }
+      ],
+      "sub_factories": [],
+      "companies": [
+        {
+          "number": "1",
+          "name": "健喬信元醫藥生技股份有限公司",
+          "address": "新竹縣湖口鄉工業一路6號"
+        }
+      ]
+    }
+  ]
+}

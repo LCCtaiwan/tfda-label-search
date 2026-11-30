@@ -1,0 +1,421 @@
+{
+  "schema_version": 1,
+  "retrieved_at": "2026-11-30T20:30:18.031493+00:00",
+  "source": {
+    "provider": "衛生福利部食品藥物管理署",
+    "endpoint": "https://mcp.fda.gov.tw/Serv/Query.asmx/GetDrugDoc",
+    "query": {
+      "license": "",
+      "s_code": "",
+      "startdate": "2025/09/15",
+      "enddate": "2025/09/15"
+    }
+  },
+  "document_count": 1,
+  "invalid_xml_chars_removed": 0,
+  "documents": [
+    {
+      "id": "衛署藥輸字第025697號:4",
+      "source_kind": "tfda_structured_insert",
+      "license_no": "衛署藥輸字第025697號",
+      "matched_license_code": "",
+      "matched_nhi_code": "",
+      "drug_name_zh": "落建生髮液5% (加拿大廠)",
+      "drug_name_en": "Regaine 5% Extra Strength External Solution \"Canada\"",
+      "drug_category": "醫師藥師藥劑生指示藥品",
+      "display_category": "",
+      "version": "4",
+      "approved_at": "2025-09-15",
+      "characteristics": {
+        "html": "<p>落建官網：www.regaine.com.tw</p><p>&nbsp;</p><p><strong>Regaine<sup>®</sup></strong></p><p><strong>落建<sup>®</sup>生髮液</strong></p><p>5% Minoxidil&nbsp;加拿大廠</p><p>臨床實驗證明</p><p>1&nbsp;停止異常掉髮</p><p>2&nbsp;鞏固髮根</p><p>3&nbsp;再生新髮</p><p>加強型</p><p>&nbsp;</p><p>落建生髮液5% Minoxidil&nbsp;加拿大廠</p><p>衛署藥輸字第025697號</p><p>醫師藥師藥劑生指示藥品</p>",
+        "text": "落建官網：www.regaine.com.tw Regaine® 落建®生髮液 5% Minoxidil 加拿大廠 臨床實驗證明 1 停止異常掉髮 2 鞏固髮根 3 再生新髮 加強型 落建生髮液5% Minoxidil 加拿大廠 衛署藥輸字第025697號 醫師藥師藥劑生指示藥品"
+      },
+      "warning": {
+        "html": "",
+        "text": ""
+      },
+      "sections": [
+        {
+          "id": "1",
+          "parent_id": null,
+          "level": 1,
+          "number": "1",
+          "title": "成分",
+          "title_html": "成分",
+          "path": [
+            "成分"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "1\n成分",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.1",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.1",
+          "title": "有效成分及含量",
+          "title_html": "有效成分及含量",
+          "path": [
+            "成分",
+            "有效成分及含量"
+          ],
+          "content_text": "每ml含Minoxidil 50mg",
+          "content_html": "<p><strong>每ml含Minoxidil 50mg</strong></p>",
+          "search_text": "1.1\n有效成分及含量\n每ml含Minoxidil 50mg",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.2",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.2",
+          "title": "其他成分(賦形劑)",
+          "title_html": "其他成分(賦形劑)",
+          "path": [
+            "成分",
+            "其他成分(賦形劑)"
+          ],
+          "content_text": "purified water, alcohol, propylene glycol。",
+          "content_html": "<p>purified water, alcohol, propylene glycol。</p>",
+          "search_text": "1.2\n其他成分(賦形劑)\npurified water, alcohol, propylene glycol。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "2",
+          "parent_id": null,
+          "level": 1,
+          "number": "2",
+          "title": "用途(適應症)",
+          "title_html": "用途(適應症)",
+          "path": [
+            "用途(適應症)"
+          ],
+          "content_text": "雄激素性禿髮。",
+          "content_html": "<p>雄激素性禿髮。</p>",
+          "search_text": "2\n用途(適應症)\n雄激素性禿髮。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3",
+          "parent_id": null,
+          "level": 1,
+          "number": "3",
+          "title": "使用上注意事項",
+          "title_html": "使用上注意事項",
+          "path": [
+            "使用上注意事項"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3\n使用上注意事項",
+          "images": [],
+          "style": {
+            "border": true,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.1",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.1",
+          "title": "有下列情形者，請勿使用",
+          "title_html": "有下列情形者，請勿使用",
+          "path": [
+            "使用上注意事項",
+            "有下列情形者，請勿使用"
+          ],
+          "content_text": "(1) 對minoxidil或本藥其他成分過敏。 (2) 18歲以下或65歲以上的人。 (3) 懷孕或哺乳婦女。 (4) 同時使用其他頭皮外用藥。 (5) 頭皮發炎、感染、疼痛或受刺激。（應使用於正常、健康的頭皮） (6) 因生產、藥物或疾病引起之掉髮。 (7) 因疤痕、燙傷、或整髮引起之禿髮。 (8) 未知原因的掉髮或前額掉髮的人。 (9) 有心臟病史的人。",
+          "content_html": "<p>(1)&nbsp;對minoxidil或本藥其他成分過敏。</p><p>(2) 18歲以下或65歲以上的人。</p><p>(3)&nbsp;懷孕或哺乳婦女。</p><p>(4)&nbsp;同時使用其他頭皮外用藥。</p><p>(5)&nbsp;頭皮發炎、感染、疼痛或受刺激。（應使用於正常、健康的頭皮）</p><p>(6)&nbsp;因生產、藥物或疾病引起之掉髮。</p><p>(7)&nbsp;因疤痕、燙傷、或整髮引起之禿髮。</p><p>(8)&nbsp;未知原因的掉髮或前額掉髮的人。</p><p>(9) 有心臟病史的人。</p>",
+          "search_text": "3.1\n有下列情形者，請勿使用\n(1) 對minoxidil或本藥其他成分過敏。 (2) 18歲以下或65歲以上的人。 (3) 懷孕或哺乳婦女。 (4) 同時使用其他頭皮外用藥。 (5) 頭皮發炎、感染、疼痛或受刺激。（應使用於正常、健康的頭皮） (6) 因生產、藥物或疾病引起之掉髮。 (7) 因疤痕、燙傷、或整髮引起之禿髮。 (8) 未知原因的掉髮或前額掉髮的人。 (9) 有心臟病史的人。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.2",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.2",
+          "title": "有下列情形者，使用前請洽醫師診治",
+          "title_html": "有下列情形者，使用前請洽醫師診治",
+          "path": [
+            "使用上注意事項",
+            "有下列情形者，使用前請洽醫師診治"
+          ],
+          "content_text": "(1) 突然性掉髮、斑塊性掉髮、未有家庭史的掉髮。 (2) 有已知的心血管疾病。",
+          "content_html": "<p>(1) 突然性掉髮、斑塊性掉髮、未有家庭史的掉髮。<br>(2) 有已知的心血管疾病。</p>",
+          "search_text": "3.2\n有下列情形者，使用前請洽醫師診治\n(1) 突然性掉髮、斑塊性掉髮、未有家庭史的掉髮。 (2) 有已知的心血管疾病。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.3",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.3",
+          "title": "有下列情形者，使用前請先諮詢醫師藥師藥劑生",
+          "title_html": "有下列情形者，使用前請先諮詢醫師藥師藥劑生",
+          "path": [
+            "使用上注意事項",
+            "有下列情形者，使用前請先諮詢醫師藥師藥劑生"
+          ],
+          "content_text": "(1) 使用本藥的人，需先告知醫師藥師藥劑生你的病史及做健康檢查，確認頭皮正常。 (2) 正在使用其他藥品的人。",
+          "content_html": "<p>(1)&nbsp;使用本藥的人，需先告知醫師藥師藥劑生你的病史及做健康檢查，確認頭皮正常。</p><p>(2)&nbsp;正在使用其他藥品的人。</p>",
+          "search_text": "3.3\n有下列情形者，使用前請先諮詢醫師藥師藥劑生\n(1) 使用本藥的人，需先告知醫師藥師藥劑生你的病史及做健康檢查，確認頭皮正常。 (2) 正在使用其他藥品的人。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.4",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.4",
+          "title": "其他使用上注意事項",
+          "title_html": "其他使用上注意事項",
+          "path": [
+            "使用上注意事項",
+            "其他使用上注意事項"
+          ],
+          "content_text": "(1) 落建生髮液會使眼睛灼熱、刺激，應避免本品與眼睛接觸。不慎與敏感體表(眼睛，擦傷之皮膚，黏膜)接觸時，須以大量冷水沖洗。 (2) 誤食落建生髮液可能會引起嚴重心臟不良事件。因此應放置於兒童和寵物接觸不到的地方。如有吞食，請立即就醫。 (3) 落建生髮液對同時患有皮膚病或使用外用腎上腺類皮質素或其他皮膚製劑的人作用不明。 (4) 使用過量或增加使用次數並不會加速生髮效果。必須持續地使用本藥才能維持頭髮生長的效果，一旦停止使用，將又會開始落髮。 (5) 請注意不要把生髮液塗抹在非頭皮的其他身體部位，有可能造成非預期中的毛髮生長。 (6) 請避免吸入噴霧。 (7) 同時服用周圍血管擴張劑的病人有加強立位性低血壓之可能性。 (8) 過量使用Minoxidil於身體除了頭皮以外的大面積部位，可能會造成全身性的吸收增加，而導致不良反應。 (9) 誤食或過度的全身性暴露所造成的藥物過量亦會放大Minoxidil對心血管的作用及伴有體液滯留，產生低血壓、心跳過速和嗜睡的徵兆。 (10) 應避免兒童與Minoxidil施用部位接觸。曾有案例通報嬰兒於皮膚接觸Minoxidil外用使用者(照顧者)的施用部位後出現毛髮增多症。當嬰兒不再接觸Minoxidil，毛髮增多症可於幾個月內恢復。 (11) 本產品可能導致頭暈或低血壓。駕駛機動車輛或操作機械時，請謹慎使用。",
+          "content_html": "<p>(1)&nbsp;落建生髮液會使眼睛灼熱、刺激，應避免本品與眼睛接觸。不慎與敏感體表(眼睛，擦傷之皮膚，黏膜)接觸時，須以大量冷水沖洗。</p><p>(2) 誤食落建生髮液可能會引起嚴重心臟不良事件。因此應放置於兒童和寵物接觸不到的地方。如有吞食，請立即就醫。</p><p>(3)&nbsp;落建生髮液對同時患有皮膚病或使用外用腎上腺類皮質素或其他皮膚製劑的人作用不明。</p><p>(4)&nbsp;使用過量或增加使用次數並不會加速生髮效果。必須持續地使用本藥才能維持頭髮生長的效果，一旦停止使用，將又會開始落髮。</p><p>(5)&nbsp;請注意不要把生髮液塗抹在非頭皮的其他身體部位，有可能造成非預期中的毛髮生長。</p><p>(6)&nbsp;請避免吸入噴霧。</p><p>(7)&nbsp;同時服用周圍血管擴張劑的病人有加強立位性低血壓之可能性。</p><p>(8)&nbsp;過量使用Minoxidil於身體除了頭皮以外的大面積部位，可能會造成全身性的吸收增加，而導致不良反應。</p><p>(9)&nbsp;誤食或過度的全身性暴露所造成的藥物過量亦會放大Minoxidil對心血管的作用及伴有體液滯留，產生低血壓、心跳過速和嗜睡的徵兆。</p><p>(10) 應避免兒童與Minoxidil施用部位接觸。曾有案例通報嬰兒於皮膚接觸Minoxidil外用使用者(照顧者)的施用部位後出現毛髮增多症。當嬰兒不再接觸Minoxidil，毛髮增多症可於幾個月內恢復。</p><p>(11) 本產品可能導致頭暈或低血壓。駕駛機動車輛或操作機械時，請謹慎使用。</p>",
+          "search_text": "3.4\n其他使用上注意事項\n(1) 落建生髮液會使眼睛灼熱、刺激，應避免本品與眼睛接觸。不慎與敏感體表(眼睛，擦傷之皮膚，黏膜)接觸時，須以大量冷水沖洗。 (2) 誤食落建生髮液可能會引起嚴重心臟不良事件。因此應放置於兒童和寵物接觸不到的地方。如有吞食，請立即就醫。 (3) 落建生髮液對同時患有皮膚病或使用外用腎上腺類皮質素或其他皮膚製劑的人作用不明。 (4) 使用過量或增加使用次數並不會加速生髮效果。必須持續地使用本藥才能維持頭髮生長的效果，一旦停止使用，將又會開始落髮。 (5) 請注意不要把生髮液塗抹在非頭皮的其他身體部位，有可能造成非預期中的毛髮生長。 (6) 請避免吸入噴霧。 (7) 同時服用周圍血管擴張劑的病人有加強立位性低血壓之可能性。 (8) 過量使用Minoxidil於身體除了頭皮以外的大面積部位，可能會造成全身性的吸收增加，而導致不良反應。 (9) 誤食或過度的全身性暴露所造成的藥物過量亦會放大Minoxidil對心血管的作用及伴有體液滯留，產生低血壓、心跳過速和嗜睡的徵兆。 (10) 應避免兒童與Minoxidil施用部位接觸。曾有案例通報嬰兒於皮膚接觸Minoxidil外用使用者(照顧者)的施用部位後出現毛髮增多症。當嬰兒不再接觸Minoxidil，毛髮增多症可於幾個月內恢復。 (11) 本產品可能導致頭暈或低血壓。駕駛機動車輛或操作機械時，請謹慎使用。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "4",
+          "parent_id": null,
+          "level": 1,
+          "number": "4",
+          "title": "用法用量",
+          "title_html": "用法用量",
+          "path": [
+            "用法用量"
+          ],
+          "content_text": "僅供外用，僅可使用於頭皮。 用法每天早、晚各1次 用量每次使用1ml（按壓6次的量）每天最多使用量以2ml為限 通常會需要2到4個月的時間才能夠看到生髮效果。 使用落建生髮液時，頭髮及頭皮須完全乾燥，使用後則須徹底洗手。",
+          "content_html": "<p>僅供外用，僅可使用於頭皮。</p><figure class=\"table\"><table><tbody><tr><td style=\"border:1.0pt solid black;height:15.0pt;padding:0cm 5.4pt;vertical-align:top;width:64.7pt;\">用法</td><td style=\"border-bottom-style:solid;border-color:black;border-left-style:none;border-right-style:solid;border-top-style:solid;border-width:1.0pt;height:15.0pt;padding:0cm 5.4pt;vertical-align:top;width:403.3pt;\">每天早、晚各1次</td></tr><tr><td style=\"border-bottom-style:solid;border-color:black;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;height:15.0pt;padding:0cm 5.4pt;vertical-align:top;width:64.7pt;\">用量</td><td style=\"border-bottom:1.0pt solid black;border-left-style:none;border-right:1.0pt solid black;border-top-style:none;height:15.0pt;padding:0cm 5.4pt;vertical-align:top;width:403.3pt;\">每次使用1ml（按壓6次的量）每天最多使用量以2ml為限</td></tr></tbody></table></figure><p>通常會需要2到4個月的時間才能夠看到生髮效果。</p><p>使用落建生髮液時，頭髮及頭皮須完全乾燥，使用後則須徹底洗手。</p>",
+          "search_text": "4\n用法用量\n僅供外用，僅可使用於頭皮。 用法每天早、晚各1次 用量每次使用1ml（按壓6次的量）每天最多使用量以2ml為限 通常會需要2到4個月的時間才能夠看到生髮效果。 使用落建生髮液時，頭髮及頭皮須完全乾燥，使用後則須徹底洗手。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5",
+          "parent_id": null,
+          "level": 1,
+          "number": "5",
+          "title": "警語",
+          "title_html": "警語",
+          "path": [
+            "警語"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "5\n警語",
+          "images": [],
+          "style": {
+            "border": true,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.1",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.1",
+          "title": "使用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生",
+          "title_html": "使用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生",
+          "path": [
+            "警語",
+            "使用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生"
+          ],
+          "content_text": "相關部位症狀 呼吸系統過敏性鼻炎，呼吸急促 皮膚塗抹部位反應（有時會涉及耳朵和臉部附近，通常包括瘙癢、刺激、疼痛、皮疹、水腫、皮膚乾燥和紅斑，有時可能更嚴重，包括剝落、皮炎、起泡、出血和潰瘍）、蕁麻疹，過敏性、接觸性皮膚炎，毛囊炎，禿髮，非預期的毛髮病和皮脂漏、痤瘡樣皮膚炎、頭髮顏色變化、髮質異常 神經精神系統頭痛，神經炎，頭昏眼花，情緒低落 心血管系統血壓改變，心搏率改變 其他血管性水腫（血管性水腫的表現可能包括：唇部水腫、口部水腫、口咽部腫脹、咽部水腫、舌部水腫）、過敏反應（過敏反應的表現可能包括：臉部水腫、全身紅斑、全身瘙癢和喉嚨緊繃）、周邊水腫、噁心、嘔吐 某些使用的人在剛開始使用的2至6個星期，可能會有短暫性頭髮掉落的現象，這是因為毛囊加速進入新的生長週期所致，此現象在幾周後即會停止。若您的掉髮症狀持續或惡化，或出現新的症狀，應停止使用並諮詢醫師。",
+          "content_html": "<figure class=\"table\"><table><tbody><tr><td style=\"border:1.0pt solid black;height:15.0pt;padding:0cm 5.4pt;vertical-align:top;width:94.7pt;\">相關部位</td><td style=\"border-bottom-style:solid;border-color:black;border-left-style:none;border-right-style:solid;border-top-style:solid;border-width:1.0pt;height:15.0pt;padding:0cm 5.4pt;vertical-align:top;width:373.3pt;\">症狀</td></tr><tr><td style=\"border-bottom-style:solid;border-color:black;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;height:15.0pt;padding:0cm 5.4pt;vertical-align:top;width:94.7pt;\">呼吸系統</td><td style=\"border-bottom:1.0pt solid black;border-left-style:none;border-right:1.0pt solid black;border-top-style:none;height:15.0pt;padding:0cm 5.4pt;vertical-align:top;width:373.3pt;\">過敏性鼻炎，呼吸急促</td></tr><tr><td style=\"border-bottom-style:solid;border-color:black;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;height:15.0pt;padding:0cm 5.4pt;vertical-align:top;width:94.7pt;\">皮膚</td><td style=\"border-bottom:1.0pt solid black;border-left-style:none;border-right:1.0pt solid black;border-top-style:none;height:15.0pt;padding:0cm 5.4pt;vertical-align:top;width:373.3pt;\">塗抹部位反應（有時會涉及耳朵和臉部附近，通常包括瘙癢、刺激、疼痛、皮疹、水腫、皮膚乾燥和紅斑，有時可能更嚴重，包括剝落、皮炎、起泡、出血和潰瘍）、蕁麻疹，過敏性、接觸性皮膚炎，毛囊炎，禿髮，非預期的毛髮病和皮脂漏、痤瘡樣皮膚炎、頭髮顏色變化、髮質異常</td></tr><tr><td style=\"border-bottom-style:solid;border-color:black;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;height:15.0pt;padding:0cm 5.4pt;vertical-align:top;width:94.7pt;\">神經精神系統</td><td style=\"border-bottom:1.0pt solid black;border-left-style:none;border-right:1.0pt solid black;border-top-style:none;height:15.0pt;padding:0cm 5.4pt;vertical-align:top;width:373.3pt;\">頭痛，神經炎，頭昏眼花，情緒低落</td></tr><tr><td style=\"border-bottom-style:solid;border-color:black;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;height:15.0pt;padding:0cm 5.4pt;vertical-align:top;width:94.7pt;\">心血管系統</td><td style=\"border-bottom:1.0pt solid black;border-left-style:none;border-right:1.0pt solid black;border-top-style:none;height:15.0pt;padding:0cm 5.4pt;vertical-align:top;width:373.3pt;\">血壓改變，心搏率改變</td></tr><tr><td style=\"border-bottom-style:solid;border-color:black;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;height:15.0pt;padding:0cm 5.4pt;vertical-align:top;width:94.7pt;\">其他</td><td style=\"border-bottom:1.0pt solid black;border-left-style:none;border-right:1.0pt solid black;border-top-style:none;height:15.0pt;padding:0cm 5.4pt;vertical-align:top;width:373.3pt;\">血管性水腫（血管性水腫的表現可能包括：唇部水腫、口部水腫、口咽部腫脹、咽部水腫、舌部水腫）、過敏反應（過敏反應的表現可能包括：臉部水腫、全身紅斑、全身瘙癢和喉嚨緊繃）、周邊水腫、噁心、嘔吐</td></tr></tbody></table></figure><p>某些使用的人在剛開始使用的2至6個星期，可能會有短暫性頭髮掉落的現象，這是因為毛囊加速進入新的生長週期所致，此現象在幾周後即會停止。若您的掉髮症狀持續或惡化，或出現新的症狀，應停止使用並諮詢醫師。</p>",
+          "search_text": "5.1\n使用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生\n相關部位症狀 呼吸系統過敏性鼻炎，呼吸急促 皮膚塗抹部位反應（有時會涉及耳朵和臉部附近，通常包括瘙癢、刺激、疼痛、皮疹、水腫、皮膚乾燥和紅斑，有時可能更嚴重，包括剝落、皮炎、起泡、出血和潰瘍）、蕁麻疹，過敏性、接觸性皮膚炎，毛囊炎，禿髮，非預期的毛髮病和皮脂漏、痤瘡樣皮膚炎、頭髮顏色變化、髮質異常 神經精神系統頭痛，神經炎，頭昏眼花，情緒低落 心血管系統血壓改變，心搏率改變 其他血管性水腫（血管性水腫的表現可能包括：唇部水腫、口部水腫、口咽部腫脹、咽部水腫、舌部水腫）、過敏反應（過敏反應的表現可能包括：臉部水腫、全身紅斑、全身瘙癢和喉嚨緊繃）、周邊水腫、噁心、嘔吐 某些使用的人在剛開始使用的2至6個星期，可能會有短暫性頭髮掉落的現象，這是因為毛囊加速進入新的生長週期所致，此現象在幾周後即會停止。若您的掉髮症狀持續或惡化，或出現新的症狀，應停止使用並諮詢醫師。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.2",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.2",
+          "title": "使用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治",
+          "title_html": "使用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治",
+          "path": [
+            "警語",
+            "使用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治"
+          ],
+          "content_text": "在使用時，因皮膚會吸收部分Minoxidil，故可能出現全身性作用，例如鹽，水滯留，全身性與局部性水腫，心包滲液，心包炎，心包填塞，心絞痛，心跳快速，或加重因guanethidine所引起的立位性低血壓。有潛在心臟病病史之病人應明瞭Minoxidil可能使病情加重。須定期注意病人是否有任何全身作用的徵兆。若出現全身性副作用則停藥。必要時，醫師須依病人狀況給予適當治療。病人若出現全身性作用（例如發現低血壓或出現胸痛、心跳加快、頭昏或頭暈、突然不明原因的體重增加、手或腳腫脹、頭皮持續發紅或刺激或身體其他部位長毛）或嚴重皮膚反應時須停用落建生髮液並立即就醫。若有頭暈或暈眩等副作用發生時，請避免從事須高度專注之工作。",
+          "content_html": "<p>在使用時，因皮膚會吸收部分Minoxidil，故可能出現全身性作用，例如鹽，水滯留，全身性與局部性水腫，心包滲液，心包炎，心包填塞，心絞痛，心跳快速，或加重因guanethidine所引起的立位性低血壓。有潛在心臟病病史之病人應明瞭Minoxidil可能使病情加重。須定期注意病人是否有任何全身作用的徵兆。若出現全身性副作用則停藥。必要時，醫師須依病人狀況給予適當治療。病人若出現全身性作用（例如發現低血壓或出現胸痛、心跳加快、頭昏或頭暈、突然不明原因的體重增加、手或腳腫脹、頭皮持續發紅或刺激或身體其他部位長毛）或嚴重皮膚反應時須停用落建生髮液並立即就醫。若有頭暈或暈眩等副作用發生時，請避免從事須高度專注之工作。</p>",
+          "search_text": "5.2\n使用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治\n在使用時，因皮膚會吸收部分Minoxidil，故可能出現全身性作用，例如鹽，水滯留，全身性與局部性水腫，心包滲液，心包炎，心包填塞，心絞痛，心跳快速，或加重因guanethidine所引起的立位性低血壓。有潛在心臟病病史之病人應明瞭Minoxidil可能使病情加重。須定期注意病人是否有任何全身作用的徵兆。若出現全身性副作用則停藥。必要時，醫師須依病人狀況給予適當治療。病人若出現全身性作用（例如發現低血壓或出現胸痛、心跳加快、頭昏或頭暈、突然不明原因的體重增加、手或腳腫脹、頭皮持續發紅或刺激或身體其他部位長毛）或嚴重皮膚反應時須停用落建生髮液並立即就醫。若有頭暈或暈眩等副作用發生時，請避免從事須高度專注之工作。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6",
+          "parent_id": null,
+          "level": 1,
+          "number": "6",
+          "title": "包裝",
+          "title_html": "包裝",
+          "path": [
+            "包裝"
+          ],
+          "content_text": "4000毫升以下塑膠瓶裝",
+          "content_html": "<p>4000毫升以下塑膠瓶裝</p>",
+          "search_text": "6\n包裝\n4000毫升以下塑膠瓶裝",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "7",
+          "parent_id": null,
+          "level": 1,
+          "number": "7",
+          "title": "儲存方式",
+          "title_html": "儲存方式",
+          "path": [
+            "儲存方式"
+          ],
+          "content_text": "儲存條件： 請儲存於室溫攝氏15到25度，並請注意外盒上註明之有效期限。",
+          "content_html": "<p><strong>儲存條件：</strong></p><p>請儲存於室溫攝氏15到25度，並請注意外盒上註明之有效期限。</p>",
+          "search_text": "7\n儲存方式\n儲存條件： 請儲存於室溫攝氏15到25度，並請注意外盒上註明之有效期限。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "8",
+          "parent_id": null,
+          "level": 1,
+          "number": "8",
+          "title": "造型注意事項",
+          "title_html": "造型注意事項",
+          "path": [
+            "造型注意事項"
+          ],
+          "content_text": "1.使用落建生髮液無須改變原本使用其他造型品的習慣（定型噴霧、慕絲、髮膠等）。可以在使用落建生髮液後，待頭髮乾燥，再使用其他造型髮品，但須盡量避免塗抹於頭皮上。 2.目前並無資訊顯示染髮、燙髮或使用直髮調整劑會影響落建生髮液的效果。但為了避免刺激頭皮，在使用染、燙等化學藥劑當天請暫停使用落建生髮液。在頭皮清潔乾淨後，再回復一天使用2次落建生髮液。 3.使用落建生髮液後4小時內要避免頭皮碰水（如游泳、洗頭、淋雨等），以確保達到最佳效果 。",
+          "content_html": "<p>1.使用落建生髮液無須改變原本使用其他造型品的習慣（定型噴霧、慕絲、髮膠等）。可以在使用落建生髮液後，待頭髮乾燥，再使用其他造型髮品，但須盡量避免塗抹於頭皮上。</p><p>2.目前並無資訊顯示染髮、燙髮或使用直髮調整劑會影響落建生髮液的效果。但為了避免刺激頭皮，在使用染、燙等化學藥劑當天請暫停使用落建生髮液。在頭皮清潔乾淨後，再回復一天使用2次落建生髮液。</p><p>3.使用落建生髮液後4小時內要避免頭皮碰水（如游泳、洗頭、淋雨等），以確保達到最佳效果&nbsp;。</p>",
+          "search_text": "8\n造型注意事項\n1.使用落建生髮液無須改變原本使用其他造型品的習慣（定型噴霧、慕絲、髮膠等）。可以在使用落建生髮液後，待頭髮乾燥，再使用其他造型髮品，但須盡量避免塗抹於頭皮上。 2.目前並無資訊顯示染髮、燙髮或使用直髮調整劑會影響落建生髮液的效果。但為了避免刺激頭皮，在使用染、燙等化學藥劑當天請暫停使用落建生髮液。在頭皮清潔乾淨後，再回復一天使用2次落建生髮液。 3.使用落建生髮液後4小時內要避免頭皮碰水（如游泳、洗頭、淋雨等），以確保達到最佳效果 。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "9",
+          "parent_id": null,
+          "level": 1,
+          "number": "9",
+          "title": "落建生髮液5% 60ml（一個月用量）",
+          "title_html": "落建生髮液5% 60ml（一個月用量）",
+          "path": [
+            "落建生髮液5% 60ml（一個月用量）"
+          ],
+          "content_text": "塗抹方法因各種定量使用器不同，而有下列不同之塗抹方法： A. 按壓式噴頭(Pump spray applicator)：適用於大面積的落髮部位 1.打開黑色瓶蓋。 2.將噴頭插於瓶上，並拴緊。 3.將噴頭對準頭皮上落髮之部位後，壓一下按壓式噴頭並以指尖將落建生髮液均勻塗抹至落髮部位。重複按壓6次，共1ml，即為一次用量。\nB. 加長噴霧尖頭(Extend spray-tip applicator)：適用於小面積落髮部位 1.使用加長噴霧尖頭時，需置按壓式噴頭於瓶上（請參照按壓式噴頭步驟1.及2.）。 2.移去按壓式噴頭，將加長噴霧尖頭接於噴霧桿上，並向下壓緊。打開加長噴霧尖頭之小蓋。 3.將噴頭對準頭皮上落髮部位後，壓一下噴頭並以指尖將落建生髮液均勻塗抹至落髮部位。重複按壓6次，共1ml，即為一次用量。不用時蓋上小蓋。\n電話：0800-094-567 二級包裝廠 香港商臺灣馬士基物流有限公司台灣分公司大同倉 桃園市大園區民生路104-1號",
+          "content_html": "<p>塗抹方法因各種定量使用器不同，而有下列不同之塗抹方法：</p><p>A.&nbsp;按壓式噴頭(Pump spray applicator)：適用於大面積的落髮部位</p><p>1.打開黑色瓶蓋。</p><p>2.將噴頭插於瓶上，並拴緊。</p><p>3.將噴頭對準頭皮上落髮之部位後，壓一下按壓式噴頭並以指尖將落建生髮液均勻塗抹至落髮部位。重複按壓6次，共1ml，即為一次用量。</p>\n<p>B.&nbsp;加長噴霧尖頭(Extend spray-tip applicator)：適用於小面積落髮部位</p><p>1.使用加長噴霧尖頭時，需置按壓式噴頭於瓶上（請參照按壓式噴頭步驟1.及2.）。</p><p>2.移去按壓式噴頭，將加長噴霧尖頭接於噴霧桿上，並向下壓緊。打開加長噴霧尖頭之小蓋。</p><p>3.將噴頭對準頭皮上落髮部位後，壓一下噴頭並以指尖將落建生髮液均勻塗抹至落髮部位。重複按壓6次，共1ml，即為一次用量。不用時蓋上小蓋。</p>\n<p>電話：0800-094-567</p><p>二級包裝廠</p><p>香港商臺灣馬士基物流有限公司台灣分公司大同倉</p><p>桃園市大園區民生路104-1號</p>",
+          "search_text": "9\n落建生髮液5% 60ml（一個月用量）\n塗抹方法因各種定量使用器不同，而有下列不同之塗抹方法： A. 按壓式噴頭(Pump spray applicator)：適用於大面積的落髮部位 1.打開黑色瓶蓋。 2.將噴頭插於瓶上，並拴緊。 3.將噴頭對準頭皮上落髮之部位後，壓一下按壓式噴頭並以指尖將落建生髮液均勻塗抹至落髮部位。重複按壓6次，共1ml，即為一次用量。\nB. 加長噴霧尖頭(Extend spray-tip applicator)：適用於小面積落髮部位 1.使用加長噴霧尖頭時，需置按壓式噴頭於瓶上（請參照按壓式噴頭步驟1.及2.）。 2.移去按壓式噴頭，將加長噴霧尖頭接於噴霧桿上，並向下壓緊。打開加長噴霧尖頭之小蓋。 3.將噴頭對準頭皮上落髮部位後，壓一下噴頭並以指尖將落建生髮液均勻塗抹至落髮部位。重複按壓6次，共1ml，即為一次用量。不用時蓋上小蓋。\n電話：0800-094-567 二級包裝廠 香港商臺灣馬士基物流有限公司台灣分公司大同倉 桃園市大園區民生路104-1號",
+          "images": [
+            {
+              "filename": "",
+              "encoding": "base64",
+              "encoded_characters": 70416
+            },
+            {
+              "filename": "",
+              "encoding": "base64",
+              "encoded_characters": 81088
+            }
+          ],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        }
+      ],
+      "full_text": "落建官網：www.regaine.com.tw Regaine® 落建®生髮液 5% Minoxidil 加拿大廠 臨床實驗證明 1 停止異常掉髮 2 鞏固髮根 3 再生新髮 加強型 落建生髮液5% Minoxidil 加拿大廠 衛署藥輸字第025697號 醫師藥師藥劑生指示藥品\n1\n成分\n1.1\n有效成分及含量\n每ml含Minoxidil 50mg\n1.2\n其他成分(賦形劑)\npurified water, alcohol, propylene glycol。\n2\n用途(適應症)\n雄激素性禿髮。\n3\n使用上注意事項\n3.1\n有下列情形者，請勿使用\n(1) 對minoxidil或本藥其他成分過敏。 (2) 18歲以下或65歲以上的人。 (3) 懷孕或哺乳婦女。 (4) 同時使用其他頭皮外用藥。 (5) 頭皮發炎、感染、疼痛或受刺激。（應使用於正常、健康的頭皮） (6) 因生產、藥物或疾病引起之掉髮。 (7) 因疤痕、燙傷、或整髮引起之禿髮。 (8) 未知原因的掉髮或前額掉髮的人。 (9) 有心臟病史的人。\n3.2\n有下列情形者，使用前請洽醫師診治\n(1) 突然性掉髮、斑塊性掉髮、未有家庭史的掉髮。 (2) 有已知的心血管疾病。\n3.3\n有下列情形者，使用前請先諮詢醫師藥師藥劑生\n(1) 使用本藥的人，需先告知醫師藥師藥劑生你的病史及做健康檢查，確認頭皮正常。 (2) 正在使用其他藥品的人。\n3.4\n其他使用上注意事項\n(1) 落建生髮液會使眼睛灼熱、刺激，應避免本品與眼睛接觸。不慎與敏感體表(眼睛，擦傷之皮膚，黏膜)接觸時，須以大量冷水沖洗。 (2) 誤食落建生髮液可能會引起嚴重心臟不良事件。因此應放置於兒童和寵物接觸不到的地方。如有吞食，請立即就醫。 (3) 落建生髮液對同時患有皮膚病或使用外用腎上腺類皮質素或其他皮膚製劑的人作用不明。 (4) 使用過量或增加使用次數並不會加速生髮效果。必須持續地使用本藥才能維持頭髮生長的效果，一旦停止使用，將又會開始落髮。 (5) 請注意不要把生髮液塗抹在非頭皮的其他身體部位，有可能造成非預期中的毛髮生長。 (6) 請避免吸入噴霧。 (7) 同時服用周圍血管擴張劑的病人有加強立位性低血壓之可能性。 (8) 過量使用Minoxidil於身體除了頭皮以外的大面積部位，可能會造成全身性的吸收增加，而導致不良反應。 (9) 誤食或過度的全身性暴露所造成的藥物過量亦會放大Minoxidil對心血管的作用及伴有體液滯留，產生低血壓、心跳過速和嗜睡的徵兆。 (10) 應避免兒童與Minoxidil施用部位接觸。曾有案例通報嬰兒於皮膚接觸Minoxidil外用使用者(照顧者)的施用部位後出現毛髮增多症。當嬰兒不再接觸Minoxidil，毛髮增多症可於幾個月內恢復。 (11) 本產品可能導致頭暈或低血壓。駕駛機動車輛或操作機械時，請謹慎使用。\n4\n用法用量\n僅供外用，僅可使用於頭皮。 用法每天早、晚各1次 用量每次使用1ml（按壓6次的量）每天最多使用量以2ml為限 通常會需要2到4個月的時間才能夠看到生髮效果。 使用落建生髮液時，頭髮及頭皮須完全乾燥，使用後則須徹底洗手。\n5\n警語\n5.1\n使用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生\n相關部位症狀 呼吸系統過敏性鼻炎，呼吸急促 皮膚塗抹部位反應（有時會涉及耳朵和臉部附近，通常包括瘙癢、刺激、疼痛、皮疹、水腫、皮膚乾燥和紅斑，有時可能更嚴重，包括剝落、皮炎、起泡、出血和潰瘍）、蕁麻疹，過敏性、接觸性皮膚炎，毛囊炎，禿髮，非預期的毛髮病和皮脂漏、痤瘡樣皮膚炎、頭髮顏色變化、髮質異常 神經精神系統頭痛，神經炎，頭昏眼花，情緒低落 心血管系統血壓改變，心搏率改變 其他血管性水腫（血管性水腫的表現可能包括：唇部水腫、口部水腫、口咽部腫脹、咽部水腫、舌部水腫）、過敏反應（過敏反應的表現可能包括：臉部水腫、全身紅斑、全身瘙癢和喉嚨緊繃）、周邊水腫、噁心、嘔吐 某些使用的人在剛開始使用的2至6個星期，可能會有短暫性頭髮掉落的現象，這是因為毛囊加速進入新的生長週期所致，此現象在幾周後即會停止。若您的掉髮症狀持續或惡化，或出現新的症狀，應停止使用並諮詢醫師。\n5.2\n使用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治\n在使用時，因皮膚會吸收部分Minoxidil，故可能出現全身性作用，例如鹽，水滯留，全身性與局部性水腫，心包滲液，心包炎，心包填塞，心絞痛，心跳快速，或加重因guanethidine所引起的立位性低血壓。有潛在心臟病病史之病人應明瞭Minoxidil可能使病情加重。須定期注意病人是否有任何全身作用的徵兆。若出現全身性副作用則停藥。必要時，醫師須依病人狀況給予適當治療。病人若出現全身性作用（例如發現低血壓或出現胸痛、心跳加快、頭昏或頭暈、突然不明原因的體重增加、手或腳腫脹、頭皮持續發紅或刺激或身體其他部位長毛）或嚴重皮膚反應時須停用落建生髮液並立即就醫。若有頭暈或暈眩等副作用發生時，請避免從事須高度專注之工作。\n6\n包裝\n4000毫升以下塑膠瓶裝\n7\n儲存方式\n儲存條件： 請儲存於室溫攝氏15到25度，並請注意外盒上註明之有效期限。\n8\n造型注意事項\n1.使用落建生髮液無須改變原本使用其他造型品的習慣（定型噴霧、慕絲、髮膠等）。可以在使用落建生髮液後，待頭髮乾燥，再使用其他造型髮品，但須盡量避免塗抹於頭皮上。 2.目前並無資訊顯示染髮、燙髮或使用直髮調整劑會影響落建生髮液的效果。但為了避免刺激頭皮，在使用染、燙等化學藥劑當天請暫停使用落建生髮液。在頭皮清潔乾淨後，再回復一天使用2次落建生髮液。 3.使用落建生髮液後4小時內要避免頭皮碰水（如游泳、洗頭、淋雨等），以確保達到最佳效果 。\n9\n落建生髮液5% 60ml（一個月用量）\n塗抹方法因各種定量使用器不同，而有下列不同之塗抹方法： A. 按壓式噴頭(Pump spray applicator)：適用於大面積的落髮部位 1.打開黑色瓶蓋。 2.將噴頭插於瓶上，並拴緊。 3.將噴頭對準頭皮上落髮之部位後，壓一下按壓式噴頭並以指尖將落建生髮液均勻塗抹至落髮部位。重複按壓6次，共1ml，即為一次用量。\nB. 加長噴霧尖頭(Extend spray-tip applicator)：適用於小面積落髮部位 1.使用加長噴霧尖頭時，需置按壓式噴頭於瓶上（請參照按壓式噴頭步驟1.及2.）。 2.移去按壓式噴頭，將加長噴霧尖頭接於噴霧桿上，並向下壓緊。打開加長噴霧尖頭之小蓋。 3.將噴頭對準頭皮上落髮部位後，壓一下噴頭並以指尖將落建生髮液均勻塗抹至落髮部位。重複按壓6次，共1ml，即為一次用量。不用時蓋上小蓋。\n電話：0800-094-567 二級包裝廠 香港商臺灣馬士基物流有限公司台灣分公司大同倉 桃園市大園區民生路104-1號",
+      "main_factories": [
+        {
+          "number": "1",
+          "name": "CONTRACT PHARMACEUTICALS LIMITED CANADA",
+          "address": "7600 DANBRO CRESCENT, MISSISSAUGA, ONTARIO, L5N 6L6, CANADA"
+        },
+        {
+          "number": "2",
+          "name": "香港商臺灣馬士基物流有限公司台灣分公司大同倉",
+          "address": "桃園市大園區民生路104-1號"
+        }
+      ],
+      "sub_factories": [],
+      "companies": [
+        {
+          "number": "1",
+          "name": "嘉安家護股份有限公司",
+          "address": "臺北市中山區民生東路３段2號10樓"
+        }
+      ]
+    }
+  ]
+}

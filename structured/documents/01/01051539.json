@@ -1,0 +1,987 @@
+{
+  "schema_version": 1,
+  "retrieved_at": "2026-11-30T19:45:19.613339+00:00",
+  "source": {
+    "provider": "衛生福利部食品藥物管理署",
+    "endpoint": "https://mcp.fda.gov.tw/Serv/Query.asmx/GetDrugDoc",
+    "query": {
+      "license": "",
+      "s_code": "",
+      "startdate": "2024/10/23",
+      "enddate": "2024/10/23"
+    }
+  },
+  "document_count": 1,
+  "invalid_xml_chars_removed": 0,
+  "documents": [
+    {
+      "id": "衛署藥製字第051539號:2",
+      "source_kind": "tfda_structured_insert",
+      "license_no": "衛署藥製字第051539號",
+      "matched_license_code": "",
+      "matched_nhi_code": "",
+      "drug_name_zh": "東聯醫用液態氧氣",
+      "drug_name_en": "Oriental Union Medical Liquid Oxygen",
+      "drug_category": "須由醫師處方使用",
+      "display_category": "液態氧氣",
+      "version": "2",
+      "approved_at": "2024-10-23",
+      "characteristics": {
+        "html": "",
+        "text": ""
+      },
+      "warning": {
+        "html": "<p><span style=\"color:red;font-family:標楷體;\">【<strong>警語</strong>】</span></p><p><span style=\"color:Red;font-family:標楷體;\"><strong>1.嬰兒吸入氧氣濃度不可超過</strong></span><span style=\"color:Red;\"><strong>40</strong></span><span style=\"color:Red;font-family:標楷體;\"><strong>％。</strong></span></p><p><span style=\"color:Red;font-family:標楷體;\"><strong>2.年長有支氣管及呼吸疾病的病人，吸入氧氣逐次增加</strong></span><span style=\"color:Red;\"><strong>1</strong></span><span style=\"color:Red;font-family:標楷體;\"><strong>％，濃度不可超過</strong></span><span style=\"color:Red;\"><strong>30</strong></span><span style=\"color:Red;font-family:標楷體;\"><strong>％。</strong></span></p><p><span style=\"color:Red;font-family:標楷體;\"><strong>3.於高壓艙使用氧氣時應注意壓力表的壓力，數小時後若壓力達到</strong></span><span style=\"color:Red;\"><strong>3KG/c</strong></span><span style=\"color:Red;font-family:標楷體;\"><strong>㎡，病人可能會出現抽搐</strong></span></p><p><span style=\"color:Red;font-family:標楷體;\"><strong>現象。</strong></span></p>",
+        "text": "【警語】 1.嬰兒吸入氧氣濃度不可超過40％。 2.年長有支氣管及呼吸疾病的病人，吸入氧氣逐次增加1％，濃度不可超過30％。 3.於高壓艙使用氧氣時應注意壓力表的壓力，數小時後若壓力達到3KG/c㎡，病人可能會出現抽搐 現象。"
+      },
+      "sections": [
+        {
+          "id": "1",
+          "parent_id": null,
+          "level": 1,
+          "number": "1",
+          "title": "性狀",
+          "title_html": "性狀",
+          "path": [
+            "性狀"
+          ],
+          "content_text": "【型態】醫用氣體(液態)。",
+          "content_html": "<p><span style=\"font-family:標楷體;\">【型態】醫用氣體</span>(<span style=\"font-family:標楷體;\">液態</span>)<span style=\"font-family:標楷體;\">。</span></p>",
+          "search_text": "1\n性狀\n【型態】醫用氣體(液態)。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.1",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.1",
+          "title": "有效成分及含量",
+          "title_html": "有效成分及含量",
+          "path": [
+            "性狀",
+            "有效成分及含量"
+          ],
+          "content_text": "【成分】本品所含氧氣oxygen(O2)應在99.00%(v/v)以上。",
+          "content_html": "<p><span style=\"font-family:標楷體;\">【成分】本品所含氧氣</span>oxygen(O2)<span style=\"font-family:標楷體;\">應在</span>99.00%(v/v)<span style=\"font-family:標楷體;\">以上。</span></p>",
+          "search_text": "1.1\n有效成分及含量\n【成分】本品所含氧氣oxygen(O2)應在99.00%(v/v)以上。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.2",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.2",
+          "title": "賦形劑",
+          "title_html": "賦形劑",
+          "path": [
+            "性狀",
+            "賦形劑"
+          ],
+          "content_text": "無。",
+          "content_html": "<p>無。</p>",
+          "search_text": "1.2\n賦形劑\n無。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.3",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.3",
+          "title": "劑型",
+          "title_html": "劑型",
+          "path": [
+            "性狀",
+            "劑型"
+          ],
+          "content_text": "【型態】醫用氣體(液態)。",
+          "content_html": "<p><span style=\"font-family:標楷體;\">【型態】醫用氣體</span>(<span style=\"font-family:標楷體;\">液態</span>)<span style=\"font-family:標楷體;\">。</span></p>",
+          "search_text": "1.3\n劑型\n【型態】醫用氣體(液態)。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.4",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.4",
+          "title": "藥品外觀",
+          "title_html": "藥品外觀",
+          "path": [
+            "性狀",
+            "藥品外觀"
+          ],
+          "content_text": "【型態】醫用氣體(液態)。",
+          "content_html": "<p><span style=\"font-family:標楷體;\">【型態】醫用氣體(液態)。</span></p>",
+          "search_text": "1.4\n藥品外觀\n【型態】醫用氣體(液態)。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "2",
+          "parent_id": null,
+          "level": 1,
+          "number": "2",
+          "title": "適應症",
+          "title_html": "適應症",
+          "path": [
+            "適應症"
+          ],
+          "content_text": "【適應症】醫用氣體，本藥須由醫師處方使用。",
+          "content_html": "<p><span style=\"font-family:標楷體;\">【適應症】醫用氣體，本藥須由醫師處方使用。</span></p>",
+          "search_text": "2\n適應症\n【適應症】醫用氣體，本藥須由醫師處方使用。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3",
+          "parent_id": null,
+          "level": 1,
+          "number": "3",
+          "title": "用法及用量",
+          "title_html": "用法及用量",
+          "path": [
+            "用法及用量"
+          ],
+          "content_text": "【用法用量】本藥須由醫師處方使用。",
+          "content_html": "<p><span style=\"font-family:標楷體;\">【用法用量】本藥須由醫師處方使用。</span></p>",
+          "search_text": "3\n用法及用量\n【用法用量】本藥須由醫師處方使用。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.1",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.1",
+          "title": "用法用量",
+          "title_html": "用法用量",
+          "path": [
+            "用法及用量",
+            "用法用量"
+          ],
+          "content_text": "【用法用量】本藥須由醫師處方使用。",
+          "content_html": "<p><span style=\"font-family:標楷體;\">【用法用量】本藥須由醫師處方使用。</span></p>",
+          "search_text": "3.1\n用法用量\n【用法用量】本藥須由醫師處方使用。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.2",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.2",
+          "title": "調製方式",
+          "title_html": "調製方式",
+          "path": [
+            "用法及用量",
+            "調製方式"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.2\n調製方式",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.3",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.3",
+          "title": "特殊族群用法用量",
+          "title_html": "特殊族群用法用量",
+          "path": [
+            "用法及用量",
+            "特殊族群用法用量"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.3\n特殊族群用法用量",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "4",
+          "parent_id": null,
+          "level": 1,
+          "number": "4",
+          "title": "禁忌",
+          "title_html": "禁忌",
+          "path": [
+            "禁忌"
+          ],
+          "content_text": "【用藥禁忌】以氧氣治療時，無絕對的禁忌。",
+          "content_html": "<p><span style=\"font-family:標楷體;\">【<strong>用藥禁忌</strong>】<strong>以氧氣治療時，無絕對的禁忌。</strong></span></p>",
+          "search_text": "4\n禁忌\n【用藥禁忌】以氧氣治療時，無絕對的禁忌。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": true
+          }
+        },
+        {
+          "id": "5",
+          "parent_id": null,
+          "level": 1,
+          "number": "5",
+          "title": "警語及注意事項",
+          "title_html": "警語及注意事項",
+          "path": [
+            "警語及注意事項"
+          ],
+          "content_text": "【警語】 1.嬰兒吸入氧氣濃度不可超過40％。 2.年長有支氣管及呼吸疾病的病人，吸入氧氣逐次增加1％，濃度不可超過30％。 3.於高壓艙使用氧氣時應注意壓力表的壓力，數小時後若壓力達到3KG/c㎡，病人可能會出現抽搐現象。 【注意事項】 壹、用藥安全性資料（safety and precaution） 1.鋼瓶容器必須遠離孩童。 2.氧氣本身不可燃，但會助燃。高壓氣體會造成瞬間燃燒，因此與油類、潤滑油、焦油、某些塑膠類物品接觸時屬於高度危險。 3.當氧氣給予慢性呼吸功能喪失的病人，及在高壓氧艙中處置一氧化碳中毒、厭氧性感染及急性缺血性疾病病人時，都需要特別監視照 護。 4.如果給予病人超過兩大氣壓的純氧，數小時後可能會發生抽搐，及影響其他中樞神經系統，更高的壓力會造成中樞神經系統的毒性作 用更快發生。 5.氧氣的毒性與吸入壓力時間長短相關，當壓力增加時，安全期間變短。 6.在氧氣濃度增加時，任何火或火花都是非常危險的，特別是當氧氣在加壓下使用時。 7.含有氧氣的金屬鋼瓶，應套接一組可據以控制流動速率的減壓閥（reducing valva）。重要的是，減壓閥應完全沒有油或油脂的痕跡 ，否則，可能發生激烈爆發。 8.可燃性物質侵入液態氧中有爆炸的潛在性，而且低溫的液態氧可能引起不合適的設備變脆和產生裂縫。液態氧應不得允許接觸皮膚， 因為它會產生嚴重的〝冷灼傷〞（“cold burns”） 9.病人的呼吸依靠低氧驅動（hypoxic drive）時，應避免高濃度的氧氣，否則，可能因而發生二氧化碳的滯留和呼吸抑制。 貳、物質性安全資料 一.安全處置與儲存方法 （一）處置： 1.在通風良好處處置。 2.避免接觸皮膚、眼睛。 3.避免吸入。 4.提供局部排氣通風系統，以確定符合爆炸界限之可用規範。 5.有暴露危害時應穿戴防護衣 。 6.禁止吸煙、暴露在裸光中或引火源。 7.避免熱源。 8.避免容器物理性損壞。 9.不可將氣體自鋼瓶傳送至其他鋼瓶。 （二）儲存： 1.檢查容器是否有清楚標示。 2.儲存需與自發性可燃物質或有機過氧化物區隔。 3.須在允許操作易燃物之區域，儲存於原容器中。 4.儲存於隔離地區，並遠離其他物質。 5.儲存溫度不可超過40℃。 6.禁止吸煙、暴露在裸光中或引火源。 7.避免容器物理性損壞和定期測漏。 二、洩漏處理方法 個人應注意事項：隔離危害區域，並禁止非相關人員進入。 環境應注意事項： 清理方法：1.避免與可燃性物質接觸。2.不要碰觸外洩物。3.在安全許可下，設法止漏。 三、特殊滅火程序： 1.安全情況下將容器搬離火場。 2.以水霧冷卻暴露火場的貯槽或容器直到火熄滅。 3.遠離貯槽兩端。 4.儲槽區之大型火災，使用無人操作之水霧控制架或自動搖擺消防水瞄冷卻暴露容器直到火熄滅。若不可行，隔離危害區域、禁止非相 關人員進入並允許火燒完。 5.貯槽安全閥已響起或因著火而變色時立即撤離。 6.儲槽、運送軌道車或槽車之火災，撤離半徑為800 公尺。 7.除非可立即阻止化學物質溢出，否則切勿嘗試滅火。 8.使用適用於火場周圍的滅火劑。 9.勿將水直接噴灑在此物質上。 10.避免吸入該物質和燃燒副產物。 11.停留在上風處，遠離低窪。",
+          "content_html": "<p><span style=\"color:red;font-family:標楷體;\">【<strong>警語</strong>】</span></p><p><span style=\"color:red;font-family:標楷體;\"><strong>1.嬰兒吸入氧氣濃度不可超過</strong></span><span style=\"color:red;\"><strong>40</strong></span><span style=\"color:red;font-family:標楷體;\"><strong>％。</strong></span></p><p><span style=\"color:red;font-family:標楷體;\"><strong>2.年長有支氣管及呼吸疾病的病人，吸入氧氣逐次增加</strong></span><span style=\"color:red;\"><strong>1</strong></span><span style=\"color:red;font-family:標楷體;\"><strong>％，濃度不可超過</strong></span><span style=\"color:red;\"><strong>30</strong></span><span style=\"color:red;font-family:標楷體;\"><strong>％。</strong></span></p><p><span style=\"color:red;font-family:標楷體;\"><strong>3.於高壓艙使用氧氣時應注意壓力表的壓力，數小時後若壓力達到</strong></span><span style=\"color:red;\"><strong>3KG/c</strong></span><span style=\"color:red;font-family:標楷體;\"><strong>㎡，病人可能會出現抽搐現象。</strong></span></p><p><span style=\"color:red;font-family:標楷體;\">【<strong>注意事項】</strong></span></p><p><span style=\"color:red;font-family:標楷體;\"><strong>壹、用藥安全性資料（</strong></span><span style=\"color:red;\"><strong>safety and precaution</strong></span><span style=\"color:red;font-family:標楷體;\"><strong>）</strong></span></p><p><span style=\"color:red;font-family:標楷體;\"><strong>1.鋼瓶容器必須遠離孩童。</strong></span></p><p><span style=\"color:red;font-family:標楷體;\"><strong>2.氧氣本身不可燃，但會助燃。高壓氣體會造成瞬間燃燒，因此與油類、潤滑油、焦油、某些塑膠類物品接觸時屬於高度危險。</strong></span></p><p><span style=\"color:red;font-family:標楷體;\"><strong>3.當氧氣給予慢性呼吸功能喪失的病人，及在高壓氧艙中處置一氧化碳中毒、厭氧性感染及急性缺血性疾病病人時，都需要特別監視照</strong></span></p><p><span style=\"color:red;font-family:標楷體;\"><strong>護。</strong></span></p><p><span style=\"color:red;font-family:標楷體;\"><strong>4.如果給予病人超過兩大氣壓的純氧，數小時後可能會發生抽搐，及影響其他中樞神經系統，更高的壓力會造成中樞神經系統的毒性作</strong></span></p><p><span style=\"color:red;font-family:標楷體;\"><strong>用更快發生。</strong></span></p><p><span style=\"color:red;font-family:標楷體;\"><strong>5.氧氣的毒性與吸入壓力時間長短相關，當壓力增加時，安全期間變短。</strong></span></p><p><span style=\"color:red;font-family:標楷體;\"><strong>6.在氧氣濃度增加時，任何火或火花都是非常危險的，特別是當氧氣在加壓下使用時。</strong></span></p><p><span style=\"color:red;font-family:標楷體;\"><strong>7.含有氧氣的金屬鋼瓶，應套接一組可據以控制流動速率的減壓閥（</strong></span><span style=\"color:red;\"><strong>reducing valva</strong></span><span style=\"color:red;font-family:標楷體;\"><strong>）。重要的是，減壓閥應完全沒有油或油脂的痕跡</strong></span></p><p><span style=\"color:red;font-family:標楷體;\"><strong>，否則，可能發生激烈爆發。</strong></span></p><p><span style=\"color:red;font-family:標楷體;\"><strong>8.可燃性物質侵入液態氧中有爆炸的潛在性，而且低溫的液態氧可能引起不合適的設備變脆和產生裂縫。液態氧應不得允許接觸皮膚，</strong></span></p><p><span style=\"color:red;font-family:標楷體;\"><strong>因為它會產生嚴重的〝冷灼傷〞（</strong></span><span style=\"color:red;\"><strong>“cold burns”</strong></span><span style=\"color:red;font-family:標楷體;\"><strong>）</strong></span></p><p><span style=\"color:red;font-family:標楷體;\"><strong>9.病人的呼吸依靠低氧驅動（</strong></span><span style=\"color:red;\"><strong>hypoxic drive</strong></span><span style=\"color:red;font-family:標楷體;\"><strong>）時，應避免高濃度的氧氣，否則，可能因而發生二氧化碳的滯留和呼吸抑制。</strong></span></p><p><span style=\"color:red;font-family:標楷體;\"><strong>貳、物質性安全資料</strong></span></p><p><span style=\"color:red;font-family:標楷體;\"><strong>一.安全處置與儲存方法</strong></span><span style=\"color:red;\"><strong>&nbsp;</strong></span></p><p><span style=\"color:red;font-family:標楷體;\"><strong>（一）處置：</strong></span></p><p><span style=\"color:red;font-family:標楷體;\"><strong>1.在通風良好處處置。</strong></span></p><p><span style=\"color:red;font-family:標楷體;\"><strong>2.避免接觸皮膚、眼睛。</strong></span></p><p><span style=\"color:red;font-family:標楷體;\"><strong>3.避免吸入。</strong></span></p><p><span style=\"color:red;font-family:標楷體;\"><strong>4.提供局部排氣通風系統，以確定符合爆炸界限之可用規範。</strong></span></p><p><span style=\"color:red;font-family:標楷體;\"><strong>5.有暴露危害時應穿戴防護衣</strong></span><span style=\"color:red;\"><strong>&nbsp;</strong></span><span style=\"color:red;font-family:標楷體;\"><strong>。</strong></span></p><p><span style=\"color:red;font-family:標楷體;\"><strong>6.禁止吸煙、暴露在裸光中或引火源。</strong></span></p><p><span style=\"color:red;font-family:標楷體;\"><strong>7.避免熱源。</strong></span></p><p><span style=\"color:red;font-family:標楷體;\"><strong>8.避免容器物理性損壞。</strong></span></p><p><span style=\"color:red;font-family:標楷體;\"><strong>9.不可將氣體自鋼瓶傳送至其他鋼瓶。</strong></span><span style=\"color:red;\"><strong>&nbsp;</strong></span></p><p><span style=\"color:red;font-family:標楷體;\"><strong>（二）儲存：</strong></span></p><p><span style=\"color:red;font-family:標楷體;\"><strong>1.檢查容器是否有清楚標示。</strong></span></p><p><span style=\"color:red;font-family:標楷體;\"><strong>2.儲存需與自發性可燃物質或有機過氧化物區隔。</strong></span></p><p><span style=\"color:red;font-family:標楷體;\"><strong>3.須在允許操作易燃物之區域，儲存於原容器中。</strong></span></p><p><span style=\"color:red;font-family:標楷體;\"><strong>4.儲存於隔離地區，並遠離其他物質。</strong></span></p><p><span style=\"color:red;font-family:標楷體;\"><strong>5.儲存溫度不可超過</strong></span><span style=\"color:red;\"><strong>40℃</strong></span><span style=\"color:red;font-family:標楷體;\"><strong>。</strong></span></p><p><span style=\"color:red;font-family:標楷體;\"><strong>6.禁止吸煙、暴露在裸光中或引火源。</strong></span></p><p><span style=\"color:red;font-family:標楷體;\"><strong>7.避免容器物理性損壞和定期測漏。</strong></span><span style=\"color:red;\"><strong>&nbsp;</strong></span></p><p><span style=\"color:red;font-family:標楷體;\"><strong>二、洩漏處理方法</strong></span><span style=\"color:red;\"><strong>&nbsp;</strong></span></p><p><span style=\"color:red;font-family:標楷體;\"><strong>個人應注意事項：隔離危害區域，並禁止非相關人員進入。</strong></span><span style=\"color:red;\"><strong>&nbsp;</strong></span></p><p><span style=\"color:red;font-family:標楷體;\"><strong>環境應注意事項：</strong></span></p><p><span style=\"color:red;font-family:標楷體;\"><strong>清理方法：</strong></span><span style=\"color:red;\"><strong>1.</strong></span><span style=\"color:red;font-family:標楷體;\"><strong>避免與可燃性物質接觸。</strong></span><span style=\"color:red;\"><strong>2.</strong></span><span style=\"color:red;font-family:標楷體;\"><strong>不要碰觸外洩物。</strong></span><span style=\"color:red;\"><strong>3.</strong></span><span style=\"color:red;font-family:標楷體;\"><strong>在安全許可下，設法止漏。</strong></span></p><p><span style=\"color:red;font-family:標楷體;\"><strong>三、特殊滅火程序：</strong></span></p><p><span style=\"color:red;font-family:標楷體;\"><strong>1.安全情況下將容器搬離火場。</strong></span></p><p><span style=\"color:red;font-family:標楷體;\"><strong>2.以水霧冷卻暴露火場的貯槽或容器直到火熄滅。</strong></span></p><p><span style=\"color:red;font-family:標楷體;\"><strong>3.遠離貯槽兩端。</strong></span></p><p><span style=\"color:red;font-family:標楷體;\"><strong>4.儲槽區之大型火災，使用無人操作之水霧控制架或自動搖擺消防水瞄冷卻暴露容器直到火熄滅。若不可行，隔離危害區域、禁止非相</strong></span></p><p><span style=\"color:red;font-family:標楷體;\"><strong>關人員進入並允許火燒完。</strong></span></p><p><span style=\"color:red;font-family:標楷體;\"><strong>5.貯槽安全閥已響起或因著火而變色時立即撤離。</strong></span></p><p><span style=\"color:red;font-family:標楷體;\"><strong>6.儲槽、運送軌道車或槽車之火災，撤離半徑為</strong></span><span style=\"color:red;\"><strong>800&nbsp;</strong></span><span style=\"color:red;font-family:標楷體;\"><strong>公尺。</strong></span></p><p><span style=\"color:red;font-family:標楷體;\"><strong>7.除非可立即阻止化學物質溢出，否則切勿嘗試滅火。</strong></span></p><p><span style=\"color:red;font-family:標楷體;\"><strong>8.使用適用於火場周圍的滅火劑。</strong></span></p><p><span style=\"color:red;font-family:標楷體;\"><strong>9.勿將水直接噴灑在此物質上。</strong></span></p><p><span style=\"color:red;font-family:標楷體;\"><strong>10.避免吸入該物質和燃燒副產物。</strong></span></p><p><span style=\"color:red;font-family:標楷體;\"><strong>11.停留在上風處，遠離低窪。</strong></span></p>",
+          "search_text": "5\n警語及注意事項\n【警語】 1.嬰兒吸入氧氣濃度不可超過40％。 2.年長有支氣管及呼吸疾病的病人，吸入氧氣逐次增加1％，濃度不可超過30％。 3.於高壓艙使用氧氣時應注意壓力表的壓力，數小時後若壓力達到3KG/c㎡，病人可能會出現抽搐現象。 【注意事項】 壹、用藥安全性資料（safety and precaution） 1.鋼瓶容器必須遠離孩童。 2.氧氣本身不可燃，但會助燃。高壓氣體會造成瞬間燃燒，因此與油類、潤滑油、焦油、某些塑膠類物品接觸時屬於高度危險。 3.當氧氣給予慢性呼吸功能喪失的病人，及在高壓氧艙中處置一氧化碳中毒、厭氧性感染及急性缺血性疾病病人時，都需要特別監視照 護。 4.如果給予病人超過兩大氣壓的純氧，數小時後可能會發生抽搐，及影響其他中樞神經系統，更高的壓力會造成中樞神經系統的毒性作 用更快發生。 5.氧氣的毒性與吸入壓力時間長短相關，當壓力增加時，安全期間變短。 6.在氧氣濃度增加時，任何火或火花都是非常危險的，特別是當氧氣在加壓下使用時。 7.含有氧氣的金屬鋼瓶，應套接一組可據以控制流動速率的減壓閥（reducing valva）。重要的是，減壓閥應完全沒有油或油脂的痕跡 ，否則，可能發生激烈爆發。 8.可燃性物質侵入液態氧中有爆炸的潛在性，而且低溫的液態氧可能引起不合適的設備變脆和產生裂縫。液態氧應不得允許接觸皮膚， 因為它會產生嚴重的〝冷灼傷〞（“cold burns”） 9.病人的呼吸依靠低氧驅動（hypoxic drive）時，應避免高濃度的氧氣，否則，可能因而發生二氧化碳的滯留和呼吸抑制。 貳、物質性安全資料 一.安全處置與儲存方法 （一）處置： 1.在通風良好處處置。 2.避免接觸皮膚、眼睛。 3.避免吸入。 4.提供局部排氣通風系統，以確定符合爆炸界限之可用規範。 5.有暴露危害時應穿戴防護衣 。 6.禁止吸煙、暴露在裸光中或引火源。 7.避免熱源。 8.避免容器物理性損壞。 9.不可將氣體自鋼瓶傳送至其他鋼瓶。 （二）儲存： 1.檢查容器是否有清楚標示。 2.儲存需與自發性可燃物質或有機過氧化物區隔。 3.須在允許操作易燃物之區域，儲存於原容器中。 4.儲存於隔離地區，並遠離其他物質。 5.儲存溫度不可超過40℃。 6.禁止吸煙、暴露在裸光中或引火源。 7.避免容器物理性損壞和定期測漏。 二、洩漏處理方法 個人應注意事項：隔離危害區域，並禁止非相關人員進入。 環境應注意事項： 清理方法：1.避免與可燃性物質接觸。2.不要碰觸外洩物。3.在安全許可下，設法止漏。 三、特殊滅火程序： 1.安全情況下將容器搬離火場。 2.以水霧冷卻暴露火場的貯槽或容器直到火熄滅。 3.遠離貯槽兩端。 4.儲槽區之大型火災，使用無人操作之水霧控制架或自動搖擺消防水瞄冷卻暴露容器直到火熄滅。若不可行，隔離危害區域、禁止非相 關人員進入並允許火燒完。 5.貯槽安全閥已響起或因著火而變色時立即撤離。 6.儲槽、運送軌道車或槽車之火災，撤離半徑為800 公尺。 7.除非可立即阻止化學物質溢出，否則切勿嘗試滅火。 8.使用適用於火場周圍的滅火劑。 9.勿將水直接噴灑在此物質上。 10.避免吸入該物質和燃燒副產物。 11.停留在上風處，遠離低窪。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": true,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.1",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.1",
+          "title": "警語/注意事項",
+          "title_html": "警語/注意事項",
+          "path": [
+            "警語及注意事項",
+            "警語/注意事項"
+          ],
+          "content_text": "【警語】 1.嬰兒吸入氧氣濃度不可超過40％。 2.年長有支氣管及呼吸疾病的病人，吸入氧氣逐次增加1％，濃度不可超過30％。 3.於高壓艙使用氧氣時應注意壓力表的壓力，數小時後若壓力達到3KG/c㎡，病人可能會出現抽搐現象。 【注意事項】 壹、用藥安全性資料（safety and precaution） 1.鋼瓶容器必須遠離孩童。 2.氧氣本身不可燃，但會助燃。高壓氣體會造成瞬間燃燒，因此與油類、潤滑油、焦油、某些塑膠類物品接觸時屬於高度危險。 3.當氧氣給予慢性呼吸功能喪失的病人，及在高壓氧艙中處置一氧化碳中毒、厭氧性感染及急性缺血性疾病病人時，都需要特別監 視照護。 4.如果給予病人超過兩大氣壓的純氧，數小時後可能會發生抽搐，及影響其他中樞神經系統，更高的壓力會造成中樞神經系統的毒 性作用更快發生。 5.氧氣的毒性與吸入壓力時間長短相關，當壓力增加時，安全期間變短。 6.在氧氣濃度增加時，任何火或火花都是非常危險的，特別是當氧氣在加壓下使用時。 7.含有氧氣的金屬鋼瓶，應套接一組可據以控制流動速率的減壓閥（reducing valva）。重要的是，減壓閥應完全沒有油或油脂的 痕跡，否則，可能發生激烈爆發。 8.可燃性物質侵入液態氧中有爆炸的潛在性，而且低溫的液態氧可能引起不合適的設備變脆和產生裂縫。液態氧應不得允許接觸皮 膚，因為它會產生嚴重的〝冷灼傷〞（“cold burns”） 9.病人的呼吸依靠低氧驅動（hypoxic drive）時，應避免高濃度的氧氣，否則，可能因而發生二氧化碳的滯留和呼吸抑制。 貳、物質性安全資料 一.安全處置與儲存方法 （一）處置： 1.在通風良好處處置。 2.避免接觸皮膚、眼睛。 3.避免吸入。 4.提供局部排氣通風系統，以確定符合爆炸界限之可用規範。 5.有暴露危害時應穿戴防護衣 。 6.禁止吸煙、暴露在裸光中或引火源。 7.避免熱源。 8.避免容器物理性損壞。 9.不可將氣體自鋼瓶傳送至其他鋼瓶。 （二）儲存： 1.檢查容器是否有清楚標示。 2.儲存需與自發性可燃物質或有機過氧化物區隔。 3.須在允許操作易燃物之區域，儲存於原容器中。 4.儲存於隔離地區，並遠離其他物質。 5.儲存溫度不可超過40℃。 6.禁止吸煙、暴露在裸光中或引火源。 7.避免容器物理性損壞和定期測漏。 二、洩漏處理方法 個人應注意事項：隔離危害區域，並禁止非相關人員進入。 環境應注意事項： 清理方法：1.避免與可燃性物質接觸。2.不要碰觸外洩物。3.在安全許可下，設法止漏。 三、特殊滅火程序： 1.安全情況下將容器搬離火場。 2.以水霧冷卻暴露火場的貯槽或容器直到火熄滅。 3.遠離貯槽兩端。 4.儲槽區之大型火災，使用無人操作之水霧控制架或自動搖擺消防水瞄冷卻暴露容器直到火熄滅。若不可行，隔離危害區域、禁止 非相關人員進入並允許火燒完。 5.貯槽安全閥已響起或因著火而變色時立即撤離。 6.儲槽、運送軌道車或槽車之火災，撤離半徑為800 公尺。 7.除非可立即阻止化學物質溢出，否則切勿嘗試滅火。 8.使用適用於火場周圍的滅火劑。 9.勿將水直接噴灑在此物質上。 10.避免吸入該物質和燃燒副產物。 11.停留在上風處，遠離低窪。",
+          "content_html": "<p><span style=\"color:red;font-family:標楷體;\">【<strong>警語</strong>】</span></p><p><span style=\"color:red;font-family:標楷體;\"><strong>1.嬰兒吸入氧氣濃度不可超過</strong></span><span style=\"color:red;\"><strong>40</strong></span><span style=\"color:red;font-family:標楷體;\"><strong>％。</strong></span></p><p><span style=\"color:red;font-family:標楷體;\"><strong>2.年長有支氣管及呼吸疾病的病人，吸入氧氣逐次增加</strong></span><span style=\"color:red;\"><strong>1</strong></span><span style=\"color:red;font-family:標楷體;\"><strong>％，濃度不可超過</strong></span><span style=\"color:red;\"><strong>30</strong></span><span style=\"color:red;font-family:標楷體;\"><strong>％。</strong></span></p><p><span style=\"color:red;font-family:標楷體;\"><strong>3.於高壓艙使用氧氣時應注意壓力表的壓力，數小時後若壓力達到</strong></span><span style=\"color:red;\"><strong>3KG/c</strong></span><span style=\"color:red;font-family:標楷體;\"><strong>㎡，病人可能會出現抽搐現象。</strong></span></p><p><span style=\"color:red;font-family:標楷體;\">【<strong>注意事項】</strong></span></p><p><span style=\"color:red;font-family:標楷體;\"><strong>壹、用藥安全性資料（</strong></span><span style=\"color:red;\"><strong>safety and precaution</strong></span><span style=\"color:red;font-family:標楷體;\"><strong>）</strong></span></p><p><span style=\"color:red;font-family:標楷體;\"><strong>1.鋼瓶容器必須遠離孩童。</strong></span></p><p><span style=\"color:red;font-family:標楷體;\"><strong>2.氧氣本身不可燃，但會助燃。高壓氣體會造成瞬間燃燒，因此與油類、潤滑油、焦油、某些塑膠類物品接觸時屬於高度危險。</strong></span></p><p><span style=\"color:red;font-family:標楷體;\"><strong>3.當氧氣給予慢性呼吸功能喪失的病人，及在高壓氧艙中處置一氧化碳中毒、厭氧性感染及急性缺血性疾病病人時，都需要特別監</strong></span></p><p><span style=\"color:red;font-family:標楷體;\"><strong>視照護。</strong></span></p><p><span style=\"color:red;font-family:標楷體;\"><strong>4.如果給予病人超過兩大氣壓的純氧，數小時後可能會發生抽搐，及影響其他中樞神經系統，更高的壓力會造成中樞神經系統的毒</strong></span></p><p><span style=\"color:red;font-family:標楷體;\"><strong>性作用更快發生。</strong></span></p><p><span style=\"color:red;font-family:標楷體;\"><strong>5.氧氣的毒性與吸入壓力時間長短相關，當壓力增加時，安全期間變短。</strong></span></p><p><span style=\"color:red;font-family:標楷體;\"><strong>6.在氧氣濃度增加時，任何火或火花都是非常危險的，特別是當氧氣在加壓下使用時。</strong></span></p><p><span style=\"color:red;font-family:標楷體;\"><strong>7.含有氧氣的金屬鋼瓶，應套接一組可據以控制流動速率的減壓閥（</strong></span><span style=\"color:red;\"><strong>reducing valva</strong></span><span style=\"color:red;font-family:標楷體;\"><strong>）。重要的是，減壓閥應完全沒有油或油脂的</strong></span></p><p><span style=\"color:red;font-family:標楷體;\"><strong>痕跡，否則，可能發生激烈爆發。</strong></span></p><p><span style=\"color:red;font-family:標楷體;\"><strong>8.可燃性物質侵入液態氧中有爆炸的潛在性，而且低溫的液態氧可能引起不合適的設備變脆和產生裂縫。液態氧應不得允許接觸皮</strong></span></p><p><span style=\"color:red;font-family:標楷體;\"><strong>膚，因為它會產生嚴重的〝冷灼傷〞（</strong></span><span style=\"color:red;\"><strong>“cold burns”</strong></span><span style=\"color:red;font-family:標楷體;\"><strong>）</strong></span></p><p><span style=\"color:red;font-family:標楷體;\"><strong>9.病人的呼吸依靠低氧驅動（</strong></span><span style=\"color:red;\"><strong>hypoxic drive</strong></span><span style=\"color:red;font-family:標楷體;\"><strong>）時，應避免高濃度的氧氣，否則，可能因而發生二氧化碳的滯留和呼吸抑制。</strong></span></p><p><span style=\"color:red;font-family:標楷體;\"><strong>貳、物質性安全資料</strong></span></p><p><span style=\"color:red;font-family:標楷體;\"><strong>一.安全處置與儲存方法</strong></span><span style=\"color:red;\"><strong>&nbsp;</strong></span></p><p><span style=\"color:red;font-family:標楷體;\"><strong>（一）處置：</strong></span></p><p><span style=\"color:red;font-family:標楷體;\"><strong>1.在通風良好處處置。</strong></span></p><p><span style=\"color:red;font-family:標楷體;\"><strong>2.避免接觸皮膚、眼睛。</strong></span></p><p><span style=\"color:red;font-family:標楷體;\"><strong>3.避免吸入。</strong></span></p><p><span style=\"color:red;font-family:標楷體;\"><strong>4.提供局部排氣通風系統，以確定符合爆炸界限之可用規範。</strong></span></p><p><span style=\"color:red;font-family:標楷體;\"><strong>5.有暴露危害時應穿戴防護衣</strong></span><span style=\"color:red;\"><strong>&nbsp;</strong></span><span style=\"color:red;font-family:標楷體;\"><strong>。</strong></span></p><p><span style=\"color:red;font-family:標楷體;\"><strong>6.禁止吸煙、暴露在裸光中或引火源。</strong></span></p><p><span style=\"color:red;font-family:標楷體;\"><strong>7.避免熱源。</strong></span></p><p><span style=\"color:red;font-family:標楷體;\"><strong>8.避免容器物理性損壞。</strong></span></p><p><span style=\"color:red;font-family:標楷體;\"><strong>9.不可將氣體自鋼瓶傳送至其他鋼瓶。</strong></span><span style=\"color:red;\"><strong>&nbsp;</strong></span></p><p><span style=\"color:red;font-family:標楷體;\"><strong>（二）儲存：</strong></span></p><p><span style=\"color:red;font-family:標楷體;\"><strong>1.檢查容器是否有清楚標示。</strong></span></p><p><span style=\"color:red;font-family:標楷體;\"><strong>2.儲存需與自發性可燃物質或有機過氧化物區隔。</strong></span></p><p><span style=\"color:red;font-family:標楷體;\"><strong>3.須在允許操作易燃物之區域，儲存於原容器中。</strong></span></p><p><span style=\"color:red;font-family:標楷體;\"><strong>4.儲存於隔離地區，並遠離其他物質。</strong></span></p><p><span style=\"color:red;font-family:標楷體;\"><strong>5.儲存溫度不可超過</strong></span><span style=\"color:red;\"><strong>40℃</strong></span><span style=\"color:red;font-family:標楷體;\"><strong>。</strong></span></p><p><span style=\"color:red;font-family:標楷體;\"><strong>6.禁止吸煙、暴露在裸光中或引火源。</strong></span></p><p><span style=\"color:red;font-family:標楷體;\"><strong>7.避免容器物理性損壞和定期測漏。</strong></span><span style=\"color:red;\"><strong>&nbsp;</strong></span></p><p><span style=\"color:red;font-family:標楷體;\"><strong>二、洩漏處理方法</strong></span><span style=\"color:red;\"><strong>&nbsp;</strong></span></p><p><span style=\"color:red;font-family:標楷體;\"><strong>個人應注意事項：隔離危害區域，並禁止非相關人員進入。</strong></span><span style=\"color:red;\"><strong>&nbsp;</strong></span></p><p><span style=\"color:red;font-family:標楷體;\"><strong>環境應注意事項：</strong></span></p><p><span style=\"color:red;font-family:標楷體;\"><strong>清理方法：</strong></span><span style=\"color:red;\"><strong>1.</strong></span><span style=\"color:red;font-family:標楷體;\"><strong>避免與可燃性物質接觸。</strong></span><span style=\"color:red;\"><strong>2.</strong></span><span style=\"color:red;font-family:標楷體;\"><strong>不要碰觸外洩物。</strong></span><span style=\"color:red;\"><strong>3.</strong></span><span style=\"color:red;font-family:標楷體;\"><strong>在安全許可下，設法止漏。</strong></span></p><p><span style=\"color:red;font-family:標楷體;\"><strong>三、特殊滅火程序：</strong></span></p><p><span style=\"color:red;font-family:標楷體;\"><strong>1.安全情況下將容器搬離火場。</strong></span></p><p><span style=\"color:red;font-family:標楷體;\"><strong>2.以水霧冷卻暴露火場的貯槽或容器直到火熄滅。</strong></span></p><p><span style=\"color:red;font-family:標楷體;\"><strong>3.遠離貯槽兩端。</strong></span></p><p><span style=\"color:red;font-family:標楷體;\"><strong>4.儲槽區之大型火災，使用無人操作之水霧控制架或自動搖擺消防水瞄冷卻暴露容器直到火熄滅。若不可行，隔離危害區域、禁止</strong></span></p><p><span style=\"color:red;font-family:標楷體;\"><strong>非相關人員進入並允許火燒完。</strong></span></p><p><span style=\"color:red;font-family:標楷體;\"><strong>5.貯槽安全閥已響起或因著火而變色時立即撤離。</strong></span></p><p><span style=\"color:red;font-family:標楷體;\"><strong>6.儲槽、運送軌道車或槽車之火災，撤離半徑為</strong></span><span style=\"color:red;\"><strong>800&nbsp;</strong></span><span style=\"color:red;font-family:標楷體;\"><strong>公尺。</strong></span></p><p><span style=\"color:red;font-family:標楷體;\"><strong>7.除非可立即阻止化學物質溢出，否則切勿嘗試滅火。</strong></span></p><p><span style=\"color:red;font-family:標楷體;\"><strong>8.使用適用於火場周圍的滅火劑。</strong></span></p><p><span style=\"color:red;font-family:標楷體;\"><strong>9.勿將水直接噴灑在此物質上。</strong></span></p><p><span style=\"color:red;font-family:標楷體;\"><strong>10.避免吸入該物質和燃燒副產物。</strong></span></p><p><span style=\"color:red;font-family:標楷體;\"><strong>11.停留在上風處，遠離低窪。</strong></span></p>",
+          "search_text": "5.1\n警語/注意事項\n【警語】 1.嬰兒吸入氧氣濃度不可超過40％。 2.年長有支氣管及呼吸疾病的病人，吸入氧氣逐次增加1％，濃度不可超過30％。 3.於高壓艙使用氧氣時應注意壓力表的壓力，數小時後若壓力達到3KG/c㎡，病人可能會出現抽搐現象。 【注意事項】 壹、用藥安全性資料（safety and precaution） 1.鋼瓶容器必須遠離孩童。 2.氧氣本身不可燃，但會助燃。高壓氣體會造成瞬間燃燒，因此與油類、潤滑油、焦油、某些塑膠類物品接觸時屬於高度危險。 3.當氧氣給予慢性呼吸功能喪失的病人，及在高壓氧艙中處置一氧化碳中毒、厭氧性感染及急性缺血性疾病病人時，都需要特別監 視照護。 4.如果給予病人超過兩大氣壓的純氧，數小時後可能會發生抽搐，及影響其他中樞神經系統，更高的壓力會造成中樞神經系統的毒 性作用更快發生。 5.氧氣的毒性與吸入壓力時間長短相關，當壓力增加時，安全期間變短。 6.在氧氣濃度增加時，任何火或火花都是非常危險的，特別是當氧氣在加壓下使用時。 7.含有氧氣的金屬鋼瓶，應套接一組可據以控制流動速率的減壓閥（reducing valva）。重要的是，減壓閥應完全沒有油或油脂的 痕跡，否則，可能發生激烈爆發。 8.可燃性物質侵入液態氧中有爆炸的潛在性，而且低溫的液態氧可能引起不合適的設備變脆和產生裂縫。液態氧應不得允許接觸皮 膚，因為它會產生嚴重的〝冷灼傷〞（“cold burns”） 9.病人的呼吸依靠低氧驅動（hypoxic drive）時，應避免高濃度的氧氣，否則，可能因而發生二氧化碳的滯留和呼吸抑制。 貳、物質性安全資料 一.安全處置與儲存方法 （一）處置： 1.在通風良好處處置。 2.避免接觸皮膚、眼睛。 3.避免吸入。 4.提供局部排氣通風系統，以確定符合爆炸界限之可用規範。 5.有暴露危害時應穿戴防護衣 。 6.禁止吸煙、暴露在裸光中或引火源。 7.避免熱源。 8.避免容器物理性損壞。 9.不可將氣體自鋼瓶傳送至其他鋼瓶。 （二）儲存： 1.檢查容器是否有清楚標示。 2.儲存需與自發性可燃物質或有機過氧化物區隔。 3.須在允許操作易燃物之區域，儲存於原容器中。 4.儲存於隔離地區，並遠離其他物質。 5.儲存溫度不可超過40℃。 6.禁止吸煙、暴露在裸光中或引火源。 7.避免容器物理性損壞和定期測漏。 二、洩漏處理方法 個人應注意事項：隔離危害區域，並禁止非相關人員進入。 環境應注意事項： 清理方法：1.避免與可燃性物質接觸。2.不要碰觸外洩物。3.在安全許可下，設法止漏。 三、特殊滅火程序： 1.安全情況下將容器搬離火場。 2.以水霧冷卻暴露火場的貯槽或容器直到火熄滅。 3.遠離貯槽兩端。 4.儲槽區之大型火災，使用無人操作之水霧控制架或自動搖擺消防水瞄冷卻暴露容器直到火熄滅。若不可行，隔離危害區域、禁止 非相關人員進入並允許火燒完。 5.貯槽安全閥已響起或因著火而變色時立即撤離。 6.儲槽、運送軌道車或槽車之火災，撤離半徑為800 公尺。 7.除非可立即阻止化學物質溢出，否則切勿嘗試滅火。 8.使用適用於火場周圍的滅火劑。 9.勿將水直接噴灑在此物質上。 10.避免吸入該物質和燃燒副產物。 11.停留在上風處，遠離低窪。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.2",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.2",
+          "title": "藥物濫用及依賴性",
+          "title_html": "藥物濫用及依賴性",
+          "path": [
+            "警語及注意事項",
+            "藥物濫用及依賴性"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "5.2\n藥物濫用及依賴性",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.3",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.3",
+          "title": "操作機械能力",
+          "title_html": "操作機械能力",
+          "path": [
+            "警語及注意事項",
+            "操作機械能力"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "5.3\n操作機械能力",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.4",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.4",
+          "title": "實驗室檢測",
+          "title_html": "實驗室檢測",
+          "path": [
+            "警語及注意事項",
+            "實驗室檢測"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "5.4\n實驗室檢測",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.5",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.5",
+          "title": "其他注意事項",
+          "title_html": "其他注意事項",
+          "path": [
+            "警語及注意事項",
+            "其他注意事項"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "5.5\n其他注意事項",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6",
+          "parent_id": null,
+          "level": 1,
+          "number": "6",
+          "title": "特殊族群注意事項",
+          "title_html": "特殊族群注意事項",
+          "path": [
+            "特殊族群注意事項"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "6\n特殊族群注意事項",
+          "images": [],
+          "style": {
+            "border": true,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.1",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.1",
+          "title": "懷孕",
+          "title_html": "懷孕",
+          "path": [
+            "特殊族群注意事項",
+            "懷孕"
+          ],
+          "content_text": "【懷孕與授乳】氧氣可用於懷孕與授乳期。",
+          "content_html": "<p><span style=\"color:black;font-family:標楷體;\"><strong>【</strong>懷孕與授乳<strong>】</strong>氧氣可用於懷孕與授乳期。</span></p>",
+          "search_text": "6.1\n懷孕\n【懷孕與授乳】氧氣可用於懷孕與授乳期。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.2",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.2",
+          "title": "哺乳",
+          "title_html": "哺乳",
+          "path": [
+            "特殊族群注意事項",
+            "哺乳"
+          ],
+          "content_text": "【懷孕與授乳】氧氣可用於懷孕與授乳期。",
+          "content_html": "<p><span style=\"color:black;font-family:標楷體;\"><strong>【</strong>懷孕與授乳<strong>】</strong>氧氣可用於懷孕與授乳期。</span></p>",
+          "search_text": "6.2\n哺乳\n【懷孕與授乳】氧氣可用於懷孕與授乳期。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.3",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.3",
+          "title": "有生育能力的女性與男性",
+          "title_html": "有生育能力的女性與男性",
+          "path": [
+            "特殊族群注意事項",
+            "有生育能力的女性與男性"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "6.3\n有生育能力的女性與男性",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.4",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.4",
+          "title": "小兒",
+          "title_html": "小兒",
+          "path": [
+            "特殊族群注意事項",
+            "小兒"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "6.4\n小兒",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.5",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.5",
+          "title": "老年人",
+          "title_html": "老年人",
+          "path": [
+            "特殊族群注意事項",
+            "老年人"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "6.5\n老年人",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.6",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.6",
+          "title": "肝功能不全",
+          "title_html": "肝功能不全",
+          "path": [
+            "特殊族群注意事項",
+            "肝功能不全"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "6.6\n肝功能不全",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.7",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.7",
+          "title": "腎功能不全",
+          "title_html": "腎功能不全",
+          "path": [
+            "特殊族群注意事項",
+            "腎功能不全"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "6.7\n腎功能不全",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.8",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.8",
+          "title": "其他族群",
+          "title_html": "其他族群",
+          "path": [
+            "特殊族群注意事項",
+            "其他族群"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "6.8\n其他族群",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "7",
+          "parent_id": null,
+          "level": 1,
+          "number": "7",
+          "title": "交互作用",
+          "title_html": "交互作用",
+          "path": [
+            "交互作用"
+          ],
+          "content_text": "【與其他藥物之交替作用】臨床上，罕見發生藥物交互作用。",
+          "content_html": "<p><span style=\"color:red;font-family:標楷體;\"><strong>【與其他藥物之交替作用】臨床上，罕見發生藥物交互作用。</strong></span></p>",
+          "search_text": "7\n交互作用\n【與其他藥物之交替作用】臨床上，罕見發生藥物交互作用。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": true,
+            "strong": false
+          }
+        },
+        {
+          "id": "8",
+          "parent_id": null,
+          "level": 1,
+          "number": "8",
+          "title": "副作用/不良反應",
+          "title_html": "副作用/不良反應",
+          "path": [
+            "副作用/不良反應"
+          ],
+          "content_text": "【副作用】 1.氧氣毒性依吸入的壓力（一個濃度和氣壓壓力的涵數）和暴露的期間兩者而定，安全期間隨壓力增加而縮減。在高達2個絕對大氣壓 力的較低壓力時，肺毒性（pulmonary toxicity ）發生於中樞神經毒性（CNS toxicity）之前；在較高壓力時，則逆轉。肺毒性的症狀 包括肺活量減少、咳嗽和胸骨下窘迫（substernal distress）。中樞神經毒性症狀包括噁心、情緒改變、眩暈、痙攣、驚厥和意識/知覺 喪失。 2.在高壓氧氣治療（hyperbaric oxygen therapy）的檢討中，被提及的淺在併發症如下：氣壓傷害/氣壓創傷（barotrauma【耳朵或 竇創傷、鼓膜破裂或罕有的氣胸（pneumothorax）或空氣栓塞（air embolism）】），氧氣毒性(中樞神經毒性或肺毒性)和可逆性視 覺改變。",
+          "content_html": "<p><span style=\"color:red;font-family:標楷體;\">【<strong>副作用</strong>】</span></p><p><span style=\"color:red;font-family:標楷體;\"><strong>1.氧氣毒性依吸入的壓力（一個濃度和氣壓壓力的涵數）和暴露的期間兩者而定，安全期間隨壓力增加而縮減。在高達</strong></span><span style=\"color:red;\"><strong>2</strong></span><span style=\"color:red;font-family:標楷體;\"><strong>個絕對大氣壓</strong></span></p><p><span style=\"color:red;font-family:標楷體;\"><strong>力的較低壓力時，肺毒性（</strong></span><span style=\"color:red;\"><strong>pulmonary toxicity&nbsp;</strong></span><span style=\"color:red;font-family:標楷體;\"><strong>）發生於中樞神經毒性（</strong></span><span style=\"color:red;\"><strong>CNS toxicity</strong></span><span style=\"color:red;font-family:標楷體;\"><strong>）之前；在較高壓力時，則逆轉。肺毒性的症狀</strong></span></p><p><span style=\"color:red;font-family:標楷體;\"><strong>包括肺活量減少、咳嗽和胸骨下窘迫（</strong></span><span style=\"color:red;\"><strong>substernal distress</strong></span><span style=\"color:red;font-family:標楷體;\"><strong>）。中樞神經毒性症狀包括噁心、情緒改變、眩暈、痙攣、驚厥和意識</strong></span><span style=\"color:red;\"><strong>/</strong></span><span style=\"color:red;font-family:標楷體;\"><strong>知覺</strong></span></p><p><span style=\"color:red;font-family:標楷體;\"><strong>喪失。</strong></span></p><p><span style=\"color:red;font-family:標楷體;\"><strong>2.在高壓氧氣治療（</strong></span><span style=\"color:red;\"><strong>hyperbaric oxygen therapy</strong></span><span style=\"color:red;font-family:標楷體;\"><strong>）的檢討中，被提及的淺在併發症如下：氣壓傷害</strong></span><span style=\"color:red;\"><strong>/</strong></span><span style=\"color:red;font-family:標楷體;\"><strong>氣壓創傷（</strong></span><span style=\"color:red;\"><strong>barotrauma</strong></span><span style=\"color:red;font-family:標楷體;\"><strong>【耳朵或</strong></span></p><p><span style=\"color:red;font-family:標楷體;\"><strong>竇創傷、鼓膜破裂或罕有的氣胸（</strong></span><span style=\"color:red;\"><strong>pneumothorax</strong></span><span style=\"color:red;font-family:標楷體;\"><strong>）或空氣栓塞（</strong></span><span style=\"color:red;\"><strong>air embolism</strong></span><span style=\"color:red;font-family:標楷體;\"><strong>）】），氧氣毒性</strong></span><span style=\"color:red;\"><strong>(</strong></span><span style=\"color:red;font-family:標楷體;\"><strong>中樞神經毒性或肺毒性</strong></span><span style=\"color:red;\"><strong>)</strong></span><span style=\"color:red;font-family:標楷體;\"><strong>和可逆性視</strong></span></p><p><span style=\"color:red;font-family:標楷體;\"><strong>覺改變。</strong></span></p>",
+          "search_text": "8\n副作用/不良反應\n【副作用】 1.氧氣毒性依吸入的壓力（一個濃度和氣壓壓力的涵數）和暴露的期間兩者而定，安全期間隨壓力增加而縮減。在高達2個絕對大氣壓 力的較低壓力時，肺毒性（pulmonary toxicity ）發生於中樞神經毒性（CNS toxicity）之前；在較高壓力時，則逆轉。肺毒性的症狀 包括肺活量減少、咳嗽和胸骨下窘迫（substernal distress）。中樞神經毒性症狀包括噁心、情緒改變、眩暈、痙攣、驚厥和意識/知覺 喪失。 2.在高壓氧氣治療（hyperbaric oxygen therapy）的檢討中，被提及的淺在併發症如下：氣壓傷害/氣壓創傷（barotrauma【耳朵或 竇創傷、鼓膜破裂或罕有的氣胸（pneumothorax）或空氣栓塞（air embolism）】），氧氣毒性(中樞神經毒性或肺毒性)和可逆性視 覺改變。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": true,
+            "strong": false
+          }
+        },
+        {
+          "id": "8.1",
+          "parent_id": "8",
+          "level": 2,
+          "number": "8.1",
+          "title": "臨床重要副作用/不良反應",
+          "title_html": "臨床重要副作用/不良反應",
+          "path": [
+            "副作用/不良反應",
+            "臨床重要副作用/不良反應"
+          ],
+          "content_text": "【副作用】 1.氧氣毒性依吸入的壓力（一個濃度和氣壓壓力的涵數）和暴露的期間兩者而定，安全期間隨壓力增加而縮減。在高達2個絕對大 氣壓力的較低壓力時，肺毒性（pulmonary toxicity ）發生於中樞神經毒性（CNS toxicity）之前；在較高壓力時，則逆轉。肺毒 性的症狀包括肺活量減少、咳嗽和胸骨下窘迫（substernal distress）。中樞神經毒性症狀包括噁心、情緒改變、眩暈、痙攣、驚 厥和意識/知覺喪失。 2.在高壓氧氣治療（hyperbaric oxygen therapy）的檢討中，被提及的淺在併發症如下：氣壓傷害/氣壓創傷（barotrauma【耳 朵或竇創傷、鼓膜破裂或罕有的氣胸（pneumothorax）或空氣栓塞（air embolism）】），氧氣毒性(中樞神經毒性或肺毒性)和 可逆性視覺改變。",
+          "content_html": "<p><span style=\"color:red;font-family:標楷體;\">【<strong>副作用</strong>】</span></p><p><span style=\"color:red;font-family:標楷體;\"><strong>1.氧氣毒性依吸入的壓力（一個濃度和氣壓壓力的涵數）和暴露的期間兩者而定，安全期間隨壓力增加而縮減。在高達</strong></span><span style=\"color:red;\"><strong>2</strong></span><span style=\"color:red;font-family:標楷體;\"><strong>個絕對大</strong></span></p><p><span style=\"color:red;font-family:標楷體;\"><strong>氣壓力的較低壓力時，肺毒性（</strong></span><span style=\"color:red;\"><strong>pulmonary toxicity&nbsp;</strong></span><span style=\"color:red;font-family:標楷體;\"><strong>）發生於中樞神經毒性（</strong></span><span style=\"color:red;\"><strong>CNS toxicity</strong></span><span style=\"color:red;font-family:標楷體;\"><strong>）之前；在較高壓力時，則逆轉。肺毒</strong></span></p><p><span style=\"color:red;font-family:標楷體;\"><strong>性的症狀包括肺活量減少、咳嗽和胸骨下窘迫（</strong></span><span style=\"color:red;\"><strong>substernal distress</strong></span><span style=\"color:red;font-family:標楷體;\"><strong>）。中樞神經毒性症狀包括噁心、情緒改變、眩暈、痙攣、驚</strong></span></p><p><span style=\"color:red;font-family:標楷體;\"><strong>厥和意識</strong></span><span style=\"color:red;\"><strong>/</strong></span><span style=\"color:red;font-family:標楷體;\"><strong>知覺喪失。</strong></span></p><p><span style=\"color:red;font-family:標楷體;\"><strong>2.在高壓氧氣治療（</strong></span><span style=\"color:red;\"><strong>hyperbaric oxygen therapy</strong></span><span style=\"color:red;font-family:標楷體;\"><strong>）的檢討中，被提及的淺在併發症如下：氣壓傷害</strong></span><span style=\"color:red;\"><strong>/</strong></span><span style=\"color:red;font-family:標楷體;\"><strong>氣壓創傷（</strong></span><span style=\"color:red;\"><strong>barotrauma</strong></span><span style=\"color:red;font-family:標楷體;\"><strong>【耳</strong></span></p><p><span style=\"color:red;font-family:標楷體;\"><strong>朵或竇創傷、鼓膜破裂或罕有的氣胸（</strong></span><span style=\"color:red;\"><strong>pneumothorax</strong></span><span style=\"color:red;font-family:標楷體;\"><strong>）或空氣栓塞（</strong></span><span style=\"color:red;\"><strong>air embolism</strong></span><span style=\"color:red;font-family:標楷體;\"><strong>）】），氧氣毒性</strong></span><span style=\"color:red;\"><strong>(</strong></span><span style=\"color:red;font-family:標楷體;\"><strong>中樞神經毒性或肺毒性</strong></span><span style=\"color:red;\"><strong>)</strong></span><span style=\"color:red;font-family:標楷體;\"><strong>和</strong></span></p><p><span style=\"color:red;font-family:標楷體;\"><strong>可逆性視覺改變。</strong></span></p>",
+          "search_text": "8.1\n臨床重要副作用/不良反應\n【副作用】 1.氧氣毒性依吸入的壓力（一個濃度和氣壓壓力的涵數）和暴露的期間兩者而定，安全期間隨壓力增加而縮減。在高達2個絕對大 氣壓力的較低壓力時，肺毒性（pulmonary toxicity ）發生於中樞神經毒性（CNS toxicity）之前；在較高壓力時，則逆轉。肺毒 性的症狀包括肺活量減少、咳嗽和胸骨下窘迫（substernal distress）。中樞神經毒性症狀包括噁心、情緒改變、眩暈、痙攣、驚 厥和意識/知覺喪失。 2.在高壓氧氣治療（hyperbaric oxygen therapy）的檢討中，被提及的淺在併發症如下：氣壓傷害/氣壓創傷（barotrauma【耳 朵或竇創傷、鼓膜破裂或罕有的氣胸（pneumothorax）或空氣栓塞（air embolism）】），氧氣毒性(中樞神經毒性或肺毒性)和 可逆性視覺改變。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "8.2",
+          "parent_id": "8",
+          "level": 2,
+          "number": "8.2",
+          "title": "臨床試驗經驗",
+          "title_html": "臨床試驗經驗",
+          "path": [
+            "副作用/不良反應",
+            "臨床試驗經驗"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "8.2\n臨床試驗經驗",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "8.3",
+          "parent_id": "8",
+          "level": 2,
+          "number": "8.3",
+          "title": "上市後經驗",
+          "title_html": "上市後經驗",
+          "path": [
+            "副作用/不良反應",
+            "上市後經驗"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "8.3\n上市後經驗",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "9",
+          "parent_id": null,
+          "level": 1,
+          "number": "9",
+          "title": "過量",
+          "title_html": "過量",
+          "path": [
+            "過量"
+          ],
+          "content_text": "【過量】吸入時間過長，就可能發生氧中毒，導致咳嗽及肺病變等。",
+          "content_html": "<p><span style=\"color:red;font-family:標楷體;\">【<strong>過量】吸入時間過長，就可能發生氧中毒，導致咳嗽及肺病變等。</strong></span><span style=\"color:red;\">&nbsp;</span></p>",
+          "search_text": "9\n過量\n【過量】吸入時間過長，就可能發生氧中毒，導致咳嗽及肺病變等。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": true,
+            "strong": false
+          }
+        },
+        {
+          "id": "10",
+          "parent_id": null,
+          "level": 1,
+          "number": "10",
+          "title": "藥理特性",
+          "title_html": "藥理特性",
+          "path": [
+            "藥理特性"
+          ],
+          "content_text": "【作用及臨床藥理】 一.作用：氧氣用於治療低血氧症（hypoxaemia），可增加肺泡的氧氣張力並減少呼吸負荷。 二.藥理學特性（pharmacological action） 氧氣係無嗅、無味、無色。分子量：32。沸點：-182.9度C。氧氣在大氣中的濃度是21％，當人的身體表面積是1.8平方公尺時，氧氣的 基本消耗量大約是每分鐘250毫升，而在麻醉與自然睡眠時間會減少10％，且體溫每降10℃時會減少約50％。 三.藥物動力學（pharmacokinetic particular）： 1.肺部血液吸取氧氣與釋放到組織是由氧氣的S形解離曲線來決定。經由這個曲線的特徵， 可以確保張力在5Kpa（40mmHG）到 2kpa（15mmHG）之間時，血中所攜帶的氧氣可以立刻進入組織。 2.肺可以快速的吸取氧氣，是因為血液流經微血管時，可以在0.5秒內發生氣體交換，此時同時發生二氧化碳的損失及迅速排入呼出的空 氣中，此舉對氧氣的吸收是有利的。相反的情況下，二氧化碳由組織進入血中會有利於氧氣進入細胞中。 3.在休息時，靜脈血回到肺部時，每100毫升血液約含有13-14毫升的氧氣，但是極度的運動時，氧氣量可能降至3到4毫升，因為活動 力高的組織會把氧氣完全的萃取。",
+          "content_html": "<p><span style=\"font-family:標楷體;\">【作用及臨床藥理】</span></p><p><span style=\"font-family:標楷體;\">一.作用：氧氣用於治療低血氧症（</span>hypoxaemia<span style=\"font-family:標楷體;\">），可增加肺泡的氧氣張力並減少呼吸負荷。</span></p><p><span style=\"font-family:標楷體;\">二.藥理學特性（</span>pharmacological action<span style=\"font-family:標楷體;\">）</span></p><p><span style=\"font-family:標楷體;\">氧氣係無嗅、無味、無色。分子量：</span>32<span style=\"font-family:標楷體;\">。沸點：</span>-182.9<span style=\"font-family:標楷體;\">度</span>C<span style=\"font-family:標楷體;\">。氧氣在大氣中的濃度是</span>21<span style=\"font-family:標楷體;\">％，當人的身體表面積是</span>1.8<span style=\"font-family:標楷體;\">平方公尺時，氧氣的</span></p><p><span style=\"font-family:標楷體;\">基本消耗量大約是每分鐘</span>250<span style=\"font-family:標楷體;\">毫升，而在麻醉與自然睡眠時間會減少</span>10<span style=\"font-family:標楷體;\">％，且體溫每降</span>10℃<span style=\"font-family:標楷體;\">時會減少約</span>50<span style=\"font-family:標楷體;\">％。</span></p><p><span style=\"font-family:標楷體;\">三.藥物動力學（</span>pharmacokinetic particular<span style=\"font-family:標楷體;\">）：</span></p><p><span style=\"font-family:標楷體;\">1.肺部血液吸取氧氣與釋放到組織是由氧氣的</span>S<span style=\"font-family:標楷體;\">形解離曲線來決定。經由這個曲線的特徵，</span>&nbsp; &nbsp;<span style=\"font-family:標楷體;\">可以確保張力在</span>5Kpa<span style=\"font-family:標楷體;\">（</span>40mmHG<span style=\"font-family:標楷體;\">）到</span></p><p>2kpa<span style=\"font-family:標楷體;\">（</span>15mmHG<span style=\"font-family:標楷體;\">）之間時，血中所攜帶的氧氣可以立刻進入組織。</span></p><p><span style=\"font-family:標楷體;\">2.肺可以快速的吸取氧氣，是因為血液流經微血管時，可以在</span>0.5<span style=\"font-family:標楷體;\">秒內發生氣體交換，此時同時發生二氧化碳的損失及迅速排入呼出的空</span></p><p><span style=\"font-family:標楷體;\">氣中，此舉對氧氣的吸收是有利的。相反的情況下，二氧化碳由組織進入血中會有利於氧氣進入細胞中。</span></p><p><span style=\"font-family:標楷體;\">3.在休息時，靜脈血回到肺部時，每</span>100<span style=\"font-family:標楷體;\">毫升血液約含有</span>13-14<span style=\"font-family:標楷體;\">毫升的氧氣，但是極度的運動時，氧氣量可能降至</span>3<span style=\"font-family:標楷體;\">到</span>4<span style=\"font-family:標楷體;\">毫升，因為活動</span></p><p><span style=\"font-family:標楷體;\">力高的組織會把氧氣完全的萃取。</span></p>",
+          "search_text": "10\n藥理特性\n【作用及臨床藥理】 一.作用：氧氣用於治療低血氧症（hypoxaemia），可增加肺泡的氧氣張力並減少呼吸負荷。 二.藥理學特性（pharmacological action） 氧氣係無嗅、無味、無色。分子量：32。沸點：-182.9度C。氧氣在大氣中的濃度是21％，當人的身體表面積是1.8平方公尺時，氧氣的 基本消耗量大約是每分鐘250毫升，而在麻醉與自然睡眠時間會減少10％，且體溫每降10℃時會減少約50％。 三.藥物動力學（pharmacokinetic particular）： 1.肺部血液吸取氧氣與釋放到組織是由氧氣的S形解離曲線來決定。經由這個曲線的特徵， 可以確保張力在5Kpa（40mmHG）到 2kpa（15mmHG）之間時，血中所攜帶的氧氣可以立刻進入組織。 2.肺可以快速的吸取氧氣，是因為血液流經微血管時，可以在0.5秒內發生氣體交換，此時同時發生二氧化碳的損失及迅速排入呼出的空 氣中，此舉對氧氣的吸收是有利的。相反的情況下，二氧化碳由組織進入血中會有利於氧氣進入細胞中。 3.在休息時，靜脈血回到肺部時，每100毫升血液約含有13-14毫升的氧氣，但是極度的運動時，氧氣量可能降至3到4毫升，因為活動 力高的組織會把氧氣完全的萃取。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "10.1",
+          "parent_id": "10",
+          "level": 2,
+          "number": "10.1",
+          "title": "作用機轉",
+          "title_html": "作用機轉",
+          "path": [
+            "藥理特性",
+            "作用機轉"
+          ],
+          "content_text": "作用：氧氣用於治療低血氧症（hypoxaemia），可增加肺泡的氧氣張力並減少呼吸負荷。",
+          "content_html": "<p><span style=\"font-family:標楷體;\">作用：氧氣用於治療低血氧症（</span>hypoxaemia<span style=\"font-family:標楷體;\">），可增加肺泡的氧氣張力並減少呼吸負荷。</span></p>",
+          "search_text": "10.1\n作用機轉\n作用：氧氣用於治療低血氧症（hypoxaemia），可增加肺泡的氧氣張力並減少呼吸負荷。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "10.2",
+          "parent_id": "10",
+          "level": 2,
+          "number": "10.2",
+          "title": "藥效藥理特性",
+          "title_html": "藥效藥理特性",
+          "path": [
+            "藥理特性",
+            "藥效藥理特性"
+          ],
+          "content_text": "藥理學特性（pharmacological action） 氧氣係無嗅、無味、無色。分子量：32。沸點：-182.9度C。氧氣在大氣中的濃度是21％，當人的身體表面積是1.8平方公尺時，氧 氣的基本消耗量大約是每分鐘250毫升，而在麻醉與自然睡眠時間會減少10％，且體溫每降10℃時會減少約50％。",
+          "content_html": "<p><span style=\"font-family:標楷體;\">藥理學特性（</span>pharmacological action<span style=\"font-family:標楷體;\">）</span></p><p><span style=\"font-family:標楷體;\">氧氣係無嗅、無味、無色。分子量：</span>32<span style=\"font-family:標楷體;\">。沸點：</span>-182.9<span style=\"font-family:標楷體;\">度</span>C<span style=\"font-family:標楷體;\">。氧氣在大氣中的濃度是</span>21<span style=\"font-family:標楷體;\">％，當人的身體表面積是</span>1.8<span style=\"font-family:標楷體;\">平方公尺時，氧</span></p><p><span style=\"font-family:標楷體;\">氣的基本消耗量大約是每分鐘</span>250<span style=\"font-family:標楷體;\">毫升，而在麻醉與自然睡眠時間會減少</span>10<span style=\"font-family:標楷體;\">％，且體溫每降</span>10℃<span style=\"font-family:標楷體;\">時會減少約</span>50<span style=\"font-family:標楷體;\">％。</span></p>",
+          "search_text": "10.2\n藥效藥理特性\n藥理學特性（pharmacological action） 氧氣係無嗅、無味、無色。分子量：32。沸點：-182.9度C。氧氣在大氣中的濃度是21％，當人的身體表面積是1.8平方公尺時，氧 氣的基本消耗量大約是每分鐘250毫升，而在麻醉與自然睡眠時間會減少10％，且體溫每降10℃時會減少約50％。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "10.3",
+          "parent_id": "10",
+          "level": 2,
+          "number": "10.3",
+          "title": "臨床前安全性資料",
+          "title_html": "臨床前安全性資料",
+          "path": [
+            "藥理特性",
+            "臨床前安全性資料"
+          ],
+          "content_text": "【作用及臨床藥理】 一.作用：氧氣用於治療低血氧症（hypoxaemia），可增加肺泡的氧氣張力並減少呼吸負荷。 二.藥理學特性（pharmacological action） 氧氣係無嗅、無味、無色。分子量：32。沸點：-182.9度C。氧氣在大氣中的濃度是21％，當人的身體表面積是1.8平方公尺時，氧 氣的基本消耗量大約是每分鐘250毫升，而在麻醉與自然睡眠時間會減少10％，且體溫每降10℃時會減少約50％。 三.藥物動力學（pharmacokinetic particular）： 1.肺部血液吸取氧氣與釋放到組織是由氧氣的S形解離曲線來決定。經由這個曲線的特徵， 可以確保張力在5Kpa（40mmHG）到 2kpa（15mmHG）之間時，血中所攜帶的氧氣可以立刻進入組織。 2.肺可以快速的吸取氧氣，是因為血液流經微血管時，可以在0.5秒內發生氣體交換，此時同時發生二氧化碳的損失及迅速排入呼出 的空氣中，此舉對氧氣的吸收是有利的。相反的情況下，二氧化碳由組織進入血中會有利於氧氣進入細胞中。 3.在休息時，靜脈血回到肺部時，每100毫升血液約含有13-14毫升的氧氣，但是極度的運動時，氧氣量可能降至3到4毫升，因為 活動力高的組織會把氧氣完全的萃取。",
+          "content_html": "<p><span style=\"font-family:標楷體;\">【作用及臨床藥理】</span></p><p><span style=\"font-family:標楷體;\">一.作用：氧氣用於治療低血氧症（</span>hypoxaemia<span style=\"font-family:標楷體;\">），可增加肺泡的氧氣張力並減少呼吸負荷。</span></p><p><span style=\"font-family:標楷體;\">二.藥理學特性（</span>pharmacological action<span style=\"font-family:標楷體;\">）</span></p><p><span style=\"font-family:標楷體;\">氧氣係無嗅、無味、無色。分子量：</span>32<span style=\"font-family:標楷體;\">。沸點：</span>-182.9<span style=\"font-family:標楷體;\">度</span>C<span style=\"font-family:標楷體;\">。氧氣在大氣中的濃度是</span>21<span style=\"font-family:標楷體;\">％，當人的身體表面積是</span>1.8<span style=\"font-family:標楷體;\">平方公尺時，氧</span></p><p><span style=\"font-family:標楷體;\">氣的基本消耗量大約是每分鐘</span>250<span style=\"font-family:標楷體;\">毫升，而在麻醉與自然睡眠時間會減少</span>10<span style=\"font-family:標楷體;\">％，且體溫每降</span>10℃<span style=\"font-family:標楷體;\">時會減少約</span>50<span style=\"font-family:標楷體;\">％。</span></p><p><span style=\"font-family:標楷體;\">三.藥物動力學（</span>pharmacokinetic particular<span style=\"font-family:標楷體;\">）：</span></p><p><span style=\"font-family:標楷體;\">1.肺部血液吸取氧氣與釋放到組織是由氧氣的</span>S<span style=\"font-family:標楷體;\">形解離曲線來決定。經由這個曲線的特徵，</span>&nbsp; &nbsp;<span style=\"font-family:標楷體;\">可以確保張力在</span>5Kpa<span style=\"font-family:標楷體;\">（</span>40mmHG<span style=\"font-family:標楷體;\">）到</span></p><p>2kpa<span style=\"font-family:標楷體;\">（</span>15mmHG<span style=\"font-family:標楷體;\">）之間時，血中所攜帶的氧氣可以立刻進入組織。</span></p><p><span style=\"font-family:標楷體;\">2.肺可以快速的吸取氧氣，是因為血液流經微血管時，可以在</span>0.5<span style=\"font-family:標楷體;\">秒內發生氣體交換，此時同時發生二氧化碳的損失及迅速排入呼出</span></p><p><span style=\"font-family:標楷體;\">的空氣中，此舉對氧氣的吸收是有利的。相反的情況下，二氧化碳由組織進入血中會有利於氧氣進入細胞中。</span></p><p><span style=\"font-family:標楷體;\">3.在休息時，靜脈血回到肺部時，每</span>100<span style=\"font-family:標楷體;\">毫升血液約含有</span>13-14<span style=\"font-family:標楷體;\">毫升的氧氣，但是極度的運動時，氧氣量可能降至</span>3<span style=\"font-family:標楷體;\">到</span>4<span style=\"font-family:標楷體;\">毫升，因為</span></p><p><span style=\"font-family:標楷體;\">活動力高的組織會把氧氣完全的萃取。</span></p>",
+          "search_text": "10.3\n臨床前安全性資料\n【作用及臨床藥理】 一.作用：氧氣用於治療低血氧症（hypoxaemia），可增加肺泡的氧氣張力並減少呼吸負荷。 二.藥理學特性（pharmacological action） 氧氣係無嗅、無味、無色。分子量：32。沸點：-182.9度C。氧氣在大氣中的濃度是21％，當人的身體表面積是1.8平方公尺時，氧 氣的基本消耗量大約是每分鐘250毫升，而在麻醉與自然睡眠時間會減少10％，且體溫每降10℃時會減少約50％。 三.藥物動力學（pharmacokinetic particular）： 1.肺部血液吸取氧氣與釋放到組織是由氧氣的S形解離曲線來決定。經由這個曲線的特徵， 可以確保張力在5Kpa（40mmHG）到 2kpa（15mmHG）之間時，血中所攜帶的氧氣可以立刻進入組織。 2.肺可以快速的吸取氧氣，是因為血液流經微血管時，可以在0.5秒內發生氣體交換，此時同時發生二氧化碳的損失及迅速排入呼出 的空氣中，此舉對氧氣的吸收是有利的。相反的情況下，二氧化碳由組織進入血中會有利於氧氣進入細胞中。 3.在休息時，靜脈血回到肺部時，每100毫升血液約含有13-14毫升的氧氣，但是極度的運動時，氧氣量可能降至3到4毫升，因為 活動力高的組織會把氧氣完全的萃取。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "11",
+          "parent_id": null,
+          "level": 1,
+          "number": "11",
+          "title": "藥物動力學特性",
+          "title_html": "藥物動力學特性",
+          "path": [
+            "藥物動力學特性"
+          ],
+          "content_text": "藥物動力學（pharmacokinetic particular）： 1.肺部血液吸取氧氣與釋放到組織是由氧氣的S形解離曲線來決定。經由這個曲線的特徵， 可以確保張力在5Kpa（40mmHG）到 2kpa（15mmHG）之間時，血中所攜帶的氧氣可以立刻進入組織。 2.肺可以快速的吸取氧氣，是因為血液流經微血管時，可以在0.5秒內發生氣體交換，此時同時發生二氧化碳的損失及迅速排入呼出的空 氣中，此舉對氧氣的吸收是有利的。相反的情況下，二氧化碳由組織進入血中會有利於氧氣進入細胞中。 3.在休息時，靜脈血回到肺部時，每100毫升血液約含有13-14毫升的氧氣，但是極度的運動時，氧氣量可能降至3到4毫升，因為活動 力高的組織會把氧氣完全的萃取。",
+          "content_html": "<p><span style=\"font-family:標楷體;\">藥物動力學（</span>pharmacokinetic particular<span style=\"font-family:標楷體;\">）：</span></p><p><span style=\"font-family:標楷體;\">1.肺部血液吸取氧氣與釋放到組織是由氧氣的</span>S<span style=\"font-family:標楷體;\">形解離曲線來決定。經由這個曲線的特徵，</span>&nbsp; &nbsp;<span style=\"font-family:標楷體;\">可以確保張力在</span>5Kpa<span style=\"font-family:標楷體;\">（</span>40mmHG<span style=\"font-family:標楷體;\">）到</span></p><p>2kpa<span style=\"font-family:標楷體;\">（</span>15mmHG<span style=\"font-family:標楷體;\">）之間時，血中所攜帶的氧氣可以立刻進入組織。</span></p><p><span style=\"font-family:標楷體;\">2.肺可以快速的吸取氧氣，是因為血液流經微血管時，可以在</span>0.5<span style=\"font-family:標楷體;\">秒內發生氣體交換，此時同時發生二氧化碳的損失及迅速排入呼出的空</span></p><p><span style=\"font-family:標楷體;\">氣中，此舉對氧氣的吸收是有利的。相反的情況下，二氧化碳由組織進入血中會有利於氧氣進入細胞中。</span></p><p><span style=\"font-family:標楷體;\">3.在休息時，靜脈血回到肺部時，每</span>100<span style=\"font-family:標楷體;\">毫升血液約含有</span>13-14<span style=\"font-family:標楷體;\">毫升的氧氣，但是極度的運動時，氧氣量可能降至</span>3<span style=\"font-family:標楷體;\">到</span>4<span style=\"font-family:標楷體;\">毫升，因為活動</span></p><p><span style=\"font-family:標楷體;\">力高的組織會把氧氣完全的萃取。</span></p>",
+          "search_text": "11\n藥物動力學特性\n藥物動力學（pharmacokinetic particular）： 1.肺部血液吸取氧氣與釋放到組織是由氧氣的S形解離曲線來決定。經由這個曲線的特徵， 可以確保張力在5Kpa（40mmHG）到 2kpa（15mmHG）之間時，血中所攜帶的氧氣可以立刻進入組織。 2.肺可以快速的吸取氧氣，是因為血液流經微血管時，可以在0.5秒內發生氣體交換，此時同時發生二氧化碳的損失及迅速排入呼出的空 氣中，此舉對氧氣的吸收是有利的。相反的情況下，二氧化碳由組織進入血中會有利於氧氣進入細胞中。 3.在休息時，靜脈血回到肺部時，每100毫升血液約含有13-14毫升的氧氣，但是極度的運動時，氧氣量可能降至3到4毫升，因為活動 力高的組織會把氧氣完全的萃取。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "12",
+          "parent_id": null,
+          "level": 1,
+          "number": "12",
+          "title": "臨床試驗資料",
+          "title_html": "臨床試驗資料",
+          "path": [
+            "臨床試驗資料"
+          ],
+          "content_text": "【作用及臨床藥理】 一.作用：氧氣用於治療低血氧症（hypoxaemia），可增加肺泡的氧氣張力並減少呼吸負荷。 二.藥理學特性（pharmacological action） 氧氣係無嗅、無味、無色。分子量：32。沸點：-182.9度C。氧氣在大氣中的濃度是21％，當人的身體表面積是1.8平方公尺時，氧氣的 基本消耗量大約是每分鐘250毫升，而在麻醉與自然睡眠時間會減少10％，且體溫每降10℃時會減少約50％。 三.藥物動力學（pharmacokinetic particular）： 1.肺部血液吸取氧氣與釋放到組織是由氧氣的S形解離曲線來決定。經由這個曲線的特徵， 可以確保張力在5Kpa（40mmHG）到 2kpa（15mmHG）之間時，血中所攜帶的氧氣可以立刻進入組織。 2.肺可以快速的吸取氧氣，是因為血液流經微血管時，可以在0.5秒內發生氣體交換，此時同時發生二氧化碳的損失及迅速排入呼出的空 氣中，此舉對氧氣的吸收是有利的。相反的情況下，二氧化碳由組織進入血中會有利於氧氣進入細胞中。 3.在休息時，靜脈血回到肺部時，每100毫升血液約含有13-14毫升的氧氣，但是極度的運動時，氧氣量可能降至3到4毫升，因為活動 力高的組織會把氧氣完全的萃取。",
+          "content_html": "<p><span style=\"font-family:標楷體;\">【作用及臨床藥理】</span></p><p><span style=\"font-family:標楷體;\">一.作用：氧氣用於治療低血氧症（</span>hypoxaemia<span style=\"font-family:標楷體;\">），可增加肺泡的氧氣張力並減少呼吸負荷。</span></p><p><span style=\"font-family:標楷體;\">二.藥理學特性（</span>pharmacological action<span style=\"font-family:標楷體;\">）</span></p><p><span style=\"font-family:標楷體;\">氧氣係無嗅、無味、無色。分子量：</span>32<span style=\"font-family:標楷體;\">。沸點：</span>-182.9<span style=\"font-family:標楷體;\">度</span>C<span style=\"font-family:標楷體;\">。氧氣在大氣中的濃度是</span>21<span style=\"font-family:標楷體;\">％，當人的身體表面積是</span>1.8<span style=\"font-family:標楷體;\">平方公尺時，氧氣的</span></p><p><span style=\"font-family:標楷體;\">基本消耗量大約是每分鐘</span>250<span style=\"font-family:標楷體;\">毫升，而在麻醉與自然睡眠時間會減少</span>10<span style=\"font-family:標楷體;\">％，且體溫每降</span>10℃<span style=\"font-family:標楷體;\">時會減少約</span>50<span style=\"font-family:標楷體;\">％。</span></p><p><span style=\"font-family:標楷體;\">三.藥物動力學（</span>pharmacokinetic particular<span style=\"font-family:標楷體;\">）：</span></p><p><span style=\"font-family:標楷體;\">1.肺部血液吸取氧氣與釋放到組織是由氧氣的</span>S<span style=\"font-family:標楷體;\">形解離曲線來決定。經由這個曲線的特徵，</span>&nbsp; &nbsp;<span style=\"font-family:標楷體;\">可以確保張力在</span>5Kpa<span style=\"font-family:標楷體;\">（</span>40mmHG<span style=\"font-family:標楷體;\">）到</span></p><p>2kpa<span style=\"font-family:標楷體;\">（</span>15mmHG<span style=\"font-family:標楷體;\">）之間時，血中所攜帶的氧氣可以立刻進入組織。</span></p><p><span style=\"font-family:標楷體;\">2.肺可以快速的吸取氧氣，是因為血液流經微血管時，可以在</span>0.5<span style=\"font-family:標楷體;\">秒內發生氣體交換，此時同時發生二氧化碳的損失及迅速排入呼出的空</span></p><p><span style=\"font-family:標楷體;\">氣中，此舉對氧氣的吸收是有利的。相反的情況下，二氧化碳由組織進入血中會有利於氧氣進入細胞中。</span></p><p><span style=\"font-family:標楷體;\">3.在休息時，靜脈血回到肺部時，每</span>100<span style=\"font-family:標楷體;\">毫升血液約含有</span>13-14<span style=\"font-family:標楷體;\">毫升的氧氣，但是極度的運動時，氧氣量可能降至</span>3<span style=\"font-family:標楷體;\">到</span>4<span style=\"font-family:標楷體;\">毫升，因為活動</span></p><p><span style=\"font-family:標楷體;\">力高的組織會把氧氣完全的萃取。</span></p>",
+          "search_text": "12\n臨床試驗資料\n【作用及臨床藥理】 一.作用：氧氣用於治療低血氧症（hypoxaemia），可增加肺泡的氧氣張力並減少呼吸負荷。 二.藥理學特性（pharmacological action） 氧氣係無嗅、無味、無色。分子量：32。沸點：-182.9度C。氧氣在大氣中的濃度是21％，當人的身體表面積是1.8平方公尺時，氧氣的 基本消耗量大約是每分鐘250毫升，而在麻醉與自然睡眠時間會減少10％，且體溫每降10℃時會減少約50％。 三.藥物動力學（pharmacokinetic particular）： 1.肺部血液吸取氧氣與釋放到組織是由氧氣的S形解離曲線來決定。經由這個曲線的特徵， 可以確保張力在5Kpa（40mmHG）到 2kpa（15mmHG）之間時，血中所攜帶的氧氣可以立刻進入組織。 2.肺可以快速的吸取氧氣，是因為血液流經微血管時，可以在0.5秒內發生氣體交換，此時同時發生二氧化碳的損失及迅速排入呼出的空 氣中，此舉對氧氣的吸收是有利的。相反的情況下，二氧化碳由組織進入血中會有利於氧氣進入細胞中。 3.在休息時，靜脈血回到肺部時，每100毫升血液約含有13-14毫升的氧氣，但是極度的運動時，氧氣量可能降至3到4毫升，因為活動 力高的組織會把氧氣完全的萃取。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "13",
+          "parent_id": null,
+          "level": 1,
+          "number": "13",
+          "title": "包裝及儲存",
+          "title_html": "包裝及儲存",
+          "path": [
+            "包裝及儲存"
+          ],
+          "content_text": "【包裝】23030公升以下容量槽車及20140公升之臥式圓筒型液化氧氣運輸槽（ISO-TANK）。 【儲存條件】本藥應儲存於30℃以下乾燥處所。",
+          "content_html": "<p><span style=\"font-family:標楷體;\">【包裝】</span>23030<span style=\"font-family:標楷體;\">公升以下容量槽車及</span>20140<span style=\"font-family:標楷體;\">公升之臥式圓筒型液化氧氣運輸槽（</span>ISO-TANK<span style=\"font-family:標楷體;\">）。</span></p><p><span style=\"font-family:標楷體;\">【儲存條件】本藥應儲存於30℃以下乾燥處所。</span></p>",
+          "search_text": "13\n包裝及儲存\n【包裝】23030公升以下容量槽車及20140公升之臥式圓筒型液化氧氣運輸槽（ISO-TANK）。 【儲存條件】本藥應儲存於30℃以下乾燥處所。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "13.1",
+          "parent_id": "13",
+          "level": 2,
+          "number": "13.1",
+          "title": "包裝",
+          "title_html": "包裝",
+          "path": [
+            "包裝及儲存",
+            "包裝"
+          ],
+          "content_text": "【包裝】23030公升以下容量槽車及20140公升之臥式圓筒型液化氧氣運輸槽（ISO-TANK）。",
+          "content_html": "<p><span style=\"font-family:標楷體;\">【包裝】</span>23030<span style=\"font-family:標楷體;\">公升以下容量槽車及</span>20140<span style=\"font-family:標楷體;\">公升之臥式圓筒型液化氧氣運輸槽（</span>ISO-TANK<span style=\"font-family:標楷體;\">）。</span></p>",
+          "search_text": "13.1\n包裝\n【包裝】23030公升以下容量槽車及20140公升之臥式圓筒型液化氧氣運輸槽（ISO-TANK）。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "13.2",
+          "parent_id": "13",
+          "level": 2,
+          "number": "13.2",
+          "title": "效期",
+          "title_html": "效期",
+          "path": [
+            "包裝及儲存",
+            "效期"
+          ],
+          "content_text": "【有效期間】槽車：1星期。",
+          "content_html": "<p><span style=\"font-family:標楷體;\">【有效期間】槽車：</span>1<span style=\"font-family:標楷體;\">星期。</span></p>",
+          "search_text": "13.2\n效期\n【有效期間】槽車：1星期。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "13.3",
+          "parent_id": "13",
+          "level": 2,
+          "number": "13.3",
+          "title": "儲存條件",
+          "title_html": "儲存條件",
+          "path": [
+            "包裝及儲存",
+            "儲存條件"
+          ],
+          "content_text": "【儲存條件】本藥應儲存於30℃以下乾燥處所。",
+          "content_html": "<p><span style=\"font-family:標楷體;\">【儲存條件】本藥應儲存於</span>30℃<span style=\"font-family:標楷體;\">以下乾燥處所。</span></p>",
+          "search_text": "13.3\n儲存條件\n【儲存條件】本藥應儲存於30℃以下乾燥處所。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "13.4",
+          "parent_id": "13",
+          "level": 2,
+          "number": "13.4",
+          "title": "儲存注意事項",
+          "title_html": "儲存注意事項",
+          "path": [
+            "包裝及儲存",
+            "儲存注意事項"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "13.4\n儲存注意事項",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "14",
+          "parent_id": null,
+          "level": 1,
+          "number": "14",
+          "title": "病人使用須知",
+          "title_html": "病人使用須知",
+          "path": [
+            "病人使用須知"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "14\n病人使用須知",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "15",
+          "parent_id": null,
+          "level": 1,
+          "number": "15",
+          "title": "其他",
+          "title_html": "其他",
+          "path": [
+            "其他"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "15\n其他",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        }
+      ],
+      "full_text": "【警語】 1.嬰兒吸入氧氣濃度不可超過40％。 2.年長有支氣管及呼吸疾病的病人，吸入氧氣逐次增加1％，濃度不可超過30％。 3.於高壓艙使用氧氣時應注意壓力表的壓力，數小時後若壓力達到3KG/c㎡，病人可能會出現抽搐 現象。\n1\n性狀\n【型態】醫用氣體(液態)。\n1.1\n有效成分及含量\n【成分】本品所含氧氣oxygen(O2)應在99.00%(v/v)以上。\n1.2\n賦形劑\n無。\n1.3\n劑型\n【型態】醫用氣體(液態)。\n1.4\n藥品外觀\n【型態】醫用氣體(液態)。\n2\n適應症\n【適應症】醫用氣體，本藥須由醫師處方使用。\n3\n用法及用量\n【用法用量】本藥須由醫師處方使用。\n3.1\n用法用量\n【用法用量】本藥須由醫師處方使用。\n3.2\n調製方式\n3.3\n特殊族群用法用量\n4\n禁忌\n【用藥禁忌】以氧氣治療時，無絕對的禁忌。\n5\n警語及注意事項\n【警語】 1.嬰兒吸入氧氣濃度不可超過40％。 2.年長有支氣管及呼吸疾病的病人，吸入氧氣逐次增加1％，濃度不可超過30％。 3.於高壓艙使用氧氣時應注意壓力表的壓力，數小時後若壓力達到3KG/c㎡，病人可能會出現抽搐現象。 【注意事項】 壹、用藥安全性資料（safety and precaution） 1.鋼瓶容器必須遠離孩童。 2.氧氣本身不可燃，但會助燃。高壓氣體會造成瞬間燃燒，因此與油類、潤滑油、焦油、某些塑膠類物品接觸時屬於高度危險。 3.當氧氣給予慢性呼吸功能喪失的病人，及在高壓氧艙中處置一氧化碳中毒、厭氧性感染及急性缺血性疾病病人時，都需要特別監視照 護。 4.如果給予病人超過兩大氣壓的純氧，數小時後可能會發生抽搐，及影響其他中樞神經系統，更高的壓力會造成中樞神經系統的毒性作 用更快發生。 5.氧氣的毒性與吸入壓力時間長短相關，當壓力增加時，安全期間變短。 6.在氧氣濃度增加時，任何火或火花都是非常危險的，特別是當氧氣在加壓下使用時。 7.含有氧氣的金屬鋼瓶，應套接一組可據以控制流動速率的減壓閥（reducing valva）。重要的是，減壓閥應完全沒有油或油脂的痕跡 ，否則，可能發生激烈爆發。 8.可燃性物質侵入液態氧中有爆炸的潛在性，而且低溫的液態氧可能引起不合適的設備變脆和產生裂縫。液態氧應不得允許接觸皮膚， 因為它會產生嚴重的〝冷灼傷〞（“cold burns”） 9.病人的呼吸依靠低氧驅動（hypoxic drive）時，應避免高濃度的氧氣，否則，可能因而發生二氧化碳的滯留和呼吸抑制。 貳、物質性安全資料 一.安全處置與儲存方法 （一）處置： 1.在通風良好處處置。 2.避免接觸皮膚、眼睛。 3.避免吸入。 4.提供局部排氣通風系統，以確定符合爆炸界限之可用規範。 5.有暴露危害時應穿戴防護衣 。 6.禁止吸煙、暴露在裸光中或引火源。 7.避免熱源。 8.避免容器物理性損壞。 9.不可將氣體自鋼瓶傳送至其他鋼瓶。 （二）儲存： 1.檢查容器是否有清楚標示。 2.儲存需與自發性可燃物質或有機過氧化物區隔。 3.須在允許操作易燃物之區域，儲存於原容器中。 4.儲存於隔離地區，並遠離其他物質。 5.儲存溫度不可超過40℃。 6.禁止吸煙、暴露在裸光中或引火源。 7.避免容器物理性損壞和定期測漏。 二、洩漏處理方法 個人應注意事項：隔離危害區域，並禁止非相關人員進入。 環境應注意事項： 清理方法：1.避免與可燃性物質接觸。2.不要碰觸外洩物。3.在安全許可下，設法止漏。 三、特殊滅火程序： 1.安全情況下將容器搬離火場。 2.以水霧冷卻暴露火場的貯槽或容器直到火熄滅。 3.遠離貯槽兩端。 4.儲槽區之大型火災，使用無人操作之水霧控制架或自動搖擺消防水瞄冷卻暴露容器直到火熄滅。若不可行，隔離危害區域、禁止非相 關人員進入並允許火燒完。 5.貯槽安全閥已響起或因著火而變色時立即撤離。 6.儲槽、運送軌道車或槽車之火災，撤離半徑為800 公尺。 7.除非可立即阻止化學物質溢出，否則切勿嘗試滅火。 8.使用適用於火場周圍的滅火劑。 9.勿將水直接噴灑在此物質上。 10.避免吸入該物質和燃燒副產物。 11.停留在上風處，遠離低窪。\n5.1\n警語/注意事項\n【警語】 1.嬰兒吸入氧氣濃度不可超過40％。 2.年長有支氣管及呼吸疾病的病人，吸入氧氣逐次增加1％，濃度不可超過30％。 3.於高壓艙使用氧氣時應注意壓力表的壓力，數小時後若壓力達到3KG/c㎡，病人可能會出現抽搐現象。 【注意事項】 壹、用藥安全性資料（safety and precaution） 1.鋼瓶容器必須遠離孩童。 2.氧氣本身不可燃，但會助燃。高壓氣體會造成瞬間燃燒，因此與油類、潤滑油、焦油、某些塑膠類物品接觸時屬於高度危險。 3.當氧氣給予慢性呼吸功能喪失的病人，及在高壓氧艙中處置一氧化碳中毒、厭氧性感染及急性缺血性疾病病人時，都需要特別監 視照護。 4.如果給予病人超過兩大氣壓的純氧，數小時後可能會發生抽搐，及影響其他中樞神經系統，更高的壓力會造成中樞神經系統的毒 性作用更快發生。 5.氧氣的毒性與吸入壓力時間長短相關，當壓力增加時，安全期間變短。 6.在氧氣濃度增加時，任何火或火花都是非常危險的，特別是當氧氣在加壓下使用時。 7.含有氧氣的金屬鋼瓶，應套接一組可據以控制流動速率的減壓閥（reducing valva）。重要的是，減壓閥應完全沒有油或油脂的 痕跡，否則，可能發生激烈爆發。 8.可燃性物質侵入液態氧中有爆炸的潛在性，而且低溫的液態氧可能引起不合適的設備變脆和產生裂縫。液態氧應不得允許接觸皮 膚，因為它會產生嚴重的〝冷灼傷〞（“cold burns”） 9.病人的呼吸依靠低氧驅動（hypoxic drive）時，應避免高濃度的氧氣，否則，可能因而發生二氧化碳的滯留和呼吸抑制。 貳、物質性安全資料 一.安全處置與儲存方法 （一）處置： 1.在通風良好處處置。 2.避免接觸皮膚、眼睛。 3.避免吸入。 4.提供局部排氣通風系統，以確定符合爆炸界限之可用規範。 5.有暴露危害時應穿戴防護衣 。 6.禁止吸煙、暴露在裸光中或引火源。 7.避免熱源。 8.避免容器物理性損壞。 9.不可將氣體自鋼瓶傳送至其他鋼瓶。 （二）儲存： 1.檢查容器是否有清楚標示。 2.儲存需與自發性可燃物質或有機過氧化物區隔。 3.須在允許操作易燃物之區域，儲存於原容器中。 4.儲存於隔離地區，並遠離其他物質。 5.儲存溫度不可超過40℃。 6.禁止吸煙、暴露在裸光中或引火源。 7.避免容器物理性損壞和定期測漏。 二、洩漏處理方法 個人應注意事項：隔離危害區域，並禁止非相關人員進入。 環境應注意事項： 清理方法：1.避免與可燃性物質接觸。2.不要碰觸外洩物。3.在安全許可下，設法止漏。 三、特殊滅火程序： 1.安全情況下將容器搬離火場。 2.以水霧冷卻暴露火場的貯槽或容器直到火熄滅。 3.遠離貯槽兩端。 4.儲槽區之大型火災，使用無人操作之水霧控制架或自動搖擺消防水瞄冷卻暴露容器直到火熄滅。若不可行，隔離危害區域、禁止 非相關人員進入並允許火燒完。 5.貯槽安全閥已響起或因著火而變色時立即撤離。 6.儲槽、運送軌道車或槽車之火災，撤離半徑為800 公尺。 7.除非可立即阻止化學物質溢出，否則切勿嘗試滅火。 8.使用適用於火場周圍的滅火劑。 9.勿將水直接噴灑在此物質上。 10.避免吸入該物質和燃燒副產物。 11.停留在上風處，遠離低窪。\n5.2\n藥物濫用及依賴性\n5.3\n操作機械能力\n5.4\n實驗室檢測\n5.5\n其他注意事項\n6\n特殊族群注意事項\n6.1\n懷孕\n【懷孕與授乳】氧氣可用於懷孕與授乳期。\n6.2\n哺乳\n【懷孕與授乳】氧氣可用於懷孕與授乳期。\n6.3\n有生育能力的女性與男性\n6.4\n小兒\n6.5\n老年人\n6.6\n肝功能不全\n6.7\n腎功能不全\n6.8\n其他族群\n7\n交互作用\n【與其他藥物之交替作用】臨床上，罕見發生藥物交互作用。\n8\n副作用/不良反應\n【副作用】 1.氧氣毒性依吸入的壓力（一個濃度和氣壓壓力的涵數）和暴露的期間兩者而定，安全期間隨壓力增加而縮減。在高達2個絕對大氣壓 力的較低壓力時，肺毒性（pulmonary toxicity ）發生於中樞神經毒性（CNS toxicity）之前；在較高壓力時，則逆轉。肺毒性的症狀 包括肺活量減少、咳嗽和胸骨下窘迫（substernal distress）。中樞神經毒性症狀包括噁心、情緒改變、眩暈、痙攣、驚厥和意識/知覺 喪失。 2.在高壓氧氣治療（hyperbaric oxygen therapy）的檢討中，被提及的淺在併發症如下：氣壓傷害/氣壓創傷（barotrauma【耳朵或 竇創傷、鼓膜破裂或罕有的氣胸（pneumothorax）或空氣栓塞（air embolism）】），氧氣毒性(中樞神經毒性或肺毒性)和可逆性視 覺改變。\n8.1\n臨床重要副作用/不良反應\n【副作用】 1.氧氣毒性依吸入的壓力（一個濃度和氣壓壓力的涵數）和暴露的期間兩者而定，安全期間隨壓力增加而縮減。在高達2個絕對大 氣壓力的較低壓力時，肺毒性（pulmonary toxicity ）發生於中樞神經毒性（CNS toxicity）之前；在較高壓力時，則逆轉。肺毒 性的症狀包括肺活量減少、咳嗽和胸骨下窘迫（substernal distress）。中樞神經毒性症狀包括噁心、情緒改變、眩暈、痙攣、驚 厥和意識/知覺喪失。 2.在高壓氧氣治療（hyperbaric oxygen therapy）的檢討中，被提及的淺在併發症如下：氣壓傷害/氣壓創傷（barotrauma【耳 朵或竇創傷、鼓膜破裂或罕有的氣胸（pneumothorax）或空氣栓塞（air embolism）】），氧氣毒性(中樞神經毒性或肺毒性)和 可逆性視覺改變。\n8.2\n臨床試驗經驗\n8.3\n上市後經驗\n9\n過量\n【過量】吸入時間過長，就可能發生氧中毒，導致咳嗽及肺病變等。\n10\n藥理特性\n【作用及臨床藥理】 一.作用：氧氣用於治療低血氧症（hypoxaemia），可增加肺泡的氧氣張力並減少呼吸負荷。 二.藥理學特性（pharmacological action） 氧氣係無嗅、無味、無色。分子量：32。沸點：-182.9度C。氧氣在大氣中的濃度是21％，當人的身體表面積是1.8平方公尺時，氧氣的 基本消耗量大約是每分鐘250毫升，而在麻醉與自然睡眠時間會減少10％，且體溫每降10℃時會減少約50％。 三.藥物動力學（pharmacokinetic particular）： 1.肺部血液吸取氧氣與釋放到組織是由氧氣的S形解離曲線來決定。經由這個曲線的特徵， 可以確保張力在5Kpa（40mmHG）到 2kpa（15mmHG）之間時，血中所攜帶的氧氣可以立刻進入組織。 2.肺可以快速的吸取氧氣，是因為血液流經微血管時，可以在0.5秒內發生氣體交換，此時同時發生二氧化碳的損失及迅速排入呼出的空 氣中，此舉對氧氣的吸收是有利的。相反的情況下，二氧化碳由組織進入血中會有利於氧氣進入細胞中。 3.在休息時，靜脈血回到肺部時，每100毫升血液約含有13-14毫升的氧氣，但是極度的運動時，氧氣量可能降至3到4毫升，因為活動 力高的組織會把氧氣完全的萃取。\n10.1\n作用機轉\n作用：氧氣用於治療低血氧症（hypoxaemia），可增加肺泡的氧氣張力並減少呼吸負荷。\n10.2\n藥效藥理特性\n藥理學特性（pharmacological action） 氧氣係無嗅、無味、無色。分子量：32。沸點：-182.9度C。氧氣在大氣中的濃度是21％，當人的身體表面積是1.8平方公尺時，氧 氣的基本消耗量大約是每分鐘250毫升，而在麻醉與自然睡眠時間會減少10％，且體溫每降10℃時會減少約50％。\n10.3\n臨床前安全性資料\n【作用及臨床藥理】 一.作用：氧氣用於治療低血氧症（hypoxaemia），可增加肺泡的氧氣張力並減少呼吸負荷。 二.藥理學特性（pharmacological action） 氧氣係無嗅、無味、無色。分子量：32。沸點：-182.9度C。氧氣在大氣中的濃度是21％，當人的身體表面積是1.8平方公尺時，氧 氣的基本消耗量大約是每分鐘250毫升，而在麻醉與自然睡眠時間會減少10％，且體溫每降10℃時會減少約50％。 三.藥物動力學（pharmacokinetic particular）： 1.肺部血液吸取氧氣與釋放到組織是由氧氣的S形解離曲線來決定。經由這個曲線的特徵， 可以確保張力在5Kpa（40mmHG）到 2kpa（15mmHG）之間時，血中所攜帶的氧氣可以立刻進入組織。 2.肺可以快速的吸取氧氣，是因為血液流經微血管時，可以在0.5秒內發生氣體交換，此時同時發生二氧化碳的損失及迅速排入呼出 的空氣中，此舉對氧氣的吸收是有利的。相反的情況下，二氧化碳由組織進入血中會有利於氧氣進入細胞中。 3.在休息時，靜脈血回到肺部時，每100毫升血液約含有13-14毫升的氧氣，但是極度的運動時，氧氣量可能降至3到4毫升，因為 活動力高的組織會把氧氣完全的萃取。\n11\n藥物動力學特性\n藥物動力學（pharmacokinetic particular）： 1.肺部血液吸取氧氣與釋放到組織是由氧氣的S形解離曲線來決定。經由這個曲線的特徵， 可以確保張力在5Kpa（40mmHG）到 2kpa（15mmHG）之間時，血中所攜帶的氧氣可以立刻進入組織。 2.肺可以快速的吸取氧氣，是因為血液流經微血管時，可以在0.5秒內發生氣體交換，此時同時發生二氧化碳的損失及迅速排入呼出的空 氣中，此舉對氧氣的吸收是有利的。相反的情況下，二氧化碳由組織進入血中會有利於氧氣進入細胞中。 3.在休息時，靜脈血回到肺部時，每100毫升血液約含有13-14毫升的氧氣，但是極度的運動時，氧氣量可能降至3到4毫升，因為活動 力高的組織會把氧氣完全的萃取。\n12\n臨床試驗資料\n【作用及臨床藥理】 一.作用：氧氣用於治療低血氧症（hypoxaemia），可增加肺泡的氧氣張力並減少呼吸負荷。 二.藥理學特性（pharmacological action） 氧氣係無嗅、無味、無色。分子量：32。沸點：-182.9度C。氧氣在大氣中的濃度是21％，當人的身體表面積是1.8平方公尺時，氧氣的 基本消耗量大約是每分鐘250毫升，而在麻醉與自然睡眠時間會減少10％，且體溫每降10℃時會減少約50％。 三.藥物動力學（pharmacokinetic particular）： 1.肺部血液吸取氧氣與釋放到組織是由氧氣的S形解離曲線來決定。經由這個曲線的特徵， 可以確保張力在5Kpa（40mmHG）到 2kpa（15mmHG）之間時，血中所攜帶的氧氣可以立刻進入組織。 2.肺可以快速的吸取氧氣，是因為血液流經微血管時，可以在0.5秒內發生氣體交換，此時同時發生二氧化碳的損失及迅速排入呼出的空 氣中，此舉對氧氣的吸收是有利的。相反的情況下，二氧化碳由組織進入血中會有利於氧氣進入細胞中。 3.在休息時，靜脈血回到肺部時，每100毫升血液約含有13-14毫升的氧氣，但是極度的運動時，氧氣量可能降至3到4毫升，因為活動 力高的組織會把氧氣完全的萃取。\n13\n包裝及儲存\n【包裝】23030公升以下容量槽車及20140公升之臥式圓筒型液化氧氣運輸槽（ISO-TANK）。 【儲存條件】本藥應儲存於30℃以下乾燥處所。\n13.1\n包裝\n【包裝】23030公升以下容量槽車及20140公升之臥式圓筒型液化氧氣運輸槽（ISO-TANK）。\n13.2\n效期\n【有效期間】槽車：1星期。\n13.3\n儲存條件\n【儲存條件】本藥應儲存於30℃以下乾燥處所。\n13.4\n儲存注意事項\n14\n病人使用須知\n15\n其他",
+      "main_factories": [
+        {
+          "number": "1",
+          "name": "東聯化學股份有限公司高雄林園廠",
+          "address": "高雄市林園區工業區工業三路3號、5號"
+        }
+      ],
+      "sub_factories": [],
+      "companies": [
+        {
+          "number": "1",
+          "name": "東聯化學股份有限公司高雄林園廠",
+          "address": "高雄市林園區工業三路三號、五號"
+        }
+      ]
+    }
+  ]
+}

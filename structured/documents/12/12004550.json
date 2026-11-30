@@ -1,23 +1,24 @@
 {
   "schema_version": 1,
-  "retrieved_at": "2026-11-25T18:49:48.040359+00:00",
+  "retrieved_at": "2026-11-30T19:57:41.982016+00:00",
   "source": {
     "provider": "衛生福利部食品藥物管理署",
     "endpoint": "https://mcp.fda.gov.tw/Serv/Query.asmx/GetDrugDoc",
     "query": {
-      "license": "12004550",
+      "license": "",
       "s_code": "",
-      "startdate": "",
-      "enddate": ""
+      "startdate": "2025/02/18",
+      "enddate": "2025/02/18"
     }
   },
   "document_count": 1,
+  "invalid_xml_chars_removed": 0,
   "documents": [
     {
       "id": "內衛藥製字第004550號:5",
       "source_kind": "tfda_structured_insert",
       "license_no": "內衛藥製字第004550號",
-      "matched_license_code": "12004550",
+      "matched_license_code": "",
       "matched_nhi_code": "",
       "drug_name_zh": "強力施美藥膏",
       "drug_name_en": "C.B. OINTMENT \"STRONG\"",

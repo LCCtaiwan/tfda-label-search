@@ -1,0 +1,999 @@
+{
+  "schema_version": 1,
+  "retrieved_at": "2026-11-30T19:27:08.119174+00:00",
+  "source": {
+    "provider": "衛生福利部食品藥物管理署",
+    "endpoint": "https://mcp.fda.gov.tw/Serv/Query.asmx/GetDrugDoc",
+    "query": {
+      "license": "",
+      "s_code": "",
+      "startdate": "2024/06/21",
+      "enddate": "2024/06/21"
+    }
+  },
+  "document_count": 1,
+  "invalid_xml_chars_removed": 0,
+  "documents": [
+    {
+      "id": "衛署藥輸字第025967號:3",
+      "source_kind": "tfda_structured_insert",
+      "license_no": "衛署藥輸字第025967號",
+      "matched_license_code": "",
+      "matched_nhi_code": "",
+      "drug_name_zh": "萬克黴\"山德士\"凍晶注射劑",
+      "drug_name_en": "Vancomycin Sandoz powder for solution for injection",
+      "drug_category": "限由醫師使用",
+      "display_category": "",
+      "version": "3",
+      "approved_at": "2024-06-21",
+      "characteristics": {
+        "html": "",
+        "text": ""
+      },
+      "warning": {
+        "html": "",
+        "text": ""
+      },
+      "sections": [
+        {
+          "id": "1",
+          "parent_id": null,
+          "level": 1,
+          "number": "1",
+          "title": "性狀",
+          "title_html": "性狀",
+          "path": [
+            "性狀"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "1\n性狀",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.1",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.1",
+          "title": "有效成分及含量",
+          "title_html": "有效成分及含量",
+          "path": [
+            "性狀",
+            "有效成分及含量"
+          ],
+          "content_text": "每小瓶含有效成分Vancomycin Hydrochloride 500毫克或1克。",
+          "content_html": "<p><span style=\"color:#211D1E;font-family:標楷體;\">每小瓶含有效成分</span><span style=\"color:#211D1E;\">Vancomycin Hydrochloride 500</span><span style=\"color:#211D1E;font-family:標楷體;\">毫克或</span><span style=\"color:#211D1E;\">1</span><span style=\"color:#211D1E;font-family:標楷體;\">克。</span></p>",
+          "search_text": "1.1\n有效成分及含量\n每小瓶含有效成分Vancomycin Hydrochloride 500毫克或1克。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.2",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.2",
+          "title": "賦形劑",
+          "title_html": "賦形劑",
+          "path": [
+            "性狀",
+            "賦形劑"
+          ],
+          "content_text": "Nitrogen。",
+          "content_html": "<p><span style=\"color:#211D1E;\">Nitrogen</span><span style=\"color:#211D1E;font-family:標楷體;\">。</span></p>",
+          "search_text": "1.2\n賦形劑\nNitrogen。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.3",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.3",
+          "title": "劑型",
+          "title_html": "劑型",
+          "path": [
+            "性狀",
+            "劑型"
+          ],
+          "content_text": "凍晶注射劑。",
+          "content_html": "<p><span style=\"color:windowtext;font-family:標楷體;\">凍晶注射劑。</span></p>",
+          "search_text": "1.3\n劑型\n凍晶注射劑。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.4",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.4",
+          "title": "藥品外觀",
+          "title_html": "藥品外觀",
+          "path": [
+            "性狀",
+            "藥品外觀"
+          ],
+          "content_text": "為白色至稍摻微黃之白色呈塊狀或粉末。",
+          "content_html": "<p><span style=\"color:#211D1E;font-family:標楷體;\">為白色至稍摻微黃之白色呈塊狀或粉末。</span></p>",
+          "search_text": "1.4\n藥品外觀\n為白色至稍摻微黃之白色呈塊狀或粉末。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "2",
+          "parent_id": null,
+          "level": 1,
+          "number": "2",
+          "title": "適應症",
+          "title_html": "適應症",
+          "path": [
+            "適應症"
+          ],
+          "content_text": "葡萄球菌感染所導致之心內膜炎、骨髓炎、肺炎、敗血病、軟組織感染、腸炎、梭狀桿菌感染所致之假膜性結腸炎。 說明：Vancomycin hydrochloride適用於對methieillin具有抗藥性（抗β- lactam環）之葡萄球菌所引起的嚴重或致命性感染。對penicillin過敏病人不能使用抗生素或使用其他抗生素無效，包括pencillins、cephalosporins或治療無效病人，或是對其他抗菌物質具有抗藥性，而對Vancomycin具感受性細菌所引起的感染，Vancomycin hydrochloride均適用。當懷疑感染的是由對methicillin具有抗藥性之葡萄球菌所引起，Vancomycin hydrochloride可作為初期療法，但感受性試驗有了結果之後，療法應做適當調整。使用vancomycin hydrochloride治療葡萄球菌所導致之心內膜炎效果很好。對其他因葡萄球菌引起的感染包括敗血病、骨感染、下呼吸導感染、皮膚和皮膚組織感染亦有療效。當葡萄球菌感染症局部化膿，抗生素可用來做適當外科處置之輔助療法。單獨使用vancomycin hydrochloride來治療鏈球菌S. Viridans或S. bovis所引起的心內膜炎，或是併用氨基糖苷（aminoglycoside）治療，效果均佳。有報告指出，由腸球菌enterococci（如：糞腸球菌E. faecalis）所引起之心內膜炎，使用vancomycin hydrochloride，則須併用氨基糖苷（aminoglycoside）方有療效。類白喉桿菌性心內膜炎，使用vancomycin hydrochloride治療有效。Vancomycin hydrochloride與rifampin，aminoglycoside，或兩者一起併用，於植入人工瓣膜後白色表皮葡萄球菌或類白喉桿菌引起之心內膜炎初期，療效頗佳。 取樣作細菌培養時，須取到菌種，才能分離確認出致病菌，以判定其對vancomycin hydrochloride之感受性。 Vancomycin hydrochloride注射製劑可用於口服治療，由於長期服用廣效性抗生素由難治梭狀桿菌C. difficile引起之假膜性結腸炎。單獨注射vancomycin hydrochloride對此效能之益處尚未確定。口服vancomycin hydrochloride則對其他感染無效。患有先天性心臟病，風濕熱或後天瓣膜性心臟病，並對penicillin過敏之病人，在進行牙科手術或上呼吸道外科手術時，建議使用vancomycin hydrochloride靜脈注射，來預防細菌性心內膜炎，此為美國心臟協會及牙科醫學會所建議使用，但目前尚無足夠對照之臨床療效研究支持。注意：選用抗生素預防細菌性心內膜炎時，醫師或牙醫師都應事先仔細閱讀美國心臟協會及牙科醫學會的共同聲明。",
+          "content_html": "<p><span style=\"color:windowtext;font-family:標楷體;\">葡萄球菌感染所導致之心內膜炎、骨髓炎、肺炎、敗血病、軟組織感染、腸炎、梭狀桿菌感染所致之假膜性結腸炎。</span></p><p><span style=\"color:windowtext;font-family:標楷體;\">說明：</span><span style=\"color:windowtext;\">Vancomycin hydrochloride</span><span style=\"color:windowtext;font-family:標楷體;\">適用於對</span><span style=\"color:windowtext;\">methieillin</span><span style=\"color:windowtext;font-family:標楷體;\">具有抗藥性（抗β</span><span style=\"color:windowtext;\">- lactam</span><span style=\"color:windowtext;font-family:標楷體;\">環）之葡萄球菌所引起的嚴重或致命性感染。對</span><span style=\"color:windowtext;\">penicillin</span><span style=\"color:windowtext;font-family:標楷體;\">過敏病人不能使用抗生素或使用其他抗生素無效，包括</span><span style=\"color:windowtext;\">pencillins</span><span style=\"color:windowtext;font-family:標楷體;\">、</span><span style=\"color:windowtext;\">cephalosporins</span><span style=\"color:windowtext;font-family:標楷體;\">或治療無效病人，或是對其他抗菌物質具有抗藥性，而對</span><span style=\"color:windowtext;\">Vancomycin</span><span style=\"color:windowtext;font-family:標楷體;\">具感受性細菌所引起的感染，</span><span style=\"color:windowtext;\">Vancomycin hydrochloride</span><span style=\"color:windowtext;font-family:標楷體;\">均適用。當懷疑感染的是由對</span><span style=\"color:windowtext;\">methicillin</span><span style=\"color:windowtext;font-family:標楷體;\">具有抗藥性之葡萄球菌所引起，</span><span style=\"color:windowtext;\">Vancomycin hydrochloride</span><span style=\"color:windowtext;font-family:標楷體;\">可作為初期療法，但感受性試驗有了結果之後，療法應做適當調整。使用</span><span style=\"color:windowtext;\">vancomycin hydrochloride</span><span style=\"color:windowtext;font-family:標楷體;\">治療葡萄球菌所導致之心內膜炎效果很好。對其他因葡萄球菌引起的感染包括敗血病、骨感染、下呼吸導感染、皮膚和皮膚組織感染亦有療效。當葡萄球菌感染症局部化膿，抗生素可用來做適當外科處置之輔助療法。單獨使用</span><span style=\"color:windowtext;\">vancomycin hydrochloride</span><span style=\"color:windowtext;font-family:標楷體;\">來治療鏈球菌</span><span style=\"color:windowtext;\">S. Viridans</span><span style=\"color:windowtext;font-family:標楷體;\">或</span><span style=\"color:windowtext;\">S. bovis</span><span style=\"color:windowtext;font-family:標楷體;\">所引起的心內膜炎，或是併用氨基糖苷（</span><span style=\"color:windowtext;\">aminoglycoside</span><span style=\"color:windowtext;font-family:標楷體;\">）治療，效果均佳。有報告指出，由腸球菌</span><span style=\"color:windowtext;\">enterococci</span><span style=\"color:windowtext;font-family:標楷體;\">（如：糞腸球菌</span><span style=\"color:windowtext;\">E. faecalis</span><span style=\"color:windowtext;font-family:標楷體;\">）所引起之心內膜炎，使用</span><span style=\"color:windowtext;\">vancomycin hydrochloride</span><span style=\"color:windowtext;font-family:標楷體;\">，則須併用氨基糖苷（</span><span style=\"color:windowtext;\">aminoglycoside</span><span style=\"color:windowtext;font-family:標楷體;\">）方有療效。類白喉桿菌性心內膜炎，使用</span><span style=\"color:windowtext;\">vancomycin hydrochloride</span><span style=\"color:windowtext;font-family:標楷體;\">治療有效。</span><span style=\"color:windowtext;\">Vancomycin hydrochloride</span><span style=\"color:windowtext;font-family:標楷體;\">與</span><span style=\"color:windowtext;\">rifampin</span><span style=\"color:windowtext;font-family:標楷體;\">，</span><span style=\"color:windowtext;\">aminoglycoside</span><span style=\"color:windowtext;font-family:標楷體;\">，或兩者一起併用，於植入人工瓣膜後白色表皮葡萄球菌或類白喉桿菌引起之心內膜炎初期，療效頗佳。</span></p><p><span style=\"color:windowtext;font-family:標楷體;\">取樣作細菌培養時，須取到菌種，才能分離確認出致病菌，以判定其對</span><span style=\"color:windowtext;\">vancomycin hydrochloride</span><span style=\"color:windowtext;font-family:標楷體;\">之感受性。</span></p><p><span style=\"color:windowtext;\">Vancomycin hydrochloride</span><span style=\"color:windowtext;font-family:標楷體;\">注射製劑可用於口服治療，由於長期服用廣效性抗生素由難治梭狀桿菌</span><span style=\"color:windowtext;\">C. difficile</span><span style=\"color:windowtext;font-family:標楷體;\">引起之假膜性結腸炎。單獨注射</span><span style=\"color:windowtext;\">vancomycin hydrochloride</span><span style=\"color:windowtext;font-family:標楷體;\">對此效能之益處尚未確定。口服</span><span style=\"color:windowtext;\">vancomycin hydrochloride</span><span style=\"color:windowtext;font-family:標楷體;\">則對其他感染無效。患有先天性心臟病，風濕熱或後天瓣膜性心臟病，並對</span><span style=\"color:windowtext;\">penicillin</span><span style=\"color:windowtext;font-family:標楷體;\">過敏之病人，在進行牙科手術或上呼吸道外科手術時，建議使用</span><span style=\"color:windowtext;\">vancomycin hydrochloride</span><span style=\"color:windowtext;font-family:標楷體;\">靜脈注射，來預防細菌性心內膜炎，此為美國心臟協會及牙科醫學會所建議使用，但目前尚無足夠對照之臨床療效研究支持。注意：選用抗生素預防細菌性心內膜炎時，醫師或牙醫師都應事先仔細閱讀美國心臟協會及牙科醫學會的共同聲明。</span></p>",
+          "search_text": "2\n適應症\n葡萄球菌感染所導致之心內膜炎、骨髓炎、肺炎、敗血病、軟組織感染、腸炎、梭狀桿菌感染所致之假膜性結腸炎。 說明：Vancomycin hydrochloride適用於對methieillin具有抗藥性（抗β- lactam環）之葡萄球菌所引起的嚴重或致命性感染。對penicillin過敏病人不能使用抗生素或使用其他抗生素無效，包括pencillins、cephalosporins或治療無效病人，或是對其他抗菌物質具有抗藥性，而對Vancomycin具感受性細菌所引起的感染，Vancomycin hydrochloride均適用。當懷疑感染的是由對methicillin具有抗藥性之葡萄球菌所引起，Vancomycin hydrochloride可作為初期療法，但感受性試驗有了結果之後，療法應做適當調整。使用vancomycin hydrochloride治療葡萄球菌所導致之心內膜炎效果很好。對其他因葡萄球菌引起的感染包括敗血病、骨感染、下呼吸導感染、皮膚和皮膚組織感染亦有療效。當葡萄球菌感染症局部化膿，抗生素可用來做適當外科處置之輔助療法。單獨使用vancomycin hydrochloride來治療鏈球菌S. Viridans或S. bovis所引起的心內膜炎，或是併用氨基糖苷（aminoglycoside）治療，效果均佳。有報告指出，由腸球菌enterococci（如：糞腸球菌E. faecalis）所引起之心內膜炎，使用vancomycin hydrochloride，則須併用氨基糖苷（aminoglycoside）方有療效。類白喉桿菌性心內膜炎，使用vancomycin hydrochloride治療有效。Vancomycin hydrochloride與rifampin，aminoglycoside，或兩者一起併用，於植入人工瓣膜後白色表皮葡萄球菌或類白喉桿菌引起之心內膜炎初期，療效頗佳。 取樣作細菌培養時，須取到菌種，才能分離確認出致病菌，以判定其對vancomycin hydrochloride之感受性。 Vancomycin hydrochloride注射製劑可用於口服治療，由於長期服用廣效性抗生素由難治梭狀桿菌C. difficile引起之假膜性結腸炎。單獨注射vancomycin hydrochloride對此效能之益處尚未確定。口服vancomycin hydrochloride則對其他感染無效。患有先天性心臟病，風濕熱或後天瓣膜性心臟病，並對penicillin過敏之病人，在進行牙科手術或上呼吸道外科手術時，建議使用vancomycin hydrochloride靜脈注射，來預防細菌性心內膜炎，此為美國心臟協會及牙科醫學會所建議使用，但目前尚無足夠對照之臨床療效研究支持。注意：選用抗生素預防細菌性心內膜炎時，醫師或牙醫師都應事先仔細閱讀美國心臟協會及牙科醫學會的共同聲明。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3",
+          "parent_id": null,
+          "level": 1,
+          "number": "3",
+          "title": "用法及用量",
+          "title_html": "用法及用量",
+          "path": [
+            "用法及用量"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3\n用法及用量",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.1",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.1",
+          "title": "用法用量",
+          "title_html": "用法用量",
+          "path": [
+            "用法及用量",
+            "用法用量"
+          ],
+          "content_text": "本藥限由醫師使用。 灌注相關症狀與vancomycin投與的濃度及注射速率有關，使用於成人，建議濃度不超過5 mg/ml。速率不大於10 mg/min（亦請參見年齡－特殊建議欄）。對一些選擇性的病人，有液體需要上的限制，則使用濃度可高至10 mg/ml.；像使用如此高的濃度或許會增加灌注相關症狀的發生。然而，灌注相關症狀或許會發生在任何速率和濃度。 腎功能正常病人： 成人－通常一日劑量2g靜脈注射，分次投與，可每6小時注射500 mg或每12小時注射1 g，每次劑量注射速率不超過10 mg/min，並依病人年齡、肥胖等情況，每日劑量酌予調整。 兒童－通常靜脈投與量，每6小時注射10 mg/kg體重。每次劑量注射的時間，至少須六十分鐘以上。 嬰兒及新生兒－新生兒及嬰兒，每日靜脈總投與量可能較低。建議新生兒及嬰兒使用量，開始劑量約為15 mg/kg，接著新生兒10 mg/kg劑量，第一週內每12小時投與一次，其後至一個月大，每8小時注射一次，每次劑量注射的時間，至少須六十分鐘以上，需作嚴密vancomycin血清濃度監視。 Vancomycin鞘內注射（腰椎內或腦室內）投與途徑的安全性和有效性尚未評估，建議投與方法是間歇灌注。",
+          "content_html": "<p><span style=\"color:windowtext;font-family:標楷體;\">本藥限由醫師使用。</span></p><p><span style=\"color:windowtext;font-family:標楷體;\">灌注相關症狀與</span><span style=\"color:windowtext;\">vancomycin</span><span style=\"color:windowtext;font-family:標楷體;\">投與的濃度及注射速率有關，使用於成人，建議濃度不超過</span><span style=\"color:windowtext;\">5 mg/ml</span><span style=\"color:windowtext;font-family:標楷體;\">。速率不大於</span><span style=\"color:windowtext;\">10 mg/min</span><span style=\"color:windowtext;font-family:標楷體;\">（亦請參見年齡－特殊建議欄）。對一些選擇性的病人，有液體需要上的限制，則使用濃度可高至</span><span style=\"color:windowtext;\">10 mg/ml.</span><span style=\"color:windowtext;font-family:標楷體;\">；像使用如此高的濃度或許會增加灌注相關症狀的發生。然而，灌注相關症狀或許會發生在任何速率和濃度。</span></p><p><span style=\"color:windowtext;font-family:標楷體;\">腎功能正常病人：</span></p><p><span style=\"color:windowtext;font-family:標楷體;\">成人－通常一日劑量</span><span style=\"color:windowtext;\">2g</span><span style=\"color:windowtext;font-family:標楷體;\">靜脈注射，分次投與，可每</span><span style=\"color:windowtext;\">6</span><span style=\"color:windowtext;font-family:標楷體;\">小時注射</span><span style=\"color:windowtext;\">500 mg</span><span style=\"color:windowtext;font-family:標楷體;\">或每</span><span style=\"color:windowtext;\">12</span><span style=\"color:windowtext;font-family:標楷體;\">小時注射</span><span style=\"color:windowtext;\">1 g</span><span style=\"color:windowtext;font-family:標楷體;\">，每次劑量注射速率不超過</span><span style=\"color:windowtext;\">10 mg/min</span><span style=\"color:windowtext;font-family:標楷體;\">，並依病人年齡、肥胖等情況，每日劑量酌予調整。</span></p><p><span style=\"color:windowtext;font-family:標楷體;\">兒童－通常靜脈投與量，每</span><span style=\"color:windowtext;\">6</span><span style=\"color:windowtext;font-family:標楷體;\">小時注射</span><span style=\"color:windowtext;\">10 mg/kg</span><span style=\"color:windowtext;font-family:標楷體;\">體重。每次劑量注射的時間，至少須六十分鐘以上。</span></p><p><span style=\"color:windowtext;font-family:標楷體;\">嬰兒及新生兒－新生兒及嬰兒，每日靜脈總投與量可能較低。建議新生兒及嬰兒使用量，開始劑量約為</span><span style=\"color:windowtext;\">15 mg/kg</span><span style=\"color:windowtext;font-family:標楷體;\">，接著新生兒</span><span style=\"color:windowtext;\">10 mg/kg</span><span style=\"color:windowtext;font-family:標楷體;\">劑量，第一週內每</span><span style=\"color:windowtext;\">12</span><span style=\"color:windowtext;font-family:標楷體;\">小時投與一次，其後至一個月大，每</span><span style=\"color:windowtext;\">8</span><span style=\"color:windowtext;font-family:標楷體;\">小時注射一次，每次劑量注射的時間，至少須六十分鐘以上，需作嚴密</span><span style=\"color:windowtext;\">vancomycin</span><span style=\"color:windowtext;font-family:標楷體;\">血清濃度監視。</span></p><p><span style=\"color:windowtext;\">Vancomycin</span><span style=\"color:windowtext;font-family:標楷體;\">鞘內注射（腰椎內或腦室內）投與途徑的安全性和有效性尚未評估，建議投與方法是間歇灌注。</span></p>",
+          "search_text": "3.1\n用法用量\n本藥限由醫師使用。 灌注相關症狀與vancomycin投與的濃度及注射速率有關，使用於成人，建議濃度不超過5 mg/ml。速率不大於10 mg/min（亦請參見年齡－特殊建議欄）。對一些選擇性的病人，有液體需要上的限制，則使用濃度可高至10 mg/ml.；像使用如此高的濃度或許會增加灌注相關症狀的發生。然而，灌注相關症狀或許會發生在任何速率和濃度。 腎功能正常病人： 成人－通常一日劑量2g靜脈注射，分次投與，可每6小時注射500 mg或每12小時注射1 g，每次劑量注射速率不超過10 mg/min，並依病人年齡、肥胖等情況，每日劑量酌予調整。 兒童－通常靜脈投與量，每6小時注射10 mg/kg體重。每次劑量注射的時間，至少須六十分鐘以上。 嬰兒及新生兒－新生兒及嬰兒，每日靜脈總投與量可能較低。建議新生兒及嬰兒使用量，開始劑量約為15 mg/kg，接著新生兒10 mg/kg劑量，第一週內每12小時投與一次，其後至一個月大，每8小時注射一次，每次劑量注射的時間，至少須六十分鐘以上，需作嚴密vancomycin血清濃度監視。 Vancomycin鞘內注射（腰椎內或腦室內）投與途徑的安全性和有效性尚未評估，建議投與方法是間歇灌注。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.2",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.2",
+          "title": "調製方式",
+          "title_html": "調製方式",
+          "path": [
+            "用法及用量",
+            "調製方式"
+          ],
+          "content_text": "注射液之配製及安全性：依文獻記載 使用時，加入10 mL滅菌注射用水於500 mg無菌vancomycin乾粉之小瓶內。以此法調得50 mg/mL的溶液，須進一步稀釋。溶液調配之後需冷藏，可於冰箱中保存14天而不會明顯降低力價。調配vancomycin 500 mg至少需要100 ml.的稀釋液來稀釋。將所需的劑量以此法調配，間歇靜脈灌注至少要六十分鐘以上。 相容的靜脈注射液－用5% Dextrose Injoction或0.9% Sodium Chloride Injection稀釋的溶液可冷藏14天，不會明顯降低力價。用下列輸注液稀釋的溶液可冷藏96小時；5% Dextrose Injection和0.9% Sodium Chloride Injection, USP; Lactried Ringer's Injection, USP; Lactrod Ringer's和5% Dextrose Injection;Normosol M和5% Dextrose; Isolye E; Acetated Ringer's Injection。 由於vancomycin溶液之pH值低，與其他成分配合可能造成化學性或物理性的不穩定。Vancomycin溶液與β- lactam抗生素的混合物出現物理上不相容性，沈澱物會隨vancomycin濃度增高而增加。建議在分別投與這二種抗生素，並在投與第二種抗生素之前，充分地沖洗輸注裝置。也有建議將vancomycin溶液稀釋至5 mg/ml.或更低。雖然玻璃體內注射不是核准的vancomycin投與途徑，曾有研究使用不同針筒進行玻璃體內注射vancomycin和ceftazidime治療眼內炎，發生沉澱的報告。然而這些沉澱會漸漸溶解，玻璃體腔兩個月後亦會完全清澈，且視力獲得改善。 非經消化道投與之藥物，當溶液或容器能用肉眼來檢查時，使用前都應檢視其有無顆粒物質和變色現象。",
+          "content_html": "<p><span style=\"color:windowtext;font-family:標楷體;\">注射液之配製及安全性：依文獻記載</span></p><p><span style=\"color:windowtext;font-family:標楷體;\">使用時，加入</span><span style=\"color:windowtext;\">10 mL</span><span style=\"color:windowtext;font-family:標楷體;\">滅菌注射用水於</span><span style=\"color:windowtext;\">500 mg</span><span style=\"color:windowtext;font-family:標楷體;\">無菌</span><span style=\"color:windowtext;\">vancomycin</span><span style=\"color:windowtext;font-family:標楷體;\">乾粉之小瓶內。以此法調得</span><span style=\"color:windowtext;\">50 mg/mL</span><span style=\"color:windowtext;font-family:標楷體;\">的溶液，須進一步稀釋。溶液調配之後需冷藏，可於冰箱中保存</span><span style=\"color:windowtext;\">14</span><span style=\"color:windowtext;font-family:標楷體;\">天而不會明顯降低力價。調配</span><span style=\"color:windowtext;\">vancomycin 500 mg</span><span style=\"color:windowtext;font-family:標楷體;\">至少需要</span><span style=\"color:windowtext;\">100 ml.</span><span style=\"color:windowtext;font-family:標楷體;\">的稀釋液來稀釋。將所需的劑量以此法調配，間歇靜脈灌注至少要六十分鐘以上。</span></p><p><span style=\"color:windowtext;font-family:標楷體;\">相容的靜脈注射液－用</span><span style=\"color:windowtext;\">5% Dextrose Injoction</span><span style=\"color:windowtext;font-family:標楷體;\">或</span><span style=\"color:windowtext;\">0.9% Sodium Chloride Injection</span><span style=\"color:windowtext;font-family:標楷體;\">稀釋的溶液可冷藏</span><span style=\"color:windowtext;\">14</span><span style=\"color:windowtext;font-family:標楷體;\">天，不會明顯降低力價。用下列輸注液稀釋的溶液可冷藏</span><span style=\"color:windowtext;\">96</span><span style=\"color:windowtext;font-family:標楷體;\">小時；</span><span style=\"color:windowtext;\">5% Dextrose Injection</span><span style=\"color:windowtext;font-family:標楷體;\">和</span><span style=\"color:windowtext;\">0.9% Sodium Chloride Injection, USP; Lactried Ringer's Injection, USP; Lactrod Ringer's</span><span style=\"color:windowtext;font-family:標楷體;\">和</span><span style=\"color:windowtext;\">5% Dextrose Injection;Normosol M</span><span style=\"color:windowtext;font-family:標楷體;\">和</span><span style=\"color:windowtext;\">5% Dextrose; Isolye E; Acetated Ringer's Injection</span><span style=\"color:windowtext;font-family:標楷體;\">。</span></p><p><span style=\"color:black;font-family:標楷體;\">由於</span><span style=\"color:black;\">vancomycin</span><span style=\"color:black;font-family:標楷體;\">溶液之</span><span style=\"color:black;\">pH</span><span style=\"color:black;font-family:標楷體;\">值低，與其他成分配合可能造成化學性或物理性的不穩定。</span><span style=\"color:black;\">Vancomycin</span><span style=\"color:black;font-family:標楷體;\">溶液與β</span><span style=\"color:black;\">- lactam</span><span style=\"color:black;font-family:標楷體;\">抗生素的混合物出現物理上不相容性，沈澱物會隨</span><span style=\"color:black;\">vancomycin</span><span style=\"color:black;font-family:標楷體;\">濃度增高而增加。建議在分別投與這二種抗生素，並在投與第二種抗生素之前，充分地沖洗輸注裝置。也有建議將</span><span style=\"color:black;\">vancomycin</span><span style=\"color:black;font-family:標楷體;\">溶液稀釋至</span><span style=\"color:black;\">5 mg/ml.</span><span style=\"color:black;font-family:標楷體;\">或更低。雖然玻璃體內注射不是核准的</span><span style=\"color:black;\">vancomycin</span><span style=\"color:black;font-family:標楷體;\">投與途徑，曾有研究使用不同針筒進行玻璃體內注射</span><span style=\"color:black;\">vancomycin</span><span style=\"color:black;font-family:標楷體;\">和</span><span style=\"color:black;\">ceftazidime</span><span style=\"color:black;font-family:標楷體;\">治療眼內炎，發生沉澱的報告。然而這些沉澱會漸漸溶解，玻璃體腔兩個月後亦會完全清澈，且視力獲得改善。</span></p><p><span style=\"color:black;font-family:標楷體;\">非經消化道投與之藥物，當溶液或容器能用肉眼來檢查時，使用前都應檢視其有無顆粒物質和變色現象。</span></p>",
+          "search_text": "3.2\n調製方式\n注射液之配製及安全性：依文獻記載 使用時，加入10 mL滅菌注射用水於500 mg無菌vancomycin乾粉之小瓶內。以此法調得50 mg/mL的溶液，須進一步稀釋。溶液調配之後需冷藏，可於冰箱中保存14天而不會明顯降低力價。調配vancomycin 500 mg至少需要100 ml.的稀釋液來稀釋。將所需的劑量以此法調配，間歇靜脈灌注至少要六十分鐘以上。 相容的靜脈注射液－用5% Dextrose Injoction或0.9% Sodium Chloride Injection稀釋的溶液可冷藏14天，不會明顯降低力價。用下列輸注液稀釋的溶液可冷藏96小時；5% Dextrose Injection和0.9% Sodium Chloride Injection, USP; Lactried Ringer's Injection, USP; Lactrod Ringer's和5% Dextrose Injection;Normosol M和5% Dextrose; Isolye E; Acetated Ringer's Injection。 由於vancomycin溶液之pH值低，與其他成分配合可能造成化學性或物理性的不穩定。Vancomycin溶液與β- lactam抗生素的混合物出現物理上不相容性，沈澱物會隨vancomycin濃度增高而增加。建議在分別投與這二種抗生素，並在投與第二種抗生素之前，充分地沖洗輸注裝置。也有建議將vancomycin溶液稀釋至5 mg/ml.或更低。雖然玻璃體內注射不是核准的vancomycin投與途徑，曾有研究使用不同針筒進行玻璃體內注射vancomycin和ceftazidime治療眼內炎，發生沉澱的報告。然而這些沉澱會漸漸溶解，玻璃體腔兩個月後亦會完全清澈，且視力獲得改善。 非經消化道投與之藥物，當溶液或容器能用肉眼來檢查時，使用前都應檢視其有無顆粒物質和變色現象。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.3",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.3",
+          "title": "特殊族群用法用量",
+          "title_html": "特殊族群用法用量",
+          "path": [
+            "用法及用量",
+            "特殊族群用法用量"
+          ],
+          "content_text": "腎功能不全病人及老年病人－腎功能不全者須調整劑量，任何程度的腎功能不全者其初始劑量皆不應低於 15 mg/kg，老年人因腎功能降低而有可能需比預期減少更多劑量。後續劑量調整應以測得之波谷濃度作為依據（若為治療Methicillin-resistant Staphylococcus aureus(MRSA)嚴重感染者，建議以 area under the curve to minimum inhibitory concentration ratio(AUC/MIC)作為劑量調整依據），尤其是對腎功能改變的重症病人。無腎功能者應給予 15 mg/kg之初始劑量以迅速達到治療所需的藥物血中濃度，後續所需之維持劑量為 1.9 mg/kg/24h。 嚴重 Methicillin-resistant Staphylococcus aureus(MRSA)感染－2020年 ASHP (American Society of Health System Pharmacists) 之 vancomycin治療指引提出，對於 MRSA嚴重感染（如：菌血症、敗血症、感染性心內膜炎、肺炎、骨髓炎及腦膜炎）之病人，建議參考以 AUC/MIC作為 vancomycin劑量調整之依據。MRSA非嚴重感染或其他感染症之病人，目前尚無充分證據顯示應以 AUC/MIC或波谷濃度作為 vancomycin監測指標。無論病人是否為 MRSA感染，建議所有具高風險腎毒性之病人（如同時使用其他具腎毒性藥物之重症病人）、腎功能不穩定（如惡化或顯著改善 ）之病人或延長治療時程（如大於三至五天）之病人皆應進行 vancomycin濃度監測。",
+          "content_html": "<p><span style=\"color:windowtext;font-family:標楷體;\">腎功能不全病人及老年病人－腎功能不全者須調整劑量，任何程度的腎功能不全者其初始劑量皆不應低於</span><span style=\"color:windowtext;\"> 15 mg/kg</span><span style=\"color:windowtext;font-family:標楷體;\">，老年人因腎功能降低而有可能需比預期減少更多劑量。後續劑量調整應以測得之波谷濃度作為依據（若為治療</span><span style=\"color:windowtext;\">Methicillin-resistant Staphylococcus aureus(MRSA)</span><span style=\"color:windowtext;font-family:標楷體;\">嚴重感染者，建議以</span><span style=\"color:windowtext;\"> area under the curve to minimum inhibitory concentration ratio(AUC/MIC)</span><span style=\"color:windowtext;font-family:標楷體;\">作為劑量調整依據），尤其是對腎功能改變的重症病人。無腎功能者應給予</span><span style=\"color:windowtext;\"> 15 mg/kg</span><span style=\"color:windowtext;font-family:標楷體;\">之初始劑量以迅速達到治療所需的藥物血中濃度，後續所需之維持劑量為</span><span style=\"color:windowtext;\"> 1.9 mg/kg/24h</span><span style=\"color:windowtext;font-family:標楷體;\">。</span></p><p><span style=\"color:windowtext;font-family:標楷體;\">嚴重</span><span style=\"color:windowtext;\"> Methicillin-resistant Staphylococcus aureus(MRSA)</span><span style=\"color:windowtext;font-family:標楷體;\">感染－</span><span style=\"color:windowtext;\">2020</span><span style=\"color:windowtext;font-family:標楷體;\">年</span><span style=\"color:windowtext;\"> ASHP (American Society of Health System Pharmacists)&nbsp;</span><span style=\"color:windowtext;font-family:標楷體;\">之</span><span style=\"color:windowtext;\"> vancomycin</span><span style=\"color:windowtext;font-family:標楷體;\">治療指引提出，對於</span><span style=\"color:windowtext;\"> MRSA</span><span style=\"color:windowtext;font-family:標楷體;\">嚴重感染（如：菌血症、敗血症、感染性心內膜炎、肺炎、骨髓炎及腦膜炎）之病人，建議參考以</span><span style=\"color:windowtext;\"> AUC/MIC</span><span style=\"color:windowtext;font-family:標楷體;\">作為</span><span style=\"color:windowtext;\"> vancomycin</span><span style=\"color:windowtext;font-family:標楷體;\">劑量調整之依據。</span><span style=\"color:windowtext;\">MRSA</span><span style=\"color:windowtext;font-family:標楷體;\">非嚴重感染或其他感染症之病人，目前尚無充分證據顯示應以</span><span style=\"color:windowtext;\"> AUC/MIC</span><span style=\"color:windowtext;font-family:標楷體;\">或波谷濃度作為</span><span style=\"color:windowtext;\"> vancomycin</span><span style=\"color:windowtext;font-family:標楷體;\">監測指標。無論病人是否為</span><span style=\"color:windowtext;\"> MRSA</span><span style=\"color:windowtext;font-family:標楷體;\">感染，建議所有具高風險腎毒性之病人（如同時使用其他具腎毒性藥物之重症病人）、腎功能不穩定（如惡化或顯著改善</span><span style=\"color:windowtext;\">&nbsp;</span><span style=\"color:windowtext;font-family:標楷體;\">）之病人或延長治療時程（如大於三至五天）之病人皆應進行</span><span style=\"color:windowtext;\"> vancomycin</span><span style=\"color:windowtext;font-family:標楷體;\">濃度監測。</span></p>",
+          "search_text": "3.3\n特殊族群用法用量\n腎功能不全病人及老年病人－腎功能不全者須調整劑量，任何程度的腎功能不全者其初始劑量皆不應低於 15 mg/kg，老年人因腎功能降低而有可能需比預期減少更多劑量。後續劑量調整應以測得之波谷濃度作為依據（若為治療Methicillin-resistant Staphylococcus aureus(MRSA)嚴重感染者，建議以 area under the curve to minimum inhibitory concentration ratio(AUC/MIC)作為劑量調整依據），尤其是對腎功能改變的重症病人。無腎功能者應給予 15 mg/kg之初始劑量以迅速達到治療所需的藥物血中濃度，後續所需之維持劑量為 1.9 mg/kg/24h。 嚴重 Methicillin-resistant Staphylococcus aureus(MRSA)感染－2020年 ASHP (American Society of Health System Pharmacists) 之 vancomycin治療指引提出，對於 MRSA嚴重感染（如：菌血症、敗血症、感染性心內膜炎、肺炎、骨髓炎及腦膜炎）之病人，建議參考以 AUC/MIC作為 vancomycin劑量調整之依據。MRSA非嚴重感染或其他感染症之病人，目前尚無充分證據顯示應以 AUC/MIC或波谷濃度作為 vancomycin監測指標。無論病人是否為 MRSA感染，建議所有具高風險腎毒性之病人（如同時使用其他具腎毒性藥物之重症病人）、腎功能不穩定（如惡化或顯著改善 ）之病人或延長治療時程（如大於三至五天）之病人皆應進行 vancomycin濃度監測。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "4",
+          "parent_id": null,
+          "level": 1,
+          "number": "4",
+          "title": "禁忌",
+          "title_html": "禁忌",
+          "path": [
+            "禁忌"
+          ],
+          "content_text": "依文獻記載 曾對vancomycin hydrochloride過敏之病人禁用。",
+          "content_html": "<p><span style=\"color:windowtext;font-family:標楷體;\">依文獻記載</span></p><p><span style=\"color:windowtext;font-family:標楷體;\">曾對</span><span style=\"color:windowtext;\">vancomycin hydrochloride</span><span style=\"color:windowtext;font-family:標楷體;\">過敏之病人禁用。</span></p>",
+          "search_text": "4\n禁忌\n依文獻記載 曾對vancomycin hydrochloride過敏之病人禁用。",
+          "images": [],
+          "style": {
+            "border": true,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5",
+          "parent_id": null,
+          "level": 1,
+          "number": "5",
+          "title": "警語及注意事項",
+          "title_html": "警語及注意事項",
+          "path": [
+            "警語及注意事項"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "5\n警語及注意事項",
+          "images": [],
+          "style": {
+            "border": true,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.1",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.1",
+          "title": "警語/注意事項",
+          "title_html": "警語/注意事項",
+          "path": [
+            "警語及注意事項",
+            "警語/注意事項"
+          ],
+          "content_text": "依文獻記載 快速過量投與＜如，數分鐘內＞，可能產生嚴重低血壓及罕有的心跳停。Vancomycin hydrochloride應與稀釋劑混合成溶液來投與，注射時間須達六十分鐘以上，以避免快速灌注引起反應發生。通常停止灌注，此反應很快會消失。投與vancomycin hydrochloride，曾有耳毒性發生，有可能是暫時性或是永久性。有此報告之大多數病人為投藥過量或本有失聰現象，或是與他種耳毒性藥劑如aminoglycoside併用。腎不全病人使用vancomycin時須十分注意，因腎毒性的危險性，隨長期、高血中濃度有稍微增加傾向。腎功能障礙病人，vancomycin hydrochloride使用劑量必須加以調整。（請參見注意事項及用法用量欄）幾乎所有抗菌劑（包含vancomycin），都曾有假膜性結腸炎報告，其嚴重程度由輕微到具生命威脅性。故在診斷使用抗菌劑時發生的腹瀉應特別小心。抗菌劑治療會改變正常菌群且可能造成桿菌過度生長。研究指出難治梭狀桿菌產生的毒素是引起 抗生素性腸炎＂的主因，當診斷確定假膜性結腸炎時，應開始治療。輕微的假膜性結腸炎通常祇要停藥即可。中度到嚴重的病例則須考慮使用電解質、蛋白質補充及以臨床上抗難治梭狀桿菌有效的抗菌藥物治療。Vancomycin須小心使用在對teicoplanin過敏之病人，曾有過敏性交互反應於vancomycin和teicoplanin間的報告。 注意事項 一般注意 1. 本藥具耳毒性及腎毒性，腎衰竭病人應小心使用。長期使用或血中濃度過高可能增加毒性的危險，此類病人使用本藥，其每日劑量少於2公克即可達理想的血中濃度。 2. 已失聰病人應避免使用本藥，若需使用則應調整劑量，並定期檢查血中濃度。耳鳴以後可能失聰，停藥後可能仍持續。尤其年老病人較易發生聽覺損害。 3. 併用其他神經毒性或腎毒性抗生素如STREPTOMYCIN, NEOMYCIN, KANAMYCIN, GENTAMICIN, CEPHALORIDINE, PAROMOMYCIN, VIOMYCIN, POLYMYXIN B. COLISTIN, TOBRMAYCIN, AMIKACIN時，應特別小心。 4. 腎衰竭和超過六十歲之病人，必須連續做聽力和血中濃度試驗。所有使用本藥之病人應定期做尿分析和血液、肝機能、腎機能檢查。 曾有報告指出在多劑量口服投與vancomycin治療難治梭狀桿菌C. difficile產生的假膜性結腸炎時，病人的血清濃度是有臨床的意義。長期使用vancomycin hydrochloride，可能導致非感受性菌的過度生長，小心觀察病人是很重要的。治療期間若發生重覆感染，須採取適當處置。為了使腎毒性的危險性減至最低，治療老年腎功能障礙病人或是病人同時併用aminoglycoside治療時必須連續監視其腎功能，並依下述劑量表給予特殊治療。（請參見用法用量欄）為了使耳毒性的危險性減至最低，連續做聽力功能試聽，也有所助益。投與vancomycin hydrochloride，有發生可逆性髓中性白血球減少症的報告。（請參見副作用欄）所以病人將進行Vancomycin hydrochloride長期療法或是併用之藥物會產生嗜中性白血球減少症，應定期監測白血球數。Vancomycin hydrochloride對組織有刺激性，務必採安全的靜脈注射投與途徑。肌肉注射vancomycin hydrochloride或是不慎溢出血管外，會發生疼痛、腸痛及壞死現象。血栓性靜脈炎可能發生，但若以稀釋溶液（2.5~5 g/L）徐緩注射並輪流改變灌注的部位，則此反應發生的頻率和嚴重性能減至最小。與麻醉藥同時投與，灌注相關病狀（包括高血壓、面潮紅、紅斑、蕁麻疹和搔癢症）發生的頻率，有增加的報告。在麻醉誘導之前，給與vancomycin hydrochloride灌注六十分鐘，則此灌注相關病狀的發生率，能減至最低。椎管內（腰椎內或腦室內）投與的安全性和有效性，尚未評估。報告顯示vancomycin hydrochloride經由腹膜腔內之投與途徑做腹膜透（CAPD），會產生化學性腹膜炎症狀，至今，此症狀程度由僅有混濁透析物，至混濁透析物外，還伴隨不同程度之腹痛和發燒。若終止腹膜腔內投與vancomycin，則僅有短暫的症狀。",
+          "content_html": "<p><span style=\"font-family:標楷體;\">依文獻記載</span></p><p><span style=\"color:windowtext;font-family:標楷體;\">快速過量投與＜如，數分鐘內＞，可能產生嚴重低血壓及罕有的心跳停。</span><span style=\"color:windowtext;\">Vancomycin hydrochloride</span><span style=\"color:windowtext;font-family:標楷體;\">應與稀釋劑混合成溶液來投與，注射時間須達六十分鐘以上，以避免快速灌注引起反應發生。通常停止灌注，此反應很快會消失。投與</span><span style=\"color:windowtext;\">vancomycin hydrochloride</span><span style=\"color:windowtext;font-family:標楷體;\">，曾有耳毒性發生，有可能是暫時性或是永久性。有此報告之大多數病人為投藥過量或本有失聰現象，或是與他種耳毒性藥劑如</span><span style=\"color:windowtext;\">aminoglycoside</span><span style=\"color:windowtext;font-family:標楷體;\">併用。腎不全病人使用</span><span style=\"color:windowtext;\">vancomycin</span><span style=\"color:windowtext;font-family:標楷體;\">時須十分注意，因腎毒性的危險性，隨長期、高血中濃度有稍微增加傾向。腎功能障礙病人，</span><span style=\"color:windowtext;\">vancomycin hydrochloride</span><span style=\"color:windowtext;font-family:標楷體;\">使用劑量必須加以調整。（請參見注意事項及用法用量欄）幾乎所有抗菌劑（包含</span><span style=\"color:windowtext;\">vancomycin</span><span style=\"color:windowtext;font-family:標楷體;\">），都曾有假膜性結腸炎報告，其嚴重程度由輕微到具生命威脅性。故在診斷使用抗菌劑時發生的腹瀉應特別小心。抗菌劑治療會改變正常菌群且可能造成桿菌過度生長。研究指出難治梭狀桿菌產生的毒素是引起</span><span style=\"color:windowtext;\">&nbsp;</span><span style=\"color:windowtext;font-family:標楷體;\">抗生素性腸炎＂的主因，當診斷確定假膜性結腸炎時，應開始治療。輕微的假膜性結腸炎通常祇要停藥即可。中度到嚴重的病例則須考慮使用電解質、蛋白質補充及以臨床上抗難治梭狀桿菌有效的抗菌藥物治療。</span><span style=\"color:windowtext;\">Vancomycin</span><span style=\"color:windowtext;font-family:標楷體;\">須小心使用在對</span><span style=\"color:windowtext;\">teicoplanin</span><span style=\"color:windowtext;font-family:標楷體;\">過敏之病人，曾有過敏性交互反應於</span><span style=\"color:windowtext;\">vancomycin</span><span style=\"color:windowtext;font-family:標楷體;\">和</span><span style=\"color:windowtext;\">teicoplanin</span><span style=\"color:windowtext;font-family:標楷體;\">間的報告。</span></p><p><span style=\"color:windowtext;font-family:標楷體;\">注意事項</span></p><p><span style=\"color:windowtext;\">&nbsp;</span><span style=\"color:windowtext;font-family:標楷體;\">一般注意</span></p><p><span style=\"color:windowtext;\">1.&nbsp;</span><span style=\"color:windowtext;font-family:標楷體;\">本藥具耳毒性及腎毒性，腎衰竭病人應小心使用。長期使用或血中濃度過高可能增加毒性的危險，此類病人使用本藥，其每日劑量少於</span><span style=\"color:windowtext;\">2</span><span style=\"color:windowtext;font-family:標楷體;\">公克即可達理想的血中濃度。</span></p><p><span style=\"color:windowtext;\">2.&nbsp;</span><span style=\"color:windowtext;font-family:標楷體;\">已失聰病人應避免使用本藥，若需使用則應調整劑量，並定期檢查血中濃度。耳鳴以後可能失聰，停藥後可能仍持續。尤其年老病人較易發生聽覺損害。</span></p><p><span style=\"color:windowtext;\">3.&nbsp;</span><span style=\"color:windowtext;font-family:標楷體;\">併用其他神經毒性或腎毒性抗生素如</span><span style=\"color:windowtext;\">STREPTOMYCIN, NEOMYCIN, KANAMYCIN, GENTAMICIN, CEPHALORIDINE, PAROMOMYCIN, VIOMYCIN, POLYMYXIN B. COLISTIN, TOBRMAYCIN, AMIKACIN</span><span style=\"color:windowtext;font-family:標楷體;\">時，應特別小心。</span></p><p><span style=\"color:windowtext;\">4.&nbsp;</span><span style=\"color:windowtext;font-family:標楷體;\">腎衰竭和超過六十歲之病人，必須連續做聽力和血中濃度試驗。所有使用本藥之病人應定期做尿分析和血液、肝機能、腎機能檢查。</span></p><p><span style=\"color:windowtext;font-family:標楷體;\">曾有報告指出在多劑量口服投與</span><span style=\"color:windowtext;\">vancomycin</span><span style=\"color:windowtext;font-family:標楷體;\">治療難治梭狀桿菌</span><span style=\"color:windowtext;\">C. difficile</span><span style=\"color:windowtext;font-family:標楷體;\">產生的假膜性結腸炎時，病人的血清濃度是有臨床的意義。長期使用</span><span style=\"color:windowtext;\">vancomycin hydrochloride</span><span style=\"color:windowtext;font-family:標楷體;\">，可能導致非感受性菌的過度生長，小心觀察病人是很重要的。治療期間若發生重覆感染，須採取適當處置。為了使腎毒性的危險性減至最低，治療老年腎功能障礙病人或是病人同時併用</span><span style=\"color:windowtext;\">aminoglycoside</span><span style=\"color:windowtext;font-family:標楷體;\">治療時必須連續監視其腎功能，並依下述劑量表給予特殊治療。（請參見用法用量欄）為了使耳毒性的危險性減至最低，連續做聽力功能試聽，也有所助益。投與</span><span style=\"color:windowtext;\">vancomycin hydrochloride</span><span style=\"color:windowtext;font-family:標楷體;\">，有發生可逆性髓中性白血球減少症的報告。（請參見副作用欄）所以病人將進行</span><span style=\"color:windowtext;\">Vancomycin hydrochloride</span><span style=\"color:windowtext;font-family:標楷體;\">長期療法或是併用之藥物會產生嗜中性白血球減少症，應定期監測白血球數。</span><span style=\"color:windowtext;\">Vancomycin hydrochloride</span><span style=\"color:windowtext;font-family:標楷體;\">對組織有刺激性，務必採安全的靜脈注射投與途徑。肌肉注射</span><span style=\"color:windowtext;\">vancomycin hydrochloride</span><span style=\"color:windowtext;font-family:標楷體;\">或是不慎溢出血管外，會發生疼痛、腸痛及壞死現象。血栓性靜脈炎可能發生，但若以稀釋溶液（</span><span style=\"color:windowtext;\">2.5~5 g/L</span><span style=\"color:windowtext;font-family:標楷體;\">）徐緩注射並輪流改變灌注的部位，則此反應發生的頻率和嚴重性能減至最小。與麻醉藥同時投與，灌注相關病狀（包括高血壓、面潮紅、紅斑、蕁麻疹和搔癢症）發生的頻率，有增加的報告。在麻醉誘導之前，給與</span><span style=\"color:windowtext;\">vancomycin hydrochloride</span><span style=\"color:windowtext;font-family:標楷體;\">灌注六十分鐘，則此灌注相關病狀的發生率，能減至最低。椎管內（腰椎內或腦室內）投與的安全性和有效性，尚未評估。報告顯示</span><span style=\"color:windowtext;\">vancomycin hydrochloride</span><span style=\"color:windowtext;font-family:標楷體;\">經由腹膜腔內之投與途徑做腹膜透（</span><span style=\"color:windowtext;\">CAPD</span><span style=\"color:windowtext;font-family:標楷體;\">），會產生化學性腹膜炎症狀，至今，此症狀程度由僅有混濁透析物，至混濁透析物外，還伴隨不同程度之腹痛和發燒。若終止腹膜腔內投與</span><span style=\"color:windowtext;\">vancomycin</span><span style=\"color:windowtext;font-family:標楷體;\">，則僅有短暫的症狀。</span></p>",
+          "search_text": "5.1\n警語/注意事項\n依文獻記載 快速過量投與＜如，數分鐘內＞，可能產生嚴重低血壓及罕有的心跳停。Vancomycin hydrochloride應與稀釋劑混合成溶液來投與，注射時間須達六十分鐘以上，以避免快速灌注引起反應發生。通常停止灌注，此反應很快會消失。投與vancomycin hydrochloride，曾有耳毒性發生，有可能是暫時性或是永久性。有此報告之大多數病人為投藥過量或本有失聰現象，或是與他種耳毒性藥劑如aminoglycoside併用。腎不全病人使用vancomycin時須十分注意，因腎毒性的危險性，隨長期、高血中濃度有稍微增加傾向。腎功能障礙病人，vancomycin hydrochloride使用劑量必須加以調整。（請參見注意事項及用法用量欄）幾乎所有抗菌劑（包含vancomycin），都曾有假膜性結腸炎報告，其嚴重程度由輕微到具生命威脅性。故在診斷使用抗菌劑時發生的腹瀉應特別小心。抗菌劑治療會改變正常菌群且可能造成桿菌過度生長。研究指出難治梭狀桿菌產生的毒素是引起 抗生素性腸炎＂的主因，當診斷確定假膜性結腸炎時，應開始治療。輕微的假膜性結腸炎通常祇要停藥即可。中度到嚴重的病例則須考慮使用電解質、蛋白質補充及以臨床上抗難治梭狀桿菌有效的抗菌藥物治療。Vancomycin須小心使用在對teicoplanin過敏之病人，曾有過敏性交互反應於vancomycin和teicoplanin間的報告。 注意事項 一般注意 1. 本藥具耳毒性及腎毒性，腎衰竭病人應小心使用。長期使用或血中濃度過高可能增加毒性的危險，此類病人使用本藥，其每日劑量少於2公克即可達理想的血中濃度。 2. 已失聰病人應避免使用本藥，若需使用則應調整劑量，並定期檢查血中濃度。耳鳴以後可能失聰，停藥後可能仍持續。尤其年老病人較易發生聽覺損害。 3. 併用其他神經毒性或腎毒性抗生素如STREPTOMYCIN, NEOMYCIN, KANAMYCIN, GENTAMICIN, CEPHALORIDINE, PAROMOMYCIN, VIOMYCIN, POLYMYXIN B. COLISTIN, TOBRMAYCIN, AMIKACIN時，應特別小心。 4. 腎衰竭和超過六十歲之病人，必須連續做聽力和血中濃度試驗。所有使用本藥之病人應定期做尿分析和血液、肝機能、腎機能檢查。 曾有報告指出在多劑量口服投與vancomycin治療難治梭狀桿菌C. difficile產生的假膜性結腸炎時，病人的血清濃度是有臨床的意義。長期使用vancomycin hydrochloride，可能導致非感受性菌的過度生長，小心觀察病人是很重要的。治療期間若發生重覆感染，須採取適當處置。為了使腎毒性的危險性減至最低，治療老年腎功能障礙病人或是病人同時併用aminoglycoside治療時必須連續監視其腎功能，並依下述劑量表給予特殊治療。（請參見用法用量欄）為了使耳毒性的危險性減至最低，連續做聽力功能試聽，也有所助益。投與vancomycin hydrochloride，有發生可逆性髓中性白血球減少症的報告。（請參見副作用欄）所以病人將進行Vancomycin hydrochloride長期療法或是併用之藥物會產生嗜中性白血球減少症，應定期監測白血球數。Vancomycin hydrochloride對組織有刺激性，務必採安全的靜脈注射投與途徑。肌肉注射vancomycin hydrochloride或是不慎溢出血管外，會發生疼痛、腸痛及壞死現象。血栓性靜脈炎可能發生，但若以稀釋溶液（2.5~5 g/L）徐緩注射並輪流改變灌注的部位，則此反應發生的頻率和嚴重性能減至最小。與麻醉藥同時投與，灌注相關病狀（包括高血壓、面潮紅、紅斑、蕁麻疹和搔癢症）發生的頻率，有增加的報告。在麻醉誘導之前，給與vancomycin hydrochloride灌注六十分鐘，則此灌注相關病狀的發生率，能減至最低。椎管內（腰椎內或腦室內）投與的安全性和有效性，尚未評估。報告顯示vancomycin hydrochloride經由腹膜腔內之投與途徑做腹膜透（CAPD），會產生化學性腹膜炎症狀，至今，此症狀程度由僅有混濁透析物，至混濁透析物外，還伴隨不同程度之腹痛和發燒。若終止腹膜腔內投與vancomycin，則僅有短暫的症狀。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.2",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.2",
+          "title": "藥物濫用及依賴性",
+          "title_html": "藥物濫用及依賴性",
+          "path": [
+            "警語及注意事項",
+            "藥物濫用及依賴性"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "5.2\n藥物濫用及依賴性",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.3",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.3",
+          "title": "操作機械能力",
+          "title_html": "操作機械能力",
+          "path": [
+            "警語及注意事項",
+            "操作機械能力"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "5.3\n操作機械能力",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.4",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.4",
+          "title": "實驗室檢測",
+          "title_html": "實驗室檢測",
+          "path": [
+            "警語及注意事項",
+            "實驗室檢測"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "5.4\n實驗室檢測",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.5",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.5",
+          "title": "其他注意事項",
+          "title_html": "其他注意事項",
+          "path": [
+            "警語及注意事項",
+            "其他注意事項"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "5.5\n其他注意事項",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6",
+          "parent_id": null,
+          "level": 1,
+          "number": "6",
+          "title": "特殊族群注意事項",
+          "title_html": "特殊族群注意事項",
+          "path": [
+            "特殊族群注意事項"
+          ],
+          "content_text": "依文獻記載",
+          "content_html": "<p><span style=\"font-family:標楷體;\">依文獻記載</span></p>",
+          "search_text": "6\n特殊族群注意事項\n依文獻記載",
+          "images": [],
+          "style": {
+            "border": true,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.1",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.1",
+          "title": "懷孕",
+          "title_html": "懷孕",
+          "path": [
+            "特殊族群注意事項",
+            "懷孕"
+          ],
+          "content_text": "懷孕分級C-此藥尚未有動物生殖研究，未知是否會影響生育力。在一對照試驗，給予孕婦vancomycin hydrochloride治療嚴重葡萄球菌感染，並過量使用靜脈注射藥物，以評估對嬰兒潛在的耳毒性和腎毒性作用，結果在臍帶血中有發現vancomycin hydrochloride，但並無發生感覺神經性聰或腎毒性歸因於此藥的案例。有一嬰兒，其母親於懷孕第三期使用vancomycin hydrochloride，有傳導性失聰，但非由vancomycin hydrochloride所致，在此研究中，因病人數目有限，且只在懷孕期第二期及第三期投與vancomycin hydrochloride，做此藥是否會導致胎兒傷害，目前仍未得知。除非確實需要時，才給孕婦投與此藥。",
+          "content_html": "<p><span style=\"color:windowtext;font-family:標楷體;\">懷孕分級</span><span style=\"color:windowtext;\">C-</span><span style=\"color:windowtext;font-family:標楷體;\">此藥尚未有動物生殖研究，未知是否會影響生育力。在一對照試驗，給予孕婦</span><span style=\"color:windowtext;\">vancomycin hydrochloride</span><span style=\"color:windowtext;font-family:標楷體;\">治療嚴重葡萄球菌感染，並過量使用靜脈注射藥物，以評估對嬰兒潛在的耳毒性和腎毒性作用，結果在臍帶血中有發現</span><span style=\"color:windowtext;\">vancomycin hydrochloride</span><span style=\"color:windowtext;font-family:標楷體;\">，但並無發生感覺神經性聰或腎毒性歸因於此藥的案例。有一嬰兒，其母親於懷孕第三期使用</span><span style=\"color:windowtext;\">vancomycin hydrochloride</span><span style=\"color:windowtext;font-family:標楷體;\">，有傳導性失聰，但非由</span><span style=\"color:windowtext;\">vancomycin hydrochloride</span><span style=\"color:windowtext;font-family:標楷體;\">所致，在此研究中，因病人數目有限，且只在懷孕期第二期及第三期投與</span><span style=\"color:windowtext;\">vancomycin hydrochloride</span><span style=\"color:windowtext;font-family:標楷體;\">，做此藥是否會導致胎兒傷害，目前仍未得知。除非確實需要時，才給孕婦投與此藥。</span></p>",
+          "search_text": "6.1\n懷孕\n懷孕分級C-此藥尚未有動物生殖研究，未知是否會影響生育力。在一對照試驗，給予孕婦vancomycin hydrochloride治療嚴重葡萄球菌感染，並過量使用靜脈注射藥物，以評估對嬰兒潛在的耳毒性和腎毒性作用，結果在臍帶血中有發現vancomycin hydrochloride，但並無發生感覺神經性聰或腎毒性歸因於此藥的案例。有一嬰兒，其母親於懷孕第三期使用vancomycin hydrochloride，有傳導性失聰，但非由vancomycin hydrochloride所致，在此研究中，因病人數目有限，且只在懷孕期第二期及第三期投與vancomycin hydrochloride，做此藥是否會導致胎兒傷害，目前仍未得知。除非確實需要時，才給孕婦投與此藥。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.2",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.2",
+          "title": "哺乳",
+          "title_html": "哺乳",
+          "path": [
+            "特殊族群注意事項",
+            "哺乳"
+          ],
+          "content_text": "Vancomycin hydrochloride會自母親的母乳中排泄。故當給一授乳婦人此藥時，須十分注意。由於有副作用發生的可能，做須斟酌藥物對母親的重要性，決定是否停止授乳或停藥。",
+          "content_html": "<p><span style=\"color:windowtext;\">Vancomycin hydrochloride</span><span style=\"color:windowtext;font-family:標楷體;\">會自母親的母乳中排泄。故當給一授乳婦人此藥時，須十分注意。由於有副作用發生的可能，做須斟酌藥物對母親的重要性，決定是否停止授乳或停藥。</span></p>",
+          "search_text": "6.2\n哺乳\nVancomycin hydrochloride會自母親的母乳中排泄。故當給一授乳婦人此藥時，須十分注意。由於有副作用發生的可能，做須斟酌藥物對母親的重要性，決定是否停止授乳或停藥。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.3",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.3",
+          "title": "有生育能力的女性與男性",
+          "title_html": "有生育能力的女性與男性",
+          "path": [
+            "特殊族群注意事項",
+            "有生育能力的女性與男性"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "6.3\n有生育能力的女性與男性",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.4",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.4",
+          "title": "小兒",
+          "title_html": "小兒",
+          "path": [
+            "特殊族群注意事項",
+            "小兒"
+          ],
+          "content_text": "對早產兒和嬰兒，使用vancomycin hydrochloride，確定期望之血清濃度，也是適當的。同時投與vancomycin和麻醉劑，兒童會伴有紅斑和類似組織胺面潮紅現象。（請參見副作用欄）",
+          "content_html": "<p><span style=\"color:#211D1E;font-family:標楷體;\">對早產兒和嬰兒，使用</span><span style=\"color:#211D1E;\">vancomycin hydrochloride</span><span style=\"color:#211D1E;font-family:標楷體;\">，確定期望之血清濃度，也是適當的。同時投與</span><span style=\"color:#211D1E;\">vancomycin</span><span style=\"color:#211D1E;font-family:標楷體;\">和麻醉劑，兒童會伴有紅斑和類似組織胺面潮紅現象。（請參見副作用欄）</span></p>",
+          "search_text": "6.4\n小兒\n對早產兒和嬰兒，使用vancomycin hydrochloride，確定期望之血清濃度，也是適當的。同時投與vancomycin和麻醉劑，兒童會伴有紅斑和類似組織胺面潮紅現象。（請參見副作用欄）",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.5",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.5",
+          "title": "老年人",
+          "title_html": "老年人",
+          "path": [
+            "特殊族群注意事項",
+            "老年人"
+          ],
+          "content_text": "隨年齡增加，腎絲球濾過作用的自然衰退，如果劑量不調整，vancomycin的血清濃度可能會提高。 老年人使用vancomycin劑量須作調整。（請參見用法用量欄）",
+          "content_html": "<p><span style=\"color:windowtext;font-family:標楷體;\">隨年齡增加，腎絲球濾過作用的自然衰退，如果劑量不調整，</span><span style=\"color:windowtext;\">vancomycin</span><span style=\"color:windowtext;font-family:標楷體;\">的血清濃度可能會提高。</span></p><p><span style=\"color:windowtext;font-family:標楷體;\">老年人使用</span><span style=\"color:windowtext;\">vancomycin</span><span style=\"color:windowtext;font-family:標楷體;\">劑量須作調整。（請參見用法用量欄）</span></p>",
+          "search_text": "6.5\n老年人\n隨年齡增加，腎絲球濾過作用的自然衰退，如果劑量不調整，vancomycin的血清濃度可能會提高。 老年人使用vancomycin劑量須作調整。（請參見用法用量欄）",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.6",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.6",
+          "title": "肝功能不全",
+          "title_html": "肝功能不全",
+          "path": [
+            "特殊族群注意事項",
+            "肝功能不全"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "6.6\n肝功能不全",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.7",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.7",
+          "title": "腎功能不全",
+          "title_html": "腎功能不全",
+          "path": [
+            "特殊族群注意事項",
+            "腎功能不全"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "6.7\n腎功能不全",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.8",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.8",
+          "title": "其他族群",
+          "title_html": "其他族群",
+          "path": [
+            "特殊族群注意事項",
+            "其他族群"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "6.8\n其他族群",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "7",
+          "parent_id": null,
+          "level": 1,
+          "number": "7",
+          "title": "交互作用",
+          "title_html": "交互作用",
+          "path": [
+            "交互作用"
+          ],
+          "content_text": "依文獻記載 麻醉劑和vancomycin併用投與，曾有紅斑和類似組織胺面潮紅（請參見注意事項欄兒童使用）和類過敏反應。（請參見副作用欄） 同時併用和或持續全身性或局部投與其他具有潛在神經毒性和或腎毒性藥物，如amphotericin B，aminoglycosides，bacitracin，polymyxin B，viomycin或cisplatin對症給與vancomycin時，須小心監視。",
+          "content_html": "<p><span style=\"font-family:標楷體;\">依文獻記載</span></p><p><span style=\"color:windowtext;font-family:標楷體;\">麻醉劑和</span><span style=\"color:windowtext;\">vancomycin</span><span style=\"color:windowtext;font-family:標楷體;\">併用投與，曾有紅斑和類似組織胺面潮紅（請參見注意事項欄兒童使用）和類過敏反應。（請參見副作用欄）</span></p><p><span style=\"color:windowtext;font-family:標楷體;\">同時併用和或持續全身性或局部投與其他具有潛在神經毒性和或腎毒性藥物，如</span><span style=\"color:windowtext;\">amphotericin B</span><span style=\"color:windowtext;font-family:標楷體;\">，</span><span style=\"color:windowtext;\">aminoglycosides</span><span style=\"color:windowtext;font-family:標楷體;\">，</span><span style=\"color:windowtext;\">bacitracin</span><span style=\"color:windowtext;font-family:標楷體;\">，</span><span style=\"color:windowtext;\">polymyxin B</span><span style=\"color:windowtext;font-family:標楷體;\">，</span><span style=\"color:windowtext;\">viomycin</span><span style=\"color:windowtext;font-family:標楷體;\">或</span><span style=\"color:windowtext;\">cisplatin</span><span style=\"color:windowtext;font-family:標楷體;\">對症給與</span><span style=\"color:windowtext;\">vancomycin</span><span style=\"color:windowtext;font-family:標楷體;\">時，須小心監視。</span></p>",
+          "search_text": "7\n交互作用\n依文獻記載 麻醉劑和vancomycin併用投與，曾有紅斑和類似組織胺面潮紅（請參見注意事項欄兒童使用）和類過敏反應。（請參見副作用欄） 同時併用和或持續全身性或局部投與其他具有潛在神經毒性和或腎毒性藥物，如amphotericin B，aminoglycosides，bacitracin，polymyxin B，viomycin或cisplatin對症給與vancomycin時，須小心監視。",
+          "images": [],
+          "style": {
+            "border": true,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "8",
+          "parent_id": null,
+          "level": 1,
+          "number": "8",
+          "title": "副作用/不良反應",
+          "title_html": "副作用/不良反應",
+          "path": [
+            "副作用/不良反應"
+          ],
+          "content_text": "依文獻記載",
+          "content_html": "<p><span style=\"font-family:標楷體;\">依文獻記載</span></p>",
+          "search_text": "8\n副作用/不良反應\n依文獻記載",
+          "images": [],
+          "style": {
+            "border": true,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "8.1",
+          "parent_id": "8",
+          "level": 2,
+          "number": "8.1",
+          "title": "臨床重要副作用/不良反應",
+          "title_html": "臨床重要副作用/不良反應",
+          "path": [
+            "副作用/不良反應",
+            "臨床重要副作用/不良反應"
+          ],
+          "content_text": "可能發生噁心、發冷、發熱、蕁麻疹、紅斑、嗜酸性球增多、類過敏反應和非感受性細菌過度繁殖等。若給藥期間因其他細菌或黴菌的存在而引起其他感染時，應做適當之處理。本藥對組織之刺激性大，肌肉注射能決壞死，必須靜脈注射。靜脈注射又能引起疼痛及導致血栓性靜脈炎，以葡萄糖溶液或生理食鹽水稀釋和變換注射部位，可降低其發生率。灌注相關症狀－在快速灌注vancomycin hydrochloride時或之後，病人有可能發生類過敏反應症狀，包括高血壓、喘鳴、呼吸困難、蕁麻疹或搔癢症。快速灌注也可能發生身體上部潮紅（Red Man Syndrome）、或疼痛或胸部或背部肌肉痙孿。這些反應通常在二十分鐘以內消失，也有可能持續數小時。如果徐緩給藥，灌注六十分鐘以上，則罕見這些反應發生。 腎毒性－曾有腎衰竭之案例報告，其臨床表現主要為血清肌酸酐增加或尿素濃度增加，尤其於接受較高劑量vancomycin治療之病人罕有間質性腎炎的報告，大多數的病人都是原本即有腎功能障礙或是與aminoglycoside併用。大多數病人在停藥時，氮血症（azotemia）即消失。 胃腸道－假膜性結腸炎的出現，可能發生在抗生素治療期間或之後。（請參見警語欄） 耳毒性－有產生失聰的報告，大多數病人為腎功能障礙或原本有失聰或同時和具有耳毒性的藥物併用治療。罕有頭暈、眩暈、耳鳴現象。 造血方面－Vancomycin hydrochloride療法開始進行一週或數週，或是總投與劑量超過25g時，有發生可逆性嗜中性血球減少症的報告。當停藥時，嗜中性白血球減少現象會立即恢復正常。罕見血小板減少症。罕見頸位性白血球減少症（顆粒性白血球數小於500/mm3），但其因果關係尚未確定。 靜脈炎－有注射部位發炎報告。 其他－偶有過敏反應（anaphylactaxis）、藥物熱、噁心、寒戰、嗜伊紅血球增多、皮膚疹（包括剝脫性皮膚炎）、linear IgA bullous dematosis、Stevens-Johnson徵候、毒性表皮壞死和罕見的血管炎發生的報告。 經由腹膜腔內之投與vancomycin，有會產生化學性腹膜炎症狀的報告。（請參見注意事項）",
+          "content_html": "<p><span style=\"color:windowtext;font-family:標楷體;\">可能發生噁心、發冷、發熱、蕁麻疹、紅斑、嗜酸性球增多、類過敏反應和非感受性細菌過度繁殖等。若給藥期間因其他細菌或黴菌的存在而引起其他感染時，應做適當之處理。本藥對組織之刺激性大，肌肉注射能決壞死，必須靜脈注射。靜脈注射又能引起疼痛及導致血栓性靜脈炎，以葡萄糖溶液或生理食鹽水稀釋和變換注射部位，可降低其發生率。灌注相關症狀－在快速灌注</span><span style=\"color:windowtext;\">vancomycin hydrochloride</span><span style=\"color:windowtext;font-family:標楷體;\">時或之後，病人有可能發生類過敏反應症狀，包括高血壓、喘鳴、呼吸困難、蕁麻疹或搔癢症。快速灌注也可能發生身體上部潮紅（</span><span style=\"color:windowtext;\">Red Man Syndrome</span><span style=\"color:windowtext;font-family:標楷體;\">）、或疼痛或胸部或背部肌肉痙孿。這些反應通常在二十分鐘以內消失，也有可能持續數小時。如果徐緩給藥，灌注六十分鐘以上，則罕見這些反應發生。</span></p><p><span style=\"color:windowtext;font-family:標楷體;\">腎毒性－曾有腎衰竭之案例報告，其臨床表現主要為血清肌酸酐增加或尿素濃度增加，尤其於接受較高劑量</span><span style=\"color:windowtext;\">vancomycin</span><span style=\"color:windowtext;font-family:標楷體;\">治療之病人罕有間質性腎炎的報告，大多數的病人都是原本即有腎功能障礙或是與</span><span style=\"color:windowtext;\">aminoglycoside</span><span style=\"color:windowtext;font-family:標楷體;\">併用。大多數病人在停藥時，氮血症（</span><span style=\"color:windowtext;\">azotemia</span><span style=\"color:windowtext;font-family:標楷體;\">）即消失。</span></p><p><span style=\"color:windowtext;font-family:標楷體;\">胃腸道－假膜性結腸炎的出現，可能發生在抗生素治療期間或之後。（請參見警語欄）</span></p><p><span style=\"color:windowtext;font-family:標楷體;\">耳毒性－有產生失聰的報告，大多數病人為腎功能障礙或原本有失聰或同時和具有耳毒性的藥物併用治療。罕有頭暈、眩暈、耳鳴現象。</span></p><p><span style=\"color:windowtext;font-family:標楷體;\">造血方面－</span><span style=\"color:windowtext;\">Vancomycin hydrochloride</span><span style=\"color:windowtext;font-family:標楷體;\">療法開始進行一週或數週，或是總投與劑量超過</span><span style=\"color:windowtext;\">25g</span><span style=\"color:windowtext;font-family:標楷體;\">時，有發生可逆性嗜中性血球減少症的報告。當停藥時，嗜中性白血球減少現象會立即恢復正常。罕見血小板減少症。罕見頸位性白血球減少症（顆粒性白血球數小於</span><span style=\"color:windowtext;\">500/mm3</span><span style=\"color:windowtext;font-family:標楷體;\">），但其因果關係尚未確定。</span></p><p><span style=\"color:windowtext;font-family:標楷體;\">靜脈炎－有注射部位發炎報告。</span></p><p><span style=\"color:windowtext;font-family:標楷體;\">其他－偶有過敏反應（</span><span style=\"color:windowtext;\">anaphylactaxis</span><span style=\"color:windowtext;font-family:標楷體;\">）、藥物熱、噁心、寒戰、嗜伊紅血球增多、皮膚疹（包括剝脫性皮膚炎）、</span><span style=\"color:windowtext;\">linear IgA bullous dematosis</span><span style=\"color:windowtext;font-family:標楷體;\">、</span><span style=\"color:windowtext;\">Stevens-Johnson</span><span style=\"color:windowtext;font-family:標楷體;\">徵候、毒性表皮壞死和罕見的血管炎發生的報告。</span></p><p><span style=\"color:windowtext;font-family:標楷體;\">經由腹膜腔內之投與</span><span style=\"color:windowtext;\">vancomycin</span><span style=\"color:windowtext;font-family:標楷體;\">，有會產生化學性腹膜炎症狀的報告。（請參見注意事項）</span></p>",
+          "search_text": "8.1\n臨床重要副作用/不良反應\n可能發生噁心、發冷、發熱、蕁麻疹、紅斑、嗜酸性球增多、類過敏反應和非感受性細菌過度繁殖等。若給藥期間因其他細菌或黴菌的存在而引起其他感染時，應做適當之處理。本藥對組織之刺激性大，肌肉注射能決壞死，必須靜脈注射。靜脈注射又能引起疼痛及導致血栓性靜脈炎，以葡萄糖溶液或生理食鹽水稀釋和變換注射部位，可降低其發生率。灌注相關症狀－在快速灌注vancomycin hydrochloride時或之後，病人有可能發生類過敏反應症狀，包括高血壓、喘鳴、呼吸困難、蕁麻疹或搔癢症。快速灌注也可能發生身體上部潮紅（Red Man Syndrome）、或疼痛或胸部或背部肌肉痙孿。這些反應通常在二十分鐘以內消失，也有可能持續數小時。如果徐緩給藥，灌注六十分鐘以上，則罕見這些反應發生。 腎毒性－曾有腎衰竭之案例報告，其臨床表現主要為血清肌酸酐增加或尿素濃度增加，尤其於接受較高劑量vancomycin治療之病人罕有間質性腎炎的報告，大多數的病人都是原本即有腎功能障礙或是與aminoglycoside併用。大多數病人在停藥時，氮血症（azotemia）即消失。 胃腸道－假膜性結腸炎的出現，可能發生在抗生素治療期間或之後。（請參見警語欄） 耳毒性－有產生失聰的報告，大多數病人為腎功能障礙或原本有失聰或同時和具有耳毒性的藥物併用治療。罕有頭暈、眩暈、耳鳴現象。 造血方面－Vancomycin hydrochloride療法開始進行一週或數週，或是總投與劑量超過25g時，有發生可逆性嗜中性血球減少症的報告。當停藥時，嗜中性白血球減少現象會立即恢復正常。罕見血小板減少症。罕見頸位性白血球減少症（顆粒性白血球數小於500/mm3），但其因果關係尚未確定。 靜脈炎－有注射部位發炎報告。 其他－偶有過敏反應（anaphylactaxis）、藥物熱、噁心、寒戰、嗜伊紅血球增多、皮膚疹（包括剝脫性皮膚炎）、linear IgA bullous dematosis、Stevens-Johnson徵候、毒性表皮壞死和罕見的血管炎發生的報告。 經由腹膜腔內之投與vancomycin，有會產生化學性腹膜炎症狀的報告。（請參見注意事項）",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "8.2",
+          "parent_id": "8",
+          "level": 2,
+          "number": "8.2",
+          "title": "臨床試驗經驗",
+          "title_html": "臨床試驗經驗",
+          "path": [
+            "副作用/不良反應",
+            "臨床試驗經驗"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "8.2\n臨床試驗經驗",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "8.3",
+          "parent_id": "8",
+          "level": 2,
+          "number": "8.3",
+          "title": "上市後經驗",
+          "title_html": "上市後經驗",
+          "path": [
+            "副作用/不良反應",
+            "上市後經驗"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "8.3\n上市後經驗",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "9",
+          "parent_id": null,
+          "level": 1,
+          "number": "9",
+          "title": "過量",
+          "title_html": "過量",
+          "path": [
+            "過量"
+          ],
+          "content_text": "依文獻記載 需小心監督，給予適當處理，維持正常腎絲球濾過作用。 Vancomycin不易從透析中移去。用離子交換樹脂polysulfone resin進行血液過濾及血液灌注，據報有助於增加vancomycin從體內排掉。大鼠的靜脈注射半致死劑量為319 mg/kg，白鼠為400 mg/kg。在處理服藥過量時須考慮多重服藥過量的可能性，藥物與藥物間的相互作用，以及在病人體內不尋常的藥物動力學（drug kinetics）。",
+          "content_html": "<p><span style=\"font-family:標楷體;\">依文獻記載</span></p><p><span style=\"color:windowtext;font-family:標楷體;\">需小心監督，給予適當處理，維持正常腎絲球濾過作用。</span></p><p><span style=\"color:windowtext;\">Vancomycin</span><span style=\"color:windowtext;font-family:標楷體;\">不易從透析中移去。用離子交換樹脂</span><span style=\"color:windowtext;\">polysulfone resin</span><span style=\"color:windowtext;font-family:標楷體;\">進行血液過濾及血液灌注，據報有助於增加</span><span style=\"color:windowtext;\">vancomycin</span><span style=\"color:windowtext;font-family:標楷體;\">從體內排掉。大鼠的靜脈注射半致死劑量為</span><span style=\"color:windowtext;\">319 mg/kg</span><span style=\"color:windowtext;font-family:標楷體;\">，白鼠為</span><span style=\"color:windowtext;\">400 mg/kg</span><span style=\"color:windowtext;font-family:標楷體;\">。在處理服藥過量時須考慮多重服藥過量的可能性，藥物與藥物間的相互作用，以及在病人體內不尋常的藥物動力學（</span><span style=\"color:windowtext;\">drug kinetics</span><span style=\"color:windowtext;font-family:標楷體;\">）。</span></p>",
+          "search_text": "9\n過量\n依文獻記載 需小心監督，給予適當處理，維持正常腎絲球濾過作用。 Vancomycin不易從透析中移去。用離子交換樹脂polysulfone resin進行血液過濾及血液灌注，據報有助於增加vancomycin從體內排掉。大鼠的靜脈注射半致死劑量為319 mg/kg，白鼠為400 mg/kg。在處理服藥過量時須考慮多重服藥過量的可能性，藥物與藥物間的相互作用，以及在病人體內不尋常的藥物動力學（drug kinetics）。",
+          "images": [],
+          "style": {
+            "border": true,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "10",
+          "parent_id": null,
+          "level": 1,
+          "number": "10",
+          "title": "藥理特性",
+          "title_html": "藥理特性",
+          "path": [
+            "藥理特性"
+          ],
+          "content_text": "依文獻記載 概說：Vancomycin HCL（無菌Vancomycin Hydrochloride USP）靜脈注射劑是由土壤絲菌屬Amycolatopsis orientalis（昔稱Nocardia oricntalis）菌株衍化而成之三環糖胜陳抗生素。化學式為C66H75Cl2N9O24．HCI；分子量為1,485.73；500 mg base相當於0.34 mmol。化學結構式如下：\n小瓶內含有無菌Vancomycin Hydrochloride，相當於500 mg, 1g之vancomycin base，加水溶解後，為澄明溶液，pH值2.5至4.5。本藥對氧氣敏感。",
+          "content_html": "<p><span style=\"font-family:標楷體;\">依文獻記載</span></p><p><span style=\"color:windowtext;font-family:標楷體;\">概說：</span><span style=\"color:windowtext;\">Vancomycin HCL</span><span style=\"color:windowtext;font-family:標楷體;\">（無菌</span><span style=\"color:windowtext;\">Vancomycin Hydrochloride USP</span><span style=\"color:windowtext;font-family:標楷體;\">）靜脈注射劑是由土壤絲菌屬</span><span style=\"color:windowtext;\">Amycolatopsis orientalis</span><span style=\"color:windowtext;font-family:標楷體;\">（昔稱</span><span style=\"color:windowtext;\">Nocardia oricntalis</span><span style=\"color:windowtext;font-family:標楷體;\">）菌株衍化而成之三環糖胜陳抗生素。化學式為</span><span style=\"color:windowtext;\">C<sub>66</sub>H<sub>75</sub>Cl<sub>2</sub>N<sub>9</sub>O<sub>24</sub></span><span style=\"color:windowtext;font-family:標楷體;\">．</span><span style=\"color:windowtext;\">HCI</span><span style=\"color:windowtext;font-family:標楷體;\">；分子量為</span><span style=\"color:windowtext;\">1,485.73</span><span style=\"color:windowtext;font-family:標楷體;\">；</span><span style=\"color:windowtext;\">500 mg base</span><span style=\"color:windowtext;font-family:標楷體;\">相當於</span><span style=\"color:windowtext;\">0.34 mmol</span><span style=\"color:windowtext;font-family:標楷體;\">。化學結構式如下：</span></p><p>&nbsp;</p>\n<p><span style=\"color:windowtext;font-family:標楷體;\">小瓶內含有無菌</span><span style=\"color:windowtext;\">Vancomycin Hydrochloride</span><span style=\"color:windowtext;font-family:標楷體;\">，相當於</span><span style=\"color:windowtext;\">500 mg, 1g</span><span style=\"color:windowtext;font-family:標楷體;\">之</span><span style=\"color:windowtext;\">vancomycin base</span><span style=\"color:windowtext;font-family:標楷體;\">，加水溶解後，為澄明溶液，</span><span style=\"color:windowtext;\">pH</span><span style=\"color:windowtext;font-family:標楷體;\">值</span><span style=\"color:windowtext;\">2.5</span><span style=\"color:windowtext;font-family:標楷體;\">至</span><span style=\"color:windowtext;\">4.5</span><span style=\"color:windowtext;font-family:標楷體;\">。本藥對氧氣敏感。</span></p>",
+          "search_text": "10\n藥理特性\n依文獻記載 概說：Vancomycin HCL（無菌Vancomycin Hydrochloride USP）靜脈注射劑是由土壤絲菌屬Amycolatopsis orientalis（昔稱Nocardia oricntalis）菌株衍化而成之三環糖胜陳抗生素。化學式為C66H75Cl2N9O24．HCI；分子量為1,485.73；500 mg base相當於0.34 mmol。化學結構式如下：\n小瓶內含有無菌Vancomycin Hydrochloride，相當於500 mg, 1g之vancomycin base，加水溶解後，為澄明溶液，pH值2.5至4.5。本藥對氧氣敏感。",
+          "images": [
+            {
+              "filename": "",
+              "encoding": "base64",
+              "encoded_characters": 97944
+            }
+          ],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "10.1",
+          "parent_id": "10",
+          "level": 2,
+          "number": "10.1",
+          "title": "作用機轉",
+          "title_html": "作用機轉",
+          "path": [
+            "藥理特性",
+            "作用機轉"
+          ],
+          "content_text": "微生物學－Vancomycin之殺菌作用，主要是抑制細菌細胞壁的合成，除此之外，Vancomycin還會改變細菌細胞膜之通透性和RNA的合成。Vancomycin和其他抗生素之間，不會產生交叉抗藥性。Vancomycin能有效地對抗葡萄球茵，包括金黃色葡萄球菌Staphylococcus aureus和白色表皮葡萄球菌Staphylococcus epidermidis（包括對methicillin具抗藥性之異種菌株），鏈球菌，包括化膿性鏈球菌Streptococcus pyogenes，肺炎鏈球Streptococcus pneumoniae（包括對penicillin具抗藥性菌株），缺乳鏈球菌Streptococcus agalactiae，草綠色鏈球菌群Viridans group，牛鏈球菌Streptococcus bovis和腸球菌（如糞腸球菌Enterococcus faecalis昔稱Streptococcus faecalis）；難治梭狀桿菌（Clostridium difficile）（如假膜性結腸炎關連之產毒菌株）；以及類白喉菌。其他體外試驗對Vancomycin具有感受性的菌株有單核球增多性李斯特氏菌（Listeria monocytogenes）；乳酸桿菌屬（Lactobacillus species），放線菌屬（Actinomyces species），梭菌屬（Clostridium species）及桿菌屬（Bacillus species）。 Vancomycin與一些葡萄球菌及腸球菌的體外試驗結果，曾有抗藥性報告。 對於革蘭氏陰性桿菌，分枝桿菌或黴菌，體外試驗結果，Vancomycin不具活性。",
+          "content_html": "<p><span style=\"color:windowtext;font-family:標楷體;\">微生物學－</span><span style=\"color:windowtext;\">Vancomycin</span><span style=\"color:windowtext;font-family:標楷體;\">之殺菌作用，主要是抑制細菌細胞壁的合成，除此之外，</span><span style=\"color:windowtext;\">Vancomycin</span><span style=\"color:windowtext;font-family:標楷體;\">還會改變細菌細胞膜之通透性和</span><span style=\"color:windowtext;\">RNA</span><span style=\"color:windowtext;font-family:標楷體;\">的合成。</span><span style=\"color:windowtext;\">Vancomycin</span><span style=\"color:windowtext;font-family:標楷體;\">和其他抗生素之間，不會產生交叉抗藥性。</span><span style=\"color:windowtext;\">Vancomycin</span><span style=\"color:windowtext;font-family:標楷體;\">能有效地對抗葡萄球茵，包括金黃色葡萄球菌</span><span style=\"color:windowtext;\">Staphylococcus aureus</span><span style=\"color:windowtext;font-family:標楷體;\">和白色表皮葡萄球菌</span><span style=\"color:windowtext;\">Staphylococcus epidermidis</span><span style=\"color:windowtext;font-family:標楷體;\">（包括對</span><span style=\"color:windowtext;\">methicillin</span><span style=\"color:windowtext;font-family:標楷體;\">具抗藥性之異種菌株），鏈球菌，包括化膿性鏈球菌</span><span style=\"color:windowtext;\">Streptococcus pyogenes</span><span style=\"color:windowtext;font-family:標楷體;\">，肺炎鏈球</span><span style=\"color:windowtext;\">Streptococcus pneumoniae</span><span style=\"color:windowtext;font-family:標楷體;\">（包括對</span><span style=\"color:windowtext;\">penicillin</span><span style=\"color:windowtext;font-family:標楷體;\">具抗藥性菌株），缺乳鏈球菌</span><span style=\"color:windowtext;\">Streptococcus agalactiae</span><span style=\"color:windowtext;font-family:標楷體;\">，草綠色鏈球菌群</span><span style=\"color:windowtext;\">Viridans group</span><span style=\"color:windowtext;font-family:標楷體;\">，牛鏈球菌</span><span style=\"color:windowtext;\">Streptococcus bovis</span><span style=\"color:windowtext;font-family:標楷體;\">和腸球菌（如糞腸球菌</span><span style=\"color:windowtext;\">Enterococcus faecalis</span><span style=\"color:windowtext;font-family:標楷體;\">昔稱</span><span style=\"color:windowtext;\">Streptococcus faecalis</span><span style=\"color:windowtext;font-family:標楷體;\">）；難治梭狀桿菌（</span><span style=\"color:windowtext;\">Clostridium difficile</span><span style=\"color:windowtext;font-family:標楷體;\">）（如假膜性結腸炎關連之產毒菌株）；以及類白喉菌。其他體外試驗對</span><span style=\"color:windowtext;\">Vancomycin</span><span style=\"color:windowtext;font-family:標楷體;\">具有感受性的菌株有單核球增多性李斯特氏菌（</span><span style=\"color:windowtext;\">Listeria monocytogenes</span><span style=\"color:windowtext;font-family:標楷體;\">）；乳酸桿菌屬（</span><span style=\"color:windowtext;\">Lactobacillus species</span><span style=\"color:windowtext;font-family:標楷體;\">），放線菌屬（</span><span style=\"color:windowtext;\">Actinomyces species</span><span style=\"color:windowtext;font-family:標楷體;\">），梭菌屬（</span><span style=\"color:windowtext;\">Clostridium species</span><span style=\"color:windowtext;font-family:標楷體;\">）及桿菌屬（</span><span style=\"color:windowtext;\">Bacillus species</span><span style=\"color:windowtext;font-family:標楷體;\">）。</span></p><p><span style=\"color:windowtext;\">&nbsp;Vancomycin</span><span style=\"color:windowtext;font-family:標楷體;\">與一些葡萄球菌及腸球菌的體外試驗結果，曾有抗藥性報告。</span></p><p><span style=\"color:windowtext;font-family:標楷體;\">對於革蘭氏陰性桿菌，分枝桿菌或黴菌，體外試驗結果，</span><span style=\"color:windowtext;\">Vancomycin</span><span style=\"color:windowtext;font-family:標楷體;\">不具活性。</span></p>",
+          "search_text": "10.1\n作用機轉\n微生物學－Vancomycin之殺菌作用，主要是抑制細菌細胞壁的合成，除此之外，Vancomycin還會改變細菌細胞膜之通透性和RNA的合成。Vancomycin和其他抗生素之間，不會產生交叉抗藥性。Vancomycin能有效地對抗葡萄球茵，包括金黃色葡萄球菌Staphylococcus aureus和白色表皮葡萄球菌Staphylococcus epidermidis（包括對methicillin具抗藥性之異種菌株），鏈球菌，包括化膿性鏈球菌Streptococcus pyogenes，肺炎鏈球Streptococcus pneumoniae（包括對penicillin具抗藥性菌株），缺乳鏈球菌Streptococcus agalactiae，草綠色鏈球菌群Viridans group，牛鏈球菌Streptococcus bovis和腸球菌（如糞腸球菌Enterococcus faecalis昔稱Streptococcus faecalis）；難治梭狀桿菌（Clostridium difficile）（如假膜性結腸炎關連之產毒菌株）；以及類白喉菌。其他體外試驗對Vancomycin具有感受性的菌株有單核球增多性李斯特氏菌（Listeria monocytogenes）；乳酸桿菌屬（Lactobacillus species），放線菌屬（Actinomyces species），梭菌屬（Clostridium species）及桿菌屬（Bacillus species）。 Vancomycin與一些葡萄球菌及腸球菌的體外試驗結果，曾有抗藥性報告。 對於革蘭氏陰性桿菌，分枝桿菌或黴菌，體外試驗結果，Vancomycin不具活性。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "10.2",
+          "parent_id": "10",
+          "level": 2,
+          "number": "10.2",
+          "title": "藥效藥理特性",
+          "title_html": "藥效藥理特性",
+          "path": [
+            "藥理特性",
+            "藥效藥理特性"
+          ],
+          "content_text": "Vancomycin為靜脈注射供全身性感染治療；口服吸收差，肌肉注射有疲痛感。 腎功能正灌注後2小時，平均血中濃度約23 mg/L；灌注終了後11小時，平均血中濃度約8 mg/L。給與500 mg多次劑量。灌注三十分鐘以上，在灌注結束時，平均血中濃度可達49 mg/L；灌注之後2小時，平均血中濃度約19 mg/L；灌注後6小時，平均血中濃度約10 mg/L；多次劑量投與時之血中濃度和單劑量一次投與時相似。在腎功能正常之下，從血泵中遞減之vancomycin，半衰期為4到6小時，在最初24小時，約有75%之vancomycin由腎絲球濾過自尿中排泄。平均血漿清除率為0.058 L/kg/h，平均腎清除率為0.048 L/kg/h。腎功能障礙病人，會減緩vancomycin之排泄。腎不全病人，平均半衰期為7.5天，分佈係數為0.3~0.43 K/kg，此藥在體內不易被代謝，腹膜透析時，在6小時內，腔內投與劑量約有60%可吸收分佈至全身，腹腔內注射30 mg/kg vancomycin，血清濃度約可達10 mg/L。雖然利用血液透析或腹膜透析均不能有效地將vancomycin排除，目前已有用血液灌流和血液過濾可增加vancomycin肅清力之報告。 Vancomycin的全身性總清除率和腎清除率在老年期可能會低。 在vancomycin血中濃度10至100 mg/L時，利用超濾法測得，有近乎55%之vancomycin與血清蛋白結合，靜脈注射vancomycin hydrochloride後，在胸腹，心包膜，腹水、關節液；尿液，腹膜透析液和心房組織均顯示達到抑菌濃度。Vancomycin hydrochloride不易經腦脊髓膜擴散至脊髓中，但是，當頭脊髓膜發生感染時，vancomycin hydrochloride能穿入脊髓液。",
+          "content_html": "<p><span style=\"color:windowtext;\">Vancomycin</span><span style=\"color:windowtext;font-family:標楷體;\">為靜脈注射供全身性感染治療；口服吸收差，肌肉注射有疲痛感。</span></p><p><span style=\"color:windowtext;font-family:標楷體;\">腎功能正灌注後</span><span style=\"color:windowtext;\">2</span><span style=\"color:windowtext;font-family:標楷體;\">小時，平均血中濃度約</span><span style=\"color:windowtext;\">23 mg/L</span><span style=\"color:windowtext;font-family:標楷體;\">；灌注終了後</span><span style=\"color:windowtext;\">11</span><span style=\"color:windowtext;font-family:標楷體;\">小時，平均血中濃度約</span><span style=\"color:windowtext;\">8 mg/L</span><span style=\"color:windowtext;font-family:標楷體;\">。給與</span><span style=\"color:windowtext;\">500 mg</span><span style=\"color:windowtext;font-family:標楷體;\">多次劑量。灌注三十分鐘以上，在灌注結束時，平均血中濃度可達</span><span style=\"color:windowtext;\">49 mg/L</span><span style=\"color:windowtext;font-family:標楷體;\">；灌注之後</span><span style=\"color:windowtext;\">2</span><span style=\"color:windowtext;font-family:標楷體;\">小時，平均血中濃度約</span><span style=\"color:windowtext;\">19 mg/L</span><span style=\"color:windowtext;font-family:標楷體;\">；灌注後</span><span style=\"color:windowtext;\">6</span><span style=\"color:windowtext;font-family:標楷體;\">小時，平均血中濃度約</span><span style=\"color:windowtext;\">10 mg/L</span><span style=\"color:windowtext;font-family:標楷體;\">；多次劑量投與時之血中濃度和單劑量一次投與時相似。在腎功能正常之下，從血泵中遞減之</span><span style=\"color:windowtext;\">vancomycin</span><span style=\"color:windowtext;font-family:標楷體;\">，半衰期為</span><span style=\"color:windowtext;\">4</span><span style=\"color:windowtext;font-family:標楷體;\">到</span><span style=\"color:windowtext;\">6</span><span style=\"color:windowtext;font-family:標楷體;\">小時，在最初</span><span style=\"color:windowtext;\">24</span><span style=\"color:windowtext;font-family:標楷體;\">小時，約有</span><span style=\"color:windowtext;\">75%</span><span style=\"color:windowtext;font-family:標楷體;\">之</span><span style=\"color:windowtext;\">vancomycin</span><span style=\"color:windowtext;font-family:標楷體;\">由腎絲球濾過自尿中排泄。平均血漿清除率為</span><span style=\"color:windowtext;\">0.058 L/kg/h</span><span style=\"color:windowtext;font-family:標楷體;\">，平均腎清除率為</span><span style=\"color:windowtext;\">0.048 L/kg/h</span><span style=\"color:windowtext;font-family:標楷體;\">。腎功能障礙病人，會減緩</span><span style=\"color:windowtext;\">vancomycin</span><span style=\"color:windowtext;font-family:標楷體;\">之排泄。腎不全病人，平均半衰期為</span><span style=\"color:windowtext;\">7.5</span><span style=\"color:windowtext;font-family:標楷體;\">天，分佈係數為</span><span style=\"color:windowtext;\">0.3~0.43 K/kg</span><span style=\"color:windowtext;font-family:標楷體;\">，此藥在體內不易被代謝，腹膜透析時，在</span><span style=\"color:windowtext;\">6</span><span style=\"color:windowtext;font-family:標楷體;\">小時內，腔內投與劑量約有</span><span style=\"color:windowtext;\">60%</span><span style=\"color:windowtext;font-family:標楷體;\">可吸收分佈至全身，腹腔內注射</span><span style=\"color:windowtext;\">30 mg/kg vancomycin</span><span style=\"color:windowtext;font-family:標楷體;\">，血清濃度約可達</span><span style=\"color:windowtext;\">10 mg/L</span><span style=\"color:windowtext;font-family:標楷體;\">。雖然利用血液透析或腹膜透析均不能有效地將</span><span style=\"color:windowtext;\">vancomycin</span><span style=\"color:windowtext;font-family:標楷體;\">排除，目前已有用血液灌流和血液過濾可增加</span><span style=\"color:windowtext;\">vancomycin</span><span style=\"color:windowtext;font-family:標楷體;\">肅清力之報告。</span></p><p>Vancomycin<span style=\"font-family:標楷體;\">的全身性總清除率和腎清除率在老年期可能會低。</span></p><p><span style=\"color:windowtext;font-family:標楷體;\">在</span><span style=\"color:windowtext;\">vancomycin</span><span style=\"color:windowtext;font-family:標楷體;\">血中濃度</span><span style=\"color:windowtext;\">10</span><span style=\"color:windowtext;font-family:標楷體;\">至</span><span style=\"color:windowtext;\">100 mg/L</span><span style=\"color:windowtext;font-family:標楷體;\">時，利用超濾法測得，有近乎</span><span style=\"color:windowtext;\">55%</span><span style=\"color:windowtext;font-family:標楷體;\">之</span><span style=\"color:windowtext;\">vancomycin</span><span style=\"color:windowtext;font-family:標楷體;\">與血清蛋白結合，靜脈注射</span><span style=\"color:windowtext;\">vancomycin hydrochloride</span><span style=\"color:windowtext;font-family:標楷體;\">後，在胸腹，心包膜，腹水、關節液；尿液，腹膜透析液和心房組織均顯示達到抑菌濃度。</span><span style=\"color:windowtext;\">Vancomycin hydrochloride</span><span style=\"color:windowtext;font-family:標楷體;\">不易經腦脊髓膜擴散至脊髓中，但是，當頭脊髓膜發生感染時，</span><span style=\"color:windowtext;\">vancomycin hydrochloride</span><span style=\"color:windowtext;font-family:標楷體;\">能穿入脊髓液。</span></p>",
+          "search_text": "10.2\n藥效藥理特性\nVancomycin為靜脈注射供全身性感染治療；口服吸收差，肌肉注射有疲痛感。 腎功能正灌注後2小時，平均血中濃度約23 mg/L；灌注終了後11小時，平均血中濃度約8 mg/L。給與500 mg多次劑量。灌注三十分鐘以上，在灌注結束時，平均血中濃度可達49 mg/L；灌注之後2小時，平均血中濃度約19 mg/L；灌注後6小時，平均血中濃度約10 mg/L；多次劑量投與時之血中濃度和單劑量一次投與時相似。在腎功能正常之下，從血泵中遞減之vancomycin，半衰期為4到6小時，在最初24小時，約有75%之vancomycin由腎絲球濾過自尿中排泄。平均血漿清除率為0.058 L/kg/h，平均腎清除率為0.048 L/kg/h。腎功能障礙病人，會減緩vancomycin之排泄。腎不全病人，平均半衰期為7.5天，分佈係數為0.3~0.43 K/kg，此藥在體內不易被代謝，腹膜透析時，在6小時內，腔內投與劑量約有60%可吸收分佈至全身，腹腔內注射30 mg/kg vancomycin，血清濃度約可達10 mg/L。雖然利用血液透析或腹膜透析均不能有效地將vancomycin排除，目前已有用血液灌流和血液過濾可增加vancomycin肅清力之報告。 Vancomycin的全身性總清除率和腎清除率在老年期可能會低。 在vancomycin血中濃度10至100 mg/L時，利用超濾法測得，有近乎55%之vancomycin與血清蛋白結合，靜脈注射vancomycin hydrochloride後，在胸腹，心包膜，腹水、關節液；尿液，腹膜透析液和心房組織均顯示達到抑菌濃度。Vancomycin hydrochloride不易經腦脊髓膜擴散至脊髓中，但是，當頭脊髓膜發生感染時，vancomycin hydrochloride能穿入脊髓液。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "10.3",
+          "parent_id": "10",
+          "level": 2,
+          "number": "10.3",
+          "title": "臨床前安全性資料",
+          "title_html": "臨床前安全性資料",
+          "path": [
+            "藥理特性",
+            "臨床前安全性資料"
+          ],
+          "content_text": "協同作用－Vancomycin與氨基糖苷（aminoglycoside）併用結果，體外試驗顯示，對抗金黃色葡萄球菌S. aureus，非腸球菌丁群鏈球菌，腸球菌和鏈球菌屬（草綠色鏈球菌群Viridans group）等菌株，具有協同作用。 平碟感受性試驗－依美國國家委員會之臨床試驗標準，使用disc（平碟）試驗vancomycin感受性之標定方法已被建議採用。標準30μg Vancomycin hydrochloride disk的單一劑量感受性試驗結果應根據以下標準來判定；感受性菌所產生的抑制圈直徑大於或等於12mm，則此療法對試驗菌有效。細菌所產生的抑制圈為10或11mm，則為中度感受性。此類菌若感染局限在組織或體液，則高濃度的此抗生素可達治療效果。抗藥性菌產生的抑制圈小於或等於9mm，此療法對此菌無效，須選擇他種療法。 使用稀釋法判定，如果最小抑制菌濃度（MIC）值小於或等於4 mg/L，則此分離菌為感受性菌如果最小抑菌濃度（MIC）值大於或等於16 mg/L，則此菌對vancomycin具抗藥性，如果最小抑菌濃度（MIC）值大於4mg/L而小於16mg/L，則考慮其為中度感受性菌。 標定方法須使用標準實驗室控制菌種。30μg的vancomycin hydrochloride disk對金黃色葡萄球菌S. aureus ATCC 25923所產生的抑制圈直徑應為15至19mm，使用稀釋法標定，稀釋方法亦必須使用實驗室控制菌種。Vancomycin粉末標準品對金黃色葡萄球菌S. aureus ATCC 29213之最小抑菌濃度（MIC）值，應為0.5 mg/L至2.0 mg/L。對糞鏈球菌S. faecalis ATCC 29212之最小抑菌濃度（MIC）值範圍應為1.0 mg/L至4.0 mg/L。",
+          "content_html": "<p><span style=\"color:windowtext;font-family:標楷體;\">協同作用－</span><span style=\"color:windowtext;\">Vancomycin</span><span style=\"color:windowtext;font-family:標楷體;\">與氨基糖苷（</span><span style=\"color:windowtext;\">aminoglycoside</span><span style=\"color:windowtext;font-family:標楷體;\">）併用結果，體外試驗顯示，對抗金黃色葡萄球菌</span><span style=\"color:windowtext;\">S. aureus</span><span style=\"color:windowtext;font-family:標楷體;\">，非腸球菌丁群鏈球菌，腸球菌和鏈球菌屬（草綠色鏈球菌群</span><span style=\"color:windowtext;\">Viridans group</span><span style=\"color:windowtext;font-family:標楷體;\">）等菌株，具有協同作用。</span></p><p><span style=\"color:windowtext;font-family:標楷體;\">平碟感受性試驗－依美國國家委員會之臨床試驗標準，使用</span><span style=\"color:windowtext;\">disc</span><span style=\"color:windowtext;font-family:標楷體;\">（平碟）試驗</span><span style=\"color:windowtext;\">vancomycin</span><span style=\"color:windowtext;font-family:標楷體;\">感受性之標定方法已被建議採用。標準</span><span style=\"color:windowtext;\">30</span><span style=\"color:windowtext;font-family:標楷體;\">μ</span><span style=\"color:windowtext;\">g Vancomycin hydrochloride disk</span><span style=\"color:windowtext;font-family:標楷體;\">的單一劑量感受性試驗結果應根據以下標準來判定；感受性菌所產生的抑制圈直徑大於或等於</span><span style=\"color:windowtext;\">12mm</span><span style=\"color:windowtext;font-family:標楷體;\">，則此療法對試驗菌有效。細菌所產生的抑制圈為</span><span style=\"color:windowtext;\">10</span><span style=\"color:windowtext;font-family:標楷體;\">或</span><span style=\"color:windowtext;\">11mm</span><span style=\"color:windowtext;font-family:標楷體;\">，則為中度感受性。此類菌若感染局限在組織或體液，則高濃度的此抗生素可達治療效果。抗藥性菌產生的抑制圈小於或等於</span><span style=\"color:windowtext;\">9mm</span><span style=\"color:windowtext;font-family:標楷體;\">，此療法對此菌無效，須選擇他種療法。</span></p><p><span style=\"color:windowtext;font-family:標楷體;\">使用稀釋法判定，如果最小抑制菌濃度（</span><span style=\"color:windowtext;\">MIC</span><span style=\"color:windowtext;font-family:標楷體;\">）值小於或等於</span><span style=\"color:windowtext;\">4 mg/L</span><span style=\"color:windowtext;font-family:標楷體;\">，則此分離菌為感受性菌如果最小抑菌濃度（</span><span style=\"color:windowtext;\">MIC</span><span style=\"color:windowtext;font-family:標楷體;\">）值大於或等於</span><span style=\"color:windowtext;\">16 mg/L</span><span style=\"color:windowtext;font-family:標楷體;\">，則此菌對</span><span style=\"color:windowtext;\">vancomycin</span><span style=\"color:windowtext;font-family:標楷體;\">具抗藥性，如果最小抑菌濃度（</span><span style=\"color:windowtext;\">MIC</span><span style=\"color:windowtext;font-family:標楷體;\">）值大於</span><span style=\"color:windowtext;\">4mg/L</span><span style=\"color:windowtext;font-family:標楷體;\">而小於</span><span style=\"color:windowtext;\">16mg/L</span><span style=\"color:windowtext;font-family:標楷體;\">，則考慮其為中度感受性菌。</span></p><p><span style=\"color:windowtext;font-family:標楷體;\">標定方法須使用標準實驗室控制菌種。</span><span style=\"color:windowtext;\">30</span><span style=\"color:windowtext;font-family:標楷體;\">μ</span><span style=\"color:windowtext;\">g</span><span style=\"color:windowtext;font-family:標楷體;\">的</span><span style=\"color:windowtext;\">vancomycin hydrochloride disk</span><span style=\"color:windowtext;font-family:標楷體;\">對金黃色葡萄球菌</span><span style=\"color:windowtext;\">S. aureus ATCC 25923</span><span style=\"color:windowtext;font-family:標楷體;\">所產生的抑制圈直徑應為</span><span style=\"color:windowtext;\">15</span><span style=\"color:windowtext;font-family:標楷體;\">至</span><span style=\"color:windowtext;\">19mm</span><span style=\"color:windowtext;font-family:標楷體;\">，使用稀釋法標定，稀釋方法亦必須使用實驗室控制菌種。</span><span style=\"color:windowtext;\">Vancomycin</span><span style=\"color:windowtext;font-family:標楷體;\">粉末標準品對金黃色葡萄球菌</span><span style=\"color:windowtext;\">S. aureus ATCC 29213</span><span style=\"color:windowtext;font-family:標楷體;\">之最小抑菌濃度（</span><span style=\"color:windowtext;\">MIC</span><span style=\"color:windowtext;font-family:標楷體;\">）值，應為</span><span style=\"color:windowtext;\">0.5 mg/L</span><span style=\"color:windowtext;font-family:標楷體;\">至</span><span style=\"color:windowtext;\">2.0 mg/L</span><span style=\"color:windowtext;font-family:標楷體;\">。對糞鏈球菌</span><span style=\"color:windowtext;\">S. faecalis ATCC 29212</span><span style=\"color:windowtext;font-family:標楷體;\">之最小抑菌濃度（</span><span style=\"color:windowtext;\">MIC</span><span style=\"color:windowtext;font-family:標楷體;\">）值範圍應為</span><span style=\"color:windowtext;\">1.0 mg/L</span><span style=\"color:windowtext;font-family:標楷體;\">至</span><span style=\"color:windowtext;\">4.0 mg/L</span><span style=\"color:windowtext;font-family:標楷體;\">。</span></p>",
+          "search_text": "10.3\n臨床前安全性資料\n協同作用－Vancomycin與氨基糖苷（aminoglycoside）併用結果，體外試驗顯示，對抗金黃色葡萄球菌S. aureus，非腸球菌丁群鏈球菌，腸球菌和鏈球菌屬（草綠色鏈球菌群Viridans group）等菌株，具有協同作用。 平碟感受性試驗－依美國國家委員會之臨床試驗標準，使用disc（平碟）試驗vancomycin感受性之標定方法已被建議採用。標準30μg Vancomycin hydrochloride disk的單一劑量感受性試驗結果應根據以下標準來判定；感受性菌所產生的抑制圈直徑大於或等於12mm，則此療法對試驗菌有效。細菌所產生的抑制圈為10或11mm，則為中度感受性。此類菌若感染局限在組織或體液，則高濃度的此抗生素可達治療效果。抗藥性菌產生的抑制圈小於或等於9mm，此療法對此菌無效，須選擇他種療法。 使用稀釋法判定，如果最小抑制菌濃度（MIC）值小於或等於4 mg/L，則此分離菌為感受性菌如果最小抑菌濃度（MIC）值大於或等於16 mg/L，則此菌對vancomycin具抗藥性，如果最小抑菌濃度（MIC）值大於4mg/L而小於16mg/L，則考慮其為中度感受性菌。 標定方法須使用標準實驗室控制菌種。30μg的vancomycin hydrochloride disk對金黃色葡萄球菌S. aureus ATCC 25923所產生的抑制圈直徑應為15至19mm，使用稀釋法標定，稀釋方法亦必須使用實驗室控制菌種。Vancomycin粉末標準品對金黃色葡萄球菌S. aureus ATCC 29213之最小抑菌濃度（MIC）值，應為0.5 mg/L至2.0 mg/L。對糞鏈球菌S. faecalis ATCC 29212之最小抑菌濃度（MIC）值範圍應為1.0 mg/L至4.0 mg/L。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "11",
+          "parent_id": null,
+          "level": 1,
+          "number": "11",
+          "title": "藥物動力學特性",
+          "title_html": "藥物動力學特性",
+          "path": [
+            "藥物動力學特性"
+          ],
+          "content_text": "目前尚無資訊",
+          "content_html": "<p><span style=\"font-family:標楷體;\">目前尚無資訊</span></p>",
+          "search_text": "11\n藥物動力學特性\n目前尚無資訊",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "12",
+          "parent_id": null,
+          "level": 1,
+          "number": "12",
+          "title": "臨床試驗資料",
+          "title_html": "臨床試驗資料",
+          "path": [
+            "臨床試驗資料"
+          ],
+          "content_text": "目前尚無資訊",
+          "content_html": "<p><span style=\"font-family:標楷體;\">目前尚無資訊</span></p>",
+          "search_text": "12\n臨床試驗資料\n目前尚無資訊",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "13",
+          "parent_id": null,
+          "level": 1,
+          "number": "13",
+          "title": "包裝及儲存",
+          "title_html": "包裝及儲存",
+          "path": [
+            "包裝及儲存"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "13\n包裝及儲存",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "13.1",
+          "parent_id": "13",
+          "level": 2,
+          "number": "13.1",
+          "title": "包裝",
+          "title_html": "包裝",
+          "path": [
+            "包裝及儲存",
+            "包裝"
+          ],
+          "content_text": "500毫克、1公克玻璃小瓶裝，100支以下小瓶盒裝。",
+          "content_html": "<p><span style=\"color:windowtext;\">500</span><span style=\"color:windowtext;font-family:標楷體;\">毫克、</span><span style=\"color:windowtext;\">1</span><span style=\"color:windowtext;font-family:標楷體;\">公克玻璃小瓶裝，</span><span style=\"color:windowtext;\">100</span><span style=\"color:windowtext;font-family:標楷體;\">支以下小瓶盒裝。</span></p>",
+          "search_text": "13.1\n包裝\n500毫克、1公克玻璃小瓶裝，100支以下小瓶盒裝。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "13.2",
+          "parent_id": "13",
+          "level": 2,
+          "number": "13.2",
+          "title": "效期",
+          "title_html": "效期",
+          "path": [
+            "包裝及儲存",
+            "效期"
+          ],
+          "content_text": "請見外包裝。",
+          "content_html": "<p><span style=\"color:windowtext;font-family:標楷體;\">請見外包裝。</span></p>",
+          "search_text": "13.2\n效期\n請見外包裝。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "13.3",
+          "parent_id": "13",
+          "level": 2,
+          "number": "13.3",
+          "title": "儲存條件",
+          "title_html": "儲存條件",
+          "path": [
+            "包裝及儲存",
+            "儲存條件"
+          ],
+          "content_text": "調配前，小瓶需儲存在25℃以下。",
+          "content_html": "<p><span style=\"color:windowtext;font-family:標楷體;\">調配前，小瓶需儲存在</span><span style=\"color:windowtext;\">25</span><span style=\"color:windowtext;font-family:標楷體;\">℃以下。</span></p>",
+          "search_text": "13.3\n儲存條件\n調配前，小瓶需儲存在25℃以下。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "13.4",
+          "parent_id": "13",
+          "level": 2,
+          "number": "13.4",
+          "title": "儲存注意事項",
+          "title_html": "儲存注意事項",
+          "path": [
+            "包裝及儲存",
+            "儲存注意事項"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "13.4\n儲存注意事項",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "14",
+          "parent_id": null,
+          "level": 1,
+          "number": "14",
+          "title": "病人使用須知",
+          "title_html": "病人使用須知",
+          "path": [
+            "病人使用須知"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "14\n病人使用須知",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "15",
+          "parent_id": null,
+          "level": 1,
+          "number": "15",
+          "title": "其他",
+          "title_html": "其他",
+          "path": [
+            "其他"
+          ],
+          "content_text": "注射器針頭刺穿玻璃瓶橡膠塞相關注意事項: • 請使用G21號針頭 (外徑 0.8mm) • 刺穿玻璃瓶橡膠塞時，請儘可能將針頭直直往下，與瓶塞呈90度直角。(請見下圖) • 請注意，針頭刺穿瓶塞的位置應儘可能保持於瓶塞正中央的位置。若針頭刺穿的位置靠近瓶塞周圍或沒有保持垂直的角度插入，很容易造成瓶塞損壞。 • 針頭刺穿瓶塞時，請勿轉動瓶塞。 • 若重複刺穿瓶塞相同位置，很容易造成瓶塞損壞且產生碎屑。",
+          "content_html": "<p><span style=\"color:windowtext;font-family:標楷體;\">注射器針頭刺穿玻璃瓶橡膠塞相關注意事項</span><span style=\"color:windowtext;\">:</span></p><p><span style=\"color:windowtext;font-family:標楷體;\">•</span><span style=\"color:windowtext;\">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span><span style=\"color:windowtext;font-family:標楷體;\">請使用</span><span style=\"color:windowtext;\">G21</span><span style=\"color:windowtext;font-family:標楷體;\">號針頭</span><span style=\"color:windowtext;\"> (</span><span style=\"color:windowtext;font-family:標楷體;\">外徑</span><span style=\"color:windowtext;\"> 0.8mm)</span></p><p><span style=\"color:windowtext;font-family:標楷體;\">•</span><span style=\"color:windowtext;\">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span><span style=\"color:windowtext;font-family:標楷體;\">刺穿玻璃瓶橡膠塞時，請儘可能將針頭直直往下，與瓶塞呈</span><span style=\"color:windowtext;\">90</span><span style=\"color:windowtext;font-family:標楷體;\">度直角。</span><span style=\"color:windowtext;\">(</span><span style=\"color:windowtext;font-family:標楷體;\">請見下圖</span><span style=\"color:windowtext;\">)</span></p><p><span style=\"color:windowtext;font-family:標楷體;\">•</span><span style=\"color:windowtext;\">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span><span style=\"color:windowtext;font-family:標楷體;\">請注意，針頭刺穿瓶塞的位置應儘可能保持於瓶塞正中央的位置。若針頭刺穿的位置靠近瓶塞周圍或沒有保持垂直的角度插入，很容易造成瓶塞損壞。</span></p><p><span style=\"color:windowtext;font-family:標楷體;\">•</span><span style=\"color:windowtext;\">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span><span style=\"color:windowtext;font-family:標楷體;\">針頭刺穿瓶塞時，請勿轉動瓶塞。</span></p><p><span style=\"color:windowtext;font-family:標楷體;\">•</span><span style=\"color:windowtext;\">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span><span style=\"color:windowtext;font-family:標楷體;\">若重複刺穿瓶塞相同位置，很容易造成瓶塞損壞且產生碎屑。</span></p><p style=\"margin-left:18.0pt;\">&nbsp;</p>",
+          "search_text": "15\n其他\n注射器針頭刺穿玻璃瓶橡膠塞相關注意事項: • 請使用G21號針頭 (外徑 0.8mm) • 刺穿玻璃瓶橡膠塞時，請儘可能將針頭直直往下，與瓶塞呈90度直角。(請見下圖) • 請注意，針頭刺穿瓶塞的位置應儘可能保持於瓶塞正中央的位置。若針頭刺穿的位置靠近瓶塞周圍或沒有保持垂直的角度插入，很容易造成瓶塞損壞。 • 針頭刺穿瓶塞時，請勿轉動瓶塞。 • 若重複刺穿瓶塞相同位置，很容易造成瓶塞損壞且產生碎屑。",
+          "images": [
+            {
+              "filename": "",
+              "encoding": "base64",
+              "encoded_characters": 122588
+            }
+          ],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        }
+      ],
+      "full_text": "1\n性狀\n1.1\n有效成分及含量\n每小瓶含有效成分Vancomycin Hydrochloride 500毫克或1克。\n1.2\n賦形劑\nNitrogen。\n1.3\n劑型\n凍晶注射劑。\n1.4\n藥品外觀\n為白色至稍摻微黃之白色呈塊狀或粉末。\n2\n適應症\n葡萄球菌感染所導致之心內膜炎、骨髓炎、肺炎、敗血病、軟組織感染、腸炎、梭狀桿菌感染所致之假膜性結腸炎。 說明：Vancomycin hydrochloride適用於對methieillin具有抗藥性（抗β- lactam環）之葡萄球菌所引起的嚴重或致命性感染。對penicillin過敏病人不能使用抗生素或使用其他抗生素無效，包括pencillins、cephalosporins或治療無效病人，或是對其他抗菌物質具有抗藥性，而對Vancomycin具感受性細菌所引起的感染，Vancomycin hydrochloride均適用。當懷疑感染的是由對methicillin具有抗藥性之葡萄球菌所引起，Vancomycin hydrochloride可作為初期療法，但感受性試驗有了結果之後，療法應做適當調整。使用vancomycin hydrochloride治療葡萄球菌所導致之心內膜炎效果很好。對其他因葡萄球菌引起的感染包括敗血病、骨感染、下呼吸導感染、皮膚和皮膚組織感染亦有療效。當葡萄球菌感染症局部化膿，抗生素可用來做適當外科處置之輔助療法。單獨使用vancomycin hydrochloride來治療鏈球菌S. Viridans或S. bovis所引起的心內膜炎，或是併用氨基糖苷（aminoglycoside）治療，效果均佳。有報告指出，由腸球菌enterococci（如：糞腸球菌E. faecalis）所引起之心內膜炎，使用vancomycin hydrochloride，則須併用氨基糖苷（aminoglycoside）方有療效。類白喉桿菌性心內膜炎，使用vancomycin hydrochloride治療有效。Vancomycin hydrochloride與rifampin，aminoglycoside，或兩者一起併用，於植入人工瓣膜後白色表皮葡萄球菌或類白喉桿菌引起之心內膜炎初期，療效頗佳。 取樣作細菌培養時，須取到菌種，才能分離確認出致病菌，以判定其對vancomycin hydrochloride之感受性。 Vancomycin hydrochloride注射製劑可用於口服治療，由於長期服用廣效性抗生素由難治梭狀桿菌C. difficile引起之假膜性結腸炎。單獨注射vancomycin hydrochloride對此效能之益處尚未確定。口服vancomycin hydrochloride則對其他感染無效。患有先天性心臟病，風濕熱或後天瓣膜性心臟病，並對penicillin過敏之病人，在進行牙科手術或上呼吸道外科手術時，建議使用vancomycin hydrochloride靜脈注射，來預防細菌性心內膜炎，此為美國心臟協會及牙科醫學會所建議使用，但目前尚無足夠對照之臨床療效研究支持。注意：選用抗生素預防細菌性心內膜炎時，醫師或牙醫師都應事先仔細閱讀美國心臟協會及牙科醫學會的共同聲明。\n3\n用法及用量\n3.1\n用法用量\n本藥限由醫師使用。 灌注相關症狀與vancomycin投與的濃度及注射速率有關，使用於成人，建議濃度不超過5 mg/ml。速率不大於10 mg/min（亦請參見年齡－特殊建議欄）。對一些選擇性的病人，有液體需要上的限制，則使用濃度可高至10 mg/ml.；像使用如此高的濃度或許會增加灌注相關症狀的發生。然而，灌注相關症狀或許會發生在任何速率和濃度。 腎功能正常病人： 成人－通常一日劑量2g靜脈注射，分次投與，可每6小時注射500 mg或每12小時注射1 g，每次劑量注射速率不超過10 mg/min，並依病人年齡、肥胖等情況，每日劑量酌予調整。 兒童－通常靜脈投與量，每6小時注射10 mg/kg體重。每次劑量注射的時間，至少須六十分鐘以上。 嬰兒及新生兒－新生兒及嬰兒，每日靜脈總投與量可能較低。建議新生兒及嬰兒使用量，開始劑量約為15 mg/kg，接著新生兒10 mg/kg劑量，第一週內每12小時投與一次，其後至一個月大，每8小時注射一次，每次劑量注射的時間，至少須六十分鐘以上，需作嚴密vancomycin血清濃度監視。 Vancomycin鞘內注射（腰椎內或腦室內）投與途徑的安全性和有效性尚未評估，建議投與方法是間歇灌注。\n3.2\n調製方式\n注射液之配製及安全性：依文獻記載 使用時，加入10 mL滅菌注射用水於500 mg無菌vancomycin乾粉之小瓶內。以此法調得50 mg/mL的溶液，須進一步稀釋。溶液調配之後需冷藏，可於冰箱中保存14天而不會明顯降低力價。調配vancomycin 500 mg至少需要100 ml.的稀釋液來稀釋。將所需的劑量以此法調配，間歇靜脈灌注至少要六十分鐘以上。 相容的靜脈注射液－用5% Dextrose Injoction或0.9% Sodium Chloride Injection稀釋的溶液可冷藏14天，不會明顯降低力價。用下列輸注液稀釋的溶液可冷藏96小時；5% Dextrose Injection和0.9% Sodium Chloride Injection, USP; Lactried Ringer's Injection, USP; Lactrod Ringer's和5% Dextrose Injection;Normosol M和5% Dextrose; Isolye E; Acetated Ringer's Injection。 由於vancomycin溶液之pH值低，與其他成分配合可能造成化學性或物理性的不穩定。Vancomycin溶液與β- lactam抗生素的混合物出現物理上不相容性，沈澱物會隨vancomycin濃度增高而增加。建議在分別投與這二種抗生素，並在投與第二種抗生素之前，充分地沖洗輸注裝置。也有建議將vancomycin溶液稀釋至5 mg/ml.或更低。雖然玻璃體內注射不是核准的vancomycin投與途徑，曾有研究使用不同針筒進行玻璃體內注射vancomycin和ceftazidime治療眼內炎，發生沉澱的報告。然而這些沉澱會漸漸溶解，玻璃體腔兩個月後亦會完全清澈，且視力獲得改善。 非經消化道投與之藥物，當溶液或容器能用肉眼來檢查時，使用前都應檢視其有無顆粒物質和變色現象。\n3.3\n特殊族群用法用量\n腎功能不全病人及老年病人－腎功能不全者須調整劑量，任何程度的腎功能不全者其初始劑量皆不應低於 15 mg/kg，老年人因腎功能降低而有可能需比預期減少更多劑量。後續劑量調整應以測得之波谷濃度作為依據（若為治療Methicillin-resistant Staphylococcus aureus(MRSA)嚴重感染者，建議以 area under the curve to minimum inhibitory concentration ratio(AUC/MIC)作為劑量調整依據），尤其是對腎功能改變的重症病人。無腎功能者應給予 15 mg/kg之初始劑量以迅速達到治療所需的藥物血中濃度，後續所需之維持劑量為 1.9 mg/kg/24h。 嚴重 Methicillin-resistant Staphylococcus aureus(MRSA)感染－2020年 ASHP (American Society of Health System Pharmacists) 之 vancomycin治療指引提出，對於 MRSA嚴重感染（如：菌血症、敗血症、感染性心內膜炎、肺炎、骨髓炎及腦膜炎）之病人，建議參考以 AUC/MIC作為 vancomycin劑量調整之依據。MRSA非嚴重感染或其他感染症之病人，目前尚無充分證據顯示應以 AUC/MIC或波谷濃度作為 vancomycin監測指標。無論病人是否為 MRSA感染，建議所有具高風險腎毒性之病人（如同時使用其他具腎毒性藥物之重症病人）、腎功能不穩定（如惡化或顯著改善 ）之病人或延長治療時程（如大於三至五天）之病人皆應進行 vancomycin濃度監測。\n4\n禁忌\n依文獻記載 曾對vancomycin hydrochloride過敏之病人禁用。\n5\n警語及注意事項\n5.1\n警語/注意事項\n依文獻記載 快速過量投與＜如，數分鐘內＞，可能產生嚴重低血壓及罕有的心跳停。Vancomycin hydrochloride應與稀釋劑混合成溶液來投與，注射時間須達六十分鐘以上，以避免快速灌注引起反應發生。通常停止灌注，此反應很快會消失。投與vancomycin hydrochloride，曾有耳毒性發生，有可能是暫時性或是永久性。有此報告之大多數病人為投藥過量或本有失聰現象，或是與他種耳毒性藥劑如aminoglycoside併用。腎不全病人使用vancomycin時須十分注意，因腎毒性的危險性，隨長期、高血中濃度有稍微增加傾向。腎功能障礙病人，vancomycin hydrochloride使用劑量必須加以調整。（請參見注意事項及用法用量欄）幾乎所有抗菌劑（包含vancomycin），都曾有假膜性結腸炎報告，其嚴重程度由輕微到具生命威脅性。故在診斷使用抗菌劑時發生的腹瀉應特別小心。抗菌劑治療會改變正常菌群且可能造成桿菌過度生長。研究指出難治梭狀桿菌產生的毒素是引起 抗生素性腸炎＂的主因，當診斷確定假膜性結腸炎時，應開始治療。輕微的假膜性結腸炎通常祇要停藥即可。中度到嚴重的病例則須考慮使用電解質、蛋白質補充及以臨床上抗難治梭狀桿菌有效的抗菌藥物治療。Vancomycin須小心使用在對teicoplanin過敏之病人，曾有過敏性交互反應於vancomycin和teicoplanin間的報告。 注意事項 一般注意 1. 本藥具耳毒性及腎毒性，腎衰竭病人應小心使用。長期使用或血中濃度過高可能增加毒性的危險，此類病人使用本藥，其每日劑量少於2公克即可達理想的血中濃度。 2. 已失聰病人應避免使用本藥，若需使用則應調整劑量，並定期檢查血中濃度。耳鳴以後可能失聰，停藥後可能仍持續。尤其年老病人較易發生聽覺損害。 3. 併用其他神經毒性或腎毒性抗生素如STREPTOMYCIN, NEOMYCIN, KANAMYCIN, GENTAMICIN, CEPHALORIDINE, PAROMOMYCIN, VIOMYCIN, POLYMYXIN B. COLISTIN, TOBRMAYCIN, AMIKACIN時，應特別小心。 4. 腎衰竭和超過六十歲之病人，必須連續做聽力和血中濃度試驗。所有使用本藥之病人應定期做尿分析和血液、肝機能、腎機能檢查。 曾有報告指出在多劑量口服投與vancomycin治療難治梭狀桿菌C. difficile產生的假膜性結腸炎時，病人的血清濃度是有臨床的意義。長期使用vancomycin hydrochloride，可能導致非感受性菌的過度生長，小心觀察病人是很重要的。治療期間若發生重覆感染，須採取適當處置。為了使腎毒性的危險性減至最低，治療老年腎功能障礙病人或是病人同時併用aminoglycoside治療時必須連續監視其腎功能，並依下述劑量表給予特殊治療。（請參見用法用量欄）為了使耳毒性的危險性減至最低，連續做聽力功能試聽，也有所助益。投與vancomycin hydrochloride，有發生可逆性髓中性白血球減少症的報告。（請參見副作用欄）所以病人將進行Vancomycin hydrochloride長期療法或是併用之藥物會產生嗜中性白血球減少症，應定期監測白血球數。Vancomycin hydrochloride對組織有刺激性，務必採安全的靜脈注射投與途徑。肌肉注射vancomycin hydrochloride或是不慎溢出血管外，會發生疼痛、腸痛及壞死現象。血栓性靜脈炎可能發生，但若以稀釋溶液（2.5~5 g/L）徐緩注射並輪流改變灌注的部位，則此反應發生的頻率和嚴重性能減至最小。與麻醉藥同時投與，灌注相關病狀（包括高血壓、面潮紅、紅斑、蕁麻疹和搔癢症）發生的頻率，有增加的報告。在麻醉誘導之前，給與vancomycin hydrochloride灌注六十分鐘，則此灌注相關病狀的發生率，能減至最低。椎管內（腰椎內或腦室內）投與的安全性和有效性，尚未評估。報告顯示vancomycin hydrochloride經由腹膜腔內之投與途徑做腹膜透（CAPD），會產生化學性腹膜炎症狀，至今，此症狀程度由僅有混濁透析物，至混濁透析物外，還伴隨不同程度之腹痛和發燒。若終止腹膜腔內投與vancomycin，則僅有短暫的症狀。\n5.2\n藥物濫用及依賴性\n5.3\n操作機械能力\n5.4\n實驗室檢測\n5.5\n其他注意事項\n6\n特殊族群注意事項\n依文獻記載\n6.1\n懷孕\n懷孕分級C-此藥尚未有動物生殖研究，未知是否會影響生育力。在一對照試驗，給予孕婦vancomycin hydrochloride治療嚴重葡萄球菌感染，並過量使用靜脈注射藥物，以評估對嬰兒潛在的耳毒性和腎毒性作用，結果在臍帶血中有發現vancomycin hydrochloride，但並無發生感覺神經性聰或腎毒性歸因於此藥的案例。有一嬰兒，其母親於懷孕第三期使用vancomycin hydrochloride，有傳導性失聰，但非由vancomycin hydrochloride所致，在此研究中，因病人數目有限，且只在懷孕期第二期及第三期投與vancomycin hydrochloride，做此藥是否會導致胎兒傷害，目前仍未得知。除非確實需要時，才給孕婦投與此藥。\n6.2\n哺乳\nVancomycin hydrochloride會自母親的母乳中排泄。故當給一授乳婦人此藥時，須十分注意。由於有副作用發生的可能，做須斟酌藥物對母親的重要性，決定是否停止授乳或停藥。\n6.3\n有生育能力的女性與男性\n6.4\n小兒\n對早產兒和嬰兒，使用vancomycin hydrochloride，確定期望之血清濃度，也是適當的。同時投與vancomycin和麻醉劑，兒童會伴有紅斑和類似組織胺面潮紅現象。（請參見副作用欄）\n6.5\n老年人\n隨年齡增加，腎絲球濾過作用的自然衰退，如果劑量不調整，vancomycin的血清濃度可能會提高。 老年人使用vancomycin劑量須作調整。（請參見用法用量欄）\n6.6\n肝功能不全\n6.7\n腎功能不全\n6.8\n其他族群\n7\n交互作用\n依文獻記載 麻醉劑和vancomycin併用投與，曾有紅斑和類似組織胺面潮紅（請參見注意事項欄兒童使用）和類過敏反應。（請參見副作用欄） 同時併用和或持續全身性或局部投與其他具有潛在神經毒性和或腎毒性藥物，如amphotericin B，aminoglycosides，bacitracin，polymyxin B，viomycin或cisplatin對症給與vancomycin時，須小心監視。\n8\n副作用/不良反應\n依文獻記載\n8.1\n臨床重要副作用/不良反應\n可能發生噁心、發冷、發熱、蕁麻疹、紅斑、嗜酸性球增多、類過敏反應和非感受性細菌過度繁殖等。若給藥期間因其他細菌或黴菌的存在而引起其他感染時，應做適當之處理。本藥對組織之刺激性大，肌肉注射能決壞死，必須靜脈注射。靜脈注射又能引起疼痛及導致血栓性靜脈炎，以葡萄糖溶液或生理食鹽水稀釋和變換注射部位，可降低其發生率。灌注相關症狀－在快速灌注vancomycin hydrochloride時或之後，病人有可能發生類過敏反應症狀，包括高血壓、喘鳴、呼吸困難、蕁麻疹或搔癢症。快速灌注也可能發生身體上部潮紅（Red Man Syndrome）、或疼痛或胸部或背部肌肉痙孿。這些反應通常在二十分鐘以內消失，也有可能持續數小時。如果徐緩給藥，灌注六十分鐘以上，則罕見這些反應發生。 腎毒性－曾有腎衰竭之案例報告，其臨床表現主要為血清肌酸酐增加或尿素濃度增加，尤其於接受較高劑量vancomycin治療之病人罕有間質性腎炎的報告，大多數的病人都是原本即有腎功能障礙或是與aminoglycoside併用。大多數病人在停藥時，氮血症（azotemia）即消失。 胃腸道－假膜性結腸炎的出現，可能發生在抗生素治療期間或之後。（請參見警語欄） 耳毒性－有產生失聰的報告，大多數病人為腎功能障礙或原本有失聰或同時和具有耳毒性的藥物併用治療。罕有頭暈、眩暈、耳鳴現象。 造血方面－Vancomycin hydrochloride療法開始進行一週或數週，或是總投與劑量超過25g時，有發生可逆性嗜中性血球減少症的報告。當停藥時，嗜中性白血球減少現象會立即恢復正常。罕見血小板減少症。罕見頸位性白血球減少症（顆粒性白血球數小於500/mm3），但其因果關係尚未確定。 靜脈炎－有注射部位發炎報告。 其他－偶有過敏反應（anaphylactaxis）、藥物熱、噁心、寒戰、嗜伊紅血球增多、皮膚疹（包括剝脫性皮膚炎）、linear IgA bullous dematosis、Stevens-Johnson徵候、毒性表皮壞死和罕見的血管炎發生的報告。 經由腹膜腔內之投與vancomycin，有會產生化學性腹膜炎症狀的報告。（請參見注意事項）\n8.2\n臨床試驗經驗\n8.3\n上市後經驗\n9\n過量\n依文獻記載 需小心監督，給予適當處理，維持正常腎絲球濾過作用。 Vancomycin不易從透析中移去。用離子交換樹脂polysulfone resin進行血液過濾及血液灌注，據報有助於增加vancomycin從體內排掉。大鼠的靜脈注射半致死劑量為319 mg/kg，白鼠為400 mg/kg。在處理服藥過量時須考慮多重服藥過量的可能性，藥物與藥物間的相互作用，以及在病人體內不尋常的藥物動力學（drug kinetics）。\n10\n藥理特性\n依文獻記載 概說：Vancomycin HCL（無菌Vancomycin Hydrochloride USP）靜脈注射劑是由土壤絲菌屬Amycolatopsis orientalis（昔稱Nocardia oricntalis）菌株衍化而成之三環糖胜陳抗生素。化學式為C66H75Cl2N9O24．HCI；分子量為1,485.73；500 mg base相當於0.34 mmol。化學結構式如下：\n小瓶內含有無菌Vancomycin Hydrochloride，相當於500 mg, 1g之vancomycin base，加水溶解後，為澄明溶液，pH值2.5至4.5。本藥對氧氣敏感。\n10.1\n作用機轉\n微生物學－Vancomycin之殺菌作用，主要是抑制細菌細胞壁的合成，除此之外，Vancomycin還會改變細菌細胞膜之通透性和RNA的合成。Vancomycin和其他抗生素之間，不會產生交叉抗藥性。Vancomycin能有效地對抗葡萄球茵，包括金黃色葡萄球菌Staphylococcus aureus和白色表皮葡萄球菌Staphylococcus epidermidis（包括對methicillin具抗藥性之異種菌株），鏈球菌，包括化膿性鏈球菌Streptococcus pyogenes，肺炎鏈球Streptococcus pneumoniae（包括對penicillin具抗藥性菌株），缺乳鏈球菌Streptococcus agalactiae，草綠色鏈球菌群Viridans group，牛鏈球菌Streptococcus bovis和腸球菌（如糞腸球菌Enterococcus faecalis昔稱Streptococcus faecalis）；難治梭狀桿菌（Clostridium difficile）（如假膜性結腸炎關連之產毒菌株）；以及類白喉菌。其他體外試驗對Vancomycin具有感受性的菌株有單核球增多性李斯特氏菌（Listeria monocytogenes）；乳酸桿菌屬（Lactobacillus species），放線菌屬（Actinomyces species），梭菌屬（Clostridium species）及桿菌屬（Bacillus species）。 Vancomycin與一些葡萄球菌及腸球菌的體外試驗結果，曾有抗藥性報告。 對於革蘭氏陰性桿菌，分枝桿菌或黴菌，體外試驗結果，Vancomycin不具活性。\n10.2\n藥效藥理特性\nVancomycin為靜脈注射供全身性感染治療；口服吸收差，肌肉注射有疲痛感。 腎功能正灌注後2小時，平均血中濃度約23 mg/L；灌注終了後11小時，平均血中濃度約8 mg/L。給與500 mg多次劑量。灌注三十分鐘以上，在灌注結束時，平均血中濃度可達49 mg/L；灌注之後2小時，平均血中濃度約19 mg/L；灌注後6小時，平均血中濃度約10 mg/L；多次劑量投與時之血中濃度和單劑量一次投與時相似。在腎功能正常之下，從血泵中遞減之vancomycin，半衰期為4到6小時，在最初24小時，約有75%之vancomycin由腎絲球濾過自尿中排泄。平均血漿清除率為0.058 L/kg/h，平均腎清除率為0.048 L/kg/h。腎功能障礙病人，會減緩vancomycin之排泄。腎不全病人，平均半衰期為7.5天，分佈係數為0.3~0.43 K/kg，此藥在體內不易被代謝，腹膜透析時，在6小時內，腔內投與劑量約有60%可吸收分佈至全身，腹腔內注射30 mg/kg vancomycin，血清濃度約可達10 mg/L。雖然利用血液透析或腹膜透析均不能有效地將vancomycin排除，目前已有用血液灌流和血液過濾可增加vancomycin肅清力之報告。 Vancomycin的全身性總清除率和腎清除率在老年期可能會低。 在vancomycin血中濃度10至100 mg/L時，利用超濾法測得，有近乎55%之vancomycin與血清蛋白結合，靜脈注射vancomycin hydrochloride後，在胸腹，心包膜，腹水、關節液；尿液，腹膜透析液和心房組織均顯示達到抑菌濃度。Vancomycin hydrochloride不易經腦脊髓膜擴散至脊髓中，但是，當頭脊髓膜發生感染時，vancomycin hydrochloride能穿入脊髓液。\n10.3\n臨床前安全性資料\n協同作用－Vancomycin與氨基糖苷（aminoglycoside）併用結果，體外試驗顯示，對抗金黃色葡萄球菌S. aureus，非腸球菌丁群鏈球菌，腸球菌和鏈球菌屬（草綠色鏈球菌群Viridans group）等菌株，具有協同作用。 平碟感受性試驗－依美國國家委員會之臨床試驗標準，使用disc（平碟）試驗vancomycin感受性之標定方法已被建議採用。標準30μg Vancomycin hydrochloride disk的單一劑量感受性試驗結果應根據以下標準來判定；感受性菌所產生的抑制圈直徑大於或等於12mm，則此療法對試驗菌有效。細菌所產生的抑制圈為10或11mm，則為中度感受性。此類菌若感染局限在組織或體液，則高濃度的此抗生素可達治療效果。抗藥性菌產生的抑制圈小於或等於9mm，此療法對此菌無效，須選擇他種療法。 使用稀釋法判定，如果最小抑制菌濃度（MIC）值小於或等於4 mg/L，則此分離菌為感受性菌如果最小抑菌濃度（MIC）值大於或等於16 mg/L，則此菌對vancomycin具抗藥性，如果最小抑菌濃度（MIC）值大於4mg/L而小於16mg/L，則考慮其為中度感受性菌。 標定方法須使用標準實驗室控制菌種。30μg的vancomycin hydrochloride disk對金黃色葡萄球菌S. aureus ATCC 25923所產生的抑制圈直徑應為15至19mm，使用稀釋法標定，稀釋方法亦必須使用實驗室控制菌種。Vancomycin粉末標準品對金黃色葡萄球菌S. aureus ATCC 29213之最小抑菌濃度（MIC）值，應為0.5 mg/L至2.0 mg/L。對糞鏈球菌S. faecalis ATCC 29212之最小抑菌濃度（MIC）值範圍應為1.0 mg/L至4.0 mg/L。\n11\n藥物動力學特性\n目前尚無資訊\n12\n臨床試驗資料\n目前尚無資訊\n13\n包裝及儲存\n13.1\n包裝\n500毫克、1公克玻璃小瓶裝，100支以下小瓶盒裝。\n13.2\n效期\n請見外包裝。\n13.3\n儲存條件\n調配前，小瓶需儲存在25℃以下。\n13.4\n儲存注意事項\n14\n病人使用須知\n15\n其他\n注射器針頭刺穿玻璃瓶橡膠塞相關注意事項: • 請使用G21號針頭 (外徑 0.8mm) • 刺穿玻璃瓶橡膠塞時，請儘可能將針頭直直往下，與瓶塞呈90度直角。(請見下圖) • 請注意，針頭刺穿瓶塞的位置應儘可能保持於瓶塞正中央的位置。若針頭刺穿的位置靠近瓶塞周圍或沒有保持垂直的角度插入，很容易造成瓶塞損壞。 • 針頭刺穿瓶塞時，請勿轉動瓶塞。 • 若重複刺穿瓶塞相同位置，很容易造成瓶塞損壞且產生碎屑。",
+      "main_factories": [
+        {
+          "number": "1",
+          "name": "LEK PHARMACEUTICALS D.D",
+          "address": "VEROVSKOVA 57, SL-1526 LJUBLJANA, SLOVENIA"
+        }
+      ],
+      "sub_factories": [],
+      "companies": [
+        {
+          "number": "1",
+          "name": "台灣山德士藥業股份有限公司",
+          "address": "台北市中山區民生東路三段2號8樓"
+        }
+      ]
+    }
+  ]
+}

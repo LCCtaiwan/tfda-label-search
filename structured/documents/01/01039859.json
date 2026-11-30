@@ -1,0 +1,987 @@
+{
+  "schema_version": 1,
+  "retrieved_at": "2026-11-30T19:21:30.838104+00:00",
+  "source": {
+    "provider": "衛生福利部食品藥物管理署",
+    "endpoint": "https://mcp.fda.gov.tw/Serv/Query.asmx/GetDrugDoc",
+    "query": {
+      "license": "",
+      "s_code": "",
+      "startdate": "2024/05/21",
+      "enddate": "2024/05/21"
+    }
+  },
+  "document_count": 1,
+  "invalid_xml_chars_removed": 0,
+  "documents": [
+    {
+      "id": "衛署藥製字第039859號:2",
+      "source_kind": "tfda_structured_insert",
+      "license_no": "衛署藥製字第039859號",
+      "matched_license_code": "",
+      "matched_nhi_code": "",
+      "drug_name_zh": "\"國嘉 \" 喜普液0.4毫克/毫升（鹽酸塞浦希他啶）",
+      "drug_name_en": "CYPROH SOLUTION 0.4MG/ML (CYPROHEPTADINE HYDROCHLORIDE) \"KOJAR\"",
+      "drug_category": "須由醫師處方使用",
+      "display_category": "",
+      "version": "2",
+      "approved_at": "2024-05-21",
+      "characteristics": {
+        "html": "",
+        "text": ""
+      },
+      "warning": {
+        "html": "",
+        "text": ""
+      },
+      "sections": [
+        {
+          "id": "1",
+          "parent_id": null,
+          "level": 1,
+          "number": "1",
+          "title": "性狀",
+          "title_html": "性狀",
+          "path": [
+            "性狀"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "1\n性狀",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.1",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.1",
+          "title": "有效成分及含量",
+          "title_html": "有效成分及含量",
+          "path": [
+            "性狀",
+            "有效成分及含量"
+          ],
+          "content_text": "本品每 mL 含： Cyproheptadine Hydrochloride.....................................................0.4mg",
+          "content_html": "<p><span style=\"font-family:標楷體;\">本品每 </span>mL <span style=\"font-family:標楷體;\">含：</span></p><p><span style=\"font-family:標楷體;\">Cyproheptadine Hydrochloride.....................................................0.4mg</span></p><p>&nbsp;</p>",
+          "search_text": "1.1\n有效成分及含量\n本品每 mL 含： Cyproheptadine Hydrochloride.....................................................0.4mg",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.2",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.2",
+          "title": "賦形劑",
+          "title_html": "賦形劑",
+          "path": [
+            "性狀",
+            "賦形劑"
+          ],
+          "content_text": "Alanine DL-、Saccharin Soluble、Sucrose、Ethanol、Methyl Parahydroxybenzoate、Propyparaben、Passion Fruit Essence、Sunset Yellow No.5 Aluminum Lake FCF、Propylene Glycol、Purified Water",
+          "content_html": "<p>Alanine DL-<span style=\"font-family:標楷體;\">、</span>Saccharin Soluble<span style=\"font-family:標楷體;\">、</span>Sucrose<span style=\"font-family:標楷體;\">、</span>Ethanol<span style=\"font-family:標楷體;\">、</span>Methyl Parahydroxybenzoate<span style=\"font-family:標楷體;\">、</span>Propyparaben<span style=\"font-family:標楷體;\">、</span>Passion Fruit Essence<span style=\"font-family:標楷體;\">、</span>Sunset Yellow No.5 Aluminum Lake FCF<span style=\"font-family:標楷體;\">、</span>Propylene Glycol<span style=\"font-family:標楷體;\">、</span>Purified Water</p>",
+          "search_text": "1.2\n賦形劑\nAlanine DL-、Saccharin Soluble、Sucrose、Ethanol、Methyl Parahydroxybenzoate、Propyparaben、Passion Fruit Essence、Sunset Yellow No.5 Aluminum Lake FCF、Propylene Glycol、Purified Water",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.3",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.3",
+          "title": "劑型",
+          "title_html": "劑型",
+          "path": [
+            "性狀",
+            "劑型"
+          ],
+          "content_text": "內服液劑",
+          "content_html": "<p><span style=\"font-family:標楷體;\">內服液劑</span></p>",
+          "search_text": "1.3\n劑型\n內服液劑",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.4",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.4",
+          "title": "藥品外觀",
+          "title_html": "藥品外觀",
+          "path": [
+            "性狀",
+            "藥品外觀"
+          ],
+          "content_text": "淡桔色之澄明溶液，具有水果之氣味。",
+          "content_html": "<p><span style=\"font-family:標楷體;\">淡桔色之澄明溶液，具有水果之氣味。</span></p>",
+          "search_text": "1.4\n藥品外觀\n淡桔色之澄明溶液，具有水果之氣味。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "2",
+          "parent_id": null,
+          "level": 1,
+          "number": "2",
+          "title": "適應症",
+          "title_html": "適應症",
+          "path": [
+            "適應症"
+          ],
+          "content_text": "皮膚疾患引起之搔癢(濕疹、皮膚炎、皮膚搔癢症、藥物過敏反應)枯草熱、蕁麻疹、過 敏性鼻炎、血管運動性鼻炎、感冒上氣管炎引起之咳嗽、鼻涕。",
+          "content_html": "<p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">皮膚疾患引起之搔癢(濕疹、皮膚炎、皮膚搔癢症、藥物過敏反應)枯草熱、蕁麻疹、過</span></p><p><span style=\"font-family:標楷體;\">敏性鼻炎、血管運動性鼻炎、感冒上氣管炎引起之咳嗽、鼻涕。</span></p>",
+          "search_text": "2\n適應症\n皮膚疾患引起之搔癢(濕疹、皮膚炎、皮膚搔癢症、藥物過敏反應)枯草熱、蕁麻疹、過 敏性鼻炎、血管運動性鼻炎、感冒上氣管炎引起之咳嗽、鼻涕。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3",
+          "parent_id": null,
+          "level": 1,
+          "number": "3",
+          "title": "用法及用量",
+          "title_html": "用法及用量",
+          "path": [
+            "用法及用量"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3\n用法及用量",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.1",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.1",
+          "title": "用法用量",
+          "title_html": "用法用量",
+          "path": [
+            "用法及用量",
+            "用法用量"
+          ],
+          "content_text": "3.1.1 兒童：服用量通常以 0.25mg/kg/day 計算。2 ~ 6 歲，每日服用 2 ~ 3 次，每次 1 茶匙(5c.c)，最大容許量每日勿超過 12mg。7 ~ 14 歲，每日服用 2 ~ 3 次，每次 2 茶匙(10c.c)，最大容許量每日勿超過16mg。 3.1.2 成人：服用量通常以 0.5mg/kg/day 計算。治療程序通常是 4~20mg/day，大多數人的範圍在 12~16mg/day 偶爾因緩和病情可增至 32mg/day。建議初使用者每次 2 茶匙(10c.c)，待適應後可依規定服用。",
+          "content_html": "<p>3.1.1 <span style=\"font-family:標楷體;\">兒童：服用量通常以 </span>0.25mg/kg/day <span style=\"font-family:標楷體;\">計算。</span>2 ~ 6 <span style=\"font-family:標楷體;\">歲，每日服用 </span>2 ~ 3 <span style=\"font-family:標楷體;\">次，每次 </span>1 <span style=\"font-family:標楷體;\">茶匙</span>(5c.c)<span style=\"font-family:標楷體;\">，最大容許量每日勿超過 </span>12mg<span style=\"font-family:標楷體;\">。</span>7 ~ 14 <span style=\"font-family:標楷體;\">歲，每日服用 </span>2 ~ 3 <span style=\"font-family:標楷體;\">次，每次 </span>2 <span style=\"font-family:標楷體;\">茶匙</span>(10c.c)<span style=\"font-family:標楷體;\">，最大容許量每日勿超過</span>16mg<span style=\"font-family:標楷體;\">。</span></p><p>3.1.2 <span style=\"font-family:標楷體;\">成人：服用量通常以 </span>0.5mg/kg/day <span style=\"font-family:標楷體;\">計算。治療程序通常是 </span>4~20mg/day<span style=\"font-family:標楷體;\">，大多數人的範圍在 </span>12~16mg/day <span style=\"font-family:標楷體;\">偶爾因緩和病情可增至 </span>32mg/day<span style=\"font-family:標楷體;\">。建議初使用者每次 2 茶匙</span>(10c.c)<span style=\"font-family:標楷體;\">，待適應後可依規定服用。</span></p>",
+          "search_text": "3.1\n用法用量\n3.1.1 兒童：服用量通常以 0.25mg/kg/day 計算。2 ~ 6 歲，每日服用 2 ~ 3 次，每次 1 茶匙(5c.c)，最大容許量每日勿超過 12mg。7 ~ 14 歲，每日服用 2 ~ 3 次，每次 2 茶匙(10c.c)，最大容許量每日勿超過16mg。 3.1.2 成人：服用量通常以 0.5mg/kg/day 計算。治療程序通常是 4~20mg/day，大多數人的範圍在 12~16mg/day 偶爾因緩和病情可增至 32mg/day。建議初使用者每次 2 茶匙(10c.c)，待適應後可依規定服用。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.2",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.2",
+          "title": "調製方式",
+          "title_html": "調製方式",
+          "path": [
+            "用法及用量",
+            "調製方式"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.2\n調製方式",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.3",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.3",
+          "title": "特殊族群用法用量",
+          "title_html": "特殊族群用法用量",
+          "path": [
+            "用法及用量",
+            "特殊族群用法用量"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.3\n特殊族群用法用量",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "4",
+          "parent_id": null,
+          "level": 1,
+          "number": "4",
+          "title": "禁忌",
+          "title_html": "禁忌",
+          "path": [
+            "禁忌"
+          ],
+          "content_text": "4.1 新生兒、早產兒、授乳之母親。 4.2 對 Cyproheptadine 或 MAOI 敏感者。 4.3 青光眼、前列腺肥大、幽門狹窄、氣喘、年老虛弱之病人。",
+          "content_html": "<p>4.1 <span style=\"font-family:標楷體;\">新生兒、早產兒、授乳之母親。</span></p><p>4.2 <span style=\"font-family:標楷體;\">對 </span>Cyproheptadine <span style=\"font-family:標楷體;\">或 </span>MAOI <span style=\"font-family:標楷體;\">敏感者。</span></p><p>4.3 <span style=\"font-family:標楷體;\">青光眼、前列腺肥大、幽門狹窄、氣喘、年老虛弱之病人。</span></p>",
+          "search_text": "4\n禁忌\n4.1 新生兒、早產兒、授乳之母親。 4.2 對 Cyproheptadine 或 MAOI 敏感者。 4.3 青光眼、前列腺肥大、幽門狹窄、氣喘、年老虛弱之病人。",
+          "images": [],
+          "style": {
+            "border": true,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5",
+          "parent_id": null,
+          "level": 1,
+          "number": "5",
+          "title": "警語及注意事項",
+          "title_html": "警語及注意事項",
+          "path": [
+            "警語及注意事項"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "5\n警語及注意事項",
+          "images": [],
+          "style": {
+            "border": true,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.1",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.1",
+          "title": "警語/注意事項",
+          "title_html": "警語/注意事項",
+          "path": [
+            "警語及注意事項",
+            "警語/注意事項"
+          ],
+          "content_text": "目前尚無資訊。",
+          "content_html": "<p><span style=\"font-family:標楷體;\">目前尚無資訊。</span></p>",
+          "search_text": "5.1\n警語/注意事項\n目前尚無資訊。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.2",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.2",
+          "title": "藥物濫用及依賴性",
+          "title_html": "藥物濫用及依賴性",
+          "path": [
+            "警語及注意事項",
+            "藥物濫用及依賴性"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "5.2\n藥物濫用及依賴性",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.3",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.3",
+          "title": "操作機械能力",
+          "title_html": "操作機械能力",
+          "path": [
+            "警語及注意事項",
+            "操作機械能力"
+          ],
+          "content_text": "服用本品後，應避免操作機械或開車。",
+          "content_html": "<p><span style=\"font-family:標楷體;\">服用本品後，應避免操作機械或開車。</span></p>",
+          "search_text": "5.3\n操作機械能力\n服用本品後，應避免操作機械或開車。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.4",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.4",
+          "title": "實驗室檢測",
+          "title_html": "實驗室檢測",
+          "path": [
+            "警語及注意事項",
+            "實驗室檢測"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "5.4\n實驗室檢測",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.5",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.5",
+          "title": "其他注意事項",
+          "title_html": "其他注意事項",
+          "path": [
+            "警語及注意事項",
+            "其他注意事項"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "5.5\n其他注意事項",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6",
+          "parent_id": null,
+          "level": 1,
+          "number": "6",
+          "title": "特殊族群注意事項",
+          "title_html": "特殊族群注意事項",
+          "path": [
+            "特殊族群注意事項"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "6\n特殊族群注意事項",
+          "images": [],
+          "style": {
+            "border": true,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.1",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.1",
+          "title": "懷孕",
+          "title_html": "懷孕",
+          "path": [
+            "特殊族群注意事項",
+            "懷孕"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "6.1\n懷孕",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.2",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.2",
+          "title": "哺乳",
+          "title_html": "哺乳",
+          "path": [
+            "特殊族群注意事項",
+            "哺乳"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "6.2\n哺乳",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.3",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.3",
+          "title": "有生育能力的女性與男性",
+          "title_html": "有生育能力的女性與男性",
+          "path": [
+            "特殊族群注意事項",
+            "有生育能力的女性與男性"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "6.3\n有生育能力的女性與男性",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.4",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.4",
+          "title": "小兒",
+          "title_html": "小兒",
+          "path": [
+            "特殊族群注意事項",
+            "小兒"
+          ],
+          "content_text": "2 歲以下孩童，最好不要服用本品。小孩或嬰兒服用過量，會造成嗜睡、中樞神經抑制、痙攣、和死亡。 國內外曾有 2 歲以下幼兒使用第一代抗組織胺口服劑型藥品後導致嚴重傷害(如中樞神經功能障礙等)之案例報告。目前並無明確證據顯示兒童使用第一代抗組織胺藥品之效益，本品應謹慎使用於 6 歲以下兒童族群。",
+          "content_html": "<p>2 <span style=\"font-family:標楷體;\">歲以下孩童，最好不要服用本品。小孩或嬰兒服用過量，會造成嗜睡、中樞神經抑制、痙攣、和死亡。</span></p><p><span style=\"font-family:標楷體;\">國內外曾有 </span>2 <span style=\"font-family:標楷體;\">歲以下幼兒使用第一代抗組織胺口服劑型藥品後導致嚴重傷害</span>(<span style=\"font-family:標楷體;\">如中樞神經功能障礙等</span>)<span style=\"font-family:標楷體;\">之案例報告。目前並無明確證據顯示兒童使用第一代抗組織胺藥品之效益，本品應謹慎使用於 </span>6 <span style=\"font-family:標楷體;\">歲以下兒童族群。</span></p>",
+          "search_text": "6.4\n小兒\n2 歲以下孩童，最好不要服用本品。小孩或嬰兒服用過量，會造成嗜睡、中樞神經抑制、痙攣、和死亡。 國內外曾有 2 歲以下幼兒使用第一代抗組織胺口服劑型藥品後導致嚴重傷害(如中樞神經功能障礙等)之案例報告。目前並無明確證據顯示兒童使用第一代抗組織胺藥品之效益，本品應謹慎使用於 6 歲以下兒童族群。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.5",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.5",
+          "title": "老年人",
+          "title_html": "老年人",
+          "path": [
+            "特殊族群注意事項",
+            "老年人"
+          ],
+          "content_text": "虛弱之老年人，最好不要服用本品。老年人服用本品容易造成眩暈、鎮靜和低血壓，應注意。",
+          "content_html": "<p><span style=\"font-family:標楷體;\">虛弱之老年人，最好不要服用本品。老年人服用本品容易造成眩暈、鎮靜和低血壓，應注意。</span></p>",
+          "search_text": "6.5\n老年人\n虛弱之老年人，最好不要服用本品。老年人服用本品容易造成眩暈、鎮靜和低血壓，應注意。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.6",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.6",
+          "title": "肝功能不全",
+          "title_html": "肝功能不全",
+          "path": [
+            "特殊族群注意事項",
+            "肝功能不全"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "6.6\n肝功能不全",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.7",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.7",
+          "title": "腎功能不全",
+          "title_html": "腎功能不全",
+          "path": [
+            "特殊族群注意事項",
+            "腎功能不全"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "6.7\n腎功能不全",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.8",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.8",
+          "title": "其他族群",
+          "title_html": "其他族群",
+          "path": [
+            "特殊族群注意事項",
+            "其他族群"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "6.8\n其他族群",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "7",
+          "parent_id": null,
+          "level": 1,
+          "number": "7",
+          "title": "交互作用",
+          "title_html": "交互作用",
+          "path": [
+            "交互作用"
+          ],
+          "content_text": "7.1 和酒精或中樞神經抑制劑併用具相加作用。 7.2 MAO inhibitors 會延長和加強本品抗乙醯膽鹼效果。",
+          "content_html": "<p>7.1 <span style=\"font-family:標楷體;\">和酒精或中樞神經抑制劑併用具相加作用。</span></p><p>7.2 MAO inhibitors <span style=\"font-family:標楷體;\">會延長和加強本品抗乙醯膽鹼效果。</span></p>",
+          "search_text": "7\n交互作用\n7.1 和酒精或中樞神經抑制劑併用具相加作用。 7.2 MAO inhibitors 會延長和加強本品抗乙醯膽鹼效果。",
+          "images": [],
+          "style": {
+            "border": true,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "8",
+          "parent_id": null,
+          "level": 1,
+          "number": "8",
+          "title": "副作用/不良反應",
+          "title_html": "副作用/不良反應",
+          "path": [
+            "副作用/不良反應"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "8\n副作用/不良反應",
+          "images": [],
+          "style": {
+            "border": true,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "8.1",
+          "parent_id": "8",
+          "level": 2,
+          "number": "8.1",
+          "title": "臨床重要副作用/不良反應",
+          "title_html": "臨床重要副作用/不良反應",
+          "path": [
+            "副作用/不良反應",
+            "臨床重要副作用/不良反應"
+          ],
+          "content_text": "8.1.1 精神神經系：嗜眠、倦怠感、頭痛、眩暈、興奮、錯亂。 8.1.2 消化器：口渴、噁心、下痢、腹痛。 8.1.3 過敏症：發疹、水腫、蕁麻疹、對光敏感。 8.1.4 血液：紫斑、血小板減少、白血球減少。 8.1.5 其他：頻尿。",
+          "content_html": "<p>8.1.1 <span style=\"font-family:標楷體;\">精神神經系：嗜眠、倦怠感、頭痛、眩暈、興奮、錯亂。</span></p><p>8.1.2 <span style=\"font-family:標楷體;\">消化器：口渴、噁心、下痢、腹痛。</span></p><p>8.1.3 <span style=\"font-family:標楷體;\">過敏症：發疹、水腫、蕁麻疹、對光敏感。</span></p><p>8.1.4 <span style=\"font-family:標楷體;\">血液：紫斑、血小板減少、白血球減少。</span></p><p>8.1.5 <span style=\"font-family:標楷體;\">其他：頻尿。</span></p>",
+          "search_text": "8.1\n臨床重要副作用/不良反應\n8.1.1 精神神經系：嗜眠、倦怠感、頭痛、眩暈、興奮、錯亂。 8.1.2 消化器：口渴、噁心、下痢、腹痛。 8.1.3 過敏症：發疹、水腫、蕁麻疹、對光敏感。 8.1.4 血液：紫斑、血小板減少、白血球減少。 8.1.5 其他：頻尿。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "8.2",
+          "parent_id": "8",
+          "level": 2,
+          "number": "8.2",
+          "title": "臨床試驗經驗",
+          "title_html": "臨床試驗經驗",
+          "path": [
+            "副作用/不良反應",
+            "臨床試驗經驗"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "8.2\n臨床試驗經驗",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "8.3",
+          "parent_id": "8",
+          "level": 2,
+          "number": "8.3",
+          "title": "上市後經驗",
+          "title_html": "上市後經驗",
+          "path": [
+            "副作用/不良反應",
+            "上市後經驗"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "8.3\n上市後經驗",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "9",
+          "parent_id": null,
+          "level": 1,
+          "number": "9",
+          "title": "過量",
+          "title_html": "過量",
+          "path": [
+            "過量"
+          ],
+          "content_text": "目前尚無資訊。",
+          "content_html": "<p><span style=\"font-family:標楷體;\">目前尚無資訊。</span></p>",
+          "search_text": "9\n過量\n目前尚無資訊。",
+          "images": [],
+          "style": {
+            "border": true,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "10",
+          "parent_id": null,
+          "level": 1,
+          "number": "10",
+          "title": "藥理特性",
+          "title_html": "藥理特性",
+          "path": [
+            "藥理特性"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "10\n藥理特性",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "10.1",
+          "parent_id": "10",
+          "level": 2,
+          "number": "10.1",
+          "title": "作用機轉",
+          "title_html": "作用機轉",
+          "path": [
+            "藥理特性",
+            "作用機轉"
+          ],
+          "content_text": "本品是一種具抗乙醯膽鹼和鎮靜作用之內服液劑，可加強抗組織胺和 Serotonin-antigonist 的作用，並有 antimuscarinic 和鈣離子阻斷效果，對一般之過敏反應，有緩解之療效。",
+          "content_html": "<p><span style=\"font-family:標楷體;\">本品是一種具抗乙醯膽鹼和鎮靜作用之內服液劑，可加強抗組織胺和 </span>Serotonin-antigonist <span style=\"font-family:標楷體;\">的作用，並有 </span>antimuscarinic <span style=\"font-family:標楷體;\">和鈣離子阻斷效果，對一般之過敏反應，有緩解之療效。</span></p>",
+          "search_text": "10.1\n作用機轉\n本品是一種具抗乙醯膽鹼和鎮靜作用之內服液劑，可加強抗組織胺和 Serotonin-antigonist 的作用，並有 antimuscarinic 和鈣離子阻斷效果，對一般之過敏反應，有緩解之療效。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "10.2",
+          "parent_id": "10",
+          "level": 2,
+          "number": "10.2",
+          "title": "藥效藥理特性",
+          "title_html": "藥效藥理特性",
+          "path": [
+            "藥理特性",
+            "藥效藥理特性"
+          ],
+          "content_text": "目前尚無資訊。",
+          "content_html": "<p><span style=\"font-family:標楷體;\">目前尚無資訊。</span></p>",
+          "search_text": "10.2\n藥效藥理特性\n目前尚無資訊。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "10.3",
+          "parent_id": "10",
+          "level": 2,
+          "number": "10.3",
+          "title": "臨床前安全性資料",
+          "title_html": "臨床前安全性資料",
+          "path": [
+            "藥理特性",
+            "臨床前安全性資料"
+          ],
+          "content_text": "目前尚無資訊。",
+          "content_html": "<p><span style=\"font-family:標楷體;\">目前尚無資訊。</span></p>",
+          "search_text": "10.3\n臨床前安全性資料\n目前尚無資訊。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "11",
+          "parent_id": null,
+          "level": 1,
+          "number": "11",
+          "title": "藥物動力學特性",
+          "title_html": "藥物動力學特性",
+          "path": [
+            "藥物動力學特性"
+          ],
+          "content_text": "目前尚無資訊。",
+          "content_html": "<p><span style=\"font-family:標楷體;\">目前尚無資訊。</span></p>",
+          "search_text": "11\n藥物動力學特性\n目前尚無資訊。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "12",
+          "parent_id": null,
+          "level": 1,
+          "number": "12",
+          "title": "臨床試驗資料",
+          "title_html": "臨床試驗資料",
+          "path": [
+            "臨床試驗資料"
+          ],
+          "content_text": "目前尚無資訊。",
+          "content_html": "<p><span style=\"font-family:標楷體;\">目前尚無資訊。</span></p>",
+          "search_text": "12\n臨床試驗資料\n目前尚無資訊。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "13",
+          "parent_id": null,
+          "level": 1,
+          "number": "13",
+          "title": "包裝及儲存",
+          "title_html": "包裝及儲存",
+          "path": [
+            "包裝及儲存"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "13\n包裝及儲存",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "13.1",
+          "parent_id": "13",
+          "level": 2,
+          "number": "13.1",
+          "title": "包裝",
+          "title_html": "包裝",
+          "path": [
+            "包裝及儲存",
+            "包裝"
+          ],
+          "content_text": "20 ~ 4000ml 玻璃瓶、塑膠罐裝。",
+          "content_html": "<p>20 ~ 4000ml <span style=\"font-family:標楷體;\">玻璃瓶、塑膠罐裝。</span></p>",
+          "search_text": "13.1\n包裝\n20 ~ 4000ml 玻璃瓶、塑膠罐裝。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "13.2",
+          "parent_id": "13",
+          "level": 2,
+          "number": "13.2",
+          "title": "效期",
+          "title_html": "效期",
+          "path": [
+            "包裝及儲存",
+            "效期"
+          ],
+          "content_text": "如外包裝所示。",
+          "content_html": "<p><span style=\"font-family:標楷體;\">如外包裝所示。</span></p>",
+          "search_text": "13.2\n效期\n如外包裝所示。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "13.3",
+          "parent_id": "13",
+          "level": 2,
+          "number": "13.3",
+          "title": "儲存條件",
+          "title_html": "儲存條件",
+          "path": [
+            "包裝及儲存",
+            "儲存條件"
+          ],
+          "content_text": "室溫避光保存(25°C)。",
+          "content_html": "<p><span style=\"font-family:標楷體;\">室溫避光保存</span>(25<span style=\"font-family:標楷體;\">°</span>C)<span style=\"font-family:標楷體;\">。</span></p>",
+          "search_text": "13.3\n儲存條件\n室溫避光保存(25°C)。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "13.4",
+          "parent_id": "13",
+          "level": 2,
+          "number": "13.4",
+          "title": "儲存注意事項",
+          "title_html": "儲存注意事項",
+          "path": [
+            "包裝及儲存",
+            "儲存注意事項"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "13.4\n儲存注意事項",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "14",
+          "parent_id": null,
+          "level": 1,
+          "number": "14",
+          "title": "病人使用須知",
+          "title_html": "病人使用須知",
+          "path": [
+            "病人使用須知"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "14\n病人使用須知",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "15",
+          "parent_id": null,
+          "level": 1,
+          "number": "15",
+          "title": "其他",
+          "title_html": "其他",
+          "path": [
+            "其他"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "15\n其他",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        }
+      ],
+      "full_text": "1\n性狀\n1.1\n有效成分及含量\n本品每 mL 含： Cyproheptadine Hydrochloride.....................................................0.4mg\n1.2\n賦形劑\nAlanine DL-、Saccharin Soluble、Sucrose、Ethanol、Methyl Parahydroxybenzoate、Propyparaben、Passion Fruit Essence、Sunset Yellow No.5 Aluminum Lake FCF、Propylene Glycol、Purified Water\n1.3\n劑型\n內服液劑\n1.4\n藥品外觀\n淡桔色之澄明溶液，具有水果之氣味。\n2\n適應症\n皮膚疾患引起之搔癢(濕疹、皮膚炎、皮膚搔癢症、藥物過敏反應)枯草熱、蕁麻疹、過 敏性鼻炎、血管運動性鼻炎、感冒上氣管炎引起之咳嗽、鼻涕。\n3\n用法及用量\n3.1\n用法用量\n3.1.1 兒童：服用量通常以 0.25mg/kg/day 計算。2 ~ 6 歲，每日服用 2 ~ 3 次，每次 1 茶匙(5c.c)，最大容許量每日勿超過 12mg。7 ~ 14 歲，每日服用 2 ~ 3 次，每次 2 茶匙(10c.c)，最大容許量每日勿超過16mg。 3.1.2 成人：服用量通常以 0.5mg/kg/day 計算。治療程序通常是 4~20mg/day，大多數人的範圍在 12~16mg/day 偶爾因緩和病情可增至 32mg/day。建議初使用者每次 2 茶匙(10c.c)，待適應後可依規定服用。\n3.2\n調製方式\n3.3\n特殊族群用法用量\n4\n禁忌\n4.1 新生兒、早產兒、授乳之母親。 4.2 對 Cyproheptadine 或 MAOI 敏感者。 4.3 青光眼、前列腺肥大、幽門狹窄、氣喘、年老虛弱之病人。\n5\n警語及注意事項\n5.1\n警語/注意事項\n目前尚無資訊。\n5.2\n藥物濫用及依賴性\n5.3\n操作機械能力\n服用本品後，應避免操作機械或開車。\n5.4\n實驗室檢測\n5.5\n其他注意事項\n6\n特殊族群注意事項\n6.1\n懷孕\n6.2\n哺乳\n6.3\n有生育能力的女性與男性\n6.4\n小兒\n2 歲以下孩童，最好不要服用本品。小孩或嬰兒服用過量，會造成嗜睡、中樞神經抑制、痙攣、和死亡。 國內外曾有 2 歲以下幼兒使用第一代抗組織胺口服劑型藥品後導致嚴重傷害(如中樞神經功能障礙等)之案例報告。目前並無明確證據顯示兒童使用第一代抗組織胺藥品之效益，本品應謹慎使用於 6 歲以下兒童族群。\n6.5\n老年人\n虛弱之老年人，最好不要服用本品。老年人服用本品容易造成眩暈、鎮靜和低血壓，應注意。\n6.6\n肝功能不全\n6.7\n腎功能不全\n6.8\n其他族群\n7\n交互作用\n7.1 和酒精或中樞神經抑制劑併用具相加作用。 7.2 MAO inhibitors 會延長和加強本品抗乙醯膽鹼效果。\n8\n副作用/不良反應\n8.1\n臨床重要副作用/不良反應\n8.1.1 精神神經系：嗜眠、倦怠感、頭痛、眩暈、興奮、錯亂。 8.1.2 消化器：口渴、噁心、下痢、腹痛。 8.1.3 過敏症：發疹、水腫、蕁麻疹、對光敏感。 8.1.4 血液：紫斑、血小板減少、白血球減少。 8.1.5 其他：頻尿。\n8.2\n臨床試驗經驗\n8.3\n上市後經驗\n9\n過量\n目前尚無資訊。\n10\n藥理特性\n10.1\n作用機轉\n本品是一種具抗乙醯膽鹼和鎮靜作用之內服液劑，可加強抗組織胺和 Serotonin-antigonist 的作用，並有 antimuscarinic 和鈣離子阻斷效果，對一般之過敏反應，有緩解之療效。\n10.2\n藥效藥理特性\n目前尚無資訊。\n10.3\n臨床前安全性資料\n目前尚無資訊。\n11\n藥物動力學特性\n目前尚無資訊。\n12\n臨床試驗資料\n目前尚無資訊。\n13\n包裝及儲存\n13.1\n包裝\n20 ~ 4000ml 玻璃瓶、塑膠罐裝。\n13.2\n效期\n如外包裝所示。\n13.3\n儲存條件\n室溫避光保存(25°C)。\n13.4\n儲存注意事項\n14\n病人使用須知\n15\n其他",
+      "main_factories": [
+        {
+          "number": "1",
+          "name": "國嘉製藥工業股份有限公司幼獅三廠",
+          "address": "臺中市大甲區日南里工十路2號"
+        }
+      ],
+      "sub_factories": [],
+      "companies": [
+        {
+          "number": "1",
+          "name": "國嘉製藥工業股份有限公司幼獅三廠",
+          "address": "臺中市大甲區日南里工十路2號"
+        }
+      ]
+    }
+  ]
+}

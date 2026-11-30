@@ -1,0 +1,993 @@
+{
+  "schema_version": 1,
+  "retrieved_at": "2026-11-30T20:01:46.680997+00:00",
+  "source": {
+    "provider": "衛生福利部食品藥物管理署",
+    "endpoint": "https://mcp.fda.gov.tw/Serv/Query.asmx/GetDrugDoc",
+    "query": {
+      "license": "",
+      "s_code": "",
+      "startdate": "2025/03/18",
+      "enddate": "2025/03/18"
+    }
+  },
+  "document_count": 1,
+  "invalid_xml_chars_removed": 0,
+  "documents": [
+    {
+      "id": "衛署藥輸字第009147號:4",
+      "source_kind": "tfda_structured_insert",
+      "license_no": "衛署藥輸字第009147號",
+      "matched_license_code": "",
+      "matched_nhi_code": "",
+      "drug_name_zh": "移護寧５０毫克錠",
+      "drug_name_en": "IMURAN AZATHIOPRINE TABLETS 50MG B.P.",
+      "drug_category": "須由醫師處方使用",
+      "display_category": "",
+      "version": "4",
+      "approved_at": "2025-03-18",
+      "characteristics": {
+        "html": "",
+        "text": ""
+      },
+      "warning": {
+        "html": "",
+        "text": ""
+      },
+      "sections": [
+        {
+          "id": "1",
+          "parent_id": null,
+          "level": 1,
+          "number": "1",
+          "title": "性狀",
+          "title_html": "性狀",
+          "path": [
+            "性狀"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "1\n性狀",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.1",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.1",
+          "title": "有效成分及含量",
+          "title_html": "有效成分及含量",
+          "path": [
+            "性狀",
+            "有效成分及含量"
+          ],
+          "content_text": "每錠含50 mg的活性成分azathioprine",
+          "content_html": "<p style=\"margin-left:18.0pt;\">每錠含50 mg的活性成分azathioprine</p>",
+          "search_text": "1.1\n有效成分及含量\n每錠含50 mg的活性成分azathioprine",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.2",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.2",
+          "title": "賦形劑",
+          "title_html": "賦形劑",
+          "path": [
+            "性狀",
+            "賦形劑"
+          ],
+          "content_text": "Lactose Monohydrate; Maize Starch; Pregelatinised Starch; Magnesium Stearate; Stearic Acid; Purified Water; Macrolgol 400; Hypromellose",
+          "content_html": "<p style=\"margin-left:18.0pt;\">Lactose Monohydrate; Maize Starch; Pregelatinised Starch; Magnesium Stearate; Stearic Acid; Purified Water; Macrolgol 400; Hypromellose</p>",
+          "search_text": "1.2\n賦形劑\nLactose Monohydrate; Maize Starch; Pregelatinised Starch; Magnesium Stearate; Stearic Acid; Purified Water; Macrolgol 400; Hypromellose",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.3",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.3",
+          "title": "劑型",
+          "title_html": "劑型",
+          "path": [
+            "性狀",
+            "劑型"
+          ],
+          "content_text": "膜衣錠",
+          "content_html": "<p style=\"margin-left:18.0pt;\">膜衣錠</p>",
+          "search_text": "1.3\n劑型\n膜衣錠",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.4",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.4",
+          "title": "藥品外觀",
+          "title_html": "藥品外觀",
+          "path": [
+            "性狀",
+            "藥品外觀"
+          ],
+          "content_text": "淺黃色圓凸形錠劑，單面有刻痕，且有MI 5標記",
+          "content_html": "<p style=\"margin-left:36.0pt;\">淺黃色圓凸形錠劑，單面有刻痕，且有MI 5標記</p>",
+          "search_text": "1.4\n藥品外觀\n淺黃色圓凸形錠劑，單面有刻痕，且有MI 5標記",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "2",
+          "parent_id": null,
+          "level": 1,
+          "number": "2",
+          "title": "適應症",
+          "title_html": "適應症",
+          "path": [
+            "適應症"
+          ],
+          "content_text": "腎臟移植手術防止排斥作用的輔助療法、全身性紅斑狼瘡、重度風濕性關節炎、急慢性白血病。 說明： IMURAN可單獨作為抗代謝性免疫抑制劑，但常與其他物質（通常是corticosteroids）合用以影響免疫反應。使用數星期或數個月後出現顯著療效，由於伴有類固醇需求減少現象，因此可減少高劑量及長期使用corticosteroids所造成的毒性。 IMURAN與類固醇及/或其他免疫抑制劑合用可增進器官移植者的存活，例如腎臟、心臟及肝臟移植，並減少腎臟移植接受者對類固醇的需求。 單獨使用IMURAN或平常與類固醇及/或其他藥物併用，臨床上出現許多優點（包括降低或停止類固醇的劑量）。對於罹患下列症狀的病人：重度風濕性關節炎；全身性紅斑狼瘡；皮肌炎及多肌炎；自動免疫慢性活動性肝炎；尋常天疱瘡；多重動脈性結節；自動免疫溶血性貧血；慢性不反應期自發性的血小板減少性紫斑。",
+          "content_html": "<p style=\"margin-left:18.0pt;\">腎臟移植手術防止排斥作用的輔助療法、全身性紅斑狼瘡、重度風濕性關節炎、急慢性白血病。</p><p style=\"margin-left:18.0pt;\"><strong>說明：</strong></p><p style=\"margin-left:17.85pt;\">IMURAN可單獨作為抗代謝性免疫抑制劑，但常與其他物質（通常是corticosteroids）合用以影響免疫反應。使用數星期或數個月後出現顯著療效，由於伴有類固醇需求減少現象，因此可減少高劑量及長期使用corticosteroids所造成的毒性。</p><p style=\"margin-left:17.85pt;\">IMURAN與類固醇及/或其他免疫抑制劑合用可增進器官移植者的存活，例如腎臟、心臟及肝臟移植，並減少腎臟移植接受者對類固醇的需求。</p><p style=\"margin-left:17.85pt;\">單獨使用IMURAN或平常與類固醇及/或其他藥物併用，臨床上出現許多優點（包括降低或停止類固醇的劑量）。對於罹患下列症狀的病人：重度風濕性關節炎；全身性紅斑狼瘡；皮肌炎及多肌炎；自動免疫慢性活動性肝炎；尋常天疱瘡；多重動脈性結節；自動免疫溶血性貧血；慢性不反應期自發性的血小板減少性紫斑。</p><p style=\"margin-left:17.85pt;\">&nbsp;</p>",
+          "search_text": "2\n適應症\n腎臟移植手術防止排斥作用的輔助療法、全身性紅斑狼瘡、重度風濕性關節炎、急慢性白血病。 說明： IMURAN可單獨作為抗代謝性免疫抑制劑，但常與其他物質（通常是corticosteroids）合用以影響免疫反應。使用數星期或數個月後出現顯著療效，由於伴有類固醇需求減少現象，因此可減少高劑量及長期使用corticosteroids所造成的毒性。 IMURAN與類固醇及/或其他免疫抑制劑合用可增進器官移植者的存活，例如腎臟、心臟及肝臟移植，並減少腎臟移植接受者對類固醇的需求。 單獨使用IMURAN或平常與類固醇及/或其他藥物併用，臨床上出現許多優點（包括降低或停止類固醇的劑量）。對於罹患下列症狀的病人：重度風濕性關節炎；全身性紅斑狼瘡；皮肌炎及多肌炎；自動免疫慢性活動性肝炎；尋常天疱瘡；多重動脈性結節；自動免疫溶血性貧血；慢性不反應期自發性的血小板減少性紫斑。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3",
+          "parent_id": null,
+          "level": 1,
+          "number": "3",
+          "title": "用法及用量",
+          "title_html": "用法及用量",
+          "path": [
+            "用法及用量"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3\n用法及用量",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.1",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.1",
+          "title": "用法用量",
+          "title_html": "用法用量",
+          "path": [
+            "用法及用量",
+            "用法用量"
+          ],
+          "content_text": "本藥須由醫師處方使用。 在口服途徑無法投藥時再以IMURAN注射劑取代，一旦可口服時，應立即改用口服錠劑。注射劑僅經由靜脈注射投予。 查詢專業醫學文獻以作為特殊情況下臨床經驗的指南。 成人 器官移植 根據所採用的免疫抑制療法，口服的初始劑量通常可達5 mg/kg體重/日。 維持劑量範圍在1-4 mg/kg體重/日之間，並依據臨床需要和血液耐受性作調整。 臨床證據顯示，避免移植排斥的危險，應無限期使用IMURAN來治療，縱使只須低劑量。 其他適應症 一般而言，起始劑量範圍為1-3 mg/kg體重/日，並依據臨床反應（可能需要數週或數月）及血液耐受性，在此劑量範圍內作適度調 整。當出現明顯治療反應，應考慮將維持劑量降至能維持此反應的最低劑量。若病人的狀況在三個月內沒有改善，應考慮停用 IMURAN。所需的維持劑量可能從低於1 mg/kg體重/日到3 mg/kg體重/日，視臨床治療症狀和病人個體反應（包括血液的耐受性）斟 酌之。",
+          "content_html": "<p style=\"margin-left:18.0pt;\"><strong>本藥須由醫師處方使用。</strong></p><p>在口服途徑無法投藥時再以IMURAN注射劑取代，一旦可口服時，應立即改用口服錠劑。注射劑僅經由靜脈注射投予。</p><p>查詢專業醫學文獻以作為特殊情況下臨床經驗的指南。</p><p><strong>成人</strong></p><p><strong>器官移植</strong></p><p>根據所採用的免疫抑制療法，口服的初始劑量通常可達5 mg/kg體重/日。</p><p>維持劑量範圍在1-4 mg/kg體重/日之間，並依據臨床需要和血液耐受性作調整。</p><p>臨床證據顯示，避免移植排斥的危險，應無限期使用IMURAN來治療，縱使只須低劑量。</p><p><strong>其他適應症</strong></p><p>一般而言，起始劑量範圍為1-3 mg/kg體重/日，並依據臨床反應（可能需要數週或數月）及血液耐受性，在此劑量範圍內作適度調</p><p>整。當出現明顯治療反應，應考慮將維持劑量降至能維持此反應的最低劑量。若病人的狀況在三個月內沒有改善，應考慮停用</p><p>IMURAN。所需的維持劑量可能從低於1 mg/kg體重/日到3 mg/kg體重/日，視臨床治療症狀和病人個體反應（包括血液的耐受性）斟</p><p>酌之。</p>",
+          "search_text": "3.1\n用法用量\n本藥須由醫師處方使用。 在口服途徑無法投藥時再以IMURAN注射劑取代，一旦可口服時，應立即改用口服錠劑。注射劑僅經由靜脈注射投予。 查詢專業醫學文獻以作為特殊情況下臨床經驗的指南。 成人 器官移植 根據所採用的免疫抑制療法，口服的初始劑量通常可達5 mg/kg體重/日。 維持劑量範圍在1-4 mg/kg體重/日之間，並依據臨床需要和血液耐受性作調整。 臨床證據顯示，避免移植排斥的危險，應無限期使用IMURAN來治療，縱使只須低劑量。 其他適應症 一般而言，起始劑量範圍為1-3 mg/kg體重/日，並依據臨床反應（可能需要數週或數月）及血液耐受性，在此劑量範圍內作適度調 整。當出現明顯治療反應，應考慮將維持劑量降至能維持此反應的最低劑量。若病人的狀況在三個月內沒有改善，應考慮停用 IMURAN。所需的維持劑量可能從低於1 mg/kg體重/日到3 mg/kg體重/日，視臨床治療症狀和病人個體反應（包括血液的耐受性）斟 酌之。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.2",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.2",
+          "title": "調製方式",
+          "title_html": "調製方式",
+          "path": [
+            "用法及用量",
+            "調製方式"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.2\n調製方式",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.3",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.3",
+          "title": "特殊族群用法用量",
+          "title_html": "特殊族群用法用量",
+          "path": [
+            "用法及用量",
+            "特殊族群用法用量"
+          ],
+          "content_text": "老年人 僅有有限的IMURAN使用於老年病人的經驗。雖然現有資料並未顯示接受IMURAN治療的老年病人副作用發生率會較其他病人高，仍建議應以劑量範圍的下限值給藥（參見3.1 用法用量-成人）。 特別應注意監測血液反應，並將維持劑量降至維持臨床反應所需的最低劑量。",
+          "content_html": "<p style=\"margin-left:18.0pt;\"><strong>老年人</strong></p><p style=\"margin-left:18.0pt;\">僅有有限的IMURAN使用於老年病人的經驗。雖然現有資料並未顯示接受IMURAN治療的老年病人副作用發生率會較其他病人高，仍建議應以劑量範圍的下限值給藥<i>（參見3.1&nbsp;用法用量-成人）</i>。</p><p style=\"margin-left:18.0pt;\">特別應注意監測血液反應，並將維持劑量降至維持臨床反應所需的最低劑量。</p>",
+          "search_text": "3.3\n特殊族群用法用量\n老年人 僅有有限的IMURAN使用於老年病人的經驗。雖然現有資料並未顯示接受IMURAN治療的老年病人副作用發生率會較其他病人高，仍建議應以劑量範圍的下限值給藥（參見3.1 用法用量-成人）。 特別應注意監測血液反應，並將維持劑量降至維持臨床反應所需的最低劑量。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "4",
+          "parent_id": null,
+          "level": 1,
+          "number": "4",
+          "title": "禁忌",
+          "title_html": "禁忌",
+          "path": [
+            "禁忌"
+          ],
+          "content_text": "IMURAN不可用於已知對azathioprine或製劑中任何其他成分過敏的病人。醫師應警覺到對6-mercaptopurine過敏者可能會對IMURAN過敏。正在使用azathioprine或mercaptopurine的病人禁用febuxostat。",
+          "content_html": "<p style=\"margin-left:18.0pt;\">IMURAN不可用於已知對azathioprine或製劑中任何其他成分過敏的病人。醫師應警覺到對6-mercaptopurine過敏者可能會對IMURAN過敏。正在使用azathioprine或mercaptopurine的病人禁用febuxostat。</p>",
+          "search_text": "4\n禁忌\nIMURAN不可用於已知對azathioprine或製劑中任何其他成分過敏的病人。醫師應警覺到對6-mercaptopurine過敏者可能會對IMURAN過敏。正在使用azathioprine或mercaptopurine的病人禁用febuxostat。",
+          "images": [],
+          "style": {
+            "border": true,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5",
+          "parent_id": null,
+          "level": 1,
+          "number": "5",
+          "title": "警語及注意事項",
+          "title_html": "警語及注意事項",
+          "path": [
+            "警語及注意事項"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "5\n警語及注意事項",
+          "images": [],
+          "style": {
+            "border": true,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.1",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.1",
+          "title": "警語/注意事項",
+          "title_html": "警語/注意事項",
+          "path": [
+            "警語及注意事項",
+            "警語/注意事項"
+          ],
+          "content_text": "活疫苗產生的免疫作用，可能會造成免疫功能低下的宿主發生感染，因此不建議接種活疫苗（參見7. 交互作用）。 Ribavirin 可能會降低 IMURAN 的藥效，並增加 IMURAN 的毒性，不建議同時使用 ribavirin 與 IMURAN（參見7. 交互作用）。 監測 使用IMURAN有潛在的危險性，只有病人於接受治療期間能隨時監測到毒性反應，才可使用IMURAN。 應特別注意監測血液反應，並調降維持劑量以達到臨床反應所需之最低的劑量。 使用IMURAN的最初8個星期中，建議最少每星期做一次全血細胞計數（包含血小板）。高劑量下或有嚴重腎臟/肝臟機能不全時更應密切進行測量。後可視情況逐漸減少測量頻率。建議每個月做一次全血細胞計數或者至少間隔不要超過三個月。 血球計數一出現異常下降的徵兆，便應立即中斷治療，因白血球與血小板在治療中斷後，仍可能會持續減少。 應告知接受IMURAN治療之病人，在有任何感染現象、無預期瘀傷或出血、骨髓抑制情形出現時應立即告訴醫生。若能及早停用 IMURAN，骨髓抑制便可逆轉。 IMURAN 具有肝毒性，治療期間應定期監測肝功能，若病人使用其他具有肝毒性的藥物或患有肝臟疾病，建議提高監測的頻率。應指示病人一旦出現黃疸的症狀，應立即停用 IMURAN。 孕期膽汁淤積偶爾會與azathioprine治療有關（見第6.1節）。若在妊娠第二期出現搔癢及孕婦的總血清膽酸濃度升高，應考慮監測6-methyl mercaptopurine（6-MMP），以便及早診斷並減少對胎兒的影響。如果出現孕期膽汁淤積，應根據本品的風險-收益比進行個案評估（可能需要停藥或減少劑量）。 黃嘌呤氧化酶抑制劑 當allopurinol或oxipurinol或thiopurinol與IMURAN併用時，IMURAN劑量應減至原劑量的四分之一。 Febuxostat為黃嘌呤氧化酶(xanthine oxidase, XO)抑制劑，其對黃嘌呤氧化酶的抑制作用可能顯著增加azathioprine或mercaptopurine的血中濃度而導致嚴重毒性，因此febuxostat和azathioprine/mercaptopurine不應同時併用。依據大鼠的藥物動力學模型與模擬數據顯示，口服併用febuxostat和azathioprine/mercaptopurine可能導致預期群體藥品清除率(predicted population clearance)降低約80%，這相當於azathioprine/mercaptopurine在人體增加約500%的曲線下面積(area under the curve, AUC)[詳見7.交互作用段落]。 神經肌肉阻斷劑 當IMURAN與神經肌肉阻斷劑（例如tubocurarine或succinylcholine）併用時，應特別謹慎（參見7. 交互作用）。IMURAN也可能會增強去極化藥物（例如succinlycholine）及減少非去極化藥物（例如tubocurarine）的神經肌肉阻斷作用（參見7. 交互作用）。應教育病人在手術前要告知麻醉醫師正在接受IMURAN治療。 使用嘌呤類似物（如azathioprine和mercaptopurine）可能會干擾菸鹼酸途徑，潛在導致菸酸缺乏症/糙皮病。使用azathioprine的病例報告較少，特別是在發炎性腸道疾病（克隆病、潰瘍性結腸炎）病人中。對於出現局部色素性皮疹（皮膚炎）、腸胃炎（腹瀉）及廣泛神經缺陷（包括認知下降/癡呆）的病人，應考慮診斷糙皮病。如果啟動適當的醫療護理，並進行菸鹼酸/菸鹼醯胺（維生素B3）補充，則可能不需要減少或停止azathioprine的治療。然而，仍需根據具體情況進行仔細的風險與收益評估。",
+          "content_html": "<p style=\"margin-left:18.0pt;\">活疫苗產生的免疫作用，可能會造成免疫功能低下的宿主發生感染，因此不建議接種活疫苗<i>（參見7.&nbsp;交互作用）</i>。</p><p style=\"margin-left:18.0pt;\">Ribavirin&nbsp;可能會降低 IMURAN&nbsp;的藥效，並增加 IMURAN&nbsp;的毒性，不建議同時使用 ribavirin&nbsp;與 IMURAN<i>（參見7.&nbsp;交互作用）</i>。</p><p style=\"margin-left:18.0pt;\"><strong>監測</strong></p><p style=\"margin-left:18.0pt;\">使用IMURAN有潛在的危險性，只有病人於接受治療期間能隨時監測到毒性反應，才可使用IMURAN。</p><p style=\"margin-left:18.0pt;\">應特別注意監測血液反應，並調降維持劑量以達到臨床反應所需之最低的劑量。&nbsp;</p><p style=\"margin-left:18.0pt;\">使用IMURAN的最初8個星期中，建議最少每星期做一次全血細胞計數（包含血小板）。高劑量下或有嚴重腎臟/肝臟機能不全時更應密切進行測量。後可視情況逐漸減少測量頻率。建議每個月做一次全血細胞計數或者至少間隔不要超過三個月。</p><p style=\"margin-left:18.0pt;\">血球計數一出現異常下降的徵兆，便應立即中斷治療，因白血球與血小板在治療中斷後，仍可能會持續減少。</p><p style=\"margin-left:18.0pt;\">應告知接受IMURAN治療之病人，在有任何感染現象、無預期瘀傷或出血、骨髓抑制情形出現時應立即告訴醫生。若能及早停用 IMURAN，骨髓抑制便可逆轉。</p><p style=\"margin-left:18.0pt;\">IMURAN&nbsp;具有肝毒性，治療期間應定期監測肝功能，若病人使用其他具有肝毒性的藥物或患有肝臟疾病，建議提高監測的頻率。應指示病人一旦出現黃疸的症狀，應立即停用 IMURAN。</p><p style=\"margin-left:18.0pt;\">孕期膽汁淤積偶爾會與azathioprine治療有關（見第6.1節）。若在妊娠第二期出現搔癢及孕婦的總血清膽酸濃度升高，應考慮監測6-methyl mercaptopurine（6-MMP），以便及早診斷並減少對胎兒的影響。如果出現孕期膽汁淤積，應根據本品的風險-收益比進行個案評估（可能需要停藥或減少劑量）。</p><p style=\"margin-left:18.0pt;\"><strong>黃嘌呤氧化酶抑制劑</strong>&nbsp;當allopurinol或oxipurinol或thiopurinol與IMURAN併用時，IMURAN劑量應減至原劑量的四分之一。</p><p style=\"margin-left:18.0pt;\">Febuxostat為黃嘌呤氧化酶(xanthine oxidase, XO)抑制劑，其對黃嘌呤氧化酶的抑制作用可能顯著增加azathioprine或mercaptopurine的血中濃度而導致嚴重毒性，因此febuxostat和azathioprine/mercaptopurine不應同時併用。依據大鼠的藥物動力學模型與模擬數據顯示，口服併用febuxostat和azathioprine/mercaptopurine可能導致預期群體藥品清除率(predicted population clearance)降低約80%，這相當於azathioprine/mercaptopurine在人體增加約500%的曲線下面積(area under the curve, AUC)[詳見7.交互作用段落]。</p><p style=\"margin-left:18.0pt;\"><strong>神經肌肉阻斷劑</strong></p><p style=\"margin-left:18.0pt;\">當IMURAN與神經肌肉阻斷劑（例如tubocurarine或succinylcholine）併用時，應特別謹慎<i>（參見7.&nbsp;交互作用）</i>。IMURAN也可能會增強去極化藥物（例如succinlycholine）及減少非去極化藥物（例如tubocurarine）的神經肌肉阻斷作用<i>（參見7.&nbsp;交互作用）</i>。應教育病人在手術前要告知麻醉醫師正在接受IMURAN治療。</p><p style=\"margin-left:18.0pt;\">使用嘌呤類似物（如azathioprine和mercaptopurine）可能會干擾菸鹼酸途徑，潛在導致菸酸缺乏症/糙皮病。使用azathioprine的病例報告較少，特別是在發炎性腸道疾病（克隆病、潰瘍性結腸炎）病人中。對於出現局部色素性皮疹（皮膚炎）、腸胃炎（腹瀉）及廣泛神經缺陷（包括認知下降/癡呆）的病人，應考慮診斷糙皮病。如果啟動適當的醫療護理，並進行菸鹼酸/菸鹼醯胺（維生素B3）補充，則可能不需要減少或停止azathioprine的治療。然而，仍需根據具體情況進行仔細的風險與收益評估。</p>",
+          "search_text": "5.1\n警語/注意事項\n活疫苗產生的免疫作用，可能會造成免疫功能低下的宿主發生感染，因此不建議接種活疫苗（參見7. 交互作用）。 Ribavirin 可能會降低 IMURAN 的藥效，並增加 IMURAN 的毒性，不建議同時使用 ribavirin 與 IMURAN（參見7. 交互作用）。 監測 使用IMURAN有潛在的危險性，只有病人於接受治療期間能隨時監測到毒性反應，才可使用IMURAN。 應特別注意監測血液反應，並調降維持劑量以達到臨床反應所需之最低的劑量。 使用IMURAN的最初8個星期中，建議最少每星期做一次全血細胞計數（包含血小板）。高劑量下或有嚴重腎臟/肝臟機能不全時更應密切進行測量。後可視情況逐漸減少測量頻率。建議每個月做一次全血細胞計數或者至少間隔不要超過三個月。 血球計數一出現異常下降的徵兆，便應立即中斷治療，因白血球與血小板在治療中斷後，仍可能會持續減少。 應告知接受IMURAN治療之病人，在有任何感染現象、無預期瘀傷或出血、骨髓抑制情形出現時應立即告訴醫生。若能及早停用 IMURAN，骨髓抑制便可逆轉。 IMURAN 具有肝毒性，治療期間應定期監測肝功能，若病人使用其他具有肝毒性的藥物或患有肝臟疾病，建議提高監測的頻率。應指示病人一旦出現黃疸的症狀，應立即停用 IMURAN。 孕期膽汁淤積偶爾會與azathioprine治療有關（見第6.1節）。若在妊娠第二期出現搔癢及孕婦的總血清膽酸濃度升高，應考慮監測6-methyl mercaptopurine（6-MMP），以便及早診斷並減少對胎兒的影響。如果出現孕期膽汁淤積，應根據本品的風險-收益比進行個案評估（可能需要停藥或減少劑量）。 黃嘌呤氧化酶抑制劑 當allopurinol或oxipurinol或thiopurinol與IMURAN併用時，IMURAN劑量應減至原劑量的四分之一。 Febuxostat為黃嘌呤氧化酶(xanthine oxidase, XO)抑制劑，其對黃嘌呤氧化酶的抑制作用可能顯著增加azathioprine或mercaptopurine的血中濃度而導致嚴重毒性，因此febuxostat和azathioprine/mercaptopurine不應同時併用。依據大鼠的藥物動力學模型與模擬數據顯示，口服併用febuxostat和azathioprine/mercaptopurine可能導致預期群體藥品清除率(predicted population clearance)降低約80%，這相當於azathioprine/mercaptopurine在人體增加約500%的曲線下面積(area under the curve, AUC)[詳見7.交互作用段落]。 神經肌肉阻斷劑 當IMURAN與神經肌肉阻斷劑（例如tubocurarine或succinylcholine）併用時，應特別謹慎（參見7. 交互作用）。IMURAN也可能會增強去極化藥物（例如succinlycholine）及減少非去極化藥物（例如tubocurarine）的神經肌肉阻斷作用（參見7. 交互作用）。應教育病人在手術前要告知麻醉醫師正在接受IMURAN治療。 使用嘌呤類似物（如azathioprine和mercaptopurine）可能會干擾菸鹼酸途徑，潛在導致菸酸缺乏症/糙皮病。使用azathioprine的病例報告較少，特別是在發炎性腸道疾病（克隆病、潰瘍性結腸炎）病人中。對於出現局部色素性皮疹（皮膚炎）、腸胃炎（腹瀉）及廣泛神經缺陷（包括認知下降/癡呆）的病人，應考慮診斷糙皮病。如果啟動適當的醫療護理，並進行菸鹼酸/菸鹼醯胺（維生素B3）補充，則可能不需要減少或停止azathioprine的治療。然而，仍需根據具體情況進行仔細的風險與收益評估。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.2",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.2",
+          "title": "藥物濫用及依賴性",
+          "title_html": "藥物濫用及依賴性",
+          "path": [
+            "警語及注意事項",
+            "藥物濫用及依賴性"
+          ],
+          "content_text": "目前尚無資訊。",
+          "content_html": "<p style=\"margin-left:18.0pt;\">目前尚無資訊。</p>",
+          "search_text": "5.2\n藥物濫用及依賴性\n目前尚無資訊。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.3",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.3",
+          "title": "操作機械能力",
+          "title_html": "操作機械能力",
+          "path": [
+            "警語及注意事項",
+            "操作機械能力"
+          ],
+          "content_text": "並無IMURAN對駕駛或操作機器能力影響的資料。從本藥的藥理作用無法推測會對這些行為有不良影響。",
+          "content_html": "<p style=\"margin-left:18.0pt;\">並無IMURAN對駕駛或操作機器能力影響的資料。從本藥的藥理作用無法推測會對這些行為有不良影響。</p>",
+          "search_text": "5.3\n操作機械能力\n並無IMURAN對駕駛或操作機器能力影響的資料。從本藥的藥理作用無法推測會對這些行為有不良影響。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.4",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.4",
+          "title": "實驗室檢測",
+          "title_html": "實驗室檢測",
+          "path": [
+            "警語及注意事項",
+            "實驗室檢測"
+          ],
+          "content_text": "目前尚無資訊。",
+          "content_html": "<p style=\"margin-left:18.0pt;\">目前尚無資訊。</p>",
+          "search_text": "5.4\n實驗室檢測\n目前尚無資訊。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.5",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.5",
+          "title": "其他注意事項",
+          "title_html": "其他注意事項",
+          "path": [
+            "警語及注意事項",
+            "其他注意事項"
+          ],
+          "content_text": "過敏 疑似曾經對6-mercaptopurine發生過敏反應的病人，不建議使用其前驅藥IMURAN，反之亦然，除非病人經過敏試驗確認僅對其中一種藥品過敏。 突變性 使用IMURAN治療對於男性及女性病人已證實會引起染色體異常。從這些異常的發展卻難於評估IMURAN所扮演的角色。 染色體異常隨時間而消失，已從使用IMURAN治療病人的後代子孫的淋巴球中被證實。除了極少數的例子外，在那些病人的後代子孫並無明顯的身體異常現象被觀察到。 使用IMURAN治療各類疾病的病人，IMURAN及長波的紫外光（UV）已顯示有協同的染色體斷裂（clastogenic）作用 對生育力的影響 IMURAN對人類生育力的特殊影響性尚未知，然而接受治療後，男性/女性成功生育的案例報告皆有。數個研究報告顯示，低劑量的IMURAN對男性生育力無影響。 腎臟移植合併IMURAN治療，不僅緩解慢性腎功能不全，同時也改善男性及女性移植接受者的生育力。 致癌性（參見8. 副作用/不良反應） 接受免疫抑制療法（包括IMURAN）的病人會有較高的風險發生淋巴性增生性疾病及其他惡性腫瘤，特別是皮膚癌（黑色素瘤及非黑色素瘤）、肉瘤（卡波西氏及非卡波西氏）及原位子宮頸癌。此風險的升高似乎與免疫抑制劑使用的強度及時間有關。有報告指出停止使用免疫抑制劑可能會使淋巴性增生性疾病部分回復。 治療療程包含多樣免疫抑制劑（包含thiopurines）時，應謹慎使用，因為可能發生淋巴性增生性疾病，有致死案例報告。同時多個免疫抑制劑合併使用時，會使人類皰疹病毒第四型（Epstein-Barr virus, EBV）相關的淋巴性增生性疾病風險升高。 當IMURAN單獨使用或是與抗腫瘤壞死因子（anti-TNF）製劑併用或是與其他免疫抑制劑併用，曾通報罹患肝脾 T 細胞淋巴癌。雖然大部分的案例是發生在發炎性腸道疾病病人族群，但也曾在其它的病人族群發生。 接受多個免疫抑制劑的病人可能會有過度免疫抑制的風險，因此治療應維持在最低有效劑量。有較高皮膚癌風險的病人應限制其暴露在陽光或紫外線燈光下，且應穿著保護性衣著並使用高防護係數的遮光劑。",
+          "content_html": "<p style=\"margin-left:18.0pt;\"><strong>過敏</strong></p><p style=\"margin-left:18.0pt;\">疑似曾經對6-mercaptopurine發生過敏反應的病人，不建議使用其前驅藥IMURAN，反之亦然，除非病人經過敏試驗確認僅對其中一種藥品過敏。</p><p style=\"margin-left:18.0pt;\"><strong>突變性</strong></p><p style=\"margin-left:18.0pt;\">使用IMURAN治療對於男性及女性病人已證實會引起染色體異常。從這些異常的發展卻難於評估IMURAN所扮演的角色。</p><p style=\"margin-left:18.0pt;\">染色體異常隨時間而消失，已從使用IMURAN治療病人的後代子孫的淋巴球中被證實。除了極少數的例子外，在那些病人的後代子孫並無明顯的身體異常現象被觀察到。</p><p style=\"margin-left:18.0pt;\">使用IMURAN治療各類疾病的病人，IMURAN及長波的紫外光（UV）已顯示有協同的染色體斷裂（clastogenic）作用</p><p style=\"margin-left:18.0pt;\"><strong>對生育力的影響</strong></p><p style=\"margin-left:18.0pt;\">IMURAN對人類生育力的特殊影響性尚未知，然而接受治療後，男性/女性成功生育的案例報告皆有。數個研究報告顯示，低劑量的IMURAN對男性生育力無影響。</p><p style=\"margin-left:18.0pt;\">腎臟移植合併IMURAN治療，不僅緩解慢性腎功能不全，同時也改善男性及女性移植接受者的生育力。</p><p style=\"margin-left:18.0pt;\"><strong>致癌性</strong><i>（參見8.&nbsp;副作用/不良反應）</i><strong>&nbsp;</strong></p><p style=\"margin-left:18.0pt;\">接受免疫抑制療法（包括IMURAN）的病人會有較高的風險發生淋巴性增生性疾病及其他惡性腫瘤，特別是皮膚癌（黑色素瘤及非黑色素瘤）、肉瘤（卡波西氏及非卡波西氏）及原位子宮頸癌。此風險的升高似乎與免疫抑制劑使用的強度及時間有關。有報告指出停止使用免疫抑制劑可能會使淋巴性增生性疾病部分回復。</p><p style=\"margin-left:18.0pt;\">治療療程包含多樣免疫抑制劑（包含thiopurines）時，應謹慎使用，因為可能發生淋巴性增生性疾病，有致死案例報告。同時多個免疫抑制劑合併使用時，會使人類皰疹病毒第四型（Epstein-Barr virus, EBV）相關的淋巴性增生性疾病風險升高。</p><p style=\"margin-left:18.0pt;\">當IMURAN單獨使用或是與抗腫瘤壞死因子（anti-TNF）製劑併用或是與其他免疫抑制劑併用，曾通報罹患肝脾 T&nbsp;細胞淋巴癌。雖然大部分的案例是發生在發炎性腸道疾病病人族群，但也曾在其它的病人族群發生。</p><p style=\"margin-left:18.0pt;\">接受多個免疫抑制劑的病人可能會有過度免疫抑制的風險，因此治療應維持在最低有效劑量。有較高皮膚癌風險的病人應限制其暴露在陽光或紫外線燈光下，且應穿著保護性衣著並使用高防護係數的遮光劑。</p><p>&nbsp;</p>",
+          "search_text": "5.5\n其他注意事項\n過敏 疑似曾經對6-mercaptopurine發生過敏反應的病人，不建議使用其前驅藥IMURAN，反之亦然，除非病人經過敏試驗確認僅對其中一種藥品過敏。 突變性 使用IMURAN治療對於男性及女性病人已證實會引起染色體異常。從這些異常的發展卻難於評估IMURAN所扮演的角色。 染色體異常隨時間而消失，已從使用IMURAN治療病人的後代子孫的淋巴球中被證實。除了極少數的例子外，在那些病人的後代子孫並無明顯的身體異常現象被觀察到。 使用IMURAN治療各類疾病的病人，IMURAN及長波的紫外光（UV）已顯示有協同的染色體斷裂（clastogenic）作用 對生育力的影響 IMURAN對人類生育力的特殊影響性尚未知，然而接受治療後，男性/女性成功生育的案例報告皆有。數個研究報告顯示，低劑量的IMURAN對男性生育力無影響。 腎臟移植合併IMURAN治療，不僅緩解慢性腎功能不全，同時也改善男性及女性移植接受者的生育力。 致癌性（參見8. 副作用/不良反應） 接受免疫抑制療法（包括IMURAN）的病人會有較高的風險發生淋巴性增生性疾病及其他惡性腫瘤，特別是皮膚癌（黑色素瘤及非黑色素瘤）、肉瘤（卡波西氏及非卡波西氏）及原位子宮頸癌。此風險的升高似乎與免疫抑制劑使用的強度及時間有關。有報告指出停止使用免疫抑制劑可能會使淋巴性增生性疾病部分回復。 治療療程包含多樣免疫抑制劑（包含thiopurines）時，應謹慎使用，因為可能發生淋巴性增生性疾病，有致死案例報告。同時多個免疫抑制劑合併使用時，會使人類皰疹病毒第四型（Epstein-Barr virus, EBV）相關的淋巴性增生性疾病風險升高。 當IMURAN單獨使用或是與抗腫瘤壞死因子（anti-TNF）製劑併用或是與其他免疫抑制劑併用，曾通報罹患肝脾 T 細胞淋巴癌。雖然大部分的案例是發生在發炎性腸道疾病病人族群，但也曾在其它的病人族群發生。 接受多個免疫抑制劑的病人可能會有過度免疫抑制的風險，因此治療應維持在最低有效劑量。有較高皮膚癌風險的病人應限制其暴露在陽光或紫外線燈光下，且應穿著保護性衣著並使用高防護係數的遮光劑。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6",
+          "parent_id": null,
+          "level": 1,
+          "number": "6",
+          "title": "特殊族群注意事項",
+          "title_html": "特殊族群注意事項",
+          "path": [
+            "特殊族群注意事項"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "6\n特殊族群注意事項",
+          "images": [],
+          "style": {
+            "border": true,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.1",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.1",
+          "title": "懷孕",
+          "title_html": "懷孕",
+          "path": [
+            "特殊族群注意事項",
+            "懷孕"
+          ],
+          "content_text": "曾發生母體內的IMURAN及其代謝物，大量穿過胎盤與羊膜轉移至胎兒。 IMURAN不可在未經謹慎的風險利益評估之前，給予懷孕或是即將懷孕的病人。 IMURAN在男性的致畸性仍不確定。如同所有的細胞毒性化學療法，若有一方正接受IMURAN治療，應採取充分的避孕措施。 曾有母體接觸IMURAN後，胎兒在子宮內生長遲緩、早產及出生體重降低的報告，尤其是併用皮質類固醇時。亦有母親或父親接觸後自然流產的報告。 已有報告母親懷孕時期服用IMURAN，部份新生兒出現白血球減少，及/或血小板減少症。因此懷孕期間需額外小心監測血液。 孕期膽汁淤積偶爾會與azathioprine治療有關。及早診斷並停止使用azathioprine可能有助於減少對胎兒的影響。然而，如果確認存在孕期膽汁淤積，則應仔細評估對母親的好處和對胎兒的影響（見第5.1監測）",
+          "content_html": "<p style=\"margin-left:18.0pt;\">曾發生母體內的IMURAN及其代謝物，大量穿過胎盤與羊膜轉移至胎兒。&nbsp;</p><p style=\"margin-left:18.0pt;\">IMURAN不可在未經謹慎的風險利益評估之前，給予懷孕或是即將懷孕的病人。&nbsp;</p><p style=\"margin-left:18.0pt;\">IMURAN在男性的致畸性仍不確定。如同所有的細胞毒性化學療法，若有一方正接受IMURAN治療，應採取充分的避孕措施。&nbsp;</p><p style=\"margin-left:18.0pt;\">曾有母體接觸IMURAN後，胎兒在子宮內生長遲緩、早產及出生體重降低的報告，尤其是併用皮質類固醇時。亦有母親或父親接觸後自然流產的報告。&nbsp;</p><p style=\"margin-left:18.0pt;\">已有報告母親懷孕時期服用IMURAN，部份新生兒出現白血球減少，及/或血小板減少症。因此懷孕期間需額外小心監測血液。</p><p style=\"margin-left:18.0pt;\">孕期膽汁淤積偶爾會與azathioprine治療有關。及早診斷並停止使用azathioprine可能有助於減少對胎兒的影響。然而，如果確認存在孕期膽汁淤積，則應仔細評估對母親的好處和對胎兒的影響（見第5.1監測）</p>",
+          "search_text": "6.1\n懷孕\n曾發生母體內的IMURAN及其代謝物，大量穿過胎盤與羊膜轉移至胎兒。 IMURAN不可在未經謹慎的風險利益評估之前，給予懷孕或是即將懷孕的病人。 IMURAN在男性的致畸性仍不確定。如同所有的細胞毒性化學療法，若有一方正接受IMURAN治療，應採取充分的避孕措施。 曾有母體接觸IMURAN後，胎兒在子宮內生長遲緩、早產及出生體重降低的報告，尤其是併用皮質類固醇時。亦有母親或父親接觸後自然流產的報告。 已有報告母親懷孕時期服用IMURAN，部份新生兒出現白血球減少，及/或血小板減少症。因此懷孕期間需額外小心監測血液。 孕期膽汁淤積偶爾會與azathioprine治療有關。及早診斷並停止使用azathioprine可能有助於減少對胎兒的影響。然而，如果確認存在孕期膽汁淤積，則應仔細評估對母親的好處和對胎兒的影響（見第5.1監測）",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.2",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.2",
+          "title": "哺乳",
+          "title_html": "哺乳",
+          "path": [
+            "特殊族群注意事項",
+            "哺乳"
+          ],
+          "content_text": "6-Mercaptopurine已經被確認出現在接受IMURAN治療母親之初乳及乳汁中。使用IMURAN的婦女不應授乳。",
+          "content_html": "<p style=\"margin-left:18.0pt;\">6-Mercaptopurine已經被確認出現在接受IMURAN治療母親之初乳及乳汁中。使用IMURAN的婦女不應授乳。</p>",
+          "search_text": "6.2\n哺乳\n6-Mercaptopurine已經被確認出現在接受IMURAN治療母親之初乳及乳汁中。使用IMURAN的婦女不應授乳。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.3",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.3",
+          "title": "有生育能力的女性與男性",
+          "title_html": "有生育能力的女性與男性",
+          "path": [
+            "特殊族群注意事項",
+            "有生育能力的女性與男性"
+          ],
+          "content_text": "IMURAN對人類生育力的特殊影響尚未知，但是接受治療後的男性和女性皆有生育成功的案例報告。數個研究報告顯示，低劑量的IMURAN對男性生育力無影響。",
+          "content_html": "<p style=\"margin-left:18.0pt;\">IMURAN對人類生育力的特殊影響尚未知，但是接受治療後的男性和女性皆有生育成功的案例報告。數個研究報告顯示，低劑量的IMURAN對男性生育力無影響。</p>",
+          "search_text": "6.3\n有生育能力的女性與男性\nIMURAN對人類生育力的特殊影響尚未知，但是接受治療後的男性和女性皆有生育成功的案例報告。數個研究報告顯示，低劑量的IMURAN對男性生育力無影響。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.4",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.4",
+          "title": "小兒",
+          "title_html": "小兒",
+          "path": [
+            "特殊族群注意事項",
+            "小兒"
+          ],
+          "content_text": "目前尚無資訊。",
+          "content_html": "<p style=\"margin-left:18.0pt;\">目前尚無資訊。</p>",
+          "search_text": "6.4\n小兒\n目前尚無資訊。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.5",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.5",
+          "title": "老年人",
+          "title_html": "老年人",
+          "path": [
+            "特殊族群注意事項",
+            "老年人"
+          ],
+          "content_text": "參見3.3 特殊族群用法用量",
+          "content_html": "<p style=\"margin-left:18.0pt;\">參見3.3&nbsp;特殊族群用法用量</p>",
+          "search_text": "6.5\n老年人\n參見3.3 特殊族群用法用量",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.6",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.6",
+          "title": "肝功能不全",
+          "title_html": "肝功能不全",
+          "path": [
+            "特殊族群注意事項",
+            "肝功能不全"
+          ],
+          "content_text": "參見6.7 腎功能不全",
+          "content_html": "<p style=\"margin-left:18.0pt;\">參見6.7&nbsp;腎功能不全</p>",
+          "search_text": "6.6\n肝功能不全\n參見6.7 腎功能不全",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.7",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.7",
+          "title": "腎功能不全",
+          "title_html": "腎功能不全",
+          "path": [
+            "特殊族群注意事項",
+            "腎功能不全"
+          ],
+          "content_text": "對於腎功能不全或肝功能不全的病人，建議謹慎投予 IMURAN，可調降這類病人的 IMURAN 劑量，並應仔細監測這類病人的血液反應（參見3.1 用法用量、11. 1藥物動力學特性）。",
+          "content_html": "<p style=\"margin-left:18.0pt;\">對於腎功能不全或肝功能不全的病人，建議謹慎投予 IMURAN，可調降這類病人的 IMURAN&nbsp;劑量，並應仔細監測這類病人的血液反應<i>（參見3.1&nbsp;用法用量、11. 1藥物動力學特性）</i>。</p>",
+          "search_text": "6.7\n腎功能不全\n對於腎功能不全或肝功能不全的病人，建議謹慎投予 IMURAN，可調降這類病人的 IMURAN 劑量，並應仔細監測這類病人的血液反應（參見3.1 用法用量、11. 1藥物動力學特性）。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.8",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.8",
+          "title": "其他族群",
+          "title_html": "其他族群",
+          "path": [
+            "特殊族群注意事項",
+            "其他族群"
+          ],
+          "content_text": "基因多型性:基因檢測無法取代定期全血球監測在臨床治療上之必要性，故在使用imuran治療期間，應密切監測血球計數與相關毒性反應 硫嘌呤甲基轉移酶 先天性缺乏硫嘌呤甲基轉移酶病人，對IMURAN的骨髓抑制作用非常的敏感，而隨著IMURAN的開始治療則易於發展為快速骨髓抑制。若同時併用會抑制TPMT 的藥物如olsalazine、mesalazine或sulphasalazine時可能會使情況惡化。且有6-mercaptopurine（azathioprine的活性代謝物）併用其他細胞毒性藥物的報告指出，降低TPMT活性與次發性血癌及脊髓發育不全可能有關（參見8. 副作用/不良反應）。部分實驗室可提供檢測TPMT活性缺乏的檢測，但這些檢驗無法確認出所有可能會有嚴重毒性的病人，因此仍必須密切監測血球計數。當與其他主要或次要毒性為骨髓抑制之藥品合併使用時，建議需減少 IMURAN 的使用劑量（參見7. 交互作用）。 NUDT15基因突變 NUDT15 基因變異導致NUDT15酶功能喪失之病人，使用azthiopurine治療可能增加嚴重甚至危及生命的骨隨抑制風險，曾有相關死亡案例。NUDT15基因變異之病人，在接受Imuran治療後，發生嚴重azthiopurine毒性（例如早期白血球減少症和禿頭）的風險會增加，因此，通常需要大幅減少劑量。在亞裔族群中，此基因突變的頻率較高，因此亞裔病人骨隨意致的風險較高。不過基因檢測檢測結果只是顯示風險的可能性高低，不能取代病人的血球計數，不管是否有做基因檢測，皆須密切監測病人之血球計數。異型合子缺乏或同型合子缺乏病人的最佳起始劑量尚未建立。 在對所有病人（包括兒童病人）開始azathiopurine治療之前，應考慮對NUDT15基因變異進行基因型和表現型檢測，以降低thiopurine相關的嚴重白血球減少症和禿頭的風險，尤其是在亞洲族群中（參見11. 藥物動力學特性）。 萊希尼亨症候群（Lesch-Nyhan syndrome） 少數證據顯示IMURAN對於hypoxanthine-guanine phosphoribosyltrans-ferase缺乏（Lesch-Nyhan症狀）的病人並無益處，因此對於這種代謝異常的病人，不應該建議使用IMURAN。 巨噬細胞活化症候群 巨噬細胞活化症候群（macrophage activation syndrome, MAS）是一個具生命危險性的疾病，可能發生於有自體免疫疾病的病人，特別是發炎性腸道疾病。接受IMURAN 治療可能會升高發生此狀況的風險。如果已發生或預期會發生巨噬細胞活化症候群，應儘早開始評估及治療，並終止IMURAN治療。醫師應留意病人是否有EBV及CMV（巨細胞病毒cytomegalovirus）感染的症狀，這些感染可能引發巨噬細胞活化症候群。 水痘帶狀皰疹病毒感染（參見8. 副作用/不良反應） 水痘帶狀皰疹病毒（VZV; 水痘及帶狀皰疹）感染在免疫抑制劑治療期間可能會變很嚴重。對於下列敘述尤其應特別小心： 在給予免疫抑制劑之前，醫師應確認病人是否有VZV病史。血清學的檢驗也許可幫助確認是否曾接觸過。未曾接觸過的病人應避免和有水痘或帶狀皰疹的人接觸。若曾接觸過VZV，應特別小心避免水痘或帶狀皰疹的產生，也可考慮以水痘帶狀皰疹免疫球蛋白（VZIG）給予被動免疫。 若病人有VZV感染，應採取適當措施如抗病毒療法或支持療法。 進行性多發性腦白質病變（PML） 接受IMURAN治療併服其他免疫抑制劑的病人曾被報導發生進行性多發性腦白質病變（一項由JC 病毒所引起的伺機感染）。在出現第一次徵象或疑是PML的症狀時，應暫停免疫抑制的治療，並進行適當的評估以確立診斷（參見8. 副作用/不良反應）。 B型肝炎（參見8. 副作用/不良反應） B型肝炎帶原者（定義為B型肝炎表面抗原[HBsAg]陽性反應持續六個月以上的病人），或者病例紀錄顯示過去曾遭受B型肝炎病毒（HBV）感染、接受免疫抑制治療而有B型肝炎病毒複製再活化之風險、血清HBV DNA與丙胺酸轉胺脢（ALT）無症狀性升高的病人；亦應考慮地方性治療指引，包含口服抗HBV藥物進行預防性治療。",
+          "content_html": "<p><strong>&nbsp;基因多型性:基因檢測無法取代定期全血球監測在臨床治療上之必要性，故在使用imuran治療期間，應密切監測血球計數與相關毒性反應</strong></p><p style=\"margin-left:18.0pt;\"><strong>硫嘌呤甲基轉移酶&nbsp;</strong></p><p>先天性缺乏<strong>硫嘌呤甲基轉移酶</strong>病人，對IMURAN的骨髓抑制作用非常的敏感，而隨著IMURAN的開始治療則易於發展為快速骨髓抑制。若同時併用會抑制TPMT&nbsp;的藥物如olsalazine、mesalazine或sulphasalazine時可能會使情況惡化。且有6-mercaptopurine（azathioprine的活性代謝物）併用其他細胞毒性藥物的報告指出，降低TPMT活性與次發性血癌及脊髓發育不全可能有關<i>（參見8.&nbsp;副作用/不良反應）</i>。部分實驗室可提供檢測TPMT活性缺乏的檢測，但這些檢驗無法確認出所有可能會有嚴重毒性的病人，因此仍必須密切監測血球計數。當與其他主要或次要毒性為骨髓抑制之藥品合併使用時，建議需減少 IMURAN&nbsp;的使用劑量<i>（參見7.&nbsp;交互作用）</i>。</p><p style=\"margin-left:18.0pt;\"><strong>NUDT15基因突變</strong></p><p style=\"margin-left:18.0pt;\">NUDT15&nbsp;基因變異導致NUDT15酶功能喪失之病人，使用azthiopurine治療可能增加嚴重甚至危及生命的骨隨抑制風險，曾有相關死亡案例。NUDT15基因變異之病人，在接受Imuran治療後，發生嚴重azthiopurine毒性（例如早期白血球減少症和禿頭）的風險會增加，因此，通常需要大幅減少劑量。在亞裔族群中，此基因突變的頻率較高，因此亞裔病人骨隨意致的風險較高。不過基因檢測檢測結果只是顯示風險的可能性高低，不能取代病人的血球計數，不管是否有做基因檢測，皆須密切監測病人之血球計數。異型合子<span style=\"color:black;\">缺乏</span>或同型合子<span style=\"color:black;\">缺乏</span>病人的最佳起始劑量尚未建立。</p><p style=\"margin-left:18.0pt;\">在對所有病人（包括兒童病人）開始azathiopurine治療之前，應考慮對NUDT15基因變異進行基因型和表現型檢測，以降低thiopurine相關的嚴重白血球減少症和禿頭的風險，尤其是在亞洲族群中<i>（參見11.&nbsp;藥物動力學特性）</i>。</p><p style=\"margin-left:18.0pt;\"><strong>萊希尼亨症候群（Lesch-Nyhan syndrome）</strong></p><p style=\"margin-left:18.0pt;\">少數證據顯示IMURAN對於hypoxanthine-guanine phosphoribosyltrans-ferase缺乏（Lesch-Nyhan症狀）的病人並無益處，因此對於這種代謝異常的病人，不應該建議使用IMURAN。</p><p style=\"margin-left:18.0pt;\"><strong>巨噬細胞活化症候群</strong></p><p style=\"margin-left:18.0pt;\">巨噬細胞活化症候群（macrophage activation syndrome, MAS）是一個具生命危險性的疾病，可能發生於有自體免疫疾病的病人，特別是發炎性腸道疾病。接受IMURAN&nbsp;治療可能會升高發生此狀況的風險。如果已發生或預期會發生巨噬細胞活化症候群，應儘早開始評估及治療，並終止IMURAN治療。醫師應留意病人是否有EBV及CMV（巨細胞病毒cytomegalovirus）感染的症狀，這些感染可能引發巨噬細胞活化症候群。</p><p style=\"margin-left:18.0pt;\"><strong>水痘帶狀皰疹病毒感染</strong><i>（參見8.&nbsp;副作用/不良反應）</i></p><p style=\"margin-left:18.0pt;\">水痘帶狀皰疹病毒（VZV;&nbsp;水痘及帶狀皰疹）感染在免疫抑制劑治療期間可能會變很嚴重。對於下列敘述尤其應特別小心：</p><p style=\"margin-left:18.0pt;\">在給予免疫抑制劑之前，醫師應確認病人是否有VZV病史。血清學的檢驗也許可幫助確認是否曾接觸過。未曾接觸過的病人應避免和有水痘或帶狀皰疹的人接觸。若曾接觸過VZV，應特別小心避免水痘或帶狀皰疹的產生，也可考慮以水痘帶狀皰疹免疫球蛋白（VZIG）給予被動免疫。</p><p style=\"margin-left:18.0pt;\">若病人有VZV感染，應採取適當措施如抗病毒療法或支持療法。</p><p style=\"margin-left:18.0pt;\"><strong>進行性多發性腦白質病變（PML）</strong></p><p style=\"margin-left:18.0pt;\">接受IMURAN治療併服其他免疫抑制劑的病人曾被報導發生進行性多發性腦白質病變（一項由JC&nbsp;病毒所引起的伺機感染）。在出現第一次徵象或疑是PML的症狀時，應暫停免疫抑制的治療，並進行適當的評估以確立診斷<i>（參見8.&nbsp;副作用/不良反應）</i>。</p><p style=\"margin-left:18.0pt;\"><strong>B型肝炎</strong><i>（參見8.&nbsp;副作用/不良反應）</i></p><p>B型肝炎帶原者（定義為B型肝炎表面抗原[HBsAg]陽性反應持續六個月以上的病人），或者病例紀錄顯示過去曾遭受B型肝炎病毒（HBV）感染、接受免疫抑制治療而有B型肝炎病毒複製再活化之風險、血清HBV DNA與丙胺酸轉胺脢（ALT）無症狀性升高的病人；亦應考慮地方性治療指引，包含口服抗HBV藥物進行預防性治療。</p>",
+          "search_text": "6.8\n其他族群\n基因多型性:基因檢測無法取代定期全血球監測在臨床治療上之必要性，故在使用imuran治療期間，應密切監測血球計數與相關毒性反應 硫嘌呤甲基轉移酶 先天性缺乏硫嘌呤甲基轉移酶病人，對IMURAN的骨髓抑制作用非常的敏感，而隨著IMURAN的開始治療則易於發展為快速骨髓抑制。若同時併用會抑制TPMT 的藥物如olsalazine、mesalazine或sulphasalazine時可能會使情況惡化。且有6-mercaptopurine（azathioprine的活性代謝物）併用其他細胞毒性藥物的報告指出，降低TPMT活性與次發性血癌及脊髓發育不全可能有關（參見8. 副作用/不良反應）。部分實驗室可提供檢測TPMT活性缺乏的檢測，但這些檢驗無法確認出所有可能會有嚴重毒性的病人，因此仍必須密切監測血球計數。當與其他主要或次要毒性為骨髓抑制之藥品合併使用時，建議需減少 IMURAN 的使用劑量（參見7. 交互作用）。 NUDT15基因突變 NUDT15 基因變異導致NUDT15酶功能喪失之病人，使用azthiopurine治療可能增加嚴重甚至危及生命的骨隨抑制風險，曾有相關死亡案例。NUDT15基因變異之病人，在接受Imuran治療後，發生嚴重azthiopurine毒性（例如早期白血球減少症和禿頭）的風險會增加，因此，通常需要大幅減少劑量。在亞裔族群中，此基因突變的頻率較高，因此亞裔病人骨隨意致的風險較高。不過基因檢測檢測結果只是顯示風險的可能性高低，不能取代病人的血球計數，不管是否有做基因檢測，皆須密切監測病人之血球計數。異型合子缺乏或同型合子缺乏病人的最佳起始劑量尚未建立。 在對所有病人（包括兒童病人）開始azathiopurine治療之前，應考慮對NUDT15基因變異進行基因型和表現型檢測，以降低thiopurine相關的嚴重白血球減少症和禿頭的風險，尤其是在亞洲族群中（參見11. 藥物動力學特性）。 萊希尼亨症候群（Lesch-Nyhan syndrome） 少數證據顯示IMURAN對於hypoxanthine-guanine phosphoribosyltrans-ferase缺乏（Lesch-Nyhan症狀）的病人並無益處，因此對於這種代謝異常的病人，不應該建議使用IMURAN。 巨噬細胞活化症候群 巨噬細胞活化症候群（macrophage activation syndrome, MAS）是一個具生命危險性的疾病，可能發生於有自體免疫疾病的病人，特別是發炎性腸道疾病。接受IMURAN 治療可能會升高發生此狀況的風險。如果已發生或預期會發生巨噬細胞活化症候群，應儘早開始評估及治療，並終止IMURAN治療。醫師應留意病人是否有EBV及CMV（巨細胞病毒cytomegalovirus）感染的症狀，這些感染可能引發巨噬細胞活化症候群。 水痘帶狀皰疹病毒感染（參見8. 副作用/不良反應） 水痘帶狀皰疹病毒（VZV; 水痘及帶狀皰疹）感染在免疫抑制劑治療期間可能會變很嚴重。對於下列敘述尤其應特別小心： 在給予免疫抑制劑之前，醫師應確認病人是否有VZV病史。血清學的檢驗也許可幫助確認是否曾接觸過。未曾接觸過的病人應避免和有水痘或帶狀皰疹的人接觸。若曾接觸過VZV，應特別小心避免水痘或帶狀皰疹的產生，也可考慮以水痘帶狀皰疹免疫球蛋白（VZIG）給予被動免疫。 若病人有VZV感染，應採取適當措施如抗病毒療法或支持療法。 進行性多發性腦白質病變（PML） 接受IMURAN治療併服其他免疫抑制劑的病人曾被報導發生進行性多發性腦白質病變（一項由JC 病毒所引起的伺機感染）。在出現第一次徵象或疑是PML的症狀時，應暫停免疫抑制的治療，並進行適當的評估以確立診斷（參見8. 副作用/不良反應）。 B型肝炎（參見8. 副作用/不良反應） B型肝炎帶原者（定義為B型肝炎表面抗原[HBsAg]陽性反應持續六個月以上的病人），或者病例紀錄顯示過去曾遭受B型肝炎病毒（HBV）感染、接受免疫抑制治療而有B型肝炎病毒複製再活化之風險、血清HBV DNA與丙胺酸轉胺脢（ALT）無症狀性升高的病人；亦應考慮地方性治療指引，包含口服抗HBV藥物進行預防性治療。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "7",
+          "parent_id": null,
+          "level": 1,
+          "number": "7",
+          "title": "交互作用",
+          "title_html": "交互作用",
+          "path": [
+            "交互作用"
+          ],
+          "content_text": "疫苗 IMURAN會抑制免疫作用，可造成活疫苗引發非典型而可能有害的反應，因此不建議接受 IMURAN 治療的病人接種活疫苗（參見5.1 警語/注意事項）。 對死毒疫苗的反應可能會減低，併用IMURAN與皮質類固醇的病人，曾於接種 B 型肝炎疫苗後，免疫反應較低。 一項小型臨床試驗發現，以專一性抗囊膜抗體的平均濃度判斷，使用標準治療劑量的IMURAN，並不會影響多價肺炎鏈球菌疫苗造成的反應。 併用藥物對IMURAN的影響 Ribavirin Ribavirin可抑制肌核苷單磷酸去氫酶（IMPDH），而減少具活性的6-硫鳥糞嘌呤核苷酸（thioguanine nucleotide）生成。併用IMURAN與ribavirin後，曾發生嚴重的骨髓抑制反應，因此不建議併用IMURAN與ribavirin（參見5.1 警語/注意事項）。 細胞抑制劑與骨髓抑制劑（參見5.1 警語/注意事項） 應儘量避免與細胞抑制劑及具有骨髓抑制毒性的藥物併用，如 penicillamine。有一些相矛盾的臨床報告顯示，IMURAN與trimethoprim/sulfamethoxazole會產生藥物交互作用，造成血液嚴重異常。 案例報告指出，IMURAN與血管收縮素轉化酶（ACE）抑制劑併用後，血液可能出現異常。 一般認為 cimetidine 與 indomethacin 可能具有骨髓抑制的毒性，而併用IMURAN後，將增強其骨髓抑制毒性。 Allopurinol/oxipurinol/thiopurinol及其他黃嘌呤氧化酶抑制劑 Allopurinol、oxipurinol和thiopurinol會抑制xanthine oxidase的活性，而減少生物活性物6-thioinosinic acid轉變成生物不活性物6-thiouric acid。因此當Allopurinol、oxipurinol、thiopurinol和6-mercaptopurine或IMURAN合用時，應將6-mercaptopurine和IMURAN的劑量減為原劑量的25%（參見5.1警語/注意事項）。 Febuxostat對黃嘌呤氧化酶的抑制作用可能顯著增加azathioprine或mercaptopurine的血中濃度而導致嚴重毒性，因此febuxostat和azathioprine/ mercaptopurine不應同時併用。依據大鼠的藥物動力學模型與模擬數據顯示，口服併用febuxostat 和azathioprine/mercaptopurine 可能導致預期群體藥品清除率(predicted population clearance)降低約80%，這相當於azathioprine/ mercaptopurine在人體增加約500%的AUC；另一項健康受試者臨床藥物交互作用研究，顯示併用febuxostat(40mg/120mg)和azathioprine 25mg時，mercaptopurine(azathioprine之代謝產物)的Cmax和AUC(0-t)會高於單獨使用azathioprine 100mg約1.5倍，且不論febuxostat劑量為40mg或120 mg，此交互作用程度基本上相同。 胺基水楊酸（aminosalicylates） 體外試驗與體內試驗均顯示，胺基水楊酸的衍生物（如olsalazine、mesalazine或sulphasalazine）會抑制TPMT酵素，因此IMURAN與胺基水楊酸類衍生物併用時，可能需減少 IMURAN 的劑量 （參見6.8 其他族群）。 Methotrexate 口服20 mg/m2 的methotrexate可增加6-mercaptopurine的曲線下面積（AUC）近31%，靜脈注射methotrexate 2 g/m2，AUC增加69%，靜脈注射 methotrexate 5 g/m2，則AUC增加93%；因此 IMURAN併用 高劑量的methotrexate時，應調整IMURAN的劑量，以維持白血球數量在適當的範圍內。 Infliximab 曾觀察到IMURAN與infliximab之間有交互作用。正在接受IMURAN治療的病人，輸注infliximab後的前數週，6-TGN (6-thioguanine nucleotide, 6-硫鳥糞嘌呤核苷酸，IMURAN的活性代謝物）短暫升高且白血球數平均值降低，3個月後回復至原來的數值。 神經肌肉阻斷劑（Neuromuscular blocking agents） 臨床證據顯示，IMURAN會拮抗非去極化肌肉鬆弛劑（例如curare, d-tubocurarine, pancuronium）的作用。試驗數據證實IMURAN會減少d-tubocurarine的神經肌肉阻斷作用，也顯示IMURAN會加強succinylcholine神經肌肉阻斷作用（參見5.1 警語/注意事項）。IMURAN 對其他藥物的影響 抗凝血劑 曾有報告指出，warfarin、acenocoumarol併用IMURAN後，抗凝血作用受到抑制，因此併用IMURAN後可能需調高抗凝血劑的劑量，建議同時應密切監測凝血功能。",
+          "content_html": "<p style=\"margin-left:18.0pt;\"><strong>疫苗</strong></p><p style=\"margin-left:18.0pt;\">IMURAN會抑制免疫作用，可造成活疫苗引發非典型而可能有害的反應，因此不建議接受 IMURAN&nbsp;治療的病人接種活疫苗<i>（參見5.1&nbsp;警語/注意事項）</i>。</p><p style=\"margin-left:18.0pt;\">對死毒疫苗的反應可能會減低，併用IMURAN與皮質類固醇的病人，曾於接種 B&nbsp;型肝炎疫苗後，免疫反應較低。&nbsp;</p><p style=\"margin-left:18.0pt;\">一項小型臨床試驗發現，以專一性抗囊膜抗體的平均濃度判斷，使用標準治療劑量的IMURAN，並不會影響多價肺炎鏈球菌疫苗造成的反應。</p><p style=\"margin-left:18.0pt;\"><strong>併用藥物對IMURAN的影響</strong></p><p style=\"margin-left:18.0pt;\"><strong>Ribavirin&nbsp;</strong></p><p style=\"margin-left:18.0pt;\">Ribavirin可抑制肌核苷單磷酸去氫酶（IMPDH），而減少具活性的6-硫鳥糞嘌呤核苷酸（thioguanine nucleotide）生成。併用IMURAN與ribavirin後，曾發生嚴重的骨髓抑制反應，因此不建議併用IMURAN與ribavirin<i>（參見5.1&nbsp;警語/注意事項）</i>。</p><p style=\"margin-left:18.0pt;\"><strong>細胞抑制劑與骨髓抑制劑</strong><i>（參見5.1&nbsp;警語/注意事項）</i></p><p style=\"margin-left:18.0pt;\">應儘量避免與細胞抑制劑及具有骨髓抑制毒性的藥物併用，如 penicillamine。有一些相矛盾的臨床報告顯示，IMURAN與trimethoprim/sulfamethoxazole會產生藥物交互作用，造成血液嚴重異常。</p><p style=\"margin-left:18.0pt;\">案例報告指出，IMURAN與血管收縮素轉化酶（ACE）抑制劑併用後，血液可能出現異常。</p><p style=\"margin-left:18.0pt;\">一般認為 cimetidine&nbsp;與&nbsp;indomethacin 可能具有骨髓抑制的毒性，而併用IMURAN後，將增強其骨髓抑制毒性。</p><p style=\"margin-left:18.0pt;\"><strong>Allopurinol/oxipurinol/thiopurinol及其他黃嘌呤氧化酶抑制劑</strong></p><p style=\"margin-left:18.0pt;\">Allopurinol、oxipurinol和thiopurinol會抑制xanthine oxidase的活性，而減少生物活性物6-thioinosinic acid轉變成生物不活性物6-thiouric acid。因此當Allopurinol、oxipurinol、thiopurinol和6-mercaptopurine或IMURAN合用時，應將6-mercaptopurine和IMURAN的劑量減為原劑量的25%<i>（參見5.1警語/注意事項）</i>。</p><p style=\"margin-left:18.0pt;\">Febuxostat對黃嘌呤氧化酶的抑制作用可能顯著增加azathioprine或mercaptopurine的血中濃度而導致嚴重毒性，因此febuxostat和azathioprine/ mercaptopurine不應同時併用。依據大鼠的藥物動力學模型與模擬數據顯示，口服併用febuxostat&nbsp;和azathioprine/mercaptopurine 可能導致預期群體藥品清除率(predicted population clearance)降低約80%，這相當於azathioprine/ mercaptopurine在人體增加約500%的AUC；另一項健康受試者臨床藥物交互作用研究，顯示併用febuxostat(40mg/120mg)和azathioprine 25mg時，mercaptopurine(azathioprine之代謝產物)的Cmax和AUC(0-t)會高於單獨使用azathioprine 100mg約1.5倍，且不論febuxostat劑量為40mg或120 mg，此交互作用程度基本上相同。</p><p style=\"margin-left:18.0pt;\"><strong>胺基水楊酸（aminosalicylates）</strong></p><p style=\"margin-left:18.0pt;\">體外試驗與體內試驗均顯示，胺基水楊酸的衍生物（如olsalazine、mesalazine或sulphasalazine）會抑制TPMT酵素，因此IMURAN與胺基水楊酸類衍生物併用時，可能需減少 IMURAN&nbsp;的劑量<i>&nbsp;（參見6.8&nbsp;其他族群）</i>。</p><p style=\"margin-left:18.0pt;\"><strong>Methotrexate</strong></p><p style=\"margin-left:18.0pt;\">口服20 mg/m<sup>2</sup>&nbsp;的methotrexate可增加6-mercaptopurine的曲線下面積（AUC）近31%，靜脈注射methotrexate 2 g/m<sup>2</sup>，AUC增加69%，靜脈注射 methotrexate 5 g/m<sup>2</sup>，則AUC增加93%；因此 IMURAN併用 高劑量的methotrexate時，應調整IMURAN的劑量，以維持白血球數量在適當的範圍內。</p><p style=\"margin-left:18.0pt;\"><strong>Infliximab</strong></p><p style=\"margin-left:18.0pt;\">曾觀察到IMURAN與infliximab之間有交互作用。正在接受IMURAN治療的病人，輸注infliximab後的前數週，6-TGN (6-thioguanine nucleotide, 6-硫鳥糞嘌呤核苷酸，IMURAN的活性代謝物）短暫升高且白血球數平均值降低，3個月後回復至原來的數值。</p><p style=\"margin-left:18.0pt;\"><strong>神經肌肉阻斷劑（Neuromuscular blocking agents）</strong></p><p style=\"margin-left:18.0pt;\">臨床證據顯示，IMURAN會拮抗非去極化肌肉鬆弛劑（例如curare, d-tubocurarine, pancuronium）的作用。試驗數據證實IMURAN會減少d-tubocurarine的神經肌肉阻斷作用，也顯示IMURAN會加強succinylcholine神經肌肉阻斷作用<i>（參見5.1&nbsp;警語/注意事項）</i>。<strong>IMURAN&nbsp;對其他藥物的影響</strong></p><p style=\"margin-left:18.0pt;\"><strong>抗凝血劑</strong></p><p style=\"margin-left:18.0pt;\">曾有報告指出，warfarin、acenocoumarol併用IMURAN後，抗凝血作用受到抑制，因此併用IMURAN後可能需調高抗凝血劑的劑量，建議同時應密切監測凝血功能。</p><p>&nbsp;</p>",
+          "search_text": "7\n交互作用\n疫苗 IMURAN會抑制免疫作用，可造成活疫苗引發非典型而可能有害的反應，因此不建議接受 IMURAN 治療的病人接種活疫苗（參見5.1 警語/注意事項）。 對死毒疫苗的反應可能會減低，併用IMURAN與皮質類固醇的病人，曾於接種 B 型肝炎疫苗後，免疫反應較低。 一項小型臨床試驗發現，以專一性抗囊膜抗體的平均濃度判斷，使用標準治療劑量的IMURAN，並不會影響多價肺炎鏈球菌疫苗造成的反應。 併用藥物對IMURAN的影響 Ribavirin Ribavirin可抑制肌核苷單磷酸去氫酶（IMPDH），而減少具活性的6-硫鳥糞嘌呤核苷酸（thioguanine nucleotide）生成。併用IMURAN與ribavirin後，曾發生嚴重的骨髓抑制反應，因此不建議併用IMURAN與ribavirin（參見5.1 警語/注意事項）。 細胞抑制劑與骨髓抑制劑（參見5.1 警語/注意事項） 應儘量避免與細胞抑制劑及具有骨髓抑制毒性的藥物併用，如 penicillamine。有一些相矛盾的臨床報告顯示，IMURAN與trimethoprim/sulfamethoxazole會產生藥物交互作用，造成血液嚴重異常。 案例報告指出，IMURAN與血管收縮素轉化酶（ACE）抑制劑併用後，血液可能出現異常。 一般認為 cimetidine 與 indomethacin 可能具有骨髓抑制的毒性，而併用IMURAN後，將增強其骨髓抑制毒性。 Allopurinol/oxipurinol/thiopurinol及其他黃嘌呤氧化酶抑制劑 Allopurinol、oxipurinol和thiopurinol會抑制xanthine oxidase的活性，而減少生物活性物6-thioinosinic acid轉變成生物不活性物6-thiouric acid。因此當Allopurinol、oxipurinol、thiopurinol和6-mercaptopurine或IMURAN合用時，應將6-mercaptopurine和IMURAN的劑量減為原劑量的25%（參見5.1警語/注意事項）。 Febuxostat對黃嘌呤氧化酶的抑制作用可能顯著增加azathioprine或mercaptopurine的血中濃度而導致嚴重毒性，因此febuxostat和azathioprine/ mercaptopurine不應同時併用。依據大鼠的藥物動力學模型與模擬數據顯示，口服併用febuxostat 和azathioprine/mercaptopurine 可能導致預期群體藥品清除率(predicted population clearance)降低約80%，這相當於azathioprine/ mercaptopurine在人體增加約500%的AUC；另一項健康受試者臨床藥物交互作用研究，顯示併用febuxostat(40mg/120mg)和azathioprine 25mg時，mercaptopurine(azathioprine之代謝產物)的Cmax和AUC(0-t)會高於單獨使用azathioprine 100mg約1.5倍，且不論febuxostat劑量為40mg或120 mg，此交互作用程度基本上相同。 胺基水楊酸（aminosalicylates） 體外試驗與體內試驗均顯示，胺基水楊酸的衍生物（如olsalazine、mesalazine或sulphasalazine）會抑制TPMT酵素，因此IMURAN與胺基水楊酸類衍生物併用時，可能需減少 IMURAN 的劑量 （參見6.8 其他族群）。 Methotrexate 口服20 mg/m2 的methotrexate可增加6-mercaptopurine的曲線下面積（AUC）近31%，靜脈注射methotrexate 2 g/m2，AUC增加69%，靜脈注射 methotrexate 5 g/m2，則AUC增加93%；因此 IMURAN併用 高劑量的methotrexate時，應調整IMURAN的劑量，以維持白血球數量在適當的範圍內。 Infliximab 曾觀察到IMURAN與infliximab之間有交互作用。正在接受IMURAN治療的病人，輸注infliximab後的前數週，6-TGN (6-thioguanine nucleotide, 6-硫鳥糞嘌呤核苷酸，IMURAN的活性代謝物）短暫升高且白血球數平均值降低，3個月後回復至原來的數值。 神經肌肉阻斷劑（Neuromuscular blocking agents） 臨床證據顯示，IMURAN會拮抗非去極化肌肉鬆弛劑（例如curare, d-tubocurarine, pancuronium）的作用。試驗數據證實IMURAN會減少d-tubocurarine的神經肌肉阻斷作用，也顯示IMURAN會加強succinylcholine神經肌肉阻斷作用（參見5.1 警語/注意事項）。IMURAN 對其他藥物的影響 抗凝血劑 曾有報告指出，warfarin、acenocoumarol併用IMURAN後，抗凝血作用受到抑制，因此併用IMURAN後可能需調高抗凝血劑的劑量，建議同時應密切監測凝血功能。",
+          "images": [],
+          "style": {
+            "border": true,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "8",
+          "parent_id": null,
+          "level": 1,
+          "number": "8",
+          "title": "副作用/不良反應",
+          "title_html": "副作用/不良反應",
+          "path": [
+            "副作用/不良反應"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "8\n副作用/不良反應",
+          "images": [],
+          "style": {
+            "border": true,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "8.1",
+          "parent_id": "8",
+          "level": 2,
+          "number": "8.1",
+          "title": "臨床重要副作用/不良反應",
+          "title_html": "臨床重要副作用/不良反應",
+          "path": [
+            "副作用/不良反應",
+            "臨床重要副作用/不良反應"
+          ],
+          "content_text": "安全性摘要 IMURAN並無新的臨床資料可用於決定不良反應發生率。不良反應的發生率也可能因適應症而不同。以下為常用的頻率分類：極常見≥1/10；常見≥1/100, <1/10；不常見≥1/1000, <1/100；罕見≥1/10000, <1/1000；極罕見<1/10000；不明：無法透過既有的數據進行估算。 不良反應列於下表： 器官系統 副作用 感染及寄生蟲 極常見 接受IMURAN且併用其他免疫抑制劑的移植病人的病毒、黴菌及細菌感染 不常見 其他病人族群的病毒、黴菌及細菌感染 極罕見 在使用IMURAN治療併服其他免疫抑制劑後，曾有JC病毒相關之進行性多發性腦白質病變（PML）的案例報導（參見6.8 其他族群） 良性、惡性及未明示腫瘤 （包括囊腫和息肉） 罕 見 腫瘤，包括淋巴性增生性疾病、皮膚癌（黑色素瘤及非黑色素瘤）、肉瘤（卡波西氏及非卡波西氏）及原位子宮頸癌、急性骨髓性白血病及骨髓增生異常（參見5.5 其他注意事項） 極罕見 肝脾T細胞淋巴癌（參見5.5 其他注意事項） 血液及淋巴系統疾患 極常見 白血球減少、骨髓抑制 常 見 血小板減少 不常見 貧血 罕 見 顆粒性白血球缺乏、全血球減少、再生不良性貧血、巨球型貧血、紅血球再生不良 免疫系統疾患 不常見 過敏反應 極罕見 史帝芬-強森症候群及毒性表皮壞死 呼吸、胸及縱膈疾患 極罕見 可逆性肺炎 腸胃疾患 常 見 噁心 不常見 胰臟炎 極罕見 結腸炎、移植病人有憩室炎及腸穿孔的報告、發炎性腸病族群有嚴重腹瀉 肝膽疾患 不常見 膽汁鬱積 罕 見 危及生命的肝損傷 皮膚及皮下組織疾患 罕 見 禿頭、光敏感反應 不 明 急性發熱性嗜中性球紅斑（史維德氏病Sweet’s syndrome） 檢驗 不常見 肝功能檢查異常 個別不良反應詳述： 感染及寄生蟲 單獨使用IMURAN或併用其他免疫抑制劑（尤其是皮質類固醇）的病人，對病毒、黴菌及細菌感染的感受性會增加，包括嚴重或非典型的感染以及水痘帶狀皰疹病毒（Varicella Zoster Virus，VZV）、B型肝炎以及其他感染源的再活化。 良性、惡性及未明示腫瘤（包括囊腫和息肉） 發生淋巴性增生性疾病及其他惡性腫瘤，尤其是皮膚癌（黑色素瘤及非黑色素瘤）、肉瘤（卡波西氏及非卡波西氏）及原位子宮頸癌的風險在接受免疫抑制藥物（包括IMURAN）的病人會升高，此風險的升高似乎與免疫抑制劑使用的強度及時間有關。有報告指出停止使用免疫抑制劑可能會使淋巴性增生性疾病部分回復。 僅有罕見的急性骨髓性白血病及脊髓發育不全（有些與染色體異常有關）的報告。 血液及淋巴系統疾患 IMURAN可能會造成與劑量相關、通常可逆的骨髓功能抑制，大部分表現為白血球減少，但有時也為貧血及血小板減少，罕有顆粒性白血球缺乏、全血球減少及再生不良性貧血。尤其會發生在易有骨髓毒性的病人，如有TPMT缺乏及腎或肝功能不全的病人，以及同時接受allopurinol治療而無法降低IMURAN劑量的病人。 IMURAN治療也會造成可逆的、劑量相關的平均紅血球體積（mean corpuscular volume）及紅血球血色素含量升高。也曾觀察到巨球型骨髓改變，但巨球型貧血及紅血球製造不良則罕見。 免疫系統疾患 給予IMURAN後有時會有數種不同的臨床症狀，可能是過敏特有的表現。臨床表現包括全身倦怠、暈眩、噁心、嘔吐、腹瀉、發燒、寒顫、疹、紅疹、血管炎、結節性紅斑、肌痛、關節痛、低血壓、腎功能不全、肝功能不全及膽汁鬱積（參見不良反應-肝膽疾患）。 很多案例中已再度投藥確認與IMURAN有關。 大多數案例中，立即停用IMURAN並在適當處給予循環支持即可回復。 極罕見的死亡案例則與其他潛在的病因有關。 發生IMURAN過敏反應後，應依個人狀況謹慎考慮是否必須繼續使用IMURAN。 腸胃疾患 少數病人於第一次服用IMURAN後有噁心的現象，可改在飯後服用或劑量調整以減輕此症狀。然而，飯後服用可能會降低IMURAN的口服吸收，因此應監測臨床效果（參見10. 2 藥效藥理特性）。 在器官移植者接受免疫抑制治療所出現的嚴重併發症，包括結腸炎，憩室炎及腸穿孔。然而，病因並無清楚，並且與高劑量的類固醇有關。嚴重的腹瀉重複發生在使用IMURAN的病人的發炎性腸疾病已被報告。當治療此種病人時應謹記症狀惡化的可能性可能與藥物有關。 少數使用IMURAN治療的病人曾發生胰臟炎，特別是對腎移植病人及那些被診斷為發炎性腸疾病者。雖然有時再次給藥確定與IMURAN有關連，但是胰臟炎與一個特殊藥物的投予之間的關係是不容易了解的。 肝膽疾患 膽汁鬱積及肝功能檢查惡化偶爾會被報告與IMURAN治療有關，且通常在治療停止後可回復。這可能與過敏反應的症狀有關（參見8.1 臨床重要副作用/不良反應）。 長期使用IMURAN與罕見但危及生命的肝損傷有關，且主要發生在移植病人。病理學的發現包括竇狀隙擴張、紫斑性肝炎、靜脈阻塞疾病及結節再生性增生。部份案例中，停用IMURAN可暫時或永久性的改善肝臟的病理或症狀。 皮膚及皮下組織疾患 接受IMURAN或其他免疫抑制藥物的病人有些有掉髮的情形。多數案例中，即使繼續治療情況仍會自然改善。禿頭與IMURAN治療間的關聯未知。",
+          "content_html": "<p style=\"margin-left:18.0pt;\"><strong>安全性摘要</strong></p><p style=\"margin-left:18.0pt;\">IMURAN並無新的臨床資料可用於決定不良反應發生率。不良反應的發生率也可能因適應症而不同。以下為常用的頻率分類：極常見≥1/10；常見≥1/100, &lt;1/10；不常見≥1/1000, &lt;1/100；罕見≥1/10000, &lt;1/1000；極罕見&lt;1/10000；不明：無法透過既有的數據進行估算。</p><p style=\"text-align:justify;\">不良反應列於下表：</p><figure class=\"table\" style=\"width:488.8pt;\"><table><tbody><tr><td style=\"border:1.0pt solid windowtext;padding:0cm 5.4pt;vertical-align:top;width:113.15pt;\"><p style=\"text-align:justify;\">器官系統</p></td><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:none;border-right-style:solid;border-top-style:solid;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:49.65pt;\"><p style=\"text-align:justify;\">&nbsp;</p></td><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:none;border-right-style:solid;border-top-style:solid;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:326.0pt;\"><p style=\"text-align:justify;\">副作用</p></td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:113.15pt;\" rowspan=\"3\"><p style=\"text-align:justify;\">感染及寄生蟲&nbsp;</p><p style=\"text-align:justify;\">&nbsp;</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:49.65pt;\"><p style=\"text-align:justify;\">極常見</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:326.0pt;\"><p style=\"text-align:justify;\">接受IMURAN且併用其他免疫抑制劑的移植病人的病毒、黴菌及細菌感染</p></td></tr><tr><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:49.65pt;\"><p style=\"text-align:justify;\">不常見</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:326.0pt;\"><p style=\"text-align:justify;\">其他病人族群的病毒、黴菌及細菌感染&nbsp;</p></td></tr><tr><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:49.65pt;\"><p style=\"text-align:justify;\">極罕見</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:326.0pt;\"><p style=\"text-align:justify;\">在使用IMURAN治療併服其他免疫抑制劑後，曾有JC病毒相關之進行性多發性腦白質病變（PML）的案例報導<i>（參見6.8&nbsp;其他族群）</i></p></td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:113.15pt;\" rowspan=\"2\"><p style=\"text-align:justify;\">良性、惡性及未明示腫瘤</p><p style=\"text-align:justify;\">（包括囊腫和息肉）&nbsp;</p><p style=\"text-align:justify;\">&nbsp;</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:49.65pt;\"><p style=\"text-align:justify;\">罕　見</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:326.0pt;\"><p style=\"text-align:justify;\">腫瘤，包括淋巴性增生性疾病、皮膚癌（黑色素瘤及非黑色素瘤）、肉瘤（卡波西氏及非卡波西氏）及原位子宮頸癌、急性骨髓性白血病及骨髓增生異常<i>（參見5.5&nbsp;其他注意事項）</i></p></td></tr><tr><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:49.65pt;\"><p style=\"text-align:justify;\">極罕見</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:326.0pt;\"><p style=\"text-align:justify;\">肝脾T細胞淋巴癌<i>（參見5.5&nbsp;其他注意事項）</i></p></td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:113.15pt;\" rowspan=\"4\"><p style=\"text-align:justify;\">血液及淋巴系統疾患</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:49.65pt;\"><p style=\"text-align:justify;\">極常見</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:326.0pt;\"><p style=\"text-align:justify;\">白血球減少、骨髓抑制</p></td></tr><tr><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:49.65pt;\"><p style=\"text-align:justify;\">常　見</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:326.0pt;\"><p style=\"text-align:justify;\">血小板減少</p></td></tr><tr><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:49.65pt;\"><p style=\"text-align:justify;\">不常見</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:326.0pt;\"><p style=\"text-align:justify;\">貧血</p></td></tr><tr><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:49.65pt;\"><p style=\"text-align:justify;\">罕　見</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:326.0pt;\"><p style=\"text-align:justify;\">顆粒性白血球缺乏、全血球減少、再生不良性貧血、巨球型貧血、紅血球再生不良</p></td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:113.15pt;\" rowspan=\"2\"><p style=\"text-align:justify;\">免疫系統疾患</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:49.65pt;\"><p style=\"text-align:justify;\">不常見</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:326.0pt;\"><p style=\"text-align:justify;\">過敏反應</p></td></tr><tr><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:49.65pt;\"><p style=\"text-align:justify;\">極罕見</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:326.0pt;\"><p style=\"text-align:justify;\">史帝芬-強森症候群及毒性表皮壞死</p></td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:113.15pt;\"><p style=\"text-align:justify;\">呼吸、胸及縱膈疾患&nbsp;</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:49.65pt;\"><p style=\"text-align:justify;\">極罕見</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:326.0pt;\"><p style=\"text-align:justify;\">可逆性肺炎&nbsp;</p></td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:113.15pt;\" rowspan=\"3\"><p style=\"text-align:justify;\">腸胃疾患&nbsp;</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:49.65pt;\"><p style=\"text-align:justify;\">常　見</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:326.0pt;\"><p style=\"text-align:justify;\">噁心</p></td></tr><tr><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:49.65pt;\"><p style=\"text-align:justify;\">不常見</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:326.0pt;\"><p style=\"text-align:justify;\">胰臟炎</p></td></tr><tr><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:49.65pt;\"><p style=\"text-align:justify;\">極罕見</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:326.0pt;\"><p style=\"text-align:justify;\">結腸炎、移植病人有憩室炎及腸穿孔的報告、發炎性腸病族群有嚴重腹瀉</p></td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:113.15pt;\" rowspan=\"2\"><p style=\"text-align:justify;\">肝膽疾患&nbsp;</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:49.65pt;\"><p style=\"text-align:justify;\">不常見</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:326.0pt;\"><p style=\"text-align:justify;\">膽汁鬱積</p></td></tr><tr><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:49.65pt;\"><p style=\"text-align:justify;\">罕　見</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:326.0pt;\"><p style=\"text-align:justify;\">危及生命的肝損傷&nbsp;</p></td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:113.15pt;\" rowspan=\"2\"><p style=\"text-align:justify;\">皮膚及皮下組織疾患&nbsp;</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:49.65pt;\"><p style=\"text-align:justify;\">罕　見</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:326.0pt;\"><p style=\"text-align:justify;\">禿頭、光敏感反應</p></td></tr><tr><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:49.65pt;\"><p style=\"text-align:justify;\">不&nbsp; 明</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:326.0pt;\"><p style=\"text-align:justify;\">急性發熱性嗜中性球紅斑（史維德氏病Sweet’s syndrome）</p></td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:113.15pt;\"><p style=\"text-align:justify;\">檢驗</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:49.65pt;\"><p style=\"text-align:justify;\">不常見</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:326.0pt;\"><p style=\"text-align:justify;\">肝功能檢查異常</p></td></tr></tbody></table></figure><p style=\"margin-left:15.6pt;text-align:justify;\"><strong>個別不良反應詳述：</strong></p><p style=\"margin-left:15.6pt;text-align:justify;\"><strong>感染及寄生蟲</strong></p><p style=\"margin-left:15.6pt;text-align:justify;\">單獨使用IMURAN或併用其他免疫抑制劑（尤其是皮質類固醇）的病人，對病毒、黴菌及細菌感染的感受性會增加，包括嚴重或非典型的感染以及水痘帶狀皰疹病毒（Varicella Zoster Virus，VZV）、B型肝炎以及其他感染源的再活化。</p><p style=\"margin-left:15.6pt;text-align:justify;\"><strong>良性、惡性及未明示腫瘤（包括囊腫和息肉）</strong></p><p style=\"margin-left:15.6pt;text-align:justify;\">發生淋巴性增生性疾病及其他惡性腫瘤，尤其是皮膚癌（黑色素瘤及非黑色素瘤）、肉瘤（卡波西氏及非卡波西氏）及原位子宮頸癌的風險在接受免疫抑制藥物（包括IMURAN）的病人會升高，此風險的升高似乎與免疫抑制劑使用的強度及時間有關。有報告指出停止使用免疫抑制劑可能會使淋巴性增生性疾病部分回復。</p><p style=\"margin-left:15.6pt;text-align:justify;\">僅有罕見的急性骨髓性白血病及脊髓發育不全（有些與染色體異常有關）的報告。</p><p style=\"margin-left:15.6pt;text-align:justify;\"><strong>血液及淋巴系統疾患</strong></p><p style=\"margin-left:15.6pt;text-align:justify;\">IMURAN可能會造成與劑量相關、通常可逆的骨髓功能抑制，大部分表現為白血球減少，但有時也為貧血及血小板減少，罕有顆粒性白血球缺乏、全血球減少及再生不良性貧血。尤其會發生在易有骨髓毒性的病人，如有TPMT缺乏及腎或肝功能不全的病人，以及同時接受allopurinol治療而無法降低IMURAN劑量的病人。</p><p style=\"margin-left:15.6pt;text-align:justify;\">IMURAN治療也會造成可逆的、劑量相關的平均紅血球體積（mean corpuscular volume）及紅血球血色素含量升高。也曾觀察到巨球型骨髓改變，但巨球型貧血及紅血球製造不良則罕見。</p><p style=\"margin-left:15.6pt;text-align:justify;\"><strong>免疫系統疾患</strong></p><p style=\"margin-left:15.6pt;text-align:justify;\">給予IMURAN後有時會有數種不同的臨床症狀，可能是過敏特有的表現。臨床表現包括全身倦怠、暈眩、噁心、嘔吐、腹瀉、發燒、寒顫、疹、紅疹、血管炎、結節性紅斑、肌痛、關節痛、低血壓、腎功能不全、肝功能不全及膽汁鬱積<i>（參見不良反應-肝膽疾患）</i>。</p><p style=\"margin-left:15.6pt;text-align:justify;\">很多案例中已再度投藥確認與IMURAN有關。</p><p style=\"margin-left:15.6pt;text-align:justify;\">大多數案例中，立即停用IMURAN並在適當處給予循環支持即可回復。</p><p style=\"margin-left:15.6pt;text-align:justify;\">極罕見的死亡案例則與其他潛在的病因有關。</p><p style=\"margin-left:15.6pt;text-align:justify;\">發生IMURAN過敏反應後，應依個人狀況謹慎考慮是否必須繼續使用IMURAN。</p><p style=\"margin-left:15.6pt;text-align:justify;\"><strong>腸胃疾患</strong></p><p style=\"margin-left:15.6pt;text-align:justify;\">少數病人於第一次服用IMURAN後有噁心的現象，可改在飯後服用或劑量調整以減輕此症狀。然而，飯後服用可能會降低IMURAN的口服吸收，因此應監測臨床效果<i>（參見10. 2&nbsp;藥效藥理特性）</i>。</p><p style=\"margin-left:15.6pt;text-align:justify;\">在器官移植者接受免疫抑制治療所出現的嚴重併發症，包括結腸炎，憩室炎及腸穿孔。然而，病因並無清楚，並且與高劑量的類固醇有關。嚴重的腹瀉重複發生在使用IMURAN的病人的發炎性腸疾病已被報告。當治療此種病人時應謹記症狀惡化的可能性可能與藥物有關。</p><p style=\"margin-left:15.6pt;text-align:justify;\">少數使用IMURAN治療的病人曾發生胰臟炎，特別是對腎移植病人及那些被診斷為發炎性腸疾病者。雖然有時再次給藥確定與IMURAN有關連，但是胰臟炎與一個特殊藥物的投予之間的關係是不容易了解的。</p><p style=\"margin-left:15.6pt;text-align:justify;\"><strong>肝膽疾患</strong></p><p style=\"margin-left:15.6pt;text-align:justify;\">膽汁鬱積及肝功能檢查惡化偶爾會被報告與IMURAN治療有關，且通常在治療停止後可回復。這可能與過敏反應的症狀有關<i>（參見8.1&nbsp;臨床重要副作用/不良反應）</i>。</p><p style=\"margin-left:15.6pt;text-align:justify;\">長期使用IMURAN與罕見但危及生命的肝損傷有關，且主要發生在移植病人。病理學的發現包括竇狀隙擴張、紫斑性肝炎、靜脈阻塞疾病及結節再生性增生。部份案例中，停用IMURAN可暫時或永久性的改善肝臟的病理或症狀。</p><p style=\"margin-left:15.6pt;text-align:justify;\"><strong>皮膚及皮下組織疾患</strong></p><p style=\"margin-left:15.6pt;text-align:justify;\">接受IMURAN或其他免疫抑制藥物的病人有些有掉髮的情形。多數案例中，即使繼續治療情況仍會自然改善。禿頭與IMURAN治療間的關聯未知。</p>",
+          "search_text": "8.1\n臨床重要副作用/不良反應\n安全性摘要 IMURAN並無新的臨床資料可用於決定不良反應發生率。不良反應的發生率也可能因適應症而不同。以下為常用的頻率分類：極常見≥1/10；常見≥1/100, <1/10；不常見≥1/1000, <1/100；罕見≥1/10000, <1/1000；極罕見<1/10000；不明：無法透過既有的數據進行估算。 不良反應列於下表： 器官系統 副作用 感染及寄生蟲 極常見 接受IMURAN且併用其他免疫抑制劑的移植病人的病毒、黴菌及細菌感染 不常見 其他病人族群的病毒、黴菌及細菌感染 極罕見 在使用IMURAN治療併服其他免疫抑制劑後，曾有JC病毒相關之進行性多發性腦白質病變（PML）的案例報導（參見6.8 其他族群） 良性、惡性及未明示腫瘤 （包括囊腫和息肉） 罕 見 腫瘤，包括淋巴性增生性疾病、皮膚癌（黑色素瘤及非黑色素瘤）、肉瘤（卡波西氏及非卡波西氏）及原位子宮頸癌、急性骨髓性白血病及骨髓增生異常（參見5.5 其他注意事項） 極罕見 肝脾T細胞淋巴癌（參見5.5 其他注意事項） 血液及淋巴系統疾患 極常見 白血球減少、骨髓抑制 常 見 血小板減少 不常見 貧血 罕 見 顆粒性白血球缺乏、全血球減少、再生不良性貧血、巨球型貧血、紅血球再生不良 免疫系統疾患 不常見 過敏反應 極罕見 史帝芬-強森症候群及毒性表皮壞死 呼吸、胸及縱膈疾患 極罕見 可逆性肺炎 腸胃疾患 常 見 噁心 不常見 胰臟炎 極罕見 結腸炎、移植病人有憩室炎及腸穿孔的報告、發炎性腸病族群有嚴重腹瀉 肝膽疾患 不常見 膽汁鬱積 罕 見 危及生命的肝損傷 皮膚及皮下組織疾患 罕 見 禿頭、光敏感反應 不 明 急性發熱性嗜中性球紅斑（史維德氏病Sweet’s syndrome） 檢驗 不常見 肝功能檢查異常 個別不良反應詳述： 感染及寄生蟲 單獨使用IMURAN或併用其他免疫抑制劑（尤其是皮質類固醇）的病人，對病毒、黴菌及細菌感染的感受性會增加，包括嚴重或非典型的感染以及水痘帶狀皰疹病毒（Varicella Zoster Virus，VZV）、B型肝炎以及其他感染源的再活化。 良性、惡性及未明示腫瘤（包括囊腫和息肉） 發生淋巴性增生性疾病及其他惡性腫瘤，尤其是皮膚癌（黑色素瘤及非黑色素瘤）、肉瘤（卡波西氏及非卡波西氏）及原位子宮頸癌的風險在接受免疫抑制藥物（包括IMURAN）的病人會升高，此風險的升高似乎與免疫抑制劑使用的強度及時間有關。有報告指出停止使用免疫抑制劑可能會使淋巴性增生性疾病部分回復。 僅有罕見的急性骨髓性白血病及脊髓發育不全（有些與染色體異常有關）的報告。 血液及淋巴系統疾患 IMURAN可能會造成與劑量相關、通常可逆的骨髓功能抑制，大部分表現為白血球減少，但有時也為貧血及血小板減少，罕有顆粒性白血球缺乏、全血球減少及再生不良性貧血。尤其會發生在易有骨髓毒性的病人，如有TPMT缺乏及腎或肝功能不全的病人，以及同時接受allopurinol治療而無法降低IMURAN劑量的病人。 IMURAN治療也會造成可逆的、劑量相關的平均紅血球體積（mean corpuscular volume）及紅血球血色素含量升高。也曾觀察到巨球型骨髓改變，但巨球型貧血及紅血球製造不良則罕見。 免疫系統疾患 給予IMURAN後有時會有數種不同的臨床症狀，可能是過敏特有的表現。臨床表現包括全身倦怠、暈眩、噁心、嘔吐、腹瀉、發燒、寒顫、疹、紅疹、血管炎、結節性紅斑、肌痛、關節痛、低血壓、腎功能不全、肝功能不全及膽汁鬱積（參見不良反應-肝膽疾患）。 很多案例中已再度投藥確認與IMURAN有關。 大多數案例中，立即停用IMURAN並在適當處給予循環支持即可回復。 極罕見的死亡案例則與其他潛在的病因有關。 發生IMURAN過敏反應後，應依個人狀況謹慎考慮是否必須繼續使用IMURAN。 腸胃疾患 少數病人於第一次服用IMURAN後有噁心的現象，可改在飯後服用或劑量調整以減輕此症狀。然而，飯後服用可能會降低IMURAN的口服吸收，因此應監測臨床效果（參見10. 2 藥效藥理特性）。 在器官移植者接受免疫抑制治療所出現的嚴重併發症，包括結腸炎，憩室炎及腸穿孔。然而，病因並無清楚，並且與高劑量的類固醇有關。嚴重的腹瀉重複發生在使用IMURAN的病人的發炎性腸疾病已被報告。當治療此種病人時應謹記症狀惡化的可能性可能與藥物有關。 少數使用IMURAN治療的病人曾發生胰臟炎，特別是對腎移植病人及那些被診斷為發炎性腸疾病者。雖然有時再次給藥確定與IMURAN有關連，但是胰臟炎與一個特殊藥物的投予之間的關係是不容易了解的。 肝膽疾患 膽汁鬱積及肝功能檢查惡化偶爾會被報告與IMURAN治療有關，且通常在治療停止後可回復。這可能與過敏反應的症狀有關（參見8.1 臨床重要副作用/不良反應）。 長期使用IMURAN與罕見但危及生命的肝損傷有關，且主要發生在移植病人。病理學的發現包括竇狀隙擴張、紫斑性肝炎、靜脈阻塞疾病及結節再生性增生。部份案例中，停用IMURAN可暫時或永久性的改善肝臟的病理或症狀。 皮膚及皮下組織疾患 接受IMURAN或其他免疫抑制藥物的病人有些有掉髮的情形。多數案例中，即使繼續治療情況仍會自然改善。禿頭與IMURAN治療間的關聯未知。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "8.2",
+          "parent_id": "8",
+          "level": 2,
+          "number": "8.2",
+          "title": "臨床試驗經驗",
+          "title_html": "臨床試驗經驗",
+          "path": [
+            "副作用/不良反應",
+            "臨床試驗經驗"
+          ],
+          "content_text": "目前尚無資訊。",
+          "content_html": "<p style=\"margin-left:18.0pt;text-align:justify;\">目前尚無資訊。</p>",
+          "search_text": "8.2\n臨床試驗經驗\n目前尚無資訊。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "8.3",
+          "parent_id": "8",
+          "level": 2,
+          "number": "8.3",
+          "title": "上市後經驗",
+          "title_html": "上市後經驗",
+          "path": [
+            "副作用/不良反應",
+            "上市後經驗"
+          ],
+          "content_text": "目前尚無資訊。",
+          "content_html": "<p style=\"margin-left:18.0pt;text-align:justify;\">目前尚無資訊。</p>",
+          "search_text": "8.3\n上市後經驗\n目前尚無資訊。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "9",
+          "parent_id": null,
+          "level": 1,
+          "number": "9",
+          "title": "過量",
+          "title_html": "過量",
+          "path": [
+            "過量"
+          ],
+          "content_text": "症狀 IMURAN過量的主要徵象為無法解釋的感染、喉嚨潰瘍、挫傷及出血，主要來自骨髓抑制並可能在9-14天後達最大值。這些徵象在長期過量後可能較明顯，而非單一急性過量。曾有病人服用過量的單劑7.5 g IMURAN的報告。此過量立即的毒性作用為噁心、嘔吐及腹瀉，並跟隨輕微的白血球減少和肝功能輕微異常。復原並無問題。 處理 Azathioprine 並無專一性解毒劑，應密切監測血球數量，並施行一般的支持性療法，當需要時同時給予適量輸血。積極治療（如使用活性碳）若未能在服用 azathioprine 後 60 分鐘內施行，則通常無效。 進一步的處置須依臨床指示或如國家毒物中心之建議進行。 雖然IMURAN可部份被透析，但透析對於服用過量IMURAN的病人的益處仍不明。",
+          "content_html": "<p style=\"margin-left:18.0pt;text-align:justify;\"><strong>症狀</strong></p><p style=\"margin-left:18.0pt;text-align:justify;\">IMURAN過量的主要徵象為無法解釋的感染、喉嚨潰瘍、挫傷及出血，主要來自骨髓抑制並可能在9-14天後達最大值。這些徵象在長期過量後可能較明顯，而非單一急性過量。曾有病人服用過量的單劑7.5 g IMURAN的報告。此過量立即的毒性作用為噁心、嘔吐及腹瀉，並跟隨輕微的白血球減少和肝功能輕微異常。復原並無問題。</p><p style=\"margin-left:18.0pt;text-align:justify;\"><strong>處理</strong></p><p style=\"margin-left:18.0pt;text-align:justify;\">Azathioprine&nbsp;並無專一性解毒劑，應密切監測血球數量，並施行一般的支持性療法，當需要時同時給予適量輸血。積極治療（如使用活性碳）若未能在服用 azathioprine&nbsp;後 60&nbsp;分鐘內施行，則通常無效。</p><p style=\"margin-left:18.0pt;text-align:justify;\">進一步的處置須依臨床指示或如國家毒物中心之建議進行。</p><p style=\"margin-left:18.0pt;text-align:justify;\">雖然IMURAN可部份被透析，但透析對於服用過量IMURAN的病人的益處仍不明。&nbsp;</p>",
+          "search_text": "9\n過量\n症狀 IMURAN過量的主要徵象為無法解釋的感染、喉嚨潰瘍、挫傷及出血，主要來自骨髓抑制並可能在9-14天後達最大值。這些徵象在長期過量後可能較明顯，而非單一急性過量。曾有病人服用過量的單劑7.5 g IMURAN的報告。此過量立即的毒性作用為噁心、嘔吐及腹瀉，並跟隨輕微的白血球減少和肝功能輕微異常。復原並無問題。 處理 Azathioprine 並無專一性解毒劑，應密切監測血球數量，並施行一般的支持性療法，當需要時同時給予適量輸血。積極治療（如使用活性碳）若未能在服用 azathioprine 後 60 分鐘內施行，則通常無效。 進一步的處置須依臨床指示或如國家毒物中心之建議進行。 雖然IMURAN可部份被透析，但透析對於服用過量IMURAN的病人的益處仍不明。",
+          "images": [],
+          "style": {
+            "border": true,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "10",
+          "parent_id": null,
+          "level": 1,
+          "number": "10",
+          "title": "藥理特性",
+          "title_html": "藥理特性",
+          "path": [
+            "藥理特性"
+          ],
+          "content_text": "藥理治療分類：抗腫瘤劑及免疫調節劑-免疫抑制劑-其它免疫抑制劑，ATC code：L04AX01",
+          "content_html": "<p>藥理治療分類：抗腫瘤劑及免疫調節劑-免疫抑制劑-其它免疫抑制劑，ATC code：L04AX01</p>",
+          "search_text": "10\n藥理特性\n藥理治療分類：抗腫瘤劑及免疫調節劑-免疫抑制劑-其它免疫抑制劑，ATC code：L04AX01",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "10.1",
+          "parent_id": "10",
+          "level": 2,
+          "number": "10.1",
+          "title": "作用機轉",
+          "title_html": "作用機轉",
+          "path": [
+            "藥理特性",
+            "作用機轉"
+          ],
+          "content_text": "Azathioprine為6-巰基嘌呤（6-MP）的前驅藥。6-MP不具活性，但可做為嘌呤的拮抗劑，需由細胞攝入，於細胞內同化成硫鳥糞嘌呤核苷酸（TGN），而產生抑制免疫功能的效果。TGN 與其他代謝物（如6-甲基巰基嘌呤核糖核苷(6-methyl-mecaptopurine ribonucleotide)）可抑制嘌呤重新合成，並抑制嘌呤與核苷相互轉換。TGN也能結合至核酸內，產生藥物的免疫抑制作用。Azathioprine的作用機轉可能還包括抑制許多核酸生成的路徑，因此防止與免疫反應有關細胞的增生。由於這些機轉，IMURAN可能在治療數週或數月後才有明顯療效。 甲基硝基咪唑（methylnitroimidazole）由azathioprine代謝後產生，而非6-MP代謝產生，其作用目前尚未完全明瞭。然而幾種系統顯示，甲基硝基咪唑可調整azathioprine的活性，而非6-MP的活性。",
+          "content_html": "<p style=\"margin-left:18.0pt;\">Azathioprine為6-巰基嘌呤（6-MP）的前驅藥。6-MP不具活性，但可做為嘌呤的拮抗劑，需由細胞攝入，於細胞內同化成硫鳥糞嘌呤核苷酸（TGN），而產生抑制免疫功能的效果。TGN&nbsp;與其他代謝物（如6-甲基巰基嘌呤核糖核苷(6-methyl-mecaptopurine ribonucleotide)）可抑制嘌呤重新合成，並抑制嘌呤與核苷相互轉換。TGN也能結合至核酸內，產生藥物的免疫抑制作用。Azathioprine的作用機轉可能還包括抑制許多核酸生成的路徑，因此防止與免疫反應有關細胞的增生。由於這些機轉，IMURAN可能在治療數週或數月後才有明顯療效。</p><p style=\"margin-left:18.0pt;\">甲基硝基咪唑（methylnitroimidazole）由azathioprine代謝後產生，而非6-MP代謝產生，其作用目前尚未完全明瞭。然而幾種系統顯示，甲基硝基咪唑可調整azathioprine的活性，而非6-MP的活性。</p>",
+          "search_text": "10.1\n作用機轉\nAzathioprine為6-巰基嘌呤（6-MP）的前驅藥。6-MP不具活性，但可做為嘌呤的拮抗劑，需由細胞攝入，於細胞內同化成硫鳥糞嘌呤核苷酸（TGN），而產生抑制免疫功能的效果。TGN 與其他代謝物（如6-甲基巰基嘌呤核糖核苷(6-methyl-mecaptopurine ribonucleotide)）可抑制嘌呤重新合成，並抑制嘌呤與核苷相互轉換。TGN也能結合至核酸內，產生藥物的免疫抑制作用。Azathioprine的作用機轉可能還包括抑制許多核酸生成的路徑，因此防止與免疫反應有關細胞的增生。由於這些機轉，IMURAN可能在治療數週或數月後才有明顯療效。 甲基硝基咪唑（methylnitroimidazole）由azathioprine代謝後產生，而非6-MP代謝產生，其作用目前尚未完全明瞭。然而幾種系統顯示，甲基硝基咪唑可調整azathioprine的活性，而非6-MP的活性。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "10.2",
+          "parent_id": "10",
+          "level": 2,
+          "number": "10.2",
+          "title": "藥效藥理特性",
+          "title_html": "藥效藥理特性",
+          "path": [
+            "藥理特性",
+            "藥效藥理特性"
+          ],
+          "content_text": "Azathioprine和6-MP的血漿濃度與azathioprine的療效或毒性的相關性不佳，因此沒有預測的價值。",
+          "content_html": "<p style=\"margin-left:18.0pt;\">Azathioprine和6-MP的血漿濃度與azathioprine的療效或毒性的相關性不佳，因此沒有預測的價值。</p>",
+          "search_text": "10.2\n藥效藥理特性\nAzathioprine和6-MP的血漿濃度與azathioprine的療效或毒性的相關性不佳，因此沒有預測的價值。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "10.3",
+          "parent_id": "10",
+          "level": 2,
+          "number": "10.3",
+          "title": "臨床前安全性資料",
+          "title_html": "臨床前安全性資料",
+          "path": [
+            "藥理特性",
+            "臨床前安全性資料"
+          ],
+          "content_text": "致突變性 部分的體內及體外基因毒性分析結果顯示，azathioprine會誘導突變。 致癌性 Azathioprine的長期致癌性研究顯示，投予小鼠及大鼠2倍人類治療劑量時（免疫不全的小鼠劑量較低），淋巴肉瘤、上皮腫瘤及癌的發生率會升高。 生殖毒性 在懷孕大鼠、小鼠及兔子的試驗顯示，在器官發生期間使用5~15 mg/kg體重/日劑量的azathioprine會有不同程度的胎兒異常。 兔子給予10 mg/kg體重/日時有致畸性。",
+          "content_html": "<p style=\"margin-left:18.0pt;\"><strong>致突變性</strong></p><p style=\"margin-left:18.0pt;\">部分的體內及體外基因毒性分析結果顯示，azathioprine會誘導突變。</p><p style=\"margin-left:18.0pt;\"><strong>致癌性</strong></p><p style=\"margin-left:18.0pt;\">Azathioprine的長期致癌性研究顯示，投予小鼠及大鼠2倍人類治療劑量時（免疫不全的小鼠劑量較低），淋巴肉瘤、上皮腫瘤及癌的發生率會升高。</p><p style=\"margin-left:18.0pt;\"><strong>生殖毒性</strong></p><p style=\"margin-left:18.0pt;\">在懷孕大鼠、小鼠及兔子的試驗顯示，在器官發生期間使用5~15 mg/kg體重/日劑量的azathioprine會有不同程度的胎兒異常。&nbsp;兔子給予10 mg/kg體重/日時有致畸性。</p>",
+          "search_text": "10.3\n臨床前安全性資料\n致突變性 部分的體內及體外基因毒性分析結果顯示，azathioprine會誘導突變。 致癌性 Azathioprine的長期致癌性研究顯示，投予小鼠及大鼠2倍人類治療劑量時（免疫不全的小鼠劑量較低），淋巴肉瘤、上皮腫瘤及癌的發生率會升高。 生殖毒性 在懷孕大鼠、小鼠及兔子的試驗顯示，在器官發生期間使用5~15 mg/kg體重/日劑量的azathioprine會有不同程度的胎兒異常。 兔子給予10 mg/kg體重/日時有致畸性。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "11",
+          "parent_id": null,
+          "level": 1,
+          "number": "11",
+          "title": "藥物動力學特性",
+          "title_html": "藥物動力學特性",
+          "path": [
+            "藥物動力學特性"
+          ],
+          "content_text": "吸收 Azathioprine的吸收並不完全，且變異很大。投予azathioprine 50 mg後，6- MP的絕對生體可用率中位數（範圍）為47%（27–80%）。整個胃腸道吸收azathioprine的程度相近，包括胃、空腸與盲腸。然而，投予azathioprine後，6-MP的吸收變異很大，且各個吸收部位的吸收程度也不相同：空腸為吸收最多的部位，次為胃，再來是盲腸。 雖然目前並沒有azathioprine的食物影響研究，但已有6-MP的藥物動力學研究結果，可用於推論 azathioprine。進食或喝牛奶後的6-MP相對生體可用率平均值，約較整夜空腹低26%。牛奶含有黃嘌呤氧化酶（xanthine oxidase），因此6-MP在牛奶中並不穩定，30分鐘內便降解30%。Azathioprine應於進食或喝牛奶前至少1小時，或進食或喝牛奶後3小時以上再使用。 分佈 目前並不清楚azathioprine達穩定狀態時的分佈體積（Vdss），而6-MP達穩定狀態時的分佈體積平均值（±標準差(SD)）為0.9 (±0.8) L/kg，不過因為全身的6-MP均可清除，而不只是清除肝臟部分的6-MP，因此此值可能有些許低估。 約有30%的azathioprine與蛋白質結合。 靜脈注射及口服6-MP後，腦脊髓液（CSF）中的6-MP濃度極低，可以忽略。 代謝 在體內，azathioprine很快由穀胱甘肽硫轉移酶（glutathione-S-transferase）分解成6-MP與甲基硝基咪唑。6-MP可輕易穿過細胞膜，廣泛經由許多多重步驟的代謝路徑，代謝成活性或非活性代謝物，而非僅經由一種酵素主導。由於代謝過程複雜，因此抑制一種酶並不會廣泛造成藥效不足或明顯的骨髓抑制情形。代謝6-MP或其次級代謝物的主要酵素為：多型酶硫嘌呤甲基硫轉移酶（TPMT）（參見6.8 其他族群）、黃嘌呤氧化酶（參見7. 交互作用）、肌核苷單磷酸去氫酶（inosine monophosphate dehydrogenase, IMPDH）（參見7. 交互作用）、次黃嘌呤 - 鳥嘌呤磷酸核苷轉移酶（hypoxanthine guanine phosphribosyltrasferase, HPRT）等。其他參與生成活性與非活性代謝物的酵素為：鳥嘌呤核苷單磷酸合成酶（guanosine monophosphate synthetase, GMPS，可合成TGN）與三磷酸肌苷焦磷酸酶（inosine triphosphate pyrophosphatase, ITPase）。Azathioprine 也可由乙醛氧化酶（aldehyde oxidase）代謝成可能具有活性的產物 8-hydroxy azathioprine，而其他代謝路徑也會產生多種非活性的代謝物。 有證據顯示，代謝 azathioprine 的不同酵素系統的基因編碼多態性，可預測使用 azathioprine 可能產生的藥物不良反應。 硫嘌呤甲基轉移酶（TPMT） TPMT的活性與紅血球6-MP衍生的硫鳥糞嘌呤核苷酸濃度成反比，硫鳥糞嘌呤核苷酸的濃度愈高，白血球與嗜中性白血球數量的降幅就愈大。缺乏TPMT的人，具有細胞毒性的硫鳥糞嘌呤核苷酸濃度，將升得非常高。 基因型定型測試可測定病人的對偶基因型。目前95%的人因為具有TPMT*2、TPMT*3A與TPMT*3C 這三個對偶基因，因此TPMT的活性較低。約0.3%（1:300）的病人，TPMT基因上有兩個對偶基因不具功能（缺乏同型合子），酶的活性極低，甚至無法測得活性；約10%的病人具有一個TPMT對偶基因不具功能（異型合子），因而TPMT的活性居中或低下；90%的人具有兩個功能性對偶基因，因此 TPMT的活性正常；而約有2%的人，TPMT的活性非常高。表現型測試可測定紅血球內的巰基嘌呤核苷酸（thiopurine nucleotide）濃度或TPMT的活性，可傳達一些訊息（參見6.8 其他族群）。 NUDT15 R139C基因變異型(NUDT15 c.415C>T) 近期研究顯示，被認為會導致NUDT15酶功能喪失的NUDT15基因變異型NUDT15 c.415C>T [p.Arg139Cys]（也稱為 NUDT15 R139C [rs116855232]）與thiopurine-mediated的毒性，例如白血球減少症和禿頭之間存在很強的關聯性。NUDT15 c.415C>T基因變異的頻率具有種族差異性，在東亞人中為9.8%、在西班牙裔中為3.9%、在歐洲人中為0.2%，在非洲人中為 0.0%、表明亞洲族群的風險較高。帶有NUDT15基因變異同型合子（NUDT15 T危險對偶基因）的病人，發生thiopurine毒性的風險超越C同型合子。 降低NUDT15基因變異型病人的thiopurine劑量，可能會降低其毒性風險。因此，在開始thiopurine治療之前，應確認所有病人（包括兒童病人）NUDT15基因的基因類型（參見6.8 其他族群）。建議醫生根據病人對治療的反應，以及病人的基因圖譜來確定是否需要降低劑量。 在NUDT15和TPMT酶都有變異的病人，其對thiopurine的耐受性明顯低於在這兩個基因中只有一個具有危險對偶基因的病人。 NUDT15基因與thiopurine相關毒性的確切機制尚不清楚。 排除 口服100 mg 35S-azathioprine 24小時後，50%的放射標記成分從尿液排除，12%從糞便排除。排除至尿液中的主要成分為非活性的氧化代謝物硫尿酸（thiouric acid），azathioprine與6-MP則不到2%。Azathioprine的排除率很高，一般病人的總清除率高於3L/min。目前並無azathioprine的腎清除率與半衰期的數據，而6-MP的腎清除率為191 mL/min/m2，半衰期為0.9小時。 Mercaptopurine（azathioprine的代謝物）已經被確認出現在接受IMURAN治療母親之初乳及乳汁中。 特殊族群 老年人 目前尚未針對老年人進行任何試驗（參見3.3特殊族群用法用量）。 腎功能不全 Azathioprine的試驗顯示，與腎臟移植的病人相比，尿毒症病人6-MP的藥物動力學並無差異。由於 azathioprine的活性代謝物在腎功能不全病人體內情形，所知不多，因此腎功能不全病人的 azathioprine劑量應調低（參見3.1用法用量）。 血液透析可排除azathioprine及／或其代謝物：透析8小時後，排除約45% 具放射標記的代謝物。 肝功能不全 Azathioprine的一項試驗，研究對象為3組腎臟移植病人：未罹患肝臟疾病組、肝功能不全但無肝硬化組、肝功能不全且肝硬化組。試驗顯示，相較於未罹患肝臟疾病的受試者，肝功能不全但無肝硬化的受試者，體內6-巰基嘌呤（6-mercaptopurine）的量高出1.6倍，肝功能不全且肝硬化的受試者則高出6倍，因此肝功能不全病人的劑量應減低（參見3.1用法用量）。",
+          "content_html": "<p style=\"margin-left:18.0pt;text-align:justify;\"><strong>吸收</strong></p><p style=\"margin-left:18.0pt;text-align:justify;\">Azathioprine的吸收並不完全，且變異很大。投予azathioprine 50 mg後，6- MP的絕對生體可用率中位數（範圍）為47%（27–80%）。整個胃腸道吸收azathioprine的程度相近，包括胃、空腸與盲腸。然而，投予azathioprine後，6-MP的吸收變異很大，且各個吸收部位的吸收程度也不相同：空腸為吸收最多的部位，次為胃，再來是盲腸。</p><p style=\"margin-left:18.0pt;text-align:justify;\">雖然目前並沒有azathioprine的食物影響研究，但已有6-MP的藥物動力學研究結果，可用於推論 azathioprine。進食或喝牛奶後的6-MP相對生體可用率平均值，約較整夜空腹低26%。牛奶含有黃嘌呤氧化酶（xanthine oxidase），因此6-MP在牛奶中並不穩定，30分鐘內便降解30%。Azathioprine應於進食或喝牛奶前至少1小時，或進食或喝牛奶後3小時以上再使用。</p><p style=\"margin-left:18.0pt;text-align:justify;\"><strong>分佈</strong></p><p style=\"margin-left:18.0pt;text-align:justify;\">目前並不清楚azathioprine達穩定狀態時的分佈體積（Vdss），而6-MP達穩定狀態時的分佈體積平均值（±標準差(SD)）為0.9 (±0.8) L/kg，不過因為全身的6-MP均可清除，而不只是清除肝臟部分的6-MP，因此此值可能有些許低估。</p><p style=\"margin-left:18.0pt;text-align:justify;\">約有30%的azathioprine與蛋白質結合。</p><p style=\"margin-left:18.0pt;text-align:justify;\">靜脈注射及口服6-MP後，腦脊髓液（CSF）中的6-MP濃度極低，可以忽略。</p><p style=\"margin-left:18.0pt;text-align:justify;\"><strong>代謝</strong></p><p style=\"margin-left:18.0pt;text-align:justify;\">在體內，azathioprine很快由穀胱甘肽硫轉移酶（glutathione-S-transferase）分解成6-MP與甲基硝基咪唑。6-MP可輕易穿過細胞膜，廣泛經由許多多重步驟的代謝路徑，代謝成活性或非活性代謝物，而非僅經由一種酵素主導。由於代謝過程複雜，因此抑制一種酶並不會廣泛造成藥效不足或明顯的骨髓抑制情形。代謝6-MP或其次級代謝物的主要酵素為：多型酶硫嘌呤甲基硫轉移酶（TPMT）<i>（參見6.8&nbsp;其他族群）</i>、黃嘌呤氧化酶<i>（參見7.&nbsp;交互作用）</i>、肌核苷單磷酸去氫酶（inosine monophosphate dehydrogenase, IMPDH）<i>（參見7.&nbsp;交互作用）</i>、次黃嘌呤 -&nbsp;鳥嘌呤磷酸核苷轉移酶（hypoxanthine guanine phosphribosyltrasferase, HPRT）等。其他參與生成活性與非活性代謝物的酵素為：鳥嘌呤核苷單磷酸合成酶（guanosine monophosphate synthetase, GMPS，可合成TGN）與三磷酸肌苷焦磷酸酶（inosine triphosphate pyrophosphatase, ITPase）。Azathioprine&nbsp;也可由乙醛氧化酶（aldehyde oxidase）代謝成可能具有活性的產物 8-hydroxy azathioprine，而其他代謝路徑也會產生多種非活性的代謝物。</p><p style=\"margin-left:18.0pt;text-align:justify;\">有證據顯示，代謝 azathioprine&nbsp;的不同酵素系統的基因編碼多態性，可預測使用 azathioprine&nbsp;可能產生的藥物不良反應。</p><p style=\"margin-left:18.0pt;text-align:justify;\"><strong>硫嘌呤甲基轉移酶（TPMT）</strong></p><p style=\"margin-left:18.0pt;text-align:justify;\">TPMT的活性與紅血球6-MP衍生的硫鳥糞嘌呤核苷酸濃度成反比，硫鳥糞嘌呤核苷酸的濃度愈高，白血球與嗜中性白血球數量的降幅就愈大。缺乏TPMT的人，具有細胞毒性的硫鳥糞嘌呤核苷酸濃度，將升得非常高。</p><p style=\"margin-left:18.0pt;text-align:justify;\">基因型定型測試可測定病人的對偶基因型。目前95%的人因為具有TPMT*2、TPMT*3A與TPMT*3C&nbsp;這三個對偶基因，因此TPMT的活性較低。約0.3%（1:300）的病人，TPMT基因上有兩個對偶基因不具功能（缺乏同型合子），酶的活性極低，甚至無法測得活性；約10%的病人具有一個TPMT對偶基因不具功能（異型合子），因而TPMT的活性居中或低下；90%的人具有兩個功能性對偶基因，因此 TPMT的活性正常；而約有2%的人，TPMT的活性非常高。表現型測試可測定紅血球內的巰基嘌呤核苷酸（thiopurine nucleotide）濃度或TPMT的活性，可傳達一些訊息<i>（參見6.8&nbsp;其他族群）</i>。</p><p style=\"margin-left:18.0pt;text-align:justify;\"><strong>NUDT15 R139C基因變異型(NUDT15 c.415C&gt;T)</strong></p><p style=\"margin-left:18.0pt;text-align:justify;\">近期研究<span style=\"color:black;\">顯示，被認為會導致NUDT15酶功能喪失的NUDT15基因變異型NUDT15 c.415C&gt;T [p.Arg139Cys]（也稱為 NUDT15 R139C [rs116855232]）與thiopurine-mediated的毒性，例如白血球減少症和禿頭之間存在很強的關聯性。NUDT15 c.415C&gt;T基因變異的頻率具有種族差異性，在東亞人中為9.8%、在西班牙裔中為3.9%、在歐洲人中為0.2%，在非洲人中為 0.0%、表明亞洲族群的風險較高。帶有NUDT15基因變異同型合子（NUDT15 T危險對偶基因）的病人，發生thiopurine毒性的風險超越C同型合子。</span></p><p style=\"margin-left:18.0pt;text-align:justify;\"><span style=\"color:black;\">降低NUDT15基因變異型病人的thiopurine劑量，可能會降低其毒性風險。因此，在開始thiopurine治療之前，應確認所有病人（包括兒童病人）NUDT15基因的基因類型<i>（參見6.8&nbsp;其他族群）</i>。建議醫生根據病人對治療的反應，以及病人的基因圖譜來確定是否需要降低劑量。</span></p><p style=\"margin-left:18.0pt;text-align:justify;\"><span style=\"color:black;\">在NUDT15和TPMT酶都有變異的病人，其對thiopurine的耐受性明顯低於在這兩個基因中只有一個具有危險對偶基因的病人。</span></p><p style=\"margin-left:18.0pt;text-align:justify;\"><span style=\"color:black;\">NUDT15基因與thiopurine相關毒性的確切機制尚不清楚。</span></p><p style=\"margin-left:18.0pt;text-align:justify;\"><strong>排除</strong></p><p style=\"margin-left:18.0pt;text-align:justify;\">口服100 mg 35S-azathioprine 24小時後，50%的放射標記成分從尿液排除，12%從糞便排除。排除至尿液中的主要成分為非活性的氧化代謝物硫尿酸（thiouric acid），azathioprine與6-MP則不到2%。Azathioprine的排除率很高，一般病人的總清除率高於3L/min。目前並無azathioprine的腎清除率與半衰期的數據，而6-MP的腎清除率為191 mL/min/m<sup>2</sup>，半衰期為0.9小時。</p><p style=\"margin-left:18.0pt;text-align:justify;\">Mercaptopurine（azathioprine的代謝物）已經被確認出現在接受IMURAN治療母親之初乳及乳汁中。</p><p style=\"margin-left:18.0pt;text-align:justify;\"><strong>特殊族群</strong></p><p style=\"margin-left:18.0pt;text-align:justify;\"><strong>老年人</strong></p><p style=\"margin-left:18.0pt;text-align:justify;\">目前尚未針對老年人進行任何試驗<i>（參見3.3特殊族群用法用量）</i>。</p><p style=\"margin-left:18.0pt;text-align:justify;\"><strong>腎功能不全</strong></p><p style=\"margin-left:18.0pt;text-align:justify;\">Azathioprine的試驗顯示，與腎臟移植的病人相比，尿毒症病人6-MP的藥物動力學並無差異。由於 azathioprine的活性代謝物在腎功能不全病人體內情形，所知不多，因此腎功能不全病人的 azathioprine劑量應調低<i>（參見3.1用法用量）</i>。</p><p style=\"margin-left:18.0pt;text-align:justify;\">血液透析可排除azathioprine及／或其代謝物：透析8小時後，排除約45%&nbsp;具放射標記的代謝物。</p><p style=\"margin-left:18.0pt;text-align:justify;\"><strong>肝功能不全</strong></p><p style=\"margin-left:18.0pt;text-align:justify;\">Azathioprine的一項試驗，研究對象為3組腎臟移植病人：未罹患肝臟疾病組、肝功能不全但無肝硬化組、肝功能不全且肝硬化組。試驗顯示，相較於未罹患肝臟疾病的受試者，肝功能不全但無肝硬化的受試者，體內6-巰基嘌呤（6-mercaptopurine）的量高出1.6倍，肝功能不全且肝硬化的受試者則高出6倍，因此肝功能不全病人的劑量應減低<i>（參見3.1用法用量）</i>。&nbsp;</p>",
+          "search_text": "11\n藥物動力學特性\n吸收 Azathioprine的吸收並不完全，且變異很大。投予azathioprine 50 mg後，6- MP的絕對生體可用率中位數（範圍）為47%（27–80%）。整個胃腸道吸收azathioprine的程度相近，包括胃、空腸與盲腸。然而，投予azathioprine後，6-MP的吸收變異很大，且各個吸收部位的吸收程度也不相同：空腸為吸收最多的部位，次為胃，再來是盲腸。 雖然目前並沒有azathioprine的食物影響研究，但已有6-MP的藥物動力學研究結果，可用於推論 azathioprine。進食或喝牛奶後的6-MP相對生體可用率平均值，約較整夜空腹低26%。牛奶含有黃嘌呤氧化酶（xanthine oxidase），因此6-MP在牛奶中並不穩定，30分鐘內便降解30%。Azathioprine應於進食或喝牛奶前至少1小時，或進食或喝牛奶後3小時以上再使用。 分佈 目前並不清楚azathioprine達穩定狀態時的分佈體積（Vdss），而6-MP達穩定狀態時的分佈體積平均值（±標準差(SD)）為0.9 (±0.8) L/kg，不過因為全身的6-MP均可清除，而不只是清除肝臟部分的6-MP，因此此值可能有些許低估。 約有30%的azathioprine與蛋白質結合。 靜脈注射及口服6-MP後，腦脊髓液（CSF）中的6-MP濃度極低，可以忽略。 代謝 在體內，azathioprine很快由穀胱甘肽硫轉移酶（glutathione-S-transferase）分解成6-MP與甲基硝基咪唑。6-MP可輕易穿過細胞膜，廣泛經由許多多重步驟的代謝路徑，代謝成活性或非活性代謝物，而非僅經由一種酵素主導。由於代謝過程複雜，因此抑制一種酶並不會廣泛造成藥效不足或明顯的骨髓抑制情形。代謝6-MP或其次級代謝物的主要酵素為：多型酶硫嘌呤甲基硫轉移酶（TPMT）（參見6.8 其他族群）、黃嘌呤氧化酶（參見7. 交互作用）、肌核苷單磷酸去氫酶（inosine monophosphate dehydrogenase, IMPDH）（參見7. 交互作用）、次黃嘌呤 - 鳥嘌呤磷酸核苷轉移酶（hypoxanthine guanine phosphribosyltrasferase, HPRT）等。其他參與生成活性與非活性代謝物的酵素為：鳥嘌呤核苷單磷酸合成酶（guanosine monophosphate synthetase, GMPS，可合成TGN）與三磷酸肌苷焦磷酸酶（inosine triphosphate pyrophosphatase, ITPase）。Azathioprine 也可由乙醛氧化酶（aldehyde oxidase）代謝成可能具有活性的產物 8-hydroxy azathioprine，而其他代謝路徑也會產生多種非活性的代謝物。 有證據顯示，代謝 azathioprine 的不同酵素系統的基因編碼多態性，可預測使用 azathioprine 可能產生的藥物不良反應。 硫嘌呤甲基轉移酶（TPMT） TPMT的活性與紅血球6-MP衍生的硫鳥糞嘌呤核苷酸濃度成反比，硫鳥糞嘌呤核苷酸的濃度愈高，白血球與嗜中性白血球數量的降幅就愈大。缺乏TPMT的人，具有細胞毒性的硫鳥糞嘌呤核苷酸濃度，將升得非常高。 基因型定型測試可測定病人的對偶基因型。目前95%的人因為具有TPMT*2、TPMT*3A與TPMT*3C 這三個對偶基因，因此TPMT的活性較低。約0.3%（1:300）的病人，TPMT基因上有兩個對偶基因不具功能（缺乏同型合子），酶的活性極低，甚至無法測得活性；約10%的病人具有一個TPMT對偶基因不具功能（異型合子），因而TPMT的活性居中或低下；90%的人具有兩個功能性對偶基因，因此 TPMT的活性正常；而約有2%的人，TPMT的活性非常高。表現型測試可測定紅血球內的巰基嘌呤核苷酸（thiopurine nucleotide）濃度或TPMT的活性，可傳達一些訊息（參見6.8 其他族群）。 NUDT15 R139C基因變異型(NUDT15 c.415C>T) 近期研究顯示，被認為會導致NUDT15酶功能喪失的NUDT15基因變異型NUDT15 c.415C>T [p.Arg139Cys]（也稱為 NUDT15 R139C [rs116855232]）與thiopurine-mediated的毒性，例如白血球減少症和禿頭之間存在很強的關聯性。NUDT15 c.415C>T基因變異的頻率具有種族差異性，在東亞人中為9.8%、在西班牙裔中為3.9%、在歐洲人中為0.2%，在非洲人中為 0.0%、表明亞洲族群的風險較高。帶有NUDT15基因變異同型合子（NUDT15 T危險對偶基因）的病人，發生thiopurine毒性的風險超越C同型合子。 降低NUDT15基因變異型病人的thiopurine劑量，可能會降低其毒性風險。因此，在開始thiopurine治療之前，應確認所有病人（包括兒童病人）NUDT15基因的基因類型（參見6.8 其他族群）。建議醫生根據病人對治療的反應，以及病人的基因圖譜來確定是否需要降低劑量。 在NUDT15和TPMT酶都有變異的病人，其對thiopurine的耐受性明顯低於在這兩個基因中只有一個具有危險對偶基因的病人。 NUDT15基因與thiopurine相關毒性的確切機制尚不清楚。 排除 口服100 mg 35S-azathioprine 24小時後，50%的放射標記成分從尿液排除，12%從糞便排除。排除至尿液中的主要成分為非活性的氧化代謝物硫尿酸（thiouric acid），azathioprine與6-MP則不到2%。Azathioprine的排除率很高，一般病人的總清除率高於3L/min。目前並無azathioprine的腎清除率與半衰期的數據，而6-MP的腎清除率為191 mL/min/m2，半衰期為0.9小時。 Mercaptopurine（azathioprine的代謝物）已經被確認出現在接受IMURAN治療母親之初乳及乳汁中。 特殊族群 老年人 目前尚未針對老年人進行任何試驗（參見3.3特殊族群用法用量）。 腎功能不全 Azathioprine的試驗顯示，與腎臟移植的病人相比，尿毒症病人6-MP的藥物動力學並無差異。由於 azathioprine的活性代謝物在腎功能不全病人體內情形，所知不多，因此腎功能不全病人的 azathioprine劑量應調低（參見3.1用法用量）。 血液透析可排除azathioprine及／或其代謝物：透析8小時後，排除約45% 具放射標記的代謝物。 肝功能不全 Azathioprine的一項試驗，研究對象為3組腎臟移植病人：未罹患肝臟疾病組、肝功能不全但無肝硬化組、肝功能不全且肝硬化組。試驗顯示，相較於未罹患肝臟疾病的受試者，肝功能不全但無肝硬化的受試者，體內6-巰基嘌呤（6-mercaptopurine）的量高出1.6倍，肝功能不全且肝硬化的受試者則高出6倍，因此肝功能不全病人的劑量應減低（參見3.1用法用量）。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "12",
+          "parent_id": null,
+          "level": 1,
+          "number": "12",
+          "title": "臨床試驗資料",
+          "title_html": "臨床試驗資料",
+          "path": [
+            "臨床試驗資料"
+          ],
+          "content_text": "目前尚無資料。",
+          "content_html": "<p style=\"margin-left:18.0pt;\">目前尚無資料。</p>",
+          "search_text": "12\n臨床試驗資料\n目前尚無資料。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "13",
+          "parent_id": null,
+          "level": 1,
+          "number": "13",
+          "title": "包裝及儲存",
+          "title_html": "包裝及儲存",
+          "path": [
+            "包裝及儲存"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "13\n包裝及儲存",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "13.1",
+          "parent_id": "13",
+          "level": 2,
+          "number": "13.1",
+          "title": "包裝",
+          "title_html": "包裝",
+          "path": [
+            "包裝及儲存",
+            "包裝"
+          ],
+          "content_text": "100 粒盒裝。",
+          "content_html": "<p style=\"margin-left:18.0pt;\">100&nbsp;粒盒裝。</p>",
+          "search_text": "13.1\n包裝\n100 粒盒裝。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "13.2",
+          "parent_id": "13",
+          "level": 2,
+          "number": "13.2",
+          "title": "效期",
+          "title_html": "效期",
+          "path": [
+            "包裝及儲存",
+            "效期"
+          ],
+          "content_text": "有效期限標示於包裝。",
+          "content_html": "<p style=\"margin-left:18.0pt;\">有效期限標示於包裝。</p>",
+          "search_text": "13.2\n效期\n有效期限標示於包裝。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "13.3",
+          "parent_id": "13",
+          "level": 2,
+          "number": "13.3",
+          "title": "儲存條件",
+          "title_html": "儲存條件",
+          "path": [
+            "包裝及儲存",
+            "儲存條件"
+          ],
+          "content_text": "貯存於25℃以下，避光。",
+          "content_html": "<p style=\"margin-left:18.0pt;\">貯存於25℃以下，避光。</p>",
+          "search_text": "13.3\n儲存條件\n貯存於25℃以下，避光。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "13.4",
+          "parent_id": "13",
+          "level": 2,
+          "number": "13.4",
+          "title": "儲存注意事項",
+          "title_html": "儲存注意事項",
+          "path": [
+            "包裝及儲存",
+            "儲存注意事項"
+          ],
+          "content_text": "參見13.3 儲存條件。",
+          "content_html": "<p style=\"margin-left:18.0pt;\">參見13.3&nbsp;儲存條件。</p>",
+          "search_text": "13.4\n儲存注意事項\n參見13.3 儲存條件。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "14",
+          "parent_id": null,
+          "level": 1,
+          "number": "14",
+          "title": "病人使用須知",
+          "title_html": "病人使用須知",
+          "path": [
+            "病人使用須知"
+          ],
+          "content_text": "安全操作 醫護人員操作IMURAN裸錠時，應遵循當地建議或規定的細胞毒性藥物操作準則。 若膜衣是完整的，則操作IMURAN膜衣錠是沒有風險的。IMURAN膜衣錠不應分割，且若膜衣是完整的，則操作時無額外注意事項。",
+          "content_html": "<p style=\"margin-left:18.0pt;\"><strong>安全操作</strong></p><p style=\"margin-left:18.0pt;\">醫護人員操作IMURAN裸錠時，應遵循當地建議或規定的細胞毒性藥物操作準則。</p><p style=\"margin-left:18.0pt;\">若膜衣是完整的，則操作IMURAN膜衣錠是沒有風險的。IMURAN膜衣錠不應分割，且若膜衣是完整的，則操作時無額外注意事項。</p><p style=\"margin-left:18.0pt;\">&nbsp;</p>",
+          "search_text": "14\n病人使用須知\n安全操作 醫護人員操作IMURAN裸錠時，應遵循當地建議或規定的細胞毒性藥物操作準則。 若膜衣是完整的，則操作IMURAN膜衣錠是沒有風險的。IMURAN膜衣錠不應分割，且若膜衣是完整的，則操作時無額外注意事項。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "15",
+          "parent_id": null,
+          "level": 1,
+          "number": "15",
+          "title": "其他",
+          "title_html": "其他",
+          "path": [
+            "其他"
+          ],
+          "content_text": "不相容性 IMURAN錠劑無此報告。 丟棄 IMURAN應以符合當地法規對銷毀危險物質所要求的適當方式丟棄。 版本編號 AZA-2024-10 CCDSv27 製造廠 製造廠：Aspen SA Operation (PTY) Ltd 廠 址：Corner of Fairclough Road and Gibaud Road, Korsten, Gqeberha, 6020, Republic of South Africa 國外許可證持有者：Aspen Global Incorporated 地 址：3rd Floor, GBS Plaza, cnr La Salette and Royal Roads, 30549 Grand Bay, Mauritius 藥商 藥 商：安沛國際有限公司 地 址：台北市大安區敦化南路2段207號20樓",
+          "content_html": "<p style=\"margin-left:18.0pt;\"><strong>不相容性</strong></p><p style=\"margin-left:18.0pt;\">IMURAN錠劑無此報告。</p><p style=\"margin-left:18.0pt;\"><strong>丟棄</strong></p><p style=\"margin-left:18.0pt;\">IMURAN應以符合當地法規對銷毀危險物質所要求的適當方式丟棄。</p><p style=\"margin-left:18.0pt;\"><strong>版本編號</strong></p><p style=\"margin-left:18.0pt;\">AZA-2024-10</p><p style=\"margin-left:18.0pt;\">CCDSv27</p><p>&nbsp;</p><p>&nbsp;</p><p><strong>製造廠</strong></p><p>製造廠：Aspen SA Operation (PTY) Ltd</p><p>廠　址：Corner of Fairclough Road and Gibaud Road, Korsten, Gqeberha, 6020, Republic of South Africa</p><p>&nbsp;</p><p>國外許可證持有者：Aspen Global Incorporated</p><p>地　址：3<sup>rd</sup> Floor, GBS Plaza, cnr La Salette and Royal Roads, 30549 Grand Bay, Mauritius</p><p style=\"text-align:justify;\">&nbsp;</p><p style=\"text-align:justify;\"><strong>藥商</strong></p><p style=\"text-align:justify;\">藥　商：安沛國際有限公司&nbsp;</p><p>地　址：台北市大安區敦化南路2段207號20樓</p><p style=\"margin-left:18.0pt;\">&nbsp;</p>",
+          "search_text": "15\n其他\n不相容性 IMURAN錠劑無此報告。 丟棄 IMURAN應以符合當地法規對銷毀危險物質所要求的適當方式丟棄。 版本編號 AZA-2024-10 CCDSv27 製造廠 製造廠：Aspen SA Operation (PTY) Ltd 廠 址：Corner of Fairclough Road and Gibaud Road, Korsten, Gqeberha, 6020, Republic of South Africa 國外許可證持有者：Aspen Global Incorporated 地 址：3rd Floor, GBS Plaza, cnr La Salette and Royal Roads, 30549 Grand Bay, Mauritius 藥商 藥 商：安沛國際有限公司 地 址：台北市大安區敦化南路2段207號20樓",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        }
+      ],
+      "full_text": "1\n性狀\n1.1\n有效成分及含量\n每錠含50 mg的活性成分azathioprine\n1.2\n賦形劑\nLactose Monohydrate; Maize Starch; Pregelatinised Starch; Magnesium Stearate; Stearic Acid; Purified Water; Macrolgol 400; Hypromellose\n1.3\n劑型\n膜衣錠\n1.4\n藥品外觀\n淺黃色圓凸形錠劑，單面有刻痕，且有MI 5標記\n2\n適應症\n腎臟移植手術防止排斥作用的輔助療法、全身性紅斑狼瘡、重度風濕性關節炎、急慢性白血病。 說明： IMURAN可單獨作為抗代謝性免疫抑制劑，但常與其他物質（通常是corticosteroids）合用以影響免疫反應。使用數星期或數個月後出現顯著療效，由於伴有類固醇需求減少現象，因此可減少高劑量及長期使用corticosteroids所造成的毒性。 IMURAN與類固醇及/或其他免疫抑制劑合用可增進器官移植者的存活，例如腎臟、心臟及肝臟移植，並減少腎臟移植接受者對類固醇的需求。 單獨使用IMURAN或平常與類固醇及/或其他藥物併用，臨床上出現許多優點（包括降低或停止類固醇的劑量）。對於罹患下列症狀的病人：重度風濕性關節炎；全身性紅斑狼瘡；皮肌炎及多肌炎；自動免疫慢性活動性肝炎；尋常天疱瘡；多重動脈性結節；自動免疫溶血性貧血；慢性不反應期自發性的血小板減少性紫斑。\n3\n用法及用量\n3.1\n用法用量\n本藥須由醫師處方使用。 在口服途徑無法投藥時再以IMURAN注射劑取代，一旦可口服時，應立即改用口服錠劑。注射劑僅經由靜脈注射投予。 查詢專業醫學文獻以作為特殊情況下臨床經驗的指南。 成人 器官移植 根據所採用的免疫抑制療法，口服的初始劑量通常可達5 mg/kg體重/日。 維持劑量範圍在1-4 mg/kg體重/日之間，並依據臨床需要和血液耐受性作調整。 臨床證據顯示，避免移植排斥的危險，應無限期使用IMURAN來治療，縱使只須低劑量。 其他適應症 一般而言，起始劑量範圍為1-3 mg/kg體重/日，並依據臨床反應（可能需要數週或數月）及血液耐受性，在此劑量範圍內作適度調 整。當出現明顯治療反應，應考慮將維持劑量降至能維持此反應的最低劑量。若病人的狀況在三個月內沒有改善，應考慮停用 IMURAN。所需的維持劑量可能從低於1 mg/kg體重/日到3 mg/kg體重/日，視臨床治療症狀和病人個體反應（包括血液的耐受性）斟 酌之。\n3.2\n調製方式\n3.3\n特殊族群用法用量\n老年人 僅有有限的IMURAN使用於老年病人的經驗。雖然現有資料並未顯示接受IMURAN治療的老年病人副作用發生率會較其他病人高，仍建議應以劑量範圍的下限值給藥（參見3.1 用法用量-成人）。 特別應注意監測血液反應，並將維持劑量降至維持臨床反應所需的最低劑量。\n4\n禁忌\nIMURAN不可用於已知對azathioprine或製劑中任何其他成分過敏的病人。醫師應警覺到對6-mercaptopurine過敏者可能會對IMURAN過敏。正在使用azathioprine或mercaptopurine的病人禁用febuxostat。\n5\n警語及注意事項\n5.1\n警語/注意事項\n活疫苗產生的免疫作用，可能會造成免疫功能低下的宿主發生感染，因此不建議接種活疫苗（參見7. 交互作用）。 Ribavirin 可能會降低 IMURAN 的藥效，並增加 IMURAN 的毒性，不建議同時使用 ribavirin 與 IMURAN（參見7. 交互作用）。 監測 使用IMURAN有潛在的危險性，只有病人於接受治療期間能隨時監測到毒性反應，才可使用IMURAN。 應特別注意監測血液反應，並調降維持劑量以達到臨床反應所需之最低的劑量。 使用IMURAN的最初8個星期中，建議最少每星期做一次全血細胞計數（包含血小板）。高劑量下或有嚴重腎臟/肝臟機能不全時更應密切進行測量。後可視情況逐漸減少測量頻率。建議每個月做一次全血細胞計數或者至少間隔不要超過三個月。 血球計數一出現異常下降的徵兆，便應立即中斷治療，因白血球與血小板在治療中斷後，仍可能會持續減少。 應告知接受IMURAN治療之病人，在有任何感染現象、無預期瘀傷或出血、骨髓抑制情形出現時應立即告訴醫生。若能及早停用 IMURAN，骨髓抑制便可逆轉。 IMURAN 具有肝毒性，治療期間應定期監測肝功能，若病人使用其他具有肝毒性的藥物或患有肝臟疾病，建議提高監測的頻率。應指示病人一旦出現黃疸的症狀，應立即停用 IMURAN。 孕期膽汁淤積偶爾會與azathioprine治療有關（見第6.1節）。若在妊娠第二期出現搔癢及孕婦的總血清膽酸濃度升高，應考慮監測6-methyl mercaptopurine（6-MMP），以便及早診斷並減少對胎兒的影響。如果出現孕期膽汁淤積，應根據本品的風險-收益比進行個案評估（可能需要停藥或減少劑量）。 黃嘌呤氧化酶抑制劑 當allopurinol或oxipurinol或thiopurinol與IMURAN併用時，IMURAN劑量應減至原劑量的四分之一。 Febuxostat為黃嘌呤氧化酶(xanthine oxidase, XO)抑制劑，其對黃嘌呤氧化酶的抑制作用可能顯著增加azathioprine或mercaptopurine的血中濃度而導致嚴重毒性，因此febuxostat和azathioprine/mercaptopurine不應同時併用。依據大鼠的藥物動力學模型與模擬數據顯示，口服併用febuxostat和azathioprine/mercaptopurine可能導致預期群體藥品清除率(predicted population clearance)降低約80%，這相當於azathioprine/mercaptopurine在人體增加約500%的曲線下面積(area under the curve, AUC)[詳見7.交互作用段落]。 神經肌肉阻斷劑 當IMURAN與神經肌肉阻斷劑（例如tubocurarine或succinylcholine）併用時，應特別謹慎（參見7. 交互作用）。IMURAN也可能會增強去極化藥物（例如succinlycholine）及減少非去極化藥物（例如tubocurarine）的神經肌肉阻斷作用（參見7. 交互作用）。應教育病人在手術前要告知麻醉醫師正在接受IMURAN治療。 使用嘌呤類似物（如azathioprine和mercaptopurine）可能會干擾菸鹼酸途徑，潛在導致菸酸缺乏症/糙皮病。使用azathioprine的病例報告較少，特別是在發炎性腸道疾病（克隆病、潰瘍性結腸炎）病人中。對於出現局部色素性皮疹（皮膚炎）、腸胃炎（腹瀉）及廣泛神經缺陷（包括認知下降/癡呆）的病人，應考慮診斷糙皮病。如果啟動適當的醫療護理，並進行菸鹼酸/菸鹼醯胺（維生素B3）補充，則可能不需要減少或停止azathioprine的治療。然而，仍需根據具體情況進行仔細的風險與收益評估。\n5.2\n藥物濫用及依賴性\n目前尚無資訊。\n5.3\n操作機械能力\n並無IMURAN對駕駛或操作機器能力影響的資料。從本藥的藥理作用無法推測會對這些行為有不良影響。\n5.4\n實驗室檢測\n目前尚無資訊。\n5.5\n其他注意事項\n過敏 疑似曾經對6-mercaptopurine發生過敏反應的病人，不建議使用其前驅藥IMURAN，反之亦然，除非病人經過敏試驗確認僅對其中一種藥品過敏。 突變性 使用IMURAN治療對於男性及女性病人已證實會引起染色體異常。從這些異常的發展卻難於評估IMURAN所扮演的角色。 染色體異常隨時間而消失，已從使用IMURAN治療病人的後代子孫的淋巴球中被證實。除了極少數的例子外，在那些病人的後代子孫並無明顯的身體異常現象被觀察到。 使用IMURAN治療各類疾病的病人，IMURAN及長波的紫外光（UV）已顯示有協同的染色體斷裂（clastogenic）作用 對生育力的影響 IMURAN對人類生育力的特殊影響性尚未知，然而接受治療後，男性/女性成功生育的案例報告皆有。數個研究報告顯示，低劑量的IMURAN對男性生育力無影響。 腎臟移植合併IMURAN治療，不僅緩解慢性腎功能不全，同時也改善男性及女性移植接受者的生育力。 致癌性（參見8. 副作用/不良反應） 接受免疫抑制療法（包括IMURAN）的病人會有較高的風險發生淋巴性增生性疾病及其他惡性腫瘤，特別是皮膚癌（黑色素瘤及非黑色素瘤）、肉瘤（卡波西氏及非卡波西氏）及原位子宮頸癌。此風險的升高似乎與免疫抑制劑使用的強度及時間有關。有報告指出停止使用免疫抑制劑可能會使淋巴性增生性疾病部分回復。 治療療程包含多樣免疫抑制劑（包含thiopurines）時，應謹慎使用，因為可能發生淋巴性增生性疾病，有致死案例報告。同時多個免疫抑制劑合併使用時，會使人類皰疹病毒第四型（Epstein-Barr virus, EBV）相關的淋巴性增生性疾病風險升高。 當IMURAN單獨使用或是與抗腫瘤壞死因子（anti-TNF）製劑併用或是與其他免疫抑制劑併用，曾通報罹患肝脾 T 細胞淋巴癌。雖然大部分的案例是發生在發炎性腸道疾病病人族群，但也曾在其它的病人族群發生。 接受多個免疫抑制劑的病人可能會有過度免疫抑制的風險，因此治療應維持在最低有效劑量。有較高皮膚癌風險的病人應限制其暴露在陽光或紫外線燈光下，且應穿著保護性衣著並使用高防護係數的遮光劑。\n6\n特殊族群注意事項\n6.1\n懷孕\n曾發生母體內的IMURAN及其代謝物，大量穿過胎盤與羊膜轉移至胎兒。 IMURAN不可在未經謹慎的風險利益評估之前，給予懷孕或是即將懷孕的病人。 IMURAN在男性的致畸性仍不確定。如同所有的細胞毒性化學療法，若有一方正接受IMURAN治療，應採取充分的避孕措施。 曾有母體接觸IMURAN後，胎兒在子宮內生長遲緩、早產及出生體重降低的報告，尤其是併用皮質類固醇時。亦有母親或父親接觸後自然流產的報告。 已有報告母親懷孕時期服用IMURAN，部份新生兒出現白血球減少，及/或血小板減少症。因此懷孕期間需額外小心監測血液。 孕期膽汁淤積偶爾會與azathioprine治療有關。及早診斷並停止使用azathioprine可能有助於減少對胎兒的影響。然而，如果確認存在孕期膽汁淤積，則應仔細評估對母親的好處和對胎兒的影響（見第5.1監測）\n6.2\n哺乳\n6-Mercaptopurine已經被確認出現在接受IMURAN治療母親之初乳及乳汁中。使用IMURAN的婦女不應授乳。\n6.3\n有生育能力的女性與男性\nIMURAN對人類生育力的特殊影響尚未知，但是接受治療後的男性和女性皆有生育成功的案例報告。數個研究報告顯示，低劑量的IMURAN對男性生育力無影響。\n6.4\n小兒\n目前尚無資訊。\n6.5\n老年人\n參見3.3 特殊族群用法用量\n6.6\n肝功能不全\n參見6.7 腎功能不全\n6.7\n腎功能不全\n對於腎功能不全或肝功能不全的病人，建議謹慎投予 IMURAN，可調降這類病人的 IMURAN 劑量，並應仔細監測這類病人的血液反應（參見3.1 用法用量、11. 1藥物動力學特性）。\n6.8\n其他族群\n基因多型性:基因檢測無法取代定期全血球監測在臨床治療上之必要性，故在使用imuran治療期間，應密切監測血球計數與相關毒性反應 硫嘌呤甲基轉移酶 先天性缺乏硫嘌呤甲基轉移酶病人，對IMURAN的骨髓抑制作用非常的敏感，而隨著IMURAN的開始治療則易於發展為快速骨髓抑制。若同時併用會抑制TPMT 的藥物如olsalazine、mesalazine或sulphasalazine時可能會使情況惡化。且有6-mercaptopurine（azathioprine的活性代謝物）併用其他細胞毒性藥物的報告指出，降低TPMT活性與次發性血癌及脊髓發育不全可能有關（參見8. 副作用/不良反應）。部分實驗室可提供檢測TPMT活性缺乏的檢測，但這些檢驗無法確認出所有可能會有嚴重毒性的病人，因此仍必須密切監測血球計數。當與其他主要或次要毒性為骨髓抑制之藥品合併使用時，建議需減少 IMURAN 的使用劑量（參見7. 交互作用）。 NUDT15基因突變 NUDT15 基因變異導致NUDT15酶功能喪失之病人，使用azthiopurine治療可能增加嚴重甚至危及生命的骨隨抑制風險，曾有相關死亡案例。NUDT15基因變異之病人，在接受Imuran治療後，發生嚴重azthiopurine毒性（例如早期白血球減少症和禿頭）的風險會增加，因此，通常需要大幅減少劑量。在亞裔族群中，此基因突變的頻率較高，因此亞裔病人骨隨意致的風險較高。不過基因檢測檢測結果只是顯示風險的可能性高低，不能取代病人的血球計數，不管是否有做基因檢測，皆須密切監測病人之血球計數。異型合子缺乏或同型合子缺乏病人的最佳起始劑量尚未建立。 在對所有病人（包括兒童病人）開始azathiopurine治療之前，應考慮對NUDT15基因變異進行基因型和表現型檢測，以降低thiopurine相關的嚴重白血球減少症和禿頭的風險，尤其是在亞洲族群中（參見11. 藥物動力學特性）。 萊希尼亨症候群（Lesch-Nyhan syndrome） 少數證據顯示IMURAN對於hypoxanthine-guanine phosphoribosyltrans-ferase缺乏（Lesch-Nyhan症狀）的病人並無益處，因此對於這種代謝異常的病人，不應該建議使用IMURAN。 巨噬細胞活化症候群 巨噬細胞活化症候群（macrophage activation syndrome, MAS）是一個具生命危險性的疾病，可能發生於有自體免疫疾病的病人，特別是發炎性腸道疾病。接受IMURAN 治療可能會升高發生此狀況的風險。如果已發生或預期會發生巨噬細胞活化症候群，應儘早開始評估及治療，並終止IMURAN治療。醫師應留意病人是否有EBV及CMV（巨細胞病毒cytomegalovirus）感染的症狀，這些感染可能引發巨噬細胞活化症候群。 水痘帶狀皰疹病毒感染（參見8. 副作用/不良反應） 水痘帶狀皰疹病毒（VZV; 水痘及帶狀皰疹）感染在免疫抑制劑治療期間可能會變很嚴重。對於下列敘述尤其應特別小心： 在給予免疫抑制劑之前，醫師應確認病人是否有VZV病史。血清學的檢驗也許可幫助確認是否曾接觸過。未曾接觸過的病人應避免和有水痘或帶狀皰疹的人接觸。若曾接觸過VZV，應特別小心避免水痘或帶狀皰疹的產生，也可考慮以水痘帶狀皰疹免疫球蛋白（VZIG）給予被動免疫。 若病人有VZV感染，應採取適當措施如抗病毒療法或支持療法。 進行性多發性腦白質病變（PML） 接受IMURAN治療併服其他免疫抑制劑的病人曾被報導發生進行性多發性腦白質病變（一項由JC 病毒所引起的伺機感染）。在出現第一次徵象或疑是PML的症狀時，應暫停免疫抑制的治療，並進行適當的評估以確立診斷（參見8. 副作用/不良反應）。 B型肝炎（參見8. 副作用/不良反應） B型肝炎帶原者（定義為B型肝炎表面抗原[HBsAg]陽性反應持續六個月以上的病人），或者病例紀錄顯示過去曾遭受B型肝炎病毒（HBV）感染、接受免疫抑制治療而有B型肝炎病毒複製再活化之風險、血清HBV DNA與丙胺酸轉胺脢（ALT）無症狀性升高的病人；亦應考慮地方性治療指引，包含口服抗HBV藥物進行預防性治療。\n7\n交互作用\n疫苗 IMURAN會抑制免疫作用，可造成活疫苗引發非典型而可能有害的反應，因此不建議接受 IMURAN 治療的病人接種活疫苗（參見5.1 警語/注意事項）。 對死毒疫苗的反應可能會減低，併用IMURAN與皮質類固醇的病人，曾於接種 B 型肝炎疫苗後，免疫反應較低。 一項小型臨床試驗發現，以專一性抗囊膜抗體的平均濃度判斷，使用標準治療劑量的IMURAN，並不會影響多價肺炎鏈球菌疫苗造成的反應。 併用藥物對IMURAN的影響 Ribavirin Ribavirin可抑制肌核苷單磷酸去氫酶（IMPDH），而減少具活性的6-硫鳥糞嘌呤核苷酸（thioguanine nucleotide）生成。併用IMURAN與ribavirin後，曾發生嚴重的骨髓抑制反應，因此不建議併用IMURAN與ribavirin（參見5.1 警語/注意事項）。 細胞抑制劑與骨髓抑制劑（參見5.1 警語/注意事項） 應儘量避免與細胞抑制劑及具有骨髓抑制毒性的藥物併用，如 penicillamine。有一些相矛盾的臨床報告顯示，IMURAN與trimethoprim/sulfamethoxazole會產生藥物交互作用，造成血液嚴重異常。 案例報告指出，IMURAN與血管收縮素轉化酶（ACE）抑制劑併用後，血液可能出現異常。 一般認為 cimetidine 與 indomethacin 可能具有骨髓抑制的毒性，而併用IMURAN後，將增強其骨髓抑制毒性。 Allopurinol/oxipurinol/thiopurinol及其他黃嘌呤氧化酶抑制劑 Allopurinol、oxipurinol和thiopurinol會抑制xanthine oxidase的活性，而減少生物活性物6-thioinosinic acid轉變成生物不活性物6-thiouric acid。因此當Allopurinol、oxipurinol、thiopurinol和6-mercaptopurine或IMURAN合用時，應將6-mercaptopurine和IMURAN的劑量減為原劑量的25%（參見5.1警語/注意事項）。 Febuxostat對黃嘌呤氧化酶的抑制作用可能顯著增加azathioprine或mercaptopurine的血中濃度而導致嚴重毒性，因此febuxostat和azathioprine/ mercaptopurine不應同時併用。依據大鼠的藥物動力學模型與模擬數據顯示，口服併用febuxostat 和azathioprine/mercaptopurine 可能導致預期群體藥品清除率(predicted population clearance)降低約80%，這相當於azathioprine/ mercaptopurine在人體增加約500%的AUC；另一項健康受試者臨床藥物交互作用研究，顯示併用febuxostat(40mg/120mg)和azathioprine 25mg時，mercaptopurine(azathioprine之代謝產物)的Cmax和AUC(0-t)會高於單獨使用azathioprine 100mg約1.5倍，且不論febuxostat劑量為40mg或120 mg，此交互作用程度基本上相同。 胺基水楊酸（aminosalicylates） 體外試驗與體內試驗均顯示，胺基水楊酸的衍生物（如olsalazine、mesalazine或sulphasalazine）會抑制TPMT酵素，因此IMURAN與胺基水楊酸類衍生物併用時，可能需減少 IMURAN 的劑量 （參見6.8 其他族群）。 Methotrexate 口服20 mg/m2 的methotrexate可增加6-mercaptopurine的曲線下面積（AUC）近31%，靜脈注射methotrexate 2 g/m2，AUC增加69%，靜脈注射 methotrexate 5 g/m2，則AUC增加93%；因此 IMURAN併用 高劑量的methotrexate時，應調整IMURAN的劑量，以維持白血球數量在適當的範圍內。 Infliximab 曾觀察到IMURAN與infliximab之間有交互作用。正在接受IMURAN治療的病人，輸注infliximab後的前數週，6-TGN (6-thioguanine nucleotide, 6-硫鳥糞嘌呤核苷酸，IMURAN的活性代謝物）短暫升高且白血球數平均值降低，3個月後回復至原來的數值。 神經肌肉阻斷劑（Neuromuscular blocking agents） 臨床證據顯示，IMURAN會拮抗非去極化肌肉鬆弛劑（例如curare, d-tubocurarine, pancuronium）的作用。試驗數據證實IMURAN會減少d-tubocurarine的神經肌肉阻斷作用，也顯示IMURAN會加強succinylcholine神經肌肉阻斷作用（參見5.1 警語/注意事項）。IMURAN 對其他藥物的影響 抗凝血劑 曾有報告指出，warfarin、acenocoumarol併用IMURAN後，抗凝血作用受到抑制，因此併用IMURAN後可能需調高抗凝血劑的劑量，建議同時應密切監測凝血功能。\n8\n副作用/不良反應\n8.1\n臨床重要副作用/不良反應\n安全性摘要 IMURAN並無新的臨床資料可用於決定不良反應發生率。不良反應的發生率也可能因適應症而不同。以下為常用的頻率分類：極常見≥1/10；常見≥1/100, <1/10；不常見≥1/1000, <1/100；罕見≥1/10000, <1/1000；極罕見<1/10000；不明：無法透過既有的數據進行估算。 不良反應列於下表： 器官系統 副作用 感染及寄生蟲 極常見 接受IMURAN且併用其他免疫抑制劑的移植病人的病毒、黴菌及細菌感染 不常見 其他病人族群的病毒、黴菌及細菌感染 極罕見 在使用IMURAN治療併服其他免疫抑制劑後，曾有JC病毒相關之進行性多發性腦白質病變（PML）的案例報導（參見6.8 其他族群） 良性、惡性及未明示腫瘤 （包括囊腫和息肉） 罕 見 腫瘤，包括淋巴性增生性疾病、皮膚癌（黑色素瘤及非黑色素瘤）、肉瘤（卡波西氏及非卡波西氏）及原位子宮頸癌、急性骨髓性白血病及骨髓增生異常（參見5.5 其他注意事項） 極罕見 肝脾T細胞淋巴癌（參見5.5 其他注意事項） 血液及淋巴系統疾患 極常見 白血球減少、骨髓抑制 常 見 血小板減少 不常見 貧血 罕 見 顆粒性白血球缺乏、全血球減少、再生不良性貧血、巨球型貧血、紅血球再生不良 免疫系統疾患 不常見 過敏反應 極罕見 史帝芬-強森症候群及毒性表皮壞死 呼吸、胸及縱膈疾患 極罕見 可逆性肺炎 腸胃疾患 常 見 噁心 不常見 胰臟炎 極罕見 結腸炎、移植病人有憩室炎及腸穿孔的報告、發炎性腸病族群有嚴重腹瀉 肝膽疾患 不常見 膽汁鬱積 罕 見 危及生命的肝損傷 皮膚及皮下組織疾患 罕 見 禿頭、光敏感反應 不 明 急性發熱性嗜中性球紅斑（史維德氏病Sweet’s syndrome） 檢驗 不常見 肝功能檢查異常 個別不良反應詳述： 感染及寄生蟲 單獨使用IMURAN或併用其他免疫抑制劑（尤其是皮質類固醇）的病人，對病毒、黴菌及細菌感染的感受性會增加，包括嚴重或非典型的感染以及水痘帶狀皰疹病毒（Varicella Zoster Virus，VZV）、B型肝炎以及其他感染源的再活化。 良性、惡性及未明示腫瘤（包括囊腫和息肉） 發生淋巴性增生性疾病及其他惡性腫瘤，尤其是皮膚癌（黑色素瘤及非黑色素瘤）、肉瘤（卡波西氏及非卡波西氏）及原位子宮頸癌的風險在接受免疫抑制藥物（包括IMURAN）的病人會升高，此風險的升高似乎與免疫抑制劑使用的強度及時間有關。有報告指出停止使用免疫抑制劑可能會使淋巴性增生性疾病部分回復。 僅有罕見的急性骨髓性白血病及脊髓發育不全（有些與染色體異常有關）的報告。 血液及淋巴系統疾患 IMURAN可能會造成與劑量相關、通常可逆的骨髓功能抑制，大部分表現為白血球減少，但有時也為貧血及血小板減少，罕有顆粒性白血球缺乏、全血球減少及再生不良性貧血。尤其會發生在易有骨髓毒性的病人，如有TPMT缺乏及腎或肝功能不全的病人，以及同時接受allopurinol治療而無法降低IMURAN劑量的病人。 IMURAN治療也會造成可逆的、劑量相關的平均紅血球體積（mean corpuscular volume）及紅血球血色素含量升高。也曾觀察到巨球型骨髓改變，但巨球型貧血及紅血球製造不良則罕見。 免疫系統疾患 給予IMURAN後有時會有數種不同的臨床症狀，可能是過敏特有的表現。臨床表現包括全身倦怠、暈眩、噁心、嘔吐、腹瀉、發燒、寒顫、疹、紅疹、血管炎、結節性紅斑、肌痛、關節痛、低血壓、腎功能不全、肝功能不全及膽汁鬱積（參見不良反應-肝膽疾患）。 很多案例中已再度投藥確認與IMURAN有關。 大多數案例中，立即停用IMURAN並在適當處給予循環支持即可回復。 極罕見的死亡案例則與其他潛在的病因有關。 發生IMURAN過敏反應後，應依個人狀況謹慎考慮是否必須繼續使用IMURAN。 腸胃疾患 少數病人於第一次服用IMURAN後有噁心的現象，可改在飯後服用或劑量調整以減輕此症狀。然而，飯後服用可能會降低IMURAN的口服吸收，因此應監測臨床效果（參見10. 2 藥效藥理特性）。 在器官移植者接受免疫抑制治療所出現的嚴重併發症，包括結腸炎，憩室炎及腸穿孔。然而，病因並無清楚，並且與高劑量的類固醇有關。嚴重的腹瀉重複發生在使用IMURAN的病人的發炎性腸疾病已被報告。當治療此種病人時應謹記症狀惡化的可能性可能與藥物有關。 少數使用IMURAN治療的病人曾發生胰臟炎，特別是對腎移植病人及那些被診斷為發炎性腸疾病者。雖然有時再次給藥確定與IMURAN有關連，但是胰臟炎與一個特殊藥物的投予之間的關係是不容易了解的。 肝膽疾患 膽汁鬱積及肝功能檢查惡化偶爾會被報告與IMURAN治療有關，且通常在治療停止後可回復。這可能與過敏反應的症狀有關（參見8.1 臨床重要副作用/不良反應）。 長期使用IMURAN與罕見但危及生命的肝損傷有關，且主要發生在移植病人。病理學的發現包括竇狀隙擴張、紫斑性肝炎、靜脈阻塞疾病及結節再生性增生。部份案例中，停用IMURAN可暫時或永久性的改善肝臟的病理或症狀。 皮膚及皮下組織疾患 接受IMURAN或其他免疫抑制藥物的病人有些有掉髮的情形。多數案例中，即使繼續治療情況仍會自然改善。禿頭與IMURAN治療間的關聯未知。\n8.2\n臨床試驗經驗\n目前尚無資訊。\n8.3\n上市後經驗\n目前尚無資訊。\n9\n過量\n症狀 IMURAN過量的主要徵象為無法解釋的感染、喉嚨潰瘍、挫傷及出血，主要來自骨髓抑制並可能在9-14天後達最大值。這些徵象在長期過量後可能較明顯，而非單一急性過量。曾有病人服用過量的單劑7.5 g IMURAN的報告。此過量立即的毒性作用為噁心、嘔吐及腹瀉，並跟隨輕微的白血球減少和肝功能輕微異常。復原並無問題。 處理 Azathioprine 並無專一性解毒劑，應密切監測血球數量，並施行一般的支持性療法，當需要時同時給予適量輸血。積極治療（如使用活性碳）若未能在服用 azathioprine 後 60 分鐘內施行，則通常無效。 進一步的處置須依臨床指示或如國家毒物中心之建議進行。 雖然IMURAN可部份被透析，但透析對於服用過量IMURAN的病人的益處仍不明。\n10\n藥理特性\n藥理治療分類：抗腫瘤劑及免疫調節劑-免疫抑制劑-其它免疫抑制劑，ATC code：L04AX01\n10.1\n作用機轉\nAzathioprine為6-巰基嘌呤（6-MP）的前驅藥。6-MP不具活性，但可做為嘌呤的拮抗劑，需由細胞攝入，於細胞內同化成硫鳥糞嘌呤核苷酸（TGN），而產生抑制免疫功能的效果。TGN 與其他代謝物（如6-甲基巰基嘌呤核糖核苷(6-methyl-mecaptopurine ribonucleotide)）可抑制嘌呤重新合成，並抑制嘌呤與核苷相互轉換。TGN也能結合至核酸內，產生藥物的免疫抑制作用。Azathioprine的作用機轉可能還包括抑制許多核酸生成的路徑，因此防止與免疫反應有關細胞的增生。由於這些機轉，IMURAN可能在治療數週或數月後才有明顯療效。 甲基硝基咪唑（methylnitroimidazole）由azathioprine代謝後產生，而非6-MP代謝產生，其作用目前尚未完全明瞭。然而幾種系統顯示，甲基硝基咪唑可調整azathioprine的活性，而非6-MP的活性。\n10.2\n藥效藥理特性\nAzathioprine和6-MP的血漿濃度與azathioprine的療效或毒性的相關性不佳，因此沒有預測的價值。\n10.3\n臨床前安全性資料\n致突變性 部分的體內及體外基因毒性分析結果顯示，azathioprine會誘導突變。 致癌性 Azathioprine的長期致癌性研究顯示，投予小鼠及大鼠2倍人類治療劑量時（免疫不全的小鼠劑量較低），淋巴肉瘤、上皮腫瘤及癌的發生率會升高。 生殖毒性 在懷孕大鼠、小鼠及兔子的試驗顯示，在器官發生期間使用5~15 mg/kg體重/日劑量的azathioprine會有不同程度的胎兒異常。 兔子給予10 mg/kg體重/日時有致畸性。\n11\n藥物動力學特性\n吸收 Azathioprine的吸收並不完全，且變異很大。投予azathioprine 50 mg後，6- MP的絕對生體可用率中位數（範圍）為47%（27–80%）。整個胃腸道吸收azathioprine的程度相近，包括胃、空腸與盲腸。然而，投予azathioprine後，6-MP的吸收變異很大，且各個吸收部位的吸收程度也不相同：空腸為吸收最多的部位，次為胃，再來是盲腸。 雖然目前並沒有azathioprine的食物影響研究，但已有6-MP的藥物動力學研究結果，可用於推論 azathioprine。進食或喝牛奶後的6-MP相對生體可用率平均值，約較整夜空腹低26%。牛奶含有黃嘌呤氧化酶（xanthine oxidase），因此6-MP在牛奶中並不穩定，30分鐘內便降解30%。Azathioprine應於進食或喝牛奶前至少1小時，或進食或喝牛奶後3小時以上再使用。 分佈 目前並不清楚azathioprine達穩定狀態時的分佈體積（Vdss），而6-MP達穩定狀態時的分佈體積平均值（±標準差(SD)）為0.9 (±0.8) L/kg，不過因為全身的6-MP均可清除，而不只是清除肝臟部分的6-MP，因此此值可能有些許低估。 約有30%的azathioprine與蛋白質結合。 靜脈注射及口服6-MP後，腦脊髓液（CSF）中的6-MP濃度極低，可以忽略。 代謝 在體內，azathioprine很快由穀胱甘肽硫轉移酶（glutathione-S-transferase）分解成6-MP與甲基硝基咪唑。6-MP可輕易穿過細胞膜，廣泛經由許多多重步驟的代謝路徑，代謝成活性或非活性代謝物，而非僅經由一種酵素主導。由於代謝過程複雜，因此抑制一種酶並不會廣泛造成藥效不足或明顯的骨髓抑制情形。代謝6-MP或其次級代謝物的主要酵素為：多型酶硫嘌呤甲基硫轉移酶（TPMT）（參見6.8 其他族群）、黃嘌呤氧化酶（參見7. 交互作用）、肌核苷單磷酸去氫酶（inosine monophosphate dehydrogenase, IMPDH）（參見7. 交互作用）、次黃嘌呤 - 鳥嘌呤磷酸核苷轉移酶（hypoxanthine guanine phosphribosyltrasferase, HPRT）等。其他參與生成活性與非活性代謝物的酵素為：鳥嘌呤核苷單磷酸合成酶（guanosine monophosphate synthetase, GMPS，可合成TGN）與三磷酸肌苷焦磷酸酶（inosine triphosphate pyrophosphatase, ITPase）。Azathioprine 也可由乙醛氧化酶（aldehyde oxidase）代謝成可能具有活性的產物 8-hydroxy azathioprine，而其他代謝路徑也會產生多種非活性的代謝物。 有證據顯示，代謝 azathioprine 的不同酵素系統的基因編碼多態性，可預測使用 azathioprine 可能產生的藥物不良反應。 硫嘌呤甲基轉移酶（TPMT） TPMT的活性與紅血球6-MP衍生的硫鳥糞嘌呤核苷酸濃度成反比，硫鳥糞嘌呤核苷酸的濃度愈高，白血球與嗜中性白血球數量的降幅就愈大。缺乏TPMT的人，具有細胞毒性的硫鳥糞嘌呤核苷酸濃度，將升得非常高。 基因型定型測試可測定病人的對偶基因型。目前95%的人因為具有TPMT*2、TPMT*3A與TPMT*3C 這三個對偶基因，因此TPMT的活性較低。約0.3%（1:300）的病人，TPMT基因上有兩個對偶基因不具功能（缺乏同型合子），酶的活性極低，甚至無法測得活性；約10%的病人具有一個TPMT對偶基因不具功能（異型合子），因而TPMT的活性居中或低下；90%的人具有兩個功能性對偶基因，因此 TPMT的活性正常；而約有2%的人，TPMT的活性非常高。表現型測試可測定紅血球內的巰基嘌呤核苷酸（thiopurine nucleotide）濃度或TPMT的活性，可傳達一些訊息（參見6.8 其他族群）。 NUDT15 R139C基因變異型(NUDT15 c.415C>T) 近期研究顯示，被認為會導致NUDT15酶功能喪失的NUDT15基因變異型NUDT15 c.415C>T [p.Arg139Cys]（也稱為 NUDT15 R139C [rs116855232]）與thiopurine-mediated的毒性，例如白血球減少症和禿頭之間存在很強的關聯性。NUDT15 c.415C>T基因變異的頻率具有種族差異性，在東亞人中為9.8%、在西班牙裔中為3.9%、在歐洲人中為0.2%，在非洲人中為 0.0%、表明亞洲族群的風險較高。帶有NUDT15基因變異同型合子（NUDT15 T危險對偶基因）的病人，發生thiopurine毒性的風險超越C同型合子。 降低NUDT15基因變異型病人的thiopurine劑量，可能會降低其毒性風險。因此，在開始thiopurine治療之前，應確認所有病人（包括兒童病人）NUDT15基因的基因類型（參見6.8 其他族群）。建議醫生根據病人對治療的反應，以及病人的基因圖譜來確定是否需要降低劑量。 在NUDT15和TPMT酶都有變異的病人，其對thiopurine的耐受性明顯低於在這兩個基因中只有一個具有危險對偶基因的病人。 NUDT15基因與thiopurine相關毒性的確切機制尚不清楚。 排除 口服100 mg 35S-azathioprine 24小時後，50%的放射標記成分從尿液排除，12%從糞便排除。排除至尿液中的主要成分為非活性的氧化代謝物硫尿酸（thiouric acid），azathioprine與6-MP則不到2%。Azathioprine的排除率很高，一般病人的總清除率高於3L/min。目前並無azathioprine的腎清除率與半衰期的數據，而6-MP的腎清除率為191 mL/min/m2，半衰期為0.9小時。 Mercaptopurine（azathioprine的代謝物）已經被確認出現在接受IMURAN治療母親之初乳及乳汁中。 特殊族群 老年人 目前尚未針對老年人進行任何試驗（參見3.3特殊族群用法用量）。 腎功能不全 Azathioprine的試驗顯示，與腎臟移植的病人相比，尿毒症病人6-MP的藥物動力學並無差異。由於 azathioprine的活性代謝物在腎功能不全病人體內情形，所知不多，因此腎功能不全病人的 azathioprine劑量應調低（參見3.1用法用量）。 血液透析可排除azathioprine及／或其代謝物：透析8小時後，排除約45% 具放射標記的代謝物。 肝功能不全 Azathioprine的一項試驗，研究對象為3組腎臟移植病人：未罹患肝臟疾病組、肝功能不全但無肝硬化組、肝功能不全且肝硬化組。試驗顯示，相較於未罹患肝臟疾病的受試者，肝功能不全但無肝硬化的受試者，體內6-巰基嘌呤（6-mercaptopurine）的量高出1.6倍，肝功能不全且肝硬化的受試者則高出6倍，因此肝功能不全病人的劑量應減低（參見3.1用法用量）。\n12\n臨床試驗資料\n目前尚無資料。\n13\n包裝及儲存\n13.1\n包裝\n100 粒盒裝。\n13.2\n效期\n有效期限標示於包裝。\n13.3\n儲存條件\n貯存於25℃以下，避光。\n13.4\n儲存注意事項\n參見13.3 儲存條件。\n14\n病人使用須知\n安全操作 醫護人員操作IMURAN裸錠時，應遵循當地建議或規定的細胞毒性藥物操作準則。 若膜衣是完整的，則操作IMURAN膜衣錠是沒有風險的。IMURAN膜衣錠不應分割，且若膜衣是完整的，則操作時無額外注意事項。\n15\n其他\n不相容性 IMURAN錠劑無此報告。 丟棄 IMURAN應以符合當地法規對銷毀危險物質所要求的適當方式丟棄。 版本編號 AZA-2024-10 CCDSv27 製造廠 製造廠：Aspen SA Operation (PTY) Ltd 廠 址：Corner of Fairclough Road and Gibaud Road, Korsten, Gqeberha, 6020, Republic of South Africa 國外許可證持有者：Aspen Global Incorporated 地 址：3rd Floor, GBS Plaza, cnr La Salette and Royal Roads, 30549 Grand Bay, Mauritius 藥商 藥 商：安沛國際有限公司 地 址：台北市大安區敦化南路2段207號20樓",
+      "main_factories": [
+        {
+          "number": "1",
+          "name": "Aspen SA Operations (Pty) Ltd",
+          "address": "CORNER OF FAIRCLOUGH ROAD AND GIBAUD ROAD, KORSTEN, GQEBERHA 6020, REPUBLIC OF SOUTH AFRICA"
+        }
+      ],
+      "sub_factories": [
+        {
+          "number": "1",
+          "name": "ASPEN GLOBAL INCORPORATED",
+          "address": "GBS PLAZA, CNR LA SALETTE AND ROYAL ROADS, GRAND BAY, MAURITIUS"
+        }
+      ],
+      "companies": [
+        {
+          "number": "1",
+          "name": "安沛國際有限公司",
+          "address": "台北市大安區敦化南路二段207號20樓"
+        }
+      ]
+    }
+  ]
+}

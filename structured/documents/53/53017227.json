@@ -1,0 +1,431 @@
+{
+  "schema_version": 1,
+  "retrieved_at": "2026-11-30T19:42:00.629507+00:00",
+  "source": {
+    "provider": "衛生福利部食品藥物管理署",
+    "endpoint": "https://mcp.fda.gov.tw/Serv/Query.asmx/GetDrugDoc",
+    "query": {
+      "license": "",
+      "s_code": "",
+      "startdate": "2024/10/07",
+      "enddate": "2024/10/07"
+    }
+  },
+  "document_count": 1,
+  "invalid_xml_chars_removed": 0,
+  "documents": [
+    {
+      "id": "衛部成製字第017227號:6",
+      "source_kind": "tfda_structured_insert",
+      "license_no": "衛部成製字第017227號",
+      "matched_license_code": "",
+      "matched_nhi_code": "",
+      "drug_name_zh": "護盾液75%酒精液",
+      "drug_name_en": "Shield protection 75% alcohol hand sanitizer",
+      "drug_category": "乙類成藥",
+      "display_category": "",
+      "version": "6",
+      "approved_at": "2024-10-07",
+      "characteristics": {
+        "html": "",
+        "text": ""
+      },
+      "warning": {
+        "html": "",
+        "text": ""
+      },
+      "sections": [
+        {
+          "id": "1",
+          "parent_id": null,
+          "level": 1,
+          "number": "1",
+          "title": "成分",
+          "title_html": "成分",
+          "path": [
+            "成分"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "1\n成分",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.1",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.1",
+          "title": "有效成分及含量",
+          "title_html": "有效成分及含量",
+          "path": [
+            "成分",
+            "有效成分及含量"
+          ],
+          "content_text": "Ethanol 96% …..0.79mL (eq.to Ethanol .….0.75mL )",
+          "content_html": "<p style=\"margin-left:.1pt;\"><strong>Ethanol 96% …..0.79mL (eq.to Ethanol .….0.75mL )&nbsp;</strong></p>",
+          "search_text": "1.1\n有效成分及含量\nEthanol 96% …..0.79mL (eq.to Ethanol .….0.75mL )",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.2",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.2",
+          "title": "其他成分(賦形劑)",
+          "title_html": "其他成分(賦形劑)",
+          "path": [
+            "成分",
+            "其他成分(賦形劑)"
+          ],
+          "content_text": "Purified Water",
+          "content_html": "<p>Purified Water</p>",
+          "search_text": "1.2\n其他成分(賦形劑)\nPurified Water",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "2",
+          "parent_id": null,
+          "level": 1,
+          "number": "2",
+          "title": "用途(適應症)",
+          "title_html": "用途(適應症)",
+          "path": [
+            "用途(適應症)"
+          ],
+          "content_text": "肌膚及手部之清潔、消毒、殺菌。",
+          "content_html": "<p>肌膚及手部之清潔、消毒、殺菌。</p>",
+          "search_text": "2\n用途(適應症)\n肌膚及手部之清潔、消毒、殺菌。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3",
+          "parent_id": null,
+          "level": 1,
+          "number": "3",
+          "title": "使用上注意事項",
+          "title_html": "使用上注意事項",
+          "path": [
+            "使用上注意事項"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3\n使用上注意事項",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": true
+          }
+        },
+        {
+          "id": "3.1",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.1",
+          "title": "有下列情形者，請勿使用",
+          "title_html": "有下列情形者，請勿使用",
+          "path": [
+            "使用上注意事項",
+            "有下列情形者，請勿使用"
+          ],
+          "content_text": "(1)曾因本藥成分引起過敏者。",
+          "content_html": "<p><strong>(1)</strong><span style=\"font-family:標楷體;\"><strong>曾因本藥成分引起過敏者。</strong></span></p>",
+          "search_text": "3.1\n有下列情形者，請勿使用\n(1)曾因本藥成分引起過敏者。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.2",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.2",
+          "title": "有下列情形者，使用前請洽醫師診治",
+          "title_html": "有下列情形者，使用前請洽醫師診治",
+          "path": [
+            "使用上注意事項",
+            "有下列情形者，使用前請洽醫師診治"
+          ],
+          "content_text": "(1)有深部皮膚組織感染。",
+          "content_html": "<p><span style=\"font-family:標楷體;\"><strong>(1)有深部皮膚組織感染。</strong></span></p>",
+          "search_text": "3.2\n有下列情形者，使用前請洽醫師診治\n(1)有深部皮膚組織感染。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.3",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.3",
+          "title": "有下列情形者，使用前請先諮詢醫師藥師藥劑生",
+          "title_html": "有下列情形者，使用前請先諮詢醫師藥師藥劑生",
+          "path": [
+            "使用上注意事項",
+            "有下列情形者，使用前請先諮詢醫師藥師藥劑生"
+          ],
+          "content_text": "(1)兒童、孕婦、可能懷孕婦女及哺乳婦。",
+          "content_html": "<p><span style=\"font-family:標楷體;\"><strong>(1)兒童、孕婦、可能懷孕婦女及哺乳婦。</strong></span></p>",
+          "search_text": "3.3\n有下列情形者，使用前請先諮詢醫師藥師藥劑生\n(1)兒童、孕婦、可能懷孕婦女及哺乳婦。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.4",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.4",
+          "title": "其他使用上注意事項",
+          "title_html": "其他使用上注意事項",
+          "path": [
+            "使用上注意事項",
+            "其他使用上注意事項"
+          ],
+          "content_text": "(1)含高濃度酒精，請遠離火源，避免陽光直射。請置於通風良好處，緊蓋容器。 (2)使用時請避開眼睛，有傷口處之手指、皮膚、嘴唇等黏膜部位，使用時出現紅腫或搔癢等異常，或過敏、刺激時，請中止使用。 (3)小孩須由成人輔導使用，請置於兒童觸摸不到處。 (4)不可內服。 (5)使用後請保持塗抹部位透氣，勿密封，以免增加副作用。 (6)請注意不要誤入眼睛，萬一誤入眼睛，請立刻以水或温水沖洗，並立即前往眼科就醫。",
+          "content_html": "<p style=\"margin-left:14.15pt;\"><strong>(1)</strong><span style=\"font-family:標楷體;\"><strong>含高濃度酒精，請遠離火源，避免陽光直射。請置於通風良好處，緊蓋容器。</strong></span></p><p style=\"margin-left:14.15pt;\"><strong>(2)</strong><span style=\"font-family:標楷體;\"><strong>使用時請避開眼睛，有傷口處之手指、皮膚、嘴唇等黏膜部位，使用時出現紅腫或搔癢等異常，或過敏、刺激時，請中止使用。</strong></span></p><p style=\"margin-left:14.15pt;\"><strong>(3)</strong><span style=\"font-family:標楷體;\"><strong>小孩須由成人輔導使用，請置於兒童觸摸不到處。</strong></span></p><p style=\"margin-left:14.15pt;\"><strong>(4)</strong><span style=\"font-family:標楷體;\"><strong>不可內服。</strong></span></p><p style=\"margin-left:14.15pt;\"><strong>(5)</strong><span style=\"font-family:標楷體;\"><strong>使用後請保持塗抹部位透氣，勿密封，以免增加副作用。</strong></span></p><p style=\"margin-left:14.15pt;\"><strong>(6)</strong><span style=\"font-family:標楷體;\"><strong>請注意不要誤入眼睛，萬一誤入眼睛，請立刻以水或温水沖洗，並立即前往眼科就醫。</strong></span></p>",
+          "search_text": "3.4\n其他使用上注意事項\n(1)含高濃度酒精，請遠離火源，避免陽光直射。請置於通風良好處，緊蓋容器。 (2)使用時請避開眼睛，有傷口處之手指、皮膚、嘴唇等黏膜部位，使用時出現紅腫或搔癢等異常，或過敏、刺激時，請中止使用。 (3)小孩須由成人輔導使用，請置於兒童觸摸不到處。 (4)不可內服。 (5)使用後請保持塗抹部位透氣，勿密封，以免增加副作用。 (6)請注意不要誤入眼睛，萬一誤入眼睛，請立刻以水或温水沖洗，並立即前往眼科就醫。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "4",
+          "parent_id": null,
+          "level": 1,
+          "number": "4",
+          "title": "用法用量",
+          "title_html": "用法用量",
+          "path": [
+            "用法用量"
+          ],
+          "content_text": "用法 每次用量 取適量(約 1mL) 1. 直接手中搓揉至乾即可達到清潔效果。 2. 若有明顯汙垢，可用紙巾沾取適量擦試。",
+          "content_html": "<figure class=\"table\"><table><tbody><tr><td style=\"border:1.0pt solid windowtext;padding:0cm 5.4pt;vertical-align:top;width:99.0pt;\"><p style=\"margin-left:.1pt;\">用法</p></td><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:none;border-right-style:solid;border-top-style:solid;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:248.1pt;\"><p style=\"margin-left:.1pt;\">每次用量</p></td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:99.0pt;\"><p style=\"margin-left:.1pt;\">取適量(約 1mL)</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:248.1pt;\"><p style=\"margin-left:.1pt;\">1.&nbsp;直接手中搓揉至乾即可達到清潔效果。</p><p style=\"margin-left:.1pt;\">2.&nbsp;若有明顯汙垢，可用紙巾沾取適量擦試。</p></td></tr></tbody></table></figure>",
+          "search_text": "4\n用法用量\n用法 每次用量 取適量(約 1mL) 1. 直接手中搓揉至乾即可達到清潔效果。 2. 若有明顯汙垢，可用紙巾沾取適量擦試。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5",
+          "parent_id": null,
+          "level": 1,
+          "number": "5",
+          "title": "警語",
+          "title_html": "警語",
+          "path": [
+            "警語"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "5\n警語",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": true
+          }
+        },
+        {
+          "id": "5.1",
+          "parent_id": "5",
+          "level": 2,
+          "number": "",
+          "title": "使用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生",
+          "title_html": "使用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生",
+          "path": [
+            "警語",
+            "使用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "使用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.2",
+          "parent_id": "5",
+          "level": 2,
+          "number": "",
+          "title": "使用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治",
+          "title_html": "使用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治",
+          "path": [
+            "警語",
+            "使用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "使用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6",
+          "parent_id": null,
+          "level": 1,
+          "number": "6",
+          "title": "包裝",
+          "title_html": "包裝",
+          "path": [
+            "包裝"
+          ],
+          "content_text": "500毫升以下、4000毫升HDPE塑膠瓶裝",
+          "content_html": "<p><span style=\"background-color:rgb(255,255,255);color:rgb(51,51,51);\">500毫升以下、4000毫升HDPE塑膠瓶裝</span></p>",
+          "search_text": "6\n包裝\n500毫升以下、4000毫升HDPE塑膠瓶裝",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "7",
+          "parent_id": null,
+          "level": 1,
+          "number": "7",
+          "title": "儲存方式",
+          "title_html": "儲存方式",
+          "path": [
+            "儲存方式"
+          ],
+          "content_text": "25℃以下儲存。",
+          "content_html": "<p>25℃以下儲存。</p>",
+          "search_text": "7\n儲存方式\n25℃以下儲存。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "8",
+          "parent_id": null,
+          "level": 1,
+          "number": "8",
+          "title": "開封後之保存方式及使用期限",
+          "title_html": "開封後之保存方式及使用期限",
+          "path": [
+            "開封後之保存方式及使用期限"
+          ],
+          "content_text": "室溫，三個月。",
+          "content_html": "<p>室溫，三個月。</p>",
+          "search_text": "8\n開封後之保存方式及使用期限\n室溫，三個月。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "9",
+          "parent_id": null,
+          "level": 1,
+          "number": "9",
+          "title": "類別",
+          "title_html": "類別",
+          "path": [
+            "類別"
+          ],
+          "content_text": "乙類成藥。",
+          "content_html": "<p>乙類成藥。</p>",
+          "search_text": "9\n類別\n乙類成藥。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "10",
+          "parent_id": null,
+          "level": 1,
+          "number": "10",
+          "title": "諮詢電話",
+          "title_html": "諮詢電話",
+          "path": [
+            "諮詢電話"
+          ],
+          "content_text": "04-26811733",
+          "content_html": "<p>04-26811733</p>",
+          "search_text": "10\n諮詢電話\n04-26811733",
+          "images": [
+            {
+              "filename": "",
+              "encoding": "base64",
+              "encoded_characters": 1768
+            }
+          ],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        }
+      ],
+      "full_text": "1\n成分\n1.1\n有效成分及含量\nEthanol 96% …..0.79mL (eq.to Ethanol .….0.75mL )\n1.2\n其他成分(賦形劑)\nPurified Water\n2\n用途(適應症)\n肌膚及手部之清潔、消毒、殺菌。\n3\n使用上注意事項\n3.1\n有下列情形者，請勿使用\n(1)曾因本藥成分引起過敏者。\n3.2\n有下列情形者，使用前請洽醫師診治\n(1)有深部皮膚組織感染。\n3.3\n有下列情形者，使用前請先諮詢醫師藥師藥劑生\n(1)兒童、孕婦、可能懷孕婦女及哺乳婦。\n3.4\n其他使用上注意事項\n(1)含高濃度酒精，請遠離火源，避免陽光直射。請置於通風良好處，緊蓋容器。 (2)使用時請避開眼睛，有傷口處之手指、皮膚、嘴唇等黏膜部位，使用時出現紅腫或搔癢等異常，或過敏、刺激時，請中止使用。 (3)小孩須由成人輔導使用，請置於兒童觸摸不到處。 (4)不可內服。 (5)使用後請保持塗抹部位透氣，勿密封，以免增加副作用。 (6)請注意不要誤入眼睛，萬一誤入眼睛，請立刻以水或温水沖洗，並立即前往眼科就醫。\n4\n用法用量\n用法 每次用量 取適量(約 1mL) 1. 直接手中搓揉至乾即可達到清潔效果。 2. 若有明顯汙垢，可用紙巾沾取適量擦試。\n5\n警語\n使用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生\n使用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治\n6\n包裝\n500毫升以下、4000毫升HDPE塑膠瓶裝\n7\n儲存方式\n25℃以下儲存。\n8\n開封後之保存方式及使用期限\n室溫，三個月。\n9\n類別\n乙類成藥。\n10\n諮詢電話\n04-26811733",
+      "main_factories": [
+        {
+          "number": "1",
+          "name": "健康化學製藥股份有限公司",
+          "address": "台中市大甲區幼獅工業區幼四路１２號"
+        }
+      ],
+      "sub_factories": [],
+      "companies": [
+        {
+          "number": "1",
+          "name": "健康化學製藥股份有限公司",
+          "address": "台中市大甲區日南里幼四路12號(含工九路1號)"
+        }
+      ]
+    }
+  ]
+}

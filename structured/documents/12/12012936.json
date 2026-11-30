@@ -1,23 +1,24 @@
 {
   "schema_version": 1,
-  "retrieved_at": "2026-11-25T18:55:23.201086+00:00",
+  "retrieved_at": "2026-11-30T20:37:43.968475+00:00",
   "source": {
     "provider": "衛生福利部食品藥物管理署",
     "endpoint": "https://mcp.fda.gov.tw/Serv/Query.asmx/GetDrugDoc",
     "query": {
-      "license": "12012936",
+      "license": "",
       "s_code": "",
-      "startdate": "",
-      "enddate": ""
+      "startdate": "2025/10/17",
+      "enddate": "2025/10/17"
     }
   },
   "document_count": 1,
+  "invalid_xml_chars_removed": 0,
   "documents": [
     {
       "id": "內衛藥製字第012936號:2",
       "source_kind": "tfda_structured_insert",
       "license_no": "內衛藥製字第012936號",
-      "matched_license_code": "12012936",
+      "matched_license_code": "",
       "matched_nhi_code": "",
       "drug_name_zh": "\"人生\"得刻朗片",
       "drug_name_en": "DEXAMETHASONE TABLETS \"JEN SHENG\"",

@@ -1,23 +1,24 @@
 {
   "schema_version": 1,
-  "retrieved_at": "2026-11-25T18:57:31.886298+00:00",
+  "retrieved_at": "2026-11-30T19:26:39.996765+00:00",
   "source": {
     "provider": "衛生福利部食品藥物管理署",
     "endpoint": "https://mcp.fda.gov.tw/Serv/Query.asmx/GetDrugDoc",
     "query": {
-      "license": "21000008",
+      "license": "",
       "s_code": "",
-      "startdate": "",
-      "enddate": ""
+      "startdate": "2024/06/20",
+      "enddate": "2024/06/20"
     }
   },
   "document_count": 1,
+  "invalid_xml_chars_removed": 0,
   "documents": [
     {
       "id": "衛署罕藥製字第000008號:4",
       "source_kind": "tfda_structured_insert",
       "license_no": "衛署罕藥製字第000008號",
-      "matched_license_code": "21000008",
+      "matched_license_code": "",
       "matched_nhi_code": "",
       "drug_name_zh": "威爾鋅膠囊25毫克",
       "drug_name_en": "WILIZIN CAPSULES 25MG",

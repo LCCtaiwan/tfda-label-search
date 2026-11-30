@@ -1,23 +1,24 @@
 {
   "schema_version": 1,
-  "retrieved_at": "2026-11-25T19:00:29.643175+00:00",
+  "retrieved_at": "2026-11-30T19:49:38.456585+00:00",
   "source": {
     "provider": "衛生福利部食品藥物管理署",
     "endpoint": "https://mcp.fda.gov.tw/Serv/Query.asmx/GetDrugDoc",
     "query": {
-      "license": "10000895",
+      "license": "",
       "s_code": "",
-      "startdate": "",
-      "enddate": ""
+      "startdate": "2024/12/05",
+      "enddate": "2024/12/05"
     }
   },
   "document_count": 1,
+  "invalid_xml_chars_removed": 0,
   "documents": [
     {
       "id": "衛署菌疫輸字第000895號:2",
       "source_kind": "tfda_structured_insert",
       "license_no": "衛署菌疫輸字第000895號",
-      "matched_license_code": "10000895",
+      "matched_license_code": "",
       "matched_nhi_code": "",
       "drug_name_zh": "克歐維人類免疫球蛋白靜脈輸注液 100 毫克/ 毫升",
       "drug_name_en": "KIOVIG 100 mg/ml Solution for Infusion",

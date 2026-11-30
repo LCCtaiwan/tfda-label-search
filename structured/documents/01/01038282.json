@@ -1,0 +1,665 @@
+{
+  "schema_version": 1,
+  "retrieved_at": "2026-11-30T19:42:51.705106+00:00",
+  "source": {
+    "provider": "衛生福利部食品藥物管理署",
+    "endpoint": "https://mcp.fda.gov.tw/Serv/Query.asmx/GetDrugDoc",
+    "query": {
+      "license": "",
+      "s_code": "",
+      "startdate": "2024/10/08",
+      "enddate": "2024/10/08"
+    }
+  },
+  "document_count": 1,
+  "invalid_xml_chars_removed": 0,
+  "documents": [
+    {
+      "id": "衛署藥製字第038282號:4",
+      "source_kind": "tfda_structured_insert",
+      "license_no": "衛署藥製字第038282號",
+      "matched_license_code": "",
+      "matched_nhi_code": "",
+      "drug_name_zh": "沙威隆消毒藥水",
+      "drug_name_en": "SAVLON ANTISEPTIC LIQUID",
+      "drug_category": "醫師藥師藥劑生指示藥品",
+      "display_category": "",
+      "version": "4",
+      "approved_at": "2024-10-08",
+      "characteristics": {
+        "html": "<p><span style=\"font-family:標楷體;\">消毒、殺菌適用於急救醫療及個人衛生</span></p><p><span style=\"font-family:標楷體;\">Chlorhexidine 醫療級有效成分&nbsp; 氣味清新 &nbsp;用於消毒、殺菌、清潔</span></p><p><span style=\"font-family:標楷體;\">天天沙威隆&nbsp;保護多一重</span></p><p><span style=\"font-family:標楷體;\">沙威隆消毒藥水，氣味清新，可用於殺菌、清潔，是全家人的衛生良伴。</span></p>",
+        "text": "消毒、殺菌適用於急救醫療及個人衛生 Chlorhexidine 醫療級有效成分 氣味清新 用於消毒、殺菌、清潔 天天沙威隆 保護多一重 沙威隆消毒藥水，氣味清新，可用於殺菌、清潔，是全家人的衛生良伴。"
+      },
+      "warning": {
+        "html": "",
+        "text": ""
+      },
+      "sections": [
+        {
+          "id": "1",
+          "parent_id": null,
+          "level": 1,
+          "number": "1",
+          "title": "成分",
+          "title_html": "成分",
+          "path": [
+            "成分"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "1\n成分",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.1",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.1",
+          "title": "有效成分及含量",
+          "title_html": "有效成分及含量",
+          "path": [
+            "成分",
+            "有效成分及含量"
+          ],
+          "content_text": "Strong Cetrimide Solution (40% w/v)…75.0 mg/ml Chlorhexidine Gluconate Solution 20% w/v…15.9 mg/ml",
+          "content_html": "<p><span style=\"font-family:標楷體;\"><strong>Strong Cetrimide Solution (40% w/v)…75.0 mg/ml</strong></span></p><p><span style=\"font-family:標楷體;\"><strong>Chlorhexidine Gluconate Solution 20% w/v…15.9 mg/ml</strong></span></p>",
+          "search_text": "1.1\n有效成分及含量\nStrong Cetrimide Solution (40% w/v)…75.0 mg/ml Chlorhexidine Gluconate Solution 20% w/v…15.9 mg/ml",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.2",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.2",
+          "title": "其他成分(賦形劑)",
+          "title_html": "其他成分(賦形劑)",
+          "path": [
+            "成分",
+            "其他成分(賦形劑)"
+          ],
+          "content_text": "Isopropyl Alcohol, Terpineol, Benzyl Benzoate, Fragrance, Sunset Yellow FCF, Quinoline Yellow, Sodium Hydroxide, Gluconolactone, Purified Water。",
+          "content_html": "<p><span style=\"font-family:標楷體;\">Isopropyl Alcohol, Terpineol, Benzyl Benzoate,&nbsp;Fragrance, Sunset Yellow FCF, Quinoline Yellow, Sodium Hydroxide, Gluconolactone, Purified Water。</span></p>",
+          "search_text": "1.2\n其他成分(賦形劑)\nIsopropyl Alcohol, Terpineol, Benzyl Benzoate, Fragrance, Sunset Yellow FCF, Quinoline Yellow, Sodium Hydroxide, Gluconolactone, Purified Water。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "2",
+          "parent_id": null,
+          "level": 1,
+          "number": "2",
+          "title": "用途(適應症)",
+          "title_html": "用途(適應症)",
+          "path": [
+            "用途(適應症)"
+          ],
+          "content_text": "一般外用消毒劑，可當作初步傷口處理。",
+          "content_html": "<p><span style=\"font-family:標楷體;\">一般外用消毒劑，可當作初步傷口處理。</span></p>",
+          "search_text": "2\n用途(適應症)\n一般外用消毒劑，可當作初步傷口處理。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3",
+          "parent_id": null,
+          "level": 1,
+          "number": "3",
+          "title": "使用上注意事項",
+          "title_html": "使用上注意事項",
+          "path": [
+            "使用上注意事項"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3\n使用上注意事項",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": true
+          }
+        },
+        {
+          "id": "3.1",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.1",
+          "title": "有下列情形者，請勿使用",
+          "title_html": "有下列情形者，請勿使用",
+          "path": [
+            "使用上注意事項",
+            "有下列情形者，請勿使用"
+          ],
+          "content_text": "對藥物各成分過敏者不宜使用。",
+          "content_html": "<p><span style=\"font-family:標楷體;\"><strong>對藥物各成分過敏者不宜使用。</strong></span></p>",
+          "search_text": "3.1\n有下列情形者，請勿使用\n對藥物各成分過敏者不宜使用。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.2",
+          "parent_id": "3",
+          "level": 2,
+          "number": "",
+          "title": "有下列情形者，使用前請洽醫師診治",
+          "title_html": "有下列情形者，使用前請洽醫師診治",
+          "path": [
+            "使用上注意事項",
+            "有下列情形者，使用前請洽醫師診治"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "有下列情形者，使用前請洽醫師診治",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.3",
+          "parent_id": "3",
+          "level": 2,
+          "number": "",
+          "title": "有下列情形者，使用前請先諮詢醫師藥師藥劑生",
+          "title_html": "有下列情形者，使用前請先諮詢醫師藥師藥劑生",
+          "path": [
+            "使用上注意事項",
+            "有下列情形者，使用前請先諮詢醫師藥師藥劑生"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "有下列情形者，使用前請先諮詢醫師藥師藥劑生",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.4",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.2",
+          "title": "其他使用上注意事項",
+          "title_html": "其他使用上注意事項",
+          "path": [
+            "使用上注意事項",
+            "其他使用上注意事項"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.2\n其他使用上注意事項",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.2.1",
+          "parent_id": "3.4",
+          "level": 3,
+          "number": "3.2.1",
+          "title": "使用前應依產品標籤規定稀釋，以避免灼傷皮膚。",
+          "title_html": "使用前應依產品標籤規定稀釋，以避免灼傷皮膚。",
+          "path": [
+            "使用上注意事項",
+            "其他使用上注意事項",
+            "使用前應依產品標籤規定稀釋，以避免灼傷皮膚。"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.2.1\n使用前應依產品標籤規定稀釋，以避免灼傷皮膚。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.2.2",
+          "parent_id": "3.4",
+          "level": 3,
+          "number": "3.2.2",
+          "title": "避免接觸外耳道，尤其耳膜破裂時進入中耳，有造成耳聾之虞。",
+          "title_html": "避免接觸外耳道，尤其耳膜破裂時進入中耳，有造成耳聾之虞。",
+          "path": [
+            "使用上注意事項",
+            "其他使用上注意事項",
+            "避免接觸外耳道，尤其耳膜破裂時進入中耳，有造成耳聾之虞。"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.2.2\n避免接觸外耳道，尤其耳膜破裂時進入中耳，有造成耳聾之虞。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.2.3",
+          "parent_id": "3.4",
+          "level": 3,
+          "number": "3.2.3",
+          "title": "須置於小孩接觸不到之處。",
+          "title_html": "須置於小孩接觸不到之處。",
+          "path": [
+            "使用上注意事項",
+            "其他使用上注意事項",
+            "須置於小孩接觸不到之處。"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.2.3\n須置於小孩接觸不到之處。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.2.4",
+          "parent_id": "3.4",
+          "level": 3,
+          "number": "3.2.4",
+          "title": "避免陽光直射，宜保存於陰涼之處。",
+          "title_html": "避免陽光直射，宜保存於陰涼之處。",
+          "path": [
+            "使用上注意事項",
+            "其他使用上注意事項",
+            "避免陽光直射，宜保存於陰涼之處。"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.2.4\n避免陽光直射，宜保存於陰涼之處。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.2.5",
+          "parent_id": "3.4",
+          "level": 3,
+          "number": "3.2.5",
+          "title": "除非藥師、藥劑生及醫生指示，兒童、孕婦及授乳婦女，不建議自行使用;本製劑限於皮膚外用不得內服，或使用於眼睛，亦不得施於眼睛四周或黏膜;使用皮膚外用藥後請勿覆蓋，以免增加副作用。",
+          "title_html": "除非藥師、藥劑生及醫生指示，兒童、孕婦及授乳婦女，不建議自行使用;本製劑限於皮膚外用不得內服，或使用於眼睛，亦不得施於眼睛四周或黏膜;使用皮膚外用藥後請勿覆蓋，以免增加副作用。",
+          "path": [
+            "使用上注意事項",
+            "其他使用上注意事項",
+            "除非藥師、藥劑生及醫生指示，兒童、孕婦及授乳婦女，不建議自行使用;本製劑限於皮膚外用不得內服，或使用於眼睛，亦不得施於眼睛四周或黏膜;使用皮膚外用藥後請勿覆蓋，以免增加副作用。"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.2.5\n除非藥師、藥劑生及醫生指示，兒童、孕婦及授乳婦女，不建議自行使用;本製劑限於皮膚外用不得內服，或使用於眼睛，亦不得施於眼睛四周或黏膜;使用皮膚外用藥後請勿覆蓋，以免增加副作用。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.2.6",
+          "parent_id": "3.4",
+          "level": 3,
+          "number": "3.2.6",
+          "title": "使用後自覺狀況未改善或更惡化，應立即停藥並就醫。",
+          "title_html": "使用後自覺狀況未改善或更惡化，應立即停藥並就醫。",
+          "path": [
+            "使用上注意事項",
+            "其他使用上注意事項",
+            "使用後自覺狀況未改善或更惡化，應立即停藥並就醫。"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.2.6\n使用後自覺狀況未改善或更惡化，應立即停藥並就醫。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.2.7",
+          "parent_id": "3.4",
+          "level": 3,
+          "number": "3.2.7",
+          "title": "勿超過建議劑量，若有副作用，應立即停藥就醫。",
+          "title_html": "勿超過建議劑量，若有副作用，應立即停藥就醫。",
+          "path": [
+            "使用上注意事項",
+            "其他使用上注意事項",
+            "勿超過建議劑量，若有副作用，應立即停藥就醫。"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.2.7\n勿超過建議劑量，若有副作用，應立即停藥就醫。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "4",
+          "parent_id": null,
+          "level": 1,
+          "number": "4",
+          "title": "用法用量",
+          "title_html": "用法用量",
+          "path": [
+            "用法用量"
+          ],
+          "content_text": "成人及12歲以上適用。兒童、孕婦及授乳婦女，不建議自行使用。",
+          "content_html": "<p><span style=\"font-family:標楷體;\">成人及12歲以上適用。兒童、孕婦及授乳婦女，不建議自行使用。</span></p>",
+          "search_text": "4\n用法用量\n成人及12歲以上適用。兒童、孕婦及授乳婦女，不建議自行使用。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5",
+          "parent_id": null,
+          "level": 1,
+          "number": "5",
+          "title": "警語",
+          "title_html": "警語",
+          "path": [
+            "警語"
+          ],
+          "content_text": "有關沙威隆消毒藥水的主要成分Chlorhexidine為一消毒劑，使用本藥後，若有發生以下副作用 刺激感、過敏性反應、皮膚炎 請立即停止使用，並持此說明書諮詢醫師藥師藥劑生。",
+          "content_html": "<p><span style=\"font-family:標楷體;\"><strong>有關沙威隆消毒藥水的主要成分Chlorhexidine為一消毒劑，使用本藥後，若有發生以下副作用</strong></span></p><p><span style=\"font-family:標楷體;\"><strong><u>刺激感、過敏性反應、皮膚炎</u></strong></span></p><p><span style=\"font-family:標楷體;\"><strong>請立即停止使用，並持此說明書諮詢醫師藥師藥劑生。</strong></span></p>",
+          "search_text": "5\n警語\n有關沙威隆消毒藥水的主要成分Chlorhexidine為一消毒劑，使用本藥後，若有發生以下副作用 刺激感、過敏性反應、皮膚炎 請立即停止使用，並持此說明書諮詢醫師藥師藥劑生。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": true
+          }
+        },
+        {
+          "id": "5.1",
+          "parent_id": "5",
+          "level": 2,
+          "number": "",
+          "title": "使用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生",
+          "title_html": "使用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生",
+          "path": [
+            "警語",
+            "使用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "使用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.2",
+          "parent_id": "5",
+          "level": 2,
+          "number": "",
+          "title": "服用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治",
+          "title_html": "服用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治",
+          "path": [
+            "警語",
+            "服用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "服用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6",
+          "parent_id": null,
+          "level": 1,
+          "number": "",
+          "title": "包裝",
+          "title_html": "包裝",
+          "path": [
+            "包裝"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "包裝",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "7",
+          "parent_id": null,
+          "level": 1,
+          "number": "6",
+          "title": "類別",
+          "title_html": "類別",
+          "path": [
+            "類別"
+          ],
+          "content_text": "醫師藥師藥劑生指示藥品",
+          "content_html": "<p><span style=\"font-family:標楷體;\">醫師藥師藥劑生指示藥品</span></p>",
+          "search_text": "6\n類別\n醫師藥師藥劑生指示藥品",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "7",
+          "parent_id": null,
+          "level": 1,
+          "number": "7",
+          "title": "請按下列建議稀釋，以免皮膚灼傷",
+          "title_html": "請按下列建議稀釋，以免皮膚灼傷",
+          "path": [
+            "請按下列建議稀釋，以免皮膚灼傷"
+          ],
+          "content_text": "用途 沙威隆(瓶蓋量) 清水量 抗菌沐浴： 在家沐浴或外出泡澡 5杯 浴缸8分滿 個人衛生： 2杯 加1/2公升清水 傷口護理: 割傷擦傷 2杯 加1/2公升清水 蚊蟲咬傷 2杯 加1/2公升清水 家庭衛生 8杯 加4公升清水",
+          "content_html": "<figure class=\"table\" style=\"float:left;\"><table><tbody><tr><td style=\"border:1.0pt solid black;height:6.55pt;padding:0cm 5.4pt;vertical-align:top;width:133.0pt;\"><p style=\"text-align:center;\"><span style=\"font-family:標楷體;\">用途</span></p></td><td style=\"border-bottom-style:solid;border-color:black;border-left-style:none;border-right-style:solid;border-top-style:solid;border-width:1.0pt;height:6.55pt;padding:0cm 5.4pt;vertical-align:top;width:3.0cm;\"><p style=\"text-align:center;\"><span style=\"font-family:標楷體;\">沙威隆(瓶蓋量)</span></p></td><td style=\"border-bottom-style:solid;border-color:black;border-left-style:none;border-right-style:solid;border-top-style:solid;border-width:1.0pt;height:6.55pt;padding:0cm 5.4pt;vertical-align:top;width:121.9pt;\"><p style=\"text-align:center;\"><span style=\"font-family:標楷體;\">清水量</span></p></td></tr><tr><td style=\"border-bottom-style:solid;border-color:black;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;height:21.5pt;padding:0cm 5.4pt;width:133.0pt;\"><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">抗菌沐浴：</span></p><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">在家沐浴或外出泡澡</span></p></td><td style=\"border-bottom:1.0pt solid black;border-left-style:none;border-right:1.0pt solid black;border-top-style:none;height:21.5pt;padding:0cm 5.4pt;width:3.0cm;\"><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">5杯</span></p></td><td style=\"border-bottom:1.0pt solid black;border-left-style:none;border-right:1.0pt solid black;border-top-style:none;height:21.5pt;padding:0cm 5.4pt;width:121.9pt;\"><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">浴缸8分滿</span></p></td></tr><tr><td style=\"border-bottom-style:solid;border-color:black;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;height:24.0pt;padding:0cm 5.4pt;width:133.0pt;\"><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">個人衛生：</span></p></td><td style=\"border-bottom:1.0pt solid black;border-left-style:none;border-right:1.0pt solid black;border-top-style:none;height:24.0pt;padding:0cm 5.4pt;width:3.0cm;\"><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">2杯</span></p></td><td style=\"border-bottom:1.0pt solid black;border-left-style:none;border-right:1.0pt solid black;border-top-style:none;height:24.0pt;padding:0cm 5.4pt;width:121.9pt;\"><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">加1/2公升清水</span></p></td></tr><tr><td style=\"border-bottom-style:solid;border-color:black;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;height:6.55pt;padding:0cm 5.4pt;width:133.0pt;\"><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">傷口護理:</span></p><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">割傷擦傷</span></p></td><td style=\"border-bottom:1.0pt solid black;border-left-style:none;border-right:1.0pt solid black;border-top-style:none;height:6.55pt;padding:0cm 5.4pt;width:3.0cm;\"><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">2杯</span></p></td><td style=\"border-bottom:1.0pt solid black;border-left-style:none;border-right:1.0pt solid black;border-top-style:none;height:6.55pt;padding:0cm 5.4pt;width:121.9pt;\"><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">加1/2公升清水</span></p></td></tr><tr><td style=\"border-bottom-style:solid;border-color:black;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;height:6.55pt;padding:0cm 5.4pt;width:133.0pt;\"><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">蚊蟲咬傷</span></p></td><td style=\"border-bottom:1.0pt solid black;border-left-style:none;border-right:1.0pt solid black;border-top-style:none;height:6.55pt;padding:0cm 5.4pt;width:3.0cm;\"><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">2杯</span></p></td><td style=\"border-bottom:1.0pt solid black;border-left-style:none;border-right:1.0pt solid black;border-top-style:none;height:6.55pt;padding:0cm 5.4pt;width:121.9pt;\"><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">加1/2公升清水</span></p></td></tr><tr><td style=\"border-bottom-style:solid;border-color:black;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;height:18.9pt;padding:0cm 5.4pt;width:133.0pt;\"><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">家庭衛生</span></p></td><td style=\"border-bottom:1.0pt solid black;border-left-style:none;border-right:1.0pt solid black;border-top-style:none;height:18.9pt;padding:0cm 5.4pt;width:3.0cm;\"><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">8杯</span></p></td><td style=\"border-bottom:1.0pt solid black;border-left-style:none;border-right:1.0pt solid black;border-top-style:none;height:18.9pt;padding:0cm 5.4pt;width:121.9pt;\"><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">加4公升清水</span></p></td></tr></tbody></table></figure>",
+          "search_text": "7\n請按下列建議稀釋，以免皮膚灼傷\n用途 沙威隆(瓶蓋量) 清水量 抗菌沐浴： 在家沐浴或外出泡澡 5杯 浴缸8分滿 個人衛生： 2杯 加1/2公升清水 傷口護理: 割傷擦傷 2杯 加1/2公升清水 蚊蟲咬傷 2杯 加1/2公升清水 家庭衛生 8杯 加4公升清水",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "8",
+          "parent_id": null,
+          "level": 1,
+          "number": "8",
+          "title": "不得使用族群",
+          "title_html": "不得使用族群",
+          "path": [
+            "不得使用族群"
+          ],
+          "content_text": "曾因本藥成分引起過敏的人。",
+          "content_html": "<p><span style=\"font-family:標楷體;\">曾因本藥成分引起過敏的人。</span></p>",
+          "search_text": "8\n不得使用族群\n曾因本藥成分引起過敏的人。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "9",
+          "parent_id": null,
+          "level": 1,
+          "number": "9",
+          "title": "諮詢專線",
+          "title_html": "諮詢專線",
+          "path": [
+            "諮詢專線"
+          ],
+          "content_text": "0800-666-570",
+          "content_html": "<p>0800-666-570</p>",
+          "search_text": "9\n諮詢專線\n0800-666-570",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "10",
+          "parent_id": null,
+          "level": 1,
+          "number": "10",
+          "title": "批號/製造日期/保存期限",
+          "title_html": "批號/製造日期/保存期限",
+          "path": [
+            "批號/製造日期/保存期限"
+          ],
+          "content_text": "標示於瓶身",
+          "content_html": "<p>標示於瓶身</p>",
+          "search_text": "10\n批號/製造日期/保存期限\n標示於瓶身",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "11",
+          "parent_id": null,
+          "level": 1,
+          "number": "11",
+          "title": "原產地",
+          "title_html": "原產地",
+          "path": [
+            "原產地"
+          ],
+          "content_text": "台灣",
+          "content_html": "<p>台灣</p>",
+          "search_text": "11\n原產地\n台灣",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "12",
+          "parent_id": null,
+          "level": 1,
+          "number": "12",
+          "title": "品牌授權商",
+          "title_html": "品牌授權商",
+          "path": [
+            "品牌授權商"
+          ],
+          "content_text": "英屬維京群島商沙威隆國際股份有限公司台灣分公司",
+          "content_html": "<p>英屬維京群島商沙威隆國際股份有限公司台灣分公司</p>",
+          "search_text": "12\n品牌授權商\n英屬維京群島商沙威隆國際股份有限公司台灣分公司",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "13",
+          "parent_id": null,
+          "level": 1,
+          "number": "13",
+          "title": "QR Code",
+          "title_html": "QR Code",
+          "path": [
+            "QR Code"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "13\nQR Code",
+          "images": [
+            {
+              "filename": "",
+              "encoding": "base64",
+              "encoded_characters": 1780
+            }
+          ],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        }
+      ],
+      "full_text": "消毒、殺菌適用於急救醫療及個人衛生 Chlorhexidine 醫療級有效成分 氣味清新 用於消毒、殺菌、清潔 天天沙威隆 保護多一重 沙威隆消毒藥水，氣味清新，可用於殺菌、清潔，是全家人的衛生良伴。\n1\n成分\n1.1\n有效成分及含量\nStrong Cetrimide Solution (40% w/v)…75.0 mg/ml Chlorhexidine Gluconate Solution 20% w/v…15.9 mg/ml\n1.2\n其他成分(賦形劑)\nIsopropyl Alcohol, Terpineol, Benzyl Benzoate, Fragrance, Sunset Yellow FCF, Quinoline Yellow, Sodium Hydroxide, Gluconolactone, Purified Water。\n2\n用途(適應症)\n一般外用消毒劑，可當作初步傷口處理。\n3\n使用上注意事項\n3.1\n有下列情形者，請勿使用\n對藥物各成分過敏者不宜使用。\n有下列情形者，使用前請洽醫師診治\n有下列情形者，使用前請先諮詢醫師藥師藥劑生\n3.2\n其他使用上注意事項\n3.2.1\n使用前應依產品標籤規定稀釋，以避免灼傷皮膚。\n3.2.2\n避免接觸外耳道，尤其耳膜破裂時進入中耳，有造成耳聾之虞。\n3.2.3\n須置於小孩接觸不到之處。\n3.2.4\n避免陽光直射，宜保存於陰涼之處。\n3.2.5\n除非藥師、藥劑生及醫生指示，兒童、孕婦及授乳婦女，不建議自行使用;本製劑限於皮膚外用不得內服，或使用於眼睛，亦不得施於眼睛四周或黏膜;使用皮膚外用藥後請勿覆蓋，以免增加副作用。\n3.2.6\n使用後自覺狀況未改善或更惡化，應立即停藥並就醫。\n3.2.7\n勿超過建議劑量，若有副作用，應立即停藥就醫。\n4\n用法用量\n成人及12歲以上適用。兒童、孕婦及授乳婦女，不建議自行使用。\n5\n警語\n有關沙威隆消毒藥水的主要成分Chlorhexidine為一消毒劑，使用本藥後，若有發生以下副作用 刺激感、過敏性反應、皮膚炎 請立即停止使用，並持此說明書諮詢醫師藥師藥劑生。\n使用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生\n服用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治\n包裝\n6\n類別\n醫師藥師藥劑生指示藥品\n7\n請按下列建議稀釋，以免皮膚灼傷\n用途 沙威隆(瓶蓋量) 清水量 抗菌沐浴： 在家沐浴或外出泡澡 5杯 浴缸8分滿 個人衛生： 2杯 加1/2公升清水 傷口護理: 割傷擦傷 2杯 加1/2公升清水 蚊蟲咬傷 2杯 加1/2公升清水 家庭衛生 8杯 加4公升清水\n8\n不得使用族群\n曾因本藥成分引起過敏的人。\n9\n諮詢專線\n0800-666-570\n10\n批號/製造日期/保存期限\n標示於瓶身\n11\n原產地\n台灣\n12\n品牌授權商\n英屬維京群島商沙威隆國際股份有限公司台灣分公司\n13\nQR Code",
+      "main_factories": [
+        {
+          "number": "1",
+          "name": "寶齡富錦生技股份有限公司平鎮廠",
+          "address": "桃園市平鎮區興隆路266號"
+        }
+      ],
+      "sub_factories": [],
+      "companies": [
+        {
+          "number": "1",
+          "name": "正峰化學製藥股份有限公司",
+          "address": "台北市南港區園區街3號16樓"
+        }
+      ]
+    }
+  ]
+}

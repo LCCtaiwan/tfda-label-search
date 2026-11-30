@@ -1,0 +1,998 @@
+{
+  "schema_version": 1,
+  "retrieved_at": "2026-11-30T20:28:25.120800+00:00",
+  "source": {
+    "provider": "衛生福利部食品藥物管理署",
+    "endpoint": "https://mcp.fda.gov.tw/Serv/Query.asmx/GetDrugDoc",
+    "query": {
+      "license": "",
+      "s_code": "",
+      "startdate": "2025/09/01",
+      "enddate": "2025/09/01"
+    }
+  },
+  "document_count": 1,
+  "invalid_xml_chars_removed": 0,
+  "documents": [
+    {
+      "id": "衛部藥輸字第028689號:3",
+      "source_kind": "tfda_structured_insert",
+      "license_no": "衛部藥輸字第028689號",
+      "matched_license_code": "",
+      "matched_nhi_code": "",
+      "drug_name_zh": "立剋癇膜衣錠200毫克",
+      "drug_name_en": "LACASA 200 (Lacosamide Tablets Ph.Eur. 200mg)",
+      "drug_category": "須由醫師處方使用",
+      "display_category": "",
+      "version": "3",
+      "approved_at": "2025-09-01",
+      "characteristics": {
+        "html": "",
+        "text": ""
+      },
+      "warning": {
+        "html": "",
+        "text": ""
+      },
+      "sections": [
+        {
+          "id": "1",
+          "parent_id": null,
+          "level": 1,
+          "number": "1",
+          "title": "性狀",
+          "title_html": "性狀",
+          "path": [
+            "性狀"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "1\n性狀",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.1",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.1",
+          "title": "有效成分及含量",
+          "title_html": "有效成分及含量",
+          "path": [
+            "性狀",
+            "有效成分及含量"
+          ],
+          "content_text": "立剋癇膜衣錠100毫克，其每個膜衣錠含100毫克Lacosamide。 立剋癇膜衣錠200毫克，其每個膜衣錠含200毫克Lacosamide。",
+          "content_html": "<p style=\"text-align:justify;\">立剋癇膜衣錠100毫克，其每個膜衣錠含100毫克Lacosamide。</p><p style=\"text-align:justify;\">立剋癇膜衣錠200毫克，其每個膜衣錠含200毫克Lacosamide。</p>",
+          "search_text": "1.1\n有效成分及含量\n立剋癇膜衣錠100毫克，其每個膜衣錠含100毫克Lacosamide。 立剋癇膜衣錠200毫克，其每個膜衣錠含200毫克Lacosamide。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.2",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.2",
+          "title": "賦形劑",
+          "title_html": "賦形劑",
+          "path": [
+            "性狀",
+            "賦形劑"
+          ],
+          "content_text": "錠劑核心 Microcrystalline, Crospovidone, Hydroxypropyl Cellulose, Colloidal Silicon Dioxide, Magnesium Stearate 膜衣 100毫克錠劑 ：Opadry Yellow 03F520087 200毫克錠劑 ：Opadry Blue 03F505020",
+          "content_html": "<p><u>錠劑核心</u></p><p>Microcrystalline, Crospovidone, Hydroxypropyl Cellulose, Colloidal Silicon Dioxide, Magnesium Stearate&nbsp;</p><p><u>膜衣</u></p><p>100毫克錠劑&nbsp;：Opadry Yellow 03F520087</p><p>200毫克錠劑&nbsp;：Opadry Blue 03F505020</p>",
+          "search_text": "1.2\n賦形劑\n錠劑核心 Microcrystalline, Crospovidone, Hydroxypropyl Cellulose, Colloidal Silicon Dioxide, Magnesium Stearate 膜衣 100毫克錠劑 ：Opadry Yellow 03F520087 200毫克錠劑 ：Opadry Blue 03F505020",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.3",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.3",
+          "title": "劑型",
+          "title_html": "劑型",
+          "path": [
+            "性狀",
+            "劑型"
+          ],
+          "content_text": "膜衣錠",
+          "content_html": "<p style=\"text-align:justify;\">膜衣錠</p>",
+          "search_text": "1.3\n劑型\n膜衣錠",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.4",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.4",
+          "title": "藥品外觀",
+          "title_html": "藥品外觀",
+          "path": [
+            "性狀",
+            "藥品外觀"
+          ],
+          "content_text": "100毫克: 淺黃色至黃色，斜邊，橢圓形的膜衣錠，一面壓印 \"788\"，另一面否。錠劑本身應無任何缺陷。 200毫克: 淺藍色至藍色，斜邊，橢圓形的膜衣錠，一面壓印 \"790\"，另一面否。錠劑本身應無任何缺陷。",
+          "content_html": "<p>100毫克:&nbsp;淺黃色至黃色，斜邊，橢圓形的膜衣錠，一面壓印 \"788\"，另一面否。錠劑本身應無任何缺陷。</p><p>200毫克:&nbsp;淺藍色至藍色，斜邊，橢圓形的膜衣錠，一面壓印 \"790\"，另一面否。錠劑本身應無任何缺陷。</p>",
+          "search_text": "1.4\n藥品外觀\n100毫克: 淺黃色至黃色，斜邊，橢圓形的膜衣錠，一面壓印 \"788\"，另一面否。錠劑本身應無任何缺陷。 200毫克: 淺藍色至藍色，斜邊，橢圓形的膜衣錠，一面壓印 \"790\"，另一面否。錠劑本身應無任何缺陷。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "2",
+          "parent_id": null,
+          "level": 1,
+          "number": "2",
+          "title": "適應症",
+          "title_html": "適應症",
+          "path": [
+            "適應症"
+          ],
+          "content_text": "1. 四歲以上有或無次發性全身發作的局部癲癇發作病人的單一藥物治療。 2. 四歲以上之(1)複雜性局部癲癇發作(complex partial seizure)與(2)單純或複雜性局部發作之合併有次發性全身發作(simple or complex partial seizure with secondary generalization)癲癇病人之輔助治療(add-on therapy)。",
+          "content_html": "<p style=\"text-align:justify;\">1.&nbsp;四歲以上有或無次發性全身發作的局部癲癇發作病人的單一藥物治療。</p><p style=\"text-align:justify;\">2.&nbsp;四歲以上之(1)複雜性局部癲癇發作(complex partial seizure)與(2)單純或複雜性局部發作之合併有次發性全身發作(simple or complex partial seizure with secondary generalization)癲癇病人之輔助治療(add-on therapy)。</p>",
+          "search_text": "2\n適應症\n1. 四歲以上有或無次發性全身發作的局部癲癇發作病人的單一藥物治療。 2. 四歲以上之(1)複雜性局部癲癇發作(complex partial seizure)與(2)單純或複雜性局部發作之合併有次發性全身發作(simple or complex partial seizure with secondary generalization)癲癇病人之輔助治療(add-on therapy)。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3",
+          "parent_id": null,
+          "level": 1,
+          "number": "3",
+          "title": "用法及用量",
+          "title_html": "用法及用量",
+          "path": [
+            "用法及用量"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3\n用法及用量",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.1",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.1",
+          "title": "用法用量",
+          "title_html": "用法用量",
+          "path": [
+            "用法及用量",
+            "用法用量"
+          ],
+          "content_text": "．服⽤⽅法 Lacosamide膜衣錠供⼝服使⽤。 Lacosamide須每天服藥兩次(通常早晚各⼀次)。Lacosamide可搭配或不搭配食物服⽤。若漏服⼀劑，應指⽰病⼈立刻服⽤漏服的劑量，然後於正常預定的時間服⽤下⼀劑Lacosamide。若病⼈於服⽤下⼀劑藥物前6⼩時內發現漏服的劑量，應指⽰病⼈等到正常預定的時間再服⽤下⼀劑Lacosamide。病⼈不可服⽤雙倍劑量。此膜衣錠不得分剝。 ．劑量 體重50公⽄以上的成⼈ 下表為體重50公⽄以上的成⼈的建議⽤量。更多相關細節請⾒下表: 單⼀藥物治療 輔助療法 起始劑 100毫克/天、200毫克/天 100毫克/天 單次速效劑量(當適⽤時) 200毫克 200毫克 劑量調整(增量⽅式) 每⼀週增50毫克，每天兩次(100毫克/天) 每⼀週增50毫克，每天兩次(100毫克/天) 最⼤建議劑量 最多400毫克/天 最多400毫克/天 單⼀藥物治療(⽤於局部癲癇發作的治療) 建議起始劑量為每天兩次每次50毫克，⼀週後提⾼⾄100毫克每天兩次的初始治療劑量。 Lacosamide亦可根據醫師針對降低癲癇發作必要性相較於潛在副作⽤的評估，以每天兩次100毫克開始投藥。根據反應和耐受性，維持劑量可進⼀步每週增加50毫克每天兩次(100毫克/天)，⾄每⽇最⼤建議劑量到200毫克每天兩次(400毫克/天)。 針對已達到400毫克/天劑量且須使⽤額外抗癲癇藥品的病⼈，應遵守下⽅輔助療法的建議⽤量。 輔助治療(⽤於局部癲癇發作) 建議起始劑量為每天兩次50毫克，應在⼀週後提⾼⾄100毫克每天兩次的初始治療劑量。 根據反應和耐受性，維持劑量可以進⼀步每週增加50毫克每天兩次(100毫克/天)⾄每⽇最⼤建議劑量400毫克(200毫克，每天兩次)。 開始以Lacosamide的速效劑量來治療 Lacosamide的治療(開始或轉換成單⼀藥物治療局部癲癇發作，或輔助治療局部癲癇發作)亦可⼀開始以200 mg的單⼀速效劑量，約12⼩時後以100毫克每天兩次(200毫克/天)的維持劑量來治療。應考量如上述的個別的反應與耐受性，進⾏後續劑量調整。當醫師決定須快速達到Lacosamide的穩定⾎漿濃度與治療效果時，病⼈可開始接受速效劑量。應於醫療監測下給予速效劑量，並考量到可能增加嚴重⼼臟⼼律不整與中樞神經系統不良反應的發⽣率(請參閱8.1節)。⽬前急性情況下如癲癇重積狀態之給予速效劑量則尚未有研究。 停⽤藥物 按照⽬前的臨床情況，如果要停⽌服⽤Lacosamide，建議逐步減量(如以200毫克/週的減少量來降低每⽇劑量)。 對發⽣嚴重⼼臟⼼律不整病⼈，應進⾏臨床效益/風險評估，且必要時應停⽤Lacosamide。 從單⼀抗癲癇藥物(AED)轉換成Lacosamide單⼀藥物治療 針對已接受單⼀AED治療且將轉換成Lacosamide單⼀藥物治療的病⼈，在達到Lacosamide治療劑量且⾄少持續3天前，不應停⽤併⽤AED。建議⽤⾄少6周的時間逐步停⽤併⽤抗癲癇藥物。 從併⽤兩種或兩種以上抗癲癇藥物治療同步轉換成單⼀治療時，Lacosamide的有效性與安全性尚未被確立。",
+          "content_html": "<p style=\"text-align:justify;\">．服⽤⽅法</p><p style=\"text-align:justify;\">Lacosamide膜衣錠供⼝服使⽤。</p><p style=\"text-align:justify;\">Lacosamide須每天服藥兩次(通常早晚各⼀次)。Lacosamide可搭配或不搭配食物服⽤。若漏服⼀劑，應指⽰病⼈立刻服⽤漏服的劑量，然後於正常預定的時間服⽤下⼀劑Lacosamide。若病⼈於服⽤下⼀劑藥物前6⼩時內發現漏服的劑量，應指⽰病⼈等到正常預定的時間再服⽤下⼀劑Lacosamide。病⼈不可服⽤雙倍劑量。此膜衣錠不得分剝。</p><p style=\"text-align:justify;\">．劑量</p><p style=\"text-align:justify;\">體重50公⽄以上的成⼈</p><p style=\"text-align:justify;\">下表為體重50公⽄以上的成⼈的建議⽤量。更多相關細節請⾒下表:</p><figure class=\"table\"><table><tbody><tr><td style=\"border:1.0pt solid windowtext;padding:0cm 5.4pt;vertical-align:top;width:89.35pt;\"><p style=\"text-align:justify;\">&nbsp;</p></td><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:none;border-right-style:solid;border-top-style:solid;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:142.25pt;\"><p style=\"text-align:justify;\">單⼀藥物治療</p></td><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:none;border-right-style:solid;border-top-style:solid;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:142.25pt;\"><p style=\"text-align:justify;\">輔助療法</p></td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:89.35pt;\"><p style=\"text-align:justify;\">起始劑</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:142.25pt;\"><p style=\"text-align:justify;\">100毫克/天、200毫克/天</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:142.25pt;\"><p style=\"text-align:justify;\">100毫克/天</p></td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:89.35pt;\"><p style=\"text-align:justify;\">單次速效劑量(當適⽤時)</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:142.25pt;\"><p style=\"text-align:justify;\">200毫克</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:142.25pt;\"><p style=\"text-align:justify;\">200毫克</p></td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:89.35pt;\"><p style=\"text-align:justify;\">劑量調整(增量⽅式)</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:142.25pt;\"><p style=\"text-align:justify;\">每⼀週增50毫克，每天兩次(100毫克/天)</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:142.25pt;\"><p style=\"text-align:justify;\">每⼀週增50毫克，每天兩次(100毫克/天)</p></td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:89.35pt;\"><p style=\"text-align:justify;\">最⼤建議劑量</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:142.25pt;\"><p style=\"text-align:justify;\">最多400毫克/天</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:142.25pt;\"><p style=\"text-align:justify;\">最多400毫克/天</p></td></tr></tbody></table></figure><p style=\"text-align:justify;\"><strong>單⼀藥物治療(⽤於局部癲癇發作的治療)</strong></p><p style=\"text-align:justify;\">建議起始劑量為每天兩次每次50毫克，⼀週後提⾼⾄100毫克每天兩次的初始治療劑量。</p><p style=\"text-align:justify;\">Lacosamide亦可根據醫師針對降低癲癇發作必要性相較於潛在副作⽤的評估，以每天兩次100毫克開始投藥。根據反應和耐受性，維持劑量可進⼀步每週增加50毫克每天兩次(100毫克/天)，⾄每⽇最⼤建議劑量到200毫克每天兩次(400毫克/天)。</p><p style=\"text-align:justify;\">針對已達到400毫克/天劑量且須使⽤額外抗癲癇藥品的病⼈，應遵守下⽅輔助療法的建議⽤量。</p><p style=\"text-align:justify;\"><strong>輔助治療(⽤於局部癲癇發作)</strong></p><p style=\"text-align:justify;\">建議起始劑量為每天兩次50毫克，應在⼀週後提⾼⾄100毫克每天兩次的初始治療劑量。</p><p style=\"text-align:justify;\">根據反應和耐受性，維持劑量可以進⼀步每週增加50毫克每天兩次(100毫克/天)⾄每⽇最⼤建議劑量400毫克(200毫克，每天兩次)。</p><p style=\"text-align:justify;\"><strong>開始以Lacosamide的速效劑量來治療</strong></p><p style=\"text-align:justify;\">Lacosamide的治療(開始或轉換成單⼀藥物治療局部癲癇發作，或輔助治療局部癲癇發作)亦可⼀開始以200 mg的單⼀速效劑量，約12⼩時後以100毫克每天兩次(200毫克/天)的維持劑量來治療。應考量如上述的個別的反應與耐受性，進⾏後續劑量調整。當醫師決定須快速達到Lacosamide的穩定⾎漿濃度與治療效果時，病⼈可開始接受速效劑量。應於醫療監測下給予速效劑量，並考量到可能增加嚴重⼼臟⼼律不整與中樞神經系統不良反應的發⽣率(請參閱8.1節)。⽬前急性情況下如癲癇重積狀態之給予速效劑量則尚未有研究。</p><p style=\"text-align:justify;\"><strong>停⽤藥物</strong></p><p style=\"text-align:justify;\">按照⽬前的臨床情況，如果要停⽌服⽤Lacosamide，建議逐步減量(如以200毫克/週的減少量來降低每⽇劑量)。</p><p style=\"text-align:justify;\">對發⽣嚴重⼼臟⼼律不整病⼈，應進⾏臨床效益/風險評估，且必要時應停⽤Lacosamide。</p><p style=\"text-align:justify;\"><strong>從單⼀抗癲癇藥物(AED)轉換成Lacosamide單⼀藥物治療</strong></p><p style=\"text-align:justify;\">針對已接受單⼀AED治療且將轉換成Lacosamide單⼀藥物治療的病⼈，在達到Lacosamide治療劑量且⾄少持續3天前，不應停⽤併⽤AED。建議⽤⾄少6周的時間逐步停⽤併⽤抗癲癇藥物。</p><p>從併⽤兩種或兩種以上抗癲癇藥物治療同步轉換成單⼀治療時，Lacosamide的有效性與安全性尚未被確立。</p>",
+          "search_text": "3.1\n用法用量\n．服⽤⽅法 Lacosamide膜衣錠供⼝服使⽤。 Lacosamide須每天服藥兩次(通常早晚各⼀次)。Lacosamide可搭配或不搭配食物服⽤。若漏服⼀劑，應指⽰病⼈立刻服⽤漏服的劑量，然後於正常預定的時間服⽤下⼀劑Lacosamide。若病⼈於服⽤下⼀劑藥物前6⼩時內發現漏服的劑量，應指⽰病⼈等到正常預定的時間再服⽤下⼀劑Lacosamide。病⼈不可服⽤雙倍劑量。此膜衣錠不得分剝。 ．劑量 體重50公⽄以上的成⼈ 下表為體重50公⽄以上的成⼈的建議⽤量。更多相關細節請⾒下表: 單⼀藥物治療 輔助療法 起始劑 100毫克/天、200毫克/天 100毫克/天 單次速效劑量(當適⽤時) 200毫克 200毫克 劑量調整(增量⽅式) 每⼀週增50毫克，每天兩次(100毫克/天) 每⼀週增50毫克，每天兩次(100毫克/天) 最⼤建議劑量 最多400毫克/天 最多400毫克/天 單⼀藥物治療(⽤於局部癲癇發作的治療) 建議起始劑量為每天兩次每次50毫克，⼀週後提⾼⾄100毫克每天兩次的初始治療劑量。 Lacosamide亦可根據醫師針對降低癲癇發作必要性相較於潛在副作⽤的評估，以每天兩次100毫克開始投藥。根據反應和耐受性，維持劑量可進⼀步每週增加50毫克每天兩次(100毫克/天)，⾄每⽇最⼤建議劑量到200毫克每天兩次(400毫克/天)。 針對已達到400毫克/天劑量且須使⽤額外抗癲癇藥品的病⼈，應遵守下⽅輔助療法的建議⽤量。 輔助治療(⽤於局部癲癇發作) 建議起始劑量為每天兩次50毫克，應在⼀週後提⾼⾄100毫克每天兩次的初始治療劑量。 根據反應和耐受性，維持劑量可以進⼀步每週增加50毫克每天兩次(100毫克/天)⾄每⽇最⼤建議劑量400毫克(200毫克，每天兩次)。 開始以Lacosamide的速效劑量來治療 Lacosamide的治療(開始或轉換成單⼀藥物治療局部癲癇發作，或輔助治療局部癲癇發作)亦可⼀開始以200 mg的單⼀速效劑量，約12⼩時後以100毫克每天兩次(200毫克/天)的維持劑量來治療。應考量如上述的個別的反應與耐受性，進⾏後續劑量調整。當醫師決定須快速達到Lacosamide的穩定⾎漿濃度與治療效果時，病⼈可開始接受速效劑量。應於醫療監測下給予速效劑量，並考量到可能增加嚴重⼼臟⼼律不整與中樞神經系統不良反應的發⽣率(請參閱8.1節)。⽬前急性情況下如癲癇重積狀態之給予速效劑量則尚未有研究。 停⽤藥物 按照⽬前的臨床情況，如果要停⽌服⽤Lacosamide，建議逐步減量(如以200毫克/週的減少量來降低每⽇劑量)。 對發⽣嚴重⼼臟⼼律不整病⼈，應進⾏臨床效益/風險評估，且必要時應停⽤Lacosamide。 從單⼀抗癲癇藥物(AED)轉換成Lacosamide單⼀藥物治療 針對已接受單⼀AED治療且將轉換成Lacosamide單⼀藥物治療的病⼈，在達到Lacosamide治療劑量且⾄少持續3天前，不應停⽤併⽤AED。建議⽤⾄少6周的時間逐步停⽤併⽤抗癲癇藥物。 從併⽤兩種或兩種以上抗癲癇藥物治療同步轉換成單⼀治療時，Lacosamide的有效性與安全性尚未被確立。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.2",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.2",
+          "title": "調製方式",
+          "title_html": "調製方式",
+          "path": [
+            "用法及用量",
+            "調製方式"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.2\n調製方式",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.3",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.3",
+          "title": "特殊族群用法用量",
+          "title_html": "特殊族群用法用量",
+          "path": [
+            "用法及用量",
+            "特殊族群用法用量"
+          ],
+          "content_text": "老年⼈(超過65歲) 老年病⼈無需減量。 Lacosamide對老年癲癇病⼈的使用經驗有限。老年病⼈應考慮年齡相關的腎清除率下降與AUC增加，因此需謹慎調整劑量（見「使用於腎功能不全病患」和11節）。 腎功能不全病⼈ 對於輕度⾄中度腎功能不全病⼈，無須調整劑量。 重度腎功能不全[以Cockcroft-Gault公式估算之成⼈肌酸酐廓清率(CLCR)低於30毫升/分鐘；以Schwartz公式估算兒童病⼈的CLCR低於30毫升/分鐘/1.73公尺2]、或末期腎臟疾病病⼈，建議減少最⼤劑量的25%。 針對所有腎功能不全病⼈，應謹慎進⾏劑量調整。 ⾎液透析 ⾎液透析可有效清除⾎漿中的Lacosamide。4⼩時的⾎液透析治療後，應考慮補充最多50%的劑量。 併⽤強效CYP3A4或CYP2C9抑制劑 同時服⽤CYP3A4與CYP2C9強效抑制劑的腎功能不全的病⼈，可能需要調降劑量(請參閱11節)。 肝功能不全病⼈ 針對輕度或中度肝功能不全病⼈，建議減少最⼤劑量的25%。肝功能不全病⼈應謹慎進⾏劑量調整。 Lacosamide不建議⽤於重度肝功能不全的病⼈。 併⽤強效CYP3A4或CYP2C9抑制劑 服⽤CYP3A4與CYP2C9強效抑制劑的肝功能受損病⼈，可能需要調降劑量(請參閱11節)。 兒童族群 醫師應根據體重和劑量開立最合適的劑型與包裝規格。 體重50公⽄以上的青少年與兒童 體重50公⽄以上的青少年與兒童的劑量與成⼈相同(⾒上文)。 體重低於50公⽄的兒童與青少年 劑量是依體重計算出來。因此，如果需要，建議使⽤糖漿開始治療然後改⽤錠劑。 單⼀藥物療法(⽤於局部癲癇發作的治療) 建議的起始劑量為2毫克/公⽄/天，⼀週後應提⾼⾄4毫克/公⽄/天的初始治療劑量。 根據反應和耐受性，維持劑量可以進⼀步每週增加2毫克/公⽄/天。劑量應逐漸增加⾄達到最佳反應。對於體重低於40公⽄的兒童，建議最⼤劑量為12毫克/公⽄/天(最多400毫克/天)。對於體重為40公⽄到不滿50公⽄的兒童，建議最⼤劑量為10毫克/公⽄/天(最多400毫克/天)。 下表為體重低於50公⽄兒童與青少年的單⼀藥物療法建議⽤量: 起始劑量 單次速效劑量 2毫克/公⽄/天 不建議 劑量調整(增量⽅式) 每週2毫克/公⽄/天 < 40公⽄病⼈的最⼤建議劑量 最多12毫克/公⽄/天* ≥ 40公⽄⾄< 50公⽄病⼈的最⼤建議劑量 最多10毫克/公⽄/天* *最多400毫克/天 輔助療法(⽤於局部癲癇發作) 建議的起始劑量為2毫克/公⽄/天，⼀週後應提⾼⾄4毫克/公⽄/天的初始治療劑量。 根據反應和耐受性，維持劑量可進⼀步每週增加2毫克/公⽄/天。劑量應逐漸調整，⾄達到最佳反應。對於體重⼩於20公⽄的兒童，由於清除率較成⼈⾼，建議最⼤劑量達12毫克/公⽄/天。對於體重為20公⽄到不滿30公⽄的兒童，建議最⼤劑量為10毫克/公⽄/天，⽽體重為30公⽄到不滿50公⽄的兒童，建議最⼤劑量為8毫克/公⽄/天，但在開放性試驗中(請參閱8.1和11節)，這些孩⼦中有少數使⽤劑量達12毫克/公⽄/天。 下表為體重低於50公⽄兒童與青少年的輔助療法建議⽤量: 起始劑量 單次速效劑量 2毫克/公⽄/天 不建議 劑量調整(增量⽅式) 每週⼀次，2毫克/公⽄/天 < 20公⽄病⼈的最⼤建議劑 最多12毫克/公⽄/天 ≥ 20公⽄⾄< 30公⽄病⼈的最⼤建議劑 最多10毫克/公⽄/天 ≥ 30公⽄⾄< 50公⽄病⼈的最⼤建議劑量 最多8毫克/公⽄/天 速效劑量 尚缺對兒童在速效劑量的研究。不建議對體重低於50公⽄以下的青少年與兒童使⽤速效劑量。 4歲以下的兒童 Lacosamide對4歲以下兒童的安全性與療效尚未建立，無相關資料可用。",
+          "content_html": "<p style=\"text-align:justify;\"><strong><u>老年⼈(超過65歲)</u></strong></p><p style=\"text-align:justify;\">老年病⼈無需減量。</p><p style=\"text-align:justify;\">Lacosamide對老年癲癇病⼈的使用經驗有限。老年病⼈應考慮年齡相關的腎清除率下降與AUC增加，因此需謹慎調整劑量（見「使用於腎功能不全病患」和11節）。</p><p style=\"text-align:justify;\"><strong><u>腎功能不全病⼈</u></strong></p><p style=\"text-align:justify;\">對於輕度⾄中度腎功能不全病⼈，無須調整劑量。</p><p style=\"text-align:justify;\">重度腎功能不全[以Cockcroft-Gault公式估算之成⼈肌酸酐廓清率(CL<sub>CR</sub>)低於30毫升/分鐘；以Schwartz公式估算兒童病⼈的CL<sub>CR</sub>低於30毫升/分鐘/1.73公尺<sup>2</sup>]、或末期腎臟疾病病⼈，建議減少最⼤劑量的25%。</p><p style=\"text-align:justify;\">針對所有腎功能不全病⼈，應謹慎進⾏劑量調整。</p><p style=\"text-align:justify;\">⾎液透析</p><p style=\"text-align:justify;\">⾎液透析可有效清除⾎漿中的Lacosamide。4⼩時的⾎液透析治療後，應考慮補充最多50%的劑量。</p><p style=\"text-align:justify;\">併⽤強效CYP3A4或CYP2C9抑制劑</p><p style=\"text-align:justify;\">同時服⽤CYP3A4與CYP2C9強效抑制劑的腎功能不全的病⼈，可能需要調降劑量(請參閱11節)。</p><p style=\"text-align:justify;\"><strong><u>肝功能不全病⼈</u></strong></p><p style=\"text-align:justify;\">針對輕度或中度肝功能不全病⼈，建議減少最⼤劑量的25%。肝功能不全病⼈應謹慎進⾏劑量調整。</p><p style=\"text-align:justify;\">Lacosamide不建議⽤於重度肝功能不全的病⼈。</p><p style=\"text-align:justify;\">併⽤強效CYP3A4或CYP2C9抑制劑</p><p style=\"text-align:justify;\">服⽤CYP3A4與CYP2C9強效抑制劑的肝功能受損病⼈，可能需要調降劑量(請參閱11節)。</p><p style=\"text-align:justify;\"><strong><u>兒童族群</u></strong></p><p style=\"text-align:justify;\">醫師應根據體重和劑量開立最合適的劑型與包裝規格。</p><p style=\"text-align:justify;\"><u>體重50公⽄以上的青少年與兒童</u></p><p style=\"text-align:justify;\">體重50公⽄以上的青少年與兒童的劑量與成⼈相同(⾒上文)。</p><p style=\"text-align:justify;\"><u>體重低於50公⽄的兒童與青少年</u></p><p style=\"text-align:justify;\">劑量是依體重計算出來。因此，如果需要，建議使⽤糖漿開始治療然後改⽤錠劑。</p><p style=\"text-align:justify;\">單⼀藥物療法(⽤於局部癲癇發作的治療)</p><p style=\"text-align:justify;\">建議的起始劑量為2毫克/公⽄/天，⼀週後應提⾼⾄4毫克/公⽄/天的初始治療劑量。</p><p style=\"text-align:justify;\">根據反應和耐受性，維持劑量可以進⼀步每週增加2毫克/公⽄/天。劑量應逐漸增加⾄達到最佳反應。對於體重低於40公⽄的兒童，建議最⼤劑量為12毫克/公⽄/天(最多400毫克/天)。對於體重為40公⽄到不滿50公⽄的兒童，建議最⼤劑量為10毫克/公⽄/天(最多400毫克/天)。</p><p style=\"text-align:justify;\">下表為體重低於50公⽄兒童與青少年的單⼀藥物療法建議⽤量:</p><figure class=\"table\"><table><tbody><tr><td style=\"border:1.0pt solid windowtext;padding:0cm 5.4pt;vertical-align:top;width:186.9pt;\" rowspan=\"2\"><p style=\"text-align:justify;\">起始劑量</p><p style=\"text-align:justify;\">單次速效劑量</p></td><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:none;border-right-style:solid;border-top-style:solid;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:186.95pt;\"><p style=\"text-align:justify;\">2毫克/公⽄/天</p></td></tr><tr><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:186.95pt;\"><p style=\"text-align:justify;\">不建議</p></td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:186.9pt;\"><p style=\"text-align:justify;\">劑量調整(增量⽅式)</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:186.95pt;\"><p style=\"text-align:justify;\">每週2毫克/公⽄/天</p></td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:186.9pt;\"><p style=\"text-align:justify;\">&lt; 40公⽄病⼈的最⼤建議劑量</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:186.95pt;\"><p style=\"text-align:justify;\">最多12毫克/公⽄/天*</p></td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:186.9pt;\"><p style=\"text-align:justify;\">≥ 40公⽄⾄&lt; 50公⽄病⼈的最⼤建議劑量</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:186.95pt;\"><p style=\"text-align:justify;\">最多10毫克/公⽄/天*</p></td></tr></tbody></table></figure><p style=\"text-align:justify;\">*最多400毫克/天</p><p style=\"text-align:justify;\">輔助療法(⽤於局部癲癇發作)</p><p style=\"text-align:justify;\">建議的起始劑量為2毫克/公⽄/天，⼀週後應提⾼⾄4毫克/公⽄/天的初始治療劑量。</p><p style=\"text-align:justify;\">根據反應和耐受性，維持劑量可進⼀步每週增加2毫克/公⽄/天。劑量應逐漸調整，⾄達到最佳反應。對於體重⼩於20公⽄的兒童，由於清除率較成⼈⾼，建議最⼤劑量達12毫克/公⽄/天。對於體重為20公⽄到不滿30公⽄的兒童，建議最⼤劑量為10毫克/公⽄/天，⽽體重為30公⽄到不滿50公⽄的兒童，建議最⼤劑量為8毫克/公⽄/天，但在開放性試驗中(請參閱8.1和11節)，這些孩⼦中有少數使⽤劑量達12毫克/公⽄/天。</p><p style=\"text-align:justify;\">下表為體重低於50公⽄兒童與青少年的輔助療法建議⽤量:</p><figure class=\"table\"><table><tbody><tr><td style=\"border:1.0pt solid windowtext;padding:0cm 5.4pt;vertical-align:top;width:186.9pt;\" rowspan=\"2\"><p style=\"text-align:justify;\">起始劑量</p><p style=\"text-align:justify;\">單次速效劑量</p></td><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:none;border-right-style:solid;border-top-style:solid;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:186.95pt;\"><p style=\"text-align:justify;\">2毫克/公⽄/天</p></td></tr><tr><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:186.95pt;\"><p style=\"text-align:justify;\">不建議</p></td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:186.9pt;\"><p style=\"text-align:justify;\">劑量調整(增量⽅式)</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:186.95pt;\"><p style=\"text-align:justify;\">每週⼀次，2毫克/公⽄/天</p></td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:186.9pt;\"><p style=\"text-align:justify;\">&lt; 20公⽄病⼈的最⼤建議劑</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:186.95pt;\"><p style=\"text-align:justify;\">最多12毫克/公⽄/天</p></td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:186.9pt;\"><p style=\"text-align:justify;\">≥ 20公⽄⾄&lt; 30公⽄病⼈的最⼤建議劑</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:186.95pt;\"><p style=\"text-align:justify;\">最多10毫克/公⽄/天</p></td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:186.9pt;\"><p style=\"text-align:justify;\">≥ 30公⽄⾄&lt; 50公⽄病⼈的最⼤建議劑量</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:186.95pt;\"><p style=\"text-align:justify;\">最多8毫克/公⽄/天</p></td></tr></tbody></table></figure><p style=\"text-align:justify;\">速效劑量</p><p style=\"text-align:justify;\">尚缺對兒童在速效劑量的研究。不建議對體重低於50公⽄以下的青少年與兒童使⽤速效劑量。</p><p><u>4歲以下的兒童</u><br>Lacosamide對4歲以下兒童的安全性與療效尚未建立，無相關資料可用。</p>",
+          "search_text": "3.3\n特殊族群用法用量\n老年⼈(超過65歲) 老年病⼈無需減量。 Lacosamide對老年癲癇病⼈的使用經驗有限。老年病⼈應考慮年齡相關的腎清除率下降與AUC增加，因此需謹慎調整劑量（見「使用於腎功能不全病患」和11節）。 腎功能不全病⼈ 對於輕度⾄中度腎功能不全病⼈，無須調整劑量。 重度腎功能不全[以Cockcroft-Gault公式估算之成⼈肌酸酐廓清率(CLCR)低於30毫升/分鐘；以Schwartz公式估算兒童病⼈的CLCR低於30毫升/分鐘/1.73公尺2]、或末期腎臟疾病病⼈，建議減少最⼤劑量的25%。 針對所有腎功能不全病⼈，應謹慎進⾏劑量調整。 ⾎液透析 ⾎液透析可有效清除⾎漿中的Lacosamide。4⼩時的⾎液透析治療後，應考慮補充最多50%的劑量。 併⽤強效CYP3A4或CYP2C9抑制劑 同時服⽤CYP3A4與CYP2C9強效抑制劑的腎功能不全的病⼈，可能需要調降劑量(請參閱11節)。 肝功能不全病⼈ 針對輕度或中度肝功能不全病⼈，建議減少最⼤劑量的25%。肝功能不全病⼈應謹慎進⾏劑量調整。 Lacosamide不建議⽤於重度肝功能不全的病⼈。 併⽤強效CYP3A4或CYP2C9抑制劑 服⽤CYP3A4與CYP2C9強效抑制劑的肝功能受損病⼈，可能需要調降劑量(請參閱11節)。 兒童族群 醫師應根據體重和劑量開立最合適的劑型與包裝規格。 體重50公⽄以上的青少年與兒童 體重50公⽄以上的青少年與兒童的劑量與成⼈相同(⾒上文)。 體重低於50公⽄的兒童與青少年 劑量是依體重計算出來。因此，如果需要，建議使⽤糖漿開始治療然後改⽤錠劑。 單⼀藥物療法(⽤於局部癲癇發作的治療) 建議的起始劑量為2毫克/公⽄/天，⼀週後應提⾼⾄4毫克/公⽄/天的初始治療劑量。 根據反應和耐受性，維持劑量可以進⼀步每週增加2毫克/公⽄/天。劑量應逐漸增加⾄達到最佳反應。對於體重低於40公⽄的兒童，建議最⼤劑量為12毫克/公⽄/天(最多400毫克/天)。對於體重為40公⽄到不滿50公⽄的兒童，建議最⼤劑量為10毫克/公⽄/天(最多400毫克/天)。 下表為體重低於50公⽄兒童與青少年的單⼀藥物療法建議⽤量: 起始劑量 單次速效劑量 2毫克/公⽄/天 不建議 劑量調整(增量⽅式) 每週2毫克/公⽄/天 < 40公⽄病⼈的最⼤建議劑量 最多12毫克/公⽄/天* ≥ 40公⽄⾄< 50公⽄病⼈的最⼤建議劑量 最多10毫克/公⽄/天* *最多400毫克/天 輔助療法(⽤於局部癲癇發作) 建議的起始劑量為2毫克/公⽄/天，⼀週後應提⾼⾄4毫克/公⽄/天的初始治療劑量。 根據反應和耐受性，維持劑量可進⼀步每週增加2毫克/公⽄/天。劑量應逐漸調整，⾄達到最佳反應。對於體重⼩於20公⽄的兒童，由於清除率較成⼈⾼，建議最⼤劑量達12毫克/公⽄/天。對於體重為20公⽄到不滿30公⽄的兒童，建議最⼤劑量為10毫克/公⽄/天，⽽體重為30公⽄到不滿50公⽄的兒童，建議最⼤劑量為8毫克/公⽄/天，但在開放性試驗中(請參閱8.1和11節)，這些孩⼦中有少數使⽤劑量達12毫克/公⽄/天。 下表為體重低於50公⽄兒童與青少年的輔助療法建議⽤量: 起始劑量 單次速效劑量 2毫克/公⽄/天 不建議 劑量調整(增量⽅式) 每週⼀次，2毫克/公⽄/天 < 20公⽄病⼈的最⼤建議劑 最多12毫克/公⽄/天 ≥ 20公⽄⾄< 30公⽄病⼈的最⼤建議劑 最多10毫克/公⽄/天 ≥ 30公⽄⾄< 50公⽄病⼈的最⼤建議劑量 最多8毫克/公⽄/天 速效劑量 尚缺對兒童在速效劑量的研究。不建議對體重低於50公⽄以下的青少年與兒童使⽤速效劑量。 4歲以下的兒童 Lacosamide對4歲以下兒童的安全性與療效尚未建立，無相關資料可用。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "4",
+          "parent_id": null,
+          "level": 1,
+          "number": "4",
+          "title": "禁忌",
+          "title_html": "禁忌",
+          "path": [
+            "禁忌"
+          ],
+          "content_text": "(依文獻記載) 對本品主成分或任何1.2節所列之賦形劑過敏者。 已知患有2級或3級房室阻斷(second-or third-degree AV block)。",
+          "content_html": "<p><strong>(依文獻記載)</strong></p><p style=\"text-align:justify;\">對本品主成分或任何1.2節所列之賦形劑過敏者。</p><p>已知患有2級或3級房室阻斷(second-or third-degree AV block)。</p>",
+          "search_text": "4\n禁忌\n(依文獻記載) 對本品主成分或任何1.2節所列之賦形劑過敏者。 已知患有2級或3級房室阻斷(second-or third-degree AV block)。",
+          "images": [],
+          "style": {
+            "border": true,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5",
+          "parent_id": null,
+          "level": 1,
+          "number": "5",
+          "title": "警語及注意事項",
+          "title_html": "警語及注意事項",
+          "path": [
+            "警語及注意事項"
+          ],
+          "content_text": "(依文獻記載)",
+          "content_html": "<p><strong>(依文獻記載)</strong></p>",
+          "search_text": "5\n警語及注意事項\n(依文獻記載)",
+          "images": [],
+          "style": {
+            "border": true,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.1",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.1",
+          "title": "警語/注意事項",
+          "title_html": "警語/注意事項",
+          "path": [
+            "警語及注意事項",
+            "警語/注意事項"
+          ],
+          "content_text": "自殺意念和行為 服⽤抗癲癇藥物治療不同適應症的病⼈曾有⾃殺意念和⾏為的報告。⼀項對抗癲癇藥物的隨機安慰劑對照試驗統合分析中，也顯⽰些微增加⾃殺意念和⾏為的風險。這種風險的機制尚不清楚，現有數據不排除Lacosamide增加了這種風險的可能性。 因此病⼈應監測⾃殺意念和⾏為的跡象，並應考慮適當的治療。若病⼈出現⾃殺意念或⾏為的跡象，病⼈(及照顧者)應向醫⽣諮詢。 心臟節律和傳導 在臨床研究中觀察到Lacosamide具劑量相關性的延⻑PR間期。 Lacosamide對潛在⼼律不整前期如已知有傳導或嚴重⼼臟疾病(例如有⼼肌缺⾎/梗塞、⼼臟衰竭、結構性⼼臟疾病或⼼臟鈉離⼦通道疾病)的病⼈或者是正接受會影響⼼臟傳導的藥物(如抗⼼律不整或鈉離⼦阻斷劑)治療的病⼈(⾒7節)與老年病⼈應謹慎使⽤。 在這些病⼈，投予超過Lacosamide 400毫克/天之前，及Lacosamide劑量調整達到穩定狀態後，建議考慮ECG檢查。 Lacosamide安慰劑對照試驗的癲癇病⼈中，沒有⼼房顫動或撲動報告；但兩者在開放性癲癇試驗和上市後皆有報告。 上市後臨床經驗，曾有房室傳導阻滯(含第⼆級或更⾼房室傳導阻滯)的報告。使⽤於潛在⼼律不整前期的病⼈，曾有罕⾒的⼼室頻脈性⼼律不整的報告，在極少數的情況下，這些事件可能導致⼼博停⽌、⼼臟驟停或死亡。病⼈應意識到⼼律不整的症狀(如緩慢、快速或不規則脈搏、⼼悸、呼吸短促、感覺頭暈與昏厥)。如果出現這些症狀，應建議病⼈儘速就醫。 頭暈 Lacosamide治療會伴隨頭暈，可能會增加意外傷害或跌倒的發生。因此，應告知病⼈要謹慎，直到他們熟悉藥物的潛在影響（見8.1節）。 某些特定兒童癲癇症候群可能會出現臨床電生理惡化 目前尚未證實Lacosamide用於可能同時有局部與全面發作癲癇的癲癇症候群的兒童病人的安全性與療效。",
+          "content_html": "<p style=\"text-align:justify;\"><strong><u>自殺意念和行為</u></strong></p><p style=\"text-align:justify;\">服⽤抗癲癇藥物治療不同適應症的病⼈曾有⾃殺意念和⾏為的報告。⼀項對抗癲癇藥物的隨機安慰劑對照試驗統合分析中，也顯⽰些微增加⾃殺意念和⾏為的風險。這種風險的機制尚不清楚，現有數據不排除Lacosamide增加了這種風險的可能性。</p><p style=\"text-align:justify;\">因此病⼈應監測⾃殺意念和⾏為的跡象，並應考慮適當的治療。若病⼈出現⾃殺意念或⾏為的跡象，病⼈(及照顧者)應向醫⽣諮詢。</p><p style=\"text-align:justify;\"><strong><u>心臟節律和傳導</u></strong></p><p style=\"text-align:justify;\">在臨床研究中觀察到Lacosamide具劑量相關性的延⻑PR間期。</p><p style=\"text-align:justify;\">Lacosamide對潛在⼼律不整前期如已知有傳導或嚴重⼼臟疾病(例如有⼼肌缺⾎/梗塞、⼼臟衰竭、結構性⼼臟疾病或⼼臟鈉離⼦通道疾病)的病⼈或者是正接受會影響⼼臟傳導的藥物(如抗⼼律不整或鈉離⼦阻斷劑)治療的病⼈(⾒7節)與老年病⼈應謹慎使⽤。</p><p style=\"text-align:justify;\">在這些病⼈，投予超過Lacosamide 400毫克/天之前，及Lacosamide劑量調整達到穩定狀態後，建議考慮ECG檢查。</p><p style=\"text-align:justify;\">Lacosamide安慰劑對照試驗的癲癇病⼈中，沒有⼼房顫動或撲動報告；但兩者在開放性癲癇試驗和上市後皆有報告。</p><p style=\"text-align:justify;\">上市後臨床經驗，曾有房室傳導阻滯(含第⼆級或更⾼房室傳導阻滯)的報告。使⽤於潛在⼼律不整前期的病⼈，曾有罕⾒的⼼室頻脈性⼼律不整的報告，在極少數的情況下，這些事件可能導致⼼博停⽌、⼼臟驟停或死亡。病⼈應意識到⼼律不整的症狀(如緩慢、快速或不規則脈搏、⼼悸、呼吸短促、感覺頭暈與昏厥)。如果出現這些症狀，應建議病⼈儘速就醫。</p><p style=\"text-align:justify;\"><strong><u>頭暈</u></strong></p><p>Lacosamide治療會伴隨頭暈，可能會增加意外傷害或跌倒的發生。因此，應告知病⼈要謹慎，直到他們熟悉藥物的潛在影響（見8.1節）。</p><p><strong><u>某些特定兒童癲癇症候群可能會出現臨床電生理惡化</u></strong><br>目前尚未證實Lacosamide用於可能同時有局部與全面發作癲癇的癲癇症候群的兒童病人的安全性與療效。</p>",
+          "search_text": "5.1\n警語/注意事項\n自殺意念和行為 服⽤抗癲癇藥物治療不同適應症的病⼈曾有⾃殺意念和⾏為的報告。⼀項對抗癲癇藥物的隨機安慰劑對照試驗統合分析中，也顯⽰些微增加⾃殺意念和⾏為的風險。這種風險的機制尚不清楚，現有數據不排除Lacosamide增加了這種風險的可能性。 因此病⼈應監測⾃殺意念和⾏為的跡象，並應考慮適當的治療。若病⼈出現⾃殺意念或⾏為的跡象，病⼈(及照顧者)應向醫⽣諮詢。 心臟節律和傳導 在臨床研究中觀察到Lacosamide具劑量相關性的延⻑PR間期。 Lacosamide對潛在⼼律不整前期如已知有傳導或嚴重⼼臟疾病(例如有⼼肌缺⾎/梗塞、⼼臟衰竭、結構性⼼臟疾病或⼼臟鈉離⼦通道疾病)的病⼈或者是正接受會影響⼼臟傳導的藥物(如抗⼼律不整或鈉離⼦阻斷劑)治療的病⼈(⾒7節)與老年病⼈應謹慎使⽤。 在這些病⼈，投予超過Lacosamide 400毫克/天之前，及Lacosamide劑量調整達到穩定狀態後，建議考慮ECG檢查。 Lacosamide安慰劑對照試驗的癲癇病⼈中，沒有⼼房顫動或撲動報告；但兩者在開放性癲癇試驗和上市後皆有報告。 上市後臨床經驗，曾有房室傳導阻滯(含第⼆級或更⾼房室傳導阻滯)的報告。使⽤於潛在⼼律不整前期的病⼈，曾有罕⾒的⼼室頻脈性⼼律不整的報告，在極少數的情況下，這些事件可能導致⼼博停⽌、⼼臟驟停或死亡。病⼈應意識到⼼律不整的症狀(如緩慢、快速或不規則脈搏、⼼悸、呼吸短促、感覺頭暈與昏厥)。如果出現這些症狀，應建議病⼈儘速就醫。 頭暈 Lacosamide治療會伴隨頭暈，可能會增加意外傷害或跌倒的發生。因此，應告知病⼈要謹慎，直到他們熟悉藥物的潛在影響（見8.1節）。 某些特定兒童癲癇症候群可能會出現臨床電生理惡化 目前尚未證實Lacosamide用於可能同時有局部與全面發作癲癇的癲癇症候群的兒童病人的安全性與療效。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.2",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.2",
+          "title": "藥物濫用及依賴性",
+          "title_html": "藥物濫用及依賴性",
+          "path": [
+            "警語及注意事項",
+            "藥物濫用及依賴性"
+          ],
+          "content_text": "濫⽤ 在⼈類濫⽤可能性試驗中，單次給予200毫克與800毫克Lacosamide會造成欣快型主觀反應並在統計上與安慰劑有差異；在800毫克時，這些欣快型主觀反應與Alprazolam (4級管藥)造成的反應無統計上差異。投予Lacosamide後造成的欣快型反應持續時間較投予Alprazolam後短。⼈類濫⽤可能性試驗中，投予單劑800毫克Lacosamide後，亦曾通報欣快為不良事件的⾼發⽣率(15% [5/34])相較於安慰劑(0%)，且於兩項藥物動⼒學試驗中投予單劑和多劑300-800毫克Lacosamide後(介於6% [2/33]⾄25% [3/12])相較於安慰劑(0%)亦觀察到相同結果。然⽽，Lacosamide研發計畫中投予治療劑量通報欣快為不良事件的發⽣率低於1%。 依賴性 在糖尿病神經性疼痛的臨床試驗中，突然停⽤Lacosamide病⼈沒有表現代表⽣理依賴性之戒斷症候群相關徵兆或症狀。然⽽，由於Lacosamide對⼈會產⽣欣快感的不良反應，因此無法排除⼼理性的依賴。",
+          "content_html": "<p style=\"text-align:justify;\"><strong><u>濫⽤</u></strong></p><p style=\"text-align:justify;\">在⼈類濫⽤可能性試驗中，單次給予200毫克與800毫克Lacosamide會造成欣快型主觀反應並在統計上與安慰劑有差異；在800毫克時，這些欣快型主觀反應與Alprazolam (4級管藥)造成的反應無統計上差異。投予Lacosamide後造成的欣快型反應持續時間較投予Alprazolam後短。⼈類濫⽤可能性試驗中，投予單劑800毫克Lacosamide後，亦曾通報欣快為不良事件的⾼發⽣率(15% [5/34])相較於安慰劑(0%)，且於兩項藥物動⼒學試驗中投予單劑和多劑300-800毫克Lacosamide後(介於6% [2/33]⾄25% [3/12])相較於安慰劑(0%)亦觀察到相同結果。然⽽，Lacosamide研發計畫中投予治療劑量通報欣快為不良事件的發⽣率低於1%。</p><p style=\"text-align:justify;\"><strong><u>依賴性</u></strong></p><p>在糖尿病神經性疼痛的臨床試驗中，突然停⽤Lacosamide病⼈沒有表現代表⽣理依賴性之戒斷症候群相關徵兆或症狀。然⽽，由於Lacosamide對⼈會產⽣欣快感的不良反應，因此無法排除⼼理性的依賴。</p>",
+          "search_text": "5.2\n藥物濫用及依賴性\n濫⽤ 在⼈類濫⽤可能性試驗中，單次給予200毫克與800毫克Lacosamide會造成欣快型主觀反應並在統計上與安慰劑有差異；在800毫克時，這些欣快型主觀反應與Alprazolam (4級管藥)造成的反應無統計上差異。投予Lacosamide後造成的欣快型反應持續時間較投予Alprazolam後短。⼈類濫⽤可能性試驗中，投予單劑800毫克Lacosamide後，亦曾通報欣快為不良事件的⾼發⽣率(15% [5/34])相較於安慰劑(0%)，且於兩項藥物動⼒學試驗中投予單劑和多劑300-800毫克Lacosamide後(介於6% [2/33]⾄25% [3/12])相較於安慰劑(0%)亦觀察到相同結果。然⽽，Lacosamide研發計畫中投予治療劑量通報欣快為不良事件的發⽣率低於1%。 依賴性 在糖尿病神經性疼痛的臨床試驗中，突然停⽤Lacosamide病⼈沒有表現代表⽣理依賴性之戒斷症候群相關徵兆或症狀。然⽽，由於Lacosamide對⼈會產⽣欣快感的不良反應，因此無法排除⼼理性的依賴。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.3",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.3",
+          "title": "操作機械能力",
+          "title_html": "操作機械能力",
+          "path": [
+            "警語及注意事項",
+            "操作機械能力"
+          ],
+          "content_text": "Lacosamide可能輕微⾄中度影響駕駛和使⽤機器的能⼒。Lacosamide治療會伴隨頭暈或視⼒模糊。因此，病⼈應盡量不要開⾞或操作其他有潛在危險的機械，直到他們熟悉Lacosamide影響⾃⼰的潛在作⽤，再來執⾏這些活動。",
+          "content_html": "<p>Lacosamide可能輕微⾄中度影響駕駛和使⽤機器的能⼒。Lacosamide治療會伴隨頭暈或視⼒模糊。因此，病⼈應盡量不要開⾞或操作其他有潛在危險的機械，直到他們熟悉Lacosamide影響⾃⼰的潛在作⽤，再來執⾏這些活動。</p>",
+          "search_text": "5.3\n操作機械能力\nLacosamide可能輕微⾄中度影響駕駛和使⽤機器的能⼒。Lacosamide治療會伴隨頭暈或視⼒模糊。因此，病⼈應盡量不要開⾞或操作其他有潛在危險的機械，直到他們熟悉Lacosamide影響⾃⼰的潛在作⽤，再來執⾏這些活動。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.4",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.4",
+          "title": "實驗室檢測",
+          "title_html": "實驗室檢測",
+          "path": [
+            "警語及注意事項",
+            "實驗室檢測"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "5.4\n實驗室檢測",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.5",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.5",
+          "title": "其他注意事項",
+          "title_html": "其他注意事項",
+          "path": [
+            "警語及注意事項",
+            "其他注意事項"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "5.5\n其他注意事項",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6",
+          "parent_id": null,
+          "level": 1,
+          "number": "6",
+          "title": "特殊族群注意事項",
+          "title_html": "特殊族群注意事項",
+          "path": [
+            "特殊族群注意事項"
+          ],
+          "content_text": "(依文獻記載)",
+          "content_html": "<p><strong>(依文獻記載)</strong></p>",
+          "search_text": "6\n特殊族群注意事項\n(依文獻記載)",
+          "images": [],
+          "style": {
+            "border": true,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.1",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.1",
+          "title": "懷孕",
+          "title_html": "懷孕",
+          "path": [
+            "特殊族群注意事項",
+            "懷孕"
+          ],
+          "content_text": "癲癇與抗癲癇藥物之整體相關風險 對於所有的抗癲癇藥物，用於治療懷孕婦女後，顯示其新生兒發生畸型的盛行率是一般族群盛行率(約為3%)的2到3倍。使用抗癲癇藥物治療的懷孕婦女中，發現其中接受多重癲癇藥物治療後，將增加其新生兒畸型的比例。但是目前尚未釐清藥物治療和/或疾病之影響致畸程度何者為甚。此外，有效的抗癲癇治療不可中斷，因為疾病的惡化將不利於母親及胎兒。 使用Lacosamide之相關風險 沒有孕婦使用Lacosamide的足夠數據。在動物研究中，大鼠或兔子未顯示任何致畸作用，但在觀察到母體毒性劑量下，大鼠和兔子有胚胎毒性（見10.3節）。對人類潛在的風險未知。 Lacosamide不應該在懷孕期間使用，除非明確需要（如對母親的益處明顯大於對胎兒潛在的風險）。如果婦女決定懷孕，使用本產品應仔細重新評估。",
+          "content_html": "<p style=\"text-align:justify;\"><strong>癲癇與抗癲癇藥物之整體相關風險</strong></p><p style=\"text-align:justify;\">對於所有的抗癲癇藥物，用於治療懷孕婦女後，顯示其新生兒發生畸型的盛行率是一般族群盛行率(約為3%)的2到3倍。使用抗癲癇藥物治療的懷孕婦女中，發現其中接受多重癲癇藥物治療後，將增加其新生兒畸型的比例。但是目前尚未釐清藥物治療和/或疾病之影響致畸程度何者為甚。此外，有效的抗癲癇治療不可中斷，因為疾病的惡化將不利於母親及胎兒。</p><p style=\"text-align:justify;\"><strong>使用Lacosamide之相關風險</strong></p><p style=\"text-align:justify;\">沒有孕婦使用Lacosamide的足夠數據。在動物研究中，大鼠或兔子未顯示任何致畸作用，但在觀察到母體毒性劑量下，大鼠和兔子有胚胎毒性（見10.3節）。對人類潛在的風險未知。</p><p>Lacosamide不應該在懷孕期間使用，除非明確需要（如對母親的益處明顯大於對胎兒潛在的風險）。如果婦女決定懷孕，使用本產品應仔細重新評估。</p>",
+          "search_text": "6.1\n懷孕\n癲癇與抗癲癇藥物之整體相關風險 對於所有的抗癲癇藥物，用於治療懷孕婦女後，顯示其新生兒發生畸型的盛行率是一般族群盛行率(約為3%)的2到3倍。使用抗癲癇藥物治療的懷孕婦女中，發現其中接受多重癲癇藥物治療後，將增加其新生兒畸型的比例。但是目前尚未釐清藥物治療和/或疾病之影響致畸程度何者為甚。此外，有效的抗癲癇治療不可中斷，因為疾病的惡化將不利於母親及胎兒。 使用Lacosamide之相關風險 沒有孕婦使用Lacosamide的足夠數據。在動物研究中，大鼠或兔子未顯示任何致畸作用，但在觀察到母體毒性劑量下，大鼠和兔子有胚胎毒性（見10.3節）。對人類潛在的風險未知。 Lacosamide不應該在懷孕期間使用，除非明確需要（如對母親的益處明顯大於對胎兒潛在的風險）。如果婦女決定懷孕，使用本產品應仔細重新評估。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.2",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.2",
+          "title": "哺乳",
+          "title_html": "哺乳",
+          "path": [
+            "特殊族群注意事項",
+            "哺乳"
+          ],
+          "content_text": "Lacosamide會分泌⾄⼈類⺟乳中，因此應考慮藥物對⺟親的重要性，來決定是否停⽌哺乳或停⽌使⽤Lacosamide。",
+          "content_html": "<p>Lacosamide會分泌⾄⼈類⺟乳中，因此應考慮藥物對⺟親的重要性，來決定是否停⽌哺乳或停⽌使⽤Lacosamide。</p>",
+          "search_text": "6.2\n哺乳\nLacosamide會分泌⾄⼈類⺟乳中，因此應考慮藥物對⺟親的重要性，來決定是否停⽌哺乳或停⽌使⽤Lacosamide。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.3",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.3",
+          "title": "有生育能力的女性與男性",
+          "title_html": "有生育能力的女性與男性",
+          "path": [
+            "特殊族群注意事項",
+            "有生育能力的女性與男性"
+          ],
+          "content_text": "在⼤鼠AUC⾼達⼈類MRHD (最⼤建議使⽤劑量)的AUC約2倍時，沒有觀察到對男性或女性的⽣育⼒或⽣殖有不良影響。",
+          "content_html": "<p>在⼤鼠AUC⾼達⼈類MRHD (最⼤建議使⽤劑量)的AUC約2倍時，沒有觀察到對男性或女性的⽣育⼒或⽣殖有不良影響。</p>",
+          "search_text": "6.3\n有生育能力的女性與男性\n在⼤鼠AUC⾼達⼈類MRHD (最⼤建議使⽤劑量)的AUC約2倍時，沒有觀察到對男性或女性的⽣育⼒或⽣殖有不良影響。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.4",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.4",
+          "title": "小兒",
+          "title_html": "小兒",
+          "path": [
+            "特殊族群注意事項",
+            "小兒"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "6.4\n小兒",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.5",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.5",
+          "title": "老年人",
+          "title_html": "老年人",
+          "path": [
+            "特殊族群注意事項",
+            "老年人"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "6.5\n老年人",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.6",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.6",
+          "title": "肝功能不全",
+          "title_html": "肝功能不全",
+          "path": [
+            "特殊族群注意事項",
+            "肝功能不全"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "6.6\n肝功能不全",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.7",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.7",
+          "title": "腎功能不全",
+          "title_html": "腎功能不全",
+          "path": [
+            "特殊族群注意事項",
+            "腎功能不全"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "6.7\n腎功能不全",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.8",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.8",
+          "title": "其他族群",
+          "title_html": "其他族群",
+          "path": [
+            "特殊族群注意事項",
+            "其他族群"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "6.8\n其他族群",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "7",
+          "parent_id": null,
+          "level": 1,
+          "number": "7",
+          "title": "交互作用",
+          "title_html": "交互作用",
+          "path": [
+            "交互作用"
+          ],
+          "content_text": "(依文獻記載) 對使用會使PR間期延長的藥物(包括鈉離子通道阻斷的抗癲癇藥物)治療的病人，以及使用治療抗心律不整藥物病⼈，使用Lacosamide應謹慎。然而，臨床試驗中的次族群分析並未發現Lacosamide併用carbamazepine或lamotrigine會延長病⼈PR間期。 體外數據 數據顯示Lacosamide發生交互作用的機率較低。 體外試驗顯⽰Lacosamide不會誘導酵素CYP1A2、CYP2B6與CYP2C9，且在臨床研究中，觀察藥物⾎中濃度，Lacosamide沒有抑制CYP1A1、CYP1A2、CYP2A6、CYP2B6、CYP2C8、CYP2C9、CYP2D6以及CYP2E1。⼀項體外試驗顯⽰，Lacosamide在腸道內非由P-醣蛋⽩運送。體外數據顯⽰CYP2C9、CYP2C19與CYP3A4可催化O-desmethyl代謝物的形成。 體內數據 Lacosamide不會抑制或誘導CYP2C19與CYP3A4到臨床相關程度。 Lacosamide不會影響Midazolam的AUC (由CYP3A4代謝，Lacosamide以每天兩次200毫克劑量給予)，但Midazolam的Cmax會稍微增加(30 %)。Lacosamide不會影響Omeprazole的藥物動⼒學(由CYP2C19與CYP3A4代謝，Lacosamide以每天兩次300毫克劑量給予)。 CYP2C19抑制劑Omeprazole (40毫克每天⼀次)不會對Lacosamide暴露量造成臨床上顯著變化。因此，中度CYP2C19抑制劑可能不會對全⾝性Lacosamide的暴露量造成臨床相關程度的影響。 建議與強效CYP2C9 (如Fluconazole)及CYP3A4 (如Itraconazole、Ketoconazole、Ritonavir、Clarithromycin)抑制劑的併⽤治療應謹慎，這可能會導致Lacosamide的全⾝性暴露量增加。⽬前尚未於體內確立這類交互作⽤，但根據體外資料可能具有這類交互作⽤。 強效酵素誘導劑，例如Rifampicin、聖約翰草(Hypericum perforatum)可能會適度降低Lacosamide曝藥量，因此開始或結束併⽤此類酵素誘導劑時都應⼩⼼謹慎。 抗癲癇藥物 在交互作⽤試驗中，Lacosamide並沒有顯著影響Carbamazepine和Valproic acid的藥物⾎中濃度。 Lacosamide藥物⾎中濃度沒有被Carbamazepine和Valproic acid所影響。 Lacosamide在⼀項對不同年齡族群的群體藥物動⼒學分析評估中指出，併⽤其他已知具酵素誘導作⽤之抗癲癇藥物(在多種劑量的Carbamazepine，Phenytoin，Phenobarbital)進⾏治療，會降低成⼈Lacosamide整體全⾝曝露量的25%，兒童為17%。 ⼝服避孕藥 在⼀項交互作⽤試驗中，Lacosamide和⼝服避孕藥Ethinylestradiol和Levonorgestrel沒有臨床相關的交互作⽤。Progesterone的濃度並沒有在併⽤藥物時受到影響。 其他 在交互作⽤試驗中，服⽤Lacosamide，對Digoxin的藥物動⼒學沒有影響。 Lacosamide和Metformin沒有臨床相關之交互作⽤。 Lacosamide與Warfarin併⽤並不會造成Warfarin在藥動學與藥效學的臨床上相關的改變。 儘管⽬前沒有Lacosamide與酒精交互作⽤的藥品動⼒學資料，但無法排除藥效學作⽤。 Lacosamide具有不到15%的低蛋⽩結合率。因此，與其他藥物競爭蛋⽩結合的臨床相關交互作⽤，被認為是不太可能。",
+          "content_html": "<p><strong>(依文獻記載)</strong></p><p style=\"text-align:justify;\">對使用會使PR間期延長的藥物(包括鈉離子通道阻斷的抗癲癇藥物)治療的病人，以及使用治療抗心律不整藥物病⼈，使用Lacosamide應謹慎。然而，臨床試驗中的次族群分析並未發現Lacosamide併用carbamazepine或lamotrigine會延長病⼈PR間期。</p><p style=\"text-align:justify;\"><strong><u>體外數據</u></strong></p><p style=\"text-align:justify;\">數據顯示Lacosamide發生交互作用的機率較低。</p><p style=\"text-align:justify;\">體外試驗顯⽰Lacosamide不會誘導酵素CYP1A2、CYP2B6與CYP2C9，且在臨床研究中，觀察藥物⾎中濃度，Lacosamide沒有抑制CYP1A1、CYP1A2、CYP2A6、CYP2B6、CYP2C8、CYP2C9、CYP2D6以及CYP2E1。⼀項體外試驗顯⽰，Lacosamide在腸道內非由P-醣蛋⽩運送。體外數據顯⽰CYP2C9、CYP2C19與CYP3A4可催化O-desmethyl代謝物的形成。</p><p style=\"text-align:justify;\"><strong><u>體內數據</u></strong></p><p style=\"text-align:justify;\">Lacosamide不會抑制或誘導CYP2C19與CYP3A4到臨床相關程度。</p><p style=\"text-align:justify;\">Lacosamide不會影響Midazolam的AUC (由CYP3A4代謝，Lacosamide以每天兩次200毫克劑量給予)，但Midazolam的C<sub>max</sub>會稍微增加(30 %)。Lacosamide不會影響Omeprazole的藥物動⼒學(由CYP2C19與CYP3A4代謝，Lacosamide以每天兩次300毫克劑量給予)。</p><p style=\"text-align:justify;\">CYP2C19抑制劑Omeprazole (40毫克每天⼀次)不會對Lacosamide暴露量造成臨床上顯著變化。因此，中度CYP2C19抑制劑可能不會對全⾝性Lacosamide的暴露量造成臨床相關程度的影響。</p><p style=\"text-align:justify;\">建議與強效CYP2C9 (如Fluconazole)及CYP3A4 (如Itraconazole、Ketoconazole、Ritonavir、Clarithromycin)抑制劑的併⽤治療應謹慎，這可能會導致Lacosamide的全⾝性暴露量增加。⽬前尚未於體內確立這類交互作⽤，但根據體外資料可能具有這類交互作⽤。</p><p style=\"text-align:justify;\">強效酵素誘導劑，例如Rifampicin、聖約翰草(Hypericum perforatum)可能會適度降低Lacosamide曝藥量，因此開始或結束併⽤此類酵素誘導劑時都應⼩⼼謹慎。</p><p style=\"text-align:justify;\"><strong><u>抗癲癇藥物</u></strong></p><p style=\"text-align:justify;\">在交互作⽤試驗中，Lacosamide並沒有顯著影響Carbamazepine和Valproic acid的藥物⾎中濃度。</p><p style=\"text-align:justify;\">Lacosamide藥物⾎中濃度沒有被Carbamazepine和Valproic acid所影響。</p><p style=\"text-align:justify;\">Lacosamide在⼀項對不同年齡族群的群體藥物動⼒學分析評估中指出，併⽤其他已知具酵素誘導作⽤之抗癲癇藥物(在多種劑量的Carbamazepine，Phenytoin，Phenobarbital)進⾏治療，會降低成⼈Lacosamide整體全⾝曝露量的25%，兒童為17%。</p><p style=\"text-align:justify;\"><strong><u>⼝服避孕藥</u></strong></p><p style=\"text-align:justify;\">在⼀項交互作⽤試驗中，Lacosamide和⼝服避孕藥Ethinylestradiol和Levonorgestrel沒有臨床相關的交互作⽤。Progesterone的濃度並沒有在併⽤藥物時受到影響。</p><p style=\"text-align:justify;\"><strong><u>其他</u></strong></p><p style=\"text-align:justify;\">在交互作⽤試驗中，服⽤Lacosamide，對Digoxin的藥物動⼒學沒有影響。</p><p style=\"text-align:justify;\">Lacosamide和Metformin沒有臨床相關之交互作⽤。</p><p style=\"text-align:justify;\">Lacosamide與Warfarin併⽤並不會造成Warfarin在藥動學與藥效學的臨床上相關的改變。</p><p style=\"text-align:justify;\">儘管⽬前沒有Lacosamide與酒精交互作⽤的藥品動⼒學資料，但無法排除藥效學作⽤。</p><p style=\"text-align:justify;\">Lacosamide具有不到15%的低蛋⽩結合率。因此，與其他藥物競爭蛋⽩結合的臨床相關交互作⽤，被認為是不太可能。</p>",
+          "search_text": "7\n交互作用\n(依文獻記載) 對使用會使PR間期延長的藥物(包括鈉離子通道阻斷的抗癲癇藥物)治療的病人，以及使用治療抗心律不整藥物病⼈，使用Lacosamide應謹慎。然而，臨床試驗中的次族群分析並未發現Lacosamide併用carbamazepine或lamotrigine會延長病⼈PR間期。 體外數據 數據顯示Lacosamide發生交互作用的機率較低。 體外試驗顯⽰Lacosamide不會誘導酵素CYP1A2、CYP2B6與CYP2C9，且在臨床研究中，觀察藥物⾎中濃度，Lacosamide沒有抑制CYP1A1、CYP1A2、CYP2A6、CYP2B6、CYP2C8、CYP2C9、CYP2D6以及CYP2E1。⼀項體外試驗顯⽰，Lacosamide在腸道內非由P-醣蛋⽩運送。體外數據顯⽰CYP2C9、CYP2C19與CYP3A4可催化O-desmethyl代謝物的形成。 體內數據 Lacosamide不會抑制或誘導CYP2C19與CYP3A4到臨床相關程度。 Lacosamide不會影響Midazolam的AUC (由CYP3A4代謝，Lacosamide以每天兩次200毫克劑量給予)，但Midazolam的Cmax會稍微增加(30 %)。Lacosamide不會影響Omeprazole的藥物動⼒學(由CYP2C19與CYP3A4代謝，Lacosamide以每天兩次300毫克劑量給予)。 CYP2C19抑制劑Omeprazole (40毫克每天⼀次)不會對Lacosamide暴露量造成臨床上顯著變化。因此，中度CYP2C19抑制劑可能不會對全⾝性Lacosamide的暴露量造成臨床相關程度的影響。 建議與強效CYP2C9 (如Fluconazole)及CYP3A4 (如Itraconazole、Ketoconazole、Ritonavir、Clarithromycin)抑制劑的併⽤治療應謹慎，這可能會導致Lacosamide的全⾝性暴露量增加。⽬前尚未於體內確立這類交互作⽤，但根據體外資料可能具有這類交互作⽤。 強效酵素誘導劑，例如Rifampicin、聖約翰草(Hypericum perforatum)可能會適度降低Lacosamide曝藥量，因此開始或結束併⽤此類酵素誘導劑時都應⼩⼼謹慎。 抗癲癇藥物 在交互作⽤試驗中，Lacosamide並沒有顯著影響Carbamazepine和Valproic acid的藥物⾎中濃度。 Lacosamide藥物⾎中濃度沒有被Carbamazepine和Valproic acid所影響。 Lacosamide在⼀項對不同年齡族群的群體藥物動⼒學分析評估中指出，併⽤其他已知具酵素誘導作⽤之抗癲癇藥物(在多種劑量的Carbamazepine，Phenytoin，Phenobarbital)進⾏治療，會降低成⼈Lacosamide整體全⾝曝露量的25%，兒童為17%。 ⼝服避孕藥 在⼀項交互作⽤試驗中，Lacosamide和⼝服避孕藥Ethinylestradiol和Levonorgestrel沒有臨床相關的交互作⽤。Progesterone的濃度並沒有在併⽤藥物時受到影響。 其他 在交互作⽤試驗中，服⽤Lacosamide，對Digoxin的藥物動⼒學沒有影響。 Lacosamide和Metformin沒有臨床相關之交互作⽤。 Lacosamide與Warfarin併⽤並不會造成Warfarin在藥動學與藥效學的臨床上相關的改變。 儘管⽬前沒有Lacosamide與酒精交互作⽤的藥品動⼒學資料，但無法排除藥效學作⽤。 Lacosamide具有不到15%的低蛋⽩結合率。因此，與其他藥物競爭蛋⽩結合的臨床相關交互作⽤，被認為是不太可能。",
+          "images": [],
+          "style": {
+            "border": true,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "8",
+          "parent_id": null,
+          "level": 1,
+          "number": "8",
+          "title": "副作用/不良反應",
+          "title_html": "副作用/不良反應",
+          "path": [
+            "副作用/不良反應"
+          ],
+          "content_text": "(依文獻記載)",
+          "content_html": "<p><strong>(依文獻記載)</strong></p>",
+          "search_text": "8\n副作用/不良反應\n(依文獻記載)",
+          "images": [],
+          "style": {
+            "border": true,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "8.1",
+          "parent_id": "8",
+          "level": 2,
+          "number": "8.1",
+          "title": "臨床重要副作用/不良反應",
+          "title_html": "臨床重要副作用/不良反應",
+          "path": [
+            "副作用/不良反應",
+            "臨床重要副作用/不良反應"
+          ],
+          "content_text": "安全性資料摘要 根據匯集安慰劑對照臨床試驗的分析，在接受輔助治療的1308例局部性發作病患中，隨機挑選，61.9％使用Lacosamide的病⼈和35.2％接受安慰劑的病⼈中至少有1個不良反應。 最常⾒使⽤Lacosamide治療的不良反應(≥ 10 %)為頭暈、頭痛、噁⼼、複視。強度通常為輕度⾄中度。有些是劑量相關，可以透過減少劑量緩解。中樞神經系統(CNS)和胃腸道(GI)不良反應的發⽣率及嚴重程度通常隨著時間下降。 在所有的對照研究中，由於不良反應造成的停藥率，於服⽤Lacosamide病⼈為12.2%，於服⽤安慰劑病⼈為1.6%。因不良反應所導致停⽌Lacosamide治療最常⾒的原因是頭暈。 在使⽤速效劑量後，中樞神經系統⽅⾯的副作⽤如頭暈的發⽣率會⾼⼀些。 根據⼀項非劣性單⼀藥物治療臨床試驗的數據分析，對Lacosamide與控釋型(CR) Carbamazepine的比較，最常報告的Lacosamide不良反應(≥10％)是頭痛和頭暈。接受Lacosamide治療的病⼈因不良反應⽽停⽌治療的發⽣率為10.6%，接受Carbamazepine CR治療的病⼈則為15.6%。 不良反應表列清單 以下所列是臨床試驗與上市後經驗曾報告過的不良反應。頻率的定義如下：非常常⾒(≥1/10)，常⾒(≥1/100⾄<1/10)，不常⾒(≥1/1,000⾄<1/100)與未知(從可⽤資料中，無法預估其頻率)。在每個頻率分組中，不良影響根據嚴重程度遞減排序。 器官系統分類 非常常⾒ 常⾒ 不常⾒ 未知 ⾎液與淋巴異常 顆粒性⽩⾎球缺乏症(1) 免疫系統疾病 藥物過敏反應(1) 伴隨嗜伊紅性⽩⾎球增加與全⾝性症狀的藥物反應(DRESS) (1, 2) 精神疾病 抑鬱症、混亂狀態、失眠(1) 侵略、情緒激動(1)、欣快情緒(1)精神紊亂(1)、⾃殺企圖(1)、⾃殺意念(1)、幻覺(1) 神經系統疾病 眩暈、頭痛 肌陣攣性癲癇(3)、共濟失調、平衡障礙、記憶障礙、認知障礙、嗜睡、震顫、眼球震顫、感覺遲鈍、發⾳困難、注意⼒⼲擾、⽪膚感覺異常 暈厥(2)、協調異常 驚厥 眼睛視⼒異常 複視 視⼒模糊 ⽿朵和內⽿疾病 暈眩、⽿鳴 ⼼臟疾病 房室傳導阻滯(1, 2)、⼼搏過緩(1, 2)、⼼房顫動(1, 2)、⼼房撲動(1, 2) ⼼室頻脈性⼼律不整(1) 胃腸道疾病 噁⼼ 嘔吐、便秘、脹氣、消化不良、⼝乾、腹瀉 肝膽疾病 肝功能檢查異常(2)、肝臟酵素增加(>2x ULN) (1) ⽪膚和⽪下組織疾病 ⽪膚搔癢發疹(1) ⾎管⽔腫(1)、蕁⿇疹(1) 史帝芬-強森症候群(1)、毒性表⽪壞死溶解(1) 肌⾁骨骼和結締組織疾病 肌⾁痙攣 ⼀般疾病和給藥部位狀況 步態不穩、無⼒、疲勞、易怒、喝醉感 損傷、中毒及因醫療處置造成的併發症 跌倒、⽪膚裂傷、挫傷 (1)上市後不良反應報告. (2)請參考特定不良反應 (3)PGTCS臨床研究報告 特定不良反應 Lacosamide的使⽤量與PR間期延⻑相關。可能發⽣與PR間期延⻑相關的不良反應(如房室傳導阻滯、暈厥、⼼搏過緩)。在癲癇病⼈輔助治療的臨床試驗中，第⼀級房室傳導阻滯的報告發⽣率為不常⾒，Lacosamide 200毫克、400毫克、600毫克或安慰劑分別為0.7%、0%、0.5%與0%；接受Lacosamide治療的癲癇病⼈未出現第⼆級以上的房室傳導阻滯。然⽽，上市後經驗中，曾通報發⽣與Lacosamide治療相關的第⼆級和第三級房室傳導阻滯。在比較Lacosamide與Carbamazepine CR的單⼀療法臨床試驗中，Lacosamide和Carbamazepine的PR間隔增加程度相近。 在合併輔助治療的臨床試驗中，暈厥的發⽣率為不常⾒，在Lacosamide治療(n=944)癲癇病⼈(0.1%)和安慰劑(n=364)治療的癲癇病⼈(0.3%)中都沒有差異。在比較Lacosamide與Carbamazepine CR的單⼀藥物治療的臨床試驗中，7/444 (1.6 %)接受Lacosamide的病⼈與1/442 (0.2 %)接受Carbamazepine CR的病⼈有暈厥的通報。 短期臨床試驗中未通報⼼房顫動或撲動；然⽽開放性癲癇試驗與上市後經驗中，曾有上述兩種現象的通報。 實驗室異常 在Lacosamide對照試驗中，有服⽤1到3種抗癲癇藥物的局部性發作成年病⼈觀察到肝功能檢查異常。0.7% (7/ 935）服⽤Lacosamide病⼈ALT升⾼≥3x ULN，服⽤安慰劑的病⼈則為0% (0/356）。 多重器官過敏反應 有報告指出某些抗癲癇藥物會有多重器官過敏反應(⼜稱為Drug Reaction with Eosinophilia and Systemic Symptoms, DRESS)。這些反應的表現多變，但通常出現的為發燒和發疹且可能作⽤於不同器官系統。如果懷疑有多重器官過敏反應，應停⽌使⽤Lacosamide。 兒童族群 Lacosamide於安慰劑對照(請參閱12節試驗細節)與開放性試驗(n=408)輔助治療4歲以上患有局部癲癇發作的兒童所得的安全性特性，與在成人觀察到的安全性特性一致，但部分不良反應發生 率增加(昏昏欲睡、嘔吐與抽搐)且觀察到兒童通報的額外不良反應(鼻咽炎、發熱、咽喉炎、食慾降低、嗜睡與異常行為)發生：鼻咽炎(15.7 %)、嘔吐(14.7 %)、昏昏欲睡(14.0 %)、暈眩(13.5 %)、發熱(13.0 %)、抽搐(7.8 %)、食慾降低(5.9 %)、咽喉炎(4.7 %)、嗜睡(2.7 %)以及異常行為(1.7 %)。 共67.8 %隨機分配接受Lacosamide的病人以及58.1 %隨機分配接受安慰劑的病人通報發生至 少1件不良反應。 臨床試驗中，使用 Achenbach CBCL與BRIEF問卷來評量行為、認知與情緒相關功能，其在基準期與整體試驗期間皆為穩定。 老年族群 在比較Lacosamide與Carbamazepine CR的單⼀藥物治療試驗中，老年病⼈(≥ 65歲)出現與Lacosamide相關的不良反應類型與未滿65歲的病⼈所觀察到的類型相似。然⽽，老年病⼈中，跌倒、腹瀉以及震顫的報告發⽣率比年輕的成⼈病⼈⾼(≥ 5 %差異)。相較於較年輕的成⼈族群，老年病⼈最常通報的⼼臟相關不良反應為第⼀級房室傳導阻滯，老年病⼈使⽤Lacosamid時通報的發⽣率為4.8 % (3/62)，年輕成⼈病⼈為1.6 % (6/382)。於老年病⼈觀察到因不良事件⽽停⽤Lacosamide的發⽣率為21.0 % (13/62)，相較於年輕成⼈病⼈則為9.2 % (35/382)。在開放性對照藥物組所觀察到的老年與年輕成⼈病⼈的差異相近。 疑似不良反應的通報 藥品核准後的疑似不良反應通報相當重要，此舉可持續監測藥品效益/風險之間的平衡。專業醫護⼈員必須透過全國藥物不良反應通報系統，通報任何疑似不良反應。",
+          "content_html": "<p style=\"text-align:justify;\"><strong><u>安全性資料摘要</u></strong></p><p style=\"text-align:justify;\">根據匯集安慰劑對照臨床試驗的分析，在接受輔助治療的1308例局部性發作病患中，隨機挑選，61.9％使用Lacosamide的病⼈和35.2％接受安慰劑的病⼈中至少有1個不良反應。</p><p style=\"text-align:justify;\">最常⾒使⽤Lacosamide治療的不良反應(≥ 10 %)為頭暈、頭痛、噁⼼、複視。強度通常為輕度⾄中度。有些是劑量相關，可以透過減少劑量緩解。中樞神經系統(CNS)和胃腸道(GI)不良反應的發⽣率及嚴重程度通常隨著時間下降。</p><p style=\"text-align:justify;\">在所有的對照研究中，由於不良反應造成的停藥率，於服⽤Lacosamide病⼈為12.2%，於服⽤安慰劑病⼈為1.6%。因不良反應所導致停⽌Lacosamide治療最常⾒的原因是頭暈。</p><p style=\"text-align:justify;\">在使⽤速效劑量後，中樞神經系統⽅⾯的副作⽤如頭暈的發⽣率會⾼⼀些。</p><p style=\"text-align:justify;\">根據⼀項非劣性單⼀藥物治療臨床試驗的數據分析，對Lacosamide與控釋型(CR) Carbamazepine的比較，最常報告的Lacosamide不良反應(≥10％)是頭痛和頭暈。接受Lacosamide治療的病⼈因不良反應⽽停⽌治療的發⽣率為10.6%，接受Carbamazepine CR治療的病⼈則為15.6%。</p><p style=\"text-align:justify;\"><strong><u>不良反應表列清單</u></strong></p><p style=\"text-align:justify;\">以下所列是臨床試驗與上市後經驗曾報告過的不良反應。頻率的定義如下：非常常⾒(≥1/10)，常⾒(≥1/100⾄&lt;1/10)，不常⾒(≥1/1,000⾄&lt;1/100)與未知(從可⽤資料中，無法預估其頻率)。在每個頻率分組中，不良影響根據嚴重程度遞減排序。</p><figure class=\"table\"><table><tbody><tr><td style=\"border:1.0pt solid windowtext;height:2.25pt;padding:0cm;width:2.0cm;\"><p style=\"text-align:center;\">器官系統分類</p></td><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:none;border-right-style:solid;border-top-style:solid;border-width:1.0pt;height:2.25pt;padding:0cm;width:76.05pt;\"><p style=\"text-align:center;\">非常常⾒</p></td><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:none;border-right-style:solid;border-top-style:solid;border-width:1.0pt;height:2.25pt;padding:0cm;width:76.05pt;\"><p style=\"text-align:center;\">常⾒</p></td><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:none;border-right-style:solid;border-top-style:solid;border-width:1.0pt;height:2.25pt;padding:0cm;width:76.05pt;\"><p style=\"text-align:center;\">不常⾒</p></td><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:none;border-right-style:solid;border-top-style:solid;border-width:1.0pt;height:2.25pt;padding:0cm;width:76.05pt;\"><p style=\"text-align:center;\">未知</p></td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;height:4.2pt;padding:0cm;vertical-align:top;width:2.0cm;\"><p style=\"text-align:justify;\">⾎液與淋巴異常</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;height:4.2pt;padding:0cm;vertical-align:top;width:76.05pt;\"><p style=\"text-align:justify;\">&nbsp;</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;height:4.2pt;padding:0cm;vertical-align:top;width:76.05pt;\"><p style=\"text-align:justify;\">&nbsp;</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;height:4.2pt;padding:0cm;vertical-align:top;width:76.05pt;\"><p style=\"text-align:justify;\">&nbsp;</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;height:4.2pt;padding:0cm;vertical-align:top;width:76.05pt;\"><p style=\"text-align:justify;\">顆粒性⽩⾎球缺乏症<sup>(1)</sup></p></td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;height:20.0pt;padding:0cm;vertical-align:top;width:2.0cm;\"><p style=\"text-align:justify;\">免疫系統疾病</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;height:20.0pt;padding:0cm;vertical-align:top;width:76.05pt;\"><p style=\"text-align:justify;\">&nbsp;</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;height:20.0pt;padding:0cm;vertical-align:top;width:76.05pt;\"><p style=\"text-align:justify;\">&nbsp;</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;height:20.0pt;padding:0cm;vertical-align:top;width:76.05pt;\"><p style=\"text-align:justify;\">藥物過敏反應<sup>(1)</sup></p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;height:20.0pt;padding:0cm;vertical-align:top;width:76.05pt;\"><p style=\"text-align:justify;\">伴隨嗜伊紅性⽩⾎球增加與全⾝性症狀的藥物反應(DRESS) <sup>(1, 2)</sup></p></td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;height:26.2pt;padding:0cm;vertical-align:top;width:2.0cm;\"><p style=\"text-align:justify;\">精神疾病</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;height:26.2pt;padding:0cm;vertical-align:top;width:76.05pt;\"><p style=\"text-align:justify;\">&nbsp;</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;height:26.2pt;padding:0cm;vertical-align:top;width:76.05pt;\"><p style=\"text-align:justify;\">抑鬱症、混亂狀態、失眠<sup>(1)</sup></p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;height:26.2pt;padding:0cm;vertical-align:top;width:76.05pt;\"><p style=\"text-align:justify;\">侵略、情緒激動<sup>(1)</sup>、欣快情緒<sup>(1)</sup>精神紊亂<sup>(1)</sup>、⾃殺企圖<sup>(1)</sup>、⾃殺意念<sup>(1)</sup>、幻覺<sup>(1)</sup></p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;height:26.2pt;padding:0cm;vertical-align:top;width:76.05pt;\"><p style=\"text-align:justify;\">&nbsp;</p></td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;height:65.15pt;padding:0cm;vertical-align:top;width:2.0cm;\"><p style=\"text-align:justify;\">神經系統疾病</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;height:65.15pt;padding:0cm;vertical-align:top;width:76.05pt;\"><p style=\"text-align:justify;\">眩暈、頭痛</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;height:65.15pt;padding:0cm;vertical-align:top;width:76.05pt;\"><p style=\"text-align:justify;\">肌陣攣性癲癇<sup>(3)</sup>、共濟失調、平衡障礙、記憶障礙、認知障礙、嗜睡、震顫、眼球震顫、感覺遲鈍、發⾳困難、注意⼒⼲擾、⽪膚感覺異常</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;height:65.15pt;padding:0cm;vertical-align:top;width:76.05pt;\"><p style=\"text-align:justify;\">暈厥<sup>(2)</sup>、協調異常</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;height:65.15pt;padding:0cm;vertical-align:top;width:76.05pt;\"><p style=\"text-align:justify;\">驚厥</p></td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;height:2.25pt;padding:0cm;vertical-align:top;width:2.0cm;\"><p style=\"text-align:justify;\">眼睛視⼒異常</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;height:2.25pt;padding:0cm;vertical-align:top;width:76.05pt;\"><p style=\"text-align:justify;\">複視</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;height:2.25pt;padding:0cm;vertical-align:top;width:76.05pt;\"><p style=\"text-align:justify;\">視⼒模糊</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;height:2.25pt;padding:0cm;vertical-align:top;width:76.05pt;\"><p style=\"text-align:justify;\">&nbsp;</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;height:2.25pt;padding:0cm;vertical-align:top;width:76.05pt;\"><p style=\"text-align:justify;\">&nbsp;</p></td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;height:2.25pt;padding:0cm;vertical-align:top;width:2.0cm;\"><p style=\"text-align:justify;\">⽿朵和內⽿疾病</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;height:2.25pt;padding:0cm;vertical-align:top;width:76.05pt;\"><p style=\"text-align:justify;\">&nbsp;</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;height:2.25pt;padding:0cm;vertical-align:top;width:76.05pt;\"><p style=\"text-align:justify;\">暈眩、⽿鳴</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;height:2.25pt;padding:0cm;vertical-align:top;width:76.05pt;\"><p style=\"text-align:justify;\">&nbsp;</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;height:2.25pt;padding:0cm;vertical-align:top;width:76.05pt;\"><p style=\"text-align:justify;\">&nbsp;</p></td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;height:16.2pt;padding:0cm;vertical-align:top;width:2.0cm;\"><p style=\"text-align:justify;\">⼼臟疾病</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;height:16.2pt;padding:0cm;vertical-align:top;width:76.05pt;\"><p style=\"text-align:justify;\">&nbsp;</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;height:16.2pt;padding:0cm;vertical-align:top;width:76.05pt;\"><p style=\"text-align:justify;\">&nbsp;</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;height:16.2pt;padding:0cm;vertical-align:top;width:76.05pt;\"><p style=\"text-align:justify;\">房室傳導阻滯<sup>(1, 2)</sup>、⼼搏過緩<sup>(1, 2)</sup>、⼼房顫動<sup>(1, 2)</sup>、⼼房撲動<sup>(1, 2)</sup></p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;height:16.2pt;padding:0cm;vertical-align:top;width:76.05pt;\"><p style=\"text-align:justify;\">⼼室頻脈性⼼律不整<sup>(1)</sup></p></td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;height:15.3pt;padding:0cm;vertical-align:top;width:2.0cm;\"><p style=\"text-align:justify;\">胃腸道疾病</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;height:15.3pt;padding:0cm;vertical-align:top;width:76.05pt;\"><p style=\"text-align:justify;\">噁⼼</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;height:15.3pt;padding:0cm;vertical-align:top;width:76.05pt;\"><p style=\"text-align:justify;\">嘔吐、便秘、脹氣、消化不良、⼝乾、腹瀉</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;height:15.3pt;padding:0cm;vertical-align:top;width:76.05pt;\"><p style=\"text-align:justify;\">&nbsp;</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;height:15.3pt;padding:0cm;vertical-align:top;width:76.05pt;\"><p style=\"text-align:justify;\">&nbsp;</p></td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;height:2.25pt;padding:0cm;vertical-align:top;width:2.0cm;\"><p style=\"text-align:justify;\">肝膽疾病</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;height:2.25pt;padding:0cm;vertical-align:top;width:76.05pt;\"><p style=\"text-align:justify;\">&nbsp;</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;height:2.25pt;padding:0cm;vertical-align:top;width:76.05pt;\"><p style=\"text-align:justify;\">&nbsp;</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;height:2.25pt;padding:0cm;vertical-align:top;width:76.05pt;\"><p style=\"text-align:justify;\">肝功能檢查異常<sup>(2)</sup>、肝臟酵素增加(&gt;2x ULN) <sup>(1)</sup></p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;height:2.25pt;padding:0cm;vertical-align:top;width:76.05pt;\"><p style=\"text-align:justify;\">&nbsp;</p></td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;height:2.25pt;padding:0cm;vertical-align:top;width:2.0cm;\"><p style=\"text-align:justify;\">⽪膚和⽪下組織疾病</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;height:2.25pt;padding:0cm;vertical-align:top;width:76.05pt;\"><p style=\"text-align:justify;\">&nbsp;</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;height:2.25pt;padding:0cm;vertical-align:top;width:76.05pt;\"><p style=\"text-align:justify;\">⽪膚搔癢發疹<sup>(1)</sup></p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;height:2.25pt;padding:0cm;vertical-align:top;width:76.05pt;\"><p style=\"text-align:justify;\">⾎管⽔腫<sup>(1)</sup>、蕁⿇疹<sup>(1)</sup></p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;height:2.25pt;padding:0cm;vertical-align:top;width:76.05pt;\"><p style=\"text-align:justify;\">史帝芬-強森症候群<sup>(1)</sup>、毒性表⽪壞死溶解<sup>(1)</sup></p></td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;height:2.25pt;padding:0cm;vertical-align:top;width:2.0cm;\"><p style=\"text-align:justify;\">肌⾁骨骼和結締組織疾病</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;height:2.25pt;padding:0cm;vertical-align:top;width:76.05pt;\"><p style=\"text-align:justify;\">&nbsp;</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;height:2.25pt;padding:0cm;vertical-align:top;width:76.05pt;\"><p style=\"text-align:justify;\">肌⾁痙攣</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;height:2.25pt;padding:0cm;vertical-align:top;width:76.05pt;\"><p style=\"text-align:justify;\">&nbsp;</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;height:2.25pt;padding:0cm;vertical-align:top;width:76.05pt;\"><p style=\"text-align:justify;\">&nbsp;</p></td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;height:2.25pt;padding:0cm;vertical-align:top;width:2.0cm;\"><p style=\"text-align:justify;\">⼀般疾病和給藥部位狀況</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;height:2.25pt;padding:0cm;vertical-align:top;width:76.05pt;\"><p style=\"text-align:justify;\">&nbsp;</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;height:2.25pt;padding:0cm;vertical-align:top;width:76.05pt;\"><p style=\"text-align:justify;\">步態不穩、無⼒、疲勞、易怒、喝醉感</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;height:2.25pt;padding:0cm;vertical-align:top;width:76.05pt;\"><p style=\"text-align:justify;\">&nbsp;</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;height:2.25pt;padding:0cm;vertical-align:top;width:76.05pt;\"><p style=\"text-align:justify;\">&nbsp;</p></td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;height:12.15pt;padding:0cm;vertical-align:top;width:2.0cm;\"><p style=\"text-align:justify;\">損傷、中毒及因醫療處置造成的併發症</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;height:12.15pt;padding:0cm;vertical-align:top;width:76.05pt;\"><p style=\"text-align:justify;\">&nbsp;</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;height:12.15pt;padding:0cm;vertical-align:top;width:76.05pt;\"><p style=\"text-align:justify;\">跌倒、⽪膚裂傷、挫傷</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;height:12.15pt;padding:0cm;vertical-align:top;width:76.05pt;\"><p style=\"text-align:justify;\">&nbsp;</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;height:12.15pt;padding:0cm;vertical-align:top;width:76.05pt;\"><p style=\"text-align:justify;\">&nbsp;</p></td></tr></tbody></table></figure><p style=\"text-align:justify;\">(1)上市後不良反應報告.</p><p style=\"text-align:justify;\">(2)請參考特定不良反應</p><p style=\"text-align:justify;\">(3)PGTCS臨床研究報告</p><p style=\"text-align:justify;\"><strong><u>特定不良反應</u></strong></p><p style=\"text-align:justify;\">Lacosamide的使⽤量與PR間期延⻑相關。可能發⽣與PR間期延⻑相關的不良反應(如房室傳導阻滯、暈厥、⼼搏過緩)。在癲癇病⼈輔助治療的臨床試驗中，第⼀級房室傳導阻滯的報告發⽣率為不常⾒，Lacosamide 200毫克、400毫克、600毫克或安慰劑分別為0.7%、0%、0.5%與0%；接受Lacosamide治療的癲癇病⼈未出現第⼆級以上的房室傳導阻滯。然⽽，上市後經驗中，曾通報發⽣與Lacosamide治療相關的第⼆級和第三級房室傳導阻滯。在比較Lacosamide與Carbamazepine CR的單⼀療法臨床試驗中，Lacosamide和Carbamazepine的PR間隔增加程度相近。</p><p style=\"text-align:justify;\">在合併輔助治療的臨床試驗中，暈厥的發⽣率為不常⾒，在Lacosamide治療(n=944)癲癇病⼈(0.1%)和安慰劑(n=364)治療的癲癇病⼈(0.3%)中都沒有差異。在比較Lacosamide與Carbamazepine CR的單⼀藥物治療的臨床試驗中，7/444 (1.6 %)接受Lacosamide的病⼈與1/442 (0.2 %)接受Carbamazepine CR的病⼈有暈厥的通報。</p><p style=\"text-align:justify;\">短期臨床試驗中未通報⼼房顫動或撲動；然⽽開放性癲癇試驗與上市後經驗中，曾有上述兩種現象的通報。</p><p style=\"text-align:justify;\"><strong>實驗室異常</strong></p><p style=\"text-align:justify;\">在Lacosamide對照試驗中，有服⽤1到3種抗癲癇藥物的局部性發作成年病⼈觀察到肝功能檢查異常。0.7% (7/ 935）服⽤Lacosamide病⼈ALT升⾼≥3x ULN，服⽤安慰劑的病⼈則為0% (0/356）。</p><p style=\"text-align:justify;\"><strong>多重器官過敏反應</strong></p><p style=\"text-align:justify;\">有報告指出某些抗癲癇藥物會有多重器官過敏反應(⼜稱為Drug Reaction with Eosinophilia and Systemic Symptoms, DRESS)。這些反應的表現多變，但通常出現的為發燒和發疹且可能作⽤於不同器官系統。如果懷疑有多重器官過敏反應，應停⽌使⽤Lacosamide。</p><p style=\"text-align:justify;\"><strong>兒童族群</strong><br>Lacosamide於安慰劑對照(請參閱12節試驗細節)與開放性試驗(n=408)輔助治療4歲以上患有局部癲癇發作的兒童所得的安全性特性，與在成人觀察到的安全性特性一致，但部分不良反應發生 率增加(昏昏欲睡、嘔吐與抽搐)且觀察到兒童通報的額外不良反應(鼻咽炎、發熱、咽喉炎、食慾降低、嗜睡與異常行為)發生：鼻咽炎(15.7 %)、嘔吐(14.7 %)、昏昏欲睡(14.0 %)、暈眩(13.5 %)、發熱(13.0 %)、抽搐(7.8 %)、食慾降低(5.9 %)、咽喉炎(4.7 %)、嗜睡(2.7 %)以及異常行為(1.7 %)。<br>共67.8 %隨機分配接受Lacosamide的病人以及58.1 %隨機分配接受安慰劑的病人通報發生至 少1件不良反應。<br>臨床試驗中，使用 Achenbach CBCL與BRIEF問卷來評量行為、認知與情緒相關功能，其在基準期與整體試驗期間皆為穩定。</p><p style=\"text-align:justify;\"><strong>老年族群</strong></p><p style=\"text-align:justify;\">在比較Lacosamide與Carbamazepine CR的單⼀藥物治療試驗中，老年病⼈(≥ 65歲)出現與Lacosamide相關的不良反應類型與未滿65歲的病⼈所觀察到的類型相似。然⽽，老年病⼈中，跌倒、腹瀉以及震顫的報告發⽣率比年輕的成⼈病⼈⾼(≥ 5 %差異)。相較於較年輕的成⼈族群，老年病⼈最常通報的⼼臟相關不良反應為第⼀級房室傳導阻滯，老年病⼈使⽤Lacosamid時通報的發⽣率為4.8 % (3/62)，年輕成⼈病⼈為1.6 % (6/382)。於老年病⼈觀察到因不良事件⽽停⽤Lacosamide的發⽣率為21.0 % (13/62)，相較於年輕成⼈病⼈則為9.2 % (35/382)。在開放性對照藥物組所觀察到的老年與年輕成⼈病⼈的差異相近。</p><p style=\"text-align:justify;\"><strong><u>疑似不良反應的通報</u></strong></p><p>藥品核准後的疑似不良反應通報相當重要，此舉可持續監測藥品效益/風險之間的平衡。專業醫護⼈員必須透過全國藥物不良反應通報系統，通報任何疑似不良反應。</p>",
+          "search_text": "8.1\n臨床重要副作用/不良反應\n安全性資料摘要 根據匯集安慰劑對照臨床試驗的分析，在接受輔助治療的1308例局部性發作病患中，隨機挑選，61.9％使用Lacosamide的病⼈和35.2％接受安慰劑的病⼈中至少有1個不良反應。 最常⾒使⽤Lacosamide治療的不良反應(≥ 10 %)為頭暈、頭痛、噁⼼、複視。強度通常為輕度⾄中度。有些是劑量相關，可以透過減少劑量緩解。中樞神經系統(CNS)和胃腸道(GI)不良反應的發⽣率及嚴重程度通常隨著時間下降。 在所有的對照研究中，由於不良反應造成的停藥率，於服⽤Lacosamide病⼈為12.2%，於服⽤安慰劑病⼈為1.6%。因不良反應所導致停⽌Lacosamide治療最常⾒的原因是頭暈。 在使⽤速效劑量後，中樞神經系統⽅⾯的副作⽤如頭暈的發⽣率會⾼⼀些。 根據⼀項非劣性單⼀藥物治療臨床試驗的數據分析，對Lacosamide與控釋型(CR) Carbamazepine的比較，最常報告的Lacosamide不良反應(≥10％)是頭痛和頭暈。接受Lacosamide治療的病⼈因不良反應⽽停⽌治療的發⽣率為10.6%，接受Carbamazepine CR治療的病⼈則為15.6%。 不良反應表列清單 以下所列是臨床試驗與上市後經驗曾報告過的不良反應。頻率的定義如下：非常常⾒(≥1/10)，常⾒(≥1/100⾄<1/10)，不常⾒(≥1/1,000⾄<1/100)與未知(從可⽤資料中，無法預估其頻率)。在每個頻率分組中，不良影響根據嚴重程度遞減排序。 器官系統分類 非常常⾒ 常⾒ 不常⾒ 未知 ⾎液與淋巴異常 顆粒性⽩⾎球缺乏症(1) 免疫系統疾病 藥物過敏反應(1) 伴隨嗜伊紅性⽩⾎球增加與全⾝性症狀的藥物反應(DRESS) (1, 2) 精神疾病 抑鬱症、混亂狀態、失眠(1) 侵略、情緒激動(1)、欣快情緒(1)精神紊亂(1)、⾃殺企圖(1)、⾃殺意念(1)、幻覺(1) 神經系統疾病 眩暈、頭痛 肌陣攣性癲癇(3)、共濟失調、平衡障礙、記憶障礙、認知障礙、嗜睡、震顫、眼球震顫、感覺遲鈍、發⾳困難、注意⼒⼲擾、⽪膚感覺異常 暈厥(2)、協調異常 驚厥 眼睛視⼒異常 複視 視⼒模糊 ⽿朵和內⽿疾病 暈眩、⽿鳴 ⼼臟疾病 房室傳導阻滯(1, 2)、⼼搏過緩(1, 2)、⼼房顫動(1, 2)、⼼房撲動(1, 2) ⼼室頻脈性⼼律不整(1) 胃腸道疾病 噁⼼ 嘔吐、便秘、脹氣、消化不良、⼝乾、腹瀉 肝膽疾病 肝功能檢查異常(2)、肝臟酵素增加(>2x ULN) (1) ⽪膚和⽪下組織疾病 ⽪膚搔癢發疹(1) ⾎管⽔腫(1)、蕁⿇疹(1) 史帝芬-強森症候群(1)、毒性表⽪壞死溶解(1) 肌⾁骨骼和結締組織疾病 肌⾁痙攣 ⼀般疾病和給藥部位狀況 步態不穩、無⼒、疲勞、易怒、喝醉感 損傷、中毒及因醫療處置造成的併發症 跌倒、⽪膚裂傷、挫傷 (1)上市後不良反應報告. (2)請參考特定不良反應 (3)PGTCS臨床研究報告 特定不良反應 Lacosamide的使⽤量與PR間期延⻑相關。可能發⽣與PR間期延⻑相關的不良反應(如房室傳導阻滯、暈厥、⼼搏過緩)。在癲癇病⼈輔助治療的臨床試驗中，第⼀級房室傳導阻滯的報告發⽣率為不常⾒，Lacosamide 200毫克、400毫克、600毫克或安慰劑分別為0.7%、0%、0.5%與0%；接受Lacosamide治療的癲癇病⼈未出現第⼆級以上的房室傳導阻滯。然⽽，上市後經驗中，曾通報發⽣與Lacosamide治療相關的第⼆級和第三級房室傳導阻滯。在比較Lacosamide與Carbamazepine CR的單⼀療法臨床試驗中，Lacosamide和Carbamazepine的PR間隔增加程度相近。 在合併輔助治療的臨床試驗中，暈厥的發⽣率為不常⾒，在Lacosamide治療(n=944)癲癇病⼈(0.1%)和安慰劑(n=364)治療的癲癇病⼈(0.3%)中都沒有差異。在比較Lacosamide與Carbamazepine CR的單⼀藥物治療的臨床試驗中，7/444 (1.6 %)接受Lacosamide的病⼈與1/442 (0.2 %)接受Carbamazepine CR的病⼈有暈厥的通報。 短期臨床試驗中未通報⼼房顫動或撲動；然⽽開放性癲癇試驗與上市後經驗中，曾有上述兩種現象的通報。 實驗室異常 在Lacosamide對照試驗中，有服⽤1到3種抗癲癇藥物的局部性發作成年病⼈觀察到肝功能檢查異常。0.7% (7/ 935）服⽤Lacosamide病⼈ALT升⾼≥3x ULN，服⽤安慰劑的病⼈則為0% (0/356）。 多重器官過敏反應 有報告指出某些抗癲癇藥物會有多重器官過敏反應(⼜稱為Drug Reaction with Eosinophilia and Systemic Symptoms, DRESS)。這些反應的表現多變，但通常出現的為發燒和發疹且可能作⽤於不同器官系統。如果懷疑有多重器官過敏反應，應停⽌使⽤Lacosamide。 兒童族群 Lacosamide於安慰劑對照(請參閱12節試驗細節)與開放性試驗(n=408)輔助治療4歲以上患有局部癲癇發作的兒童所得的安全性特性，與在成人觀察到的安全性特性一致，但部分不良反應發生 率增加(昏昏欲睡、嘔吐與抽搐)且觀察到兒童通報的額外不良反應(鼻咽炎、發熱、咽喉炎、食慾降低、嗜睡與異常行為)發生：鼻咽炎(15.7 %)、嘔吐(14.7 %)、昏昏欲睡(14.0 %)、暈眩(13.5 %)、發熱(13.0 %)、抽搐(7.8 %)、食慾降低(5.9 %)、咽喉炎(4.7 %)、嗜睡(2.7 %)以及異常行為(1.7 %)。 共67.8 %隨機分配接受Lacosamide的病人以及58.1 %隨機分配接受安慰劑的病人通報發生至 少1件不良反應。 臨床試驗中，使用 Achenbach CBCL與BRIEF問卷來評量行為、認知與情緒相關功能，其在基準期與整體試驗期間皆為穩定。 老年族群 在比較Lacosamide與Carbamazepine CR的單⼀藥物治療試驗中，老年病⼈(≥ 65歲)出現與Lacosamide相關的不良反應類型與未滿65歲的病⼈所觀察到的類型相似。然⽽，老年病⼈中，跌倒、腹瀉以及震顫的報告發⽣率比年輕的成⼈病⼈⾼(≥ 5 %差異)。相較於較年輕的成⼈族群，老年病⼈最常通報的⼼臟相關不良反應為第⼀級房室傳導阻滯，老年病⼈使⽤Lacosamid時通報的發⽣率為4.8 % (3/62)，年輕成⼈病⼈為1.6 % (6/382)。於老年病⼈觀察到因不良事件⽽停⽤Lacosamide的發⽣率為21.0 % (13/62)，相較於年輕成⼈病⼈則為9.2 % (35/382)。在開放性對照藥物組所觀察到的老年與年輕成⼈病⼈的差異相近。 疑似不良反應的通報 藥品核准後的疑似不良反應通報相當重要，此舉可持續監測藥品效益/風險之間的平衡。專業醫護⼈員必須透過全國藥物不良反應通報系統，通報任何疑似不良反應。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "8.2",
+          "parent_id": "8",
+          "level": 2,
+          "number": "8.2",
+          "title": "臨床試驗經驗",
+          "title_html": "臨床試驗經驗",
+          "path": [
+            "副作用/不良反應",
+            "臨床試驗經驗"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "8.2\n臨床試驗經驗",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "8.3",
+          "parent_id": "8",
+          "level": 2,
+          "number": "8.3",
+          "title": "上市後經驗",
+          "title_html": "上市後經驗",
+          "path": [
+            "副作用/不良反應",
+            "上市後經驗"
+          ],
+          "content_text": "除了臨床研究和上述不良反應外，下列不良反應亦在上市後有報告。數據不足以評估其發生率。 • 血液與淋巴異常：顆粒性白血球缺乏症。 • 免疫系統疾病：藥物過敏反應，伴隨嗜伊紅性⽩⾎球增加與全⾝性症狀的藥物反應(DRESS)。 • 精神疾病：欣快情緒、自殺企圖和自殺意念、侵略、情緒激動、精神紊亂、失眠、幻覺。 • 神經系統疾病：運動障礙(Dyskinesia)、癲癇、極罕⾒的癲癇惡化(包括曾有重積性癲癇的報告發⽣)。 • 心臟疾病：⼼室頻脈性⼼律不整、⼼搏過緩、房室傳導阻滯、⼼房顫動和⼼房撲動。 • 肝膽疾病：肝功能檢查異常、肝臟酵素增加(>2x ULN)。 • 皮膚和皮下組織疾病：毒性表皮壞死溶解、史帝芬-強森症候群、發疹、血管水腫、蕁麻疹。",
+          "content_html": "<p style=\"text-align:justify;\">除了臨床研究和上述不良反應外，下列不良反應亦在上市後有報告。數據不足以評估其發生率。</p><p style=\"text-align:justify;\">•&nbsp;血液與淋巴異常：顆粒性白血球缺乏症。</p><p style=\"text-align:justify;\">•&nbsp;免疫系統疾病：藥物過敏反應，伴隨嗜伊紅性⽩⾎球增加與全⾝性症狀的藥物反應(DRESS)。</p><p style=\"text-align:justify;\">•&nbsp;精神疾病：欣快情緒、自殺企圖和自殺意念、侵略、情緒激動、精神紊亂、失眠、幻覺。</p><p style=\"text-align:justify;\">•&nbsp;神經系統疾病：運動障礙(Dyskinesia)、癲癇、極罕⾒的癲癇惡化(包括曾有重積性癲癇的報告發⽣)。</p><p style=\"text-align:justify;\">•&nbsp;心臟疾病：⼼室頻脈性⼼律不整、⼼搏過緩、房室傳導阻滯、⼼房顫動和⼼房撲動。</p><p style=\"text-align:justify;\">•&nbsp;肝膽疾病：肝功能檢查異常、肝臟酵素增加(&gt;2x ULN)。</p><p>•&nbsp;皮膚和皮下組織疾病：毒性表皮壞死溶解、史帝芬-強森症候群、發疹、血管水腫、蕁麻疹。</p>",
+          "search_text": "8.3\n上市後經驗\n除了臨床研究和上述不良反應外，下列不良反應亦在上市後有報告。數據不足以評估其發生率。 • 血液與淋巴異常：顆粒性白血球缺乏症。 • 免疫系統疾病：藥物過敏反應，伴隨嗜伊紅性⽩⾎球增加與全⾝性症狀的藥物反應(DRESS)。 • 精神疾病：欣快情緒、自殺企圖和自殺意念、侵略、情緒激動、精神紊亂、失眠、幻覺。 • 神經系統疾病：運動障礙(Dyskinesia)、癲癇、極罕⾒的癲癇惡化(包括曾有重積性癲癇的報告發⽣)。 • 心臟疾病：⼼室頻脈性⼼律不整、⼼搏過緩、房室傳導阻滯、⼼房顫動和⼼房撲動。 • 肝膽疾病：肝功能檢查異常、肝臟酵素增加(>2x ULN)。 • 皮膚和皮下組織疾病：毒性表皮壞死溶解、史帝芬-強森症候群、發疹、血管水腫、蕁麻疹。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "9",
+          "parent_id": null,
+          "level": 1,
+          "number": "9",
+          "title": "過量",
+          "title_html": "過量",
+          "path": [
+            "過量"
+          ],
+          "content_text": "(依文獻記載) 症狀 在意外或故意過量使⽤Lacosamide時，其不良反應的型態與依建議劑量治療的病⼈並無臨床上差異。 • 當病⼈使⽤超過400毫克的Lacosamide⼀直到800毫克的劑量時，主要觀察到是中樞神經系統(眩暈、頭痛、疲勞)與胃腸系統(噁⼼、嘔吐)的相關症狀。 • 在使⽤劑量超過800毫克時，曾報導出現眩暈、噁⼼、視覺異常、癲癇(泛發性強直性-陣攣癲癇發作，重積性癲癇)，也有⼼臟傳導失調、休克與昏迷的案例。也曾有病⼈在急性單次過量使⽤數公克的Lacosamide⽽死亡的報告發⽣。 處理方式 沒有對過量使用Lacosamide的特定解毒劑。治療Lacosamide過量應包括一般支持療法，如果必要可能需採取血液透析（見11節）。",
+          "content_html": "<p><strong>(依文獻記載)</strong></p><p style=\"text-align:justify;\"><strong><u>症狀</u></strong></p><p style=\"text-align:justify;\">在意外或故意過量使⽤Lacosamide時，其不良反應的型態與依建議劑量治療的病⼈並無臨床上差異。</p><p style=\"text-align:justify;\">•&nbsp;當病⼈使⽤超過400毫克的Lacosamide⼀直到800毫克的劑量時，主要觀察到是中樞神經系統(眩暈、頭痛、疲勞)與胃腸系統(噁⼼、嘔吐)的相關症狀。</p><p style=\"text-align:justify;\">•&nbsp;在使⽤劑量超過800毫克時，曾報導出現眩暈、噁⼼、視覺異常、癲癇(泛發性強直性-陣攣癲癇發作，重積性癲癇)，也有⼼臟傳導失調、休克與昏迷的案例。也曾有病⼈在急性單次過量使⽤數公克的Lacosamide⽽死亡的報告發⽣。</p><p style=\"text-align:justify;\"><strong><u>處理方式</u></strong></p><p>沒有對過量使用Lacosamide的特定解毒劑。治療Lacosamide過量應包括一般支持療法，如果必要可能需採取血液透析（見11節）。</p>",
+          "search_text": "9\n過量\n(依文獻記載) 症狀 在意外或故意過量使⽤Lacosamide時，其不良反應的型態與依建議劑量治療的病⼈並無臨床上差異。 • 當病⼈使⽤超過400毫克的Lacosamide⼀直到800毫克的劑量時，主要觀察到是中樞神經系統(眩暈、頭痛、疲勞)與胃腸系統(噁⼼、嘔吐)的相關症狀。 • 在使⽤劑量超過800毫克時，曾報導出現眩暈、噁⼼、視覺異常、癲癇(泛發性強直性-陣攣癲癇發作，重積性癲癇)，也有⼼臟傳導失調、休克與昏迷的案例。也曾有病⼈在急性單次過量使⽤數公克的Lacosamide⽽死亡的報告發⽣。 處理方式 沒有對過量使用Lacosamide的特定解毒劑。治療Lacosamide過量應包括一般支持療法，如果必要可能需採取血液透析（見11節）。",
+          "images": [],
+          "style": {
+            "border": true,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "10",
+          "parent_id": null,
+          "level": 1,
+          "number": "10",
+          "title": "藥理特性",
+          "title_html": "藥理特性",
+          "path": [
+            "藥理特性"
+          ],
+          "content_text": "(依文獻記載) 藥物治療分類 其他抗癲癇藥，ATC代碼：N03AX18 活性物質，lacosamide（R-2-acetamido-N-benzyl-3-methoxypropionamide）是一個功能化的氨基酸。",
+          "content_html": "<p><strong>(依文獻記載)</strong></p><p style=\"text-align:justify;\"><strong><u>藥物治療分類</u></strong></p><p style=\"text-align:justify;\">其他抗癲癇藥，ATC代碼：N03AX18</p><p>活性物質，lacosamide（R-2-acetamido-N-benzyl-3-methoxypropionamide）是一個功能化的氨基酸。</p>",
+          "search_text": "10\n藥理特性\n(依文獻記載) 藥物治療分類 其他抗癲癇藥，ATC代碼：N03AX18 活性物質，lacosamide（R-2-acetamido-N-benzyl-3-methoxypropionamide）是一個功能化的氨基酸。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "10.1",
+          "parent_id": "10",
+          "level": 2,
+          "number": "10.1",
+          "title": "作用機轉",
+          "title_html": "作用機轉",
+          "path": [
+            "藥理特性",
+            "作用機轉"
+          ],
+          "content_text": "Lacosamide在人體發揮其抗癲癇作用確切的機制仍有待完全闡明。 體外電生理研究顯示，Lacosamide選擇性增強鈉離子通道不活化閘門，使得高度易受刺激的神經細胞膜穩定。",
+          "content_html": "<p style=\"text-align:justify;\">Lacosamide在人體發揮其抗癲癇作用確切的機制仍有待完全闡明。</p><p>體外電生理研究顯示，Lacosamide選擇性增強鈉離子通道不活化閘門，使得高度易受刺激的神經細胞膜穩定。</p>",
+          "search_text": "10.1\n作用機轉\nLacosamide在人體發揮其抗癲癇作用確切的機制仍有待完全闡明。 體外電生理研究顯示，Lacosamide選擇性增強鈉離子通道不活化閘門，使得高度易受刺激的神經細胞膜穩定。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "10.2",
+          "parent_id": "10",
+          "level": 2,
+          "number": "10.2",
+          "title": "藥效藥理特性",
+          "title_html": "藥效藥理特性",
+          "path": [
+            "藥理特性",
+            "藥效藥理特性"
+          ],
+          "content_text": "從3個局部發作有效性的研究的彙整資料所得到的藥物動⼒學-藥效學(療效)分析。 Lacosamide暴露量與癲癇發作頻率下降有關。然⽽，於族群分析中超過400毫克/天的劑量，看似沒有提供額外效益。 心臟電生理 Lacosamide對⼼電圖影響，由247位健康受試者採隨機雙盲的臨床藥理試驗進⾏研究。400和800毫克/天的慢性⼝服劑量與安慰劑和正向對照（400毫克Moxifloxacin）進⾏比較。 Lacosamide沒有延⻑QTc間隔，對QRS duration亦沒有劑量相關的或臨床上重要的影響。 Lacosamide對平均PR間期有劑量相關之些微增加。穩定狀態下，觀察到的最⼤平均PR間隔相對應在tmax。減去安慰劑反應，400毫克/天組最⼤增加PR間隔(在tmax)為7.3毫秒，800毫克/天組為11.9毫秒。參與對照試驗的病⼈中，減去安慰劑反應，服⽤Lacosamide 400毫克/天對於局部性發作病⼈PR間期平均最⼤增加3.1毫秒，對糖尿病神經病變病⼈為9.4毫秒。",
+          "content_html": "<p style=\"text-align:justify;\">從3個局部發作有效性的研究的彙整資料所得到的藥物動⼒學-藥效學(療效)分析。</p><p style=\"text-align:justify;\">Lacosamide暴露量與癲癇發作頻率下降有關。然⽽，於族群分析中超過400毫克/天的劑量，看似沒有提供額外效益。</p><p style=\"text-align:justify;\"><strong><u>心臟電生理</u></strong></p><p style=\"text-align:justify;\">Lacosamide對⼼電圖影響，由247位健康受試者採隨機雙盲的臨床藥理試驗進⾏研究。400和800毫克/天的慢性⼝服劑量與安慰劑和正向對照（400毫克Moxifloxacin）進⾏比較。</p><p style=\"text-align:justify;\">Lacosamide沒有延⻑QTc間隔，對QRS duration亦沒有劑量相關的或臨床上重要的影響。</p><p>Lacosamide對平均PR間期有劑量相關之些微增加。穩定狀態下，觀察到的最⼤平均PR間隔相對應在t<sub>max</sub>。減去安慰劑反應，400毫克/天組最⼤增加PR間隔(在t<sub>max</sub>)為7.3毫秒，800毫克/天組為11.9毫秒。參與對照試驗的病⼈中，減去安慰劑反應，服⽤Lacosamide 400毫克/天對於局部性發作病⼈PR間期平均最⼤增加3.1毫秒，對糖尿病神經病變病⼈為9.4毫秒。</p>",
+          "search_text": "10.2\n藥效藥理特性\n從3個局部發作有效性的研究的彙整資料所得到的藥物動⼒學-藥效學(療效)分析。 Lacosamide暴露量與癲癇發作頻率下降有關。然⽽，於族群分析中超過400毫克/天的劑量，看似沒有提供額外效益。 心臟電生理 Lacosamide對⼼電圖影響，由247位健康受試者採隨機雙盲的臨床藥理試驗進⾏研究。400和800毫克/天的慢性⼝服劑量與安慰劑和正向對照（400毫克Moxifloxacin）進⾏比較。 Lacosamide沒有延⻑QTc間隔，對QRS duration亦沒有劑量相關的或臨床上重要的影響。 Lacosamide對平均PR間期有劑量相關之些微增加。穩定狀態下，觀察到的最⼤平均PR間隔相對應在tmax。減去安慰劑反應，400毫克/天組最⼤增加PR間隔(在tmax)為7.3毫秒，800毫克/天組為11.9毫秒。參與對照試驗的病⼈中，減去安慰劑反應，服⽤Lacosamide 400毫克/天對於局部性發作病⼈PR間期平均最⼤增加3.1毫秒，對糖尿病神經病變病⼈為9.4毫秒。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "10.3",
+          "parent_id": "10",
+          "level": 2,
+          "number": "10.3",
+          "title": "臨床前安全性資料",
+          "title_html": "臨床前安全性資料",
+          "path": [
+            "藥理特性",
+            "臨床前安全性資料"
+          ],
+          "content_text": "在毒性試驗中，Lacosamide的藥物⾎中濃度與病⼈相似或僅稍微⾼，提供之暴露劑量相對於⼈體曝露劑量之倍數低或無倍數。 ⼀個對⿇醉狗以靜脈給藥執⾏的安全性藥理學試驗，顯⽰短暫性增加PR間期和QRS complex duration，且降低⾎壓，最有可能原因是⼼臟功能之壓抑作⽤。這些短暫性的變化開始於臨床最⼤建議劑量的相同濃度範圍。⿇醉狗和Cynomolgus猴在靜脈注射劑量15-60毫克/公⽄時，觀察到⼼房和⼼室傳導減緩，房室傳導阻滯和房室傳導分離。 在重複劑量毒性試驗中，⼤鼠在臨床曝露量的三倍時，觀察到輕度肝臟可逆性變化。這些變化包括器官的重量增加，肝細胞肥⼤，肝臟酵素的⾎清濃度增加，以及總膽固醇和三酸⽢油脂增加。除了肝細胞肥⼤，未觀察到其他組織病理變化。 在⽣殖和發育毒性研究中，對囓齒動物和兔⼦無致畸作⽤，但⼤鼠在⺟體毒性劑量，其全⾝曝露量相似於臨床預期曝露量下，幼仔死產數量增加，幼仔在週產期的死亡增加，⼤⼩和體重略有減少。由於因對⺟體產⽣毒性⽽無法對動物有測試更⾼劑量，⽬前數據不⾜以證明Lacosamide對胎兒毒性和致畸的影響。 在⼤鼠的研究中顯⽰，Lacosamide和/或它的代謝產物容易穿過胎盤。 在出⽣後發育的新⽣和幼鼠期(從出⽣後第7天開始)，⼝服Lacosamide (30、90或180毫克/公⽄/天)，相較於對照組，在最⾼劑量下導致體重較低，這些僅與雌性的輕微、可逆性腦重量減少有關。不能排除對中樞神經系統發育的潛在不良反應。通常認為⼤鼠出⽣後早期(PND 7)的⼤腦發育相當於⼈類妊娠晚期的⼤腦發育。治療6週後(⼤約相當於12歲兒童的⼤腦發育)，未觀察到毒性的最⾼劑量(90毫克/公⽄/天)與Lacosamide ⾎漿曲線下總⾯積(AUC)具相關性，在MRHD為400毫克/天時約為0.8倍暴藥量。 ⼝服投予幼⽝(開始時為7-8週齡) Lacosamide，劑量濃度⾼達70毫克/公⽄/天。投藥後唯⼀觀察到與治療相關的反應是CNS臨床徵兆與在成⽝中所觀察到的類似。治療33週後，在無觀察到不良反應濃度(10毫克/公⽄/天)下的Lacosamide AUC約為在⼈體400毫克/天劑量時的0.2倍⾎漿暴藥量。 ⼩鼠或⼤鼠均沒有證據證明與藥物相關的致癌性。⼩鼠和⼤鼠每⽇⼝服⼀次Lacosamide，連續使⽤104週，與⼈體最⼤建議劑量(MRHD) 400毫克/天相比，AUC約為⼈體暴露劑量的1和3倍。 Lacosamide在體外艾姆⽒測試法，⼩鼠體內微核試驗和體內unscheduled DNA synthesis (UDS)試驗中皆呈現陰性。濃度過⾼的Lacosamide在體外⼩鼠淋巴瘤試驗呈現陽性反應。",
+          "content_html": "<p style=\"text-align:justify;\">在毒性試驗中，Lacosamide的藥物⾎中濃度與病⼈相似或僅稍微⾼，提供之暴露劑量相對於⼈體曝露劑量之倍數低或無倍數。</p><p style=\"text-align:justify;\">⼀個對⿇醉狗以靜脈給藥執⾏的安全性藥理學試驗，顯⽰短暫性增加PR間期和QRS complex duration，且降低⾎壓，最有可能原因是⼼臟功能之壓抑作⽤。這些短暫性的變化開始於臨床最⼤建議劑量的相同濃度範圍。⿇醉狗和Cynomolgus猴在靜脈注射劑量15-60毫克/公⽄時，觀察到⼼房和⼼室傳導減緩，房室傳導阻滯和房室傳導分離。</p><p style=\"text-align:justify;\">在重複劑量毒性試驗中，⼤鼠在臨床曝露量的三倍時，觀察到輕度肝臟可逆性變化。這些變化包括器官的重量增加，肝細胞肥⼤，肝臟酵素的⾎清濃度增加，以及總膽固醇和三酸⽢油脂增加。除了肝細胞肥⼤，未觀察到其他組織病理變化。</p><p style=\"text-align:justify;\">在⽣殖和發育毒性研究中，對囓齒動物和兔⼦無致畸作⽤，但⼤鼠在⺟體毒性劑量，其全⾝曝露量相似於臨床預期曝露量下，幼仔死產數量增加，幼仔在週產期的死亡增加，⼤⼩和體重略有減少。由於因對⺟體產⽣毒性⽽無法對動物有測試更⾼劑量，⽬前數據不⾜以證明Lacosamide對胎兒毒性和致畸的影響。</p><p style=\"text-align:justify;\">在⼤鼠的研究中顯⽰，Lacosamide和/或它的代謝產物容易穿過胎盤。</p><p style=\"text-align:justify;\">在出⽣後發育的新⽣和幼鼠期(從出⽣後第7天開始)，⼝服Lacosamide (30、90或180毫克/公⽄/天)，相較於對照組，在最⾼劑量下導致體重較低，這些僅與雌性的輕微、可逆性腦重量減少有關。不能排除對中樞神經系統發育的潛在不良反應。通常認為⼤鼠出⽣後早期(PND 7)的⼤腦發育相當於⼈類妊娠晚期的⼤腦發育。治療6週後(⼤約相當於12歲兒童的⼤腦發育)，未觀察到毒性的最⾼劑量(90毫克/公⽄/天)與Lacosamide&nbsp;⾎漿曲線下總⾯積(AUC)具相關性，在MRHD為400毫克/天時約為0.8倍暴藥量。</p><p style=\"text-align:justify;\">⼝服投予幼⽝(開始時為7-8週齡) Lacosamide，劑量濃度⾼達70毫克/公⽄/天。投藥後唯⼀觀察到與治療相關的反應是CNS臨床徵兆與在成⽝中所觀察到的類似。治療33週後，在無觀察到不良反應濃度(10毫克/公⽄/天)下的Lacosamide AUC約為在⼈體400毫克/天劑量時的0.2倍⾎漿暴藥量。</p><p style=\"text-align:justify;\">⼩鼠或⼤鼠均沒有證據證明與藥物相關的致癌性。⼩鼠和⼤鼠每⽇⼝服⼀次Lacosamide，連續使⽤104週，與⼈體最⼤建議劑量(MRHD) 400毫克/天相比，AUC約為⼈體暴露劑量的1和3倍。</p><p>Lacosamide在體外艾姆⽒測試法，⼩鼠體內微核試驗和體內unscheduled DNA synthesis (UDS)試驗中皆呈現陰性。濃度過⾼的Lacosamide在體外⼩鼠淋巴瘤試驗呈現陽性反應。</p>",
+          "search_text": "10.3\n臨床前安全性資料\n在毒性試驗中，Lacosamide的藥物⾎中濃度與病⼈相似或僅稍微⾼，提供之暴露劑量相對於⼈體曝露劑量之倍數低或無倍數。 ⼀個對⿇醉狗以靜脈給藥執⾏的安全性藥理學試驗，顯⽰短暫性增加PR間期和QRS complex duration，且降低⾎壓，最有可能原因是⼼臟功能之壓抑作⽤。這些短暫性的變化開始於臨床最⼤建議劑量的相同濃度範圍。⿇醉狗和Cynomolgus猴在靜脈注射劑量15-60毫克/公⽄時，觀察到⼼房和⼼室傳導減緩，房室傳導阻滯和房室傳導分離。 在重複劑量毒性試驗中，⼤鼠在臨床曝露量的三倍時，觀察到輕度肝臟可逆性變化。這些變化包括器官的重量增加，肝細胞肥⼤，肝臟酵素的⾎清濃度增加，以及總膽固醇和三酸⽢油脂增加。除了肝細胞肥⼤，未觀察到其他組織病理變化。 在⽣殖和發育毒性研究中，對囓齒動物和兔⼦無致畸作⽤，但⼤鼠在⺟體毒性劑量，其全⾝曝露量相似於臨床預期曝露量下，幼仔死產數量增加，幼仔在週產期的死亡增加，⼤⼩和體重略有減少。由於因對⺟體產⽣毒性⽽無法對動物有測試更⾼劑量，⽬前數據不⾜以證明Lacosamide對胎兒毒性和致畸的影響。 在⼤鼠的研究中顯⽰，Lacosamide和/或它的代謝產物容易穿過胎盤。 在出⽣後發育的新⽣和幼鼠期(從出⽣後第7天開始)，⼝服Lacosamide (30、90或180毫克/公⽄/天)，相較於對照組，在最⾼劑量下導致體重較低，這些僅與雌性的輕微、可逆性腦重量減少有關。不能排除對中樞神經系統發育的潛在不良反應。通常認為⼤鼠出⽣後早期(PND 7)的⼤腦發育相當於⼈類妊娠晚期的⼤腦發育。治療6週後(⼤約相當於12歲兒童的⼤腦發育)，未觀察到毒性的最⾼劑量(90毫克/公⽄/天)與Lacosamide ⾎漿曲線下總⾯積(AUC)具相關性，在MRHD為400毫克/天時約為0.8倍暴藥量。 ⼝服投予幼⽝(開始時為7-8週齡) Lacosamide，劑量濃度⾼達70毫克/公⽄/天。投藥後唯⼀觀察到與治療相關的反應是CNS臨床徵兆與在成⽝中所觀察到的類似。治療33週後，在無觀察到不良反應濃度(10毫克/公⽄/天)下的Lacosamide AUC約為在⼈體400毫克/天劑量時的0.2倍⾎漿暴藥量。 ⼩鼠或⼤鼠均沒有證據證明與藥物相關的致癌性。⼩鼠和⼤鼠每⽇⼝服⼀次Lacosamide，連續使⽤104週，與⼈體最⼤建議劑量(MRHD) 400毫克/天相比，AUC約為⼈體暴露劑量的1和3倍。 Lacosamide在體外艾姆⽒測試法，⼩鼠體內微核試驗和體內unscheduled DNA synthesis (UDS)試驗中皆呈現陰性。濃度過⾼的Lacosamide在體外⼩鼠淋巴瘤試驗呈現陽性反應。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "11",
+          "parent_id": null,
+          "level": 1,
+          "number": "11",
+          "title": "藥物動力學特性",
+          "title_html": "藥物動力學特性",
+          "path": [
+            "藥物動力學特性"
+          ],
+          "content_text": "(依文獻記載) 吸收和⽣體可⽤率 Lacosamide於⼝服投藥後會完全被吸收。Lacosamide錠劑的⼝服⽣體可⽤率約為100%。食物不會影響吸收速度與程度。 靜脈給藥後，於輸注完成時達到Cmax。30與60分鐘的靜脈輸注與⼝服錠劑具⽣物相等性。在15分鐘的靜脈輸注，與⼝服錠劑達到AUC(0-tz)的⽣物相等性，Cmax則未達到⽣物相等性。Cmax的點估計⾼於⼝服錠劑20%，且Cmax的90%CI超過⽣物相等性範圍的上限。 在⼀項比較⼝服錠劑與含有10毫克/毫升Lacosamide⼝服溶液的試驗中，顯⽰兩種劑型具有⽣物相等性。 單次200毫克的速效劑量與100毫克每天兩次⼝服投藥的穩定態濃度相近。 分佈 分佈體積約為0.6升/公⽄。Lacosamide與⾎漿蛋⽩結合率⼩於15%。 代謝 95％的劑量在尿中以藥品及代謝物排出。Lacosamide 的代謝機轉尚未完全了解。 尿液中主要化合物為原型Lacosamide (約40%的劑量)和低於30%的O-desmethyl代謝物。尿液中之極性部分應為serine衍⽣物，約占20%，但只在部分受試者⼈體⾎漿中檢測到少量(0-2%）。少量(0.5-2%）的其他代謝產物在尿中發現。 CYP2C19、2C9和3A4主要形成O- desmethyl代謝產物。觀察Lacosamide 藥物動⼒學，臨床上廣泛型代謝者(EMS，具⼀功能性CYP2C19)和不良型代謝者(PMS，缺乏⼀功能性CYP2C19)無臨床相關差異。沒有其他的酵素確定與Lacosamide代謝相關。 O-desmethyl-Lacosamide藥物⾎中濃度約為Lacosamide在⾎漿中濃度的15%。此主要代謝產物無已知藥理活性。 排除 Lacosamide主要從體循環由腎臟排泄和⽣物轉化。經過⼝服和靜脈給藥的放射性標記Lacosamide，約95%的放射性藥品會在尿液中，低於0.5%會在糞便中。原型藥物的排除半衰期約為13⼩時。藥物動⼒學與劑量成比例，不隨時間改變，個體內和個體間差異⼩。每天服⽤兩次，3天後可達到穩定的藥物⾎中濃度。藥物⾎中濃度增加其蓄積係數約為2。 單⼀投予劑量200毫克的穩定⾎中濃度與⼝服每天兩次每次100毫克⼤致相當。 特殊族群的藥物動⼒學 性別 臨床試驗顯⽰，對Lacosamide藥物⾎中濃度，性別不具有臨床意義的影響。 種族 對亞洲⼈、⿊⼈、⽩⼈研究對象，沒有臨床相關藥物動⼒學顯⽰差異。 腎功能不全 與健康受試者相比，輕度及中度腎功能受損病⼈，Lacosamide 的AUC增加了約30%，⽽重度腎功能不全及末期腎衰竭需要⾎液透析病⼈AUC約增加60%。然Cmax不受影響。 Lacosamide從⾎液透析中能有效地從⾎漿中去除。經過4⼩時的⾎液透析治療，Lacosamide的AUC減少了約50％。因此，⾎液透析後建議補充劑量(⾒3.3節)。對中度和重度的腎功能不全病⼈，O-desmethyl代謝物是以數倍增加。缺乏⾎液透析的末期腎衰竭病⼈則在24⼩時採樣中濃度呈快速增加。增加代謝物暴露在末期腎衰竭病⼈是否會引起不良反應的影響未知，但代謝物無藥理活性已被確認。 肝功能不全 中度肝功能不全（Child - Pugh B）的病⼈會有較⾼Lacosamide 藥物⾎中濃度(約50%⾼於AUCnorm)。部分原因是受試者腎功能作⽤減少。當受試者經非腎排除的清除率減少，會導致Lacosamide AUC增加20%。Lacosamide的藥物動⼒學尚未對重度肝功能不全病⼈評估(⾒3.3節)。 兒童族群 Lacosamide的兒童藥動學資料是從一項隨機-安慰劑對照試驗與三項開放性試驗共414位6個月至 17歲癲癇兒童採用稀疏血漿濃度的群體藥物動力學分析評估所得到。Lacosamide的投藥劑量範圍為2至 17.8毫克/公斤/天(與兒童的體重無關)每日服用兩次，而體重50公斤或以上的兒童，其最大劑量為600毫克/天。 體重20、30與50公斤的兒童其典型血漿清除率(CL/F)分別為1.04升/小時、1.32升/小時與1.86升/小時。相較之下，成人(70公斤體重)的血漿清除率約為1.92升/小時。 老年⼈ 針對老年⼈研究，包括4例⼤於75歲，與年輕男性相比，男性AUC約增加30%，女性約增加50%，可能是因為體重較輕的關係。若經體重校正，則分別是26%和23%。在這項研究中，觀察到老年⼈的曝藥量變異性較年輕⼈⾼，⽽老年受試者的Lacosamide腎清除率只略有減少。除非是因腎功能較差，原則上不需調整劑量(⾒3.3節)。 CYP2C19基因多型性 Lacosamide藥動學在CYP2C19不良型代謝者與廣泛型代謝者中沒有臨床相關差異。⼀項細胞⾊素P450 (CYP) 2C19不良型代謝者(PM) (N = 4)與廣泛型代謝者(EM) (N = 8)的試驗結果顯⽰PM與EM的Lacosamide⾎漿濃度相近，但PM的O-desmethyl代謝物⾎漿濃度與排除⾄尿液量較EM約減少70%。",
+          "content_html": "<p><strong>(依文獻記載)</strong></p><p style=\"text-align:justify;\"><u>吸收和⽣體可⽤率</u></p><p style=\"text-align:justify;\">Lacosamide於⼝服投藥後會完全被吸收。Lacosamide錠劑的⼝服⽣體可⽤率約為100%。食物不會影響吸收速度與程度。</p><p style=\"text-align:justify;\">靜脈給藥後，於輸注完成時達到C<sub>max</sub>。30與60分鐘的靜脈輸注與⼝服錠劑具⽣物相等性。在15分鐘的靜脈輸注，與⼝服錠劑達到AUC<sub>(0-tz)</sub>的⽣物相等性，C<sub>max</sub>則未達到⽣物相等性。C<sub>max</sub>的點估計⾼於⼝服錠劑20%，且C<sub>max</sub>的90%CI超過⽣物相等性範圍的上限。</p><p style=\"text-align:justify;\">在⼀項比較⼝服錠劑與含有10毫克/毫升Lacosamide⼝服溶液的試驗中，顯⽰兩種劑型具有⽣物相等性。</p><p style=\"text-align:justify;\">單次200毫克的速效劑量與100毫克每天兩次⼝服投藥的穩定態濃度相近。</p><p style=\"text-align:justify;\"><u>分佈</u></p><p style=\"text-align:justify;\">分佈體積約為0.6升/公⽄。Lacosamide與⾎漿蛋⽩結合率⼩於15%。</p><p style=\"text-align:justify;\"><u>代謝</u></p><p style=\"text-align:justify;\">95％的劑量在尿中以藥品及代謝物排出。Lacosamide&nbsp;的代謝機轉尚未完全了解。</p><p style=\"text-align:justify;\">尿液中主要化合物為原型Lacosamide (約40%的劑量)和低於30%的O-desmethyl代謝物。尿液中之極性部分應為serine衍⽣物，約占20%，但只在部分受試者⼈體⾎漿中檢測到少量(0-2%）。少量(0.5-2%）的其他代謝產物在尿中發現。</p><p style=\"text-align:justify;\">CYP2C19、2C9和3A4主要形成O- desmethyl代謝產物。觀察Lacosamide 藥物動⼒學，臨床上廣泛型代謝者(EM<sub>S</sub>，具⼀功能性CYP2C19)和不良型代謝者(PM<sub>S</sub>，缺乏⼀功能性CYP2C19)無臨床相關差異。沒有其他的酵素確定與Lacosamide代謝相關。</p><p style=\"text-align:justify;\">O-desmethyl-Lacosamide藥物⾎中濃度約為Lacosamide在⾎漿中濃度的15%。此主要代謝產物無已知藥理活性。</p><p style=\"text-align:justify;\"><u>排除</u></p><p style=\"text-align:justify;\">Lacosamide主要從體循環由腎臟排泄和⽣物轉化。經過⼝服和靜脈給藥的放射性標記Lacosamide，約95%的放射性藥品會在尿液中，低於0.5%會在糞便中。原型藥物的排除半衰期約為13⼩時。藥物動⼒學與劑量成比例，不隨時間改變，個體內和個體間差異⼩。每天服⽤兩次，3天後可達到穩定的藥物⾎中濃度。藥物⾎中濃度增加其蓄積係數約為2。</p><p style=\"text-align:justify;\">單⼀投予劑量200毫克的穩定⾎中濃度與⼝服每天兩次每次100毫克⼤致相當。</p><p style=\"text-align:justify;\"><strong><u>特殊族群的藥物動⼒學</u></strong></p><p style=\"text-align:justify;\"><strong>性別</strong></p><p style=\"text-align:justify;\">臨床試驗顯⽰，對Lacosamide藥物⾎中濃度，性別不具有臨床意義的影響。</p><p style=\"text-align:justify;\"><strong>種族</strong></p><p style=\"text-align:justify;\">對亞洲⼈、⿊⼈、⽩⼈研究對象，沒有臨床相關藥物動⼒學顯⽰差異。</p><p style=\"text-align:justify;\"><strong>腎功能不全</strong></p><p style=\"text-align:justify;\">與健康受試者相比，輕度及中度腎功能受損病⼈，Lacosamide&nbsp;的AUC增加了約30%，⽽重度腎功能不全及末期腎衰竭需要⾎液透析病⼈AUC約增加60%。然C<sub>max</sub>不受影響。</p><p style=\"text-align:justify;\">Lacosamide從⾎液透析中能有效地從⾎漿中去除。經過4⼩時的⾎液透析治療，Lacosamide的AUC減少了約50％。因此，⾎液透析後建議補充劑量(⾒3.3節)。對中度和重度的腎功能不全病⼈，O-desmethyl代謝物是以數倍增加。缺乏⾎液透析的末期腎衰竭病⼈則在24⼩時採樣中濃度呈快速增加。增加代謝物暴露在末期腎衰竭病⼈是否會引起不良反應的影響未知，但代謝物無藥理活性已被確認。</p><p style=\"text-align:justify;\"><strong>肝功能不全</strong></p><p style=\"text-align:justify;\">中度肝功能不全（Child - Pugh B）的病⼈會有較⾼Lacosamide 藥物⾎中濃度(約50%⾼於AUCnorm)。部分原因是受試者腎功能作⽤減少。當受試者經非腎排除的清除率減少，會導致Lacosamide AUC增加20%。Lacosamide的藥物動⼒學尚未對重度肝功能不全病⼈評估(⾒3.3節)。</p><p style=\"text-align:justify;\"><strong>兒童族群</strong><br>Lacosamide的兒童藥動學資料是從一項隨機-安慰劑對照試驗與三項開放性試驗共414位6個月至 17歲癲癇兒童採用稀疏血漿濃度的群體藥物動力學分析評估所得到。Lacosamide的投藥劑量範圍為2至 17.8毫克/公斤/天(與兒童的體重無關)每日服用兩次，而體重50公斤或以上的兒童，其最大劑量為600毫克/天。<br>體重20、30與50公斤的兒童其典型血漿清除率(CL/F)分別為1.04升/小時、1.32升/小時與1.86升/小時。相較之下，成人(70公斤體重)的血漿清除率約為1.92升/小時。</p><p style=\"text-align:justify;\"><strong>老年⼈</strong></p><p style=\"text-align:justify;\">針對老年⼈研究，包括4例⼤於75歲，與年輕男性相比，男性AUC約增加30%，女性約增加50%，可能是因為體重較輕的關係。若經體重校正，則分別是26%和23%。在這項研究中，觀察到老年⼈的曝藥量變異性較年輕⼈⾼，⽽老年受試者的Lacosamide腎清除率只略有減少。除非是因腎功能較差，原則上不需調整劑量(⾒3.3節)。</p><p style=\"text-align:justify;\"><strong>CYP2C19基因多型性</strong></p><p>Lacosamide藥動學在CYP2C19不良型代謝者與廣泛型代謝者中沒有臨床相關差異。⼀項細胞⾊素P450 (CYP) 2C19不良型代謝者(PM) (N = 4)與廣泛型代謝者(EM) (N = 8)的試驗結果顯⽰PM與EM的Lacosamide⾎漿濃度相近，但PM的O-desmethyl代謝物⾎漿濃度與排除⾄尿液量較EM約減少70%。</p>",
+          "search_text": "11\n藥物動力學特性\n(依文獻記載) 吸收和⽣體可⽤率 Lacosamide於⼝服投藥後會完全被吸收。Lacosamide錠劑的⼝服⽣體可⽤率約為100%。食物不會影響吸收速度與程度。 靜脈給藥後，於輸注完成時達到Cmax。30與60分鐘的靜脈輸注與⼝服錠劑具⽣物相等性。在15分鐘的靜脈輸注，與⼝服錠劑達到AUC(0-tz)的⽣物相等性，Cmax則未達到⽣物相等性。Cmax的點估計⾼於⼝服錠劑20%，且Cmax的90%CI超過⽣物相等性範圍的上限。 在⼀項比較⼝服錠劑與含有10毫克/毫升Lacosamide⼝服溶液的試驗中，顯⽰兩種劑型具有⽣物相等性。 單次200毫克的速效劑量與100毫克每天兩次⼝服投藥的穩定態濃度相近。 分佈 分佈體積約為0.6升/公⽄。Lacosamide與⾎漿蛋⽩結合率⼩於15%。 代謝 95％的劑量在尿中以藥品及代謝物排出。Lacosamide 的代謝機轉尚未完全了解。 尿液中主要化合物為原型Lacosamide (約40%的劑量)和低於30%的O-desmethyl代謝物。尿液中之極性部分應為serine衍⽣物，約占20%，但只在部分受試者⼈體⾎漿中檢測到少量(0-2%）。少量(0.5-2%）的其他代謝產物在尿中發現。 CYP2C19、2C9和3A4主要形成O- desmethyl代謝產物。觀察Lacosamide 藥物動⼒學，臨床上廣泛型代謝者(EMS，具⼀功能性CYP2C19)和不良型代謝者(PMS，缺乏⼀功能性CYP2C19)無臨床相關差異。沒有其他的酵素確定與Lacosamide代謝相關。 O-desmethyl-Lacosamide藥物⾎中濃度約為Lacosamide在⾎漿中濃度的15%。此主要代謝產物無已知藥理活性。 排除 Lacosamide主要從體循環由腎臟排泄和⽣物轉化。經過⼝服和靜脈給藥的放射性標記Lacosamide，約95%的放射性藥品會在尿液中，低於0.5%會在糞便中。原型藥物的排除半衰期約為13⼩時。藥物動⼒學與劑量成比例，不隨時間改變，個體內和個體間差異⼩。每天服⽤兩次，3天後可達到穩定的藥物⾎中濃度。藥物⾎中濃度增加其蓄積係數約為2。 單⼀投予劑量200毫克的穩定⾎中濃度與⼝服每天兩次每次100毫克⼤致相當。 特殊族群的藥物動⼒學 性別 臨床試驗顯⽰，對Lacosamide藥物⾎中濃度，性別不具有臨床意義的影響。 種族 對亞洲⼈、⿊⼈、⽩⼈研究對象，沒有臨床相關藥物動⼒學顯⽰差異。 腎功能不全 與健康受試者相比，輕度及中度腎功能受損病⼈，Lacosamide 的AUC增加了約30%，⽽重度腎功能不全及末期腎衰竭需要⾎液透析病⼈AUC約增加60%。然Cmax不受影響。 Lacosamide從⾎液透析中能有效地從⾎漿中去除。經過4⼩時的⾎液透析治療，Lacosamide的AUC減少了約50％。因此，⾎液透析後建議補充劑量(⾒3.3節)。對中度和重度的腎功能不全病⼈，O-desmethyl代謝物是以數倍增加。缺乏⾎液透析的末期腎衰竭病⼈則在24⼩時採樣中濃度呈快速增加。增加代謝物暴露在末期腎衰竭病⼈是否會引起不良反應的影響未知，但代謝物無藥理活性已被確認。 肝功能不全 中度肝功能不全（Child - Pugh B）的病⼈會有較⾼Lacosamide 藥物⾎中濃度(約50%⾼於AUCnorm)。部分原因是受試者腎功能作⽤減少。當受試者經非腎排除的清除率減少，會導致Lacosamide AUC增加20%。Lacosamide的藥物動⼒學尚未對重度肝功能不全病⼈評估(⾒3.3節)。 兒童族群 Lacosamide的兒童藥動學資料是從一項隨機-安慰劑對照試驗與三項開放性試驗共414位6個月至 17歲癲癇兒童採用稀疏血漿濃度的群體藥物動力學分析評估所得到。Lacosamide的投藥劑量範圍為2至 17.8毫克/公斤/天(與兒童的體重無關)每日服用兩次，而體重50公斤或以上的兒童，其最大劑量為600毫克/天。 體重20、30與50公斤的兒童其典型血漿清除率(CL/F)分別為1.04升/小時、1.32升/小時與1.86升/小時。相較之下，成人(70公斤體重)的血漿清除率約為1.92升/小時。 老年⼈ 針對老年⼈研究，包括4例⼤於75歲，與年輕男性相比，男性AUC約增加30%，女性約增加50%，可能是因為體重較輕的關係。若經體重校正，則分別是26%和23%。在這項研究中，觀察到老年⼈的曝藥量變異性較年輕⼈⾼，⽽老年受試者的Lacosamide腎清除率只略有減少。除非是因腎功能較差，原則上不需調整劑量(⾒3.3節)。 CYP2C19基因多型性 Lacosamide藥動學在CYP2C19不良型代謝者與廣泛型代謝者中沒有臨床相關差異。⼀項細胞⾊素P450 (CYP) 2C19不良型代謝者(PM) (N = 4)與廣泛型代謝者(EM) (N = 8)的試驗結果顯⽰PM與EM的Lacosamide⾎漿濃度相近，但PM的O-desmethyl代謝物⾎漿濃度與排除⾄尿液量較EM約減少70%。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "12",
+          "parent_id": null,
+          "level": 1,
+          "number": "12",
+          "title": "臨床試驗資料",
+          "title_html": "臨床試驗資料",
+          "path": [
+            "臨床試驗資料"
+          ],
+          "content_text": "(依文獻記載) 成⼈ 轉換成單一治療 在一項納入425位年齡介於16至70歲、局部癲癇發作的病患、維持期歷時16週(亦即為期6週的背景抗癲癇藥物戒斷期加上為期10週的單一療法期)之歷史對照、多中心、雙盲、隨機分配的試驗來研究Lacosamide轉換成單一療法的療效。本試驗中，病患在為期8週的基期服用穩定劑量的1或2種已上市抗癲癇藥物。針對服用2種抗癲癇藥物的病患，其中1種抗癲癇藥物的劑量必須≤建議最小維持劑量之50%。病患按3：1的比例接受隨機分配，至接受Lacosamide 400毫克/天(一天兩次，每次200毫克)或300毫克/天(一天兩次，每次150毫克)且其反應和歷史對照組進行比較。歷史對照組包含針對來自8項在設計上彼此類似的試驗對照組所做的集合分析，利用抗癲癇藥物的次治療劑量做為對照。若接受Lacosamide治療的病患中，達到退出條件的病患百分比雙邊95%信賴區間(CI)上限，維持低於取自歷史對照資料65.3%的95%預測下限，即視為相較於歷史對照組具備統計優越性。 退出條件是指下列一項或多項：(1)之後任何連續28天內每月平均癲癇發作頻率加倍(2)連續2天最高癲癇發作頻率加倍(3)全面強直陣攣發作(4)整體癲癇發作持續時間、頻率、種類或型態出現具臨床顯著意義的延長或惡化，經主持人認定需要終止試驗 (5)癲癇重積狀態或出現新的連續性/叢集性癲癇發作。 本試驗的族群和歷史對照的族群可進行比較 針對Lacosamide 400毫克/天組，至少符合1個退出條件的病患百分比預估值為30.0% (95% CI：24.6%, 35.5%)。 雙邊95% CI上限(35.5%)低於來自歷史對照組的65.3%臨界值，證明Lacosamide 400毫克/天優於歷史對照組。主要療效結果和敏感度分析結果相符。 針對Lacosamide 300毫克/天組，至少符合1個退出條件的病患百分比預估值為27.3% (95% CI：18.4%, 36.3%)。 雖然本試驗不具評估lacosamide 300毫克/天和歷史對照組的檢定力，但是雙邊95%CI上限(36.3%)仍低於來自歷史對照組的65.3%臨界值。 不管是臨床(CGIC)或是病患(PGIC)整體印象－變化之評估(Global Impression of Change)，2個Lacosamide治療組的絕大部份病患都通報了狀態改善(CGIC：400毫克/天和300毫克/天組分別75.4%和72.7%。PGIC：400 毫克/天和300毫克/天組分別74.3%和72.7%)。 局部癲癇病⼈的輔助治療 Lacosamide在局部癲癇發作中作為輔助療法的療效是透過三項在成年病⼈的多中⼼、隨機分配、雙盲、安慰劑對照為期12週的試驗來確立(試驗2、試驗3與試驗4)。納入的病⼈曾發⽣部分性癲癇發作伴隨或未伴隨次發性全⾝發作，且無法以1⾄3種併⽤AED獲得適當控制。於8週基準期間，病⼈必須每28天平均有≥ 4次部分性癲癇發作，且無癲癇發作期不得超過21天。在這3項試驗中，病⼈的平均癲癇病期為24年，基準期癲癇頻率中位數介於每28天10⾄17次。84%病⼈服⽤2⾄3種併⽤AED且同時併⽤或未併⽤迷⾛神經刺激。 試驗2比較Lacosamide 200、400與600毫克/天的劑量與安慰劑。試驗3比較Lacosamide 400與600 mg/天的劑量與安慰劑。試驗4比較Lacosamide 200與400 mg/天的劑量與安慰劑。在所有三項試驗中，於8週基準期建立隨機分配前基準期癲癇頻率，接著病⼈經過隨機分配並調整⾄隨機分配劑量(劑量調整期結束時若發⽣無法耐受的不良事件，可進⾏Lacosamide 100毫克/天或安慰劑的單⼀步驟反向劑量調整)。劑量調整期間，所有3項輔助療法試驗中以100毫克/天(50毫克每天兩次)開始進⾏治療，並每週增加100毫克/天⾄⽬標劑量。試驗2與試驗3的劑量調整期為6週，試驗4則為4週。所有三項試驗中，劑量調整期結束後為12週維持期，在此期間病⼈須維持Lacosamide的穩定劑量。相較於安慰劑，28天癲癇頻率下降(基準期⾄維持期)為所有三項輔助療法試驗的主要變數。於Lacosamide治療(圖1)劑量200毫克/天(試驗4)、400毫克/天(試驗2、3與4)以及600毫克/天(試驗2與3)觀察到統計顯著性效果。 Lacosamide次族群評估結果顯⽰癲癇控制在不同性別或種族無重要差異，儘管種族資料有限(約10%病⼈為非⽩種⼈)。 圖1-以劑量分組之基準期至維持期每28天癲癇頻率的百分比降低中位數\n圖2為⾃基準期⾄維持期間，部分癲癇發作頻率百分比下降幅度(反應率)的病⼈百分比(X軸)⾄少與Y軸代表的相當。Y軸正值代表⾃基準期改善(即癲癇頻率下降)，負值則代表⾃基準期惡化(即癲癇頻率增加)。因此，在這類圖⽰中，有效治療的曲線會移動⾄安慰劑曲線左側。Lacosamide組內達到任何癲癇頻率下降的病⼈比例均⾼於安慰劑組。舉例來說，40%隨機分配⾄Lacosamide (400毫克/天)病⼈其癲癇頻率下降達50%或以上，相較於23%隨機分配⾄安慰劑的病⼈。癲癇頻率增加>100%的病⼈於Y軸上顯⽰為≧ -100%。 圖2-試驗2、3及4中Lacosamide與安慰劑組已反應率分組的病人比例\n兒童族群 在4歲以上的兒童中，局部癲癇發作與青少年和成人的癲癇發作具有相似的臨床表現。在成人進行的療效試驗結果可以外插推測到4歲以下的兒童，只要確立劑量且已經證明其安全性。已確立按體重的劑量適應性，達到與在服用有效劑量的成人中所觀察到的血漿濃度相似的血漿濃度。 上述外插推測原理在一項雙盲、隨機分配、安慰劑對照試驗中得到證實。此項試驗包括8週的基準期，接著是6週的劑量調整期。接受1至≤ 3 AED穩定劑量治療的合格病人(其在篩選前的4週內仍然發生至 少2次部分性癲癇發作，而在進入基準期前8週內無癲癇發作期不超過21天)隨機接受安慰劑(n = 172)或Lacosamide (n = 171)。 在體重小於50公斤的受試者中，以2毫克/公斤/天的劑量開始給藥，或在體重50公斤以上的受試者中，以50或100毫克/天，分成2劑開始給藥。在劑量調整期間，對於體重小於50公斤的受試者以1或2毫克/公斤/天遞增調整Lacosamide劑量，或對於體重50公斤或以上的受試者，以每週50或100毫克/天遞增調整Lacosamide劑量，以達到目標維持劑量範圍8 - 12毫克/公斤/天(體重< 30公斤)、6 - 8毫克/公斤/天(體重30 - 50公斤)、300 - 400毫克/公斤(體重≥ 50公斤)。 受試者必須在劑量調整期的最後3天達到其體重類別的最小目 標劑量，才有資格進入10週的維持期。受試者在整個維持期間持續穩定的Lacosamide劑量，或者撤出進入盲性遞減期。 根據從基準期到維持期的每28天局部癲癇發作頻率，比較和安慰劑組可觀察到呈現下降，該結果具統計學顯著性(p = 0.0003)與臨床相關性。共變數分析所顯示相較於安慰劑減少的百分比為31.72% (95% CI：16.342，44.277)。 整體而言，從基準期到維持期間每28天的局部癲癇發作頻率至少減少50%，Lacosamide受試組的比例為52.9%，而安慰劑組為33.3%。 PedsQL評估的生活品質顯示，Lacosamide和安慰劑組的受試者在整個治療期間均具有相似且穩定的健康相關的生活品質。",
+          "content_html": "<p style=\"text-align:justify;\">(依文獻記載)</p><p style=\"text-align:justify;\"><strong><u>成⼈</u></strong></p><p style=\"text-align:justify;\">轉換成單一治療</p><p style=\"text-align:justify;\">在一項納入425位年齡介於16至70歲、局部癲癇發作的病患、維持期歷時16週(亦即為期6週的背景抗癲癇藥物戒斷期加上為期10週的單一療法期)之歷史對照、多中心、雙盲、隨機分配的試驗來研究Lacosamide轉換成單一療法的療效。本試驗中，病患在為期8週的基期服用穩定劑量的1或2種已上市抗癲癇藥物。針對服用2種抗癲癇藥物的病患，其中1種抗癲癇藥物的劑量必須≤建議最小維持劑量之50%。病患按3：1的比例接受隨機分配，至接受Lacosamide 400毫克/天(一天兩次，每次200毫克)或300毫克/天(一天兩次，每次150毫克)且其反應和歷史對照組進行比較。歷史對照組包含針對來自8項在設計上彼此類似的試驗對照組所做的集合分析，利用抗癲癇藥物的次治療劑量做為對照。若接受Lacosamide治療的病患中，達到退出條件的病患百分比雙邊95%信賴區間(CI)上限，維持低於取自歷史對照資料65.3%的95%預測下限，即視為相較於歷史對照組具備統計優越性。</p><p style=\"text-align:justify;\">退出條件是指下列一項或多項：(1)之後任何連續28天內每月平均癲癇發作頻率加倍(2)連續2天最高癲癇發作頻率加倍(3)全面強直陣攣發作(4)整體癲癇發作持續時間、頻率、種類或型態出現具臨床顯著意義的延長或惡化，經主持人認定需要終止試驗 (5)癲癇重積狀態或出現新的連續性/叢集性癲癇發作。</p><p style=\"text-align:justify;\">本試驗的族群和歷史對照的族群可進行比較</p><p style=\"text-align:justify;\">針對Lacosamide 400毫克/天組，至少符合1個退出條件的病患百分比預估值為30.0% (95% CI：24.6%, 35.5%)。</p><p style=\"text-align:justify;\">雙邊95% CI上限(35.5%)低於來自歷史對照組的65.3%臨界值，證明Lacosamide 400毫克/天優於歷史對照組。主要療效結果和敏感度分析結果相符。</p><p style=\"text-align:justify;\">針對Lacosamide 300毫克/天組，至少符合1個退出條件的病患百分比預估值為27.3% (95% CI：18.4%, 36.3%)。</p><p style=\"text-align:justify;\">雖然本試驗不具評估lacosamide 300毫克/天和歷史對照組的檢定力，但是雙邊95%CI上限(36.3%)仍低於來自歷史對照組的65.3%臨界值。</p><p style=\"text-align:justify;\">不管是臨床(CGIC)或是病患(PGIC)整體印象－變化之評估(Global Impression of Change)，2個Lacosamide治療組的絕大部份病患都通報了狀態改善(CGIC：400毫克/天和300毫克/天組分別75.4%和72.7%。PGIC：400&nbsp;毫克/天和300毫克/天組分別74.3%和72.7%)。</p><p style=\"text-align:justify;\">局部癲癇病⼈的輔助治療</p><p style=\"text-align:justify;\">Lacosamide在局部癲癇發作中作為輔助療法的療效是透過三項在成年病⼈的多中⼼、隨機分配、雙盲、安慰劑對照為期12週的試驗來確立(試驗2、試驗3與試驗4)。納入的病⼈曾發⽣部分性癲癇發作伴隨或未伴隨次發性全⾝發作，且無法以1⾄3種併⽤AED獲得適當控制。於8週基準期間，病⼈必須每28天平均有≥ 4次部分性癲癇發作，且無癲癇發作期不得超過21天。在這3項試驗中，病⼈的平均癲癇病期為24年，基準期癲癇頻率中位數介於每28天10⾄17次。84%病⼈服⽤2⾄3種併⽤AED且同時併⽤或未併⽤迷⾛神經刺激。</p><p style=\"text-align:justify;\">試驗2比較Lacosamide 200、400與600毫克/天的劑量與安慰劑。試驗3比較Lacosamide 400與600 mg/天的劑量與安慰劑。試驗4比較Lacosamide 200與400 mg/天的劑量與安慰劑。在所有三項試驗中，於8週基準期建立隨機分配前基準期癲癇頻率，接著病⼈經過隨機分配並調整⾄隨機分配劑量(劑量調整期結束時若發⽣無法耐受的不良事件，可進⾏Lacosamide 100毫克/天或安慰劑的單⼀步驟反向劑量調整)。劑量調整期間，所有3項輔助療法試驗中以100毫克/天(50毫克每天兩次)開始進⾏治療，並每週增加100毫克/天⾄⽬標劑量。試驗2與試驗3的劑量調整期為6週，試驗4則為4週。所有三項試驗中，劑量調整期結束後為12週維持期，在此期間病⼈須維持Lacosamide的穩定劑量。相較於安慰劑，28天癲癇頻率下降(基準期⾄維持期)為所有三項輔助療法試驗的主要變數。於Lacosamide治療(圖1)劑量200毫克/天(試驗4)、400毫克/天(試驗2、3與4)以及600毫克/天(試驗2與3)觀察到統計顯著性效果。</p><p style=\"text-align:justify;\">Lacosamide次族群評估結果顯⽰癲癇控制在不同性別或種族無重要差異，儘管種族資料有限(約10%病⼈為非⽩種⼈)。</p><p>圖1-以劑量分組之基準期至維持期每28天癲癇頻率的百分比降低中位數</p>\n<p style=\"text-align:justify;\">圖2為⾃基準期⾄維持期間，部分癲癇發作頻率百分比下降幅度(反應率)的病⼈百分比(X軸)⾄少與Y軸代表的相當。Y軸正值代表⾃基準期改善(即癲癇頻率下降)，負值則代表⾃基準期惡化(即癲癇頻率增加)。因此，在這類圖⽰中，有效治療的曲線會移動⾄安慰劑曲線左側。Lacosamide組內達到任何癲癇頻率下降的病⼈比例均⾼於安慰劑組。舉例來說，40%隨機分配⾄Lacosamide (400毫克/天)病⼈其癲癇頻率下降達50%或以上，相較於23%隨機分配⾄安慰劑的病⼈。癲癇頻率增加&gt;100%的病⼈於Y軸上顯⽰為≧ -100%。</p><p>圖2-試驗2、3及4中Lacosamide與安慰劑組已反應率分組的病人比例</p>\n<p><strong><u>兒童族群</u></strong><br>在4歲以上的兒童中，局部癲癇發作與青少年和成人的癲癇發作具有相似的臨床表現。在成人進行的療效試驗結果可以外插推測到4歲以下的兒童，只要確立劑量且已經證明其安全性。已確立按體重的劑量適應性，達到與在服用有效劑量的成人中所觀察到的血漿濃度相似的血漿濃度。<br>上述外插推測原理在一項雙盲、隨機分配、安慰劑對照試驗中得到證實。此項試驗包括8週的基準期，接著是6週的劑量調整期。接受1至≤ 3 AED穩定劑量治療的合格病人(其在篩選前的4週內仍然發生至 少2次部分性癲癇發作，而在進入基準期前8週內無癲癇發作期不超過21天)隨機接受安慰劑(n = 172)或Lacosamide (n = 171)。<br>在體重小於50公斤的受試者中，以2毫克/公斤/天的劑量開始給藥，或在體重50公斤以上的受試者中，以50或100毫克/天，分成2劑開始給藥。在劑量調整期間，對於體重小於50公斤的受試者以1或2毫克/公斤/天遞增調整Lacosamide劑量，或對於體重50公斤或以上的受試者，以每週50或100毫克/天遞增調整Lacosamide劑量，以達到目標維持劑量範圍8 - 12毫克/公斤/天(體重&lt; 30公斤)、6 - 8毫克/公斤/天(體重30 - 50公斤)、300 - 400毫克/公斤(體重≥ 50公斤)。<br>受試者必須在劑量調整期的最後3天達到其體重類別的最小目 標劑量，才有資格進入10週的維持期。受試者在整個維持期間持續穩定的Lacosamide劑量，或者撤出進入盲性遞減期。<br>根據從基準期到維持期的每28天局部癲癇發作頻率，比較和安慰劑組可觀察到呈現下降，該結果具統計學顯著性(p = 0.0003)與臨床相關性。共變數分析所顯示相較於安慰劑減少的百分比為31.72% (95% CI：16.342，44.277)。<br>整體而言，從基準期到維持期間每28天的局部癲癇發作頻率至少減少50%，Lacosamide受試組的比例為52.9%，而安慰劑組為33.3%。<br>PedsQL評估的生活品質顯示，Lacosamide和安慰劑組的受試者在整個治療期間均具有相似且穩定的健康相關的生活品質。</p>",
+          "search_text": "12\n臨床試驗資料\n(依文獻記載) 成⼈ 轉換成單一治療 在一項納入425位年齡介於16至70歲、局部癲癇發作的病患、維持期歷時16週(亦即為期6週的背景抗癲癇藥物戒斷期加上為期10週的單一療法期)之歷史對照、多中心、雙盲、隨機分配的試驗來研究Lacosamide轉換成單一療法的療效。本試驗中，病患在為期8週的基期服用穩定劑量的1或2種已上市抗癲癇藥物。針對服用2種抗癲癇藥物的病患，其中1種抗癲癇藥物的劑量必須≤建議最小維持劑量之50%。病患按3：1的比例接受隨機分配，至接受Lacosamide 400毫克/天(一天兩次，每次200毫克)或300毫克/天(一天兩次，每次150毫克)且其反應和歷史對照組進行比較。歷史對照組包含針對來自8項在設計上彼此類似的試驗對照組所做的集合分析，利用抗癲癇藥物的次治療劑量做為對照。若接受Lacosamide治療的病患中，達到退出條件的病患百分比雙邊95%信賴區間(CI)上限，維持低於取自歷史對照資料65.3%的95%預測下限，即視為相較於歷史對照組具備統計優越性。 退出條件是指下列一項或多項：(1)之後任何連續28天內每月平均癲癇發作頻率加倍(2)連續2天最高癲癇發作頻率加倍(3)全面強直陣攣發作(4)整體癲癇發作持續時間、頻率、種類或型態出現具臨床顯著意義的延長或惡化，經主持人認定需要終止試驗 (5)癲癇重積狀態或出現新的連續性/叢集性癲癇發作。 本試驗的族群和歷史對照的族群可進行比較 針對Lacosamide 400毫克/天組，至少符合1個退出條件的病患百分比預估值為30.0% (95% CI：24.6%, 35.5%)。 雙邊95% CI上限(35.5%)低於來自歷史對照組的65.3%臨界值，證明Lacosamide 400毫克/天優於歷史對照組。主要療效結果和敏感度分析結果相符。 針對Lacosamide 300毫克/天組，至少符合1個退出條件的病患百分比預估值為27.3% (95% CI：18.4%, 36.3%)。 雖然本試驗不具評估lacosamide 300毫克/天和歷史對照組的檢定力，但是雙邊95%CI上限(36.3%)仍低於來自歷史對照組的65.3%臨界值。 不管是臨床(CGIC)或是病患(PGIC)整體印象－變化之評估(Global Impression of Change)，2個Lacosamide治療組的絕大部份病患都通報了狀態改善(CGIC：400毫克/天和300毫克/天組分別75.4%和72.7%。PGIC：400 毫克/天和300毫克/天組分別74.3%和72.7%)。 局部癲癇病⼈的輔助治療 Lacosamide在局部癲癇發作中作為輔助療法的療效是透過三項在成年病⼈的多中⼼、隨機分配、雙盲、安慰劑對照為期12週的試驗來確立(試驗2、試驗3與試驗4)。納入的病⼈曾發⽣部分性癲癇發作伴隨或未伴隨次發性全⾝發作，且無法以1⾄3種併⽤AED獲得適當控制。於8週基準期間，病⼈必須每28天平均有≥ 4次部分性癲癇發作，且無癲癇發作期不得超過21天。在這3項試驗中，病⼈的平均癲癇病期為24年，基準期癲癇頻率中位數介於每28天10⾄17次。84%病⼈服⽤2⾄3種併⽤AED且同時併⽤或未併⽤迷⾛神經刺激。 試驗2比較Lacosamide 200、400與600毫克/天的劑量與安慰劑。試驗3比較Lacosamide 400與600 mg/天的劑量與安慰劑。試驗4比較Lacosamide 200與400 mg/天的劑量與安慰劑。在所有三項試驗中，於8週基準期建立隨機分配前基準期癲癇頻率，接著病⼈經過隨機分配並調整⾄隨機分配劑量(劑量調整期結束時若發⽣無法耐受的不良事件，可進⾏Lacosamide 100毫克/天或安慰劑的單⼀步驟反向劑量調整)。劑量調整期間，所有3項輔助療法試驗中以100毫克/天(50毫克每天兩次)開始進⾏治療，並每週增加100毫克/天⾄⽬標劑量。試驗2與試驗3的劑量調整期為6週，試驗4則為4週。所有三項試驗中，劑量調整期結束後為12週維持期，在此期間病⼈須維持Lacosamide的穩定劑量。相較於安慰劑，28天癲癇頻率下降(基準期⾄維持期)為所有三項輔助療法試驗的主要變數。於Lacosamide治療(圖1)劑量200毫克/天(試驗4)、400毫克/天(試驗2、3與4)以及600毫克/天(試驗2與3)觀察到統計顯著性效果。 Lacosamide次族群評估結果顯⽰癲癇控制在不同性別或種族無重要差異，儘管種族資料有限(約10%病⼈為非⽩種⼈)。 圖1-以劑量分組之基準期至維持期每28天癲癇頻率的百分比降低中位數\n圖2為⾃基準期⾄維持期間，部分癲癇發作頻率百分比下降幅度(反應率)的病⼈百分比(X軸)⾄少與Y軸代表的相當。Y軸正值代表⾃基準期改善(即癲癇頻率下降)，負值則代表⾃基準期惡化(即癲癇頻率增加)。因此，在這類圖⽰中，有效治療的曲線會移動⾄安慰劑曲線左側。Lacosamide組內達到任何癲癇頻率下降的病⼈比例均⾼於安慰劑組。舉例來說，40%隨機分配⾄Lacosamide (400毫克/天)病⼈其癲癇頻率下降達50%或以上，相較於23%隨機分配⾄安慰劑的病⼈。癲癇頻率增加>100%的病⼈於Y軸上顯⽰為≧ -100%。 圖2-試驗2、3及4中Lacosamide與安慰劑組已反應率分組的病人比例\n兒童族群 在4歲以上的兒童中，局部癲癇發作與青少年和成人的癲癇發作具有相似的臨床表現。在成人進行的療效試驗結果可以外插推測到4歲以下的兒童，只要確立劑量且已經證明其安全性。已確立按體重的劑量適應性，達到與在服用有效劑量的成人中所觀察到的血漿濃度相似的血漿濃度。 上述外插推測原理在一項雙盲、隨機分配、安慰劑對照試驗中得到證實。此項試驗包括8週的基準期，接著是6週的劑量調整期。接受1至≤ 3 AED穩定劑量治療的合格病人(其在篩選前的4週內仍然發生至 少2次部分性癲癇發作，而在進入基準期前8週內無癲癇發作期不超過21天)隨機接受安慰劑(n = 172)或Lacosamide (n = 171)。 在體重小於50公斤的受試者中，以2毫克/公斤/天的劑量開始給藥，或在體重50公斤以上的受試者中，以50或100毫克/天，分成2劑開始給藥。在劑量調整期間，對於體重小於50公斤的受試者以1或2毫克/公斤/天遞增調整Lacosamide劑量，或對於體重50公斤或以上的受試者，以每週50或100毫克/天遞增調整Lacosamide劑量，以達到目標維持劑量範圍8 - 12毫克/公斤/天(體重< 30公斤)、6 - 8毫克/公斤/天(體重30 - 50公斤)、300 - 400毫克/公斤(體重≥ 50公斤)。 受試者必須在劑量調整期的最後3天達到其體重類別的最小目 標劑量，才有資格進入10週的維持期。受試者在整個維持期間持續穩定的Lacosamide劑量，或者撤出進入盲性遞減期。 根據從基準期到維持期的每28天局部癲癇發作頻率，比較和安慰劑組可觀察到呈現下降，該結果具統計學顯著性(p = 0.0003)與臨床相關性。共變數分析所顯示相較於安慰劑減少的百分比為31.72% (95% CI：16.342，44.277)。 整體而言，從基準期到維持期間每28天的局部癲癇發作頻率至少減少50%，Lacosamide受試組的比例為52.9%，而安慰劑組為33.3%。 PedsQL評估的生活品質顯示，Lacosamide和安慰劑組的受試者在整個治療期間均具有相似且穩定的健康相關的生活品質。",
+          "images": [
+            {
+              "filename": "",
+              "encoding": "base64",
+              "encoded_characters": 94228
+            },
+            {
+              "filename": "",
+              "encoding": "base64",
+              "encoded_characters": 70536
+            }
+          ],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "13",
+          "parent_id": null,
+          "level": 1,
+          "number": "13",
+          "title": "包裝及儲存",
+          "title_html": "包裝及儲存",
+          "path": [
+            "包裝及儲存"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "13\n包裝及儲存",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "13.1",
+          "parent_id": "13",
+          "level": 2,
+          "number": "13.1",
+          "title": "包裝",
+          "title_html": "包裝",
+          "path": [
+            "包裝及儲存",
+            "包裝"
+          ],
+          "content_text": "4-1000錠Alu-PVC / PVDC鋁箔盒裝。",
+          "content_html": "<p>4-1000錠Alu-PVC / PVDC<span style=\"background-color:rgb(255,255,255);color:rgb(51,51,51);\">鋁箔盒裝</span>。</p>",
+          "search_text": "13.1\n包裝\n4-1000錠Alu-PVC / PVDC鋁箔盒裝。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "13.2",
+          "parent_id": "13",
+          "level": 2,
+          "number": "13.2",
+          "title": "效期",
+          "title_html": "效期",
+          "path": [
+            "包裝及儲存",
+            "效期"
+          ],
+          "content_text": "請見外盒標示。",
+          "content_html": "<p>請見外盒標示。</p>",
+          "search_text": "13.2\n效期\n請見外盒標示。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "13.3",
+          "parent_id": "13",
+          "level": 2,
+          "number": "13.3",
+          "title": "儲存條件",
+          "title_html": "儲存條件",
+          "path": [
+            "包裝及儲存",
+            "儲存條件"
+          ],
+          "content_text": "儲存在30°C以下。",
+          "content_html": "<p>儲存在30°C以下。</p>",
+          "search_text": "13.3\n儲存條件\n儲存在30°C以下。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "13.4",
+          "parent_id": "13",
+          "level": 2,
+          "number": "13.4",
+          "title": "儲存注意事項",
+          "title_html": "儲存注意事項",
+          "path": [
+            "包裝及儲存",
+            "儲存注意事項"
+          ],
+          "content_text": "應置於兒童無法取得之處。",
+          "content_html": "<p>應置於兒童無法取得之處。</p>",
+          "search_text": "13.4\n儲存注意事項\n應置於兒童無法取得之處。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "14",
+          "parent_id": null,
+          "level": 1,
+          "number": "14",
+          "title": "病人使用須知",
+          "title_html": "病人使用須知",
+          "path": [
+            "病人使用須知"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "14\n病人使用須知",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "15",
+          "parent_id": null,
+          "level": 1,
+          "number": "15",
+          "title": "其他",
+          "title_html": "其他",
+          "path": [
+            "其他"
+          ],
+          "content_text": "修訂日期：2025年3月",
+          "content_html": "<p>修訂日期：2025年3月</p>",
+          "search_text": "15\n其他\n修訂日期：2025年3月",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        }
+      ],
+      "full_text": "1\n性狀\n1.1\n有效成分及含量\n立剋癇膜衣錠100毫克，其每個膜衣錠含100毫克Lacosamide。 立剋癇膜衣錠200毫克，其每個膜衣錠含200毫克Lacosamide。\n1.2\n賦形劑\n錠劑核心 Microcrystalline, Crospovidone, Hydroxypropyl Cellulose, Colloidal Silicon Dioxide, Magnesium Stearate 膜衣 100毫克錠劑 ：Opadry Yellow 03F520087 200毫克錠劑 ：Opadry Blue 03F505020\n1.3\n劑型\n膜衣錠\n1.4\n藥品外觀\n100毫克: 淺黃色至黃色，斜邊，橢圓形的膜衣錠，一面壓印 \"788\"，另一面否。錠劑本身應無任何缺陷。 200毫克: 淺藍色至藍色，斜邊，橢圓形的膜衣錠，一面壓印 \"790\"，另一面否。錠劑本身應無任何缺陷。\n2\n適應症\n1. 四歲以上有或無次發性全身發作的局部癲癇發作病人的單一藥物治療。 2. 四歲以上之(1)複雜性局部癲癇發作(complex partial seizure)與(2)單純或複雜性局部發作之合併有次發性全身發作(simple or complex partial seizure with secondary generalization)癲癇病人之輔助治療(add-on therapy)。\n3\n用法及用量\n3.1\n用法用量\n．服⽤⽅法 Lacosamide膜衣錠供⼝服使⽤。 Lacosamide須每天服藥兩次(通常早晚各⼀次)。Lacosamide可搭配或不搭配食物服⽤。若漏服⼀劑，應指⽰病⼈立刻服⽤漏服的劑量，然後於正常預定的時間服⽤下⼀劑Lacosamide。若病⼈於服⽤下⼀劑藥物前6⼩時內發現漏服的劑量，應指⽰病⼈等到正常預定的時間再服⽤下⼀劑Lacosamide。病⼈不可服⽤雙倍劑量。此膜衣錠不得分剝。 ．劑量 體重50公⽄以上的成⼈ 下表為體重50公⽄以上的成⼈的建議⽤量。更多相關細節請⾒下表: 單⼀藥物治療 輔助療法 起始劑 100毫克/天、200毫克/天 100毫克/天 單次速效劑量(當適⽤時) 200毫克 200毫克 劑量調整(增量⽅式) 每⼀週增50毫克，每天兩次(100毫克/天) 每⼀週增50毫克，每天兩次(100毫克/天) 最⼤建議劑量 最多400毫克/天 最多400毫克/天 單⼀藥物治療(⽤於局部癲癇發作的治療) 建議起始劑量為每天兩次每次50毫克，⼀週後提⾼⾄100毫克每天兩次的初始治療劑量。 Lacosamide亦可根據醫師針對降低癲癇發作必要性相較於潛在副作⽤的評估，以每天兩次100毫克開始投藥。根據反應和耐受性，維持劑量可進⼀步每週增加50毫克每天兩次(100毫克/天)，⾄每⽇最⼤建議劑量到200毫克每天兩次(400毫克/天)。 針對已達到400毫克/天劑量且須使⽤額外抗癲癇藥品的病⼈，應遵守下⽅輔助療法的建議⽤量。 輔助治療(⽤於局部癲癇發作) 建議起始劑量為每天兩次50毫克，應在⼀週後提⾼⾄100毫克每天兩次的初始治療劑量。 根據反應和耐受性，維持劑量可以進⼀步每週增加50毫克每天兩次(100毫克/天)⾄每⽇最⼤建議劑量400毫克(200毫克，每天兩次)。 開始以Lacosamide的速效劑量來治療 Lacosamide的治療(開始或轉換成單⼀藥物治療局部癲癇發作，或輔助治療局部癲癇發作)亦可⼀開始以200 mg的單⼀速效劑量，約12⼩時後以100毫克每天兩次(200毫克/天)的維持劑量來治療。應考量如上述的個別的反應與耐受性，進⾏後續劑量調整。當醫師決定須快速達到Lacosamide的穩定⾎漿濃度與治療效果時，病⼈可開始接受速效劑量。應於醫療監測下給予速效劑量，並考量到可能增加嚴重⼼臟⼼律不整與中樞神經系統不良反應的發⽣率(請參閱8.1節)。⽬前急性情況下如癲癇重積狀態之給予速效劑量則尚未有研究。 停⽤藥物 按照⽬前的臨床情況，如果要停⽌服⽤Lacosamide，建議逐步減量(如以200毫克/週的減少量來降低每⽇劑量)。 對發⽣嚴重⼼臟⼼律不整病⼈，應進⾏臨床效益/風險評估，且必要時應停⽤Lacosamide。 從單⼀抗癲癇藥物(AED)轉換成Lacosamide單⼀藥物治療 針對已接受單⼀AED治療且將轉換成Lacosamide單⼀藥物治療的病⼈，在達到Lacosamide治療劑量且⾄少持續3天前，不應停⽤併⽤AED。建議⽤⾄少6周的時間逐步停⽤併⽤抗癲癇藥物。 從併⽤兩種或兩種以上抗癲癇藥物治療同步轉換成單⼀治療時，Lacosamide的有效性與安全性尚未被確立。\n3.2\n調製方式\n3.3\n特殊族群用法用量\n老年⼈(超過65歲) 老年病⼈無需減量。 Lacosamide對老年癲癇病⼈的使用經驗有限。老年病⼈應考慮年齡相關的腎清除率下降與AUC增加，因此需謹慎調整劑量（見「使用於腎功能不全病患」和11節）。 腎功能不全病⼈ 對於輕度⾄中度腎功能不全病⼈，無須調整劑量。 重度腎功能不全[以Cockcroft-Gault公式估算之成⼈肌酸酐廓清率(CLCR)低於30毫升/分鐘；以Schwartz公式估算兒童病⼈的CLCR低於30毫升/分鐘/1.73公尺2]、或末期腎臟疾病病⼈，建議減少最⼤劑量的25%。 針對所有腎功能不全病⼈，應謹慎進⾏劑量調整。 ⾎液透析 ⾎液透析可有效清除⾎漿中的Lacosamide。4⼩時的⾎液透析治療後，應考慮補充最多50%的劑量。 併⽤強效CYP3A4或CYP2C9抑制劑 同時服⽤CYP3A4與CYP2C9強效抑制劑的腎功能不全的病⼈，可能需要調降劑量(請參閱11節)。 肝功能不全病⼈ 針對輕度或中度肝功能不全病⼈，建議減少最⼤劑量的25%。肝功能不全病⼈應謹慎進⾏劑量調整。 Lacosamide不建議⽤於重度肝功能不全的病⼈。 併⽤強效CYP3A4或CYP2C9抑制劑 服⽤CYP3A4與CYP2C9強效抑制劑的肝功能受損病⼈，可能需要調降劑量(請參閱11節)。 兒童族群 醫師應根據體重和劑量開立最合適的劑型與包裝規格。 體重50公⽄以上的青少年與兒童 體重50公⽄以上的青少年與兒童的劑量與成⼈相同(⾒上文)。 體重低於50公⽄的兒童與青少年 劑量是依體重計算出來。因此，如果需要，建議使⽤糖漿開始治療然後改⽤錠劑。 單⼀藥物療法(⽤於局部癲癇發作的治療) 建議的起始劑量為2毫克/公⽄/天，⼀週後應提⾼⾄4毫克/公⽄/天的初始治療劑量。 根據反應和耐受性，維持劑量可以進⼀步每週增加2毫克/公⽄/天。劑量應逐漸增加⾄達到最佳反應。對於體重低於40公⽄的兒童，建議最⼤劑量為12毫克/公⽄/天(最多400毫克/天)。對於體重為40公⽄到不滿50公⽄的兒童，建議最⼤劑量為10毫克/公⽄/天(最多400毫克/天)。 下表為體重低於50公⽄兒童與青少年的單⼀藥物療法建議⽤量: 起始劑量 單次速效劑量 2毫克/公⽄/天 不建議 劑量調整(增量⽅式) 每週2毫克/公⽄/天 < 40公⽄病⼈的最⼤建議劑量 最多12毫克/公⽄/天* ≥ 40公⽄⾄< 50公⽄病⼈的最⼤建議劑量 最多10毫克/公⽄/天* *最多400毫克/天 輔助療法(⽤於局部癲癇發作) 建議的起始劑量為2毫克/公⽄/天，⼀週後應提⾼⾄4毫克/公⽄/天的初始治療劑量。 根據反應和耐受性，維持劑量可進⼀步每週增加2毫克/公⽄/天。劑量應逐漸調整，⾄達到最佳反應。對於體重⼩於20公⽄的兒童，由於清除率較成⼈⾼，建議最⼤劑量達12毫克/公⽄/天。對於體重為20公⽄到不滿30公⽄的兒童，建議最⼤劑量為10毫克/公⽄/天，⽽體重為30公⽄到不滿50公⽄的兒童，建議最⼤劑量為8毫克/公⽄/天，但在開放性試驗中(請參閱8.1和11節)，這些孩⼦中有少數使⽤劑量達12毫克/公⽄/天。 下表為體重低於50公⽄兒童與青少年的輔助療法建議⽤量: 起始劑量 單次速效劑量 2毫克/公⽄/天 不建議 劑量調整(增量⽅式) 每週⼀次，2毫克/公⽄/天 < 20公⽄病⼈的最⼤建議劑 最多12毫克/公⽄/天 ≥ 20公⽄⾄< 30公⽄病⼈的最⼤建議劑 最多10毫克/公⽄/天 ≥ 30公⽄⾄< 50公⽄病⼈的最⼤建議劑量 最多8毫克/公⽄/天 速效劑量 尚缺對兒童在速效劑量的研究。不建議對體重低於50公⽄以下的青少年與兒童使⽤速效劑量。 4歲以下的兒童 Lacosamide對4歲以下兒童的安全性與療效尚未建立，無相關資料可用。\n4\n禁忌\n(依文獻記載) 對本品主成分或任何1.2節所列之賦形劑過敏者。 已知患有2級或3級房室阻斷(second-or third-degree AV block)。\n5\n警語及注意事項\n(依文獻記載)\n5.1\n警語/注意事項\n自殺意念和行為 服⽤抗癲癇藥物治療不同適應症的病⼈曾有⾃殺意念和⾏為的報告。⼀項對抗癲癇藥物的隨機安慰劑對照試驗統合分析中，也顯⽰些微增加⾃殺意念和⾏為的風險。這種風險的機制尚不清楚，現有數據不排除Lacosamide增加了這種風險的可能性。 因此病⼈應監測⾃殺意念和⾏為的跡象，並應考慮適當的治療。若病⼈出現⾃殺意念或⾏為的跡象，病⼈(及照顧者)應向醫⽣諮詢。 心臟節律和傳導 在臨床研究中觀察到Lacosamide具劑量相關性的延⻑PR間期。 Lacosamide對潛在⼼律不整前期如已知有傳導或嚴重⼼臟疾病(例如有⼼肌缺⾎/梗塞、⼼臟衰竭、結構性⼼臟疾病或⼼臟鈉離⼦通道疾病)的病⼈或者是正接受會影響⼼臟傳導的藥物(如抗⼼律不整或鈉離⼦阻斷劑)治療的病⼈(⾒7節)與老年病⼈應謹慎使⽤。 在這些病⼈，投予超過Lacosamide 400毫克/天之前，及Lacosamide劑量調整達到穩定狀態後，建議考慮ECG檢查。 Lacosamide安慰劑對照試驗的癲癇病⼈中，沒有⼼房顫動或撲動報告；但兩者在開放性癲癇試驗和上市後皆有報告。 上市後臨床經驗，曾有房室傳導阻滯(含第⼆級或更⾼房室傳導阻滯)的報告。使⽤於潛在⼼律不整前期的病⼈，曾有罕⾒的⼼室頻脈性⼼律不整的報告，在極少數的情況下，這些事件可能導致⼼博停⽌、⼼臟驟停或死亡。病⼈應意識到⼼律不整的症狀(如緩慢、快速或不規則脈搏、⼼悸、呼吸短促、感覺頭暈與昏厥)。如果出現這些症狀，應建議病⼈儘速就醫。 頭暈 Lacosamide治療會伴隨頭暈，可能會增加意外傷害或跌倒的發生。因此，應告知病⼈要謹慎，直到他們熟悉藥物的潛在影響（見8.1節）。 某些特定兒童癲癇症候群可能會出現臨床電生理惡化 目前尚未證實Lacosamide用於可能同時有局部與全面發作癲癇的癲癇症候群的兒童病人的安全性與療效。\n5.2\n藥物濫用及依賴性\n濫⽤ 在⼈類濫⽤可能性試驗中，單次給予200毫克與800毫克Lacosamide會造成欣快型主觀反應並在統計上與安慰劑有差異；在800毫克時，這些欣快型主觀反應與Alprazolam (4級管藥)造成的反應無統計上差異。投予Lacosamide後造成的欣快型反應持續時間較投予Alprazolam後短。⼈類濫⽤可能性試驗中，投予單劑800毫克Lacosamide後，亦曾通報欣快為不良事件的⾼發⽣率(15% [5/34])相較於安慰劑(0%)，且於兩項藥物動⼒學試驗中投予單劑和多劑300-800毫克Lacosamide後(介於6% [2/33]⾄25% [3/12])相較於安慰劑(0%)亦觀察到相同結果。然⽽，Lacosamide研發計畫中投予治療劑量通報欣快為不良事件的發⽣率低於1%。 依賴性 在糖尿病神經性疼痛的臨床試驗中，突然停⽤Lacosamide病⼈沒有表現代表⽣理依賴性之戒斷症候群相關徵兆或症狀。然⽽，由於Lacosamide對⼈會產⽣欣快感的不良反應，因此無法排除⼼理性的依賴。\n5.3\n操作機械能力\nLacosamide可能輕微⾄中度影響駕駛和使⽤機器的能⼒。Lacosamide治療會伴隨頭暈或視⼒模糊。因此，病⼈應盡量不要開⾞或操作其他有潛在危險的機械，直到他們熟悉Lacosamide影響⾃⼰的潛在作⽤，再來執⾏這些活動。\n5.4\n實驗室檢測\n5.5\n其他注意事項\n6\n特殊族群注意事項\n(依文獻記載)\n6.1\n懷孕\n癲癇與抗癲癇藥物之整體相關風險 對於所有的抗癲癇藥物，用於治療懷孕婦女後，顯示其新生兒發生畸型的盛行率是一般族群盛行率(約為3%)的2到3倍。使用抗癲癇藥物治療的懷孕婦女中，發現其中接受多重癲癇藥物治療後，將增加其新生兒畸型的比例。但是目前尚未釐清藥物治療和/或疾病之影響致畸程度何者為甚。此外，有效的抗癲癇治療不可中斷，因為疾病的惡化將不利於母親及胎兒。 使用Lacosamide之相關風險 沒有孕婦使用Lacosamide的足夠數據。在動物研究中，大鼠或兔子未顯示任何致畸作用，但在觀察到母體毒性劑量下，大鼠和兔子有胚胎毒性（見10.3節）。對人類潛在的風險未知。 Lacosamide不應該在懷孕期間使用，除非明確需要（如對母親的益處明顯大於對胎兒潛在的風險）。如果婦女決定懷孕，使用本產品應仔細重新評估。\n6.2\n哺乳\nLacosamide會分泌⾄⼈類⺟乳中，因此應考慮藥物對⺟親的重要性，來決定是否停⽌哺乳或停⽌使⽤Lacosamide。\n6.3\n有生育能力的女性與男性\n在⼤鼠AUC⾼達⼈類MRHD (最⼤建議使⽤劑量)的AUC約2倍時，沒有觀察到對男性或女性的⽣育⼒或⽣殖有不良影響。\n6.4\n小兒\n6.5\n老年人\n6.6\n肝功能不全\n6.7\n腎功能不全\n6.8\n其他族群\n7\n交互作用\n(依文獻記載) 對使用會使PR間期延長的藥物(包括鈉離子通道阻斷的抗癲癇藥物)治療的病人，以及使用治療抗心律不整藥物病⼈，使用Lacosamide應謹慎。然而，臨床試驗中的次族群分析並未發現Lacosamide併用carbamazepine或lamotrigine會延長病⼈PR間期。 體外數據 數據顯示Lacosamide發生交互作用的機率較低。 體外試驗顯⽰Lacosamide不會誘導酵素CYP1A2、CYP2B6與CYP2C9，且在臨床研究中，觀察藥物⾎中濃度，Lacosamide沒有抑制CYP1A1、CYP1A2、CYP2A6、CYP2B6、CYP2C8、CYP2C9、CYP2D6以及CYP2E1。⼀項體外試驗顯⽰，Lacosamide在腸道內非由P-醣蛋⽩運送。體外數據顯⽰CYP2C9、CYP2C19與CYP3A4可催化O-desmethyl代謝物的形成。 體內數據 Lacosamide不會抑制或誘導CYP2C19與CYP3A4到臨床相關程度。 Lacosamide不會影響Midazolam的AUC (由CYP3A4代謝，Lacosamide以每天兩次200毫克劑量給予)，但Midazolam的Cmax會稍微增加(30 %)。Lacosamide不會影響Omeprazole的藥物動⼒學(由CYP2C19與CYP3A4代謝，Lacosamide以每天兩次300毫克劑量給予)。 CYP2C19抑制劑Omeprazole (40毫克每天⼀次)不會對Lacosamide暴露量造成臨床上顯著變化。因此，中度CYP2C19抑制劑可能不會對全⾝性Lacosamide的暴露量造成臨床相關程度的影響。 建議與強效CYP2C9 (如Fluconazole)及CYP3A4 (如Itraconazole、Ketoconazole、Ritonavir、Clarithromycin)抑制劑的併⽤治療應謹慎，這可能會導致Lacosamide的全⾝性暴露量增加。⽬前尚未於體內確立這類交互作⽤，但根據體外資料可能具有這類交互作⽤。 強效酵素誘導劑，例如Rifampicin、聖約翰草(Hypericum perforatum)可能會適度降低Lacosamide曝藥量，因此開始或結束併⽤此類酵素誘導劑時都應⼩⼼謹慎。 抗癲癇藥物 在交互作⽤試驗中，Lacosamide並沒有顯著影響Carbamazepine和Valproic acid的藥物⾎中濃度。 Lacosamide藥物⾎中濃度沒有被Carbamazepine和Valproic acid所影響。 Lacosamide在⼀項對不同年齡族群的群體藥物動⼒學分析評估中指出，併⽤其他已知具酵素誘導作⽤之抗癲癇藥物(在多種劑量的Carbamazepine，Phenytoin，Phenobarbital)進⾏治療，會降低成⼈Lacosamide整體全⾝曝露量的25%，兒童為17%。 ⼝服避孕藥 在⼀項交互作⽤試驗中，Lacosamide和⼝服避孕藥Ethinylestradiol和Levonorgestrel沒有臨床相關的交互作⽤。Progesterone的濃度並沒有在併⽤藥物時受到影響。 其他 在交互作⽤試驗中，服⽤Lacosamide，對Digoxin的藥物動⼒學沒有影響。 Lacosamide和Metformin沒有臨床相關之交互作⽤。 Lacosamide與Warfarin併⽤並不會造成Warfarin在藥動學與藥效學的臨床上相關的改變。 儘管⽬前沒有Lacosamide與酒精交互作⽤的藥品動⼒學資料，但無法排除藥效學作⽤。 Lacosamide具有不到15%的低蛋⽩結合率。因此，與其他藥物競爭蛋⽩結合的臨床相關交互作⽤，被認為是不太可能。\n8\n副作用/不良反應\n(依文獻記載)\n8.1\n臨床重要副作用/不良反應\n安全性資料摘要 根據匯集安慰劑對照臨床試驗的分析，在接受輔助治療的1308例局部性發作病患中，隨機挑選，61.9％使用Lacosamide的病⼈和35.2％接受安慰劑的病⼈中至少有1個不良反應。 最常⾒使⽤Lacosamide治療的不良反應(≥ 10 %)為頭暈、頭痛、噁⼼、複視。強度通常為輕度⾄中度。有些是劑量相關，可以透過減少劑量緩解。中樞神經系統(CNS)和胃腸道(GI)不良反應的發⽣率及嚴重程度通常隨著時間下降。 在所有的對照研究中，由於不良反應造成的停藥率，於服⽤Lacosamide病⼈為12.2%，於服⽤安慰劑病⼈為1.6%。因不良反應所導致停⽌Lacosamide治療最常⾒的原因是頭暈。 在使⽤速效劑量後，中樞神經系統⽅⾯的副作⽤如頭暈的發⽣率會⾼⼀些。 根據⼀項非劣性單⼀藥物治療臨床試驗的數據分析，對Lacosamide與控釋型(CR) Carbamazepine的比較，最常報告的Lacosamide不良反應(≥10％)是頭痛和頭暈。接受Lacosamide治療的病⼈因不良反應⽽停⽌治療的發⽣率為10.6%，接受Carbamazepine CR治療的病⼈則為15.6%。 不良反應表列清單 以下所列是臨床試驗與上市後經驗曾報告過的不良反應。頻率的定義如下：非常常⾒(≥1/10)，常⾒(≥1/100⾄<1/10)，不常⾒(≥1/1,000⾄<1/100)與未知(從可⽤資料中，無法預估其頻率)。在每個頻率分組中，不良影響根據嚴重程度遞減排序。 器官系統分類 非常常⾒ 常⾒ 不常⾒ 未知 ⾎液與淋巴異常 顆粒性⽩⾎球缺乏症(1) 免疫系統疾病 藥物過敏反應(1) 伴隨嗜伊紅性⽩⾎球增加與全⾝性症狀的藥物反應(DRESS) (1, 2) 精神疾病 抑鬱症、混亂狀態、失眠(1) 侵略、情緒激動(1)、欣快情緒(1)精神紊亂(1)、⾃殺企圖(1)、⾃殺意念(1)、幻覺(1) 神經系統疾病 眩暈、頭痛 肌陣攣性癲癇(3)、共濟失調、平衡障礙、記憶障礙、認知障礙、嗜睡、震顫、眼球震顫、感覺遲鈍、發⾳困難、注意⼒⼲擾、⽪膚感覺異常 暈厥(2)、協調異常 驚厥 眼睛視⼒異常 複視 視⼒模糊 ⽿朵和內⽿疾病 暈眩、⽿鳴 ⼼臟疾病 房室傳導阻滯(1, 2)、⼼搏過緩(1, 2)、⼼房顫動(1, 2)、⼼房撲動(1, 2) ⼼室頻脈性⼼律不整(1) 胃腸道疾病 噁⼼ 嘔吐、便秘、脹氣、消化不良、⼝乾、腹瀉 肝膽疾病 肝功能檢查異常(2)、肝臟酵素增加(>2x ULN) (1) ⽪膚和⽪下組織疾病 ⽪膚搔癢發疹(1) ⾎管⽔腫(1)、蕁⿇疹(1) 史帝芬-強森症候群(1)、毒性表⽪壞死溶解(1) 肌⾁骨骼和結締組織疾病 肌⾁痙攣 ⼀般疾病和給藥部位狀況 步態不穩、無⼒、疲勞、易怒、喝醉感 損傷、中毒及因醫療處置造成的併發症 跌倒、⽪膚裂傷、挫傷 (1)上市後不良反應報告. (2)請參考特定不良反應 (3)PGTCS臨床研究報告 特定不良反應 Lacosamide的使⽤量與PR間期延⻑相關。可能發⽣與PR間期延⻑相關的不良反應(如房室傳導阻滯、暈厥、⼼搏過緩)。在癲癇病⼈輔助治療的臨床試驗中，第⼀級房室傳導阻滯的報告發⽣率為不常⾒，Lacosamide 200毫克、400毫克、600毫克或安慰劑分別為0.7%、0%、0.5%與0%；接受Lacosamide治療的癲癇病⼈未出現第⼆級以上的房室傳導阻滯。然⽽，上市後經驗中，曾通報發⽣與Lacosamide治療相關的第⼆級和第三級房室傳導阻滯。在比較Lacosamide與Carbamazepine CR的單⼀療法臨床試驗中，Lacosamide和Carbamazepine的PR間隔增加程度相近。 在合併輔助治療的臨床試驗中，暈厥的發⽣率為不常⾒，在Lacosamide治療(n=944)癲癇病⼈(0.1%)和安慰劑(n=364)治療的癲癇病⼈(0.3%)中都沒有差異。在比較Lacosamide與Carbamazepine CR的單⼀藥物治療的臨床試驗中，7/444 (1.6 %)接受Lacosamide的病⼈與1/442 (0.2 %)接受Carbamazepine CR的病⼈有暈厥的通報。 短期臨床試驗中未通報⼼房顫動或撲動；然⽽開放性癲癇試驗與上市後經驗中，曾有上述兩種現象的通報。 實驗室異常 在Lacosamide對照試驗中，有服⽤1到3種抗癲癇藥物的局部性發作成年病⼈觀察到肝功能檢查異常。0.7% (7/ 935）服⽤Lacosamide病⼈ALT升⾼≥3x ULN，服⽤安慰劑的病⼈則為0% (0/356）。 多重器官過敏反應 有報告指出某些抗癲癇藥物會有多重器官過敏反應(⼜稱為Drug Reaction with Eosinophilia and Systemic Symptoms, DRESS)。這些反應的表現多變，但通常出現的為發燒和發疹且可能作⽤於不同器官系統。如果懷疑有多重器官過敏反應，應停⽌使⽤Lacosamide。 兒童族群 Lacosamide於安慰劑對照(請參閱12節試驗細節)與開放性試驗(n=408)輔助治療4歲以上患有局部癲癇發作的兒童所得的安全性特性，與在成人觀察到的安全性特性一致，但部分不良反應發生 率增加(昏昏欲睡、嘔吐與抽搐)且觀察到兒童通報的額外不良反應(鼻咽炎、發熱、咽喉炎、食慾降低、嗜睡與異常行為)發生：鼻咽炎(15.7 %)、嘔吐(14.7 %)、昏昏欲睡(14.0 %)、暈眩(13.5 %)、發熱(13.0 %)、抽搐(7.8 %)、食慾降低(5.9 %)、咽喉炎(4.7 %)、嗜睡(2.7 %)以及異常行為(1.7 %)。 共67.8 %隨機分配接受Lacosamide的病人以及58.1 %隨機分配接受安慰劑的病人通報發生至 少1件不良反應。 臨床試驗中，使用 Achenbach CBCL與BRIEF問卷來評量行為、認知與情緒相關功能，其在基準期與整體試驗期間皆為穩定。 老年族群 在比較Lacosamide與Carbamazepine CR的單⼀藥物治療試驗中，老年病⼈(≥ 65歲)出現與Lacosamide相關的不良反應類型與未滿65歲的病⼈所觀察到的類型相似。然⽽，老年病⼈中，跌倒、腹瀉以及震顫的報告發⽣率比年輕的成⼈病⼈⾼(≥ 5 %差異)。相較於較年輕的成⼈族群，老年病⼈最常通報的⼼臟相關不良反應為第⼀級房室傳導阻滯，老年病⼈使⽤Lacosamid時通報的發⽣率為4.8 % (3/62)，年輕成⼈病⼈為1.6 % (6/382)。於老年病⼈觀察到因不良事件⽽停⽤Lacosamide的發⽣率為21.0 % (13/62)，相較於年輕成⼈病⼈則為9.2 % (35/382)。在開放性對照藥物組所觀察到的老年與年輕成⼈病⼈的差異相近。 疑似不良反應的通報 藥品核准後的疑似不良反應通報相當重要，此舉可持續監測藥品效益/風險之間的平衡。專業醫護⼈員必須透過全國藥物不良反應通報系統，通報任何疑似不良反應。\n8.2\n臨床試驗經驗\n8.3\n上市後經驗\n除了臨床研究和上述不良反應外，下列不良反應亦在上市後有報告。數據不足以評估其發生率。 • 血液與淋巴異常：顆粒性白血球缺乏症。 • 免疫系統疾病：藥物過敏反應，伴隨嗜伊紅性⽩⾎球增加與全⾝性症狀的藥物反應(DRESS)。 • 精神疾病：欣快情緒、自殺企圖和自殺意念、侵略、情緒激動、精神紊亂、失眠、幻覺。 • 神經系統疾病：運動障礙(Dyskinesia)、癲癇、極罕⾒的癲癇惡化(包括曾有重積性癲癇的報告發⽣)。 • 心臟疾病：⼼室頻脈性⼼律不整、⼼搏過緩、房室傳導阻滯、⼼房顫動和⼼房撲動。 • 肝膽疾病：肝功能檢查異常、肝臟酵素增加(>2x ULN)。 • 皮膚和皮下組織疾病：毒性表皮壞死溶解、史帝芬-強森症候群、發疹、血管水腫、蕁麻疹。\n9\n過量\n(依文獻記載) 症狀 在意外或故意過量使⽤Lacosamide時，其不良反應的型態與依建議劑量治療的病⼈並無臨床上差異。 • 當病⼈使⽤超過400毫克的Lacosamide⼀直到800毫克的劑量時，主要觀察到是中樞神經系統(眩暈、頭痛、疲勞)與胃腸系統(噁⼼、嘔吐)的相關症狀。 • 在使⽤劑量超過800毫克時，曾報導出現眩暈、噁⼼、視覺異常、癲癇(泛發性強直性-陣攣癲癇發作，重積性癲癇)，也有⼼臟傳導失調、休克與昏迷的案例。也曾有病⼈在急性單次過量使⽤數公克的Lacosamide⽽死亡的報告發⽣。 處理方式 沒有對過量使用Lacosamide的特定解毒劑。治療Lacosamide過量應包括一般支持療法，如果必要可能需採取血液透析（見11節）。\n10\n藥理特性\n(依文獻記載) 藥物治療分類 其他抗癲癇藥，ATC代碼：N03AX18 活性物質，lacosamide（R-2-acetamido-N-benzyl-3-methoxypropionamide）是一個功能化的氨基酸。\n10.1\n作用機轉\nLacosamide在人體發揮其抗癲癇作用確切的機制仍有待完全闡明。 體外電生理研究顯示，Lacosamide選擇性增強鈉離子通道不活化閘門，使得高度易受刺激的神經細胞膜穩定。\n10.2\n藥效藥理特性\n從3個局部發作有效性的研究的彙整資料所得到的藥物動⼒學-藥效學(療效)分析。 Lacosamide暴露量與癲癇發作頻率下降有關。然⽽，於族群分析中超過400毫克/天的劑量，看似沒有提供額外效益。 心臟電生理 Lacosamide對⼼電圖影響，由247位健康受試者採隨機雙盲的臨床藥理試驗進⾏研究。400和800毫克/天的慢性⼝服劑量與安慰劑和正向對照（400毫克Moxifloxacin）進⾏比較。 Lacosamide沒有延⻑QTc間隔，對QRS duration亦沒有劑量相關的或臨床上重要的影響。 Lacosamide對平均PR間期有劑量相關之些微增加。穩定狀態下，觀察到的最⼤平均PR間隔相對應在tmax。減去安慰劑反應，400毫克/天組最⼤增加PR間隔(在tmax)為7.3毫秒，800毫克/天組為11.9毫秒。參與對照試驗的病⼈中，減去安慰劑反應，服⽤Lacosamide 400毫克/天對於局部性發作病⼈PR間期平均最⼤增加3.1毫秒，對糖尿病神經病變病⼈為9.4毫秒。\n10.3\n臨床前安全性資料\n在毒性試驗中，Lacosamide的藥物⾎中濃度與病⼈相似或僅稍微⾼，提供之暴露劑量相對於⼈體曝露劑量之倍數低或無倍數。 ⼀個對⿇醉狗以靜脈給藥執⾏的安全性藥理學試驗，顯⽰短暫性增加PR間期和QRS complex duration，且降低⾎壓，最有可能原因是⼼臟功能之壓抑作⽤。這些短暫性的變化開始於臨床最⼤建議劑量的相同濃度範圍。⿇醉狗和Cynomolgus猴在靜脈注射劑量15-60毫克/公⽄時，觀察到⼼房和⼼室傳導減緩，房室傳導阻滯和房室傳導分離。 在重複劑量毒性試驗中，⼤鼠在臨床曝露量的三倍時，觀察到輕度肝臟可逆性變化。這些變化包括器官的重量增加，肝細胞肥⼤，肝臟酵素的⾎清濃度增加，以及總膽固醇和三酸⽢油脂增加。除了肝細胞肥⼤，未觀察到其他組織病理變化。 在⽣殖和發育毒性研究中，對囓齒動物和兔⼦無致畸作⽤，但⼤鼠在⺟體毒性劑量，其全⾝曝露量相似於臨床預期曝露量下，幼仔死產數量增加，幼仔在週產期的死亡增加，⼤⼩和體重略有減少。由於因對⺟體產⽣毒性⽽無法對動物有測試更⾼劑量，⽬前數據不⾜以證明Lacosamide對胎兒毒性和致畸的影響。 在⼤鼠的研究中顯⽰，Lacosamide和/或它的代謝產物容易穿過胎盤。 在出⽣後發育的新⽣和幼鼠期(從出⽣後第7天開始)，⼝服Lacosamide (30、90或180毫克/公⽄/天)，相較於對照組，在最⾼劑量下導致體重較低，這些僅與雌性的輕微、可逆性腦重量減少有關。不能排除對中樞神經系統發育的潛在不良反應。通常認為⼤鼠出⽣後早期(PND 7)的⼤腦發育相當於⼈類妊娠晚期的⼤腦發育。治療6週後(⼤約相當於12歲兒童的⼤腦發育)，未觀察到毒性的最⾼劑量(90毫克/公⽄/天)與Lacosamide ⾎漿曲線下總⾯積(AUC)具相關性，在MRHD為400毫克/天時約為0.8倍暴藥量。 ⼝服投予幼⽝(開始時為7-8週齡) Lacosamide，劑量濃度⾼達70毫克/公⽄/天。投藥後唯⼀觀察到與治療相關的反應是CNS臨床徵兆與在成⽝中所觀察到的類似。治療33週後，在無觀察到不良反應濃度(10毫克/公⽄/天)下的Lacosamide AUC約為在⼈體400毫克/天劑量時的0.2倍⾎漿暴藥量。 ⼩鼠或⼤鼠均沒有證據證明與藥物相關的致癌性。⼩鼠和⼤鼠每⽇⼝服⼀次Lacosamide，連續使⽤104週，與⼈體最⼤建議劑量(MRHD) 400毫克/天相比，AUC約為⼈體暴露劑量的1和3倍。 Lacosamide在體外艾姆⽒測試法，⼩鼠體內微核試驗和體內unscheduled DNA synthesis (UDS)試驗中皆呈現陰性。濃度過⾼的Lacosamide在體外⼩鼠淋巴瘤試驗呈現陽性反應。\n11\n藥物動力學特性\n(依文獻記載) 吸收和⽣體可⽤率 Lacosamide於⼝服投藥後會完全被吸收。Lacosamide錠劑的⼝服⽣體可⽤率約為100%。食物不會影響吸收速度與程度。 靜脈給藥後，於輸注完成時達到Cmax。30與60分鐘的靜脈輸注與⼝服錠劑具⽣物相等性。在15分鐘的靜脈輸注，與⼝服錠劑達到AUC(0-tz)的⽣物相等性，Cmax則未達到⽣物相等性。Cmax的點估計⾼於⼝服錠劑20%，且Cmax的90%CI超過⽣物相等性範圍的上限。 在⼀項比較⼝服錠劑與含有10毫克/毫升Lacosamide⼝服溶液的試驗中，顯⽰兩種劑型具有⽣物相等性。 單次200毫克的速效劑量與100毫克每天兩次⼝服投藥的穩定態濃度相近。 分佈 分佈體積約為0.6升/公⽄。Lacosamide與⾎漿蛋⽩結合率⼩於15%。 代謝 95％的劑量在尿中以藥品及代謝物排出。Lacosamide 的代謝機轉尚未完全了解。 尿液中主要化合物為原型Lacosamide (約40%的劑量)和低於30%的O-desmethyl代謝物。尿液中之極性部分應為serine衍⽣物，約占20%，但只在部分受試者⼈體⾎漿中檢測到少量(0-2%）。少量(0.5-2%）的其他代謝產物在尿中發現。 CYP2C19、2C9和3A4主要形成O- desmethyl代謝產物。觀察Lacosamide 藥物動⼒學，臨床上廣泛型代謝者(EMS，具⼀功能性CYP2C19)和不良型代謝者(PMS，缺乏⼀功能性CYP2C19)無臨床相關差異。沒有其他的酵素確定與Lacosamide代謝相關。 O-desmethyl-Lacosamide藥物⾎中濃度約為Lacosamide在⾎漿中濃度的15%。此主要代謝產物無已知藥理活性。 排除 Lacosamide主要從體循環由腎臟排泄和⽣物轉化。經過⼝服和靜脈給藥的放射性標記Lacosamide，約95%的放射性藥品會在尿液中，低於0.5%會在糞便中。原型藥物的排除半衰期約為13⼩時。藥物動⼒學與劑量成比例，不隨時間改變，個體內和個體間差異⼩。每天服⽤兩次，3天後可達到穩定的藥物⾎中濃度。藥物⾎中濃度增加其蓄積係數約為2。 單⼀投予劑量200毫克的穩定⾎中濃度與⼝服每天兩次每次100毫克⼤致相當。 特殊族群的藥物動⼒學 性別 臨床試驗顯⽰，對Lacosamide藥物⾎中濃度，性別不具有臨床意義的影響。 種族 對亞洲⼈、⿊⼈、⽩⼈研究對象，沒有臨床相關藥物動⼒學顯⽰差異。 腎功能不全 與健康受試者相比，輕度及中度腎功能受損病⼈，Lacosamide 的AUC增加了約30%，⽽重度腎功能不全及末期腎衰竭需要⾎液透析病⼈AUC約增加60%。然Cmax不受影響。 Lacosamide從⾎液透析中能有效地從⾎漿中去除。經過4⼩時的⾎液透析治療，Lacosamide的AUC減少了約50％。因此，⾎液透析後建議補充劑量(⾒3.3節)。對中度和重度的腎功能不全病⼈，O-desmethyl代謝物是以數倍增加。缺乏⾎液透析的末期腎衰竭病⼈則在24⼩時採樣中濃度呈快速增加。增加代謝物暴露在末期腎衰竭病⼈是否會引起不良反應的影響未知，但代謝物無藥理活性已被確認。 肝功能不全 中度肝功能不全（Child - Pugh B）的病⼈會有較⾼Lacosamide 藥物⾎中濃度(約50%⾼於AUCnorm)。部分原因是受試者腎功能作⽤減少。當受試者經非腎排除的清除率減少，會導致Lacosamide AUC增加20%。Lacosamide的藥物動⼒學尚未對重度肝功能不全病⼈評估(⾒3.3節)。 兒童族群 Lacosamide的兒童藥動學資料是從一項隨機-安慰劑對照試驗與三項開放性試驗共414位6個月至 17歲癲癇兒童採用稀疏血漿濃度的群體藥物動力學分析評估所得到。Lacosamide的投藥劑量範圍為2至 17.8毫克/公斤/天(與兒童的體重無關)每日服用兩次，而體重50公斤或以上的兒童，其最大劑量為600毫克/天。 體重20、30與50公斤的兒童其典型血漿清除率(CL/F)分別為1.04升/小時、1.32升/小時與1.86升/小時。相較之下，成人(70公斤體重)的血漿清除率約為1.92升/小時。 老年⼈ 針對老年⼈研究，包括4例⼤於75歲，與年輕男性相比，男性AUC約增加30%，女性約增加50%，可能是因為體重較輕的關係。若經體重校正，則分別是26%和23%。在這項研究中，觀察到老年⼈的曝藥量變異性較年輕⼈⾼，⽽老年受試者的Lacosamide腎清除率只略有減少。除非是因腎功能較差，原則上不需調整劑量(⾒3.3節)。 CYP2C19基因多型性 Lacosamide藥動學在CYP2C19不良型代謝者與廣泛型代謝者中沒有臨床相關差異。⼀項細胞⾊素P450 (CYP) 2C19不良型代謝者(PM) (N = 4)與廣泛型代謝者(EM) (N = 8)的試驗結果顯⽰PM與EM的Lacosamide⾎漿濃度相近，但PM的O-desmethyl代謝物⾎漿濃度與排除⾄尿液量較EM約減少70%。\n12\n臨床試驗資料\n(依文獻記載) 成⼈ 轉換成單一治療 在一項納入425位年齡介於16至70歲、局部癲癇發作的病患、維持期歷時16週(亦即為期6週的背景抗癲癇藥物戒斷期加上為期10週的單一療法期)之歷史對照、多中心、雙盲、隨機分配的試驗來研究Lacosamide轉換成單一療法的療效。本試驗中，病患在為期8週的基期服用穩定劑量的1或2種已上市抗癲癇藥物。針對服用2種抗癲癇藥物的病患，其中1種抗癲癇藥物的劑量必須≤建議最小維持劑量之50%。病患按3：1的比例接受隨機分配，至接受Lacosamide 400毫克/天(一天兩次，每次200毫克)或300毫克/天(一天兩次，每次150毫克)且其反應和歷史對照組進行比較。歷史對照組包含針對來自8項在設計上彼此類似的試驗對照組所做的集合分析，利用抗癲癇藥物的次治療劑量做為對照。若接受Lacosamide治療的病患中，達到退出條件的病患百分比雙邊95%信賴區間(CI)上限，維持低於取自歷史對照資料65.3%的95%預測下限，即視為相較於歷史對照組具備統計優越性。 退出條件是指下列一項或多項：(1)之後任何連續28天內每月平均癲癇發作頻率加倍(2)連續2天最高癲癇發作頻率加倍(3)全面強直陣攣發作(4)整體癲癇發作持續時間、頻率、種類或型態出現具臨床顯著意義的延長或惡化，經主持人認定需要終止試驗 (5)癲癇重積狀態或出現新的連續性/叢集性癲癇發作。 本試驗的族群和歷史對照的族群可進行比較 針對Lacosamide 400毫克/天組，至少符合1個退出條件的病患百分比預估值為30.0% (95% CI：24.6%, 35.5%)。 雙邊95% CI上限(35.5%)低於來自歷史對照組的65.3%臨界值，證明Lacosamide 400毫克/天優於歷史對照組。主要療效結果和敏感度分析結果相符。 針對Lacosamide 300毫克/天組，至少符合1個退出條件的病患百分比預估值為27.3% (95% CI：18.4%, 36.3%)。 雖然本試驗不具評估lacosamide 300毫克/天和歷史對照組的檢定力，但是雙邊95%CI上限(36.3%)仍低於來自歷史對照組的65.3%臨界值。 不管是臨床(CGIC)或是病患(PGIC)整體印象－變化之評估(Global Impression of Change)，2個Lacosamide治療組的絕大部份病患都通報了狀態改善(CGIC：400毫克/天和300毫克/天組分別75.4%和72.7%。PGIC：400 毫克/天和300毫克/天組分別74.3%和72.7%)。 局部癲癇病⼈的輔助治療 Lacosamide在局部癲癇發作中作為輔助療法的療效是透過三項在成年病⼈的多中⼼、隨機分配、雙盲、安慰劑對照為期12週的試驗來確立(試驗2、試驗3與試驗4)。納入的病⼈曾發⽣部分性癲癇發作伴隨或未伴隨次發性全⾝發作，且無法以1⾄3種併⽤AED獲得適當控制。於8週基準期間，病⼈必須每28天平均有≥ 4次部分性癲癇發作，且無癲癇發作期不得超過21天。在這3項試驗中，病⼈的平均癲癇病期為24年，基準期癲癇頻率中位數介於每28天10⾄17次。84%病⼈服⽤2⾄3種併⽤AED且同時併⽤或未併⽤迷⾛神經刺激。 試驗2比較Lacosamide 200、400與600毫克/天的劑量與安慰劑。試驗3比較Lacosamide 400與600 mg/天的劑量與安慰劑。試驗4比較Lacosamide 200與400 mg/天的劑量與安慰劑。在所有三項試驗中，於8週基準期建立隨機分配前基準期癲癇頻率，接著病⼈經過隨機分配並調整⾄隨機分配劑量(劑量調整期結束時若發⽣無法耐受的不良事件，可進⾏Lacosamide 100毫克/天或安慰劑的單⼀步驟反向劑量調整)。劑量調整期間，所有3項輔助療法試驗中以100毫克/天(50毫克每天兩次)開始進⾏治療，並每週增加100毫克/天⾄⽬標劑量。試驗2與試驗3的劑量調整期為6週，試驗4則為4週。所有三項試驗中，劑量調整期結束後為12週維持期，在此期間病⼈須維持Lacosamide的穩定劑量。相較於安慰劑，28天癲癇頻率下降(基準期⾄維持期)為所有三項輔助療法試驗的主要變數。於Lacosamide治療(圖1)劑量200毫克/天(試驗4)、400毫克/天(試驗2、3與4)以及600毫克/天(試驗2與3)觀察到統計顯著性效果。 Lacosamide次族群評估結果顯⽰癲癇控制在不同性別或種族無重要差異，儘管種族資料有限(約10%病⼈為非⽩種⼈)。 圖1-以劑量分組之基準期至維持期每28天癲癇頻率的百分比降低中位數\n圖2為⾃基準期⾄維持期間，部分癲癇發作頻率百分比下降幅度(反應率)的病⼈百分比(X軸)⾄少與Y軸代表的相當。Y軸正值代表⾃基準期改善(即癲癇頻率下降)，負值則代表⾃基準期惡化(即癲癇頻率增加)。因此，在這類圖⽰中，有效治療的曲線會移動⾄安慰劑曲線左側。Lacosamide組內達到任何癲癇頻率下降的病⼈比例均⾼於安慰劑組。舉例來說，40%隨機分配⾄Lacosamide (400毫克/天)病⼈其癲癇頻率下降達50%或以上，相較於23%隨機分配⾄安慰劑的病⼈。癲癇頻率增加>100%的病⼈於Y軸上顯⽰為≧ -100%。 圖2-試驗2、3及4中Lacosamide與安慰劑組已反應率分組的病人比例\n兒童族群 在4歲以上的兒童中，局部癲癇發作與青少年和成人的癲癇發作具有相似的臨床表現。在成人進行的療效試驗結果可以外插推測到4歲以下的兒童，只要確立劑量且已經證明其安全性。已確立按體重的劑量適應性，達到與在服用有效劑量的成人中所觀察到的血漿濃度相似的血漿濃度。 上述外插推測原理在一項雙盲、隨機分配、安慰劑對照試驗中得到證實。此項試驗包括8週的基準期，接著是6週的劑量調整期。接受1至≤ 3 AED穩定劑量治療的合格病人(其在篩選前的4週內仍然發生至 少2次部分性癲癇發作，而在進入基準期前8週內無癲癇發作期不超過21天)隨機接受安慰劑(n = 172)或Lacosamide (n = 171)。 在體重小於50公斤的受試者中，以2毫克/公斤/天的劑量開始給藥，或在體重50公斤以上的受試者中，以50或100毫克/天，分成2劑開始給藥。在劑量調整期間，對於體重小於50公斤的受試者以1或2毫克/公斤/天遞增調整Lacosamide劑量，或對於體重50公斤或以上的受試者，以每週50或100毫克/天遞增調整Lacosamide劑量，以達到目標維持劑量範圍8 - 12毫克/公斤/天(體重< 30公斤)、6 - 8毫克/公斤/天(體重30 - 50公斤)、300 - 400毫克/公斤(體重≥ 50公斤)。 受試者必須在劑量調整期的最後3天達到其體重類別的最小目 標劑量，才有資格進入10週的維持期。受試者在整個維持期間持續穩定的Lacosamide劑量，或者撤出進入盲性遞減期。 根據從基準期到維持期的每28天局部癲癇發作頻率，比較和安慰劑組可觀察到呈現下降，該結果具統計學顯著性(p = 0.0003)與臨床相關性。共變數分析所顯示相較於安慰劑減少的百分比為31.72% (95% CI：16.342，44.277)。 整體而言，從基準期到維持期間每28天的局部癲癇發作頻率至少減少50%，Lacosamide受試組的比例為52.9%，而安慰劑組為33.3%。 PedsQL評估的生活品質顯示，Lacosamide和安慰劑組的受試者在整個治療期間均具有相似且穩定的健康相關的生活品質。\n13\n包裝及儲存\n13.1\n包裝\n4-1000錠Alu-PVC / PVDC鋁箔盒裝。\n13.2\n效期\n請見外盒標示。\n13.3\n儲存條件\n儲存在30°C以下。\n13.4\n儲存注意事項\n應置於兒童無法取得之處。\n14\n病人使用須知\n15\n其他\n修訂日期：2025年3月",
+      "main_factories": [
+        {
+          "number": "1",
+          "name": "ZYDUS LIFESCIENCES LIMITED",
+          "address": "SURVEY NO. 417, 419, 420, SARKHEJ-BAVLA NATIONAL HIGHWAY NO. 8A, VILLAGE-MORAIYA, TALUKA-SANAND, DIST.-AHMEDABAD - 382 210, GUJARAT STATE, INDIA"
+        }
+      ],
+      "sub_factories": [],
+      "companies": [
+        {
+          "number": "1",
+          "name": "毅有生技醫藥股份有限公司",
+          "address": "新北市中和區中山路２段332巷37號13樓"
+        }
+      ]
+    }
+  ]
+}

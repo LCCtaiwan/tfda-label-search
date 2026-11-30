@@ -1,0 +1,365 @@
+{
+  "schema_version": 1,
+  "retrieved_at": "2026-11-30T20:20:45.931805+00:00",
+  "source": {
+    "provider": "衛生福利部食品藥物管理署",
+    "endpoint": "https://mcp.fda.gov.tw/Serv/Query.asmx/GetDrugDoc",
+    "query": {
+      "license": "",
+      "s_code": "",
+      "startdate": "2025/07/31",
+      "enddate": "2025/07/31"
+    }
+  },
+  "document_count": 1,
+  "invalid_xml_chars_removed": 0,
+  "documents": [
+    {
+      "id": "衛署藥製字第050118號:4",
+      "source_kind": "tfda_structured_insert",
+      "license_no": "衛署藥製字第050118號",
+      "matched_license_code": "",
+      "matched_nhi_code": "",
+      "drug_name_zh": "“瑞安”瑞婷微粒凝膠 0.5 毫克/公克",
+      "drug_name_en": "“Purzer”Renoin liposome gel 0.05%",
+      "drug_category": "醫師藥師藥劑生指示藥品",
+      "display_category": "",
+      "version": "4",
+      "approved_at": "2025-07-31",
+      "characteristics": {
+        "html": "<figure class=\"table\"><table><tbody><tr><td style=\"border:1.0pt solid windowtext;padding:0cm 5.4pt;vertical-align:top;width:486.8pt;\"><p><span style=\"font-family:標楷體;\"><strong>懷孕：</strong></span></p><ol><li style=\"text-align:justify;\"><span style=\"font-family:標楷體;\"><strong>可能懷孕婦女、孕婦使用前請洽醫師診治，因本藥於懷孕期間使用的安全性及有效性尚未確立。</strong></span></li><li style=\"text-align:justify;\"><span style=\"font-family:標楷體;\"><strong>育齡婦女使用期間應採行必要的避孕措施。</strong></span></li><li style=\"text-align:justify;\"><span style=\"font-family:標楷體;\"><strong>因依據動物研究顯示含</strong></span><strong>retinoids</strong><span style=\"font-family:標楷體;\"><strong>類口服劑型藥品用於懷孕婦女可能會導致胎兒具有先天性異常之風險，雖依目前臨床文獻資料，若依照仿單建議用法用量，外用劑型</strong></span><strong>retinoids</strong><span style=\"font-family:標楷體;\"><strong>類藥品，因經皮吸收量微小，並未有明確證據顯示對於胎兒健康有害，但仍應經過審慎評估後使用。</strong></span></li></ol></td></tr></tbody></table></figure>",
+        "text": "懷孕： 可能懷孕婦女、孕婦使用前請洽醫師診治，因本藥於懷孕期間使用的安全性及有效性尚未確立。 育齡婦女使用期間應採行必要的避孕措施。 因依據動物研究顯示含retinoids類口服劑型藥品用於懷孕婦女可能會導致胎兒具有先天性異常之風險，雖依目前臨床文獻資料，若依照仿單建議用法用量，外用劑型retinoids類藥品，因經皮吸收量微小，並未有明確證據顯示對於胎兒健康有害，但仍應經過審慎評估後使用。"
+      },
+      "warning": {
+        "html": "",
+        "text": ""
+      },
+      "sections": [
+        {
+          "id": "1",
+          "parent_id": null,
+          "level": 1,
+          "number": "1",
+          "title": "成分",
+          "title_html": "成分",
+          "path": [
+            "成分"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "1\n成分",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.1",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.1",
+          "title": "有效成分及含量",
+          "title_html": "有效成分及含量",
+          "path": [
+            "成分",
+            "有效成分及含量"
+          ],
+          "content_text": "每公克含：Tretinoin………….0.5毫克",
+          "content_html": "<p><span style=\"font-family:標楷體;\"><strong>每公克含：</strong></span><strong>Tretinoin………….0.5</strong><span style=\"font-family:標楷體;\"><strong>毫克</strong></span></p>",
+          "search_text": "1.1\n有效成分及含量\n每公克含：Tretinoin………….0.5毫克",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.2",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.2",
+          "title": "其他成分(賦形劑)",
+          "title_html": "其他成分(賦形劑)",
+          "path": [
+            "成分",
+            "其他成分(賦形劑)"
+          ],
+          "content_text": "Glycerin、Hydroxyethyl Acrylate/Sodium Acryloyldimethyl Taurate Copolymer (SEPINEO DERM)、Tocopherol Acetate、Purified Water",
+          "content_html": "<p style=\"text-align:justify;\">Glycerin<span style=\"font-family:標楷體;\">、</span>Hydroxyethyl Acrylate/Sodium Acryloyldimethyl Taurate Copolymer (SEPINEO DERM)<span style=\"font-family:標楷體;\">、</span>Tocopherol Acetate<span style=\"font-family:標楷體;\">、</span>Purified Water</p>",
+          "search_text": "1.2\n其他成分(賦形劑)\nGlycerin、Hydroxyethyl Acrylate/Sodium Acryloyldimethyl Taurate Copolymer (SEPINEO DERM)、Tocopherol Acetate、Purified Water",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "2",
+          "parent_id": null,
+          "level": 1,
+          "number": "2",
+          "title": "用途(適應症)",
+          "title_html": "用途(適應症)",
+          "path": [
+            "用途(適應症)"
+          ],
+          "content_text": "尋常性痤瘡",
+          "content_html": "<p><span style=\"font-family:標楷體;\">尋常性痤瘡</span></p>",
+          "search_text": "2\n用途(適應症)\n尋常性痤瘡",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3",
+          "parent_id": null,
+          "level": 1,
+          "number": "3",
+          "title": "使用上注意事項",
+          "title_html": "使用上注意事項",
+          "path": [
+            "使用上注意事項"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3\n使用上注意事項",
+          "images": [],
+          "style": {
+            "border": true,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.1",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.1",
+          "title": "有下列情形者，請勿使用",
+          "title_html": "有下列情形者，請勿使用",
+          "path": [
+            "使用上注意事項",
+            "有下列情形者，請勿使用"
+          ],
+          "content_text": "3.1.1 曾因本藥成分引起過敏的人 3.1.2 若有曬傷，請勿使用本藥，除非您的皮膚已經恢復。 3.1.3 若有濕疹或其他皮膚問題，請勿使用本藥。本藥會導致更嚴重的刺激反應。",
+          "content_html": "<p><span style=\"font-family:標楷體;\">3.1.1 曾因本藥成分引起過敏的人</span></p><p><span style=\"font-family:標楷體;\">3.1.2 若有曬傷，請勿使用本藥，除非您的皮膚已經恢復。</span></p><p><span style=\"font-family:標楷體;\">3.1.3 若有濕疹或其他皮膚問題，請勿使用本藥。本藥會導致更嚴重的刺激反應。</span></p>",
+          "search_text": "3.1\n有下列情形者，請勿使用\n3.1.1 曾因本藥成分引起過敏的人 3.1.2 若有曬傷，請勿使用本藥，除非您的皮膚已經恢復。 3.1.3 若有濕疹或其他皮膚問題，請勿使用本藥。本藥會導致更嚴重的刺激反應。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.2",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.2",
+          "title": "有下列情形者，使用前請洽醫師診治",
+          "title_html": "有下列情形者，使用前請洽醫師診治",
+          "path": [
+            "使用上注意事項",
+            "有下列情形者，使用前請洽醫師診治"
+          ],
+          "content_text": "3.2.1 有深部皮膚組織感染。 3.2.2 12歲以下。",
+          "content_html": "<p><span style=\"color:Black;font-family:標楷體;\">3.2.1 有深部皮膚組織感染。</span></p><p><span style=\"color:Black;font-family:標楷體;\">3.2.2 </span>12<span style=\"font-family:標楷體;\">歲以下。</span></p>",
+          "search_text": "3.2\n有下列情形者，使用前請洽醫師診治\n3.2.1 有深部皮膚組織感染。 3.2.2 12歲以下。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.3",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.3",
+          "title": "有下列情形者，使用前請先諮詢醫師藥師藥劑生",
+          "title_html": "有下列情形者，使用前請先諮詢醫師藥師藥劑生",
+          "path": [
+            "使用上注意事項",
+            "有下列情形者，使用前請先諮詢醫師藥師藥劑生"
+          ],
+          "content_text": "3.3.1 孕婦、可能懷孕婦女及哺乳婦。 3.3.2 正在使用其他外用痤瘡(青春痘、面皰)治療藥物或併用其他痤瘡輔助治療。",
+          "content_html": "<p><span style=\"font-family:標楷體;\">3.3.1 孕婦、可能懷孕婦女及哺乳婦。</span></p><p><span style=\"font-family:標楷體;\">3.3.2 正在使用其他外用痤瘡</span>(<span style=\"font-family:標楷體;\">青春痘、面皰</span>)<span style=\"font-family:標楷體;\">治療藥物或併用其他痤瘡輔助治療。</span></p>",
+          "search_text": "3.3\n有下列情形者，使用前請先諮詢醫師藥師藥劑生\n3.3.1 孕婦、可能懷孕婦女及哺乳婦。 3.3.2 正在使用其他外用痤瘡(青春痘、面皰)治療藥物或併用其他痤瘡輔助治療。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.4",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.4",
+          "title": "其他使用上注意事項",
+          "title_html": "其他使用上注意事項",
+          "path": [
+            "使用上注意事項",
+            "其他使用上注意事項"
+          ],
+          "content_text": "3.4.1 為防止兒童誤食請妥善保管。 3.4.2 避免陽光直射，因為會發生光敏感反應。 3.4.3 勿超過建議使用量或使用次數。 3.4.4 使用部位或其周圍髒污時，請洗乾淨後再用藥。 3.4.5 使用本藥前應徹底洗淨雙手。 3.4.6 本藥僅能使用於痤瘡(青春痘、面皰)部位，不得內服，或使用於眼睛內，亦不得用於眼睛四周或黏膜(如口腔、鼻腔、陰道、陰囊、外陰部等)。 3.4.7 請注意不要誤入眼睛。萬一誤入眼睛，請立刻以水或水溫沖洗，並立即前往眼科就醫。 3.4.8 本藥勿使用於有損傷的皮膚及大面積之體表(以使用者的兩手掌面積為參考)。 3.4.9 使用後請保持塗抹部位透氣，勿密封，以免增加副作用。 3.4.10 使用前請使用於1~2個小區域，測試是否會對本藥過敏，若無刺激感發生，再使用本藥。 3.4.11 初次塗抹可能會有些許溫熱或刺痛感，乾燥感和脫皮現象是正常的。 3.4.12 若有顯著的紅斑或刺激，請暫時停止給藥，並詢問醫師。 3.4.13 請不要和會產生乾燥作用的局部外用產品(如：酒精、收斂劑、肥皂或清潔劑、化粧品)一起使用。 3.4.14 洗臉次數不要太過頻繁，同時避免過度摩擦您的臉頰 3.4.15 治療初期，發炎的面皰或痤瘡會發生暫時性情況惡化，或產生新的面皰、丘疹、在此階段如果能夠忍受，應繼續施藥治療。",
+          "content_html": "<p><span style=\"font-family:標楷體;\">3.4.1 為防止兒童誤食請妥善保管。</span></p><p><span style=\"font-family:標楷體;\">3.4.2 避免陽光直射，因為會發生光敏感反應。</span></p><p><span style=\"font-family:標楷體;\">3.4.3 勿超過建議使用量或使用次數。</span></p><p><span style=\"font-family:標楷體;\">3.4.4 使用部位或其周圍髒污時，請洗乾淨後再用藥。</span></p><p><span style=\"font-family:標楷體;\">3.4.5 使用本藥前應徹底洗淨雙手。</span></p><p><span style=\"font-family:標楷體;\">3.4.6 本藥僅能使用於痤瘡</span>(<span style=\"font-family:標楷體;\">青春痘、面皰</span>)<span style=\"font-family:標楷體;\">部位，不得內服，或使用於眼睛內，亦不得用於眼睛四周或黏膜</span>(<span style=\"font-family:標楷體;\">如口腔、鼻腔、陰道、陰囊、外陰部等</span>)<span style=\"font-family:標楷體;\">。</span></p><p><span style=\"font-family:標楷體;\">3.4.7 請注意不要誤入眼睛。萬一誤入眼睛，請立刻以水或水溫沖洗，並立即前往眼科就醫。</span></p><p><span style=\"font-family:標楷體;\">3.4.8 本藥勿使用於有損傷的皮膚及大面積之體表</span>(<span style=\"font-family:標楷體;\">以使用者的兩手掌面積為參考</span>)<span style=\"font-family:標楷體;\">。</span></p><p><span style=\"font-family:標楷體;\">3.4.9 使用後請保持塗抹部位透氣，勿密封，以免增加副作用。</span></p><p><span style=\"font-family:標楷體;\">3.4.10 使用前請使用於</span>1~2<span style=\"font-family:標楷體;\">個小區域，測試是否會對本藥過敏，若無刺激感發生，再使用本藥。</span></p><p><span style=\"font-family:標楷體;\">3.4.11 初次塗抹可能會有些許溫熱或刺痛感，乾燥感和脫皮現象是正常的。</span></p><p><span style=\"font-family:標楷體;\">3.4.12 若有顯著的紅斑或刺激，請暫時停止給藥，並詢問醫師。</span></p><p><span style=\"font-family:標楷體;\">3.4.13 請不要和會產生乾燥作用的局部外用產品</span>(<span style=\"font-family:標楷體;\">如：酒精、收斂劑、肥皂或清潔劑、化粧品</span>)<span style=\"font-family:標楷體;\">一起使用。</span></p><p><span style=\"font-family:標楷體;\">3.4.14 洗臉次數不要太過頻繁，同時避免過度摩擦您的臉頰</span></p><p><span style=\"font-family:標楷體;\">3.4.15 治療初期，發炎的面皰或痤瘡會發生暫時性情況惡化，或產生新的面皰、丘疹、在此階段如果能夠忍受，應繼續施藥治療。</span></p>",
+          "search_text": "3.4\n其他使用上注意事項\n3.4.1 為防止兒童誤食請妥善保管。 3.4.2 避免陽光直射，因為會發生光敏感反應。 3.4.3 勿超過建議使用量或使用次數。 3.4.4 使用部位或其周圍髒污時，請洗乾淨後再用藥。 3.4.5 使用本藥前應徹底洗淨雙手。 3.4.6 本藥僅能使用於痤瘡(青春痘、面皰)部位，不得內服，或使用於眼睛內，亦不得用於眼睛四周或黏膜(如口腔、鼻腔、陰道、陰囊、外陰部等)。 3.4.7 請注意不要誤入眼睛。萬一誤入眼睛，請立刻以水或水溫沖洗，並立即前往眼科就醫。 3.4.8 本藥勿使用於有損傷的皮膚及大面積之體表(以使用者的兩手掌面積為參考)。 3.4.9 使用後請保持塗抹部位透氣，勿密封，以免增加副作用。 3.4.10 使用前請使用於1~2個小區域，測試是否會對本藥過敏，若無刺激感發生，再使用本藥。 3.4.11 初次塗抹可能會有些許溫熱或刺痛感，乾燥感和脫皮現象是正常的。 3.4.12 若有顯著的紅斑或刺激，請暫時停止給藥，並詢問醫師。 3.4.13 請不要和會產生乾燥作用的局部外用產品(如：酒精、收斂劑、肥皂或清潔劑、化粧品)一起使用。 3.4.14 洗臉次數不要太過頻繁，同時避免過度摩擦您的臉頰 3.4.15 治療初期，發炎的面皰或痤瘡會發生暫時性情況惡化，或產生新的面皰、丘疹、在此階段如果能夠忍受，應繼續施藥治療。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "4",
+          "parent_id": null,
+          "level": 1,
+          "number": "4",
+          "title": "用法用量",
+          "title_html": "用法用量",
+          "path": [
+            "用法用量"
+          ],
+          "content_text": "使用時機 一天一次，最好於夜間使用。 使用方式 使用前先將臉部洗淨，用棉花棒或手指沾少許本品，塗敷於患處，無需揉擦。",
+          "content_html": "<figure class=\"table\"><table><tbody><tr><td style=\"border:1.0pt solid windowtext;padding:0cm 5.4pt;vertical-align:top;width:99.0pt;\"><p style=\"margin-left:0cm;\"><span style=\"font-family:標楷體;\">使用時機</span></p></td><td style=\"border:1.0pt solid windowtext;padding:0cm 5.4pt;vertical-align:top;width:366.55pt;\"><p style=\"margin-left:0cm;\"><span style=\"font-family:標楷體;\">一天一次，最好於夜間使用。</span></p></td></tr><tr><td style=\"border:1.0pt solid windowtext;padding:0cm 5.4pt;vertical-align:top;width:99.0pt;\"><p style=\"margin-left:0cm;\"><span style=\"font-family:標楷體;\">使用方式</span></p></td><td style=\"border:1.0pt solid windowtext;padding:0cm 5.4pt;vertical-align:top;width:366.55pt;\"><p style=\"margin-left:0cm;\"><span style=\"font-family:標楷體;\">使用前先將臉部洗淨，用棉花棒或手指沾少許本品，塗敷於患處，無需揉擦。</span></p></td></tr></tbody></table></figure><p>&nbsp;</p>",
+          "search_text": "4\n用法用量\n使用時機 一天一次，最好於夜間使用。 使用方式 使用前先將臉部洗淨，用棉花棒或手指沾少許本品，塗敷於患處，無需揉擦。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5",
+          "parent_id": null,
+          "level": 1,
+          "number": "5",
+          "title": "警語",
+          "title_html": "警語",
+          "path": [
+            "警語"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "5\n警語",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": true
+          }
+        },
+        {
+          "id": "5.1",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.1",
+          "title": "服用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生",
+          "title_html": "服用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生",
+          "path": [
+            "警語",
+            "服用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生"
+          ],
+          "content_text": "服用/使用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生。 身體部位副作用 皮膚 紅腫、灼熱、螫刺、搔癢、乾燥、脫皮",
+          "content_html": "<p><span style=\"font-family:標楷體;\">服用</span>/<span style=\"font-family:標楷體;\">使用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生。</span></p><figure class=\"table\"><table><tbody><tr><td style=\"border:1.0pt solid windowtext;padding:0cm 5.4pt;vertical-align:top;width:77.75pt;\"><span style=\"font-family:標楷體;\">身體部位</span></td><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:none;border-right-style:solid;border-top-style:solid;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:359.45pt;\"><span style=\"font-family:標楷體;\">副作用</span></td></tr><tr><td style=\"border:1.0pt solid windowtext;padding:0cm 5.4pt;vertical-align:top;width:77.75pt;\"><p style=\"margin-left:0cm;\"><span style=\"font-family:標楷體;\">皮膚</span></p></td><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:none;border-right-style:solid;border-top-style:solid;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:359.45pt;\"><span style=\"font-family:標楷體;\">紅腫、灼熱、螫刺、搔癢、乾燥、脫皮</span></td></tr></tbody></table></figure>",
+          "search_text": "5.1\n服用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生\n服用/使用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生。 身體部位副作用 皮膚 紅腫、灼熱、螫刺、搔癢、乾燥、脫皮",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.2",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.2",
+          "title": "服用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治",
+          "title_html": "服用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治",
+          "path": [
+            "警語",
+            "服用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治"
+          ],
+          "content_text": "5.2.1 若有上述外之其他不適情況發生。 5.2.2 同一部位使用7天後，自覺狀況沒有改善或更惡化。 5.2.3 皮膚發生乾燥、脫皮、刺痛、燒灼感時，經降低使用次數或使用低濃度，刺激感未改善。",
+          "content_html": "<p><span style=\"font-family:標楷體;\">5.2.1 若有上述外之其他不適情況發生。</span></p><p><span style=\"font-family:標楷體;\">5.2.2 同一部位使用</span>7<span style=\"font-family:標楷體;\">天後，自覺狀況沒有改善或更惡化。</span></p><p><span style=\"font-family:標楷體;\">5.2.3 皮膚發生乾燥、脫皮、刺痛、燒灼感時，經降低使用次數或使用低濃度，刺激感未改善。</span></p>",
+          "search_text": "5.2\n服用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治\n5.2.1 若有上述外之其他不適情況發生。 5.2.2 同一部位使用7天後，自覺狀況沒有改善或更惡化。 5.2.3 皮膚發生乾燥、脫皮、刺痛、燒灼感時，經降低使用次數或使用低濃度，刺激感未改善。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6",
+          "parent_id": null,
+          "level": 1,
+          "number": "6",
+          "title": "包裝",
+          "title_html": "包裝",
+          "path": [
+            "包裝"
+          ],
+          "content_text": "1000 公克以下鋁軟管裝、鋁塑管裝",
+          "content_html": "<p>1000 <span style=\"font-family:標楷體;\">公克以下鋁軟管裝、鋁塑管裝</span></p>",
+          "search_text": "6\n包裝\n1000 公克以下鋁軟管裝、鋁塑管裝",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "7",
+          "parent_id": null,
+          "level": 1,
+          "number": "7",
+          "title": "儲存方式",
+          "title_html": "儲存方式",
+          "path": [
+            "儲存方式"
+          ],
+          "content_text": "請存放於 25℃以下陰涼處所。",
+          "content_html": "<p><span style=\"font-family:標楷體;\">請存放於</span> 25℃<span style=\"font-family:標楷體;\">以下陰涼處所。</span></p>",
+          "search_text": "7\n儲存方式\n請存放於 25℃以下陰涼處所。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        }
+      ],
+      "full_text": "懷孕： 可能懷孕婦女、孕婦使用前請洽醫師診治，因本藥於懷孕期間使用的安全性及有效性尚未確立。 育齡婦女使用期間應採行必要的避孕措施。 因依據動物研究顯示含retinoids類口服劑型藥品用於懷孕婦女可能會導致胎兒具有先天性異常之風險，雖依目前臨床文獻資料，若依照仿單建議用法用量，外用劑型retinoids類藥品，因經皮吸收量微小，並未有明確證據顯示對於胎兒健康有害，但仍應經過審慎評估後使用。\n1\n成分\n1.1\n有效成分及含量\n每公克含：Tretinoin………….0.5毫克\n1.2\n其他成分(賦形劑)\nGlycerin、Hydroxyethyl Acrylate/Sodium Acryloyldimethyl Taurate Copolymer (SEPINEO DERM)、Tocopherol Acetate、Purified Water\n2\n用途(適應症)\n尋常性痤瘡\n3\n使用上注意事項\n3.1\n有下列情形者，請勿使用\n3.1.1 曾因本藥成分引起過敏的人 3.1.2 若有曬傷，請勿使用本藥，除非您的皮膚已經恢復。 3.1.3 若有濕疹或其他皮膚問題，請勿使用本藥。本藥會導致更嚴重的刺激反應。\n3.2\n有下列情形者，使用前請洽醫師診治\n3.2.1 有深部皮膚組織感染。 3.2.2 12歲以下。\n3.3\n有下列情形者，使用前請先諮詢醫師藥師藥劑生\n3.3.1 孕婦、可能懷孕婦女及哺乳婦。 3.3.2 正在使用其他外用痤瘡(青春痘、面皰)治療藥物或併用其他痤瘡輔助治療。\n3.4\n其他使用上注意事項\n3.4.1 為防止兒童誤食請妥善保管。 3.4.2 避免陽光直射，因為會發生光敏感反應。 3.4.3 勿超過建議使用量或使用次數。 3.4.4 使用部位或其周圍髒污時，請洗乾淨後再用藥。 3.4.5 使用本藥前應徹底洗淨雙手。 3.4.6 本藥僅能使用於痤瘡(青春痘、面皰)部位，不得內服，或使用於眼睛內，亦不得用於眼睛四周或黏膜(如口腔、鼻腔、陰道、陰囊、外陰部等)。 3.4.7 請注意不要誤入眼睛。萬一誤入眼睛，請立刻以水或水溫沖洗，並立即前往眼科就醫。 3.4.8 本藥勿使用於有損傷的皮膚及大面積之體表(以使用者的兩手掌面積為參考)。 3.4.9 使用後請保持塗抹部位透氣，勿密封，以免增加副作用。 3.4.10 使用前請使用於1~2個小區域，測試是否會對本藥過敏，若無刺激感發生，再使用本藥。 3.4.11 初次塗抹可能會有些許溫熱或刺痛感，乾燥感和脫皮現象是正常的。 3.4.12 若有顯著的紅斑或刺激，請暫時停止給藥，並詢問醫師。 3.4.13 請不要和會產生乾燥作用的局部外用產品(如：酒精、收斂劑、肥皂或清潔劑、化粧品)一起使用。 3.4.14 洗臉次數不要太過頻繁，同時避免過度摩擦您的臉頰 3.4.15 治療初期，發炎的面皰或痤瘡會發生暫時性情況惡化，或產生新的面皰、丘疹、在此階段如果能夠忍受，應繼續施藥治療。\n4\n用法用量\n使用時機 一天一次，最好於夜間使用。 使用方式 使用前先將臉部洗淨，用棉花棒或手指沾少許本品，塗敷於患處，無需揉擦。\n5\n警語\n5.1\n服用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生\n服用/使用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生。 身體部位副作用 皮膚 紅腫、灼熱、螫刺、搔癢、乾燥、脫皮\n5.2\n服用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治\n5.2.1 若有上述外之其他不適情況發生。 5.2.2 同一部位使用7天後，自覺狀況沒有改善或更惡化。 5.2.3 皮膚發生乾燥、脫皮、刺痛、燒灼感時，經降低使用次數或使用低濃度，刺激感未改善。\n6\n包裝\n1000 公克以下鋁軟管裝、鋁塑管裝\n7\n儲存方式\n請存放於 25℃以下陰涼處所。",
+      "main_factories": [
+        {
+          "number": "1",
+          "name": "健康化學製藥股份有限公司",
+          "address": "台中市大甲區幼獅工業區幼四路１２號"
+        }
+      ],
+      "sub_factories": [],
+      "companies": [
+        {
+          "number": "1",
+          "name": "瑞安大藥廠股份有限公司",
+          "address": "臺北市內湖區內湖路1段392號11樓之1"
+        }
+      ]
+    }
+  ]
+}

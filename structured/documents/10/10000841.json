@@ -1,23 +1,24 @@
 {
   "schema_version": 1,
-  "retrieved_at": "2026-11-25T18:59:52.433741+00:00",
+  "retrieved_at": "2026-11-30T19:54:32.055421+00:00",
   "source": {
     "provider": "衛生福利部食品藥物管理署",
     "endpoint": "https://mcp.fda.gov.tw/Serv/Query.asmx/GetDrugDoc",
     "query": {
-      "license": "10000841",
+      "license": "",
       "s_code": "",
-      "startdate": "",
-      "enddate": ""
+      "startdate": "2025/01/21",
+      "enddate": "2025/01/21"
     }
   },
   "document_count": 1,
+  "invalid_xml_chars_removed": 0,
   "documents": [
     {
       "id": "衛署菌疫輸字第000841號:2",
       "source_kind": "tfda_structured_insert",
       "license_no": "衛署菌疫輸字第000841號",
-      "matched_license_code": "10000841",
+      "matched_license_code": "",
       "matched_nhi_code": "",
       "drug_name_zh": "“國血製劑益康”人類免疫球蛋白靜脈注射劑",
       "drug_name_en": "\"TBSF\" Human Immunoglobulin for Intravenous Use",

@@ -1,0 +1,370 @@
+{
+  "schema_version": 1,
+  "retrieved_at": "2026-11-30T19:21:56.277281+00:00",
+  "source": {
+    "provider": "衛生福利部食品藥物管理署",
+    "endpoint": "https://mcp.fda.gov.tw/Serv/Query.asmx/GetDrugDoc",
+    "query": {
+      "license": "",
+      "s_code": "",
+      "startdate": "2024/05/23",
+      "enddate": "2024/05/23"
+    }
+  },
+  "document_count": 1,
+  "invalid_xml_chars_removed": 0,
+  "documents": [
+    {
+      "id": "衛署藥製字第048766號:2",
+      "source_kind": "tfda_structured_insert",
+      "license_no": "衛署藥製字第048766號",
+      "matched_license_code": "",
+      "matched_nhi_code": "",
+      "drug_name_zh": "治痛好膠囊",
+      "drug_name_en": "Ethoxy Capsules",
+      "drug_category": "醫師藥師藥劑生指示藥品",
+      "display_category": "",
+      "version": "2",
+      "approved_at": "2024-05-23",
+      "characteristics": {
+        "html": "",
+        "text": ""
+      },
+      "warning": {
+        "html": "",
+        "text": ""
+      },
+      "sections": [
+        {
+          "id": "1",
+          "parent_id": null,
+          "level": 1,
+          "number": "1",
+          "title": "成分",
+          "title_html": "成分",
+          "path": [
+            "成分"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "1\n成分",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.1",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.1",
+          "title": "有效成分及含量",
+          "title_html": "有效成分及含量",
+          "path": [
+            "成分",
+            "有效成分及含量"
+          ],
+          "content_text": "每膠囊中含有： Acetaminophen-------------200.0mg Ethoxybenzamide----------190.0mg Caffeine anhydrous----------75.0mg Thiamine Hydrochloride------7.0mg",
+          "content_html": "<p><strong>每膠囊中含有：&nbsp;</strong></p><p><strong>Acetaminophen-------------200.0mg</strong></p><p><strong>Ethoxybenzamide----------190.0mg</strong></p><p><strong>Caffeine anhydrous----------75.0mg</strong></p><p><strong>Thiamine Hydrochloride------7.0mg</strong></p>",
+          "search_text": "1.1\n有效成分及含量\n每膠囊中含有： Acetaminophen-------------200.0mg Ethoxybenzamide----------190.0mg Caffeine anhydrous----------75.0mg Thiamine Hydrochloride------7.0mg",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.2",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.2",
+          "title": "其他成分(賦形劑)",
+          "title_html": "其他成分(賦形劑)",
+          "path": [
+            "成分",
+            "其他成分(賦形劑)"
+          ],
+          "content_text": "Magnesium Stearate, Caramel, Purified Water. 膠囊：Gelatin, Sodium Lauryl Sulfate, Tartrazine, Brilliant Blue FCF, New Coccin, Titanium Dioxide, Purified Water.",
+          "content_html": "<p>Magnesium Stearate, Caramel, Purified Water.</p><p>膠囊：Gelatin, Sodium Lauryl Sulfate, Tartrazine, Brilliant Blue FCF, New Coccin, Titanium Dioxide, Purified Water.</p>",
+          "search_text": "1.2\n其他成分(賦形劑)\nMagnesium Stearate, Caramel, Purified Water. 膠囊：Gelatin, Sodium Lauryl Sulfate, Tartrazine, Brilliant Blue FCF, New Coccin, Titanium Dioxide, Purified Water.",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "2",
+          "parent_id": null,
+          "level": 1,
+          "number": "2",
+          "title": "用途(適應症)",
+          "title_html": "用途(適應症)",
+          "path": [
+            "用途(適應症)"
+          ],
+          "content_text": "退燒、止痛(緩解頭痛、牙痛、咽喉痛、關節痛、神經痛、肌肉酸痛、月經痛)。",
+          "content_html": "<p style=\"margin-left:1.9pt;\">退燒、止痛(緩解頭痛、牙痛、咽喉痛、關節痛、神經痛、肌肉酸痛、月經痛)。</p>",
+          "search_text": "2\n用途(適應症)\n退燒、止痛(緩解頭痛、牙痛、咽喉痛、關節痛、神經痛、肌肉酸痛、月經痛)。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3",
+          "parent_id": null,
+          "level": 1,
+          "number": "3",
+          "title": "使用上注意事項",
+          "title_html": "使用上注意事項",
+          "path": [
+            "使用上注意事項"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3\n使用上注意事項",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": true,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.1",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.1",
+          "title": "有下列情形者，請勿使用",
+          "title_html": "有下列情形者，請勿使用",
+          "path": [
+            "使用上注意事項",
+            "有下列情形者，請勿使用"
+          ],
+          "content_text": "1.對本藥成分過敏的人不得使用。 2.本藥不得使用於12歲以下兒童，亦不得使用於成人之水痘或流行性感冒症狀之解除。因其可能與一種罕見而嚴重之疾病—雷氏症候群(Reye’s Syndrome)有相關性。 3.曾有消化性潰瘍或使用抗凝血劑之患者，不得服用本藥。 4.蠶豆症(6-磷酸葡萄糖脫氫酶缺乏症，Glucose-6-Phosphate Dehydrogenase Deficiency)患者，不得服用本藥。",
+          "content_html": "<p><span style=\"color:red;\">1.對本藥成分過敏的人不得使用。</span></p><p><span style=\"color:red;\">2.本藥不得使用於12歲以下兒童，亦不得使用於成人之水痘或流行性感冒症狀之解除。因其可能與一種罕見而嚴重之疾病—雷氏症候群(Reye’s Syndrome)有相關性。</span></p><p><span style=\"color:red;\">3.曾有消化性潰瘍或使用抗凝血劑之患者，不得服用本藥。</span></p><p><span style=\"color:red;\">4.蠶豆症(6-磷酸葡萄糖脫氫酶缺乏症，Glucose-6-Phosphate Dehydrogenase Deficiency)患者，不得服用本藥。</span></p>",
+          "search_text": "3.1\n有下列情形者，請勿使用\n1.對本藥成分過敏的人不得使用。 2.本藥不得使用於12歲以下兒童，亦不得使用於成人之水痘或流行性感冒症狀之解除。因其可能與一種罕見而嚴重之疾病—雷氏症候群(Reye’s Syndrome)有相關性。 3.曾有消化性潰瘍或使用抗凝血劑之患者，不得服用本藥。 4.蠶豆症(6-磷酸葡萄糖脫氫酶缺乏症，Glucose-6-Phosphate Dehydrogenase Deficiency)患者，不得服用本藥。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.2",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.2",
+          "title": "有下列情形者，使用前請洽醫師診治",
+          "title_html": "有下列情形者，使用前請洽醫師診治",
+          "path": [
+            "使用上注意事項",
+            "有下列情形者，使用前請洽醫師診治"
+          ],
+          "content_text": "1. 懷孕20 週以上之孕婦。（請參見【警語】）",
+          "content_html": "<p><span style=\"color:red;\">1.&nbsp;懷孕20&nbsp;週以上之孕婦。（請參見【警語】）</span></p>",
+          "search_text": "3.2\n有下列情形者，使用前請洽醫師診治\n1. 懷孕20 週以上之孕婦。（請參見【警語】）",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.3",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.3",
+          "title": "有下列情形者，使用前請先諮詢醫師藥師藥劑生",
+          "title_html": "有下列情形者，使用前請先諮詢醫師藥師藥劑生",
+          "path": [
+            "使用上注意事項",
+            "有下列情形者，使用前請先諮詢醫師藥師藥劑生"
+          ],
+          "content_text": "1. 懷孕未滿20 週之孕婦及可能懷孕婦女。 （請參見【警語】） 2.孕婦及授乳婦不建議自行使用。 3.服用本藥時不得併服其他藥品。",
+          "content_html": "<p><span style=\"color:red;\">1.&nbsp;懷孕未滿20&nbsp;週之孕婦及可能懷孕婦女。&nbsp;（請參見【警語】）</span></p><p style=\"text-align:justify;\"><span style=\"color:red;\">2.孕婦及授乳婦不建議自行使用。</span></p><p style=\"text-align:justify;\"><span style=\"color:red;\">3.服用本藥時不得併服其他藥品。</span></p>",
+          "search_text": "3.3\n有下列情形者，使用前請先諮詢醫師藥師藥劑生\n1. 懷孕未滿20 週之孕婦及可能懷孕婦女。 （請參見【警語】） 2.孕婦及授乳婦不建議自行使用。 3.服用本藥時不得併服其他藥品。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.4",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.4",
+          "title": "其他使用上注意事項",
+          "title_html": "其他使用上注意事項",
+          "path": [
+            "使用上注意事項",
+            "其他使用上注意事項"
+          ],
+          "content_text": "1.為防止兒童誤食請妥善保管。 2.避免陽光直射，宜保存於陰涼之處。(25℃以下) 3.服用本類製劑三天後，發燒、疼痛症狀未見改善，應停藥就醫。 4.成人不得連續服用本類製劑超過7天，小孩不得超過3天，視情形需要，繼續服用本類製劑前，請洽醫師。 5.酒精警語:若每日喝三杯或更多酒精性飲料，請詢問醫師是否能服用本藥，Ethoxybenzamide可能造成胃出血。 6.本藥含咖啡因類成分，應限制再服用含咖啡因藥品、飲料(如：茶、咖啡、可樂等)，過多的咖啡因會引起神經緊張，興奮與失眠，且常會引起心搏過速。 7.肝毒性： (1)使用acetaminophen(paracetamol)曾有發生急性肝衰竭的案例，並可能導致肝臟移植及死亡。大部份發生肝臟損害之病例係因使用超過每日4000毫克的acetaminophen所致，且多涉及使用超過一種以上含 acetaminophen成分之藥品。 (2)有潛在肝臟疾病的病人，以及於使用acetaminophen期間喝酒者，其他有較高發生急性肝衰竭的風險。病人應注意藥品的標示中是否含有acetaminophen或paracetamol成分，不可同時使用超過一種以上含有acetaminophen成分之藥品。如果一天誤服超過4000毫克的acetaminophen，即使並未感覺不適，也應立即就醫。 8.Acetaminophen酒精警語：若每日喝三杯或更多酒精性飲料，請詢問醫師是否能服用本藥，因為acetaminophen可能造成肝損害。慢性重度酒精濫用者亦可能會因過度使用acetaminophen 而增加肝毒性危險。 9.Acetaminophen過量最嚴重之不良反應為致命性之肝臟壞死。亦可能發生腎小管壞死，低血糖昏迷以及凝血異常之不良反應。用藥過量之肝毒性早期症狀，可能包括：噁心，嘔吐，出汗和全身不適。肝毒性的臨床證據可能要等到攝入後48~72小時才明顯可見。",
+          "content_html": "<p><span style=\"color:red;\">1.為防止兒童誤食請妥善保管。</span></p><p><span style=\"color:red;\">2.避免陽光直射，宜保存於陰涼之處。(25℃以下)</span></p><p><span style=\"color:red;\">3.服用本類製劑三天後，發燒、疼痛症狀未見改善，應停藥就醫。</span></p><p><span style=\"color:red;\">4.成人不得連續服用本類製劑超過7天，小孩不得超過3天，視情形需要，繼續服用本類製劑前，請洽醫師。</span></p><p><span style=\"color:red;\">5.酒精警語:若每日喝三杯或更多酒精性飲料，請詢問醫師是否能服用本藥，Ethoxybenzamide可能造成胃出血。</span></p><p><span style=\"color:red;\">6.本藥含咖啡因類成分，應限制再服用含咖啡因藥品、飲料(如：茶、咖啡、可樂等)，過多的咖啡因會引起神經緊張，興奮與失眠，且常會引起心搏過速。</span></p><p style=\"margin-left:.95pt;\"><span style=\"color:red;\">7.肝毒性：</span></p><p><span style=\"color:red;\">(1)使用acetaminophen(paracetamol)曾有發生急性肝衰竭的案例，並可能導致肝臟移植及死亡。大部份發生肝臟損害之病例係因使用超過每日4000毫克的acetaminophen所致，且多涉及使用超過一種以上含 acetaminophen成分之藥品。</span></p><p><span style=\"color:red;\">(2)有潛在肝臟疾病的病人，以及於使用acetaminophen期間喝酒者，其他有較高發生急性肝衰竭的風險。病人應注意藥品的標示中是否含有acetaminophen或paracetamol成分，不可同時使用超過一種以上含有acetaminophen成分之藥品。如果一天誤服超過4000毫克的acetaminophen，即使並未感覺不適，也應立即就醫。</span></p><p><span style=\"color:red;\">8.Acetaminophen酒精警語：若每日喝三杯或更多酒精性飲料，請詢問醫師是否能服用本藥，因為acetaminophen可能造成肝損害。慢性重度酒精濫用者亦可能會因過度使用acetaminophen&nbsp; 而增加肝毒性危險。</span></p><p><span style=\"color:red;\">9.Acetaminophen過量最嚴重之不良反應為致命性之肝臟壞死。亦可能發生腎小管壞死，低血糖昏迷以及凝血異常之不良反應。用藥過量之肝毒性早期症狀，可能包括：噁心，嘔吐，出汗和全身不適。肝毒性的臨床證據可能要等到攝入後48~72小時才明顯可見。</span></p>",
+          "search_text": "3.4\n其他使用上注意事項\n1.為防止兒童誤食請妥善保管。 2.避免陽光直射，宜保存於陰涼之處。(25℃以下) 3.服用本類製劑三天後，發燒、疼痛症狀未見改善，應停藥就醫。 4.成人不得連續服用本類製劑超過7天，小孩不得超過3天，視情形需要，繼續服用本類製劑前，請洽醫師。 5.酒精警語:若每日喝三杯或更多酒精性飲料，請詢問醫師是否能服用本藥，Ethoxybenzamide可能造成胃出血。 6.本藥含咖啡因類成分，應限制再服用含咖啡因藥品、飲料(如：茶、咖啡、可樂等)，過多的咖啡因會引起神經緊張，興奮與失眠，且常會引起心搏過速。 7.肝毒性： (1)使用acetaminophen(paracetamol)曾有發生急性肝衰竭的案例，並可能導致肝臟移植及死亡。大部份發生肝臟損害之病例係因使用超過每日4000毫克的acetaminophen所致，且多涉及使用超過一種以上含 acetaminophen成分之藥品。 (2)有潛在肝臟疾病的病人，以及於使用acetaminophen期間喝酒者，其他有較高發生急性肝衰竭的風險。病人應注意藥品的標示中是否含有acetaminophen或paracetamol成分，不可同時使用超過一種以上含有acetaminophen成分之藥品。如果一天誤服超過4000毫克的acetaminophen，即使並未感覺不適，也應立即就醫。 8.Acetaminophen酒精警語：若每日喝三杯或更多酒精性飲料，請詢問醫師是否能服用本藥，因為acetaminophen可能造成肝損害。慢性重度酒精濫用者亦可能會因過度使用acetaminophen 而增加肝毒性危險。 9.Acetaminophen過量最嚴重之不良反應為致命性之肝臟壞死。亦可能發生腎小管壞死，低血糖昏迷以及凝血異常之不良反應。用藥過量之肝毒性早期症狀，可能包括：噁心，嘔吐，出汗和全身不適。肝毒性的臨床證據可能要等到攝入後48~72小時才明顯可見。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "4",
+          "parent_id": null,
+          "level": 1,
+          "number": "4",
+          "title": "用法用量",
+          "title_html": "用法用量",
+          "path": [
+            "用法用量"
+          ],
+          "content_text": "發燒或需要時服用，若症狀持續，則每4~6小時，可重複服用。成人及12歲以上1次1粒。每24小時內不可超過4次。",
+          "content_html": "<p>發燒或需要時服用，若症狀持續，則每4~6小時，可重複服用。成人及12歲以上1次1粒。每24小時內不可超過4次。</p>",
+          "search_text": "4\n用法用量\n發燒或需要時服用，若症狀持續，則每4~6小時，可重複服用。成人及12歲以上1次1粒。每24小時內不可超過4次。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5",
+          "parent_id": null,
+          "level": 1,
+          "number": "5",
+          "title": "警語",
+          "title_html": "警語",
+          "path": [
+            "警語"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "5\n警語",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": true,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.1",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.1",
+          "title": "服用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生",
+          "title_html": "服用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生",
+          "path": [
+            "警語",
+            "服用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生"
+          ],
+          "content_text": "1.可能引起胃腸不適、胃腸出血、皮膚出疹、出血傾向、氣喘、耳鳴等不適症狀。 2.服用過量acetaminophen會在服藥24小時內看到初期症狀，可能 包括：胃腸道不適、厭食、噁心、嘔吐、不適、蒼白及出汗。 3.本品單次或多次過量使用有潛在的藥物成癮或濫用之可能，情況 允許下，建議諮詢適當的專家。",
+          "content_html": "<p><span style=\"color:red;\">1.可能引起胃腸不適、胃腸出血、皮膚出疹、出血傾向、氣喘、耳鳴等不適症狀。</span></p><p><span style=\"color:red;\">2.服用過量acetaminophen會在服藥24小時內看到初期症狀，可能&nbsp; 包括：胃腸道不適、厭食、噁心、嘔吐、不適、蒼白及出汗。</span></p><p><span style=\"color:red;\">3.本品單次或多次過量使用有潛在的藥物成癮或濫用之可能，情況&nbsp;允許下，建議諮詢適當的專家。</span></p>",
+          "search_text": "5.1\n服用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生\n1.可能引起胃腸不適、胃腸出血、皮膚出疹、出血傾向、氣喘、耳鳴等不適症狀。 2.服用過量acetaminophen會在服藥24小時內看到初期症狀，可能 包括：胃腸道不適、厭食、噁心、嘔吐、不適、蒼白及出汗。 3.本品單次或多次過量使用有潛在的藥物成癮或濫用之可能，情況 允許下，建議諮詢適當的專家。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.2",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.2",
+          "title": "服用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治",
+          "title_html": "服用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治",
+          "path": [
+            "警語",
+            "服用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治"
+          ],
+          "content_text": "1.勿超過建議劑量，若有不適情況產生，應立即停藥就醫。 2.狀況沒有改善或更惡化。 3.服用後，若有發疹、發紅、噁心、嘔吐、食欲不振、頭暈、耳鳴、喉嚨疼痛、心跳加速、排尿困難、視覺模糊等症狀時，應停藥立即就醫。 4.上市後曾有發生與使用acetaminophen相關之過敏及過敏性反應的報告。臨床表徵包括臉、口及喉嚨腫脹、呼吸窘迫、蕁麻疹、皮疹、搔癢及嘔吐。偶有發生危及生命並須緊急送醫治療良之過敏反應的案例。如果發生這些症狀，應立即停藥並就醫治療。 5.使用acetaminophen的病人中，曾有少數發生嚴重且可能致命之皮膚反應的報告，如急性全身發疹性膿皰病(Acute Generalized Exanthematous Pustulosis , AGEP)、史蒂文生氏－強生症候群(Stevens- Johnson Syndrome, SJS)和毒性表皮壞死溶解症(Toxic Epidermal Necrolysis,TEN)。出現皮疹或其他過敏症狀時，應停止使用本藥。 6.非類固醇抗發炎藥(NSAIDs)可能會影響懷孕和/或胚胎/胎兒發育。 用於懷孕30 週以上之孕婦可能導致胎兒心臟導管過早閉合和肺動脈高壓；用於懷孕20 週以上之孕婦可能導致胎兒腎臟功能不全、羊水過少，甚至新生兒腎臟損傷；在懷孕早期使用則可能提高流產、心臟畸形之風險，故請遵循以下建議： ●懷孕30 週以上之孕婦，應避免使用。 ●懷孕20 至30 週之孕婦，用藥前須經醫師確認有使用必要，並以最低有效劑量及最短期間治療；若治療時間超過48 小時，可能需要以超音波監測羊水狀態。 ●懷孕未滿20 週之孕婦及可能懷孕婦女，使用前請先諮詢醫師藥師藥劑生。",
+          "content_html": "<p><span style=\"color:red;\">1.勿超過建議劑量，若有不適情況產生，應立即停藥就醫。</span></p><p><span style=\"color:red;\">2.狀況沒有改善或更惡化。</span></p><p><span style=\"color:red;\">3.服用後，若有發疹、發紅、噁心、嘔吐、食欲不振、頭暈、耳鳴、喉嚨疼痛、心跳加速、排尿困難、視覺模糊等症狀時，應停藥立即就醫。</span></p><p><span style=\"color:red;\">4.上市後曾有發生與使用acetaminophen相關之過敏及過敏性反應的報告。臨床表徵包括臉、口及喉嚨腫脹、呼吸窘迫、蕁麻疹、皮疹、搔癢及嘔吐。偶有發生危及生命並須緊急送醫治療良之過敏反應的案例。如果發生這些症狀，應立即停藥並就醫治療。</span></p><p><span style=\"color:red;\">5.使用acetaminophen的病人中，曾有少數發生嚴重且可能致命之皮膚反應的報告，如急性全身發疹性膿皰病(Acute Generalized &nbsp;Exanthematous</span></p><p><span style=\"color:red;\">Pustulosis , AGEP)、史蒂文生氏－強生症候群(Stevens- Johnson Syndrome, SJS)和毒性表皮壞死溶解症(Toxic Epidermal Necrolysis,TEN)。出現皮疹或其他過敏症狀時，應停止使用本藥。</span></p><p><span style=\"color:red;\">6.非類固醇抗發炎藥(NSAIDs)可能會影響懷孕和/或胚胎/胎兒發育。</span></p><p><span style=\"color:red;\">用於懷孕30&nbsp;週以上之孕婦可能導致胎兒心臟導管過早閉合和肺動脈高壓；用於懷孕20&nbsp;週以上之孕婦可能導致胎兒腎臟功能不全、羊水過少，甚至新生兒腎臟損傷；在懷孕早期使用則可能提高流產、心臟畸形之風險，故請遵循以下建議：</span></p><p><span style=\"color:red;\">●懷孕30&nbsp;週以上之孕婦，應避免使用。</span></p><p><span style=\"color:red;\">●懷孕20&nbsp;至30&nbsp;週之孕婦，用藥前須經醫師確認有使用必要，並以最低有效劑量及最短期間治療；若治療時間超過48&nbsp;小時，可能需要以超音波監測羊水狀態。</span></p><p style=\"margin-left:0cm;\"><span style=\"color:red;\">●懷孕未滿20&nbsp;週之孕婦及可能懷孕婦女，使用前請先諮詢醫師藥師藥劑生。</span></p>",
+          "search_text": "5.2\n服用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治\n1.勿超過建議劑量，若有不適情況產生，應立即停藥就醫。 2.狀況沒有改善或更惡化。 3.服用後，若有發疹、發紅、噁心、嘔吐、食欲不振、頭暈、耳鳴、喉嚨疼痛、心跳加速、排尿困難、視覺模糊等症狀時，應停藥立即就醫。 4.上市後曾有發生與使用acetaminophen相關之過敏及過敏性反應的報告。臨床表徵包括臉、口及喉嚨腫脹、呼吸窘迫、蕁麻疹、皮疹、搔癢及嘔吐。偶有發生危及生命並須緊急送醫治療良之過敏反應的案例。如果發生這些症狀，應立即停藥並就醫治療。 5.使用acetaminophen的病人中，曾有少數發生嚴重且可能致命之皮膚反應的報告，如急性全身發疹性膿皰病(Acute Generalized Exanthematous Pustulosis , AGEP)、史蒂文生氏－強生症候群(Stevens- Johnson Syndrome, SJS)和毒性表皮壞死溶解症(Toxic Epidermal Necrolysis,TEN)。出現皮疹或其他過敏症狀時，應停止使用本藥。 6.非類固醇抗發炎藥(NSAIDs)可能會影響懷孕和/或胚胎/胎兒發育。 用於懷孕30 週以上之孕婦可能導致胎兒心臟導管過早閉合和肺動脈高壓；用於懷孕20 週以上之孕婦可能導致胎兒腎臟功能不全、羊水過少，甚至新生兒腎臟損傷；在懷孕早期使用則可能提高流產、心臟畸形之風險，故請遵循以下建議： ●懷孕30 週以上之孕婦，應避免使用。 ●懷孕20 至30 週之孕婦，用藥前須經醫師確認有使用必要，並以最低有效劑量及最短期間治療；若治療時間超過48 小時，可能需要以超音波監測羊水狀態。 ●懷孕未滿20 週之孕婦及可能懷孕婦女，使用前請先諮詢醫師藥師藥劑生。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6",
+          "parent_id": null,
+          "level": 1,
+          "number": "6",
+          "title": "包裝",
+          "title_html": "包裝",
+          "path": [
+            "包裝"
+          ],
+          "content_text": "2-1000粒以下塑膠瓶裝、鋁箔盒裝。",
+          "content_html": "<p>2-1000粒以下塑膠瓶裝、鋁箔盒裝。</p>",
+          "search_text": "6\n包裝\n2-1000粒以下塑膠瓶裝、鋁箔盒裝。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "7",
+          "parent_id": null,
+          "level": 1,
+          "number": "7",
+          "title": "儲存方式",
+          "title_html": "儲存方式",
+          "path": [
+            "儲存方式"
+          ],
+          "content_text": "目前尚無資訊。",
+          "content_html": "<p>目前尚無資訊。</p>",
+          "search_text": "7\n儲存方式\n目前尚無資訊。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        }
+      ],
+      "full_text": "1\n成分\n1.1\n有效成分及含量\n每膠囊中含有： Acetaminophen-------------200.0mg Ethoxybenzamide----------190.0mg Caffeine anhydrous----------75.0mg Thiamine Hydrochloride------7.0mg\n1.2\n其他成分(賦形劑)\nMagnesium Stearate, Caramel, Purified Water. 膠囊：Gelatin, Sodium Lauryl Sulfate, Tartrazine, Brilliant Blue FCF, New Coccin, Titanium Dioxide, Purified Water.\n2\n用途(適應症)\n退燒、止痛(緩解頭痛、牙痛、咽喉痛、關節痛、神經痛、肌肉酸痛、月經痛)。\n3\n使用上注意事項\n3.1\n有下列情形者，請勿使用\n1.對本藥成分過敏的人不得使用。 2.本藥不得使用於12歲以下兒童，亦不得使用於成人之水痘或流行性感冒症狀之解除。因其可能與一種罕見而嚴重之疾病—雷氏症候群(Reye’s Syndrome)有相關性。 3.曾有消化性潰瘍或使用抗凝血劑之患者，不得服用本藥。 4.蠶豆症(6-磷酸葡萄糖脫氫酶缺乏症，Glucose-6-Phosphate Dehydrogenase Deficiency)患者，不得服用本藥。\n3.2\n有下列情形者，使用前請洽醫師診治\n1. 懷孕20 週以上之孕婦。（請參見【警語】）\n3.3\n有下列情形者，使用前請先諮詢醫師藥師藥劑生\n1. 懷孕未滿20 週之孕婦及可能懷孕婦女。 （請參見【警語】） 2.孕婦及授乳婦不建議自行使用。 3.服用本藥時不得併服其他藥品。\n3.4\n其他使用上注意事項\n1.為防止兒童誤食請妥善保管。 2.避免陽光直射，宜保存於陰涼之處。(25℃以下) 3.服用本類製劑三天後，發燒、疼痛症狀未見改善，應停藥就醫。 4.成人不得連續服用本類製劑超過7天，小孩不得超過3天，視情形需要，繼續服用本類製劑前，請洽醫師。 5.酒精警語:若每日喝三杯或更多酒精性飲料，請詢問醫師是否能服用本藥，Ethoxybenzamide可能造成胃出血。 6.本藥含咖啡因類成分，應限制再服用含咖啡因藥品、飲料(如：茶、咖啡、可樂等)，過多的咖啡因會引起神經緊張，興奮與失眠，且常會引起心搏過速。 7.肝毒性： (1)使用acetaminophen(paracetamol)曾有發生急性肝衰竭的案例，並可能導致肝臟移植及死亡。大部份發生肝臟損害之病例係因使用超過每日4000毫克的acetaminophen所致，且多涉及使用超過一種以上含 acetaminophen成分之藥品。 (2)有潛在肝臟疾病的病人，以及於使用acetaminophen期間喝酒者，其他有較高發生急性肝衰竭的風險。病人應注意藥品的標示中是否含有acetaminophen或paracetamol成分，不可同時使用超過一種以上含有acetaminophen成分之藥品。如果一天誤服超過4000毫克的acetaminophen，即使並未感覺不適，也應立即就醫。 8.Acetaminophen酒精警語：若每日喝三杯或更多酒精性飲料，請詢問醫師是否能服用本藥，因為acetaminophen可能造成肝損害。慢性重度酒精濫用者亦可能會因過度使用acetaminophen 而增加肝毒性危險。 9.Acetaminophen過量最嚴重之不良反應為致命性之肝臟壞死。亦可能發生腎小管壞死，低血糖昏迷以及凝血異常之不良反應。用藥過量之肝毒性早期症狀，可能包括：噁心，嘔吐，出汗和全身不適。肝毒性的臨床證據可能要等到攝入後48~72小時才明顯可見。\n4\n用法用量\n發燒或需要時服用，若症狀持續，則每4~6小時，可重複服用。成人及12歲以上1次1粒。每24小時內不可超過4次。\n5\n警語\n5.1\n服用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生\n1.可能引起胃腸不適、胃腸出血、皮膚出疹、出血傾向、氣喘、耳鳴等不適症狀。 2.服用過量acetaminophen會在服藥24小時內看到初期症狀，可能 包括：胃腸道不適、厭食、噁心、嘔吐、不適、蒼白及出汗。 3.本品單次或多次過量使用有潛在的藥物成癮或濫用之可能，情況 允許下，建議諮詢適當的專家。\n5.2\n服用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治\n1.勿超過建議劑量，若有不適情況產生，應立即停藥就醫。 2.狀況沒有改善或更惡化。 3.服用後，若有發疹、發紅、噁心、嘔吐、食欲不振、頭暈、耳鳴、喉嚨疼痛、心跳加速、排尿困難、視覺模糊等症狀時，應停藥立即就醫。 4.上市後曾有發生與使用acetaminophen相關之過敏及過敏性反應的報告。臨床表徵包括臉、口及喉嚨腫脹、呼吸窘迫、蕁麻疹、皮疹、搔癢及嘔吐。偶有發生危及生命並須緊急送醫治療良之過敏反應的案例。如果發生這些症狀，應立即停藥並就醫治療。 5.使用acetaminophen的病人中，曾有少數發生嚴重且可能致命之皮膚反應的報告，如急性全身發疹性膿皰病(Acute Generalized Exanthematous Pustulosis , AGEP)、史蒂文生氏－強生症候群(Stevens- Johnson Syndrome, SJS)和毒性表皮壞死溶解症(Toxic Epidermal Necrolysis,TEN)。出現皮疹或其他過敏症狀時，應停止使用本藥。 6.非類固醇抗發炎藥(NSAIDs)可能會影響懷孕和/或胚胎/胎兒發育。 用於懷孕30 週以上之孕婦可能導致胎兒心臟導管過早閉合和肺動脈高壓；用於懷孕20 週以上之孕婦可能導致胎兒腎臟功能不全、羊水過少，甚至新生兒腎臟損傷；在懷孕早期使用則可能提高流產、心臟畸形之風險，故請遵循以下建議： ●懷孕30 週以上之孕婦，應避免使用。 ●懷孕20 至30 週之孕婦，用藥前須經醫師確認有使用必要，並以最低有效劑量及最短期間治療；若治療時間超過48 小時，可能需要以超音波監測羊水狀態。 ●懷孕未滿20 週之孕婦及可能懷孕婦女，使用前請先諮詢醫師藥師藥劑生。\n6\n包裝\n2-1000粒以下塑膠瓶裝、鋁箔盒裝。\n7\n儲存方式\n目前尚無資訊。",
+      "main_factories": [
+        {
+          "number": "1",
+          "name": "臺灣派頓化學製藥股份有限公司",
+          "address": "高雄市岡山區為隨東路50號"
+        }
+      ],
+      "sub_factories": [],
+      "companies": [
+        {
+          "number": "1",
+          "name": "臺灣派頓化學製藥股份有限公司",
+          "address": "高雄市岡山區為隨東路50號"
+        },
+        {
+          "number": "2",
+          "name": "電話",
+          "address": "07-6216126"
+        }
+      ]
+    }
+  ]
+}

@@ -1,23 +1,24 @@
 {
   "schema_version": 1,
-  "retrieved_at": "2026-11-25T18:50:30.444632+00:00",
+  "retrieved_at": "2026-11-30T20:39:08.730942+00:00",
   "source": {
     "provider": "衛生福利部食品藥物管理署",
     "endpoint": "https://mcp.fda.gov.tw/Serv/Query.asmx/GetDrugDoc",
     "query": {
-      "license": "12005223",
+      "license": "",
       "s_code": "",
-      "startdate": "",
-      "enddate": ""
+      "startdate": "2025/10/27",
+      "enddate": "2025/10/27"
     }
   },
   "document_count": 1,
+  "invalid_xml_chars_removed": 0,
   "documents": [
     {
       "id": "內衛藥製字第005223號:3",
       "source_kind": "tfda_structured_insert",
       "license_no": "內衛藥製字第005223號",
-      "matched_license_code": "12005223",
+      "matched_license_code": "",
       "matched_nhi_code": "",
       "drug_name_zh": "複方能治敏膜衣錠",
       "drug_name_en": "LONTOMIN COMPOUND F.C. TABLETS \"F.Y.\"",

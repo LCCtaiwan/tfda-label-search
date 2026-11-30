@@ -1,0 +1,387 @@
+{
+  "schema_version": 1,
+  "retrieved_at": "2026-11-30T19:45:19.613339+00:00",
+  "source": {
+    "provider": "衛生福利部食品藥物管理署",
+    "endpoint": "https://mcp.fda.gov.tw/Serv/Query.asmx/GetDrugDoc",
+    "query": {
+      "license": "",
+      "s_code": "",
+      "startdate": "2024/10/23",
+      "enddate": "2024/10/23"
+    }
+  },
+  "document_count": 1,
+  "invalid_xml_chars_removed": 0,
+  "documents": [
+    {
+      "id": "衛署藥製字第042496號:5",
+      "source_kind": "tfda_structured_insert",
+      "license_no": "衛署藥製字第042496號",
+      "matched_license_code": "",
+      "matched_nhi_code": "",
+      "drug_name_zh": "\"真富\" 貼痠痛水性藥布85毫克（吲哚美洒辛）",
+      "drug_name_en": "INDOMETHACIN PAP 85MG \"Z.F\"",
+      "drug_category": "醫師藥師藥劑生指示藥品",
+      "display_category": "",
+      "version": "5",
+      "approved_at": "2024-10-23",
+      "characteristics": {
+        "html": "",
+        "text": ""
+      },
+      "warning": {
+        "html": "",
+        "text": ""
+      },
+      "sections": [
+        {
+          "id": "1",
+          "parent_id": null,
+          "level": 1,
+          "number": "1",
+          "title": "成分",
+          "title_html": "成分",
+          "path": [
+            "成分"
+          ],
+          "content_text": "Each Piece 14g (10cm×14cm) Contains：",
+          "content_html": "<p><strong>Each Piece 14g (10c</strong><span style=\"font-family:標楷體;\"><strong>m×</strong></span><strong>14cm) Contains</strong><span style=\"font-family:標楷體;\"><strong>：</strong></span></p>",
+          "search_text": "1\n成分\nEach Piece 14g (10cm×14cm) Contains：",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.1",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.1",
+          "title": "有效成分及含量",
+          "title_html": "有效成分及含量",
+          "path": [
+            "成分",
+            "有效成分及含量"
+          ],
+          "content_text": "Indomethacin 85mg/片",
+          "content_html": "<p><strong>Indomethacin &nbsp; 85mg/</strong><span style=\"font-family:標楷體;\"><strong>片</strong></span></p>",
+          "search_text": "1.1\n有效成分及含量\nIndomethacin 85mg/片",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.2",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.2",
+          "title": "其他成分(賦形劑)",
+          "title_html": "其他成分(賦形劑)",
+          "path": [
+            "成分",
+            "其他成分(賦形劑)"
+          ],
+          "content_text": "Purified Water, Gelatin, Tartaric Acid, Alcohol,L-Menthol, Polysorbate 80, Sorbitan Sesquioleate,Glycerin,Kaolin,Titanium Oxide, Methyl Paraben, Sodium Polyacrylate, Sodium Carboxymethylcellulose, Sorbitol Solution70％, Polyacrylic acid, Nikasol TS-620。",
+          "content_html": "<p>Purified Water, Gelatin, Tartaric Acid, Alcohol,L-Menthol, Polysorbate 80, Sorbitan Sesquioleate,Glycerin,Kaolin,Titanium Oxide, Methyl Paraben, Sodium Polyacrylate, Sodium Carboxymethylcellulose, Sorbitol Solution70％, Polyacrylic acid, Nikasol TS-620。</p>",
+          "search_text": "1.2\n其他成分(賦形劑)\nPurified Water, Gelatin, Tartaric Acid, Alcohol,L-Menthol, Polysorbate 80, Sorbitan Sesquioleate,Glycerin,Kaolin,Titanium Oxide, Methyl Paraben, Sodium Polyacrylate, Sodium Carboxymethylcellulose, Sorbitol Solution70％, Polyacrylic acid, Nikasol TS-620。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "2",
+          "parent_id": null,
+          "level": 1,
+          "number": "2",
+          "title": "用途(適應症)",
+          "title_html": "用途(適應症)",
+          "path": [
+            "用途(適應症)"
+          ],
+          "content_text": "暫時緩解局部疼痛。",
+          "content_html": "<p>暫時緩解局部疼痛<span style=\"color:black;\">。</span></p>",
+          "search_text": "2\n用途(適應症)\n暫時緩解局部疼痛。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3",
+          "parent_id": null,
+          "level": 1,
+          "number": "3",
+          "title": "使用上注意事項",
+          "title_html": "使用上注意事項",
+          "path": [
+            "使用上注意事項"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3\n使用上注意事項",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": true,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.1",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.1",
+          "title": "有下列情形者，請勿使用",
+          "title_html": "有下列情形者，請勿使用",
+          "path": [
+            "使用上注意事項",
+            "有下列情形者，請勿使用"
+          ],
+          "content_text": "1.曾因本藥成分引起過敏的人。",
+          "content_html": "<p><span style=\"color:red;\">1.曾因本藥成分引起過敏的人。</span></p>",
+          "search_text": "3.1\n有下列情形者，請勿使用\n1.曾因本藥成分引起過敏的人。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.2",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.2",
+          "title": "有下列情形者，使用前請洽醫師診治",
+          "title_html": "有下列情形者，使用前請洽醫師診治",
+          "path": [
+            "使用上注意事項",
+            "有下列情形者，使用前請洽醫師診治"
+          ],
+          "content_text": "1.深部皮膚組織感染。 2.懷孕20 週以上之孕婦。（請參見【警語】）",
+          "content_html": "<p style=\"margin-left:0cm;\"><span style=\"color:red;\">1.深部皮膚組織感染。</span>&nbsp;</p><p style=\"margin-left:0cm;\"><span style=\"color:red;\">2.懷孕20&nbsp;週以上之孕婦。（請參見【警語】）</span></p>",
+          "search_text": "3.2\n有下列情形者，使用前請洽醫師診治\n1.深部皮膚組織感染。 2.懷孕20 週以上之孕婦。（請參見【警語】）",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.3",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.3",
+          "title": "有下列情形者，使用前請先諮詢醫師藥師藥劑生",
+          "title_html": "有下列情形者，使用前請先諮詢醫師藥師藥劑生",
+          "path": [
+            "使用上注意事項",
+            "有下列情形者，使用前請先諮詢醫師藥師藥劑生"
+          ],
+          "content_text": "1.兩歲以下。 2.孕婦、可能懷孕婦女及哺乳婦女。 3.懷孕未滿20 週之孕婦及可能懷孕婦女。（請參見【警語】）",
+          "content_html": "<p style=\"margin-left:0cm;\"><span style=\"color:red;\">1.兩歲以下。</span></p><p style=\"margin-left:0cm;\"><span style=\"color:red;\">2.孕婦、可能懷孕婦女及哺乳婦女。</span></p><p><span style=\"color:red;\">3.懷孕未滿20&nbsp;週之孕婦及可能懷孕婦女。（請參見【警語】）</span></p>",
+          "search_text": "3.3\n有下列情形者，使用前請先諮詢醫師藥師藥劑生\n1.兩歲以下。 2.孕婦、可能懷孕婦女及哺乳婦女。 3.懷孕未滿20 週之孕婦及可能懷孕婦女。（請參見【警語】）",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.4",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.4",
+          "title": "其他使用上注意事項",
+          "title_html": "其他使用上注意事項",
+          "path": [
+            "使用上注意事項",
+            "其他使用上注意事項"
+          ],
+          "content_text": "1為防止兒童誤食請妥善保管。 2.避免陽光直射。 3.勿超過建議劑量。 4.用手貼完本製劑後，應徹底洗淨雙手後，再戴隱形眼鏡。 5.本藥限於皮膚外用不得內服，或使用於眼睛內，亦不得用於眼睛四周或黏膜。 6.本藥勿使用於大面積體表或皮膚深部感染。 7.使用時請保持患部通風，勿使患處悶熱，以免增加皮膚紅腫、起疹等副作用。 8.不可連續使用超過二星期。 9.癬類或其他皮膚感染症，應使用抗感染劑，單獨使用非類固醇類抗發炎劑(本藥)會使病情惡化。 10.皮膚的黴菌感染有時不易與其他皮膚炎區分，誤用非類固醇類抗發炎劑(本藥)，可能會使病情惡化，並造成日後診斷及治療之困難。 11.為確保品質，將未使用的藥布放置於原封套內，並夾鏈密合。 12.避免使用於皮膚有破皮或急性發炎的地方。",
+          "content_html": "<p style=\"margin-left:0cm;\"><span style=\"color:red;\">1為防止兒童誤食請妥善保管。</span></p><p style=\"margin-left:0cm;\"><span style=\"color:red;\">2.避免陽光直射。</span></p><p style=\"margin-left:0cm;\"><span style=\"color:red;\">3.勿超過建議劑量。</span></p><p style=\"margin-left:0cm;\"><span style=\"color:red;\">4.用手貼完本製劑後，應徹底洗淨雙手後，再戴隱形眼鏡。</span></p><p style=\"margin-left:0cm;\"><span style=\"color:red;\">5.本藥限於皮膚外用不得內服，或使用於眼睛內，亦不得用於眼睛四周或黏膜。</span></p><p style=\"margin-left:0cm;\"><span style=\"color:red;\">6.本藥勿使用於大面積體表或皮膚深部感染。</span></p><p style=\"margin-left:0cm;\"><span style=\"color:red;\">7.使用時請保持患部通風，勿使患處悶熱，以免增加皮膚紅腫、起疹等副作用。</span></p><p style=\"margin-left:0cm;\"><span style=\"color:red;\">8.不可連續使用超過二星期。</span></p><p style=\"margin-left:0cm;\"><span style=\"color:red;\">9.癬類或其他皮膚感染症，應使用抗感染劑，單獨使用非類固醇類抗發炎劑(本藥)會使病情惡化。</span></p><p style=\"margin-left:0cm;\"><span style=\"color:red;\">10.皮膚的黴菌感染有時不易與其他皮膚炎區分，誤用非類固醇類抗發炎劑(本藥)，可能會使病情惡化，並造成日後診斷及治療之困難。</span></p><p style=\"margin-left:0cm;\"><span style=\"color:red;\">11.為確保品質，將未使用的藥布放置於原封套內，並夾鏈密合。</span></p><p><span style=\"color:red;\">12.避免使用於皮膚有破皮或急性發炎的地方。</span></p>",
+          "search_text": "3.4\n其他使用上注意事項\n1為防止兒童誤食請妥善保管。 2.避免陽光直射。 3.勿超過建議劑量。 4.用手貼完本製劑後，應徹底洗淨雙手後，再戴隱形眼鏡。 5.本藥限於皮膚外用不得內服，或使用於眼睛內，亦不得用於眼睛四周或黏膜。 6.本藥勿使用於大面積體表或皮膚深部感染。 7.使用時請保持患部通風，勿使患處悶熱，以免增加皮膚紅腫、起疹等副作用。 8.不可連續使用超過二星期。 9.癬類或其他皮膚感染症，應使用抗感染劑，單獨使用非類固醇類抗發炎劑(本藥)會使病情惡化。 10.皮膚的黴菌感染有時不易與其他皮膚炎區分，誤用非類固醇類抗發炎劑(本藥)，可能會使病情惡化，並造成日後診斷及治療之困難。 11.為確保品質，將未使用的藥布放置於原封套內，並夾鏈密合。 12.避免使用於皮膚有破皮或急性發炎的地方。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.5",
+          "parent_id": "3.4",
+          "level": 3,
+          "number": "3.5",
+          "title": "本藥可能隱蔽細菌感染之病徵，在臨床報告未充分明瞭之前禁止兒童使用。本藥可能引起白血球減少症、血小板減少症、顆粒性白血球缺乏病、胃腸出血及尿血症，如患者用藥後發生視覺問題應加注意。",
+          "title_html": "本藥可能隱蔽細菌感染之病徵，在臨床報告未充分明瞭之前禁止兒童使用。本藥可能引起白血球減少症、血小板減少症、顆粒性白血球缺乏病、胃腸出血及尿血症，如患者用藥後發生視覺問題應加注意。",
+          "path": [
+            "使用上注意事項",
+            "其他使用上注意事項",
+            "本藥可能隱蔽細菌感染之病徵，在臨床報告未充分明瞭之前禁止兒童使用。本藥可能引起白血球減少症、血小板減少症、顆粒性白血球缺乏病、胃腸出血及尿血症，如患者用藥後發生視覺問題應加注意。"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.5\n本藥可能隱蔽細菌感染之病徵，在臨床報告未充分明瞭之前禁止兒童使用。本藥可能引起白血球減少症、血小板減少症、顆粒性白血球缺乏病、胃腸出血及尿血症，如患者用藥後發生視覺問題應加注意。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "4",
+          "parent_id": null,
+          "level": 1,
+          "number": "4",
+          "title": "用法用量",
+          "title_html": "用法用量",
+          "path": [
+            "用法用量"
+          ],
+          "content_text": "用法： 1.輕輕揭開藥面上的薄膜，貼在患部。 2.使用前要先擦乾汗水。 3.依患部面積，用剪刀剪成適當大小再使用。 用量：每日一~數次(可視患部情況而定)",
+          "content_html": "<p>用法：</p><p>1.輕輕揭開藥面上的薄膜，貼在患部。</p><p>2.使用前要先擦乾汗水。</p><p>3.依患部面積，用剪刀剪成適當大小再使用。</p><p>用量：每日一~數次(可視患部情況而定)</p>",
+          "search_text": "4\n用法用量\n用法： 1.輕輕揭開藥面上的薄膜，貼在患部。 2.使用前要先擦乾汗水。 3.依患部面積，用剪刀剪成適當大小再使用。 用量：每日一~數次(可視患部情況而定)",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5",
+          "parent_id": null,
+          "level": 1,
+          "number": "5",
+          "title": "警語",
+          "title_html": "警語",
+          "path": [
+            "警語"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "5\n警語",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": true,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.1",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.1",
+          "title": "使用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生",
+          "title_html": "使用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生",
+          "path": [
+            "警語",
+            "使用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生"
+          ],
+          "content_text": "身體部位副作用 皮膚搔癢、灼熱感、局部發紅、發癢等過敏症狀。",
+          "content_html": "<figure class=\"table\"><table><tbody><tr><td style=\"border-color:Red;border-style:solid;\"><span style=\"color:red;\">身體部位</span></td><td style=\"border-color:Red;border-style:solid;\"><span style=\"color:red;\">副作用</span></td></tr><tr><td style=\"border-color:Red;border-style:solid;\"><span style=\"color:red;\">皮膚</span></td><td style=\"border-color:Red;border-style:solid;\"><span style=\"color:red;\">搔癢、灼熱感、局部發紅、發癢等過敏症狀。</span></td></tr></tbody></table></figure>",
+          "search_text": "5.1\n使用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生\n身體部位副作用 皮膚搔癢、灼熱感、局部發紅、發癢等過敏症狀。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.2",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.2",
+          "title": "使用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治",
+          "title_html": "使用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治",
+          "path": [
+            "警語",
+            "使用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治"
+          ],
+          "content_text": "1.若有任何不適症狀產生。 2.使用後自覺症狀未改善或更惡化。 3.發生視覺問題(視力模糊、視力減退)或白血球減少症(出現症狀：發燒、喉嚨痛)或血小板減少症(出現症狀：出血，包括牙齦流血，皮膚有紫斑或點狀紅斑，大便有血或解黑便)或顆粒性白血球缺乏病(出現症狀：發燒、喉嚨痛)或胃腸出血(血便)或尿血症(尿液中有血(絲))。 三、非類固醇抗發炎藥(NSAIDs)可能會影響懷孕和/或胚胎/胎兒發育。用於懷孕30 週以上之孕婦可能導致胎兒心臟導管過早閉合和肺動脈高壓；用於懷孕20 週以上之孕婦可能導致胎兒腎臟功能不全、羊水過少，甚至新生兒腎臟損傷；在懷孕早期使用則可能提高流產、心臟畸形之風險，故請遵循以下建議： (一)懷孕30 週以上之孕婦，應避免使用。 (二)懷孕20 至30 週之孕婦，用藥前須經醫師確認有使用必要，並以最低有效劑量及最短期間治療；若治療時間超過48小時，可能需要以超音波監測羊水狀態。 (三)懷孕未滿20 週之孕婦及可能懷孕婦女，使用前請先諮詢醫師藥師藥劑生。",
+          "content_html": "<p style=\"margin-left:0cm;\"><span style=\"color:red;\">1.若有任何不適症狀產生。</span></p><p style=\"margin-left:0cm;\"><span style=\"color:red;\">2.使用後自覺症狀未改善或更惡化。</span></p><p style=\"margin-left:0cm;\"><span style=\"color:red;\">3.發生視覺問題(視力模糊、視力減退)或白血球減少症(出現症狀：發燒、喉嚨痛)或血小板減少症(出現症狀：出血，包括牙齦流血，皮膚有紫斑或點狀紅斑，大便有血或解黑便)或顆粒性白血球缺乏病(出現症狀：發燒、喉嚨痛)或胃腸出血(血便)或尿血症(尿液中有血(絲))。</span></p><p style=\"margin-left:0cm;\"><span style=\"color:red;\">三、非類固醇抗發炎藥(NSAIDs)可能會影響懷孕和/或胚胎/胎兒發育。用於懷孕30&nbsp;週以上之孕婦可能導致胎兒心臟導管過早閉合和肺動脈高壓；用於懷孕20&nbsp;週以上之孕婦可能導致胎兒腎臟功能不全、羊水過少，甚至新生兒腎臟損傷；在懷孕早期使用則可能提高流產、心臟畸形之風險，故請遵循以下建議：</span></p><p style=\"margin-left:0cm;\"><span style=\"color:red;\">(一)懷孕30 週以上之孕婦，應避免使用。</span></p><p style=\"margin-left:0cm;\"><span style=\"color:red;\">(二)懷孕20 至30&nbsp;週之孕婦，用藥前須經醫師確認有使用必要，並以最低有效劑量及最短期間治療；若治療時間超過48小時，可能需要以超音波監測羊水狀態。</span></p><p><span style=\"color:red;\">(三)懷孕未滿20&nbsp;週之孕婦及可能懷孕婦女，使用前請先諮詢醫師藥師藥劑生。</span></p>",
+          "search_text": "5.2\n使用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治\n1.若有任何不適症狀產生。 2.使用後自覺症狀未改善或更惡化。 3.發生視覺問題(視力模糊、視力減退)或白血球減少症(出現症狀：發燒、喉嚨痛)或血小板減少症(出現症狀：出血，包括牙齦流血，皮膚有紫斑或點狀紅斑，大便有血或解黑便)或顆粒性白血球缺乏病(出現症狀：發燒、喉嚨痛)或胃腸出血(血便)或尿血症(尿液中有血(絲))。 三、非類固醇抗發炎藥(NSAIDs)可能會影響懷孕和/或胚胎/胎兒發育。用於懷孕30 週以上之孕婦可能導致胎兒心臟導管過早閉合和肺動脈高壓；用於懷孕20 週以上之孕婦可能導致胎兒腎臟功能不全、羊水過少，甚至新生兒腎臟損傷；在懷孕早期使用則可能提高流產、心臟畸形之風險，故請遵循以下建議： (一)懷孕30 週以上之孕婦，應避免使用。 (二)懷孕20 至30 週之孕婦，用藥前須經醫師確認有使用必要，並以最低有效劑量及最短期間治療；若治療時間超過48小時，可能需要以超音波監測羊水狀態。 (三)懷孕未滿20 週之孕婦及可能懷孕婦女，使用前請先諮詢醫師藥師藥劑生。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6",
+          "parent_id": null,
+          "level": 1,
+          "number": "6",
+          "title": "包裝",
+          "title_html": "包裝",
+          "path": [
+            "包裝"
+          ],
+          "content_text": "14gm( 10c mx14cm)/片， 1000片以下鋁箔袋裝。",
+          "content_html": "<p>14gm( 10c mx14cm)/片， 1000片以下鋁箔袋裝。</p>",
+          "search_text": "6\n包裝\n14gm( 10c mx14cm)/片， 1000片以下鋁箔袋裝。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "7",
+          "parent_id": null,
+          "level": 1,
+          "number": "7",
+          "title": "儲存方式",
+          "title_html": "儲存方式",
+          "path": [
+            "儲存方式"
+          ],
+          "content_text": "儲存於25℃以下。",
+          "content_html": "<p><span style=\"color:black;font-family:標楷體;\">儲存於25℃以下。</span></p>",
+          "search_text": "7\n儲存方式\n儲存於25℃以下。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        }
+      ],
+      "full_text": "1\n成分\nEach Piece 14g (10cm×14cm) Contains：\n1.1\n有效成分及含量\nIndomethacin 85mg/片\n1.2\n其他成分(賦形劑)\nPurified Water, Gelatin, Tartaric Acid, Alcohol,L-Menthol, Polysorbate 80, Sorbitan Sesquioleate,Glycerin,Kaolin,Titanium Oxide, Methyl Paraben, Sodium Polyacrylate, Sodium Carboxymethylcellulose, Sorbitol Solution70％, Polyacrylic acid, Nikasol TS-620。\n2\n用途(適應症)\n暫時緩解局部疼痛。\n3\n使用上注意事項\n3.1\n有下列情形者，請勿使用\n1.曾因本藥成分引起過敏的人。\n3.2\n有下列情形者，使用前請洽醫師診治\n1.深部皮膚組織感染。 2.懷孕20 週以上之孕婦。（請參見【警語】）\n3.3\n有下列情形者，使用前請先諮詢醫師藥師藥劑生\n1.兩歲以下。 2.孕婦、可能懷孕婦女及哺乳婦女。 3.懷孕未滿20 週之孕婦及可能懷孕婦女。（請參見【警語】）\n3.4\n其他使用上注意事項\n1為防止兒童誤食請妥善保管。 2.避免陽光直射。 3.勿超過建議劑量。 4.用手貼完本製劑後，應徹底洗淨雙手後，再戴隱形眼鏡。 5.本藥限於皮膚外用不得內服，或使用於眼睛內，亦不得用於眼睛四周或黏膜。 6.本藥勿使用於大面積體表或皮膚深部感染。 7.使用時請保持患部通風，勿使患處悶熱，以免增加皮膚紅腫、起疹等副作用。 8.不可連續使用超過二星期。 9.癬類或其他皮膚感染症，應使用抗感染劑，單獨使用非類固醇類抗發炎劑(本藥)會使病情惡化。 10.皮膚的黴菌感染有時不易與其他皮膚炎區分，誤用非類固醇類抗發炎劑(本藥)，可能會使病情惡化，並造成日後診斷及治療之困難。 11.為確保品質，將未使用的藥布放置於原封套內，並夾鏈密合。 12.避免使用於皮膚有破皮或急性發炎的地方。\n3.5\n本藥可能隱蔽細菌感染之病徵，在臨床報告未充分明瞭之前禁止兒童使用。本藥可能引起白血球減少症、血小板減少症、顆粒性白血球缺乏病、胃腸出血及尿血症，如患者用藥後發生視覺問題應加注意。\n4\n用法用量\n用法： 1.輕輕揭開藥面上的薄膜，貼在患部。 2.使用前要先擦乾汗水。 3.依患部面積，用剪刀剪成適當大小再使用。 用量：每日一~數次(可視患部情況而定)\n5\n警語\n5.1\n使用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生\n身體部位副作用 皮膚搔癢、灼熱感、局部發紅、發癢等過敏症狀。\n5.2\n使用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治\n1.若有任何不適症狀產生。 2.使用後自覺症狀未改善或更惡化。 3.發生視覺問題(視力模糊、視力減退)或白血球減少症(出現症狀：發燒、喉嚨痛)或血小板減少症(出現症狀：出血，包括牙齦流血，皮膚有紫斑或點狀紅斑，大便有血或解黑便)或顆粒性白血球缺乏病(出現症狀：發燒、喉嚨痛)或胃腸出血(血便)或尿血症(尿液中有血(絲))。 三、非類固醇抗發炎藥(NSAIDs)可能會影響懷孕和/或胚胎/胎兒發育。用於懷孕30 週以上之孕婦可能導致胎兒心臟導管過早閉合和肺動脈高壓；用於懷孕20 週以上之孕婦可能導致胎兒腎臟功能不全、羊水過少，甚至新生兒腎臟損傷；在懷孕早期使用則可能提高流產、心臟畸形之風險，故請遵循以下建議： (一)懷孕30 週以上之孕婦，應避免使用。 (二)懷孕20 至30 週之孕婦，用藥前須經醫師確認有使用必要，並以最低有效劑量及最短期間治療；若治療時間超過48小時，可能需要以超音波監測羊水狀態。 (三)懷孕未滿20 週之孕婦及可能懷孕婦女，使用前請先諮詢醫師藥師藥劑生。\n6\n包裝\n14gm( 10c mx14cm)/片， 1000片以下鋁箔袋裝。\n7\n儲存方式\n儲存於25℃以下。",
+      "main_factories": [
+        {
+          "number": "1",
+          "name": "德山製藥股份有限公司",
+          "address": "嘉義縣民雄鄉民雄工業區中山路38號"
+        }
+      ],
+      "sub_factories": [],
+      "companies": [
+        {
+          "number": "1",
+          "name": "真富有限公司",
+          "address": "高雄市岡山區為隨東路58巷28號"
+        }
+      ]
+    }
+  ]
+}

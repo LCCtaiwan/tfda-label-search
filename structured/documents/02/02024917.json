@@ -1,0 +1,709 @@
+{
+  "schema_version": 1,
+  "retrieved_at": "2026-11-30T20:31:18.778943+00:00",
+  "source": {
+    "provider": "衛生福利部食品藥物管理署",
+    "endpoint": "https://mcp.fda.gov.tw/Serv/Query.asmx/GetDrugDoc",
+    "query": {
+      "license": "",
+      "s_code": "",
+      "startdate": "2025/09/18",
+      "enddate": "2025/09/18"
+    }
+  },
+  "document_count": 1,
+  "invalid_xml_chars_removed": 0,
+  "documents": [
+    {
+      "id": "衛署藥輸字第024917號:4",
+      "source_kind": "tfda_structured_insert",
+      "license_no": "衛署藥輸字第024917號",
+      "matched_license_code": "",
+      "matched_nhi_code": "",
+      "drug_name_zh": "樂慕爾-久膜衣錠",
+      "drug_name_en": "Lamour-Q Tablets",
+      "drug_category": "醫師藥師藥劑生指示藥品",
+      "display_category": "",
+      "version": "4",
+      "approved_at": "2025-09-18",
+      "characteristics": {
+        "html": "<p><span style=\"font-family:標楷體;\">　「Lamour-Q」係針對女性特有的諸不適症狀，以中將湯處方為依據經改良製造而成。本品中配合有具有鎮痛效能的延胡索與良好的鎮靜效能的吉草根，同時配合Senna之萃取成分與8種維他命而製成的膜衣錠。</span></p><p><span style=\"font-family:標楷體;\">　可改善「更年期障礙」所引起的「疲勞感」、「肩酸痛」、「頭痛」、「頭重」等等的不適症狀。</span></p>",
+        "text": "「Lamour-Q」係針對女性特有的諸不適症狀，以中將湯處方為依據經改良製造而成。本品中配合有具有鎮痛效能的延胡索與良好的鎮靜效能的吉草根，同時配合Senna之萃取成分與8種維他命而製成的膜衣錠。 可改善「更年期障礙」所引起的「疲勞感」、「肩酸痛」、「頭痛」、「頭重」等等的不適症狀。"
+      },
+      "warning": {
+        "html": "",
+        "text": ""
+      },
+      "sections": [
+        {
+          "id": "1",
+          "parent_id": null,
+          "level": 1,
+          "number": "1",
+          "title": "成分",
+          "title_html": "成分",
+          "path": [
+            "成分"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "1\n成分",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.1",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.1",
+          "title": "有效成分及含量",
+          "title_html": "有效成分及含量",
+          "path": [
+            "成分",
+            "有效成分及含量"
+          ],
+          "content_text": "Each film coating tablet(190mg) contains: Separate Specification(1) L’amour-Q Extract......125mg JP Corydalis Tuber.......................227.50mg JP Japanese Valerian.....................152.50mg JP Peony Root............................152.50mg JP Japanese Angelica Root................152.50mg JP Cinnamom Bark.........................107.50mg JP Cnidium Rhizome........................75.00mg JP Moutan Bark............................75.00mg JP Poria Sclerotium.......................60.00mg JP Atractylodes Lancea Rhizome............45.00mg JP Rehmannia Root.........................37.50mg JP Citrus Unshiu Peel.....................37.50mg JP Glycyrrhiza............................30.00mg JP Cyperus Rhizome........................30.00mg JP Peach Kernel...........................30.00mg JP Coptis Rhizome.........................15.00mg JP Ginger..................................7.50mg JP Clove...................................7.50mg JP Ginseng.................................7.50mg Separate Specification(2) Senna Leaf Extract....6.25mg (Bulk natural drug conversion value Senna Leaf 25mg) JP Tocopherol Calcium Succinate............2.50mg JP Nicotinamide............................2.50mg JP Calcium Pantothenate...................2.50mg JP Folic Acid..............................1.25mg JP Thiamine Nitrate.......................1.25mg JP Pyridoxine Hydrochloride................0.25mg JP Riboflavin..............................0.25mg JP Cyanocobalamin..........................2.5μg",
+          "content_html": "<p><span style=\"font-family:標楷體;\">Each film coating tablet(190mg) contains:</span></p><p><span style=\"font-family:標楷體;\">Separate Specification(1) L’amour-Q Extract......125mg</span></p><p><span style=\"font-family:標楷體;\">&nbsp; &nbsp;JP&nbsp; Corydalis Tuber.......................227.50mg</span></p><p><span style=\"font-family:標楷體;\">&nbsp; &nbsp;JP&nbsp; Japanese Valerian.....................152.50mg</span></p><p><span style=\"font-family:標楷體;\">&nbsp; &nbsp;JP&nbsp; Peony Root............................152.50mg</span></p><p><span style=\"font-family:標楷體;\">&nbsp; &nbsp;JP&nbsp; Japanese Angelica Root................152.50mg</span></p><p><span style=\"font-family:標楷體;\">&nbsp; &nbsp;JP&nbsp; Cinnamom Bark.........................107.50mg</span></p><p><span style=\"font-family:標楷體;\">&nbsp; &nbsp;JP&nbsp; Cnidium Rhizome........................75.00mg</span></p><p><span style=\"font-family:標楷體;\">&nbsp; &nbsp;JP&nbsp; Moutan Bark............................75.00mg</span></p><p><span style=\"font-family:標楷體;\">&nbsp; &nbsp;JP&nbsp; Poria Sclerotium.......................60.00mg</span></p><p><span style=\"font-family:標楷體;\">&nbsp; &nbsp;JP&nbsp; Atractylodes Lancea Rhizome............45.00mg</span></p><p><span style=\"font-family:標楷體;\">&nbsp; &nbsp;JP&nbsp; Rehmannia Root.........................37.50mg</span></p><p><span style=\"font-family:標楷體;\">&nbsp; &nbsp;JP&nbsp; Citrus Unshiu Peel.....................37.50mg</span></p><p><span style=\"font-family:標楷體;\">&nbsp; &nbsp;JP&nbsp; Glycyrrhiza............................30.00mg</span></p><p><span style=\"font-family:標楷體;\">&nbsp; &nbsp;JP&nbsp; Cyperus Rhizome........................30.00mg</span></p><p><span style=\"font-family:標楷體;\">&nbsp;&nbsp;JP&nbsp; &nbsp;Peach Kernel...........................30.00mg</span></p><p><span style=\"font-family:標楷體;\">&nbsp; &nbsp;JP&nbsp; Coptis Rhizome.........................15.00mg</span></p><p><span style=\"font-family:標楷體;\">&nbsp; &nbsp;JP&nbsp; Ginger..................................7.50mg</span></p><p><span style=\"font-family:標楷體;\">&nbsp; &nbsp;JP&nbsp; Clove...................................7.50mg</span></p><p><span style=\"font-family:標楷體;\">&nbsp; &nbsp;JP&nbsp; Ginseng.................................7.50mg</span></p><p><span style=\"font-family:標楷體;\">Separate Specification(2) Senna Leaf Extract....6.25mg</span></p><p><span style=\"font-family:標楷體;\">&nbsp; &nbsp; &nbsp;(Bulk natural drug conversion value Senna Leaf 25mg)</span></p><p><span style=\"font-family:標楷體;\">&nbsp; &nbsp;JP&nbsp; Tocopherol Calcium Succinate............2.50mg</span></p><p><span style=\"font-family:標楷體;\">&nbsp; &nbsp;JP&nbsp; Nicotinamide............................2.50mg</span></p><p><span style=\"font-family:標楷體;\">&nbsp; &nbsp;JP&nbsp; Calcium&nbsp;Pantothenate...................2.50mg</span></p><p><span style=\"font-family:標楷體;\">&nbsp; &nbsp;JP&nbsp; Folic Acid..............................1.25mg</span></p><p><span style=\"font-family:標楷體;\">&nbsp; &nbsp;JP&nbsp; Thiamine&nbsp;Nitrate.......................1.25mg</span></p><p><span style=\"font-family:標楷體;\">&nbsp; &nbsp;JP&nbsp; Pyridoxine Hydrochloride................0.25mg</span></p><p><span style=\"font-family:標楷體;\">&nbsp; &nbsp;JP&nbsp; Riboflavin..............................0.25mg</span></p><p><span style=\"font-family:標楷體;\">&nbsp; &nbsp;JP&nbsp; Cyanocobalamin..........................2.5μg</span></p>",
+          "search_text": "1.1\n有效成分及含量\nEach film coating tablet(190mg) contains: Separate Specification(1) L’amour-Q Extract......125mg JP Corydalis Tuber.......................227.50mg JP Japanese Valerian.....................152.50mg JP Peony Root............................152.50mg JP Japanese Angelica Root................152.50mg JP Cinnamom Bark.........................107.50mg JP Cnidium Rhizome........................75.00mg JP Moutan Bark............................75.00mg JP Poria Sclerotium.......................60.00mg JP Atractylodes Lancea Rhizome............45.00mg JP Rehmannia Root.........................37.50mg JP Citrus Unshiu Peel.....................37.50mg JP Glycyrrhiza............................30.00mg JP Cyperus Rhizome........................30.00mg JP Peach Kernel...........................30.00mg JP Coptis Rhizome.........................15.00mg JP Ginger..................................7.50mg JP Clove...................................7.50mg JP Ginseng.................................7.50mg Separate Specification(2) Senna Leaf Extract....6.25mg (Bulk natural drug conversion value Senna Leaf 25mg) JP Tocopherol Calcium Succinate............2.50mg JP Nicotinamide............................2.50mg JP Calcium Pantothenate...................2.50mg JP Folic Acid..............................1.25mg JP Thiamine Nitrate.......................1.25mg JP Pyridoxine Hydrochloride................0.25mg JP Riboflavin..............................0.25mg JP Cyanocobalamin..........................2.5μg",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.2",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.2",
+          "title": "其他成分(賦形劑)",
+          "title_html": "其他成分(賦形劑)",
+          "path": [
+            "成分",
+            "其他成分(賦形劑)"
+          ],
+          "content_text": "本品係淡紅色的膜衣錠，內含 JP Light anhydrous silicic acid、JP Microcrystalline cellulose、JP Titanium oxide、JP Magnesium stearate、JP Talc、JP Dextrin、JP Hypromellose、JP Macrogol 6000、Yellow Ferric oxide、Red Ferric oxide。",
+          "content_html": "<p><span style=\"font-family:標楷體;\">本品係淡紅色的膜衣錠，內含 JP Light anhydrous silicic acid、JP Microcrystalline cellulose、JP Titanium oxide、JP Magnesium stearate、JP Talc、JP Dextrin、JP Hypromellose、JP Macrogol 6000、Yellow Ferric oxide、Red Ferric oxide。</span></p>",
+          "search_text": "1.2\n其他成分(賦形劑)\n本品係淡紅色的膜衣錠，內含 JP Light anhydrous silicic acid、JP Microcrystalline cellulose、JP Titanium oxide、JP Magnesium stearate、JP Talc、JP Dextrin、JP Hypromellose、JP Macrogol 6000、Yellow Ferric oxide、Red Ferric oxide。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "2",
+          "parent_id": null,
+          "level": 1,
+          "number": "2",
+          "title": "用途(適應症)",
+          "title_html": "用途(適應症)",
+          "path": [
+            "用途(適應症)"
+          ],
+          "content_text": "更年期障礙所引起的諸症狀（肩酸痛、頭痛、頭重、神經痛、冷感症、便秘、生理不順、月經痛、生理異常、全身倦怠、目暈、耳鳴、下腹腰痛）。",
+          "content_html": "<p><span style=\"font-family:標楷體;\">更年期障礙所引起的諸症狀（肩酸痛、頭痛、頭重、神經痛、冷感症、便秘、生理不順、月經痛、生理異常、全身倦怠、目暈、耳鳴、下腹腰痛）。</span></p>",
+          "search_text": "2\n用途(適應症)\n更年期障礙所引起的諸症狀（肩酸痛、頭痛、頭重、神經痛、冷感症、便秘、生理不順、月經痛、生理異常、全身倦怠、目暈、耳鳴、下腹腰痛）。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3",
+          "parent_id": null,
+          "level": 1,
+          "number": "3",
+          "title": "使用上注意事項",
+          "title_html": "使用上注意事項",
+          "path": [
+            "使用上注意事項"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3\n使用上注意事項",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": true,
+            "strong": true
+          }
+        },
+        {
+          "id": "3.1",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.1",
+          "title": "有下列情形者，請勿使用",
+          "title_html": "有下列情形者，請勿使用",
+          "path": [
+            "使用上注意事項",
+            "有下列情形者，請勿使用"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.1\n有下列情形者，請勿使用",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.1.1",
+          "parent_id": "3.1",
+          "level": 3,
+          "number": "3.1.1",
+          "title": "未滿15歲。",
+          "title_html": "未滿15歲。",
+          "path": [
+            "使用上注意事項",
+            "有下列情形者，請勿使用",
+            "未滿15歲。"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.1.1\n未滿15歲。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.1.2",
+          "parent_id": "3.1",
+          "level": 3,
+          "number": "3.1.2",
+          "title": "已知或曾因本藥成分引起嚴重過敏的人。",
+          "title_html": "已知或曾因本藥成分引起嚴重過敏的人。",
+          "path": [
+            "使用上注意事項",
+            "有下列情形者，請勿使用",
+            "已知或曾因本藥成分引起嚴重過敏的人。"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.1.2\n已知或曾因本藥成分引起嚴重過敏的人。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.2",
+          "parent_id": "3",
+          "level": 2,
+          "number": "",
+          "title": "有下列情形者，使用前請洽醫師診治",
+          "title_html": "有下列情形者，使用前請洽醫師診治",
+          "path": [
+            "使用上注意事項",
+            "有下列情形者，使用前請洽醫師診治"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "有下列情形者，使用前請洽醫師診治",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.3",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.2",
+          "title": "有下列情形者，使用前請先諮詢醫師藥師藥劑生",
+          "title_html": "有下列情形者，使用前請先諮詢醫師藥師藥劑生",
+          "path": [
+            "使用上注意事項",
+            "有下列情形者，使用前請先諮詢醫師藥師藥劑生"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.2\n有下列情形者，使用前請先諮詢醫師藥師藥劑生",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.2.1",
+          "parent_id": "3.3",
+          "level": 3,
+          "number": "3.2.1",
+          "title": "正在接受醫師治療的人。",
+          "title_html": "正在接受醫師治療的人。",
+          "path": [
+            "使用上注意事項",
+            "有下列情形者，使用前請先諮詢醫師藥師藥劑生",
+            "正在接受醫師治療的人。"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.2.1\n正在接受醫師治療的人。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.2.2",
+          "parent_id": "3.3",
+          "level": 3,
+          "number": "3.2.2",
+          "title": "本人或家族有過敏體質的人。",
+          "title_html": "本人或家族有過敏體質的人。",
+          "path": [
+            "使用上注意事項",
+            "有下列情形者，使用前請先諮詢醫師藥師藥劑生",
+            "本人或家族有過敏體質的人。"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.2.2\n本人或家族有過敏體質的人。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.2.3",
+          "parent_id": "3.3",
+          "level": 3,
+          "number": "3.2.3",
+          "title": "曾因其他藥品而出現過敏症狀的人。(例如:皮膚癢、起疹子...等)",
+          "title_html": "曾因其他藥品而出現過敏症狀的人。(例如:皮膚癢、起疹子...等)",
+          "path": [
+            "使用上注意事項",
+            "有下列情形者，使用前請先諮詢醫師藥師藥劑生",
+            "曾因其他藥品而出現過敏症狀的人。(例如:皮膚癢、起疹子...等)"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.2.3\n曾因其他藥品而出現過敏症狀的人。(例如:皮膚癢、起疹子...等)",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.2.4",
+          "parent_id": "3.3",
+          "level": 3,
+          "number": "3.2.4",
+          "title": "已知本身對鈷過敏的人:本藥品含有鈷，曾有鈷過敏病人使用本藥品後發生過敏性接觸皮膚炎之情形。",
+          "title_html": "已知本身對鈷過敏的人:本藥品含有鈷，曾有鈷過敏病人使用本藥品後發生過敏性接觸皮膚炎之情形。",
+          "path": [
+            "使用上注意事項",
+            "有下列情形者，使用前請先諮詢醫師藥師藥劑生",
+            "已知本身對鈷過敏的人:本藥品含有鈷，曾有鈷過敏病人使用本藥品後發生過敏性接觸皮膚炎之情形。"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.2.4\n已知本身對鈷過敏的人:本藥品含有鈷，曾有鈷過敏病人使用本藥品後發生過敏性接觸皮膚炎之情形。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.4",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.3",
+          "title": "其他使用上注意事項",
+          "title_html": "其他使用上注意事項",
+          "path": [
+            "使用上注意事項",
+            "其他使用上注意事項"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.3\n其他使用上注意事項",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.3.1",
+          "parent_id": "3.4",
+          "level": 3,
+          "number": "3.3.1",
+          "title": "為防止兒童誤食，請妥善保管。",
+          "title_html": "為防止兒童誤食，請妥善保管。",
+          "path": [
+            "使用上注意事項",
+            "其他使用上注意事項",
+            "為防止兒童誤食，請妥善保管。"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.3.1\n為防止兒童誤食，請妥善保管。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.3.2",
+          "parent_id": "3.4",
+          "level": 3,
+          "number": "3.3.2",
+          "title": "儲存條件:30℃以下避光防潮密封儲存。",
+          "title_html": "儲存條件:30℃以下避光防潮密封儲存。",
+          "path": [
+            "使用上注意事項",
+            "其他使用上注意事項",
+            "儲存條件:30℃以下避光防潮密封儲存。"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.3.2\n儲存條件:30℃以下避光防潮密封儲存。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.3.3",
+          "parent_id": "3.4",
+          "level": 3,
+          "number": "3.3.3",
+          "title": "請勿以潮濕的手取用本品，否則膜衣錠會出現不均勻或變色的情形。",
+          "title_html": "請勿以潮濕的手取用本品，否則膜衣錠會出現不均勻或變色的情形。",
+          "path": [
+            "使用上注意事項",
+            "其他使用上注意事項",
+            "請勿以潮濕的手取用本品，否則膜衣錠會出現不均勻或變色的情形。"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.3.3\n請勿以潮濕的手取用本品，否則膜衣錠會出現不均勻或變色的情形。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.3.4",
+          "parent_id": "3.4",
+          "level": 3,
+          "number": "3.3.4",
+          "title": "瓶內的乾燥脫臭劑，請勿服用。",
+          "title_html": "瓶內的乾燥脫臭劑，請勿服用。",
+          "path": [
+            "使用上注意事項",
+            "其他使用上注意事項",
+            "瓶內的乾燥脫臭劑，請勿服用。"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.3.4\n瓶內的乾燥脫臭劑，請勿服用。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.3.5",
+          "parent_id": "3.4",
+          "level": 3,
+          "number": "3.3.5",
+          "title": "為防止輸送時錠劑破損，瓶內放有充填物，請於開瓶後丟棄。",
+          "title_html": "為防止輸送時錠劑破損，瓶內放有充填物，請於開瓶後丟棄。",
+          "path": [
+            "使用上注意事項",
+            "其他使用上注意事項",
+            "為防止輸送時錠劑破損，瓶內放有充填物，請於開瓶後丟棄。"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.3.5\n為防止輸送時錠劑破損，瓶內放有充填物，請於開瓶後丟棄。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.3.6",
+          "parent_id": "3.4",
+          "level": 3,
+          "number": "3.3.6",
+          "title": "因濕氣等會影響導致錠劑變質，服用後請將瓶蓋蓋好並拴緊。",
+          "title_html": "因濕氣等會影響導致錠劑變質，服用後請將瓶蓋蓋好並拴緊。",
+          "path": [
+            "使用上注意事項",
+            "其他使用上注意事項",
+            "因濕氣等會影響導致錠劑變質，服用後請將瓶蓋蓋好並拴緊。"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.3.6\n因濕氣等會影響導致錠劑變質，服用後請將瓶蓋蓋好並拴緊。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.3.7",
+          "parent_id": "3.4",
+          "level": 3,
+          "number": "3.3.7",
+          "title": "為避免誤服及確保品質，請勿將本品換裝於其他容器中。",
+          "title_html": "為避免誤服及確保品質，請勿將本品換裝於其他容器中。",
+          "path": [
+            "使用上注意事項",
+            "其他使用上注意事項",
+            "為避免誤服及確保品質，請勿將本品換裝於其他容器中。"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.3.7\n為避免誤服及確保品質，請勿將本品換裝於其他容器中。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.3.8",
+          "parent_id": "3.4",
+          "level": 3,
+          "number": "3.3.8",
+          "title": "保存期限已過期的藥品，請勿服用。",
+          "title_html": "保存期限已過期的藥品，請勿服用。",
+          "path": [
+            "使用上注意事項",
+            "其他使用上注意事項",
+            "保存期限已過期的藥品，請勿服用。"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.3.8\n保存期限已過期的藥品，請勿服用。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.3.9",
+          "parent_id": "3.4",
+          "level": 3,
+          "number": "3.3.9",
+          "title": "刺激型瀉劑無法抑制卡路里吸收，因此不能幫助減重。此類藥品會導致水瀉、腹痛與脫水，並因脫水造成短期體重下降。嚴重脫水可能會造成顫抖、無力、視覺模糊、暈厥、腎損傷，甚至死亡，往往需要藥物治療。",
+          "title_html": "刺激型瀉劑無法抑制卡路里吸收，因此不能幫助減重。此類藥品會導致水瀉、腹痛與脫水，並因脫水造成短期體重下降。嚴重脫水可能會造成顫抖、無力、視覺模糊、暈厥、腎損傷，甚至死亡，往往需要藥物治療。",
+          "path": [
+            "使用上注意事項",
+            "其他使用上注意事項",
+            "刺激型瀉劑無法抑制卡路里吸收，因此不能幫助減重。此類藥品會導致水瀉、腹痛與脫水，並因脫水造成短期體重下降。嚴重脫水可能會造成顫抖、無力、視覺模糊、暈厥、腎損傷，甚至死亡，往往需要藥物治療。"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.3.9\n刺激型瀉劑無法抑制卡路里吸收，因此不能幫助減重。此類藥品會導致水瀉、腹痛與脫水，並因脫水造成短期體重下降。嚴重脫水可能會造成顫抖、無力、視覺模糊、暈厥、腎損傷，甚至死亡，往往需要藥物治療。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.3.10",
+          "parent_id": "3.4",
+          "level": 3,
+          "number": "3.3.10",
+          "title": "過度使用刺激型瀉劑可能會導致電解質不平衡。體內鈉、鉀、鎂、磷為維持神經肌肉所需之特定電解質，破壞此平衡可能會造成大腸及心臟功能異常。為避免上述風險，須避免過度或不正確的使用瀉劑。",
+          "title_html": "過度使用刺激型瀉劑可能會導致電解質不平衡。體內鈉、鉀、鎂、磷為維持神經肌肉所需之特定電解質，破壞此平衡可能會造成大腸及心臟功能異常。為避免上述風險，須避免過度或不正確的使用瀉劑。",
+          "path": [
+            "使用上注意事項",
+            "其他使用上注意事項",
+            "過度使用刺激型瀉劑可能會導致電解質不平衡。體內鈉、鉀、鎂、磷為維持神經肌肉所需之特定電解質，破壞此平衡可能會造成大腸及心臟功能異常。為避免上述風險，須避免過度或不正確的使用瀉劑。"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.3.10\n過度使用刺激型瀉劑可能會導致電解質不平衡。體內鈉、鉀、鎂、磷為維持神經肌肉所需之特定電解質，破壞此平衡可能會造成大腸及心臟功能異常。為避免上述風險，須避免過度或不正確的使用瀉劑。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "4",
+          "parent_id": null,
+          "level": 1,
+          "number": "4",
+          "title": "用法用量",
+          "title_html": "用法用量",
+          "path": [
+            "用法用量"
+          ],
+          "content_text": "年齡用法用量 15歲以上 一天2次，每次2粒。 於空腹及睡前搭配開水服用。 未滿15歲請勿使用",
+          "content_html": "<figure class=\"table\" style=\"width:261.0pt;\"><table><tbody><tr><td style=\"border:1.0pt solid black;padding:0cm 5.4pt;vertical-align:top;width:81.0pt;\"><span style=\"font-family:標楷體;\">年齡</span></td><td style=\"border-bottom-style:solid;border-color:black;border-left-style:none;border-right-style:solid;border-top-style:solid;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:180.0pt;\"><span style=\"font-family:標楷體;\">用法用量</span></td></tr><tr><td style=\"border-bottom-style:solid;border-color:black;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:81.0pt;\"><span style=\"font-family:標楷體;\">15歲以上</span></td><td style=\"border-bottom:1.0pt solid black;border-left-style:none;border-right:1.0pt solid black;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:180.0pt;\"><p><span style=\"font-family:標楷體;\">一天2次，每次2粒。</span></p><p><span style=\"font-family:標楷體;\">於空腹及睡前搭配開水服用。</span></p></td></tr><tr><td style=\"border-bottom-style:solid;border-color:black;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:81.0pt;\"><span style=\"font-family:標楷體;\">未滿15歲</span></td><td style=\"border-bottom:1.0pt solid black;border-left-style:none;border-right:1.0pt solid black;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:180.0pt;\"><span style=\"font-family:標楷體;\">請勿使用</span></td></tr></tbody></table></figure>",
+          "search_text": "4\n用法用量\n年齡用法用量 15歲以上 一天2次，每次2粒。 於空腹及睡前搭配開水服用。 未滿15歲請勿使用",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5",
+          "parent_id": null,
+          "level": 1,
+          "number": "5",
+          "title": "警語",
+          "title_html": "警語",
+          "path": [
+            "警語"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "5\n警語",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": true,
+            "strong": true
+          }
+        },
+        {
+          "id": "5.1",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.1",
+          "title": "服用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生",
+          "title_html": "服用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生",
+          "path": [
+            "警語",
+            "服用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生"
+          ],
+          "content_text": "相關部位症狀 皮 膚起疹、發紅、發癢 消化器官噁心、食慾不振",
+          "content_html": "<figure class=\"table\" style=\"width:418.1pt;\"><table><tbody><tr><td style=\"border:1.0pt solid black;padding:0cm 5.4pt;vertical-align:top;width:209.05pt;\"><span style=\"font-family:標楷體;\">相關部位</span></td><td style=\"border-bottom-style:solid;border-color:black;border-left-style:none;border-right-style:solid;border-top-style:solid;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:209.05pt;\"><span style=\"font-family:標楷體;\">症狀</span></td></tr><tr><td style=\"border-bottom-style:solid;border-color:black;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:209.05pt;\"><span style=\"font-family:標楷體;\">皮&nbsp; 膚</span></td><td style=\"border-bottom:1.0pt solid black;border-left-style:none;border-right:1.0pt solid black;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:209.05pt;\"><span style=\"font-family:標楷體;\">起疹、發紅、發癢</span></td></tr><tr><td style=\"border-bottom-style:solid;border-color:black;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:209.05pt;\"><span style=\"font-family:標楷體;\">消化器官</span></td><td style=\"border-bottom:1.0pt solid black;border-left-style:none;border-right:1.0pt solid black;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:209.05pt;\"><span style=\"font-family:標楷體;\">噁心、食慾不振</span></td></tr></tbody></table></figure>",
+          "search_text": "5.1\n服用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生\n相關部位症狀 皮 膚起疹、發紅、發癢 消化器官噁心、食慾不振",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.2",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.2",
+          "title": "服用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治",
+          "title_html": "服用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治",
+          "path": [
+            "警語",
+            "服用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治"
+          ],
+          "content_text": "連續服用本藥2個月以上，症狀仍未改善。",
+          "content_html": "<p><span style=\"font-family:標楷體;\">連續服用本藥2個月以上，症狀仍未改善。</span></p>",
+          "search_text": "5.2\n服用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治\n連續服用本藥2個月以上，症狀仍未改善。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6",
+          "parent_id": null,
+          "level": 1,
+          "number": "6",
+          "title": "包裝",
+          "title_html": "包裝",
+          "path": [
+            "包裝"
+          ],
+          "content_text": "8~1000粒玻璃瓶裝",
+          "content_html": "<p><span style=\"font-family:標楷體;\">8~1000粒玻璃瓶裝</span></p>",
+          "search_text": "6\n包裝\n8~1000粒玻璃瓶裝",
+          "images": [
+            {
+              "filename": "",
+              "encoding": "base64",
+              "encoded_characters": 52020
+            }
+          ],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        }
+      ],
+      "full_text": "「Lamour-Q」係針對女性特有的諸不適症狀，以中將湯處方為依據經改良製造而成。本品中配合有具有鎮痛效能的延胡索與良好的鎮靜效能的吉草根，同時配合Senna之萃取成分與8種維他命而製成的膜衣錠。 可改善「更年期障礙」所引起的「疲勞感」、「肩酸痛」、「頭痛」、「頭重」等等的不適症狀。\n1\n成分\n1.1\n有效成分及含量\nEach film coating tablet(190mg) contains: Separate Specification(1) L’amour-Q Extract......125mg JP Corydalis Tuber.......................227.50mg JP Japanese Valerian.....................152.50mg JP Peony Root............................152.50mg JP Japanese Angelica Root................152.50mg JP Cinnamom Bark.........................107.50mg JP Cnidium Rhizome........................75.00mg JP Moutan Bark............................75.00mg JP Poria Sclerotium.......................60.00mg JP Atractylodes Lancea Rhizome............45.00mg JP Rehmannia Root.........................37.50mg JP Citrus Unshiu Peel.....................37.50mg JP Glycyrrhiza............................30.00mg JP Cyperus Rhizome........................30.00mg JP Peach Kernel...........................30.00mg JP Coptis Rhizome.........................15.00mg JP Ginger..................................7.50mg JP Clove...................................7.50mg JP Ginseng.................................7.50mg Separate Specification(2) Senna Leaf Extract....6.25mg (Bulk natural drug conversion value Senna Leaf 25mg) JP Tocopherol Calcium Succinate............2.50mg JP Nicotinamide............................2.50mg JP Calcium Pantothenate...................2.50mg JP Folic Acid..............................1.25mg JP Thiamine Nitrate.......................1.25mg JP Pyridoxine Hydrochloride................0.25mg JP Riboflavin..............................0.25mg JP Cyanocobalamin..........................2.5μg\n1.2\n其他成分(賦形劑)\n本品係淡紅色的膜衣錠，內含 JP Light anhydrous silicic acid、JP Microcrystalline cellulose、JP Titanium oxide、JP Magnesium stearate、JP Talc、JP Dextrin、JP Hypromellose、JP Macrogol 6000、Yellow Ferric oxide、Red Ferric oxide。\n2\n用途(適應症)\n更年期障礙所引起的諸症狀（肩酸痛、頭痛、頭重、神經痛、冷感症、便秘、生理不順、月經痛、生理異常、全身倦怠、目暈、耳鳴、下腹腰痛）。\n3\n使用上注意事項\n3.1\n有下列情形者，請勿使用\n3.1.1\n未滿15歲。\n3.1.2\n已知或曾因本藥成分引起嚴重過敏的人。\n有下列情形者，使用前請洽醫師診治\n3.2\n有下列情形者，使用前請先諮詢醫師藥師藥劑生\n3.2.1\n正在接受醫師治療的人。\n3.2.2\n本人或家族有過敏體質的人。\n3.2.3\n曾因其他藥品而出現過敏症狀的人。(例如:皮膚癢、起疹子...等)\n3.2.4\n已知本身對鈷過敏的人:本藥品含有鈷，曾有鈷過敏病人使用本藥品後發生過敏性接觸皮膚炎之情形。\n3.3\n其他使用上注意事項\n3.3.1\n為防止兒童誤食，請妥善保管。\n3.3.2\n儲存條件:30℃以下避光防潮密封儲存。\n3.3.3\n請勿以潮濕的手取用本品，否則膜衣錠會出現不均勻或變色的情形。\n3.3.4\n瓶內的乾燥脫臭劑，請勿服用。\n3.3.5\n為防止輸送時錠劑破損，瓶內放有充填物，請於開瓶後丟棄。\n3.3.6\n因濕氣等會影響導致錠劑變質，服用後請將瓶蓋蓋好並拴緊。\n3.3.7\n為避免誤服及確保品質，請勿將本品換裝於其他容器中。\n3.3.8\n保存期限已過期的藥品，請勿服用。\n3.3.9\n刺激型瀉劑無法抑制卡路里吸收，因此不能幫助減重。此類藥品會導致水瀉、腹痛與脫水，並因脫水造成短期體重下降。嚴重脫水可能會造成顫抖、無力、視覺模糊、暈厥、腎損傷，甚至死亡，往往需要藥物治療。\n3.3.10\n過度使用刺激型瀉劑可能會導致電解質不平衡。體內鈉、鉀、鎂、磷為維持神經肌肉所需之特定電解質，破壞此平衡可能會造成大腸及心臟功能異常。為避免上述風險，須避免過度或不正確的使用瀉劑。\n4\n用法用量\n年齡用法用量 15歲以上 一天2次，每次2粒。 於空腹及睡前搭配開水服用。 未滿15歲請勿使用\n5\n警語\n5.1\n服用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生\n相關部位症狀 皮 膚起疹、發紅、發癢 消化器官噁心、食慾不振\n5.2\n服用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治\n連續服用本藥2個月以上，症狀仍未改善。\n6\n包裝\n8~1000粒玻璃瓶裝",
+      "main_factories": [
+        {
+          "number": "1",
+          "name": "KOKANDO CO. LTD.",
+          "address": "2-9-1 UMEZA WA-CHO, TOYAMA-SHI, TOYAMA-PREF,JAPAN"
+        }
+      ],
+      "sub_factories": [
+        {
+          "number": "1",
+          "name": "TSUMURA & CO.",
+          "address": "2-17-11,Akasaka, Minato-Ku,Tokyo,107-8521, Japan"
+        }
+      ],
+      "companies": [
+        {
+          "number": "1",
+          "name": "忠純貿易股份有限公司",
+          "address": "臺北市中山區南京東路２段１２５號１２樓之３"
+        }
+      ]
+    }
+  ]
+}

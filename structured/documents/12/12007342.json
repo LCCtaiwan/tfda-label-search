@@ -1,23 +1,24 @@
 {
   "schema_version": 1,
-  "retrieved_at": "2026-11-25T18:52:15.154537+00:00",
+  "retrieved_at": "2026-11-30T20:24:44.708083+00:00",
   "source": {
     "provider": "衛生福利部食品藥物管理署",
     "endpoint": "https://mcp.fda.gov.tw/Serv/Query.asmx/GetDrugDoc",
     "query": {
-      "license": "12007342",
+      "license": "",
       "s_code": "",
-      "startdate": "",
-      "enddate": ""
+      "startdate": "2025/08/18",
+      "enddate": "2025/08/18"
     }
   },
   "document_count": 1,
+  "invalid_xml_chars_removed": 0,
   "documents": [
     {
       "id": "內衛藥製字第007342號:4",
       "source_kind": "tfda_structured_insert",
       "license_no": "內衛藥製字第007342號",
-      "matched_license_code": "12007342",
+      "matched_license_code": "",
       "matched_nhi_code": "",
       "drug_name_zh": "\"信東\" 美達康美注射液",
       "drug_name_en": "VITACICOL FORTE INJECTION",

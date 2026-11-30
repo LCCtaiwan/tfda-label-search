@@ -1,0 +1,365 @@
+{
+  "schema_version": 1,
+  "retrieved_at": "2026-11-30T19:15:55.453201+00:00",
+  "source": {
+    "provider": "衛生福利部食品藥物管理署",
+    "endpoint": "https://mcp.fda.gov.tw/Serv/Query.asmx/GetDrugDoc",
+    "query": {
+      "license": "",
+      "s_code": "",
+      "startdate": "2024/03/27",
+      "enddate": "2024/03/27"
+    }
+  },
+  "document_count": 1,
+  "invalid_xml_chars_removed": 0,
+  "documents": [
+    {
+      "id": "衛部藥製字第061588號:2",
+      "source_kind": "tfda_structured_insert",
+      "license_no": "衛部藥製字第061588號",
+      "matched_license_code": "",
+      "matched_nhi_code": "",
+      "drug_name_zh": "吉賜治胃逆膜衣錠10毫克",
+      "drug_name_en": "Ceisdine F.C. Tablets 10mg",
+      "drug_category": "醫師藥師藥劑生指示藥品",
+      "display_category": "",
+      "version": "2",
+      "approved_at": "2024-03-27",
+      "characteristics": {
+        "html": "",
+        "text": ""
+      },
+      "warning": {
+        "html": "",
+        "text": ""
+      },
+      "sections": [
+        {
+          "id": "1",
+          "parent_id": null,
+          "level": 1,
+          "number": "1",
+          "title": "成分",
+          "title_html": "成分",
+          "path": [
+            "成分"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "1\n成分",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.1",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.1",
+          "title": "有效成分及含量",
+          "title_html": "有效成分及含量",
+          "path": [
+            "成分",
+            "有效成分及含量"
+          ],
+          "content_text": "每錠中含：Famotidine………………10 mg",
+          "content_html": "<p><strong>每錠中含：Famotidine………………10 mg</strong></p>",
+          "search_text": "1.1\n有效成分及含量\n每錠中含：Famotidine………………10 mg",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.2",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.2",
+          "title": "其他成分(賦形劑)",
+          "title_html": "其他成分(賦形劑)",
+          "path": [
+            "成分",
+            "其他成分(賦形劑)"
+          ],
+          "content_text": "Microcrystalline Cellulose、Lactose Monohydrate、Iron Oxide Yellow、Erythrosine、Talc、Magnesium Stearate、Sodium starch Glycolate、Hypromellose Phthalate、Hydroxypropyl Methylcellulose、Polyethylene Glycol、Titanium Dioxide、Tartrazine Aluminum Lake、Sunset Yellow FCF Aluminum Lake。",
+          "content_html": "<p style=\"margin-left:14.15pt;text-align:justify;\">Microcrystalline Cellulose、Lactose Monohydrate、Iron Oxide Yellow、Erythrosine、Talc、Magnesium Stearate、Sodium starch Glycolate、Hypromellose Phthalate、Hydroxypropyl Methylcellulose、Polyethylene Glycol、Titanium Dioxide、Tartrazine Aluminum Lake、Sunset Yellow FCF Aluminum Lake。</p>",
+          "search_text": "1.2\n其他成分(賦形劑)\nMicrocrystalline Cellulose、Lactose Monohydrate、Iron Oxide Yellow、Erythrosine、Talc、Magnesium Stearate、Sodium starch Glycolate、Hypromellose Phthalate、Hydroxypropyl Methylcellulose、Polyethylene Glycol、Titanium Dioxide、Tartrazine Aluminum Lake、Sunset Yellow FCF Aluminum Lake。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "2",
+          "parent_id": null,
+          "level": 1,
+          "number": "2",
+          "title": "用途(適應症)",
+          "title_html": "用途(適應症)",
+          "path": [
+            "用途(適應症)"
+          ],
+          "content_text": "胃灼熱、消化不良(酸引起)、胃酸過多。",
+          "content_html": "<p>胃灼熱、消化不良(酸引起)、胃酸過多。</p>",
+          "search_text": "2\n用途(適應症)\n胃灼熱、消化不良(酸引起)、胃酸過多。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3",
+          "parent_id": null,
+          "level": 1,
+          "number": "3",
+          "title": "使用上注意事項",
+          "title_html": "使用上注意事項",
+          "path": [
+            "使用上注意事項"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3\n使用上注意事項",
+          "images": [],
+          "style": {
+            "border": true,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.1",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.1",
+          "title": "有下列情形者，請勿使用",
+          "title_html": "有下列情形者，請勿使用",
+          "path": [
+            "使用上注意事項",
+            "有下列情形者，請勿使用"
+          ],
+          "content_text": "3.1.1 曾因本藥成分引起過敏的人。",
+          "content_html": "<p style=\"margin-left:41.35pt;\"><strong>3.1.1&nbsp;曾因本藥成分引起過敏的人。</strong></p>",
+          "search_text": "3.1\n有下列情形者，請勿使用\n3.1.1 曾因本藥成分引起過敏的人。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.2",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.2",
+          "title": "有下列情形者，使用前請洽醫師診治",
+          "title_html": "有下列情形者，使用前請洽醫師診治",
+          "path": [
+            "使用上注意事項",
+            "有下列情形者，使用前請洽醫師診治"
+          ],
+          "content_text": "3.2.1 未滿15歲及80歲以上的人。 3.2.2 有血液、腎臟、肝臟、胃、十二指腸的疾病或氣喘、風濕等免疫系統疾病的人。 3.2.3 服用類固醇、抗生素、抗癌藥、Azole類抗真菌藥的人。 3.2.4 血液異常的人，如：紅血球數少(貧血)，血小板數少(不易止血，容易出血)，白血球數少等。 3.2.5 孕婦、可能懷孕婦女及哺乳婦。",
+          "content_html": "<p style=\"margin-left:41.35pt;\"><strong>3.2.1&nbsp;未滿15歲及80歲以上的人。</strong></p><p style=\"margin-left:41.35pt;\"><strong>3.2.2&nbsp;有血液、腎臟、肝臟、胃、十二指腸的疾病或氣喘、風濕等免疫系統疾病的人。</strong></p><p style=\"margin-left:41.35pt;\"><strong>3.2.3&nbsp;服用類固醇、抗生素、抗癌藥、Azole類抗真菌藥的人。</strong></p><p style=\"margin-left:41.35pt;\"><strong>3.2.4&nbsp;血液異常的人，如：紅血球數少(貧血)，血小板數少(不易止血，容易出血)，白血球數少等。</strong></p><p style=\"margin-left:41.35pt;\"><strong>3.2.5&nbsp;孕婦、可能懷孕婦女及哺乳婦。</strong></p>",
+          "search_text": "3.2\n有下列情形者，使用前請洽醫師診治\n3.2.1 未滿15歲及80歲以上的人。 3.2.2 有血液、腎臟、肝臟、胃、十二指腸的疾病或氣喘、風濕等免疫系統疾病的人。 3.2.3 服用類固醇、抗生素、抗癌藥、Azole類抗真菌藥的人。 3.2.4 血液異常的人，如：紅血球數少(貧血)，血小板數少(不易止血，容易出血)，白血球數少等。 3.2.5 孕婦、可能懷孕婦女及哺乳婦。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.3",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.3",
+          "title": "有下列情形者，使用前請先諮詢醫師藥師藥劑生",
+          "title_html": "有下列情形者，使用前請先諮詢醫師藥師藥劑生",
+          "path": [
+            "使用上注意事項",
+            "有下列情形者，使用前請先諮詢醫師藥師藥劑生"
+          ],
+          "content_text": "3.3.1 與其他藥品併用時。 3.3.2 曾發生藥物過敏症狀的人(例如:皮膚發疹、發紅、癢等)。 3.3.3 65歲以上的人。 3.3.4 喉嚨痛、咳嗽及發燒的人。 3.3.5 不明原因體重減輕的人。 3.3.6 持續腹痛的人。",
+          "content_html": "<p style=\"margin-left:41.35pt;\"><strong>3.3.1&nbsp;與其他藥品併用時。</strong></p><p style=\"margin-left:41.35pt;\"><strong>3.3.2&nbsp;曾發生藥物過敏症狀的人(例如:皮膚發疹、發紅、癢等)。</strong></p><p style=\"margin-left:41.35pt;\"><strong>3.3.3 &nbsp;65歲以上的人。</strong></p><p style=\"margin-left:41.35pt;\"><strong>3.3.4&nbsp;喉嚨痛、咳嗽及發燒的人。</strong></p><p style=\"margin-left:41.35pt;\"><strong>3.3.5&nbsp;不明原因體重減輕的人。</strong></p><p style=\"margin-left:41.35pt;\"><strong>3.3.6&nbsp;持續腹痛的人。</strong></p>",
+          "search_text": "3.3\n有下列情形者，使用前請先諮詢醫師藥師藥劑生\n3.3.1 與其他藥品併用時。 3.3.2 曾發生藥物過敏症狀的人(例如:皮膚發疹、發紅、癢等)。 3.3.3 65歲以上的人。 3.3.4 喉嚨痛、咳嗽及發燒的人。 3.3.5 不明原因體重減輕的人。 3.3.6 持續腹痛的人。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.4",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.4",
+          "title": "其他使用上注意事項",
+          "title_html": "其他使用上注意事項",
+          "path": [
+            "使用上注意事項",
+            "其他使用上注意事項"
+          ],
+          "content_text": "3.4.1 一旦症狀好轉請停止服用。 3.4.2 請勿持續服用超過2週以上。請遵守用法用量；一天內不可服用超過一日最大使用量(2錠)，也不可連續服用一日最大使用量兩週以上；若藥品服用方式錯誤或超過最大使用量時，請馬上停止使用並諮詢醫師藥師藥劑生。 3.4.3 服用本藥時不可併用含酒精的飲料。 3.4.4 當身體症狀與【用途(適應症)】不符時，請勿服用 。 3.4.5 若服用藥品時已超過外盒所標示的保存期限，請勿服用。 3.4.6 請勿將藥品放入其他容器，以免藥品變質或誤服。 3.4.7 為防止兒童誤食請妥善保管。 3.4.8 避免陽光直射。",
+          "content_html": "<p><strong>&nbsp;3.4.1&nbsp;一旦症狀好轉請停止服用。</strong></p><p><strong>3.4.2&nbsp;請勿持續服用超過2週以上。請遵守用法用量；一天內不可服用超過一日最大使用量(2錠)，也不可連續服用一日最大使用量兩週以上；若藥品服用方式錯誤或超過最大使用量時，請馬上停止使用並諮詢醫師藥師藥劑生。</strong></p><p><strong>3.4.3&nbsp;服用本藥時不可併用含酒精的飲料。</strong></p><p><strong>3.4.4&nbsp;當身體症狀與【用途(適應症)】不符時，請勿服用&nbsp;。</strong></p><p><strong>3.4.5&nbsp;若服用藥品時已超過外盒所標示的保存期限，請勿服用。</strong></p><p><strong>3.4.6&nbsp;請勿將藥品放入其他容器，以免藥品變質或誤服。</strong></p><p><strong>3.4.7&nbsp;為防止兒童誤食請妥善保管。</strong></p><p><strong>3.4.8&nbsp;避免陽光直射。</strong></p>",
+          "search_text": "3.4\n其他使用上注意事項\n3.4.1 一旦症狀好轉請停止服用。 3.4.2 請勿持續服用超過2週以上。請遵守用法用量；一天內不可服用超過一日最大使用量(2錠)，也不可連續服用一日最大使用量兩週以上；若藥品服用方式錯誤或超過最大使用量時，請馬上停止使用並諮詢醫師藥師藥劑生。 3.4.3 服用本藥時不可併用含酒精的飲料。 3.4.4 當身體症狀與【用途(適應症)】不符時，請勿服用 。 3.4.5 若服用藥品時已超過外盒所標示的保存期限，請勿服用。 3.4.6 請勿將藥品放入其他容器，以免藥品變質或誤服。 3.4.7 為防止兒童誤食請妥善保管。 3.4.8 避免陽光直射。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "4",
+          "parent_id": null,
+          "level": 1,
+          "number": "4",
+          "title": "用法用量",
+          "title_html": "用法用量",
+          "path": [
+            "用法用量"
+          ],
+          "content_text": "成人(15歲以上、80歲未滿) ● 請1次服⽤1錠。 ● 服⽤後8⼩時以上，症狀無法治癒時，請再服⽤1錠。 ● 一日最多服用2次(2錠)，不可超過此限服用。 用開水或溫開水服用",
+          "content_html": "<p>&nbsp;</p><figure class=\"table\"><table><tbody><tr><td style=\"border-color:Black;border-style:solid;\">成人(15歲以上、80歲未滿)</td><td style=\"border-color:Black;border-style:solid;\"><p>●&nbsp;請1次服⽤1錠。</p><p>●&nbsp;服⽤後8⼩時以上，症狀無法治癒時，請再服⽤1錠。</p><p>●&nbsp;一日最多服用2次(2錠)，不可超過此限服用。</p><p>用開水或溫開水服用</p></td></tr></tbody></table></figure><p>&nbsp;</p>",
+          "search_text": "4\n用法用量\n成人(15歲以上、80歲未滿) ● 請1次服⽤1錠。 ● 服⽤後8⼩時以上，症狀無法治癒時，請再服⽤1錠。 ● 一日最多服用2次(2錠)，不可超過此限服用。 用開水或溫開水服用",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5",
+          "parent_id": null,
+          "level": 1,
+          "number": "5",
+          "title": "警語",
+          "title_html": "警語",
+          "path": [
+            "警語"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "5\n警語",
+          "images": [],
+          "style": {
+            "border": true,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.1",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.1",
+          "title": "服用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生",
+          "title_html": "服用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生",
+          "path": [
+            "警語",
+            "服用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生"
+          ],
+          "content_text": "身體部位副作用 皮膚發疹、發紅、癢、腫脹 胃腸道嚴重便祕、軟便、腹瀉 其他不舒服、覺得倦怠、發燒並有喉嚨痛、口渴",
+          "content_html": "<figure class=\"table\"><table style=\"border-color:Black;border-style:solid;\"><tbody><tr><td style=\"border:1.0pt solid windowtext;padding:0cm 5.4pt;vertical-align:top;width:120.5pt;\"><strong>身體部位</strong></td><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:none;border-right-style:solid;border-top-style:solid;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:225.75pt;\"><strong>副作用</strong></td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:120.5pt;\"><strong>皮膚</strong></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:225.75pt;\"><strong>發疹、發紅、癢、腫脹</strong></td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:120.5pt;\"><strong>胃腸道</strong></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:225.75pt;\"><strong>嚴重便祕、軟便、腹瀉</strong></td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:120.5pt;\"><strong>其他</strong></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:225.75pt;\"><strong>不舒服、覺得倦怠、發燒並有喉嚨痛、口渴</strong></td></tr></tbody></table></figure>",
+          "search_text": "5.1\n服用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生\n身體部位副作用 皮膚發疹、發紅、癢、腫脹 胃腸道嚴重便祕、軟便、腹瀉 其他不舒服、覺得倦怠、發燒並有喉嚨痛、口渴",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.2",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.2",
+          "title": "服用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治",
+          "title_html": "服用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治",
+          "path": [
+            "警語",
+            "服用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治"
+          ],
+          "content_text": "5.2.1 服用本劑後馬上出現蕁麻疹、浮腫(咽喉、眼皮、口唇等)、胸悶等，同時臉色發青、手腳冰冷、冒冷汗、呼吸困難。 5.2.2 發高燒、皮膚起疹子、發紅、或皮膚、嘴巴及眼部之黏膜出現燙傷般的水泡。 5.2.3 連續服本藥3天後，若症狀沒有改善。",
+          "content_html": "<p style=\"margin-left:14.2pt;text-align:justify;\"><strong>5.2.1&nbsp;服用本劑後馬上出現蕁麻疹、浮腫(咽喉、眼皮、口唇等)、胸悶等，同時臉色發青、手腳冰冷、冒冷汗、呼吸困難。</strong></p><p style=\"margin-left:14.2pt;text-align:justify;\"><strong>5.2.2&nbsp;發高燒、皮膚起疹子、發紅、或皮膚、嘴巴及眼部之黏膜出現燙傷般的水泡。</strong></p><p style=\"margin-left:14.2pt;text-align:justify;\"><strong>5.2.3&nbsp;連續服本藥3天後，若症狀沒有改善。</strong></p>",
+          "search_text": "5.2\n服用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治\n5.2.1 服用本劑後馬上出現蕁麻疹、浮腫(咽喉、眼皮、口唇等)、胸悶等，同時臉色發青、手腳冰冷、冒冷汗、呼吸困難。 5.2.2 發高燒、皮膚起疹子、發紅、或皮膚、嘴巴及眼部之黏膜出現燙傷般的水泡。 5.2.3 連續服本藥3天後，若症狀沒有改善。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6",
+          "parent_id": null,
+          "level": 1,
+          "number": "6",
+          "title": "包裝",
+          "title_html": "包裝",
+          "path": [
+            "包裝"
+          ],
+          "content_text": "30錠HDPE塑膠瓶裝、2~1000錠PVC-Alu鋁箔盒裝。",
+          "content_html": "<p>30錠HDPE塑膠瓶裝、2~1000錠PVC-Alu鋁箔盒裝。</p>",
+          "search_text": "6\n包裝\n30錠HDPE塑膠瓶裝、2~1000錠PVC-Alu鋁箔盒裝。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "7",
+          "parent_id": null,
+          "level": 1,
+          "number": "7",
+          "title": "儲存方式",
+          "title_html": "儲存方式",
+          "path": [
+            "儲存方式"
+          ],
+          "content_text": "本品應於25°C 以下密封避光保存。",
+          "content_html": "<p>本品應於25°C&nbsp;以下密封避光保存。</p>",
+          "search_text": "7\n儲存方式\n本品應於25°C 以下密封避光保存。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        }
+      ],
+      "full_text": "1\n成分\n1.1\n有效成分及含量\n每錠中含：Famotidine………………10 mg\n1.2\n其他成分(賦形劑)\nMicrocrystalline Cellulose、Lactose Monohydrate、Iron Oxide Yellow、Erythrosine、Talc、Magnesium Stearate、Sodium starch Glycolate、Hypromellose Phthalate、Hydroxypropyl Methylcellulose、Polyethylene Glycol、Titanium Dioxide、Tartrazine Aluminum Lake、Sunset Yellow FCF Aluminum Lake。\n2\n用途(適應症)\n胃灼熱、消化不良(酸引起)、胃酸過多。\n3\n使用上注意事項\n3.1\n有下列情形者，請勿使用\n3.1.1 曾因本藥成分引起過敏的人。\n3.2\n有下列情形者，使用前請洽醫師診治\n3.2.1 未滿15歲及80歲以上的人。 3.2.2 有血液、腎臟、肝臟、胃、十二指腸的疾病或氣喘、風濕等免疫系統疾病的人。 3.2.3 服用類固醇、抗生素、抗癌藥、Azole類抗真菌藥的人。 3.2.4 血液異常的人，如：紅血球數少(貧血)，血小板數少(不易止血，容易出血)，白血球數少等。 3.2.5 孕婦、可能懷孕婦女及哺乳婦。\n3.3\n有下列情形者，使用前請先諮詢醫師藥師藥劑生\n3.3.1 與其他藥品併用時。 3.3.2 曾發生藥物過敏症狀的人(例如:皮膚發疹、發紅、癢等)。 3.3.3 65歲以上的人。 3.3.4 喉嚨痛、咳嗽及發燒的人。 3.3.5 不明原因體重減輕的人。 3.3.6 持續腹痛的人。\n3.4\n其他使用上注意事項\n3.4.1 一旦症狀好轉請停止服用。 3.4.2 請勿持續服用超過2週以上。請遵守用法用量；一天內不可服用超過一日最大使用量(2錠)，也不可連續服用一日最大使用量兩週以上；若藥品服用方式錯誤或超過最大使用量時，請馬上停止使用並諮詢醫師藥師藥劑生。 3.4.3 服用本藥時不可併用含酒精的飲料。 3.4.4 當身體症狀與【用途(適應症)】不符時，請勿服用 。 3.4.5 若服用藥品時已超過外盒所標示的保存期限，請勿服用。 3.4.6 請勿將藥品放入其他容器，以免藥品變質或誤服。 3.4.7 為防止兒童誤食請妥善保管。 3.4.8 避免陽光直射。\n4\n用法用量\n成人(15歲以上、80歲未滿) ● 請1次服⽤1錠。 ● 服⽤後8⼩時以上，症狀無法治癒時，請再服⽤1錠。 ● 一日最多服用2次(2錠)，不可超過此限服用。 用開水或溫開水服用\n5\n警語\n5.1\n服用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生\n身體部位副作用 皮膚發疹、發紅、癢、腫脹 胃腸道嚴重便祕、軟便、腹瀉 其他不舒服、覺得倦怠、發燒並有喉嚨痛、口渴\n5.2\n服用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治\n5.2.1 服用本劑後馬上出現蕁麻疹、浮腫(咽喉、眼皮、口唇等)、胸悶等，同時臉色發青、手腳冰冷、冒冷汗、呼吸困難。 5.2.2 發高燒、皮膚起疹子、發紅、或皮膚、嘴巴及眼部之黏膜出現燙傷般的水泡。 5.2.3 連續服本藥3天後，若症狀沒有改善。\n6\n包裝\n30錠HDPE塑膠瓶裝、2~1000錠PVC-Alu鋁箔盒裝。\n7\n儲存方式\n本品應於25°C 以下密封避光保存。",
+      "main_factories": [
+        {
+          "number": "1",
+          "name": "南光化學製藥股份有限公司",
+          "address": "台南市新化區全興里中山路1001號、1001-1號"
+        }
+      ],
+      "sub_factories": [],
+      "companies": [
+        {
+          "number": "1",
+          "name": "暉達藥品有限公司",
+          "address": "台南市北區西門路4段19巷38弄3號"
+        }
+      ]
+    }
+  ]
+}

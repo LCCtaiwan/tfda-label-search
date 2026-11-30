@@ -1,23 +1,24 @@
 {
   "schema_version": 1,
-  "retrieved_at": "2026-11-25T18:58:54.176788+00:00",
+  "retrieved_at": "2026-11-30T20:32:22.676078+00:00",
   "source": {
     "provider": "衛生福利部食品藥物管理署",
     "endpoint": "https://mcp.fda.gov.tw/Serv/Query.asmx/GetDrugDoc",
     "query": {
-      "license": "10000670",
+      "license": "",
       "s_code": "",
-      "startdate": "",
-      "enddate": ""
+      "startdate": "2025/09/19",
+      "enddate": "2025/09/19"
     }
   },
   "document_count": 1,
+  "invalid_xml_chars_removed": 0,
   "documents": [
     {
       "id": "衛署菌疫輸字第000670號:5",
       "source_kind": "tfda_structured_insert",
       "license_no": "衛署菌疫輸字第000670號",
-      "matched_license_code": "10000670",
+      "matched_license_code": "",
       "matched_nhi_code": "",
       "drug_name_zh": "惠爾血添　Ｍ３００",
       "drug_name_en": "FILGRASTIM INJECTION M300,300µg/0.7ML",

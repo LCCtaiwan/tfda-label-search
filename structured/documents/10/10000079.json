@@ -1,23 +1,24 @@
 {
   "schema_version": 1,
-  "retrieved_at": "2026-11-25T18:58:05.294778+00:00",
+  "retrieved_at": "2026-11-30T20:38:03.552793+00:00",
   "source": {
     "provider": "衛生福利部食品藥物管理署",
     "endpoint": "https://mcp.fda.gov.tw/Serv/Query.asmx/GetDrugDoc",
     "query": {
-      "license": "10000079",
+      "license": "",
       "s_code": "",
-      "startdate": "",
-      "enddate": ""
+      "startdate": "2025/10/22",
+      "enddate": "2025/10/22"
     }
   },
   "document_count": 1,
+  "invalid_xml_chars_removed": 0,
   "documents": [
     {
       "id": "衛署菌疫輸字第000079號:3",
       "source_kind": "tfda_structured_insert",
       "license_no": "衛署菌疫輸字第000079號",
-      "matched_license_code": "10000079",
+      "matched_license_code": "",
       "matched_nhi_code": "",
       "drug_name_zh": "低鹽白蛋白注射液５％",
       "drug_name_en": "PLASBUMIN-5",

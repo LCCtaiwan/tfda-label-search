@@ -1,23 +1,24 @@
 {
   "schema_version": 1,
-  "retrieved_at": "2026-11-25T19:04:01.045911+00:00",
+  "retrieved_at": "2026-11-30T19:23:10.224208+00:00",
   "source": {
     "provider": "衛生福利部食品藥物管理署",
     "endpoint": "https://mcp.fda.gov.tw/Serv/Query.asmx/GetDrugDoc",
     "query": {
-      "license": "01001641",
+      "license": "",
       "s_code": "",
-      "startdate": "",
-      "enddate": ""
+      "startdate": "2024/05/31",
+      "enddate": "2024/05/31"
     }
   },
   "document_count": 1,
+  "invalid_xml_chars_removed": 0,
   "documents": [
     {
       "id": "衛署藥製字第001641號:3",
       "source_kind": "tfda_structured_insert",
       "license_no": "衛署藥製字第001641號",
-      "matched_license_code": "01001641",
+      "matched_license_code": "",
       "matched_nhi_code": "",
       "drug_name_zh": "喜達鎮錠４毫克",
       "drug_name_en": "CYTADINE TABLETS 4MG",

@@ -1,0 +1,998 @@
+{
+  "schema_version": 1,
+  "retrieved_at": "2026-11-30T19:54:35.235544+00:00",
+  "source": {
+    "provider": "衛生福利部食品藥物管理署",
+    "endpoint": "https://mcp.fda.gov.tw/Serv/Query.asmx/GetDrugDoc",
+    "query": {
+      "license": "",
+      "s_code": "",
+      "startdate": "2025/01/22",
+      "enddate": "2025/01/22"
+    }
+  },
+  "document_count": 1,
+  "invalid_xml_chars_removed": 0,
+  "documents": [
+    {
+      "id": "衛署藥輸字第018481號:2",
+      "source_kind": "tfda_structured_insert",
+      "license_no": "衛署藥輸字第018481號",
+      "matched_license_code": "",
+      "matched_nhi_code": "",
+      "drug_name_zh": "\"愛斯達\" 好克癌注射劑500毫克",
+      "drug_name_en": "HOLOXAN 500MG",
+      "drug_category": "限由醫師使用",
+      "display_category": "",
+      "version": "2",
+      "approved_at": "2025-01-22",
+      "characteristics": {
+        "html": "",
+        "text": ""
+      },
+      "warning": {
+        "html": "",
+        "text": ""
+      },
+      "sections": [
+        {
+          "id": "1",
+          "parent_id": null,
+          "level": 1,
+          "number": "1",
+          "title": "性狀",
+          "title_html": "性狀",
+          "path": [
+            "性狀"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "1\n性狀",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.1",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.1",
+          "title": "有效成分及含量",
+          "title_html": "有效成分及含量",
+          "path": [
+            "性狀",
+            "有效成分及含量"
+          ],
+          "content_text": "1瓶粉末200 mg500 mg1 g 含有 Ifosfamide200 mg500 mg1 g",
+          "content_html": "<figure class=\"table\"><table><tbody><tr><td style=\"border:1.0pt solid windowtext;padding:0cm 5.4pt;vertical-align:top;width:77.7pt;\">1瓶粉末</td><td style=\"border:1.0pt solid windowtext;padding:0cm 5.4pt;vertical-align:top;width:2.0cm;\">200 mg</td><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:none;border-right-style:solid;border-top-style:solid;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:2.0cm;\">500 mg</td><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:none;border-right-style:solid;border-top-style:solid;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:49.6pt;\">1 g</td></tr><tr><td style=\"border:1.0pt solid windowtext;padding:0cm 5.4pt;vertical-align:top;width:77.7pt;\">含有 Ifosfamide</td><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:none;border-right-style:solid;border-top-style:solid;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:2.0cm;\">200 mg</td><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:none;border-right-style:solid;border-top-style:solid;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:2.0cm;\">500 mg</td><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:none;border-right-style:solid;border-top-style:solid;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:49.6pt;\">1 g</td></tr></tbody></table></figure>",
+          "search_text": "1.1\n有效成分及含量\n1瓶粉末200 mg500 mg1 g 含有 Ifosfamide200 mg500 mg1 g",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.2",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.2",
+          "title": "賦形劑",
+          "title_html": "賦形劑",
+          "path": [
+            "性狀",
+            "賦形劑"
+          ],
+          "content_text": "無。",
+          "content_html": "<p>無。</p>",
+          "search_text": "1.2\n賦形劑\n無。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.3",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.3",
+          "title": "劑型",
+          "title_html": "劑型",
+          "path": [
+            "性狀",
+            "劑型"
+          ],
+          "content_text": "白色粉末，可配置成注射液或輸注液。",
+          "content_html": "<p>白色粉末，可配置成注射液或輸注液。</p>",
+          "search_text": "1.3\n劑型\n白色粉末，可配置成注射液或輸注液。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.4",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.4",
+          "title": "藥品外觀",
+          "title_html": "藥品外觀",
+          "path": [
+            "性狀",
+            "藥品外觀"
+          ],
+          "content_text": "Holoxan 是一種乾燥的白色粉末，置於透明無色的玻璃瓶中。",
+          "content_html": "<p>Holoxan 是一種乾燥的白色粉末，置於透明無色的玻璃瓶中。</p>",
+          "search_text": "1.4\n藥品外觀\nHoloxan 是一種乾燥的白色粉末，置於透明無色的玻璃瓶中。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "2",
+          "parent_id": null,
+          "level": 1,
+          "number": "2",
+          "title": "適應症",
+          "title_html": "適應症",
+          "path": [
+            "適應症"
+          ],
+          "content_text": "支氣管癌、睪丸癌、軟組織肉瘤 (平滑肌肉瘤、橫紋肌肉瘤、軟骨肉瘤)、骨肉瘤、乳癌、子宮內膜癌、腎上腺癌及惡性淋巴癌之緩解。",
+          "content_html": "<p>支氣管癌、睪丸癌、軟組織肉瘤 (平滑肌肉瘤、橫紋肌肉瘤、軟骨肉瘤)、骨肉瘤、乳癌、子宮內膜癌、腎上腺癌及惡性淋巴癌之緩解。</p>",
+          "search_text": "2\n適應症\n支氣管癌、睪丸癌、軟組織肉瘤 (平滑肌肉瘤、橫紋肌肉瘤、軟骨肉瘤)、骨肉瘤、乳癌、子宮內膜癌、腎上腺癌及惡性淋巴癌之緩解。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3",
+          "parent_id": null,
+          "level": 1,
+          "number": "3",
+          "title": "用法及用量",
+          "title_html": "用法及用量",
+          "path": [
+            "用法及用量"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3\n用法及用量",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.1",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.1",
+          "title": "用法用量",
+          "title_html": "用法用量",
+          "path": [
+            "用法及用量",
+            "用法用量"
+          ],
+          "content_text": "本藥限由具治療經驗之腫瘤專科醫師使用。 劑量依病人而做個別之調整。單一藥物治療下，最常見之治療方式是依比例而調整。在缺乏個別使用經驗下，建議可採用以下之方法： 一般 Holoxan 以靜脈注射投予，每天以 1.2-2.4g/m2 體表面積 (至 60mg/kg 體重) 分成數次投予，連續投予五天 (依注射量而定 ， 注射時間約 30-120 分鐘)。Holoxan 也可能投予單一高劑量，24小時連續輸注。而每週期一般劑量為 5g/m2 體表面積 (125 mg/Kg 體重)，且不應超過 8g/m2 體表面積 ( 200mg/Kg 體重)。須注意單一高劑量可能引起較高的血液毒性、尿毒性、腎毒性和中樞神經系統毒性。務必要注意溶液中 Ifosfamide 濃度不能超過 4%。若併用其他 cytostatics 治療，劑量應依治療表依不同型態而作調整。 說明 由於本藥具尿道毒性，原則上 Ifosfamide 應合併 mesna 使用。而其他因 Ifosfamide 產生之毒性或療效，均不會受mesna 所影響。治療期間若發生伴隨輕微或嚴重的血尿之膀胱炎，應立即停止用藥，直到病人復原為止。由於Ifosfamide 之細胞抑制， 僅發生在肝臟中之活化作用後，所以若採靜脈旁注射不會有傷害組織之危險。 服藥與治療期間 治療週期可每 3-4 星期重覆一次。間隔將依血球數、不良反應與副作用之復原情形而定。並應持續依指示給予尿道保護劑 mesna。規律的測量血球數目、腎功能、尿液分析 (包括尿沉澱) 是必須的。依指示適時的服用止吐劑是必要的。要密切注意 Holoxan 與止吐劑併用對中樞神經系統所產生之影響。",
+          "content_html": "<p>本藥限由具治療經驗之腫瘤專科醫師使用。<br>劑量依病人而做個別之調整。單一藥物治療下，最常見之治療方式是依比例而調整。在缺乏個別使用經驗下，建議可採用以下之方法：<br>一般 Holoxan 以靜脈注射投予，每天以 1.2-2.4g/m<sup>2 </sup>體表面積 (至 60mg/kg 體重) 分成數次投予，連續投予五天 (依注射量而定 ， 注射時間約 30-120 分鐘)。Holoxan 也可能投予單一高劑量，24小時連續輸注。而每週期一般劑量為 5g/m<sup>2</sup> 體表面積 (125 mg/Kg 體重)，且不應超過 8g/m<sup>2</sup> 體表面積 ( 200mg/Kg 體重)。須注意單一高劑量可能引起較高的血液毒性、尿毒性、腎毒性和中樞神經系統毒性。務必要注意溶液中 Ifosfamide 濃度不能超過 4%。若併用其他 cytostatics 治療，劑量應依治療表依不同型態而作調整。<br>&nbsp;</p><p><span style=\"color:Black;\"><strong><u>說明</u></strong></span><br>由於本藥具尿道毒性，原則上 Ifosfamide 應合併 mesna 使用。而其他因 Ifosfamide 產生之毒性或療效，均不會受mesna 所影響。治療期間若發生伴隨輕微或嚴重的血尿之膀胱炎，應立即停止用藥，直到病人復原為止。由於Ifosfamide 之細胞抑制， 僅發生在肝臟中之活化作用後，所以若採靜脈旁注射不會有傷害組織之危險。</p><p><strong><u>服藥與治療期間</u></strong><br>治療週期可每 3-4 星期重覆一次。間隔將依血球數、不良反應與副作用之復原情形而定。並應持續依指示給予尿道保護劑 mesna。規律的測量血球數目、腎功能、尿液分析 (包括尿沉澱) 是必須的。依指示適時的服用止吐劑是必要的。要密切注意 Holoxan 與止吐劑併用對中樞神經系統所產生之影響。<br>&nbsp;</p>",
+          "search_text": "3.1\n用法用量\n本藥限由具治療經驗之腫瘤專科醫師使用。 劑量依病人而做個別之調整。單一藥物治療下，最常見之治療方式是依比例而調整。在缺乏個別使用經驗下，建議可採用以下之方法： 一般 Holoxan 以靜脈注射投予，每天以 1.2-2.4g/m2 體表面積 (至 60mg/kg 體重) 分成數次投予，連續投予五天 (依注射量而定 ， 注射時間約 30-120 分鐘)。Holoxan 也可能投予單一高劑量，24小時連續輸注。而每週期一般劑量為 5g/m2 體表面積 (125 mg/Kg 體重)，且不應超過 8g/m2 體表面積 ( 200mg/Kg 體重)。須注意單一高劑量可能引起較高的血液毒性、尿毒性、腎毒性和中樞神經系統毒性。務必要注意溶液中 Ifosfamide 濃度不能超過 4%。若併用其他 cytostatics 治療，劑量應依治療表依不同型態而作調整。 說明 由於本藥具尿道毒性，原則上 Ifosfamide 應合併 mesna 使用。而其他因 Ifosfamide 產生之毒性或療效，均不會受mesna 所影響。治療期間若發生伴隨輕微或嚴重的血尿之膀胱炎，應立即停止用藥，直到病人復原為止。由於Ifosfamide 之細胞抑制， 僅發生在肝臟中之活化作用後，所以若採靜脈旁注射不會有傷害組織之危險。 服藥與治療期間 治療週期可每 3-4 星期重覆一次。間隔將依血球數、不良反應與副作用之復原情形而定。並應持續依指示給予尿道保護劑 mesna。規律的測量血球數目、腎功能、尿液分析 (包括尿沉澱) 是必須的。依指示適時的服用止吐劑是必要的。要密切注意 Holoxan 與止吐劑併用對中樞神經系統所產生之影響。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.2",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.2",
+          "title": "調製方式",
+          "title_html": "調製方式",
+          "path": [
+            "用法及用量",
+            "調製方式"
+          ],
+          "content_text": "注射液之配製： 處理 Holoxan 時須與處理其他 cytotoxic 製劑的安全須知相同。 將注射用水依下列的量加入乾粉中，以配製 4% 注射用之等張溶液 ： Holoxan500 mg1 g2 g Water for injection13 ml25 ml50 ml 注射用水加入後強力振搖 0.5-1 分鐘即可溶解。如果沒有立刻完全溶解，將溶液靜置幾分鐘以待其溶解。配製好的溶液如放在溫度不超過 8℃的冰箱內，則可保存 24 小時。Holoxan 短期靜脈輸注液 (約 30-120 分鐘) 之配製， 是以 250ml 之 Ringer's solution 或 5% glucose solution 或生理食鹽水稀釋。而超過 1-2 小時之長時間輸注液，建議以 500ml 之 Ringer's solution 或 5% glucose solution 或生理食鹽水稀釋。持續 24 小時之高劑量 Holoxan 輸注液之配製，如 5g/m2，必須以 5% glucose solution 和 (或) 生理食鹽水稀釋成 3 公升溶液。 特別注意 ： 因Ifosfamide具烷化作用，故其有致突變性，也具潛在的致癌性。配置時應避免接觸到皮膚和黏膜。",
+          "content_html": "<p><strong><u>注射液之配製：</u></strong><br>處理 Holoxan 時須與處理其他 cytotoxic 製劑的安全須知相同。<br>將注射用水依下列的量加入乾粉中，以配製 4% 注射用之等張溶液 ：</p><figure class=\"table\"><table><tbody><tr><td style=\"border:1.0pt solid windowtext;padding:0cm 5.4pt;vertical-align:top;width:3.0cm;\">Holoxan</td><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:none;border-right-style:solid;border-top-style:solid;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:42.5pt;\">500 mg</td><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:none;border-right-style:solid;border-top-style:solid;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:2.0cm;\">1 g</td><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:none;border-right-style:solid;border-top-style:solid;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:63.8pt;\">2 g</td></tr><tr><td style=\"border:1.0pt solid windowtext;padding:0cm 5.4pt;vertical-align:top;width:3.0cm;\">Water for injection</td><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:none;border-right-style:solid;border-top-style:solid;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:42.5pt;\">13 ml</td><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:none;border-right-style:solid;border-top-style:solid;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:2.0cm;\">25 ml</td><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:none;border-right-style:solid;border-top-style:solid;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:63.8pt;\">50 ml</td></tr></tbody></table></figure><p><br>注射用水加入後強力振搖 0.5-1 分鐘即可溶解。如果沒有立刻完全溶解，將溶液靜置幾分鐘以待其溶解。配製好的溶液如放在溫度不超過 8℃的冰箱內，則可保存 24 小時。Holoxan 短期靜脈輸注液 (約 30-120 分鐘) 之配製， 是以 250ml 之 Ringer's solution 或 5% glucose solution 或生理食鹽水稀釋。而超過 1-2 小時之長時間輸注液，建議以 500ml 之 Ringer's solution 或 5% glucose solution 或生理食鹽水稀釋。持續 24 小時之高劑量 Holoxan 輸注液之配製，如 5g/m<sup>2</sup>，必須以 5% glucose solution 和 (或) 生理食鹽水稀釋成 3 公升溶液。</p><p><strong><u>特別注意 ：</u></strong></p><p>因Ifosfamide具烷化作用，故其有致突變性，也具潛在的致癌性。配置時應避免接觸到皮膚和黏膜。</p>",
+          "search_text": "3.2\n調製方式\n注射液之配製： 處理 Holoxan 時須與處理其他 cytotoxic 製劑的安全須知相同。 將注射用水依下列的量加入乾粉中，以配製 4% 注射用之等張溶液 ： Holoxan500 mg1 g2 g Water for injection13 ml25 ml50 ml 注射用水加入後強力振搖 0.5-1 分鐘即可溶解。如果沒有立刻完全溶解，將溶液靜置幾分鐘以待其溶解。配製好的溶液如放在溫度不超過 8℃的冰箱內，則可保存 24 小時。Holoxan 短期靜脈輸注液 (約 30-120 分鐘) 之配製， 是以 250ml 之 Ringer's solution 或 5% glucose solution 或生理食鹽水稀釋。而超過 1-2 小時之長時間輸注液，建議以 500ml 之 Ringer's solution 或 5% glucose solution 或生理食鹽水稀釋。持續 24 小時之高劑量 Holoxan 輸注液之配製，如 5g/m2，必須以 5% glucose solution 和 (或) 生理食鹽水稀釋成 3 公升溶液。 特別注意 ： 因Ifosfamide具烷化作用，故其有致突變性，也具潛在的致癌性。配置時應避免接觸到皮膚和黏膜。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.3",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.3",
+          "title": "特殊族群用法用量",
+          "title_html": "特殊族群用法用量",
+          "path": [
+            "用法及用量",
+            "特殊族群用法用量"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.3\n特殊族群用法用量",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "4",
+          "parent_id": null,
+          "level": 1,
+          "number": "4",
+          "title": "禁忌",
+          "title_html": "禁忌",
+          "path": [
+            "禁忌"
+          ],
+          "content_text": "Holoxan 禁用於下列病人 已知對 Ifosfamide，或對其任何代謝物過敏者。 重度骨髓功能不全。 全盛期感染。 腎功能不全及/或尿流阻塞。 膀胱發炎 (膀胱炎)。 哺乳中。 懷孕和哺乳的相關資訊，請參見第6節。",
+          "content_html": "<p>Holoxan 禁用於下列病人</p><ul><li>已知對 Ifosfamide，或對其任何代謝物過敏者。</li><li>重度骨髓功能不全。</li><li>全盛期感染。</li><li>腎功能不全及/或尿流阻塞。</li><li>膀胱發炎 (膀胱炎)。</li><li>哺乳中。</li></ul><p>懷孕和哺乳的相關資訊，請參見第6節。<br><br>&nbsp;</p>",
+          "search_text": "4\n禁忌\nHoloxan 禁用於下列病人 已知對 Ifosfamide，或對其任何代謝物過敏者。 重度骨髓功能不全。 全盛期感染。 腎功能不全及/或尿流阻塞。 膀胱發炎 (膀胱炎)。 哺乳中。 懷孕和哺乳的相關資訊，請參見第6節。",
+          "images": [],
+          "style": {
+            "border": true,
+            "redfont": false,
+            "strong": true
+          }
+        },
+        {
+          "id": "5",
+          "parent_id": null,
+          "level": 1,
+          "number": "5",
+          "title": "警語及注意事項",
+          "title_html": "警語及注意事項",
+          "path": [
+            "警語及注意事項"
+          ],
+          "content_text": "在個別病人中，此處與其他節描述的 Ifosfamide 毒性及其後遺症的風險因子，可能構成禁忌症；在此種情況下，必須個別評估風險與預期效益。視其嚴重度而定，若發生不良反應可能需要調整治療或停止治療。",
+          "content_html": "<p>在個別病人中，此處與其他節描述的 Ifosfamide 毒性及其後遺症的風險因子，可能構成禁忌症；在此種情況下，必須個別評估風險與預期效益。視其嚴重度而定，若發生不良反應可能需要調整治療或停止治療。</p>",
+          "search_text": "5\n警語及注意事項\n在個別病人中，此處與其他節描述的 Ifosfamide 毒性及其後遺症的風險因子，可能構成禁忌症；在此種情況下，必須個別評估風險與預期效益。視其嚴重度而定，若發生不良反應可能需要調整治療或停止治療。",
+          "images": [],
+          "style": {
+            "border": true,
+            "redfont": false,
+            "strong": true
+          }
+        },
+        {
+          "id": "5.1",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.1",
+          "title": "警語/注意事項",
+          "title_html": "警語/注意事項",
+          "path": [
+            "警語及注意事項",
+            "警語/注意事項"
+          ],
+          "content_text": "骨髓抑制、免疫抑制、感染 Ifosfamide 治療可能造成骨髓抑制及顯著抑制免疫反應，可進而引發重度感染，包括肺炎以及其他細菌、真菌、病毒、寄生蟲感染、敗血症和敗血性休克。過去曾通報 Ifosfamide 相關脊髓抑制的致死結果。 Ifosfamide 誘發之骨髓抑制可能造成白血球減少、嗜中性白血球減少、血小板減少 ( 與出血事件風險較高有關 ) 及貧血。 施用 Ifosfamide 後通常會發生白血球計數的減少。在用藥後約第二週期間，往往會達到白血球計數的最低點，之後白血球計數會再次回升。 針對先行以化學治療 / 血液毒性藥劑及 / 或放射療法治療，及 / 或同時接受上述療法的病人，必須考量會發生可預期的重度骨髓抑制。同時使用其他免疫抑制劑，可能增強 Ifosfamide 誘發的免疫抑制。請參見第 5 節。 骨髓抑制的風險具有劑量依賴性，而且單次施用高劑量時的風險較分次施用時來得高。 骨髓抑制的風險，在腎功能下降者較高。 潛伏感染可能再活化，在使用 Ifosfamide 的病人中，曾有各種病毒感染再活化的案例。 針對特定嗜中性白血球減少的案例，在主治醫師斟酌下可接受抗生素預防治療。 若發生嗜中性白血球減少性發燒，則必須施用抗生素及 / 或抗黴菌劑。 建議進行密切的血液學監測。應在每次給藥前與給藥後的適當間隔，檢測白血球計數、血小板計數及血紅素濃度。 應對骨髓功能重度受損、重度免疫抑制以及罹患感染的病人審慎使用Ifosfamide(若有使用)。 中樞神經系統毒性、腦病變、神經毒性 施用 Ifosfamide 可引發腦病變和其他神經毒性作用。 施行 Ifosfamide 治療時通報的CNS毒性表徵包括： 意識混亂。 嗜睡。 昏迷。 幻覺。 視力模糊。 精神病行為。 錐體外徑症狀。 尿失禁。 癲癇發作。 也曾通報與使用 Ifosfamide 相關的周邊神經病變。 Ifosfamide CNS毒性可能在第一次用藥後數小時至數天內出現，且多數案例於停用 Ifosfamide 後 48 至 72 小時內緩解。症狀可能持續存在更長的時間。有時復原是不完全的。曾通報 CNS 毒性致死的結果。若發現產生CNS毒性，應立即停止施用 Ifosfamide。 過去曾通報 CNS 毒性在多個無事件的治療療程之後復發的案例。 CNS 毒性具有劑量依賴性。Ifosfamide 引發的腦病變之風險因子包含高劑量Ifosfamide、血清白蛋白低、腎功能不全、體能狀態不佳、骨盆腔疾病(如 下腹部存在腫瘤、巨大腹部疾病)、之前或同時接受腎毒性療法(包含Cisplatin)、作用於 CNS 的藥物 (例如止吐劑、鎮靜劑、麻醉劑或抗組織胺)或喝酒。 由於存在腦病變的風險，於本品治療期間及治療後監測腦病變徵兆及症狀，根據病人安全性及耐受性可能需要中斷用藥或永久停藥。可考量使用亞甲基藍來治療腦病變。 腎臟及泌尿上皮毒性 Ifosfamide 同時具有腎毒性和尿毒性。 在開始治療前，以及治療期間與治療後，都必須評估和檢查腎臟的腎絲球和腎小管功能。 應定期檢查尿沉渣是否出現紅血球及其他尿/腎毒性的跡象。 建議對血清和尿液化學檢驗項目，包括磷、鉀及其他適用於判定腎毒性和泌尿上皮毒性的實驗室參數，進行密切的臨床監測。 必要時應施行合適的替代療法。 腎毒性作用 在接受 Ifosfamide 治療的病人中，曾通報腎臟器質性與腎小管壞死。 施用 Ifosfamide 後發生的腎功能 (腎絲球和腎小管) 疾患非常常見。表徵包括腎絲球過濾率下降和血清肌酸酐上升、蛋白尿、酶尿、圓柱尿、胺基酸尿症、磷酸鹽尿症和糖尿症，以及腎小管性酸中毒。過去也曾通報兒童的范康尼氏症候群、腎性佝僂病和生長遲滯，以及成人的骨軟化症。 遠端腎小管功能不全會損害腎臟濃縮尿液的能力。 過去曾在使用 Ifosfamide 時，通報發生一種類似 SIADH 症候群 (抗利尿激素不適當分泌症候群) 的症候群。 腎小管傷害可能在治療期間、停止治療數個月或甚至數年後才出現。 腎絲球或腎小管功能不全可能隨時間緩解、保持穩定，或者在數個月或數年的時間內惡化，甚至在 Ifosfamide治療完成後惡化。過去曾通報繼發於 Ifosfamide 療法的急性腎小管壞死、急性腎衰竭和慢性腎衰竭，也有腎毒性最終致死的紀錄。 符合某些條件時，出現腎毒性臨床表徵的風險較高，例如： Ifosfamide 累計劑量高。 原本即患有腎功能不全。 先前或同時接受可能有腎毒性的藥劑治療。 兒童年齡較小 (尤其是最高約 5 歲的兒童)。 腎元餘留量較低，如同腎臟腫瘤病人，以及曾接受腎臟放射療法或單側腎切除術的病人 在原本即有腎功能不全或腎元餘留量較低的病人中考慮使用 Ifosfamide 時，應仔細權衡 Ifosfamide 療法的風險和預期效益。 泌尿上皮作用 Ifosfamide 的施用會伴隨尿毒性作用，可藉由預防性使用 Mesna 加以減少。 曾通報使用 Ifosfamide 時發生需要輸血的出血性膀胱炎。 出血性膀胱炎的風險具有劑量依賴性，而且單次施用高劑量時的風險較分次施用時來得高。 曾通報給予單劑 Ifosfamide 後發生出血性膀胱炎。 在開始治療前，務必先排除或矯治任何泌尿道阻塞。請參見第4節。 在給藥期間或給藥剛結束時，應適量攝取或輸注液體以促使利尿，藉此降低泌尿道毒性風險。 為了預防出血性膀胱炎，Ifosfamide 應與 Mesna 併用。 應對活動性泌尿道感染病人審慎使用 Ifosfamide (若有使用)。 過去或同時接受膀胱放射線照射或 Busulfan 治療，可能增加出血性膀胱炎的風險。 過去曾通報 Cyclophosphamide (另一項 Oxazaphosphorine 類細胞毒性藥劑) 引起尿毒性的下列表徵： 泌尿上皮毒性最終致死，以及因纖維化、出血或續發性惡性腫瘤而需要接受膀胱切除術。 出血性膀胱炎 (包含多種有潰瘍和壞死的型態)。 血尿，可能為重度、復發性症狀 ； 雖然血尿通常在停止治療後數天內緩解，此種血尿卻會持續。 泌尿上皮刺激的徵象 (例如排尿時疼痛、殘尿感、頻尿、夜尿、尿失禁)，以及發生膀胱纖維化、膀胱容量小、微血管擴張，以及慢性膀胱刺激的徵象。 腎盂炎和輸尿管炎。 心毒性以及用於治療心臟病人者 施行 Ifosfamide 治療時通報的心毒性表徵包括： 心室上或心室心律不整，包括心房/心室上心搏過速、心房顫動、無脈性心室心搏過速。 QRS 電壓下降，以及 ST 段或 T 波變化。 引起心臟衰竭合併充血和低血壓的毒性心肌病變。 心包膜積水、纖維蛋白性心包炎，以及心外膜纖維化。 過去曾通報 Ifosfamide 相關心毒性的致死結果。 出現心毒性作用的風險具有劑量依賴性。此風險在先前或同時接受其他心毒性藥劑或心臟區域放射線照射的病人 (還可能包括腎功能不全病人) 中較高。 將 Ifosfamide 用於具有心毒性風險因子的病人及具有既存心臟病的病人時，應當特別謹慎。 肺毒性 過去曾通報在 Ifosfamide 治療時發生間質性肺炎及肺纖維化，也曾通報其他形式的肺毒性。曾通報導致呼吸衰竭以及最終致死的肺毒性。 續發性惡性腫瘤 如同所有細胞毒性治療，Ifosfamide 治療具有引起續發性腫瘤及其癌前病變的風險。 骨髓增生不良變異 (有些惡化為急性白血病) 的風險有所升高；其他使用 Ifosfamide 或含 Ifosfamide 之療程後通報的惡性腫瘤包括淋巴瘤、甲狀腺癌及肉瘤。 續發性惡性腫瘤可能在停用化學治療數年後發生。 也曾在子宮內受到 Cyclophosphamide (另一項 Oxazaphosphorine 類細胞毒性藥劑) 暴露後通報惡性腫瘤。 靜脈阻塞性肝臟疾病 過去曾在施行含 Ifosfamide 的化學治療時通報靜脈阻塞性肝臟疾病，而且此疾病也是 Cyclophosphamide (另一項 Oxazaphosphorine 類細胞毒性藥劑) 的已知併發症。 胚胎-胎兒毒性 Ifosfamide 對男性及女性的生殖細胞皆具有基因毒性及致突變性；因此，接受 Ifosfamide 治療期間女性不應懷孕，男性亦不應使人受孕。 男性在治療結束後持續多達 6 個月不應使人受孕。 動物使用 Cyclophosphamide (另一項 Oxazaphosphorine 類細胞毒性藥劑) 產生的資料顯示，濾泡發育期間卵母細胞受暴露，可能造成著床率與存活懷孕率降低，且畸胎的風險升高；若欲在中斷 Ifosfamide 治療後受精或懷孕，則應考慮此種效應。人類濾泡發育的確切持續時間未知，但可能長於 12 個月。 有性生活的女性在治療結束後12個月及有性生活的男性在治療結束後6個月皆應採用有效的避孕方法。亦請參見 6.1 節「懷孕」。 過敏性/類過敏性反應、交叉敏感性 曾通報與 Ifosfamide 相關之過敏性/類過敏性反應。 曾通報 Oxazaphosphorine 類細胞毒性藥劑之間的交叉敏感性。 傷口癒合能力受損 Ifosfamide 可能干擾正常的傷口癒合。",
+          "content_html": "<p><strong><u>骨髓抑制、免疫抑制、感染</u></strong></p><ul><li>Ifosfamide 治療可能造成骨髓抑制及顯著抑制免疫反應，可進而引發重度感染，包括肺炎以及其他細菌、真菌、病毒、寄生蟲感染、敗血症和敗血性休克。過去曾通報 Ifosfamide 相關脊髓抑制的致死結果。</li><li>Ifosfamide 誘發之骨髓抑制可能造成白血球減少、嗜中性白血球減少、血小板減少 ( 與出血事件風險較高有關 ) 及貧血。</li><li>施用 Ifosfamide 後通常會發生白血球計數的減少。在用藥後約第二週期間，往往會達到白血球計數的最低點，之後白血球計數會再次回升。</li><li>針對先行以化學治療 / 血液毒性藥劑及 / 或放射療法治療，及 / 或同時接受上述療法的病人，必須考量會發生可預期的重度骨髓抑制。同時使用其他免疫抑制劑，可能增強 Ifosfamide 誘發的免疫抑制。請參見第 5 節。</li><li>骨髓抑制的風險具有劑量依賴性，而且單次施用高劑量時的風險較分次施用時來得高。</li><li>骨髓抑制的風險，在腎功能下降者較高。</li><li>潛伏感染可能再活化，在使用 Ifosfamide 的病人中，曾有各種病毒感染再活化的案例。</li><li>針對特定嗜中性白血球減少的案例，在主治醫師斟酌下可接受抗生素預防治療。</li><li>若發生嗜中性白血球減少性發燒，則必須施用抗生素及 / 或抗黴菌劑。</li><li>建議進行密切的血液學監測。應在每次給藥前與給藥後的適當間隔，檢測白血球計數、血小板計數及血紅素濃度。</li><li>應對骨髓功能重度受損、重度免疫抑制以及罹患感染的病人審慎使用Ifosfamide(若有使用)。</li></ul><p><strong><u>中樞神經系統毒性、腦病變、神經毒性</u></strong> &nbsp;</p><ul><li>施用 Ifosfamide 可引發腦病變和其他神經毒性作用。</li><li>施行 Ifosfamide 治療時通報的CNS毒性表徵包括：</li></ul><ul style=\"list-style-type:square;\"><li>意識混亂。</li><li>嗜睡。</li><li>昏迷。</li><li>幻覺。</li><li>視力模糊。</li><li>精神病行為。</li><li>錐體外徑症狀。</li><li>尿失禁。</li><li>癲癇發作。</li></ul><ul style=\"list-style-type:disc;\"><li>也曾通報與使用 Ifosfamide 相關的周邊神經病變。</li></ul><ul style=\"list-style-type:square;\"><li>Ifosfamide CNS毒性可能在第一次用藥後數小時至數天內出現，且多數案例於停用 Ifosfamide 後 48 至 72 小時內緩解。症狀可能持續存在更長的時間。有時復原是不完全的。曾通報 CNS 毒性致死的結果。若發現產生CNS毒性，應立即停止施用 Ifosfamide。</li><li>過去曾通報 CNS 毒性在多個無事件的治療療程之後復發的案例。</li><li>CNS 毒性具有劑量依賴性。Ifosfamide 引發的腦病變之風險因子包含高劑量Ifosfamide、血清白蛋白低、腎功能不全、體能狀態不佳、骨盆腔疾病(如 下腹部存在腫瘤、巨大腹部疾病)、之前或同時接受腎毒性療法(包含Cisplatin)、作用於 CNS 的藥物 (例如止吐劑、鎮靜劑、麻醉劑或抗組織胺)或喝酒。</li><li>由於存在腦病變的風險，於本品治療期間及治療後監測腦病變徵兆及症狀，根據病人安全性及耐受性可能需要中斷用藥或永久停藥。可考量使用亞甲基藍來治療腦病變。</li></ul><p><strong><u>腎臟及泌尿上皮毒性</u></strong></p><ul><li>Ifosfamide 同時具有腎毒性和尿毒性。</li><li>在開始治療前，以及治療期間與治療後，都必須評估和檢查腎臟的腎絲球和腎小管功能。</li><li>應定期檢查尿沉渣是否出現紅血球及其他尿/腎毒性的跡象。</li><li>建議對血清和尿液化學檢驗項目，包括磷、鉀及其他適用於判定腎毒性和泌尿上皮毒性的實驗室參數，進行密切的臨床監測。</li><li>必要時應施行合適的替代療法。</li></ul><p><strong><u>腎毒性作用</u></strong></p><ul><li>在接受 Ifosfamide 治療的病人中，曾通報腎臟器質性與腎小管壞死。</li><li>施用 Ifosfamide 後發生的腎功能 (腎絲球和腎小管) 疾患非常常見。表徵包括腎絲球過濾率下降和血清肌酸酐上升、蛋白尿、酶尿、圓柱尿、胺基酸尿症、磷酸鹽尿症和糖尿症，以及腎小管性酸中毒。過去也曾通報兒童的范康尼氏症候群、腎性佝僂病和生長遲滯，以及成人的骨軟化症。</li><li>遠端腎小管功能不全會損害腎臟濃縮尿液的能力。</li><li>過去曾在使用 Ifosfamide 時，通報發生一種類似 SIADH 症候群 (抗利尿激素不適當分泌症候群) 的症候群。</li><li>腎小管傷害可能在治療期間、停止治療數個月或甚至數年後才出現。</li><li>腎絲球或腎小管功能不全可能隨時間緩解、保持穩定，或者在數個月或數年的時間內惡化，甚至在 Ifosfamide治療完成後惡化。過去曾通報繼發於 Ifosfamide 療法的急性腎小管壞死、急性腎衰竭和慢性腎衰竭，也有腎毒性最終致死的紀錄。</li><li>符合某些條件時，出現腎毒性臨床表徵的風險較高，例如：<ul style=\"list-style-type:square;\"><li>Ifosfamide 累計劑量高。</li><li>原本即患有腎功能不全。</li><li>先前或同時接受可能有腎毒性的藥劑治療。</li><li>兒童年齡較小 (尤其是最高約 5 歲的兒童)。</li><li>腎元餘留量較低，如同腎臟腫瘤病人，以及曾接受腎臟放射療法或單側腎切除術的病人</li></ul></li><li>在原本即有腎功能不全或腎元餘留量較低的病人中考慮使用 Ifosfamide 時，應仔細權衡 Ifosfamide 療法的風險和預期效益。</li></ul><p><strong><u>泌尿上皮作用</u></strong></p><ul><li>Ifosfamide 的施用會伴隨尿毒性作用，可藉由預防性使用 Mesna 加以減少。</li><li>曾通報使用 Ifosfamide 時發生需要輸血的出血性膀胱炎。</li><li>出血性膀胱炎的風險具有劑量依賴性，而且單次施用高劑量時的風險較分次施用時來得高。</li><li>曾通報給予單劑 Ifosfamide 後發生出血性膀胱炎。</li><li>在開始治療前，務必先排除或矯治任何泌尿道阻塞。請參見第4節。</li><li>在給藥期間或給藥剛結束時，應適量攝取或輸注液體以促使利尿，藉此降低泌尿道毒性風險。</li><li>為了預防出血性膀胱炎，Ifosfamide 應與 Mesna 併用。</li><li>應對活動性泌尿道感染病人審慎使用 Ifosfamide (若有使用)。</li><li>過去或同時接受膀胱放射線照射或 Busulfan 治療，可能增加出血性膀胱炎的風險。</li><li>過去曾通報 Cyclophosphamide (另一項 Oxazaphosphorine 類細胞毒性藥劑) 引起尿毒性的下列表徵：<ul style=\"list-style-type:square;\"><li>泌尿上皮毒性最終致死，以及因纖維化、出血或續發性惡性腫瘤而需要接受膀胱切除術。</li><li>出血性膀胱炎 (包含多種有潰瘍和壞死的型態)。</li><li>血尿，可能為重度、復發性症狀 ； 雖然血尿通常在停止治療後數天內緩解，此種血尿卻會持續。</li><li>泌尿上皮刺激的徵象 (例如排尿時疼痛、殘尿感、頻尿、夜尿、尿失禁)，以及發生膀胱纖維化、膀胱容量小、微血管擴張，以及慢性膀胱刺激的徵象。</li><li>腎盂炎和輸尿管炎。</li></ul></li></ul><p><strong><u>心毒性以及用於治療心臟病人者</u></strong></p><ul><li>施行 Ifosfamide 治療時通報的心毒性表徵包括：<ul style=\"list-style-type:square;\"><li>心室上或心室心律不整，包括心房/心室上心搏過速、心房顫動、無脈性心室心搏過速。</li><li>QRS 電壓下降，以及 ST 段或 T 波變化。</li><li>引起心臟衰竭合併充血和低血壓的毒性心肌病變。</li><li>心包膜積水、纖維蛋白性心包炎，以及心外膜纖維化。</li></ul></li><li>過去曾通報 Ifosfamide 相關心毒性的致死結果。</li><li>出現心毒性作用的風險具有劑量依賴性。此風險在先前或同時接受其他心毒性藥劑或心臟區域放射線照射的病人 (還可能包括腎功能不全病人) 中較高。</li><li>將 Ifosfamide 用於具有心毒性風險因子的病人及具有既存心臟病的病人時，應當特別謹慎。</li></ul><p><strong><u>肺毒性</u></strong></p><ul><li>過去曾通報在 Ifosfamide 治療時發生間質性肺炎及肺纖維化，也曾通報其他形式的肺毒性。曾通報導致呼吸衰竭以及最終致死的肺毒性。</li></ul><p><strong><u>續發性惡性腫瘤</u></strong></p><ul><li>如同所有細胞毒性治療，Ifosfamide 治療具有引起續發性腫瘤及其癌前病變的風險。</li><li>骨髓增生不良變異 (有些惡化為急性白血病) 的風險有所升高；其他使用 Ifosfamide 或含 Ifosfamide 之療程後通報的惡性腫瘤包括淋巴瘤、甲狀腺癌及肉瘤。</li><li>續發性惡性腫瘤可能在停用化學治療數年後發生。</li><li>也曾在子宮內受到 Cyclophosphamide (另一項 Oxazaphosphorine 類細胞毒性藥劑) 暴露後通報惡性腫瘤。</li></ul><p><strong><u>靜脈阻塞性肝臟疾病</u></strong></p><ul style=\"list-style-type:disc;\"><li>過去曾在施行含 Ifosfamide 的化學治療時通報靜脈阻塞性肝臟疾病，而且此疾病也是 Cyclophosphamide (另一項 Oxazaphosphorine 類細胞毒性藥劑) 的已知併發症。</li></ul><p><strong><u>胚胎-胎兒毒性</u></strong></p><ul><li>Ifosfamide 對男性及女性的生殖細胞皆具有基因毒性及致突變性；因此，接受 Ifosfamide 治療期間女性不應懷孕，男性亦不應使人受孕。</li><li>男性在治療結束後持續多達 6 個月不應使人受孕。</li><li>動物使用 Cyclophosphamide (另一項 Oxazaphosphorine 類細胞毒性藥劑) 產生的資料顯示，濾泡發育期間卵母細胞受暴露，可能造成著床率與存活懷孕率降低，且畸胎的風險升高；若欲在中斷 Ifosfamide 治療後受精或懷孕，則應考慮此種效應。人類濾泡發育的確切持續時間未知，但可能長於 12 個月。</li><li>有性生活的女性在治療結束後12個月及有性生活的男性在治療結束後6個月皆應採用有效的避孕方法。亦請參見 6.1 節「懷孕」。</li></ul><p><strong><u>過敏性/類過敏性反應、交叉敏感性</u></strong></p><ul><li>曾通報與 Ifosfamide 相關之過敏性/類過敏性反應。</li><li>曾通報 Oxazaphosphorine 類細胞毒性藥劑之間的交叉敏感性。</li></ul><p><strong><u>傷口癒合能力受損</u></strong></p><ul><li>Ifosfamide 可能干擾正常的傷口癒合。</li></ul>",
+          "search_text": "5.1\n警語/注意事項\n骨髓抑制、免疫抑制、感染 Ifosfamide 治療可能造成骨髓抑制及顯著抑制免疫反應，可進而引發重度感染，包括肺炎以及其他細菌、真菌、病毒、寄生蟲感染、敗血症和敗血性休克。過去曾通報 Ifosfamide 相關脊髓抑制的致死結果。 Ifosfamide 誘發之骨髓抑制可能造成白血球減少、嗜中性白血球減少、血小板減少 ( 與出血事件風險較高有關 ) 及貧血。 施用 Ifosfamide 後通常會發生白血球計數的減少。在用藥後約第二週期間，往往會達到白血球計數的最低點，之後白血球計數會再次回升。 針對先行以化學治療 / 血液毒性藥劑及 / 或放射療法治療，及 / 或同時接受上述療法的病人，必須考量會發生可預期的重度骨髓抑制。同時使用其他免疫抑制劑，可能增強 Ifosfamide 誘發的免疫抑制。請參見第 5 節。 骨髓抑制的風險具有劑量依賴性，而且單次施用高劑量時的風險較分次施用時來得高。 骨髓抑制的風險，在腎功能下降者較高。 潛伏感染可能再活化，在使用 Ifosfamide 的病人中，曾有各種病毒感染再活化的案例。 針對特定嗜中性白血球減少的案例，在主治醫師斟酌下可接受抗生素預防治療。 若發生嗜中性白血球減少性發燒，則必須施用抗生素及 / 或抗黴菌劑。 建議進行密切的血液學監測。應在每次給藥前與給藥後的適當間隔，檢測白血球計數、血小板計數及血紅素濃度。 應對骨髓功能重度受損、重度免疫抑制以及罹患感染的病人審慎使用Ifosfamide(若有使用)。 中樞神經系統毒性、腦病變、神經毒性 施用 Ifosfamide 可引發腦病變和其他神經毒性作用。 施行 Ifosfamide 治療時通報的CNS毒性表徵包括： 意識混亂。 嗜睡。 昏迷。 幻覺。 視力模糊。 精神病行為。 錐體外徑症狀。 尿失禁。 癲癇發作。 也曾通報與使用 Ifosfamide 相關的周邊神經病變。 Ifosfamide CNS毒性可能在第一次用藥後數小時至數天內出現，且多數案例於停用 Ifosfamide 後 48 至 72 小時內緩解。症狀可能持續存在更長的時間。有時復原是不完全的。曾通報 CNS 毒性致死的結果。若發現產生CNS毒性，應立即停止施用 Ifosfamide。 過去曾通報 CNS 毒性在多個無事件的治療療程之後復發的案例。 CNS 毒性具有劑量依賴性。Ifosfamide 引發的腦病變之風險因子包含高劑量Ifosfamide、血清白蛋白低、腎功能不全、體能狀態不佳、骨盆腔疾病(如 下腹部存在腫瘤、巨大腹部疾病)、之前或同時接受腎毒性療法(包含Cisplatin)、作用於 CNS 的藥物 (例如止吐劑、鎮靜劑、麻醉劑或抗組織胺)或喝酒。 由於存在腦病變的風險，於本品治療期間及治療後監測腦病變徵兆及症狀，根據病人安全性及耐受性可能需要中斷用藥或永久停藥。可考量使用亞甲基藍來治療腦病變。 腎臟及泌尿上皮毒性 Ifosfamide 同時具有腎毒性和尿毒性。 在開始治療前，以及治療期間與治療後，都必須評估和檢查腎臟的腎絲球和腎小管功能。 應定期檢查尿沉渣是否出現紅血球及其他尿/腎毒性的跡象。 建議對血清和尿液化學檢驗項目，包括磷、鉀及其他適用於判定腎毒性和泌尿上皮毒性的實驗室參數，進行密切的臨床監測。 必要時應施行合適的替代療法。 腎毒性作用 在接受 Ifosfamide 治療的病人中，曾通報腎臟器質性與腎小管壞死。 施用 Ifosfamide 後發生的腎功能 (腎絲球和腎小管) 疾患非常常見。表徵包括腎絲球過濾率下降和血清肌酸酐上升、蛋白尿、酶尿、圓柱尿、胺基酸尿症、磷酸鹽尿症和糖尿症，以及腎小管性酸中毒。過去也曾通報兒童的范康尼氏症候群、腎性佝僂病和生長遲滯，以及成人的骨軟化症。 遠端腎小管功能不全會損害腎臟濃縮尿液的能力。 過去曾在使用 Ifosfamide 時，通報發生一種類似 SIADH 症候群 (抗利尿激素不適當分泌症候群) 的症候群。 腎小管傷害可能在治療期間、停止治療數個月或甚至數年後才出現。 腎絲球或腎小管功能不全可能隨時間緩解、保持穩定，或者在數個月或數年的時間內惡化，甚至在 Ifosfamide治療完成後惡化。過去曾通報繼發於 Ifosfamide 療法的急性腎小管壞死、急性腎衰竭和慢性腎衰竭，也有腎毒性最終致死的紀錄。 符合某些條件時，出現腎毒性臨床表徵的風險較高，例如： Ifosfamide 累計劑量高。 原本即患有腎功能不全。 先前或同時接受可能有腎毒性的藥劑治療。 兒童年齡較小 (尤其是最高約 5 歲的兒童)。 腎元餘留量較低，如同腎臟腫瘤病人，以及曾接受腎臟放射療法或單側腎切除術的病人 在原本即有腎功能不全或腎元餘留量較低的病人中考慮使用 Ifosfamide 時，應仔細權衡 Ifosfamide 療法的風險和預期效益。 泌尿上皮作用 Ifosfamide 的施用會伴隨尿毒性作用，可藉由預防性使用 Mesna 加以減少。 曾通報使用 Ifosfamide 時發生需要輸血的出血性膀胱炎。 出血性膀胱炎的風險具有劑量依賴性，而且單次施用高劑量時的風險較分次施用時來得高。 曾通報給予單劑 Ifosfamide 後發生出血性膀胱炎。 在開始治療前，務必先排除或矯治任何泌尿道阻塞。請參見第4節。 在給藥期間或給藥剛結束時，應適量攝取或輸注液體以促使利尿，藉此降低泌尿道毒性風險。 為了預防出血性膀胱炎，Ifosfamide 應與 Mesna 併用。 應對活動性泌尿道感染病人審慎使用 Ifosfamide (若有使用)。 過去或同時接受膀胱放射線照射或 Busulfan 治療，可能增加出血性膀胱炎的風險。 過去曾通報 Cyclophosphamide (另一項 Oxazaphosphorine 類細胞毒性藥劑) 引起尿毒性的下列表徵： 泌尿上皮毒性最終致死，以及因纖維化、出血或續發性惡性腫瘤而需要接受膀胱切除術。 出血性膀胱炎 (包含多種有潰瘍和壞死的型態)。 血尿，可能為重度、復發性症狀 ； 雖然血尿通常在停止治療後數天內緩解，此種血尿卻會持續。 泌尿上皮刺激的徵象 (例如排尿時疼痛、殘尿感、頻尿、夜尿、尿失禁)，以及發生膀胱纖維化、膀胱容量小、微血管擴張，以及慢性膀胱刺激的徵象。 腎盂炎和輸尿管炎。 心毒性以及用於治療心臟病人者 施行 Ifosfamide 治療時通報的心毒性表徵包括： 心室上或心室心律不整，包括心房/心室上心搏過速、心房顫動、無脈性心室心搏過速。 QRS 電壓下降，以及 ST 段或 T 波變化。 引起心臟衰竭合併充血和低血壓的毒性心肌病變。 心包膜積水、纖維蛋白性心包炎，以及心外膜纖維化。 過去曾通報 Ifosfamide 相關心毒性的致死結果。 出現心毒性作用的風險具有劑量依賴性。此風險在先前或同時接受其他心毒性藥劑或心臟區域放射線照射的病人 (還可能包括腎功能不全病人) 中較高。 將 Ifosfamide 用於具有心毒性風險因子的病人及具有既存心臟病的病人時，應當特別謹慎。 肺毒性 過去曾通報在 Ifosfamide 治療時發生間質性肺炎及肺纖維化，也曾通報其他形式的肺毒性。曾通報導致呼吸衰竭以及最終致死的肺毒性。 續發性惡性腫瘤 如同所有細胞毒性治療，Ifosfamide 治療具有引起續發性腫瘤及其癌前病變的風險。 骨髓增生不良變異 (有些惡化為急性白血病) 的風險有所升高；其他使用 Ifosfamide 或含 Ifosfamide 之療程後通報的惡性腫瘤包括淋巴瘤、甲狀腺癌及肉瘤。 續發性惡性腫瘤可能在停用化學治療數年後發生。 也曾在子宮內受到 Cyclophosphamide (另一項 Oxazaphosphorine 類細胞毒性藥劑) 暴露後通報惡性腫瘤。 靜脈阻塞性肝臟疾病 過去曾在施行含 Ifosfamide 的化學治療時通報靜脈阻塞性肝臟疾病，而且此疾病也是 Cyclophosphamide (另一項 Oxazaphosphorine 類細胞毒性藥劑) 的已知併發症。 胚胎-胎兒毒性 Ifosfamide 對男性及女性的生殖細胞皆具有基因毒性及致突變性；因此，接受 Ifosfamide 治療期間女性不應懷孕，男性亦不應使人受孕。 男性在治療結束後持續多達 6 個月不應使人受孕。 動物使用 Cyclophosphamide (另一項 Oxazaphosphorine 類細胞毒性藥劑) 產生的資料顯示，濾泡發育期間卵母細胞受暴露，可能造成著床率與存活懷孕率降低，且畸胎的風險升高；若欲在中斷 Ifosfamide 治療後受精或懷孕，則應考慮此種效應。人類濾泡發育的確切持續時間未知，但可能長於 12 個月。 有性生活的女性在治療結束後12個月及有性生活的男性在治療結束後6個月皆應採用有效的避孕方法。亦請參見 6.1 節「懷孕」。 過敏性/類過敏性反應、交叉敏感性 曾通報與 Ifosfamide 相關之過敏性/類過敏性反應。 曾通報 Oxazaphosphorine 類細胞毒性藥劑之間的交叉敏感性。 傷口癒合能力受損 Ifosfamide 可能干擾正常的傷口癒合。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.2",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.2",
+          "title": "藥物濫用及依賴性",
+          "title_html": "藥物濫用及依賴性",
+          "path": [
+            "警語及注意事項",
+            "藥物濫用及依賴性"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "5.2\n藥物濫用及依賴性",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.3",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.3",
+          "title": "操作機械能力",
+          "title_html": "操作機械能力",
+          "path": [
+            "警語及注意事項",
+            "操作機械能力"
+          ],
+          "content_text": "Ifosfamide 可導致駕駛車輛或操作機械的能力下降；這可能是因誘發腦病變而直接造成 (尤其是同時施用可作用於 CNS 的藥品或飲酒時)，或因誘發噁心和嘔吐而間接造成。",
+          "content_html": "<p>Ifosfamide 可導致駕駛車輛或操作機械的能力下降；這可能是因誘發腦病變而直接造成 (尤其是同時施用可作用於 CNS 的藥品或飲酒時)，或因誘發噁心和嘔吐而間接造成。</p>",
+          "search_text": "5.3\n操作機械能力\nIfosfamide 可導致駕駛車輛或操作機械的能力下降；這可能是因誘發腦病變而直接造成 (尤其是同時施用可作用於 CNS 的藥品或飲酒時)，或因誘發噁心和嘔吐而間接造成。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.4",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.4",
+          "title": "實驗室檢測",
+          "title_html": "實驗室檢測",
+          "path": [
+            "警語及注意事項",
+            "實驗室檢測"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "5.4\n實驗室檢測",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.5",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.5",
+          "title": "其他注意事項",
+          "title_html": "其他注意事項",
+          "path": [
+            "警語及注意事項",
+            "其他注意事項"
+          ],
+          "content_text": "掉髮 掉髮對於 Ifosfamide 的施用來說，是一項非常常見、具有劑量依賴性的作用。 化學治療誘發性掉髮可能惡化為禿頭。 毛髮可以長回來，但髮質或髮色可能不同。 噁心及嘔吐 施用 Ifosfamide 可能引起噁心及嘔吐。 針對使用止吐劑預防與緩解噁心及嘔吐，應考量現行指引。 飲酒可能增加化學治療誘發之噁心及嘔吐。 口腔炎 施用 Ifosfamide 可能引起口腔炎 (口腔黏膜炎)。 應參考現行的口腔炎預防與緩解措施指引。 靜脈旁施用 Ifosfamide 活化後會產生細胞毒性 (cytotoxic) 作用，此作用主要在肝臟中發生；因此，不慎施用於靜脈旁導致組織損傷的風險低。 若不慎將 Ifosfamide 施打於靜脈旁，應立即停止輸注，應將血管外的 Ifosfamide 溶液吸出且將套管留在原位，並採取其他適當處置措施。",
+          "content_html": "<p><strong><u>掉髮</u></strong></p><ul><li>掉髮對於 Ifosfamide 的施用來說，是一項非常常見、具有劑量依賴性的作用。</li><li>化學治療誘發性掉髮可能惡化為禿頭。</li><li>毛髮可以長回來，但髮質或髮色可能不同。</li></ul><p><strong><u>噁心及嘔吐</u></strong></p><ul><li>施用 Ifosfamide 可能引起噁心及嘔吐。</li><li>針對使用止吐劑預防與緩解噁心及嘔吐，應考量現行指引。</li><li>飲酒可能增加化學治療誘發之噁心及嘔吐。</li></ul><p><strong><u>口腔炎</u></strong></p><ul><li>施用 Ifosfamide 可能引起口腔炎 (口腔黏膜炎)。</li><li>應參考現行的口腔炎預防與緩解措施指引。</li></ul><p><strong><u>靜脈旁施用</u></strong></p><ul><li>Ifosfamide 活化後會產生細胞毒性 (cytotoxic) 作用，此作用主要在肝臟中發生；因此，不慎施用於靜脈旁導致組織損傷的風險低。</li><li>若不慎將 Ifosfamide 施打於靜脈旁，應立即停止輸注，應將血管外的 Ifosfamide 溶液吸出且將套管留在原位，並採取其他適當處置措施。<br><br>&nbsp;</li></ul><p><br><br>&nbsp;</p>",
+          "search_text": "5.5\n其他注意事項\n掉髮 掉髮對於 Ifosfamide 的施用來說，是一項非常常見、具有劑量依賴性的作用。 化學治療誘發性掉髮可能惡化為禿頭。 毛髮可以長回來，但髮質或髮色可能不同。 噁心及嘔吐 施用 Ifosfamide 可能引起噁心及嘔吐。 針對使用止吐劑預防與緩解噁心及嘔吐，應考量現行指引。 飲酒可能增加化學治療誘發之噁心及嘔吐。 口腔炎 施用 Ifosfamide 可能引起口腔炎 (口腔黏膜炎)。 應參考現行的口腔炎預防與緩解措施指引。 靜脈旁施用 Ifosfamide 活化後會產生細胞毒性 (cytotoxic) 作用，此作用主要在肝臟中發生；因此，不慎施用於靜脈旁導致組織損傷的風險低。 若不慎將 Ifosfamide 施打於靜脈旁，應立即停止輸注，應將血管外的 Ifosfamide 溶液吸出且將套管留在原位，並採取其他適當處置措施。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6",
+          "parent_id": null,
+          "level": 1,
+          "number": "6",
+          "title": "特殊族群注意事項",
+          "title_html": "特殊族群注意事項",
+          "path": [
+            "特殊族群注意事項"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "6\n特殊族群注意事項",
+          "images": [],
+          "style": {
+            "border": true,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.1",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.1",
+          "title": "懷孕",
+          "title_html": "懷孕",
+          "path": [
+            "特殊族群注意事項",
+            "懷孕"
+          ],
+          "content_text": "生育年齡的女性/男性和女性的避孕 女性不得在接受 Ifosfamide 治療期間懷孕。達到性成熟的病人 (女性和男性)， 女性病人必須在治療期間及治療結束後至少12個月內、男性病人必須在治療期間及治療結束後至少6個月內，實施有效的避孕 (請參見第 5.1 節)。如果在此期間有懷孕情事，應就對小孩產生有害治療相關作用的風險，提供相關醫學建議。 動物使用 Ifosfamide 產生的資料顯示存在生殖毒性。研究顯示在器官發生期間施用 Ifosfamide，在小鼠、大鼠和兔子中都有胎兒毒性作用，因此施用於孕婦時可能對胎兒造成傷害。 截至目前為止， Ifosfamide 用於孕婦中的經驗十分有限。過去曾在懷孕期間暴露於含 Ifosfamide 的化學治療療程後，通報胎兒生長遲滯和新生兒貧血。在第一孕期內使用後，曾通報多重先天性異常。此外，暴露於 Cyclophosphamide (另一項 Oxazaphosphorine 類細胞毒性藥劑) 曾通報造成流產、畸胎 (在第一孕期內暴露後) 以及新生兒作用，包括白血球減少、全血球減少、重度骨髓發育不全及腸胃炎。 動物使用 Cyclophosphamide (另一項 Oxazaphosphorine類細胞毒性藥劑) 產生的資料顯示，只要現存的卵母細胞/濾泡在其任一個成熟期曾暴露於此藥劑，則在藥劑停藥後懷孕失敗與畸胎的風險仍可能持續偏高。請參見第5.1節「基因毒性」。 Ifosfmide 不得在懷孕期間使用，除非婦女的臨床病症導致必須施行 Ifosfamide 的治療。如果在懷孕期間使用Ifosfamide，或者病人在服用此藥期間或治療後懷孕 (見第5.1節「胚胎-胎兒毒性」)，應告知病人此藥對胎兒的潛在危害。",
+          "content_html": "<p>生育年齡的女性/男性和女性的避孕<br>女性不得在接受 Ifosfamide 治療期間懷孕。達到性成熟的病人 (女性和男性)， 女性病人必須在治療期間及治療結束後至少12個月內、男性病人必須在治療期間及治療結束後至少6個月內，實施有效的避孕 (請參見第 5.1 節)。如果在此期間有懷孕情事，應就對小孩產生有害治療相關作用的風險，提供相關醫學建議。</p><ul><li>動物使用 Ifosfamide 產生的資料顯示存在生殖毒性。研究顯示在器官發生期間施用 Ifosfamide，在小鼠、大鼠和兔子中都有胎兒毒性作用，因此施用於孕婦時可能對胎兒造成傷害。</li><li>截至目前為止， Ifosfamide 用於孕婦中的經驗十分有限。過去曾在懷孕期間暴露於含 Ifosfamide 的化學治療療程後，通報胎兒生長遲滯和新生兒貧血。在第一孕期內使用後，曾通報多重先天性異常。此外，暴露於 Cyclophosphamide (另一項 Oxazaphosphorine 類細胞毒性藥劑) 曾通報造成流產、畸胎 (在第一孕期內暴露後) 以及新生兒作用，包括白血球減少、全血球減少、重度骨髓發育不全及腸胃炎。</li><li>動物使用 Cyclophosphamide (另一項 Oxazaphosphorine類細胞毒性藥劑) 產生的資料顯示，只要現存的卵母細胞/濾泡在其任一個成熟期曾暴露於此藥劑，則在藥劑停藥後懷孕失敗與畸胎的風險仍可能持續偏高。請參見第5.1節「基因毒性」。</li><li>Ifosfmide 不得在懷孕期間使用，除非婦女的臨床病症導致必須施行 Ifosfamide 的治療。如果在懷孕期間使用Ifosfamide，或者病人在服用此藥期間或治療後懷孕 (見第5.1節「胚胎-胎兒毒性」)，應告知病人此藥對胎兒的潛在危害。</li></ul>",
+          "search_text": "6.1\n懷孕\n生育年齡的女性/男性和女性的避孕 女性不得在接受 Ifosfamide 治療期間懷孕。達到性成熟的病人 (女性和男性)， 女性病人必須在治療期間及治療結束後至少12個月內、男性病人必須在治療期間及治療結束後至少6個月內，實施有效的避孕 (請參見第 5.1 節)。如果在此期間有懷孕情事，應就對小孩產生有害治療相關作用的風險，提供相關醫學建議。 動物使用 Ifosfamide 產生的資料顯示存在生殖毒性。研究顯示在器官發生期間施用 Ifosfamide，在小鼠、大鼠和兔子中都有胎兒毒性作用，因此施用於孕婦時可能對胎兒造成傷害。 截至目前為止， Ifosfamide 用於孕婦中的經驗十分有限。過去曾在懷孕期間暴露於含 Ifosfamide 的化學治療療程後，通報胎兒生長遲滯和新生兒貧血。在第一孕期內使用後，曾通報多重先天性異常。此外，暴露於 Cyclophosphamide (另一項 Oxazaphosphorine 類細胞毒性藥劑) 曾通報造成流產、畸胎 (在第一孕期內暴露後) 以及新生兒作用，包括白血球減少、全血球減少、重度骨髓發育不全及腸胃炎。 動物使用 Cyclophosphamide (另一項 Oxazaphosphorine類細胞毒性藥劑) 產生的資料顯示，只要現存的卵母細胞/濾泡在其任一個成熟期曾暴露於此藥劑，則在藥劑停藥後懷孕失敗與畸胎的風險仍可能持續偏高。請參見第5.1節「基因毒性」。 Ifosfmide 不得在懷孕期間使用，除非婦女的臨床病症導致必須施行 Ifosfamide 的治療。如果在懷孕期間使用Ifosfamide，或者病人在服用此藥期間或治療後懷孕 (見第5.1節「胚胎-胎兒毒性」)，應告知病人此藥對胎兒的潛在危害。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.2",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.2",
+          "title": "哺乳",
+          "title_html": "哺乳",
+          "path": [
+            "特殊族群注意事項",
+            "哺乳"
+          ],
+          "content_text": "Ifosfamide 可能進入乳汁中。Ifosfamide 的毒性可能發生在喝母乳的小孩，並且在由接受治療的女性哺乳的新生兒/小孩身上顯現作用。這些毒性包括嗜中性白血球減少、血小板減少、血紅素低下，以及腹瀉。女性在Ifosfamide 治療期間不得哺乳。Ifosfamide 在哺乳期間禁止使用 (請參見第4節)。",
+          "content_html": "<p>Ifosfamide 可能進入乳汁中。Ifosfamide 的毒性可能發生在喝母乳的小孩，並且在由接受治療的女性哺乳的新生兒/小孩身上顯現作用。這些毒性包括嗜中性白血球減少、血小板減少、血紅素低下，以及腹瀉。女性在Ifosfamide 治療期間不得哺乳。Ifosfamide 在哺乳期間禁止使用 (請參見第4節)。</p>",
+          "search_text": "6.2\n哺乳\nIfosfamide 可能進入乳汁中。Ifosfamide 的毒性可能發生在喝母乳的小孩，並且在由接受治療的女性哺乳的新生兒/小孩身上顯現作用。這些毒性包括嗜中性白血球減少、血小板減少、血紅素低下，以及腹瀉。女性在Ifosfamide 治療期間不得哺乳。Ifosfamide 在哺乳期間禁止使用 (請參見第4節)。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.3",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.3",
+          "title": "有生育能力的女性與男性",
+          "title_html": "有生育能力的女性與男性",
+          "path": [
+            "特殊族群注意事項",
+            "有生育能力的女性與男性"
+          ],
+          "content_text": "生殖能力 Ifosfamide 會干擾卵子生成與精子生成。過去曾通報無月經、無精子症，以及男性與女性的不孕。 不孕的發生似乎與 Ifosfamide 劑量、治療持續時間及治療時的性腺功能狀態有關。Ifosfamide 可在女性引起可逆或不可逆的無月經，在男性引起無精子症或精子減少 (請參見第 5.1 節)。 部分病人的不孕可能無法逆轉。男性在開始治療前應尋求精子保存的相關建議。 女性病人 在接受Ifosfamide治療的病人中，曾通報發生無月經。此外，也曾在使用 Cyclophosphamide (另一項Oxazaphosphorine 類細胞毒性藥劑) 時通報發生月經過少。 永久性化學治療誘發性無月經的發生風險，在年長女性中較高。 在前青春期接受Ifosfamide治療的少女，可能正常發育出第二性徵與規律的月經。 在前青春期接受 Ifosfamide 治療的少女後來皆懷孕。 完成治療後保有卵巢功能的少女，早發性停經的發生風險較高。 男性病人 接受 Ifosfamide 治療的男性可能發生精子減少或無精子症。 這些病人的性功能及性慾通常並未減退。 在前青春期接受 Ifosfamide 治療的少男可能正常發育出第二性徵，但可能發生精子減少或無精子症。 可能發生某種程度的睾丸萎縮。 部分病人的無精子症或許可逆轉，但此可逆性可能在停止治療數年後都不會發生。 接受 Ifosfamide 治療的男性後來曾使人受孕。",
+          "content_html": "<p><strong><u>生殖能力</u></strong></p><ul><li>Ifosfamide 會干擾卵子生成與精子生成。過去曾通報無月經、無精子症，以及男性與女性的不孕。</li><li>不孕的發生似乎與 Ifosfamide 劑量、治療持續時間及治療時的性腺功能狀態有關。Ifosfamide 可在女性引起可逆或不可逆的無月經，在男性引起無精子症或精子減少 (請參見第 5.1 節)。</li><li>部分病人的不孕可能無法逆轉。男性在開始治療前應尋求精子保存的相關建議。</li></ul><p><strong><u>女性病人</u></strong></p><ul><li>在接受Ifosfamide治療的病人中，曾通報發生無月經。此外，也曾在使用 Cyclophosphamide (另一項Oxazaphosphorine 類細胞毒性藥劑) 時通報發生月經過少。</li><li>永久性化學治療誘發性無月經的發生風險，在年長女性中較高。</li><li>在前青春期接受Ifosfamide治療的少女，可能正常發育出第二性徵與規律的月經。</li><li>在前青春期接受 Ifosfamide 治療的少女後來皆懷孕。</li><li>完成治療後保有卵巢功能的少女，早發性停經的發生風險較高。</li></ul><p><strong><u>男性病人</u></strong></p><ul><li>接受 Ifosfamide 治療的男性可能發生精子減少或無精子症。</li><li>這些病人的性功能及性慾通常並未減退。</li><li>在前青春期接受 Ifosfamide 治療的少男可能正常發育出第二性徵，但可能發生精子減少或無精子症。</li><li>可能發生某種程度的睾丸萎縮。</li><li>部分病人的無精子症或許可逆轉，但此可逆性可能在停止治療數年後都不會發生。</li><li>接受 Ifosfamide 治療的男性後來曾使人受孕。</li></ul>",
+          "search_text": "6.3\n有生育能力的女性與男性\n生殖能力 Ifosfamide 會干擾卵子生成與精子生成。過去曾通報無月經、無精子症，以及男性與女性的不孕。 不孕的發生似乎與 Ifosfamide 劑量、治療持續時間及治療時的性腺功能狀態有關。Ifosfamide 可在女性引起可逆或不可逆的無月經，在男性引起無精子症或精子減少 (請參見第 5.1 節)。 部分病人的不孕可能無法逆轉。男性在開始治療前應尋求精子保存的相關建議。 女性病人 在接受Ifosfamide治療的病人中，曾通報發生無月經。此外，也曾在使用 Cyclophosphamide (另一項Oxazaphosphorine 類細胞毒性藥劑) 時通報發生月經過少。 永久性化學治療誘發性無月經的發生風險，在年長女性中較高。 在前青春期接受Ifosfamide治療的少女，可能正常發育出第二性徵與規律的月經。 在前青春期接受 Ifosfamide 治療的少女後來皆懷孕。 完成治療後保有卵巢功能的少女，早發性停經的發生風險較高。 男性病人 接受 Ifosfamide 治療的男性可能發生精子減少或無精子症。 這些病人的性功能及性慾通常並未減退。 在前青春期接受 Ifosfamide 治療的少男可能正常發育出第二性徵，但可能發生精子減少或無精子症。 可能發生某種程度的睾丸萎縮。 部分病人的無精子症或許可逆轉，但此可逆性可能在停止治療數年後都不會發生。 接受 Ifosfamide 治療的男性後來曾使人受孕。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.4",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.4",
+          "title": "小兒",
+          "title_html": "小兒",
+          "path": [
+            "特殊族群注意事項",
+            "小兒"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "6.4\n小兒",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.5",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.5",
+          "title": "老年人",
+          "title_html": "老年人",
+          "path": [
+            "特殊族群注意事項",
+            "老年人"
+          ],
+          "content_text": "年長病人的肝臟、腎臟、心臟或其他器官往往功能不全，且同時患有其他疾病或必須同時接受其他療法。因此，對這些病人使用 Ifosfamide 應特別謹慎。有必要更常進行毒性監測，也應考慮調整劑量的需求。",
+          "content_html": "<p>年長病人的肝臟、腎臟、心臟或其他器官往往功能不全，且同時患有其他疾病或必須同時接受其他療法。因此，對這些病人使用 Ifosfamide 應特別謹慎。有必要更常進行毒性監測，也應考慮調整劑量的需求。</p>",
+          "search_text": "6.5\n老年人\n年長病人的肝臟、腎臟、心臟或其他器官往往功能不全，且同時患有其他疾病或必須同時接受其他療法。因此，對這些病人使用 Ifosfamide 應特別謹慎。有必要更常進行毒性監測，也應考慮調整劑量的需求。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.6",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.6",
+          "title": "肝功能不全",
+          "title_html": "肝功能不全",
+          "path": [
+            "特殊族群注意事項",
+            "肝功能不全"
+          ],
+          "content_text": "用於治療肝功能不全病人時 (特別是重度肝功能不全病人)，可能伴隨 Ifosfamide 活化可能減少。這可能改變 Ifosfamide治療的有效性。肝功能不全可能提高某種代謝物的生成量/累積量，該代謝物據信會引起或促進腎毒性。於本品治療期間須密切監測病人的不良反應。 選擇劑量與判讀所選擇劑量的反應時，應考慮此點。",
+          "content_html": "<ul><li>用於治療肝功能不全病人時 (特別是重度肝功能不全病人)，可能伴隨 Ifosfamide 活化可能減少。這可能改變 Ifosfamide治療的有效性。肝功能不全可能提高某種代謝物的生成量/累積量，該代謝物據信會引起或促進腎毒性。於本品治療期間須密切監測病人的不良反應。</li><li>選擇劑量與判讀所選擇劑量的反應時，應考慮此點。<br>&nbsp;</li></ul>",
+          "search_text": "6.6\n肝功能不全\n用於治療肝功能不全病人時 (特別是重度肝功能不全病人)，可能伴隨 Ifosfamide 活化可能減少。這可能改變 Ifosfamide治療的有效性。肝功能不全可能提高某種代謝物的生成量/累積量，該代謝物據信會引起或促進腎毒性。於本品治療期間須密切監測病人的不良反應。 選擇劑量與判讀所選擇劑量的反應時，應考慮此點。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.7",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.7",
+          "title": "腎功能不全",
+          "title_html": "腎功能不全",
+          "path": [
+            "特殊族群注意事項",
+            "腎功能不全"
+          ],
+          "content_text": "用於治療腎功能不全病人時 (特別是重度腎功能不全病人)，腎排泄減少可能造成 Ifosfamide 及其代謝物的血漿濃度升高。此情況可能導致毒性增加 (例如神經毒性、血液毒性作用和腎毒性作用)，針對這一類病人決定劑量時應考慮此點。 Ifosfamide 及其代謝物可透析；用於治療必須接受透析的病人時，應考慮在 Ifosfamide 施用與透析之間採用一致的間隔。",
+          "content_html": "<ul><li>用於治療腎功能不全病人時 (特別是重度腎功能不全病人)，腎排泄減少可能造成 Ifosfamide 及其代謝物的血漿濃度升高。此情況可能導致毒性增加 (例如神經毒性、血液毒性作用和腎毒性作用)，針對這一類病人決定劑量時應考慮此點。</li><li>Ifosfamide 及其代謝物可透析；用於治療必須接受透析的病人時，應考慮在 Ifosfamide 施用與透析之間採用一致的間隔。<br>&nbsp;</li></ul>",
+          "search_text": "6.7\n腎功能不全\n用於治療腎功能不全病人時 (特別是重度腎功能不全病人)，腎排泄減少可能造成 Ifosfamide 及其代謝物的血漿濃度升高。此情況可能導致毒性增加 (例如神經毒性、血液毒性作用和腎毒性作用)，針對這一類病人決定劑量時應考慮此點。 Ifosfamide 及其代謝物可透析；用於治療必須接受透析的病人時，應考慮在 Ifosfamide 施用與透析之間採用一致的間隔。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.8",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.8",
+          "title": "其他族群",
+          "title_html": "其他族群",
+          "path": [
+            "特殊族群注意事項",
+            "其他族群"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "6.8\n其他族群",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "7",
+          "parent_id": null,
+          "level": 1,
+          "number": "7",
+          "title": "交互作用",
+          "title_html": "交互作用",
+          "path": [
+            "交互作用"
+          ],
+          "content_text": "必須依個案狀況謹慎評估預期效益及風險，才可計畫併用或依序施用其他可能增加毒性效應 (經由藥效學或藥物動力學交互作用產生) 之可能性或嚴重度的物質或治療。 必須密切監測接受此等併用的病人是否出現毒性徵候，以便及時介入處置。 對於接受 Ifosfamide 及會減少其活化作用之藥劑治療的病人，應監測治療有效性是否減弱，並視需要調整劑量。 同時施用下列藥物，可能導致血液毒性和/或免疫抑制增強，例如： ACE 抑制劑；這些藥物可能誘發白血球減少和無顆粒性白血球症。 Carboplatin；這可能導致腎毒性增加。 Cisplatin；Cisplatin 誘發性聽力喪失可能在同時以 Ifosfamide 治療期間惡 Natalizumab。 使用下列藥物時，務必考慮與其他細胞生長抑制劑或放射線照射產生交互作用所引起的骨髓毒性增強，例如： Allopurinol。 Hydrochlorothiazide。 Ifosfamide 與某些處置的合併效應可能造成心毒性增加，範例如下： Anthracycline 類藥物。 心臟區域接受放射線照射。 Ifosfamide 與某些處置的合併效應可能造成肺毒性增加，範例如下： Amiodarone。 G-CSF、GM-CSF (顆粒性白血球株落刺激因子、顆粒性白血球巨嗜細胞株落刺激因子)。 同時施用下列藥物期間可能發生腎毒性作用的增強，例如： Acyclovir。 Aminoglycosides。 Amphotericin B。 Carboplatin。 Cisplatin Ifosfamide 與某些處置的合併效應可能造成出血性膀胱炎的發生風險增加，範例如下 Busulfan。 膀胱接受放射線照射。 如果 Ifosfamide 與下列藥物同時提供，可能發生對 CNS 的累積性作用，例如： 止吐劑。 抗組織胺。 抗精神病藥物。 麻醉劑。 鎮靜劑。 選擇性血清素再吸收抑制劑。 三環抗憂鬱劑 若發生 Ifosfamide 誘發性腦病變，上方列出的藥物應謹慎使用，或於可行時停用 人類肝臟及肝外微粒體酵素 (例如細胞色素 P450 酵素) 的誘導劑。如果先前接受或同時接受下列物質治療，務必考慮引起細胞毒性和其他毒性 (視所誘導的酵素而定) 之代謝物生成增加的可能性，例如： Carbamazepine。 Corticosteroids。 Rifampin。 Phenobarbital。 Phenytoin。 St. Johns Wort CYP3A4 抑制劑：Ifosfamide 的活化和代謝減弱，可能改變 Ifosfamide 治療的有效性。CYP3A4 的抑制，亦可導致一種與 CNS 和腎毒性有關的 Ifosfamide 代謝物生成增加。CYP3A4 抑制劑包括： Ketoconazole。 Fluconazole。 Itraconazole。 Sorafenib。 同時施用 Chlorpromazine、三碘甲狀腺素或 Disulfiram (Antabus) 等乙醛脫氫酶抑制劑，導致治療效過和毒性增加。 磺胺尿素類的降血糖作用增強。 Suxamethaonium 的肌肉鬆弛作用增強。 酒精：對部分病人而言，飲酒可能增加 Ifosfamide 誘發之噁心及嘔吐。 Docetaxel：在輸注 Docetaxel 之前施用 Ifosfamide 時，曾通報胃腸毒性增加。 香豆素衍生物：在接受 Ifosfamide 與 Warfarin 的病人中，曾通報 INR 上升(國際標準化比值上升)。同時使用 Ifosfamide 與 Warfarin 可能提高 Warfarin 的抗凝血作用，因而提高出血風險。 疫苗：由於 Ifosfamide 的免疫抑制作用，必須預期對相對應疫苗產生的反應會減弱。活毒疫苗(live vaccine)會伴隨疫苗誘發性傷害的風險。 Tamoxifen：併用 Tamoxifen 與化學治療可能使血栓栓塞併發症的風險升高。 Cisplatin誘發性聽力喪失可能在同時以 Ifosfamide 治療期間惡化。 Irinotecan與Ifosfamide併用時會減少Irinotecan產生活性代謝物。 Ifosfamide 可能加強皮膚對放射療法的反應。 葡萄柚內含有一種可減少 Ifosfamide 活化、因而降低其療效的物質。因此，接受 Ifosfamide 治療的病人應避免攝取葡萄柚或葡萄柚汁。",
+          "content_html": "<p>必須依個案狀況謹慎評估預期效益及風險，才可計畫併用或依序施用其他可能增加毒性效應 (經由藥效學或藥物動力學交互作用產生) 之可能性或嚴重度的物質或治療。<br>必須密切監測接受此等併用的病人是否出現毒性徵候，以便及時介入處置。<br>對於接受 Ifosfamide 及會減少其活化作用之藥劑治療的病人，應監測治療有效性是否減弱，並視需要調整劑量。</p><ul><li>同時施用下列藥物，可能導致血液毒性和/或免疫抑制增強，例如：<ul style=\"list-style-type:square;\"><li>ACE 抑制劑；這些藥物可能誘發白血球減少和無顆粒性白血球症。</li><li>Carboplatin；這可能導致腎毒性增加。</li><li>Cisplatin；Cisplatin 誘發性聽力喪失可能在同時以 Ifosfamide 治療期間惡</li><li>Natalizumab。</li></ul></li><li>使用下列藥物時，務必考慮與其他細胞生長抑制劑或放射線照射產生交互作用所引起的骨髓毒性增強，例如：<ul style=\"list-style-type:square;\"><li>Allopurinol。</li><li>Hydrochlorothiazide。</li></ul></li><li>Ifosfamide 與某些處置的合併效應可能造成心毒性增加，範例如下：<ul style=\"list-style-type:square;\"><li>Anthracycline 類藥物。</li><li>心臟區域接受放射線照射。</li></ul></li><li>Ifosfamide 與某些處置的合併效應可能造成肺毒性增加，範例如下：<ul style=\"list-style-type:square;\"><li>Amiodarone。</li><li>G-CSF、GM-CSF (顆粒性白血球株落刺激因子、顆粒性白血球巨嗜細胞株落刺激因子)。</li></ul></li><li>同時施用下列藥物期間可能發生腎毒性作用的增強，例如：<ul style=\"list-style-type:square;\"><li>Acyclovir。</li><li>Aminoglycosides。</li><li>Amphotericin B。</li><li>Carboplatin。</li><li>Cisplatin</li></ul></li><li>Ifosfamide 與某些處置的合併效應可能造成出血性膀胱炎的發生風險增加，範例如下<ul style=\"list-style-type:square;\"><li>Busulfan。</li><li>膀胱接受放射線照射。</li></ul></li></ul><ul style=\"list-style-type:disc;\"><li>如果 Ifosfamide 與下列藥物同時提供，可能發生對 CNS 的累積性作用，例如：<ul style=\"list-style-type:square;\"><li>止吐劑。</li><li>抗組織胺。</li><li>抗精神病藥物。</li><li>麻醉劑。</li><li>鎮靜劑。</li><li>選擇性血清素再吸收抑制劑。</li><li>三環抗憂鬱劑</li></ul></li></ul><p style=\"margin-left:40px;\">若發生 Ifosfamide 誘發性腦病變，上方列出的藥物應謹慎使用，或於可行時停用</p><ul style=\"list-style-type:disc;\"><li>人類肝臟及肝外微粒體酵素 (例如細胞色素 P450 酵素) 的誘導劑。如果先前接受或同時接受下列物質治療，務必考慮引起細胞毒性和其他毒性 (視所誘導的酵素而定) 之代謝物生成增加的可能性，例如：<ul style=\"list-style-type:square;\"><li>Carbamazepine。</li><li>Corticosteroids。</li><li>Rifampin。</li><li>Phenobarbital。</li><li>Phenytoin。</li><li>St. Johns Wort</li></ul></li><li>CYP3A4 抑制劑：Ifosfamide 的活化和代謝減弱，可能改變 Ifosfamide 治療的有效性。CYP3A4 的抑制，亦可導致一種與 CNS 和腎毒性有關的 Ifosfamide 代謝物生成增加。CYP3A4 抑制劑包括：<ul style=\"list-style-type:square;\"><li>Ketoconazole。</li><li>Fluconazole。</li><li>Itraconazole。</li><li>Sorafenib。</li></ul></li><li>同時施用 Chlorpromazine、三碘甲狀腺素或 Disulfiram (Antabus) 等乙醛脫氫酶抑制劑，導致治療效過和毒性增加。</li><li>磺胺尿素類的降血糖作用增強。</li><li>Suxamethaonium 的肌肉鬆弛作用增強。</li><li>酒精：對部分病人而言，飲酒可能增加 Ifosfamide 誘發之噁心及嘔吐。</li><li>Docetaxel：在輸注 Docetaxel 之前施用 Ifosfamide 時，曾通報胃腸毒性增加。</li><li>香豆素衍生物：在接受 Ifosfamide 與 Warfarin 的病人中，曾通報 INR 上升(國際標準化比值上升)。同時使用 Ifosfamide 與 Warfarin 可能提高 Warfarin 的抗凝血作用，因而提高出血風險。</li><li>疫苗：由於 Ifosfamide 的免疫抑制作用，必須預期對相對應疫苗產生的反應會減弱。活毒疫苗(live vaccine)會伴隨疫苗誘發性傷害的風險。</li><li>Tamoxifen：併用 Tamoxifen 與化學治療可能使血栓栓塞併發症的風險升高。</li><li>Cisplatin誘發性聽力喪失可能在同時以 Ifosfamide 治療期間惡化。</li><li>Irinotecan與Ifosfamide併用時會減少Irinotecan產生活性代謝物。</li><li>Ifosfamide 可能加強皮膚對放射療法的反應。</li><li>葡萄柚內含有一種可減少 Ifosfamide 活化、因而降低其療效的物質。因此，接受 Ifosfamide 治療的病人應避免攝取葡萄柚或葡萄柚汁。</li></ul>",
+          "search_text": "7\n交互作用\n必須依個案狀況謹慎評估預期效益及風險，才可計畫併用或依序施用其他可能增加毒性效應 (經由藥效學或藥物動力學交互作用產生) 之可能性或嚴重度的物質或治療。 必須密切監測接受此等併用的病人是否出現毒性徵候，以便及時介入處置。 對於接受 Ifosfamide 及會減少其活化作用之藥劑治療的病人，應監測治療有效性是否減弱，並視需要調整劑量。 同時施用下列藥物，可能導致血液毒性和/或免疫抑制增強，例如： ACE 抑制劑；這些藥物可能誘發白血球減少和無顆粒性白血球症。 Carboplatin；這可能導致腎毒性增加。 Cisplatin；Cisplatin 誘發性聽力喪失可能在同時以 Ifosfamide 治療期間惡 Natalizumab。 使用下列藥物時，務必考慮與其他細胞生長抑制劑或放射線照射產生交互作用所引起的骨髓毒性增強，例如： Allopurinol。 Hydrochlorothiazide。 Ifosfamide 與某些處置的合併效應可能造成心毒性增加，範例如下： Anthracycline 類藥物。 心臟區域接受放射線照射。 Ifosfamide 與某些處置的合併效應可能造成肺毒性增加，範例如下： Amiodarone。 G-CSF、GM-CSF (顆粒性白血球株落刺激因子、顆粒性白血球巨嗜細胞株落刺激因子)。 同時施用下列藥物期間可能發生腎毒性作用的增強，例如： Acyclovir。 Aminoglycosides。 Amphotericin B。 Carboplatin。 Cisplatin Ifosfamide 與某些處置的合併效應可能造成出血性膀胱炎的發生風險增加，範例如下 Busulfan。 膀胱接受放射線照射。 如果 Ifosfamide 與下列藥物同時提供，可能發生對 CNS 的累積性作用，例如： 止吐劑。 抗組織胺。 抗精神病藥物。 麻醉劑。 鎮靜劑。 選擇性血清素再吸收抑制劑。 三環抗憂鬱劑 若發生 Ifosfamide 誘發性腦病變，上方列出的藥物應謹慎使用，或於可行時停用 人類肝臟及肝外微粒體酵素 (例如細胞色素 P450 酵素) 的誘導劑。如果先前接受或同時接受下列物質治療，務必考慮引起細胞毒性和其他毒性 (視所誘導的酵素而定) 之代謝物生成增加的可能性，例如： Carbamazepine。 Corticosteroids。 Rifampin。 Phenobarbital。 Phenytoin。 St. Johns Wort CYP3A4 抑制劑：Ifosfamide 的活化和代謝減弱，可能改變 Ifosfamide 治療的有效性。CYP3A4 的抑制，亦可導致一種與 CNS 和腎毒性有關的 Ifosfamide 代謝物生成增加。CYP3A4 抑制劑包括： Ketoconazole。 Fluconazole。 Itraconazole。 Sorafenib。 同時施用 Chlorpromazine、三碘甲狀腺素或 Disulfiram (Antabus) 等乙醛脫氫酶抑制劑，導致治療效過和毒性增加。 磺胺尿素類的降血糖作用增強。 Suxamethaonium 的肌肉鬆弛作用增強。 酒精：對部分病人而言，飲酒可能增加 Ifosfamide 誘發之噁心及嘔吐。 Docetaxel：在輸注 Docetaxel 之前施用 Ifosfamide 時，曾通報胃腸毒性增加。 香豆素衍生物：在接受 Ifosfamide 與 Warfarin 的病人中，曾通報 INR 上升(國際標準化比值上升)。同時使用 Ifosfamide 與 Warfarin 可能提高 Warfarin 的抗凝血作用，因而提高出血風險。 疫苗：由於 Ifosfamide 的免疫抑制作用，必須預期對相對應疫苗產生的反應會減弱。活毒疫苗(live vaccine)會伴隨疫苗誘發性傷害的風險。 Tamoxifen：併用 Tamoxifen 與化學治療可能使血栓栓塞併發症的風險升高。 Cisplatin誘發性聽力喪失可能在同時以 Ifosfamide 治療期間惡化。 Irinotecan與Ifosfamide併用時會減少Irinotecan產生活性代謝物。 Ifosfamide 可能加強皮膚對放射療法的反應。 葡萄柚內含有一種可減少 Ifosfamide 活化、因而降低其療效的物質。因此，接受 Ifosfamide 治療的病人應避免攝取葡萄柚或葡萄柚汁。",
+          "images": [],
+          "style": {
+            "border": true,
+            "redfont": false,
+            "strong": true
+          }
+        },
+        {
+          "id": "8",
+          "parent_id": null,
+          "level": 1,
+          "number": "8",
+          "title": "副作用/不良反應",
+          "title_html": "副作用/不良反應",
+          "path": [
+            "副作用/不良反應"
+          ],
+          "content_text": "下方的不良反應和發生率，其依據是描述以 Ifosfamide 作為單一療法 (每個療程的總劑量為 4 至 12 g/m2) 進行分次施用之臨床經驗的數份出版文獻。",
+          "content_html": "<p>下方的不良反應和發生率，其依據是描述以 Ifosfamide 作為單一療法 (每個療程的總劑量為 4 至 12 g/m<sup>2</sup>) 進行分次施用之臨床經驗的數份出版文獻。</p>",
+          "search_text": "8\n副作用/不良反應\n下方的不良反應和發生率，其依據是描述以 Ifosfamide 作為單一療法 (每個療程的總劑量為 4 至 12 g/m2) 進行分次施用之臨床經驗的數份出版文獻。",
+          "images": [],
+          "style": {
+            "border": true,
+            "redfont": false,
+            "strong": true
+          }
+        },
+        {
+          "id": "8.1",
+          "parent_id": "8",
+          "level": 2,
+          "number": "8.1",
+          "title": "臨床重要副作用/不良反應",
+          "title_html": "臨床重要副作用/不良反應",
+          "path": [
+            "副作用/不良反應",
+            "臨床重要副作用/不良反應"
+          ],
+          "content_text": "器官系統分類(SOC) 常用MedDRA術語 發生率 感染與侵染感染* 常見 肺炎 不常見 敗血症 (敗血性休克)** 不明 良性、惡性與未載明之腫瘤 (含囊腫與息肉) 續發性腫瘤 泌尿道上皮癌 鶻隨增生不良症候群 急性白血病*** 急性淋巴球白血病** 淋巴瘤 (非何杰金氏淋巴瘤) 肉瘤** 腎細胞癌 甲狀腺癌 潛在惡性腫瘤惡化* 不明 血液及淋巴系統疾患白血球減少1非常常見 血小板減少2非常常見 貧血3非常常見 骨髓抑制****非常常見 嗜中性白血球減少非常常見 血液毒性**不明 無顆粒性白血球症不明 發熱性嗜中性白血球減少不明 瀰漫性血管內凝血不明 溶血性尿毒症候群不明 溶血性貧血不明 新生兒貧血不明 變性血紅素血症不明 內分泌疾患 血液及淋巴系統疾患 免疫系統疾患 過敏反應罕見 休克非常罕見 血管性水腫** 過敏性反應 免疫抑制 蕁麻疹不明 內分泌疾患抗利尿激素不適當分泌症候群 (SIADH) 罕見 代謝與營養疾患厭食 代謝性酸中毒常見 低血鈉 體液滯留罕見 低血鉀非常罕見 腫瘤溶解症候群 低血鈣 低磷酸鹽血症 高血糖症 多渴症不明 精神疾患 幻覺 憂鬱症精神病 定向障礙 擾亂 意識混亂 不常見 精神疾患恐慌發作 緊張症 狂躁 妄想 譫妄 思維遲鈍 緘默症 精神狀態變化 模仿言語 多語症 語句反覆症 失憶症 不明 神經系統疾患中樞神經系統(CNS)毒性 腦病變 瞌睡 非常常見 嗜睡 無意識 暈眩 周邊神經病變 不常見 小腦症狀 抽搐** 罕見 昏迷 多發性神經病變 非常罕見 神經毒性4、5 發音困難 癲癇重積症狀 可逆性後腦部白質病變症候群 腦白質病變 錐體外徑疾病 撲翼樣震顫 失用症 感覺不良 感覺遲鈍 感覺異常 神經痛 動作障礙 肛門失禁 不明 眼睛疾患視覺障礙 罕見 視力模糊 結膜炎 眼睛刺激 不明 耳與迷路疾患 耳聾 聽力減退 眩暈 耳鳴不明 心臟疾患心毒性6 心室心律不整 心室期外收縮 心室上心律不整 心室上期外收縮 心衰竭** 心律不整 心室顫動** 心室心搏過速** 心房顫動 心房撲動 心房早期收縮 心搏過緩 心跳停止** 心肌梗塞 心源性休克** 左束支傳導阻塞 右束支傳導阻塞 心包膜積水 心肌出血 心絞痛 左心室衰竭 心肌病變** 鬱血性心肌病變 心肌炎** 心包膜炎 心肌抑鬱 心悸 射出分率降低** 心電圖變化 (ST段、T段、QRS波群) 不明 血管低張症7 出血風險 不常見 靜脈炎11 非常罕見 肺栓塞 深部靜脈栓塞 毛細血管滲漏症候群 血管炎 高血壓 低血壓 潮紅 不明 呼吸、胸腔及縱膈疾患慢性間質性肺纖維化**(表徵為肺纖維化) 間質性肺炎 肺水腫** 非常罕見 呼吸衰竭** 急性呼吸道症候群** 肺高壓** 過敏性肺泡炎 肺炎** 胸水 支氣管痙攣 呼吸困難 缺氧 咳嗽 不明 胃腸道疾患噁心/嘔吐非常常見 腹瀉 口腔癌 便祕 不常見 胰臟炎不常見 盲腸炎 結腸炎 小腸結腸炎 腸阻塞 胃腸出血 黏膜潰瘍 腹痛 唾液分泌過多不明 肝膽疾患肝毒性8 肝衰竭 不常見 肝毒性** 猛爆性肝炎** 靜脈阻塞性肝臟疾病 門靜脈栓塞 細胞溶解性肝炎 膽汁鬱積不明 皮膚及皮下組織疾患掉髮非常常見 皮膚炎 丘疹罕見 皮膚及皮下組織疾患 毒性表皮壞死溶解症 史帝芬強森症候群 枝端紅腫症候群 放射線回憶性皮膚炎 皮膚壞死 臉部腫脹 瘀點 皮疹 斑疹 搔癢 紅斑 皮膚色素沉著過度 多汗症 指甲疾病 不明 肌肉骨骼和結締組織疾患軟骨化症 佝僂病 非常罕見 橫紋肌溶解 生長遲滯 肌肉痛 關節痛 四肢疼痛 肌肉痙攣 不明 腎臟及泌尿道疾患 出血性膀胱炎 血尿 巨觀性血尿 顯微性血尿 腎功能不全10 腎結構損傷 非常常見 腎病變 腎小管疾病常見 尿失禁 不常見 腎絲球腎功能不全 腎小管酸血症 蛋白尿非常常見 范康尼氏症候群常見 腎小管間質性腎炎 腎源性尿崩症 磷酸鹽尿症 胺基酸尿症 多尿症 遺尿症 殘尿感 急性腎衰竭** 慢性腎衰竭**不明 懷孕、產褥期和周產期的狀況 精子生成受損常見 卵巢衰竭 無月經 血中雌性素減少不常見 無精子症 精子減少罕見 不孕症 早發性停經 卵巢問題 血中促性腺激素增加 不明 生殖系統及乳房疾患高胺基酸尿症 罕見 胎兒生長遲滯 不明 先天性、家族性及遺傳疾患 對放射線的反應增加 非常罕見 一般疾患與施用部位病症發燒 非常常見 嗜中性粒白血球減少性發燒12 常見 疲累不常見 全身不適 多重器官衰竭** 全身體能衰退 注射/輸注部位反應***** 胸痛 水腫 黏膜發炎 疼痛 發熱 發冷不明 ADR 發生率是以下列量尺為依據： 非常常見： (≥1/10) 常見： (≥1/100至 <1/10) 不常見： (≥1/1000至 <1/100) 罕見： (≥1/10000至 <1/1，000) 非常罕見： (<1/10000) 不明：(無法從現有資料估計) *並且包括潛伏性感染再活化，包含病毒性肝炎、傑氏費囊蟲 (Pneumocystis jiroveci)、帶狀疱疹、擬圓蟲屬 (Strongloides)、進行性多發性腦白質病變，以及其他病毒和真菌感染 **包括致死結果 ***包括急性骨髓性白血病、急性前骨髓性白血病、急性淋巴球白血病 ****骨髓抑制，表徵為骨髓衰竭 *****包括腫脹、發言、疼痛、紅斑、壓痛、搔癢症 1 針對白血球減少曾通報下列不良反應術語：嗜中性白血球減少、顆粒性白血球減少、淋巴球減少及全血球減少。 針對嗜中性粒白血球減少性發燒，請見下文。 2 血小板減少亦可能併發出血；曾通報出血致死的結果。 3 包括通報為貧血及血小板/血容比降低的案例。 4 曾通報伴有昏迷及死亡的腦病變。 5 中樞神經系統毒性曾通報表徵為下列徵象及症狀：異常行為、情感起伏不定、攻擊性、精神激動、焦慮、失語症、虛弱、運動失調、小腦症候群、腦功能缺陷、認知障礙、昏迷、意識模糊狀態、腦神經功能障礙、抑鬱的意識狀態、憂鬱、定向障礙、頭暈、腦電圖異常、腦病變、淡漠情感、幻覺、頭痛、意念、精神萎靡、 記憶障礙、情緒變化、運動功能障礙、肌肉痙攣、肌抽躍、腦幹反射的逐漸喪失、精神病反應、焦躁、嗜睡、 顫抖、尿失禁。 6 心毒性通報為鬱血性心衰竭、心搏過速、肺水腫；曾通報致死結果。 7 曾通報低血壓導致休克及致死結果。 8 肝毒性通報為肝臟酵素增加 (即血清丙胺酸轉胺酶、血清天門冬胺酸轉胺酶、鹼性磷酸酶、γ 麩胺醯轉化酶和乳酸脫氫酶)、膽紅素升高、黃疸、肝腎症候群。 9 出血性膀胱炎的發生率是根據血尿的發生率進行估計。出血性膀胱炎通報的症狀包括排尿困難及頻尿。 10 通報腎功能不全的表徵為：腎衰竭 (包括急性腎衰竭，不可逆性腎衰竭；曾通報致死結果)、血清肌酸酐增加、血中尿素氮 (BUN) 增加、肌酸酐清除率降低、代謝性酸中毒、無尿症、少尿症、糖尿症、低血鈉症、尿毒症、 肌酸酐清除率增加。通報腎結構損傷的表徵為：急性腎小管壞死、腎臟器質性損傷、酶尿、圓柱尿、蛋白尿。 11 包括通報為靜脈炎及靜脈壁刺激的案例。 12 嗜中性粒白血球減少性發燒的發生率：包括通報為顆粒性白血球減少性發燒的案例。 通報疑似不良反應 在藥品核准上市後，如有疑似不良反應，務必進行通報，以利持續監控藥品的效益/風險平衡。醫護專業人員發現任何疑似不良反應，須向以下單位通報：Taiwan_PVreport@baxter.com",
+          "content_html": "<figure class=\"table\"><table><tbody><tr><td>器官系統分類(SOC)&nbsp;</td><td>常用MedDRA術語&nbsp;</td><td>發生率</td></tr><tr><td rowspan=\"3\">感染與侵染</td><td>感染*&nbsp;</td><td>常見</td></tr><tr><td>肺炎&nbsp;</td><td>不常見</td></tr><tr><td>敗血症 (敗血性休克)**&nbsp;</td><td>不明</td></tr><tr><td>良性、惡性與未載明之腫瘤 (含囊腫與息肉)</td><td><p>續發性腫瘤</p><ul style=\"list-style-type:disc;\"><li>泌尿道上皮癌</li><li>鶻隨增生不良症候群</li><li>急性白血病***</li><li>急性淋巴球白血病**</li><li>淋巴瘤 (非何杰金氏淋巴瘤)<ul style=\"list-style-type:square;\"><li>肉瘤**</li><li>腎細胞癌</li><li>甲狀腺癌</li></ul></li></ul><p>潛在惡性腫瘤惡化*</p></td><td>不明</td></tr><tr><td rowspan=\"13\">血液及淋巴系統疾患</td><td>白血球減少<sup>1</sup></td><td>非常常見</td></tr><tr><td>血小板減少<sup>2</sup></td><td>非常常見</td></tr><tr><td>貧血<sup>3</sup></td><td>非常常見</td></tr><tr><td>骨髓抑制****</td><td>非常常見</td></tr><tr><td>嗜中性白血球減少</td><td>非常常見</td></tr><tr><td>血液毒性**</td><td>不明</td></tr><tr><td>無顆粒性白血球症</td><td>不明</td></tr><tr><td>發熱性嗜中性白血球減少</td><td>不明</td></tr><tr><td>瀰漫性血管內凝血</td><td>不明</td></tr><tr><td>溶血性尿毒症候群</td><td>不明</td></tr><tr><td>溶血性貧血</td><td>不明</td></tr><tr><td>新生兒貧血</td><td>不明</td></tr><tr><td>變性血紅素血症</td><td>不明</td></tr><tr><td rowspan=\"3\">內分泌疾患<br>血液及淋巴系統疾患<br>免疫系統疾患&nbsp;</td><td>過敏反應</td><td>罕見</td></tr><tr><td>休克</td><td>非常罕見</td></tr><tr><td>血管性水腫**<br>過敏性反應<br>免疫抑制<br>蕁麻疹</td><td>不明</td></tr><tr><td>內分泌疾患</td><td>抗利尿激素不適當分泌症候群 (SIADH)&nbsp;</td><td>罕見</td></tr><tr><td rowspan=\"4\">代謝與營養疾患</td><td>厭食<br>代謝性酸中毒</td><td>常見</td></tr><tr><td>低血鈉<br>體液滯留</td><td>罕見</td></tr><tr><td>低血鉀</td><td>非常罕見</td></tr><tr><td>腫瘤溶解症候群<br>低血鈣<br>低磷酸鹽血症<br>高血糖症<br>多渴症</td><td>不明</td></tr><tr><td>精神疾患&nbsp;<br>&nbsp;</td><td>幻覺<br>憂鬱症精神病<br>定向障礙<br>擾亂<br>意識混亂&nbsp;</td><td>不常見</td></tr><tr><td>精神疾患</td><td>恐慌發作<br>緊張症<br>狂躁<br>妄想<br>譫妄<br>思維遲鈍<br>緘默症<br>精神狀態變化<br>模仿言語<br>多語症<br>語句反覆症<br>失憶症&nbsp;</td><td>不明</td></tr><tr><td rowspan=\"5\">神經系統疾患</td><td>中樞神經系統(CNS)毒性<br>腦病變<br>瞌睡&nbsp;</td><td>非常常見</td></tr><tr><td>嗜睡<br>無意識<br>暈眩<br>周邊神經病變&nbsp;</td><td>不常見</td></tr><tr><td>小腦症狀<br>抽搐**&nbsp;</td><td>罕見</td></tr><tr><td>昏迷<br>多發性神經病變&nbsp;</td><td>非常罕見</td></tr><tr><td><p>神經毒性<sup>4、5</sup></p><ul><li>發音困難</li><li>癲癇重積症狀</li><li>可逆性後腦部白質病變症候群</li><li>腦白質病變</li><li>錐體外徑疾病</li><li>撲翼樣震顫</li><li>失用症</li><li>感覺不良</li><li>感覺遲鈍</li><li>感覺異常</li><li>神經痛</li><li>動作障礙</li><li>肛門失禁</li></ul></td><td>不明</td></tr><tr><td rowspan=\"2\">眼睛疾患</td><td>視覺障礙&nbsp;</td><td>罕見</td></tr><tr><td>視力模糊<br>結膜炎<br>眼睛刺激&nbsp;</td><td>不明</td></tr><tr><td>耳與迷路疾患 &nbsp;<br>&nbsp;</td><td>耳聾<br>聽力減退<br>眩暈<br>耳鳴</td><td>不明</td></tr><tr><td rowspan=\"2\">心臟疾患</td><td>心毒性<sup>6</sup><br>心室心律不整<br>心室期外收縮<br>心室上心律不整<br>心室上期外收縮<br>心衰竭**</td><td>&nbsp;</td></tr><tr><td><p>心律不整</p><ul><li>心室顫動**</li><li>心室心搏過速**</li><li>心房顫動</li><li>心房撲動</li><li>心房早期收縮</li></ul><p>心搏過緩<br>心跳停止**<br>心肌梗塞<br>心源性休克**<br>左束支傳導阻塞<br>右束支傳導阻塞<br>心包膜積水<br>心肌出血<br>心絞痛<br>左心室衰竭<br>心肌病變**<br>鬱血性心肌病變<br>心肌炎**<br>心包膜炎<br>心肌抑鬱<br>心悸<br>射出分率降低**<br>心電圖變化 (ST段、T段、QRS波群)</p></td><td>不明</td></tr><tr><td rowspan=\"3\">血管</td><td>低張症<sup>7</sup><br>出血風險&nbsp;</td><td>不常見</td></tr><tr><td>靜脈炎<sup>11&nbsp;</sup></td><td>非常罕見</td></tr><tr><td>肺栓塞<br>深部靜脈栓塞<br>毛細血管滲漏症候群<br>血管炎<br>高血壓<br>低血壓<br>潮紅&nbsp;</td><td>不明</td></tr><tr><td rowspan=\"2\">呼吸、胸腔及縱膈疾患</td><td>慢性間質性肺纖維化**(表徵為肺纖維化)<br>間質性肺炎<br>肺水腫**&nbsp;</td><td>非常罕見<br>&nbsp;</td></tr><tr><td>呼吸衰竭**<br>急性呼吸道症候群**<br>肺高壓**<br>過敏性肺泡炎<br>肺炎**<br>胸水<br>支氣管痙攣<br>呼吸困難<br>缺氧<br>咳嗽</td><td>&nbsp;不明</td></tr><tr><td rowspan=\"4\">胃腸道疾患</td><td>噁心/嘔吐</td><td>非常常見</td></tr><tr><td>腹瀉<br>口腔癌<br>便祕&nbsp;</td><td>不常見</td></tr><tr><td>胰臟炎</td><td>不常見</td></tr><tr><td>盲腸炎<br>結腸炎<br>小腸結腸炎<br>腸阻塞<br>胃腸出血<br>黏膜潰瘍<br>腹痛<br>唾液分泌過多</td><td>不明</td></tr><tr><td rowspan=\"2\">肝膽疾患</td><td>肝毒性<sup>8</sup><br>肝衰竭&nbsp;</td><td>不常見</td></tr><tr><td>肝毒性**<br>猛爆性肝炎**<br>靜脈阻塞性肝臟疾病<br>門靜脈栓塞<br>細胞溶解性肝炎<br>膽汁鬱積</td><td>不明</td></tr><tr><td rowspan=\"2\">皮膚及皮下組織疾患</td><td>掉髮</td><td>非常常見</td></tr><tr><td>皮膚炎<br>丘疹</td><td>罕見</td></tr><tr><td>皮膚及皮下組織疾患&nbsp;<br>&nbsp;</td><td>毒性表皮壞死溶解症<br>史帝芬強森症候群<br>枝端紅腫症候群<br>放射線回憶性皮膚炎<br>皮膚壞死<br>臉部腫脹<br>瘀點<br>皮疹<br>斑疹<br>搔癢<br>紅斑<br>皮膚色素沉著過度<br>多汗症<br>指甲疾病&nbsp;</td><td>不明</td></tr><tr><td rowspan=\"2\">肌肉骨骼和結締組織疾患</td><td>軟骨化症<br>佝僂病&nbsp;</td><td>非常罕見</td></tr><tr><td>橫紋肌溶解<br>生長遲滯<br>肌肉痛<br>關節痛<br>四肢疼痛<br>肌肉痙攣&nbsp;</td><td>不明</td></tr><tr><td rowspan=\"6\">腎臟及泌尿道疾患&nbsp;<br>&nbsp;<br>&nbsp;<br>&nbsp;</td><td>出血性膀胱炎<br>血尿<br>巨觀性血尿<br>顯微性血尿<br>腎功能不全10<br>腎結構損傷&nbsp;</td><td>&nbsp;非常常見</td></tr><tr><td>腎病變<br>腎小管疾病</td><td>常見</td></tr><tr><td>尿失禁&nbsp;</td><td>不常見</td></tr><tr><td>腎絲球腎功能不全<br>腎小管酸血症<br>蛋白尿</td><td>非常常見</td></tr><tr><td>范康尼氏症候群</td><td>常見</td></tr><tr><td>腎小管間質性腎炎<br>腎源性尿崩症<br>磷酸鹽尿症<br>胺基酸尿症<br>多尿症<br>遺尿症<br>殘尿感<br>急性腎衰竭**<br>慢性腎衰竭**</td><td>不明</td></tr><tr><td rowspan=\"4\">懷孕、產褥期和周產期的狀況 &nbsp;</td><td>精子生成受損</td><td>常見</td></tr><tr><td>卵巢衰竭<br>無月經<br>血中雌性素減少</td><td>不常見</td></tr><tr><td>無精子症<br>精子減少</td><td>罕見</td></tr><tr><td>不孕症<br>早發性停經<br>卵巢問題<br>血中促性腺激素增加&nbsp;</td><td>不明</td></tr><tr><td rowspan=\"2\">生殖系統及乳房疾患</td><td>高胺基酸尿症&nbsp;</td><td>罕見</td></tr><tr><td>胎兒生長遲滯&nbsp;</td><td>不明</td></tr><tr><td>先天性、家族性及遺傳疾患&nbsp;</td><td>對放射線的反應增加&nbsp;</td><td>非常罕見</td></tr><tr><td rowspan=\"4\">一般疾患與施用部位病症</td><td>發燒&nbsp;</td><td>非常常見</td></tr><tr><td>嗜中性粒白血球減少性發燒<sup>12&nbsp;</sup></td><td>常見</td></tr><tr><td>疲累</td><td>不常見</td></tr><tr><td>全身不適<br>多重器官衰竭**<br>全身體能衰退<br>注射/輸注部位反應*****<br>胸痛<br>水腫<br>黏膜發炎<br>疼痛<br>發熱<br>發冷</td><td>不明</td></tr></tbody></table></figure><p>&nbsp;</p><p>ADR 發生率是以下列量尺為依據：</p><figure class=\"table\"><table><tbody><tr><td>非常常見： (≥1/10)</td><td>&nbsp;常見： (≥1/100至 &lt;1/10)</td></tr><tr><td>不常見： (≥1/1000至 &lt;1/100)&nbsp;</td><td>罕見： (≥1/10000至 &lt;1/1，000)</td></tr><tr><td>非常罕見： (&lt;1/10000)&nbsp;</td><td>不明：(無法從現有資料估計)</td></tr></tbody></table></figure><p>&nbsp;</p><p>*並且包括潛伏性感染再活化，包含病毒性肝炎、傑氏費囊蟲 (Pneumocystis jiroveci)、帶狀疱疹、擬圓蟲屬 (Strongloides)、進行性多發性腦白質病變，以及其他病毒和真菌感染<br>**包括致死結果<br>***包括急性骨髓性白血病、急性前骨髓性白血病、急性淋巴球白血病<br>****骨髓抑制，表徵為骨髓衰竭<br>*****包括腫脹、發言、疼痛、紅斑、壓痛、搔癢症</p><p><sup>1 </sup>針對白血球減少曾通報下列不良反應術語：嗜中性白血球減少、顆粒性白血球減少、淋巴球減少及全血球減少。 針對嗜中性粒白血球減少性發燒，請見下文。<br><sup>2</sup> 血小板減少亦可能併發出血；曾通報出血致死的結果。<br><sup>3 </sup>包括通報為貧血及血小板/血容比降低的案例。<br><sup>4</sup> 曾通報伴有昏迷及死亡的腦病變。<br><sup>5 </sup>中樞神經系統毒性曾通報表徵為下列徵象及症狀：異常行為、情感起伏不定、攻擊性、精神激動、焦慮、失語症、虛弱、運動失調、小腦症候群、腦功能缺陷、認知障礙、昏迷、意識模糊狀態、腦神經功能障礙、抑鬱的意識狀態、憂鬱、定向障礙、頭暈、腦電圖異常、腦病變、淡漠情感、幻覺、頭痛、意念、精神萎靡、 記憶障礙、情緒變化、運動功能障礙、肌肉痙攣、肌抽躍、腦幹反射的逐漸喪失、精神病反應、焦躁、嗜睡、 顫抖、尿失禁。<br><sup>6 </sup>心毒性通報為鬱血性心衰竭、心搏過速、肺水腫；曾通報致死結果。<br><sup>7</sup> 曾通報低血壓導致休克及致死結果。<br><sup>8 </sup>肝毒性通報為肝臟酵素增加 (即血清丙胺酸轉胺酶、血清天門冬胺酸轉胺酶、鹼性磷酸酶、γ 麩胺醯轉化酶和乳酸脫氫酶)、膽紅素升高、黃疸、肝腎症候群。<br><sup>9 </sup>出血性膀胱炎的發生率是根據血尿的發生率進行估計。出血性膀胱炎通報的症狀包括排尿困難及頻尿。<br><sup>10</sup> 通報腎功能不全的表徵為：腎衰竭 (包括急性腎衰竭，不可逆性腎衰竭；曾通報致死結果)、血清肌酸酐增加、血中尿素氮 (BUN) 增加、肌酸酐清除率降低、代謝性酸中毒、無尿症、少尿症、糖尿症、低血鈉症、尿毒症、 肌酸酐清除率增加。通報腎結構損傷的表徵為：急性腎小管壞死、腎臟器質性損傷、酶尿、圓柱尿、蛋白尿。<br><sup>11 </sup>包括通報為靜脈炎及靜脈壁刺激的案例。<br><sup>12</sup> 嗜中性粒白血球減少性發燒的發生率：包括通報為顆粒性白血球減少性發燒的案例。<br><strong><u>通報疑似不良反應</u></strong><br>在藥品核准上市後，如有疑似不良反應，務必進行通報，以利持續監控藥品的效益/風險平衡。醫護專業人員發現任何疑似不良反應，須向以下單位通報：Taiwan_PVreport@baxter.com</p>",
+          "search_text": "8.1\n臨床重要副作用/不良反應\n器官系統分類(SOC) 常用MedDRA術語 發生率 感染與侵染感染* 常見 肺炎 不常見 敗血症 (敗血性休克)** 不明 良性、惡性與未載明之腫瘤 (含囊腫與息肉) 續發性腫瘤 泌尿道上皮癌 鶻隨增生不良症候群 急性白血病*** 急性淋巴球白血病** 淋巴瘤 (非何杰金氏淋巴瘤) 肉瘤** 腎細胞癌 甲狀腺癌 潛在惡性腫瘤惡化* 不明 血液及淋巴系統疾患白血球減少1非常常見 血小板減少2非常常見 貧血3非常常見 骨髓抑制****非常常見 嗜中性白血球減少非常常見 血液毒性**不明 無顆粒性白血球症不明 發熱性嗜中性白血球減少不明 瀰漫性血管內凝血不明 溶血性尿毒症候群不明 溶血性貧血不明 新生兒貧血不明 變性血紅素血症不明 內分泌疾患 血液及淋巴系統疾患 免疫系統疾患 過敏反應罕見 休克非常罕見 血管性水腫** 過敏性反應 免疫抑制 蕁麻疹不明 內分泌疾患抗利尿激素不適當分泌症候群 (SIADH) 罕見 代謝與營養疾患厭食 代謝性酸中毒常見 低血鈉 體液滯留罕見 低血鉀非常罕見 腫瘤溶解症候群 低血鈣 低磷酸鹽血症 高血糖症 多渴症不明 精神疾患 幻覺 憂鬱症精神病 定向障礙 擾亂 意識混亂 不常見 精神疾患恐慌發作 緊張症 狂躁 妄想 譫妄 思維遲鈍 緘默症 精神狀態變化 模仿言語 多語症 語句反覆症 失憶症 不明 神經系統疾患中樞神經系統(CNS)毒性 腦病變 瞌睡 非常常見 嗜睡 無意識 暈眩 周邊神經病變 不常見 小腦症狀 抽搐** 罕見 昏迷 多發性神經病變 非常罕見 神經毒性4、5 發音困難 癲癇重積症狀 可逆性後腦部白質病變症候群 腦白質病變 錐體外徑疾病 撲翼樣震顫 失用症 感覺不良 感覺遲鈍 感覺異常 神經痛 動作障礙 肛門失禁 不明 眼睛疾患視覺障礙 罕見 視力模糊 結膜炎 眼睛刺激 不明 耳與迷路疾患 耳聾 聽力減退 眩暈 耳鳴不明 心臟疾患心毒性6 心室心律不整 心室期外收縮 心室上心律不整 心室上期外收縮 心衰竭** 心律不整 心室顫動** 心室心搏過速** 心房顫動 心房撲動 心房早期收縮 心搏過緩 心跳停止** 心肌梗塞 心源性休克** 左束支傳導阻塞 右束支傳導阻塞 心包膜積水 心肌出血 心絞痛 左心室衰竭 心肌病變** 鬱血性心肌病變 心肌炎** 心包膜炎 心肌抑鬱 心悸 射出分率降低** 心電圖變化 (ST段、T段、QRS波群) 不明 血管低張症7 出血風險 不常見 靜脈炎11 非常罕見 肺栓塞 深部靜脈栓塞 毛細血管滲漏症候群 血管炎 高血壓 低血壓 潮紅 不明 呼吸、胸腔及縱膈疾患慢性間質性肺纖維化**(表徵為肺纖維化) 間質性肺炎 肺水腫** 非常罕見 呼吸衰竭** 急性呼吸道症候群** 肺高壓** 過敏性肺泡炎 肺炎** 胸水 支氣管痙攣 呼吸困難 缺氧 咳嗽 不明 胃腸道疾患噁心/嘔吐非常常見 腹瀉 口腔癌 便祕 不常見 胰臟炎不常見 盲腸炎 結腸炎 小腸結腸炎 腸阻塞 胃腸出血 黏膜潰瘍 腹痛 唾液分泌過多不明 肝膽疾患肝毒性8 肝衰竭 不常見 肝毒性** 猛爆性肝炎** 靜脈阻塞性肝臟疾病 門靜脈栓塞 細胞溶解性肝炎 膽汁鬱積不明 皮膚及皮下組織疾患掉髮非常常見 皮膚炎 丘疹罕見 皮膚及皮下組織疾患 毒性表皮壞死溶解症 史帝芬強森症候群 枝端紅腫症候群 放射線回憶性皮膚炎 皮膚壞死 臉部腫脹 瘀點 皮疹 斑疹 搔癢 紅斑 皮膚色素沉著過度 多汗症 指甲疾病 不明 肌肉骨骼和結締組織疾患軟骨化症 佝僂病 非常罕見 橫紋肌溶解 生長遲滯 肌肉痛 關節痛 四肢疼痛 肌肉痙攣 不明 腎臟及泌尿道疾患 出血性膀胱炎 血尿 巨觀性血尿 顯微性血尿 腎功能不全10 腎結構損傷 非常常見 腎病變 腎小管疾病常見 尿失禁 不常見 腎絲球腎功能不全 腎小管酸血症 蛋白尿非常常見 范康尼氏症候群常見 腎小管間質性腎炎 腎源性尿崩症 磷酸鹽尿症 胺基酸尿症 多尿症 遺尿症 殘尿感 急性腎衰竭** 慢性腎衰竭**不明 懷孕、產褥期和周產期的狀況 精子生成受損常見 卵巢衰竭 無月經 血中雌性素減少不常見 無精子症 精子減少罕見 不孕症 早發性停經 卵巢問題 血中促性腺激素增加 不明 生殖系統及乳房疾患高胺基酸尿症 罕見 胎兒生長遲滯 不明 先天性、家族性及遺傳疾患 對放射線的反應增加 非常罕見 一般疾患與施用部位病症發燒 非常常見 嗜中性粒白血球減少性發燒12 常見 疲累不常見 全身不適 多重器官衰竭** 全身體能衰退 注射/輸注部位反應***** 胸痛 水腫 黏膜發炎 疼痛 發熱 發冷不明 ADR 發生率是以下列量尺為依據： 非常常見： (≥1/10) 常見： (≥1/100至 <1/10) 不常見： (≥1/1000至 <1/100) 罕見： (≥1/10000至 <1/1，000) 非常罕見： (<1/10000) 不明：(無法從現有資料估計) *並且包括潛伏性感染再活化，包含病毒性肝炎、傑氏費囊蟲 (Pneumocystis jiroveci)、帶狀疱疹、擬圓蟲屬 (Strongloides)、進行性多發性腦白質病變，以及其他病毒和真菌感染 **包括致死結果 ***包括急性骨髓性白血病、急性前骨髓性白血病、急性淋巴球白血病 ****骨髓抑制，表徵為骨髓衰竭 *****包括腫脹、發言、疼痛、紅斑、壓痛、搔癢症 1 針對白血球減少曾通報下列不良反應術語：嗜中性白血球減少、顆粒性白血球減少、淋巴球減少及全血球減少。 針對嗜中性粒白血球減少性發燒，請見下文。 2 血小板減少亦可能併發出血；曾通報出血致死的結果。 3 包括通報為貧血及血小板/血容比降低的案例。 4 曾通報伴有昏迷及死亡的腦病變。 5 中樞神經系統毒性曾通報表徵為下列徵象及症狀：異常行為、情感起伏不定、攻擊性、精神激動、焦慮、失語症、虛弱、運動失調、小腦症候群、腦功能缺陷、認知障礙、昏迷、意識模糊狀態、腦神經功能障礙、抑鬱的意識狀態、憂鬱、定向障礙、頭暈、腦電圖異常、腦病變、淡漠情感、幻覺、頭痛、意念、精神萎靡、 記憶障礙、情緒變化、運動功能障礙、肌肉痙攣、肌抽躍、腦幹反射的逐漸喪失、精神病反應、焦躁、嗜睡、 顫抖、尿失禁。 6 心毒性通報為鬱血性心衰竭、心搏過速、肺水腫；曾通報致死結果。 7 曾通報低血壓導致休克及致死結果。 8 肝毒性通報為肝臟酵素增加 (即血清丙胺酸轉胺酶、血清天門冬胺酸轉胺酶、鹼性磷酸酶、γ 麩胺醯轉化酶和乳酸脫氫酶)、膽紅素升高、黃疸、肝腎症候群。 9 出血性膀胱炎的發生率是根據血尿的發生率進行估計。出血性膀胱炎通報的症狀包括排尿困難及頻尿。 10 通報腎功能不全的表徵為：腎衰竭 (包括急性腎衰竭，不可逆性腎衰竭；曾通報致死結果)、血清肌酸酐增加、血中尿素氮 (BUN) 增加、肌酸酐清除率降低、代謝性酸中毒、無尿症、少尿症、糖尿症、低血鈉症、尿毒症、 肌酸酐清除率增加。通報腎結構損傷的表徵為：急性腎小管壞死、腎臟器質性損傷、酶尿、圓柱尿、蛋白尿。 11 包括通報為靜脈炎及靜脈壁刺激的案例。 12 嗜中性粒白血球減少性發燒的發生率：包括通報為顆粒性白血球減少性發燒的案例。 通報疑似不良反應 在藥品核准上市後，如有疑似不良反應，務必進行通報，以利持續監控藥品的效益/風險平衡。醫護專業人員發現任何疑似不良反應，須向以下單位通報：Taiwan_PVreport@baxter.com",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "8.2",
+          "parent_id": "8",
+          "level": 2,
+          "number": "8.2",
+          "title": "臨床試驗經驗",
+          "title_html": "臨床試驗經驗",
+          "path": [
+            "副作用/不良反應",
+            "臨床試驗經驗"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "8.2\n臨床試驗經驗",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "8.3",
+          "parent_id": "8",
+          "level": 2,
+          "number": "8.3",
+          "title": "上市後經驗",
+          "title_html": "上市後經驗",
+          "path": [
+            "副作用/不良反應",
+            "上市後經驗"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "8.3\n上市後經驗",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "9",
+          "parent_id": null,
+          "level": 1,
+          "number": "9",
+          "title": "過量",
+          "title_html": "過量",
+          "path": [
+            "過量"
+          ],
+          "content_text": "由於 Ifosfamide 尚無已知的專用解毒劑，每次使用時都要特別小心。因此，治療任何自殺性或意外用藥過量或者中毒的情況時，應使用快速血液透析。 過量用藥的嚴重後果包括劑量依賴型毒性 (如 CNS 毒性)、腎毒性、骨髓抑制及黏膜炎的表徵 (請見第 4.4 節)。 骨髓抑制的嚴重度及持續時間取決於過量用藥的程度。 應密切監測接受過量藥物的病人是否有發生毒性的狀況。 若發生嚴重嗜中性白血球減少，必須給予感染預防治療，且須使用抗生素充分治療感染。 若發生血小板減少，應視需要確保置換血小板。 若未提供預防治療或預防治療不充分，也可能發生嚴重出血性膀胱炎。以 Mesna 進行膀胱炎預防治療，可能有助於預防或限制過量用藥造成的尿毒性作用。",
+          "content_html": "<p>由於 Ifosfamide 尚無已知的專用解毒劑，每次使用時都要特別小心。因此，治療任何自殺性或意外用藥過量或者中毒的情況時，應使用快速血液透析。<br>過量用藥的嚴重後果包括劑量依賴型毒性 (如 CNS 毒性)、腎毒性、骨髓抑制及黏膜炎的表徵 (請見第 4.4 節)。<br>骨髓抑制的嚴重度及持續時間取決於過量用藥的程度。<br>應密切監測接受過量藥物的病人是否有發生毒性的狀況。<br>若發生嚴重嗜中性白血球減少，必須給予感染預防治療，且須使用抗生素充分治療感染。<br>若發生血小板減少，應視需要確保置換血小板。<br>若未提供預防治療或預防治療不充分，也可能發生嚴重出血性膀胱炎。以 Mesna 進行膀胱炎預防治療，可能有助於預防或限制過量用藥造成的尿毒性作用。</p>",
+          "search_text": "9\n過量\n由於 Ifosfamide 尚無已知的專用解毒劑，每次使用時都要特別小心。因此，治療任何自殺性或意外用藥過量或者中毒的情況時，應使用快速血液透析。 過量用藥的嚴重後果包括劑量依賴型毒性 (如 CNS 毒性)、腎毒性、骨髓抑制及黏膜炎的表徵 (請見第 4.4 節)。 骨髓抑制的嚴重度及持續時間取決於過量用藥的程度。 應密切監測接受過量藥物的病人是否有發生毒性的狀況。 若發生嚴重嗜中性白血球減少，必須給予感染預防治療，且須使用抗生素充分治療感染。 若發生血小板減少，應視需要確保置換血小板。 若未提供預防治療或預防治療不充分，也可能發生嚴重出血性膀胱炎。以 Mesna 進行膀胱炎預防治療，可能有助於預防或限制過量用藥造成的尿毒性作用。",
+          "images": [],
+          "style": {
+            "border": true,
+            "redfont": false,
+            "strong": true
+          }
+        },
+        {
+          "id": "10",
+          "parent_id": null,
+          "level": 1,
+          "number": "10",
+          "title": "藥理特性",
+          "title_html": "藥理特性",
+          "path": [
+            "藥理特性"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "10\n藥理特性",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "10.1",
+          "parent_id": "10",
+          "level": 2,
+          "number": "10.1",
+          "title": "作用機轉",
+          "title_html": "作用機轉",
+          "path": [
+            "藥理特性",
+            "作用機轉"
+          ],
+          "content_text": "藥物治療組：烷基化藥劑、氮芥類似物 ATC 代碼：L01AA06 Ifosfamide 是一種Oxazaphosphorine 類的細胞生長抑制劑。在化學上，其與氮芥相關，是 Cyclophosphamide 的合成類似物。Ifosfamide 在體外無活性，會優先在肝臟中透過微粒酵素活化。在此同時，該物質的 Oxazaphosphorine 環上 C-4 原子被羥基化，而產生主要代謝物 4-羥基-Ifosfamide，此代謝物與其互變異構的 Isoaldophosphamide 呈平衡狀態。Isoaldophosphamide 自發分解為丙烯醛和烷基化代謝物 Isofosfamide Mustard；丙烯醛是 Ifosfamide 造成尿毒性作用的原因。另一個代謝途徑是氯乙基側鏈的氧化和脫烷基化。Ifosfamide 的細胞毒性作用是由於其烷基化代謝物與 DNA 之間的交互作用；DNA 的磷酸二酯橋是優先攻擊點，烷基化導致 DNA 股斷裂和交叉連結。在細胞週期中，會延遲通過 G2 期。細胞毒性作用並非特定針對細胞週期的階段。不能排除交互抗藥性，主要是與結構相關的細胞生長抑制劑 (如 Cyclophosphamide)，也會與其他烷基化藥劑產生交互抗藥性。另一方面，已經發現對 Cyclophosphamide 產生抗藥性或在 Cyclophosphamide 療法後復發的腫瘤，通常仍對 Ifosfamide 的治療有反應。",
+          "content_html": "<p>藥物治療組：烷基化藥劑、氮芥類似物<br>ATC 代碼：L01AA06<br>Ifosfamide 是一種Oxazaphosphorine 類的細胞生長抑制劑。在化學上，其與氮芥相關，是 Cyclophosphamide 的合成類似物。Ifosfamide 在體外無活性，會優先在肝臟中透過微粒酵素活化。在此同時，該物質的 Oxazaphosphorine 環上 C-4 原子被羥基化，而產生主要代謝物 4-羥基-Ifosfamide，此代謝物與其互變異構的 Isoaldophosphamide 呈平衡狀態。Isoaldophosphamide 自發分解為丙烯醛和烷基化代謝物 Isofosfamide Mustard；丙烯醛是 Ifosfamide 造成尿毒性作用的原因。另一個代謝途徑是氯乙基側鏈的氧化和脫烷基化。Ifosfamide 的細胞毒性作用是由於其烷基化代謝物與 DNA 之間的交互作用；DNA 的磷酸二酯橋是優先攻擊點，烷基化導致 DNA 股斷裂和交叉連結。在細胞週期中，會延遲通過 G2 期。細胞毒性作用並非特定針對細胞週期的階段。不能排除交互抗藥性，主要是與結構相關的細胞生長抑制劑 (如 Cyclophosphamide)，也會與其他烷基化藥劑產生交互抗藥性。另一方面，已經發現對 Cyclophosphamide 產生抗藥性或在 Cyclophosphamide 療法後復發的腫瘤，通常仍對 Ifosfamide 的治療有反應。&nbsp;</p>",
+          "search_text": "10.1\n作用機轉\n藥物治療組：烷基化藥劑、氮芥類似物 ATC 代碼：L01AA06 Ifosfamide 是一種Oxazaphosphorine 類的細胞生長抑制劑。在化學上，其與氮芥相關，是 Cyclophosphamide 的合成類似物。Ifosfamide 在體外無活性，會優先在肝臟中透過微粒酵素活化。在此同時，該物質的 Oxazaphosphorine 環上 C-4 原子被羥基化，而產生主要代謝物 4-羥基-Ifosfamide，此代謝物與其互變異構的 Isoaldophosphamide 呈平衡狀態。Isoaldophosphamide 自發分解為丙烯醛和烷基化代謝物 Isofosfamide Mustard；丙烯醛是 Ifosfamide 造成尿毒性作用的原因。另一個代謝途徑是氯乙基側鏈的氧化和脫烷基化。Ifosfamide 的細胞毒性作用是由於其烷基化代謝物與 DNA 之間的交互作用；DNA 的磷酸二酯橋是優先攻擊點，烷基化導致 DNA 股斷裂和交叉連結。在細胞週期中，會延遲通過 G2 期。細胞毒性作用並非特定針對細胞週期的階段。不能排除交互抗藥性，主要是與結構相關的細胞生長抑制劑 (如 Cyclophosphamide)，也會與其他烷基化藥劑產生交互抗藥性。另一方面，已經發現對 Cyclophosphamide 產生抗藥性或在 Cyclophosphamide 療法後復發的腫瘤，通常仍對 Ifosfamide 的治療有反應。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "10.2",
+          "parent_id": "10",
+          "level": 2,
+          "number": "10.2",
+          "title": "藥效藥理特性",
+          "title_html": "藥效藥理特性",
+          "path": [
+            "藥理特性",
+            "藥效藥理特性"
+          ],
+          "content_text": "目前尚無資訊。",
+          "content_html": "<p>目前尚無資訊。</p>",
+          "search_text": "10.2\n藥效藥理特性\n目前尚無資訊。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "10.3",
+          "parent_id": "10",
+          "level": 2,
+          "number": "10.3",
+          "title": "臨床前安全性資料",
+          "title_html": "臨床前安全性資料",
+          "path": [
+            "藥理特性",
+            "臨床前安全性資料"
+          ],
+          "content_text": "急毒性 LD50 值 (腹腔注射) 在小鼠中的範圍為 520 到 760 mg/kg 之間，在大鼠中為 150 到 300 mg/kg 之間。在靜脈注射數次 100 mg/kg 及更高劑量後，大鼠發生毒性。 慢性毒性 與臨床不良反應一致，關於慢性毒性檢測的試驗已導致對淋巴造血系統、胃腸道、膀胱、腎臟、肝臟及性腺的損傷。 致突變及致癌的可能性 做為烷基化藥劑，Ifosfamide是一種基因毒性物質，且具有相應的致突變可能性。在針對大鼠及小鼠的長期試驗中， Ifosfamide 經證實具有致癌作用。 生殖毒性 Ifosfamide具有胚胎毒性及致畸胎作用。在三種動物物種中 (小鼠、大鼠、兔子)，3 到 7.5mg/kg 之間的劑量引發致畸胎作用。",
+          "content_html": "<p><strong><u>急毒性</u></strong><br>LD50 值 (腹腔注射) 在小鼠中的範圍為 520 到 760 mg/kg 之間，在大鼠中為 150 到 300 mg/kg 之間。在靜脈注射數次 100 mg/kg 及更高劑量後，大鼠發生毒性。</p><p><strong><u>慢性毒性</u></strong>&nbsp;<br>與臨床不良反應一致，關於慢性毒性檢測的試驗已導致對淋巴造血系統、胃腸道、膀胱、腎臟、肝臟及性腺的損傷。</p><p><strong><u>致突變及致癌的可能性&nbsp;</u></strong><br>做為烷基化藥劑，Ifosfamide是一種基因毒性物質，且具有相應的致突變可能性。在針對大鼠及小鼠的長期試驗中， Ifosfamide 經證實具有致癌作用。</p><p><strong><u>生殖毒性</u></strong><br>Ifosfamide具有胚胎毒性及致畸胎作用。在三種動物物種中 (小鼠、大鼠、兔子)，3 到 7.5mg/kg 之間的劑量引發致畸胎作用。</p>",
+          "search_text": "10.3\n臨床前安全性資料\n急毒性 LD50 值 (腹腔注射) 在小鼠中的範圍為 520 到 760 mg/kg 之間，在大鼠中為 150 到 300 mg/kg 之間。在靜脈注射數次 100 mg/kg 及更高劑量後，大鼠發生毒性。 慢性毒性 與臨床不良反應一致，關於慢性毒性檢測的試驗已導致對淋巴造血系統、胃腸道、膀胱、腎臟、肝臟及性腺的損傷。 致突變及致癌的可能性 做為烷基化藥劑，Ifosfamide是一種基因毒性物質，且具有相應的致突變可能性。在針對大鼠及小鼠的長期試驗中， Ifosfamide 經證實具有致癌作用。 生殖毒性 Ifosfamide具有胚胎毒性及致畸胎作用。在三種動物物種中 (小鼠、大鼠、兔子)，3 到 7.5mg/kg 之間的劑量引發致畸胎作用。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "11",
+          "parent_id": null,
+          "level": 1,
+          "number": "11",
+          "title": "藥物動力學特性",
+          "title_html": "藥物動力學特性",
+          "path": [
+            "藥物動力學特性"
+          ],
+          "content_text": "達到的血漿濃度與施用的藥物劑量之間有線性關係。血漿蛋白結合低。分佈體積大致相當於全身水分。在靜脈給藥後，可於數分鐘內在器官及組織中偵測到 Ifosfamide。原型的 Ifosfamide 可能穿過血腦障壁，但活性代謝物方面仍存在爭議。關於 Ifosfamide 通過胎盤或排入母乳中，目前尚無經確認的資料。由於已在動物實驗中確認此物質的致畸胎性，且與 Cyclophosphamide 的結構相似，因此須預期 Ifosfamide 亦會通過胎盤及排入母乳中。Ifosfamide 及其 4-羥基代謝物的血漿半衰期為 4 到 7 小時之間；主要透過腎臟排出。在連續三天的分次劑量為 1.6 – 2.4 g/m2 BSA/日時，施用劑量的 57 % 在 72 小時內以代謝物形式或原型的 Ifosfamide 排出；而在單次高劑量為 3.8 – 5 g/m2 BSA 時，施用劑量的 80 % 在 72 小時內以代謝物形式或原型的 Ifosfamide 排出。對於上述的劑量，未代謝的排出量分別為 15 % 及 53 %。",
+          "content_html": "<p>達到的血漿濃度與施用的藥物劑量之間有線性關係。血漿蛋白結合低。分佈體積大致相當於全身水分。在靜脈給藥後，可於數分鐘內在器官及組織中偵測到 Ifosfamide。原型的 Ifosfamide 可能穿過血腦障壁，但活性代謝物方面仍存在爭議。關於 Ifosfamide 通過胎盤或排入母乳中，目前尚無經確認的資料。由於已在動物實驗中確認此物質的致畸胎性，且與 Cyclophosphamide 的結構相似，因此須預期 Ifosfamide 亦會通過胎盤及排入母乳中。Ifosfamide 及其 4-羥基代謝物的血漿半衰期為 4 到 7 小時之間；主要透過腎臟排出。在連續三天的分次劑量為 1.6 – 2.4 g/m<sup>2</sup> BSA/日時，施用劑量的 57 % 在 72 小時內以代謝物形式或原型的 Ifosfamide 排出；而在單次高劑量為 3.8 – 5 g/m<sup>2</sup> BSA 時，施用劑量的 80 % 在 72 小時內以代謝物形式或原型的 Ifosfamide 排出。對於上述的劑量，未代謝的排出量分別為 15 % 及 53 %。</p>",
+          "search_text": "11\n藥物動力學特性\n達到的血漿濃度與施用的藥物劑量之間有線性關係。血漿蛋白結合低。分佈體積大致相當於全身水分。在靜脈給藥後，可於數分鐘內在器官及組織中偵測到 Ifosfamide。原型的 Ifosfamide 可能穿過血腦障壁，但活性代謝物方面仍存在爭議。關於 Ifosfamide 通過胎盤或排入母乳中，目前尚無經確認的資料。由於已在動物實驗中確認此物質的致畸胎性，且與 Cyclophosphamide 的結構相似，因此須預期 Ifosfamide 亦會通過胎盤及排入母乳中。Ifosfamide 及其 4-羥基代謝物的血漿半衰期為 4 到 7 小時之間；主要透過腎臟排出。在連續三天的分次劑量為 1.6 – 2.4 g/m2 BSA/日時，施用劑量的 57 % 在 72 小時內以代謝物形式或原型的 Ifosfamide 排出；而在單次高劑量為 3.8 – 5 g/m2 BSA 時，施用劑量的 80 % 在 72 小時內以代謝物形式或原型的 Ifosfamide 排出。對於上述的劑量，未代謝的排出量分別為 15 % 及 53 %。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "12",
+          "parent_id": null,
+          "level": 1,
+          "number": "12",
+          "title": "臨床試驗資料",
+          "title_html": "臨床試驗資料",
+          "path": [
+            "臨床試驗資料"
+          ],
+          "content_text": "關於治療子宮頸癌的其他資訊 一項隨機分配的解盲試驗1，針對151名罹患國際婦產科聯盟 (International Federation of Gynecology and Obstetrics，FIGO) 第 IV B 期子宮頸癌的女性，將每 3 週一次使用劑量 50 mg/m2 的 Cisplatin 持續 6 個療程，併用每 3 週一次劑量 5 g/m2 的 Ifosfamide (加上 Mesna 6 g/m2) 持續 6 個療程之併用療法，與每 3 週一次使用 50 mg/m2 的 Cisplatin 單一療法持續 6 個療程進行比較，顯示併用療法相較於單一療法得到統計學上顯著較高的療效反應率 (31.1 % 與 17.8 %，p = 0.004)，以及較長的無惡化存活期 (4.6 與 3.2 個月，p = 0.003)。未顯示對總存活有影響。併用化學治療與較高的毒性有關 (白血球低下、腎毒性、周邊神經毒性及中樞神經系統毒性)。 關於治療何杰金氏病的其他資訊 尚未在隨機分配試驗中研究另一種緩解的發生率 (在主要療法失敗後)。根據現有的開放標示試驗，原發性進行性案例中的機率估計約為 20 %，而完全緩解後早期復發的案例中約為 30 %。 兒童族群 伊文氏肉瘤 在一項隨機分配對照試驗中，518 名 (87% 為 17 歲以下) 伊文氏肉瘤 (骨骼的原始神經外胚層腫瘤或骨骼的原發性肉瘤) 病人隨機分配接受 Ifosfamide/Etoposide 交替使用標準治療，或接受單用標準治療。在基準期時無轉移的病人中，相較於接受單用標準治療的病人 (54%)，接受Ifosfamide/Etoposide 病人 (69%) 的 5 年存活率有統計學上顯著的改善。Ifosfamide/Etoposide 組在 5 年的整體存活率為 72%，而標準治療組為 61%。兩個治療組中觀察到相似的毒性。在基準期時有轉移的病人中，治療組之間的 5 年無事件存活率或 5 年整體存活率並無差異。 在一項隨機分配比較性試驗中，針對 155 名標準風險伊文氏肉瘤病人 (83% 為 19 歲以下) 使用 Ifosfamide (VAIA 療程) 及 Cyclophosphamide (VACA 療程)，顯示無事件存活率或整體存活率並無差異。Ifosfamide 療程顯示毒性較低。 其他兒童癌症 Ifosfamide 已在非對照前瞻性探索試驗中，針對兒童進行廣泛研究；已使用各種劑量時程和療程，併用其他抗腫瘤藥劑。下列為已進行研究的兒童癌症：橫紋肌肉瘤、非橫紋肌肉瘤軟組織肉瘤、生殖細胞腫瘤、骨肉瘤、非何杰金氏淋巴瘤、何杰金氏淋巴瘤、急性淋巴母細胞白血病、神經母細胞瘤、威爾姆氏腫瘤及惡性中樞神經系統腫瘤。 已有記錄證實有利的部分療效反應、完全療效反應及存活率。 已有使用各種 Ifosfamide 的劑量時程和療程，併用其他抗腫瘤藥劑。開立處方者在選擇特定劑量、施用方式及時程時，應參考特定腫瘤類型的化學治療療程。 通常兒童腫瘤的 Ifosfamide 劑量範圍為 0.8 至 3 g/m2/日，持續 2-5 天，化學治療療程的總劑量為 4-12 g/m2。 根據輸注量或試驗計畫書的建議，Ifosfamide 是在 30 分鐘至 2 小時的時間內，以靜脈輸注進行分次施用： 1 (GA Omura et al.， Randomized Trial of Cisplatin Versus Cisplatin Plus Mitolactol Versus Cisplatin Plus Ifosfamide in Advanced Squamous Carcinoma of the Cervix：A Gynecologic Oncology Group Study， J Clin Oncol 1997：15， (1) 165-171) 在施用 Ifosfamide 期間，必須使用 Mesna 保護泌尿道，其劑量相當於 Ifosfamide 的 80-120 %。建議在 Ifosfamide 輸注結束後，將 Mesna 輸注延長至 12 – 48 小時。整個 Mesna 劑量的 20 % 應以靜脈推注開始給予。Ifosfamide 輸注期間及 Ifosfamide 施用結束後 24 – 48 小時，需要至少 3000 ml/m2 的過度水化。 在使用 Ifosfamide 治療下，特別是在長期治療的情況中，需要足夠的利尿及定期控制腎功能。5 歲或以下的兒童，可能比年齡較大的兒童或成人更容易出現 Ifosfamide 誘發的腎毒性；曾通報導致范康尼氏症候群的嚴重腎毒性。雖然罕見通報腎小管逐漸損傷，其會導致可能使人衰弱的低磷酸鹽血症及佝僂病，但仍應予以考量。 來自隨機分配對照臨床試驗的兒童資料有限。",
+          "content_html": "<p><strong><u>關於治療子宮頸癌的其他資訊</u></strong><br>一項隨機分配的解盲試驗1，針對151名罹患國際婦產科聯盟 (International Federation of Gynecology and Obstetrics，FIGO) 第 IV B 期子宮頸癌的女性，將每 3 週一次使用劑量 50 mg/m<sup>2</sup> 的 Cisplatin 持續 6 個療程，併用每 3 週一次劑量 5 g/m<sup>2</sup> 的 Ifosfamide &nbsp;(加上 Mesna 6 g/m<sup>2) </sup>持續 6 個療程之併用療法，與每 3 週一次使用 50 mg/m<sup>2</sup> 的 Cisplatin 單一療法持續 6 個療程進行比較，顯示併用療法相較於單一療法得到統計學上顯著較高的療效反應率 (31.1 % 與 17.8 %，p = 0.004)，以及較長的無惡化存活期 (4.6 與 3.2 個月，p = 0.003)。未顯示對總存活有影響。併用化學治療與較高的毒性有關 (白血球低下、腎毒性、周邊神經毒性及中樞神經系統毒性)。</p><p><strong><u>關於治療何杰金氏病的其他資訊</u></strong><br>尚未在隨機分配試驗中研究另一種緩解的發生率 (在主要療法失敗後)。根據現有的開放標示試驗，原發性進行性案例中的機率估計約為 20 %，而完全緩解後早期復發的案例中約為 30 %。</p><p><strong><u>兒童族群</u></strong><br><strong>伊文氏肉瘤&nbsp;</strong><br>在一項隨機分配對照試驗中，518 名 (87% 為 17 歲以下) 伊文氏肉瘤 (骨骼的原始神經外胚層腫瘤或骨骼的原發性肉瘤) 病人隨機分配接受 Ifosfamide/Etoposide 交替使用標準治療，或接受單用標準治療。在基準期時無轉移的病人中，相較於接受單用標準治療的病人 (54%)，接受Ifosfamide/Etoposide 病人 (69%) 的 5 年存活率有統計學上顯著的改善。Ifosfamide/Etoposide 組在 5 年的整體存活率為 72%，而標準治療組為 61%。兩個治療組中觀察到相似的毒性。在基準期時有轉移的病人中，治療組之間的 5 年無事件存活率或 5 年整體存活率並無差異。</p><p>在一項隨機分配比較性試驗中，針對 155 名標準風險伊文氏肉瘤病人 (83% 為 19 歲以下) 使用 Ifosfamide (VAIA 療程) 及 Cyclophosphamide (VACA 療程)，顯示無事件存活率或整體存活率並無差異。Ifosfamide 療程顯示毒性較低。&nbsp;<br>&nbsp;</p><p><strong>其他兒童癌症</strong><br>Ifosfamide 已在非對照前瞻性探索試驗中，針對兒童進行廣泛研究；已使用各種劑量時程和療程，併用其他抗腫瘤藥劑。下列為已進行研究的兒童癌症：橫紋肌肉瘤、非橫紋肌肉瘤軟組織肉瘤、生殖細胞腫瘤、骨肉瘤、非何杰金氏淋巴瘤、何杰金氏淋巴瘤、急性淋巴母細胞白血病、神經母細胞瘤、威爾姆氏腫瘤及惡性中樞神經系統腫瘤。 已有記錄證實有利的部分療效反應、完全療效反應及存活率。</p><p>已有使用各種 Ifosfamide 的劑量時程和療程，併用其他抗腫瘤藥劑。開立處方者在選擇特定劑量、施用方式及時程時，應參考特定腫瘤類型的化學治療療程。<br>通常兒童腫瘤的 Ifosfamide 劑量範圍為 0.8 至 3 g/m<sup>2</sup>/日，持續 2-5 天，化學治療療程的總劑量為 4-12 g/m<sup>2</sup>。<br>根據輸注量或試驗計畫書的建議，Ifosfamide 是在 30 分鐘至 2 小時的時間內，以靜脈輸注進行分次施用：</p><p>1 (GA Omura et al.， Randomized Trial of Cisplatin Versus Cisplatin Plus Mitolactol Versus Cisplatin Plus Ifosfamide in Advanced Squamous Carcinoma of the Cervix：A Gynecologic Oncology Group Study， J Clin Oncol 1997：15， (1) 165-171)</p><p>在施用 Ifosfamide 期間，必須使用 Mesna 保護泌尿道，其劑量相當於 Ifosfamide 的 80-120 %。建議在 Ifosfamide 輸注結束後，將 Mesna 輸注延長至 12 – 48 小時。整個 Mesna 劑量的 20 % 應以靜脈推注開始給予。Ifosfamide 輸注期間及 Ifosfamide 施用結束後 24 – 48 小時，需要至少 3000 ml/m<sup>2</sup> 的過度水化。<br>在使用 Ifosfamide 治療下，特別是在長期治療的情況中，需要足夠的利尿及定期控制腎功能。5 歲或以下的兒童，可能比年齡較大的兒童或成人更容易出現 Ifosfamide 誘發的腎毒性；曾通報導致范康尼氏症候群的嚴重腎毒性。雖然罕見通報腎小管逐漸損傷，其會導致可能使人衰弱的低磷酸鹽血症及佝僂病，但仍應予以考量。<br>來自隨機分配對照臨床試驗的兒童資料有限。<br>&nbsp;</p>",
+          "search_text": "12\n臨床試驗資料\n關於治療子宮頸癌的其他資訊 一項隨機分配的解盲試驗1，針對151名罹患國際婦產科聯盟 (International Federation of Gynecology and Obstetrics，FIGO) 第 IV B 期子宮頸癌的女性，將每 3 週一次使用劑量 50 mg/m2 的 Cisplatin 持續 6 個療程，併用每 3 週一次劑量 5 g/m2 的 Ifosfamide (加上 Mesna 6 g/m2) 持續 6 個療程之併用療法，與每 3 週一次使用 50 mg/m2 的 Cisplatin 單一療法持續 6 個療程進行比較，顯示併用療法相較於單一療法得到統計學上顯著較高的療效反應率 (31.1 % 與 17.8 %，p = 0.004)，以及較長的無惡化存活期 (4.6 與 3.2 個月，p = 0.003)。未顯示對總存活有影響。併用化學治療與較高的毒性有關 (白血球低下、腎毒性、周邊神經毒性及中樞神經系統毒性)。 關於治療何杰金氏病的其他資訊 尚未在隨機分配試驗中研究另一種緩解的發生率 (在主要療法失敗後)。根據現有的開放標示試驗，原發性進行性案例中的機率估計約為 20 %，而完全緩解後早期復發的案例中約為 30 %。 兒童族群 伊文氏肉瘤 在一項隨機分配對照試驗中，518 名 (87% 為 17 歲以下) 伊文氏肉瘤 (骨骼的原始神經外胚層腫瘤或骨骼的原發性肉瘤) 病人隨機分配接受 Ifosfamide/Etoposide 交替使用標準治療，或接受單用標準治療。在基準期時無轉移的病人中，相較於接受單用標準治療的病人 (54%)，接受Ifosfamide/Etoposide 病人 (69%) 的 5 年存活率有統計學上顯著的改善。Ifosfamide/Etoposide 組在 5 年的整體存活率為 72%，而標準治療組為 61%。兩個治療組中觀察到相似的毒性。在基準期時有轉移的病人中，治療組之間的 5 年無事件存活率或 5 年整體存活率並無差異。 在一項隨機分配比較性試驗中，針對 155 名標準風險伊文氏肉瘤病人 (83% 為 19 歲以下) 使用 Ifosfamide (VAIA 療程) 及 Cyclophosphamide (VACA 療程)，顯示無事件存活率或整體存活率並無差異。Ifosfamide 療程顯示毒性較低。 其他兒童癌症 Ifosfamide 已在非對照前瞻性探索試驗中，針對兒童進行廣泛研究；已使用各種劑量時程和療程，併用其他抗腫瘤藥劑。下列為已進行研究的兒童癌症：橫紋肌肉瘤、非橫紋肌肉瘤軟組織肉瘤、生殖細胞腫瘤、骨肉瘤、非何杰金氏淋巴瘤、何杰金氏淋巴瘤、急性淋巴母細胞白血病、神經母細胞瘤、威爾姆氏腫瘤及惡性中樞神經系統腫瘤。 已有記錄證實有利的部分療效反應、完全療效反應及存活率。 已有使用各種 Ifosfamide 的劑量時程和療程，併用其他抗腫瘤藥劑。開立處方者在選擇特定劑量、施用方式及時程時，應參考特定腫瘤類型的化學治療療程。 通常兒童腫瘤的 Ifosfamide 劑量範圍為 0.8 至 3 g/m2/日，持續 2-5 天，化學治療療程的總劑量為 4-12 g/m2。 根據輸注量或試驗計畫書的建議，Ifosfamide 是在 30 分鐘至 2 小時的時間內，以靜脈輸注進行分次施用： 1 (GA Omura et al.， Randomized Trial of Cisplatin Versus Cisplatin Plus Mitolactol Versus Cisplatin Plus Ifosfamide in Advanced Squamous Carcinoma of the Cervix：A Gynecologic Oncology Group Study， J Clin Oncol 1997：15， (1) 165-171) 在施用 Ifosfamide 期間，必須使用 Mesna 保護泌尿道，其劑量相當於 Ifosfamide 的 80-120 %。建議在 Ifosfamide 輸注結束後，將 Mesna 輸注延長至 12 – 48 小時。整個 Mesna 劑量的 20 % 應以靜脈推注開始給予。Ifosfamide 輸注期間及 Ifosfamide 施用結束後 24 – 48 小時，需要至少 3000 ml/m2 的過度水化。 在使用 Ifosfamide 治療下，特別是在長期治療的情況中，需要足夠的利尿及定期控制腎功能。5 歲或以下的兒童，可能比年齡較大的兒童或成人更容易出現 Ifosfamide 誘發的腎毒性；曾通報導致范康尼氏症候群的嚴重腎毒性。雖然罕見通報腎小管逐漸損傷，其會導致可能使人衰弱的低磷酸鹽血症及佝僂病，但仍應予以考量。 來自隨機分配對照臨床試驗的兒童資料有限。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "13",
+          "parent_id": null,
+          "level": 1,
+          "number": "13",
+          "title": "包裝及儲存",
+          "title_html": "包裝及儲存",
+          "path": [
+            "包裝及儲存"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "13\n包裝及儲存",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "13.1",
+          "parent_id": "13",
+          "level": 2,
+          "number": "13.1",
+          "title": "包裝",
+          "title_html": "包裝",
+          "path": [
+            "包裝及儲存",
+            "包裝"
+          ],
+          "content_text": "500mg、1g、2g 小瓶裝，100 小瓶以下盒裝。",
+          "content_html": "<p>500mg、1g、2g 小瓶裝，100 小瓶以下盒裝。</p>",
+          "search_text": "13.1\n包裝\n500mg、1g、2g 小瓶裝，100 小瓶以下盒裝。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "13.2",
+          "parent_id": "13",
+          "level": 2,
+          "number": "13.2",
+          "title": "效期",
+          "title_html": "效期",
+          "path": [
+            "包裝及儲存",
+            "效期"
+          ],
+          "content_text": "Holoxan的保存期限為 5 年。",
+          "content_html": "<p>Holoxan的保存期限為 5 年。</p>",
+          "search_text": "13.2\n效期\nHoloxan的保存期限為 5 年。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "13.3",
+          "parent_id": "13",
+          "level": 2,
+          "number": "13.3",
+          "title": "儲存條件",
+          "title_html": "儲存條件",
+          "path": [
+            "包裝及儲存",
+            "儲存條件"
+          ],
+          "content_text": "配置好的溶液在 2至 8℃下不得存放超過 24 小時。",
+          "content_html": "<p>配置好的溶液在 2至 8℃下不得存放超過 24 小時。</p>",
+          "search_text": "13.3\n儲存條件\n配置好的溶液在 2至 8℃下不得存放超過 24 小時。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "13.4",
+          "parent_id": "13",
+          "level": 2,
+          "number": "13.4",
+          "title": "儲存注意事項",
+          "title_html": "儲存注意事項",
+          "path": [
+            "包裝及儲存",
+            "儲存注意事項"
+          ],
+          "content_text": "請勿將藥瓶存放在超過 25℃ 。",
+          "content_html": "<p>請勿將藥瓶存放在超過 25℃ 。</p>",
+          "search_text": "13.4\n儲存注意事項\n請勿將藥瓶存放在超過 25℃ 。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "14",
+          "parent_id": null,
+          "level": 1,
+          "number": "14",
+          "title": "病人使用須知",
+          "title_html": "病人使用須知",
+          "path": [
+            "病人使用須知"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "14\n病人使用須知",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "15",
+          "parent_id": null,
+          "level": 1,
+          "number": "15",
+          "title": "其他",
+          "title_html": "其他",
+          "path": [
+            "其他"
+          ],
+          "content_text": "棄置及其他處理之特別注意事項 對於 Ifosfamide 的處理或棄置，必須遵守安全使用和安全處理細胞毒性藥劑的指引。 意外暴露到 Ifosfamide，可能發生相關的皮膚反應。為了盡可能降低皮膚暴露的風險，在處理含有 Ifosfamide 的藥瓶和溶液時，請務必戴上防滲手套。若 Ifosfamide 溶液接觸到皮膚或黏膜，請立即用肥皂和清水徹底清洗皮膚，或用大量清水沖洗黏膜。",
+          "content_html": "<p><strong><u>棄置及其他處理之特別注意事項</u></strong><br>對於 Ifosfamide 的處理或棄置，必須遵守安全使用和安全處理細胞毒性藥劑的指引。<br>意外暴露到 Ifosfamide，可能發生相關的皮膚反應。為了盡可能降低皮膚暴露的風險，在處理含有 Ifosfamide 的藥瓶和溶液時，請務必戴上防滲手套。若 Ifosfamide 溶液接觸到皮膚或黏膜，請立即用肥皂和清水徹底清洗皮膚，或用大量清水沖洗黏膜。<br>&nbsp;</p>",
+          "search_text": "15\n其他\n棄置及其他處理之特別注意事項 對於 Ifosfamide 的處理或棄置，必須遵守安全使用和安全處理細胞毒性藥劑的指引。 意外暴露到 Ifosfamide，可能發生相關的皮膚反應。為了盡可能降低皮膚暴露的風險，在處理含有 Ifosfamide 的藥瓶和溶液時，請務必戴上防滲手套。若 Ifosfamide 溶液接觸到皮膚或黏膜，請立即用肥皂和清水徹底清洗皮膚，或用大量清水沖洗黏膜。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        }
+      ],
+      "full_text": "1\n性狀\n1.1\n有效成分及含量\n1瓶粉末200 mg500 mg1 g 含有 Ifosfamide200 mg500 mg1 g\n1.2\n賦形劑\n無。\n1.3\n劑型\n白色粉末，可配置成注射液或輸注液。\n1.4\n藥品外觀\nHoloxan 是一種乾燥的白色粉末，置於透明無色的玻璃瓶中。\n2\n適應症\n支氣管癌、睪丸癌、軟組織肉瘤 (平滑肌肉瘤、橫紋肌肉瘤、軟骨肉瘤)、骨肉瘤、乳癌、子宮內膜癌、腎上腺癌及惡性淋巴癌之緩解。\n3\n用法及用量\n3.1\n用法用量\n本藥限由具治療經驗之腫瘤專科醫師使用。 劑量依病人而做個別之調整。單一藥物治療下，最常見之治療方式是依比例而調整。在缺乏個別使用經驗下，建議可採用以下之方法： 一般 Holoxan 以靜脈注射投予，每天以 1.2-2.4g/m2 體表面積 (至 60mg/kg 體重) 分成數次投予，連續投予五天 (依注射量而定 ， 注射時間約 30-120 分鐘)。Holoxan 也可能投予單一高劑量，24小時連續輸注。而每週期一般劑量為 5g/m2 體表面積 (125 mg/Kg 體重)，且不應超過 8g/m2 體表面積 ( 200mg/Kg 體重)。須注意單一高劑量可能引起較高的血液毒性、尿毒性、腎毒性和中樞神經系統毒性。務必要注意溶液中 Ifosfamide 濃度不能超過 4%。若併用其他 cytostatics 治療，劑量應依治療表依不同型態而作調整。 說明 由於本藥具尿道毒性，原則上 Ifosfamide 應合併 mesna 使用。而其他因 Ifosfamide 產生之毒性或療效，均不會受mesna 所影響。治療期間若發生伴隨輕微或嚴重的血尿之膀胱炎，應立即停止用藥，直到病人復原為止。由於Ifosfamide 之細胞抑制， 僅發生在肝臟中之活化作用後，所以若採靜脈旁注射不會有傷害組織之危險。 服藥與治療期間 治療週期可每 3-4 星期重覆一次。間隔將依血球數、不良反應與副作用之復原情形而定。並應持續依指示給予尿道保護劑 mesna。規律的測量血球數目、腎功能、尿液分析 (包括尿沉澱) 是必須的。依指示適時的服用止吐劑是必要的。要密切注意 Holoxan 與止吐劑併用對中樞神經系統所產生之影響。\n3.2\n調製方式\n注射液之配製： 處理 Holoxan 時須與處理其他 cytotoxic 製劑的安全須知相同。 將注射用水依下列的量加入乾粉中，以配製 4% 注射用之等張溶液 ： Holoxan500 mg1 g2 g Water for injection13 ml25 ml50 ml 注射用水加入後強力振搖 0.5-1 分鐘即可溶解。如果沒有立刻完全溶解，將溶液靜置幾分鐘以待其溶解。配製好的溶液如放在溫度不超過 8℃的冰箱內，則可保存 24 小時。Holoxan 短期靜脈輸注液 (約 30-120 分鐘) 之配製， 是以 250ml 之 Ringer's solution 或 5% glucose solution 或生理食鹽水稀釋。而超過 1-2 小時之長時間輸注液，建議以 500ml 之 Ringer's solution 或 5% glucose solution 或生理食鹽水稀釋。持續 24 小時之高劑量 Holoxan 輸注液之配製，如 5g/m2，必須以 5% glucose solution 和 (或) 生理食鹽水稀釋成 3 公升溶液。 特別注意 ： 因Ifosfamide具烷化作用，故其有致突變性，也具潛在的致癌性。配置時應避免接觸到皮膚和黏膜。\n3.3\n特殊族群用法用量\n4\n禁忌\nHoloxan 禁用於下列病人 已知對 Ifosfamide，或對其任何代謝物過敏者。 重度骨髓功能不全。 全盛期感染。 腎功能不全及/或尿流阻塞。 膀胱發炎 (膀胱炎)。 哺乳中。 懷孕和哺乳的相關資訊，請參見第6節。\n5\n警語及注意事項\n在個別病人中，此處與其他節描述的 Ifosfamide 毒性及其後遺症的風險因子，可能構成禁忌症；在此種情況下，必須個別評估風險與預期效益。視其嚴重度而定，若發生不良反應可能需要調整治療或停止治療。\n5.1\n警語/注意事項\n骨髓抑制、免疫抑制、感染 Ifosfamide 治療可能造成骨髓抑制及顯著抑制免疫反應，可進而引發重度感染，包括肺炎以及其他細菌、真菌、病毒、寄生蟲感染、敗血症和敗血性休克。過去曾通報 Ifosfamide 相關脊髓抑制的致死結果。 Ifosfamide 誘發之骨髓抑制可能造成白血球減少、嗜中性白血球減少、血小板減少 ( 與出血事件風險較高有關 ) 及貧血。 施用 Ifosfamide 後通常會發生白血球計數的減少。在用藥後約第二週期間，往往會達到白血球計數的最低點，之後白血球計數會再次回升。 針對先行以化學治療 / 血液毒性藥劑及 / 或放射療法治療，及 / 或同時接受上述療法的病人，必須考量會發生可預期的重度骨髓抑制。同時使用其他免疫抑制劑，可能增強 Ifosfamide 誘發的免疫抑制。請參見第 5 節。 骨髓抑制的風險具有劑量依賴性，而且單次施用高劑量時的風險較分次施用時來得高。 骨髓抑制的風險，在腎功能下降者較高。 潛伏感染可能再活化，在使用 Ifosfamide 的病人中，曾有各種病毒感染再活化的案例。 針對特定嗜中性白血球減少的案例，在主治醫師斟酌下可接受抗生素預防治療。 若發生嗜中性白血球減少性發燒，則必須施用抗生素及 / 或抗黴菌劑。 建議進行密切的血液學監測。應在每次給藥前與給藥後的適當間隔，檢測白血球計數、血小板計數及血紅素濃度。 應對骨髓功能重度受損、重度免疫抑制以及罹患感染的病人審慎使用Ifosfamide(若有使用)。 中樞神經系統毒性、腦病變、神經毒性 施用 Ifosfamide 可引發腦病變和其他神經毒性作用。 施行 Ifosfamide 治療時通報的CNS毒性表徵包括： 意識混亂。 嗜睡。 昏迷。 幻覺。 視力模糊。 精神病行為。 錐體外徑症狀。 尿失禁。 癲癇發作。 也曾通報與使用 Ifosfamide 相關的周邊神經病變。 Ifosfamide CNS毒性可能在第一次用藥後數小時至數天內出現，且多數案例於停用 Ifosfamide 後 48 至 72 小時內緩解。症狀可能持續存在更長的時間。有時復原是不完全的。曾通報 CNS 毒性致死的結果。若發現產生CNS毒性，應立即停止施用 Ifosfamide。 過去曾通報 CNS 毒性在多個無事件的治療療程之後復發的案例。 CNS 毒性具有劑量依賴性。Ifosfamide 引發的腦病變之風險因子包含高劑量Ifosfamide、血清白蛋白低、腎功能不全、體能狀態不佳、骨盆腔疾病(如 下腹部存在腫瘤、巨大腹部疾病)、之前或同時接受腎毒性療法(包含Cisplatin)、作用於 CNS 的藥物 (例如止吐劑、鎮靜劑、麻醉劑或抗組織胺)或喝酒。 由於存在腦病變的風險，於本品治療期間及治療後監測腦病變徵兆及症狀，根據病人安全性及耐受性可能需要中斷用藥或永久停藥。可考量使用亞甲基藍來治療腦病變。 腎臟及泌尿上皮毒性 Ifosfamide 同時具有腎毒性和尿毒性。 在開始治療前，以及治療期間與治療後，都必須評估和檢查腎臟的腎絲球和腎小管功能。 應定期檢查尿沉渣是否出現紅血球及其他尿/腎毒性的跡象。 建議對血清和尿液化學檢驗項目，包括磷、鉀及其他適用於判定腎毒性和泌尿上皮毒性的實驗室參數，進行密切的臨床監測。 必要時應施行合適的替代療法。 腎毒性作用 在接受 Ifosfamide 治療的病人中，曾通報腎臟器質性與腎小管壞死。 施用 Ifosfamide 後發生的腎功能 (腎絲球和腎小管) 疾患非常常見。表徵包括腎絲球過濾率下降和血清肌酸酐上升、蛋白尿、酶尿、圓柱尿、胺基酸尿症、磷酸鹽尿症和糖尿症，以及腎小管性酸中毒。過去也曾通報兒童的范康尼氏症候群、腎性佝僂病和生長遲滯，以及成人的骨軟化症。 遠端腎小管功能不全會損害腎臟濃縮尿液的能力。 過去曾在使用 Ifosfamide 時，通報發生一種類似 SIADH 症候群 (抗利尿激素不適當分泌症候群) 的症候群。 腎小管傷害可能在治療期間、停止治療數個月或甚至數年後才出現。 腎絲球或腎小管功能不全可能隨時間緩解、保持穩定，或者在數個月或數年的時間內惡化，甚至在 Ifosfamide治療完成後惡化。過去曾通報繼發於 Ifosfamide 療法的急性腎小管壞死、急性腎衰竭和慢性腎衰竭，也有腎毒性最終致死的紀錄。 符合某些條件時，出現腎毒性臨床表徵的風險較高，例如： Ifosfamide 累計劑量高。 原本即患有腎功能不全。 先前或同時接受可能有腎毒性的藥劑治療。 兒童年齡較小 (尤其是最高約 5 歲的兒童)。 腎元餘留量較低，如同腎臟腫瘤病人，以及曾接受腎臟放射療法或單側腎切除術的病人 在原本即有腎功能不全或腎元餘留量較低的病人中考慮使用 Ifosfamide 時，應仔細權衡 Ifosfamide 療法的風險和預期效益。 泌尿上皮作用 Ifosfamide 的施用會伴隨尿毒性作用，可藉由預防性使用 Mesna 加以減少。 曾通報使用 Ifosfamide 時發生需要輸血的出血性膀胱炎。 出血性膀胱炎的風險具有劑量依賴性，而且單次施用高劑量時的風險較分次施用時來得高。 曾通報給予單劑 Ifosfamide 後發生出血性膀胱炎。 在開始治療前，務必先排除或矯治任何泌尿道阻塞。請參見第4節。 在給藥期間或給藥剛結束時，應適量攝取或輸注液體以促使利尿，藉此降低泌尿道毒性風險。 為了預防出血性膀胱炎，Ifosfamide 應與 Mesna 併用。 應對活動性泌尿道感染病人審慎使用 Ifosfamide (若有使用)。 過去或同時接受膀胱放射線照射或 Busulfan 治療，可能增加出血性膀胱炎的風險。 過去曾通報 Cyclophosphamide (另一項 Oxazaphosphorine 類細胞毒性藥劑) 引起尿毒性的下列表徵： 泌尿上皮毒性最終致死，以及因纖維化、出血或續發性惡性腫瘤而需要接受膀胱切除術。 出血性膀胱炎 (包含多種有潰瘍和壞死的型態)。 血尿，可能為重度、復發性症狀 ； 雖然血尿通常在停止治療後數天內緩解，此種血尿卻會持續。 泌尿上皮刺激的徵象 (例如排尿時疼痛、殘尿感、頻尿、夜尿、尿失禁)，以及發生膀胱纖維化、膀胱容量小、微血管擴張，以及慢性膀胱刺激的徵象。 腎盂炎和輸尿管炎。 心毒性以及用於治療心臟病人者 施行 Ifosfamide 治療時通報的心毒性表徵包括： 心室上或心室心律不整，包括心房/心室上心搏過速、心房顫動、無脈性心室心搏過速。 QRS 電壓下降，以及 ST 段或 T 波變化。 引起心臟衰竭合併充血和低血壓的毒性心肌病變。 心包膜積水、纖維蛋白性心包炎，以及心外膜纖維化。 過去曾通報 Ifosfamide 相關心毒性的致死結果。 出現心毒性作用的風險具有劑量依賴性。此風險在先前或同時接受其他心毒性藥劑或心臟區域放射線照射的病人 (還可能包括腎功能不全病人) 中較高。 將 Ifosfamide 用於具有心毒性風險因子的病人及具有既存心臟病的病人時，應當特別謹慎。 肺毒性 過去曾通報在 Ifosfamide 治療時發生間質性肺炎及肺纖維化，也曾通報其他形式的肺毒性。曾通報導致呼吸衰竭以及最終致死的肺毒性。 續發性惡性腫瘤 如同所有細胞毒性治療，Ifosfamide 治療具有引起續發性腫瘤及其癌前病變的風險。 骨髓增生不良變異 (有些惡化為急性白血病) 的風險有所升高；其他使用 Ifosfamide 或含 Ifosfamide 之療程後通報的惡性腫瘤包括淋巴瘤、甲狀腺癌及肉瘤。 續發性惡性腫瘤可能在停用化學治療數年後發生。 也曾在子宮內受到 Cyclophosphamide (另一項 Oxazaphosphorine 類細胞毒性藥劑) 暴露後通報惡性腫瘤。 靜脈阻塞性肝臟疾病 過去曾在施行含 Ifosfamide 的化學治療時通報靜脈阻塞性肝臟疾病，而且此疾病也是 Cyclophosphamide (另一項 Oxazaphosphorine 類細胞毒性藥劑) 的已知併發症。 胚胎-胎兒毒性 Ifosfamide 對男性及女性的生殖細胞皆具有基因毒性及致突變性；因此，接受 Ifosfamide 治療期間女性不應懷孕，男性亦不應使人受孕。 男性在治療結束後持續多達 6 個月不應使人受孕。 動物使用 Cyclophosphamide (另一項 Oxazaphosphorine 類細胞毒性藥劑) 產生的資料顯示，濾泡發育期間卵母細胞受暴露，可能造成著床率與存活懷孕率降低，且畸胎的風險升高；若欲在中斷 Ifosfamide 治療後受精或懷孕，則應考慮此種效應。人類濾泡發育的確切持續時間未知，但可能長於 12 個月。 有性生活的女性在治療結束後12個月及有性生活的男性在治療結束後6個月皆應採用有效的避孕方法。亦請參見 6.1 節「懷孕」。 過敏性/類過敏性反應、交叉敏感性 曾通報與 Ifosfamide 相關之過敏性/類過敏性反應。 曾通報 Oxazaphosphorine 類細胞毒性藥劑之間的交叉敏感性。 傷口癒合能力受損 Ifosfamide 可能干擾正常的傷口癒合。\n5.2\n藥物濫用及依賴性\n5.3\n操作機械能力\nIfosfamide 可導致駕駛車輛或操作機械的能力下降；這可能是因誘發腦病變而直接造成 (尤其是同時施用可作用於 CNS 的藥品或飲酒時)，或因誘發噁心和嘔吐而間接造成。\n5.4\n實驗室檢測\n5.5\n其他注意事項\n掉髮 掉髮對於 Ifosfamide 的施用來說，是一項非常常見、具有劑量依賴性的作用。 化學治療誘發性掉髮可能惡化為禿頭。 毛髮可以長回來，但髮質或髮色可能不同。 噁心及嘔吐 施用 Ifosfamide 可能引起噁心及嘔吐。 針對使用止吐劑預防與緩解噁心及嘔吐，應考量現行指引。 飲酒可能增加化學治療誘發之噁心及嘔吐。 口腔炎 施用 Ifosfamide 可能引起口腔炎 (口腔黏膜炎)。 應參考現行的口腔炎預防與緩解措施指引。 靜脈旁施用 Ifosfamide 活化後會產生細胞毒性 (cytotoxic) 作用，此作用主要在肝臟中發生；因此，不慎施用於靜脈旁導致組織損傷的風險低。 若不慎將 Ifosfamide 施打於靜脈旁，應立即停止輸注，應將血管外的 Ifosfamide 溶液吸出且將套管留在原位，並採取其他適當處置措施。\n6\n特殊族群注意事項\n6.1\n懷孕\n生育年齡的女性/男性和女性的避孕 女性不得在接受 Ifosfamide 治療期間懷孕。達到性成熟的病人 (女性和男性)， 女性病人必須在治療期間及治療結束後至少12個月內、男性病人必須在治療期間及治療結束後至少6個月內，實施有效的避孕 (請參見第 5.1 節)。如果在此期間有懷孕情事，應就對小孩產生有害治療相關作用的風險，提供相關醫學建議。 動物使用 Ifosfamide 產生的資料顯示存在生殖毒性。研究顯示在器官發生期間施用 Ifosfamide，在小鼠、大鼠和兔子中都有胎兒毒性作用，因此施用於孕婦時可能對胎兒造成傷害。 截至目前為止， Ifosfamide 用於孕婦中的經驗十分有限。過去曾在懷孕期間暴露於含 Ifosfamide 的化學治療療程後，通報胎兒生長遲滯和新生兒貧血。在第一孕期內使用後，曾通報多重先天性異常。此外，暴露於 Cyclophosphamide (另一項 Oxazaphosphorine 類細胞毒性藥劑) 曾通報造成流產、畸胎 (在第一孕期內暴露後) 以及新生兒作用，包括白血球減少、全血球減少、重度骨髓發育不全及腸胃炎。 動物使用 Cyclophosphamide (另一項 Oxazaphosphorine類細胞毒性藥劑) 產生的資料顯示，只要現存的卵母細胞/濾泡在其任一個成熟期曾暴露於此藥劑，則在藥劑停藥後懷孕失敗與畸胎的風險仍可能持續偏高。請參見第5.1節「基因毒性」。 Ifosfmide 不得在懷孕期間使用，除非婦女的臨床病症導致必須施行 Ifosfamide 的治療。如果在懷孕期間使用Ifosfamide，或者病人在服用此藥期間或治療後懷孕 (見第5.1節「胚胎-胎兒毒性」)，應告知病人此藥對胎兒的潛在危害。\n6.2\n哺乳\nIfosfamide 可能進入乳汁中。Ifosfamide 的毒性可能發生在喝母乳的小孩，並且在由接受治療的女性哺乳的新生兒/小孩身上顯現作用。這些毒性包括嗜中性白血球減少、血小板減少、血紅素低下，以及腹瀉。女性在Ifosfamide 治療期間不得哺乳。Ifosfamide 在哺乳期間禁止使用 (請參見第4節)。\n6.3\n有生育能力的女性與男性\n生殖能力 Ifosfamide 會干擾卵子生成與精子生成。過去曾通報無月經、無精子症，以及男性與女性的不孕。 不孕的發生似乎與 Ifosfamide 劑量、治療持續時間及治療時的性腺功能狀態有關。Ifosfamide 可在女性引起可逆或不可逆的無月經，在男性引起無精子症或精子減少 (請參見第 5.1 節)。 部分病人的不孕可能無法逆轉。男性在開始治療前應尋求精子保存的相關建議。 女性病人 在接受Ifosfamide治療的病人中，曾通報發生無月經。此外，也曾在使用 Cyclophosphamide (另一項Oxazaphosphorine 類細胞毒性藥劑) 時通報發生月經過少。 永久性化學治療誘發性無月經的發生風險，在年長女性中較高。 在前青春期接受Ifosfamide治療的少女，可能正常發育出第二性徵與規律的月經。 在前青春期接受 Ifosfamide 治療的少女後來皆懷孕。 完成治療後保有卵巢功能的少女，早發性停經的發生風險較高。 男性病人 接受 Ifosfamide 治療的男性可能發生精子減少或無精子症。 這些病人的性功能及性慾通常並未減退。 在前青春期接受 Ifosfamide 治療的少男可能正常發育出第二性徵，但可能發生精子減少或無精子症。 可能發生某種程度的睾丸萎縮。 部分病人的無精子症或許可逆轉，但此可逆性可能在停止治療數年後都不會發生。 接受 Ifosfamide 治療的男性後來曾使人受孕。\n6.4\n小兒\n6.5\n老年人\n年長病人的肝臟、腎臟、心臟或其他器官往往功能不全，且同時患有其他疾病或必須同時接受其他療法。因此，對這些病人使用 Ifosfamide 應特別謹慎。有必要更常進行毒性監測，也應考慮調整劑量的需求。\n6.6\n肝功能不全\n用於治療肝功能不全病人時 (特別是重度肝功能不全病人)，可能伴隨 Ifosfamide 活化可能減少。這可能改變 Ifosfamide治療的有效性。肝功能不全可能提高某種代謝物的生成量/累積量，該代謝物據信會引起或促進腎毒性。於本品治療期間須密切監測病人的不良反應。 選擇劑量與判讀所選擇劑量的反應時，應考慮此點。\n6.7\n腎功能不全\n用於治療腎功能不全病人時 (特別是重度腎功能不全病人)，腎排泄減少可能造成 Ifosfamide 及其代謝物的血漿濃度升高。此情況可能導致毒性增加 (例如神經毒性、血液毒性作用和腎毒性作用)，針對這一類病人決定劑量時應考慮此點。 Ifosfamide 及其代謝物可透析；用於治療必須接受透析的病人時，應考慮在 Ifosfamide 施用與透析之間採用一致的間隔。\n6.8\n其他族群\n7\n交互作用\n必須依個案狀況謹慎評估預期效益及風險，才可計畫併用或依序施用其他可能增加毒性效應 (經由藥效學或藥物動力學交互作用產生) 之可能性或嚴重度的物質或治療。 必須密切監測接受此等併用的病人是否出現毒性徵候，以便及時介入處置。 對於接受 Ifosfamide 及會減少其活化作用之藥劑治療的病人，應監測治療有效性是否減弱，並視需要調整劑量。 同時施用下列藥物，可能導致血液毒性和/或免疫抑制增強，例如： ACE 抑制劑；這些藥物可能誘發白血球減少和無顆粒性白血球症。 Carboplatin；這可能導致腎毒性增加。 Cisplatin；Cisplatin 誘發性聽力喪失可能在同時以 Ifosfamide 治療期間惡 Natalizumab。 使用下列藥物時，務必考慮與其他細胞生長抑制劑或放射線照射產生交互作用所引起的骨髓毒性增強，例如： Allopurinol。 Hydrochlorothiazide。 Ifosfamide 與某些處置的合併效應可能造成心毒性增加，範例如下： Anthracycline 類藥物。 心臟區域接受放射線照射。 Ifosfamide 與某些處置的合併效應可能造成肺毒性增加，範例如下： Amiodarone。 G-CSF、GM-CSF (顆粒性白血球株落刺激因子、顆粒性白血球巨嗜細胞株落刺激因子)。 同時施用下列藥物期間可能發生腎毒性作用的增強，例如： Acyclovir。 Aminoglycosides。 Amphotericin B。 Carboplatin。 Cisplatin Ifosfamide 與某些處置的合併效應可能造成出血性膀胱炎的發生風險增加，範例如下 Busulfan。 膀胱接受放射線照射。 如果 Ifosfamide 與下列藥物同時提供，可能發生對 CNS 的累積性作用，例如： 止吐劑。 抗組織胺。 抗精神病藥物。 麻醉劑。 鎮靜劑。 選擇性血清素再吸收抑制劑。 三環抗憂鬱劑 若發生 Ifosfamide 誘發性腦病變，上方列出的藥物應謹慎使用，或於可行時停用 人類肝臟及肝外微粒體酵素 (例如細胞色素 P450 酵素) 的誘導劑。如果先前接受或同時接受下列物質治療，務必考慮引起細胞毒性和其他毒性 (視所誘導的酵素而定) 之代謝物生成增加的可能性，例如： Carbamazepine。 Corticosteroids。 Rifampin。 Phenobarbital。 Phenytoin。 St. Johns Wort CYP3A4 抑制劑：Ifosfamide 的活化和代謝減弱，可能改變 Ifosfamide 治療的有效性。CYP3A4 的抑制，亦可導致一種與 CNS 和腎毒性有關的 Ifosfamide 代謝物生成增加。CYP3A4 抑制劑包括： Ketoconazole。 Fluconazole。 Itraconazole。 Sorafenib。 同時施用 Chlorpromazine、三碘甲狀腺素或 Disulfiram (Antabus) 等乙醛脫氫酶抑制劑，導致治療效過和毒性增加。 磺胺尿素類的降血糖作用增強。 Suxamethaonium 的肌肉鬆弛作用增強。 酒精：對部分病人而言，飲酒可能增加 Ifosfamide 誘發之噁心及嘔吐。 Docetaxel：在輸注 Docetaxel 之前施用 Ifosfamide 時，曾通報胃腸毒性增加。 香豆素衍生物：在接受 Ifosfamide 與 Warfarin 的病人中，曾通報 INR 上升(國際標準化比值上升)。同時使用 Ifosfamide 與 Warfarin 可能提高 Warfarin 的抗凝血作用，因而提高出血風險。 疫苗：由於 Ifosfamide 的免疫抑制作用，必須預期對相對應疫苗產生的反應會減弱。活毒疫苗(live vaccine)會伴隨疫苗誘發性傷害的風險。 Tamoxifen：併用 Tamoxifen 與化學治療可能使血栓栓塞併發症的風險升高。 Cisplatin誘發性聽力喪失可能在同時以 Ifosfamide 治療期間惡化。 Irinotecan與Ifosfamide併用時會減少Irinotecan產生活性代謝物。 Ifosfamide 可能加強皮膚對放射療法的反應。 葡萄柚內含有一種可減少 Ifosfamide 活化、因而降低其療效的物質。因此，接受 Ifosfamide 治療的病人應避免攝取葡萄柚或葡萄柚汁。\n8\n副作用/不良反應\n下方的不良反應和發生率，其依據是描述以 Ifosfamide 作為單一療法 (每個療程的總劑量為 4 至 12 g/m2) 進行分次施用之臨床經驗的數份出版文獻。\n8.1\n臨床重要副作用/不良反應\n器官系統分類(SOC) 常用MedDRA術語 發生率 感染與侵染感染* 常見 肺炎 不常見 敗血症 (敗血性休克)** 不明 良性、惡性與未載明之腫瘤 (含囊腫與息肉) 續發性腫瘤 泌尿道上皮癌 鶻隨增生不良症候群 急性白血病*** 急性淋巴球白血病** 淋巴瘤 (非何杰金氏淋巴瘤) 肉瘤** 腎細胞癌 甲狀腺癌 潛在惡性腫瘤惡化* 不明 血液及淋巴系統疾患白血球減少1非常常見 血小板減少2非常常見 貧血3非常常見 骨髓抑制****非常常見 嗜中性白血球減少非常常見 血液毒性**不明 無顆粒性白血球症不明 發熱性嗜中性白血球減少不明 瀰漫性血管內凝血不明 溶血性尿毒症候群不明 溶血性貧血不明 新生兒貧血不明 變性血紅素血症不明 內分泌疾患 血液及淋巴系統疾患 免疫系統疾患 過敏反應罕見 休克非常罕見 血管性水腫** 過敏性反應 免疫抑制 蕁麻疹不明 內分泌疾患抗利尿激素不適當分泌症候群 (SIADH) 罕見 代謝與營養疾患厭食 代謝性酸中毒常見 低血鈉 體液滯留罕見 低血鉀非常罕見 腫瘤溶解症候群 低血鈣 低磷酸鹽血症 高血糖症 多渴症不明 精神疾患 幻覺 憂鬱症精神病 定向障礙 擾亂 意識混亂 不常見 精神疾患恐慌發作 緊張症 狂躁 妄想 譫妄 思維遲鈍 緘默症 精神狀態變化 模仿言語 多語症 語句反覆症 失憶症 不明 神經系統疾患中樞神經系統(CNS)毒性 腦病變 瞌睡 非常常見 嗜睡 無意識 暈眩 周邊神經病變 不常見 小腦症狀 抽搐** 罕見 昏迷 多發性神經病變 非常罕見 神經毒性4、5 發音困難 癲癇重積症狀 可逆性後腦部白質病變症候群 腦白質病變 錐體外徑疾病 撲翼樣震顫 失用症 感覺不良 感覺遲鈍 感覺異常 神經痛 動作障礙 肛門失禁 不明 眼睛疾患視覺障礙 罕見 視力模糊 結膜炎 眼睛刺激 不明 耳與迷路疾患 耳聾 聽力減退 眩暈 耳鳴不明 心臟疾患心毒性6 心室心律不整 心室期外收縮 心室上心律不整 心室上期外收縮 心衰竭** 心律不整 心室顫動** 心室心搏過速** 心房顫動 心房撲動 心房早期收縮 心搏過緩 心跳停止** 心肌梗塞 心源性休克** 左束支傳導阻塞 右束支傳導阻塞 心包膜積水 心肌出血 心絞痛 左心室衰竭 心肌病變** 鬱血性心肌病變 心肌炎** 心包膜炎 心肌抑鬱 心悸 射出分率降低** 心電圖變化 (ST段、T段、QRS波群) 不明 血管低張症7 出血風險 不常見 靜脈炎11 非常罕見 肺栓塞 深部靜脈栓塞 毛細血管滲漏症候群 血管炎 高血壓 低血壓 潮紅 不明 呼吸、胸腔及縱膈疾患慢性間質性肺纖維化**(表徵為肺纖維化) 間質性肺炎 肺水腫** 非常罕見 呼吸衰竭** 急性呼吸道症候群** 肺高壓** 過敏性肺泡炎 肺炎** 胸水 支氣管痙攣 呼吸困難 缺氧 咳嗽 不明 胃腸道疾患噁心/嘔吐非常常見 腹瀉 口腔癌 便祕 不常見 胰臟炎不常見 盲腸炎 結腸炎 小腸結腸炎 腸阻塞 胃腸出血 黏膜潰瘍 腹痛 唾液分泌過多不明 肝膽疾患肝毒性8 肝衰竭 不常見 肝毒性** 猛爆性肝炎** 靜脈阻塞性肝臟疾病 門靜脈栓塞 細胞溶解性肝炎 膽汁鬱積不明 皮膚及皮下組織疾患掉髮非常常見 皮膚炎 丘疹罕見 皮膚及皮下組織疾患 毒性表皮壞死溶解症 史帝芬強森症候群 枝端紅腫症候群 放射線回憶性皮膚炎 皮膚壞死 臉部腫脹 瘀點 皮疹 斑疹 搔癢 紅斑 皮膚色素沉著過度 多汗症 指甲疾病 不明 肌肉骨骼和結締組織疾患軟骨化症 佝僂病 非常罕見 橫紋肌溶解 生長遲滯 肌肉痛 關節痛 四肢疼痛 肌肉痙攣 不明 腎臟及泌尿道疾患 出血性膀胱炎 血尿 巨觀性血尿 顯微性血尿 腎功能不全10 腎結構損傷 非常常見 腎病變 腎小管疾病常見 尿失禁 不常見 腎絲球腎功能不全 腎小管酸血症 蛋白尿非常常見 范康尼氏症候群常見 腎小管間質性腎炎 腎源性尿崩症 磷酸鹽尿症 胺基酸尿症 多尿症 遺尿症 殘尿感 急性腎衰竭** 慢性腎衰竭**不明 懷孕、產褥期和周產期的狀況 精子生成受損常見 卵巢衰竭 無月經 血中雌性素減少不常見 無精子症 精子減少罕見 不孕症 早發性停經 卵巢問題 血中促性腺激素增加 不明 生殖系統及乳房疾患高胺基酸尿症 罕見 胎兒生長遲滯 不明 先天性、家族性及遺傳疾患 對放射線的反應增加 非常罕見 一般疾患與施用部位病症發燒 非常常見 嗜中性粒白血球減少性發燒12 常見 疲累不常見 全身不適 多重器官衰竭** 全身體能衰退 注射/輸注部位反應***** 胸痛 水腫 黏膜發炎 疼痛 發熱 發冷不明 ADR 發生率是以下列量尺為依據： 非常常見： (≥1/10) 常見： (≥1/100至 <1/10) 不常見： (≥1/1000至 <1/100) 罕見： (≥1/10000至 <1/1，000) 非常罕見： (<1/10000) 不明：(無法從現有資料估計) *並且包括潛伏性感染再活化，包含病毒性肝炎、傑氏費囊蟲 (Pneumocystis jiroveci)、帶狀疱疹、擬圓蟲屬 (Strongloides)、進行性多發性腦白質病變，以及其他病毒和真菌感染 **包括致死結果 ***包括急性骨髓性白血病、急性前骨髓性白血病、急性淋巴球白血病 ****骨髓抑制，表徵為骨髓衰竭 *****包括腫脹、發言、疼痛、紅斑、壓痛、搔癢症 1 針對白血球減少曾通報下列不良反應術語：嗜中性白血球減少、顆粒性白血球減少、淋巴球減少及全血球減少。 針對嗜中性粒白血球減少性發燒，請見下文。 2 血小板減少亦可能併發出血；曾通報出血致死的結果。 3 包括通報為貧血及血小板/血容比降低的案例。 4 曾通報伴有昏迷及死亡的腦病變。 5 中樞神經系統毒性曾通報表徵為下列徵象及症狀：異常行為、情感起伏不定、攻擊性、精神激動、焦慮、失語症、虛弱、運動失調、小腦症候群、腦功能缺陷、認知障礙、昏迷、意識模糊狀態、腦神經功能障礙、抑鬱的意識狀態、憂鬱、定向障礙、頭暈、腦電圖異常、腦病變、淡漠情感、幻覺、頭痛、意念、精神萎靡、 記憶障礙、情緒變化、運動功能障礙、肌肉痙攣、肌抽躍、腦幹反射的逐漸喪失、精神病反應、焦躁、嗜睡、 顫抖、尿失禁。 6 心毒性通報為鬱血性心衰竭、心搏過速、肺水腫；曾通報致死結果。 7 曾通報低血壓導致休克及致死結果。 8 肝毒性通報為肝臟酵素增加 (即血清丙胺酸轉胺酶、血清天門冬胺酸轉胺酶、鹼性磷酸酶、γ 麩胺醯轉化酶和乳酸脫氫酶)、膽紅素升高、黃疸、肝腎症候群。 9 出血性膀胱炎的發生率是根據血尿的發生率進行估計。出血性膀胱炎通報的症狀包括排尿困難及頻尿。 10 通報腎功能不全的表徵為：腎衰竭 (包括急性腎衰竭，不可逆性腎衰竭；曾通報致死結果)、血清肌酸酐增加、血中尿素氮 (BUN) 增加、肌酸酐清除率降低、代謝性酸中毒、無尿症、少尿症、糖尿症、低血鈉症、尿毒症、 肌酸酐清除率增加。通報腎結構損傷的表徵為：急性腎小管壞死、腎臟器質性損傷、酶尿、圓柱尿、蛋白尿。 11 包括通報為靜脈炎及靜脈壁刺激的案例。 12 嗜中性粒白血球減少性發燒的發生率：包括通報為顆粒性白血球減少性發燒的案例。 通報疑似不良反應 在藥品核准上市後，如有疑似不良反應，務必進行通報，以利持續監控藥品的效益/風險平衡。醫護專業人員發現任何疑似不良反應，須向以下單位通報：Taiwan_PVreport@baxter.com\n8.2\n臨床試驗經驗\n8.3\n上市後經驗\n9\n過量\n由於 Ifosfamide 尚無已知的專用解毒劑，每次使用時都要特別小心。因此，治療任何自殺性或意外用藥過量或者中毒的情況時，應使用快速血液透析。 過量用藥的嚴重後果包括劑量依賴型毒性 (如 CNS 毒性)、腎毒性、骨髓抑制及黏膜炎的表徵 (請見第 4.4 節)。 骨髓抑制的嚴重度及持續時間取決於過量用藥的程度。 應密切監測接受過量藥物的病人是否有發生毒性的狀況。 若發生嚴重嗜中性白血球減少，必須給予感染預防治療，且須使用抗生素充分治療感染。 若發生血小板減少，應視需要確保置換血小板。 若未提供預防治療或預防治療不充分，也可能發生嚴重出血性膀胱炎。以 Mesna 進行膀胱炎預防治療，可能有助於預防或限制過量用藥造成的尿毒性作用。\n10\n藥理特性\n10.1\n作用機轉\n藥物治療組：烷基化藥劑、氮芥類似物 ATC 代碼：L01AA06 Ifosfamide 是一種Oxazaphosphorine 類的細胞生長抑制劑。在化學上，其與氮芥相關，是 Cyclophosphamide 的合成類似物。Ifosfamide 在體外無活性，會優先在肝臟中透過微粒酵素活化。在此同時，該物質的 Oxazaphosphorine 環上 C-4 原子被羥基化，而產生主要代謝物 4-羥基-Ifosfamide，此代謝物與其互變異構的 Isoaldophosphamide 呈平衡狀態。Isoaldophosphamide 自發分解為丙烯醛和烷基化代謝物 Isofosfamide Mustard；丙烯醛是 Ifosfamide 造成尿毒性作用的原因。另一個代謝途徑是氯乙基側鏈的氧化和脫烷基化。Ifosfamide 的細胞毒性作用是由於其烷基化代謝物與 DNA 之間的交互作用；DNA 的磷酸二酯橋是優先攻擊點，烷基化導致 DNA 股斷裂和交叉連結。在細胞週期中，會延遲通過 G2 期。細胞毒性作用並非特定針對細胞週期的階段。不能排除交互抗藥性，主要是與結構相關的細胞生長抑制劑 (如 Cyclophosphamide)，也會與其他烷基化藥劑產生交互抗藥性。另一方面，已經發現對 Cyclophosphamide 產生抗藥性或在 Cyclophosphamide 療法後復發的腫瘤，通常仍對 Ifosfamide 的治療有反應。\n10.2\n藥效藥理特性\n目前尚無資訊。\n10.3\n臨床前安全性資料\n急毒性 LD50 值 (腹腔注射) 在小鼠中的範圍為 520 到 760 mg/kg 之間，在大鼠中為 150 到 300 mg/kg 之間。在靜脈注射數次 100 mg/kg 及更高劑量後，大鼠發生毒性。 慢性毒性 與臨床不良反應一致，關於慢性毒性檢測的試驗已導致對淋巴造血系統、胃腸道、膀胱、腎臟、肝臟及性腺的損傷。 致突變及致癌的可能性 做為烷基化藥劑，Ifosfamide是一種基因毒性物質，且具有相應的致突變可能性。在針對大鼠及小鼠的長期試驗中， Ifosfamide 經證實具有致癌作用。 生殖毒性 Ifosfamide具有胚胎毒性及致畸胎作用。在三種動物物種中 (小鼠、大鼠、兔子)，3 到 7.5mg/kg 之間的劑量引發致畸胎作用。\n11\n藥物動力學特性\n達到的血漿濃度與施用的藥物劑量之間有線性關係。血漿蛋白結合低。分佈體積大致相當於全身水分。在靜脈給藥後，可於數分鐘內在器官及組織中偵測到 Ifosfamide。原型的 Ifosfamide 可能穿過血腦障壁，但活性代謝物方面仍存在爭議。關於 Ifosfamide 通過胎盤或排入母乳中，目前尚無經確認的資料。由於已在動物實驗中確認此物質的致畸胎性，且與 Cyclophosphamide 的結構相似，因此須預期 Ifosfamide 亦會通過胎盤及排入母乳中。Ifosfamide 及其 4-羥基代謝物的血漿半衰期為 4 到 7 小時之間；主要透過腎臟排出。在連續三天的分次劑量為 1.6 – 2.4 g/m2 BSA/日時，施用劑量的 57 % 在 72 小時內以代謝物形式或原型的 Ifosfamide 排出；而在單次高劑量為 3.8 – 5 g/m2 BSA 時，施用劑量的 80 % 在 72 小時內以代謝物形式或原型的 Ifosfamide 排出。對於上述的劑量，未代謝的排出量分別為 15 % 及 53 %。\n12\n臨床試驗資料\n關於治療子宮頸癌的其他資訊 一項隨機分配的解盲試驗1，針對151名罹患國際婦產科聯盟 (International Federation of Gynecology and Obstetrics，FIGO) 第 IV B 期子宮頸癌的女性，將每 3 週一次使用劑量 50 mg/m2 的 Cisplatin 持續 6 個療程，併用每 3 週一次劑量 5 g/m2 的 Ifosfamide (加上 Mesna 6 g/m2) 持續 6 個療程之併用療法，與每 3 週一次使用 50 mg/m2 的 Cisplatin 單一療法持續 6 個療程進行比較，顯示併用療法相較於單一療法得到統計學上顯著較高的療效反應率 (31.1 % 與 17.8 %，p = 0.004)，以及較長的無惡化存活期 (4.6 與 3.2 個月，p = 0.003)。未顯示對總存活有影響。併用化學治療與較高的毒性有關 (白血球低下、腎毒性、周邊神經毒性及中樞神經系統毒性)。 關於治療何杰金氏病的其他資訊 尚未在隨機分配試驗中研究另一種緩解的發生率 (在主要療法失敗後)。根據現有的開放標示試驗，原發性進行性案例中的機率估計約為 20 %，而完全緩解後早期復發的案例中約為 30 %。 兒童族群 伊文氏肉瘤 在一項隨機分配對照試驗中，518 名 (87% 為 17 歲以下) 伊文氏肉瘤 (骨骼的原始神經外胚層腫瘤或骨骼的原發性肉瘤) 病人隨機分配接受 Ifosfamide/Etoposide 交替使用標準治療，或接受單用標準治療。在基準期時無轉移的病人中，相較於接受單用標準治療的病人 (54%)，接受Ifosfamide/Etoposide 病人 (69%) 的 5 年存活率有統計學上顯著的改善。Ifosfamide/Etoposide 組在 5 年的整體存活率為 72%，而標準治療組為 61%。兩個治療組中觀察到相似的毒性。在基準期時有轉移的病人中，治療組之間的 5 年無事件存活率或 5 年整體存活率並無差異。 在一項隨機分配比較性試驗中，針對 155 名標準風險伊文氏肉瘤病人 (83% 為 19 歲以下) 使用 Ifosfamide (VAIA 療程) 及 Cyclophosphamide (VACA 療程)，顯示無事件存活率或整體存活率並無差異。Ifosfamide 療程顯示毒性較低。 其他兒童癌症 Ifosfamide 已在非對照前瞻性探索試驗中，針對兒童進行廣泛研究；已使用各種劑量時程和療程，併用其他抗腫瘤藥劑。下列為已進行研究的兒童癌症：橫紋肌肉瘤、非橫紋肌肉瘤軟組織肉瘤、生殖細胞腫瘤、骨肉瘤、非何杰金氏淋巴瘤、何杰金氏淋巴瘤、急性淋巴母細胞白血病、神經母細胞瘤、威爾姆氏腫瘤及惡性中樞神經系統腫瘤。 已有記錄證實有利的部分療效反應、完全療效反應及存活率。 已有使用各種 Ifosfamide 的劑量時程和療程，併用其他抗腫瘤藥劑。開立處方者在選擇特定劑量、施用方式及時程時，應參考特定腫瘤類型的化學治療療程。 通常兒童腫瘤的 Ifosfamide 劑量範圍為 0.8 至 3 g/m2/日，持續 2-5 天，化學治療療程的總劑量為 4-12 g/m2。 根據輸注量或試驗計畫書的建議，Ifosfamide 是在 30 分鐘至 2 小時的時間內，以靜脈輸注進行分次施用： 1 (GA Omura et al.， Randomized Trial of Cisplatin Versus Cisplatin Plus Mitolactol Versus Cisplatin Plus Ifosfamide in Advanced Squamous Carcinoma of the Cervix：A Gynecologic Oncology Group Study， J Clin Oncol 1997：15， (1) 165-171) 在施用 Ifosfamide 期間，必須使用 Mesna 保護泌尿道，其劑量相當於 Ifosfamide 的 80-120 %。建議在 Ifosfamide 輸注結束後，將 Mesna 輸注延長至 12 – 48 小時。整個 Mesna 劑量的 20 % 應以靜脈推注開始給予。Ifosfamide 輸注期間及 Ifosfamide 施用結束後 24 – 48 小時，需要至少 3000 ml/m2 的過度水化。 在使用 Ifosfamide 治療下，特別是在長期治療的情況中，需要足夠的利尿及定期控制腎功能。5 歲或以下的兒童，可能比年齡較大的兒童或成人更容易出現 Ifosfamide 誘發的腎毒性；曾通報導致范康尼氏症候群的嚴重腎毒性。雖然罕見通報腎小管逐漸損傷，其會導致可能使人衰弱的低磷酸鹽血症及佝僂病，但仍應予以考量。 來自隨機分配對照臨床試驗的兒童資料有限。\n13\n包裝及儲存\n13.1\n包裝\n500mg、1g、2g 小瓶裝，100 小瓶以下盒裝。\n13.2\n效期\nHoloxan的保存期限為 5 年。\n13.3\n儲存條件\n配置好的溶液在 2至 8℃下不得存放超過 24 小時。\n13.4\n儲存注意事項\n請勿將藥瓶存放在超過 25℃ 。\n14\n病人使用須知\n15\n其他\n棄置及其他處理之特別注意事項 對於 Ifosfamide 的處理或棄置，必須遵守安全使用和安全處理細胞毒性藥劑的指引。 意外暴露到 Ifosfamide，可能發生相關的皮膚反應。為了盡可能降低皮膚暴露的風險，在處理含有 Ifosfamide 的藥瓶和溶液時，請務必戴上防滲手套。若 Ifosfamide 溶液接觸到皮膚或黏膜，請立即用肥皂和清水徹底清洗皮膚，或用大量清水沖洗黏膜。",
+      "main_factories": [
+        {
+          "number": "1",
+          "name": "BAXTER ONCOLOGY GMBH",
+          "address": "KANTSTRASSE 2, D-33790 HALLE, GERMANY"
+        }
+      ],
+      "sub_factories": [
+        {
+          "number": "1",
+          "name": "裕利股份有限公司",
+          "address": "桃園市大園區和平里1鄰開和路91號"
+        },
+        {
+          "number": "2",
+          "name": "BAXTER DEUTSCHLAND GMBH",
+          "address": "EDISONSTRABE 4, 85716 UNTERSCHLEIBHEIM, GERMANY"
+        }
+      ],
+      "companies": [
+        {
+          "number": "1",
+          "name": "百特醫療產品股份有限公司",
+          "address": "臺北市大安區敦化南路2段95號28樓"
+        }
+      ]
+    }
+  ]
+}

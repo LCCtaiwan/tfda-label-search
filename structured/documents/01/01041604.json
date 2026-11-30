@@ -1,0 +1,427 @@
+{
+  "schema_version": 1,
+  "retrieved_at": "2026-11-30T20:31:18.778943+00:00",
+  "source": {
+    "provider": "衛生福利部食品藥物管理署",
+    "endpoint": "https://mcp.fda.gov.tw/Serv/Query.asmx/GetDrugDoc",
+    "query": {
+      "license": "",
+      "s_code": "",
+      "startdate": "2025/09/18",
+      "enddate": "2025/09/18"
+    }
+  },
+  "document_count": 1,
+  "invalid_xml_chars_removed": 0,
+  "documents": [
+    {
+      "id": "衛署藥製字第041604號:3",
+      "source_kind": "tfda_structured_insert",
+      "license_no": "衛署藥製字第041604號",
+      "matched_license_code": "",
+      "matched_nhi_code": "",
+      "drug_name_zh": "愛斯維朗糖漿",
+      "drug_name_en": "S.S. BURON SYRUP-ACE",
+      "drug_category": "醫師藥師藥劑生指示藥品",
+      "display_category": "",
+      "version": "3",
+      "approved_at": "2025-09-18",
+      "characteristics": {
+        "html": "",
+        "text": ""
+      },
+      "warning": {
+        "html": "",
+        "text": ""
+      },
+      "sections": [
+        {
+          "id": "1",
+          "parent_id": null,
+          "level": 1,
+          "number": "1",
+          "title": "成分",
+          "title_html": "成分",
+          "path": [
+            "成分"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "1\n成分",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.1",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.1",
+          "title": "有效成分及含量",
+          "title_html": "有效成分及含量",
+          "path": [
+            "成分",
+            "有效成分及含量"
+          ],
+          "content_text": "每1ml中含有(Each ml contains)： Codeine Phosphate.................................................................................. 0.5mg Guaifenesin............................................................................................. 3.33mg Chlorpheniramine Maleate................................................................... 0.14mg Caffeine Anhydrous............................................................................... 1.33mg",
+          "content_html": "<p><span style=\"font-family:標楷體;\"><strong>每</strong></span><strong>1ml</strong><span style=\"font-family:標楷體;\"><strong>中含有</strong></span><strong>(Each ml contains)</strong><span style=\"font-family:標楷體;\"><strong>：</strong></span></p><p><strong>Codeine Phosphate..................................................................................&nbsp;0.5mg</strong></p><p><strong>Guaifenesin.............................................................................................&nbsp;3.33mg</strong></p><p><strong>Chlorpheniramine Maleate...................................................................&nbsp;0.14mg</strong></p><p><strong>Caffeine Anhydrous...............................................................................&nbsp;1.33mg</strong></p>",
+          "search_text": "1.1\n有效成分及含量\n每1ml中含有(Each ml contains)： Codeine Phosphate.................................................................................. 0.5mg Guaifenesin............................................................................................. 3.33mg Chlorpheniramine Maleate................................................................... 0.14mg Caffeine Anhydrous............................................................................... 1.33mg",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.2",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.2",
+          "title": "其他成分(賦形劑)",
+          "title_html": "其他成分(賦形劑)",
+          "path": [
+            "成分",
+            "其他成分(賦形劑)"
+          ],
+          "content_text": "Sucrose、Citric Acid Monohydrate、Sodium Benzoate、Butyl-p-hydroxybenzoate、Caramel Z-80、Chocolate Essence、Purified Water.",
+          "content_html": "<p><span style=\"font-family:標楷體;\">Sucrose、Citric Acid Monohydrate、Sodium Benzoate、Butyl-p-hydroxybenzoate、Caramel Z-80、Chocolate Essence、Purified Water.</span></p>",
+          "search_text": "1.2\n其他成分(賦形劑)\nSucrose、Citric Acid Monohydrate、Sodium Benzoate、Butyl-p-hydroxybenzoate、Caramel Z-80、Chocolate Essence、Purified Water.",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "2",
+          "parent_id": null,
+          "level": 1,
+          "number": "2",
+          "title": "用途(適應症)",
+          "title_html": "用途(適應症)",
+          "path": [
+            "用途(適應症)"
+          ],
+          "content_text": "鎮咳、袪痰。",
+          "content_html": "<p><span style=\"font-family:標楷體;\">鎮咳、袪痰。</span></p>",
+          "search_text": "2\n用途(適應症)\n鎮咳、袪痰。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3",
+          "parent_id": null,
+          "level": 1,
+          "number": "3",
+          "title": "使用上注意事項",
+          "title_html": "使用上注意事項",
+          "path": [
+            "使用上注意事項"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3\n使用上注意事項",
+          "images": [],
+          "style": {
+            "border": true,
+            "redfont": false,
+            "strong": true
+          }
+        },
+        {
+          "id": "3.1",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.1",
+          "title": "有下列情形者，請勿使用",
+          "title_html": "有下列情形者，請勿使用",
+          "path": [
+            "使用上注意事項",
+            "有下列情形者，請勿使用"
+          ],
+          "content_text": "曾因本藥引起過敏的人。 具有CYP2D6超級快速藥物代謝酵素的人（ultra-rapid metabolizers)。 哺乳婦。 未滿12歲。",
+          "content_html": "<ol><li><strong>曾因本藥引起過敏的人。</strong></li><li><strong>具有CYP2D6超級快速藥物代謝酵素的人（ultra-rapid metabolizers)。</strong></li><li><strong>哺乳婦。</strong></li><li><strong>未滿12歲。</strong></li></ol>",
+          "search_text": "3.1\n有下列情形者，請勿使用\n曾因本藥引起過敏的人。 具有CYP2D6超級快速藥物代謝酵素的人（ultra-rapid metabolizers)。 哺乳婦。 未滿12歲。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.2",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.2",
+          "title": "有下列情形者，使用前請洽醫師診治",
+          "title_html": "有下列情形者，使用前請洽醫師診治",
+          "path": [
+            "使用上注意事項",
+            "有下列情形者，使用前請洽醫師診治"
+          ],
+          "content_text": "吸菸、氣喘、慢性阻塞性肺疾（慢性支氣管炎、肺氣腫）所引起的咳嗽及咳嗽有濃痰的人。 產婦。 肝、腎功能不全的人。 正在服用血清素作用劑藥品（serotonergic drugs)的人，包括服用抗抑鬱藥及偏頭痛藥。 12至18歲，並有下列情形的人。 呼吸功能不全（可能症狀：呼吸困難）。 神經肌肉疾病（可能症狀：肌肉無力）。 嚴重心臟或呼吸系統疾病（可能症狀：胸痛、胸悶）。 上呼吸道或肺部感染（可能症狀：流鼻水、鼻塞、咳嗽、喉嚨痛）。 多重創傷或近期曾進行大範圍外科手術。",
+          "content_html": "<ol><li><strong>吸菸、氣喘、慢性阻塞性肺疾（慢性支氣管炎、肺氣腫）所引起的咳嗽及咳嗽有濃痰的人。</strong></li><li><strong>產婦。</strong></li><li><strong>肝、腎功能不全的人。</strong></li><li><strong>正在服用血清素作用劑藥品（serotonergic drugs)的人，包括服用抗抑鬱藥及偏頭痛藥。</strong></li><li><strong>12至18歲，並有下列情形的人。</strong></li></ol><ul style=\"list-style-type:square;\"><li><span style=\"font-family:標楷體;\"><strong>呼吸功能不全（可能症狀：呼吸困難）。</strong></span></li><li><span style=\"font-family:標楷體;\"><strong>神經肌肉疾病（可能症狀：肌肉無力）。</strong></span></li><li><span style=\"font-family:標楷體;\"><strong>嚴重心臟或呼吸系統疾病（可能症狀：胸痛、胸悶）。</strong></span></li><li><span style=\"font-family:標楷體;\"><strong>上呼吸道或肺部感染（可能症狀：流鼻水、鼻塞、咳嗽、喉嚨痛）。</strong></span></li><li><span style=\"font-family:標楷體;\"><strong>多重創傷或近期曾進行大範圍外科手術。</strong></span></li></ul>",
+          "search_text": "3.2\n有下列情形者，使用前請洽醫師診治\n吸菸、氣喘、慢性阻塞性肺疾（慢性支氣管炎、肺氣腫）所引起的咳嗽及咳嗽有濃痰的人。 產婦。 肝、腎功能不全的人。 正在服用血清素作用劑藥品（serotonergic drugs)的人，包括服用抗抑鬱藥及偏頭痛藥。 12至18歲，並有下列情形的人。 呼吸功能不全（可能症狀：呼吸困難）。 神經肌肉疾病（可能症狀：肌肉無力）。 嚴重心臟或呼吸系統疾病（可能症狀：胸痛、胸悶）。 上呼吸道或肺部感染（可能症狀：流鼻水、鼻塞、咳嗽、喉嚨痛）。 多重創傷或近期曾進行大範圍外科手術。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.3",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.3",
+          "title": "有下列情形者，使用前請先諮詢醫師藥師藥劑生",
+          "title_html": "有下列情形者，使用前請先諮詢醫師藥師藥劑生",
+          "path": [
+            "使用上注意事項",
+            "有下列情形者，使用前請先諮詢醫師藥師藥劑生"
+          ],
+          "content_text": "1.孕婦、可能懷孕婦女。 2.服用鎮靜藥或安眠藥的人。",
+          "content_html": "<p style=\"margin-left:24.0pt;\"><strong>1.</strong><span style=\"font-family:標楷體;\"><strong>孕婦、可能懷孕婦女。</strong></span></p><p style=\"margin-left:24.0pt;\"><strong>2.</strong><span style=\"font-family:標楷體;\"><strong>服用鎮靜藥或安眠藥的人。</strong></span></p>",
+          "search_text": "3.3\n有下列情形者，使用前請先諮詢醫師藥師藥劑生\n1.孕婦、可能懷孕婦女。 2.服用鎮靜藥或安眠藥的人。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.4",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.4",
+          "title": "其他使用上注意事項",
+          "title_html": "其他使用上注意事項",
+          "path": [
+            "使用上注意事項",
+            "其他使用上注意事項"
+          ],
+          "content_text": "1.避免陽光直射。 2.勿超過建議使用量。 3.使用前需振搖均勻，並使用所附量器量取藥量。 4.不得與酒精飲料併用。 5.服用本藥後請避免開車或操作操作危險機器。 6.避免與其他鎮咳劑、袪痰劑、抗組織胺劑或鎮靜劑併用。 7.為防止兒童誤食，本藥請妥善保管。 8.不得與中樞神經系統抑制劑、含酒精之藥品及飲料併用。 9.懷孕期間長期使用含鴉片類藥品可能會造成新生兒產生類似鴉片類藥品戒斷症候群。",
+          "content_html": "<p style=\"margin-left:49.65pt;\"><strong>1.</strong><span style=\"font-family:標楷體;\"><strong>避免陽光直射。</strong></span></p><p style=\"margin-left:49.65pt;\"><strong>2.</strong><span style=\"font-family:標楷體;\"><strong>勿超過建議使用量。</strong></span></p><p style=\"margin-left:49.65pt;\"><strong>3.</strong><span style=\"font-family:標楷體;\"><strong>使用前需振搖均勻，並使用所附量器量取藥量。</strong></span></p><p style=\"margin-left:49.65pt;\"><strong>4.</strong><span style=\"font-family:標楷體;\"><strong>不得與酒精飲料併用。</strong></span></p><p style=\"margin-left:49.65pt;\"><strong>5.</strong><span style=\"font-family:標楷體;\"><strong>服用本藥後請避免開車或操作操作危險機器。</strong></span></p><p style=\"margin-left:49.65pt;\"><strong>6.</strong><span style=\"font-family:標楷體;\"><strong>避免與其他鎮咳劑、袪痰劑、抗組織胺劑或鎮靜劑併用。</strong></span></p><p style=\"margin-left:49.65pt;\"><strong>7.</strong><span style=\"font-family:標楷體;\"><strong>為防止兒童誤食，本藥請妥善保管。</strong></span></p><p style=\"margin-left:49.65pt;\"><strong>8.</strong><span style=\"font-family:標楷體;\"><strong>不得與中樞神經系統抑制劑、含酒精之藥品及飲料併用。</strong></span></p><p style=\"margin-left:49.65pt;\"><strong>9.</strong><span style=\"font-family:標楷體;\"><strong>懷孕期間長期使用含鴉片類藥品可能會造成新生兒產生類似鴉片類藥品戒斷症候群。</strong></span></p>",
+          "search_text": "3.4\n其他使用上注意事項\n1.避免陽光直射。 2.勿超過建議使用量。 3.使用前需振搖均勻，並使用所附量器量取藥量。 4.不得與酒精飲料併用。 5.服用本藥後請避免開車或操作操作危險機器。 6.避免與其他鎮咳劑、袪痰劑、抗組織胺劑或鎮靜劑併用。 7.為防止兒童誤食，本藥請妥善保管。 8.不得與中樞神經系統抑制劑、含酒精之藥品及飲料併用。 9.懷孕期間長期使用含鴉片類藥品可能會造成新生兒產生類似鴉片類藥品戒斷症候群。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "4",
+          "parent_id": null,
+          "level": 1,
+          "number": "4",
+          "title": "用法用量",
+          "title_html": "用法用量",
+          "path": [
+            "用法用量"
+          ],
+          "content_text": "年齡 15歲以上成人 12~14歲 一次量 12ml 8ml *一日3次，飯後服用。 *內附量杯一只，每次服用後，用水清洗，與糖漿一起乾淨的保存好。",
+          "content_html": "<figure class=\"table\"><table><tbody><tr><td style=\"border:1.0pt solid black;padding:0cm 5.4pt;vertical-align:top;width:45.15pt;\"><p style=\"text-align:center;\"><span style=\"font-family:標楷體;\">年齡</span></p></td><td style=\"border-bottom-style:solid;border-color:black;border-left-style:none;border-right-style:solid;border-top-style:solid;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:72.25pt;\"><p style=\"text-align:center;\"><span style=\"font-family:標楷體;\">15歲以上成人</span></p></td><td style=\"border-bottom-style:solid;border-color:black;border-left-style:none;border-right-style:solid;border-top-style:solid;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:50.55pt;\"><p style=\"text-align:center;\"><span style=\"font-family:標楷體;\">12~14歲</span></p></td></tr><tr><td style=\"border-bottom-style:solid;border-color:black;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:45.15pt;\"><p style=\"text-align:center;\"><span style=\"font-family:標楷體;\">一次量</span></p></td><td style=\"border-bottom:1.0pt solid black;border-left-style:none;border-right:1.0pt solid black;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:72.25pt;\"><p style=\"text-align:center;\"><span style=\"font-family:標楷體;\">12ml</span></p></td><td style=\"border-bottom:1.0pt solid black;border-left-style:none;border-right:1.0pt solid black;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:50.55pt;\"><p style=\"text-align:center;\"><span style=\"font-family:標楷體;\">8ml</span></p></td></tr></tbody></table></figure><p><span style=\"font-family:標楷體;\">*一日3次，飯後服用。</span></p><p><span style=\"font-family:標楷體;\">*內附量杯一只，每次服用後，用水清洗，與糖漿一起乾淨的保存好。</span></p>",
+          "search_text": "4\n用法用量\n年齡 15歲以上成人 12~14歲 一次量 12ml 8ml *一日3次，飯後服用。 *內附量杯一只，每次服用後，用水清洗，與糖漿一起乾淨的保存好。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5",
+          "parent_id": null,
+          "level": 1,
+          "number": "5",
+          "title": "警語",
+          "title_html": "警語",
+          "path": [
+            "警語"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "5\n警語",
+          "images": [],
+          "style": {
+            "border": true,
+            "redfont": false,
+            "strong": true
+          }
+        },
+        {
+          "id": "5.1",
+          "parent_id": "5",
+          "level": 2,
+          "number": "",
+          "title": "服用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生",
+          "title_html": "服用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生",
+          "path": [
+            "警語",
+            "服用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "服用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.2",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.1",
+          "title": "服用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治",
+          "title_html": "服用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治",
+          "path": [
+            "警語",
+            "服用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治"
+          ],
+          "content_text": "1.若有任何不適情況產生。 2.有高燒、出疹、持續性頭痛，及持續達一星期以上的咳嗽，或有復發情形。 3.意識混亂、昏昏欲睡、癱軟、呼吸緩慢或微弱、瞳孔變小、噁心、嘔吐、便秘、食慾不振、厭食及低血壓、性慾低下、陽痿或無月經等。 4.正在服用血清素作用劑藥品（serotonergic drugs)的人，包括服用抗抑鬱藥及偏頭痛藥，可能出現躁動、幻覺、昏迷、心搏過速、體溫過高、協調困難或僵直等症狀。",
+          "content_html": "<p><strong>1.</strong><span style=\"font-family:標楷體;\"><strong>若有任何不適情況產生。</strong></span></p><p><strong>2.</strong><span style=\"font-family:標楷體;\"><strong>有高燒、出疹、持續性頭痛，及持續達一星期以上的咳嗽，或有復發情形。</strong></span></p><p style=\"margin-left:42.55pt;\"><strong>3.</strong><span style=\"font-family:標楷體;\"><strong>意識混亂、昏昏欲睡、癱軟、呼吸緩慢或微弱、瞳孔變小、噁心、嘔吐、便秘、食慾不振、厭食及低血壓、性慾低下、陽痿或無月經等。</strong></span></p><p style=\"margin-left:42.5pt;\"><strong>4.</strong><span style=\"font-family:標楷體;\"><strong>正在服用血清素作用劑藥品（</strong></span><strong>serotonergic drugs)</strong><span style=\"font-family:標楷體;\"><strong>的人，包括服用抗抑鬱藥及偏頭痛藥，可能出現躁動、幻覺、昏迷、心搏過速、體溫過高、協調困難或僵直等症狀。</strong></span></p>",
+          "search_text": "5.1\n服用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治\n1.若有任何不適情況產生。 2.有高燒、出疹、持續性頭痛，及持續達一星期以上的咳嗽，或有復發情形。 3.意識混亂、昏昏欲睡、癱軟、呼吸緩慢或微弱、瞳孔變小、噁心、嘔吐、便秘、食慾不振、厭食及低血壓、性慾低下、陽痿或無月經等。 4.正在服用血清素作用劑藥品（serotonergic drugs)的人，包括服用抗抑鬱藥及偏頭痛藥，可能出現躁動、幻覺、昏迷、心搏過速、體溫過高、協調困難或僵直等症狀。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.2",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.2",
+          "title": "如需使用本品，應避免用藥期間以母乳哺餵嬰兒。",
+          "title_html": "如需使用本品，應避免用藥期間以母乳哺餵嬰兒。",
+          "path": [
+            "警語",
+            "如需使用本品，應避免用藥期間以母乳哺餵嬰兒。"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "5.2\n如需使用本品，應避免用藥期間以母乳哺餵嬰兒。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.3",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.3",
+          "title": "長期使用本藥品易導致成癮。",
+          "title_html": "長期使用本藥品易導致成癮。",
+          "path": [
+            "警語",
+            "長期使用本藥品易導致成癮。"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "5.3\n長期使用本藥品易導致成癮。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6",
+          "parent_id": null,
+          "level": 1,
+          "number": "6",
+          "title": "包裝",
+          "title_html": "包裝",
+          "path": [
+            "包裝"
+          ],
+          "content_text": "12~108毫升玻璃瓶裝。",
+          "content_html": "<p><span style=\"font-family:標楷體;\">12~108毫升玻璃瓶裝。</span></p>",
+          "search_text": "6\n包裝\n12~108毫升玻璃瓶裝。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "7",
+          "parent_id": null,
+          "level": 1,
+          "number": "7",
+          "title": "儲存方式",
+          "title_html": "儲存方式",
+          "path": [
+            "儲存方式"
+          ],
+          "content_text": "本品請置於25℃以下，並避光存放。",
+          "content_html": "<p><span style=\"font-family:標楷體;\">本品請置於25℃以下，並避光存放。</span></p>",
+          "search_text": "7\n儲存方式\n本品請置於25℃以下，並避光存放。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "8",
+          "parent_id": null,
+          "level": 1,
+          "number": "8",
+          "title": "類別",
+          "title_html": "類別",
+          "path": [
+            "類別"
+          ],
+          "content_text": "醫師藥師藥劑生指示藥品。",
+          "content_html": "<p><span style=\"font-family:標楷體;\">醫師藥師藥劑生指示藥品。</span></p>",
+          "search_text": "8\n類別\n醫師藥師藥劑生指示藥品。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        }
+      ],
+      "full_text": "1\n成分\n1.1\n有效成分及含量\n每1ml中含有(Each ml contains)： Codeine Phosphate.................................................................................. 0.5mg Guaifenesin............................................................................................. 3.33mg Chlorpheniramine Maleate................................................................... 0.14mg Caffeine Anhydrous............................................................................... 1.33mg\n1.2\n其他成分(賦形劑)\nSucrose、Citric Acid Monohydrate、Sodium Benzoate、Butyl-p-hydroxybenzoate、Caramel Z-80、Chocolate Essence、Purified Water.\n2\n用途(適應症)\n鎮咳、袪痰。\n3\n使用上注意事項\n3.1\n有下列情形者，請勿使用\n曾因本藥引起過敏的人。 具有CYP2D6超級快速藥物代謝酵素的人（ultra-rapid metabolizers)。 哺乳婦。 未滿12歲。\n3.2\n有下列情形者，使用前請洽醫師診治\n吸菸、氣喘、慢性阻塞性肺疾（慢性支氣管炎、肺氣腫）所引起的咳嗽及咳嗽有濃痰的人。 產婦。 肝、腎功能不全的人。 正在服用血清素作用劑藥品（serotonergic drugs)的人，包括服用抗抑鬱藥及偏頭痛藥。 12至18歲，並有下列情形的人。 呼吸功能不全（可能症狀：呼吸困難）。 神經肌肉疾病（可能症狀：肌肉無力）。 嚴重心臟或呼吸系統疾病（可能症狀：胸痛、胸悶）。 上呼吸道或肺部感染（可能症狀：流鼻水、鼻塞、咳嗽、喉嚨痛）。 多重創傷或近期曾進行大範圍外科手術。\n3.3\n有下列情形者，使用前請先諮詢醫師藥師藥劑生\n1.孕婦、可能懷孕婦女。 2.服用鎮靜藥或安眠藥的人。\n3.4\n其他使用上注意事項\n1.避免陽光直射。 2.勿超過建議使用量。 3.使用前需振搖均勻，並使用所附量器量取藥量。 4.不得與酒精飲料併用。 5.服用本藥後請避免開車或操作操作危險機器。 6.避免與其他鎮咳劑、袪痰劑、抗組織胺劑或鎮靜劑併用。 7.為防止兒童誤食，本藥請妥善保管。 8.不得與中樞神經系統抑制劑、含酒精之藥品及飲料併用。 9.懷孕期間長期使用含鴉片類藥品可能會造成新生兒產生類似鴉片類藥品戒斷症候群。\n4\n用法用量\n年齡 15歲以上成人 12~14歲 一次量 12ml 8ml *一日3次，飯後服用。 *內附量杯一只，每次服用後，用水清洗，與糖漿一起乾淨的保存好。\n5\n警語\n服用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生\n5.1\n服用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治\n1.若有任何不適情況產生。 2.有高燒、出疹、持續性頭痛，及持續達一星期以上的咳嗽，或有復發情形。 3.意識混亂、昏昏欲睡、癱軟、呼吸緩慢或微弱、瞳孔變小、噁心、嘔吐、便秘、食慾不振、厭食及低血壓、性慾低下、陽痿或無月經等。 4.正在服用血清素作用劑藥品（serotonergic drugs)的人，包括服用抗抑鬱藥及偏頭痛藥，可能出現躁動、幻覺、昏迷、心搏過速、體溫過高、協調困難或僵直等症狀。\n5.2\n如需使用本品，應避免用藥期間以母乳哺餵嬰兒。\n5.3\n長期使用本藥品易導致成癮。\n6\n包裝\n12~108毫升玻璃瓶裝。\n7\n儲存方式\n本品請置於25℃以下，並避光存放。\n8\n類別\n醫師藥師藥劑生指示藥品。",
+      "main_factories": [
+        {
+          "number": "1",
+          "name": "井田國際醫藥廠股份有限公司",
+          "address": "台中市大甲區幼獅路32號"
+        }
+      ],
+      "sub_factories": [],
+      "companies": [
+        {
+          "number": "1",
+          "name": "井田國際醫藥廠股份有限公司",
+          "address": "台中市大甲區幼獅路32號"
+        }
+      ]
+    }
+  ]
+}
