@@ -27,7 +27,7 @@ from xml.parsers import expat
 
 ENDPOINT = "https://mcp.fda.gov.tw/Serv/Query.asmx/GetDrugDoc"
 OFFICIAL_HOST = "mcp.fda.gov.tw"
-MAX_RESPONSE_BYTES = 64 * 1024 * 1024
+MAX_RESPONSE_BYTES = 256 * 1024 * 1024
 TRANSIENT_HTTP_CODES = {429, 500, 502, 503, 504}
 
 
@@ -37,6 +37,10 @@ class QueryError(ValueError):
 
 class APIResponseError(RuntimeError):
     """TFDA returned an error or an unexpected response."""
+
+
+class ResponseTooLargeError(APIResponseError):
+    """The TFDA response exceeds the maximum allowed size."""
 
 
 class TFDAServerError(APIResponseError):
@@ -165,10 +169,10 @@ def fetch_xml(
                 _validate_official_url(response.geturl())
                 declared = response.headers.get("Content-Length")
                 if declared and int(declared) > MAX_RESPONSE_BYTES:
-                    raise APIResponseError("TFDA API 回應超過 64 MiB 上限")
+                    raise ResponseTooLargeError(f"TFDA API 回應超過 {MAX_RESPONSE_BYTES // (1024 * 1024)} MiB 上限")
                 payload = response.read(MAX_RESPONSE_BYTES + 1)
             if len(payload) > MAX_RESPONSE_BYTES:
-                raise APIResponseError("TFDA API 回應超過 64 MiB 上限")
+                raise ResponseTooLargeError(f"TFDA API 回應超過 {MAX_RESPONSE_BYTES // (1024 * 1024)} MiB 上限")
             reject_html_error(payload)
             return payload
         except HTTPError as exc:
@@ -466,7 +470,7 @@ def reject_html_error(payload: bytes) -> None:
 
 def parse_xml(payload: bytes, query: Query, retrieved_at: str | None = None) -> dict:
     if len(payload) > MAX_RESPONSE_BYTES:
-        raise APIResponseError("TFDA XML 超過 64 MiB 上限")
+        raise ResponseTooLargeError(f"TFDA XML 超過 {MAX_RESPONSE_BYTES // (1024 * 1024)} MiB 上限")
     reject_html_error(payload)
     payload, invalid_xml_chars_removed = _remove_invalid_xml_chars(payload)
     root = _parse_xml_root(payload)

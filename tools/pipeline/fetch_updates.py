@@ -18,7 +18,7 @@ PROJECT_ROOT = Path(__file__).resolve().parents[2]
 if str(PROJECT_ROOT) not in sys.path:
     sys.path.insert(0, str(PROJECT_ROOT))
 
-from tools.inserts.tfda_structured import Query, TFDAServerError, fetch_xml, parse_xml, retry_delay
+from tools.inserts.tfda_structured import Query, ResponseTooLargeError, TFDAServerError, fetch_xml, parse_xml, retry_delay
 from tools.pipeline.fetch_structured import RateLimiter, state_value
 from tools.pipeline.static_release import active_catalog, atomic_json, document_order, license_code
 from tools.sources import official
@@ -33,7 +33,7 @@ class UpdateBatchError(RuntimeError):
 
 
 class UnretrievableDayError(RuntimeError):
-    """All attempts failed with an official server error, rather than bad XML."""
+    """The day cannot be retrieved due to server errors or response size."""
 
     def __init__(self, error: Exception, attempts: int):
         super().__init__(str(error))
@@ -170,7 +170,7 @@ def fetch_window(query: Query, fetch: Callable[[Query], bytes], limiter: RateLim
                 "error": type(error).__name__, "message": str(error)[:500],
             }}, ensure_ascii=False), flush=True)
             if not retryable or attempt == attempts - 1:
-                if (is_timeout(error) or isinstance(error, TFDAServerError)
+                if (is_timeout(error) or isinstance(error, (TFDAServerError, ResponseTooLargeError))
                     or (isinstance(error, HTTPError) and 500 <= error.code <= 599)):
                     raise UnretrievableDayError(error, attempt + 1) from error
                 raise

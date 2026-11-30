@@ -9,6 +9,8 @@ from xml.sax.saxutils import escape
 
 from tools.inserts.tfda_structured import (
     APIResponseError,
+    MAX_RESPONSE_BYTES,
+    ResponseTooLargeError,
     TFDAServerError,
     OfficialRedirect,
     NoDocumentError,
@@ -70,19 +72,42 @@ class StructuredInsertTests(unittest.TestCase):
             with patch("tools.inserts.tfda_structured.build_opener", return_value=opener):
                 self.assertEqual(fetch_xml(query), SAMPLE)
             self.assertEqual(opener.open.call_args.kwargs["timeout"], timeout)
-            response.read.assert_called_once_with(64 * 1024 * 1024 + 1)
+            response.read.assert_called_once_with(256 * 1024 * 1024 + 1)
 
-    def test_transport_date_retries_are_spaced_and_response_cap_still_applies(self):
+    def test_oversize_declared_length_is_rejected_without_read_or_retry(self):
         query = Query(start_date="2026-09-01", end_date="2026-09-01")
         opener = MagicMock()
         response = opener.open.return_value.__enter__.return_value
         response.geturl.return_value = build_url(query)
-        response.headers = {"Content-Length": str(64 * 1024 * 1024 + 1)}
+        response.headers = {"Content-Length": str(MAX_RESPONSE_BYTES + 1)}
+        sleep = MagicMock()
         with patch("tools.inserts.tfda_structured.build_opener", return_value=opener):
-            with self.assertRaisesRegex(APIResponseError, "64 MiB"):
-                fetch_xml(query)
+            with self.assertRaisesRegex(ResponseTooLargeError, "256 MiB"):
+                fetch_xml(query, sleep=sleep)
         response.read.assert_not_called()
-        opener.open.reset_mock()
+        self.assertEqual(opener.open.call_count, 1)
+        sleep.assert_not_called()
+
+    def test_oversize_read_and_parse_raise_response_too_large(self):
+        query = Query(start_date="2026-09-01", end_date="2026-09-01")
+        payload = MagicMock()
+        payload.__len__.return_value = MAX_RESPONSE_BYTES + 1
+        opener = MagicMock()
+        response = opener.open.return_value.__enter__.return_value
+        response.geturl.return_value = build_url(query)
+        response.headers = {}
+        response.read.return_value = payload
+        with patch("tools.inserts.tfda_structured.build_opener", return_value=opener):
+            with self.assertRaisesRegex(ResponseTooLargeError, "256 MiB"):
+                fetch_xml(query)
+        response.read.assert_called_once_with(MAX_RESPONSE_BYTES + 1)
+        self.assertEqual(opener.open.call_count, 1)
+        with self.assertRaisesRegex(ResponseTooLargeError, "256 MiB"):
+            parse_xml(payload, query)
+
+    def test_transport_date_retries_are_spaced(self):
+        query = Query(start_date="2026-09-01", end_date="2026-09-01")
+        opener = MagicMock()
         opener.open.side_effect = TimeoutError("slow")
         sleep = MagicMock()
         with patch("tools.inserts.tfda_structured.build_opener", return_value=opener):

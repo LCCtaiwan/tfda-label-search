@@ -288,3 +288,8 @@
 
 - XML 解析前移除非法數字字元參照及原始控制字元，修正 `&#x1;` 造成整日解析失敗；有效參照、DTD／實體防護及 64 MiB 上限保留。
 - 解析結果及 CLI 摘要加入 `invalid_xml_chars_removed` 計數；新增真實片段、合法參照、控制字元、UTF-16 與安全回歸測試。指定測試 23／23、完整 Python 135／135 通過；未提交、連網或重跑正式 Actions。
+
+## C-041（2026-12-01）
+
+- TFDA 回應上限提高為 256 MiB，宣告長度、讀取長度與 XML 解析統一拋出 `ResponseTooLargeError`，訊息由上限常數產生；同步更新 workflow 說明。
+- 日期回補遇超量不重試，立即記錄 `unretrievable_days` 並沿既有流程繼續；完成後未取得藥證仍為 `pending_per_license`。離線 Python 137／137 通過；未 commit、推送、部署或重查正式 API。

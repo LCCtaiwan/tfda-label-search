@@ -25,7 +25,7 @@ on:
         default: ""
         type: string
       max_backfill_windows:
-        description: "日期回補本輪最多幾天（一天一窗）；每天回應上限 64 MiB"
+        description: "日期回補本輪最多幾天（一天一窗）；每天回應上限 256 MiB"
         required: true
         default: "1"
         type: choice

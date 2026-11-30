@@ -1,5 +1,13 @@
 # 進度
 
+## 目前停點：C-041（2026-12-01，超量回應與回補續跑）
+
+- 接續 C-039 失敗日處理與 C-040 XML 清理；機器 air，分支 `air/oversize-day`。回應上限提高到 256 MiB，三處超量檢查統一拋出 `ResponseTooLargeError`；日期回補遇超量只嘗試一次，記錄失敗日後沿既有流程繼續，未取得藥證留待逐張補齊。
+- 工具檢查 pass：`PYTHONDONTWRITEBYTECODE=1 python3 -m unittest discover -s tests`，137／137（2.572 秒）；`git diff --check` 通過。測試涵蓋三處超量檢查與 2026-04-06 超量後接續 04-07 的離線案例。
+- 未驗證：正式 TFDA／Actions 續跑及使用者驗收。`git fetch origin` 因沙箱無法寫入共用 Git 目錄受阻，未取得最新遠端；依使用者要求未 commit，亦未推送或部署。下一步由維護者審查差異後在授權環境重跑原回補。
+
+## 以下為 C-036 以前的歷史停點
+
 ## 目前停點：C-036（2026-12-01，新版閱讀 smoke 與逐日更新）
 
 - 接續 C-035 閱讀版及 C-034 XML checkpoint。機器 air；遵守本輪要求，未讀寫 `.git`、切分支、提交、推送或外連。原有 `web/*`、label-text 測試與其他既有修改完整保留，保持未提交。
