@@ -1,16 +1,17 @@
 {
   "schema_version": 1,
-  "next_date": "2022-04-30",
+  "next_date": "2022-05-06",
   "start_date": "2018-01-01",
   "closed_through_date": "2026-11-30",
   "complete": false,
   "catalog_hash": "c3b852bcbc34ffc02bbbb0f042a8c31990a67fd56a1673244b3ec6790aec739e",
   "last_completed_window": {
-    "start": "2018-01-01",
-    "end": "2018-01-10",
-    "completed_at": "2026-11-30T16:04:15.987281+00:00",
+    "start": "2022-05-05",
+    "end": "2022-05-05",
     "documents": 0,
-    "response_bytes": 56
+    "response_bytes": 56,
+    "elapsed_seconds": 0.594,
+    "completed_at": "2026-11-30T17:30:59.324494+00:00"
   },
   "cursor_skips": [
     {
@@ -20,10 +21,10 @@
     }
   ],
   "last_error": {
-    "window_start": "2022-04-30",
-    "window_end": "2022-05-09",
-    "category": "APIResponseError",
-    "message": "TFDA XML 含有不允許的實體宣告",
-    "failed_at": "2026-11-30T16:30:53.216862+00:00"
+    "window_start": "2022-05-06",
+    "window_end": "2022-05-06",
+    "category": "TFDAServerError",
+    "message": "TFDA 伺服器錯誤：重新導向至 aspxerrorpath",
+    "failed_at": "2026-11-30T17:36:54.390913+00:00"
   }
 }
