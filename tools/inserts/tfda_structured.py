@@ -379,6 +379,44 @@ def _xml_diagnostic(payload: bytes, offset: int) -> str:
     return f"byte offset={offset}; context[{start}:{end}/{len(payload)}]={payload[start:end]!r}"
 
 
+def _remove_invalid_xml_chars(payload: bytes) -> tuple[bytes, int]:
+    # Latin-1 round-trips bytes unchanged; UTF-16 must be handled as characters
+    # so valid encoding bytes (including NUL) are not mistaken for controls.
+    encoding = "latin-1"
+    if payload.startswith((b"\xff\xfe", b"\xfe\xff")):
+        encoding = "utf-16"
+    elif payload.startswith(b"<\x00"):
+        encoding = "utf-16-le"
+    elif payload.startswith(b"\x00<"):
+        encoding = "utf-16-be"
+    try:
+        source = payload.decode(encoding, errors="surrogatepass")
+    except UnicodeDecodeError:
+        return payload, 0  # Leave malformed encoding to Expat's diagnostics.
+    removed = 0
+
+    def clean(match: re.Match) -> str:
+        nonlocal removed
+        token = match.group()
+        if token.startswith("&#"):
+            digits = token[2:-1]
+            base = 16 if digits[:1].lower() == "x" else 10
+            digits = (digits[1:] if base == 16 else digits).lstrip("0") or "0"
+            # Avoid unbounded integer conversion for malformed huge references.
+            codepoint = int(digits, base) if len(digits) <= 7 else 0x110000
+            if (codepoint in (0x9, 0xA, 0xD)
+                    or 0x20 <= codepoint <= 0xD7FF
+                    or 0xE000 <= codepoint <= 0xFFFD
+                    or 0x10000 <= codepoint <= 0x10FFFF):
+                return token
+        removed += 1
+        return ""
+
+    cleaned = re.sub(r"&#(?:x[0-9a-f]+|[0-9]+);|[\x00-\x08\x0b\x0c\x0e-\x1f]",
+                     clean, source, flags=re.IGNORECASE)
+    return (cleaned.encode(encoding, errors="surrogatepass") if removed else payload), removed
+
+
 def _parse_xml_root(payload: bytes) -> ET.Element:
     builder = ET.TreeBuilder()
     parser = expat.ParserCreate(namespace_separator="}")
@@ -430,6 +468,7 @@ def parse_xml(payload: bytes, query: Query, retrieved_at: str | None = None) -> 
     if len(payload) > MAX_RESPONSE_BYTES:
         raise APIResponseError("TFDA XML 超過 64 MiB 上限")
     reject_html_error(payload)
+    payload, invalid_xml_chars_removed = _remove_invalid_xml_chars(payload)
     root = _parse_xml_root(payload)
 
     root_name = _local_name(root.tag)
@@ -454,6 +493,7 @@ def parse_xml(payload: bytes, query: Query, retrieved_at: str | None = None) -> 
             "query": normalized.api_parameters(),
         },
         "document_count": len(documents),
+        "invalid_xml_chars_removed": invalid_xml_chars_removed,
         "documents": documents,
     }
 
@@ -501,6 +541,7 @@ def main() -> None:
     print(json.dumps({
         "output": str(args.output),
         "document_count": result["document_count"],
+        "invalid_xml_chars_removed": result["invalid_xml_chars_removed"],
         "licenses": [doc["license_no"] for doc in result["documents"]],
     }, ensure_ascii=False))
 

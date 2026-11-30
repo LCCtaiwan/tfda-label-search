@@ -14,6 +14,7 @@ from tools.inserts.tfda_structured import (
     NoDocumentError,
     Query,
     QueryError,
+    _remove_invalid_xml_chars,
     build_url,
     fetch_xml,
     parse_xml,
@@ -184,6 +185,73 @@ class StructuredInsertTests(unittest.TestCase):
         payload = "<Error><Message>請至少輸入一個查詢條件</Message></Error>".encode()
         with self.assertRaisesRegex(APIResponseError, "請至少輸入"):
             parse_xml(payload, Query(license_code="01016162"))
+
+    def test_real_invalid_reference_keeps_characteristics_and_html_content(self):
+        snippet = '【特性】 &#x1;&amp;nbsp;&lt;/span&gt;保留內容'
+        payload = SAMPLE.replace(b"<CHARACT></CHARACT>", f"<CHARACT>{snippet}</CHARACT>".encode())
+        query = Query(start_date="2022-08-01", end_date="2022-08-01")
+        result = parse_xml(payload, query)
+        characteristics = result["documents"][0]["characteristics"]
+        self.assertEqual(characteristics["html"], "【特性】 &nbsp;</span>保留內容")
+        self.assertEqual(characteristics["text"], "【特性】 保留內容")
+        self.assertNotIn("\x01", result["documents"][0]["full_text"])
+        self.assertEqual(result["invalid_xml_chars_removed"], 1)
+        self.assertEqual(result["source"]["query"]["startdate"], "2022/08/01")
+
+    def test_invalid_numeric_reference_ranges_case_and_leading_zeros(self):
+        references = ("&#0;", "&#0001;", "&#x0001;", "&#X000B;", "&#12;", "&#31;",
+                      "&#xD800;", "&#55296;", "&#xDFFF;", "&#xFFFE;", "&#65535;",
+                      "&#x110000;", "&#1114112;", "&#" + "9" * 5000 + ";",
+                      "&#x" + "0" * 5000 + "1;")
+        for reference in references:
+            with self.subTest(reference=reference[:40]):
+                payload = SAMPLE.replace(b"<CHARACT></CHARACT>",
+                                         f"<CHARACT>前{reference}後</CHARACT>".encode())
+                result = parse_xml(payload, Query(license_code="01016162"))
+                self.assertEqual(result["documents"][0]["characteristics"]["text"], "前後")
+                self.assertEqual(result["invalid_xml_chars_removed"], 1)
+
+    def test_valid_references_and_other_bytes_are_unchanged(self):
+        references = (b"&amp;&#x4E2D;&#20013;&#9;&#10;&#13;&#32;&#xD7FF;&#xE000;"
+                      b"&#xFFFD;&#x10000;&#x10FFFF;&#X000041;&#00065;")
+        payload = b"<ROOTDOCUMENT>" + references + "原文".encode() + b"</ROOTDOCUMENT>"
+        self.assertEqual(_remove_invalid_xml_chars(payload), (payload, 0))
+        # XML itself requires lowercase x; cleanup still leaves valid values untouched.
+        result = parse_xml(payload.replace(b"&#X", b"&#x"),
+                           Query(start_date="2022-08-01", end_date="2022-08-01"))
+        self.assertEqual(result["invalid_xml_chars_removed"], 0)
+        named = SAMPLE.replace(b"<CHARACT></CHARACT>", b"<CHARACT>&amp;&#x4E2D;</CHARACT>")
+        self.assertEqual(parse_xml(named, Query(license_code="01016162"))["documents"][0]
+                         ["characteristics"]["text"], "&中")
+
+    def test_raw_controls_removed_and_counted_with_references(self):
+        controls = bytes(range(9)) + b"\x0b\x0c" + bytes(range(14, 32))
+        payload = SAMPLE.replace(b"<CHARACT></CHARACT>",
+                                 b"<CHARACT>before" + controls + b"&#1;after\t\n\r</CHARACT>")
+        cleaned, count = _remove_invalid_xml_chars(payload)
+        self.assertIn(b"beforeafter\t\n\r", cleaned)
+        self.assertEqual(count, len(controls) + 1)
+        result = parse_xml(payload, Query(license_code="01016162"))
+        self.assertEqual(result["invalid_xml_chars_removed"], count)
+        self.assertEqual(result["documents"][0]["characteristics"]["text"], "beforeafter")
+
+    def test_utf16_cleanup_preserves_encoding_and_valid_characters(self):
+        for encoding in ("utf-16", "utf-16-le", "utf-16-be"):
+            with self.subTest(encoding=encoding):
+                source = SAMPLE.decode().replace('encoding="UTF-8"', 'encoding="UTF-16"')
+                source = source.replace("<CHARACT></CHARACT>",
+                                        "<CHARACT>原文\x01&#X0001;&#x4E2D;</CHARACT>")
+                result = parse_xml(source.encode(encoding), Query(license_code="01016162"))
+                self.assertEqual(result["invalid_xml_chars_removed"], 2)
+                self.assertEqual(result["documents"][0]["characteristics"]["text"], "原文中")
+
+    def test_cleanup_does_not_bypass_doctype_and_entity_rejection(self):
+        for declaration in ('<!DOCTYPE ROOTDOCUMENT>',
+                            '<!DOCTYPE ROOTDOCUMENT [<!ENTITY value "&#1;">]>'):
+            with self.subTest(declaration=declaration):
+                payload = (declaration + '<ROOTDOCUMENT>\x01</ROOTDOCUMENT>').encode()
+                with self.assertRaisesRegex(APIResponseError, "不允許的實體宣告"):
+                    parse_xml(payload, Query(license_code="01016162"))
 
     def test_document_declarations_are_rejected_with_opening_byte_offset(self):
         declarations = (

@@ -38,6 +38,13 @@ npm run serve
 
 ## Completed Work
 
+### 2026-12-01：C-040 XML 非法字元清理
+
+- 依使用者提供的 Actions run 46481674925（2022-08-01、約 5.8 MB、`&#x1;`）修正；四個指定檔案均先以唯讀 `git show origin/main:<path>` 比對，與目標 `47ef2af` 相同。機器 air；未修改 `.git`、切分支、提交或連網。
+- 解析前只移除 XML 1.0 不允許的十進位／十六進位數字參照（含大小寫與前導零）及指定原始控制字元；有效參照與其他 bytes 保留，UTF-16 不誤刪編碼中的 NUL。解析結果與 CLI 摘要新增 `invalid_xml_chars_removed` 計數，可由當日 query 對應；DTD／實體拒絕及清理前 64 MiB 上限保留。
+- 工具檢查 pass：`PYTHONDONTWRITEBYTECODE=1 python3 -m unittest discover -s tests -p 'test_inserts_structured.py'`，23／23；`PYTHONDONTWRITEBYTECODE=1 python3 -m unittest discover -s tests -p 'test_*.py'`，135／135（2.903 秒）。涵蓋真實片段與 `&nbsp;` 文字、合法邊界參照、原始控制字元、計數、UTF-16 及既有 DTD／實體攻擊；環境變數僅阻止寫 pycache。
+- 自己檢查：與 origin/main 開工副本比對，只有指定四檔的本輪差異。全部保持未提交；使用者驗收與正式 Actions 重跑未驗證，未取得完整當日回應。
+
 ### 2026-09-15：專案規格確認
 
 - 確認專案名稱、使用者、輸入、輸出、第一版範圍、不納入項目與成功證據。
