@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "next_date": "2018-01-11",
+  "next_date": "2022-04-30",
   "start_date": "2018-01-01",
   "closed_through_date": "2026-11-30",
   "complete": false,
@@ -11,5 +11,19 @@
     "completed_at": "2026-11-30T16:04:15.987281+00:00",
     "documents": 0,
     "response_bytes": 56
+  },
+  "cursor_skips": [
+    {
+      "from_date": "2018-01-11",
+      "to_date": "2022-04-30",
+      "recorded_at": "2026-11-30T16:28:58.279612+00:00"
+    }
+  ],
+  "last_error": {
+    "window_start": "2022-04-30",
+    "window_end": "2022-05-09",
+    "category": "APIResponseError",
+    "message": "TFDA XML 含有不允許的實體宣告",
+    "failed_at": "2026-11-30T16:30:53.216862+00:00"
   }
 }
