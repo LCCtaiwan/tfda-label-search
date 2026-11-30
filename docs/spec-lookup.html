@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>仿單查詢顯示版規格</title>
+<style>
+body{font:16px/1.7 -apple-system,"PingFang TC",sans-serif;max-width:820px;margin:0 auto;padding:24px 16px;color:#1d1d1f;background:#fff}
+h1{font-size:24px}h2{font-size:19px;margin-top:2em;border-bottom:1px solid #ddd;padding-bottom:4px}
+table{border-collapse:collapse;width:100%;font-size:15px}td,th{border:1px solid #ddd;padding:6px 8px;text-align:left;vertical-align:top}th{background:#f5f5f7}
+code{background:#f2f2f2;padding:1px 4px;border-radius:4px}.note{background:#fff7e0;border-left:4px solid #e0a800;padding:8px 12px}
+@media (prefers-color-scheme:dark){body{background:#111;color:#eee}th{background:#222}td,th{border-color:#444}code{background:#222}.note{background:#2a2410}}
+</style></head><body>
+<h1>TFDA 仿單：查詢顯示版規格（2026-11-30）</h1>
+<p>目的：從 OE 選字或 chemotable 健保頁，找到某個藥的結構化仿單並顯示章節內容。<b>不做全文搜尋</b>（之後若要，另做第二個網站，共用同一份資料）。</p>
+
+<h2>1. 使用流程</h2>
+<table>
+<tr><th>入口</th><th>網址</th><th>結果</th></tr>
+<tr><td>OE「仿單」按鈕</td><td><code>?q=選取文字</code>（不變）</td><td>依藥名（中／英）、成分、許可證、健保碼、ATC 比對，列出藥證清單</td></tr>
+<tr><td>chemotable 健保頁（第 3 階段才改）</td><td><code>?license=許可證字號</code></td><td>直接開該藥證的仿單</td></tr>
+<tr><td>網站本身</td><td>一個搜尋框</td><td>同 <code>?q=</code></td></tr>
+</table>
+<ul>
+<li>清單每列：中英文品名、許可證、成分、健保碼、ATC、標籤「有結構化仿單」或「尚無（連食藥署）」。只有 1 筆時直接打開。</li>
+<li>仿單頁：章節目錄＋各章原文、仿單版本與日期、「食藥署仿單頁」連結（<code>im_detail_1</code>）、「健保給付」連結（chemotable 健保頁 <code>?q=</code>）。</li>
+<li>尚無結構化仿單：顯示基本資料＋食藥署仿單頁連結。</li>
+<li>保留頁首涵蓋率（已有結構化仿單 X／有效藥證 Y）、免責聲明、資料來源與授權。不用 PDF。</li>
+</ul>
+
+<h2>2. 資料與容量</h2>
+<table>
+<tr><th>項目</th><th>現在</th><th>改成</th></tr>
+<tr><td>全文搜尋索引（Pagefind）</td><td>98 MB</td><td>移除</td></tr>
+<tr><td>藥證總表 catalog.json</td><td>73 MB</td><td>精簡查詢索引：只留查詢與清單需要的欄位，目標 ≤ 10 MB</td></tr>
+<tr><td>每張藥證一個檔</td><td>22,528 個，83 MB</td><td>只有「有結構化仿單」的藥證才產生檔案</td></tr>
+<tr><td>全部仿單上線時總大小</td><td>預估 1.2 GB（超限）</td><td>目標 ≤ 800 MB（GitHub Pages 上限 1 GB）；超過 900 MB 時發布檢查要失敗並說明</td></tr>
+</table>
+
+<h2>3. 抓取：日期區間回補</h2>
+<ul>
+<li>新增手動模式「日期回補」：從指定起始日起，每次查 10 天區間（GetDrugDoc 日期查詢），每輪可跑多個區間，記錄游標、可中斷續跑；間隔維持 2 秒。</li>
+<li>回傳的仿單寫入各藥證；回補全部完成後，沒出現在任何區間的有效藥證記為「尚無結構化仿單」。</li>
+<li>回補完成後轉為每日增量（既有 10 天區間更新）；逐張查詢模式保留為備案。</li>
+<li>院內優先排序在日期回補中不需要（一次全拿）。</li>
+<li>起始日與單一區間回應大小未知：Claude 先在 GitHub Actions 實測 1 個區間，再決定起始日與每輪區間數。</li>
+</ul>
+
+<h2>4. 不變的部分</h2>
+<ul>
+<li>資料正確性檢查、涵蓋率顯示、發布後網站實測、同版程式自動發布、院內清單不外流。</li>
+<li>OE 不需修改（<code>?q=</code> 不變）。</li>
+</ul>
+
+<h2>5. 分工與階段</h2>
+<table>
+<tr><th>階段</th><th>內容</th><th>誰</th></tr>
+<tr><td>1</td><td>網站改查詢顯示版、精簡資料、移除 Pagefind、更新測試與文件</td><td>Codex 實作，Claude 驗收</td></tr>
+<tr><td>2</td><td>日期回補模式；實測 1 個區間 → 一次回補全部 → 發布</td><td>Codex 實作；Claude 實測與發布</td></tr>
+<tr><td>3</td><td>chemotable 健保頁仿單連結改指向本站 <code>?license=</code></td><td>網站確認可用後，先問使用者</td></tr>
+</table>
+
+<h2>6. 不做</h2>
+<p>全文搜尋、AND／OR／NOT、PDF、標示院內品項、修改 OE。</p>
+
+<p class="note">待確認：食藥署日期查詢的最早可用日期、單一 10 天區間的回應大小；食藥署對呼叫頻率的意見（使用者寄信）。</p>
+</body></html>
