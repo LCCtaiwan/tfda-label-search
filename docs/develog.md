@@ -38,6 +38,14 @@ npm run serve
 
 ## Completed Work
 
+### 2026-12-01：C-041 超量單日回應與回補續跑
+
+- Checkpoint：接續 C-039 失敗日處理及 C-040 XML 清理。使用者回報 2026-04-06 的 Content-Length 超過原 64 MiB 上限；本輪未取得完整回應或重查 API。機器 air，開工分支 `air/oversize-day`、工作樹乾淨。
+- 最小修改：上限改為 256 MiB，宣告長度、讀取長度、parse_xml 三處改拋出 `ResponseTooLargeError(APIResponseError)`，錯誤文字從常數換算 MiB。逐日協調器將它視為不可重試，立即包裝 `UnretrievableDayError`，沿既有失敗日、連敗限制及 pending_per_license 流程處理；workflow 同步說明上限。
+- 工具檢查 pass：`PYTHONDONTWRITEBYTECODE=1 python3 -m unittest discover -s tests`，137／137（2.572 秒），環境變數僅阻止寫 pycache。測試確認宣告長度超量不讀取／不重試、讀取與解析超量分類正確；假 fetch 在 2026-04-06 超量僅呼叫一次，04-07 成功並完成回補，失敗日 attempts=1、下載者保留 downloaded、未取得者為 pending_per_license。
+- 自己檢查：審閱 `git diff`，變更限於兩份程式、workflow、兩份測試及專案要求的三份紀錄；`git diff --check` 通過。
+- 限制與接續：`git fetch origin` 因沙箱無法寫入共用 Git 目錄的 FETCH_HEAD 而失敗，未更新遠端資訊；依要求未 commit，亦未 push／部署。正式 TFDA／Actions 續跑與使用者驗收未驗證，由維護者審查後在授權環境重跑原案例。
+
 ### 2026-12-01：C-040 XML 非法字元清理
 
 - 依使用者提供的 Actions run 46481674925（2022-08-01、約 5.8 MB、`&#x1;`）修正；四個指定檔案均先以唯讀 `git show origin/main:<path>` 比對，與目標 `47ef2af` 相同。機器 air；未修改 `.git`、切分支、提交或連網。

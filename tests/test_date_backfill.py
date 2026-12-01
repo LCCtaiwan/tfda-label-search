@@ -8,6 +8,7 @@ import unittest
 from unittest.mock import patch
 from urllib.error import HTTPError, URLError
 
+from tools.inserts.tfda_structured import ResponseTooLargeError
 from tools.pipeline.fetch_updates import UpdateBatchError, fetch_date_xml
 from tools.pipeline.state_manifest import summarize_backfill, validate_downloaded_documents
 from tools.pipeline.static_release import active_catalog
@@ -319,16 +320,36 @@ class DateBackfillTests(unittest.TestCase):
                                        backfill_start_date=date(2010, 1, 1), fetch_incremental=lambda _: EMPTY)
                 self.assertEqual(report["backfill"]["windows"], limit)
 
-    def test_response_limit_is_clear_and_does_not_skip_window(self):
+    @patch("tools.pipeline.fetch_updates.time.sleep")
+    def test_oversize_day_is_recorded_once_and_next_day_completes(self, sleep):
         with tempfile.TemporaryDirectory() as directory:
             output = Path(directory)
-            with patch("tools.inserts.tfda_structured.MAX_RESPONSE_BYTES", 20):
-                with self.assertRaisesRegex(UpdateBatchError, "超過 64 MiB 上限"):
-                    self.run_sync(output)
+            fetch = unittest.mock.Mock(side_effect=[
+                ResponseTooLargeError("TFDA API 回應超過 256 MiB 上限"), XML,
+            ])
+            result = self.run_sync(output, backfill_start_date=date(2026, 4, 6),
+                                   through_date=date(2026, 4, 7), max_backfill_windows=30,
+                                   fetch_incremental=fetch)["backfill"]
+            self.assertEqual([(call.args[0].start_date, call.args[0].end_date)
+                              for call in fetch.call_args_list],
+                             [("2026-04-06", "2026-04-06"), ("2026-04-07", "2026-04-07")])
+            sleep.assert_not_called()
             state = json.loads((output / "backfill-state.json").read_text())
-            self.assertEqual(state["next_date"], "2026-09-01")
-            self.assertFalse(state["complete"])
-            self.assertFalse((output / "documents").exists())
+            self.assertEqual(state["next_date"], "2026-04-08")
+            self.assertTrue(state["complete"])
+            self.assertNotIn("last_error", state)
+            self.assertEqual(len(state["unretrievable_days"]), 1)
+            failed = state["unretrievable_days"][0]
+            self.assertEqual(failed["date"], "2026-04-06")
+            self.assertEqual(failed["attempts"], 1)
+            self.assertIn("ResponseTooLargeError", failed["error"])
+            self.assertEqual(result["unretrievable_days"], [failed])
+            self.assertEqual(result["windows"], 1)
+            self.assertEqual(result["unretrievable_day_count"], 1)
+            self.assertEqual(result["pending_per_license_licenses"], 1)
+            items = json.loads((output / "state.json").read_text())["items"]
+            self.assertEqual(items[NUMBER]["status"], "downloaded")
+            self.assertEqual(items["衛署藥製字第016162號"]["status"], "pending_per_license")
 
     def test_300_days_are_bounded_spaced_and_logged_even_when_empty(self):
         with tempfile.TemporaryDirectory() as directory:
