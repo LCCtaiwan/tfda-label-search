@@ -1,0 +1,987 @@
+{
+  "schema_version": 1,
+  "retrieved_at": "2026-12-02T14:23:33.130315+00:00",
+  "source": {
+    "provider": "衛生福利部食品藥物管理署",
+    "endpoint": "https://mcp.fda.gov.tw/Serv/Query.asmx/GetDrugDoc",
+    "query": {
+      "license": "01057312",
+      "s_code": "",
+      "startdate": "",
+      "enddate": ""
+    }
+  },
+  "document_count": 1,
+  "invalid_xml_chars_removed": 0,
+  "documents": [
+    {
+      "id": "衛署藥製字第057312號:2",
+      "source_kind": "tfda_structured_insert",
+      "license_no": "衛署藥製字第057312號",
+      "matched_license_code": "01057312",
+      "matched_nhi_code": "",
+      "drug_name_zh": "志樂恆膜衣錠50毫克",
+      "drug_name_en": "Acarbose F.C. Tablets 50mg \"CYH\"",
+      "drug_category": "須由醫師處方使用",
+      "display_category": "",
+      "version": "2",
+      "approved_at": "2026-05-22",
+      "characteristics": {
+        "html": "",
+        "text": ""
+      },
+      "warning": {
+        "html": "",
+        "text": ""
+      },
+      "sections": [
+        {
+          "id": "1",
+          "parent_id": null,
+          "level": 1,
+          "number": "1",
+          "title": "性狀",
+          "title_html": "性狀",
+          "path": [
+            "性狀"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "1\n性狀",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.1",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.1",
+          "title": "有效成分及含量",
+          "title_html": "有效成分及含量",
+          "path": [
+            "性狀",
+            "有效成分及含量"
+          ],
+          "content_text": "Each F.C. Tablet contains：Acarbose…50 mg",
+          "content_html": "<p>Each F.C. Tablet contains：Acarbose…50 mg</p>",
+          "search_text": "1.1\n有效成分及含量\nEach F.C. Tablet contains：Acarbose…50 mg",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.2",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.2",
+          "title": "賦形劑",
+          "title_html": "賦形劑",
+          "path": [
+            "性狀",
+            "賦形劑"
+          ],
+          "content_text": "Microcrystalline cellulose (Avicel 101)，Starch 1500，Silicon dioxide (Adsolider 101)，Magnesium stearate，HPMC 6cps，Pharmacoat 603，PEG 6000，Titanium dioxide",
+          "content_html": "<p>Microcrystalline cellulose (Avicel 101)，Starch 1500，Silicon dioxide (Adsolider 101)，Magnesium stearate，HPMC 6cps，Pharmacoat 603，PEG 6000，Titanium dioxide</p>",
+          "search_text": "1.2\n賦形劑\nMicrocrystalline cellulose (Avicel 101)，Starch 1500，Silicon dioxide (Adsolider 101)，Magnesium stearate，HPMC 6cps，Pharmacoat 603，PEG 6000，Titanium dioxide",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.3",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.3",
+          "title": "劑型",
+          "title_html": "劑型",
+          "path": [
+            "性狀",
+            "劑型"
+          ],
+          "content_text": "膜衣錠。",
+          "content_html": "<p><span style=\"font-family:標楷體;\">膜衣錠。</span></p>",
+          "search_text": "1.3\n劑型\n膜衣錠。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.4",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.4",
+          "title": "藥品外觀",
+          "title_html": "藥品外觀",
+          "path": [
+            "性狀",
+            "藥品外觀"
+          ],
+          "content_text": "白色圓形錠劑，一面刻CCP，另一面刻C73。",
+          "content_html": "<p><span style=\"font-family:標楷體;\">白色圓形錠劑，一面刻</span>CCP<span style=\"font-family:標楷體;\">，另一面刻</span>C73<span style=\"font-family:標楷體;\">。</span></p>",
+          "search_text": "1.4\n藥品外觀\n白色圓形錠劑，一面刻CCP，另一面刻C73。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "2",
+          "parent_id": null,
+          "level": 1,
+          "number": "2",
+          "title": "適應症",
+          "title_html": "適應症",
+          "path": [
+            "適應症"
+          ],
+          "content_text": "非胰島素依賴型糖尿病之治療。",
+          "content_html": "<p>非胰島素依賴型糖尿病之治療。</p>",
+          "search_text": "2\n適應症\n非胰島素依賴型糖尿病之治療。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3",
+          "parent_id": null,
+          "level": 1,
+          "number": "3",
+          "title": "用法及用量",
+          "title_html": "用法及用量",
+          "path": [
+            "用法及用量"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3\n用法及用量",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.1",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.1",
+          "title": "用法用量",
+          "title_html": "用法用量",
+          "path": [
+            "用法及用量",
+            "用法用量"
+          ],
+          "content_text": "由於本藥的療效及耐受性因人而異，其劑量應配合個別病人由醫師給予，除非醫師另有指示，其建議劑量如下：初期：一天三次，每次一錠。後繼：一天三次，每次二錠。 有時需要最高劑量可一天三次200公絲的acarbose。服藥4~8週後或病人在後繼治療後無法呈現適當的臨床反應，才能考慮增加劑量。病人雖嚴格遵守糖尿病飲食原則但有不適症狀發生，則不宜再增加劑量，必要時應酌予降低。平均劑量為日劑量acarbose 300公絲，相當於本藥50公絲二錠，每天三次。 服藥方法： 本藥必須在用餐前，以少量液體，整顆吞服，或用餐時與前數口食物一起咬碎吞下。並無預見本藥的治療期長短需限制。 老年人(65歲以上)：並無建議此類病人須改變劑量或用藥頻率。 孩童：見”禁忌症”。 肝功能損害病患：在已有肝功能損害之病患無需調整劑量。 腎功能損害病患：見”禁忌症”。",
+          "content_html": "<p style=\"text-align:justify;\">由於本藥的療效及耐受性因人而異，其劑量應配合個別病人由醫師給予，除非醫師另有指示，其建議劑量如下：初期：一天三次，每次一錠。後繼：一天三次，每次二錠。</p><p style=\"text-align:justify;\">有時需要最高劑量可一天三次200公絲的acarbose。服藥4~8週後或病人在後繼治療後無法呈現適當的臨床反應，才能考慮增加劑量。病人雖嚴格遵守糖尿病飲食原則但有不適症狀發生，則不宜再增加劑量，必要時應酌予降低。平均劑量為日劑量acarbose 300公絲，相當於本藥50公絲二錠，每天三次。</p><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\"><strong>服藥方法：</strong></span></p><p style=\"text-align:justify;\">本藥必須在用餐前，以少量液體，整顆吞服，或用餐時與前數口食物一起咬碎吞下。並無預見本藥的治療期長短需限制。</p><p style=\"text-align:justify;\">老年人(65歲以上)：並無建議此類病人須改變劑量或用藥頻率。&nbsp; 孩童：見”禁忌症”。</p><p style=\"text-align:justify;\">肝功能損害病患：在已有肝功能損害之病患無需調整劑量。&nbsp; &nbsp; &nbsp;</p><p>腎功能損害病患：見”禁忌症”。</p>",
+          "search_text": "3.1\n用法用量\n由於本藥的療效及耐受性因人而異，其劑量應配合個別病人由醫師給予，除非醫師另有指示，其建議劑量如下：初期：一天三次，每次一錠。後繼：一天三次，每次二錠。 有時需要最高劑量可一天三次200公絲的acarbose。服藥4~8週後或病人在後繼治療後無法呈現適當的臨床反應，才能考慮增加劑量。病人雖嚴格遵守糖尿病飲食原則但有不適症狀發生，則不宜再增加劑量，必要時應酌予降低。平均劑量為日劑量acarbose 300公絲，相當於本藥50公絲二錠，每天三次。 服藥方法： 本藥必須在用餐前，以少量液體，整顆吞服，或用餐時與前數口食物一起咬碎吞下。並無預見本藥的治療期長短需限制。 老年人(65歲以上)：並無建議此類病人須改變劑量或用藥頻率。 孩童：見”禁忌症”。 肝功能損害病患：在已有肝功能損害之病患無需調整劑量。 腎功能損害病患：見”禁忌症”。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.2",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.2",
+          "title": "調製方式",
+          "title_html": "調製方式",
+          "path": [
+            "用法及用量",
+            "調製方式"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.2\n調製方式",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.3",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.3",
+          "title": "特殊族群用法用量",
+          "title_html": "特殊族群用法用量",
+          "path": [
+            "用法及用量",
+            "特殊族群用法用量"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.3\n特殊族群用法用量",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "4",
+          "parent_id": null,
+          "level": 1,
+          "number": "4",
+          "title": "禁忌",
+          "title_html": "禁忌",
+          "path": [
+            "禁忌"
+          ],
+          "content_text": "(依文獻記載) 1.對acarbose或本藥賦型劑成分過敏者。 2.本藥對孩童及青少年的藥效及耐受性的資料不足，本藥不可使用於年齡小於18歲者。 3.慢性腸胃道不適，伴隨明顯消化、吸收障礙者。 4.服用本藥，腸內氣體會增多，而惡化Roemheld’s 症、重度疝氣、腸阻塞、腸潰瘍者的病情。 5.因尚無懷孕婦女服用本藥的研究報告，懷孕婦女不可服用本藥。 6.授乳老鼠，服用標的放射性acarbose後，發現有少量放射性存在乳汁中；在人類尚無同樣的發現，但仍不排除acarbose經由母乳對嬰兒之作用，原則上建議醫師不處方本藥給哺乳婦女。 7.本藥不可使用於嚴重腎功能不全的病患 (creatinine clearance＜25ml/min)。",
+          "content_html": "<p style=\"text-align:justify;\"><strong>(依文獻記載)</strong></p><p style=\"text-align:justify;\">1.對acarbose或本藥賦型劑成分過敏者。</p><p style=\"text-align:justify;\">2.本藥對孩童及青少年的藥效及耐受性的資料不足，本藥不可使用於年齡小於18歲者。</p><p style=\"text-align:justify;\">3.慢性腸胃道不適，伴隨明顯消化、吸收障礙者。</p><p style=\"text-align:justify;\">4.服用本藥，腸內氣體會增多，而惡化Roemheld’s&nbsp;症、重度疝氣、腸阻塞、腸潰瘍者的病情。</p><p style=\"text-align:justify;\">5.因尚無懷孕婦女服用本藥的研究報告，懷孕婦女不可服用本藥。</p><p style=\"text-align:justify;\">6.授乳老鼠，服用標的放射性acarbose後，發現有少量放射性存在乳汁中；在人類尚無同樣的發現，但仍不排除acarbose經由母乳對嬰兒之作用，原則上建議醫師不處方本藥給哺乳婦女。</p><p>7.本藥不可使用於嚴重腎功能不全的病患 (creatinine clearance＜25ml/min)。</p>",
+          "search_text": "4\n禁忌\n(依文獻記載) 1.對acarbose或本藥賦型劑成分過敏者。 2.本藥對孩童及青少年的藥效及耐受性的資料不足，本藥不可使用於年齡小於18歲者。 3.慢性腸胃道不適，伴隨明顯消化、吸收障礙者。 4.服用本藥，腸內氣體會增多，而惡化Roemheld’s 症、重度疝氣、腸阻塞、腸潰瘍者的病情。 5.因尚無懷孕婦女服用本藥的研究報告，懷孕婦女不可服用本藥。 6.授乳老鼠，服用標的放射性acarbose後，發現有少量放射性存在乳汁中；在人類尚無同樣的發現，但仍不排除acarbose經由母乳對嬰兒之作用，原則上建議醫師不處方本藥給哺乳婦女。 7.本藥不可使用於嚴重腎功能不全的病患 (creatinine clearance＜25ml/min)。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": true
+          }
+        },
+        {
+          "id": "5",
+          "parent_id": null,
+          "level": 1,
+          "number": "5",
+          "title": "警語及注意事項",
+          "title_html": "警語及注意事項",
+          "path": [
+            "警語及注意事項"
+          ],
+          "content_text": "(依文獻記載)",
+          "content_html": "<p><strong>(依文獻記載)</strong></p>",
+          "search_text": "5\n警語及注意事項\n(依文獻記載)",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": true
+          }
+        },
+        {
+          "id": "5.1",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.1",
+          "title": "警語/注意事項",
+          "title_html": "警語/注意事項",
+          "path": [
+            "警語及注意事項",
+            "警語/注意事項"
+          ],
+          "content_text": "少數個案，可能發生無徵狀的肝酵素(liver enzyme)上升，因此在治療初期6~12個月應考慮適時測定肝酵素。經過評估，這些變化在停藥後可恢復正常。",
+          "content_html": "<p>少數個案，可能發生無徵狀的肝酵素(liver enzyme)上升，因此在治療初期6~12個月應考慮適時測定肝酵素。經過評估，這些變化在停藥後可恢復正常。</p>",
+          "search_text": "5.1\n警語/注意事項\n少數個案，可能發生無徵狀的肝酵素(liver enzyme)上升，因此在治療初期6~12個月應考慮適時測定肝酵素。經過評估，這些變化在停藥後可恢復正常。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.2",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.2",
+          "title": "藥物濫用及依賴性",
+          "title_html": "藥物濫用及依賴性",
+          "path": [
+            "警語及注意事項",
+            "藥物濫用及依賴性"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "5.2\n藥物濫用及依賴性",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.3",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.3",
+          "title": "操作機械能力",
+          "title_html": "操作機械能力",
+          "path": [
+            "警語及注意事項",
+            "操作機械能力"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "5.3\n操作機械能力",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.4",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.4",
+          "title": "實驗室檢測",
+          "title_html": "實驗室檢測",
+          "path": [
+            "警語及注意事項",
+            "實驗室檢測"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "5.4\n實驗室檢測",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.5",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.5",
+          "title": "其他注意事項",
+          "title_html": "其他注意事項",
+          "path": [
+            "警語及注意事項",
+            "其他注意事項"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "5.5\n其他注意事項",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6",
+          "parent_id": null,
+          "level": 1,
+          "number": "6",
+          "title": "特殊族群注意事項",
+          "title_html": "特殊族群注意事項",
+          "path": [
+            "特殊族群注意事項"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "6\n特殊族群注意事項",
+          "images": [],
+          "style": {
+            "border": true,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.1",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.1",
+          "title": "懷孕",
+          "title_html": "懷孕",
+          "path": [
+            "特殊族群注意事項",
+            "懷孕"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "6.1\n懷孕",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.2",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.2",
+          "title": "哺乳",
+          "title_html": "哺乳",
+          "path": [
+            "特殊族群注意事項",
+            "哺乳"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "6.2\n哺乳",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.3",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.3",
+          "title": "有生育能力的女性與男性",
+          "title_html": "有生育能力的女性與男性",
+          "path": [
+            "特殊族群注意事項",
+            "有生育能力的女性與男性"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "6.3\n有生育能力的女性與男性",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.4",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.4",
+          "title": "小兒",
+          "title_html": "小兒",
+          "path": [
+            "特殊族群注意事項",
+            "小兒"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "6.4\n小兒",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.5",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.5",
+          "title": "老年人",
+          "title_html": "老年人",
+          "path": [
+            "特殊族群注意事項",
+            "老年人"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "6.5\n老年人",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.6",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.6",
+          "title": "肝功能不全",
+          "title_html": "肝功能不全",
+          "path": [
+            "特殊族群注意事項",
+            "肝功能不全"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "6.6\n肝功能不全",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.7",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.7",
+          "title": "腎功能不全",
+          "title_html": "腎功能不全",
+          "path": [
+            "特殊族群注意事項",
+            "腎功能不全"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "6.7\n腎功能不全",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.8",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.8",
+          "title": "其他族群",
+          "title_html": "其他族群",
+          "path": [
+            "特殊族群注意事項",
+            "其他族群"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "6.8\n其他族群",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "7",
+          "parent_id": null,
+          "level": 1,
+          "number": "7",
+          "title": "交互作用",
+          "title_html": "交互作用",
+          "path": [
+            "交互作用"
+          ],
+          "content_text": "(依文獻記載) 使用本藥的治療期間，食用蔗糖及含蔗糖食物時，由於結腸內碳水化合物的發酵作用增加，常引起腹部不適甚或腹瀉。本藥具有降血糖的作用但本身不會導致低血糖症。本藥和其他糖尿病治療劑如sulphonylureas、metformin或insulin合用而使血糖值降低到血糖過低範圍時，必須適量降低sulphonylureas、metformin或insulin的使用劑量。個案可能發生低血糖休克。如果急性低血糖症發生時，必須留意到服用本藥會使蔗糖分解成果糖及葡萄糖的速度更緩慢，因此使用蔗榶並不適用於解除低血糖症，必須使用葡萄糖。在個案中本藥可能會影響到digoxin的生體可用率，而可能須調整digoxin劑量。由於本藥和cholestyramine、腸吸附劑(intestinal absorbents)及消化酵素製劑(Digestal enzyme products)合用時，可能會影響本藥的作用，必須避免同時服用。並無觀察到與dimethicone/simethicone合用有交互作用產生。",
+          "content_html": "<p style=\"text-align:justify;\"><strong>(依文獻記載)</strong></p><p>使用本藥的治療期間，食用蔗糖及含蔗糖食物時，由於結腸內碳水化合物的發酵作用增加，常引起腹部不適甚或腹瀉。本藥具有降血糖的作用但本身不會導致低血糖症。本藥和其他糖尿病治療劑如sulphonylureas、metformin或insulin合用而使血糖值降低到血糖過低範圍時，必須適量降低sulphonylureas、metformin或insulin的使用劑量。個案可能發生低血糖休克。如果急性低血糖症發生時，必須留意到服用本藥會使蔗糖分解成果糖及葡萄糖的速度更緩慢，因此使用蔗榶並不適用於解除低血糖症，必須使用葡萄糖。在個案中本藥可能會影響到digoxin的生體可用率，而可能須調整digoxin劑量。由於本藥和cholestyramine、腸吸附劑(intestinal absorbents)及消化酵素製劑(Digestal enzyme products)合用時，可能會影響本藥的作用，必須避免同時服用。並無觀察到與dimethicone/simethicone合用有交互作用產生。</p>",
+          "search_text": "7\n交互作用\n(依文獻記載) 使用本藥的治療期間，食用蔗糖及含蔗糖食物時，由於結腸內碳水化合物的發酵作用增加，常引起腹部不適甚或腹瀉。本藥具有降血糖的作用但本身不會導致低血糖症。本藥和其他糖尿病治療劑如sulphonylureas、metformin或insulin合用而使血糖值降低到血糖過低範圍時，必須適量降低sulphonylureas、metformin或insulin的使用劑量。個案可能發生低血糖休克。如果急性低血糖症發生時，必須留意到服用本藥會使蔗糖分解成果糖及葡萄糖的速度更緩慢，因此使用蔗榶並不適用於解除低血糖症，必須使用葡萄糖。在個案中本藥可能會影響到digoxin的生體可用率，而可能須調整digoxin劑量。由於本藥和cholestyramine、腸吸附劑(intestinal absorbents)及消化酵素製劑(Digestal enzyme products)合用時，可能會影響本藥的作用，必須避免同時服用。並無觀察到與dimethicone/simethicone合用有交互作用產生。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": true
+          }
+        },
+        {
+          "id": "8",
+          "parent_id": null,
+          "level": 1,
+          "number": "8",
+          "title": "副作用/不良反應",
+          "title_html": "副作用/不良反應",
+          "path": [
+            "副作用/不良反應"
+          ],
+          "content_text": "(依文獻記載)",
+          "content_html": "<p><strong>(依文獻記載)</strong></p>",
+          "search_text": "8\n副作用/不良反應\n(依文獻記載)",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": true
+          }
+        },
+        {
+          "id": "8.1",
+          "parent_id": "8",
+          "level": 2,
+          "number": "8.1",
+          "title": "臨床重要副作用/不良反應",
+          "title_html": "臨床重要副作用/不良反應",
+          "path": [
+            "副作用/不良反應",
+            "臨床重要副作用/不良反應"
+          ],
+          "content_text": "一般為胃腸脹氣、腹瀉、腹痛。少見噁心。病患飲食不加節制，則有可能加重腸道的副作用。雖然遵守糖尿病飲食處方，但仍發生嚴重不適時，宜請教醫師，暫時或永久減低劑量。非常少數個案可能發生皮膚過敏反應，例如：皮疹、紅斑、病疹、蕁麻疹。非常少數個案有水腫現象。非常少數個案發生下腸阻塞或腸阻塞。曾有報告指出非常少數個案有黃膽及/或肝炎及相關肝損壞的情形發生。病人每天服用建議劑量150~300公絲的acarbose，很少觀察到有臨床相關的不正常肝功能測試結果 (超過正常值上限的三倍)。(請同時參考警語及注意事項)。",
+          "content_html": "<p>一般為胃腸脹氣、腹瀉、腹痛。少見噁心。病患飲食不加節制，則有可能加重腸道的副作用。雖然遵守糖尿病飲食處方，但仍發生嚴重不適時，宜請教醫師，暫時或永久減低劑量。非常少數個案可能發生皮膚過敏反應，例如：皮疹、紅斑、病疹、蕁麻疹。非常少數個案有水腫現象。非常少數個案發生下腸阻塞或腸阻塞。曾有報告指出非常少數個案有黃膽及/或肝炎及相關肝損壞的情形發生。病人每天服用建議劑量150~300公絲的acarbose，很少觀察到有臨床相關的不正常肝功能測試結果 (超過正常值上限的三倍)。(請同時參考警語及注意事項)。</p>",
+          "search_text": "8.1\n臨床重要副作用/不良反應\n一般為胃腸脹氣、腹瀉、腹痛。少見噁心。病患飲食不加節制，則有可能加重腸道的副作用。雖然遵守糖尿病飲食處方，但仍發生嚴重不適時，宜請教醫師，暫時或永久減低劑量。非常少數個案可能發生皮膚過敏反應，例如：皮疹、紅斑、病疹、蕁麻疹。非常少數個案有水腫現象。非常少數個案發生下腸阻塞或腸阻塞。曾有報告指出非常少數個案有黃膽及/或肝炎及相關肝損壞的情形發生。病人每天服用建議劑量150~300公絲的acarbose，很少觀察到有臨床相關的不正常肝功能測試結果 (超過正常值上限的三倍)。(請同時參考警語及注意事項)。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "8.2",
+          "parent_id": "8",
+          "level": 2,
+          "number": "8.2",
+          "title": "臨床試驗經驗",
+          "title_html": "臨床試驗經驗",
+          "path": [
+            "副作用/不良反應",
+            "臨床試驗經驗"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "8.2\n臨床試驗經驗",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "8.3",
+          "parent_id": "8",
+          "level": 2,
+          "number": "8.3",
+          "title": "上市後經驗",
+          "title_html": "上市後經驗",
+          "path": [
+            "副作用/不良反應",
+            "上市後經驗"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "8.3\n上市後經驗",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "9",
+          "parent_id": null,
+          "level": 1,
+          "number": "9",
+          "title": "過量",
+          "title_html": "過量",
+          "path": [
+            "過量"
+          ],
+          "content_text": "(依文獻記載) 當本藥與含有碳水化合物 (雙醣，寡醣及多醣類)的飲料或食物一起食用時，過量會造成脹氣、腹脹及腹瀉。在不是與食物併用而本藥過量的情形下，並不預期有過多的腸症狀出現。過量的病人在四至六小時內，不可給予含有碳水化合物 (雙醣，寡醣及多醣類)的飲食。 建議： 服用本藥時仍必須嚴格遵守糖尿病飲食。不可未與醫師商量即自行停用，此舉可能導致血糖上升。病人執行糖尿病飲食療法時，單獨服用本藥不致引起低血糖症。使用本藥時，由於人體insulin的需要降低，應減少insulin、sulphonylureas、metformin的治療量，而發生低血糖時，必須使用葡萄糖而非蔗糖。糖尿病識別卡須註明服用本藥。",
+          "content_html": "<p style=\"text-align:justify;\"><strong>(依文獻記載)</strong></p><p style=\"text-align:justify;\">當本藥與含有碳水化合物 (雙醣，寡醣及多醣類)的飲料或食物一起食用時，過量會造成脹氣、腹脹及腹瀉。在不是與食物併用而本藥過量的情形下，並不預期有過多的腸症狀出現。過量的病人在四至六小時內，不可給予含有碳水化合物 (雙醣，寡醣及多醣類)的飲食。</p><p style=\"text-align:justify;\"><strong>建議：</strong></p><p>服用本藥時仍必須嚴格遵守糖尿病飲食。不可未與醫師商量即自行停用，此舉可能導致血糖上升。病人執行糖尿病飲食療法時，單獨服用本藥不致引起低血糖症。使用本藥時，由於人體insulin的需要降低，應減少insulin、sulphonylureas、metformin的治療量，而發生低血糖時，必須使用葡萄糖而非蔗糖。糖尿病識別卡須註明服用本藥。</p>",
+          "search_text": "9\n過量\n(依文獻記載) 當本藥與含有碳水化合物 (雙醣，寡醣及多醣類)的飲料或食物一起食用時，過量會造成脹氣、腹脹及腹瀉。在不是與食物併用而本藥過量的情形下，並不預期有過多的腸症狀出現。過量的病人在四至六小時內，不可給予含有碳水化合物 (雙醣，寡醣及多醣類)的飲食。 建議： 服用本藥時仍必須嚴格遵守糖尿病飲食。不可未與醫師商量即自行停用，此舉可能導致血糖上升。病人執行糖尿病飲食療法時，單獨服用本藥不致引起低血糖症。使用本藥時，由於人體insulin的需要降低，應減少insulin、sulphonylureas、metformin的治療量，而發生低血糖時，必須使用葡萄糖而非蔗糖。糖尿病識別卡須註明服用本藥。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": true
+          }
+        },
+        {
+          "id": "10",
+          "parent_id": null,
+          "level": 1,
+          "number": "10",
+          "title": "藥理特性",
+          "title_html": "藥理特性",
+          "path": [
+            "藥理特性"
+          ],
+          "content_text": "（依文獻記載）",
+          "content_html": "<p><span style=\"font-family:標楷體;\"><strong>（依文獻記載）</strong></span></p>",
+          "search_text": "10\n藥理特性\n（依文獻記載）",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "10.1",
+          "parent_id": "10",
+          "level": 2,
+          "number": "10.1",
+          "title": "作用機轉",
+          "title_html": "作用機轉",
+          "path": [
+            "藥理特性",
+            "作用機轉"
+          ],
+          "content_text": "目前尚無資訊。",
+          "content_html": "<p><span style=\"font-family:標楷體;\">目前尚無資訊。</span></p>",
+          "search_text": "10.1\n作用機轉\n目前尚無資訊。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "10.2",
+          "parent_id": "10",
+          "level": 2,
+          "number": "10.2",
+          "title": "藥效藥理特性",
+          "title_html": "藥效藥理特性",
+          "path": [
+            "藥理特性",
+            "藥效藥理特性"
+          ],
+          "content_text": "本藥的主成分為 acarbose，是一種由微生物質萃取而得的偽四多醣(pseudotetrasaccharide)。本藥主要在腸道發揮它的作用；其作用機轉主要是抑制腸道內負責分解雙醣、寡醣及多醣的酵素---α- glucosidase，而此種的作用機轉，可依據給藥劑量，延遲碳水化合物的分解。最重要的是，能延緩碳水化合物分解成葡萄糖進入全身循環。 本藥藉由上述作用機轉，可延遲並減少飯後血糖升高，進而平衡經腸道對葡萄糖利用，而維持一天內平穩的血糖濃度，並且減少平均血糖值。",
+          "content_html": "<p style=\"text-align:justify;\">本藥的主成分為 acarbose，是一種由微生物質萃取而得的偽四多醣(pseudotetrasaccharide)。本藥主要在腸道發揮它的作用；其作用機轉主要是抑制腸道內負責分解雙醣、寡醣及多醣的酵素---α- glucosidase，而此種的作用機轉，可依據給藥劑量，延遲碳水化合物的分解。最重要的是，能延緩碳水化合物分解成葡萄糖進入全身循環。</p><p>本藥藉由上述作用機轉，可延遲並減少飯後血糖升高，進而平衡經腸道對葡萄糖利用，而維持一天內平穩的血糖濃度，並且減少平均血糖值。</p>",
+          "search_text": "10.2\n藥效藥理特性\n本藥的主成分為 acarbose，是一種由微生物質萃取而得的偽四多醣(pseudotetrasaccharide)。本藥主要在腸道發揮它的作用；其作用機轉主要是抑制腸道內負責分解雙醣、寡醣及多醣的酵素---α- glucosidase，而此種的作用機轉，可依據給藥劑量，延遲碳水化合物的分解。最重要的是，能延緩碳水化合物分解成葡萄糖進入全身循環。 本藥藉由上述作用機轉，可延遲並減少飯後血糖升高，進而平衡經腸道對葡萄糖利用，而維持一天內平穩的血糖濃度，並且減少平均血糖值。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "10.3",
+          "parent_id": "10",
+          "level": 2,
+          "number": "10.3",
+          "title": "臨床前安全性資料",
+          "title_html": "臨床前安全性資料",
+          "path": [
+            "藥理特性",
+            "臨床前安全性資料"
+          ],
+          "content_text": "目前尚無資訊。",
+          "content_html": "<p><span style=\"font-family:標楷體;\">目前尚無資訊。</span></p>",
+          "search_text": "10.3\n臨床前安全性資料\n目前尚無資訊。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "11",
+          "parent_id": null,
+          "level": 1,
+          "number": "11",
+          "title": "藥物動力學特性",
+          "title_html": "藥物動力學特性",
+          "path": [
+            "藥物動力學特性"
+          ],
+          "content_text": "目前尚無資訊。",
+          "content_html": "<p><span style=\"font-family:標楷體;\">目前尚無資訊。</span></p>",
+          "search_text": "11\n藥物動力學特性\n目前尚無資訊。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "12",
+          "parent_id": null,
+          "level": 1,
+          "number": "12",
+          "title": "臨床試驗資料",
+          "title_html": "臨床試驗資料",
+          "path": [
+            "臨床試驗資料"
+          ],
+          "content_text": "目前尚無資訊。",
+          "content_html": "<p><span style=\"font-family:標楷體;\">目前尚無資訊。</span></p>",
+          "search_text": "12\n臨床試驗資料\n目前尚無資訊。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "13",
+          "parent_id": null,
+          "level": 1,
+          "number": "13",
+          "title": "包裝及儲存",
+          "title_html": "包裝及儲存",
+          "path": [
+            "包裝及儲存"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "13\n包裝及儲存",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "13.1",
+          "parent_id": "13",
+          "level": 2,
+          "number": "13.1",
+          "title": "包裝",
+          "title_html": "包裝",
+          "path": [
+            "包裝及儲存",
+            "包裝"
+          ],
+          "content_text": "6~1000粒塑膠瓶裝、鋁箔盒裝。",
+          "content_html": "<p>6~1000粒塑膠瓶裝、鋁箔盒裝。</p>",
+          "search_text": "13.1\n包裝\n6~1000粒塑膠瓶裝、鋁箔盒裝。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "13.2",
+          "parent_id": "13",
+          "level": 2,
+          "number": "13.2",
+          "title": "效期",
+          "title_html": "效期",
+          "path": [
+            "包裝及儲存",
+            "效期"
+          ],
+          "content_text": "如外包裝所示。",
+          "content_html": "<p><span style=\"font-family:標楷體;\">如外包裝所示。</span></p>",
+          "search_text": "13.2\n效期\n如外包裝所示。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "13.3",
+          "parent_id": "13",
+          "level": 2,
+          "number": "13.3",
+          "title": "儲存條件",
+          "title_html": "儲存條件",
+          "path": [
+            "包裝及儲存",
+            "儲存條件"
+          ],
+          "content_text": "請保存於30℃以下緊密容器中及小孩接觸不到之處；本藥品開封後應儘快使用，避免受潮。",
+          "content_html": "<p>請保存於30℃以下緊密容器中及小孩接觸不到之處；本藥品開封後應儘快使用，避免受潮。</p>",
+          "search_text": "13.3\n儲存條件\n請保存於30℃以下緊密容器中及小孩接觸不到之處；本藥品開封後應儘快使用，避免受潮。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "13.4",
+          "parent_id": "13",
+          "level": 2,
+          "number": "13.4",
+          "title": "儲存注意事項",
+          "title_html": "儲存注意事項",
+          "path": [
+            "包裝及儲存",
+            "儲存注意事項"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "13.4\n儲存注意事項",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "14",
+          "parent_id": null,
+          "level": 1,
+          "number": "14",
+          "title": "病人使用須知",
+          "title_html": "病人使用須知",
+          "path": [
+            "病人使用須知"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "14\n病人使用須知",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "15",
+          "parent_id": null,
+          "level": 1,
+          "number": "15",
+          "title": "其他",
+          "title_html": "其他",
+          "path": [
+            "其他"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "15\n其他",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        }
+      ],
+      "full_text": "1\n性狀\n1.1\n有效成分及含量\nEach F.C. Tablet contains：Acarbose…50 mg\n1.2\n賦形劑\nMicrocrystalline cellulose (Avicel 101)，Starch 1500，Silicon dioxide (Adsolider 101)，Magnesium stearate，HPMC 6cps，Pharmacoat 603，PEG 6000，Titanium dioxide\n1.3\n劑型\n膜衣錠。\n1.4\n藥品外觀\n白色圓形錠劑，一面刻CCP，另一面刻C73。\n2\n適應症\n非胰島素依賴型糖尿病之治療。\n3\n用法及用量\n3.1\n用法用量\n由於本藥的療效及耐受性因人而異，其劑量應配合個別病人由醫師給予，除非醫師另有指示，其建議劑量如下：初期：一天三次，每次一錠。後繼：一天三次，每次二錠。 有時需要最高劑量可一天三次200公絲的acarbose。服藥4~8週後或病人在後繼治療後無法呈現適當的臨床反應，才能考慮增加劑量。病人雖嚴格遵守糖尿病飲食原則但有不適症狀發生，則不宜再增加劑量，必要時應酌予降低。平均劑量為日劑量acarbose 300公絲，相當於本藥50公絲二錠，每天三次。 服藥方法： 本藥必須在用餐前，以少量液體，整顆吞服，或用餐時與前數口食物一起咬碎吞下。並無預見本藥的治療期長短需限制。 老年人(65歲以上)：並無建議此類病人須改變劑量或用藥頻率。 孩童：見”禁忌症”。 肝功能損害病患：在已有肝功能損害之病患無需調整劑量。 腎功能損害病患：見”禁忌症”。\n3.2\n調製方式\n3.3\n特殊族群用法用量\n4\n禁忌\n(依文獻記載) 1.對acarbose或本藥賦型劑成分過敏者。 2.本藥對孩童及青少年的藥效及耐受性的資料不足，本藥不可使用於年齡小於18歲者。 3.慢性腸胃道不適，伴隨明顯消化、吸收障礙者。 4.服用本藥，腸內氣體會增多，而惡化Roemheld’s 症、重度疝氣、腸阻塞、腸潰瘍者的病情。 5.因尚無懷孕婦女服用本藥的研究報告，懷孕婦女不可服用本藥。 6.授乳老鼠，服用標的放射性acarbose後，發現有少量放射性存在乳汁中；在人類尚無同樣的發現，但仍不排除acarbose經由母乳對嬰兒之作用，原則上建議醫師不處方本藥給哺乳婦女。 7.本藥不可使用於嚴重腎功能不全的病患 (creatinine clearance＜25ml/min)。\n5\n警語及注意事項\n(依文獻記載)\n5.1\n警語/注意事項\n少數個案，可能發生無徵狀的肝酵素(liver enzyme)上升，因此在治療初期6~12個月應考慮適時測定肝酵素。經過評估，這些變化在停藥後可恢復正常。\n5.2\n藥物濫用及依賴性\n5.3\n操作機械能力\n5.4\n實驗室檢測\n5.5\n其他注意事項\n6\n特殊族群注意事項\n6.1\n懷孕\n6.2\n哺乳\n6.3\n有生育能力的女性與男性\n6.4\n小兒\n6.5\n老年人\n6.6\n肝功能不全\n6.7\n腎功能不全\n6.8\n其他族群\n7\n交互作用\n(依文獻記載) 使用本藥的治療期間，食用蔗糖及含蔗糖食物時，由於結腸內碳水化合物的發酵作用增加，常引起腹部不適甚或腹瀉。本藥具有降血糖的作用但本身不會導致低血糖症。本藥和其他糖尿病治療劑如sulphonylureas、metformin或insulin合用而使血糖值降低到血糖過低範圍時，必須適量降低sulphonylureas、metformin或insulin的使用劑量。個案可能發生低血糖休克。如果急性低血糖症發生時，必須留意到服用本藥會使蔗糖分解成果糖及葡萄糖的速度更緩慢，因此使用蔗榶並不適用於解除低血糖症，必須使用葡萄糖。在個案中本藥可能會影響到digoxin的生體可用率，而可能須調整digoxin劑量。由於本藥和cholestyramine、腸吸附劑(intestinal absorbents)及消化酵素製劑(Digestal enzyme products)合用時，可能會影響本藥的作用，必須避免同時服用。並無觀察到與dimethicone/simethicone合用有交互作用產生。\n8\n副作用/不良反應\n(依文獻記載)\n8.1\n臨床重要副作用/不良反應\n一般為胃腸脹氣、腹瀉、腹痛。少見噁心。病患飲食不加節制，則有可能加重腸道的副作用。雖然遵守糖尿病飲食處方，但仍發生嚴重不適時，宜請教醫師，暫時或永久減低劑量。非常少數個案可能發生皮膚過敏反應，例如：皮疹、紅斑、病疹、蕁麻疹。非常少數個案有水腫現象。非常少數個案發生下腸阻塞或腸阻塞。曾有報告指出非常少數個案有黃膽及/或肝炎及相關肝損壞的情形發生。病人每天服用建議劑量150~300公絲的acarbose，很少觀察到有臨床相關的不正常肝功能測試結果 (超過正常值上限的三倍)。(請同時參考警語及注意事項)。\n8.2\n臨床試驗經驗\n8.3\n上市後經驗\n9\n過量\n(依文獻記載) 當本藥與含有碳水化合物 (雙醣，寡醣及多醣類)的飲料或食物一起食用時，過量會造成脹氣、腹脹及腹瀉。在不是與食物併用而本藥過量的情形下，並不預期有過多的腸症狀出現。過量的病人在四至六小時內，不可給予含有碳水化合物 (雙醣，寡醣及多醣類)的飲食。 建議： 服用本藥時仍必須嚴格遵守糖尿病飲食。不可未與醫師商量即自行停用，此舉可能導致血糖上升。病人執行糖尿病飲食療法時，單獨服用本藥不致引起低血糖症。使用本藥時，由於人體insulin的需要降低，應減少insulin、sulphonylureas、metformin的治療量，而發生低血糖時，必須使用葡萄糖而非蔗糖。糖尿病識別卡須註明服用本藥。\n10\n藥理特性\n（依文獻記載）\n10.1\n作用機轉\n目前尚無資訊。\n10.2\n藥效藥理特性\n本藥的主成分為 acarbose，是一種由微生物質萃取而得的偽四多醣(pseudotetrasaccharide)。本藥主要在腸道發揮它的作用；其作用機轉主要是抑制腸道內負責分解雙醣、寡醣及多醣的酵素---α- glucosidase，而此種的作用機轉，可依據給藥劑量，延遲碳水化合物的分解。最重要的是，能延緩碳水化合物分解成葡萄糖進入全身循環。 本藥藉由上述作用機轉，可延遲並減少飯後血糖升高，進而平衡經腸道對葡萄糖利用，而維持一天內平穩的血糖濃度，並且減少平均血糖值。\n10.3\n臨床前安全性資料\n目前尚無資訊。\n11\n藥物動力學特性\n目前尚無資訊。\n12\n臨床試驗資料\n目前尚無資訊。\n13\n包裝及儲存\n13.1\n包裝\n6~1000粒塑膠瓶裝、鋁箔盒裝。\n13.2\n效期\n如外包裝所示。\n13.3\n儲存條件\n請保存於30℃以下緊密容器中及小孩接觸不到之處；本藥品開封後應儘快使用，避免受潮。\n13.4\n儲存注意事項\n14\n病人使用須知\n15\n其他",
+      "main_factories": [
+        {
+          "number": "1",
+          "name": "中國化學製藥股份有限公司新豐工廠",
+          "address": "新竹縣新豐鄉坑子口１８２之１號"
+        }
+      ],
+      "sub_factories": [],
+      "companies": [
+        {
+          "number": "1",
+          "name": "中化裕民健康事業股份有限公司",
+          "address": "台北市中正區襄陽路23號8樓"
+        }
+      ]
+    }
+  ]
+}

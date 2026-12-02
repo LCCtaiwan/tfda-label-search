@@ -1,0 +1,993 @@
+{
+  "schema_version": 1,
+  "retrieved_at": "2026-12-02T14:20:54.069467+00:00",
+  "source": {
+    "provider": "衛生福利部食品藥物管理署",
+    "endpoint": "https://mcp.fda.gov.tw/Serv/Query.asmx/GetDrugDoc",
+    "query": {
+      "license": "01056707",
+      "s_code": "",
+      "startdate": "",
+      "enddate": ""
+    }
+  },
+  "document_count": 1,
+  "invalid_xml_chars_removed": 0,
+  "documents": [
+    {
+      "id": "衛署藥製字第056707號:2",
+      "source_kind": "tfda_structured_insert",
+      "license_no": "衛署藥製字第056707號",
+      "matched_license_code": "01056707",
+      "matched_nhi_code": "",
+      "drug_name_zh": "\"晟德\"美憶內服液劑",
+      "drug_name_en": "Memary Oral Solution \"Center\"",
+      "drug_category": "須由醫師處方使用",
+      "display_category": "",
+      "version": "2",
+      "approved_at": "2026-11-05",
+      "characteristics": {
+        "html": "",
+        "text": ""
+      },
+      "warning": {
+        "html": "",
+        "text": ""
+      },
+      "sections": [
+        {
+          "id": "1",
+          "parent_id": null,
+          "level": 1,
+          "number": "1",
+          "title": "性狀",
+          "title_html": "性狀",
+          "path": [
+            "性狀"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "1\n性狀",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.1",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.1",
+          "title": "有效成分及含量",
+          "title_html": "有效成分及含量",
+          "path": [
+            "性狀",
+            "有效成分及含量"
+          ],
+          "content_text": "每毫升(ml)含有 Memantine hydrochloride……………………………2mg 本品(memantine hydrochloride)為口服活性NMDA接受體拮抗劑。 Memantine hydrochloride的化學名為1-amino-3,5-dimethyladamantane hydrochloride，其結構式如下：\nMemantine HCl的分子式為C12H21N•HCl，分子量為215.76，為白色至米白色粉末，可溶於水中。",
+          "content_html": "<p><span style=\"font-family:標楷體;\">每毫升</span>(ml)<span style=\"font-family:標楷體;\">含有</span></p><p>Memantine hydrochloride……………………………2mg</p><p><span style=\"font-family:標楷體;\">本品</span>(memantine hydrochloride)<span style=\"font-family:標楷體;\">為口服活性</span>NMDA<span style=\"font-family:標楷體;\">接受體拮抗劑。</span></p><p>Memantine hydrochloride<span style=\"font-family:標楷體;\">的化學名為</span>1-amino-3,5-dimethyladamantane hydrochloride<span style=\"font-family:標楷體;\">，其結構式如下：</span></p>\n<p>Memantine HCl<span style=\"font-family:標楷體;\">的分子式為</span>C<sub>12</sub>H<sub>21</sub>N•HCl<span style=\"font-family:標楷體;\">，分子量為</span>215.76<span style=\"font-family:標楷體;\">，為白色至米白色粉末，可溶於水中。</span></p>",
+          "search_text": "1.1\n有效成分及含量\n每毫升(ml)含有 Memantine hydrochloride……………………………2mg 本品(memantine hydrochloride)為口服活性NMDA接受體拮抗劑。 Memantine hydrochloride的化學名為1-amino-3,5-dimethyladamantane hydrochloride，其結構式如下：\nMemantine HCl的分子式為C12H21N•HCl，分子量為215.76，為白色至米白色粉末，可溶於水中。",
+          "images": [
+            {
+              "filename": "",
+              "encoding": "base64",
+              "encoded_characters": 30824
+            }
+          ],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.2",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.2",
+          "title": "賦形劑",
+          "title_html": "賦形劑",
+          "path": [
+            "性狀",
+            "賦形劑"
+          ],
+          "content_text": "Citric Acid Anhydrous, Sodium Citrate, Sodium Benzoate, D-Sorbitol Solution(70%), Sucralose, Yoghurt Flavor, Water Purified",
+          "content_html": "<p style=\"text-align:justify;\">Citric Acid Anhydrous, Sodium Citrate, Sodium Benzoate, D-Sorbitol Solution(70%), Sucralose, Yoghurt Flavor, Water Purified</p>",
+          "search_text": "1.2\n賦形劑\nCitric Acid Anhydrous, Sodium Citrate, Sodium Benzoate, D-Sorbitol Solution(70%), Sucralose, Yoghurt Flavor, Water Purified",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.3",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.3",
+          "title": "劑型",
+          "title_html": "劑型",
+          "path": [
+            "性狀",
+            "劑型"
+          ],
+          "content_text": "內服液劑",
+          "content_html": "<p><span style=\"font-family:標楷體;\">內服液劑</span></p>",
+          "search_text": "1.3\n劑型\n內服液劑",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.4",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.4",
+          "title": "藥品外觀",
+          "title_html": "藥品外觀",
+          "path": [
+            "性狀",
+            "藥品外觀"
+          ],
+          "content_text": "無色液體",
+          "content_html": "<p><span style=\"font-family:標楷體;\">無色液體</span></p>",
+          "search_text": "1.4\n藥品外觀\n無色液體",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "2",
+          "parent_id": null,
+          "level": 1,
+          "number": "2",
+          "title": "適應症",
+          "title_html": "適應症",
+          "path": [
+            "適應症"
+          ],
+          "content_text": "治療中重度及重度阿滋海默症。",
+          "content_html": "<p><span style=\"font-family:標楷體;\">治療中重度及重度阿滋海默症。</span></p>",
+          "search_text": "2\n適應症\n治療中重度及重度阿滋海默症。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3",
+          "parent_id": null,
+          "level": 1,
+          "number": "3",
+          "title": "用法及用量",
+          "title_html": "用法及用量",
+          "path": [
+            "用法及用量"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3\n用法及用量",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.1",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.1",
+          "title": "用法用量",
+          "title_html": "用法用量",
+          "path": [
+            "用法及用量",
+            "用法用量"
+          ],
+          "content_text": "本藥須由醫師處方使用 依據對照性臨床試驗結果，本品有效劑量為每日20毫克。 本品建議起始劑量為每日5毫克一次。建議目標劑量為每日20毫克。 建議每次的增加劑量為5毫克，逐漸增加至每日10毫克 (每日服用5毫克兩次)、每日15毫克(每日分別服用5毫克與10毫克各一次)及每日20毫克(每日服用10毫克兩次)。建議增加劑量的時間間隔最少為一週。 本品與食物併服或單獨服用皆可。",
+          "content_html": "<p><span style=\"color:black;font-family:標楷體;\">本藥須由醫師處方使用</span></p><p><span style=\"color:black;font-family:標楷體;\">依據對照性臨床試驗結果，本品有效劑量為每日</span><span style=\"color:black;\">20</span><span style=\"color:black;font-family:標楷體;\">毫克。</span></p><p><span style=\"color:black;font-family:標楷體;\">本品建議起始劑量為每日</span><span style=\"color:black;\">5</span><span style=\"color:black;font-family:標楷體;\">毫克一次。建議目標劑量為每日</span><span style=\"color:black;\">20</span><span style=\"color:black;font-family:標楷體;\">毫克。</span></p><p><span style=\"color:black;font-family:標楷體;\">建議每次的增加劑量為</span><span style=\"color:black;\">5</span><span style=\"color:black;font-family:標楷體;\">毫克，逐漸增加至每日</span><span style=\"color:black;\">10</span><span style=\"color:black;font-family:標楷體;\">毫克</span><span style=\"color:black;\"> (</span><span style=\"color:black;font-family:標楷體;\">每日服用</span><span style=\"color:black;\">5</span><span style=\"color:black;font-family:標楷體;\">毫克兩次</span><span style=\"color:black;\">)</span><span style=\"color:black;font-family:標楷體;\">、每日</span><span style=\"color:black;\">15</span><span style=\"color:black;font-family:標楷體;\">毫克</span><span style=\"color:black;\">(</span><span style=\"color:black;font-family:標楷體;\">每日分別服用</span><span style=\"color:black;\">5</span><span style=\"color:black;font-family:標楷體;\">毫克與</span><span style=\"color:black;\">10</span><span style=\"color:black;font-family:標楷體;\">毫克各一次</span><span style=\"color:black;\">)</span><span style=\"color:black;font-family:標楷體;\">及每日</span><span style=\"color:black;\">20</span><span style=\"color:black;font-family:標楷體;\">毫克</span><span style=\"color:black;\">(</span><span style=\"color:black;font-family:標楷體;\">每日服用</span><span style=\"color:black;\">10</span><span style=\"color:black;font-family:標楷體;\">毫克兩次</span><span style=\"color:black;\">)</span><span style=\"color:black;font-family:標楷體;\">。建議增加劑量的時間間隔最少為一週。</span></p><p><span style=\"color:black;font-family:標楷體;\">本品與食物併服或單獨服用皆可。</span></p>",
+          "search_text": "3.1\n用法用量\n本藥須由醫師處方使用 依據對照性臨床試驗結果，本品有效劑量為每日20毫克。 本品建議起始劑量為每日5毫克一次。建議目標劑量為每日20毫克。 建議每次的增加劑量為5毫克，逐漸增加至每日10毫克 (每日服用5毫克兩次)、每日15毫克(每日分別服用5毫克與10毫克各一次)及每日20毫克(每日服用10毫克兩次)。建議增加劑量的時間間隔最少為一週。 本品與食物併服或單獨服用皆可。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.2",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.2",
+          "title": "調製方式",
+          "title_html": "調製方式",
+          "path": [
+            "用法及用量",
+            "調製方式"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.2\n調製方式",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.3",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.3",
+          "title": "特殊族群用法用量",
+          "title_html": "特殊族群用法用量",
+          "path": [
+            "用法及用量",
+            "特殊族群用法用量"
+          ],
+          "content_text": "重度腎功能不全病患之建議目標劑量為每日服用5毫克兩次 (根據Cockroft-Gault公式，其creatinine clearance為5 - 29 mL/min者)。 男性：CLcr = [140-age (years)] · Weight (kg)/[72 · serum creatinine (mg/dL)] 女性：CLcr = 0.85 · [140-age (years)] · Weight (kg)/[72 · serum creatinine (mg/dL)]",
+          "content_html": "<p><span style=\"color:black;font-family:標楷體;\">重度腎功能不全病患之建議目標劑量為每日服用</span><span style=\"color:black;\">5</span><span style=\"color:black;font-family:標楷體;\">毫克兩次</span><span style=\"color:black;\">&nbsp;(</span><span style=\"color:black;font-family:標楷體;\">根據</span><span style=\"color:black;\">Cockroft-Gault</span><span style=\"color:black;font-family:標楷體;\">公式，其</span><span style=\"color:black;\">creatinine clearance</span><span style=\"color:black;font-family:標楷體;\">為</span><span style=\"color:black;\">5 - 29 mL/min</span><span style=\"color:black;font-family:標楷體;\">者</span><span style=\"color:black;\">)</span><span style=\"color:black;font-family:標楷體;\">。</span></p><p><span style=\"color:black;font-family:標楷體;\">男性：</span><span style=\"color:black;\">CLcr = [140-age (years)] · Weight (kg)/[72 · serum creatinine (mg/dL)]</span></p><p><span style=\"color:black;font-family:標楷體;\">女性：</span><span style=\"color:black;\">CLcr = 0.85 · [140-age (years)] · Weight (kg)/[72 · serum creatinine (mg/dL)]</span></p>",
+          "search_text": "3.3\n特殊族群用法用量\n重度腎功能不全病患之建議目標劑量為每日服用5毫克兩次 (根據Cockroft-Gault公式，其creatinine clearance為5 - 29 mL/min者)。 男性：CLcr = [140-age (years)] · Weight (kg)/[72 · serum creatinine (mg/dL)] 女性：CLcr = 0.85 · [140-age (years)] · Weight (kg)/[72 · serum creatinine (mg/dL)]",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "4",
+          "parent_id": null,
+          "level": 1,
+          "number": "4",
+          "title": "禁忌",
+          "title_html": "禁忌",
+          "path": [
+            "禁忌"
+          ],
+          "content_text": "已知對memantine hydrochloride或本品配方中任何成分過敏的病人禁止使用。",
+          "content_html": "<p><strong>已知對memantine hydrochloride或本品配方中任何成分過敏的病人禁止使用。</strong></p>",
+          "search_text": "4\n禁忌\n已知對memantine hydrochloride或本品配方中任何成分過敏的病人禁止使用。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": true
+          }
+        },
+        {
+          "id": "5",
+          "parent_id": null,
+          "level": 1,
+          "number": "5",
+          "title": "警語及注意事項",
+          "title_html": "警語及注意事項",
+          "path": [
+            "警語及注意事項"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "5\n警語及注意事項",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": true
+          }
+        },
+        {
+          "id": "5.1",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.1",
+          "title": "警語/注意事項",
+          "title_html": "警語/注意事項",
+          "path": [
+            "警語及注意事項",
+            "警語/注意事項"
+          ],
+          "content_text": "5.1.1 給病患與照顧者的資訊 應指導照顧者建議的給藥方式(劑量大於5毫克時，每日須分二次服用)及逐步增加劑量的方法(增加劑量的時間間隔最少為一週)。 5.1.2 神經學狀況 癲癇發作：本品尚未在癲癇病患身上進行全面性的評估。在memantine的臨床試驗中，接受本品治療的病患癲癇發作率為0.2%，而服用安慰劑的病患癲癇發作率為0.5%。 5.1.3 生殖泌尿學狀況 在尿液pH值上升的情況下，可能會減少memantine經由尿液的排除率，因而造成memantine血中濃度的升高。 使尿液呈鹼性的藥物：在尿液pH值為8的鹼性條件下，memantine的清除率會降低約80%。因此，當尿液的pH值呈鹼性時可能會導致藥物的積聚，並增加副作用發生的可能性。尿液pH值會因為食物、藥物(如：碳酸酐酶抑制劑、碳酸氫鈉)及病患的臨床狀況(如：腎小管酸中毒或重度泌尿道感染)而改變。因此，在這些狀況下應小心使用memantine。",
+          "content_html": "<p><span style=\"color:black;\"><strong>5.1.1&nbsp;給病患與照顧者的資訊</strong></span></p><p style=\"margin-left:40px;\"><span style=\"color:black;\"><strong>應指導照顧者建議的給藥方式(劑量大於5毫克時，每日須分二次服用)及逐步增加劑量的方法(增加劑量的時間間隔最少為一週)。</strong></span></p><p><span style=\"color:black;\"><strong>5.1.2&nbsp;神經學狀況</strong></span></p><p style=\"margin-left:40px;\"><span style=\"color:black;\"><strong>癲癇發作：本品尚未在癲癇病患身上進行全面性的評估。在memantine的臨床試驗中，接受本品治療的病患癲癇發作率為0.2%，而服用安慰劑的病患癲癇發作率為0.5%。</strong></span></p><p><span style=\"color:black;\"><strong>5.1.3&nbsp;生殖泌尿學狀況</strong></span></p><p style=\"margin-left:40px;\"><span style=\"color:black;\"><strong>在尿液pH值上升的情況下，可能會減少memantine經由尿液的排除率，因而造成memantine血中濃度的升高。</strong></span></p><p style=\"margin-left:40px;\"><span style=\"color:black;\"><strong>使尿液呈鹼性的藥物：在尿液pH值為8的鹼性條件下，memantine的清除率會降低約80%。因此，當尿液的pH值呈鹼性時可能會導致藥物的積聚，並增加副作用發生的可能性。尿液pH值會因為食物、藥物(如：碳酸酐酶抑制劑、碳酸氫鈉)及病患的臨床狀況(如：腎小管酸中毒或重度泌尿道感染)而改變。因此，在這些狀況下應小心使用memantine。</strong></span></p>",
+          "search_text": "5.1\n警語/注意事項\n5.1.1 給病患與照顧者的資訊 應指導照顧者建議的給藥方式(劑量大於5毫克時，每日須分二次服用)及逐步增加劑量的方法(增加劑量的時間間隔最少為一週)。 5.1.2 神經學狀況 癲癇發作：本品尚未在癲癇病患身上進行全面性的評估。在memantine的臨床試驗中，接受本品治療的病患癲癇發作率為0.2%，而服用安慰劑的病患癲癇發作率為0.5%。 5.1.3 生殖泌尿學狀況 在尿液pH值上升的情況下，可能會減少memantine經由尿液的排除率，因而造成memantine血中濃度的升高。 使尿液呈鹼性的藥物：在尿液pH值為8的鹼性條件下，memantine的清除率會降低約80%。因此，當尿液的pH值呈鹼性時可能會導致藥物的積聚，並增加副作用發生的可能性。尿液pH值會因為食物、藥物(如：碳酸酐酶抑制劑、碳酸氫鈉)及病患的臨床狀況(如：腎小管酸中毒或重度泌尿道感染)而改變。因此，在這些狀況下應小心使用memantine。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.2",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.2",
+          "title": "藥物濫用及依賴性",
+          "title_html": "藥物濫用及依賴性",
+          "path": [
+            "警語及注意事項",
+            "藥物濫用及依賴性"
+          ],
+          "content_text": "管制藥品分級：Memantine HCl非管制藥。 身體及精神上的依賴：Memantine HCl為一低度至中度親和力的非競爭性NMDA拮抗劑。在治療劑量下，2504名參與臨床試驗的病患停藥後皆未出現尋藥行為或戒斷症狀。依據上市後、美國以外地區及回溯性搜集的資料顯示，尚無藥物濫用或依賴性的證據出現。",
+          "content_html": "<p><strong>管制藥品分級：Memantine HCl非管制藥。</strong></p><p><strong>身體及精神上的依賴：Memantine HCl為一低度至中度親和力的非競爭性NMDA拮抗劑。在治療劑量下，2504名參與臨床試驗的病患停藥後皆未出現尋藥行為或戒斷症狀。依據上市後、美國以外地區及回溯性搜集的資料顯示，尚無藥物濫用或依賴性的證據出現。</strong></p>",
+          "search_text": "5.2\n藥物濫用及依賴性\n管制藥品分級：Memantine HCl非管制藥。 身體及精神上的依賴：Memantine HCl為一低度至中度親和力的非競爭性NMDA拮抗劑。在治療劑量下，2504名參與臨床試驗的病患停藥後皆未出現尋藥行為或戒斷症狀。依據上市後、美國以外地區及回溯性搜集的資料顯示，尚無藥物濫用或依賴性的證據出現。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.3",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.3",
+          "title": "操作機械能力",
+          "title_html": "操作機械能力",
+          "path": [
+            "警語及注意事項",
+            "操作機械能力"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "5.3\n操作機械能力",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.4",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.4",
+          "title": "實驗室檢測",
+          "title_html": "實驗室檢測",
+          "path": [
+            "警語及注意事項",
+            "實驗室檢測"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "5.4\n實驗室檢測",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.5",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.5",
+          "title": "其他注意事項",
+          "title_html": "其他注意事項",
+          "path": [
+            "警語及注意事項",
+            "其他注意事項"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "5.5\n其他注意事項",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6",
+          "parent_id": null,
+          "level": 1,
+          "number": "6",
+          "title": "特殊族群注意事項",
+          "title_html": "特殊族群注意事項",
+          "path": [
+            "特殊族群注意事項"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "6\n特殊族群注意事項",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": true
+          }
+        },
+        {
+          "id": "6.1",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.1",
+          "title": "懷孕",
+          "title_html": "懷孕",
+          "path": [
+            "特殊族群注意事項",
+            "懷孕"
+          ],
+          "content_text": "懷孕使用分級B 在胎兒器官生成時期，給予懷孕大鼠與懷孕兔子口服memantine，直到本次試驗的最高劑量(大鼠：18mg/kg/day，兔子：30mg/kg/day，以體表面積為計算基礎，分別為人類最大建議劑量的9倍與30倍)都不會造成畸形。 在一個從交配前持續給予口服劑量18mg/kg/day到產後的大鼠實驗中，發現memantine會造成輕微的母體毒性、胎兒體重減輕及使頸椎無骨化的情形增加。在另一給予相同劑量，從懷孕的第15天持續到產後的大鼠實驗中，也發現memantine會造成輕微的母體毒性與胎兒體重減輕的情形。不會發生這些作用的劑量為6mg/kg，以體表面積為計算基礎為人類最大建議劑量的3倍。 目前memantine於懷孕婦女尚無適當且控制良好的研究試驗。因此，唯有在memantine的潛在效益大於對胎兒可能造成的危害時，才可於懷孕過程中使用。",
+          "content_html": "<p><span style=\"color:black;\"><strong>懷孕使用分級B</strong></span></p><p><span style=\"color:black;\"><strong>在胎兒器官生成時期，給予懷孕大鼠與懷孕兔子口服memantine，直到本次試驗的最高劑量(大鼠：18mg/kg/day，兔子：30mg/kg/day，以體表面積為計算基礎，分別為人類最大建議劑量的9倍與30倍)都不會造成畸形。</strong></span></p><p><span style=\"color:black;\"><strong>在一個從交配前持續給予口服劑量18mg/kg/day到產後的大鼠實驗中，發現memantine會造成輕微的母體毒性、胎兒體重減輕及使頸椎無骨化的情形增加。在另一給予相同劑量，從懷孕的第15天持續到產後的大鼠實驗中，也發現memantine會造成輕微的母體毒性與胎兒體重減輕的情形。不會發生這些作用的劑量為6mg/kg，以體表面積為計算基礎為人類最大建議劑量的3倍。</strong></span></p><p><span style=\"color:black;\"><strong>目前memantine於懷孕婦女尚無適當且控制良好的研究試驗。因此，唯有在memantine的潛在效益大於對胎兒可能造成的危害時，才可於懷孕過程中使用。</strong></span></p>",
+          "search_text": "6.1\n懷孕\n懷孕使用分級B 在胎兒器官生成時期，給予懷孕大鼠與懷孕兔子口服memantine，直到本次試驗的最高劑量(大鼠：18mg/kg/day，兔子：30mg/kg/day，以體表面積為計算基礎，分別為人類最大建議劑量的9倍與30倍)都不會造成畸形。 在一個從交配前持續給予口服劑量18mg/kg/day到產後的大鼠實驗中，發現memantine會造成輕微的母體毒性、胎兒體重減輕及使頸椎無骨化的情形增加。在另一給予相同劑量，從懷孕的第15天持續到產後的大鼠實驗中，也發現memantine會造成輕微的母體毒性與胎兒體重減輕的情形。不會發生這些作用的劑量為6mg/kg，以體表面積為計算基礎為人類最大建議劑量的3倍。 目前memantine於懷孕婦女尚無適當且控制良好的研究試驗。因此，唯有在memantine的潛在效益大於對胎兒可能造成的危害時，才可於懷孕過程中使用。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.2",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.2",
+          "title": "哺乳",
+          "title_html": "哺乳",
+          "path": [
+            "特殊族群注意事項",
+            "哺乳"
+          ],
+          "content_text": "目前尚不清楚memantine是否會分泌至人類的乳汁中。由於許多藥都會分泌至人類乳汁中，因此memantine投與於哺乳中的婦女時，必須謹慎地使用。",
+          "content_html": "<p><span style=\"color:black;\"><strong>目前尚不清楚memantine是否會分泌至人類的乳汁中。由於許多藥都會分泌至人類乳汁中，因此memantine投與於哺乳中的婦女時，必須謹慎地使用。</strong></span></p>",
+          "search_text": "6.2\n哺乳\n目前尚不清楚memantine是否會分泌至人類的乳汁中。由於許多藥都會分泌至人類乳汁中，因此memantine投與於哺乳中的婦女時，必須謹慎地使用。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.3",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.3",
+          "title": "有生育能力的女性與男性",
+          "title_html": "有生育能力的女性與男性",
+          "path": [
+            "特殊族群注意事項",
+            "有生育能力的女性與男性"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "6.3\n有生育能力的女性與男性",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.4",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.4",
+          "title": "小兒",
+          "title_html": "小兒",
+          "path": [
+            "特殊族群注意事項",
+            "小兒"
+          ],
+          "content_text": "目前尚無適當且控制良好的研究試驗可證實，memantine治療兒童身上發生的任何疾病之安全性與有效性。",
+          "content_html": "<p><span style=\"color:black;\"><strong>目前尚無適當且控制良好的研究試驗可證實，memantine治療兒童身上發生的任何疾病之安全性與有效性。</strong></span></p>",
+          "search_text": "6.4\n小兒\n目前尚無適當且控制良好的研究試驗可證實，memantine治療兒童身上發生的任何疾病之安全性與有效性。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.5",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.5",
+          "title": "老年人",
+          "title_html": "老年人",
+          "path": [
+            "特殊族群注意事項",
+            "老年人"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "6.5\n老年人",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.6",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.6",
+          "title": "肝功能不全",
+          "title_html": "肝功能不全",
+          "path": [
+            "特殊族群注意事項",
+            "肝功能不全"
+          ],
+          "content_text": "部分本品進行肝臟代謝，約48%的服用劑量以原型態從尿液中排出，或以原型態與N-glucuronide conjugate加總起來約74%的型態排泄於尿液中。輕度或中度的肝功能不全者不需調整劑量，但重度肝功能不全者使用本品時要小心。",
+          "content_html": "<p><span style=\"color:black;\"><strong>部分本品進行肝臟代謝，約48%的服用劑量以原型態從尿液中排出，或以原型態與N-glucuronide conjugate加總起來約74%的型態排泄於尿液中。輕度或中度的肝功能不全者不需調整劑量，但重度肝功能不全者使用本品時要小心。</strong></span></p>",
+          "search_text": "6.6\n肝功能不全\n部分本品進行肝臟代謝，約48%的服用劑量以原型態從尿液中排出，或以原型態與N-glucuronide conjugate加總起來約74%的型態排泄於尿液中。輕度或中度的肝功能不全者不需調整劑量，但重度肝功能不全者使用本品時要小心。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.7",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.7",
+          "title": "腎功能不全",
+          "title_html": "腎功能不全",
+          "path": [
+            "特殊族群注意事項",
+            "腎功能不全"
+          ],
+          "content_text": "輕度或中度腎功能不全者不需調整劑量。重度腎功能不全者則建議降低劑量。(詳情請見臨床11. 藥物動力學與3.3特殊族群用法用量)",
+          "content_html": "<p><span style=\"color:black;\"><strong>輕度或中度腎功能不全者不需調整劑量。重度腎功能不全者則建議降低劑量。(詳情請見臨床11.&nbsp;藥物動力學與3.3特殊族群用法用量)</strong></span></p>",
+          "search_text": "6.7\n腎功能不全\n輕度或中度腎功能不全者不需調整劑量。重度腎功能不全者則建議降低劑量。(詳情請見臨床11. 藥物動力學與3.3特殊族群用法用量)",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.8",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.8",
+          "title": "其他族群",
+          "title_html": "其他族群",
+          "path": [
+            "特殊族群注意事項",
+            "其他族群"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "6.8\n其他族群",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "7",
+          "parent_id": null,
+          "level": 1,
+          "number": "7",
+          "title": "交互作用",
+          "title_html": "交互作用",
+          "path": [
+            "交互作用"
+          ],
+          "content_text": "7.1 N-methyl-D-aspartate(NMDA)拮抗劑： 目前尚無本品與其它NMDA拮抗劑(amantadine、ketamine與dextromethorphan)併用的全面性評估，因此使用該併用方式時應謹慎小心。 7.2 微粒體酵素的受質： 體外研究指出，達到療效濃度時，memantine不會誘導cytochrome P450酵素CYP1A2、CYP2C9、CYP2E1及CYP3A4/5。除此之外，體外研究顯示memantine對CYP450酵素CYP1A2, CYP2A6, CYP2C9, CYP2D6, CYP2E1及CYP3A4僅具有極微的抑制作用。這些資料顯示memantine與經由這些酵素代謝的藥物無藥動學上的交互作用。 7.3 微粒體酵素的抑制劑： 由於memantine只進行極微小的代謝作用，大部分以原型態於尿液中排泄，因此memantine不太可能會與抑制CYP450酵素的藥物交互作用。本品與AchE抑制劑donepezil HCl併服不影響彼此間的藥物動力學特性。 7.4 微粒體酵素的抑制劑及/或受質對本品造成的影響： Memantine主要經由腎臟排除，因此CYP450系統的受質及/或抑制劑不太會影響memantine的代謝作用。 7.5 Acetylcholinesterase(AChE)抑制劑： 本品與AchE抑制劑donepezil HCl的併用不影響彼此的藥物動力學特性。在一為期24週的對照性臨床試驗中，觀察到memantine及donepezil併服與單獨服用donepezil的中度至重度阿滋海默症病患，其不良反應發生率是相當的。 7.6 經由腎機轉排除的藥物： 部分memantine經由腎小管分泌排除，因此若併用使用相同腎臟陽離子系統的藥物，如hydrochlorothiazide(HCTZ)、triamterene(TA)、metformin、cimetidine、ranitidine、quinidine及nicotine，即有可能影響到彼此的血漿濃度。然而，本品與HCTZ/TA併服不影響memantine及TA的生體可用率，而HCTZ僅降低20%。 部分memantine以腎小管分泌排除。體內研究顯示，利尿劑hydrochlorothiazide/ triamterene (HCTZ/TA)的多次劑量投與不影響memantine於穩定態時的AUC。Memantine不影響TA的生體可用率，但會使HCTZ的AUC與Cmax減少約20%。Memantine與抗血糖藥Glucovance® (glyburide與metformin HCl)的併服不影響memantine、metformin與glyburide的藥物動力學特性。Memantine不影響Glucovance®的降血糖效用，顯示不具有藥效學上的交互作用。 7.7 使尿液呈鹼性的藥物： 在尿液pH值為8的鹼性條件下，memantine的清除率會降低約80%。因此，當尿液的pH值呈鹼性時可能會導致藥物的蓄積，並增加副作用發生的可能性。因此，鹼化尿液的藥物(如：碳酸酐酶抑制劑、碳酸氫鈉)便很有可能會降低memantine的腎清除率。 7.8 血漿蛋白質結合率高的藥物： 由於memantine的血漿蛋白質結合率低(45%)，因此本品與血漿蛋白質結合率高的藥物(如：warfarin與digoxin)交互作用的可能性很低。",
+          "content_html": "<p><span style=\"color:black;\"><strong>7.1 N-methyl-D-aspartate(NMDA)拮抗劑：</strong></span></p><p style=\"margin-left:24.0pt;\"><span style=\"color:black;\"><strong>目前尚無本品與其它NMDA拮抗劑(amantadine、ketamine與dextromethorphan)併用的全面性評估，因此使用該併用方式時應謹慎小心。</strong></span></p><p style=\"text-align:justify;\"><strong>7.2 微粒體酵素的受質：</strong></p><p style=\"margin-left:24.0pt;text-align:justify;\"><strong>體外研究指出，達到療效濃度時，memantine不會誘導cytochrome P450酵素CYP1A2、CYP2C9、CYP2E1及CYP3A4/5。除此之外，體外研究顯示memantine對CYP450酵素CYP1A2, CYP2A6, CYP2C9, CYP2D6, CYP2E1及CYP3A4僅具有極微的抑制作用。這些資料顯示memantine與經由這些酵素代謝的藥物無藥動學上的交互作用。</strong></p><p style=\"text-align:justify;\"><strong>7.3 微粒體酵素的抑制劑：</strong></p><p style=\"margin-left:24.0pt;text-align:justify;\"><strong>由於memantine只進行極微小的代謝作用，大部分以原型態於尿液中排泄，因此memantine不太可能會與抑制CYP450酵素的藥物交互作用。本品與AchE抑制劑donepezil HCl併服不影響彼此間的藥物動力學特性。</strong></p><p><span style=\"color:black;\"><strong>7.4&nbsp;微粒體酵素的抑制劑及/或受質對本品造成的影響：</strong></span></p><p style=\"margin-left:24.0pt;\"><span style=\"color:black;\"><strong>Memantine主要經由腎臟排除，因此CYP450系統的受質及/或抑制劑不太會影響memantine的代謝作用。</strong></span></p><p><span style=\"color:black;\"><strong>7.5 Acetylcholinesterase(AChE)抑制劑：</strong></span></p><p style=\"margin-left:24.0pt;\"><span style=\"color:black;\"><strong>本品與AchE抑制劑donepezil HCl的併用不影響彼此的藥物動力學特性。在一為期24週的對照性臨床試驗中，觀察到memantine及donepezil併服與單獨服用donepezil的中度至重度阿滋海默症病患，其不良反應發生率是相當的。</strong></span></p><p><span style=\"color:black;\"><strong>7.6&nbsp;經由腎機轉排除的藥物：</strong></span></p><p style=\"margin-left:24.0pt;\"><span style=\"color:black;\"><strong>部分memantine經由腎小管分泌排除，因此若併用使用相同腎臟陽離子系統的藥物，如hydrochlorothiazide(HCTZ)、triamterene(TA)、metformin、cimetidine、ranitidine、quinidine及nicotine，即有可能影響到彼此的血漿濃度。然而，本品與HCTZ/TA併服不影響memantine及TA的生體可用率，而HCTZ僅降低20%。</strong></span></p><p style=\"margin-left:24.0pt;text-align:justify;\"><strong>部分memantine以腎小管分泌排除。體內研究顯示，利尿劑hydrochlorothiazide/ triamterene (HCTZ/TA)的多次劑量投與不影響memantine於穩定態時的AUC。Memantine不影響TA的生體可用率，但會使HCTZ的AUC與Cmax減少約20%。Memantine與抗血糖藥Glucovance® (glyburide與metformin HCl)的併服不影響memantine、metformin與glyburide的藥物動力學特性。Memantine不影響Glucovance®的降血糖效用，顯示不具有藥效學上的交互作用。</strong></p><p style=\"text-align:justify;\"><strong>7.7 使尿液呈鹼性的藥物：</strong></p><p style=\"margin-left:24.0pt;text-align:justify;\"><strong>在尿液pH值為8的鹼性條件下，memantine的清除率會降低約80%。因此，當尿液的pH值呈鹼性時可能會導致藥物的蓄積，並增加副作用發生的可能性。因此，鹼化尿液的藥物(如：碳酸酐酶抑制劑、碳酸氫鈉)便很有可能會降低memantine的腎清除率。</strong></p><p style=\"text-align:justify;\"><strong>7.8 血漿蛋白質結合率高的藥物：</strong></p><p style=\"margin-left:24.0pt;text-align:justify;\"><strong>由於memantine的血漿蛋白質結合率低(45%)，因此本品與血漿蛋白質結合率高的藥物(如：warfarin與digoxin)交互作用的可能性很低。</strong></p>",
+          "search_text": "7\n交互作用\n7.1 N-methyl-D-aspartate(NMDA)拮抗劑： 目前尚無本品與其它NMDA拮抗劑(amantadine、ketamine與dextromethorphan)併用的全面性評估，因此使用該併用方式時應謹慎小心。 7.2 微粒體酵素的受質： 體外研究指出，達到療效濃度時，memantine不會誘導cytochrome P450酵素CYP1A2、CYP2C9、CYP2E1及CYP3A4/5。除此之外，體外研究顯示memantine對CYP450酵素CYP1A2, CYP2A6, CYP2C9, CYP2D6, CYP2E1及CYP3A4僅具有極微的抑制作用。這些資料顯示memantine與經由這些酵素代謝的藥物無藥動學上的交互作用。 7.3 微粒體酵素的抑制劑： 由於memantine只進行極微小的代謝作用，大部分以原型態於尿液中排泄，因此memantine不太可能會與抑制CYP450酵素的藥物交互作用。本品與AchE抑制劑donepezil HCl併服不影響彼此間的藥物動力學特性。 7.4 微粒體酵素的抑制劑及/或受質對本品造成的影響： Memantine主要經由腎臟排除，因此CYP450系統的受質及/或抑制劑不太會影響memantine的代謝作用。 7.5 Acetylcholinesterase(AChE)抑制劑： 本品與AchE抑制劑donepezil HCl的併用不影響彼此的藥物動力學特性。在一為期24週的對照性臨床試驗中，觀察到memantine及donepezil併服與單獨服用donepezil的中度至重度阿滋海默症病患，其不良反應發生率是相當的。 7.6 經由腎機轉排除的藥物： 部分memantine經由腎小管分泌排除，因此若併用使用相同腎臟陽離子系統的藥物，如hydrochlorothiazide(HCTZ)、triamterene(TA)、metformin、cimetidine、ranitidine、quinidine及nicotine，即有可能影響到彼此的血漿濃度。然而，本品與HCTZ/TA併服不影響memantine及TA的生體可用率，而HCTZ僅降低20%。 部分memantine以腎小管分泌排除。體內研究顯示，利尿劑hydrochlorothiazide/ triamterene (HCTZ/TA)的多次劑量投與不影響memantine於穩定態時的AUC。Memantine不影響TA的生體可用率，但會使HCTZ的AUC與Cmax減少約20%。Memantine與抗血糖藥Glucovance® (glyburide與metformin HCl)的併服不影響memantine、metformin與glyburide的藥物動力學特性。Memantine不影響Glucovance®的降血糖效用，顯示不具有藥效學上的交互作用。 7.7 使尿液呈鹼性的藥物： 在尿液pH值為8的鹼性條件下，memantine的清除率會降低約80%。因此，當尿液的pH值呈鹼性時可能會導致藥物的蓄積，並增加副作用發生的可能性。因此，鹼化尿液的藥物(如：碳酸酐酶抑制劑、碳酸氫鈉)便很有可能會降低memantine的腎清除率。 7.8 血漿蛋白質結合率高的藥物： 由於memantine的血漿蛋白質結合率低(45%)，因此本品與血漿蛋白質結合率高的藥物(如：warfarin與digoxin)交互作用的可能性很低。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": true
+          }
+        },
+        {
+          "id": "8",
+          "parent_id": null,
+          "level": 1,
+          "number": "8",
+          "title": "副作用/不良反應",
+          "title_html": "副作用/不良反應",
+          "path": [
+            "副作用/不良反應"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "8\n副作用/不良反應",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": true
+          }
+        },
+        {
+          "id": "8.1",
+          "parent_id": "8",
+          "level": 2,
+          "number": "8.1",
+          "title": "臨床重要副作用/不良反應",
+          "title_html": "臨床重要副作用/不良反應",
+          "path": [
+            "副作用/不良反應",
+            "臨床重要副作用/不良反應"
+          ],
+          "content_text": "本章所述的經驗，源自於阿滋海默症與血管型失智症病患的研究。 8.1.1 導致停藥的不良反應 在安慰劑對照試驗中，每日服用劑量達20mg因不良反應而停藥的memantine組病患比率與安慰劑組相當。在memantine組的治療中，因單一不良反應而停藥的病患比率不到1%，其比率也沒有比安慰劑組高。 8.1.2 對照試驗中報告的不良反應 本品(memantine hydrochloride)試驗所報告的不良反應，是藉由嚴密監控下慎重篩選出來的病患所反映出來的經驗。這些發生率的估算可能會因為與本試驗所設定的條件、報告的行為與接受治療的病患類型不同，而無法一體適用於實際應用或其他臨床試驗。表1所列的治療初期徵象與症狀，在安慰劑對照性失智症試驗中的memantine組都至少有2%的發生率，且發生率皆高於安慰劑組。沒有發生率5%以上且memantine組同時為其兩倍發生率的不良反應。 表1：對照性臨床試驗中，memantine組發生率2%以上，且發生率高於安慰劑組之不良反應報告 身體系統 不良反應 安慰劑 (N=922) % memantine (N=940) % 全身性 疲倦 1 2 疼痛 1 3 心血管系統 高血壓 2 4 中樞及周邊神經系統 暈眩 5 7 頭痛 3 6 腸胃系統 便祕 3 5 嘔吐 2 3 肌肉骨骼系統 背痛 2 3 精神疾病 精神混亂 5 6 嗜睡 2 3 幻覺 2 3 呼吸系統 咳嗽 3 4 呼吸困難 1 2 Memantine組發生率2%以上，且比安慰劑組發生率高或相當的其他不良反應有：躁動、跌倒、受傷、尿失禁、腹瀉、支氣管炎、失眠、泌尿道感染、類流感症狀、步態異常、沮喪、上呼吸道感染、焦慮、週邊水腫、噁心、厭食及關節痛。 中度至重度阿滋海默症病患不良反應的整體輪廓及單一不良反應的發生率，與整體失智症病患族群的輪廓與發生率沒有不同。 8.1.3 生命徵象變化： 比較memantine組與安慰劑組 (1)與基線比較的生命徵象(脈搏、收縮壓、舒張壓及體重) 變化平均值及 (2)上述生命徵象較基線發生具臨床重要意義變化之發生率。服用memantine患者並未發生具臨床重要意義的生命徵象的改變。比較服用memantine與安慰劑老年人仰臥與站立時的生命徵象數值顯示，memantine的治療與姿態性變化無關。 8.1.4 實驗室檢驗變化： 比較memantine組與安慰劑組 (1)與基線比較，數種血清化學、血液學及尿液分析指數變化平均值及 (2)上述指數較基線發生具臨床重要意義變化之發生率。這些分析結果顯示，memantine的治療在實驗室檢驗參數並未發生臨床上的重要變化。 8.1.5 ECG變化： 比較memantine組與安慰劑組 (1)以基線比較，數種ECG參數變化平均值及 (2)上述參數較基線發生具臨床重要意義變化之發生率。這些分析結果顯示，memantine的治療在ECG參數上並未發生臨床重要變化。 8.1.6 臨床試驗中觀察到的其他不良反應事件： 已有約1350名失智症的病患服用memantine，其中有超過1200名病患服用最大建議劑量20mg/day。接受memantine治療時間最長者為884天，有862名病患服用24週以上，387名病患服用48週以上。 在8個對照性臨床試驗與4個開放性試驗中，研究人員以他們自己的命名法將治療初期發生的危險徵象與症狀報告為不良反應事件。為了能全面性地評估具有相似類型不良反應事件的發生率，所有事件以WHO命名法分類進總數較少的標準化項目來統計這個研究。 除下述情形，所有發生於兩名以上病患的不良反應事件於下已列出：已列入表1者、由於WHO命名法過於籠統而無法精確地提供資訊者、輕微不像是由藥物引起的症狀或事件(因為它們常見於此研究族群中)。依人體系統將不良反應事件分類，並依以下定義列出：常見不良反應事件為至少發生於1/100的病患；少見不良反應事件為發生於1/100~1/1000的病患。這些不良反應事件不一定與memantine的治療有關，且在對照性試驗中大部分案例的發生率與安慰劑組的病患相近。 全身性：常見：昏厥。少見：體溫過低、過敏反應。 心血管系統：常見：心衰竭。少見：狹心症、心跳徐緩、心肌梗塞、血栓靜脈炎、心房顫動、低血壓、心跳停止、姿勢性低血壓、肺栓塞、肺水腫。 中樞及週邊神經系統：常見：暫時性缺血、腦血管意外、眩暈、運動失調、運動機能減退。少見：感覺異常、痙攣、錐體外異常、張力過大、震顫、失語症、感覺遲鈍、不協調、半身不遂、運動過強、非自主性肌肉收縮、昏迷、腦出血、神經痛、眼瞼下垂、神經性病變。腸胃系統：少見：胃腸炎、憩室炎、胃腸出血、黑便、食道潰瘍。 血液及淋巴異常：常見：貧血。少見：白血球過低。 代謝及營養異常：常見：鹼性磷酸酯酵素增加、體重減輕。少見：脫水、低血鈉、糖尿病惡化。 精神異常：常見：侵犯性的反應。少見：妄想、人格異常、情緒不穩、神經質、睡眠障礙、性慾增強、精神病、健忘、淡漠呆滯、偏狂反應、思考異常、異常喊叫、食慾增加、惡夢、譫妄、人格解體、神經官能病、自殺傾向。 呼吸系統：常見：肺炎。少見：窒息、氣喘、咳血。 皮膚及附屬物：常見：發疹。少見：皮膚潰瘍、搔癢、蜂窩性組織炎、濕疹、皮膚炎、紅斑性發疹、禿髮、蕁麻疹。 特殊感覺：常見：白內障、結膜炎。少見：黃斑部退化、視力減弱、聽力減弱、耳鳴、眼瞼炎、視覺模糊、角膜混濁、青光眼、結膜出血、眼睛痛、視網膜出血、乾眼症、複視、不正常流淚、近視、視網膜剝離。 泌尿系統：常見：頻尿。少見：排尿困難、血尿、尿液滯留。",
+          "content_html": "<p><span style=\"color:black;\"><strong>本章所述的經驗，源自於阿滋海默症與血管型失智症病患的研究。</strong></span></p><p><span style=\"color:black;\"><strong>8.1.1 導致停藥的不良反應</strong></span></p><p style=\"margin-left:40px;\"><span style=\"color:black;\"><strong>在安慰劑對照試驗中，每日服用劑量達20mg因不良反應而停藥的memantine組病患比率與安慰劑組相當。在memantine組的治療中，因單一不良反應而停藥的病患比率不到1%，其比率也沒有比安慰劑組高。</strong></span></p><p><span style=\"color:black;\"><strong>8.1.2&nbsp;對照試驗中報告的不良反應</strong></span></p><p style=\"margin-left:40px;\"><span style=\"color:black;\"><strong>本品(memantine hydrochloride)試驗所報告的不良反應，是藉由嚴密監控下慎重篩選出來的病患所反映出來的經驗。這些發生率的估算可能會因為與本試驗所設定的條件、報告的行為與接受治療的病患類型不同，而無法一體適用於實際應用或其他臨床試驗。表1所列的治療初期徵象與症狀，在安慰劑對照性失智症試驗中的memantine組都至少有2%的發生率，且發生率皆高於安慰劑組。沒有發生率5%以上且memantine組同時為其兩倍發生率的不良反應。</strong></span></p><p style=\"text-align:center;\"><span style=\"color:black;\"><strong>表1：對照性臨床試驗中，memantine組發生率2%以上，且發生率高於安慰劑組之不良反應報告</strong></span></p><figure class=\"table\"><table><tbody><tr><td style=\"border:1.0pt solid windowtext;padding:0cm 5.4pt;vertical-align:top;width:104.25pt;\"><p><span style=\"color:black;\"><strong>身體系統</strong></span></p><p style=\"text-align:center;\"><span style=\"color:black;\"><strong>不良反應</strong></span></p></td><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:none;border-right-style:solid;border-top-style:solid;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:85.2pt;\"><p style=\"text-align:center;\"><span style=\"color:black;\"><strong>安慰劑</strong></span></p><p style=\"text-align:center;\"><span style=\"color:black;\"><strong>(N=922)</strong></span></p><p style=\"text-align:center;\"><span style=\"color:black;\"><strong>%</strong></span></p></td><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:none;border-right-style:solid;border-top-style:solid;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:85.25pt;\"><p style=\"text-align:center;\"><span style=\"color:black;\"><strong>memantine</strong></span></p><p style=\"text-align:center;\"><span style=\"color:black;\"><strong>(N=940)</strong></span></p><p style=\"text-align:center;\"><span style=\"color:black;\"><strong>%</strong></span></p></td></tr><tr><td style=\"border-bottom-style:solid;border-left-style:solid;border-right-style:solid;border-top-style:none;padding:0cm 5.4pt;\"><span style=\"color:black;\"><strong>全身性</strong></span></td><td style=\"border-bottom-style:solid;border-left-style:none;border-right-style:solid;border-top-style:none;padding:0cm 5.4pt;\"><p style=\"text-align:center;\">&nbsp;</p></td><td style=\"border-bottom-style:solid;border-left-style:none;border-right-style:solid;border-top-style:none;padding:0cm 5.4pt;\"><p style=\"text-align:center;\">&nbsp;</p></td></tr><tr><td style=\"border-bottom-style:solid;border-left-style:solid;border-right-style:solid;border-top-style:none;padding:0cm 5.4pt;\"><p style=\"text-align:center;\"><span style=\"color:black;\"><strong>疲倦</strong></span></p></td><td style=\"border-bottom-style:solid;border-left-style:none;border-right-style:solid;border-top-style:none;padding:0cm 5.4pt;\"><p style=\"text-align:center;\"><span style=\"color:black;\"><strong>1</strong></span></p></td><td style=\"border-bottom-style:solid;border-left-style:none;border-right-style:solid;border-top-style:none;padding:0cm 5.4pt;\"><p style=\"text-align:center;\"><span style=\"color:black;\"><strong>2</strong></span></p></td></tr><tr><td style=\"border-bottom-style:solid;border-left-style:solid;border-right-style:solid;border-top-style:none;padding:0cm 5.4pt;\"><p style=\"text-align:center;\"><span style=\"color:black;\"><strong>疼痛</strong></span></p></td><td style=\"border-bottom-style:solid;border-left-style:none;border-right-style:solid;border-top-style:none;padding:0cm 5.4pt;\"><p style=\"text-align:center;\"><span style=\"color:black;\"><strong>1</strong></span></p></td><td style=\"border-bottom-style:solid;border-left-style:none;border-right-style:solid;border-top-style:none;padding:0cm 5.4pt;\"><p style=\"text-align:center;\"><span style=\"color:black;\"><strong>3</strong></span></p></td></tr><tr><td style=\"border-bottom-style:solid;border-left-style:solid;border-right-style:solid;border-top-style:none;padding:0cm 5.4pt;\"><span style=\"color:black;\"><strong>心血管系統</strong></span></td><td style=\"border-bottom-style:solid;border-left-style:none;border-right-style:solid;border-top-style:none;padding:0cm 5.4pt;\"><p style=\"text-align:center;\">&nbsp;</p></td><td style=\"border-bottom-style:solid;border-left-style:none;border-right-style:solid;border-top-style:none;padding:0cm 5.4pt;\"><p style=\"text-align:center;\">&nbsp;</p></td></tr><tr><td style=\"border-bottom-style:solid;border-left-style:solid;border-right-style:solid;border-top-style:none;padding:0cm 5.4pt;\"><p style=\"text-align:center;\"><span style=\"color:black;\"><strong>高血壓</strong></span></p></td><td style=\"border-bottom-style:solid;border-left-style:none;border-right-style:solid;border-top-style:none;padding:0cm 5.4pt;\"><p style=\"text-align:center;\"><span style=\"color:black;\"><strong>2</strong></span></p></td><td style=\"border-bottom-style:solid;border-left-style:none;border-right-style:solid;border-top-style:none;padding:0cm 5.4pt;\"><p style=\"text-align:center;\"><span style=\"color:black;\"><strong>4</strong></span></p></td></tr><tr><td style=\"border-bottom-style:solid;border-left-style:solid;border-right-style:solid;border-top-style:none;padding:0cm 5.4pt;\"><span style=\"color:black;\"><strong>中樞及周邊神經系統</strong></span></td><td style=\"border-bottom-style:solid;border-left-style:none;border-right-style:solid;border-top-style:none;padding:0cm 5.4pt;\"><p style=\"text-align:center;\">&nbsp;</p></td><td style=\"border-bottom-style:solid;border-left-style:none;border-right-style:solid;border-top-style:none;padding:0cm 5.4pt;\"><p style=\"text-align:center;\">&nbsp;</p></td></tr><tr><td style=\"border-bottom-style:solid;border-left-style:solid;border-right-style:solid;border-top-style:none;padding:0cm 5.4pt;\"><p style=\"text-align:center;\"><span style=\"color:black;\"><strong>暈眩</strong></span></p></td><td style=\"border-bottom-style:solid;border-left-style:none;border-right-style:solid;border-top-style:none;padding:0cm 5.4pt;\"><p style=\"text-align:center;\"><span style=\"color:black;\"><strong>5</strong></span></p></td><td style=\"border-bottom-style:solid;border-left-style:none;border-right-style:solid;border-top-style:none;padding:0cm 5.4pt;\"><p style=\"text-align:center;\"><span style=\"color:black;\"><strong>7</strong></span></p></td></tr><tr><td style=\"border-bottom-style:solid;border-left-style:solid;border-right-style:solid;border-top-style:none;padding:0cm 5.4pt;\"><p style=\"text-align:center;\"><span style=\"color:black;\"><strong>頭痛</strong></span></p></td><td style=\"border-bottom-style:solid;border-left-style:none;border-right-style:solid;border-top-style:none;padding:0cm 5.4pt;\"><p style=\"text-align:center;\"><span style=\"color:black;\"><strong>3</strong></span></p></td><td style=\"border-bottom-style:solid;border-left-style:none;border-right-style:solid;border-top-style:none;padding:0cm 5.4pt;\"><p style=\"text-align:center;\"><span style=\"color:black;\"><strong>6</strong></span></p></td></tr><tr><td style=\"border-bottom-style:solid;border-left-style:solid;border-right-style:solid;border-top-style:none;padding:0cm 5.4pt;\"><span style=\"color:black;\"><strong>腸胃系統</strong></span></td><td style=\"border-bottom-style:solid;border-left-style:none;border-right-style:solid;border-top-style:none;padding:0cm 5.4pt;\"><p style=\"text-align:center;\">&nbsp;</p></td><td style=\"border-bottom-style:solid;border-left-style:none;border-right-style:solid;border-top-style:none;padding:0cm 5.4pt;\"><p style=\"text-align:center;\">&nbsp;</p></td></tr><tr><td style=\"border-bottom-style:solid;border-left-style:solid;border-right-style:solid;border-top-style:none;padding:0cm 5.4pt;\"><p style=\"text-align:center;\"><span style=\"color:black;\"><strong>便祕</strong></span></p></td><td style=\"border-bottom-style:solid;border-left-style:none;border-right-style:solid;border-top-style:none;padding:0cm 5.4pt;\"><p style=\"text-align:center;\"><span style=\"color:black;\"><strong>3</strong></span></p></td><td style=\"border-bottom-style:solid;border-left-style:none;border-right-style:solid;border-top-style:none;padding:0cm 5.4pt;\"><p style=\"text-align:center;\"><span style=\"color:black;\"><strong>5</strong></span></p></td></tr><tr><td style=\"border-bottom-style:solid;border-left-style:solid;border-right-style:solid;border-top-style:none;padding:0cm 5.4pt;\"><p style=\"text-align:center;\"><span style=\"color:black;\"><strong>嘔吐</strong></span></p></td><td style=\"border-bottom-style:solid;border-left-style:none;border-right-style:solid;border-top-style:none;padding:0cm 5.4pt;\"><p style=\"text-align:center;\"><span style=\"color:black;\"><strong>2</strong></span></p></td><td style=\"border-bottom-style:solid;border-left-style:none;border-right-style:solid;border-top-style:none;padding:0cm 5.4pt;\"><p style=\"text-align:center;\"><span style=\"color:black;\"><strong>3</strong></span></p></td></tr><tr><td style=\"border-bottom-style:solid;border-left-style:solid;border-right-style:solid;border-top-style:none;padding:0cm 5.4pt;\"><span style=\"color:black;\"><strong>肌肉骨骼系統</strong></span></td><td style=\"border-bottom-style:solid;border-left-style:none;border-right-style:solid;border-top-style:none;padding:0cm 5.4pt;\"><p style=\"text-align:center;\">&nbsp;</p></td><td style=\"border-bottom-style:solid;border-left-style:none;border-right-style:solid;border-top-style:none;padding:0cm 5.4pt;\"><p style=\"text-align:center;\">&nbsp;</p></td></tr><tr><td style=\"border-bottom-style:solid;border-left-style:solid;border-right-style:solid;border-top-style:none;padding:0cm 5.4pt;\"><p style=\"text-align:center;\"><span style=\"color:black;\"><strong>背痛</strong></span></p></td><td style=\"border-bottom-style:solid;border-left-style:none;border-right-style:solid;border-top-style:none;padding:0cm 5.4pt;\"><p style=\"text-align:center;\"><span style=\"color:black;\"><strong>2</strong></span></p></td><td style=\"border-bottom-style:solid;border-left-style:none;border-right-style:solid;border-top-style:none;padding:0cm 5.4pt;\"><p style=\"text-align:center;\"><span style=\"color:black;\"><strong>3</strong></span></p></td></tr><tr><td style=\"border-bottom-style:solid;border-left-style:solid;border-right-style:solid;border-top-style:none;padding:0cm 5.4pt;\"><span style=\"color:black;\"><strong>精神疾病</strong></span></td><td style=\"border-bottom-style:solid;border-left-style:none;border-right-style:solid;border-top-style:none;padding:0cm 5.4pt;\"><p style=\"text-align:center;\">&nbsp;</p></td><td style=\"border-bottom-style:solid;border-left-style:none;border-right-style:solid;border-top-style:none;padding:0cm 5.4pt;\"><p style=\"text-align:center;\">&nbsp;</p></td></tr><tr><td style=\"border-bottom-style:solid;border-left-style:solid;border-right-style:solid;border-top-style:none;padding:0cm 5.4pt;\"><p style=\"text-align:center;\"><span style=\"color:black;\"><strong>精神混亂</strong></span></p></td><td style=\"border-bottom-style:solid;border-left-style:none;border-right-style:solid;border-top-style:none;padding:0cm 5.4pt;\"><p style=\"text-align:center;\"><span style=\"color:black;\"><strong>5</strong></span></p></td><td style=\"border-bottom-style:solid;border-left-style:none;border-right-style:solid;border-top-style:none;padding:0cm 5.4pt;\"><p style=\"text-align:center;\"><span style=\"color:black;\"><strong>6</strong></span></p></td></tr><tr><td style=\"border-bottom-style:solid;border-left-style:solid;border-right-style:solid;border-top-style:none;padding:0cm 5.4pt;\"><p style=\"text-align:center;\"><span style=\"color:black;\"><strong>嗜睡</strong></span></p></td><td style=\"border-bottom-style:solid;border-left-style:none;border-right-style:solid;border-top-style:none;padding:0cm 5.4pt;\"><p style=\"text-align:center;\"><span style=\"color:black;\"><strong>2</strong></span></p></td><td style=\"border-bottom-style:solid;border-left-style:none;border-right-style:solid;border-top-style:none;padding:0cm 5.4pt;\"><p style=\"text-align:center;\"><span style=\"color:black;\"><strong>3</strong></span></p></td></tr><tr><td style=\"border-bottom-style:solid;border-left-style:solid;border-right-style:solid;border-top-style:none;padding:0cm 5.4pt;\"><p style=\"text-align:center;\"><span style=\"color:black;\"><strong>幻覺</strong></span></p></td><td style=\"border-bottom-style:solid;border-left-style:none;border-right-style:solid;border-top-style:none;padding:0cm 5.4pt;\"><p style=\"text-align:center;\"><span style=\"color:black;\"><strong>2</strong></span></p></td><td style=\"border-bottom-style:solid;border-left-style:none;border-right-style:solid;border-top-style:none;padding:0cm 5.4pt;\"><p style=\"text-align:center;\"><span style=\"color:black;\"><strong>3</strong></span></p></td></tr><tr><td style=\"border-bottom-style:solid;border-left-style:solid;border-right-style:solid;border-top-style:none;padding:0cm 5.4pt;\"><span style=\"color:black;\"><strong>呼吸系統</strong></span></td><td style=\"border-bottom-style:solid;border-left-style:none;border-right-style:solid;border-top-style:none;padding:0cm 5.4pt;\"><p style=\"text-align:center;\">&nbsp;</p></td><td style=\"border-bottom-style:solid;border-left-style:none;border-right-style:solid;border-top-style:none;padding:0cm 5.4pt;\"><p style=\"text-align:center;\">&nbsp;</p></td></tr><tr><td style=\"border-bottom-style:solid;border-left-style:solid;border-right-style:solid;border-top-style:none;padding:0cm 5.4pt;\"><p style=\"text-align:center;\"><span style=\"color:black;\"><strong>咳嗽</strong></span></p></td><td style=\"border-bottom-style:solid;border-left-style:none;border-right-style:solid;border-top-style:none;padding:0cm 5.4pt;\"><p style=\"text-align:center;\"><span style=\"color:black;\"><strong>3</strong></span></p></td><td style=\"border-bottom-style:solid;border-left-style:none;border-right-style:solid;border-top-style:none;padding:0cm 5.4pt;\"><p style=\"text-align:center;\"><span style=\"color:black;\"><strong>4</strong></span></p></td></tr><tr><td style=\"border-bottom-style:solid;border-left-style:solid;border-right-style:solid;border-top-style:none;padding:0cm 5.4pt;\"><p style=\"text-align:center;\"><span style=\"color:black;\"><strong>呼吸困難</strong></span></p></td><td style=\"border-bottom-style:solid;border-left-style:none;border-right-style:solid;border-top-style:none;padding:0cm 5.4pt;\"><p style=\"text-align:center;\"><span style=\"color:black;\"><strong>1</strong></span></p></td><td style=\"border-bottom-style:solid;border-left-style:none;border-right-style:solid;border-top-style:none;padding:0cm 5.4pt;\"><p style=\"text-align:center;\"><span style=\"color:black;\"><strong>2</strong></span></p></td></tr></tbody></table></figure><p style=\"margin-left:36.0pt;\"><span style=\"color:black;\"><strong>Memantine組發生率2%以上，且比安慰劑組發生率高或相當的其他不良反應有：躁動、跌倒、受傷、尿失禁、腹瀉、支氣管炎、失眠、泌尿道感染、類流感症狀、步態異常、沮喪、上呼吸道感染、焦慮、週邊水腫、噁心、厭食及關節痛。</strong></span></p><p style=\"margin-left:36.0pt;\"><span style=\"color:black;\"><strong>中度至重度阿滋海默症病患不良反應的整體輪廓及單一不良反應的發生率，與整體失智症病患族群的輪廓與發生率沒有不同。</strong></span></p><p><span style=\"color:black;\"><strong>8.1.3&nbsp;生命徵象變化：</strong></span></p><p style=\"margin-left:40px;\"><span style=\"color:black;\"><strong>比較memantine組與安慰劑組 (1)與基線比較的生命徵象(脈搏、收縮壓、舒張壓及體重)&nbsp;變化平均值及 (2)上述生命徵象較基線發生具臨床重要意義變化之發生率。服用memantine患者並未發生具臨床重要意義的生命徵象的改變。比較服用memantine與安慰劑老年人仰臥與站立時的生命徵象數值顯示，memantine的治療與姿態性變化無關。</strong></span></p><p><span style=\"color:black;\"><strong>8.1.4&nbsp;實驗室檢驗變化：</strong></span></p><p style=\"margin-left:40px;\"><span style=\"color:black;\"><strong>比較memantine組與安慰劑組 (1)與基線比較，數種血清化學、血液學及尿液分析指數變化平均值及 (2)上述指數較基線發生具臨床重要意義變化之發生率。這些分析結果顯示，memantine的治療在實驗室檢驗參數並未發生臨床上的重要變化。</strong></span></p><p><span style=\"color:black;\"><strong>8.1.5 ECG變化：</strong></span></p><p style=\"margin-left:40px;\"><span style=\"color:black;\"><strong>比較memantine組與安慰劑組 (1)以基線比較，數種ECG參數變化平均值及 (2)上述參數較基線發生具臨床重要意義變化之發生率。這些分析結果顯示，memantine的治療在ECG參數上並未發生臨床重要變化。</strong></span></p><p><span style=\"color:black;\"><strong>8.1.6&nbsp;臨床試驗中觀察到的其他不良反應事件：</strong></span></p><p style=\"margin-left:40px;\"><span style=\"color:black;\"><strong>已有約1350名失智症的病患服用memantine，其中有超過1200名病患服用最大建議劑量20mg/day。接受memantine治療時間最長者為884天，有862名病患服用24週以上，387名病患服用48週以上。</strong></span></p><p style=\"margin-left:40px;\"><span style=\"color:black;\"><strong>在8個對照性臨床試驗與4個開放性試驗中，研究人員以他們自己的命名法將治療初期發生的危險徵象與症狀報告為不良反應事件。為了能全面性地評估具有相似類型不良反應事件的發生率，所有事件以WHO命名法分類進總數較少的標準化項目來統計這個研究。</strong></span></p><p style=\"margin-left:40px;\"><span style=\"color:black;\"><strong>除下述情形，所有發生於兩名以上病患的不良反應事件於下已列出：已列入表1者、由於WHO命名法過於籠統而無法精確地提供資訊者、輕微不像是由藥物引起的症狀或事件(因為它們常見於此研究族群中)。依人體系統將不良反應事件分類，並依以下定義列出：常見不良反應事件為至少發生於1/100的病患；少見不良反應事件為發生於1/100~1/1000的病患。這些不良反應事件不一定與memantine的治療有關，且在對照性試驗中大部分案例的發生率與安慰劑組的病患相近。</strong></span></p><p style=\"margin-left:40px;\"><span style=\"color:black;\"><strong>全身性：常見：昏厥。少見：體溫過低、過敏反應。</strong></span></p><p style=\"margin-left:40px;\"><span style=\"color:black;\"><strong>心血管系統：常見：心衰竭。少見：狹心症、心跳徐緩、心肌梗塞、血栓靜脈炎、心房顫動、低血壓、心跳停止、姿勢性低血壓、肺栓塞、肺水腫。</strong></span></p><p style=\"margin-left:40px;\"><span style=\"color:black;\"><strong>中樞及週邊神經系統：常見：暫時性缺血、腦血管意外、眩暈、運動失調、運動機能減退。少見：感覺異常、痙攣、錐體外異常、張力過大、震顫、失語症、感覺遲鈍、不協調、半身不遂、運動過強、非自主性肌肉收縮、昏迷、腦出血、神經痛、眼瞼下垂、神經性病變。腸胃系統：少見：胃腸炎、憩室炎、胃腸出血、黑便、食道潰瘍。</strong></span></p><p style=\"margin-left:40px;\"><span style=\"color:black;\"><strong>血液及淋巴異常：常見：貧血。少見：白血球過低。</strong></span></p><p style=\"margin-left:40px;\"><span style=\"color:black;\"><strong>代謝及營養異常：常見：鹼性磷酸酯酵素增加、體重減輕。少見：脫水、低血鈉、糖尿病惡化。</strong></span></p><p style=\"margin-left:40px;\"><span style=\"color:black;\"><strong>精神異常：常見：侵犯性的反應。少見：妄想、人格異常、情緒不穩、神經質、睡眠障礙、性慾增強、精神病、健忘、淡漠呆滯、偏狂反應、思考異常、異常喊叫、食慾增加、惡夢、譫妄、人格解體、神經官能病、自殺傾向。</strong></span></p><p style=\"margin-left:40px;\"><span style=\"color:black;\"><strong>呼吸系統：常見：肺炎。少見：窒息、氣喘、咳血。</strong></span></p><p style=\"margin-left:40px;\"><span style=\"color:black;\"><strong>皮膚及附屬物：常見：發疹。少見：皮膚潰瘍、搔癢、蜂窩性組織炎、濕疹、皮膚炎、紅斑性發疹、禿髮、蕁麻疹。</strong></span></p><p style=\"margin-left:40px;\"><span style=\"color:black;\"><strong>特殊感覺：常見：白內障、結膜炎。少見：黃斑部退化、視力減弱、聽力減弱、耳鳴、眼瞼炎、視覺模糊、角膜混濁、青光眼、結膜出血、眼睛痛、視網膜出血、乾眼症、複視、不正常流淚、近視、視網膜剝離。</strong></span></p><p style=\"margin-left:40px;\"><span style=\"color:black;\"><strong>泌尿系統：常見：頻尿。少見：排尿困難、血尿、尿液滯留。</strong></span></p>",
+          "search_text": "8.1\n臨床重要副作用/不良反應\n本章所述的經驗，源自於阿滋海默症與血管型失智症病患的研究。 8.1.1 導致停藥的不良反應 在安慰劑對照試驗中，每日服用劑量達20mg因不良反應而停藥的memantine組病患比率與安慰劑組相當。在memantine組的治療中，因單一不良反應而停藥的病患比率不到1%，其比率也沒有比安慰劑組高。 8.1.2 對照試驗中報告的不良反應 本品(memantine hydrochloride)試驗所報告的不良反應，是藉由嚴密監控下慎重篩選出來的病患所反映出來的經驗。這些發生率的估算可能會因為與本試驗所設定的條件、報告的行為與接受治療的病患類型不同，而無法一體適用於實際應用或其他臨床試驗。表1所列的治療初期徵象與症狀，在安慰劑對照性失智症試驗中的memantine組都至少有2%的發生率，且發生率皆高於安慰劑組。沒有發生率5%以上且memantine組同時為其兩倍發生率的不良反應。 表1：對照性臨床試驗中，memantine組發生率2%以上，且發生率高於安慰劑組之不良反應報告 身體系統 不良反應 安慰劑 (N=922) % memantine (N=940) % 全身性 疲倦 1 2 疼痛 1 3 心血管系統 高血壓 2 4 中樞及周邊神經系統 暈眩 5 7 頭痛 3 6 腸胃系統 便祕 3 5 嘔吐 2 3 肌肉骨骼系統 背痛 2 3 精神疾病 精神混亂 5 6 嗜睡 2 3 幻覺 2 3 呼吸系統 咳嗽 3 4 呼吸困難 1 2 Memantine組發生率2%以上，且比安慰劑組發生率高或相當的其他不良反應有：躁動、跌倒、受傷、尿失禁、腹瀉、支氣管炎、失眠、泌尿道感染、類流感症狀、步態異常、沮喪、上呼吸道感染、焦慮、週邊水腫、噁心、厭食及關節痛。 中度至重度阿滋海默症病患不良反應的整體輪廓及單一不良反應的發生率，與整體失智症病患族群的輪廓與發生率沒有不同。 8.1.3 生命徵象變化： 比較memantine組與安慰劑組 (1)與基線比較的生命徵象(脈搏、收縮壓、舒張壓及體重) 變化平均值及 (2)上述生命徵象較基線發生具臨床重要意義變化之發生率。服用memantine患者並未發生具臨床重要意義的生命徵象的改變。比較服用memantine與安慰劑老年人仰臥與站立時的生命徵象數值顯示，memantine的治療與姿態性變化無關。 8.1.4 實驗室檢驗變化： 比較memantine組與安慰劑組 (1)與基線比較，數種血清化學、血液學及尿液分析指數變化平均值及 (2)上述指數較基線發生具臨床重要意義變化之發生率。這些分析結果顯示，memantine的治療在實驗室檢驗參數並未發生臨床上的重要變化。 8.1.5 ECG變化： 比較memantine組與安慰劑組 (1)以基線比較，數種ECG參數變化平均值及 (2)上述參數較基線發生具臨床重要意義變化之發生率。這些分析結果顯示，memantine的治療在ECG參數上並未發生臨床重要變化。 8.1.6 臨床試驗中觀察到的其他不良反應事件： 已有約1350名失智症的病患服用memantine，其中有超過1200名病患服用最大建議劑量20mg/day。接受memantine治療時間最長者為884天，有862名病患服用24週以上，387名病患服用48週以上。 在8個對照性臨床試驗與4個開放性試驗中，研究人員以他們自己的命名法將治療初期發生的危險徵象與症狀報告為不良反應事件。為了能全面性地評估具有相似類型不良反應事件的發生率，所有事件以WHO命名法分類進總數較少的標準化項目來統計這個研究。 除下述情形，所有發生於兩名以上病患的不良反應事件於下已列出：已列入表1者、由於WHO命名法過於籠統而無法精確地提供資訊者、輕微不像是由藥物引起的症狀或事件(因為它們常見於此研究族群中)。依人體系統將不良反應事件分類，並依以下定義列出：常見不良反應事件為至少發生於1/100的病患；少見不良反應事件為發生於1/100~1/1000的病患。這些不良反應事件不一定與memantine的治療有關，且在對照性試驗中大部分案例的發生率與安慰劑組的病患相近。 全身性：常見：昏厥。少見：體溫過低、過敏反應。 心血管系統：常見：心衰竭。少見：狹心症、心跳徐緩、心肌梗塞、血栓靜脈炎、心房顫動、低血壓、心跳停止、姿勢性低血壓、肺栓塞、肺水腫。 中樞及週邊神經系統：常見：暫時性缺血、腦血管意外、眩暈、運動失調、運動機能減退。少見：感覺異常、痙攣、錐體外異常、張力過大、震顫、失語症、感覺遲鈍、不協調、半身不遂、運動過強、非自主性肌肉收縮、昏迷、腦出血、神經痛、眼瞼下垂、神經性病變。腸胃系統：少見：胃腸炎、憩室炎、胃腸出血、黑便、食道潰瘍。 血液及淋巴異常：常見：貧血。少見：白血球過低。 代謝及營養異常：常見：鹼性磷酸酯酵素增加、體重減輕。少見：脫水、低血鈉、糖尿病惡化。 精神異常：常見：侵犯性的反應。少見：妄想、人格異常、情緒不穩、神經質、睡眠障礙、性慾增強、精神病、健忘、淡漠呆滯、偏狂反應、思考異常、異常喊叫、食慾增加、惡夢、譫妄、人格解體、神經官能病、自殺傾向。 呼吸系統：常見：肺炎。少見：窒息、氣喘、咳血。 皮膚及附屬物：常見：發疹。少見：皮膚潰瘍、搔癢、蜂窩性組織炎、濕疹、皮膚炎、紅斑性發疹、禿髮、蕁麻疹。 特殊感覺：常見：白內障、結膜炎。少見：黃斑部退化、視力減弱、聽力減弱、耳鳴、眼瞼炎、視覺模糊、角膜混濁、青光眼、結膜出血、眼睛痛、視網膜出血、乾眼症、複視、不正常流淚、近視、視網膜剝離。 泌尿系統：常見：頻尿。少見：排尿困難、血尿、尿液滯留。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "8.2",
+          "parent_id": "8",
+          "level": 2,
+          "number": "8.2",
+          "title": "臨床試驗經驗",
+          "title_html": "臨床試驗經驗",
+          "path": [
+            "副作用/不良反應",
+            "臨床試驗經驗"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "8.2\n臨床試驗經驗",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "8.3",
+          "parent_id": "8",
+          "level": 2,
+          "number": "8.3",
+          "title": "上市後經驗",
+          "title_html": "上市後經驗",
+          "path": [
+            "副作用/不良反應",
+            "上市後經驗"
+          ],
+          "content_text": "Memantine於美國及非美國地區上市後報告的不良反應事件 雖然下列所述不良反應事件與memantine的治療不一定有因果關係，但在memantine的療程中都曾被報告過，而這些不良反應未標示於本品仿單其他的地方：吸入性肺炎、無力、房室阻斷、骨折、腕隧道症候群、腦梗塞、胸痛、膽石症、跛行、結腸炎、深部靜脈栓塞、意識狀態低迷 (包括失去知覺和罕見的昏迷)、運動困難、吞嚥困難、腦病變、胃炎、胃食道逆流、癲癇大發作、顱內出血、肝炎(包括ALT與AST數值的上升及肝衰竭)、高血糖、高血脂、低血糖、腸阻塞、INR值的增加、陽萎、嗜睡、倦怠、肌陣攣、抗精神病藥物惡性症候群、急性胰臟炎、帕金森氏症、急性腎衰竭(包括creatinine的上升及腎功能不全)、QT interval延長、坐立不安、敗血病、Stevens-Johnson syndrome、自殺傾向、猝死、上心室頻脈、心搏過速、遲發性運動困難、血小板減少及幻覺(視覺與聽覺)。",
+          "content_html": "<p><span style=\"color:black;\"><strong>Memantine於美國及非美國地區上市後報告的不良反應事件</strong></span></p><p><span style=\"color:black;\"><strong>雖然下列所述不良反應事件與memantine的治療不一定有因果關係，但在memantine的療程中都曾被報告過，而這些不良反應未標示於本品仿單其他的地方：吸入性肺炎、無力、房室阻斷、骨折、腕隧道症候群、腦梗塞、胸痛、膽石症、跛行、結腸炎、深部靜脈栓塞、意識狀態低迷 (包括失去知覺和罕見的昏迷)、運動困難、吞嚥困難、腦病變、胃炎、胃食道逆流、癲癇大發作、顱內出血、肝炎(包括ALT與AST數值的上升及肝衰竭)、高血糖、高血脂、低血糖、腸阻塞、INR值的增加、陽萎、嗜睡、倦怠、肌陣攣、抗精神病藥物惡性症候群、急性胰臟炎、帕金森氏症、急性腎衰竭(包括creatinine的上升及腎功能不全)、QT interval延長、坐立不安、敗血病、Stevens-Johnson syndrome、自殺傾向、猝死、上心室頻脈、心搏過速、遲發性運動困難、血小板減少及幻覺(視覺與聽覺)。</strong></span></p>",
+          "search_text": "8.3\n上市後經驗\nMemantine於美國及非美國地區上市後報告的不良反應事件 雖然下列所述不良反應事件與memantine的治療不一定有因果關係，但在memantine的療程中都曾被報告過，而這些不良反應未標示於本品仿單其他的地方：吸入性肺炎、無力、房室阻斷、骨折、腕隧道症候群、腦梗塞、胸痛、膽石症、跛行、結腸炎、深部靜脈栓塞、意識狀態低迷 (包括失去知覺和罕見的昏迷)、運動困難、吞嚥困難、腦病變、胃炎、胃食道逆流、癲癇大發作、顱內出血、肝炎(包括ALT與AST數值的上升及肝衰竭)、高血糖、高血脂、低血糖、腸阻塞、INR值的增加、陽萎、嗜睡、倦怠、肌陣攣、抗精神病藥物惡性症候群、急性胰臟炎、帕金森氏症、急性腎衰竭(包括creatinine的上升及腎功能不全)、QT interval延長、坐立不安、敗血病、Stevens-Johnson syndrome、自殺傾向、猝死、上心室頻脈、心搏過速、遲發性運動困難、血小板減少及幻覺(視覺與聽覺)。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "9",
+          "parent_id": null,
+          "level": 1,
+          "number": "9",
+          "title": "過量",
+          "title_html": "過量",
+          "path": [
+            "過量"
+          ],
+          "content_text": "從臨床試驗及世界市場經驗得知，與memantine過量有關的徵象與症狀包含躁動不安、精神混亂、ECG改變、失去意識、精神病、坐立不安、動作遲緩、嗜睡、昏迷、步態不穩、視覺幻象、眩暈、嘔吐與無力。目前已知全世界memantine最大服用劑量為2克，該病患將memantine與未具體說明的抗糖尿病藥併服後，歷經昏迷、複視與躁動不安的症狀，但之後隨即康復。 由於用藥過量的處置策略仍不斷地發展中，因此建議在做任何用藥過量的處置以前，先與毒物控制中心聯絡以取得最新資訊。 處理任何案例的用藥過量都應使用一般性支持療法並依其症狀治療。 尿液的酸化可促進memantine的排除。",
+          "content_html": "<p style=\"text-align:justify;\"><strong>從臨床試驗及世界市場經驗得知，與memantine過量有關的徵象與症狀包含躁動不安、精神混亂、ECG改變、失去意識、精神病、坐立不安、動作遲緩、嗜睡、昏迷、步態不穩、視覺幻象、眩暈、嘔吐與無力。目前已知全世界memantine最大服用劑量為2克，該病患將memantine與未具體說明的抗糖尿病藥併服後，歷經昏迷、複視與躁動不安的症狀，但之後隨即康復。</strong></p><p style=\"text-align:justify;\"><strong>由於用藥過量的處置策略仍不斷地發展中，因此建議在做任何用藥過量的處置以前，先與毒物控制中心聯絡以取得最新資訊。</strong></p><p style=\"text-align:justify;\"><strong>處理任何案例的用藥過量都應使用一般性支持療法並依其症狀治療。</strong></p><p style=\"text-align:justify;\"><strong>尿液的酸化可促進memantine的排除。</strong></p>",
+          "search_text": "9\n過量\n從臨床試驗及世界市場經驗得知，與memantine過量有關的徵象與症狀包含躁動不安、精神混亂、ECG改變、失去意識、精神病、坐立不安、動作遲緩、嗜睡、昏迷、步態不穩、視覺幻象、眩暈、嘔吐與無力。目前已知全世界memantine最大服用劑量為2克，該病患將memantine與未具體說明的抗糖尿病藥併服後，歷經昏迷、複視與躁動不安的症狀，但之後隨即康復。 由於用藥過量的處置策略仍不斷地發展中，因此建議在做任何用藥過量的處置以前，先與毒物控制中心聯絡以取得最新資訊。 處理任何案例的用藥過量都應使用一般性支持療法並依其症狀治療。 尿液的酸化可促進memantine的排除。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": true
+          }
+        },
+        {
+          "id": "10",
+          "parent_id": null,
+          "level": 1,
+          "number": "10",
+          "title": "藥理特性",
+          "title_html": "藥理特性",
+          "path": [
+            "藥理特性"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "10\n藥理特性",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "10.1",
+          "parent_id": "10",
+          "level": 2,
+          "number": "10.1",
+          "title": "作用機轉",
+          "title_html": "作用機轉",
+          "path": [
+            "藥理特性",
+            "作用機轉"
+          ],
+          "content_text": "阿滋海默症的症狀被假設是由於中樞神經系統N-methyl-D-aspartate (NMDA)接受體持續地受到興奮性amino acid glutamate活化所導致。假設上，memantine以其對NMDA接受體(開放性通道)低度至中度的非競爭性親和力的拮抗劑特性，與NMDA接受體操控的陽離子通道優先結合以發揮它的治療效果。目前尚無証據顯示memantine可預防或延緩阿滋海默症病人的神經退化。 Memantine對GABA、benzodiazepine、dopamine、adrenergic、histamine和glycine的接受體以及與電位相關的鈣離子、鈉離子或鉀離子通道的親和力很低或甚至可忽略。Memantine對5HT3接受體具拮抗作用，其強度與對NMDA接受體的拮抗強度相近；並能以1/6~1/10的強度阻斷nicotinic acetylcholine接受體。 體外試驗顯示，memantine不影響donepezil、galantamine或tacrine對acetylcholinesterase的可逆性抑制作用。",
+          "content_html": "<p><span style=\"color:black;font-family:標楷體;\">阿滋海默症的症狀被假設是由於中樞神經系統</span><span style=\"color:black;\">N-methyl-D-aspartate (NMDA)</span><span style=\"color:black;font-family:標楷體;\">接受體持續地受到興奮性</span><span style=\"color:black;\">amino acid&nbsp;glutamate</span><span style=\"color:black;font-family:標楷體;\">活化所導致。假設上，</span><span style=\"color:black;\">memantine</span><span style=\"color:black;font-family:標楷體;\">以其對</span><span style=\"color:black;\">NMDA</span><span style=\"color:black;font-family:標楷體;\">接受體</span><span style=\"color:black;\">(</span><span style=\"color:black;font-family:標楷體;\">開放性通道</span><span style=\"color:black;\">)</span><span style=\"color:black;font-family:標楷體;\">低度至中度的非競爭性親和力的拮抗劑特性，與</span><span style=\"color:black;\">NMDA</span><span style=\"color:black;font-family:標楷體;\">接受體操控的陽離子通道優先結合以發揮它的治療效果。目前尚無証據顯示</span><span style=\"color:black;\">memantine</span><span style=\"color:black;font-family:標楷體;\">可預防或延緩阿滋海默症病人的神經退化。</span></p><p><span style=\"color:black;\">Memantine</span><span style=\"color:black;font-family:標楷體;\">對</span><span style=\"color:black;\">GABA</span><span style=\"color:black;font-family:標楷體;\">、</span><span style=\"color:black;\">benzodiazepine</span><span style=\"color:black;font-family:標楷體;\">、</span><span style=\"color:black;\">dopamine</span><span style=\"color:black;font-family:標楷體;\">、</span><span style=\"color:black;\">adrenergic</span><span style=\"color:black;font-family:標楷體;\">、</span><span style=\"color:black;\">histamine</span><span style=\"color:black;font-family:標楷體;\">和</span><span style=\"color:black;\">glycine</span><span style=\"color:black;font-family:標楷體;\">的接受體以及與電位相關的鈣離子、鈉離子或鉀離子通道的親和力很低或甚至可忽略。</span><span style=\"color:black;\">Memantine</span><span style=\"color:black;font-family:標楷體;\">對</span><span style=\"color:black;\">5HT<sub>3</sub></span><span style=\"color:black;font-family:標楷體;\">接受體具拮抗作用，其強度與對</span><span style=\"color:black;\">NMDA</span><span style=\"color:black;font-family:標楷體;\">接受體的拮抗強度相近；並能以</span><span style=\"color:black;\">1/6~1/10</span><span style=\"color:black;font-family:標楷體;\">的強度阻斷</span><span style=\"color:black;\">nicotinic acetylcholine</span><span style=\"color:black;font-family:標楷體;\">接受體。</span></p><p><span style=\"color:black;font-family:標楷體;\">體外試驗顯示，</span><span style=\"color:black;\">memantine</span><span style=\"color:black;font-family:標楷體;\">不影響</span><span style=\"color:black;\">donepezil</span><span style=\"color:black;font-family:標楷體;\">、</span><span style=\"color:black;\">galantamine</span><span style=\"color:black;font-family:標楷體;\">或</span><span style=\"color:black;\">tacrine</span><span style=\"color:black;font-family:標楷體;\">對</span><span style=\"color:black;\">acetylcholinesterase</span><span style=\"color:black;font-family:標楷體;\">的可逆性抑制作用。</span></p>",
+          "search_text": "10.1\n作用機轉\n阿滋海默症的症狀被假設是由於中樞神經系統N-methyl-D-aspartate (NMDA)接受體持續地受到興奮性amino acid glutamate活化所導致。假設上，memantine以其對NMDA接受體(開放性通道)低度至中度的非競爭性親和力的拮抗劑特性，與NMDA接受體操控的陽離子通道優先結合以發揮它的治療效果。目前尚無証據顯示memantine可預防或延緩阿滋海默症病人的神經退化。 Memantine對GABA、benzodiazepine、dopamine、adrenergic、histamine和glycine的接受體以及與電位相關的鈣離子、鈉離子或鉀離子通道的親和力很低或甚至可忽略。Memantine對5HT3接受體具拮抗作用，其強度與對NMDA接受體的拮抗強度相近；並能以1/6~1/10的強度阻斷nicotinic acetylcholine接受體。 體外試驗顯示，memantine不影響donepezil、galantamine或tacrine對acetylcholinesterase的可逆性抑制作用。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "10.2",
+          "parent_id": "10",
+          "level": 2,
+          "number": "10.2",
+          "title": "藥效藥理特性",
+          "title_html": "藥效藥理特性",
+          "path": [
+            "藥理特性",
+            "藥效藥理特性"
+          ],
+          "content_text": "目前尚無資訊。",
+          "content_html": "<p><span style=\"color:black;font-family:標楷體;\">目前尚無資訊。</span></p>",
+          "search_text": "10.2\n藥效藥理特性\n目前尚無資訊。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "10.3",
+          "parent_id": "10",
+          "level": 2,
+          "number": "10.3",
+          "title": "臨床前安全性資料",
+          "title_html": "臨床前安全性資料",
+          "path": [
+            "藥理特性",
+            "臨床前安全性資料"
+          ],
+          "content_text": "10.3.1 致癌性、致突變性與生殖力的損害 在一口服劑量達40mg/kg/day(以體表面積為計算基礎，為人類最大建議劑量的10倍)，為期113週的小鼠研究中，顯示本品不具致癌性。在另一口服劑量達40 mg/kg/day，為期71週，與接續著口服劑量20 mg/kg/day直到第128週(以體表面積為計算基礎，分別為人類最大建議劑量的20倍與10倍)的大鼠研究中，同樣也顯示本品並不具有致癌性。 在體外S.typhimurium 或 E.coli細菌逆轉突變分析法、體外人類淋巴球染色體錯位試驗、體內大鼠細胞遺傳染色體損害試驗，與體內小鼠微核體分析中，都未發現memantine具致突變性的證據。但使用中國倉鼠V79基因做體外突變測試法時，結果卻是模稜兩可的。 從雌鼠交配前14天開始，持續給予口服達18mg/kg/day(以體表面積為計算基礎 ，為人類最大建議劑量的9倍)的劑量，直到整個懷孕與哺乳的過程，或從雄鼠交配前60天持續給予本藥的大鼠實驗中，顯示生殖能力並不會因此而受損。 10.3.2 動物毒性： Memantine在大鼠實驗中曾誘發後扣帶與夾肌後新皮質在皮質層III與IV層中的多極性及錐體細胞神經損害(空洞化及壞死)，其結果與服用其他NMDA接受體拮抗劑的囓齒類動物相似。也曾觀察到單次服用memantine後即會造成神經損傷。在一項大鼠每日口服memantine持續14天，其劑量以體表面積為計算基礎，為人類最大建議劑量6倍的研究中，發現並不會造成神經元壞死。但目前關於NMDA接受體拮抗劑對於誘發人體中樞神經空洞化及壞死的可能性則是未知的。",
+          "content_html": "<p><span style=\"color:black;\">10.3.1 </span><span style=\"color:black;font-family:標楷體;\">致癌性、致突變性與生殖力的損害</span></p><p style=\"margin-left:40px;\"><span style=\"color:black;font-family:標楷體;\">在一口服劑量達</span><span style=\"color:black;\">40mg/kg/day(</span><span style=\"color:black;font-family:標楷體;\">以體表面積為計算基礎，為人類最大建議劑量的</span><span style=\"color:black;\">10</span><span style=\"color:black;font-family:標楷體;\">倍</span><span style=\"color:black;\">)</span><span style=\"color:black;font-family:標楷體;\">，為期</span><span style=\"color:black;\">113</span><span style=\"color:black;font-family:標楷體;\">週的小鼠研究中，顯示本品不具致癌性。在另一口服劑量達</span><span style=\"color:black;\">40 mg/kg/day</span><span style=\"color:black;font-family:標楷體;\">，為期</span><span style=\"color:black;\">71</span><span style=\"color:black;font-family:標楷體;\">週，與接續著口服劑量</span><span style=\"color:black;\">20 mg/kg/day</span><span style=\"color:black;font-family:標楷體;\">直到第</span><span style=\"color:black;\">128</span><span style=\"color:black;font-family:標楷體;\">週</span><span style=\"color:black;\">(</span><span style=\"color:black;font-family:標楷體;\">以體表面積為計算基礎，分別為人類最大建議劑量的</span><span style=\"color:black;\">20</span><span style=\"color:black;font-family:標楷體;\">倍與</span><span style=\"color:black;\">10</span><span style=\"color:black;font-family:標楷體;\">倍</span><span style=\"color:black;\">)</span><span style=\"color:black;font-family:標楷體;\">的大鼠研究中，同樣也顯示本品並不具有致癌性。</span></p><p style=\"margin-left:40px;\"><span style=\"color:black;font-family:標楷體;\">在體外</span><span style=\"color:black;\">S.typhimurium&nbsp;</span><span style=\"color:black;font-family:標楷體;\">或</span><span style=\"color:black;\">&nbsp;E.coli</span><span style=\"color:black;font-family:標楷體;\">細菌逆轉突變分析法、體外人類淋巴球染色體錯位試驗、體內大鼠細胞遺傳染色體損害試驗，與體內小鼠微核體分析中，都未發現</span><span style=\"color:black;\">memantine</span><span style=\"color:black;font-family:標楷體;\">具致突變性的證據。但使用中國倉鼠</span><span style=\"color:black;\">V79</span><span style=\"color:black;font-family:標楷體;\">基因做體外突變測試法時，結果卻是模稜兩可的。</span></p><p style=\"margin-left:40px;\"><span style=\"color:black;font-family:標楷體;\">從雌鼠交配前</span><span style=\"color:black;\">14</span><span style=\"color:black;font-family:標楷體;\">天開始，持續給予口服達</span><span style=\"color:black;\">18mg/kg/day(</span><span style=\"color:black;font-family:標楷體;\">以體表面積為計算基礎</span><span style=\"color:black;\">&nbsp;</span><span style=\"color:black;font-family:標楷體;\">，為人類最大建議劑量的</span><span style=\"color:black;\">9</span><span style=\"color:black;font-family:標楷體;\">倍</span><span style=\"color:black;\">)</span><span style=\"color:black;font-family:標楷體;\">的劑量，直到整個懷孕與哺乳的過程，或從雄鼠交配前</span><span style=\"color:black;\">60</span><span style=\"color:black;font-family:標楷體;\">天持續給予本藥的大鼠實驗中，顯示生殖能力並不會因此而受損。</span></p><p>10.3.2&nbsp;<span style=\"font-family:標楷體;\">動物毒性：</span></p><p style=\"margin-left:36.0pt;\">Memantine<span style=\"font-family:標楷體;\">在大鼠實驗中曾誘發</span><span style=\"color:black;font-family:標楷體;\">後扣帶與夾肌後新皮質</span><span style=\"font-family:標楷體;\">在皮質層</span>III<span style=\"font-family:標楷體;\">與</span>IV<span style=\"font-family:標楷體;\">層中的多極性及錐體細胞神經損害</span>(<span style=\"font-family:標楷體;\">空洞化及壞死</span>)<span style=\"font-family:標楷體;\">，其結果與服用其他</span>NMDA<span style=\"font-family:標楷體;\">接受體拮抗劑的囓齒類動物相似。也曾觀察到單次服用</span>memantine<span style=\"font-family:標楷體;\">後即會造成神經損傷。在一項大鼠每日口服</span>memantine<span style=\"font-family:標楷體;\">持續</span>14<span style=\"font-family:標楷體;\">天，其劑量</span><span style=\"color:black;font-family:標楷體;\">以體表面積為計算基礎，為人類最大建議劑量</span>6<span style=\"font-family:標楷體;\">倍的研究中，發現並不會造成神經元壞死。但目前關於</span>NMDA<span style=\"font-family:標楷體;\">接受體拮抗劑對於誘發人體中樞神經空洞化及壞死的可能性則是未知的。</span></p>",
+          "search_text": "10.3\n臨床前安全性資料\n10.3.1 致癌性、致突變性與生殖力的損害 在一口服劑量達40mg/kg/day(以體表面積為計算基礎，為人類最大建議劑量的10倍)，為期113週的小鼠研究中，顯示本品不具致癌性。在另一口服劑量達40 mg/kg/day，為期71週，與接續著口服劑量20 mg/kg/day直到第128週(以體表面積為計算基礎，分別為人類最大建議劑量的20倍與10倍)的大鼠研究中，同樣也顯示本品並不具有致癌性。 在體外S.typhimurium 或 E.coli細菌逆轉突變分析法、體外人類淋巴球染色體錯位試驗、體內大鼠細胞遺傳染色體損害試驗，與體內小鼠微核體分析中，都未發現memantine具致突變性的證據。但使用中國倉鼠V79基因做體外突變測試法時，結果卻是模稜兩可的。 從雌鼠交配前14天開始，持續給予口服達18mg/kg/day(以體表面積為計算基礎 ，為人類最大建議劑量的9倍)的劑量，直到整個懷孕與哺乳的過程，或從雄鼠交配前60天持續給予本藥的大鼠實驗中，顯示生殖能力並不會因此而受損。 10.3.2 動物毒性： Memantine在大鼠實驗中曾誘發後扣帶與夾肌後新皮質在皮質層III與IV層中的多極性及錐體細胞神經損害(空洞化及壞死)，其結果與服用其他NMDA接受體拮抗劑的囓齒類動物相似。也曾觀察到單次服用memantine後即會造成神經損傷。在一項大鼠每日口服memantine持續14天，其劑量以體表面積為計算基礎，為人類最大建議劑量6倍的研究中，發現並不會造成神經元壞死。但目前關於NMDA接受體拮抗劑對於誘發人體中樞神經空洞化及壞死的可能性則是未知的。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "11",
+          "parent_id": null,
+          "level": 1,
+          "number": "11",
+          "title": "藥物動力學特性",
+          "title_html": "藥物動力學特性",
+          "path": [
+            "藥物動力學特性"
+          ],
+          "content_text": "Memary oral solution 2mg/ml〝Center〞經衛生署核准執行藥品生體相等性試驗，其試驗結果達藥品生體相等性，對照品為Namenda® oral solution 2mg/ml 〝Forest〞，此試驗共收納24位健康男性受試者(可評估為21位)，年齡介於20到40歲之間，以隨機、交叉的方式單一劑量投與，所得的試驗結果顯示：Memantine口服後吸收良好，且在治療劑量範圍具有線性藥物動力學特性。主要以未經改變的原型藥由尿液排出。 服藥後其平均最高血中濃度(Cmax)為12.297 ng/ml；達到最高血中濃度平均時間(Tmax)為5.08小時；平均曲線下面積為(AUC 0->t)為815.974(ng/ml)*hr；終端排除半衰期(T1/2)為55.369小時。 Memary Oral Solution 〝Center〞藥物動力學試驗結果參數一覽表 Endpoint (LS mean) N=21 for all parameters Memary Oral Solution 〝Center〞 Namenda® Oral Solution 〝Forest〞 Bound of 90% C.I. of ( T/ R ) Mean Lower Upper Cmax (ng/ml) 12.297 11.891 1.034 0.978 1.09 AUC 0->t ((ng/ml)*hr) 815.974 780.216 1.046 0.997 1.095 AUC 0->inf. ((ng/ml)*hr) 860.49 827.26 1.04 0.989 1.091 Tmax(hr) 5.08 4.92 1.031 0.831 1.232 T 1/2 (hr) 55.369 57.37 0.965 0.87 1.06 MRT(hr) 81.462 81.157 1.004 0.955 1.052 * The LS mean (adjust mean) was estimated by ANOVA 11.1 吸收與分佈 Memantine口服後被廣泛吸收，並於3~7小時後達到最高濃度。食物對memantine的吸收沒有影響。Memantine的平均分佈體積為9-11L/kg，血漿蛋白質結合率低(45%)。 11.2 代謝與排除 部分Memantine經肝臟代謝。服用的藥中約有48%以原型態於尿液中排除；其餘大部分被轉化為三種具微弱NMDA接受體拮抗活性的極性代謝物：N-glucuronide conjugate、6-hydroxy memantine及1-nitroso-deaminated memantine。服用劑量中，總共有74%以原型藥及N-glucuronide conjugate的型態排出。肝臟微粒體CYP450酵素系統在memantine的代謝中並未扮演重要角色。Memantine的排除半衰期約為60~80小時。關於腎清除部分，則包含腎小管的主動分泌，並由取決於pH 值的腎小管再吸收作用調節。 11.3 特殊族群 11.3.1腎功能不全 Memantine的藥物動力學特性，藉由下列單次口服20毫克memantine HCl的8位輕度腎功能不全者(creatinine clearance, CLcr >50-80mL/min)、8位中度腎功能不全者(CLcr 30-49mL/min)、7位重度腎功能不全者(CLcr 5 - 29 mL/min)與8位健康受試者(CLcr > 80 mL/min)來評估(儘量選擇與腎功能不全者的年齡、體重與性別相符者)。與健康受試者比較，其平均AUC0-∞隨著輕度、中度及重度腎功能不全而依序增加了4%、60%、115%；排除半衰期隨著輕度、中度及重度腎功能不全而依序增加了18%、41%及95%。 輕度與中度腎功能不全病患不須調整劑量，但重度腎功能不全病患則須降低劑量。(詳情請見3.3特殊族群用法用量) 11.3.2 肝功能不全 Memantine的藥物動力學特性，藉由下列單次口服20 毫克的8位中度肝功能不全者(Child-Pugh Class B, score 7-9)以及8位年齡、性別、體重與肝功能不全者相符的健康受試者來評估。就Cmax與AUC來說，memantine於中度肝功能不全者的暴露量與健康受試者相當。然而，中度肝功能不全者的排除半衰期比健康受試者多16%。 輕度與中度肝功能不全病患不需調整劑量。重度肝功能不全病患服用memantine時應特別小心，因為目前還沒有memantine於該族群上的藥物動力學評估。 11.3.3 老人 本品於年輕人與老年人的藥物動力學特性是相似的。 11.3.4 性別 每日服用兩次本品20毫克的試驗中指出，女性的暴露量比男性多45%。但將體重因素也納入考量後，暴露量則沒有差異。",
+          "content_html": "<p><span style=\"color:black;\">Memary oral solution 2mg/ml</span><span style=\"color:black;font-family:標楷體;\">〝</span><span style=\"color:black;\">Center</span><span style=\"color:black;font-family:標楷體;\">〞經衛生署核准執行藥品生體相等性試驗，其試驗結果達藥品生體相等性，對照品為</span><span style=\"color:black;\">Namenda<sup>®</sup> oral solution&nbsp;2mg/ml<sup>&nbsp;</sup></span><span style=\"color:black;font-family:標楷體;\">〝</span><span style=\"color:black;\">Forest</span><span style=\"color:black;font-family:標楷體;\">〞，此試驗共收納</span><span style=\"color:black;\">24</span><span style=\"color:black;font-family:標楷體;\">位健康男性受試者</span><span style=\"color:black;\">(</span><span style=\"color:black;font-family:標楷體;\">可評估為</span><span style=\"color:black;\">21</span><span style=\"color:black;font-family:標楷體;\">位</span><span style=\"color:black;\">)</span><span style=\"color:black;font-family:標楷體;\">，年齡介於</span><span style=\"color:black;\">20</span><span style=\"color:black;font-family:標楷體;\">到</span><span style=\"color:black;\">40</span><span style=\"color:black;font-family:標楷體;\">歲之間，以隨機、交叉的方式單一劑量投與，所得的試驗結果顯示：</span><span style=\"color:black;\">Memantine</span><span style=\"color:black;font-family:標楷體;\">口服後吸收良好，且在治療劑量範圍具有線性藥物動力學特性。主要以未經改變的原型藥由尿液排出。</span></p><p><span style=\"color:black;font-family:標楷體;\">服藥後其平均最高血中濃度</span><span style=\"color:black;\">(C<sub>max</sub>)</span><span style=\"color:black;font-family:標楷體;\">為</span><span style=\"color:black;\">12.297 ng/ml</span><span style=\"color:black;font-family:標楷體;\">；達到最高血中濃度平均時間</span><span style=\"color:black;\">(T<sub>max</sub>)</span><span style=\"color:black;font-family:標楷體;\">為</span><span style=\"color:black;\">5.08</span><span style=\"color:black;font-family:標楷體;\">小時；平均曲線下面積為</span><span style=\"color:black;\">(AUC <sub>0-&gt;t</sub>)</span><span style=\"color:black;font-family:標楷體;\">為</span><span style=\"color:black;\">815.974(ng/ml)*hr</span><span style=\"color:black;font-family:標楷體;\">；終端排除半衰期</span><span style=\"color:black;\">(T<sub>1/2</sub>)</span><span style=\"color:black;font-family:標楷體;\">為</span><span style=\"color:black;\">55.369</span><span style=\"color:black;font-family:標楷體;\">小時。</span></p><figure class=\"table\"><table><tbody><tr><td style=\"height:12.8pt;padding:0cm 1.4pt;width:1.0cm;\" colspan=\"6\"><p style=\"text-align:center;\"><span style=\"color:black;\">Memary Oral Solution&nbsp;〝Center〞</span><span style=\"color:black;font-family:標楷體;\">藥物動力學試驗結果參數一覽表</span></p></td></tr><tr><td style=\"border-bottom:1.0pt solid black;border-left-style:none;border-right-style:none;border-top:1.0pt solid windowtext;height:12.8pt;padding:0cm 1.4pt;width:3.0cm;\" rowspan=\"2\"><p><span style=\"color:black;\">Endpoint (LS mean) &nbsp; &nbsp; &nbsp; &nbsp;</span></p><p><span style=\"color:black;\">N=21 for all parameters&nbsp;</span></p></td><td style=\"border-bottom:1.0pt solid black;border-left-style:none;border-right-style:none;border-top:1.0pt solid windowtext;height:12.8pt;padding:0cm 1.4pt;width:3.0cm;\" rowspan=\"2\"><p style=\"text-align:center;\"><span style=\"color:black;\">Memary Oral Solution&nbsp;〝Center〞</span></p></td><td style=\"border-bottom:1.0pt solid black;border-left-style:none;border-right-style:none;border-top:1.0pt solid windowtext;height:12.8pt;padding:0cm 1.4pt;width:3.0cm;\" rowspan=\"2\"><p style=\"text-align:center;\"><span style=\"color:black;\">Namenda<sup>®</sup> Oral Solution&nbsp;〝Forest〞</span></p></td><td style=\"border-bottom-style:none;border-left-style:none;border-right-style:none;border-top:1.0pt solid windowtext;height:12.8pt;padding:0cm 1.4pt;width:1.0cm;\" colspan=\"3\"><p style=\"text-align:center;\"><span style=\"color:black;\">Bound of 90% C.I. of ( T/ R )&nbsp;</span></p></td></tr><tr><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right-style:none;border-top-style:none;height:10.5pt;padding:0cm 1.4pt;width:1.0cm;\"><p style=\"text-align:center;\"><span style=\"color:black;\">Mean&nbsp;</span></p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right-style:none;border-top-style:none;height:10.5pt;padding:0cm 1.4pt;width:1.0cm;\"><p style=\"text-align:center;\"><span style=\"color:black;\">Lower&nbsp;</span></p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right-style:none;border-top-style:none;height:10.5pt;padding:0cm 1.4pt;width:1.0cm;\"><p style=\"text-align:center;\"><span style=\"color:black;\">Upper&nbsp;</span></p></td></tr><tr><td style=\"height:12.8pt;padding:0cm 1.4pt;width:3.0cm;\"><span style=\"color:black;\">C<sub>max</sub> (ng/ml)&nbsp;</span></td><td style=\"height:12.8pt;padding:0cm 1.4pt;width:3.0cm;\"><p style=\"text-align:center;\"><span style=\"color:black;\">12.297</span></p></td><td style=\"height:12.8pt;padding:0cm 1.4pt;width:3.0cm;\"><p style=\"text-align:center;\"><span style=\"color:black;\">11.891</span></p></td><td style=\"height:12.8pt;padding:0cm 1.4pt;width:1.0cm;\"><p style=\"text-align:center;\"><span style=\"color:black;\">1.034</span></p></td><td style=\"height:12.8pt;padding:0cm 1.4pt;width:1.0cm;\"><p style=\"text-align:center;\"><span style=\"color:black;\">0.978</span></p></td><td style=\"height:12.8pt;padding:0cm 1.4pt;width:1.0cm;\"><p style=\"text-align:center;\"><span style=\"color:black;\">1.09</span></p></td></tr><tr><td style=\"height:12.8pt;padding:0cm 1.4pt;width:3.0cm;\"><span style=\"color:black;\">AUC <sub>0-&gt;t</sub> ((ng/ml)*hr)&nbsp;</span></td><td style=\"height:12.8pt;padding:0cm 1.4pt;width:3.0cm;\"><p style=\"text-align:center;\"><span style=\"color:black;\">815.974</span></p></td><td style=\"height:12.8pt;padding:0cm 1.4pt;width:3.0cm;\"><p style=\"text-align:center;\"><span style=\"color:black;\">780.216</span></p></td><td style=\"height:12.8pt;padding:0cm 1.4pt;width:1.0cm;\"><p style=\"text-align:center;\"><span style=\"color:black;\">1.046</span></p></td><td style=\"height:12.8pt;padding:0cm 1.4pt;width:1.0cm;\"><p style=\"text-align:center;\"><span style=\"color:black;\">0.997</span></p></td><td style=\"height:12.8pt;padding:0cm 1.4pt;width:1.0cm;\"><p style=\"text-align:center;\"><span style=\"color:black;\">1.095</span></p></td></tr><tr><td style=\"height:12.8pt;padding:0cm 1.4pt;width:3.0cm;\"><span style=\"color:black;\">AUC<sub> 0-&gt;inf.</sub> ((ng/ml)*hr)&nbsp;</span></td><td style=\"height:12.8pt;padding:0cm 1.4pt;width:3.0cm;\"><p style=\"text-align:center;\"><span style=\"color:black;\">860.49</span></p></td><td style=\"height:12.8pt;padding:0cm 1.4pt;width:3.0cm;\"><p style=\"text-align:center;\"><span style=\"color:black;\">827.26</span></p></td><td style=\"height:12.8pt;padding:0cm 1.4pt;width:1.0cm;\"><p style=\"text-align:center;\"><span style=\"color:black;\">1.04</span></p></td><td style=\"height:12.8pt;padding:0cm 1.4pt;width:1.0cm;\"><p style=\"text-align:center;\"><span style=\"color:black;\">0.989</span></p></td><td style=\"height:12.8pt;padding:0cm 1.4pt;width:1.0cm;\"><p style=\"text-align:center;\"><span style=\"color:black;\">1.091</span></p></td></tr><tr><td style=\"height:12.8pt;padding:0cm 1.4pt;width:3.0cm;\"><span style=\"color:black;\">T<sub>max</sub>(hr)</span></td><td style=\"height:12.8pt;padding:0cm 1.4pt;width:3.0cm;\"><p style=\"text-align:center;\"><span style=\"color:black;\">5.08</span></p></td><td style=\"height:12.8pt;padding:0cm 1.4pt;width:3.0cm;\"><p style=\"text-align:center;\"><span style=\"color:black;\">4.92</span></p></td><td style=\"height:12.8pt;padding:0cm 1.4pt;width:1.0cm;\"><p style=\"text-align:center;\"><span style=\"color:black;\">1.031</span></p></td><td style=\"height:12.8pt;padding:0cm 1.4pt;width:1.0cm;\"><p style=\"text-align:center;\"><span style=\"color:black;\">0.831</span></p></td><td style=\"height:12.8pt;padding:0cm 1.4pt;width:1.0cm;\"><p style=\"text-align:center;\"><span style=\"color:black;\">1.232</span></p></td></tr><tr><td style=\"height:12.8pt;padding:0cm 1.4pt;width:3.0cm;\"><span style=\"color:black;\">T<sub> 1/2</sub> (hr)&nbsp;</span></td><td style=\"height:12.8pt;padding:0cm 1.4pt;width:3.0cm;\"><p style=\"text-align:center;\"><span style=\"color:black;\">55.369</span></p></td><td style=\"height:12.8pt;padding:0cm 1.4pt;width:3.0cm;\"><p style=\"text-align:center;\"><span style=\"color:black;\">57.37</span></p></td><td style=\"height:12.8pt;padding:0cm 1.4pt;width:1.0cm;\"><p style=\"text-align:center;\"><span style=\"color:black;\">0.965</span></p></td><td style=\"height:12.8pt;padding:0cm 1.4pt;width:1.0cm;\"><p style=\"text-align:center;\"><span style=\"color:black;\">0.87</span></p></td><td style=\"height:12.8pt;padding:0cm 1.4pt;width:1.0cm;\"><p style=\"text-align:center;\"><span style=\"color:black;\">1.06</span></p></td></tr><tr><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right-style:none;border-top-style:none;height:12.8pt;padding:0cm 1.4pt;width:3.0cm;\"><span style=\"color:black;\">MRT(hr)&nbsp;</span></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right-style:none;border-top-style:none;height:12.8pt;padding:0cm 1.4pt;width:3.0cm;\"><p style=\"text-align:center;\"><span style=\"color:black;\">81.462</span></p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right-style:none;border-top-style:none;height:12.8pt;padding:0cm 1.4pt;width:3.0cm;\"><p style=\"text-align:center;\"><span style=\"color:black;\">81.157</span></p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right-style:none;border-top-style:none;height:12.8pt;padding:0cm 1.4pt;width:1.0cm;\"><p style=\"text-align:center;\"><span style=\"color:black;\">1.004</span></p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right-style:none;border-top-style:none;height:12.8pt;padding:0cm 1.4pt;width:1.0cm;\"><p style=\"text-align:center;\"><span style=\"color:black;\">0.955</span></p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right-style:none;border-top-style:none;height:12.8pt;padding:0cm 1.4pt;width:1.0cm;\"><p style=\"text-align:center;\"><span style=\"color:black;\">1.052</span></p></td></tr></tbody></table></figure><p style=\"text-align:center;\"><span style=\"color:black;\">* The LS mean (adjust mean) was estimated by ANOVA</span></p><p style=\"text-align:justify;\">&nbsp;</p><p><span style=\"color:black;\">11.1&nbsp;</span><span style=\"color:black;font-family:標楷體;\">吸收與分佈</span></p><p style=\"margin-left:24.0pt;\"><span style=\"color:black;\">Memantine</span><span style=\"color:black;font-family:標楷體;\">口服後被廣泛吸收，並於</span><span style=\"color:black;\">3~7</span><span style=\"color:black;font-family:標楷體;\">小時後達到最高濃度。食物對</span><span style=\"color:black;\">memantine</span><span style=\"color:black;font-family:標楷體;\">的吸收沒有影響。</span><span style=\"color:black;\">Memantine</span><span style=\"color:black;font-family:標楷體;\">的平均分佈體積為</span><span style=\"color:black;\">9-11L/kg</span><span style=\"color:black;font-family:標楷體;\">，血漿蛋白質結合率低</span><span style=\"color:black;\">(45%)</span><span style=\"color:black;font-family:標楷體;\">。</span></p><p><span style=\"color:black;\">11.2&nbsp;</span><span style=\"color:black;font-family:標楷體;\">代謝與排除</span></p><p style=\"margin-left:24.0pt;\"><span style=\"color:black;font-family:標楷體;\">部分</span><span style=\"color:black;\">Memantine</span><span style=\"color:black;font-family:標楷體;\">經肝臟代謝。服用的藥中約有</span><span style=\"color:black;\">48%</span><span style=\"color:black;font-family:標楷體;\">以原型態於尿液中排除；其餘大部分被轉化為三種具微弱</span><span style=\"color:black;\">NMDA</span><span style=\"color:black;font-family:標楷體;\">接受體拮抗活性的極性代謝物：</span><span style=\"color:black;\">N-glucuronide conjugate</span><span style=\"color:black;font-family:標楷體;\">、</span><span style=\"color:black;\">6-hydroxy memantine</span><span style=\"color:black;font-family:標楷體;\">及</span><span style=\"color:black;\">1-nitroso-deaminated memantine</span><span style=\"color:black;font-family:標楷體;\">。服用劑量中，總共有</span><span style=\"color:black;\">74%</span><span style=\"color:black;font-family:標楷體;\">以原型藥及</span><span style=\"color:black;\">N-glucuronide conjugate</span><span style=\"color:black;font-family:標楷體;\">的型態排出。肝臟微粒體</span><span style=\"color:black;\">CYP450</span><span style=\"color:black;font-family:標楷體;\">酵素系統在</span><span style=\"color:black;\">memantine</span><span style=\"color:black;font-family:標楷體;\">的代謝中並未扮演重要角色。</span><span style=\"color:black;\">Memantine</span><span style=\"color:black;font-family:標楷體;\">的排除半衰期約為</span><span style=\"color:black;\">60~80</span><span style=\"color:black;font-family:標楷體;\">小時。關於腎清除部分，則包含腎小管的主動分泌，並由取決於</span><span style=\"color:black;\">pH&nbsp;</span><span style=\"color:black;font-family:標楷體;\">值的腎小管再吸收作用調節。</span></p><p><span style=\"color:black;\">11.3&nbsp;</span><span style=\"color:black;font-family:標楷體;\">特殊族群</span></p><p style=\"margin-left:40px;\"><span style=\"color:black;\">11.3.1</span><span style=\"color:black;font-family:標楷體;\">腎功能不全</span></p><p style=\"margin-left:80px;\"><span style=\"color:black;\">Memantine</span><span style=\"color:black;font-family:標楷體;\">的藥物動力學特性，藉由下列單次口服</span><span style=\"color:black;\">20</span><span style=\"color:black;font-family:標楷體;\">毫克</span><span style=\"color:black;\">memantine HCl</span><span style=\"color:black;font-family:標楷體;\">的</span><span style=\"color:black;\">8</span><span style=\"color:black;font-family:標楷體;\">位輕度腎功能不全者</span><span style=\"color:black;\">(creatinine clearance, CLcr &gt;50-80mL/min)</span><span style=\"color:black;font-family:標楷體;\">、</span><span style=\"color:black;\">8</span><span style=\"color:black;font-family:標楷體;\">位中度腎功能不全者</span><span style=\"color:black;\">(CLcr 30-49mL/min)</span><span style=\"color:black;font-family:標楷體;\">、</span><span style=\"color:black;\">7</span><span style=\"color:black;font-family:標楷體;\">位重度腎功能不全者</span><span style=\"color:black;\">(CLcr 5 - 29 mL/min)</span><span style=\"color:black;font-family:標楷體;\">與</span><span style=\"color:black;\">8</span><span style=\"color:black;font-family:標楷體;\">位健康受試者</span><span style=\"color:black;\">(CLcr &gt; 80 mL/min)</span><span style=\"color:black;font-family:標楷體;\">來評估</span><span style=\"color:black;\">(</span><span style=\"color:black;font-family:標楷體;\">儘量選擇與腎功能不全者的年齡、體重與性別相符者</span><span style=\"color:black;\">)</span><span style=\"color:black;font-family:標楷體;\">。與健康受試者比較，其平均</span><span style=\"color:black;\">AUC<sub>0-</sub></span><span style=\"color:black;font-family:標楷體;\"><sub>∞</sub>隨著輕度、中度及重度腎功能不全而依序增加了</span><span style=\"color:black;\">4%</span><span style=\"color:black;font-family:標楷體;\">、</span><span style=\"color:black;\">60%</span><span style=\"color:black;font-family:標楷體;\">、</span><span style=\"color:black;\">115%</span><span style=\"color:black;font-family:標楷體;\">；排除半衰期隨著輕度、中度及重度腎功能不全而依序增加了</span><span style=\"color:black;\">18%</span><span style=\"color:black;font-family:標楷體;\">、</span><span style=\"color:black;\">41%</span><span style=\"color:black;font-family:標楷體;\">及</span><span style=\"color:black;\">95%</span><span style=\"color:black;font-family:標楷體;\">。</span></p><p style=\"margin-left:80px;\"><span style=\"color:black;font-family:標楷體;\">輕度與中度腎功能不全病患不須調整劑量，但重度腎功能不全病患則須降低劑量。</span><span style=\"color:black;\">(</span><span style=\"color:black;font-family:標楷體;\">詳情請見</span><span style=\"color:black;\">3.3</span><span style=\"color:black;font-family:標楷體;\">特殊族群用法用量</span><span style=\"color:black;\">)</span></p><p style=\"margin-left:40px;\"><span style=\"color:black;\">11.3.2&nbsp;</span><span style=\"color:black;font-family:標楷體;\">肝功能不全</span></p><p style=\"margin-left:80px;\"><span style=\"color:black;\">Memantine</span><span style=\"color:black;font-family:標楷體;\">的藥物動力學特性，藉由下列單次口服</span><span style=\"color:black;\">20&nbsp;</span><span style=\"color:black;font-family:標楷體;\">毫克的</span><span style=\"color:black;\">8</span><span style=\"color:black;font-family:標楷體;\">位中度肝功能不全者</span><span style=\"color:black;\">(Child-Pugh Class B, score 7-9)</span><span style=\"color:black;font-family:標楷體;\">以及</span><span style=\"color:black;\">8</span><span style=\"color:black;font-family:標楷體;\">位年齡、性別、體重與肝功能不全者相符的健康受試者來評估。就</span><span style=\"color:black;\">C<sub>max</sub></span><span style=\"color:black;font-family:標楷體;\">與</span><span style=\"color:black;\">AUC</span><span style=\"color:black;font-family:標楷體;\">來說，</span><span style=\"color:black;\">memantine</span><span style=\"color:black;font-family:標楷體;\">於中度肝功能不全者的暴露量與健康受試者相當。然而，中度肝功能不全者的排除半衰期比健康受試者多</span><span style=\"color:black;\">16%</span><span style=\"color:black;font-family:標楷體;\">。</span></p><p style=\"margin-left:80px;\"><span style=\"color:black;font-family:標楷體;\">輕度與中度肝功能不全病患不需調整劑量。重度肝功能不全病患服用</span><span style=\"color:black;\">memantine</span><span style=\"color:black;font-family:標楷體;\">時應特別小心，因為目前還沒有</span><span style=\"color:black;\">memantine</span><span style=\"color:black;font-family:標楷體;\">於該族群上的藥物動力學評估。</span></p><p style=\"margin-left:40px;\"><span style=\"color:black;\">11.3.3 </span><span style=\"color:black;font-family:標楷體;\">老人</span></p><p style=\"margin-left:80px;\"><span style=\"color:black;font-family:標楷體;\">本品於年輕人與老年人的藥物動力學特性是相似的。</span></p><p style=\"margin-left:40px;\"><span style=\"color:black;\">11.3.4 </span><span style=\"color:black;font-family:標楷體;\">性別</span></p><p style=\"margin-left:80px;\"><span style=\"color:black;font-family:標楷體;\">每日服用兩次本品</span><span style=\"color:black;\">20</span><span style=\"font-family:標楷體;\">毫克</span><span style=\"color:black;font-family:標楷體;\">的試驗中指出，女性的暴露量比男性多</span><span style=\"color:black;\">45%</span><span style=\"color:black;font-family:標楷體;\">。但將體重因素也納入考量後，暴露量則沒有差異。</span></p>",
+          "search_text": "11\n藥物動力學特性\nMemary oral solution 2mg/ml〝Center〞經衛生署核准執行藥品生體相等性試驗，其試驗結果達藥品生體相等性，對照品為Namenda® oral solution 2mg/ml 〝Forest〞，此試驗共收納24位健康男性受試者(可評估為21位)，年齡介於20到40歲之間，以隨機、交叉的方式單一劑量投與，所得的試驗結果顯示：Memantine口服後吸收良好，且在治療劑量範圍具有線性藥物動力學特性。主要以未經改變的原型藥由尿液排出。 服藥後其平均最高血中濃度(Cmax)為12.297 ng/ml；達到最高血中濃度平均時間(Tmax)為5.08小時；平均曲線下面積為(AUC 0->t)為815.974(ng/ml)*hr；終端排除半衰期(T1/2)為55.369小時。 Memary Oral Solution 〝Center〞藥物動力學試驗結果參數一覽表 Endpoint (LS mean) N=21 for all parameters Memary Oral Solution 〝Center〞 Namenda® Oral Solution 〝Forest〞 Bound of 90% C.I. of ( T/ R ) Mean Lower Upper Cmax (ng/ml) 12.297 11.891 1.034 0.978 1.09 AUC 0->t ((ng/ml)*hr) 815.974 780.216 1.046 0.997 1.095 AUC 0->inf. ((ng/ml)*hr) 860.49 827.26 1.04 0.989 1.091 Tmax(hr) 5.08 4.92 1.031 0.831 1.232 T 1/2 (hr) 55.369 57.37 0.965 0.87 1.06 MRT(hr) 81.462 81.157 1.004 0.955 1.052 * The LS mean (adjust mean) was estimated by ANOVA 11.1 吸收與分佈 Memantine口服後被廣泛吸收，並於3~7小時後達到最高濃度。食物對memantine的吸收沒有影響。Memantine的平均分佈體積為9-11L/kg，血漿蛋白質結合率低(45%)。 11.2 代謝與排除 部分Memantine經肝臟代謝。服用的藥中約有48%以原型態於尿液中排除；其餘大部分被轉化為三種具微弱NMDA接受體拮抗活性的極性代謝物：N-glucuronide conjugate、6-hydroxy memantine及1-nitroso-deaminated memantine。服用劑量中，總共有74%以原型藥及N-glucuronide conjugate的型態排出。肝臟微粒體CYP450酵素系統在memantine的代謝中並未扮演重要角色。Memantine的排除半衰期約為60~80小時。關於腎清除部分，則包含腎小管的主動分泌，並由取決於pH 值的腎小管再吸收作用調節。 11.3 特殊族群 11.3.1腎功能不全 Memantine的藥物動力學特性，藉由下列單次口服20毫克memantine HCl的8位輕度腎功能不全者(creatinine clearance, CLcr >50-80mL/min)、8位中度腎功能不全者(CLcr 30-49mL/min)、7位重度腎功能不全者(CLcr 5 - 29 mL/min)與8位健康受試者(CLcr > 80 mL/min)來評估(儘量選擇與腎功能不全者的年齡、體重與性別相符者)。與健康受試者比較，其平均AUC0-∞隨著輕度、中度及重度腎功能不全而依序增加了4%、60%、115%；排除半衰期隨著輕度、中度及重度腎功能不全而依序增加了18%、41%及95%。 輕度與中度腎功能不全病患不須調整劑量，但重度腎功能不全病患則須降低劑量。(詳情請見3.3特殊族群用法用量) 11.3.2 肝功能不全 Memantine的藥物動力學特性，藉由下列單次口服20 毫克的8位中度肝功能不全者(Child-Pugh Class B, score 7-9)以及8位年齡、性別、體重與肝功能不全者相符的健康受試者來評估。就Cmax與AUC來說，memantine於中度肝功能不全者的暴露量與健康受試者相當。然而，中度肝功能不全者的排除半衰期比健康受試者多16%。 輕度與中度肝功能不全病患不需調整劑量。重度肝功能不全病患服用memantine時應特別小心，因為目前還沒有memantine於該族群上的藥物動力學評估。 11.3.3 老人 本品於年輕人與老年人的藥物動力學特性是相似的。 11.3.4 性別 每日服用兩次本品20毫克的試驗中指出，女性的暴露量比男性多45%。但將體重因素也納入考量後，暴露量則沒有差異。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "12",
+          "parent_id": null,
+          "level": 1,
+          "number": "12",
+          "title": "臨床試驗資料",
+          "title_html": "臨床試驗資料",
+          "path": [
+            "臨床試驗資料"
+          ],
+          "content_text": "目前尚無資訊。",
+          "content_html": "<p><span style=\"color:black;font-family:標楷體;\">目前尚無資訊。</span></p>",
+          "search_text": "12\n臨床試驗資料\n目前尚無資訊。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "13",
+          "parent_id": null,
+          "level": 1,
+          "number": "13",
+          "title": "包裝及儲存",
+          "title_html": "包裝及儲存",
+          "path": [
+            "包裝及儲存"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "13\n包裝及儲存",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "13.1",
+          "parent_id": "13",
+          "level": 2,
+          "number": "13.1",
+          "title": "包裝",
+          "title_html": "包裝",
+          "path": [
+            "包裝及儲存",
+            "包裝"
+          ],
+          "content_text": "4000毫升以下塑膠瓶裝。",
+          "content_html": "<p>4000<span style=\"font-family:標楷體;\">毫升以下塑膠瓶裝。</span></p>",
+          "search_text": "13.1\n包裝\n4000毫升以下塑膠瓶裝。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "13.2",
+          "parent_id": "13",
+          "level": 2,
+          "number": "13.2",
+          "title": "效期",
+          "title_html": "效期",
+          "path": [
+            "包裝及儲存",
+            "效期"
+          ],
+          "content_text": "如包裝所示。",
+          "content_html": "<p><span style=\"font-family:標楷體;\">如包裝所示。</span></p>",
+          "search_text": "13.2\n效期\n如包裝所示。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "13.3",
+          "parent_id": "13",
+          "level": 2,
+          "number": "13.3",
+          "title": "儲存條件",
+          "title_html": "儲存條件",
+          "path": [
+            "包裝及儲存",
+            "儲存條件"
+          ],
+          "content_text": "請密封儲存於25℃以下。",
+          "content_html": "<p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">請密封儲存於</span>25℃<span style=\"font-family:標楷體;\">以下。</span></p>",
+          "search_text": "13.3\n儲存條件\n請密封儲存於25℃以下。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "13.4",
+          "parent_id": "13",
+          "level": 2,
+          "number": "13.4",
+          "title": "儲存注意事項",
+          "title_html": "儲存注意事項",
+          "path": [
+            "包裝及儲存",
+            "儲存注意事項"
+          ],
+          "content_text": "13.4.1 本品應置於兒童不及之處。 13.4.2 毋須冰存並避免陽光直射。",
+          "content_html": "<p style=\"margin-left:6.0pt;text-align:justify;\">13.4.1&nbsp;<span style=\"font-family:標楷體;\">本品應置於兒童不及之處。</span></p><p style=\"margin-left:6.0pt;text-align:justify;\">13.4.2&nbsp;<span style=\"font-family:標楷體;\">毋須冰存並避免陽光直射。</span></p>",
+          "search_text": "13.4\n儲存注意事項\n13.4.1 本品應置於兒童不及之處。 13.4.2 毋須冰存並避免陽光直射。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "14",
+          "parent_id": null,
+          "level": 1,
+          "number": "14",
+          "title": "病人使用須知",
+          "title_html": "病人使用須知",
+          "path": [
+            "病人使用須知"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "14\n病人使用須知",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "15",
+          "parent_id": null,
+          "level": 1,
+          "number": "15",
+          "title": "其他",
+          "title_html": "其他",
+          "path": [
+            "其他"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "15\n其他",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        }
+      ],
+      "full_text": "1\n性狀\n1.1\n有效成分及含量\n每毫升(ml)含有 Memantine hydrochloride……………………………2mg 本品(memantine hydrochloride)為口服活性NMDA接受體拮抗劑。 Memantine hydrochloride的化學名為1-amino-3,5-dimethyladamantane hydrochloride，其結構式如下：\nMemantine HCl的分子式為C12H21N•HCl，分子量為215.76，為白色至米白色粉末，可溶於水中。\n1.2\n賦形劑\nCitric Acid Anhydrous, Sodium Citrate, Sodium Benzoate, D-Sorbitol Solution(70%), Sucralose, Yoghurt Flavor, Water Purified\n1.3\n劑型\n內服液劑\n1.4\n藥品外觀\n無色液體\n2\n適應症\n治療中重度及重度阿滋海默症。\n3\n用法及用量\n3.1\n用法用量\n本藥須由醫師處方使用 依據對照性臨床試驗結果，本品有效劑量為每日20毫克。 本品建議起始劑量為每日5毫克一次。建議目標劑量為每日20毫克。 建議每次的增加劑量為5毫克，逐漸增加至每日10毫克 (每日服用5毫克兩次)、每日15毫克(每日分別服用5毫克與10毫克各一次)及每日20毫克(每日服用10毫克兩次)。建議增加劑量的時間間隔最少為一週。 本品與食物併服或單獨服用皆可。\n3.2\n調製方式\n3.3\n特殊族群用法用量\n重度腎功能不全病患之建議目標劑量為每日服用5毫克兩次 (根據Cockroft-Gault公式，其creatinine clearance為5 - 29 mL/min者)。 男性：CLcr = [140-age (years)] · Weight (kg)/[72 · serum creatinine (mg/dL)] 女性：CLcr = 0.85 · [140-age (years)] · Weight (kg)/[72 · serum creatinine (mg/dL)]\n4\n禁忌\n已知對memantine hydrochloride或本品配方中任何成分過敏的病人禁止使用。\n5\n警語及注意事項\n5.1\n警語/注意事項\n5.1.1 給病患與照顧者的資訊 應指導照顧者建議的給藥方式(劑量大於5毫克時，每日須分二次服用)及逐步增加劑量的方法(增加劑量的時間間隔最少為一週)。 5.1.2 神經學狀況 癲癇發作：本品尚未在癲癇病患身上進行全面性的評估。在memantine的臨床試驗中，接受本品治療的病患癲癇發作率為0.2%，而服用安慰劑的病患癲癇發作率為0.5%。 5.1.3 生殖泌尿學狀況 在尿液pH值上升的情況下，可能會減少memantine經由尿液的排除率，因而造成memantine血中濃度的升高。 使尿液呈鹼性的藥物：在尿液pH值為8的鹼性條件下，memantine的清除率會降低約80%。因此，當尿液的pH值呈鹼性時可能會導致藥物的積聚，並增加副作用發生的可能性。尿液pH值會因為食物、藥物(如：碳酸酐酶抑制劑、碳酸氫鈉)及病患的臨床狀況(如：腎小管酸中毒或重度泌尿道感染)而改變。因此，在這些狀況下應小心使用memantine。\n5.2\n藥物濫用及依賴性\n管制藥品分級：Memantine HCl非管制藥。 身體及精神上的依賴：Memantine HCl為一低度至中度親和力的非競爭性NMDA拮抗劑。在治療劑量下，2504名參與臨床試驗的病患停藥後皆未出現尋藥行為或戒斷症狀。依據上市後、美國以外地區及回溯性搜集的資料顯示，尚無藥物濫用或依賴性的證據出現。\n5.3\n操作機械能力\n5.4\n實驗室檢測\n5.5\n其他注意事項\n6\n特殊族群注意事項\n6.1\n懷孕\n懷孕使用分級B 在胎兒器官生成時期，給予懷孕大鼠與懷孕兔子口服memantine，直到本次試驗的最高劑量(大鼠：18mg/kg/day，兔子：30mg/kg/day，以體表面積為計算基礎，分別為人類最大建議劑量的9倍與30倍)都不會造成畸形。 在一個從交配前持續給予口服劑量18mg/kg/day到產後的大鼠實驗中，發現memantine會造成輕微的母體毒性、胎兒體重減輕及使頸椎無骨化的情形增加。在另一給予相同劑量，從懷孕的第15天持續到產後的大鼠實驗中，也發現memantine會造成輕微的母體毒性與胎兒體重減輕的情形。不會發生這些作用的劑量為6mg/kg，以體表面積為計算基礎為人類最大建議劑量的3倍。 目前memantine於懷孕婦女尚無適當且控制良好的研究試驗。因此，唯有在memantine的潛在效益大於對胎兒可能造成的危害時，才可於懷孕過程中使用。\n6.2\n哺乳\n目前尚不清楚memantine是否會分泌至人類的乳汁中。由於許多藥都會分泌至人類乳汁中，因此memantine投與於哺乳中的婦女時，必須謹慎地使用。\n6.3\n有生育能力的女性與男性\n6.4\n小兒\n目前尚無適當且控制良好的研究試驗可證實，memantine治療兒童身上發生的任何疾病之安全性與有效性。\n6.5\n老年人\n6.6\n肝功能不全\n部分本品進行肝臟代謝，約48%的服用劑量以原型態從尿液中排出，或以原型態與N-glucuronide conjugate加總起來約74%的型態排泄於尿液中。輕度或中度的肝功能不全者不需調整劑量，但重度肝功能不全者使用本品時要小心。\n6.7\n腎功能不全\n輕度或中度腎功能不全者不需調整劑量。重度腎功能不全者則建議降低劑量。(詳情請見臨床11. 藥物動力學與3.3特殊族群用法用量)\n6.8\n其他族群\n7\n交互作用\n7.1 N-methyl-D-aspartate(NMDA)拮抗劑： 目前尚無本品與其它NMDA拮抗劑(amantadine、ketamine與dextromethorphan)併用的全面性評估，因此使用該併用方式時應謹慎小心。 7.2 微粒體酵素的受質： 體外研究指出，達到療效濃度時，memantine不會誘導cytochrome P450酵素CYP1A2、CYP2C9、CYP2E1及CYP3A4/5。除此之外，體外研究顯示memantine對CYP450酵素CYP1A2, CYP2A6, CYP2C9, CYP2D6, CYP2E1及CYP3A4僅具有極微的抑制作用。這些資料顯示memantine與經由這些酵素代謝的藥物無藥動學上的交互作用。 7.3 微粒體酵素的抑制劑： 由於memantine只進行極微小的代謝作用，大部分以原型態於尿液中排泄，因此memantine不太可能會與抑制CYP450酵素的藥物交互作用。本品與AchE抑制劑donepezil HCl併服不影響彼此間的藥物動力學特性。 7.4 微粒體酵素的抑制劑及/或受質對本品造成的影響： Memantine主要經由腎臟排除，因此CYP450系統的受質及/或抑制劑不太會影響memantine的代謝作用。 7.5 Acetylcholinesterase(AChE)抑制劑： 本品與AchE抑制劑donepezil HCl的併用不影響彼此的藥物動力學特性。在一為期24週的對照性臨床試驗中，觀察到memantine及donepezil併服與單獨服用donepezil的中度至重度阿滋海默症病患，其不良反應發生率是相當的。 7.6 經由腎機轉排除的藥物： 部分memantine經由腎小管分泌排除，因此若併用使用相同腎臟陽離子系統的藥物，如hydrochlorothiazide(HCTZ)、triamterene(TA)、metformin、cimetidine、ranitidine、quinidine及nicotine，即有可能影響到彼此的血漿濃度。然而，本品與HCTZ/TA併服不影響memantine及TA的生體可用率，而HCTZ僅降低20%。 部分memantine以腎小管分泌排除。體內研究顯示，利尿劑hydrochlorothiazide/ triamterene (HCTZ/TA)的多次劑量投與不影響memantine於穩定態時的AUC。Memantine不影響TA的生體可用率，但會使HCTZ的AUC與Cmax減少約20%。Memantine與抗血糖藥Glucovance® (glyburide與metformin HCl)的併服不影響memantine、metformin與glyburide的藥物動力學特性。Memantine不影響Glucovance®的降血糖效用，顯示不具有藥效學上的交互作用。 7.7 使尿液呈鹼性的藥物： 在尿液pH值為8的鹼性條件下，memantine的清除率會降低約80%。因此，當尿液的pH值呈鹼性時可能會導致藥物的蓄積，並增加副作用發生的可能性。因此，鹼化尿液的藥物(如：碳酸酐酶抑制劑、碳酸氫鈉)便很有可能會降低memantine的腎清除率。 7.8 血漿蛋白質結合率高的藥物： 由於memantine的血漿蛋白質結合率低(45%)，因此本品與血漿蛋白質結合率高的藥物(如：warfarin與digoxin)交互作用的可能性很低。\n8\n副作用/不良反應\n8.1\n臨床重要副作用/不良反應\n本章所述的經驗，源自於阿滋海默症與血管型失智症病患的研究。 8.1.1 導致停藥的不良反應 在安慰劑對照試驗中，每日服用劑量達20mg因不良反應而停藥的memantine組病患比率與安慰劑組相當。在memantine組的治療中，因單一不良反應而停藥的病患比率不到1%，其比率也沒有比安慰劑組高。 8.1.2 對照試驗中報告的不良反應 本品(memantine hydrochloride)試驗所報告的不良反應，是藉由嚴密監控下慎重篩選出來的病患所反映出來的經驗。這些發生率的估算可能會因為與本試驗所設定的條件、報告的行為與接受治療的病患類型不同，而無法一體適用於實際應用或其他臨床試驗。表1所列的治療初期徵象與症狀，在安慰劑對照性失智症試驗中的memantine組都至少有2%的發生率，且發生率皆高於安慰劑組。沒有發生率5%以上且memantine組同時為其兩倍發生率的不良反應。 表1：對照性臨床試驗中，memantine組發生率2%以上，且發生率高於安慰劑組之不良反應報告 身體系統 不良反應 安慰劑 (N=922) % memantine (N=940) % 全身性 疲倦 1 2 疼痛 1 3 心血管系統 高血壓 2 4 中樞及周邊神經系統 暈眩 5 7 頭痛 3 6 腸胃系統 便祕 3 5 嘔吐 2 3 肌肉骨骼系統 背痛 2 3 精神疾病 精神混亂 5 6 嗜睡 2 3 幻覺 2 3 呼吸系統 咳嗽 3 4 呼吸困難 1 2 Memantine組發生率2%以上，且比安慰劑組發生率高或相當的其他不良反應有：躁動、跌倒、受傷、尿失禁、腹瀉、支氣管炎、失眠、泌尿道感染、類流感症狀、步態異常、沮喪、上呼吸道感染、焦慮、週邊水腫、噁心、厭食及關節痛。 中度至重度阿滋海默症病患不良反應的整體輪廓及單一不良反應的發生率，與整體失智症病患族群的輪廓與發生率沒有不同。 8.1.3 生命徵象變化： 比較memantine組與安慰劑組 (1)與基線比較的生命徵象(脈搏、收縮壓、舒張壓及體重) 變化平均值及 (2)上述生命徵象較基線發生具臨床重要意義變化之發生率。服用memantine患者並未發生具臨床重要意義的生命徵象的改變。比較服用memantine與安慰劑老年人仰臥與站立時的生命徵象數值顯示，memantine的治療與姿態性變化無關。 8.1.4 實驗室檢驗變化： 比較memantine組與安慰劑組 (1)與基線比較，數種血清化學、血液學及尿液分析指數變化平均值及 (2)上述指數較基線發生具臨床重要意義變化之發生率。這些分析結果顯示，memantine的治療在實驗室檢驗參數並未發生臨床上的重要變化。 8.1.5 ECG變化： 比較memantine組與安慰劑組 (1)以基線比較，數種ECG參數變化平均值及 (2)上述參數較基線發生具臨床重要意義變化之發生率。這些分析結果顯示，memantine的治療在ECG參數上並未發生臨床重要變化。 8.1.6 臨床試驗中觀察到的其他不良反應事件： 已有約1350名失智症的病患服用memantine，其中有超過1200名病患服用最大建議劑量20mg/day。接受memantine治療時間最長者為884天，有862名病患服用24週以上，387名病患服用48週以上。 在8個對照性臨床試驗與4個開放性試驗中，研究人員以他們自己的命名法將治療初期發生的危險徵象與症狀報告為不良反應事件。為了能全面性地評估具有相似類型不良反應事件的發生率，所有事件以WHO命名法分類進總數較少的標準化項目來統計這個研究。 除下述情形，所有發生於兩名以上病患的不良反應事件於下已列出：已列入表1者、由於WHO命名法過於籠統而無法精確地提供資訊者、輕微不像是由藥物引起的症狀或事件(因為它們常見於此研究族群中)。依人體系統將不良反應事件分類，並依以下定義列出：常見不良反應事件為至少發生於1/100的病患；少見不良反應事件為發生於1/100~1/1000的病患。這些不良反應事件不一定與memantine的治療有關，且在對照性試驗中大部分案例的發生率與安慰劑組的病患相近。 全身性：常見：昏厥。少見：體溫過低、過敏反應。 心血管系統：常見：心衰竭。少見：狹心症、心跳徐緩、心肌梗塞、血栓靜脈炎、心房顫動、低血壓、心跳停止、姿勢性低血壓、肺栓塞、肺水腫。 中樞及週邊神經系統：常見：暫時性缺血、腦血管意外、眩暈、運動失調、運動機能減退。少見：感覺異常、痙攣、錐體外異常、張力過大、震顫、失語症、感覺遲鈍、不協調、半身不遂、運動過強、非自主性肌肉收縮、昏迷、腦出血、神經痛、眼瞼下垂、神經性病變。腸胃系統：少見：胃腸炎、憩室炎、胃腸出血、黑便、食道潰瘍。 血液及淋巴異常：常見：貧血。少見：白血球過低。 代謝及營養異常：常見：鹼性磷酸酯酵素增加、體重減輕。少見：脫水、低血鈉、糖尿病惡化。 精神異常：常見：侵犯性的反應。少見：妄想、人格異常、情緒不穩、神經質、睡眠障礙、性慾增強、精神病、健忘、淡漠呆滯、偏狂反應、思考異常、異常喊叫、食慾增加、惡夢、譫妄、人格解體、神經官能病、自殺傾向。 呼吸系統：常見：肺炎。少見：窒息、氣喘、咳血。 皮膚及附屬物：常見：發疹。少見：皮膚潰瘍、搔癢、蜂窩性組織炎、濕疹、皮膚炎、紅斑性發疹、禿髮、蕁麻疹。 特殊感覺：常見：白內障、結膜炎。少見：黃斑部退化、視力減弱、聽力減弱、耳鳴、眼瞼炎、視覺模糊、角膜混濁、青光眼、結膜出血、眼睛痛、視網膜出血、乾眼症、複視、不正常流淚、近視、視網膜剝離。 泌尿系統：常見：頻尿。少見：排尿困難、血尿、尿液滯留。\n8.2\n臨床試驗經驗\n8.3\n上市後經驗\nMemantine於美國及非美國地區上市後報告的不良反應事件 雖然下列所述不良反應事件與memantine的治療不一定有因果關係，但在memantine的療程中都曾被報告過，而這些不良反應未標示於本品仿單其他的地方：吸入性肺炎、無力、房室阻斷、骨折、腕隧道症候群、腦梗塞、胸痛、膽石症、跛行、結腸炎、深部靜脈栓塞、意識狀態低迷 (包括失去知覺和罕見的昏迷)、運動困難、吞嚥困難、腦病變、胃炎、胃食道逆流、癲癇大發作、顱內出血、肝炎(包括ALT與AST數值的上升及肝衰竭)、高血糖、高血脂、低血糖、腸阻塞、INR值的增加、陽萎、嗜睡、倦怠、肌陣攣、抗精神病藥物惡性症候群、急性胰臟炎、帕金森氏症、急性腎衰竭(包括creatinine的上升及腎功能不全)、QT interval延長、坐立不安、敗血病、Stevens-Johnson syndrome、自殺傾向、猝死、上心室頻脈、心搏過速、遲發性運動困難、血小板減少及幻覺(視覺與聽覺)。\n9\n過量\n從臨床試驗及世界市場經驗得知，與memantine過量有關的徵象與症狀包含躁動不安、精神混亂、ECG改變、失去意識、精神病、坐立不安、動作遲緩、嗜睡、昏迷、步態不穩、視覺幻象、眩暈、嘔吐與無力。目前已知全世界memantine最大服用劑量為2克，該病患將memantine與未具體說明的抗糖尿病藥併服後，歷經昏迷、複視與躁動不安的症狀，但之後隨即康復。 由於用藥過量的處置策略仍不斷地發展中，因此建議在做任何用藥過量的處置以前，先與毒物控制中心聯絡以取得最新資訊。 處理任何案例的用藥過量都應使用一般性支持療法並依其症狀治療。 尿液的酸化可促進memantine的排除。\n10\n藥理特性\n10.1\n作用機轉\n阿滋海默症的症狀被假設是由於中樞神經系統N-methyl-D-aspartate (NMDA)接受體持續地受到興奮性amino acid glutamate活化所導致。假設上，memantine以其對NMDA接受體(開放性通道)低度至中度的非競爭性親和力的拮抗劑特性，與NMDA接受體操控的陽離子通道優先結合以發揮它的治療效果。目前尚無証據顯示memantine可預防或延緩阿滋海默症病人的神經退化。 Memantine對GABA、benzodiazepine、dopamine、adrenergic、histamine和glycine的接受體以及與電位相關的鈣離子、鈉離子或鉀離子通道的親和力很低或甚至可忽略。Memantine對5HT3接受體具拮抗作用，其強度與對NMDA接受體的拮抗強度相近；並能以1/6~1/10的強度阻斷nicotinic acetylcholine接受體。 體外試驗顯示，memantine不影響donepezil、galantamine或tacrine對acetylcholinesterase的可逆性抑制作用。\n10.2\n藥效藥理特性\n目前尚無資訊。\n10.3\n臨床前安全性資料\n10.3.1 致癌性、致突變性與生殖力的損害 在一口服劑量達40mg/kg/day(以體表面積為計算基礎，為人類最大建議劑量的10倍)，為期113週的小鼠研究中，顯示本品不具致癌性。在另一口服劑量達40 mg/kg/day，為期71週，與接續著口服劑量20 mg/kg/day直到第128週(以體表面積為計算基礎，分別為人類最大建議劑量的20倍與10倍)的大鼠研究中，同樣也顯示本品並不具有致癌性。 在體外S.typhimurium 或 E.coli細菌逆轉突變分析法、體外人類淋巴球染色體錯位試驗、體內大鼠細胞遺傳染色體損害試驗，與體內小鼠微核體分析中，都未發現memantine具致突變性的證據。但使用中國倉鼠V79基因做體外突變測試法時，結果卻是模稜兩可的。 從雌鼠交配前14天開始，持續給予口服達18mg/kg/day(以體表面積為計算基礎 ，為人類最大建議劑量的9倍)的劑量，直到整個懷孕與哺乳的過程，或從雄鼠交配前60天持續給予本藥的大鼠實驗中，顯示生殖能力並不會因此而受損。 10.3.2 動物毒性： Memantine在大鼠實驗中曾誘發後扣帶與夾肌後新皮質在皮質層III與IV層中的多極性及錐體細胞神經損害(空洞化及壞死)，其結果與服用其他NMDA接受體拮抗劑的囓齒類動物相似。也曾觀察到單次服用memantine後即會造成神經損傷。在一項大鼠每日口服memantine持續14天，其劑量以體表面積為計算基礎，為人類最大建議劑量6倍的研究中，發現並不會造成神經元壞死。但目前關於NMDA接受體拮抗劑對於誘發人體中樞神經空洞化及壞死的可能性則是未知的。\n11\n藥物動力學特性\nMemary oral solution 2mg/ml〝Center〞經衛生署核准執行藥品生體相等性試驗，其試驗結果達藥品生體相等性，對照品為Namenda® oral solution 2mg/ml 〝Forest〞，此試驗共收納24位健康男性受試者(可評估為21位)，年齡介於20到40歲之間，以隨機、交叉的方式單一劑量投與，所得的試驗結果顯示：Memantine口服後吸收良好，且在治療劑量範圍具有線性藥物動力學特性。主要以未經改變的原型藥由尿液排出。 服藥後其平均最高血中濃度(Cmax)為12.297 ng/ml；達到最高血中濃度平均時間(Tmax)為5.08小時；平均曲線下面積為(AUC 0->t)為815.974(ng/ml)*hr；終端排除半衰期(T1/2)為55.369小時。 Memary Oral Solution 〝Center〞藥物動力學試驗結果參數一覽表 Endpoint (LS mean) N=21 for all parameters Memary Oral Solution 〝Center〞 Namenda® Oral Solution 〝Forest〞 Bound of 90% C.I. of ( T/ R ) Mean Lower Upper Cmax (ng/ml) 12.297 11.891 1.034 0.978 1.09 AUC 0->t ((ng/ml)*hr) 815.974 780.216 1.046 0.997 1.095 AUC 0->inf. ((ng/ml)*hr) 860.49 827.26 1.04 0.989 1.091 Tmax(hr) 5.08 4.92 1.031 0.831 1.232 T 1/2 (hr) 55.369 57.37 0.965 0.87 1.06 MRT(hr) 81.462 81.157 1.004 0.955 1.052 * The LS mean (adjust mean) was estimated by ANOVA 11.1 吸收與分佈 Memantine口服後被廣泛吸收，並於3~7小時後達到最高濃度。食物對memantine的吸收沒有影響。Memantine的平均分佈體積為9-11L/kg，血漿蛋白質結合率低(45%)。 11.2 代謝與排除 部分Memantine經肝臟代謝。服用的藥中約有48%以原型態於尿液中排除；其餘大部分被轉化為三種具微弱NMDA接受體拮抗活性的極性代謝物：N-glucuronide conjugate、6-hydroxy memantine及1-nitroso-deaminated memantine。服用劑量中，總共有74%以原型藥及N-glucuronide conjugate的型態排出。肝臟微粒體CYP450酵素系統在memantine的代謝中並未扮演重要角色。Memantine的排除半衰期約為60~80小時。關於腎清除部分，則包含腎小管的主動分泌，並由取決於pH 值的腎小管再吸收作用調節。 11.3 特殊族群 11.3.1腎功能不全 Memantine的藥物動力學特性，藉由下列單次口服20毫克memantine HCl的8位輕度腎功能不全者(creatinine clearance, CLcr >50-80mL/min)、8位中度腎功能不全者(CLcr 30-49mL/min)、7位重度腎功能不全者(CLcr 5 - 29 mL/min)與8位健康受試者(CLcr > 80 mL/min)來評估(儘量選擇與腎功能不全者的年齡、體重與性別相符者)。與健康受試者比較，其平均AUC0-∞隨著輕度、中度及重度腎功能不全而依序增加了4%、60%、115%；排除半衰期隨著輕度、中度及重度腎功能不全而依序增加了18%、41%及95%。 輕度與中度腎功能不全病患不須調整劑量，但重度腎功能不全病患則須降低劑量。(詳情請見3.3特殊族群用法用量) 11.3.2 肝功能不全 Memantine的藥物動力學特性，藉由下列單次口服20 毫克的8位中度肝功能不全者(Child-Pugh Class B, score 7-9)以及8位年齡、性別、體重與肝功能不全者相符的健康受試者來評估。就Cmax與AUC來說，memantine於中度肝功能不全者的暴露量與健康受試者相當。然而，中度肝功能不全者的排除半衰期比健康受試者多16%。 輕度與中度肝功能不全病患不需調整劑量。重度肝功能不全病患服用memantine時應特別小心，因為目前還沒有memantine於該族群上的藥物動力學評估。 11.3.3 老人 本品於年輕人與老年人的藥物動力學特性是相似的。 11.3.4 性別 每日服用兩次本品20毫克的試驗中指出，女性的暴露量比男性多45%。但將體重因素也納入考量後，暴露量則沒有差異。\n12\n臨床試驗資料\n目前尚無資訊。\n13\n包裝及儲存\n13.1\n包裝\n4000毫升以下塑膠瓶裝。\n13.2\n效期\n如包裝所示。\n13.3\n儲存條件\n請密封儲存於25℃以下。\n13.4\n儲存注意事項\n13.4.1 本品應置於兒童不及之處。 13.4.2 毋須冰存並避免陽光直射。\n14\n病人使用須知\n15\n其他",
+      "main_factories": [
+        {
+          "number": "1",
+          "name": "晟德大藥廠股份有限公司新竹廠",
+          "address": "新竹縣湖口鄉實踐路2號"
+        }
+      ],
+      "sub_factories": [],
+      "companies": [
+        {
+          "number": "1",
+          "name": "晟德大藥廠股份有限公司",
+          "address": "台北市南港區園區街3之2號7樓"
+        }
+      ]
+    }
+  ]
+}

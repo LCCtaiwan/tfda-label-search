@@ -1,0 +1,999 @@
+{
+  "schema_version": 1,
+  "retrieved_at": "2026-12-02T14:31:20.048684+00:00",
+  "source": {
+    "provider": "衛生福利部食品藥物管理署",
+    "endpoint": "https://mcp.fda.gov.tw/Serv/Query.asmx/GetDrugDoc",
+    "query": {
+      "license": "02020548",
+      "s_code": "",
+      "startdate": "",
+      "enddate": ""
+    }
+  },
+  "document_count": 1,
+  "invalid_xml_chars_removed": 0,
+  "documents": [
+    {
+      "id": "衛署藥輸字第020548號:2",
+      "source_kind": "tfda_structured_insert",
+      "license_no": "衛署藥輸字第020548號",
+      "matched_license_code": "02020548",
+      "matched_nhi_code": "",
+      "drug_name_zh": "律博克錠１００毫克",
+      "drug_name_en": "TAMBOCOR TABLET 100MG",
+      "drug_category": "須由醫師處方使用",
+      "display_category": "",
+      "version": "2",
+      "approved_at": "2026-05-20",
+      "characteristics": {
+        "html": "",
+        "text": ""
+      },
+      "warning": {
+        "html": "",
+        "text": ""
+      },
+      "sections": [
+        {
+          "id": "1",
+          "parent_id": null,
+          "level": 1,
+          "number": "1",
+          "title": "性狀",
+          "title_html": "性狀",
+          "path": [
+            "性狀"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "1\n性狀",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.1",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.1",
+          "title": "有效成分及含量",
+          "title_html": "有效成分及含量",
+          "path": [
+            "性狀",
+            "有效成分及含量"
+          ],
+          "content_text": "每錠含flecainide acetate 100mg。",
+          "content_html": "<p>每錠含flecainide acetate 100mg。</p>",
+          "search_text": "1.1\n有效成分及含量\n每錠含flecainide acetate 100mg。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.2",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.2",
+          "title": "賦形劑",
+          "title_html": "賦形劑",
+          "path": [
+            "性狀",
+            "賦形劑"
+          ],
+          "content_text": "非活性成分: 每顆錠劑含有的非活性成分如下: starch, croscarmellose sodium, cellulose microcrystalline, hydrogenated vegetable oil, magnesium stearate.",
+          "content_html": "<p>非活性成分:</p><p>每顆錠劑含有的非活性成分如下:</p><p>starch, croscarmellose sodium, cellulose microcrystalline, hydrogenated vegetable oil, magnesium stearate.</p>",
+          "search_text": "1.2\n賦形劑\n非活性成分: 每顆錠劑含有的非活性成分如下: starch, croscarmellose sodium, cellulose microcrystalline, hydrogenated vegetable oil, magnesium stearate.",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.3",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.3",
+          "title": "劑型",
+          "title_html": "劑型",
+          "path": [
+            "性狀",
+            "劑型"
+          ],
+          "content_text": "錠劑",
+          "content_html": "<p>錠劑</p>",
+          "search_text": "1.3\n劑型\n錠劑",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.4",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.4",
+          "title": "藥品外觀",
+          "title_html": "藥品外觀",
+          "path": [
+            "性狀",
+            "藥品外觀"
+          ],
+          "content_text": "TAMBOCOR 100mg 錠劑:為白色雙凸錠，一面刻有”TR100”字樣及分割線，另一面則空白無刻印。",
+          "content_html": "<p>TAMBOCOR 100mg&nbsp;錠劑:為白色雙凸錠，一面刻有”TR100”字樣及分割線，另一面則空白無刻印。</p>",
+          "search_text": "1.4\n藥品外觀\nTAMBOCOR 100mg 錠劑:為白色雙凸錠，一面刻有”TR100”字樣及分割線，另一面則空白無刻印。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "2",
+          "parent_id": null,
+          "level": 1,
+          "number": "2",
+          "title": "適應症",
+          "title_html": "適應症",
+          "path": [
+            "適應症"
+          ],
+          "content_text": "突發性上室心搏過速、突發性心房纖維顫動、嚴重心室性心搏過速。 說明: TAMBOCOR用於無結構性心臟病的病人，治療下列適應症: -突發性上室心搏過速(RSVT)包括房室結re-entrant心搏過速和其他作用機轉不明且有症狀的上室心搏過速。 -有症狀的突發性心房纖維顫動。 TAMBOCOR亦可預防下列症狀: -經醫師判斷之具生命危險的嚴重心室性心搏過速，如持續性心室心搏過速。",
+          "content_html": "<p><strong>突發性上室心搏過速、突發性心房纖維顫動、嚴重心室性心搏過速。</strong></p><p>說明:</p><p>TAMBOCOR用於無結構性心臟病的病人，治療下列適應症:<br>-突發性上室心搏過速(RSVT)包括房室結re-entrant心搏過速和其他作用機轉不明且有症狀的上室心搏過速。<br>-有症狀的突發性心房纖維顫動。<br>TAMBOCOR亦可預防下列症狀:<br>-經醫師判斷之具生命危險的嚴重心室性心搏過速，如持續性心室心搏過速。</p>",
+          "search_text": "2\n適應症\n突發性上室心搏過速、突發性心房纖維顫動、嚴重心室性心搏過速。 說明: TAMBOCOR用於無結構性心臟病的病人，治療下列適應症: -突發性上室心搏過速(RSVT)包括房室結re-entrant心搏過速和其他作用機轉不明且有症狀的上室心搏過速。 -有症狀的突發性心房纖維顫動。 TAMBOCOR亦可預防下列症狀: -經醫師判斷之具生命危險的嚴重心室性心搏過速，如持續性心室心搏過速。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3",
+          "parent_id": null,
+          "level": 1,
+          "number": "3",
+          "title": "用法及用量",
+          "title_html": "用法及用量",
+          "path": [
+            "用法及用量"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3\n用法及用量",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.1",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.1",
+          "title": "用法用量",
+          "title_html": "用法用量",
+          "path": [
+            "用法及用量",
+            "用法用量"
+          ],
+          "content_text": "上心室性心律不整:推薦起始劑量為50mg,一天兩次，大部分的病人在此劑量下其上心室性心律不整可獲得良好之控制，一天極量300mg。 室性心律不整: 推薦起始劑量為100mg,一天兩次，對於體格大或需迅速控制心律不整的病人，一天極量為400mg。於治療3-5天後，應逐漸調整至可控制心律不整之最低劑量，長期治療時可能要減量。",
+          "content_html": "<p><u>上心室性心律不整:</u>推薦起始劑量為50mg,一天兩次，大部分的病人在此劑量下其上心室性心律不整可獲得良好之控制，一天極量300mg。</p><p><u>室性心律不整:</u>&nbsp;推薦起始劑量為100mg,一天兩次，對於體格大或需迅速控制心律不整的病人，一天極量為400mg。於治療3-5天後，應逐漸調整至可控制心律不整之最低劑量，長期治療時可能要減量。</p>",
+          "search_text": "3.1\n用法用量\n上心室性心律不整:推薦起始劑量為50mg,一天兩次，大部分的病人在此劑量下其上心室性心律不整可獲得良好之控制，一天極量300mg。 室性心律不整: 推薦起始劑量為100mg,一天兩次，對於體格大或需迅速控制心律不整的病人，一天極量為400mg。於治療3-5天後，應逐漸調整至可控制心律不整之最低劑量，長期治療時可能要減量。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.2",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.2",
+          "title": "調製方式",
+          "title_html": "調製方式",
+          "path": [
+            "用法及用量",
+            "調製方式"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.2\n調製方式",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.3",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.3",
+          "title": "特殊族群用法用量",
+          "title_html": "特殊族群用法用量",
+          "path": [
+            "用法及用量",
+            "特殊族群用法用量"
+          ],
+          "content_text": "小孩: 兒童使用本品之證據尚不足，不推薦12歲以下的小孩使用。 老年人:老年人的flecainide的血漿排除速率降低，因此須考慮調整劑量。 血中濃度: 依據室性期前收縮抑制的結果，顯示血中flecainide的濃度在200-1000 ng/ml即可達最大的治療效果。一旦血中濃度超過700-1000 ng/ml，產生不良反應的機會也大增。 腎功能不良患者劑量:在嚴重腎功能受損的患者(creatinine廓清率低於35ml/min/1.73sq.m.) 治療的最大起始劑量應該是每日100mg(或50mg,一天兩次)，同時應常作血中濃度的監測。",
+          "content_html": "<p><u>小孩</u>: 兒童使用本品之證據尚不足，不推薦12歲以下的小孩使用。&nbsp;<br><u>老年人</u>:老年人的flecainide的血漿排除速率降低，因此須考慮調整劑量。</p><p><u>血中濃度</u>: 依據室性期前收縮抑制的結果，顯示血中flecainide的濃度在200-1000 ng/ml即可達最大的治療效果。一旦血中濃度超過700-1000 ng/ml，產生不良反應的機會也大增。<br><u>腎功能不良患者劑量:</u>在嚴重腎功能受損的患者(creatinine廓清率低於35ml/min/1.73sq.m.) 治療的最大起始劑量應該是每日100mg(或50mg,一天兩次)，同時應常作血中濃度的監測。&nbsp;</p>",
+          "search_text": "3.3\n特殊族群用法用量\n小孩: 兒童使用本品之證據尚不足，不推薦12歲以下的小孩使用。 老年人:老年人的flecainide的血漿排除速率降低，因此須考慮調整劑量。 血中濃度: 依據室性期前收縮抑制的結果，顯示血中flecainide的濃度在200-1000 ng/ml即可達最大的治療效果。一旦血中濃度超過700-1000 ng/ml，產生不良反應的機會也大增。 腎功能不良患者劑量:在嚴重腎功能受損的患者(creatinine廓清率低於35ml/min/1.73sq.m.) 治療的最大起始劑量應該是每日100mg(或50mg,一天兩次)，同時應常作血中濃度的監測。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "4",
+          "parent_id": null,
+          "level": 1,
+          "number": "4",
+          "title": "禁忌",
+          "title_html": "禁忌",
+          "path": [
+            "禁忌"
+          ],
+          "content_text": "禁用於心衰竭及有血肌梗塞病史且有無症狀的室性異位性心動過速或無症狀的非持續室性心動過速患者。亦禁用於長期心房纖維性顫動而無意改變竇房結節律的患者及血液動力學有明顯變化的心瓣膜病患。除非有適當節律搶救設備，否則TAMBOCOR禁用於竇結功能失常心房傳導缺損，二度或二度以上房室傳導阻滯、束支傳導阻滯或末端傳導阻滯的患者。",
+          "content_html": "<p>禁用於心衰竭及有血肌梗塞病史且有無症狀的室性異位性心動過速或無症狀的非持續室性心動過速患者。亦禁用於長期心房纖維性顫動而無意改變竇房結節律的患者及血液動力學有明顯變化的心瓣膜病患。除非有適當節律搶救設備，否則TAMBOCOR禁用於竇結功能失常心房傳導缺損，二度或二度以上房室傳導阻滯、束支傳導阻滯或末端傳導阻滯的患者。</p>",
+          "search_text": "4\n禁忌\n禁用於心衰竭及有血肌梗塞病史且有無症狀的室性異位性心動過速或無症狀的非持續室性心動過速患者。亦禁用於長期心房纖維性顫動而無意改變竇房結節律的患者及血液動力學有明顯變化的心瓣膜病患。除非有適當節律搶救設備，否則TAMBOCOR禁用於竇結功能失常心房傳導缺損，二度或二度以上房室傳導阻滯、束支傳導阻滯或末端傳導阻滯的患者。",
+          "images": [],
+          "style": {
+            "border": true,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5",
+          "parent_id": null,
+          "level": 1,
+          "number": "5",
+          "title": "警語及注意事項",
+          "title_html": "警語及注意事項",
+          "path": [
+            "警語及注意事項"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "5\n警語及注意事項",
+          "images": [],
+          "style": {
+            "border": true,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.1",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.1",
+          "title": "警語/注意事項",
+          "title_html": "警語/注意事項",
+          "path": [
+            "警語及注意事項",
+            "警語/注意事項"
+          ],
+          "content_text": "使用TAMBOCOR前，若患者有電解質障礙時，應先糾正之。 在嚴重肝功能受損的患者，flecainide從血中排除的速率會顯著減慢，除非益處遠大於危險， 一般不推薦使用flecainide。必須使用時應進行flecainide血中濃度監測。 已知TAMBOCOR會增加心內的節律閥值，也就是降低心內節律敏感性。此為可逆反應，且對急性節律閥值比慢性節律閥值的影響更為顯著。因此TAMBOCOR在裝有永久性節律器或臨時性節律電極的患者應謹慎使用之。除非有適當的節律搶救設備，否則低閥值或非調整性的節律患者不宜使用。 一般而言，加倍的脈波寛度或電壓足以恢復節律，但服用TAMBOCOR的患者，在最初植入節律器時， 少於1伏特的電壓是難以達到心室節律閥值的。 Flecainide有輕微的減弱心肌收縮力作用，故對易罹患心衰竭的病人應謹慎用之。有些病人遭遇去纖維顫動的困難。大部份被報告的病例先前患有心臟擴大，心肌梗塞病史、動脈硬化心臟病和心衰竭。 在心臟手術後急性發作的心房纖維性顫動使用TAMBOCOR時應小心。 在—項大型以安慰劑控制的臨床試驗，在心肌梗塞後出現無症狀的室性心率不整的病人，服用Flecainide的死亡或非致命性心搏停止次數比服用安慰劑高出2.2倍。在同－研究，患有一度以上的心肌梗塞病人服用flecainide的死亡率更高。對於其他的病人群，目前尚無以安慰劑對照的臨床試驗來斷定是Flecainide與死亡率較高有關。",
+          "content_html": "<ul><li>使用TAMBOCOR前，若患者有電解質障礙時，應先糾正之。</li><li>在嚴重肝功能受損的患者，flecainide從血中排除的速率會顯著減慢，除非益處遠大於危險， 一般不推薦使用flecainide。必須使用時應進行flecainide血中濃度監測。</li><li>已知TAMBOCOR會增加心內的節律閥值，也就是降低心內節律敏感性。此為可逆反應，且對急性節律閥值比慢性節律閥值的影響更為顯著。因此TAMBOCOR在裝有永久性節律器或臨時性節律電極的患者應謹慎使用之。除非有適當的節律搶救設備，否則低閥值或非調整性的節律患者不宜使用。</li><li>一般而言，加倍的脈波寛度或電壓足以恢復節律，但服用TAMBOCOR的患者，在最初植入節律器時， 少於1伏特的電壓是難以達到心室節律閥值的。</li><li>Flecainide有輕微的減弱心肌收縮力作用，故對易罹患心衰竭的病人應謹慎用之。有些病人遭遇去纖維顫動的困難。大部份被報告的病例先前患有心臟擴大，心肌梗塞病史、動脈硬化心臟病和心衰竭。</li><li>在心臟手術後急性發作的心房纖維性顫動使用TAMBOCOR時應小心。</li><li>在—項大型以安慰劑控制的臨床試驗，在心肌梗塞後出現無症狀的室性心率不整的病人，服用Flecainide的死亡或非致命性心搏停止次數比服用安慰劑高出2.2倍。在同－研究，患有一度以上的心肌梗塞病人服用flecainide的死亡率更高。對於其他的病人群，目前尚無以安慰劑對照的臨床試驗來斷定是Flecainide與死亡率較高有關。</li></ul>",
+          "search_text": "5.1\n警語/注意事項\n使用TAMBOCOR前，若患者有電解質障礙時，應先糾正之。 在嚴重肝功能受損的患者，flecainide從血中排除的速率會顯著減慢，除非益處遠大於危險， 一般不推薦使用flecainide。必須使用時應進行flecainide血中濃度監測。 已知TAMBOCOR會增加心內的節律閥值，也就是降低心內節律敏感性。此為可逆反應，且對急性節律閥值比慢性節律閥值的影響更為顯著。因此TAMBOCOR在裝有永久性節律器或臨時性節律電極的患者應謹慎使用之。除非有適當的節律搶救設備，否則低閥值或非調整性的節律患者不宜使用。 一般而言，加倍的脈波寛度或電壓足以恢復節律，但服用TAMBOCOR的患者，在最初植入節律器時， 少於1伏特的電壓是難以達到心室節律閥值的。 Flecainide有輕微的減弱心肌收縮力作用，故對易罹患心衰竭的病人應謹慎用之。有些病人遭遇去纖維顫動的困難。大部份被報告的病例先前患有心臟擴大，心肌梗塞病史、動脈硬化心臟病和心衰竭。 在心臟手術後急性發作的心房纖維性顫動使用TAMBOCOR時應小心。 在—項大型以安慰劑控制的臨床試驗，在心肌梗塞後出現無症狀的室性心率不整的病人，服用Flecainide的死亡或非致命性心搏停止次數比服用安慰劑高出2.2倍。在同－研究，患有一度以上的心肌梗塞病人服用flecainide的死亡率更高。對於其他的病人群，目前尚無以安慰劑對照的臨床試驗來斷定是Flecainide與死亡率較高有關。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.2",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.2",
+          "title": "藥物濫用及依賴性",
+          "title_html": "藥物濫用及依賴性",
+          "path": [
+            "警語及注意事項",
+            "藥物濫用及依賴性"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "5.2\n藥物濫用及依賴性",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.3",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.3",
+          "title": "操作機械能力",
+          "title_html": "操作機械能力",
+          "path": [
+            "警語及注意事項",
+            "操作機械能力"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "5.3\n操作機械能力",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.4",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.4",
+          "title": "實驗室檢測",
+          "title_html": "實驗室檢測",
+          "path": [
+            "警語及注意事項",
+            "實驗室檢測"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "5.4\n實驗室檢測",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.5",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.5",
+          "title": "其他注意事項",
+          "title_html": "其他注意事項",
+          "path": [
+            "警語及注意事項",
+            "其他注意事項"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "5.5\n其他注意事項",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6",
+          "parent_id": null,
+          "level": 1,
+          "number": "6",
+          "title": "特殊族群注意事項",
+          "title_html": "特殊族群注意事項",
+          "path": [
+            "特殊族群注意事項"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "6\n特殊族群注意事項",
+          "images": [],
+          "style": {
+            "border": true,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.1",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.1",
+          "title": "懷孕",
+          "title_html": "懷孕",
+          "path": [
+            "特殊族群注意事項",
+            "懷孕"
+          ],
+          "content_text": "目前尚無證據顯示該藥可安全用於孕婦。高劑量的flecainide用於紐西蘭白兔導致某些畸胎發生，但此現象並未在荷蘭兔或大鼠身上。這些現象與人體的關系尚未建立。資料顯示flecainide會通過胎盤到達胎兒身上。",
+          "content_html": "<p>目前尚無證據顯示該藥可安全用於孕婦。高劑量的flecainide用於紐西蘭白兔導致某些畸胎發生，但此現象並未在荷蘭兔或大鼠身上。這些現象與人體的關系尚未建立。資料顯示flecainide會通過胎盤到達胎兒身上。</p>",
+          "search_text": "6.1\n懷孕\n目前尚無證據顯示該藥可安全用於孕婦。高劑量的flecainide用於紐西蘭白兔導致某些畸胎發生，但此現象並未在荷蘭兔或大鼠身上。這些現象與人體的關系尚未建立。資料顯示flecainide會通過胎盤到達胎兒身上。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.2",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.2",
+          "title": "哺乳",
+          "title_html": "哺乳",
+          "path": [
+            "特殊族群注意事項",
+            "哺乳"
+          ],
+          "content_text": "Flecainide可分泌到人的乳汁中，其濃度與母體的血中濃度有關，在哺乳期間請衡量使用本藥之利益大於對孩童可能造成的影響。",
+          "content_html": "<p>Flecainide可分泌到人的乳汁中，其濃度與母體的血中濃度有關，在哺乳期間請衡量使用本藥之利益大於對孩童可能造成的影響。</p>",
+          "search_text": "6.2\n哺乳\nFlecainide可分泌到人的乳汁中，其濃度與母體的血中濃度有關，在哺乳期間請衡量使用本藥之利益大於對孩童可能造成的影響。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.3",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.3",
+          "title": "有生育能力的女性與男性",
+          "title_html": "有生育能力的女性與男性",
+          "path": [
+            "特殊族群注意事項",
+            "有生育能力的女性與男性"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "6.3\n有生育能力的女性與男性",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.4",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.4",
+          "title": "小兒",
+          "title_html": "小兒",
+          "path": [
+            "特殊族群注意事項",
+            "小兒"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "6.4\n小兒",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.5",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.5",
+          "title": "老年人",
+          "title_html": "老年人",
+          "path": [
+            "特殊族群注意事項",
+            "老年人"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "6.5\n老年人",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.6",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.6",
+          "title": "肝功能不全",
+          "title_html": "肝功能不全",
+          "path": [
+            "特殊族群注意事項",
+            "肝功能不全"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "6.6\n肝功能不全",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.7",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.7",
+          "title": "腎功能不全",
+          "title_html": "腎功能不全",
+          "path": [
+            "特殊族群注意事項",
+            "腎功能不全"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "6.7\n腎功能不全",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.8",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.8",
+          "title": "其他族群",
+          "title_html": "其他族群",
+          "path": [
+            "特殊族群注意事項",
+            "其他族群"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "6.8\n其他族群",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "7",
+          "parent_id": null,
+          "level": 1,
+          "number": "7",
+          "title": "交互作用",
+          "title_html": "交互作用",
+          "path": [
+            "交互作用"
+          ],
+          "content_text": "不推薦flecainide與其他鈉離子阻斷劑並用。TAMBOCOR可和口服抗凝血劑－起使用。Flecainide能使血漿digoxin濃度提高15%，這對血漿濃度在治療範圍內的病人沒有重大的臨床意義。使用毛地黃的病人在服用flecainide前或後，應在任一次口服digoxin後監測6小時內的digoxin血中濃度。Flecainide和beta阻斷劑及其他心臟抑制劑並用時可能對減弱心肌收縮力有加成作用。 有限的資料顯示接受酵素誘導劑(phenytoin, phenobarbital, carbamazepine)治療的患者，flecainide的排除率只增加3 0%。 健康受試者在服用cimetidine(每天1g) 一周後，血漿flecainide的濃度增加30％，半衰期延長約10%。 Flecainide與amiodarone合用時劑量應減半，密切觀測病人可能出現的不良反應，並應監測血漿flecainide濃度。",
+          "content_html": "<p>不推薦flecainide與其他鈉離子阻斷劑並用。TAMBOCOR可和口服抗凝血劑－起使用。Flecainide能使血漿digoxin濃度提高15%，這對血漿濃度在治療範圍內的病人沒有重大的臨床意義。使用毛地黃的病人在服用flecainide前或後，應在任一次口服digoxin後監測6小時內的digoxin血中濃度。Flecainide和beta阻斷劑及其他心臟抑制劑並用時可能對減弱心肌收縮力有加成作用。<br>有限的資料顯示接受酵素誘導劑(phenytoin, phenobarbital, carbamazepine)治療的患者，flecainide的排除率只增加3 0%。<br>健康受試者在服用cimetidine(每天1g) 一周後，血漿flecainide的濃度增加30％，半衰期延長約10%。<br>Flecainide與amiodarone合用時劑量應減半，密切觀測病人可能出現的不良反應，並應監測血漿flecainide濃度。</p>",
+          "search_text": "7\n交互作用\n不推薦flecainide與其他鈉離子阻斷劑並用。TAMBOCOR可和口服抗凝血劑－起使用。Flecainide能使血漿digoxin濃度提高15%，這對血漿濃度在治療範圍內的病人沒有重大的臨床意義。使用毛地黃的病人在服用flecainide前或後，應在任一次口服digoxin後監測6小時內的digoxin血中濃度。Flecainide和beta阻斷劑及其他心臟抑制劑並用時可能對減弱心肌收縮力有加成作用。 有限的資料顯示接受酵素誘導劑(phenytoin, phenobarbital, carbamazepine)治療的患者，flecainide的排除率只增加3 0%。 健康受試者在服用cimetidine(每天1g) 一周後，血漿flecainide的濃度增加30％，半衰期延長約10%。 Flecainide與amiodarone合用時劑量應減半，密切觀測病人可能出現的不良反應，並應監測血漿flecainide濃度。",
+          "images": [],
+          "style": {
+            "border": true,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "8",
+          "parent_id": null,
+          "level": 1,
+          "number": "8",
+          "title": "副作用/不良反應",
+          "title_html": "副作用/不良反應",
+          "path": [
+            "副作用/不良反應"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "8\n副作用/不良反應",
+          "images": [],
+          "style": {
+            "border": true,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "8.1",
+          "parent_id": "8",
+          "level": 2,
+          "number": "8.1",
+          "title": "臨床重要副作用/不良反應",
+          "title_html": "臨床重要副作用/不良反應",
+          "path": [
+            "副作用/不良反應",
+            "臨床重要副作用/不良反應"
+          ],
+          "content_text": "心臟: 致心律不整作用可出現有結構性心臟病或顯著左心室衰竭的患者。在心房撲動的患者，已知TAMBOCOR 與1 : 1房室傳導跟隨初期心房減慢引發的室性加速有關，此現象常見於使用針劑作緊急變換後。其影響是短暫的並在停藥後很快的消除。 皮膚:有些個例對光過敏。 胃腸: 噁心、嘔吐。 肝臟:有報告顯示病人的肝臟酵素升高和黃疸與服用TAMBOCOR有關，停藥後情況可還原。 神經系統:常見的眩暈、頭昏和頭重腳輕，這些影響通常是短暫的。 視覺:視覺障礙如複視和視力模糊，這些影響通常是短暫或減量後即消失。長期治療後有少數的患者產生周邊神經病變、感覺異常和運動失調。角膜沉澱、肺纖維化、間質性肺炎和肺炎極罕見。",
+          "content_html": "<p><u>心臟</u>: 致心律不整作用可出現有結構性心臟病或顯著左心室衰竭的患者。在心房撲動的患者，已知TAMBOCOR 與1 : 1房室傳導跟隨初期心房減慢引發的室性加速有關，此現象常見於使用針劑作緊急變換後。其影響是短暫的並在停藥後很快的消除。<br><u>皮膚</u>:有些個例對光過敏。<br><u>胃腸</u>: 噁心、嘔吐。<br><u>肝臟</u>:有報告顯示病人的肝臟酵素升高和黃疸與服用TAMBOCOR有關，停藥後情況可還原。<br><u>神經系統</u>:常見的眩暈、頭昏和頭重腳輕，這些影響通常是短暫的。<br><u>視覺</u>:視覺障礙如複視和視力模糊，這些影響通常是短暫或減量後即消失。長期治療後有少數的患者產生周邊神經病變、感覺異常和運動失調。角膜沉澱、肺纖維化、間質性肺炎和肺炎極罕見。</p>",
+          "search_text": "8.1\n臨床重要副作用/不良反應\n心臟: 致心律不整作用可出現有結構性心臟病或顯著左心室衰竭的患者。在心房撲動的患者，已知TAMBOCOR 與1 : 1房室傳導跟隨初期心房減慢引發的室性加速有關，此現象常見於使用針劑作緊急變換後。其影響是短暫的並在停藥後很快的消除。 皮膚:有些個例對光過敏。 胃腸: 噁心、嘔吐。 肝臟:有報告顯示病人的肝臟酵素升高和黃疸與服用TAMBOCOR有關，停藥後情況可還原。 神經系統:常見的眩暈、頭昏和頭重腳輕，這些影響通常是短暫的。 視覺:視覺障礙如複視和視力模糊，這些影響通常是短暫或減量後即消失。長期治療後有少數的患者產生周邊神經病變、感覺異常和運動失調。角膜沉澱、肺纖維化、間質性肺炎和肺炎極罕見。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "8.2",
+          "parent_id": "8",
+          "level": 2,
+          "number": "8.2",
+          "title": "臨床試驗經驗",
+          "title_html": "臨床試驗經驗",
+          "path": [
+            "副作用/不良反應",
+            "臨床試驗經驗"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "8.2\n臨床試驗經驗",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "8.3",
+          "parent_id": "8",
+          "level": 2,
+          "number": "8.3",
+          "title": "上市後經驗",
+          "title_html": "上市後經驗",
+          "path": [
+            "副作用/不良反應",
+            "上市後經驗"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "8.3\n上市後經驗",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "9",
+          "parent_id": null,
+          "level": 1,
+          "number": "9",
+          "title": "過量",
+          "title_html": "過量",
+          "path": [
+            "過量"
+          ],
+          "content_text": "無特定的解毒劑亦無加速Flecainide從體內排出的方法。使尿酸化在理論上是有幫助的。透析或血液灌流均無效，亦不宜注射抗膽鹼藥物。治療包括用增加心肌收縮力的藥物，靜脈注射鈣劑，給與循環輔助器（如氣球幫浦）或使用機械輔助呼吸。如果出現嚴重的傳導障礙或病人的左心室功能因心律不整而受損時，可經靜脈插入臨時節律器。",
+          "content_html": "<p>無特定的解毒劑亦無加速Flecainide從體內排出的方法。使尿酸化在理論上是有幫助的。透析或血液灌流均無效，亦不宜注射抗膽鹼藥物。治療包括用增加心肌收縮力的藥物，靜脈注射鈣劑，給與循環輔助器（如氣球幫浦）或使用機械輔助呼吸。如果出現嚴重的傳導障礙或病人的左心室功能因心律不整而受損時，可經靜脈插入臨時節律器。</p>",
+          "search_text": "9\n過量\n無特定的解毒劑亦無加速Flecainide從體內排出的方法。使尿酸化在理論上是有幫助的。透析或血液灌流均無效，亦不宜注射抗膽鹼藥物。治療包括用增加心肌收縮力的藥物，靜脈注射鈣劑，給與循環輔助器（如氣球幫浦）或使用機械輔助呼吸。如果出現嚴重的傳導障礙或病人的左心室功能因心律不整而受損時，可經靜脈插入臨時節律器。",
+          "images": [],
+          "style": {
+            "border": true,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "10",
+          "parent_id": null,
+          "level": 1,
+          "number": "10",
+          "title": "藥理特性",
+          "title_html": "藥理特性",
+          "path": [
+            "藥理特性"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "10\n藥理特性",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "10.1",
+          "parent_id": "10",
+          "level": 2,
+          "number": "10.1",
+          "title": "作用機轉",
+          "title_html": "作用機轉",
+          "path": [
+            "藥理特性",
+            "作用機轉"
+          ],
+          "content_text": "TAMBOCOR為—強的鈉離子阻斷劑，用於治療下列的適應症，建議使用TAMBOCOR治療時應先由醫院裡開始。 TAMBOCOR可減慢心臟的傳導速率，其作用在心電圖上的表現為PR波間隔延長，QRS綜合波增寬，治療時對於JT間隔則影響不明顯。",
+          "content_html": "<p>TAMBOCOR為—強的鈉離子阻斷劑，用於治療下列的適應症，建議使用TAMBOCOR治療時應先由醫院裡開始。<br>TAMBOCOR可減慢心臟的傳導速率，其作用在心電圖上的表現為PR波間隔延長，QRS綜合波增寬，治療時對於JT間隔則影響不明顯。</p>",
+          "search_text": "10.1\n作用機轉\nTAMBOCOR為—強的鈉離子阻斷劑，用於治療下列的適應症，建議使用TAMBOCOR治療時應先由醫院裡開始。 TAMBOCOR可減慢心臟的傳導速率，其作用在心電圖上的表現為PR波間隔延長，QRS綜合波增寬，治療時對於JT間隔則影響不明顯。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "10.2",
+          "parent_id": "10",
+          "level": 2,
+          "number": "10.2",
+          "title": "藥效藥理特性",
+          "title_html": "藥效藥理特性",
+          "path": [
+            "藥理特性",
+            "藥效藥理特性"
+          ],
+          "content_text": "(目前尚無資料)",
+          "content_html": "<p>(目前尚無資料)</p>",
+          "search_text": "10.2\n藥效藥理特性\n(目前尚無資料)",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "10.3",
+          "parent_id": "10",
+          "level": 2,
+          "number": "10.3",
+          "title": "臨床前安全性資料",
+          "title_html": "臨床前安全性資料",
+          "path": [
+            "藥理特性",
+            "臨床前安全性資料"
+          ],
+          "content_text": "(目前尚無資料)",
+          "content_html": "<p>(目前尚無資料)</p>",
+          "search_text": "10.3\n臨床前安全性資料\n(目前尚無資料)",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "11",
+          "parent_id": null,
+          "level": 1,
+          "number": "11",
+          "title": "藥物動力學特性",
+          "title_html": "藥物動力學特性",
+          "path": [
+            "藥物動力學特性"
+          ],
+          "content_text": "(目前尚無資料)",
+          "content_html": "<p>(目前尚無資料)</p>",
+          "search_text": "11\n藥物動力學特性\n(目前尚無資料)",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "12",
+          "parent_id": null,
+          "level": 1,
+          "number": "12",
+          "title": "臨床試驗資料",
+          "title_html": "臨床試驗資料",
+          "path": [
+            "臨床試驗資料"
+          ],
+          "content_text": "(目前尚無資料)",
+          "content_html": "<p>(目前尚無資料)</p>",
+          "search_text": "12\n臨床試驗資料\n(目前尚無資料)",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "13",
+          "parent_id": null,
+          "level": 1,
+          "number": "13",
+          "title": "包裝及儲存",
+          "title_html": "包裝及儲存",
+          "path": [
+            "包裝及儲存"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "13\n包裝及儲存",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "13.1",
+          "parent_id": "13",
+          "level": 2,
+          "number": "13.1",
+          "title": "包裝",
+          "title_html": "包裝",
+          "path": [
+            "包裝及儲存",
+            "包裝"
+          ],
+          "content_text": "2~1000錠盒裝",
+          "content_html": "<p>2~1000錠盒裝</p>",
+          "search_text": "13.1\n包裝\n2~1000錠盒裝",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "13.2",
+          "parent_id": "13",
+          "level": 2,
+          "number": "13.2",
+          "title": "效期",
+          "title_html": "效期",
+          "path": [
+            "包裝及儲存",
+            "效期"
+          ],
+          "content_text": "如外包裝所示",
+          "content_html": "<p>如外包裝所示</p>",
+          "search_text": "13.2\n效期\n如外包裝所示",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "13.3",
+          "parent_id": "13",
+          "level": 2,
+          "number": "13.3",
+          "title": "儲存條件",
+          "title_html": "儲存條件",
+          "path": [
+            "包裝及儲存",
+            "儲存條件"
+          ],
+          "content_text": "儲存於30ºC以下涼爽乾燥的地方。",
+          "content_html": "<p>儲存於30ºC以下涼爽乾燥的地方。</p>",
+          "search_text": "13.3\n儲存條件\n儲存於30ºC以下涼爽乾燥的地方。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "13.4",
+          "parent_id": "13",
+          "level": 2,
+          "number": "13.4",
+          "title": "儲存注意事項",
+          "title_html": "儲存注意事項",
+          "path": [
+            "包裝及儲存",
+            "儲存注意事項"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "13.4\n儲存注意事項",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "14",
+          "parent_id": null,
+          "level": 1,
+          "number": "14",
+          "title": "病人使用須知",
+          "title_html": "病人使用須知",
+          "path": [
+            "病人使用須知"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "14\n病人使用須知",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "15",
+          "parent_id": null,
+          "level": 1,
+          "number": "15",
+          "title": "其他",
+          "title_html": "其他",
+          "path": [
+            "其他"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "15\n其他",
+          "images": [
+            {
+              "filename": "",
+              "encoding": "base64",
+              "encoded_characters": 2532
+            }
+          ],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        }
+      ],
+      "full_text": "1\n性狀\n1.1\n有效成分及含量\n每錠含flecainide acetate 100mg。\n1.2\n賦形劑\n非活性成分: 每顆錠劑含有的非活性成分如下: starch, croscarmellose sodium, cellulose microcrystalline, hydrogenated vegetable oil, magnesium stearate.\n1.3\n劑型\n錠劑\n1.4\n藥品外觀\nTAMBOCOR 100mg 錠劑:為白色雙凸錠，一面刻有”TR100”字樣及分割線，另一面則空白無刻印。\n2\n適應症\n突發性上室心搏過速、突發性心房纖維顫動、嚴重心室性心搏過速。 說明: TAMBOCOR用於無結構性心臟病的病人，治療下列適應症: -突發性上室心搏過速(RSVT)包括房室結re-entrant心搏過速和其他作用機轉不明且有症狀的上室心搏過速。 -有症狀的突發性心房纖維顫動。 TAMBOCOR亦可預防下列症狀: -經醫師判斷之具生命危險的嚴重心室性心搏過速，如持續性心室心搏過速。\n3\n用法及用量\n3.1\n用法用量\n上心室性心律不整:推薦起始劑量為50mg,一天兩次，大部分的病人在此劑量下其上心室性心律不整可獲得良好之控制，一天極量300mg。 室性心律不整: 推薦起始劑量為100mg,一天兩次，對於體格大或需迅速控制心律不整的病人，一天極量為400mg。於治療3-5天後，應逐漸調整至可控制心律不整之最低劑量，長期治療時可能要減量。\n3.2\n調製方式\n3.3\n特殊族群用法用量\n小孩: 兒童使用本品之證據尚不足，不推薦12歲以下的小孩使用。 老年人:老年人的flecainide的血漿排除速率降低，因此須考慮調整劑量。 血中濃度: 依據室性期前收縮抑制的結果，顯示血中flecainide的濃度在200-1000 ng/ml即可達最大的治療效果。一旦血中濃度超過700-1000 ng/ml，產生不良反應的機會也大增。 腎功能不良患者劑量:在嚴重腎功能受損的患者(creatinine廓清率低於35ml/min/1.73sq.m.) 治療的最大起始劑量應該是每日100mg(或50mg,一天兩次)，同時應常作血中濃度的監測。\n4\n禁忌\n禁用於心衰竭及有血肌梗塞病史且有無症狀的室性異位性心動過速或無症狀的非持續室性心動過速患者。亦禁用於長期心房纖維性顫動而無意改變竇房結節律的患者及血液動力學有明顯變化的心瓣膜病患。除非有適當節律搶救設備，否則TAMBOCOR禁用於竇結功能失常心房傳導缺損，二度或二度以上房室傳導阻滯、束支傳導阻滯或末端傳導阻滯的患者。\n5\n警語及注意事項\n5.1\n警語/注意事項\n使用TAMBOCOR前，若患者有電解質障礙時，應先糾正之。 在嚴重肝功能受損的患者，flecainide從血中排除的速率會顯著減慢，除非益處遠大於危險， 一般不推薦使用flecainide。必須使用時應進行flecainide血中濃度監測。 已知TAMBOCOR會增加心內的節律閥值，也就是降低心內節律敏感性。此為可逆反應，且對急性節律閥值比慢性節律閥值的影響更為顯著。因此TAMBOCOR在裝有永久性節律器或臨時性節律電極的患者應謹慎使用之。除非有適當的節律搶救設備，否則低閥值或非調整性的節律患者不宜使用。 一般而言，加倍的脈波寛度或電壓足以恢復節律，但服用TAMBOCOR的患者，在最初植入節律器時， 少於1伏特的電壓是難以達到心室節律閥值的。 Flecainide有輕微的減弱心肌收縮力作用，故對易罹患心衰竭的病人應謹慎用之。有些病人遭遇去纖維顫動的困難。大部份被報告的病例先前患有心臟擴大，心肌梗塞病史、動脈硬化心臟病和心衰竭。 在心臟手術後急性發作的心房纖維性顫動使用TAMBOCOR時應小心。 在—項大型以安慰劑控制的臨床試驗，在心肌梗塞後出現無症狀的室性心率不整的病人，服用Flecainide的死亡或非致命性心搏停止次數比服用安慰劑高出2.2倍。在同－研究，患有一度以上的心肌梗塞病人服用flecainide的死亡率更高。對於其他的病人群，目前尚無以安慰劑對照的臨床試驗來斷定是Flecainide與死亡率較高有關。\n5.2\n藥物濫用及依賴性\n5.3\n操作機械能力\n5.4\n實驗室檢測\n5.5\n其他注意事項\n6\n特殊族群注意事項\n6.1\n懷孕\n目前尚無證據顯示該藥可安全用於孕婦。高劑量的flecainide用於紐西蘭白兔導致某些畸胎發生，但此現象並未在荷蘭兔或大鼠身上。這些現象與人體的關系尚未建立。資料顯示flecainide會通過胎盤到達胎兒身上。\n6.2\n哺乳\nFlecainide可分泌到人的乳汁中，其濃度與母體的血中濃度有關，在哺乳期間請衡量使用本藥之利益大於對孩童可能造成的影響。\n6.3\n有生育能力的女性與男性\n6.4\n小兒\n6.5\n老年人\n6.6\n肝功能不全\n6.7\n腎功能不全\n6.8\n其他族群\n7\n交互作用\n不推薦flecainide與其他鈉離子阻斷劑並用。TAMBOCOR可和口服抗凝血劑－起使用。Flecainide能使血漿digoxin濃度提高15%，這對血漿濃度在治療範圍內的病人沒有重大的臨床意義。使用毛地黃的病人在服用flecainide前或後，應在任一次口服digoxin後監測6小時內的digoxin血中濃度。Flecainide和beta阻斷劑及其他心臟抑制劑並用時可能對減弱心肌收縮力有加成作用。 有限的資料顯示接受酵素誘導劑(phenytoin, phenobarbital, carbamazepine)治療的患者，flecainide的排除率只增加3 0%。 健康受試者在服用cimetidine(每天1g) 一周後，血漿flecainide的濃度增加30％，半衰期延長約10%。 Flecainide與amiodarone合用時劑量應減半，密切觀測病人可能出現的不良反應，並應監測血漿flecainide濃度。\n8\n副作用/不良反應\n8.1\n臨床重要副作用/不良反應\n心臟: 致心律不整作用可出現有結構性心臟病或顯著左心室衰竭的患者。在心房撲動的患者，已知TAMBOCOR 與1 : 1房室傳導跟隨初期心房減慢引發的室性加速有關，此現象常見於使用針劑作緊急變換後。其影響是短暫的並在停藥後很快的消除。 皮膚:有些個例對光過敏。 胃腸: 噁心、嘔吐。 肝臟:有報告顯示病人的肝臟酵素升高和黃疸與服用TAMBOCOR有關，停藥後情況可還原。 神經系統:常見的眩暈、頭昏和頭重腳輕，這些影響通常是短暫的。 視覺:視覺障礙如複視和視力模糊，這些影響通常是短暫或減量後即消失。長期治療後有少數的患者產生周邊神經病變、感覺異常和運動失調。角膜沉澱、肺纖維化、間質性肺炎和肺炎極罕見。\n8.2\n臨床試驗經驗\n8.3\n上市後經驗\n9\n過量\n無特定的解毒劑亦無加速Flecainide從體內排出的方法。使尿酸化在理論上是有幫助的。透析或血液灌流均無效，亦不宜注射抗膽鹼藥物。治療包括用增加心肌收縮力的藥物，靜脈注射鈣劑，給與循環輔助器（如氣球幫浦）或使用機械輔助呼吸。如果出現嚴重的傳導障礙或病人的左心室功能因心律不整而受損時，可經靜脈插入臨時節律器。\n10\n藥理特性\n10.1\n作用機轉\nTAMBOCOR為—強的鈉離子阻斷劑，用於治療下列的適應症，建議使用TAMBOCOR治療時應先由醫院裡開始。 TAMBOCOR可減慢心臟的傳導速率，其作用在心電圖上的表現為PR波間隔延長，QRS綜合波增寬，治療時對於JT間隔則影響不明顯。\n10.2\n藥效藥理特性\n(目前尚無資料)\n10.3\n臨床前安全性資料\n(目前尚無資料)\n11\n藥物動力學特性\n(目前尚無資料)\n12\n臨床試驗資料\n(目前尚無資料)\n13\n包裝及儲存\n13.1\n包裝\n2~1000錠盒裝\n13.2\n效期\n如外包裝所示\n13.3\n儲存條件\n儲存於30ºC以下涼爽乾燥的地方。\n13.4\n儲存注意事項\n14\n病人使用須知\n15\n其他",
+      "main_factories": [
+        {
+          "number": "1",
+          "name": "Unique Pharmaceutical Laboratories (A Division of J.B. Chemicals & Pharmaceuticals Limited)",
+          "address": "Plot No. 215-219, GIDC, Industrial Area, Panoli-394116, Dist: Bharuch, India」"
+        }
+      ],
+      "sub_factories": [
+        {
+          "number": "1",
+          "name": "iNova Pharmaceuticals (Singapore) Pte. Limited",
+          "address": "One Temasek Avenue, #04-01 Millenia Tower, Singapore 039192"
+        }
+      ],
+      "companies": [
+        {
+          "number": "1",
+          "name": "裕利股份有限公司",
+          "address": "臺北市松山區南京東路4段126號10樓、10樓之1至之3"
+        }
+      ]
+    }
+  ]
+}

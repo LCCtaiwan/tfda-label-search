@@ -1,0 +1,993 @@
+{
+  "schema_version": 1,
+  "retrieved_at": "2026-12-02T14:24:46.770293+00:00",
+  "source": {
+    "provider": "衛生福利部食品藥物管理署",
+    "endpoint": "https://mcp.fda.gov.tw/Serv/Query.asmx/GetDrugDoc",
+    "query": {
+      "license": "01057418",
+      "s_code": "",
+      "startdate": "",
+      "enddate": ""
+    }
+  },
+  "document_count": 1,
+  "invalid_xml_chars_removed": 0,
+  "documents": [
+    {
+      "id": "衛署藥製字第057418號:2",
+      "source_kind": "tfda_structured_insert",
+      "license_no": "衛署藥製字第057418號",
+      "matched_license_code": "01057418",
+      "matched_nhi_code": "",
+      "drug_name_zh": "\"信東\" 0.149%氯化鉀/(5%葡萄糖及0.9%氯化鈉)注射液",
+      "drug_name_en": "0.149% KCl in 5% Dextrose and 0.9% NaCl Injection \"TBC\"",
+      "drug_category": "限由醫師使用",
+      "display_category": "",
+      "version": "2",
+      "approved_at": "2026-10-29",
+      "characteristics": {
+        "html": "",
+        "text": ""
+      },
+      "warning": {
+        "html": "",
+        "text": ""
+      },
+      "sections": [
+        {
+          "id": "1",
+          "parent_id": null,
+          "level": 1,
+          "number": "1",
+          "title": "性狀",
+          "title_html": "性狀",
+          "path": [
+            "性狀"
+          ],
+          "content_text": "每500mL軟袋/塑膠瓶含K＋ 10mEq(20mEq／L；0.02mEq／mL) Osmolality：540~660 mOsm／kg H2O pH：3.5~6.5",
+          "content_html": "<p style=\"text-align:justify;\">每500mL軟袋/塑膠瓶含K<sup>＋</sup> 10mEq(20mEq／L；0.02mEq／mL)</p><p style=\"text-align:justify;\">Osmolality：540~660 mOsm／kg H<sub>2</sub>O</p><p style=\"text-align:justify;\">pH：3.5~6.5</p>",
+          "search_text": "1\n性狀\n每500mL軟袋/塑膠瓶含K＋ 10mEq(20mEq／L；0.02mEq／mL) Osmolality：540~660 mOsm／kg H2O pH：3.5~6.5",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.1",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.1",
+          "title": "有效成分及含量",
+          "title_html": "有效成分及含量",
+          "path": [
+            "性狀",
+            "有效成分及含量"
+          ],
+          "content_text": "Each mL contains： Potassium Chloride……………………1.49mg Sodium Chloride……………………………9mg Dextrose…………………………………50mg",
+          "content_html": "<p style=\"text-align:justify;\">Each mL contains：</p><p style=\"text-align:justify;\">Potassium Chloride……………………1.49mg</p><p style=\"text-align:justify;\">Sodium Chloride……………………………9mg</p><p style=\"text-align:justify;\">Dextrose…………………………………50mg</p>",
+          "search_text": "1.1\n有效成分及含量\nEach mL contains： Potassium Chloride……………………1.49mg Sodium Chloride……………………………9mg Dextrose…………………………………50mg",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.2",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.2",
+          "title": "賦形劑",
+          "title_html": "賦形劑",
+          "path": [
+            "性狀",
+            "賦形劑"
+          ],
+          "content_text": "Water for Injection。",
+          "content_html": "<p>Water for Injection。</p>",
+          "search_text": "1.2\n賦形劑\nWater for Injection。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.3",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.3",
+          "title": "劑型",
+          "title_html": "劑型",
+          "path": [
+            "性狀",
+            "劑型"
+          ],
+          "content_text": "注射劑。",
+          "content_html": "<p>注射劑。</p>",
+          "search_text": "1.3\n劑型\n注射劑。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.4",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.4",
+          "title": "藥品外觀",
+          "title_html": "藥品外觀",
+          "path": [
+            "性狀",
+            "藥品外觀"
+          ],
+          "content_text": "無色透明溶液。",
+          "content_html": "<p>無色透明溶液。</p>",
+          "search_text": "1.4\n藥品外觀\n無色透明溶液。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "2",
+          "parent_id": null,
+          "level": 1,
+          "number": "2",
+          "title": "適應症",
+          "title_html": "適應症",
+          "path": [
+            "適應症"
+          ],
+          "content_text": "鉀、鈉、氯離子電解質之補充，水分補充、體內葡萄糖、熱能之補給。",
+          "content_html": "<p>鉀、鈉、氯離子電解質之補充，水分補充、體內葡萄糖、熱能之補給。</p>",
+          "search_text": "2\n適應症\n鉀、鈉、氯離子電解質之補充，水分補充、體內葡萄糖、熱能之補給。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3",
+          "parent_id": null,
+          "level": 1,
+          "number": "3",
+          "title": "用法及用量",
+          "title_html": "用法及用量",
+          "path": [
+            "用法及用量"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3\n用法及用量",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.1",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.1",
+          "title": "用法用量",
+          "title_html": "用法用量",
+          "path": [
+            "用法及用量",
+            "用法用量"
+          ],
+          "content_text": "本藥僅供靜脈輸注使用。 醫師根據患者年齡、體重、臨床狀況和實驗室檢驗數據來決定劑量。在長時間輸注治療期間，必須隨時進行實驗室檢驗和臨床評估來監測血糖和電解質濃度變化，與體液和電解質間的平衡。 末梢投與高張溶液須以小針頭，妥置於大周邊靜脈緩慢輸注，將靜脈炎降至最低。小心不要滲漏。 通常成人每天投與鉀40 mEq／L足以補充正常流失。輸注速率每小時不能超過10 mEq或每天不能超過120 mEq。小兒患者可能需要每天每公斤體重2~3 mEq，(參閱5.警語及注意事項)。 投與輸液必須計算每位患者維持或補充需要的水分量。 葡萄糖一般輸注率為0.5g／kg／hour，不會產生糖尿，在最大輸注率0.8g／kg／hour時約95%葡萄糖留存體內。 某些添加藥物可能不相容，請諮商醫師與藥師。當添加藥物時須採無菌技術，藥物須混合完全，混合後立即使用。",
+          "content_html": "<p style=\"text-align:justify;\">本藥僅供靜脈輸注使用。</p><p style=\"text-align:justify;\">醫師根據患者年齡、體重、臨床狀況和實驗室檢驗數據來決定劑量。在長時間輸注治療期間，必須隨時進行實驗室檢驗和臨床評估來監測血糖和電解質濃度變化，與體液和電解質間的平衡。</p><p style=\"text-align:justify;\">末梢投與高張溶液須以小針頭，妥置於大周邊靜脈緩慢輸注，將靜脈炎降至最低。小心不要滲漏。</p><p style=\"text-align:justify;\">通常成人每天投與鉀40 mEq／L足以補充正常流失。輸注速率每小時不能超過10 mEq或每天不能超過120 mEq。小兒患者可能需要每天每公斤體重2~3 mEq，(參閱5.警語及注意事項)。</p><p style=\"text-align:justify;\">投與輸液必須計算每位患者維持或補充需要的水分量。</p><p style=\"text-align:justify;\">葡萄糖一般輸注率為0.5g／kg／hour，不會產生糖尿，在最大輸注率0.8g／kg／hour時約95%葡萄糖留存體內。</p><p style=\"text-align:justify;\">某些添加藥物可能不相容，請諮商醫師與藥師。當添加藥物時須採無菌技術，藥物須混合完全，混合後立即使用。</p>",
+          "search_text": "3.1\n用法用量\n本藥僅供靜脈輸注使用。 醫師根據患者年齡、體重、臨床狀況和實驗室檢驗數據來決定劑量。在長時間輸注治療期間，必須隨時進行實驗室檢驗和臨床評估來監測血糖和電解質濃度變化，與體液和電解質間的平衡。 末梢投與高張溶液須以小針頭，妥置於大周邊靜脈緩慢輸注，將靜脈炎降至最低。小心不要滲漏。 通常成人每天投與鉀40 mEq／L足以補充正常流失。輸注速率每小時不能超過10 mEq或每天不能超過120 mEq。小兒患者可能需要每天每公斤體重2~3 mEq，(參閱5.警語及注意事項)。 投與輸液必須計算每位患者維持或補充需要的水分量。 葡萄糖一般輸注率為0.5g／kg／hour，不會產生糖尿，在最大輸注率0.8g／kg／hour時約95%葡萄糖留存體內。 某些添加藥物可能不相容，請諮商醫師與藥師。當添加藥物時須採無菌技術，藥物須混合完全，混合後立即使用。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.2",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.2",
+          "title": "調製方式",
+          "title_html": "調製方式",
+          "path": [
+            "用法及用量",
+            "調製方式"
+          ],
+          "content_text": "目前尚無資訊。",
+          "content_html": "<p>目前尚無資訊。</p>",
+          "search_text": "3.2\n調製方式\n目前尚無資訊。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.3",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.3",
+          "title": "特殊族群用法用量",
+          "title_html": "特殊族群用法用量",
+          "path": [
+            "用法及用量",
+            "特殊族群用法用量"
+          ],
+          "content_text": "目前尚無資訊。",
+          "content_html": "<p>目前尚無資訊。</p>",
+          "search_text": "3.3\n特殊族群用法用量\n目前尚無資訊。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "4",
+          "parent_id": null,
+          "level": 1,
+          "number": "4",
+          "title": "禁忌",
+          "title_html": "禁忌",
+          "path": [
+            "禁忌"
+          ],
+          "content_text": "(依文獻記載) 本藥禁用於臨床上投與鈉、鉀或氯有害患者。 本藥含葡萄糖，對玉米製品過敏患者，可能是禁忌。",
+          "content_html": "<p style=\"text-align:justify;\"><strong>(依文獻記載)</strong></p><p style=\"text-align:justify;\"><strong>本藥禁用於臨床上投與鈉、鉀或氯有害患者。</strong></p><p style=\"text-align:justify;\"><strong>本藥含葡萄糖，對玉米製品過敏患者，可能是禁忌。</strong></p>",
+          "search_text": "4\n禁忌\n(依文獻記載) 本藥禁用於臨床上投與鈉、鉀或氯有害患者。 本藥含葡萄糖，對玉米製品過敏患者，可能是禁忌。",
+          "images": [],
+          "style": {
+            "border": true,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5",
+          "parent_id": null,
+          "level": 1,
+          "number": "5",
+          "title": "警語及注意事項",
+          "title_html": "警語及注意事項",
+          "path": [
+            "警語及注意事項"
+          ],
+          "content_text": "(依文獻記載)",
+          "content_html": "<p><strong>(依文獻記載)</strong></p>",
+          "search_text": "5\n警語及注意事項\n(依文獻記載)",
+          "images": [],
+          "style": {
+            "border": true,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.1",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.1",
+          "title": "警語/注意事項",
+          "title_html": "警語/注意事項",
+          "path": [
+            "警語及注意事項",
+            "警語/注意事項"
+          ],
+          "content_text": "5.1.1警語 投與靜脈輸注液會造成體內液體和/或溶質過度負荷，使血清電解質濃度稀釋、水分過多、充血或肺水腫。稀釋的風險性與電解質濃度呈反比。溶質過度負荷所導致末梢充血及肺水腫的危險，與電解質濃度呈正比。 本藥含鈉離子，須小心使用於充血性心臟衰竭、嚴重腎不全、鈉滯留水腫患者。 腎功能降低患者，投與含鈉或鉀離子輸注液可能會導致鈉或鉀滯留。 本藥含鉀離子須謹慎使用於嚴重腎衰竭、鉀滯留患者。 5.1.2注意事項 本藥須小心使用於血容量過多(hypervolemia)、腎不全、尿路阻塞、心臟代償機能減退患者。 長時間鼻胃管抽吸、嘔吐、下瀉或胃腸廔管引流患者，會致電解質異常流失，可能需要額外補充電解質。 視需要可額外補充必要的電解質、礦物質與維生素。 含鈉輸注液須小心投與使用corticosteroids、或corticotropin、或其他鹽滯留患者。 含鈉或鉀輸注液須小心投與腎或心血管功能不全、有或無充血性心衰竭，特別是手術後或老年患者。 鉀療法應先由一系列的心電圖引導，尤其是使用毛地黃患者。血漿鉀濃度不必然是組織中鉀濃度。含鉀輸注液須小心使用於心臟病病患，尤其伴有腎臟病患者。 本藥含葡萄糖輸注液，須小心使用於明顯或前期糖尿病患，或任何碳水化合物不耐患者。 為降低本藥混合其他藥品可能產生不相容危險性，剛混合後、輸注前及投與期間務必檢查是否混濁或混合後產生沉殿。 如果使用幫浦控制給藥，必須在藥液快用完之前，就停止幫浦，以免發生空氣栓塞。如果未以幫浦控制給藥，要避免過度擰扭施壓(>300mmHg)導致容器變形，這樣會損壞容器。 本藥以無菌裝置供靜脈內投與，建議至少每24小時，更換靜脈內投與裝置。 只有輸液澄清和容器密封完整方可使用。 取用時： －運輸過程中，容器可能因受重擊、震動，而致產生破裂、縫隙或瓶塞鬆動，若發現有上述情形時，請勿使用。 －若藥液有不澄清、變色、異物或其它異常現象時，請勿使用。 輸液套選用及插入方法： －請依輸液套使用方法正確使用。 －請使用附有過濾裝置之輸液套，導入針應以垂直方式插入橡皮塞，插入後請勿扭轉，以免因針割(Coring)產生碎片。 －使用前請再檢視，確定無異物後，方可使用。",
+          "content_html": "<p style=\"text-align:justify;\"><strong>5.1.1警語</strong></p><p style=\"text-align:justify;\"><strong>投與靜脈輸注液會造成體內液體和/或溶質過度負荷，使血清電解質濃度稀釋、水分過多、充血或肺水腫。稀釋的風險性與電解質濃度呈反比。溶質過度負荷所導致末梢充血及肺水腫的危險，與電解質濃度呈正比。</strong></p><p style=\"text-align:justify;\"><strong>本藥含鈉離子，須小心使用於充血性心臟衰竭、嚴重腎不全、鈉滯留水腫患者。</strong></p><p style=\"text-align:justify;\"><strong>腎功能降低患者，投與含鈉或鉀離子輸注液可能會導致鈉或鉀滯留。</strong></p><p style=\"text-align:justify;\"><strong>本藥含鉀離子須謹慎使用於嚴重腎衰竭、鉀滯留患者。</strong></p><p style=\"text-align:justify;\"><strong>5.1.2注意事項</strong></p><p style=\"text-align:justify;\"><span style=\"color:black;\"><strong>本藥須小心使用於血容量過多(hypervolemia)、腎不全、尿路阻塞、心臟代償機能減退患者。</strong></span></p><p style=\"text-align:justify;\"><span style=\"color:black;\"><strong>長時間鼻胃管抽吸、嘔吐、下瀉或胃腸廔管引流患者，會致電解質異常流失，可能需要額外補充電解質。</strong></span></p><p style=\"text-align:justify;\"><span style=\"color:black;\"><strong>視需要可額外補充必要的電解質、礦物質與維生素。</strong></span></p><p style=\"text-align:justify;\"><span style=\"color:black;\"><strong>含鈉輸注液須小心投與使用corticosteroids、或corticotropin、或其他鹽滯留患者。</strong></span></p><p><span style=\"color:black;\"><strong>含鈉或鉀輸注液須小心投與腎或心血管功能不全、有或無充血性心衰竭，特別是手術後或老年患者。</strong></span></p><p style=\"text-align:justify;\"><span style=\"color:black;\"><strong>鉀療法應先由一系列的心電圖引導，尤其是使用毛地黃患者。血漿鉀濃度不必然是組織中鉀濃度。含鉀輸注液須小心使用於心臟病病患，尤其伴有腎臟病患者。</strong></span></p><p style=\"text-align:justify;\"><span style=\"color:black;\"><strong>本藥含葡萄糖輸注液，須小心使用於明顯或前期糖尿病患，或任何碳水化合物不耐患者。</strong></span></p><p style=\"text-align:justify;\"><span style=\"color:black;\"><strong>為降低本藥混合其他藥品可能產生不相容危險性，剛混合後、輸注前及投與期間務必檢查是否混濁或混合後產生沉殿。</strong></span></p><p><span style=\"color:black;\"><strong>如果使用幫浦控制給藥，必須在藥液快用完之前，就停止幫浦，以免發生空氣栓塞。如果未以幫浦控制給藥，要避免過度擰扭施壓(&gt;300mmHg)導致容器變形，這樣會損壞容器。</strong></span></p><p style=\"text-align:justify;\"><span style=\"color:black;\"><strong>本藥以無菌裝置供靜脈內投與，建議至少每24小時，更換靜脈內投與裝置。</strong></span></p><p><span style=\"color:black;\"><strong>只有輸液澄清和容器密封完整方可使用。</strong></span></p><p><strong><u>取用時：</u></strong></p><p style=\"text-align:justify;\"><strong>－運輸過程中，容器可能因受重擊、震動，而致產生破裂、縫隙或瓶塞鬆動，若發現有上述情形時，請勿使用。</strong></p><p><strong>－若藥液有不澄清、變色、異物或其它異常現象時，請勿使用。</strong></p><p><strong><u>輸液套選用及插入方法：</u></strong></p><p><strong>－請依輸液套使用方法正確使用。</strong></p><p style=\"text-align:justify;\"><strong>－請使用附有過濾裝置之輸液套，導入針應以垂直方式插入橡皮塞，插入後請勿扭轉，以免因針割(Coring)產生碎片。</strong></p><p><strong>－使用前請再檢視，確定無異物後，方可使用。</strong></p>",
+          "search_text": "5.1\n警語/注意事項\n5.1.1警語 投與靜脈輸注液會造成體內液體和/或溶質過度負荷，使血清電解質濃度稀釋、水分過多、充血或肺水腫。稀釋的風險性與電解質濃度呈反比。溶質過度負荷所導致末梢充血及肺水腫的危險，與電解質濃度呈正比。 本藥含鈉離子，須小心使用於充血性心臟衰竭、嚴重腎不全、鈉滯留水腫患者。 腎功能降低患者，投與含鈉或鉀離子輸注液可能會導致鈉或鉀滯留。 本藥含鉀離子須謹慎使用於嚴重腎衰竭、鉀滯留患者。 5.1.2注意事項 本藥須小心使用於血容量過多(hypervolemia)、腎不全、尿路阻塞、心臟代償機能減退患者。 長時間鼻胃管抽吸、嘔吐、下瀉或胃腸廔管引流患者，會致電解質異常流失，可能需要額外補充電解質。 視需要可額外補充必要的電解質、礦物質與維生素。 含鈉輸注液須小心投與使用corticosteroids、或corticotropin、或其他鹽滯留患者。 含鈉或鉀輸注液須小心投與腎或心血管功能不全、有或無充血性心衰竭，特別是手術後或老年患者。 鉀療法應先由一系列的心電圖引導，尤其是使用毛地黃患者。血漿鉀濃度不必然是組織中鉀濃度。含鉀輸注液須小心使用於心臟病病患，尤其伴有腎臟病患者。 本藥含葡萄糖輸注液，須小心使用於明顯或前期糖尿病患，或任何碳水化合物不耐患者。 為降低本藥混合其他藥品可能產生不相容危險性，剛混合後、輸注前及投與期間務必檢查是否混濁或混合後產生沉殿。 如果使用幫浦控制給藥，必須在藥液快用完之前，就停止幫浦，以免發生空氣栓塞。如果未以幫浦控制給藥，要避免過度擰扭施壓(>300mmHg)導致容器變形，這樣會損壞容器。 本藥以無菌裝置供靜脈內投與，建議至少每24小時，更換靜脈內投與裝置。 只有輸液澄清和容器密封完整方可使用。 取用時： －運輸過程中，容器可能因受重擊、震動，而致產生破裂、縫隙或瓶塞鬆動，若發現有上述情形時，請勿使用。 －若藥液有不澄清、變色、異物或其它異常現象時，請勿使用。 輸液套選用及插入方法： －請依輸液套使用方法正確使用。 －請使用附有過濾裝置之輸液套，導入針應以垂直方式插入橡皮塞，插入後請勿扭轉，以免因針割(Coring)產生碎片。 －使用前請再檢視，確定無異物後，方可使用。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.2",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.2",
+          "title": "藥物濫用及依賴性",
+          "title_html": "藥物濫用及依賴性",
+          "path": [
+            "警語及注意事項",
+            "藥物濫用及依賴性"
+          ],
+          "content_text": "目前尚無資訊。",
+          "content_html": "<p><strong>目前尚無資訊。</strong></p>",
+          "search_text": "5.2\n藥物濫用及依賴性\n目前尚無資訊。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.3",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.3",
+          "title": "操作機械能力",
+          "title_html": "操作機械能力",
+          "path": [
+            "警語及注意事項",
+            "操作機械能力"
+          ],
+          "content_text": "目前尚無資訊。",
+          "content_html": "<p><strong>目前尚無資訊。</strong></p>",
+          "search_text": "5.3\n操作機械能力\n目前尚無資訊。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.4",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.4",
+          "title": "實驗室檢測",
+          "title_html": "實驗室檢測",
+          "path": [
+            "警語及注意事項",
+            "實驗室檢測"
+          ],
+          "content_text": "延長輸注治療期間或評估病況時，其臨床評估和定期檢驗須監測體液平衡、電解質濃度、和酸鹼平衡變化。當明顯偏離正常濃度，可能需減少電解質或使用其他輸注液。",
+          "content_html": "<p><strong>延長輸注治療期間或評估病況時，其臨床評估和定期檢驗須監測體液平衡、電解質濃度、和酸鹼平衡變化。當明顯偏離正常濃度，可能需減少電解質或使用其他輸注液。</strong></p>",
+          "search_text": "5.4\n實驗室檢測\n延長輸注治療期間或評估病況時，其臨床評估和定期檢驗須監測體液平衡、電解質濃度、和酸鹼平衡變化。當明顯偏離正常濃度，可能需減少電解質或使用其他輸注液。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.5",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.5",
+          "title": "其他注意事項",
+          "title_html": "其他注意事項",
+          "path": [
+            "警語及注意事項",
+            "其他注意事項"
+          ],
+          "content_text": "致癌性、突變性、生育損害性 本藥未評估致癌性、突變性、或對生育的影響。",
+          "content_html": "<p style=\"text-align:justify;\"><strong><u>致癌性、突變性、生育損害性</u></strong></p><p style=\"text-align:justify;\"><strong>本藥未評估致癌性、突變性、或對生育的影響。</strong></p>",
+          "search_text": "5.5\n其他注意事項\n致癌性、突變性、生育損害性 本藥未評估致癌性、突變性、或對生育的影響。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6",
+          "parent_id": null,
+          "level": 1,
+          "number": "6",
+          "title": "特殊族群注意事項",
+          "title_html": "特殊族群注意事項",
+          "path": [
+            "特殊族群注意事項"
+          ],
+          "content_text": "(依文獻記載)",
+          "content_html": "<p><strong>(依文獻記載)</strong></p>",
+          "search_text": "6\n特殊族群注意事項\n(依文獻記載)",
+          "images": [],
+          "style": {
+            "border": true,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.1",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.1",
+          "title": "懷孕",
+          "title_html": "懷孕",
+          "path": [
+            "特殊族群注意事項",
+            "懷孕"
+          ],
+          "content_text": "畸形作用 懷孕用藥級數C。 本藥未有動物生殖研究，亦未知懷孕婦女使用本藥是否會傷害胎兒或影響生育力。只有在孕婦確實需要時，才能給與本藥。 待產和分娩 對待產和分娩期間的影響，對可能需要產鉗分娩、其他介入療法或新生兒復甦之影響，對小孩生長、發育、成熟影響則不知。 依文獻報告，含鉀輸注液已用於待產和分娩期間。母子須定期或發生情況時小心評估體液平衡、葡萄糖和電解質濃度、酸鹼平衡。",
+          "content_html": "<p><span style=\"color:black;\"><strong><u>畸形作用</u></strong></span></p><p><span style=\"color:black;\"><strong>懷孕用藥級數C。</strong></span></p><p style=\"text-align:justify;\"><span style=\"color:black;\"><strong>本藥未有動物生殖研究，亦未知懷孕婦女使用本藥是否會傷害胎兒或影響生育力。只有在孕婦確實需要時，才能給與本藥。</strong></span></p><p><span style=\"color:black;\"><strong><u>待產和分娩</u></strong></span></p><p style=\"text-align:justify;\"><span style=\"color:black;\"><strong>對待產和分娩期間的影響，對可能需要產鉗分娩、其他介入療法或新生兒復甦之影響，對小孩生長、發育、成熟影響則不知。</strong></span></p><p style=\"text-align:justify;\"><span style=\"color:black;\"><strong>依文獻報告，含鉀輸注液已用於待產和分娩期間。母子須定期或發生情況時小心評估體液平衡、葡萄糖和電解質濃度、酸鹼平衡。</strong></span></p>",
+          "search_text": "6.1\n懷孕\n畸形作用 懷孕用藥級數C。 本藥未有動物生殖研究，亦未知懷孕婦女使用本藥是否會傷害胎兒或影響生育力。只有在孕婦確實需要時，才能給與本藥。 待產和分娩 對待產和分娩期間的影響，對可能需要產鉗分娩、其他介入療法或新生兒復甦之影響，對小孩生長、發育、成熟影響則不知。 依文獻報告，含鉀輸注液已用於待產和分娩期間。母子須定期或發生情況時小心評估體液平衡、葡萄糖和電解質濃度、酸鹼平衡。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.2",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.2",
+          "title": "哺乳",
+          "title_html": "哺乳",
+          "path": [
+            "特殊族群注意事項",
+            "哺乳"
+          ],
+          "content_text": "目前還不清楚本藥是否會分泌至人類乳汁中。由於許多藥物會分泌至人類乳汁，因此當哺乳母親投與時須特別注意。",
+          "content_html": "<p style=\"text-align:justify;\"><strong>目前還不清楚本藥是否會分泌至人類乳汁中。由於許多藥物會分泌至人類乳汁，因此當哺乳母親投與時須特別注意。</strong></p>",
+          "search_text": "6.2\n哺乳\n目前還不清楚本藥是否會分泌至人類乳汁中。由於許多藥物會分泌至人類乳汁，因此當哺乳母親投與時須特別注意。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.3",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.3",
+          "title": "有生育能力的女性與男性",
+          "title_html": "有生育能力的女性與男性",
+          "path": [
+            "特殊族群注意事項",
+            "有生育能力的女性與男性"
+          ],
+          "content_text": "目前尚無資訊。",
+          "content_html": "<p><strong>目前尚無資訊。</strong></p>",
+          "search_text": "6.3\n有生育能力的女性與男性\n目前尚無資訊。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.4",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.4",
+          "title": "小兒",
+          "title_html": "小兒",
+          "path": [
+            "特殊族群注意事項",
+            "小兒"
+          ],
+          "content_text": "尚無足夠且控制良好的研究確立本藥在小兒患者的安全性和有效性。然而醫學文獻上，對鉀缺乏小兒患者有以氯化鉀注射劑作為治療不適合口服的替代療法。 當患者補充大於維持量的鉀，建議經常監測血鉀濃度和一系列心電圖。 葡萄糖對小兒患者某些適應症安全有效(參閱2.適應症)。依據文獻報告，小兒患者須謹慎選擇靜脈注射葡萄糖之劑量和固定輸注速率，尤其新生兒和出生體重輕的未滿周歲嬰兒，因為會增加血糖過高或過低的危險。小兒患者處方葡萄糖須隨時監測血糖濃度，尤其新生兒和出生體重輕的未滿周歲嬰兒。 在新生兒或非常小的嬰兒，即使少量液體就可能影響體液和電解質平衡。治療新生兒要非常小心，尤其早產兒，其腎功能可能未成熟，排泄液體和溶質負荷能力可能有限，必須密切監測攝入液體、尿量、和血清電解質。 參閱5.警語及注意事項、3.用法及用量。",
+          "content_html": "<p style=\"text-align:justify;\"><strong>尚無足夠且控制良好的研究確立本藥在小兒患者的安全性和有效性。然而醫學文獻上，對鉀缺乏小兒患者有以氯化鉀注射劑作為治療不適合口服的替代療法。</strong></p><p style=\"text-align:justify;\"><strong>當患者補充大於維持量的鉀，建議經常監測血鉀濃度和一系列心電圖。</strong></p><p style=\"text-align:justify;\"><strong>葡萄糖對小兒患者某些適應症安全有效(參閱2.適應症)。依據文獻報告，小兒患者須謹慎選擇靜脈注射葡萄糖之劑量和固定輸注速率，尤其新生兒和出生體重輕的未滿周歲嬰兒，因為會增加血糖過高或過低的危險。小兒患者處方葡萄糖須隨時監測血糖濃度，尤其新生兒和出生體重輕的未滿周歲嬰兒。</strong></p><p style=\"text-align:justify;\"><strong>在新生兒或非常小的嬰兒，即使少量液體就可能影響體液和電解質平衡。治療新生兒要非常小心，尤其早產兒，其腎功能可能未成熟，排泄液體和溶質負荷能力可能有限，必須密切監測攝入液體、尿量、和血清電解質。</strong></p><p style=\"text-align:justify;\"><strong>參閱5.警語及注意事項、3.用法及用量。</strong></p>",
+          "search_text": "6.4\n小兒\n尚無足夠且控制良好的研究確立本藥在小兒患者的安全性和有效性。然而醫學文獻上，對鉀缺乏小兒患者有以氯化鉀注射劑作為治療不適合口服的替代療法。 當患者補充大於維持量的鉀，建議經常監測血鉀濃度和一系列心電圖。 葡萄糖對小兒患者某些適應症安全有效(參閱2.適應症)。依據文獻報告，小兒患者須謹慎選擇靜脈注射葡萄糖之劑量和固定輸注速率，尤其新生兒和出生體重輕的未滿周歲嬰兒，因為會增加血糖過高或過低的危險。小兒患者處方葡萄糖須隨時監測血糖濃度，尤其新生兒和出生體重輕的未滿周歲嬰兒。 在新生兒或非常小的嬰兒，即使少量液體就可能影響體液和電解質平衡。治療新生兒要非常小心，尤其早產兒，其腎功能可能未成熟，排泄液體和溶質負荷能力可能有限，必須密切監測攝入液體、尿量、和血清電解質。 參閱5.警語及注意事項、3.用法及用量。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.5",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.5",
+          "title": "老年人",
+          "title_html": "老年人",
+          "path": [
+            "特殊族群注意事項",
+            "老年人"
+          ],
+          "content_text": "本藥在臨床研究因未含足夠人數的65歲(含)以上病例，故無法比較是否與年輕人有不同反應。其他臨床報告上，也未發現老年患者和較年輕患者有不同反應。 通常老年患者須小心選擇劑量，需考慮其肝、腎或心臟功能下降的發生率較高及伴隨疾病或其他藥物治療的影響，一般從最低劑量開始。 已知本藥從腎臟排泄，腎功能受損患者的毒性反應可能比較大。因為老年患者更容易會有腎功能降低，須小心選擇劑量，監測腎功能可能有幫助。 參閱5.警語及注意事項。",
+          "content_html": "<p style=\"text-align:justify;\"><strong>本藥在臨床研究因未含足夠人數的65歲(含)以上病例，故無法比較是否與年輕人有不同反應。其他臨床報告上，也未發現老年患者和較年輕患者有不同反應。</strong></p><p style=\"text-align:justify;\"><strong>通常老年患者須小心選擇劑量，需考慮其肝、腎或心臟功能下降的發生率較高及伴隨疾病或其他藥物治療的影響，一般從最低劑量開始。</strong></p><p style=\"text-align:justify;\"><strong>已知本藥從腎臟排泄，腎功能受損患者的毒性反應可能比較大。因為老年患者更容易會有腎功能降低，須小心選擇劑量，監測腎功能可能有幫助。</strong></p><p style=\"text-align:justify;\"><strong>參閱5.警語及注意事項。</strong></p>",
+          "search_text": "6.5\n老年人\n本藥在臨床研究因未含足夠人數的65歲(含)以上病例，故無法比較是否與年輕人有不同反應。其他臨床報告上，也未發現老年患者和較年輕患者有不同反應。 通常老年患者須小心選擇劑量，需考慮其肝、腎或心臟功能下降的發生率較高及伴隨疾病或其他藥物治療的影響，一般從最低劑量開始。 已知本藥從腎臟排泄，腎功能受損患者的毒性反應可能比較大。因為老年患者更容易會有腎功能降低，須小心選擇劑量，監測腎功能可能有幫助。 參閱5.警語及注意事項。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.6",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.6",
+          "title": "肝功能不全",
+          "title_html": "肝功能不全",
+          "path": [
+            "特殊族群注意事項",
+            "肝功能不全"
+          ],
+          "content_text": "目前尚無資訊。",
+          "content_html": "<p style=\"text-align:justify;\"><strong>目前尚無資訊。</strong></p>",
+          "search_text": "6.6\n肝功能不全\n目前尚無資訊。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.7",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.7",
+          "title": "腎功能不全",
+          "title_html": "腎功能不全",
+          "path": [
+            "特殊族群注意事項",
+            "腎功能不全"
+          ],
+          "content_text": "目前尚無資訊。",
+          "content_html": "<p style=\"text-align:justify;\"><strong>目前尚無資訊。</strong></p>",
+          "search_text": "6.7\n腎功能不全\n目前尚無資訊。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.8",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.8",
+          "title": "其他族群",
+          "title_html": "其他族群",
+          "path": [
+            "特殊族群注意事項",
+            "其他族群"
+          ],
+          "content_text": "目前尚無資訊。",
+          "content_html": "<p style=\"text-align:justify;\"><strong>目前尚無資訊。</strong></p>",
+          "search_text": "6.8\n其他族群\n目前尚無資訊。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "7",
+          "parent_id": null,
+          "level": 1,
+          "number": "7",
+          "title": "交互作用",
+          "title_html": "交互作用",
+          "path": [
+            "交互作用"
+          ],
+          "content_text": "目前尚無資訊。",
+          "content_html": "<p style=\"text-align:justify;\"><strong>目前尚無資訊。</strong></p>",
+          "search_text": "7\n交互作用\n目前尚無資訊。",
+          "images": [],
+          "style": {
+            "border": true,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "8",
+          "parent_id": null,
+          "level": 1,
+          "number": "8",
+          "title": "副作用/不良反應",
+          "title_html": "副作用/不良反應",
+          "path": [
+            "副作用/不良反應"
+          ],
+          "content_text": "(依文獻記載)",
+          "content_html": "<p><strong>(依文獻記載)</strong></p>",
+          "search_text": "8\n副作用/不良反應\n(依文獻記載)",
+          "images": [],
+          "style": {
+            "border": true,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "8.1",
+          "parent_id": "8",
+          "level": 2,
+          "number": "8.1",
+          "title": "臨床重要副作用/不良反應",
+          "title_html": "臨床重要副作用/不良反應",
+          "path": [
+            "副作用/不良反應",
+            "臨床重要副作用/不良反應"
+          ],
+          "content_text": "輸注液成分或輸注技術可能發生不良反應，包括發熱反應、注射部位感染、靜脈血栓或注射部位延伸的靜脈炎、外滲、血容量過多(hypervolemia)。 高張溶液注射過快可能導致局部疼痛和靜脈炎。投藥速率須根據患者耐受度調整。建議用小針頭注射最大的周邊靜脈。(參閱3.用法及用量) 本藥含一種或多種離子，過量或不足可能產生不適，因此要隨時監測電解質濃度。 高鈉血症可能伴隨因水滯留而擴張細胞外液體積所引起的水腫和充血性心衰竭惡化。 使用含鉀輸注液不良反應，包括噁心、嘔吐、腹痛和腹瀉。鉀中毒的現象和症狀包括四肢感覺異常、反射消失、肌肉或呼吸麻痹、精神紊亂、虛弱、低血壓、心律不整、心臟傳導阻塞、心電圖異常、和心跳停止。鉀不足會造成神經肌肉功能失調、小腸阻塞和擴張。 如果大量輸注，氯離子可能造成重碳酸離子流失，產生酸化反應。 醫師必須注意添加藥物可能產生的不良反應，應諮詢處方添加藥物資訊。 如果發生不良反應，應中止輸注、評估病患、研擬適當治療對策，若必要時，請保存剩餘輸注液以供檢驗。",
+          "content_html": "<p style=\"text-align:justify;\"><strong>輸注液成分或輸注技術可能發生不良反應，包括發熱反應、注射部位感染、靜脈血栓或注射部位延伸的靜脈炎、外滲、血容量過多(hypervolemia)。</strong></p><p><strong>高張溶液注射過快可能導致局部疼痛和靜脈炎。投藥速率須根據患者耐受度調整。建議用小針頭注射最大的周邊靜脈。(參閱3.用法及用量)</strong></p><p style=\"text-align:justify;\"><strong>本藥含一種或多種離子，過量或不足可能產生不適，因此要隨時監測電解質濃度。</strong></p><p style=\"text-align:justify;\"><strong>高鈉血症可能伴隨因水滯留而擴張細胞外液體積所引起的水腫和充血性心衰竭惡化。</strong></p><p style=\"text-align:justify;\"><strong>使用含鉀輸注液不良反應，包括噁心、嘔吐、腹痛和腹瀉。鉀中毒的現象和症狀包括四肢感覺異常、反射消失、肌肉或呼吸麻痹、精神紊亂、虛弱、低血壓、心律不整、心臟傳導阻塞、心電圖異常、和心跳停止。鉀不足會造成神經肌肉功能失調、小腸阻塞和擴張。</strong></p><p style=\"text-align:justify;\"><strong>如果大量輸注，氯離子可能造成重碳酸離子流失，產生酸化反應。</strong></p><p style=\"text-align:justify;\"><strong>醫師必須注意添加藥物可能產生的不良反應，應諮詢處方添加藥物資訊。</strong></p><p style=\"text-align:justify;\"><strong>如果發生不良反應，應中止輸注、評估病患、研擬適當治療對策，若必要時，請保存剩餘輸注液以供檢驗。</strong></p>",
+          "search_text": "8.1\n臨床重要副作用/不良反應\n輸注液成分或輸注技術可能發生不良反應，包括發熱反應、注射部位感染、靜脈血栓或注射部位延伸的靜脈炎、外滲、血容量過多(hypervolemia)。 高張溶液注射過快可能導致局部疼痛和靜脈炎。投藥速率須根據患者耐受度調整。建議用小針頭注射最大的周邊靜脈。(參閱3.用法及用量) 本藥含一種或多種離子，過量或不足可能產生不適，因此要隨時監測電解質濃度。 高鈉血症可能伴隨因水滯留而擴張細胞外液體積所引起的水腫和充血性心衰竭惡化。 使用含鉀輸注液不良反應，包括噁心、嘔吐、腹痛和腹瀉。鉀中毒的現象和症狀包括四肢感覺異常、反射消失、肌肉或呼吸麻痹、精神紊亂、虛弱、低血壓、心律不整、心臟傳導阻塞、心電圖異常、和心跳停止。鉀不足會造成神經肌肉功能失調、小腸阻塞和擴張。 如果大量輸注，氯離子可能造成重碳酸離子流失，產生酸化反應。 醫師必須注意添加藥物可能產生的不良反應，應諮詢處方添加藥物資訊。 如果發生不良反應，應中止輸注、評估病患、研擬適當治療對策，若必要時，請保存剩餘輸注液以供檢驗。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "8.2",
+          "parent_id": "8",
+          "level": 2,
+          "number": "8.2",
+          "title": "臨床試驗經驗",
+          "title_html": "臨床試驗經驗",
+          "path": [
+            "副作用/不良反應",
+            "臨床試驗經驗"
+          ],
+          "content_text": "目前尚無資訊。",
+          "content_html": "<p><strong>目前尚無資訊。</strong></p>",
+          "search_text": "8.2\n臨床試驗經驗\n目前尚無資訊。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "8.3",
+          "parent_id": "8",
+          "level": 2,
+          "number": "8.3",
+          "title": "上市後經驗",
+          "title_html": "上市後經驗",
+          "path": [
+            "副作用/不良反應",
+            "上市後經驗"
+          ],
+          "content_text": "目前尚無資訊。",
+          "content_html": "<p><strong>目前尚無資訊。</strong></p>",
+          "search_text": "8.3\n上市後經驗\n目前尚無資訊。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "9",
+          "parent_id": null,
+          "level": 1,
+          "number": "9",
+          "title": "過量",
+          "title_html": "過量",
+          "path": [
+            "過量"
+          ],
+          "content_text": "(依文獻記載) 如果發生輸注期間液體過度負荷，再評估病患病況，並予適當改善治療。 如果發生含鉀輸注液過量，立即停止輸注，並給與改善治療以減少血清鉀濃度。 高血鉀之治療如下： 9.1使用10%或25%葡萄糖注射液與insulin混合，每20g葡萄糖含10單位insulin，每小時300~500ml靜脈輸注。 9.2使用鈉或氨循環陽離子交換樹脂、口服和灌腸方法，吸收和置換鉀。 9.3血液和腹膜透析，不能使用含鉀食物和藥物。使用毛地黃治療時，快速降低血鉀濃度會造成毛地黃中毒。",
+          "content_html": "<p style=\"text-align:justify;\"><strong>(依文獻記載)</strong></p><p style=\"text-align:justify;\"><strong>如果發生輸注期間液體過度負荷，再評估病患病況，並予適當改善治療。</strong></p><p style=\"text-align:justify;\"><strong>如果發生含鉀輸注液過量，立即停止輸注，並給與改善治療以減少血清鉀濃度。</strong></p><p style=\"text-align:justify;\"><strong>高血鉀之治療如下：</strong></p><p style=\"text-align:justify;\"><strong>9.1使用10%或25%葡萄糖注射液與insulin混合，每20g葡萄糖含10單位insulin，每小時300~500ml靜脈輸注。</strong></p><p style=\"text-align:justify;\"><strong>9.2使用鈉或氨循環陽離子交換樹脂、口服和灌腸方法，吸收和置換鉀。</strong></p><p><strong>9.3血液和腹膜透析，不能使用含鉀食物和藥物。使用毛地黃治療時，快速降低血鉀濃度會造成毛地黃中毒。</strong></p>",
+          "search_text": "9\n過量\n(依文獻記載) 如果發生輸注期間液體過度負荷，再評估病患病況，並予適當改善治療。 如果發生含鉀輸注液過量，立即停止輸注，並給與改善治療以減少血清鉀濃度。 高血鉀之治療如下： 9.1使用10%或25%葡萄糖注射液與insulin混合，每20g葡萄糖含10單位insulin，每小時300~500ml靜脈輸注。 9.2使用鈉或氨循環陽離子交換樹脂、口服和灌腸方法，吸收和置換鉀。 9.3血液和腹膜透析，不能使用含鉀食物和藥物。使用毛地黃治療時，快速降低血鉀濃度會造成毛地黃中毒。",
+          "images": [],
+          "style": {
+            "border": true,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "10",
+          "parent_id": null,
+          "level": 1,
+          "number": "10",
+          "title": "藥理特性",
+          "title_html": "藥理特性",
+          "path": [
+            "藥理特性"
+          ],
+          "content_text": "(依文獻記載)",
+          "content_html": "<p><strong>(依文獻記載)</strong></p>",
+          "search_text": "10\n藥理特性\n(依文獻記載)",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "10.1",
+          "parent_id": "10",
+          "level": 2,
+          "number": "10.1",
+          "title": "作用機轉",
+          "title_html": "作用機轉",
+          "path": [
+            "藥理特性",
+            "作用機轉"
+          ],
+          "content_text": "目前尚無資訊。",
+          "content_html": "<p style=\"text-align:justify;\">目前尚無資訊。</p>",
+          "search_text": "10.1\n作用機轉\n目前尚無資訊。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "10.2",
+          "parent_id": "10",
+          "level": 2,
+          "number": "10.2",
+          "title": "藥效藥理特性",
+          "title_html": "藥效藥理特性",
+          "path": [
+            "藥理特性",
+            "藥效藥理特性"
+          ],
+          "content_text": "本藥為靜脈輸注液，提供電解質、熱量及補充水分。會使患者尿量增多。 鈉為細胞外液主要陽離子，主要支配水分分布、體液平衡和體液滲透壓。鈉也與氯和重碳酸鹽調節體液酸鹼平衡。 鉀為細胞內液主要陽離子，參與碳水化合物利用和蛋白質合成，並為神經傳導和肌肉收縮的關鍵，尤其是心臟。 氯為細胞外液主要陰離子，緊隨鈉代謝，身體酸鹼平衡的變化會反映在氯濃度改變。 葡萄糖提供熱量來源。葡萄糖容易代謝，給與足夠劑量可減少身體蛋白質和氮的流失，促進肝醣沉積，減少或預防酮病(Ketosis)。",
+          "content_html": "<p style=\"text-align:justify;\"><span style=\"color:black;\">本藥為靜脈輸注液，提供電解質、熱量及補充水分。會使患者尿量增多。</span></p><p style=\"text-align:justify;\"><span style=\"color:black;\">鈉為細胞外液主要陽離子，主要支配水分分布、體液平衡和體液滲透壓。鈉也與氯和重碳酸鹽調節體液酸鹼平衡。</span></p><p style=\"text-align:justify;\"><span style=\"color:black;\">鉀為細胞內液主要陽離子，參與碳水化合物利用和蛋白質合成，並為神經傳導和肌肉收縮的關鍵，尤其是心臟。</span></p><p style=\"text-align:justify;\"><span style=\"color:black;\">氯為細胞外液主要陰離子，緊隨鈉代謝，身體酸鹼平衡的變化會反映在氯濃度改變。</span></p><p style=\"text-align:justify;\"><span style=\"color:black;\">葡萄糖提供熱量來源。葡萄糖容易代謝，給與足夠劑量可減少身體蛋白質和氮的流失，促進肝醣沉積，減少或預防酮病(Ketosis)。</span></p>",
+          "search_text": "10.2\n藥效藥理特性\n本藥為靜脈輸注液，提供電解質、熱量及補充水分。會使患者尿量增多。 鈉為細胞外液主要陽離子，主要支配水分分布、體液平衡和體液滲透壓。鈉也與氯和重碳酸鹽調節體液酸鹼平衡。 鉀為細胞內液主要陽離子，參與碳水化合物利用和蛋白質合成，並為神經傳導和肌肉收縮的關鍵，尤其是心臟。 氯為細胞外液主要陰離子，緊隨鈉代謝，身體酸鹼平衡的變化會反映在氯濃度改變。 葡萄糖提供熱量來源。葡萄糖容易代謝，給與足夠劑量可減少身體蛋白質和氮的流失，促進肝醣沉積，減少或預防酮病(Ketosis)。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "10.3",
+          "parent_id": "10",
+          "level": 2,
+          "number": "10.3",
+          "title": "臨床前安全性資料",
+          "title_html": "臨床前安全性資料",
+          "path": [
+            "藥理特性",
+            "臨床前安全性資料"
+          ],
+          "content_text": "目前尚無資訊。",
+          "content_html": "<p>目前尚無資訊。</p>",
+          "search_text": "10.3\n臨床前安全性資料\n目前尚無資訊。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "11",
+          "parent_id": null,
+          "level": 1,
+          "number": "11",
+          "title": "藥物動力學特性",
+          "title_html": "藥物動力學特性",
+          "path": [
+            "藥物動力學特性"
+          ],
+          "content_text": "目前尚無資訊。",
+          "content_html": "<p>目前尚無資訊。</p>",
+          "search_text": "11\n藥物動力學特性\n目前尚無資訊。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "12",
+          "parent_id": null,
+          "level": 1,
+          "number": "12",
+          "title": "臨床試驗資料",
+          "title_html": "臨床試驗資料",
+          "path": [
+            "臨床試驗資料"
+          ],
+          "content_text": "目前尚無資訊。",
+          "content_html": "<p>目前尚無資訊。</p>",
+          "search_text": "12\n臨床試驗資料\n目前尚無資訊。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "13",
+          "parent_id": null,
+          "level": 1,
+          "number": "13",
+          "title": "包裝及儲存",
+          "title_html": "包裝及儲存",
+          "path": [
+            "包裝及儲存"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "13\n包裝及儲存",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "13.1",
+          "parent_id": "13",
+          "level": 2,
+          "number": "13.1",
+          "title": "包裝",
+          "title_html": "包裝",
+          "path": [
+            "包裝及儲存",
+            "包裝"
+          ],
+          "content_text": "500毫升塑膠瓶裝、500毫升軟袋裝。",
+          "content_html": "<p>500毫升塑膠瓶裝、500毫升軟袋裝。</p>",
+          "search_text": "13.1\n包裝\n500毫升塑膠瓶裝、500毫升軟袋裝。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "13.2",
+          "parent_id": "13",
+          "level": 2,
+          "number": "13.2",
+          "title": "效期",
+          "title_html": "效期",
+          "path": [
+            "包裝及儲存",
+            "效期"
+          ],
+          "content_text": "如外包裝所示。",
+          "content_html": "<p style=\"text-align:justify;\">如外包裝所示。</p>",
+          "search_text": "13.2\n效期\n如外包裝所示。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "13.3",
+          "parent_id": "13",
+          "level": 2,
+          "number": "13.3",
+          "title": "儲存條件",
+          "title_html": "儲存條件",
+          "path": [
+            "包裝及儲存",
+            "儲存條件"
+          ],
+          "content_text": "25℃以下避光貯存，避免冰凍。",
+          "content_html": "<p>25℃以下避光貯存，避免冰凍。</p>",
+          "search_text": "13.3\n儲存條件\n25℃以下避光貯存，避免冰凍。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "13.4",
+          "parent_id": "13",
+          "level": 2,
+          "number": "13.4",
+          "title": "儲存注意事項",
+          "title_html": "儲存注意事項",
+          "path": [
+            "包裝及儲存",
+            "儲存注意事項"
+          ],
+          "content_text": "目前尚無資訊。",
+          "content_html": "<p style=\"text-align:justify;\">目前尚無資訊。</p>",
+          "search_text": "13.4\n儲存注意事項\n目前尚無資訊。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "14",
+          "parent_id": null,
+          "level": 1,
+          "number": "14",
+          "title": "病人使用須知",
+          "title_html": "病人使用須知",
+          "path": [
+            "病人使用須知"
+          ],
+          "content_text": "目前尚無資訊。",
+          "content_html": "<p style=\"text-align:justify;\">目前尚無資訊。</p>",
+          "search_text": "14\n病人使用須知\n目前尚無資訊。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "15",
+          "parent_id": null,
+          "level": 1,
+          "number": "15",
+          "title": "其他",
+          "title_html": "其他",
+          "path": [
+            "其他"
+          ],
+          "content_text": "目前尚無資訊。",
+          "content_html": "<p style=\"text-align:justify;\">目前尚無資訊。</p>",
+          "search_text": "15\n其他\n目前尚無資訊。",
+          "images": [
+            {
+              "filename": "",
+              "encoding": "base64",
+              "encoded_characters": 279848
+            }
+          ],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        }
+      ],
+      "full_text": "1\n性狀\n每500mL軟袋/塑膠瓶含K＋ 10mEq(20mEq／L；0.02mEq／mL) Osmolality：540~660 mOsm／kg H2O pH：3.5~6.5\n1.1\n有效成分及含量\nEach mL contains： Potassium Chloride……………………1.49mg Sodium Chloride……………………………9mg Dextrose…………………………………50mg\n1.2\n賦形劑\nWater for Injection。\n1.3\n劑型\n注射劑。\n1.4\n藥品外觀\n無色透明溶液。\n2\n適應症\n鉀、鈉、氯離子電解質之補充，水分補充、體內葡萄糖、熱能之補給。\n3\n用法及用量\n3.1\n用法用量\n本藥僅供靜脈輸注使用。 醫師根據患者年齡、體重、臨床狀況和實驗室檢驗數據來決定劑量。在長時間輸注治療期間，必須隨時進行實驗室檢驗和臨床評估來監測血糖和電解質濃度變化，與體液和電解質間的平衡。 末梢投與高張溶液須以小針頭，妥置於大周邊靜脈緩慢輸注，將靜脈炎降至最低。小心不要滲漏。 通常成人每天投與鉀40 mEq／L足以補充正常流失。輸注速率每小時不能超過10 mEq或每天不能超過120 mEq。小兒患者可能需要每天每公斤體重2~3 mEq，(參閱5.警語及注意事項)。 投與輸液必須計算每位患者維持或補充需要的水分量。 葡萄糖一般輸注率為0.5g／kg／hour，不會產生糖尿，在最大輸注率0.8g／kg／hour時約95%葡萄糖留存體內。 某些添加藥物可能不相容，請諮商醫師與藥師。當添加藥物時須採無菌技術，藥物須混合完全，混合後立即使用。\n3.2\n調製方式\n目前尚無資訊。\n3.3\n特殊族群用法用量\n目前尚無資訊。\n4\n禁忌\n(依文獻記載) 本藥禁用於臨床上投與鈉、鉀或氯有害患者。 本藥含葡萄糖，對玉米製品過敏患者，可能是禁忌。\n5\n警語及注意事項\n(依文獻記載)\n5.1\n警語/注意事項\n5.1.1警語 投與靜脈輸注液會造成體內液體和/或溶質過度負荷，使血清電解質濃度稀釋、水分過多、充血或肺水腫。稀釋的風險性與電解質濃度呈反比。溶質過度負荷所導致末梢充血及肺水腫的危險，與電解質濃度呈正比。 本藥含鈉離子，須小心使用於充血性心臟衰竭、嚴重腎不全、鈉滯留水腫患者。 腎功能降低患者，投與含鈉或鉀離子輸注液可能會導致鈉或鉀滯留。 本藥含鉀離子須謹慎使用於嚴重腎衰竭、鉀滯留患者。 5.1.2注意事項 本藥須小心使用於血容量過多(hypervolemia)、腎不全、尿路阻塞、心臟代償機能減退患者。 長時間鼻胃管抽吸、嘔吐、下瀉或胃腸廔管引流患者，會致電解質異常流失，可能需要額外補充電解質。 視需要可額外補充必要的電解質、礦物質與維生素。 含鈉輸注液須小心投與使用corticosteroids、或corticotropin、或其他鹽滯留患者。 含鈉或鉀輸注液須小心投與腎或心血管功能不全、有或無充血性心衰竭，特別是手術後或老年患者。 鉀療法應先由一系列的心電圖引導，尤其是使用毛地黃患者。血漿鉀濃度不必然是組織中鉀濃度。含鉀輸注液須小心使用於心臟病病患，尤其伴有腎臟病患者。 本藥含葡萄糖輸注液，須小心使用於明顯或前期糖尿病患，或任何碳水化合物不耐患者。 為降低本藥混合其他藥品可能產生不相容危險性，剛混合後、輸注前及投與期間務必檢查是否混濁或混合後產生沉殿。 如果使用幫浦控制給藥，必須在藥液快用完之前，就停止幫浦，以免發生空氣栓塞。如果未以幫浦控制給藥，要避免過度擰扭施壓(>300mmHg)導致容器變形，這樣會損壞容器。 本藥以無菌裝置供靜脈內投與，建議至少每24小時，更換靜脈內投與裝置。 只有輸液澄清和容器密封完整方可使用。 取用時： －運輸過程中，容器可能因受重擊、震動，而致產生破裂、縫隙或瓶塞鬆動，若發現有上述情形時，請勿使用。 －若藥液有不澄清、變色、異物或其它異常現象時，請勿使用。 輸液套選用及插入方法： －請依輸液套使用方法正確使用。 －請使用附有過濾裝置之輸液套，導入針應以垂直方式插入橡皮塞，插入後請勿扭轉，以免因針割(Coring)產生碎片。 －使用前請再檢視，確定無異物後，方可使用。\n5.2\n藥物濫用及依賴性\n目前尚無資訊。\n5.3\n操作機械能力\n目前尚無資訊。\n5.4\n實驗室檢測\n延長輸注治療期間或評估病況時，其臨床評估和定期檢驗須監測體液平衡、電解質濃度、和酸鹼平衡變化。當明顯偏離正常濃度，可能需減少電解質或使用其他輸注液。\n5.5\n其他注意事項\n致癌性、突變性、生育損害性 本藥未評估致癌性、突變性、或對生育的影響。\n6\n特殊族群注意事項\n(依文獻記載)\n6.1\n懷孕\n畸形作用 懷孕用藥級數C。 本藥未有動物生殖研究，亦未知懷孕婦女使用本藥是否會傷害胎兒或影響生育力。只有在孕婦確實需要時，才能給與本藥。 待產和分娩 對待產和分娩期間的影響，對可能需要產鉗分娩、其他介入療法或新生兒復甦之影響，對小孩生長、發育、成熟影響則不知。 依文獻報告，含鉀輸注液已用於待產和分娩期間。母子須定期或發生情況時小心評估體液平衡、葡萄糖和電解質濃度、酸鹼平衡。\n6.2\n哺乳\n目前還不清楚本藥是否會分泌至人類乳汁中。由於許多藥物會分泌至人類乳汁，因此當哺乳母親投與時須特別注意。\n6.3\n有生育能力的女性與男性\n目前尚無資訊。\n6.4\n小兒\n尚無足夠且控制良好的研究確立本藥在小兒患者的安全性和有效性。然而醫學文獻上，對鉀缺乏小兒患者有以氯化鉀注射劑作為治療不適合口服的替代療法。 當患者補充大於維持量的鉀，建議經常監測血鉀濃度和一系列心電圖。 葡萄糖對小兒患者某些適應症安全有效(參閱2.適應症)。依據文獻報告，小兒患者須謹慎選擇靜脈注射葡萄糖之劑量和固定輸注速率，尤其新生兒和出生體重輕的未滿周歲嬰兒，因為會增加血糖過高或過低的危險。小兒患者處方葡萄糖須隨時監測血糖濃度，尤其新生兒和出生體重輕的未滿周歲嬰兒。 在新生兒或非常小的嬰兒，即使少量液體就可能影響體液和電解質平衡。治療新生兒要非常小心，尤其早產兒，其腎功能可能未成熟，排泄液體和溶質負荷能力可能有限，必須密切監測攝入液體、尿量、和血清電解質。 參閱5.警語及注意事項、3.用法及用量。\n6.5\n老年人\n本藥在臨床研究因未含足夠人數的65歲(含)以上病例，故無法比較是否與年輕人有不同反應。其他臨床報告上，也未發現老年患者和較年輕患者有不同反應。 通常老年患者須小心選擇劑量，需考慮其肝、腎或心臟功能下降的發生率較高及伴隨疾病或其他藥物治療的影響，一般從最低劑量開始。 已知本藥從腎臟排泄，腎功能受損患者的毒性反應可能比較大。因為老年患者更容易會有腎功能降低，須小心選擇劑量，監測腎功能可能有幫助。 參閱5.警語及注意事項。\n6.6\n肝功能不全\n目前尚無資訊。\n6.7\n腎功能不全\n目前尚無資訊。\n6.8\n其他族群\n目前尚無資訊。\n7\n交互作用\n目前尚無資訊。\n8\n副作用/不良反應\n(依文獻記載)\n8.1\n臨床重要副作用/不良反應\n輸注液成分或輸注技術可能發生不良反應，包括發熱反應、注射部位感染、靜脈血栓或注射部位延伸的靜脈炎、外滲、血容量過多(hypervolemia)。 高張溶液注射過快可能導致局部疼痛和靜脈炎。投藥速率須根據患者耐受度調整。建議用小針頭注射最大的周邊靜脈。(參閱3.用法及用量) 本藥含一種或多種離子，過量或不足可能產生不適，因此要隨時監測電解質濃度。 高鈉血症可能伴隨因水滯留而擴張細胞外液體積所引起的水腫和充血性心衰竭惡化。 使用含鉀輸注液不良反應，包括噁心、嘔吐、腹痛和腹瀉。鉀中毒的現象和症狀包括四肢感覺異常、反射消失、肌肉或呼吸麻痹、精神紊亂、虛弱、低血壓、心律不整、心臟傳導阻塞、心電圖異常、和心跳停止。鉀不足會造成神經肌肉功能失調、小腸阻塞和擴張。 如果大量輸注，氯離子可能造成重碳酸離子流失，產生酸化反應。 醫師必須注意添加藥物可能產生的不良反應，應諮詢處方添加藥物資訊。 如果發生不良反應，應中止輸注、評估病患、研擬適當治療對策，若必要時，請保存剩餘輸注液以供檢驗。\n8.2\n臨床試驗經驗\n目前尚無資訊。\n8.3\n上市後經驗\n目前尚無資訊。\n9\n過量\n(依文獻記載) 如果發生輸注期間液體過度負荷，再評估病患病況，並予適當改善治療。 如果發生含鉀輸注液過量，立即停止輸注，並給與改善治療以減少血清鉀濃度。 高血鉀之治療如下： 9.1使用10%或25%葡萄糖注射液與insulin混合，每20g葡萄糖含10單位insulin，每小時300~500ml靜脈輸注。 9.2使用鈉或氨循環陽離子交換樹脂、口服和灌腸方法，吸收和置換鉀。 9.3血液和腹膜透析，不能使用含鉀食物和藥物。使用毛地黃治療時，快速降低血鉀濃度會造成毛地黃中毒。\n10\n藥理特性\n(依文獻記載)\n10.1\n作用機轉\n目前尚無資訊。\n10.2\n藥效藥理特性\n本藥為靜脈輸注液，提供電解質、熱量及補充水分。會使患者尿量增多。 鈉為細胞外液主要陽離子，主要支配水分分布、體液平衡和體液滲透壓。鈉也與氯和重碳酸鹽調節體液酸鹼平衡。 鉀為細胞內液主要陽離子，參與碳水化合物利用和蛋白質合成，並為神經傳導和肌肉收縮的關鍵，尤其是心臟。 氯為細胞外液主要陰離子，緊隨鈉代謝，身體酸鹼平衡的變化會反映在氯濃度改變。 葡萄糖提供熱量來源。葡萄糖容易代謝，給與足夠劑量可減少身體蛋白質和氮的流失，促進肝醣沉積，減少或預防酮病(Ketosis)。\n10.3\n臨床前安全性資料\n目前尚無資訊。\n11\n藥物動力學特性\n目前尚無資訊。\n12\n臨床試驗資料\n目前尚無資訊。\n13\n包裝及儲存\n13.1\n包裝\n500毫升塑膠瓶裝、500毫升軟袋裝。\n13.2\n效期\n如外包裝所示。\n13.3\n儲存條件\n25℃以下避光貯存，避免冰凍。\n13.4\n儲存注意事項\n目前尚無資訊。\n14\n病人使用須知\n目前尚無資訊。\n15\n其他\n目前尚無資訊。",
+      "main_factories": [
+        {
+          "number": "1",
+          "name": "信東生技股份有限公司",
+          "address": "桃園市桃園區介壽路22號"
+        }
+      ],
+      "sub_factories": [],
+      "companies": [
+        {
+          "number": "1",
+          "name": "信東生技股份有限公司",
+          "address": "桃園市桃園區介壽路22號"
+        }
+      ]
+    }
+  ]
+}

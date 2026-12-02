@@ -1,0 +1,999 @@
+{
+  "schema_version": 1,
+  "retrieved_at": "2026-12-02T14:25:50.640062+00:00",
+  "source": {
+    "provider": "衛生福利部食品藥物管理署",
+    "endpoint": "https://mcp.fda.gov.tw/Serv/Query.asmx/GetDrugDoc",
+    "query": {
+      "license": "01057791",
+      "s_code": "",
+      "startdate": "",
+      "enddate": ""
+    }
+  },
+  "document_count": 1,
+  "invalid_xml_chars_removed": 0,
+  "documents": [
+    {
+      "id": "衛署藥製字第057791號:2",
+      "source_kind": "tfda_structured_insert",
+      "license_no": "衛署藥製字第057791號",
+      "matched_license_code": "01057791",
+      "matched_nhi_code": "",
+      "drug_name_zh": "法瑪鎮膜衣錠20毫克",
+      "drug_name_en": "Famotidine F.C. Tablets 20mg \"CYH\"",
+      "drug_category": "須由醫師處方使用",
+      "display_category": "",
+      "version": "2",
+      "approved_at": "2026-08-18",
+      "characteristics": {
+        "html": "",
+        "text": ""
+      },
+      "warning": {
+        "html": "<p>〔禁忌（不可對以下患者投與）〕</p><p>對本劑的成分有過敏症既往病歷之患者</p>",
+        "text": "〔禁忌（不可對以下患者投與）〕 對本劑的成分有過敏症既往病歷之患者"
+      },
+      "sections": [
+        {
+          "id": "1",
+          "parent_id": null,
+          "level": 1,
+          "number": "1",
+          "title": "性狀",
+          "title_html": "性狀",
+          "path": [
+            "性狀"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "1\n性狀",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.1",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.1",
+          "title": "有效成分及含量",
+          "title_html": "有效成分及含量",
+          "path": [
+            "性狀",
+            "有效成分及含量"
+          ],
+          "content_text": "Each F.C. Tablet contains：Famotidine 20mg",
+          "content_html": "<p>Each F.C. Tablet contains：Famotidine&nbsp; 20mg</p>",
+          "search_text": "1.1\n有效成分及含量\nEach F.C. Tablet contains：Famotidine 20mg",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.2",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.2",
+          "title": "賦形劑",
+          "title_html": "賦形劑",
+          "path": [
+            "性狀",
+            "賦形劑"
+          ],
+          "content_text": "Microcrystalline cellulose (Avicel 101)、Lactose、Hydroxypropyl cellulose、Primojel、Magnesium stearate、HPMC 6 cps、HPMC 15 cps、Titanium dioxide、Propylene glycol.",
+          "content_html": "<p>Microcrystalline cellulose (Avicel 101)、Lactose、Hydroxypropyl cellulose、Primojel、Magnesium stearate、HPMC 6 cps、HPMC 15 cps、Titanium dioxide、Propylene glycol.</p>",
+          "search_text": "1.2\n賦形劑\nMicrocrystalline cellulose (Avicel 101)、Lactose、Hydroxypropyl cellulose、Primojel、Magnesium stearate、HPMC 6 cps、HPMC 15 cps、Titanium dioxide、Propylene glycol.",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.3",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.3",
+          "title": "劑型",
+          "title_html": "劑型",
+          "path": [
+            "性狀",
+            "劑型"
+          ],
+          "content_text": "膜衣錠。",
+          "content_html": "<p><span style=\"font-family:標楷體;\">膜衣錠。</span></p>",
+          "search_text": "1.3\n劑型\n膜衣錠。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.4",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.4",
+          "title": "藥品外觀",
+          "title_html": "藥品外觀",
+          "path": [
+            "性狀",
+            "藥品外觀"
+          ],
+          "content_text": "白色圓形錠劑，一面刻CCP，另一面刻E88。",
+          "content_html": "<p><span style=\"font-family:標楷體;\">白色圓形錠劑，一面刻</span>CCP<span style=\"font-family:標楷體;\">，另一面刻</span>E88<span style=\"font-family:標楷體;\">。</span></p>",
+          "search_text": "1.4\n藥品外觀\n白色圓形錠劑，一面刻CCP，另一面刻E88。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "2",
+          "parent_id": null,
+          "level": 1,
+          "number": "2",
+          "title": "適應症",
+          "title_html": "適應症",
+          "path": [
+            "適應症"
+          ],
+          "content_text": "胃潰瘍、十二指腸潰瘍、吻合部潰瘍、上部消化管出血(消化性潰瘍、急性Stress潰瘍、出血性胃炎而引起的)、逆流性食道炎、Zollinger-Ellison症候群。",
+          "content_html": "<p>胃潰瘍、十二指腸潰瘍、吻合部潰瘍、上部消化管出血(消化性潰瘍、急性Stress潰瘍、出血性胃炎而引起的)、逆流性食道炎、Zollinger-Ellison症候群。</p>",
+          "search_text": "2\n適應症\n胃潰瘍、十二指腸潰瘍、吻合部潰瘍、上部消化管出血(消化性潰瘍、急性Stress潰瘍、出血性胃炎而引起的)、逆流性食道炎、Zollinger-Ellison症候群。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3",
+          "parent_id": null,
+          "level": 1,
+          "number": "3",
+          "title": "用法及用量",
+          "title_html": "用法及用量",
+          "path": [
+            "用法及用量"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3\n用法及用量",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.1",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.1",
+          "title": "用法用量",
+          "title_html": "用法用量",
+          "path": [
+            "用法及用量",
+            "用法用量"
+          ],
+          "content_text": "通常成人1次Famotidine 20mg ， 1 日 2次（早餐後、晚餐後或睡覺前經口投與。或者1次40mg，1日1次（睡覺前）經口投與亦可。又依年齡、症狀適宜增減之。但，上部消化管出血時，通常，以注射劑開始治療，待能口服後，始改成經口投與。 〈有關用法•用量之使用上的注意事項〉 對腎功能降低患者的注意事項 Famotidine主要以未經代謝的形式由腎臟排泄。如果對腎功能障礙患者投與Famotidine，會造成血中未變化體濃度上昇、尿中排泄減少，因此，請以下列投與法為基準。 〈以1次20mg，1曰投與2次為基準時〉 肌酸酐清除試驗(Creatinine Clearance) (mL/min)投 與 法 Ccr ≧ 601次20mg 1日2次 60 > Ccr > 301次20mg 1日1次 30 ≧ Ccr1次20mg 2〜3日1次 洗腎患者1次20mg 洗腎後1次",
+          "content_html": "<p style=\"text-align:justify;\">通常成人1次Famotidine 20mg&nbsp;， 1&nbsp;日 2次（早餐後、晚餐後或睡覺前經口投與。或者1次40mg，1日1次（睡覺前）經口投與亦可。又依年齡、症狀適宜增減之。但，上部消化管出血時，通常，以注射劑開始治療，待能口服後，始改成經口投與。</p><p style=\"text-align:justify;\">〈有關用法•用量之使用上的注意事項〉</p><p>對腎功能降低患者的注意事項</p><p>Famotidine主要以未經代謝的形式由腎臟排泄。如果對腎功能障礙患者投與Famotidine，會造成血中未變化體濃度上昇、尿中排泄減少，因此，請以下列投與法為基準。</p><p>〈以1次20mg，1曰投與2次為基準時〉</p><figure class=\"table\" style=\"width:400px;\"><table><tbody><tr><td style=\"background-color:white;border-bottom-style:none;border-left:1.0pt solid windowtext;border-right-style:none;border-top:1.0pt solid windowtext;height:18.3pt;padding:0cm .5pt;vertical-align:top;width:148.65pt;\">肌酸酐清除試驗(Creatinine Clearance) (mL/min)</td><td style=\"background-color:white;border-bottom-style:none;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:solid;border-width:1.0pt;height:18.3pt;padding:0cm .5pt;vertical-align:top;width:120pt;\">投&nbsp;與&nbsp;法</td></tr><tr><td style=\"background-color:white;border-bottom-style:none;border-left:1.0pt solid windowtext;border-right-style:none;border-top:1.0pt solid windowtext;height:9.25pt;padding:0cm .5pt;vertical-align:top;width:148.65pt;\">Ccr&nbsp;≧ 60</td><td style=\"background-color:white;border-bottom-style:none;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:solid;border-width:1.0pt;height:9.25pt;padding:0cm .5pt;vertical-align:top;width:86.35pt;\">1次20mg &nbsp;1日2次</td></tr><tr><td style=\"background-color:white;border-bottom-style:none;border-left:1.0pt solid windowtext;border-right-style:none;border-top:1.0pt solid windowtext;height:9.9pt;padding:0cm .5pt;vertical-align:top;width:148.65pt;\">60 &gt; Ccr &gt; 30</td><td style=\"background-color:white;border-bottom-style:none;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:solid;border-width:1.0pt;height:9.9pt;padding:0cm .5pt;vertical-align:top;width:86.35pt;\">1次20mg &nbsp;1日1次</td></tr><tr><td style=\"background-color:white;border-bottom-style:none;border-left:1.0pt solid windowtext;border-right-style:none;border-top:1.0pt solid windowtext;height:9.9pt;padding:0cm .5pt;vertical-align:top;width:148.65pt;\">30&nbsp;≧ Ccr</td><td style=\"background-color:white;border-bottom-style:none;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:solid;border-width:1.0pt;height:9.9pt;padding:0cm .5pt;vertical-align:top;width:86.35pt;\">1次20mg &nbsp;2〜3日1次</td></tr><tr><td style=\"background-color:white;border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:none;border-top-style:solid;border-width:1.0pt;height:9.8pt;padding:0cm .5pt;vertical-align:top;width:148.65pt;\">洗腎患者</td><td style=\"background-color:white;border:1.0pt solid windowtext;height:9.8pt;padding:0cm .5pt;vertical-align:top;width:86.35pt;\">1次20mg&nbsp;洗腎後1次</td></tr></tbody></table></figure>",
+          "search_text": "3.1\n用法用量\n通常成人1次Famotidine 20mg ， 1 日 2次（早餐後、晚餐後或睡覺前經口投與。或者1次40mg，1日1次（睡覺前）經口投與亦可。又依年齡、症狀適宜增減之。但，上部消化管出血時，通常，以注射劑開始治療，待能口服後，始改成經口投與。 〈有關用法•用量之使用上的注意事項〉 對腎功能降低患者的注意事項 Famotidine主要以未經代謝的形式由腎臟排泄。如果對腎功能障礙患者投與Famotidine，會造成血中未變化體濃度上昇、尿中排泄減少，因此，請以下列投與法為基準。 〈以1次20mg，1曰投與2次為基準時〉 肌酸酐清除試驗(Creatinine Clearance) (mL/min)投 與 法 Ccr ≧ 601次20mg 1日2次 60 > Ccr > 301次20mg 1日1次 30 ≧ Ccr1次20mg 2〜3日1次 洗腎患者1次20mg 洗腎後1次",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.2",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.2",
+          "title": "調製方式",
+          "title_html": "調製方式",
+          "path": [
+            "用法及用量",
+            "調製方式"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.2\n調製方式",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.3",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.3",
+          "title": "特殊族群用法用量",
+          "title_html": "特殊族群用法用量",
+          "path": [
+            "用法及用量",
+            "特殊族群用法用量"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.3\n特殊族群用法用量",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "4",
+          "parent_id": null,
+          "level": 1,
+          "number": "4",
+          "title": "禁忌",
+          "title_html": "禁忌",
+          "path": [
+            "禁忌"
+          ],
+          "content_text": "(依文獻記載) （不可對以下患者投與） 對本劑的成分有過敏症既往病歷之患者",
+          "content_html": "<p><strong>(依文獻記載)</strong></p><p>（不可對以下患者投與）</p><p>對本劑的成分有過敏症既往病歷之患者</p>",
+          "search_text": "4\n禁忌\n(依文獻記載) （不可對以下患者投與） 對本劑的成分有過敏症既往病歷之患者",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": true
+          }
+        },
+        {
+          "id": "5",
+          "parent_id": null,
+          "level": 1,
+          "number": "5",
+          "title": "警語及注意事項",
+          "title_html": "警語及注意事項",
+          "path": [
+            "警語及注意事項"
+          ],
+          "content_text": "(依文獻記載)",
+          "content_html": "<p><strong>(依文獻記載)</strong></p>",
+          "search_text": "5\n警語及注意事項\n(依文獻記載)",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": true
+          }
+        },
+        {
+          "id": "5.1",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.1",
+          "title": "警語/注意事項",
+          "title_html": "警語/注意事項",
+          "path": [
+            "警語及注意事項",
+            "警語/注意事項"
+          ],
+          "content_text": "1.慎重投與（下列患者，請慎重投與） (1)有藥物過敏症之既往歷的患者。 (2)有腎功能障礙之患者〔因為血中濃度持續，所以須減少投與量或將投與間隔延長。〕 (3)有心臟疾病的患者〔有引起心血管系統的副作用之虞。〕 (4)有肝功能障礙之患者〔有使症狀惡化之虞。〕 (5)高齡者〔請參考「對高齡者之投與」。〕 2.重要注意事項 治療期間，應充分觀察，並依病狀使用治療所需的最小劑置：使用本劑若未見效果時，請改用其他療法。 此外，必須注意血液常規、肝功能、腎功能等檢查數值的變化。",
+          "content_html": "<p>1.慎重投與（下列患者，請慎重投與）</p><p>(1)有藥物過敏症之既往歷的患者。</p><p style=\"text-align:justify;\">(2)有腎功能障礙之患者〔因為血中濃度持續，所以須減少投與量或將投與間隔延長。〕</p><p>(3)有心臟疾病的患者〔有引起心血管系統的副作用之虞。〕</p><p>(4)有肝功能障礙之患者〔有使症狀惡化之虞。〕</p><p>(5)高齡者〔請參考「對高齡者之投與」。〕</p><p>2.重要注意事項</p><p>治療期間，應充分觀察，並依病狀使用治療所需的最小劑置：使用本劑若未見效果時，請改用其他療法。</p><p>此外，必須注意血液常規、肝功能、腎功能等檢查數值的變化<strong>。</strong></p>",
+          "search_text": "5.1\n警語/注意事項\n1.慎重投與（下列患者，請慎重投與） (1)有藥物過敏症之既往歷的患者。 (2)有腎功能障礙之患者〔因為血中濃度持續，所以須減少投與量或將投與間隔延長。〕 (3)有心臟疾病的患者〔有引起心血管系統的副作用之虞。〕 (4)有肝功能障礙之患者〔有使症狀惡化之虞。〕 (5)高齡者〔請參考「對高齡者之投與」。〕 2.重要注意事項 治療期間，應充分觀察，並依病狀使用治療所需的最小劑置：使用本劑若未見效果時，請改用其他療法。 此外，必須注意血液常規、肝功能、腎功能等檢查數值的變化。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.2",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.2",
+          "title": "藥物濫用及依賴性",
+          "title_html": "藥物濫用及依賴性",
+          "path": [
+            "警語及注意事項",
+            "藥物濫用及依賴性"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "5.2\n藥物濫用及依賴性",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.3",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.3",
+          "title": "操作機械能力",
+          "title_html": "操作機械能力",
+          "path": [
+            "警語及注意事項",
+            "操作機械能力"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "5.3\n操作機械能力",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.4",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.4",
+          "title": "實驗室檢測",
+          "title_html": "實驗室檢測",
+          "path": [
+            "警語及注意事項",
+            "實驗室檢測"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "5.4\n實驗室檢測",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.5",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.5",
+          "title": "其他注意事項",
+          "title_html": "其他注意事項",
+          "path": [
+            "警語及注意事項",
+            "其他注意事項"
+          ],
+          "content_text": "本劑之投與有時會隱蔽胃癌引起的症狀： 因此，應在確認非惡性後才投與。",
+          "content_html": "<p style=\"text-align:justify;\">本劑之投與有時會隱蔽胃癌引起的症狀： 因此，應在確認非惡性後才投與。</p>",
+          "search_text": "5.5\n其他注意事項\n本劑之投與有時會隱蔽胃癌引起的症狀： 因此，應在確認非惡性後才投與。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6",
+          "parent_id": null,
+          "level": 1,
+          "number": "6",
+          "title": "特殊族群注意事項",
+          "title_html": "特殊族群注意事項",
+          "path": [
+            "特殊族群注意事項"
+          ],
+          "content_text": "(依文獻記載)",
+          "content_html": "<p><strong>(依文獻記載)</strong></p>",
+          "search_text": "6\n特殊族群注意事項\n(依文獻記載)",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": true
+          }
+        },
+        {
+          "id": "6.1",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.1",
+          "title": "懷孕",
+          "title_html": "懷孕",
+          "path": [
+            "特殊族群注意事項",
+            "懷孕"
+          ],
+          "content_text": "對孕婦、產婦、授乳婦等之投與 (1)孕婦或有可能懷孕的婦人，只有在判斷治療上的有益性超過危險性時方可投與。[關於懷孕中投與之安全性尚未確立] (2)對授乳婦投與時，應注意不要授乳。[有報告指出，本藥會移行至母乳中]",
+          "content_html": "<p style=\"text-align:justify;\">對孕婦、產婦、授乳婦等之投與</p><p style=\"text-align:justify;\">(1)孕婦或有可能懷孕的婦人，只有在判斷治療上的有益性超過危險性時方可投與。[關於懷孕中投與之安全性尚未確立]</p><p>(2)對授乳婦投與時，應注意不要授乳。[有報告指出，本藥會移行至母乳中]</p>",
+          "search_text": "6.1\n懷孕\n對孕婦、產婦、授乳婦等之投與 (1)孕婦或有可能懷孕的婦人，只有在判斷治療上的有益性超過危險性時方可投與。[關於懷孕中投與之安全性尚未確立] (2)對授乳婦投與時，應注意不要授乳。[有報告指出，本藥會移行至母乳中]",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.2",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.2",
+          "title": "哺乳",
+          "title_html": "哺乳",
+          "path": [
+            "特殊族群注意事項",
+            "哺乳"
+          ],
+          "content_text": "請詳閱6.1。",
+          "content_html": "<p>請詳閱6.1。</p>",
+          "search_text": "6.2\n哺乳\n請詳閱6.1。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.3",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.3",
+          "title": "有生育能力的女性與男性",
+          "title_html": "有生育能力的女性與男性",
+          "path": [
+            "特殊族群注意事項",
+            "有生育能力的女性與男性"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "6.3\n有生育能力的女性與男性",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.4",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.4",
+          "title": "小兒",
+          "title_html": "小兒",
+          "path": [
+            "特殊族群注意事項",
+            "小兒"
+          ],
+          "content_text": "對小兒等之投與 對於低出生體重兒、新生兒、乳兒、幼兒或小兒之安全性尚未確立。[使用經驗少。]",
+          "content_html": "<p style=\"text-align:justify;\">對小兒等之投與</p><p>對於低出生體重兒、新生兒、乳兒、幼兒或小兒之安全性尚未確立。[使用經驗少。]</p>",
+          "search_text": "6.4\n小兒\n對小兒等之投與 對於低出生體重兒、新生兒、乳兒、幼兒或小兒之安全性尚未確立。[使用經驗少。]",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.5",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.5",
+          "title": "老年人",
+          "title_html": "老年人",
+          "path": [
+            "特殊族群注意事項",
+            "老年人"
+          ],
+          "content_text": "對高齡者之投與 應採適度減量或將投藥間隔延長等來作慎重投與。[本劑主要由腎臟排泄，高齡者因腎功能降低，所以會有血中濃度持續居高現象。]",
+          "content_html": "<p>對高齡者之投與</p><p style=\"text-align:justify;\">應採適度減量或將投藥間隔延長等來作慎重投與。[本劑主要由腎臟排泄，高齡者因腎功能降低，所以會有血中濃度持續居高現象。]</p>",
+          "search_text": "6.5\n老年人\n對高齡者之投與 應採適度減量或將投藥間隔延長等來作慎重投與。[本劑主要由腎臟排泄，高齡者因腎功能降低，所以會有血中濃度持續居高現象。]",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.6",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.6",
+          "title": "肝功能不全",
+          "title_html": "肝功能不全",
+          "path": [
+            "特殊族群注意事項",
+            "肝功能不全"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "6.6\n肝功能不全",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.7",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.7",
+          "title": "腎功能不全",
+          "title_html": "腎功能不全",
+          "path": [
+            "特殊族群注意事項",
+            "腎功能不全"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "6.7\n腎功能不全",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.8",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.8",
+          "title": "其他族群",
+          "title_html": "其他族群",
+          "path": [
+            "特殊族群注意事項",
+            "其他族群"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "6.8\n其他族群",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "7",
+          "parent_id": null,
+          "level": 1,
+          "number": "7",
+          "title": "交互作用",
+          "title_html": "交互作用",
+          "path": [
+            "交互作用"
+          ],
+          "content_text": "(依文獻記載) 〔併用注意〕（併用時須注意的事項） 藥劑名稱臨床症狀‧處置方法機轉‧危險因子 Azole系抗真菌藥 (Itraconazole)左列藥劑的血中濃度會降低。本劑的胃酸分泌抑制作用會降低左列藥劑的經口吸收。",
+          "content_html": "<p><strong>(依文獻記載)</strong></p><p>〔併用注意〕（併用時須注意的事項）</p><figure class=\"table\" style=\"width:500px;\"><table><tbody><tr><td style=\"background-color:white;border-bottom-style:none;border-left:1.0pt solid windowtext;border-right-style:none;border-top:1.0pt solid windowtext;height:10.7pt;padding:0cm .5pt;vertical-align:top;width:64.2pt;\">藥劑名稱</td><td style=\"background-color:white;border-bottom-style:none;border-left-style:solid;border-right-style:none;border-top-style:solid;height:10.7pt;padding:0cm .5pt;vertical-align:top;width:90pt;\">臨床症狀‧處置方法</td><td style=\"background-color:white;border-bottom-style:none;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:solid;border-width:1.0pt;height:10.7pt;padding:0cm .5pt;vertical-align:top;width:120pt;\">機轉‧危險因子</td></tr><tr><td style=\"background-color:white;border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:none;border-top-style:solid;border-width:1.0pt;height:19.7pt;padding:0cm .5pt;vertical-align:top;width:64.2pt;\">Azole系抗真菌藥&nbsp;(Itraconazole)</td><td style=\"background-color:white;border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:none;border-top-style:solid;border-width:1.0pt;height:19.7pt;padding:0cm .5pt;vertical-align:top;width:79.7pt;\">左列藥劑的血中濃度會降低。</td><td style=\"background-color:white;border:1.0pt solid windowtext;height:19.7pt;padding:0cm .5pt;vertical-align:top;width:92.95pt;\">本劑的胃酸分泌抑制作用會降低左列藥劑的經口吸收。</td></tr></tbody></table></figure>",
+          "search_text": "7\n交互作用\n(依文獻記載) 〔併用注意〕（併用時須注意的事項） 藥劑名稱臨床症狀‧處置方法機轉‧危險因子 Azole系抗真菌藥 (Itraconazole)左列藥劑的血中濃度會降低。本劑的胃酸分泌抑制作用會降低左列藥劑的經口吸收。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": true
+          }
+        },
+        {
+          "id": "8",
+          "parent_id": null,
+          "level": 1,
+          "number": "8",
+          "title": "副作用/不良反應",
+          "title_html": "副作用/不良反應",
+          "path": [
+            "副作用/不良反應"
+          ],
+          "content_text": "(依文獻記載)",
+          "content_html": "<p><strong>(依文獻記載)</strong></p>",
+          "search_text": "8\n副作用/不良反應\n(依文獻記載)",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": true
+          }
+        },
+        {
+          "id": "8.1",
+          "parent_id": "8",
+          "level": 2,
+          "number": "8.1",
+          "title": "臨床重要副作用/不良反應",
+          "title_html": "臨床重要副作用/不良反應",
+          "path": [
+            "副作用/不良反應",
+            "臨床重要副作用/不良反應"
+          ],
+          "content_text": "查驗登記及上市後監視調查時的對象病例20,137例(含經口‧注射)中，發現可能與本劑有關聯之副作用病例（含臨床檢查值異常）共有360例（1.8%）。其中，主要是便秘及白血球減少等。（口腔內崩散錠在日本查驗登記時） (1)重大副作用 1)休克、Anaphylaxis樣症狀（小於0.1%）：由於有可能會出現休克、Anaphylaxis樣症狀（呼吸困難、全身潮紅、血管浮腫 < 顏面浮腫、咽喉浮腫等 >、蕁麻疹等），故需充分觀察，發現有異常情況時，請立即終止投與，並採行適當的處置。 2)泛血球減少、無顆粒球症、再生不良性貧血、溶血性貧血(頻率不明)：由於有可能會出現泛血球減少，無顆粒球症、再生不良性貧血、溶血性貧血(初期症狀包括全身倦怠、無力、皮下‧黏膜下出血、發燒等)，請定期進行血液檢查，發現有異常狀況時，請立即終止投與，並採行適當的處置。 3)皮膚黏膜眼症候群（Stevens-Johnson症候群）、中毒性表皮壞死症（Lyell症候群）(頻率不明)：由於可能會出現皮膚黏膜眼症候群（Stevens-Johnson症候群）、中毒性表皮壞死症（Lyell症候群），故需充分觀察，發現有異常情況時，請立即終止投與，並採行適當的處置。 4)肝功能障礙、黃疸（頻率不明）：由於有可能會發生AST (GOT)、ALT(GPT)等的上昇、黃疸，故需充分觀察，發現有異常情況時，請立即終止投與，採行適當的處置。 5)橫紋肌溶解症（頻率不明）：由於有可能會發生橫紋肌溶解症，故發現高鉀血症、肌球蛋白尿、血清肌肉特異酵素顯著上昇、肌肉痛等情況時，請立即終止投與，並採行適當的處置。 6)QT延長（頻率不明）：由於有可能會出現QT延長，故需充分觀察，發現有異常情況時，請終止投與，並採行適當的處置。尤其是在有心臟疾病（心肌梗塞、瓣膜症、心肌症等）的患者易出現此症狀，必須充分注意投與後患者的狀態。 7)意識障礙、痙攣（頻率不明）：由於有可能會出現意識障礙、全身痙攣（強直性、陣攣性、肌陣攣性），故需充分觀察，發現有異常情況時，請立即終止投與，並採行適當的處置。尤其是在腎功能障礙的患者易出現此症狀，必須充分注意。 8)間質性腎炎、急性腎衰竭（頻率不明）：由於有可能會出現間質性腎炎、急性腎衰竭，當出現發燒、皮疹、腎功能檢查值異常（BUN • Creatinine上昇等）等初期症狀時，請立即終止投與，並採行適當的處置。 9)間質性肺炎（頻率不明）：由於有可能會發生伴有發燒、咳嗽、呼吸困難、胸部X光異常等的間質性肺炎，出現上述症狀時，請立即終止投與，並採行腎上腺皮質荷爾蒙劑投與等適當的處置。 (2)重大副作用（類似藥) 1)心臟收縮不全：有其他H2接受體拮抗劑引起心臟收縮不全之報告。 (3)其他副作用 0.1〜5%以下0.1 %以下頻率不明註2) 過敏症註1) 發疹‧皮疹、蕁麻疹(紅斑)、顏面浮腫 血液註1)白血球減少 血小板減少、嗜酸性球增多 0.1〜5%以下 0.1 %以下 頻率不明 消化系統便秘 下痢‧軟便、口渴、噁心‧嘔吐、腹部膨滿感、食慾不振、口內炎等 循環系統 血壓上昇、 顏面潮紅、耳鳴 心跳徐緩、心跳過速、房室阻滯 肝臟AST(GOT)上昇，ALT (GPT)上昇，AI-P上昇 總Bilirubin上昇、 LDH上昇等 肝功能異常、 黃疸 精神 神經系統 全身倦怠感、無力氣 感、頭痛、嗜睡、失眠 可逆性錯亂狀態、鬱悶狀態、 痙攣、意識障礙 內分泌系統註1) 月經不順、 女樣男乳 其他 CK(CPK)上昇、 味覺異常 註1) 出現上述症狀時，請中止投與。 註2) 依據病患自主報告。",
+          "content_html": "<p style=\"text-align:justify;\">查驗登記及上市後監視調查時的對象病例20,137例(含經口‧注射)中，發現可能與本劑有關聯之副作用病例（含臨床檢查值異常）共有360例（1.8%）。其中，主要是便秘及白血球減少等。（口腔內崩散錠在日本查驗登記時）</p><p style=\"text-align:justify;\">(1)重大副作用</p><p style=\"text-align:justify;\">1)休克、Anaphylaxis樣症狀（小於0.1%）：由於有可能會出現休克、Anaphylaxis樣症狀（呼吸困難、全身潮紅、血管浮腫 &lt;&nbsp;顏面浮腫、咽喉浮腫等 &gt;、蕁麻疹等），故需充分觀察，發現有異常情況時，請立即終止投與，並採行適當的處置。</p><p style=\"text-align:justify;\">2)泛血球減少、無顆粒球症、再生不良性貧血、溶血性貧血(頻率不明)：由於有可能會出現泛血球減少，無顆粒球症、再生不良性貧血、溶血性貧血(初期症狀包括全身倦怠、無力、皮下‧黏膜下出血、發燒等)，請定期進行血液檢查，發現有異常狀況時，請立即終止投與，並採行適當的處置。</p><p style=\"text-align:justify;\">3)皮膚黏膜眼症候群（Stevens-Johnson症候群）、中毒性表皮壞死症（Lyell症候群）(頻率不明)：由於可能會出現皮膚黏膜眼症候群（Stevens-Johnson症候群）、中毒性表皮壞死症（Lyell症候群），故需充分觀察，發現有異常情況時，請立即終止投與，並採行適當的處置。</p><p style=\"text-align:justify;\">4)肝功能障礙、黃疸（頻率不明）：由於有可能會發生AST (GOT)、ALT(GPT)等的上昇、黃疸，故需充分觀察，發現有異常情況時，請立即終止投與，採行適當的處置。</p><p style=\"text-align:justify;\">5)橫紋肌溶解症（頻率不明）：由於有可能會發生橫紋肌溶解症，故發現高鉀血症、肌球蛋白尿、血清肌肉特異酵素顯著上昇、肌肉痛等情況時，請立即終止投與，並採行適當的處置。</p><p style=\"text-align:justify;\">6)QT延長（頻率不明）：由於有可能會出現QT延長，故需充分觀察，發現有異常情況時，請終止投與，並採行適當的處置。尤其是在有心臟疾病（心肌梗塞、瓣膜症、心肌症等）的患者易出現此症狀，必須充分注意投與後患者的狀態。</p><p>7)意識障礙、痙攣（頻率不明）：由於有可能會出現意識障礙、全身痙攣（強直性、陣攣性、肌陣攣性），故需充分觀察，發現有異常情況時，請立即終止投與，並採行適當的處置。尤其是在腎功能障礙的患者易出現此症狀，必須充分注意。</p><p style=\"text-align:justify;\">8)間質性腎炎、急性腎衰竭（頻率不明）：由於有可能會出現間質性腎炎、急性腎衰竭，當出現發燒、皮疹、腎功能檢查值異常（BUN&nbsp;• Creatinine上昇等）等初期症狀時，請立即終止投與，並採行適當的處置。</p><p style=\"text-align:justify;\">9)間質性肺炎（頻率不明）：由於有可能會發生伴有發燒、咳嗽、呼吸困難、胸部X光異常等的間質性肺炎，出現上述症狀時，請立即終止投與，並採行腎上腺皮質荷爾蒙劑投與等適當的處置。</p><p style=\"text-align:justify;\">(2)重大副作用（類似藥)</p><p>1)心臟收縮不全：有其他H<sub>2</sub>接受體拮抗劑引起心臟收縮不全之報告。</p><p>(3)其他副作用</p><figure class=\"table\" style=\"width:600px;\"><table><tbody><tr><td style=\"background-color:white;border-bottom-style:none;border-left:1.0pt solid windowtext;border-right-style:none;border-top:1.0pt solid windowtext;height:12.1pt;padding:0cm .5pt;vertical-align:top;width:50.05pt;\">&nbsp;</td><td style=\"background-color:white;border-bottom-style:none;border-left:1.0pt solid windowtext;border-right-style:none;border-top:1.0pt solid windowtext;height:12.1pt;padding:0cm .5pt;vertical-align:top;width:54.95pt;\">0.1〜5%以下</td><td style=\"background-color:white;border-bottom-style:none;border-left:1.0pt solid windowtext;border-right-style:none;border-top:1.0pt solid windowtext;height:12.1pt;padding:0cm .5pt;vertical-align:top;width:74.55pt;\">0.1&nbsp;%以下</td><td style=\"background-color:white;border-bottom-style:none;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:solid;border-width:1.0pt;height:12.1pt;padding:0cm .5pt;vertical-align:top;width:56.0pt;\">頻率不明<sup>註2)</sup></td></tr><tr><td style=\"background-color:white;border-bottom-style:none;border-left:1.0pt solid windowtext;border-right-style:none;border-top:1.0pt solid windowtext;height:20.45pt;padding:0cm .5pt;vertical-align:top;width:50.05pt;\">過敏症<sup>註1)</sup></td><td style=\"background-color:white;border-bottom-style:none;border-left:1.0pt solid windowtext;border-right-style:none;border-top:1.0pt solid windowtext;height:20.45pt;padding:0cm .5pt;vertical-align:top;width:54.95pt;\">&nbsp;</td><td style=\"background-color:white;border-bottom-style:none;border-left:1.0pt solid windowtext;border-right-style:none;border-top:1.0pt solid windowtext;height:20.45pt;padding:0cm .5pt;vertical-align:top;width:74.55pt;\">發疹‧皮疹、蕁麻疹(紅斑)、顏面浮腫</td><td style=\"background-color:white;border-bottom-style:none;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:solid;border-width:1.0pt;height:20.45pt;padding:0cm .5pt;vertical-align:top;width:56.0pt;\">&nbsp;</td></tr><tr><td style=\"background-color:white;border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:none;border-top-style:solid;border-width:1.0pt;height:19.0pt;padding:0cm .5pt;vertical-align:top;width:50.05pt;\">血液<sup>註1)</sup></td><td style=\"background-color:white;border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:none;border-top-style:solid;border-width:1.0pt;height:19.0pt;padding:0cm .5pt;vertical-align:top;width:54.95pt;\">白血球減少</td><td style=\"background-color:white;border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:none;border-top-style:solid;border-width:1.0pt;height:19.0pt;padding:0cm .5pt;vertical-align:top;width:74.55pt;\"><p style=\"text-align:justify;\">血小板減少、嗜酸性球增多</p></td><td style=\"background-color:white;border:1.0pt solid windowtext;height:19.0pt;padding:0cm .5pt;vertical-align:top;width:56.0pt;\">&nbsp;</td></tr><tr><td style=\"background-color:white;border-bottom-style:none;border-left:1.0pt solid windowtext;border-right-style:none;border-top-style:none;height:9.95pt;padding:0cm .5pt;vertical-align:top;width:50.05pt;\">&nbsp;</td><td style=\"background-color:white;border-bottom-style:none;border-left:1.0pt solid windowtext;border-right-style:none;border-top-style:none;height:9.95pt;padding:0cm .5pt;vertical-align:top;width:54.95pt;\">0.1〜5%以下</td><td style=\"background-color:white;border-bottom-style:none;border-left:1.0pt solid windowtext;border-right-style:none;border-top-style:none;height:9.95pt;padding:0cm .5pt;vertical-align:top;width:74.55pt;\"><p style=\"margin-left:.85pt;\">0.1&nbsp;%以下</p></td><td style=\"background-color:white;border-bottom-style:none;border-left:1.0pt solid windowtext;border-right:1.0pt solid windowtext;border-top-style:none;height:9.95pt;padding:0cm .5pt;vertical-align:top;width:56.0pt;\"><p style=\"margin-left:.85pt;\">頻率不明</p></td></tr><tr><td style=\"background-color:white;border-bottom-style:none;border-left:1.0pt solid windowtext;border-right-style:none;border-top:1.0pt solid windowtext;height:29.1pt;padding:0cm .5pt;vertical-align:top;width:50.05pt;\">消化系統</td><td style=\"background-color:white;border-bottom-style:none;border-left:1.0pt solid windowtext;border-right-style:none;border-top:1.0pt solid windowtext;height:29.1pt;padding:0cm .5pt;vertical-align:top;width:54.95pt;\">便秘</td><td style=\"background-color:white;border-bottom-style:none;border-left:1.0pt solid windowtext;border-right-style:none;border-top:1.0pt solid windowtext;height:29.1pt;padding:0cm .5pt;vertical-align:top;width:74.55pt;\"><p style=\"margin-left:.85pt;text-align:justify;\">下痢‧軟便、口渴、噁心‧嘔吐、腹部膨滿感、食慾不振、口內炎等</p></td><td style=\"background-color:white;border-bottom-style:none;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:solid;border-width:1.0pt;height:29.1pt;padding:0cm .5pt;vertical-align:top;width:56.0pt;\"><p style=\"margin-left:.85pt;\">&nbsp;</p></td></tr><tr><td style=\"background-color:white;border-bottom-style:none;border-left:1.0pt solid windowtext;border-right-style:none;border-top:1.0pt solid windowtext;height:19.0pt;padding:0cm .5pt;vertical-align:top;width:50.05pt;\">循環系統</td><td style=\"background-color:white;border-bottom-style:none;border-left:1.0pt solid windowtext;border-right-style:none;border-top:1.0pt solid windowtext;height:19.0pt;padding:0cm .5pt;vertical-align:top;width:54.95pt;\">&nbsp;</td><td style=\"background-color:white;border-bottom-style:none;border-left:1.0pt solid windowtext;border-right-style:none;border-top:1.0pt solid windowtext;height:19.0pt;padding:0cm .5pt;vertical-align:top;width:74.55pt;\"><p style=\"margin-left:.85pt;\">血壓上昇、</p><p style=\"margin-left:.85pt;\">顏面潮紅、耳鳴</p></td><td style=\"background-color:white;border-bottom-style:none;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:solid;border-width:1.0pt;height:19.0pt;padding:0cm .5pt;vertical-align:top;width:56.0pt;\"><p style=\"margin-left:.85pt;\">心跳徐緩、心跳過速、房室阻滯</p></td></tr><tr><td style=\"background-color:white;border-bottom-style:none;border-left:1.0pt solid windowtext;border-right-style:none;border-top:1.0pt solid windowtext;height:28.1pt;padding:0cm .5pt;vertical-align:top;width:50.05pt;\">肝臟</td><td style=\"background-color:white;border-bottom-style:none;border-left:1.0pt solid windowtext;border-right-style:none;border-top:1.0pt solid windowtext;height:28.1pt;padding:0cm .5pt;vertical-align:top;width:54.95pt;\">AST(GOT)上昇，ALT (GPT)上昇，AI-P上昇</td><td style=\"background-color:white;border-bottom-style:none;border-left:1.0pt solid windowtext;border-right-style:none;border-top:1.0pt solid windowtext;height:28.1pt;padding:0cm .5pt;vertical-align:top;width:74.55pt;\"><p style=\"margin-left:.85pt;\">總Bilirubin上昇、 &nbsp;LDH上昇等</p></td><td style=\"background-color:white;border-bottom-style:none;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:solid;border-width:1.0pt;height:28.1pt;padding:0cm .5pt;vertical-align:top;width:56.0pt;\"><p style=\"margin-left:.85pt;\">肝功能異常、 黃疸</p></td></tr><tr><td style=\"background-color:white;border-bottom-style:none;border-left:1.0pt solid windowtext;border-right-style:none;border-top:1.0pt solid windowtext;height:31.1pt;padding:0cm .5pt;vertical-align:top;width:50.05pt;\"><p>精神</p><p>神經系統</p></td><td style=\"background-color:white;border-bottom-style:none;border-left:1.0pt solid windowtext;border-right-style:none;border-top:1.0pt solid windowtext;height:31.1pt;padding:0cm .5pt;vertical-align:top;width:54.95pt;\">&nbsp;</td><td style=\"background-color:white;border-bottom-style:none;border-left:1.0pt solid windowtext;border-right-style:none;border-top:1.0pt solid windowtext;height:31.1pt;padding:0cm .5pt;vertical-align:top;width:74.55pt;\"><p style=\"margin-left:.85pt;text-align:justify;\">全身倦怠感、無力氣 感、頭痛、嗜睡、失眠</p></td><td style=\"background-color:white;border-bottom-style:none;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:solid;border-width:1.0pt;height:31.1pt;padding:0cm .5pt;vertical-align:top;width:56.0pt;\"><p style=\"margin-left:.85pt;\">可逆性錯亂狀態、鬱悶狀態、 痙攣、意識障礙</p></td></tr><tr><td style=\"background-color:white;border-bottom-style:none;border-left:1.0pt solid windowtext;border-right-style:none;border-top:1.0pt solid windowtext;height:10.65pt;padding:0cm .5pt;vertical-align:top;width:50.05pt;\">內分泌系統<sup>註1)</sup></td><td style=\"background-color:white;border-bottom-style:none;border-left:1.0pt solid windowtext;border-right-style:none;border-top:1.0pt solid windowtext;height:10.65pt;padding:0cm .5pt;vertical-align:top;width:54.95pt;\">&nbsp;</td><td style=\"background-color:white;border-bottom-style:none;border-left:1.0pt solid windowtext;border-right-style:none;border-top:1.0pt solid windowtext;height:10.65pt;padding:0cm .5pt;vertical-align:top;width:74.55pt;\"><p style=\"margin-left:.85pt;\">月經不順、 女樣男乳</p></td><td style=\"background-color:white;border-bottom-style:none;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:solid;border-width:1.0pt;height:10.65pt;padding:0cm .5pt;vertical-align:top;width:56.0pt;\"><p style=\"margin-left:.85pt;\">&nbsp;</p></td></tr><tr><td style=\"background-color:white;border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:none;border-top-style:solid;border-width:1.0pt;height:19.05pt;padding:0cm .5pt;vertical-align:top;width:50.05pt;\">其他</td><td style=\"background-color:white;border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:none;border-top-style:solid;border-width:1.0pt;height:19.05pt;padding:0cm .5pt;vertical-align:top;width:54.95pt;\">&nbsp;</td><td style=\"background-color:white;border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:none;border-top-style:solid;border-width:1.0pt;height:19.05pt;padding:0cm .5pt;vertical-align:top;width:74.55pt;\"><p style=\"margin-left:.85pt;\">&nbsp;</p></td><td style=\"background-color:white;border:1.0pt solid windowtext;height:19.05pt;padding:0cm .5pt;vertical-align:top;width:56.0pt;\"><p style=\"margin-left:.85pt;\">CK(CPK)上昇、 味覺異常</p></td></tr></tbody></table></figure><p style=\"margin-left:4.8pt;\">註1)&nbsp;出現上述症狀時，請中止投與。 &nbsp;</p><p>註2)&nbsp;依據病患自主報告。</p>",
+          "search_text": "8.1\n臨床重要副作用/不良反應\n查驗登記及上市後監視調查時的對象病例20,137例(含經口‧注射)中，發現可能與本劑有關聯之副作用病例（含臨床檢查值異常）共有360例（1.8%）。其中，主要是便秘及白血球減少等。（口腔內崩散錠在日本查驗登記時） (1)重大副作用 1)休克、Anaphylaxis樣症狀（小於0.1%）：由於有可能會出現休克、Anaphylaxis樣症狀（呼吸困難、全身潮紅、血管浮腫 < 顏面浮腫、咽喉浮腫等 >、蕁麻疹等），故需充分觀察，發現有異常情況時，請立即終止投與，並採行適當的處置。 2)泛血球減少、無顆粒球症、再生不良性貧血、溶血性貧血(頻率不明)：由於有可能會出現泛血球減少，無顆粒球症、再生不良性貧血、溶血性貧血(初期症狀包括全身倦怠、無力、皮下‧黏膜下出血、發燒等)，請定期進行血液檢查，發現有異常狀況時，請立即終止投與，並採行適當的處置。 3)皮膚黏膜眼症候群（Stevens-Johnson症候群）、中毒性表皮壞死症（Lyell症候群）(頻率不明)：由於可能會出現皮膚黏膜眼症候群（Stevens-Johnson症候群）、中毒性表皮壞死症（Lyell症候群），故需充分觀察，發現有異常情況時，請立即終止投與，並採行適當的處置。 4)肝功能障礙、黃疸（頻率不明）：由於有可能會發生AST (GOT)、ALT(GPT)等的上昇、黃疸，故需充分觀察，發現有異常情況時，請立即終止投與，採行適當的處置。 5)橫紋肌溶解症（頻率不明）：由於有可能會發生橫紋肌溶解症，故發現高鉀血症、肌球蛋白尿、血清肌肉特異酵素顯著上昇、肌肉痛等情況時，請立即終止投與，並採行適當的處置。 6)QT延長（頻率不明）：由於有可能會出現QT延長，故需充分觀察，發現有異常情況時，請終止投與，並採行適當的處置。尤其是在有心臟疾病（心肌梗塞、瓣膜症、心肌症等）的患者易出現此症狀，必須充分注意投與後患者的狀態。 7)意識障礙、痙攣（頻率不明）：由於有可能會出現意識障礙、全身痙攣（強直性、陣攣性、肌陣攣性），故需充分觀察，發現有異常情況時，請立即終止投與，並採行適當的處置。尤其是在腎功能障礙的患者易出現此症狀，必須充分注意。 8)間質性腎炎、急性腎衰竭（頻率不明）：由於有可能會出現間質性腎炎、急性腎衰竭，當出現發燒、皮疹、腎功能檢查值異常（BUN • Creatinine上昇等）等初期症狀時，請立即終止投與，並採行適當的處置。 9)間質性肺炎（頻率不明）：由於有可能會發生伴有發燒、咳嗽、呼吸困難、胸部X光異常等的間質性肺炎，出現上述症狀時，請立即終止投與，並採行腎上腺皮質荷爾蒙劑投與等適當的處置。 (2)重大副作用（類似藥) 1)心臟收縮不全：有其他H2接受體拮抗劑引起心臟收縮不全之報告。 (3)其他副作用 0.1〜5%以下0.1 %以下頻率不明註2) 過敏症註1) 發疹‧皮疹、蕁麻疹(紅斑)、顏面浮腫 血液註1)白血球減少 血小板減少、嗜酸性球增多 0.1〜5%以下 0.1 %以下 頻率不明 消化系統便秘 下痢‧軟便、口渴、噁心‧嘔吐、腹部膨滿感、食慾不振、口內炎等 循環系統 血壓上昇、 顏面潮紅、耳鳴 心跳徐緩、心跳過速、房室阻滯 肝臟AST(GOT)上昇，ALT (GPT)上昇，AI-P上昇 總Bilirubin上昇、 LDH上昇等 肝功能異常、 黃疸 精神 神經系統 全身倦怠感、無力氣 感、頭痛、嗜睡、失眠 可逆性錯亂狀態、鬱悶狀態、 痙攣、意識障礙 內分泌系統註1) 月經不順、 女樣男乳 其他 CK(CPK)上昇、 味覺異常 註1) 出現上述症狀時，請中止投與。 註2) 依據病患自主報告。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "8.2",
+          "parent_id": "8",
+          "level": 2,
+          "number": "8.2",
+          "title": "臨床試驗經驗",
+          "title_html": "臨床試驗經驗",
+          "path": [
+            "副作用/不良反應",
+            "臨床試驗經驗"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "8.2\n臨床試驗經驗",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "8.3",
+          "parent_id": "8",
+          "level": 2,
+          "number": "8.3",
+          "title": "上市後經驗",
+          "title_html": "上市後經驗",
+          "path": [
+            "副作用/不良反應",
+            "上市後經驗"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "8.3\n上市後經驗",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "9",
+          "parent_id": null,
+          "level": 1,
+          "number": "9",
+          "title": "過量",
+          "title_html": "過量",
+          "path": [
+            "過量"
+          ],
+          "content_text": "目前尚無資訊。",
+          "content_html": "<p>目前尚無資訊。</p>",
+          "search_text": "9\n過量\n目前尚無資訊。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": true
+          }
+        },
+        {
+          "id": "10",
+          "parent_id": null,
+          "level": 1,
+          "number": "10",
+          "title": "藥理特性",
+          "title_html": "藥理特性",
+          "path": [
+            "藥理特性"
+          ],
+          "content_text": "（依文獻記載） 一般名：Famotidine 化學名：N-( l-Amino-3-{[2-(diaminomethyleneamino)-l, 3-thiazol-4-yl] methylsulfanyl} propylidene)sulfamide 分子式：C8H15N7O2S3 分子量：337.45 融點：約164 °C (分解) 構造式：\n性狀：Famotidine為白色〜帶黃白色之結晶。易溶於醋酸(100%)，微溶於乙醇(95%)，極微溶於水。本品溶於0.5mol/L鹽酸試液中。本品會因光而慢慢的著色。",
+          "content_html": "<p><span style=\"font-family:標楷體;\"><strong>（依文獻記載）</strong></span></p><p>一般名：Famotidine</p><p>化學名：N-( l-Amino-3-{[2-(diaminomethyleneamino)-l, 3-thiazol-4-yl] methylsulfanyl} propylidene)sulfamide</p><p>分子式：C<sub>8</sub>H<sub>15</sub>N<sub>7</sub>O<sub>2</sub>S<sub>3</sub></p><p>分子量：337.45</p><p>融點：約164 °C&nbsp;(分解)</p><p>構造式：</p>\n<p>性狀：Famotidine為白色〜帶黃白色之結晶。易溶於醋酸(100%)，微溶於乙醇(95%)，極微溶於水。本品溶於0.5mol/L鹽酸試液中。本品會因光而慢慢的著色。</p>",
+          "search_text": "10\n藥理特性\n（依文獻記載） 一般名：Famotidine 化學名：N-( l-Amino-3-{[2-(diaminomethyleneamino)-l, 3-thiazol-4-yl] methylsulfanyl} propylidene)sulfamide 分子式：C8H15N7O2S3 分子量：337.45 融點：約164 °C (分解) 構造式：\n性狀：Famotidine為白色〜帶黃白色之結晶。易溶於醋酸(100%)，微溶於乙醇(95%)，極微溶於水。本品溶於0.5mol/L鹽酸試液中。本品會因光而慢慢的著色。",
+          "images": [
+            {
+              "filename": "",
+              "encoding": "base64",
+              "encoded_characters": 41352
+            }
+          ],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "10.1",
+          "parent_id": "10",
+          "level": 2,
+          "number": "10.1",
+          "title": "作用機轉",
+          "title_html": "作用機轉",
+          "path": [
+            "藥理特性",
+            "作用機轉"
+          ],
+          "content_text": "目前尚無資訊。",
+          "content_html": "<p><span style=\"font-family:標楷體;\">目前尚無資訊。</span></p>",
+          "search_text": "10.1\n作用機轉\n目前尚無資訊。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "10.2",
+          "parent_id": "10",
+          "level": 2,
+          "number": "10.2",
+          "title": "藥效藥理特性",
+          "title_html": "藥效藥理特性",
+          "path": [
+            "藥理特性",
+            "藥效藥理特性"
+          ],
+          "content_text": "1.在人體之作用 (1)胃酸及胃蛋白酉每（Pepsin）分泌之抑制作用 1基礎及各種刺激下的胃酸分泌：健康正常人或消化性潰瘍患者，在20 mg經口投與後，對基礎及投與各種刺激劑時之2小時胃酸及Pepsin分泌量，各有 71.6~99.6%、29.5〜96.9% 之抑制效果。 胃酸分泌抑制率(％) Pepsin分泌抑制率(％) 基礎分泌 98.0 71.0 Tetragastrin(4μg/kg、肌肉注射） 刺激分泌 94.7 75.1 Betazole(1mg/kg、肌肉注射） 刺激分泌 99.6 96.9 Insulin(0.2 IU/kg、靜脈注射） 刺激分泌 71.6 29.5 食物刺激分泌 98.9 - 又，20mg靜脈內投與後，會抑制基礎分泌、Tetragastrin、Betazole刺激分泌。 ②夜間分泌：健康正常人或消化性潰瘍患者，在20mg經口投與後，其自下午11時至第二天上午6時止之7小時胃酸及Pepsin 分泌量，各有91.8%、71.8%之抑制效果。 ③24小時分泌•胃內pH：健康正常人在20mg經口投與後之胃酸分泌量，自下午8時起經12小時以上皆受抑制，12小時的胃酸分泌抑制率為93.8%。胃內pH在投與1小時後達到4以上，至 12小時止在5~6之範圍內變動。 ④血中濃度及胃酸分泌抑制作用：血中濃度及胃酸分泌抑制率之間呈正相關關係；胃酸分泌量有50%抑制效果時的血中濃度為13ng/mL。 (2)對於胃黏膜血流量之影響 0.1~0.2mg/kg之靜脈內投與後，有增加健康正常人之胃黏膜血流量之傾向。 (3)對於胃黏液分泌之影響 對於十二指腸潰瘍患者之胃液中黏液物質濃度無影響。 (4)對於胃排空之影響 胃潰瘍、十二指腸潰瘍患者在20mg經口投與時，對胃排空無影響。 (5)對於肝血行動態之影響。 20mg靜脈內投與，對於健康正常人之肝血流量，門脈血流量無影響。 (6)對於血中胃泌素(Gastrin)值之影響 胃潰瘍、十二指腸潰瘍患者在20mg 1日2次，1~2個月經口投與時，對血中Gastrin 值無影響。 (7)對於血中激乳素(Prolactin)等之影響 20mg靜脈內投與或20mg 1日2次，連續4週經口投與，對於健康正常人或消化性潰瘍患者之血中Prolactin、性腺刺激荷爾蒙、性荷爾蒙值無影響。 2.在動物之作用 (1)H2接受體拮抗作用 以土撥鼠（Marmot）取出之心房的心跳數、大鼠(Rat)取出之子宮的收縮、犬之胃酸分泌爲指標的H2接受體拮抗作用，比Cimetidine強10~148倍。 (2)胃酸分泌抑制作用 對於犬之Histamine刺激時之胃酸分泌抑制效果，比Cimetidine 約強40倍，持續時間約長1. 3~1.5倍。 (3)對於胃黏液分泌之影響 對於大鼠(Rat)因壓力而致之胃黏膜中糖蛋白量的減少，有明顯的抑制效果。 (4)對於實驗潰瘍之作用 對於大鼠因 lndomethasin、Aspirin、Prednisolone、壓力及幽門結紮而致之胃潰瘍或因Cysteamine及Mepirizole而致之十二指腸潰瘍的發生，顯示出較Cimetidine更強之抑制效果。又，連續投與可以促進因醋酸而致之胃潰瘍及Mepirizole而致之十二指腸潰瘍的治癒，效力較Cimetidine強。 (5)對於胄出血之作用 對於因放血及Histamine投與而致之大鼠胃出血，顯示有抑制作用。 (6)對於急性胃黏膜病變之作用 對於大鼠之 Taurocholate-Histamine、Taurocholate-Serotonin、鹽酸-Aspirin及鹽酸-Ethanol之各胃黏膜病變，不只有預防效果，並可促進利用Iodoacetamide進行之胃黏膜病變的治癒。 3.作用機轉 經由對胃黏膜壁細胞H2接受體的阻斷作用，抑制胃酸分泌，而顯現對胃、十二指腸潰瘍、胃炎等的治癒效果。",
+          "content_html": "<p style=\"text-align:justify;\">1.在人體之作用</p><p style=\"text-align:justify;\">(1)胃酸及胃蛋白酉每（Pepsin）分泌之抑制作用</p><p style=\"text-align:justify;\">1基礎及各種刺激下的胃酸分泌：健康正常人或消化性潰瘍患者，在20 mg經口投與後，對基礎及投與各種刺激劑時之2小時胃酸及Pepsin分泌量，各有&nbsp;71.6~99.6%、29.5〜96.9%&nbsp;之抑制效果。</p><figure class=\"table\" style=\"width:500px;\"><table><tbody><tr><td style=\"background-color:white;border-bottom-style:none;border-left:1.0pt solid windowtext;border-right-style:none;border-top:1.0pt solid windowtext;height:12.7pt;padding:0cm .5pt;vertical-align:top;width:98.25pt;\">&nbsp;</td><td style=\"background-color:white;border-bottom-style:none;border-left:1.0pt solid windowtext;border-right-style:none;border-top:1.0pt solid windowtext;height:12.7pt;padding:0cm .5pt;width:65.8pt;\"><p style=\"text-align:center;\">胃酸分泌抑制率(％)</p></td><td style=\"background-color:white;border-bottom-style:none;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:solid;border-width:1.0pt;height:12.7pt;padding:0cm .5pt;width:71.4pt;\"><p style=\"text-align:center;\">Pepsin分泌抑制率(％)</p></td></tr><tr><td style=\"background-color:white;border-bottom-style:none;border-left:1.0pt solid windowtext;border-right-style:none;border-top:1.0pt solid windowtext;height:11.35pt;padding:0cm .5pt;vertical-align:top;width:98.25pt;\"><p style=\"margin-left:1.1pt;\">基礎分泌</p></td><td style=\"background-color:white;border-bottom-style:none;border-left:1.0pt solid windowtext;border-right-style:none;border-top:1.0pt solid windowtext;height:11.35pt;padding:0cm .5pt;vertical-align:top;width:65.8pt;\"><p style=\"text-align:center;\">98.0</p></td><td style=\"background-color:white;border-bottom-style:none;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:solid;border-width:1.0pt;height:11.35pt;padding:0cm .5pt;vertical-align:top;width:71.4pt;\"><p style=\"text-align:center;\">71.0</p></td></tr><tr><td style=\"background-color:white;border-bottom-style:none;border-left:1.0pt solid windowtext;border-right-style:none;border-top:1.0pt solid windowtext;height:19.7pt;padding:0cm .5pt;vertical-align:top;width:98.25pt;\"><p style=\"margin-left:1.1pt;\">Tetragastrin(4μg/kg、肌肉注射）</p><p style=\"margin-left:1.1pt;\">刺激分泌</p></td><td style=\"background-color:white;border-bottom-style:none;border-left:1.0pt solid windowtext;border-right-style:none;border-top:1.0pt solid windowtext;height:19.7pt;padding:0cm .5pt;vertical-align:top;width:65.8pt;\"><p style=\"text-align:center;\">94.7</p></td><td style=\"background-color:white;border-bottom-style:none;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:solid;border-width:1.0pt;height:19.7pt;padding:0cm .5pt;vertical-align:top;width:71.4pt;\"><p style=\"text-align:center;\">75.1</p></td></tr><tr><td style=\"background-color:white;border-bottom-style:none;border-left:1.0pt solid windowtext;border-right-style:none;border-top:1.0pt solid windowtext;height:19.7pt;padding:0cm .5pt;vertical-align:top;width:98.25pt;\"><p style=\"margin-left:1.1pt;\">Betazole(1mg/kg、肌肉注射）</p><p style=\"margin-left:1.1pt;\">刺激分泌</p></td><td style=\"background-color:white;border-bottom-style:none;border-left:1.0pt solid windowtext;border-right-style:none;border-top:1.0pt solid windowtext;height:19.7pt;padding:0cm .5pt;vertical-align:top;width:65.8pt;\"><p style=\"text-align:center;\">99.6</p></td><td style=\"background-color:white;border-bottom-style:none;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:solid;border-width:1.0pt;height:19.7pt;padding:0cm .5pt;vertical-align:top;width:71.4pt;\"><p style=\"text-align:center;\">96.9</p></td></tr><tr><td style=\"background-color:white;border-bottom-style:none;border-left:1.0pt solid windowtext;border-right-style:none;border-top:1.0pt solid windowtext;height:19.7pt;padding:0cm .5pt;vertical-align:top;width:98.25pt;\"><p style=\"margin-left:1.1pt;\">Insulin(0.2 IU/kg、靜脈注射）</p><p style=\"margin-left:1.1pt;\">刺激分泌</p></td><td style=\"background-color:white;border-bottom-style:none;border-left:1.0pt solid windowtext;border-right-style:none;border-top:1.0pt solid windowtext;height:19.7pt;padding:0cm .5pt;vertical-align:top;width:65.8pt;\"><p style=\"text-align:center;\">71.6</p></td><td style=\"background-color:white;border-bottom-style:none;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:solid;border-width:1.0pt;height:19.7pt;padding:0cm .5pt;vertical-align:top;width:71.4pt;\"><p style=\"text-align:center;\">29.5</p></td></tr><tr><td style=\"background-color:white;border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:none;border-top-style:solid;border-width:1.0pt;height:10.7pt;padding:0cm .5pt;vertical-align:top;width:98.25pt;\"><p style=\"margin-left:1.1pt;\">食物刺激分泌</p></td><td style=\"background-color:white;border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:none;border-top-style:solid;border-width:1.0pt;height:10.7pt;padding:0cm .5pt;vertical-align:top;width:65.8pt;\"><p style=\"text-align:center;\">98.9</p></td><td style=\"background-color:white;border:1.0pt solid windowtext;height:10.7pt;padding:0cm .5pt;vertical-align:top;width:71.4pt;\"><p style=\"text-align:center;\">-</p></td></tr></tbody></table></figure><p style=\"text-align:justify;\">又，20mg靜脈內投與後，會抑制基礎分泌、Tetragastrin、Betazole刺激分泌。</p><p style=\"text-align:justify;\">②夜間分泌：健康正常人或消化性潰瘍患者，在20mg經口投與後，其自下午11時至第二天上午6時止之7小時胃酸及Pepsin&nbsp;分泌量，各有91.8%、71.8%之抑制效果。</p><p>③24小時分泌•胃內pH：健康正常人在20mg經口投與後之胃酸分泌量，自下午8時起經12小時以上皆受抑制，12小時的胃酸分泌抑制率為93.8%。胃內pH在投與1小時後達到4以上，至&nbsp;12小時止在5~6之範圍內變動。</p><p style=\"text-align:justify;\">④血中濃度及胃酸分泌抑制作用：血中濃度及胃酸分泌抑制率之間呈正相關關係；胃酸分泌量有50%抑制效果時的血中濃度為13ng/mL。</p><p style=\"text-align:justify;\">(2)對於胃黏膜血流量之影響</p><p style=\"text-align:justify;\">0.1~0.2mg/kg之靜脈內投與後，有增加健康正常人之胃黏膜血流量之傾向。</p><p>(3)對於胃黏液分泌之影響</p><p>對於十二指腸潰瘍患者之胃液中黏液物質濃度無影響。</p><p>(4)對於胃排空之影響</p><p style=\"margin-left:6.05pt;text-align:justify;\">胃潰瘍、十二指腸潰瘍患者在20mg經口投與時，對胃排空無影響。</p><p>(5)對於肝血行動態之影響。</p><p>20mg靜脈內投與，對於健康正常人之肝血流量，門脈血流量無影響。</p><p style=\"margin-left:6.9pt;text-align:justify;\">(6)對於血中胃泌素(Gastrin)值之影響</p><p style=\"text-align:justify;\">胃潰瘍、十二指腸潰瘍患者在20mg&nbsp;1日2次，1~2個月經口投與時，對血中Gastrin&nbsp;值無影響。</p><p style=\"text-align:justify;\">(7)對於血中激乳素(Prolactin)等之影響</p><p style=\"text-align:justify;\">20mg靜脈內投與或20mg&nbsp;1日2次，連續4週經口投與，對於健康正常人或消化性潰瘍患者之血中Prolactin、性腺刺激荷爾蒙、性荷爾蒙值無影響。</p><p style=\"text-align:justify;\">2.在動物之作用</p><p style=\"text-align:justify;\">(1)H<sub>2</sub>接受體拮抗作用</p><p style=\"text-align:justify;\">以土撥鼠（Marmot）取出之心房的心跳數、大鼠(Rat)取出之子宮的收縮、犬之胃酸分泌爲指標的H<sub>2</sub>接受體拮抗作用，比Cimetidine強10~148倍。</p><p style=\"text-align:justify;\">(2)胃酸分泌抑制作用</p><p style=\"text-align:justify;\">對於犬之Histamine刺激時之胃酸分泌抑制效果，比Cimetidine&nbsp;約強40倍，持續時間約長1. 3~1.5倍。</p><p style=\"text-align:justify;\">(3)對於胃黏液分泌之影響</p><p style=\"text-align:justify;\">對於大鼠(Rat)因壓力而致之胃黏膜中糖蛋白量的減少，有明顯的抑制效果。</p><p style=\"text-align:justify;\">(4)對於實驗潰瘍之作用</p><p style=\"text-align:justify;\">對於大鼠因 lndomethasin、Aspirin、Prednisolone、壓力及幽門結紮而致之胃潰瘍或因Cysteamine及Mepirizole而致之十二指腸潰瘍的發生，顯示出較Cimetidine更強之抑制效果。又，連續投與可以促進因醋酸而致之胃潰瘍及Mepirizole而致之十二指腸潰瘍的治癒，效力較Cimetidine強。</p><p style=\"text-align:justify;\">(5)對於胄出血之作用</p><p style=\"text-align:justify;\">對於因放血及Histamine投與而致之大鼠胃出血，顯示有抑制作用。</p><p style=\"text-align:justify;\">(6)對於急性胃黏膜病變之作用</p><p style=\"text-align:justify;\">對於大鼠之 Taurocholate-Histamine、Taurocholate-Serotonin、鹽酸-Aspirin及鹽酸-Ethanol之各胃黏膜病變，不只有預防效果，並可促進利用Iodoacetamide進行之胃黏膜病變的治癒。</p><p>3.作用機轉</p><p>經由對胃黏膜壁細胞H<sub>2</sub>接受體的阻斷作用，抑制胃酸分泌，而顯現對胃、十二指腸潰瘍、胃炎等的治癒效果。</p>",
+          "search_text": "10.2\n藥效藥理特性\n1.在人體之作用 (1)胃酸及胃蛋白酉每（Pepsin）分泌之抑制作用 1基礎及各種刺激下的胃酸分泌：健康正常人或消化性潰瘍患者，在20 mg經口投與後，對基礎及投與各種刺激劑時之2小時胃酸及Pepsin分泌量，各有 71.6~99.6%、29.5〜96.9% 之抑制效果。 胃酸分泌抑制率(％) Pepsin分泌抑制率(％) 基礎分泌 98.0 71.0 Tetragastrin(4μg/kg、肌肉注射） 刺激分泌 94.7 75.1 Betazole(1mg/kg、肌肉注射） 刺激分泌 99.6 96.9 Insulin(0.2 IU/kg、靜脈注射） 刺激分泌 71.6 29.5 食物刺激分泌 98.9 - 又，20mg靜脈內投與後，會抑制基礎分泌、Tetragastrin、Betazole刺激分泌。 ②夜間分泌：健康正常人或消化性潰瘍患者，在20mg經口投與後，其自下午11時至第二天上午6時止之7小時胃酸及Pepsin 分泌量，各有91.8%、71.8%之抑制效果。 ③24小時分泌•胃內pH：健康正常人在20mg經口投與後之胃酸分泌量，自下午8時起經12小時以上皆受抑制，12小時的胃酸分泌抑制率為93.8%。胃內pH在投與1小時後達到4以上，至 12小時止在5~6之範圍內變動。 ④血中濃度及胃酸分泌抑制作用：血中濃度及胃酸分泌抑制率之間呈正相關關係；胃酸分泌量有50%抑制效果時的血中濃度為13ng/mL。 (2)對於胃黏膜血流量之影響 0.1~0.2mg/kg之靜脈內投與後，有增加健康正常人之胃黏膜血流量之傾向。 (3)對於胃黏液分泌之影響 對於十二指腸潰瘍患者之胃液中黏液物質濃度無影響。 (4)對於胃排空之影響 胃潰瘍、十二指腸潰瘍患者在20mg經口投與時，對胃排空無影響。 (5)對於肝血行動態之影響。 20mg靜脈內投與，對於健康正常人之肝血流量，門脈血流量無影響。 (6)對於血中胃泌素(Gastrin)值之影響 胃潰瘍、十二指腸潰瘍患者在20mg 1日2次，1~2個月經口投與時，對血中Gastrin 值無影響。 (7)對於血中激乳素(Prolactin)等之影響 20mg靜脈內投與或20mg 1日2次，連續4週經口投與，對於健康正常人或消化性潰瘍患者之血中Prolactin、性腺刺激荷爾蒙、性荷爾蒙值無影響。 2.在動物之作用 (1)H2接受體拮抗作用 以土撥鼠（Marmot）取出之心房的心跳數、大鼠(Rat)取出之子宮的收縮、犬之胃酸分泌爲指標的H2接受體拮抗作用，比Cimetidine強10~148倍。 (2)胃酸分泌抑制作用 對於犬之Histamine刺激時之胃酸分泌抑制效果，比Cimetidine 約強40倍，持續時間約長1. 3~1.5倍。 (3)對於胃黏液分泌之影響 對於大鼠(Rat)因壓力而致之胃黏膜中糖蛋白量的減少，有明顯的抑制效果。 (4)對於實驗潰瘍之作用 對於大鼠因 lndomethasin、Aspirin、Prednisolone、壓力及幽門結紮而致之胃潰瘍或因Cysteamine及Mepirizole而致之十二指腸潰瘍的發生，顯示出較Cimetidine更強之抑制效果。又，連續投與可以促進因醋酸而致之胃潰瘍及Mepirizole而致之十二指腸潰瘍的治癒，效力較Cimetidine強。 (5)對於胄出血之作用 對於因放血及Histamine投與而致之大鼠胃出血，顯示有抑制作用。 (6)對於急性胃黏膜病變之作用 對於大鼠之 Taurocholate-Histamine、Taurocholate-Serotonin、鹽酸-Aspirin及鹽酸-Ethanol之各胃黏膜病變，不只有預防效果，並可促進利用Iodoacetamide進行之胃黏膜病變的治癒。 3.作用機轉 經由對胃黏膜壁細胞H2接受體的阻斷作用，抑制胃酸分泌，而顯現對胃、十二指腸潰瘍、胃炎等的治癒效果。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "10.3",
+          "parent_id": "10",
+          "level": 2,
+          "number": "10.3",
+          "title": "臨床前安全性資料",
+          "title_html": "臨床前安全性資料",
+          "path": [
+            "藥理特性",
+            "臨床前安全性資料"
+          ],
+          "content_text": "目前尚無資訊。",
+          "content_html": "<p><span style=\"font-family:標楷體;\">目前尚無資訊。</span></p>",
+          "search_text": "10.3\n臨床前安全性資料\n目前尚無資訊。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "11",
+          "parent_id": null,
+          "level": 1,
+          "number": "11",
+          "title": "藥物動力學特性",
+          "title_html": "藥物動力學特性",
+          "path": [
+            "藥物動力學特性"
+          ],
+          "content_text": "(依文獻記載) 血中濃度：對人體經口投與Famotidine10〜40mg時，投與後約2~3小時達到最高血中濃度。血中消失半衰期約3小時。\n<臨床用量下的參數資料> 用量(mg)Tmax(h)Cmax(ng/mL)半衰期(h)AUC(ng • h/mL) 10註3)2.2332.63157註4) 202.8643.05368 402.5973.02588 註3) 10mg用量為每日投與兩次、初次投與時之結果 註4) 以AUC0~12h ,顯示 2.代謝：對人體投與時，尿屮之代謝物只有S-oxide之代謝物而已。S-oxidc 之代謝物佔尿中總排泄量之比例方面，經口投與時為0.9~3.2 %，肌肉內投與時為2.2~11.0 %，靜脈內投與時為5.2~11.3 %。 3.排泄：至投與後24小時止，未經代謝產物之尿中排泄率，經口投與時為21.0~49.0 %，肌肉內投與時為71.0~89.6 %，靜脈內投與時為57.8~96.4 %。 4.腎功能障礙時的體內藥物動力學 <Famotidine 20mg靜脈內投與時的參數資料> 平均Ccr值(mL/min/1.48m2) 半衰期(h) AUC (ng • h/mL) Ctot (mL/min) 98.9 n=7 2.59 857 412 73.8 n=9 2.92 909 381 49.2 n=5 4.72 1424 242 10.3 n=10 12.07 4503 84",
+          "content_html": "<p style=\"text-align:justify;\"><span style=\"color:windowtext;\"><strong>(依文獻記載)</strong></span></p><ol><li style=\"text-align:justify;\">血中濃度：對人體經口投與Famotidine10〜40mg時，投與後約2~3小時達到最高血中濃度。血中消失半衰期約3小時。</li></ol>\n<p style=\"text-align:justify;\">&lt;臨床用量下的參數資料&gt;</p><figure class=\"table\" style=\"width:500px;\"><table><tbody><tr><td style=\"background-color:white;border-bottom-style:none;border-left:1.0pt solid windowtext;border-right-style:none;border-top:1.0pt solid windowtext;height:11.3pt;padding:0cm .5pt;vertical-align:top;width:32.55pt;\">用量(mg)</td><td style=\"background-color:white;border-bottom-style:none;border-left:1.0pt solid windowtext;border-right-style:none;border-top:1.0pt solid windowtext;height:11.3pt;padding:0cm .5pt;vertical-align:top;width:28.9pt;\">Tmax(h)</td><td style=\"background-color:white;border-bottom-style:none;border-left:1.0pt solid windowtext;border-right-style:none;border-top:1.0pt solid windowtext;height:11.3pt;padding:0cm .5pt;vertical-align:top;width:43.4pt;\">Cmax(ng/mL)</td><td style=\"background-color:white;border-bottom-style:none;border-left:1.0pt solid windowtext;border-right-style:none;border-top:1.0pt solid windowtext;height:11.3pt;padding:0cm .5pt;vertical-align:top;width:35.0pt;\">半衰期(h)</td><td style=\"background-color:white;border-bottom-style:none;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:solid;border-width:1.0pt;height:11.3pt;padding:0cm .5pt;vertical-align:top;width:59.3pt;\">AUC(ng&nbsp;•&nbsp;h/mL)</td></tr><tr><td style=\"background-color:white;border-bottom-style:none;border-left:1.0pt solid windowtext;border-right-style:none;border-top:1.0pt solid windowtext;height:9.2pt;padding:0cm .5pt;vertical-align:top;width:32.55pt;\">10<sup>註3)</sup></td><td style=\"background-color:white;border-bottom-style:none;border-left:1.0pt solid windowtext;border-right-style:none;border-top:1.0pt solid windowtext;height:9.2pt;padding:0cm .5pt;vertical-align:top;width:28.9pt;\">2.2</td><td style=\"background-color:white;border-bottom-style:none;border-left:1.0pt solid windowtext;border-right-style:none;border-top:1.0pt solid windowtext;height:9.2pt;padding:0cm .5pt;vertical-align:top;width:43.4pt;\">33</td><td style=\"background-color:white;border-bottom-style:none;border-left:1.0pt solid windowtext;border-right-style:none;border-top:1.0pt solid windowtext;height:9.2pt;padding:0cm .5pt;vertical-align:top;width:35.0pt;\">2.63</td><td style=\"background-color:white;border-bottom-style:none;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:solid;border-width:1.0pt;height:9.2pt;padding:0cm .5pt;vertical-align:top;width:59.3pt;\">157<sup>註4)</sup></td></tr><tr><td style=\"background-color:white;border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:none;border-top-style:solid;border-width:1.0pt;height:9.2pt;padding:0cm .5pt;vertical-align:top;width:32.55pt;\">20</td><td style=\"background-color:white;border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:none;border-top-style:solid;border-width:1.0pt;height:9.2pt;padding:0cm .5pt;vertical-align:top;width:28.9pt;\">2.8</td><td style=\"background-color:white;border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:none;border-top-style:solid;border-width:1.0pt;height:9.2pt;padding:0cm .5pt;vertical-align:top;width:43.4pt;\">64</td><td style=\"background-color:white;border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:none;border-top-style:solid;border-width:1.0pt;height:9.2pt;padding:0cm .5pt;vertical-align:top;width:35.0pt;\">3.05</td><td style=\"background-color:white;border:1.0pt solid windowtext;height:9.2pt;padding:0cm .5pt;vertical-align:top;width:59.3pt;\">368</td></tr><tr><td style=\"background-color:white;border-bottom:1.0pt solid windowtext;border-left:1.0pt solid windowtext;border-right-style:none;border-top-style:none;height:8.55pt;padding:0cm .5pt;vertical-align:top;width:32.55pt;\">40</td><td style=\"background-color:white;border-bottom:1.0pt solid windowtext;border-left:1.0pt solid windowtext;border-right-style:none;border-top-style:none;height:8.55pt;padding:0cm .5pt;vertical-align:top;width:28.9pt;\">2.5</td><td style=\"background-color:white;border-bottom:1.0pt solid windowtext;border-left:1.0pt solid windowtext;border-right-style:none;border-top-style:none;height:8.55pt;padding:0cm .5pt;vertical-align:top;width:43.4pt;\">97</td><td style=\"background-color:white;border-bottom:1.0pt solid windowtext;border-left:1.0pt solid windowtext;border-right-style:none;border-top-style:none;height:8.55pt;padding:0cm .5pt;vertical-align:top;width:35.0pt;\">3.02</td><td style=\"background-color:white;border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;height:8.55pt;padding:0cm .5pt;vertical-align:top;width:59.3pt;\">588</td></tr></tbody></table></figure><p style=\"margin-left:2.65pt;\">註3) 10mg用量為每日投與兩次、初次投與時之結果</p><p style=\"margin-left:2.65pt;\">註4)&nbsp;以AUC<sub>0~12h</sub>&nbsp;,顯示</p><p style=\"text-align:justify;\">2.代謝：對人體投與時，尿屮之代謝物只有S-oxide之代謝物而已。S-oxidc&nbsp;之代謝物佔尿中總排泄量之比例方面，經口投與時為0.9~3.2&nbsp;%，肌肉內投與時為2.2~11.0&nbsp;%，靜脈內投與時為5.2~11.3&nbsp;%。</p><p style=\"text-align:justify;\">3.排泄：<span style=\"color:black;\">至投與後</span>24<span style=\"color:black;\">小時</span>止，<span style=\"color:black;\">未經代謝產物之尿中排泄率，經</span>口投與時為21.0~49.0 %，肌肉內投與時為71.0~89.6 %，靜脈內投與時為57.8~96.4&nbsp;%。</p><p>4.腎功能障礙時的體內藥物動力學</p><p>&lt;Famotidine 20mg靜脈內投與時的參數資料&gt;</p><figure class=\"table\" style=\"width:500px;\"><table><tbody><tr><td style=\"background-color:white;border-bottom-style:none;border-left:1.0pt solid windowtext;border-right-style:none;border-top:1.0pt solid windowtext;height:11.3pt;padding:0cm .5pt;width:94.95pt;\" colspan=\"2\"><p style=\"text-align:center;\">平均Ccr值(mL/min/1.48m2)</p></td><td style=\"background-color:white;border-bottom-style:none;border-left:1.0pt solid windowtext;border-right-style:none;border-top:1.0pt solid windowtext;height:11.3pt;padding:0cm .5pt;width:37.8pt;\"><p style=\"text-align:center;\">半衰期(h)</p></td><td style=\"background-color:white;border-bottom-style:none;border-left:1.0pt solid windowtext;border-right-style:none;border-top:1.0pt solid windowtext;height:11.3pt;padding:0cm .5pt;width:54.0pt;\"><p style=\"text-align:center;\">AUC (ng&nbsp;• h/mL)</p></td><td style=\"background-color:white;border-bottom-style:none;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:solid;border-width:1.0pt;height:11.3pt;padding:0cm .5pt;width:47.4pt;\"><p style=\"text-align:center;\">Ctot (mL/min)</p></td></tr><tr><td style=\"background-color:white;border-bottom-style:none;border-left:1.0pt solid windowtext;border-right-style:none;border-top:1.0pt solid windowtext;height:8.55pt;padding:0cm .5pt;vertical-align:top;width:56.4pt;\"><p style=\"text-align:center;\">98.9</p></td><td style=\"background-color:white;border-bottom-style:none;border-left:1.0pt solid windowtext;border-right-style:none;border-top:1.0pt solid windowtext;height:8.55pt;padding:0cm .5pt;vertical-align:top;width:38.55pt;\"><p style=\"text-align:center;\">n=7</p></td><td style=\"background-color:white;border-bottom-style:none;border-left:1.0pt solid windowtext;border-right-style:none;border-top:1.0pt solid windowtext;height:8.55pt;padding:0cm .5pt;vertical-align:top;width:37.8pt;\"><p style=\"text-align:center;\">2.59</p></td><td style=\"background-color:white;border-bottom-style:none;border-left:1.0pt solid windowtext;border-right-style:none;border-top:1.0pt solid windowtext;height:8.55pt;padding:0cm .5pt;vertical-align:top;width:54.0pt;\"><p style=\"text-align:center;\">857</p></td><td style=\"background-color:white;border-bottom-style:none;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:solid;border-width:1.0pt;height:8.55pt;padding:0cm .5pt;vertical-align:top;width:47.4pt;\"><p style=\"text-align:center;\">412</p></td></tr><tr><td style=\"background-color:white;border-bottom-style:none;border-left:1.0pt solid windowtext;border-right-style:none;border-top:1.0pt solid windowtext;height:9.95pt;padding:0cm .5pt;vertical-align:top;width:56.4pt;\"><p style=\"text-align:center;\">73.8</p></td><td style=\"background-color:white;border-bottom-style:none;border-left:1.0pt solid windowtext;border-right-style:none;border-top:1.0pt solid windowtext;height:9.95pt;padding:0cm .5pt;vertical-align:top;width:38.55pt;\"><p style=\"text-align:center;\">n=9</p></td><td style=\"background-color:white;border-bottom-style:none;border-left:1.0pt solid windowtext;border-right-style:none;border-top:1.0pt solid windowtext;height:9.95pt;padding:0cm .5pt;vertical-align:top;width:37.8pt;\"><p style=\"text-align:center;\">2.92</p></td><td style=\"background-color:white;border-bottom-style:none;border-left:1.0pt solid windowtext;border-right-style:none;border-top:1.0pt solid windowtext;height:9.95pt;padding:0cm .5pt;vertical-align:top;width:54.0pt;\"><p style=\"text-align:center;\">909</p></td><td style=\"background-color:white;border-bottom-style:none;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:solid;border-width:1.0pt;height:9.95pt;padding:0cm .5pt;vertical-align:top;width:47.4pt;\"><p style=\"text-align:center;\">381</p></td></tr><tr><td style=\"background-color:white;border-bottom-style:none;border-left:1.0pt solid windowtext;border-right-style:none;border-top:1.0pt solid windowtext;height:9.9pt;padding:0cm .5pt;vertical-align:top;width:56.4pt;\"><p style=\"text-align:center;\">49.2</p></td><td style=\"background-color:white;border-bottom-style:none;border-left:1.0pt solid windowtext;border-right-style:none;border-top:1.0pt solid windowtext;height:9.9pt;padding:0cm .5pt;vertical-align:top;width:38.55pt;\"><p style=\"text-align:center;\">n=5</p></td><td style=\"background-color:white;border-bottom-style:none;border-left:1.0pt solid windowtext;border-right-style:none;border-top:1.0pt solid windowtext;height:9.9pt;padding:0cm .5pt;vertical-align:top;width:37.8pt;\"><p style=\"text-align:center;\">4.72</p></td><td style=\"background-color:white;border-bottom-style:none;border-left:1.0pt solid windowtext;border-right-style:none;border-top:1.0pt solid windowtext;height:9.9pt;padding:0cm .5pt;vertical-align:top;width:54.0pt;\"><p style=\"text-align:center;\">1424</p></td><td style=\"background-color:white;border-bottom-style:none;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:solid;border-width:1.0pt;height:9.9pt;padding:0cm .5pt;vertical-align:top;width:47.4pt;\"><p style=\"text-align:center;\">242</p></td></tr><tr><td style=\"background-color:white;border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:none;border-top-style:solid;border-width:1.0pt;height:8.55pt;padding:0cm .5pt;vertical-align:top;width:56.4pt;\"><p style=\"text-align:center;\">10.3</p></td><td style=\"background-color:white;border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:none;border-top-style:solid;border-width:1.0pt;height:8.55pt;padding:0cm .5pt;vertical-align:top;width:38.55pt;\"><p style=\"text-align:center;\">n=10</p></td><td style=\"background-color:white;border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:none;border-top-style:solid;border-width:1.0pt;height:8.55pt;padding:0cm .5pt;vertical-align:top;width:37.8pt;\"><p style=\"text-align:center;\">12.07</p></td><td style=\"background-color:white;border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:none;border-top-style:solid;border-width:1.0pt;height:8.55pt;padding:0cm .5pt;vertical-align:top;width:54.0pt;\"><p style=\"text-align:center;\">4503</p></td><td style=\"background-color:white;border:1.0pt solid windowtext;height:8.55pt;padding:0cm .5pt;vertical-align:top;width:47.4pt;\"><p style=\"text-align:center;\">84</p></td></tr></tbody></table></figure>",
+          "search_text": "11\n藥物動力學特性\n(依文獻記載) 血中濃度：對人體經口投與Famotidine10〜40mg時，投與後約2~3小時達到最高血中濃度。血中消失半衰期約3小時。\n<臨床用量下的參數資料> 用量(mg)Tmax(h)Cmax(ng/mL)半衰期(h)AUC(ng • h/mL) 10註3)2.2332.63157註4) 202.8643.05368 402.5973.02588 註3) 10mg用量為每日投與兩次、初次投與時之結果 註4) 以AUC0~12h ,顯示 2.代謝：對人體投與時，尿屮之代謝物只有S-oxide之代謝物而已。S-oxidc 之代謝物佔尿中總排泄量之比例方面，經口投與時為0.9~3.2 %，肌肉內投與時為2.2~11.0 %，靜脈內投與時為5.2~11.3 %。 3.排泄：至投與後24小時止，未經代謝產物之尿中排泄率，經口投與時為21.0~49.0 %，肌肉內投與時為71.0~89.6 %，靜脈內投與時為57.8~96.4 %。 4.腎功能障礙時的體內藥物動力學 <Famotidine 20mg靜脈內投與時的參數資料> 平均Ccr值(mL/min/1.48m2) 半衰期(h) AUC (ng • h/mL) Ctot (mL/min) 98.9 n=7 2.59 857 412 73.8 n=9 2.92 909 381 49.2 n=5 4.72 1424 242 10.3 n=10 12.07 4503 84",
+          "images": [
+            {
+              "filename": "",
+              "encoding": "base64",
+              "encoded_characters": 17120
+            }
+          ],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "12",
+          "parent_id": null,
+          "level": 1,
+          "number": "12",
+          "title": "臨床試驗資料",
+          "title_html": "臨床試驗資料",
+          "path": [
+            "臨床試驗資料"
+          ],
+          "content_text": "（依文獻記載） 〈臨床效果〉 Famotidine錠在治療胃潰瘍、十二指腸潰瘍及急、慢性胃炎引起之胃黏膜病變的有用性，已由包含雙盲比較性試驗在內之臨床試驗所確認。 用法 整體改善度 自他覺症狀改善度 內視鏡判定治癒率或是改善率 1.胃潰瘍a) 20mgX2/日 95.2% (1,174/1,233) 95.1% (1,105/1,162) 84.1% (1,037/1,233) 40mgX1/日 98.2% (449/457) 95.4% (412/432) 80.1% (366/457) 2.十二指腸潰瘍b) 20mgX2/日 95.7% (645/674) 95.4% (600/629) 86.4% (582/674) 40mgX1/日 95.8% (343/358) 95.2% (320/336) 86.0% (308/358) 3.胃•十二指腸共存潰瘍 20mgX2/日 95.1% (39/41) 100.0% (41/41) 92.7% (38/41) 40mgX1/日 100.0% (5/5) 100.0% (5/5) 100.0% (5/5) 4.吻合部潰瘍 20mgX2/日 95.7% (22/23) 100.0% (21/21) 87.0% (20/23) 40mgX1/日 75.0% (3/4) 66.7% (2/3) 75.0% (3/4) 5.逆流性食道炎 20mgX2/日 90.5% (19/21) 90.0% (18/20) 90.5% (19/21) 40mgX1/日 87.5% (21/24) 87.0% (20/23) 83.3% (20/24) 6.急•慢性胃炎的胃黏膜病變c) 10mgX2/日 84.1% (333/396) 84.4% (335/397) 81.8% (320/391) 20mgX1/日 81.0% (141/174) 84.0% (142/169) 80.3% (139/173) 7.上消化道出血 •止血效果：靜脈內投與之止血效果爲91.2 % (165/181)。本劑之有用性經雙盲比較性試驗所確認。用量檢討試驗及雙盲比較性試驗中，1次20mg，1日2次靜脈內投與之止血效果為91.0% (91/100)，投與36小時以內之止血率為66.0% (66/100)，3 天以內之止血率爲 84.0 % (84/100)。 •止血維持效果：以靜脈內投與而止血後，經口投與(1次20mg，1日2次)之止血維持效果良好。 8.Zollinger – Ellison症候群 一般臨床試驗6例中(經口投與5例，靜脈內投與1 例)，5例(經口投與4例，靜脈內投與1例)有效。 a)在雙盲比較性試驗（40mg/日，8週投與）下，本劑之療效業經確認。 b)在雙盲比較性試驗（40mg/日，6週投與）下，本劑之療效業經確認。 c)在雙盲比較性試驗中，20mg X 1/日投與法與10mg X 2/日投與法，兩者在自他覺症狀改善度、內視鏡檢查結果的改善度、整體改善度及療效方面，皆未發現顯著差異。",
+          "content_html": "<p><span style=\"font-family:標楷體;\"><strong>（依文獻記載）</strong></span></p><p>〈臨床效果〉</p><p>Famotidine錠在治療胃潰瘍、十二指腸潰瘍及急、慢性胃炎引起之胃黏膜病變的有用性，已由包含雙盲比較性試驗在內之臨床試驗所確認。</p><figure class=\"table\" style=\"width:700px;\"><table><tbody><tr><td style=\"background-color:white;border-bottom-style:none;border-left:1.0pt solid windowtext;border-right-style:none;border-top:1.0pt solid windowtext;height:20.4pt;padding:0cm .5pt;vertical-align:top;width:45.75pt;\"><p style=\"margin-left:3.3pt;\">&nbsp;</p></td><td style=\"background-color:white;border-bottom-style:none;border-left:1.0pt solid windowtext;border-right-style:none;border-top:1.0pt solid windowtext;height:20.4pt;padding:0cm .5pt;vertical-align:top;width:39.2pt;\"><p style=\"text-align:center;\">用法</p></td><td style=\"background-color:white;border-bottom-style:none;border-left:1.0pt solid windowtext;border-right-style:none;border-top:1.0pt solid windowtext;height:20.4pt;padding:0cm .5pt;vertical-align:top;width:44.4pt;\"><p style=\"text-align:center;\">整體改善度</p></td><td style=\"background-color:white;border-bottom-style:none;border-left:1.0pt solid windowtext;border-right-style:none;border-top:1.0pt solid windowtext;height:20.4pt;padding:0cm .5pt;vertical-align:top;width:45.5pt;\"><p style=\"text-align:center;\">自他覺症狀改善度</p></td><td style=\"background-color:white;border-bottom-style:none;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:solid;border-width:1.0pt;height:20.4pt;padding:0cm .5pt;vertical-align:top;width:57.15pt;\"><p style=\"text-align:center;\">內視鏡判定治癒率或是改善率</p></td></tr><tr><td style=\"background-color:white;border-bottom-style:none;border-left:1.0pt solid windowtext;border-right-style:none;border-top:1.0pt solid windowtext;height:19.75pt;padding:0cm .5pt;vertical-align:top;width:45.75pt;\" rowspan=\"2\"><p style=\"margin-left:3.3pt;\">1.胃潰瘍<sup>a)</sup></p></td><td style=\"background-color:white;border-bottom-style:none;border-left:1.0pt solid windowtext;border-right-style:none;border-top:1.0pt solid windowtext;height:19.75pt;padding:0cm .5pt;vertical-align:top;width:39.2pt;\">20mgX2/日</td><td style=\"background-color:white;border-bottom-style:none;border-left:1.0pt solid windowtext;border-right-style:none;border-top:1.0pt solid windowtext;height:19.75pt;padding:0cm .5pt 0cm 2.85pt;vertical-align:top;width:44.4pt;\"><p>95.2%</p><p>(1,174/1,233)</p></td><td style=\"background-color:white;border-bottom-style:none;border-left:1.0pt solid windowtext;border-right-style:none;border-top:1.0pt solid windowtext;height:19.75pt;padding:0cm .5pt 0cm 2.85pt;vertical-align:top;width:45.5pt;\"><p>95.1%</p><p>(1,105/1,162)</p></td><td style=\"background-color:white;border-bottom-style:none;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:solid;border-width:1.0pt;height:19.75pt;padding:0cm .5pt 0cm 2.85pt;vertical-align:top;width:57.15pt;\"><p>84.1%</p><p>(1,037/1,233)</p></td></tr><tr><td style=\"background-color:white;border-bottom-style:none;border-left:1.0pt solid windowtext;border-right-style:none;border-top:1.0pt solid windowtext;height:19.4pt;padding:0cm .5pt;vertical-align:top;width:39.2pt;\">40mgX1/日</td><td style=\"background-color:white;border-bottom-style:none;border-left:1.0pt solid windowtext;border-right-style:none;border-top:1.0pt solid windowtext;height:19.4pt;padding:0cm .5pt 0cm 2.85pt;vertical-align:top;width:44.4pt;\"><p>98.2%</p><p>(449/457)</p></td><td style=\"background-color:white;border-bottom-style:none;border-left:1.0pt solid windowtext;border-right-style:none;border-top:1.0pt solid windowtext;height:19.4pt;padding:0cm .5pt 0cm 2.85pt;vertical-align:top;width:45.5pt;\"><p>95.4%</p><p>(412/432)</p></td><td style=\"background-color:white;border-bottom-style:none;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:solid;border-width:1.0pt;height:19.4pt;padding:0cm .5pt 0cm 2.85pt;vertical-align:top;width:57.15pt;\"><p>80.1%</p><p>(366/457)</p></td></tr><tr><td style=\"background-color:white;border-bottom-style:none;border-left:1.0pt solid windowtext;border-right-style:none;border-top:1.0pt solid windowtext;height:19.4pt;padding:0cm .5pt;vertical-align:top;width:45.75pt;\" rowspan=\"2\"><p style=\"margin-left:3.3pt;\">2.十二指腸潰瘍<sup>b)</sup></p></td><td style=\"background-color:white;border-bottom-style:none;border-left:1.0pt solid windowtext;border-right-style:none;border-top:1.0pt solid windowtext;height:19.4pt;padding:0cm .5pt;vertical-align:top;width:39.2pt;\">20mgX2/日</td><td style=\"background-color:white;border-bottom-style:none;border-left:1.0pt solid windowtext;border-right-style:none;border-top:1.0pt solid windowtext;height:19.4pt;padding:0cm .5pt 0cm 2.85pt;vertical-align:top;width:44.4pt;\"><p>95.7%</p><p>(645/674)</p></td><td style=\"background-color:white;border-bottom-style:none;border-left:1.0pt solid windowtext;border-right-style:none;border-top:1.0pt solid windowtext;height:19.4pt;padding:0cm .5pt 0cm 2.85pt;vertical-align:top;width:45.5pt;\"><p>95.4%</p><p>(600/629)</p></td><td style=\"background-color:white;border-bottom-style:none;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:solid;border-width:1.0pt;height:19.4pt;padding:0cm .5pt 0cm 2.85pt;vertical-align:top;width:57.15pt;\"><p>86.4%</p><p>(582/674)</p></td></tr><tr><td style=\"background-color:white;border-bottom-style:none;border-left:1.0pt solid windowtext;border-right-style:none;border-top:1.0pt solid windowtext;height:19.75pt;padding:0cm .5pt;vertical-align:top;width:39.2pt;\">40mgX1/日</td><td style=\"background-color:white;border-bottom-style:none;border-left:1.0pt solid windowtext;border-right-style:none;border-top:1.0pt solid windowtext;height:19.75pt;padding:0cm .5pt 0cm 2.85pt;vertical-align:top;width:44.4pt;\"><p>95.8%</p><p>(343/358)</p></td><td style=\"background-color:white;border-bottom-style:none;border-left:1.0pt solid windowtext;border-right-style:none;border-top:1.0pt solid windowtext;height:19.75pt;padding:0cm .5pt 0cm 2.85pt;vertical-align:top;width:45.5pt;\"><p>95.2%</p><p>(320/336)</p></td><td style=\"background-color:white;border-bottom-style:none;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:solid;border-width:1.0pt;height:19.75pt;padding:0cm .5pt 0cm 2.85pt;vertical-align:top;width:57.15pt;\"><p>86.0%</p><p>(308/358)</p></td></tr><tr><td style=\"background-color:white;border-bottom-style:none;border-left:1.0pt solid windowtext;border-right-style:none;border-top:1.0pt solid windowtext;height:19.75pt;padding:0cm .5pt;vertical-align:top;width:45.75pt;\" rowspan=\"2\"><p style=\"margin-left:3.3pt;\">3.胃•十二指腸共存潰瘍</p></td><td style=\"background-color:white;border-bottom-style:none;border-left:1.0pt solid windowtext;border-right-style:none;border-top:1.0pt solid windowtext;height:19.75pt;padding:0cm .5pt;vertical-align:top;width:39.2pt;\">20mgX2/日</td><td style=\"background-color:white;border-bottom-style:none;border-left:1.0pt solid windowtext;border-right-style:none;border-top:1.0pt solid windowtext;height:19.75pt;padding:0cm .5pt 0cm 2.85pt;vertical-align:top;width:44.4pt;\"><p>95.1%</p><p>(39/41)</p></td><td style=\"background-color:white;border-bottom-style:none;border-left:1.0pt solid windowtext;border-right-style:none;border-top:1.0pt solid windowtext;height:19.75pt;padding:0cm .5pt 0cm 2.85pt;vertical-align:top;width:45.5pt;\"><p>100.0%</p><p>(41/41)</p></td><td style=\"background-color:white;border-bottom-style:none;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:solid;border-width:1.0pt;height:19.75pt;padding:0cm .5pt 0cm 2.85pt;vertical-align:top;width:57.15pt;\"><p>92.7%</p><p>(38/41)</p></td></tr><tr><td style=\"background-color:white;border-bottom-style:none;border-left:1.0pt solid windowtext;border-right-style:none;border-top:1.0pt solid windowtext;height:19.4pt;padding:0cm .5pt;vertical-align:top;width:39.2pt;\">40mgX1/日</td><td style=\"background-color:white;border-bottom-style:none;border-left:1.0pt solid windowtext;border-right-style:none;border-top:1.0pt solid windowtext;height:19.4pt;padding:0cm .5pt 0cm 2.85pt;vertical-align:top;width:44.4pt;\"><p>100.0%</p><p>(5/5)</p></td><td style=\"background-color:white;border-bottom-style:none;border-left:1.0pt solid windowtext;border-right-style:none;border-top:1.0pt solid windowtext;height:19.4pt;padding:0cm .5pt 0cm 2.85pt;vertical-align:top;width:45.5pt;\"><p>100.0%</p><p>(5/5)</p></td><td style=\"background-color:white;border-bottom-style:none;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:solid;border-width:1.0pt;height:19.4pt;padding:0cm .5pt 0cm 2.85pt;vertical-align:top;width:57.15pt;\"><p>100.0%</p><p>(5/5)</p></td></tr><tr><td style=\"background-color:white;border-bottom-style:none;border-left:1.0pt solid windowtext;border-right-style:none;border-top:1.0pt solid windowtext;height:19.4pt;padding:0cm .5pt;vertical-align:top;width:45.75pt;\" rowspan=\"2\"><p style=\"margin-left:3.3pt;\">4.吻合部潰瘍</p></td><td style=\"background-color:white;border-bottom-style:none;border-left:1.0pt solid windowtext;border-right-style:none;border-top:1.0pt solid windowtext;height:19.4pt;padding:0cm .5pt;vertical-align:top;width:39.2pt;\">20mgX2/日</td><td style=\"background-color:white;border-bottom-style:none;border-left:1.0pt solid windowtext;border-right-style:none;border-top:1.0pt solid windowtext;height:19.4pt;padding:0cm .5pt 0cm 2.85pt;vertical-align:top;width:44.4pt;\"><p>95.7%</p><p>(22/23)</p></td><td style=\"background-color:white;border-bottom-style:none;border-left:1.0pt solid windowtext;border-right-style:none;border-top:1.0pt solid windowtext;height:19.4pt;padding:0cm .5pt 0cm 2.85pt;vertical-align:top;width:45.5pt;\"><p>100.0%</p><p>(21/21)</p></td><td style=\"background-color:white;border-bottom-style:none;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:solid;border-width:1.0pt;height:19.4pt;padding:0cm .5pt 0cm 2.85pt;vertical-align:top;width:57.15pt;\"><p>87.0%</p><p>(20/23)</p></td></tr><tr><td style=\"background-color:white;border-bottom-style:none;border-left:1.0pt solid windowtext;border-right-style:none;border-top:1.0pt solid windowtext;height:19.4pt;padding:0cm .5pt;vertical-align:top;width:39.2pt;\">40mgX1/日</td><td style=\"background-color:white;border-bottom-style:none;border-left:1.0pt solid windowtext;border-right-style:none;border-top:1.0pt solid windowtext;height:19.4pt;padding:0cm .5pt 0cm 2.85pt;vertical-align:top;width:44.4pt;\"><p>75.0%</p><p>(3/4)</p></td><td style=\"background-color:white;border-bottom-style:none;border-left:1.0pt solid windowtext;border-right-style:none;border-top:1.0pt solid windowtext;height:19.4pt;padding:0cm .5pt 0cm 2.85pt;vertical-align:top;width:45.5pt;\"><p>66.7%</p><p>(2/3)</p></td><td style=\"background-color:white;border-bottom-style:none;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:solid;border-width:1.0pt;height:19.4pt;padding:0cm .5pt 0cm 2.85pt;vertical-align:top;width:57.15pt;\"><p>75.0%</p><p>(3/4)</p></td></tr><tr><td style=\"background-color:white;border-bottom-style:none;border-left:1.0pt solid windowtext;border-right-style:none;border-top:1.0pt solid windowtext;height:19.75pt;padding:0cm .5pt;vertical-align:top;width:45.75pt;\" rowspan=\"2\"><p style=\"margin-left:3.3pt;\">5.逆流性食道炎</p></td><td style=\"background-color:white;border-bottom-style:none;border-left:1.0pt solid windowtext;border-right-style:none;border-top:1.0pt solid windowtext;height:19.75pt;padding:0cm .5pt;vertical-align:top;width:39.2pt;\">20mgX2/日</td><td style=\"background-color:white;border-bottom-style:none;border-left:1.0pt solid windowtext;border-right-style:none;border-top:1.0pt solid windowtext;height:19.75pt;padding:0cm .5pt 0cm 2.85pt;vertical-align:top;width:44.4pt;\"><p>90.5%</p><p>(19/21)</p></td><td style=\"background-color:white;border-bottom-style:none;border-left:1.0pt solid windowtext;border-right-style:none;border-top:1.0pt solid windowtext;height:19.75pt;padding:0cm .5pt 0cm 2.85pt;vertical-align:top;width:45.5pt;\"><p>90.0%</p><p>(18/20)</p></td><td style=\"background-color:white;border-bottom-style:none;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:solid;border-width:1.0pt;height:19.75pt;padding:0cm .5pt 0cm 2.85pt;vertical-align:top;width:57.15pt;\"><p>90.5%</p><p>(19/21)</p></td></tr><tr><td style=\"background-color:white;border-bottom-style:none;border-left:1.0pt solid windowtext;border-right-style:none;border-top:1.0pt solid windowtext;height:19.75pt;padding:0cm .5pt;vertical-align:top;width:39.2pt;\">40mgX1/日</td><td style=\"background-color:white;border-bottom-style:none;border-left:1.0pt solid windowtext;border-right-style:none;border-top:1.0pt solid windowtext;height:19.75pt;padding:0cm .5pt 0cm 2.85pt;vertical-align:top;width:44.4pt;\"><p>87.5%</p><p>(21/24)</p></td><td style=\"background-color:white;border-bottom-style:none;border-left:1.0pt solid windowtext;border-right-style:none;border-top:1.0pt solid windowtext;height:19.75pt;padding:0cm .5pt 0cm 2.85pt;vertical-align:top;width:45.5pt;\"><p>87.0%</p><p>(20/23)</p></td><td style=\"background-color:white;border-bottom-style:none;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:solid;border-width:1.0pt;height:19.75pt;padding:0cm .5pt 0cm 2.85pt;vertical-align:top;width:57.15pt;\"><p>83.3%</p><p>(20/24)</p></td></tr><tr><td style=\"background-color:white;border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:none;border-top-style:solid;border-width:1.0pt;height:19.4pt;padding:0cm .5pt;vertical-align:top;width:45.75pt;\" rowspan=\"2\"><p style=\"margin-left:3.3pt;\">6.急•慢性胃炎的胃黏膜病變<sup>c)</sup></p></td><td style=\"background-color:white;border-bottom-style:none;border-left:1.0pt solid windowtext;border-right-style:none;border-top:1.0pt solid windowtext;height:19.4pt;padding:0cm .5pt;vertical-align:top;width:39.2pt;\">10mgX2/日</td><td style=\"background-color:white;border-bottom-style:none;border-left:1.0pt solid windowtext;border-right-style:none;border-top:1.0pt solid windowtext;height:19.4pt;padding:0cm .5pt 0cm 2.85pt;vertical-align:top;width:44.4pt;\"><p>84.1%</p><p>(333/396)</p></td><td style=\"background-color:white;border-bottom-style:none;border-left:1.0pt solid windowtext;border-right-style:none;border-top:1.0pt solid windowtext;height:19.4pt;padding:0cm .5pt 0cm 2.85pt;vertical-align:top;width:45.5pt;\"><p>84.4%</p><p>(335/397)</p></td><td style=\"background-color:white;border-bottom-style:none;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:solid;border-width:1.0pt;height:19.4pt;padding:0cm .5pt 0cm 2.85pt;vertical-align:top;width:57.15pt;\"><p>81.8%</p><p>(320/391)</p></td></tr><tr><td style=\"background-color:white;border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:none;border-top-style:solid;border-width:1.0pt;height:20.45pt;padding:0cm .5pt;vertical-align:top;width:39.2pt;\">20mgX1/日</td><td style=\"background-color:white;border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:none;border-top-style:solid;border-width:1.0pt;height:20.45pt;padding:0cm .5pt 0cm 2.85pt;vertical-align:top;width:44.4pt;\"><p>81.0%</p><p>(141/174)</p></td><td style=\"background-color:white;border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:none;border-top-style:solid;border-width:1.0pt;height:20.45pt;padding:0cm .5pt 0cm 2.85pt;vertical-align:top;width:45.5pt;\"><p>84.0%</p><p>(142/169)</p></td><td style=\"background-color:white;border:1.0pt solid windowtext;height:20.45pt;padding:0cm .5pt 0cm 2.85pt;vertical-align:top;width:57.15pt;\"><p>80.3%</p><p>(139/173)</p></td></tr><tr><td style=\"background-color:white;border-bottom-style:none;border-left:1.0pt solid windowtext;border-right-style:none;border-top-style:none;height:72.2pt;padding:0cm .5pt;vertical-align:top;width:45.75pt;\"><p style=\"margin-left:3.3pt;\">7.上消化道出血</p></td><td style=\"background-color:white;border-bottom-style:none;border-left:1.0pt solid windowtext;border-right:1.0pt solid windowtext;border-top-style:none;height:72.2pt;padding:0cm .5pt;vertical-align:top;width:186.25pt;\" colspan=\"4\"><p style=\"text-align:justify;\">•止血效果：靜脈內投與之止血效果爲91.2 % (165/181)。本劑之有用性經雙盲比較性試驗所確認。用量檢討試驗及雙盲比較性試驗中，1次20mg，1日2次靜脈內投與之止血效果為91.0% (91/100)，投與36小時以內之止血率為66.0% (66/100)，3&nbsp;天以內之止血率爲 84.0 % (84/100)。</p><p style=\"text-align:justify;\">&nbsp;</p><p style=\"text-align:justify;\">•止血維持效果：以靜脈內投與而止血後，經口投與(1次20mg，1日2次)之止血維持效果良好。</p></td></tr><tr><td style=\"background-color:white;border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:none;border-top-style:solid;border-width:1.0pt;height:18.3pt;padding:0cm .5pt;vertical-align:top;width:45.75pt;\"><p style=\"margin-left:5.0pt;\">8.Zollinger&nbsp;–</p><p style=\"margin-left:3.25pt;\">Ellison症候群</p></td><td style=\"background-color:white;border:1.0pt solid windowtext;height:18.3pt;padding:0cm .5pt;vertical-align:top;width:186.25pt;\" colspan=\"4\">一般臨床試驗6例中(經口投與5例，靜脈內投與1&nbsp;例)，5例(經口投與4例，靜脈內投與1例)有效。</td></tr></tbody></table></figure><p>a)在雙盲比較性試驗（40mg/日，8週投與）下，本劑之療效業經確認。</p><p style=\"text-align:justify;\">b)在雙盲比較性試驗（40mg/日，6週投與）下，本劑之療效業經確認。</p><p>c)在雙盲比較性試驗中，20mg&nbsp;X 1/日投與法與10mg&nbsp;X 2/日投與法，兩者在自他覺症狀改善度、內視鏡檢查結果的改善度、整體改善度及療效方面，皆未發現顯著差異。</p>",
+          "search_text": "12\n臨床試驗資料\n（依文獻記載） 〈臨床效果〉 Famotidine錠在治療胃潰瘍、十二指腸潰瘍及急、慢性胃炎引起之胃黏膜病變的有用性，已由包含雙盲比較性試驗在內之臨床試驗所確認。 用法 整體改善度 自他覺症狀改善度 內視鏡判定治癒率或是改善率 1.胃潰瘍a) 20mgX2/日 95.2% (1,174/1,233) 95.1% (1,105/1,162) 84.1% (1,037/1,233) 40mgX1/日 98.2% (449/457) 95.4% (412/432) 80.1% (366/457) 2.十二指腸潰瘍b) 20mgX2/日 95.7% (645/674) 95.4% (600/629) 86.4% (582/674) 40mgX1/日 95.8% (343/358) 95.2% (320/336) 86.0% (308/358) 3.胃•十二指腸共存潰瘍 20mgX2/日 95.1% (39/41) 100.0% (41/41) 92.7% (38/41) 40mgX1/日 100.0% (5/5) 100.0% (5/5) 100.0% (5/5) 4.吻合部潰瘍 20mgX2/日 95.7% (22/23) 100.0% (21/21) 87.0% (20/23) 40mgX1/日 75.0% (3/4) 66.7% (2/3) 75.0% (3/4) 5.逆流性食道炎 20mgX2/日 90.5% (19/21) 90.0% (18/20) 90.5% (19/21) 40mgX1/日 87.5% (21/24) 87.0% (20/23) 83.3% (20/24) 6.急•慢性胃炎的胃黏膜病變c) 10mgX2/日 84.1% (333/396) 84.4% (335/397) 81.8% (320/391) 20mgX1/日 81.0% (141/174) 84.0% (142/169) 80.3% (139/173) 7.上消化道出血 •止血效果：靜脈內投與之止血效果爲91.2 % (165/181)。本劑之有用性經雙盲比較性試驗所確認。用量檢討試驗及雙盲比較性試驗中，1次20mg，1日2次靜脈內投與之止血效果為91.0% (91/100)，投與36小時以內之止血率為66.0% (66/100)，3 天以內之止血率爲 84.0 % (84/100)。 •止血維持效果：以靜脈內投與而止血後，經口投與(1次20mg，1日2次)之止血維持效果良好。 8.Zollinger – Ellison症候群 一般臨床試驗6例中(經口投與5例，靜脈內投與1 例)，5例(經口投與4例，靜脈內投與1例)有效。 a)在雙盲比較性試驗（40mg/日，8週投與）下，本劑之療效業經確認。 b)在雙盲比較性試驗（40mg/日，6週投與）下，本劑之療效業經確認。 c)在雙盲比較性試驗中，20mg X 1/日投與法與10mg X 2/日投與法，兩者在自他覺症狀改善度、內視鏡檢查結果的改善度、整體改善度及療效方面，皆未發現顯著差異。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "13",
+          "parent_id": null,
+          "level": 1,
+          "number": "13",
+          "title": "包裝及儲存",
+          "title_html": "包裝及儲存",
+          "path": [
+            "包裝及儲存"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "13\n包裝及儲存",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "13.1",
+          "parent_id": "13",
+          "level": 2,
+          "number": "13.1",
+          "title": "包裝",
+          "title_html": "包裝",
+          "path": [
+            "包裝及儲存",
+            "包裝"
+          ],
+          "content_text": "4~1000錠塑膠瓶裝、鋁箔盒裝。",
+          "content_html": "<p>4~1000錠塑膠瓶裝、鋁箔盒裝。</p>",
+          "search_text": "13.1\n包裝\n4~1000錠塑膠瓶裝、鋁箔盒裝。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "13.2",
+          "parent_id": "13",
+          "level": 2,
+          "number": "13.2",
+          "title": "效期",
+          "title_html": "效期",
+          "path": [
+            "包裝及儲存",
+            "效期"
+          ],
+          "content_text": "如外包裝所示。",
+          "content_html": "<p><span style=\"font-family:標楷體;\">如外包裝所示。</span></p>",
+          "search_text": "13.2\n效期\n如外包裝所示。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "13.3",
+          "parent_id": "13",
+          "level": 2,
+          "number": "13.3",
+          "title": "儲存條件",
+          "title_html": "儲存條件",
+          "path": [
+            "包裝及儲存",
+            "儲存條件"
+          ],
+          "content_text": "避光室溫（30℃以下）貯存。",
+          "content_html": "<p>避光室溫（30℃以下）貯存。</p>",
+          "search_text": "13.3\n儲存條件\n避光室溫（30℃以下）貯存。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "13.4",
+          "parent_id": "13",
+          "level": 2,
+          "number": "13.4",
+          "title": "儲存注意事項",
+          "title_html": "儲存注意事項",
+          "path": [
+            "包裝及儲存",
+            "儲存注意事項"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "13.4\n儲存注意事項",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "14",
+          "parent_id": null,
+          "level": 1,
+          "number": "14",
+          "title": "病人使用須知",
+          "title_html": "病人使用須知",
+          "path": [
+            "病人使用須知"
+          ],
+          "content_text": "使用上的注意事項 交付藥劑時 指導其將PTP包裝的藥劑，從PTP鋁箔片取出服用。[有報告指出，曾有因誤吞PTP鋁箔片導致鋁箔片的硬銳角部刺入食道黏膜，因而發生穿孔成縱隔炎等併發嚴重合併症的案例。]",
+          "content_html": "<p style=\"text-align:justify;\">使用上的注意事項</p><p style=\"text-align:justify;\">交付藥劑時</p><p style=\"text-align:justify;\">指導其將PTP包裝的藥劑，從PTP鋁箔片取出服用。[有報告指出，曾有因誤吞PTP鋁箔片導致鋁箔片的硬銳角部刺入食道黏膜，因而發生穿孔成縱隔炎等併發嚴重合併症的案例。]</p>",
+          "search_text": "14\n病人使用須知\n使用上的注意事項 交付藥劑時 指導其將PTP包裝的藥劑，從PTP鋁箔片取出服用。[有報告指出，曾有因誤吞PTP鋁箔片導致鋁箔片的硬銳角部刺入食道黏膜，因而發生穿孔成縱隔炎等併發嚴重合併症的案例。]",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "15",
+          "parent_id": null,
+          "level": 1,
+          "number": "15",
+          "title": "其他",
+          "title_html": "其他",
+          "path": [
+            "其他"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "15\n其他",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        }
+      ],
+      "full_text": "〔禁忌（不可對以下患者投與）〕 對本劑的成分有過敏症既往病歷之患者\n1\n性狀\n1.1\n有效成分及含量\nEach F.C. Tablet contains：Famotidine 20mg\n1.2\n賦形劑\nMicrocrystalline cellulose (Avicel 101)、Lactose、Hydroxypropyl cellulose、Primojel、Magnesium stearate、HPMC 6 cps、HPMC 15 cps、Titanium dioxide、Propylene glycol.\n1.3\n劑型\n膜衣錠。\n1.4\n藥品外觀\n白色圓形錠劑，一面刻CCP，另一面刻E88。\n2\n適應症\n胃潰瘍、十二指腸潰瘍、吻合部潰瘍、上部消化管出血(消化性潰瘍、急性Stress潰瘍、出血性胃炎而引起的)、逆流性食道炎、Zollinger-Ellison症候群。\n3\n用法及用量\n3.1\n用法用量\n通常成人1次Famotidine 20mg ， 1 日 2次（早餐後、晚餐後或睡覺前經口投與。或者1次40mg，1日1次（睡覺前）經口投與亦可。又依年齡、症狀適宜增減之。但，上部消化管出血時，通常，以注射劑開始治療，待能口服後，始改成經口投與。 〈有關用法•用量之使用上的注意事項〉 對腎功能降低患者的注意事項 Famotidine主要以未經代謝的形式由腎臟排泄。如果對腎功能障礙患者投與Famotidine，會造成血中未變化體濃度上昇、尿中排泄減少，因此，請以下列投與法為基準。 〈以1次20mg，1曰投與2次為基準時〉 肌酸酐清除試驗(Creatinine Clearance) (mL/min)投 與 法 Ccr ≧ 601次20mg 1日2次 60 > Ccr > 301次20mg 1日1次 30 ≧ Ccr1次20mg 2〜3日1次 洗腎患者1次20mg 洗腎後1次\n3.2\n調製方式\n3.3\n特殊族群用法用量\n4\n禁忌\n(依文獻記載) （不可對以下患者投與） 對本劑的成分有過敏症既往病歷之患者\n5\n警語及注意事項\n(依文獻記載)\n5.1\n警語/注意事項\n1.慎重投與（下列患者，請慎重投與） (1)有藥物過敏症之既往歷的患者。 (2)有腎功能障礙之患者〔因為血中濃度持續，所以須減少投與量或將投與間隔延長。〕 (3)有心臟疾病的患者〔有引起心血管系統的副作用之虞。〕 (4)有肝功能障礙之患者〔有使症狀惡化之虞。〕 (5)高齡者〔請參考「對高齡者之投與」。〕 2.重要注意事項 治療期間，應充分觀察，並依病狀使用治療所需的最小劑置：使用本劑若未見效果時，請改用其他療法。 此外，必須注意血液常規、肝功能、腎功能等檢查數值的變化。\n5.2\n藥物濫用及依賴性\n5.3\n操作機械能力\n5.4\n實驗室檢測\n5.5\n其他注意事項\n本劑之投與有時會隱蔽胃癌引起的症狀： 因此，應在確認非惡性後才投與。\n6\n特殊族群注意事項\n(依文獻記載)\n6.1\n懷孕\n對孕婦、產婦、授乳婦等之投與 (1)孕婦或有可能懷孕的婦人，只有在判斷治療上的有益性超過危險性時方可投與。[關於懷孕中投與之安全性尚未確立] (2)對授乳婦投與時，應注意不要授乳。[有報告指出，本藥會移行至母乳中]\n6.2\n哺乳\n請詳閱6.1。\n6.3\n有生育能力的女性與男性\n6.4\n小兒\n對小兒等之投與 對於低出生體重兒、新生兒、乳兒、幼兒或小兒之安全性尚未確立。[使用經驗少。]\n6.5\n老年人\n對高齡者之投與 應採適度減量或將投藥間隔延長等來作慎重投與。[本劑主要由腎臟排泄，高齡者因腎功能降低，所以會有血中濃度持續居高現象。]\n6.6\n肝功能不全\n6.7\n腎功能不全\n6.8\n其他族群\n7\n交互作用\n(依文獻記載) 〔併用注意〕（併用時須注意的事項） 藥劑名稱臨床症狀‧處置方法機轉‧危險因子 Azole系抗真菌藥 (Itraconazole)左列藥劑的血中濃度會降低。本劑的胃酸分泌抑制作用會降低左列藥劑的經口吸收。\n8\n副作用/不良反應\n(依文獻記載)\n8.1\n臨床重要副作用/不良反應\n查驗登記及上市後監視調查時的對象病例20,137例(含經口‧注射)中，發現可能與本劑有關聯之副作用病例（含臨床檢查值異常）共有360例（1.8%）。其中，主要是便秘及白血球減少等。（口腔內崩散錠在日本查驗登記時） (1)重大副作用 1)休克、Anaphylaxis樣症狀（小於0.1%）：由於有可能會出現休克、Anaphylaxis樣症狀（呼吸困難、全身潮紅、血管浮腫 < 顏面浮腫、咽喉浮腫等 >、蕁麻疹等），故需充分觀察，發現有異常情況時，請立即終止投與，並採行適當的處置。 2)泛血球減少、無顆粒球症、再生不良性貧血、溶血性貧血(頻率不明)：由於有可能會出現泛血球減少，無顆粒球症、再生不良性貧血、溶血性貧血(初期症狀包括全身倦怠、無力、皮下‧黏膜下出血、發燒等)，請定期進行血液檢查，發現有異常狀況時，請立即終止投與，並採行適當的處置。 3)皮膚黏膜眼症候群（Stevens-Johnson症候群）、中毒性表皮壞死症（Lyell症候群）(頻率不明)：由於可能會出現皮膚黏膜眼症候群（Stevens-Johnson症候群）、中毒性表皮壞死症（Lyell症候群），故需充分觀察，發現有異常情況時，請立即終止投與，並採行適當的處置。 4)肝功能障礙、黃疸（頻率不明）：由於有可能會發生AST (GOT)、ALT(GPT)等的上昇、黃疸，故需充分觀察，發現有異常情況時，請立即終止投與，採行適當的處置。 5)橫紋肌溶解症（頻率不明）：由於有可能會發生橫紋肌溶解症，故發現高鉀血症、肌球蛋白尿、血清肌肉特異酵素顯著上昇、肌肉痛等情況時，請立即終止投與，並採行適當的處置。 6)QT延長（頻率不明）：由於有可能會出現QT延長，故需充分觀察，發現有異常情況時，請終止投與，並採行適當的處置。尤其是在有心臟疾病（心肌梗塞、瓣膜症、心肌症等）的患者易出現此症狀，必須充分注意投與後患者的狀態。 7)意識障礙、痙攣（頻率不明）：由於有可能會出現意識障礙、全身痙攣（強直性、陣攣性、肌陣攣性），故需充分觀察，發現有異常情況時，請立即終止投與，並採行適當的處置。尤其是在腎功能障礙的患者易出現此症狀，必須充分注意。 8)間質性腎炎、急性腎衰竭（頻率不明）：由於有可能會出現間質性腎炎、急性腎衰竭，當出現發燒、皮疹、腎功能檢查值異常（BUN • Creatinine上昇等）等初期症狀時，請立即終止投與，並採行適當的處置。 9)間質性肺炎（頻率不明）：由於有可能會發生伴有發燒、咳嗽、呼吸困難、胸部X光異常等的間質性肺炎，出現上述症狀時，請立即終止投與，並採行腎上腺皮質荷爾蒙劑投與等適當的處置。 (2)重大副作用（類似藥) 1)心臟收縮不全：有其他H2接受體拮抗劑引起心臟收縮不全之報告。 (3)其他副作用 0.1〜5%以下0.1 %以下頻率不明註2) 過敏症註1) 發疹‧皮疹、蕁麻疹(紅斑)、顏面浮腫 血液註1)白血球減少 血小板減少、嗜酸性球增多 0.1〜5%以下 0.1 %以下 頻率不明 消化系統便秘 下痢‧軟便、口渴、噁心‧嘔吐、腹部膨滿感、食慾不振、口內炎等 循環系統 血壓上昇、 顏面潮紅、耳鳴 心跳徐緩、心跳過速、房室阻滯 肝臟AST(GOT)上昇，ALT (GPT)上昇，AI-P上昇 總Bilirubin上昇、 LDH上昇等 肝功能異常、 黃疸 精神 神經系統 全身倦怠感、無力氣 感、頭痛、嗜睡、失眠 可逆性錯亂狀態、鬱悶狀態、 痙攣、意識障礙 內分泌系統註1) 月經不順、 女樣男乳 其他 CK(CPK)上昇、 味覺異常 註1) 出現上述症狀時，請中止投與。 註2) 依據病患自主報告。\n8.2\n臨床試驗經驗\n8.3\n上市後經驗\n9\n過量\n目前尚無資訊。\n10\n藥理特性\n（依文獻記載） 一般名：Famotidine 化學名：N-( l-Amino-3-{[2-(diaminomethyleneamino)-l, 3-thiazol-4-yl] methylsulfanyl} propylidene)sulfamide 分子式：C8H15N7O2S3 分子量：337.45 融點：約164 °C (分解) 構造式：\n性狀：Famotidine為白色〜帶黃白色之結晶。易溶於醋酸(100%)，微溶於乙醇(95%)，極微溶於水。本品溶於0.5mol/L鹽酸試液中。本品會因光而慢慢的著色。\n10.1\n作用機轉\n目前尚無資訊。\n10.2\n藥效藥理特性\n1.在人體之作用 (1)胃酸及胃蛋白酉每（Pepsin）分泌之抑制作用 1基礎及各種刺激下的胃酸分泌：健康正常人或消化性潰瘍患者，在20 mg經口投與後，對基礎及投與各種刺激劑時之2小時胃酸及Pepsin分泌量，各有 71.6~99.6%、29.5〜96.9% 之抑制效果。 胃酸分泌抑制率(％) Pepsin分泌抑制率(％) 基礎分泌 98.0 71.0 Tetragastrin(4μg/kg、肌肉注射） 刺激分泌 94.7 75.1 Betazole(1mg/kg、肌肉注射） 刺激分泌 99.6 96.9 Insulin(0.2 IU/kg、靜脈注射） 刺激分泌 71.6 29.5 食物刺激分泌 98.9 - 又，20mg靜脈內投與後，會抑制基礎分泌、Tetragastrin、Betazole刺激分泌。 ②夜間分泌：健康正常人或消化性潰瘍患者，在20mg經口投與後，其自下午11時至第二天上午6時止之7小時胃酸及Pepsin 分泌量，各有91.8%、71.8%之抑制效果。 ③24小時分泌•胃內pH：健康正常人在20mg經口投與後之胃酸分泌量，自下午8時起經12小時以上皆受抑制，12小時的胃酸分泌抑制率為93.8%。胃內pH在投與1小時後達到4以上，至 12小時止在5~6之範圍內變動。 ④血中濃度及胃酸分泌抑制作用：血中濃度及胃酸分泌抑制率之間呈正相關關係；胃酸分泌量有50%抑制效果時的血中濃度為13ng/mL。 (2)對於胃黏膜血流量之影響 0.1~0.2mg/kg之靜脈內投與後，有增加健康正常人之胃黏膜血流量之傾向。 (3)對於胃黏液分泌之影響 對於十二指腸潰瘍患者之胃液中黏液物質濃度無影響。 (4)對於胃排空之影響 胃潰瘍、十二指腸潰瘍患者在20mg經口投與時，對胃排空無影響。 (5)對於肝血行動態之影響。 20mg靜脈內投與，對於健康正常人之肝血流量，門脈血流量無影響。 (6)對於血中胃泌素(Gastrin)值之影響 胃潰瘍、十二指腸潰瘍患者在20mg 1日2次，1~2個月經口投與時，對血中Gastrin 值無影響。 (7)對於血中激乳素(Prolactin)等之影響 20mg靜脈內投與或20mg 1日2次，連續4週經口投與，對於健康正常人或消化性潰瘍患者之血中Prolactin、性腺刺激荷爾蒙、性荷爾蒙值無影響。 2.在動物之作用 (1)H2接受體拮抗作用 以土撥鼠（Marmot）取出之心房的心跳數、大鼠(Rat)取出之子宮的收縮、犬之胃酸分泌爲指標的H2接受體拮抗作用，比Cimetidine強10~148倍。 (2)胃酸分泌抑制作用 對於犬之Histamine刺激時之胃酸分泌抑制效果，比Cimetidine 約強40倍，持續時間約長1. 3~1.5倍。 (3)對於胃黏液分泌之影響 對於大鼠(Rat)因壓力而致之胃黏膜中糖蛋白量的減少，有明顯的抑制效果。 (4)對於實驗潰瘍之作用 對於大鼠因 lndomethasin、Aspirin、Prednisolone、壓力及幽門結紮而致之胃潰瘍或因Cysteamine及Mepirizole而致之十二指腸潰瘍的發生，顯示出較Cimetidine更強之抑制效果。又，連續投與可以促進因醋酸而致之胃潰瘍及Mepirizole而致之十二指腸潰瘍的治癒，效力較Cimetidine強。 (5)對於胄出血之作用 對於因放血及Histamine投與而致之大鼠胃出血，顯示有抑制作用。 (6)對於急性胃黏膜病變之作用 對於大鼠之 Taurocholate-Histamine、Taurocholate-Serotonin、鹽酸-Aspirin及鹽酸-Ethanol之各胃黏膜病變，不只有預防效果，並可促進利用Iodoacetamide進行之胃黏膜病變的治癒。 3.作用機轉 經由對胃黏膜壁細胞H2接受體的阻斷作用，抑制胃酸分泌，而顯現對胃、十二指腸潰瘍、胃炎等的治癒效果。\n10.3\n臨床前安全性資料\n目前尚無資訊。\n11\n藥物動力學特性\n(依文獻記載) 血中濃度：對人體經口投與Famotidine10〜40mg時，投與後約2~3小時達到最高血中濃度。血中消失半衰期約3小時。\n<臨床用量下的參數資料> 用量(mg)Tmax(h)Cmax(ng/mL)半衰期(h)AUC(ng • h/mL) 10註3)2.2332.63157註4) 202.8643.05368 402.5973.02588 註3) 10mg用量為每日投與兩次、初次投與時之結果 註4) 以AUC0~12h ,顯示 2.代謝：對人體投與時，尿屮之代謝物只有S-oxide之代謝物而已。S-oxidc 之代謝物佔尿中總排泄量之比例方面，經口投與時為0.9~3.2 %，肌肉內投與時為2.2~11.0 %，靜脈內投與時為5.2~11.3 %。 3.排泄：至投與後24小時止，未經代謝產物之尿中排泄率，經口投與時為21.0~49.0 %，肌肉內投與時為71.0~89.6 %，靜脈內投與時為57.8~96.4 %。 4.腎功能障礙時的體內藥物動力學 <Famotidine 20mg靜脈內投與時的參數資料> 平均Ccr值(mL/min/1.48m2) 半衰期(h) AUC (ng • h/mL) Ctot (mL/min) 98.9 n=7 2.59 857 412 73.8 n=9 2.92 909 381 49.2 n=5 4.72 1424 242 10.3 n=10 12.07 4503 84\n12\n臨床試驗資料\n（依文獻記載） 〈臨床效果〉 Famotidine錠在治療胃潰瘍、十二指腸潰瘍及急、慢性胃炎引起之胃黏膜病變的有用性，已由包含雙盲比較性試驗在內之臨床試驗所確認。 用法 整體改善度 自他覺症狀改善度 內視鏡判定治癒率或是改善率 1.胃潰瘍a) 20mgX2/日 95.2% (1,174/1,233) 95.1% (1,105/1,162) 84.1% (1,037/1,233) 40mgX1/日 98.2% (449/457) 95.4% (412/432) 80.1% (366/457) 2.十二指腸潰瘍b) 20mgX2/日 95.7% (645/674) 95.4% (600/629) 86.4% (582/674) 40mgX1/日 95.8% (343/358) 95.2% (320/336) 86.0% (308/358) 3.胃•十二指腸共存潰瘍 20mgX2/日 95.1% (39/41) 100.0% (41/41) 92.7% (38/41) 40mgX1/日 100.0% (5/5) 100.0% (5/5) 100.0% (5/5) 4.吻合部潰瘍 20mgX2/日 95.7% (22/23) 100.0% (21/21) 87.0% (20/23) 40mgX1/日 75.0% (3/4) 66.7% (2/3) 75.0% (3/4) 5.逆流性食道炎 20mgX2/日 90.5% (19/21) 90.0% (18/20) 90.5% (19/21) 40mgX1/日 87.5% (21/24) 87.0% (20/23) 83.3% (20/24) 6.急•慢性胃炎的胃黏膜病變c) 10mgX2/日 84.1% (333/396) 84.4% (335/397) 81.8% (320/391) 20mgX1/日 81.0% (141/174) 84.0% (142/169) 80.3% (139/173) 7.上消化道出血 •止血效果：靜脈內投與之止血效果爲91.2 % (165/181)。本劑之有用性經雙盲比較性試驗所確認。用量檢討試驗及雙盲比較性試驗中，1次20mg，1日2次靜脈內投與之止血效果為91.0% (91/100)，投與36小時以內之止血率為66.0% (66/100)，3 天以內之止血率爲 84.0 % (84/100)。 •止血維持效果：以靜脈內投與而止血後，經口投與(1次20mg，1日2次)之止血維持效果良好。 8.Zollinger – Ellison症候群 一般臨床試驗6例中(經口投與5例，靜脈內投與1 例)，5例(經口投與4例，靜脈內投與1例)有效。 a)在雙盲比較性試驗（40mg/日，8週投與）下，本劑之療效業經確認。 b)在雙盲比較性試驗（40mg/日，6週投與）下，本劑之療效業經確認。 c)在雙盲比較性試驗中，20mg X 1/日投與法與10mg X 2/日投與法，兩者在自他覺症狀改善度、內視鏡檢查結果的改善度、整體改善度及療效方面，皆未發現顯著差異。\n13\n包裝及儲存\n13.1\n包裝\n4~1000錠塑膠瓶裝、鋁箔盒裝。\n13.2\n效期\n如外包裝所示。\n13.3\n儲存條件\n避光室溫（30℃以下）貯存。\n13.4\n儲存注意事項\n14\n病人使用須知\n使用上的注意事項 交付藥劑時 指導其將PTP包裝的藥劑，從PTP鋁箔片取出服用。[有報告指出，曾有因誤吞PTP鋁箔片導致鋁箔片的硬銳角部刺入食道黏膜，因而發生穿孔成縱隔炎等併發嚴重合併症的案例。]\n15\n其他",
+      "main_factories": [
+        {
+          "number": "1",
+          "name": "中國化學製藥股份有限公司新豐工廠",
+          "address": "新竹縣新豐鄉坑子口１８２之１號"
+        }
+      ],
+      "sub_factories": [],
+      "companies": [
+        {
+          "number": "1",
+          "name": "中化裕民健康事業股份有限公司",
+          "address": "台北市中正區襄陽路23號8樓"
+        }
+      ]
+    }
+  ]
+}

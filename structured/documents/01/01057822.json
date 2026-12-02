@@ -1,0 +1,987 @@
+{
+  "schema_version": 1,
+  "retrieved_at": "2026-12-02T14:26:13.038849+00:00",
+  "source": {
+    "provider": "衛生福利部食品藥物管理署",
+    "endpoint": "https://mcp.fda.gov.tw/Serv/Query.asmx/GetDrugDoc",
+    "query": {
+      "license": "01057822",
+      "s_code": "",
+      "startdate": "",
+      "enddate": ""
+    }
+  },
+  "document_count": 1,
+  "invalid_xml_chars_removed": 0,
+  "documents": [
+    {
+      "id": "衛署藥製字第057822號:2",
+      "source_kind": "tfda_structured_insert",
+      "license_no": "衛署藥製字第057822號",
+      "matched_license_code": "01057822",
+      "matched_nhi_code": "",
+      "drug_name_zh": "利福沙星靜脈輸注液5毫克/毫升",
+      "drug_name_en": "Levolosacin for I.V. Infusion 5mg/mL",
+      "drug_category": "限由醫師使用",
+      "display_category": "",
+      "version": "2",
+      "approved_at": "2026-04-09",
+      "characteristics": {
+        "html": "",
+        "text": ""
+      },
+      "warning": {
+        "html": "<figure class=\"table\"><table><tbody><tr><td style=\"padding:0cm 9.0pt;vertical-align:top;\"><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">使用本藥治療下列適應症時，應保留於沒有其他替代治療選擇時：慢性支氣管炎急性惡化、急性非複雜性膀胱炎、非複雜性泌尿道感染、急性鼻竇炎。</span></p><p style=\"text-align:justify;\"><span style=\"color:black;\">Fluoroquinolone&nbsp;</span><span style=\"color:black;font-family:標楷體;\">類藥品可能與發生長期、失能及潛在不可逆嚴重不良反應相關，不同系統之不良反應可能同時發生，包括肌腱炎、肌腱斷裂、周邊神經炎及中樞神經系統作用</span><span style=\"color:black;\">(</span><span style=\"color:black;font-family:標楷體;\">如精神及中樞神經系統不良反應</span><span style=\"color:black;\">)</span><span style=\"color:black;font-family:標楷體;\">。過去使用</span><span style=\"color:black;\">fluoroquinolone</span><span style=\"color:black;font-family:標楷體;\">或</span><span style=\"color:black;\">quinolone</span><span style=\"color:black;font-family:標楷體;\">類藥品曾發生嚴重不良反應的病人，應避免使用本藥。</span></p></td></tr></tbody></table></figure>",
+        "text": "使用本藥治療下列適應症時，應保留於沒有其他替代治療選擇時：慢性支氣管炎急性惡化、急性非複雜性膀胱炎、非複雜性泌尿道感染、急性鼻竇炎。 Fluoroquinolone 類藥品可能與發生長期、失能及潛在不可逆嚴重不良反應相關，不同系統之不良反應可能同時發生，包括肌腱炎、肌腱斷裂、周邊神經炎及中樞神經系統作用(如精神及中樞神經系統不良反應)。過去使用fluoroquinolone或quinolone類藥品曾發生嚴重不良反應的病人，應避免使用本藥。"
+      },
+      "sections": [
+        {
+          "id": "1",
+          "parent_id": null,
+          "level": 1,
+          "number": "1",
+          "title": "性狀",
+          "title_html": "性狀",
+          "path": [
+            "性狀"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "1\n性狀",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.1",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.1",
+          "title": "有效成分及含量",
+          "title_html": "有效成分及含量",
+          "path": [
+            "性狀",
+            "有效成分及含量"
+          ],
+          "content_text": "每毫升中含 : Levofloxacin Hemihydrate………5.1246mg (eq. to Levofloxacin………5mg)",
+          "content_html": "<p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">每毫升中含</span> : Levofloxacin Hemihydrate………5.1246mg</p><p style=\"text-align:justify;\">(eq. to Levofloxacin………5mg)</p>",
+          "search_text": "1.1\n有效成分及含量\n每毫升中含 : Levofloxacin Hemihydrate………5.1246mg (eq. to Levofloxacin………5mg)",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.2",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.2",
+          "title": "賦形劑",
+          "title_html": "賦形劑",
+          "path": [
+            "性狀",
+            "賦形劑"
+          ],
+          "content_text": "Sodium Chloride, Water for Injection.",
+          "content_html": "<p style=\"text-align:justify;\">Sodium Chloride, Water for Injection.</p>",
+          "search_text": "1.2\n賦形劑\nSodium Chloride, Water for Injection.",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.3",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.3",
+          "title": "劑型",
+          "title_html": "劑型",
+          "path": [
+            "性狀",
+            "劑型"
+          ],
+          "content_text": "注射劑。",
+          "content_html": "<p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">注射劑。</span></p>",
+          "search_text": "1.3\n劑型\n注射劑。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.4",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.4",
+          "title": "藥品外觀",
+          "title_html": "藥品外觀",
+          "path": [
+            "性狀",
+            "藥品外觀"
+          ],
+          "content_text": "黃色至黃綠色澄清液體。",
+          "content_html": "<p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">黃色至黃綠色澄清液體。</span></p>",
+          "search_text": "1.4\n藥品外觀\n黃色至黃綠色澄清液體。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "2",
+          "parent_id": null,
+          "level": 1,
+          "number": "2",
+          "title": "適應症",
+          "title_html": "適應症",
+          "path": [
+            "適應症"
+          ],
+          "content_text": "治療成人因對Levof loxacin有感受性的致病菌所引起之下列感染： 社區性肺炎、複雜性尿道感染(包括：腎盂腎炎)、皮膚和軟組織感染、慢性細菌性前列腺炎。 說明：開立Levolosacin處方前，應考慮國家及/或當地適當使用 fluoroquinolones抗生素之準則。",
+          "content_html": "<p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">治療成人因對</span>Levof loxacin<span style=\"font-family:標楷體;\">有感受性的致病菌所引起之下列感染：</span></p><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">社區性肺炎、複雜性尿道感染</span>(<span style=\"font-family:標楷體;\">包括：腎盂腎炎</span>)<span style=\"font-family:標楷體;\">、皮膚和軟組織感染、慢性細菌性前列腺炎。</span></p><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">說明：開立</span>Levolosacin<span style=\"font-family:標楷體;\">處方前，應考慮國家及</span>/<span style=\"font-family:標楷體;\">或當地適當使用</span> fluoroquinolones<span style=\"font-family:標楷體;\">抗生素之準則。</span></p>",
+          "search_text": "2\n適應症\n治療成人因對Levof loxacin有感受性的致病菌所引起之下列感染： 社區性肺炎、複雜性尿道感染(包括：腎盂腎炎)、皮膚和軟組織感染、慢性細菌性前列腺炎。 說明：開立Levolosacin處方前，應考慮國家及/或當地適當使用 fluoroquinolones抗生素之準則。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3",
+          "parent_id": null,
+          "level": 1,
+          "number": "3",
+          "title": "用法及用量",
+          "title_html": "用法及用量",
+          "path": [
+            "用法及用量"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3\n用法及用量",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.1",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.1",
+          "title": "用法用量",
+          "title_html": "用法用量",
+          "path": [
+            "用法及用量",
+            "用法用量"
+          ],
+          "content_text": "Levolosacin注射液每天經由靜脈緩慢注射一或兩次。劑量依據感染類型與嚴重性，及假定致病病原的敏感性而定。通常可以依據患者狀況，在幾天内由一開始的靜脈注射治療轉換為口服治療(Levolosacin膜衣錠500毫克)。由於非腸道與口服形式具有生體等效性，可以使用相同的劑量。 3.1.1 治療持續時間 治療持續時間視病情而有差異。如同一般抗生素治療，患者復原或有證據顯示細菌根除後，應持續施用Levolosacin(注射液或錠劑)至少 48到72小時。 3.1.2 施用方法 Levolosacin注射液僅適用於緩慢靜脈注射；每日施用一或兩次。250 毫克的注射時間必須至少30 分鐘，而500毫克Levolosacin注射液至少為60分鐘(見第5節)。依據患者狀況，可以在一開始施用靜脈注射幾天後，轉換為口服。不相容性與其他注射液的相容性請見第3.2.1, 3.2.2節。 3.1.3劑量 建議施用下列劑量的Levolosacin。 腎功能正常患者的使用劑量(肌酸酐清除率＞50mL/min)。 適 應 症 每日給藥劑量(依據嚴重性) 社區性肺炎 每日兩次500毫克 複雜性尿道感染(包括：腎盂腎炎) 每日一次250毫克 慢性細菌性前列腺炎 每日一次500毫克 皮膚和軟组織感染 每日兩次500毫克 嚴重感染案例應考慮增加劑量。",
+          "content_html": "<p style=\"text-align:justify;\">Levolosacin<span style=\"font-family:標楷體;\">注射液每天經由靜脈緩慢注射一或兩次。劑量依據感染類型與嚴重性，及假定致病病原的敏感性而定。通常可以依據患者狀況，在幾天内由一開始的靜脈注射治療轉換為口服治療</span>(Levolosacin<span style=\"font-family:標楷體;\">膜衣錠</span>500<span style=\"font-family:標楷體;\">毫克</span>)<span style=\"font-family:標楷體;\">。由於非腸道與口服形式具有生體等效性，可以使用相同的劑量。</span></p><p style=\"text-align:justify;\">3.1.1&nbsp;<span style=\"font-family:標楷體;\">治療持續時間</span>&nbsp;</p><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">治療持續時間視病情而有差異。如同一般抗生素治療，患者復原或有證據顯示細菌根除後，應持續施用</span>Levolosacin(<span style=\"font-family:標楷體;\">注射液或錠劑</span>)<span style=\"font-family:標楷體;\">至少</span> 48<span style=\"font-family:標楷體;\">到</span>72<span style=\"font-family:標楷體;\">小時。</span></p><p style=\"text-align:justify;\">3.1.2&nbsp;<span style=\"font-family:標楷體;\">施用方法</span>&nbsp;</p><p style=\"text-align:justify;\">Levolosacin<span style=\"font-family:標楷體;\">注射液僅適用於緩慢靜脈注射；每日施用一或兩次。</span>250&nbsp;<span style=\"font-family:標楷體;\">毫克的注射時間必須至少</span>30&nbsp;<span style=\"font-family:標楷體;\">分鐘，而</span>500<span style=\"font-family:標楷體;\">毫克</span>Levolosacin<span style=\"font-family:標楷體;\">注射液至少為</span>60<span style=\"font-family:標楷體;\">分鐘</span>(<span style=\"font-family:標楷體;\">見第</span>5<span style=\"font-family:標楷體;\">節</span>)<span style=\"font-family:標楷體;\">。依據患者狀況，可以在一開始施用靜脈注射幾天後，轉換為口服。不相容性與其他注射液的相容性請見第</span>3.2.1, 3.2.2<span style=\"font-family:標楷體;\">節。</span></p><p style=\"text-align:justify;\">3.1.3<span style=\"font-family:標楷體;\">劑量</span></p><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">建議施用下列劑量的</span>Levolosacin<span style=\"font-family:標楷體;\">。</span></p><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">腎功能正常患者的使用劑量</span>(<span style=\"font-family:標楷體;\">肌酸酐清除率＞</span>50mL/min)<span style=\"font-family:標楷體;\">。</span></p><figure class=\"table\" style=\"width:84.28%;\"><table><tbody><tr><td style=\"background-color:white;border-bottom-style:none;border-left:1.0pt solid windowtext;border-right-style:none;border-top:1.0pt solid windowtext;height:11.35pt;padding:0cm .5pt;width:54.36%;\"><p style=\"text-align:center;\"><span style=\"font-family:標楷體;\">適</span>&nbsp; &nbsp;<span style=\"font-family:標楷體;\">應</span>&nbsp; &nbsp;<span style=\"font-family:標楷體;\">症</span></p></td><td style=\"background-color:white;border-bottom-style:none;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:solid;border-width:1.0pt;height:11.35pt;padding:0cm .5pt;width:45.64%;\"><p style=\"text-align:center;\"><span style=\"font-family:標楷體;\">每日給藥劑量</span>(<span style=\"font-family:標楷體;\">依據嚴重性</span>)</p></td></tr><tr><td style=\"background-color:white;border-bottom-style:none;border-left:1.0pt solid windowtext;border-right-style:none;border-top:1.0pt solid windowtext;height:11.35pt;padding:0cm .5pt;width:54.36%;\"><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">社區性肺炎</span></p></td><td style=\"background-color:white;border-bottom-style:none;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:solid;border-width:1.0pt;height:11.35pt;padding:0cm .5pt;width:45.64%;\"><p style=\"text-align:center;\"><span style=\"font-family:標楷體;\">每日兩次</span>500<span style=\"font-family:標楷體;\">毫克</span></p></td></tr><tr><td style=\"background-color:white;border-bottom-style:none;border-left:1.0pt solid windowtext;border-right-style:none;border-top:1.0pt solid windowtext;height:11.35pt;padding:0cm .5pt;width:54.36%;\"><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">複雜性尿道感染</span>(<span style=\"font-family:標楷體;\">包括：腎盂腎炎</span>)</p></td><td style=\"background-color:white;border-bottom-style:none;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:solid;border-width:1.0pt;height:11.35pt;padding:0cm .5pt;width:45.64%;\"><p style=\"text-align:center;\"><span style=\"font-family:標楷體;\">每日一次</span>250<span style=\"font-family:標楷體;\">毫克</span></p></td></tr><tr><td style=\"background-color:white;border-bottom-style:none;border-left:1.0pt solid windowtext;border-right-style:none;border-top:1.0pt solid windowtext;height:11.35pt;padding:0cm .5pt;width:54.36%;\"><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">慢性細菌性前列腺炎</span></p></td><td style=\"background-color:white;border-bottom-style:none;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:solid;border-width:1.0pt;height:11.35pt;padding:0cm .5pt;width:45.64%;\"><p style=\"text-align:center;\"><span style=\"font-family:標楷體;\">每日一次</span>500<span style=\"font-family:標楷體;\">毫克</span></p></td></tr><tr><td style=\"background-color:white;border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:none;border-top-style:solid;border-width:1.0pt;height:11.35pt;padding:0cm .5pt;width:54.36%;\"><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">皮膚和軟组織感染</span></p></td><td style=\"background-color:white;border:1.0pt solid windowtext;height:11.35pt;padding:0cm .5pt;width:45.64%;\"><p style=\"text-align:center;\"><span style=\"font-family:標楷體;\">每日兩次</span>500<span style=\"font-family:標楷體;\">毫克</span></p></td></tr></tbody></table></figure><p><span style=\"font-family:標楷體;\">嚴重感染案例應考慮增加劑量。</span></p>",
+          "search_text": "3.1\n用法用量\nLevolosacin注射液每天經由靜脈緩慢注射一或兩次。劑量依據感染類型與嚴重性，及假定致病病原的敏感性而定。通常可以依據患者狀況，在幾天内由一開始的靜脈注射治療轉換為口服治療(Levolosacin膜衣錠500毫克)。由於非腸道與口服形式具有生體等效性，可以使用相同的劑量。 3.1.1 治療持續時間 治療持續時間視病情而有差異。如同一般抗生素治療，患者復原或有證據顯示細菌根除後，應持續施用Levolosacin(注射液或錠劑)至少 48到72小時。 3.1.2 施用方法 Levolosacin注射液僅適用於緩慢靜脈注射；每日施用一或兩次。250 毫克的注射時間必須至少30 分鐘，而500毫克Levolosacin注射液至少為60分鐘(見第5節)。依據患者狀況，可以在一開始施用靜脈注射幾天後，轉換為口服。不相容性與其他注射液的相容性請見第3.2.1, 3.2.2節。 3.1.3劑量 建議施用下列劑量的Levolosacin。 腎功能正常患者的使用劑量(肌酸酐清除率＞50mL/min)。 適 應 症 每日給藥劑量(依據嚴重性) 社區性肺炎 每日兩次500毫克 複雜性尿道感染(包括：腎盂腎炎) 每日一次250毫克 慢性細菌性前列腺炎 每日一次500毫克 皮膚和軟组織感染 每日兩次500毫克 嚴重感染案例應考慮增加劑量。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.2",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.2",
+          "title": "調製方式",
+          "title_html": "調製方式",
+          "path": [
+            "用法及用量",
+            "調製方式"
+          ],
+          "content_text": "3.2.1 Levolosacin 5mg/mL注射液不應與肝素或鹼性溶液混合(如碳酸氫鈉)。 除了第3.2.2節所列產品外，本藥品不得與其他藥品混合。 3.2.2 Levolosacin注射液與下列注射液相容： 0. 9%氯化鈉溶液USP 。 5%葡萄糖注射液USP。 含2. 5%葡萄糖林格氏液。 與非腸道營養劑併用(胺基酸，碳水化合物，電解質)。 不相容性請參見第3.2.1節。",
+          "content_html": "<p>3.2.1 Levolosacin 5mg/mL<span style=\"font-family:標楷體;\">注射液不應與肝素或鹼性溶液混合</span>(<span style=\"font-family:標楷體;\">如碳酸氫鈉</span>)<span style=\"font-family:標楷體;\">。</span></p><p><span style=\"font-family:標楷體;\">除了第</span>3.2.2<span style=\"font-family:標楷體;\">節所列產品外，本藥品不得與其他藥品混合。</span></p><p>3.2.2 Levolosacin<span style=\"font-family:標楷體;\">注射液與下列注射液相容：</span></p><p>0. 9%<span style=\"font-family:標楷體;\">氯化鈉溶液</span>USP&nbsp;<span style=\"font-family:標楷體;\">。</span></p><p>5%<span style=\"font-family:標楷體;\">葡萄糖注射液</span>USP<span style=\"font-family:標楷體;\">。</span></p><p><span style=\"font-family:標楷體;\">含</span>2. 5%<span style=\"font-family:標楷體;\">葡萄糖林格氏液。</span></p><p><span style=\"font-family:標楷體;\">與非腸道營養劑併用</span>(<span style=\"font-family:標楷體;\">胺基酸，碳水化合物，電解質</span>)<span style=\"font-family:標楷體;\">。</span></p><p><span style=\"font-family:標楷體;\">不相容性請參見第</span>3.2.1<span style=\"font-family:標楷體;\">節。</span>&nbsp;</p>",
+          "search_text": "3.2\n調製方式\n3.2.1 Levolosacin 5mg/mL注射液不應與肝素或鹼性溶液混合(如碳酸氫鈉)。 除了第3.2.2節所列產品外，本藥品不得與其他藥品混合。 3.2.2 Levolosacin注射液與下列注射液相容： 0. 9%氯化鈉溶液USP 。 5%葡萄糖注射液USP。 含2. 5%葡萄糖林格氏液。 與非腸道營養劑併用(胺基酸，碳水化合物，電解質)。 不相容性請參見第3.2.1節。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.3",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.3",
+          "title": "特殊族群用法用量",
+          "title_html": "特殊族群用法用量",
+          "path": [
+            "用法及用量",
+            "特殊族群用法用量"
+          ],
+          "content_text": "3.3.1 腎功能受損(肌酸酐清除率≦50mL/min) 給 藥 方 式 250mg/24h 500mg/24h 500mg/12h 肌酸酐清除率 首次劑量：250毫克 首次劑量：500毫克 首次劑量：500毫克 50-20mL/min 之後：125mg /24h 之後：250mg/24h 之後：250mg/12h 19-10mL/min 之後：125mg /48h 之後：125mg/24h 之後：125mg/12h <10mL/min (包含血液透析及腹膜透析) 之後：125mg/48h 之後：125mg/24h 之後：125mg/24h 血液透析或腹膜透析(CAPD)後不須用後續劑。 3.3.2肝功能受損 不須調整劑量，因為Levolosacin並非由肝臟任何部位代謝，主要由腎臟排除。 3.3.3年長者 年長患者不須調整劑量，只需考量腎功能(見第5.1.16節QT間隔延長)。",
+          "content_html": "<p>3.3.1&nbsp;<span style=\"font-family:標楷體;\"><u>腎功能受損</u></span>(<span style=\"font-family:標楷體;\">肌酸酐清除率≦</span>50mL/min)</p><figure class=\"table\" style=\"float:left;width:85.52%;\"><table><tbody><tr><td style=\"background-color:white;border-bottom-style:none;border-left:1.0pt solid windowtext;border-right-style:none;border-top:1.0pt solid windowtext;height:11.35pt;padding:0cm .5pt;width:19.74%;\" rowspan=\"2\"><p style=\"text-align:justify;\">&nbsp;</p></td><td style=\"background-color:white;border-bottom-style:none;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:solid;border-width:1.0pt;height:11.35pt;padding:0cm .5pt;width:80.26%;\" colspan=\"3\"><p style=\"text-align:center;\"><span style=\"font-family:標楷體;\">給</span>&nbsp; &nbsp;<span style=\"font-family:標楷體;\">藥</span>&nbsp; <span style=\"font-family:標楷體;\">方</span>&nbsp; <span style=\"font-family:標楷體;\">式</span></p></td></tr><tr><td style=\"background-color:white;border-bottom-style:none;border-left:1.0pt solid windowtext;border-right-style:none;border-top:1.0pt solid windowtext;height:11.35pt;padding:0cm .5pt;width:26.76%;\"><p style=\"text-align:center;\">250mg/24h</p></td><td style=\"background-color:white;border-bottom-style:none;border-left:1.0pt solid windowtext;border-right-style:none;border-top:1.0pt solid windowtext;height:11.35pt;padding:0cm .5pt;width:26.76%;\"><p style=\"text-align:center;\">500mg/24h</p></td><td style=\"background-color:white;border-bottom-style:none;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:solid;border-width:1.0pt;height:11.35pt;padding:0cm .5pt;width:26.76%;\"><p style=\"text-align:center;\">500mg/12h</p></td></tr><tr><td style=\"background-color:white;border-bottom-style:none;border-left:1.0pt solid windowtext;border-right-style:none;border-top:1.0pt solid windowtext;height:19.85pt;padding:0cm .5pt;width:19.74%;\"><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">肌酸酐清除率</span></p></td><td style=\"background-color:white;border-bottom-style:none;border-left:1.0pt solid windowtext;border-right-style:none;border-top:1.0pt solid windowtext;height:19.85pt;padding:0cm .5pt;width:26.76%;\"><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">首次劑量：</span>250<span style=\"font-family:標楷體;\">毫克</span></p></td><td style=\"background-color:white;border-bottom-style:none;border-left:1.0pt solid windowtext;border-right-style:none;border-top:1.0pt solid windowtext;height:19.85pt;padding:0cm .5pt;width:26.76%;\"><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">首次劑量：</span>500<span style=\"font-family:標楷體;\">毫克</span></p></td><td style=\"background-color:white;border-bottom-style:none;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:solid;border-width:1.0pt;height:19.85pt;padding:0cm .5pt;width:26.76%;\"><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">首次劑量：</span>500<span style=\"font-family:標楷體;\">毫克</span></p></td></tr><tr><td style=\"background-color:white;border-bottom-style:none;border-left:1.0pt solid windowtext;border-right-style:none;border-top:1.0pt solid windowtext;height:11.35pt;padding:0cm .5pt;width:19.74%;\"><p style=\"text-align:justify;\">50-20mL/min</p></td><td style=\"background-color:white;border-bottom-style:none;border-left:1.0pt solid windowtext;border-right-style:none;border-top:1.0pt solid windowtext;height:11.35pt;padding:0cm .5pt;width:26.76%;\"><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">之後：</span>125mg /24h</p></td><td style=\"background-color:white;border-bottom-style:none;border-left:1.0pt solid windowtext;border-right-style:none;border-top:1.0pt solid windowtext;height:11.35pt;padding:0cm .5pt;width:26.76%;\"><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">之後：</span>250mg/24h</p></td><td style=\"background-color:white;border-bottom-style:none;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:solid;border-width:1.0pt;height:11.35pt;padding:0cm .5pt;width:26.76%;\"><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">之後：</span>250mg/12h</p></td></tr><tr><td style=\"background-color:white;border-bottom-style:none;border-left:1.0pt solid windowtext;border-right-style:none;border-top:1.0pt solid windowtext;height:11.35pt;padding:0cm .5pt;width:19.74%;\"><p style=\"text-align:justify;\">19-10mL/min</p></td><td style=\"background-color:white;border-bottom-style:none;border-left:1.0pt solid windowtext;border-right-style:none;border-top:1.0pt solid windowtext;height:11.35pt;padding:0cm .5pt;width:26.76%;\"><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">之後：</span>125mg /48h</p></td><td style=\"background-color:white;border-bottom-style:none;border-left:1.0pt solid windowtext;border-right-style:none;border-top:1.0pt solid windowtext;height:11.35pt;padding:0cm .5pt;width:26.76%;\"><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">之後：</span>125mg/24h</p></td><td style=\"background-color:white;border-bottom-style:none;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:solid;border-width:1.0pt;height:11.35pt;padding:0cm .5pt;width:26.76%;\"><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">之後：</span>125mg/12h</p></td></tr><tr><td style=\"background-color:white;border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:none;border-top-style:solid;border-width:1.0pt;height:34.0pt;padding:0cm .5pt;width:19.74%;\"><p style=\"text-align:justify;\">&lt;10mL/min (<span style=\"font-family:標楷體;\">包含血液透析及腹膜透析</span>)</p></td><td style=\"background-color:white;border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:none;border-top-style:solid;border-width:1.0pt;height:34.0pt;padding:0cm .5pt;width:26.76%;\"><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">之後：</span>125mg/48h</p></td><td style=\"background-color:white;border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:none;border-top-style:solid;border-width:1.0pt;height:34.0pt;padding:0cm .5pt;width:26.76%;\"><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">之後：</span>125mg/24h</p></td><td style=\"background-color:white;border:1.0pt solid windowtext;height:34.0pt;padding:0cm .5pt;width:26.76%;\"><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">之後：</span>125mg/24h</p></td></tr></tbody></table></figure><p><span style=\"font-family:標楷體;\">血液透析或腹膜透析</span>(CAPD)<span style=\"font-family:標楷體;\">後不須用後續劑。</span></p><p>3.3.2<span style=\"font-family:標楷體;\"><u>肝功能受損</u></span></p><p><span style=\"font-family:標楷體;\">不須調整劑量，因為</span>Levolosacin<span style=\"font-family:標楷體;\">並非由肝臟任何部位代謝，主要由腎臟排除。</span></p><p>3.3.3<span style=\"font-family:標楷體;\"><u>年長者</u></span></p><p><span style=\"font-family:標楷體;\">年長患者不須調整劑量，只需考量腎功能</span>(<span style=\"font-family:標楷體;\">見第</span>5.1.16<span style=\"font-family:標楷體;\">節</span>QT<span style=\"font-family:標楷體;\">間隔延長</span>)<span style=\"font-family:標楷體;\">。</span>&nbsp;</p>",
+          "search_text": "3.3\n特殊族群用法用量\n3.3.1 腎功能受損(肌酸酐清除率≦50mL/min) 給 藥 方 式 250mg/24h 500mg/24h 500mg/12h 肌酸酐清除率 首次劑量：250毫克 首次劑量：500毫克 首次劑量：500毫克 50-20mL/min 之後：125mg /24h 之後：250mg/24h 之後：250mg/12h 19-10mL/min 之後：125mg /48h 之後：125mg/24h 之後：125mg/12h <10mL/min (包含血液透析及腹膜透析) 之後：125mg/48h 之後：125mg/24h 之後：125mg/24h 血液透析或腹膜透析(CAPD)後不須用後續劑。 3.3.2肝功能受損 不須調整劑量，因為Levolosacin並非由肝臟任何部位代謝，主要由腎臟排除。 3.3.3年長者 年長患者不須調整劑量，只需考量腎功能(見第5.1.16節QT間隔延長)。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "4",
+          "parent_id": null,
+          "level": 1,
+          "number": "4",
+          "title": "禁忌",
+          "title_html": "禁忌",
+          "path": [
+            "禁忌"
+          ],
+          "content_text": "Levolosacin注射液不得用於： ■對Levolosacin或任何其他Quinolone及任何賦形劑過敏的患者。 ■癲癇患者。 ■患有施用Fluoroquinolone有關的肌腱病變病史的患者。 ■懷孕期間。 ■哺乳女性。",
+          "content_html": "<p style=\"text-align:justify;\">Levolosacin注射液不得用於：</p><p style=\"text-align:justify;\">■對Levolosacin或任何其他Quinolone及任何賦形劑過敏的患者。</p><p style=\"text-align:justify;\">■癲癇患者。</p><p style=\"text-align:justify;\">■患有施用Fluoroquinolone有關的肌腱病變病史的患者。</p><p style=\"text-align:justify;\">■懷孕期間。</p><p style=\"text-align:justify;\">■哺乳女性。</p>",
+          "search_text": "4\n禁忌\nLevolosacin注射液不得用於： ■對Levolosacin或任何其他Quinolone及任何賦形劑過敏的患者。 ■癲癇患者。 ■患有施用Fluoroquinolone有關的肌腱病變病史的患者。 ■懷孕期間。 ■哺乳女性。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": true
+          }
+        },
+        {
+          "id": "5",
+          "parent_id": null,
+          "level": 1,
+          "number": "5",
+          "title": "警語及注意事項",
+          "title_html": "警語及注意事項",
+          "path": [
+            "警語及注意事項"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "5\n警語及注意事項",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": true
+          }
+        },
+        {
+          "id": "5.1",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.1",
+          "title": "警語/注意事項",
+          "title_html": "警語/注意事項",
+          "path": [
+            "警語及注意事項",
+            "警語/注意事項"
+          ],
+          "content_text": "5.1.1 本藥品具有使重症肌無力惡化之風險，具有重症肌無力患者應避免使用。 5.1.2觀察到使用levofloxacin兒童患者，比起未使用者更易發生肌肉骨骼疾病(關節痛，關節炎，肌腱和步態異常)之不良反應。動物實驗中在未成年的大鼠和幼犬，給予口服和靜脈注射之levofloxacin 皆會導致骨軟骨病(osteochondrosis)增加，且於幼犬組織病理學檢查顯示，其承受重量的關節(weight-bearing joint)軟骨持續病變。其他氟喹諾酮類藥物亦會造成未成年動物承受重量的關節軟骨病變及關節病等不良反應。 5.1.3 過去使用quinolone或fluoroquinolone類藥品曾發生嚴重不良反應的病人，應避免使用本藥。 5.1.4 肌腱炎及肌腱斷裂 肌腱炎及肌腱斷裂(好發於阿基里斯腱)，有時為雙側，可能在開始使用fluoroquinolone類藥品的48小時內很快發生，也可能甚至在停藥數個月後才發生。老年人、腎功能不良、曾進行器官移植或同時併用皮質類固醇的病人會增加肌腱炎及肌腱斷裂的風險，故使用本藥應避免併用皮質類固醇。 當出現肌腱炎的初期徵兆(如疼痛腫脹、發炎)，應停用本藥並考慮使用替代藥物。受到影響的肢體應加以適當的治療(如加以固定)。倘出現肌腱病變的徵兆應避免使用皮質類固醇。 5.1.5 中樞神經系統作用 (1)精神相關不良反應 Fluoroquinolone類藥品可能增加精神相關不良反應，包括中毒性精神病、精神病反應進展至自殺意念/想法、幻覺或妄想；憂鬱或自殘行為如企圖自殺或完成自殺；焦慮、躁動或緊張；精神混亂、瞻妄、失去方向感或注意力無法集中；失眠或做惡夢；記憶力受損。這些反應可能發生在第一次投藥後。建議使用本藥之病人倘出現前述不良反應，應立即告知醫療人員，停用此藥並開始適當的治療。 (2)中樞神經系統不良反應 Fluoroquinolone類藥品可能與增加癲癇(痙攣)風險、增加顱內壓(假性腦腫瘤)、頭暈和顫抖有關。此類藥物已知會誘發癲癇或降低癲癇閥值。曾有癲癇重積狀態的通報案例。應小心使用於癲癇病人及已知或疑似患有可能會誘發癲癇或降低癲癇閥值之中樞神經疾病(如嚴重腦動脈硬化、有痙攣病史、腦部血流減少、腦部結構改變或中風)，或具其他可能會誘發癲癇或降低癲癇閥值危險因子(如藥物、腎功能不全)的病人。如發生癲癇應停用本藥並開始適當的治療。 5.1.6 血糖異常 Fluoroquinolone類藥品可能與血糖異常有關，包括有症狀的高血糖和低血糖，通常發生於同時使用口服降血糖藥物(如glyburide)或胰島素之糖尿病病人，建議針對這些病人要小心監控血糖值。 曾有嚴重低血糖導致昏迷或死亡的通報案例。如使用本藥之病人發生低血糖反應，應停用本藥並立即開始適當的治療。 5.1.7 流行病學研究報告顯示，使用fluoroquinolone類藥品可能增加主動脈瘤及主動脈剝離相關風險，尤其是老年人。 當病人有動脈瘤疾病之家族史，或經診斷已有主動脈瘤及/或主動脈剝離，或具有加重主動脈瘤及主動脈剝離之危險因子(如：Marfan syndrome、Vascular Ehlers-Danlos syndrome、 Takayasu arteritis、giant cell arteritis、Behcet’s disease、高血壓、已知有動脈粥樣硬化)時，fluoroquinolone類藥品需經謹慎評估其效益及風險與其他治療方式後方得使用。建議病人如有突發性腹痛、胸或背痛，應立即就醫。 5.1.8 對於肺炎球菌引發的嚴重肺炎，Levolosacin可能不是最佳治療方式。綠膿桿菌(P.aeruginosa)引起的院內感染可能需要合併治療。 5.1.9 注射時間 250毫克Levolosacin注射液的建議注射時間為至少30分鐘，而500毫克為至少60分鐘。已知使用ofloxacin時，注射期間可能會發展出心跳過快及暫時性血壓降。在罕見情況下，由於血壓大幅降低，可能發生循環性虛脫。如果懷疑注射Levolosacin(of- loxacin的L異構物)期間血壓降低，必須立即暫停注射。 5.1.10梭狀芽胞桿菌(Clostridium difficile)引起的疾病 Levolosacin注射液治療期間或之後發生的下痢，尤其是嚴重、持續及/或出血，可能是梭狀芽胞桿菌引起的疾病症狀，最嚴重的症狀是偽膜性大腸炎(pseudomem-branous colitis)。如果懷疑發生偽膜性大腸炎，應立即停用Levolosacin注射液，並立即針對患者進行支持性治療(如：口服萬古黴素)。在這種臨床情況下，禁用抑制腸蠕動的藥物。 5.1.11肌腱炎及肌腱破裂 罕見情況下可能會發生肌腱炎。最常發生在Achilles tendon，並可能導致肌腱破裂。在年長患者及使用皮質類固醇的患者身上，肌腱炎及肌腱破裂的風險會增加。因此如果為這類患者開立Levolosacin 處方，應密切觀察。如果發生肌腱炎症狀，所有患者均應諮詢醫師。如果懷疑發生肌腱炎，必須立即停止Levolosacin治療，並針對發病的肌腱，開始進行適當的治療。 5.1.12過敏反應 Levolosacin可能導致嚴重，甚至致命的過敏反應(如：導致過敏性休克的血管性水腫)，有時在初次給藥後就會發生(見第8節)。患者應立即停止治療，並聯繫醫師或急診室醫師，醫師會進行適當的緊急醫療處置。 5.1.13血醣過低 如同所有Quinolone類藥物，曾發生過血醣過低事件，通常在併用口服降血醣藥物(如glibenclamide)或胰島素治療的糖尿病患者身上發生。用於這些糖尿病患者時，建議小心監測血醣。(見第8節) 5.1.14預防光過敏反應 雖然Levolosacin引發的光過敏反應很罕見，建議患者應儘量不要接觸強烈日光或人工紫外光(如：白熾燈或日光浴)，以避免發生光過敏反應。 5.1.15精神病反應 服用Quinolone類藥物的患者曾發生過精神病反應，包含Levolosacin。在極罕見情況下，這些精神病反應會發展出自殺念頭及自殘行為-有時候僅施用一劑Levolosacin就會發生(見第8節)。患者發展出這些反應時，應停用Levolosacin並採取適當的措施。如果要將 Levolosacin用於精神病患，或具有精神病史的患者，應特別注意。 5.1.16 QT間隔延長 將包含Levolosacin在內的fluoroquinolones用於已知有QT間隔延長風險因子的患者時，應特別注意。這些風險因子包含： -先天性QT症候群。 -併用已知會延長QT間隔的藥物(如：類別IA與III抗心律不整藥物，三環抗憂鬱藥物，巨環黴素等)。 -電解質失衡尚未回復(如：血鉀過低症，血鎂過低症)。 -年長患者。 -心臟疾病(如：心臟衰竭，心肌梗塞，心跳過慢)(見第3節，第7節，第8節，第9節)。 5.1.17周邊神經病變 曾有使用fluoroquinolone類抗生素發生感覺或感覺運動神經產生多發性神經病變，造成感覺異常、感覺遲鈍或無力等症狀之案例。醫療人員應提醒病人，在持續處方本品(或成分名)前，若出現神經病變之相關症狀如疼痛、燒灼感、針刺感、發麻或無力症狀時應告知醫師，以避免潛在不可逆之情況發生。當病人出現神經病變症狀時應立即停藥。 5.1.18鴉片類麻醉藥劑 使用Levolosacin治療的患者，尿液鴉片類麻醉劑檢測可能會出現偽陽性結果。可能需要使用專一性更高的方法，確認陽性藥物篩檢結果。 5.1.19肝膽管疾病 使用Levolosacin曾發生過肝臟壞死案例，甚至產生危及生命的肝衰竭，這些案例主要發生在患有潛在嚴重疾病的患者身上，如敗血症(見第8節)。如果發展出肝臟疾病徵兆與症狀， 如食慾不振、黃疸、尿液暗沈、腹部搔癢或易痛感，應建議患者停止治療並聯繫其醫師。 5.1.20腎臟受損患者 由於Levolosacin主要由腎臟排除，應調整腎臟受損患者的Levolosacin劑量(見第3節)。 5.1.21缺乏G-6-磷酸去氫酶的患者 患在潛在或實際葡萄糖-6-磷酸去氫酶活性缺失的患者，使用Quinolone抗細菌感染藥物治療時，可能會發生溶血反應，因此使用Levolosacin時應特別注意。 5.1.22使用維他命K拮抗劑治療的患者 由於使用Levolosacin治療的患者併用維他命K拮抗劑(如warfarin)時，可能會增加凝血檢測參數(PT/INR)及/或出血，同時施用這些藥物時，應進行凝血檢測(見第7.4節)。",
+          "content_html": "<p style=\"text-align:justify;\">5.1.1&nbsp;本藥品具有使重症肌無力惡化之風險，具有重症肌無力患者應避免使用。</p><p style=\"text-align:justify;\">5.1.2觀察到使用levofloxacin兒童患者，比起未使用者更易發生肌肉骨骼疾病(關節痛，關節炎，肌腱和步態異常)之不良反應。動物實驗中在未成年的大鼠和幼犬，給予口服和靜脈注射之levofloxacin&nbsp;皆會導致骨軟骨病(osteochondrosis)增加，且於幼犬組織病理學檢查顯示，其承受重量的關節(weight-bearing joint)軟骨持續病變。其他氟<span style=\"color:red;font-family:細明體;\">喹</span>諾酮類藥物亦會造成未成年動物承受重量的關節軟骨病變及關節病等不良反應。</p><p style=\"text-align:justify;\">5.1.3&nbsp;過去使用quinolone或fluoroquinolone類藥品曾發生嚴重不良反應的病人，應避免使用本藥。</p><p style=\"text-align:justify;\">5.1.4&nbsp;肌腱炎及肌腱斷裂</p><p style=\"text-align:justify;\">肌腱炎及肌腱斷裂(好發於阿基里斯腱)，有時為雙側，可能在開始使用fluoroquinolone類藥品的48小時內很快發生，也可能甚至在停藥數個月後才發生。老年人、腎功能不良、曾進行器官移植或同時併用皮質類固醇的病人會增加肌腱炎及肌腱斷裂的風險，故使用本藥應避免併用皮質類固醇。</p><p style=\"text-align:justify;\">當出現肌腱炎的初期徵兆(如疼痛腫脹、發炎)，應停用本藥並考慮使用替代藥物。受到影響的肢體應加以適當的治療(如加以固定)。倘出現肌腱病變的徵兆應避免使用皮質類固醇。</p><p style=\"text-align:justify;\">5.1.5&nbsp;中樞神經系統作用</p><p style=\"text-align:justify;\">(1)精神相關不良反應</p><p style=\"text-align:justify;\">Fluoroquinolone類藥品可能增加精神相關不良反應，包括中毒性精神病、精神病反應進展至自殺意念/想法、幻覺或妄想；憂鬱或自殘行為如企圖自殺或完成自殺；焦慮、躁動或緊張；精神混亂、瞻妄、失去方向感或注意力無法集中；失眠或做惡夢；記憶力受損。這些反應可能發生在第一次投藥後。建議使用本藥之病人倘出現前述不良反應，應立即告知醫療人員，停用此藥並開始適當的治療。</p><p style=\"text-align:justify;\">(2)中樞神經系統不良反應</p><p style=\"text-align:justify;\">Fluoroquinolone類藥品可能與增加癲癇(痙攣)風險、增加顱內壓(假性腦腫瘤)、頭暈和顫抖有關。此類藥物已知會誘發癲癇或降低癲癇閥值。曾有癲癇重積狀態的通報案例。應小心使用於癲癇病人及已知或疑似患有可能會誘發癲癇或降低癲癇閥值之中樞神經疾病(如嚴重腦動脈硬化、有痙攣病史、腦部血流減少、腦部結構改變或中風)，或具其他可能會誘發癲癇或降低癲癇閥值危險因子(如藥物、腎功能不全)的病人。如發生癲癇應停用本藥並開始適當的治療。</p><p style=\"text-align:justify;\">5.1.6&nbsp;血糖異常</p><p style=\"text-align:justify;\">Fluoroquinolone類藥品可能與血糖異常有關，包括有症狀的高血糖和低血糖，通常發生於同時使用口服降血糖藥物(如glyburide)或胰島素之糖尿病病人，建議針對這些病人要小心監控血糖值。</p><p style=\"text-align:justify;\">曾有嚴重低血糖導致昏迷或死亡的通報案例。如使用本藥之病人發生低血糖反應，應停用本藥並立即開始適當的治療。</p><p style=\"text-align:justify;\">5.1.7&nbsp;流行病學研究報告顯示，使用fluoroquinolone類藥品可能增加主動脈瘤及主動脈剝離相關風險，尤其是老年人。</p><p style=\"text-align:justify;\">當病人有動脈瘤疾病之家族史，或經診斷已有主動脈瘤及/或主動脈剝離，或具有加重主動脈瘤及主動脈剝離之危險因子(如：Marfan syndrome、Vascular Ehlers-Danlos syndrome、 Takayasu arteritis、giant cell arteritis、Behcet’s disease、高血壓、已知有動脈粥樣硬化)時，fluoroquinolone類藥品需經謹慎評估其效益及風險與其他治療方式後方得使用。建議病人如有突發性腹痛、胸或背痛，應立即就醫。</p><p style=\"text-align:justify;\">5.1.8&nbsp;對於肺炎球菌引發的嚴重肺炎，Levolosacin可能不是最佳治療方式。綠膿桿菌(P.aeruginosa)引起的院內感染可能需要合併治療。</p><p style=\"text-align:justify;\">5.1.9&nbsp;注射時間</p><p style=\"text-align:justify;\">250毫克Levolosacin注射液的建議注射時間為至少30分鐘，而500毫克為至少60分鐘。已知使用ofloxacin時，注射期間可能會發展出心跳過快及暫時性血壓降。在罕見情況下，由於血壓大幅降低，可能發生循環性虛脫。如果懷疑注射Levolosacin(of- loxacin的L異構物)期間血壓降低，必須立即暫停注射。</p><p style=\"text-align:justify;\">5.1.10梭狀芽胞桿菌(Clostridium difficile)引起的疾病</p><p style=\"text-align:justify;\">Levolosacin注射液治療期間或之後發生的下痢，尤其是嚴重、持續及/或出血，可能是梭狀芽胞桿菌引起的疾病症狀，最嚴重的症狀是偽膜性大腸炎(pseudomem-branous colitis)。如果懷疑發生偽膜性大腸炎，應立即停用Levolosacin注射液，並立即針對患者進行支持性治療(如：口服萬古黴素)。在這種臨床情況下，禁用抑制腸蠕動的藥物。</p><p style=\"text-align:justify;\">5.1.11肌腱炎及肌腱破裂</p><p style=\"text-align:justify;\">罕見情況下可能會發生肌腱炎。最常發生在Achilles tendon，並可能導致肌腱破裂。在年長患者及使用皮質類固醇的患者身上，肌腱炎及肌腱破裂的風險會增加。因此如果為這類患者開立Levolosacin&nbsp;處方，應密切觀察。如果發生肌腱炎症狀，所有患者均應諮詢醫師。如果懷疑發生肌腱炎，必須立即停止Levolosacin治療，並針對發病的肌腱，開始進行適當的治療。</p><p style=\"text-align:justify;\">5.1.12過敏反應</p><p style=\"text-align:justify;\">Levolosacin可能導致嚴重，甚至致命的過敏反應(如：導致過敏性休克的血管性水腫)，有時在初次給藥後就會發生(見第8節)。患者應立即停止治療，並聯繫醫師或急診室醫師，醫師會進行適當的緊急醫療處置。</p><p style=\"text-align:justify;\">5.1.13血醣過低</p><p style=\"text-align:justify;\">如同所有Quinolone類藥物，曾發生過血醣過低事件，通常在併用口服降血醣藥物(如glibenclamide)或胰島素治療的糖尿病患者身上發生。用於這些糖尿病患者時，建議小心監測血醣。(見第8節)</p><p style=\"text-align:justify;\">5.1.14預防光過敏反應</p><p style=\"text-align:justify;\">雖然Levolosacin引發的光過敏反應很罕見，建議患者應儘量不要接觸強烈日光或人工紫外光(如：白熾燈或日光浴)，以避免發生光過敏反應。</p><p style=\"text-align:justify;\">5.1.15精神病反應</p><p style=\"text-align:justify;\">服用Quinolone類藥物的患者曾發生過精神病反應，包含Levolosacin。在極罕見情況下，這些精神病反應會發展出自殺念頭及自殘行為-有時候僅施用一劑Levolosacin就會發生(見第8節)。患者發展出這些反應時，應停用Levolosacin並採取適當的措施。如果要將 Levolosacin用於精神病患，或具有精神病史的患者，應特別注意。</p><p style=\"text-align:justify;\">5.1.16 QT間隔延長</p><p style=\"text-align:justify;\">將包含Levolosacin在內的fluoroquinolones用於已知有QT間隔延長風險因子的患者時，應特別注意。這些風險因子包含：</p><p style=\"text-align:justify;\">-先天性QT症候群。</p><p style=\"text-align:justify;\">-併用已知會延長QT間隔的藥物(如：類別IA與III抗心律不整藥物，三環抗憂鬱藥物，巨環黴素等)。</p><p style=\"text-align:justify;\">-電解質失衡尚未回復(如：血鉀過低症，血鎂過低症)。</p><p style=\"text-align:justify;\">-年長患者。</p><p style=\"text-align:justify;\">-心臟疾病(如：心臟衰竭，心肌梗塞，心跳過慢)(見第3節，第7節，第8節，第9節)。</p><p style=\"text-align:justify;\">5.1.17周邊神經病變</p><p style=\"text-align:justify;\">曾有使用fluoroquinolone類抗生素發生感覺或感覺運動神經產生多發性神經病變，造成感覺異常、感覺遲鈍或無力等症狀之案例。醫療人員應提醒病人，在持續處方本品(或成分名)前，若出現神經病變之相關症狀如疼痛、燒灼感、針刺感、發麻或無力症狀時應告知醫師，以避免潛在不可逆之情況發生。當病人出現神經病變症狀時應立即停藥。</p><p style=\"text-align:justify;\">5.1.18鴉片類麻醉藥劑</p><p style=\"text-align:justify;\">使用Levolosacin治療的患者，尿液鴉片類麻醉劑檢測可能會出現偽陽性結果。可能需要使用專一性更高的方法，確認陽性藥物篩檢結果。</p><p style=\"text-align:justify;\">5.1.19肝膽管疾病</p><p style=\"text-align:justify;\">使用Levolosacin曾發生過肝臟壞死案例，甚至產生危及生命的肝衰竭，這些案例主要發生在患有潛在嚴重疾病的患者身上，如敗血症(見第8節)。如果發展出肝臟疾病徵兆與症狀，</p><p style=\"text-align:justify;\">如食慾不振、黃疸、尿液暗沈、腹部搔癢或易痛感，應建議患者停止治療並聯繫其醫師。</p><p style=\"text-align:justify;\">5.1.20腎臟受損患者</p><p style=\"text-align:justify;\">由於Levolosacin主要由腎臟排除，應調整腎臟受損患者的Levolosacin劑量(見第3節)。</p><p style=\"text-align:justify;\">5.1.21缺乏G-6-磷酸去氫<span style=\"color:red;font-family:細明體;\">酶</span>的患者</p><p style=\"text-align:justify;\">患在潛在或實際葡萄糖-6-磷酸去氫<span style=\"font-family:細明體;\">酶</span>活性缺失的患者，使用Quinolone抗細菌感染藥物治療時，可能會發生溶血反應，因此使用Levolosacin時應特別注意。</p><p style=\"text-align:justify;\">5.1.22使用維他命K拮抗劑治療的患者</p><p style=\"text-align:justify;\">由於使用Levolosacin治療的患者併用維他命K拮抗劑(如warfarin)時，可能會增加凝血檢測參數(PT/INR)及/或出血，同時施用這些藥物時，應進行凝血檢測(見第7.4節)。</p>",
+          "search_text": "5.1\n警語/注意事項\n5.1.1 本藥品具有使重症肌無力惡化之風險，具有重症肌無力患者應避免使用。 5.1.2觀察到使用levofloxacin兒童患者，比起未使用者更易發生肌肉骨骼疾病(關節痛，關節炎，肌腱和步態異常)之不良反應。動物實驗中在未成年的大鼠和幼犬，給予口服和靜脈注射之levofloxacin 皆會導致骨軟骨病(osteochondrosis)增加，且於幼犬組織病理學檢查顯示，其承受重量的關節(weight-bearing joint)軟骨持續病變。其他氟喹諾酮類藥物亦會造成未成年動物承受重量的關節軟骨病變及關節病等不良反應。 5.1.3 過去使用quinolone或fluoroquinolone類藥品曾發生嚴重不良反應的病人，應避免使用本藥。 5.1.4 肌腱炎及肌腱斷裂 肌腱炎及肌腱斷裂(好發於阿基里斯腱)，有時為雙側，可能在開始使用fluoroquinolone類藥品的48小時內很快發生，也可能甚至在停藥數個月後才發生。老年人、腎功能不良、曾進行器官移植或同時併用皮質類固醇的病人會增加肌腱炎及肌腱斷裂的風險，故使用本藥應避免併用皮質類固醇。 當出現肌腱炎的初期徵兆(如疼痛腫脹、發炎)，應停用本藥並考慮使用替代藥物。受到影響的肢體應加以適當的治療(如加以固定)。倘出現肌腱病變的徵兆應避免使用皮質類固醇。 5.1.5 中樞神經系統作用 (1)精神相關不良反應 Fluoroquinolone類藥品可能增加精神相關不良反應，包括中毒性精神病、精神病反應進展至自殺意念/想法、幻覺或妄想；憂鬱或自殘行為如企圖自殺或完成自殺；焦慮、躁動或緊張；精神混亂、瞻妄、失去方向感或注意力無法集中；失眠或做惡夢；記憶力受損。這些反應可能發生在第一次投藥後。建議使用本藥之病人倘出現前述不良反應，應立即告知醫療人員，停用此藥並開始適當的治療。 (2)中樞神經系統不良反應 Fluoroquinolone類藥品可能與增加癲癇(痙攣)風險、增加顱內壓(假性腦腫瘤)、頭暈和顫抖有關。此類藥物已知會誘發癲癇或降低癲癇閥值。曾有癲癇重積狀態的通報案例。應小心使用於癲癇病人及已知或疑似患有可能會誘發癲癇或降低癲癇閥值之中樞神經疾病(如嚴重腦動脈硬化、有痙攣病史、腦部血流減少、腦部結構改變或中風)，或具其他可能會誘發癲癇或降低癲癇閥值危險因子(如藥物、腎功能不全)的病人。如發生癲癇應停用本藥並開始適當的治療。 5.1.6 血糖異常 Fluoroquinolone類藥品可能與血糖異常有關，包括有症狀的高血糖和低血糖，通常發生於同時使用口服降血糖藥物(如glyburide)或胰島素之糖尿病病人，建議針對這些病人要小心監控血糖值。 曾有嚴重低血糖導致昏迷或死亡的通報案例。如使用本藥之病人發生低血糖反應，應停用本藥並立即開始適當的治療。 5.1.7 流行病學研究報告顯示，使用fluoroquinolone類藥品可能增加主動脈瘤及主動脈剝離相關風險，尤其是老年人。 當病人有動脈瘤疾病之家族史，或經診斷已有主動脈瘤及/或主動脈剝離，或具有加重主動脈瘤及主動脈剝離之危險因子(如：Marfan syndrome、Vascular Ehlers-Danlos syndrome、 Takayasu arteritis、giant cell arteritis、Behcet’s disease、高血壓、已知有動脈粥樣硬化)時，fluoroquinolone類藥品需經謹慎評估其效益及風險與其他治療方式後方得使用。建議病人如有突發性腹痛、胸或背痛，應立即就醫。 5.1.8 對於肺炎球菌引發的嚴重肺炎，Levolosacin可能不是最佳治療方式。綠膿桿菌(P.aeruginosa)引起的院內感染可能需要合併治療。 5.1.9 注射時間 250毫克Levolosacin注射液的建議注射時間為至少30分鐘，而500毫克為至少60分鐘。已知使用ofloxacin時，注射期間可能會發展出心跳過快及暫時性血壓降。在罕見情況下，由於血壓大幅降低，可能發生循環性虛脫。如果懷疑注射Levolosacin(of- loxacin的L異構物)期間血壓降低，必須立即暫停注射。 5.1.10梭狀芽胞桿菌(Clostridium difficile)引起的疾病 Levolosacin注射液治療期間或之後發生的下痢，尤其是嚴重、持續及/或出血，可能是梭狀芽胞桿菌引起的疾病症狀，最嚴重的症狀是偽膜性大腸炎(pseudomem-branous colitis)。如果懷疑發生偽膜性大腸炎，應立即停用Levolosacin注射液，並立即針對患者進行支持性治療(如：口服萬古黴素)。在這種臨床情況下，禁用抑制腸蠕動的藥物。 5.1.11肌腱炎及肌腱破裂 罕見情況下可能會發生肌腱炎。最常發生在Achilles tendon，並可能導致肌腱破裂。在年長患者及使用皮質類固醇的患者身上，肌腱炎及肌腱破裂的風險會增加。因此如果為這類患者開立Levolosacin 處方，應密切觀察。如果發生肌腱炎症狀，所有患者均應諮詢醫師。如果懷疑發生肌腱炎，必須立即停止Levolosacin治療，並針對發病的肌腱，開始進行適當的治療。 5.1.12過敏反應 Levolosacin可能導致嚴重，甚至致命的過敏反應(如：導致過敏性休克的血管性水腫)，有時在初次給藥後就會發生(見第8節)。患者應立即停止治療，並聯繫醫師或急診室醫師，醫師會進行適當的緊急醫療處置。 5.1.13血醣過低 如同所有Quinolone類藥物，曾發生過血醣過低事件，通常在併用口服降血醣藥物(如glibenclamide)或胰島素治療的糖尿病患者身上發生。用於這些糖尿病患者時，建議小心監測血醣。(見第8節) 5.1.14預防光過敏反應 雖然Levolosacin引發的光過敏反應很罕見，建議患者應儘量不要接觸強烈日光或人工紫外光(如：白熾燈或日光浴)，以避免發生光過敏反應。 5.1.15精神病反應 服用Quinolone類藥物的患者曾發生過精神病反應，包含Levolosacin。在極罕見情況下，這些精神病反應會發展出自殺念頭及自殘行為-有時候僅施用一劑Levolosacin就會發生(見第8節)。患者發展出這些反應時，應停用Levolosacin並採取適當的措施。如果要將 Levolosacin用於精神病患，或具有精神病史的患者，應特別注意。 5.1.16 QT間隔延長 將包含Levolosacin在內的fluoroquinolones用於已知有QT間隔延長風險因子的患者時，應特別注意。這些風險因子包含： -先天性QT症候群。 -併用已知會延長QT間隔的藥物(如：類別IA與III抗心律不整藥物，三環抗憂鬱藥物，巨環黴素等)。 -電解質失衡尚未回復(如：血鉀過低症，血鎂過低症)。 -年長患者。 -心臟疾病(如：心臟衰竭，心肌梗塞，心跳過慢)(見第3節，第7節，第8節，第9節)。 5.1.17周邊神經病變 曾有使用fluoroquinolone類抗生素發生感覺或感覺運動神經產生多發性神經病變，造成感覺異常、感覺遲鈍或無力等症狀之案例。醫療人員應提醒病人，在持續處方本品(或成分名)前，若出現神經病變之相關症狀如疼痛、燒灼感、針刺感、發麻或無力症狀時應告知醫師，以避免潛在不可逆之情況發生。當病人出現神經病變症狀時應立即停藥。 5.1.18鴉片類麻醉藥劑 使用Levolosacin治療的患者，尿液鴉片類麻醉劑檢測可能會出現偽陽性結果。可能需要使用專一性更高的方法，確認陽性藥物篩檢結果。 5.1.19肝膽管疾病 使用Levolosacin曾發生過肝臟壞死案例，甚至產生危及生命的肝衰竭，這些案例主要發生在患有潛在嚴重疾病的患者身上，如敗血症(見第8節)。如果發展出肝臟疾病徵兆與症狀， 如食慾不振、黃疸、尿液暗沈、腹部搔癢或易痛感，應建議患者停止治療並聯繫其醫師。 5.1.20腎臟受損患者 由於Levolosacin主要由腎臟排除，應調整腎臟受損患者的Levolosacin劑量(見第3節)。 5.1.21缺乏G-6-磷酸去氫酶的患者 患在潛在或實際葡萄糖-6-磷酸去氫酶活性缺失的患者，使用Quinolone抗細菌感染藥物治療時，可能會發生溶血反應，因此使用Levolosacin時應特別注意。 5.1.22使用維他命K拮抗劑治療的患者 由於使用Levolosacin治療的患者併用維他命K拮抗劑(如warfarin)時，可能會增加凝血檢測參數(PT/INR)及/或出血，同時施用這些藥物時，應進行凝血檢測(見第7.4節)。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.2",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.2",
+          "title": "藥物濫用及依賴性",
+          "title_html": "藥物濫用及依賴性",
+          "path": [
+            "警語及注意事項",
+            "藥物濫用及依賴性"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "5.2\n藥物濫用及依賴性",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.3",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.3",
+          "title": "操作機械能力",
+          "title_html": "操作機械能力",
+          "path": [
+            "警語及注意事項",
+            "操作機械能力"
+          ],
+          "content_text": "某些不良影響(如暈眩、嗜睡、視覺模糊)，可能影響患者的集中力與反應能力，因此在這些能力特別重要的情況下，可能會造成風險(如，開車或操作機器)。",
+          "content_html": "<p style=\"text-align:justify;\">某些不良影響(如暈眩、嗜睡、視覺模糊)，可能影響患者的集中力與反應能力，因此在這些能力特別重要的情況下，可能會造成風險(如，開車或操作機器)。</p>",
+          "search_text": "5.3\n操作機械能力\n某些不良影響(如暈眩、嗜睡、視覺模糊)，可能影響患者的集中力與反應能力，因此在這些能力特別重要的情況下，可能會造成風險(如，開車或操作機器)。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.4",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.4",
+          "title": "實驗室檢測",
+          "title_html": "實驗室檢測",
+          "path": [
+            "警語及注意事項",
+            "實驗室檢測"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "5.4\n實驗室檢測",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.5",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.5",
+          "title": "其他注意事項",
+          "title_html": "其他注意事項",
+          "path": [
+            "警語及注意事項",
+            "其他注意事項"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "5.5\n其他注意事項",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6",
+          "parent_id": null,
+          "level": 1,
+          "number": "6",
+          "title": "特殊族群注意事項",
+          "title_html": "特殊族群注意事項",
+          "path": [
+            "特殊族群注意事項"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "6\n特殊族群注意事項",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": true
+          }
+        },
+        {
+          "id": "6.1",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.1",
+          "title": "懷孕",
+          "title_html": "懷孕",
+          "path": [
+            "特殊族群注意事項",
+            "懷孕"
+          ],
+          "content_text": "動物生殖研究沒有發生具體的問題。不過在缺乏人類資料，且Fluoroquinolones具有破壞成長生物承重軟骨的可能實驗風險的情況下，Levolosacin不應用於懷孕女性(見第4與第10.3節)。",
+          "content_html": "<p style=\"text-align:justify;\">動物生殖研究沒有發生具體的問題。不過在缺乏人類資料，且Fluoroquinolones具有破壞成長生物承重軟骨的可能實驗風險的情況下，Levolosacin不應用於懷孕女性(見第4與第10.3節)。</p>",
+          "search_text": "6.1\n懷孕\n動物生殖研究沒有發生具體的問題。不過在缺乏人類資料，且Fluoroquinolones具有破壞成長生物承重軟骨的可能實驗風險的情況下，Levolosacin不應用於懷孕女性(見第4與第10.3節)。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.2",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.2",
+          "title": "哺乳",
+          "title_html": "哺乳",
+          "path": [
+            "特殊族群注意事項",
+            "哺乳"
+          ],
+          "content_text": "在缺乏人類資料，且Fluoroquinolones具有破壞成長生物承重軟骨的可能實驗風險的情況下，Levolosacin不應用於哺乳女性(見第4與10.3節)。",
+          "content_html": "<p style=\"text-align:justify;\">在缺乏人類資料，且Fluoroquinolones具有破壞成長生物承重軟骨的可能實驗風險的情況下，Levolosacin不應用於哺乳女性(見第4與10.3節)。</p>",
+          "search_text": "6.2\n哺乳\n在缺乏人類資料，且Fluoroquinolones具有破壞成長生物承重軟骨的可能實驗風險的情況下，Levolosacin不應用於哺乳女性(見第4與10.3節)。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.3",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.3",
+          "title": "有生育能力的女性與男性",
+          "title_html": "有生育能力的女性與男性",
+          "path": [
+            "特殊族群注意事項",
+            "有生育能力的女性與男性"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "6.3\n有生育能力的女性與男性",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.4",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.4",
+          "title": "小兒",
+          "title_html": "小兒",
+          "path": [
+            "特殊族群注意事項",
+            "小兒"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "6.4\n小兒",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.5",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.5",
+          "title": "老年人",
+          "title_html": "老年人",
+          "path": [
+            "特殊族群注意事項",
+            "老年人"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "6.5\n老年人",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.6",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.6",
+          "title": "肝功能不全",
+          "title_html": "肝功能不全",
+          "path": [
+            "特殊族群注意事項",
+            "肝功能不全"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "6.6\n肝功能不全",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.7",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.7",
+          "title": "腎功能不全",
+          "title_html": "腎功能不全",
+          "path": [
+            "特殊族群注意事項",
+            "腎功能不全"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "6.7\n腎功能不全",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.8",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.8",
+          "title": "其他族群",
+          "title_html": "其他族群",
+          "path": [
+            "特殊族群注意事項",
+            "其他族群"
+          ],
+          "content_text": "容易發生癲癇的患者 Levolosacin靜脈輸液和其他Quinolone類藥物一樣，禁用於具有癲癇病史的患者，且用於容易發生痙攣的患者時，應特別小心，例如：具有中樞神經灶的患者，併用fenbufen與類似的非固醇類抗發炎時，或降低大腦痙攣閾值的藥物，如茶鹼的患者(見第5.1.5節)。抽搐發作時，應停用Levolosacin治療。",
+          "content_html": "<p style=\"text-align:justify;\">容易發生癲癇的患者</p><p style=\"text-align:justify;\">Levolosacin靜脈輸液和其他Quinolone類藥物一樣，禁用於具有癲癇病史的患者，且用於容易發生痙攣的患者時，應特別小心，例如：具有中樞神經灶的患者，併用fenbufen與類似的非固醇類抗發炎時，或降低大腦痙攣閾值的藥物，如茶鹼的患者(見第5.1.5節)。抽搐發作時，應停用Levolosacin治療。</p>",
+          "search_text": "6.8\n其他族群\n容易發生癲癇的患者 Levolosacin靜脈輸液和其他Quinolone類藥物一樣，禁用於具有癲癇病史的患者，且用於容易發生痙攣的患者時，應特別小心，例如：具有中樞神經灶的患者，併用fenbufen與類似的非固醇類抗發炎時，或降低大腦痙攣閾值的藥物，如茶鹼的患者(見第5.1.5節)。抽搐發作時，應停用Levolosacin治療。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "7",
+          "parent_id": null,
+          "level": 1,
+          "number": "7",
+          "title": "交互作用",
+          "title_html": "交互作用",
+          "path": [
+            "交互作用"
+          ],
+          "content_text": "7.1 Theophylline、fenbufen或類似的非皮質類固醇抗發炎藥物 臨床研究中沒有發現到Levolosacin和theophylline會產生藥物動力學交互作用。不過quinolones與theophylline、非皮質類固醇發炎藥物、或降低痙攣閾值的藥物同時施用時，可能會導致大腦痙攣閾值大幅降低。在fenbufen存在的情況下，Levolosacin的濃度大約比單獨施用時高13%。 7.2 Probenecid與cimetidine Probenecid與cimetidine在統計上會顯著影響Levolosacin的排除。 Cimetidine與Probenecid分別會降Levolosacin的腎臟排除率24%與34%。這是因為這兩種藥物都能阻斷Levolosacin透過腎管分泌。不過，使用研究測試過的劑量時，統計上有顯著的動力學差異，但不太可能產生臨床上重要的影響。同時施用Levolosacin及影響腎管分泌的藥物，如probenecid與cimetidine時，應特別注意，尤其是用在腎臟受損的患者身上時。 7.3 其他重要資訊 臨床藥理學研究已經顯示，Levolosacin與下列藥物同時施用時，其藥物動力學不會受到臨床上重要的影響：碳酸鈣、毛地黃、glibenclamide、ranitidine。 Levolosacin對於其他藥物的影響 Ciclosporin Ciclosporin與levofloxacin同時施用時，半衰期會增加33%。 7.4 維他命K拮抗劑 併用Levolosacin與維他命K拮抗劑(如warfarin)的患者，曾發生凝血檢測參數(PT/INR)及/或出血增加的情況，這些情況可能很嚴重。因此，應密切監測使用維他命K拮抗劑治療患者的凝血參數(見第5.1.22節)。 7.5 已知延長QT間隔的藥物 Levolosacin和其他fluoroquinolones一樣，用於服用已知延長QT間隔藥物的患者時，應特別小心(如：類IA及III抗心律不整藥物、三環抗憂鬱劑、巨環黴素)。(見第5.1.16節)。",
+          "content_html": "<p style=\"text-align:justify;\">7.1 Theophylline、fenbufen或類似的非皮質類固醇抗發炎藥物</p><p style=\"text-align:justify;\">臨床研究中沒有發現到Levolosacin和theophylline會產生藥物動力學交互作用。不過quinolones與theophylline、非皮質類固醇發炎藥物、或降低痙攣閾值的藥物同時施用時，可能會導致大腦痙攣閾值大幅降低。在fenbufen存在的情況下，Levolosacin的濃度大約比單獨施用時高13%。</p><p style=\"text-align:justify;\">7.2 Probenecid與cimetidine</p><p style=\"text-align:justify;\">Probenecid與cimetidine在統計上會顯著影響Levolosacin的排除。</p><p style=\"text-align:justify;\">Cimetidine與Probenecid分別會降Levolosacin的腎臟排除率24%與34%。這是因為這兩種藥物都能阻斷Levolosacin透過腎管分泌。不過，使用研究測試過的劑量時，統計上有顯著的動力學差異，但不太可能產生臨床上重要的影響。同時施用Levolosacin及影響腎管分泌的藥物，如probenecid與cimetidine時，應特別注意，尤其是用在腎臟受損的患者身上時。</p><p style=\"text-align:justify;\">7.3&nbsp;其他重要資訊</p><p style=\"text-align:justify;\">臨床藥理學研究已經顯示，Levolosacin與下列藥物同時施用時，其藥物動力學不會受到臨床上重要的影響：碳酸鈣、毛地黃、glibenclamide、ranitidine。</p><p style=\"text-align:justify;\">Levolosacin對於其他藥物的影響</p><p style=\"text-align:justify;\">Ciclosporin</p><p style=\"text-align:justify;\">Ciclosporin與levofloxacin同時施用時，半衰期會增加33%。</p><p style=\"text-align:justify;\">7.4&nbsp;維他命K拮抗劑</p><p style=\"text-align:justify;\">併用Levolosacin與維他命K拮抗劑(如warfarin)的患者，曾發生凝血檢測參數(PT/INR)及/或出血增加的情況，這些情況可能很嚴重。因此，應密切監測使用維他命K拮抗劑治療患者的凝血參數(見第5.1.22節)。</p><p style=\"text-align:justify;\">7.5&nbsp;已知延長QT間隔的藥物</p><p style=\"text-align:justify;\">Levolosacin和其他fluoroquinolones一樣，用於服用已知延長QT間隔藥物的患者時，應特別小心(如：類IA及III抗心律不整藥物、三環抗憂鬱劑、巨環黴素)。(見第5.1.16節)。</p>",
+          "search_text": "7\n交互作用\n7.1 Theophylline、fenbufen或類似的非皮質類固醇抗發炎藥物 臨床研究中沒有發現到Levolosacin和theophylline會產生藥物動力學交互作用。不過quinolones與theophylline、非皮質類固醇發炎藥物、或降低痙攣閾值的藥物同時施用時，可能會導致大腦痙攣閾值大幅降低。在fenbufen存在的情況下，Levolosacin的濃度大約比單獨施用時高13%。 7.2 Probenecid與cimetidine Probenecid與cimetidine在統計上會顯著影響Levolosacin的排除。 Cimetidine與Probenecid分別會降Levolosacin的腎臟排除率24%與34%。這是因為這兩種藥物都能阻斷Levolosacin透過腎管分泌。不過，使用研究測試過的劑量時，統計上有顯著的動力學差異，但不太可能產生臨床上重要的影響。同時施用Levolosacin及影響腎管分泌的藥物，如probenecid與cimetidine時，應特別注意，尤其是用在腎臟受損的患者身上時。 7.3 其他重要資訊 臨床藥理學研究已經顯示，Levolosacin與下列藥物同時施用時，其藥物動力學不會受到臨床上重要的影響：碳酸鈣、毛地黃、glibenclamide、ranitidine。 Levolosacin對於其他藥物的影響 Ciclosporin Ciclosporin與levofloxacin同時施用時，半衰期會增加33%。 7.4 維他命K拮抗劑 併用Levolosacin與維他命K拮抗劑(如warfarin)的患者，曾發生凝血檢測參數(PT/INR)及/或出血增加的情況，這些情況可能很嚴重。因此，應密切監測使用維他命K拮抗劑治療患者的凝血參數(見第5.1.22節)。 7.5 已知延長QT間隔的藥物 Levolosacin和其他fluoroquinolones一樣，用於服用已知延長QT間隔藥物的患者時，應特別小心(如：類IA及III抗心律不整藥物、三環抗憂鬱劑、巨環黴素)。(見第5.1.16節)。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": true
+          }
+        },
+        {
+          "id": "8",
+          "parent_id": null,
+          "level": 1,
+          "number": "8",
+          "title": "副作用/不良反應",
+          "title_html": "副作用/不良反應",
+          "path": [
+            "副作用/不良反應"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "8\n副作用/不良反應",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": true
+          }
+        },
+        {
+          "id": "8.1",
+          "parent_id": "8",
+          "level": 2,
+          "number": "8.1",
+          "title": "臨床重要副作用/不良反應",
+          "title_html": "臨床重要副作用/不良反應",
+          "path": [
+            "副作用/不良反應",
+            "臨床重要副作用/不良反應"
+          ],
+          "content_text": "下列資訊來自超過5000位患者參與的臨床研究，及上市後的廣泛用藥經驗。不良反應依據下表的MedDRA系統器官類別描述。表中列出的頻率定義如下：很常見(≧1/10)，常見(≧1/100，<1/10)，不常見(≧1/1000，<1/100)，罕見(≧1/10000，<1/1000)，很罕見(<1/ 10000)，未知(無法依據現有資料推估)。在每個頻率分群中，不良反應依據遞減的嚴重性排序。 a.傳染與感染 不常見：真菌感染(及其他具抗藥性生物增生)。 b.血液與淋巴系統疾病 不常見：白血球減少，嗜伊紅血球增加(eosinophilia)。 罕 見：血小板減少，嗜中性白血球減少。 很罕見：粒性白血球缺乏症。 未 知：各類血球細胞減少，溶血性貧血。 c.免疫系統疾病 很罕見：過敏性休克(見第5.1.12節)。 過敏性與類過敏性反應有時可能在第一劑後就發生。 未 知：過敏(見第5.1.12節)。 d.代謝與營養疾病 不常見：食慾不振。 很罕見：血醣過低，尤其是糖尿病患者(見第5.1.6節)。 e.精神疾病 不常見：失眠，神經質。 罕 見：精神疾病，憂鬱，意識混淆，易感易怒，焦慮。 很罕見：具有自殘行為的精神病反應，包含自殺念頭或行為(見第 5.1.15節)，幻覺。 f.神經系統疾病 不常見：暈眩，頭痛，嗜睡。 罕 見：抽搐，顫抖，感覺異常。 很罕見：感覺或感覺運動周邊神經病變，包含喪失味覺在內的味覺障礙，包含喪失嗅覺在內的嗅覺錯亂。 g.眼疾 很罕見：視覺模糊。 h.耳朵與迷路病變 不常見：暈眩。 很罕見：聽力受損。 未 知：耳鳴。 i.心臟疾病 罕 見：心跳過快。 未 知：心電圖QT間隔延長(見第5.1.16節QT間隔延長及第7.5節)。 j.血管疾病 常 見：靜脈炎。 罕 見：低血壓。 k.呼吸、胸部與縱膈疾病 罕 見：支氣管痙攣，呼吸困難。 很罕見：過敏性肺炎。 l.胃腸道疾病 常 見：下痢，噁心。 不常見：嘔吐，腹部疼痛，消化不良，脹氣，便秘。 罕 見：極罕見的出血性下痢案例顯示可能患有腸炎，包含偽膜性大腸炎。 m.肝膽管疾病 常 見：肝臟酵素增加(ALT/AST，鹼性磷酸酶，GGT)。 不常見：血中膽紅素增加。 很罕見：肝炎。 未 知：使用Levolosacin的患者曾發生過黃疸與嚴重肝受損，包含急性肝衰竭，主要發生在患有嚴重潛在疾病的患者(見第5.1.19節)。 n.皮膚與皮下組織疾病 不常見：出疹，搔癢症。 罕 見：蕁麻疹。 很罕見：血管神經性血腫，光過敏反應。 未 知：毒性表皮壞死，Stevens-Johnson症候群，多形性紅斑，多汗症黏膜皮膚反應有時候在第一劑後就會發生。 o.肌肉骨骼與結締組織疾病 罕 見：肌腱病變(見第5.1.4, 5.1.11節)，包含肌腱炎(如，阿基里斯腱 Achilles tendon)，關節痛，肌肉痛。 很罕見：肌腱破裂(見第5.1.4, 5.1.11節)。這項不良效果可能開始治療後48小時發生，並可能兩側同時發生，肌肉虛弱對患有重症肌無力的患者可能特別重要。 未 知：橫紋肌溶解。 p.腎臟與尿道疾病 不常見：血中肌酸酐增加。 很罕見：急性腎衰竭(如，導因於間質性腎炎)。 q.一般疾病與施用部位症狀 常 見：注射部位反應。 不常見：虛弱。 很罕見：發熱。 未 知：疼痛(包含背部、胸腔及四肢疼痛)。 r.其他與施用Fluoroquinolones類藥物有關的不良作用包含： ■ 錐體外徑症狀及其他肌肉協調疾病。 ■ 過敏性血管炎。 ■ 紫質症患者紫質沈積發作。 有案例報告指出使用fluoroquinolone類抗生素可能導致長期(長達數月甚至數年)、失能及潛在性不可逆之嚴重藥品不良反應。這些不良反應涉及多個器官系統和感官，症狀包括肌腱炎、肌腱斷裂、關節疼痛、四肢疼痛、步態不穩，與感覺異常有關聯之神經病變、疲勞、精神症狀、記憶受損，及聽力、視覺、味覺和嗅覺受損，且有部分案例無相關風險因子(詳警語及注意事項段落)。可能發生之精神症狀包含但不限於睡眠疾病、焦慮、恐慌發作、混淆或憂鬱等。對於fluoroquinolones 引起之長期或失能嚴重不良反應症狀，目前尚無明確的藥品治療建議。依現有資料尚無法確定fluoroquinolone類抗生素引起長期、失能及潛在不可逆嚴重不良反應之發生率，但根據國際間藥品不良反應通報資料，其通報率至少在1/1,000和1/10,000之間(對應到罕見之發生頻率範圍)。",
+          "content_html": "<p style=\"text-align:justify;\">下列資訊來自超過5000位患者參與的臨床研究，及上市後的廣泛用藥經驗。不良反應依據下表的MedDRA系統器官類別描述。表中列出的頻率定義如下：很常見(≧1/10)，常見(≧1/100，&lt;1/10)，不常見(≧1/1000，&lt;1/100)，罕見(≧1/10000，&lt;1/1000)，很罕見(&lt;1/ 10000)，未知(無法依據現有資料推估)。在每個頻率分群中，不良反應依據遞減的嚴重性排序。</p><p style=\"text-align:justify;\">a.傳染與感染</p><p style=\"text-align:justify;\">不常見：真菌感染(及其他具抗藥性生物增生)。</p><p style=\"text-align:justify;\">b.血液與淋巴系統疾病</p><p style=\"text-align:justify;\">不常見：白血球減少，嗜伊紅血球增加(eosinophilia)。</p><p style=\"text-align:justify;\">罕&nbsp;見：血小板減少，嗜中性白血球減少。</p><p style=\"text-align:justify;\">很罕見：粒性白血球缺乏症。</p><p style=\"text-align:justify;\">未&nbsp;知：各類血球細胞減少，溶血性貧血。</p><p style=\"text-align:justify;\">c.免疫系統疾病</p><p style=\"text-align:justify;\">很罕見：過敏性休克(見第5.1.12節)。</p><p style=\"text-align:justify;\">過敏性與類過敏性反應有時可能在第一劑後就發生。</p><p style=\"text-align:justify;\">未&nbsp;知：過敏(見第5.1.12節)。</p><p style=\"text-align:justify;\">d.代謝與營養疾病</p><p style=\"text-align:justify;\">不常見：食慾不振。</p><p style=\"text-align:justify;\">很罕見：血醣過低，尤其是糖尿病患者(見第5.1.6節)。</p><p style=\"text-align:justify;\">e.精神疾病</p><p style=\"text-align:justify;\">不常見：失眠，神經質。</p><p style=\"text-align:justify;\">罕&nbsp;見：精神疾病，憂鬱，意識混淆，易感易怒，焦慮。</p><p style=\"text-align:justify;\">很罕見：具有自殘行為的精神病反應，包含自殺念頭或行為(見第 5.1.15節)，幻覺。</p><p style=\"text-align:justify;\">f.神經系統疾病</p><p style=\"text-align:justify;\">不常見：暈眩，頭痛，嗜睡。</p><p style=\"text-align:justify;\">罕&nbsp;見：抽搐，顫抖，感覺異常。</p><p style=\"text-align:justify;\">很罕見：感覺或感覺運動周邊神經病變，包含喪失味覺在內的味覺障礙，包含喪失嗅覺在內的嗅覺錯亂。</p><p style=\"text-align:justify;\">g.眼疾</p><p style=\"text-align:justify;\">很罕見：視覺模糊。</p><p style=\"text-align:justify;\">h.耳朵與迷路病變</p><p style=\"text-align:justify;\">不常見：暈眩。</p><p style=\"text-align:justify;\">很罕見：聽力受損。</p><p style=\"text-align:justify;\">未&nbsp;知：耳鳴。</p><p style=\"text-align:justify;\">i.心臟疾病</p><p style=\"text-align:justify;\">罕&nbsp;見：心跳過快。</p><p style=\"text-align:justify;\">未&nbsp;知：心電圖QT間隔延長(見第5.1.16節QT間隔延長及第7.5節)。</p><p style=\"text-align:justify;\">j.血管疾病</p><p style=\"text-align:justify;\">常&nbsp;見：靜脈炎。</p><p style=\"text-align:justify;\">罕&nbsp;見：低血壓。</p><p style=\"text-align:justify;\">k.呼吸、胸部與縱膈疾病</p><p style=\"text-align:justify;\">罕&nbsp;見：支氣管痙攣，呼吸困難。</p><p style=\"text-align:justify;\">很罕見：過敏性肺炎。</p><p style=\"text-align:justify;\">l.胃腸道疾病</p><p style=\"text-align:justify;\">常&nbsp;見：下痢，噁心。</p><p style=\"text-align:justify;\">不常見：嘔吐，腹部疼痛，消化不良，脹氣，便秘。</p><p style=\"text-align:justify;\">罕&nbsp; 見：極罕見的出血性下痢案例顯示可能患有腸炎，包含偽膜性大腸炎。</p><p style=\"text-align:justify;\">m.肝膽管疾病</p><p style=\"text-align:justify;\">常&nbsp;見：肝臟酵素增加(ALT/AST，鹼性磷酸<span style=\"color:red;font-family:細明體;\">酶</span>，GGT)。</p><p style=\"text-align:justify;\">不常見：血中膽紅素增加。</p><p style=\"text-align:justify;\">很罕見：肝炎。</p><p style=\"text-align:justify;\">未&nbsp; 知：使用Levolosacin的患者曾發生過黃疸與嚴重肝受損，包含急性肝衰竭，主要發生在患有嚴重潛在疾病的患者(見第5.1.19節)。</p><p style=\"text-align:justify;\">n.皮膚與皮下組織疾病</p><p style=\"text-align:justify;\">不常見：出疹，搔癢症。</p><p style=\"text-align:justify;\">罕&nbsp;見：蕁麻疹。</p><p style=\"text-align:justify;\">很罕見：血管神經性血腫，光過敏反應。</p><p style=\"text-align:justify;\">未&nbsp; 知：毒性表皮壞死，Stevens-Johnson症候群，多形性紅斑，多汗症黏膜皮膚反應有時候在第一劑後就會發生。</p><p style=\"text-align:justify;\">o.肌肉骨骼與結締組織疾病</p><p style=\"text-align:justify;\">罕&nbsp; 見：肌腱病變(見第5.1.4, 5.1.11節)，包含肌腱炎(如，阿基里斯腱 Achilles tendon)，關節痛，肌肉痛。</p><p style=\"text-align:justify;\">很罕見：肌腱破裂(見第5.1.4, 5.1.11節)。這項不良效果可能開始治療後48小時發生，並可能兩側同時發生，肌肉虛弱對患有重症肌無力的患者可能特別重要。</p><p style=\"text-align:justify;\">未&nbsp;知：橫紋肌溶解。</p><p style=\"text-align:justify;\">p.腎臟與尿道疾病</p><p style=\"text-align:justify;\">不常見：血中肌酸酐增加。</p><p style=\"text-align:justify;\">很罕見：急性腎衰竭(如，導因於間質性腎炎)。</p><p style=\"text-align:justify;\">q.一般疾病與施用部位症狀</p><p style=\"text-align:justify;\">常&nbsp;見：注射部位反應。</p><p style=\"text-align:justify;\">不常見：虛弱。</p><p style=\"text-align:justify;\">很罕見：發熱。</p><p style=\"text-align:justify;\">未&nbsp;知：疼痛(包含背部、胸腔及四肢疼痛)。</p><p style=\"text-align:justify;\">r.其他與施用Fluoroquinolones類藥物有關的不良作用包含：</p><p style=\"text-align:justify;\">■&nbsp;錐體外徑症狀及其他肌肉協調疾病。</p><p style=\"text-align:justify;\">■&nbsp;過敏性血管炎。</p><p style=\"text-align:justify;\">■&nbsp;紫質症患者紫質沈積發作。</p><p style=\"text-align:justify;\">有案例報告指出使用fluoroquinolone類抗生素可能導致長期(長達數月甚至數年)、失能及潛在性不可逆之嚴重藥品不良反應。這些不良反應涉及多個器官系統和感官，症狀包括肌腱炎、肌腱斷裂、關節疼痛、四肢疼痛、步態不穩，與感覺異常有關聯之神經病變、疲勞、精神症狀、記憶受損，及聽力、視覺、味覺和嗅覺受損，且有部分案例無相關風險因子(詳警語及注意事項段落)。可能發生之精神症狀包含但不限於睡眠疾病、焦慮、恐慌發作、混淆或憂鬱等。對於fluoroquinolones&nbsp;引起之長期或失能嚴重不良反應症狀，目前尚無明確的藥品治療建議。依現有資料尚無法確定fluoroquinolone類抗生素引起長期、失能及潛在不可逆嚴重不良反應之發生率，但根據國際間藥品不良反應通報資料，其通報率至少在1/1,000和1/10,000之間(對應到罕見之發生頻率範圍)。</p>",
+          "search_text": "8.1\n臨床重要副作用/不良反應\n下列資訊來自超過5000位患者參與的臨床研究，及上市後的廣泛用藥經驗。不良反應依據下表的MedDRA系統器官類別描述。表中列出的頻率定義如下：很常見(≧1/10)，常見(≧1/100，<1/10)，不常見(≧1/1000，<1/100)，罕見(≧1/10000，<1/1000)，很罕見(<1/ 10000)，未知(無法依據現有資料推估)。在每個頻率分群中，不良反應依據遞減的嚴重性排序。 a.傳染與感染 不常見：真菌感染(及其他具抗藥性生物增生)。 b.血液與淋巴系統疾病 不常見：白血球減少，嗜伊紅血球增加(eosinophilia)。 罕 見：血小板減少，嗜中性白血球減少。 很罕見：粒性白血球缺乏症。 未 知：各類血球細胞減少，溶血性貧血。 c.免疫系統疾病 很罕見：過敏性休克(見第5.1.12節)。 過敏性與類過敏性反應有時可能在第一劑後就發生。 未 知：過敏(見第5.1.12節)。 d.代謝與營養疾病 不常見：食慾不振。 很罕見：血醣過低，尤其是糖尿病患者(見第5.1.6節)。 e.精神疾病 不常見：失眠，神經質。 罕 見：精神疾病，憂鬱，意識混淆，易感易怒，焦慮。 很罕見：具有自殘行為的精神病反應，包含自殺念頭或行為(見第 5.1.15節)，幻覺。 f.神經系統疾病 不常見：暈眩，頭痛，嗜睡。 罕 見：抽搐，顫抖，感覺異常。 很罕見：感覺或感覺運動周邊神經病變，包含喪失味覺在內的味覺障礙，包含喪失嗅覺在內的嗅覺錯亂。 g.眼疾 很罕見：視覺模糊。 h.耳朵與迷路病變 不常見：暈眩。 很罕見：聽力受損。 未 知：耳鳴。 i.心臟疾病 罕 見：心跳過快。 未 知：心電圖QT間隔延長(見第5.1.16節QT間隔延長及第7.5節)。 j.血管疾病 常 見：靜脈炎。 罕 見：低血壓。 k.呼吸、胸部與縱膈疾病 罕 見：支氣管痙攣，呼吸困難。 很罕見：過敏性肺炎。 l.胃腸道疾病 常 見：下痢，噁心。 不常見：嘔吐，腹部疼痛，消化不良，脹氣，便秘。 罕 見：極罕見的出血性下痢案例顯示可能患有腸炎，包含偽膜性大腸炎。 m.肝膽管疾病 常 見：肝臟酵素增加(ALT/AST，鹼性磷酸酶，GGT)。 不常見：血中膽紅素增加。 很罕見：肝炎。 未 知：使用Levolosacin的患者曾發生過黃疸與嚴重肝受損，包含急性肝衰竭，主要發生在患有嚴重潛在疾病的患者(見第5.1.19節)。 n.皮膚與皮下組織疾病 不常見：出疹，搔癢症。 罕 見：蕁麻疹。 很罕見：血管神經性血腫，光過敏反應。 未 知：毒性表皮壞死，Stevens-Johnson症候群，多形性紅斑，多汗症黏膜皮膚反應有時候在第一劑後就會發生。 o.肌肉骨骼與結締組織疾病 罕 見：肌腱病變(見第5.1.4, 5.1.11節)，包含肌腱炎(如，阿基里斯腱 Achilles tendon)，關節痛，肌肉痛。 很罕見：肌腱破裂(見第5.1.4, 5.1.11節)。這項不良效果可能開始治療後48小時發生，並可能兩側同時發生，肌肉虛弱對患有重症肌無力的患者可能特別重要。 未 知：橫紋肌溶解。 p.腎臟與尿道疾病 不常見：血中肌酸酐增加。 很罕見：急性腎衰竭(如，導因於間質性腎炎)。 q.一般疾病與施用部位症狀 常 見：注射部位反應。 不常見：虛弱。 很罕見：發熱。 未 知：疼痛(包含背部、胸腔及四肢疼痛)。 r.其他與施用Fluoroquinolones類藥物有關的不良作用包含： ■ 錐體外徑症狀及其他肌肉協調疾病。 ■ 過敏性血管炎。 ■ 紫質症患者紫質沈積發作。 有案例報告指出使用fluoroquinolone類抗生素可能導致長期(長達數月甚至數年)、失能及潛在性不可逆之嚴重藥品不良反應。這些不良反應涉及多個器官系統和感官，症狀包括肌腱炎、肌腱斷裂、關節疼痛、四肢疼痛、步態不穩，與感覺異常有關聯之神經病變、疲勞、精神症狀、記憶受損，及聽力、視覺、味覺和嗅覺受損，且有部分案例無相關風險因子(詳警語及注意事項段落)。可能發生之精神症狀包含但不限於睡眠疾病、焦慮、恐慌發作、混淆或憂鬱等。對於fluoroquinolones 引起之長期或失能嚴重不良反應症狀，目前尚無明確的藥品治療建議。依現有資料尚無法確定fluoroquinolone類抗生素引起長期、失能及潛在不可逆嚴重不良反應之發生率，但根據國際間藥品不良反應通報資料，其通報率至少在1/1,000和1/10,000之間(對應到罕見之發生頻率範圍)。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "8.2",
+          "parent_id": "8",
+          "level": 2,
+          "number": "8.2",
+          "title": "臨床試驗經驗",
+          "title_html": "臨床試驗經驗",
+          "path": [
+            "副作用/不良反應",
+            "臨床試驗經驗"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "8.2\n臨床試驗經驗",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "8.3",
+          "parent_id": "8",
+          "level": 2,
+          "number": "8.3",
+          "title": "上市後經驗",
+          "title_html": "上市後經驗",
+          "path": [
+            "副作用/不良反應",
+            "上市後經驗"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "8.3\n上市後經驗",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "9",
+          "parent_id": null,
+          "level": 1,
+          "number": "9",
+          "title": "過量",
+          "title_html": "過量",
+          "path": [
+            "過量"
+          ],
+          "content_text": "依據超過治療劑量的動物研究或臨床藥理學研究，最重要的Levolosacin注射液急性劑量過量徵兆為中樞神經系統症狀，例如精神混亂，暈眩，意識模糊，及抽搐性痙攣，QT間隔增加。 劑量過量時，應針對症狀進行治療。應進行心電圖監測，因為可能發生QT間隔延長。血液透析，包含腹部透析與CAPL，不足以將Levolosacin 從身體排除。目前沒有專用的解毒劑。",
+          "content_html": "<p style=\"text-align:justify;\">依據超過治療劑量的動物研究或臨床藥理學研究，最重要的Levolosacin注射液急性劑量過量徵兆為中樞神經系統症狀，例如精神混亂，暈眩，意識模糊，及抽搐性痙攣，QT間隔增加。</p><p style=\"text-align:justify;\">劑量過量時，應針對症狀進行治療。應進行心電圖監測，因為可能發生QT間隔延長。血液透析，包含腹部透析與CAPL，不足以將Levolosacin&nbsp;從身體排除。目前沒有專用的解毒劑。</p>",
+          "search_text": "9\n過量\n依據超過治療劑量的動物研究或臨床藥理學研究，最重要的Levolosacin注射液急性劑量過量徵兆為中樞神經系統症狀，例如精神混亂，暈眩，意識模糊，及抽搐性痙攣，QT間隔增加。 劑量過量時，應針對症狀進行治療。應進行心電圖監測，因為可能發生QT間隔延長。血液透析，包含腹部透析與CAPL，不足以將Levolosacin 從身體排除。目前沒有專用的解毒劑。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": true
+          }
+        },
+        {
+          "id": "10",
+          "parent_id": null,
+          "level": 1,
+          "number": "10",
+          "title": "藥理特性",
+          "title_html": "藥理特性",
+          "path": [
+            "藥理特性"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "10\n藥理特性",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "10.1",
+          "parent_id": "10",
+          "level": 2,
+          "number": "10.1",
+          "title": "作用機轉",
+          "title_html": "作用機轉",
+          "path": [
+            "藥理特性",
+            "作用機轉"
+          ],
+          "content_text": "作為一種Fluoroquinolones類抗細菌感染藥物，levofloxacin作用在 DNA-DNA-促旋酶(gyrase)複合體與第四型拓樸異構酶(topoisomerase IV)。",
+          "content_html": "<p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">作為一種</span>Fluoroquinolones<span style=\"font-family:標楷體;\">類抗細菌感染藥物，</span>levofloxacin<span style=\"font-family:標楷體;\">作用在</span> DNA-DNA-<span style=\"font-family:標楷體;\">促旋酶</span>(gyrase)<span style=\"font-family:標楷體;\">複合體與第四型拓樸異構酶</span>(topoisomerase IV)<span style=\"font-family:標楷體;\">。</span></p>",
+          "search_text": "10.1\n作用機轉\n作為一種Fluoroquinolones類抗細菌感染藥物，levofloxacin作用在 DNA-DNA-促旋酶(gyrase)複合體與第四型拓樸異構酶(topoisomerase IV)。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "10.2",
+          "parent_id": "10",
+          "level": 2,
+          "number": "10.2",
+          "title": "藥效藥理特性",
+          "title_html": "藥效藥理特性",
+          "path": [
+            "藥理特性",
+            "藥效藥理特性"
+          ],
+          "content_text": "藥物治療分類：Quinolones類抗細菌藥物，Fluoroquinolones ATC代碼：J01MA12 Levolosacin是一類合成Fluoroquinolones類抗細菌感染藥物，是左右旋混合藥物ofloxacin的S (-)對映異構體。 10.2.1 PK/PD關連性 Levolosacin的殺菌活性，與血中最大濃度(Cmax)或曲線下面積(AUC) 和最低抑制濃度(MIC)之間的比例有關。 10.2.2 抗藥性產生機制 主要抗藥性機制來自一個gyr-A基因突變。在體外研究中，Levolosacin與其他Fluoroquinolones之間有交叉抗藥性。 基於其作用機制，Levolosacin與其他類別的抗細菌感染藥物之間，通常沒有交叉抗藥性。 10.2.3 用藥臨界點 EUCAST將Levolosacin易感與中度易感菌種分開，中度易感與抗藥性菌種分開，其建議之MIC用藥臨界點列在下面的MIC檢測(mg/L)表中。 EUCAST的Levolosacin用藥臨床MIC臨界點(2006-06-20) ： 病 原 易感性 抗藥性 腸桿菌（Enterobacteriaceae) ≦1mg/L > 2mg/L 假單胞菌屬(Pseudomonas spp.) ≦1mg/L > 2mg/L 不動桿菌屬(Acinetobacter spp.) ≦1mg/L > 2mg/L 葡萄球菌屬(Staphylococcus spp.) ≦1mg/L > 2mg/L 肺炎鏈球菌(S. pneumoniae) ≦1mg/L > 2mg/L A,B,C,G型鏈球菌 ≦1mg/L > 2mg/L 感冒嗜血桿菌(H. influenzae) 黏膜炎莫氏菌(M. catarrhalis) ≦1mg/L > 1mg/L 與菌種無關之用藥臨界點 ≦1mg/L > 2mg/L 1. S/I用藥臨界點從1.0增加到2.0，以避免將野生種MIC分布分開。該用藥臨界點與高劑量治療有關。 2. MIC數值超過S/I用藥臨界點的菌株很罕見或尚未見諸報告。這些菌種的辨識與抗微生物藥物易感性檢測，必須再度進行，如果確認結果，菌種必須送到參考實驗室。 3. 與菌種無關之用藥臨界點，主要依據藥物動力學/藥物效力學資料決定，與具體菌株的MIC分布無關。這些僅用於還沒有提供菌種專用用藥臨界點的菌種，而非用於易感性檢測顯示不建議使用，或證據不足以證實該菌種為良好標的菌種(腸球菌，奈瑟氏菌屬，革蘭氏陰性厭氧菌)。 CLSI (臨床與實驗室標準機構，前身為NCCLS)將Levolosacin易感與中度易感菌種分開，中度易感與抗藥性菌種分開，其建議之MIC用藥臨界點列在下面的MIC檢測(µg/mL)或培養皿擴散檢測(使用5 µg Levolosacin培養皿的區域直徑(mm))表中。 CLSI建議的Levolosacin MIC與培養皿擴散臨界點(M100-S17, 2007)： 病 原 易感性 抗藥性 腸桿菌(Enterobacteriaceae) ≦ 2 µg/mL ≧ 17mm ≦ 8 µg/mL ≧ 13mm 非腸桿菌(Non Enterobacteriaceae) ≦ 2 µg/mL ≧ 17mm ≦ 8 µg/mL ≧ 13mm 不動桿菌屬(Acinetobacter spp.) ≦ 2 µg/mL ≧ 17mm ≦ 8 µg/mL ≧ 13mm Stenotrophomonas maltophilia ≦ 2 µg/mL ≧ 17mm ≦ 8 µg/mL ≧13mm 葡萄球菌屬(Staphylococcus spp.) ≦ 1 µg/mL ≧ 19mm ≦ 4 µg/mL ≧ 15mm 腸球菌屬（Enterococcus spp.) ≦ 2 µg/mL ≧ 17mm ≦ 8 µg/mL ≧ 13mm 感冒嗜血桿菌(H. Influenzae) 黏膜炎莫氏菌(M. Catarrhalis) ≦ 2 µg/mL ≧ 17mm 肺炎鏈球菌 ≦ 2 µg/mL ≧ 17mm ≦ 8 µg/mL ≧ 13mm Beta溶血性 鏈球菌 ≦ 2 µg/mL ≧ 17mm ≦ 8 µg/mL ≧ 13mm 1. 若抗藥性菌株不存在或罕見，則預先排除《易感性》以外的所有結果類別。若菌種出現結果顯示屬於《非易感性》類別，應由參考實驗室使用 CLSI參照稀釋方法確認菌種辨識與抗微生物藥物易感性檢測結果。 【抗菌範圍】 特定菌種不同地區時間的抗藥性發生率可能有差異，最好能取得當地抗藥性資訊，尤其是治療嚴重感染的時候。在當地抗藥性發生率達到將藥物用於至少某些類型感染效果存疑時，應視需要尋求專家建議。 【常見易感性菌種】 〔好氧革蘭氏陽性菌〕 甲氧苯青黴素(methicillin)有效之金黃色葡萄球菌* 腐生性葡萄球菌(Staphylococcus saprophyticus) C型及G型鏈球菌 無乳鏈球菌（Streptococcus agalactiae) 肺炎鏈球菌 化膿性鏈球菌（Streptococcus pyogenes)* 〔好氧性革蘭氏陰性菌〕 Burkholderia cepacia $ 囓蝕艾肯氏菌(Eikenella corrodens) 感冒嗜血桿菌(Haemophilus influenzae)* 副流感嗜血桿菌(Haemophilus para- influenzae)* 產酸克雷伯氏菌(Klebsiella oxytoca) 肺炎克雷伯氏菌(Klebsiella pneumoniae)* Moraxella catarrhalis* 巴斯德桿菌(Pasteurella multocida) 普通變形桿菌(Proteus vulgaris) Providencia rettgeri 厭氧菌 消化鏈球菌屬(Peptost reptococcus) 〔其 他〕 肺炎披衣菌(Chlamydophila pneumoniae) * 鸚鵡熱披衣菌(Chlamydophila psittaci) 砂眼披衣菌(Chlamydia trachomatis) 肺炎退伍軍人桿菌(Legionella pneumophila) * 肺炎黴漿菌(Mycoplasma pneumoniae) * 人型黴漿菌(Mycoplasma hominis) 尿溶性尿漿菌(Ureaplasma urealyticum) 【獲得抗藥性後可能造成問題的菌種】 〔好氧革蘭氏陽性菌〕 糞腸球菌(Enterococcus faecalis)* 具甲氧苯青黴素抗藥性之金黃色葡萄球菌 凝血酶陰性之葡萄球菌屬 〔好氧性革蘭氏陰性菌〕 鮑氏不動桿菌(Acinetobacter baumannii)* 弗氏檸檬酸菌(Citrobacter freundii)* 產氣桿菌(Enterobacter aerogenes) Enterobacter agglomerans 陰溝腸桿菌(Enterobacter cloacae)* 大腸桿菌(Escherichia coli)* Morganella morganii* 奇異變形桿菌(Proteus mirabilis)* Providencia stuartii 綠膿桿菌(Pseudomonas aeruginosa) * 沙雷氏黏質菌(Serratia marcescens)* 〔厭氧菌〕 鬆脆桿菌(Bacteroides fragilis) 卵形類桿菌(Bacteroides ovatus) $ 多形類桿菌(Bacteroides thetaiotamicron) $ 普通類桿菌(Bacteroides vulgatus) $ 芽胞桿菌(Clostridium difficile) $ *經證實在核可臨床適應症中，對易感性菌種有臨床藥效。 $天然的中度易感性。 [其他資訊] 綠膿桿菌(P. Aeruginosa)引起的院內感染可能需要合倂治療。",
+          "content_html": "<p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">藥物治療分類：</span>Quinolones<span style=\"font-family:標楷體;\">類抗細菌藥物，</span>Fluoroquinolones ATC<span style=\"font-family:標楷體;\">代碼：</span>J01MA12&nbsp;</p><p style=\"text-align:justify;\">Levolosacin<span style=\"font-family:標楷體;\">是一類合成</span>Fluoroquinolones<span style=\"font-family:標楷體;\">類抗細菌感染藥物，是左右旋混合藥物</span>ofloxacin<span style=\"font-family:標楷體;\">的</span>S (-)<span style=\"font-family:標楷體;\">對映異構體。</span></p><p>10.2.1 PK/PD<span style=\"font-family:標楷體;\">關連性</span>&nbsp;</p><p>Levolosacin<span style=\"font-family:標楷體;\">的殺菌活性，與血中最大濃度</span>(Cmax)<span style=\"font-family:標楷體;\">或曲線下面積</span>(AUC)&nbsp;<span style=\"font-family:標楷體;\">和最低抑制濃度</span>(MIC)<span style=\"font-family:標楷體;\">之間的比例有關。</span></p><p>10.2.2&nbsp;<span style=\"font-family:標楷體;\">抗藥性產生機制</span>&nbsp;</p><p><span style=\"font-family:標楷體;\">主要抗藥性機制來自一個</span>gyr-A<span style=\"font-family:標楷體;\">基因突變。在體外研究中，</span>Levolosacin<span style=\"font-family:標楷體;\">與其他</span>Fluoroquinolones<span style=\"font-family:標楷體;\">之間有交叉抗藥性。</span></p><p><span style=\"font-family:標楷體;\">基於其作用機制，</span>Levolosacin<span style=\"font-family:標楷體;\">與其他類別的抗細菌感染藥物之間，通常沒有交叉抗藥性。</span></p><p>10.2.3&nbsp;<span style=\"font-family:標楷體;\">用藥臨界點</span>&nbsp;</p><p>EUCAST<span style=\"font-family:標楷體;\">將</span>Levolosacin<span style=\"font-family:標楷體;\">易感與中度易感菌種分開，中度易感與抗藥性菌種分開，其建議之</span>MIC<span style=\"font-family:標楷體;\">用藥臨界點列在下面的</span>MIC<span style=\"font-family:標楷體;\">檢測</span>(mg/L)<span style=\"font-family:標楷體;\">表中。</span></p><p>EUCAST<span style=\"font-family:標楷體;\">的</span>Levolosacin<span style=\"font-family:標楷體;\">用藥臨床</span>MIC<span style=\"font-family:標楷體;\">臨界點</span>(2006-06-20)&nbsp;<span style=\"font-family:標楷體;\">：</span></p><figure class=\"table\" style=\"float:right;width:81.02%;\"><table><tbody><tr><td style=\"background-color:white;border-bottom-style:none;border-left:1.0pt solid windowtext;border-right-style:none;border-top:1.0pt solid windowtext;height:11.35pt;padding:0cm .5pt;width:61.96%;\"><p style=\"text-align:center;\"><span style=\"font-family:標楷體;\">病</span>&nbsp;<span style=\"font-family:標楷體;\">原</span></p></td><td style=\"background-color:white;border-bottom-style:none;border-left:1.0pt solid windowtext;border-right-style:none;border-top:1.0pt solid windowtext;height:11.35pt;padding:0cm .5pt;width:19.0%;\"><p style=\"text-align:center;\"><span style=\"font-family:標楷體;\">易感性</span></p></td><td style=\"background-color:white;border-bottom-style:none;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:solid;border-width:1.0pt;height:11.35pt;padding:0cm .5pt;width:19.04%;\"><p style=\"text-align:center;\"><span style=\"font-family:標楷體;\">抗藥性</span></p></td></tr><tr><td style=\"background-color:white;border-bottom-style:none;border-left:1.0pt solid windowtext;border-right-style:none;border-top:1.0pt solid windowtext;height:11.35pt;padding:0cm .5pt;width:61.96%;\"><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">腸桿菌（</span>Enterobacteriaceae)</p></td><td style=\"background-color:white;border-bottom-style:none;border-left:1.0pt solid windowtext;border-right-style:none;border-top:1.0pt solid windowtext;height:11.35pt;padding:0cm .5pt;width:19.0%;\"><p style=\"text-align:center;\"><span style=\"font-family:標楷體;\">≦</span>1mg/L</p></td><td style=\"background-color:white;border-bottom-style:none;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:solid;border-width:1.0pt;height:11.35pt;padding:0cm .5pt;width:19.04%;\"><p style=\"text-align:center;\">&gt; 2mg/L</p></td></tr><tr><td style=\"background-color:white;border-bottom-style:none;border-left:1.0pt solid windowtext;border-right-style:none;border-top:1.0pt solid windowtext;height:11.35pt;padding:0cm .5pt;width:61.96%;\"><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">假單胞菌屬</span>(Pseudomonas spp.)</p></td><td style=\"background-color:white;border-bottom-style:none;border-left:1.0pt solid windowtext;border-right-style:none;border-top:1.0pt solid windowtext;height:11.35pt;padding:0cm .5pt;width:19.0%;\"><p style=\"text-align:center;\"><span style=\"font-family:標楷體;\">≦</span>1mg/L</p></td><td style=\"background-color:white;border-bottom-style:none;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:solid;border-width:1.0pt;height:11.35pt;padding:0cm .5pt;width:19.04%;\"><p style=\"text-align:center;\">&gt; 2mg/L</p></td></tr><tr><td style=\"background-color:white;border-bottom-style:none;border-left:1.0pt solid windowtext;border-right-style:none;border-top:1.0pt solid windowtext;height:11.35pt;padding:0cm .5pt;width:61.96%;\"><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">不動桿菌屬</span>(Acinetobacter spp.)</p></td><td style=\"background-color:white;border-bottom-style:none;border-left:1.0pt solid windowtext;border-right-style:none;border-top:1.0pt solid windowtext;height:11.35pt;padding:0cm .5pt;width:19.0%;\"><p style=\"text-align:center;\"><span style=\"font-family:標楷體;\">≦</span>1mg/L</p></td><td style=\"background-color:white;border-bottom-style:none;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:solid;border-width:1.0pt;height:11.35pt;padding:0cm .5pt;width:19.04%;\"><p style=\"text-align:center;\">&gt; 2mg/L</p></td></tr><tr><td style=\"background-color:white;border-bottom-style:none;border-left:1.0pt solid windowtext;border-right-style:none;border-top:1.0pt solid windowtext;height:11.35pt;padding:0cm .5pt;width:61.96%;\"><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">葡萄球菌屬</span>(Staphylococcus spp.)</p></td><td style=\"background-color:white;border-bottom-style:none;border-left:1.0pt solid windowtext;border-right-style:none;border-top:1.0pt solid windowtext;height:11.35pt;padding:0cm .5pt;width:19.0%;\"><p style=\"text-align:center;\"><span style=\"font-family:標楷體;\">≦</span>1mg/L</p></td><td style=\"background-color:white;border-bottom-style:none;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:solid;border-width:1.0pt;height:11.35pt;padding:0cm .5pt;width:19.04%;\"><p style=\"text-align:center;\">&gt; 2mg/L</p></td></tr><tr><td style=\"background-color:white;border-bottom-style:none;border-left:1.0pt solid windowtext;border-right-style:none;border-top:1.0pt solid windowtext;height:11.35pt;padding:0cm .5pt;width:61.96%;\"><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">肺炎鏈球菌</span>(S. pneumoniae)</p></td><td style=\"background-color:white;border-bottom-style:none;border-left:1.0pt solid windowtext;border-right-style:none;border-top:1.0pt solid windowtext;height:11.35pt;padding:0cm .5pt;width:19.0%;\"><p style=\"text-align:center;\"><span style=\"font-family:標楷體;\">≦</span>1mg/L</p></td><td style=\"background-color:white;border-bottom-style:none;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:solid;border-width:1.0pt;height:11.35pt;padding:0cm .5pt;width:19.04%;\"><p style=\"text-align:center;\">&gt; 2mg/L</p></td></tr><tr><td style=\"background-color:white;border-bottom-style:none;border-left:1.0pt solid windowtext;border-right-style:none;border-top:1.0pt solid windowtext;height:11.35pt;padding:0cm .5pt;width:61.96%;\"><p style=\"text-align:justify;\">A,B,C,G<span style=\"font-family:標楷體;\">型鏈球菌</span></p></td><td style=\"background-color:white;border-bottom-style:none;border-left:1.0pt solid windowtext;border-right-style:none;border-top:1.0pt solid windowtext;height:11.35pt;padding:0cm .5pt;width:19.0%;\"><p style=\"text-align:center;\"><span style=\"font-family:標楷體;\">≦</span>1mg/L</p></td><td style=\"background-color:white;border-bottom-style:none;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:solid;border-width:1.0pt;height:11.35pt;padding:0cm .5pt;width:19.04%;\"><p style=\"text-align:center;\">&gt; 2mg/L</p></td></tr><tr><td style=\"background-color:white;border-bottom-style:none;border-left:1.0pt solid windowtext;border-right-style:none;border-top:1.0pt solid windowtext;height:19.85pt;padding:0cm .5pt;width:61.96%;\"><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">感冒嗜血桿菌</span>(H. influenzae)&nbsp;</p><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">黏膜炎莫氏菌</span>(M. catarrhalis)</p></td><td style=\"background-color:white;border-bottom-style:none;border-left:1.0pt solid windowtext;border-right-style:none;border-top:1.0pt solid windowtext;height:19.85pt;padding:0cm .5pt;width:19.0%;\"><p style=\"text-align:center;\"><span style=\"font-family:標楷體;\">≦</span>1mg/L</p></td><td style=\"background-color:white;border-bottom-style:none;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:solid;border-width:1.0pt;height:19.85pt;padding:0cm .5pt;width:19.04%;\"><p style=\"text-align:center;\">&gt; 1mg/L</p></td></tr><tr><td style=\"background-color:white;border-bottom-style:none;border-left:1.0pt solid windowtext;border-right-style:none;border-top:1.0pt solid windowtext;height:11.35pt;padding:0cm .5pt;width:61.96%;\"><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">與菌種無關之用藥臨界點</span></p></td><td style=\"background-color:white;border-bottom-style:none;border-left:1.0pt solid windowtext;border-right-style:none;border-top:1.0pt solid windowtext;height:11.35pt;padding:0cm .5pt;width:19.0%;\"><p style=\"text-align:center;\"><span style=\"font-family:標楷體;\">≦</span>1mg/L</p></td><td style=\"background-color:white;border-bottom-style:none;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:solid;border-width:1.0pt;height:11.35pt;padding:0cm .5pt;width:19.04%;\"><p style=\"text-align:center;\">&gt; 2mg/L</p></td></tr><tr><td style=\"background-color:white;border:1.0pt solid windowtext;height:3.0cm;padding:0cm .5pt;width:100.0%;\" colspan=\"3\"><p style=\"margin-left:6.3pt;text-align:justify;\">1. S/I<span style=\"font-family:標楷體;\">用藥臨界點從</span>1.0<span style=\"font-family:標楷體;\">增加到</span>2.0<span style=\"font-family:標楷體;\">，以避免將野生種</span>MIC<span style=\"font-family:標楷體;\">分布分開。該用藥臨界點與高劑量治療有關。</span></p><p style=\"margin-left:6.3pt;text-align:justify;\">2. MIC<span style=\"font-family:標楷體;\">數值超過</span>S/I<span style=\"font-family:標楷體;\">用藥臨界點的菌株很罕見或尚未見諸報告。這些菌種的辨識與抗微生物藥物易感性檢測，必須再度進行，如果確認結果，菌種必須送到參考實驗室。</span></p><p style=\"margin-left:6.3pt;text-align:justify;\">3.&nbsp;<span style=\"font-family:標楷體;\">與菌種無關之用藥臨界點，主要依據藥物動力學</span>/<span style=\"font-family:標楷體;\">藥物效力學資料決定，與具體菌株的</span>MIC<span style=\"font-family:標楷體;\">分布無關。這些僅用於還沒有提供菌種專用用藥臨界點的菌種，而非用於易感性檢測顯示不建議使用，或證據不足以證實該菌種為良好標的菌種</span>(<span style=\"font-family:標楷體;\">腸球菌，奈瑟氏菌屬，革蘭氏陰性厭氧菌</span>)<span style=\"font-family:標楷體;\">。</span></p></td></tr></tbody></table></figure><p>&nbsp;CLSI (<span style=\"font-family:標楷體;\">臨床與實驗室標準機構，前身為</span>NCCLS)<span style=\"font-family:標楷體;\">將</span>Levolosacin<span style=\"font-family:標楷體;\">易感與中度易感菌種分開，中度易感與抗藥性菌種分開，其建議之</span>MIC<span style=\"font-family:標楷體;\">用藥臨界點列在下面的</span>MIC<span style=\"font-family:標楷體;\">檢測</span>(µg/mL)<span style=\"font-family:標楷體;\">或培養皿擴散檢測</span>(<span style=\"font-family:標楷體;\">使用</span>5 µg Levolosacin<span style=\"font-family:標楷體;\">培養皿的區域直徑</span>(mm))<span style=\"font-family:標楷體;\">表中。</span></p><p>CLSI<span style=\"font-family:標楷體;\">建議的</span>Levolosacin MIC<span style=\"font-family:標楷體;\">與培養皿擴散臨界點</span>(M100-S17, 2007)<span style=\"font-family:標楷體;\">：</span></p><figure class=\"table\" style=\"float:right;width:81.02%;\"><table><tbody><tr><td style=\"background-color:white;border-bottom-style:none;border-left:1.0pt solid windowtext;border-right-style:none;border-top:1.0pt solid windowtext;height:11.35pt;padding:0cm .5pt;width:53.92%;\"><p style=\"text-align:center;\"><span style=\"font-family:標楷體;\">病</span>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp;<span style=\"font-family:標楷體;\">原</span></p></td><td style=\"background-color:white;border-bottom-style:none;border-left:1.0pt solid windowtext;border-right-style:none;border-top:1.0pt solid windowtext;height:11.35pt;padding:0cm .5pt;width:23.02%;\"><p style=\"text-align:center;\"><span style=\"font-family:標楷體;\">易感性</span></p></td><td style=\"background-color:white;border-bottom-style:none;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:solid;border-width:1.0pt;height:11.35pt;padding:0cm .5pt;width:23.06%;\"><p style=\"text-align:center;\"><span style=\"font-family:標楷體;\">抗藥性</span></p></td></tr><tr><td style=\"background-color:white;border-bottom-style:none;border-left:1.0pt solid windowtext;border-right-style:none;border-top:1.0pt solid windowtext;height:19.85pt;padding:0cm .5pt;width:53.92%;\"><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">腸桿菌</span>(Enterobacteriaceae)</p></td><td style=\"background-color:white;border-bottom-style:none;border-left:1.0pt solid windowtext;border-right-style:none;border-top:1.0pt solid windowtext;height:19.85pt;padding:0cm .5pt;width:23.02%;\"><p style=\"margin-left:5.15pt;\"><span style=\"font-family:標楷體;\">≦</span> 2 µg/mL</p><p style=\"margin-left:5.15pt;\"><span style=\"font-family:標楷體;\">≧</span> 17mm</p></td><td style=\"background-color:white;border-bottom-style:none;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:solid;border-width:1.0pt;height:19.85pt;padding:0cm .5pt;width:23.06%;\"><p style=\"margin-left:4.9pt;\"><span style=\"font-family:標楷體;\">≦</span> 8 µg/mL</p><p style=\"margin-left:4.9pt;\"><span style=\"font-family:標楷體;\">≧</span> 13mm</p></td></tr><tr><td style=\"background-color:white;border-bottom-style:none;border-left:1.0pt solid windowtext;border-right-style:none;border-top:1.0pt solid windowtext;height:19.85pt;padding:0cm .5pt;width:53.92%;\"><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">非腸桿菌</span>(Non Enterobacteriaceae)</p></td><td style=\"background-color:white;border-bottom-style:none;border-left:1.0pt solid windowtext;border-right-style:none;border-top:1.0pt solid windowtext;height:19.85pt;padding:0cm .5pt;width:23.02%;\"><p style=\"margin-left:5.15pt;\"><span style=\"font-family:標楷體;\">≦</span> 2 µg/mL</p><p style=\"margin-left:5.15pt;\"><span style=\"font-family:標楷體;\">≧</span> 17mm</p></td><td style=\"background-color:white;border-bottom-style:none;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:solid;border-width:1.0pt;height:19.85pt;padding:0cm .5pt;width:23.06%;\"><p style=\"margin-left:4.9pt;\"><span style=\"font-family:標楷體;\">≦</span> 8 µg/mL</p><p style=\"margin-left:4.9pt;\"><span style=\"font-family:標楷體;\">≧</span> 13mm</p></td></tr><tr><td style=\"background-color:white;border-bottom-style:none;border-left:1.0pt solid windowtext;border-right-style:none;border-top:1.0pt solid windowtext;height:19.85pt;padding:0cm .5pt;width:53.92%;\"><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">不動桿菌屬</span>(Acinetobacter spp.)</p></td><td style=\"background-color:white;border-bottom-style:none;border-left:1.0pt solid windowtext;border-right-style:none;border-top:1.0pt solid windowtext;height:19.85pt;padding:0cm .5pt;width:23.02%;\"><p style=\"margin-left:5.15pt;\"><span style=\"font-family:標楷體;\">≦</span> 2 µg/mL</p><p style=\"margin-left:5.15pt;\"><span style=\"font-family:標楷體;\">≧</span> 17mm</p></td><td style=\"background-color:white;border-bottom-style:none;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:solid;border-width:1.0pt;height:19.85pt;padding:0cm .5pt;width:23.06%;\"><p style=\"margin-left:4.9pt;\"><span style=\"font-family:標楷體;\">≦</span> 8 µg/mL</p><p style=\"margin-left:4.9pt;\"><span style=\"font-family:標楷體;\">≧</span> 13mm</p></td></tr><tr><td style=\"background-color:white;border-bottom-style:none;border-left:1.0pt solid windowtext;border-right-style:none;border-top:1.0pt solid windowtext;height:19.85pt;padding:0cm .5pt;width:53.92%;\"><p style=\"text-align:justify;\">Stenotrophomonas maltophilia</p></td><td style=\"background-color:white;border-bottom-style:none;border-left:1.0pt solid windowtext;border-right-style:none;border-top:1.0pt solid windowtext;height:19.85pt;padding:0cm .5pt;width:23.02%;\"><p style=\"margin-left:5.15pt;\"><span style=\"font-family:標楷體;\">≦</span> 2 µg/mL</p><p style=\"margin-left:5.15pt;\"><span style=\"font-family:標楷體;\">≧</span> 17mm</p></td><td style=\"background-color:white;border-bottom-style:none;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:solid;border-width:1.0pt;height:19.85pt;padding:0cm .5pt;width:23.06%;\"><p style=\"margin-left:4.9pt;\"><span style=\"font-family:標楷體;\">≦</span> 8 µg/mL</p><p style=\"margin-left:4.9pt;\"><span style=\"font-family:標楷體;\">≧</span>13mm</p></td></tr><tr><td style=\"background-color:white;border-bottom-style:none;border-left:1.0pt solid windowtext;border-right-style:none;border-top:1.0pt solid windowtext;height:19.85pt;padding:0cm .5pt;width:53.92%;\"><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">葡萄球菌屬</span>(Staphylococcus spp.)</p></td><td style=\"background-color:white;border-bottom-style:none;border-left:1.0pt solid windowtext;border-right-style:none;border-top:1.0pt solid windowtext;height:19.85pt;padding:0cm .5pt;width:23.02%;\"><p style=\"margin-left:5.15pt;\"><span style=\"font-family:標楷體;\">≦</span> 1 µg/mL</p><p style=\"margin-left:5.15pt;\"><span style=\"font-family:標楷體;\">≧</span> 19mm</p></td><td style=\"background-color:white;border-bottom-style:none;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:solid;border-width:1.0pt;height:19.85pt;padding:0cm .5pt;width:23.06%;\"><p style=\"margin-left:4.9pt;\"><span style=\"font-family:標楷體;\">≦</span> 4 µg/mL</p><p style=\"margin-left:4.9pt;\"><span style=\"font-family:標楷體;\">≧</span> 15mm</p></td></tr><tr><td style=\"background-color:white;border-bottom-style:none;border-left:1.0pt solid windowtext;border-right-style:none;border-top:1.0pt solid windowtext;height:19.85pt;padding:0cm .5pt;width:53.92%;\"><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">腸球菌屬（</span>Enterococcus spp.)</p></td><td style=\"background-color:white;border-bottom-style:none;border-left:1.0pt solid windowtext;border-right-style:none;border-top:1.0pt solid windowtext;height:19.85pt;padding:0cm .5pt;width:23.02%;\"><p style=\"margin-left:5.15pt;\"><span style=\"font-family:標楷體;\">≦</span> 2 µg/mL</p><p style=\"margin-left:5.15pt;\"><span style=\"font-family:標楷體;\">≧</span> 17mm</p></td><td style=\"background-color:white;border-bottom-style:none;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:solid;border-width:1.0pt;height:19.85pt;padding:0cm .5pt;width:23.06%;\"><p style=\"margin-left:4.9pt;\"><span style=\"font-family:標楷體;\">≦</span> 8 µg/mL</p><p style=\"margin-left:4.9pt;\"><span style=\"font-family:標楷體;\">≧</span> 13mm</p></td></tr><tr><td style=\"background-color:white;border-bottom-style:none;border-left:1.0pt solid windowtext;border-right-style:none;border-top:1.0pt solid windowtext;height:19.85pt;padding:0cm .5pt;width:53.92%;\"><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">感冒嗜血桿菌</span>(H. Influenzae)&nbsp;</p><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">黏膜炎莫氏菌</span>(M. Catarrhalis)</p></td><td style=\"background-color:white;border-bottom-style:none;border-left:1.0pt solid windowtext;border-right-style:none;border-top:1.0pt solid windowtext;height:19.85pt;padding:0cm .5pt;width:23.02%;\"><p style=\"margin-left:5.15pt;\"><span style=\"font-family:標楷體;\">≦</span> 2 µg/mL</p><p style=\"margin-left:5.15pt;\"><span style=\"font-family:標楷體;\">≧</span> 17mm</p></td><td style=\"background-color:white;border-bottom-style:none;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:solid;border-width:1.0pt;height:19.85pt;padding:0cm .5pt;width:23.06%;\"><p style=\"margin-left:4.9pt;\">&nbsp;</p></td></tr><tr><td style=\"background-color:white;border-bottom-style:none;border-left:1.0pt solid windowtext;border-right-style:none;border-top:1.0pt solid windowtext;height:19.85pt;padding:0cm .5pt;width:53.92%;\"><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">肺炎鏈球菌</span></p></td><td style=\"background-color:white;border-bottom-style:none;border-left:1.0pt solid windowtext;border-right-style:none;border-top:1.0pt solid windowtext;height:19.85pt;padding:0cm .5pt;width:23.02%;\"><p style=\"margin-left:5.15pt;\"><span style=\"font-family:標楷體;\">≦</span> 2 µg/mL</p><p style=\"margin-left:5.15pt;\"><span style=\"font-family:標楷體;\">≧</span> 17mm</p></td><td style=\"background-color:white;border-bottom-style:none;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:solid;border-width:1.0pt;height:19.85pt;padding:0cm .5pt;width:23.06%;\"><p style=\"margin-left:4.9pt;\"><span style=\"font-family:標楷體;\">≦</span> 8 µg/mL</p><p style=\"margin-left:4.9pt;\"><span style=\"font-family:標楷體;\">≧</span> 13mm</p></td></tr><tr><td style=\"background-color:white;border-bottom-style:none;border-left:1.0pt solid windowtext;border-right-style:none;border-top:1.0pt solid windowtext;height:19.85pt;padding:0cm .5pt;width:53.92%;\"><p style=\"text-align:justify;\">Beta<span style=\"font-family:標楷體;\">溶血性</span></p><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">鏈球菌</span></p></td><td style=\"background-color:white;border-bottom-style:none;border-left:1.0pt solid windowtext;border-right-style:none;border-top:1.0pt solid windowtext;height:19.85pt;padding:0cm .5pt;width:23.02%;\"><p style=\"margin-left:5.15pt;\"><span style=\"font-family:標楷體;\">≦</span> 2 µg/mL</p><p style=\"margin-left:5.15pt;\"><span style=\"font-family:標楷體;\">≧</span> 17mm</p></td><td style=\"background-color:white;border-bottom-style:none;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:solid;border-width:1.0pt;height:19.85pt;padding:0cm .5pt;width:23.06%;\"><p style=\"margin-left:4.9pt;\"><span style=\"font-family:標楷體;\">≦</span> 8 µg/mL</p><p style=\"margin-left:4.9pt;\"><span style=\"font-family:標楷體;\">≧</span> 13mm</p></td></tr><tr><td style=\"background-color:white;border:1.0pt solid windowtext;height:36.85pt;padding:0cm .5pt;width:100.0%;\" colspan=\"3\"><p style=\"margin-left:7.65pt;text-align:justify;\">1.&nbsp;<span style=\"font-family:標楷體;\">若抗藥性菌株不存在或罕見，則預先排除《易感性》以外的所有結果類別。若菌種出現結果顯示屬於《非易感性》類別，應由參考實驗室使用</span> CLSI<span style=\"font-family:標楷體;\">參照稀釋方法確認菌種辨識與抗微生物藥物易感性檢測結果。</span></p></td></tr></tbody></table></figure><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">【抗菌範圍】</span></p><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">特定菌種不同地區時間的抗藥性發生率可能有差異，最好能取得當地抗藥性資訊，尤其是治療嚴重感染的時候。在當地抗藥性發生率達到將藥物用於至少某些類型感染效果存疑時，應視需要尋求專家建議。</span></p><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">【常見易感性菌種】</span></p><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">〔好氧革蘭氏陽性菌〕</span></p><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">甲氧苯青黴素</span>(methicillin)<span style=\"font-family:標楷體;\">有效之金黃色葡萄球菌</span>*</p><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">腐生性葡萄球菌</span>(Staphylococcus saprophyticus)</p><p style=\"text-align:justify;\">C<span style=\"font-family:標楷體;\">型及</span>G<span style=\"font-family:標楷體;\">型鏈球菌</span></p><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">無乳鏈球菌（</span>Streptococcus agalactiae)</p><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">肺炎鏈球菌</span></p><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">化膿性鏈球菌（</span>Streptococcus pyogenes)*</p><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">〔好氧性革蘭氏陰性菌〕</span></p><p style=\"text-align:justify;\">Burkholderia cepacia $</p><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">囓蝕艾肯氏菌</span>(Eikenella corrodens)</p><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">感冒嗜血桿菌</span>(Haemophilus influenzae)*</p><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">副流感嗜血桿菌</span>(Haemophilus para- influenzae)*</p><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">產酸克雷伯氏菌</span>(Klebsiella oxytoca)</p><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">肺炎克雷伯氏菌</span>(Klebsiella pneumoniae)*</p><p style=\"text-align:justify;\">Moraxella catarrhalis*</p><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">巴斯德桿菌</span>(Pasteurella multocida)</p><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">普通變形桿菌</span>(Proteus vulgaris)</p><p style=\"text-align:justify;\">Providencia rettgeri</p><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">厭氧菌</span></p><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">消化鏈球菌屬</span>(Peptost reptococcus)</p><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">〔其</span>&nbsp;<span style=\"font-family:標楷體;\">他〕</span></p><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">肺炎披衣菌</span>(Chlamydophila pneumoniae) *</p><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">鸚鵡熱披衣菌</span>(Chlamydophila psittaci)</p><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">砂眼披衣菌</span>(Chlamydia trachomatis)</p><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">肺炎退伍軍人桿菌</span>(Legionella pneumophila) *</p><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">肺炎黴漿菌</span>(Mycoplasma pneumoniae) *</p><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">人型黴漿菌</span>(Mycoplasma hominis)</p><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">尿溶性尿漿菌</span>(Ureaplasma urealyticum)</p><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">【獲得抗藥性後可能造成問題的菌種】</span></p><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">〔好氧革蘭氏陽性菌〕</span></p><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">糞腸球菌</span>(Enterococcus faecalis)*</p><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">具甲氧苯青黴素抗藥性之金黃色葡萄球菌</span></p><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">凝血酶陰性之葡萄球菌屬</span>&nbsp;</p><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">〔好氧性革蘭氏陰性菌〕</span></p><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">鮑氏不動桿菌</span>(Acinetobacter baumannii)*</p><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">弗氏檸檬酸菌</span>(Citrobacter freundii)*</p><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">產氣桿菌</span>(Enterobacter aerogenes)</p><p style=\"text-align:justify;\">Enterobacter agglomerans&nbsp;</p><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">陰溝腸桿菌</span>(Enterobacter cloacae)*</p><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">大腸桿菌</span>(Escherichia coli)*</p><p style=\"text-align:justify;\">Morganella morganii*</p><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">奇異變形桿菌</span>(Proteus mirabilis)*</p><p style=\"text-align:justify;\">Providencia stuartii&nbsp;</p><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">綠膿桿菌</span>(Pseudomonas aeruginosa) *</p><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">沙雷氏黏質菌</span>(Serratia marcescens)*</p><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">〔厭氧菌〕</span></p><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">鬆脆桿菌</span>(Bacteroides fragilis)</p><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">卵形類桿菌</span>(Bacteroides ovatus) $</p><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">多形類桿菌</span>(Bacteroides &nbsp;thetaiotamicron) $</p><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">普通類桿菌</span>(Bacteroides vulgatus) $</p><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">芽胞桿菌</span>(Clostridium difficile) $</p><p style=\"text-align:justify;\">*<span style=\"font-family:標楷體;\">經證實在核可臨床適應症中，對易感性菌種有臨床藥效。</span></p><p style=\"text-align:justify;\">$<span style=\"font-family:標楷體;\">天然的中度易感性。</span></p><p style=\"text-align:justify;\">[<span style=\"font-family:標楷體;\">其他資訊</span>]</p><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">綠膿桿菌</span>(P. Aeruginosa)<span style=\"font-family:標楷體;\">引起的院內感染可能需要合倂治療。</span></p>",
+          "search_text": "10.2\n藥效藥理特性\n藥物治療分類：Quinolones類抗細菌藥物，Fluoroquinolones ATC代碼：J01MA12 Levolosacin是一類合成Fluoroquinolones類抗細菌感染藥物，是左右旋混合藥物ofloxacin的S (-)對映異構體。 10.2.1 PK/PD關連性 Levolosacin的殺菌活性，與血中最大濃度(Cmax)或曲線下面積(AUC) 和最低抑制濃度(MIC)之間的比例有關。 10.2.2 抗藥性產生機制 主要抗藥性機制來自一個gyr-A基因突變。在體外研究中，Levolosacin與其他Fluoroquinolones之間有交叉抗藥性。 基於其作用機制，Levolosacin與其他類別的抗細菌感染藥物之間，通常沒有交叉抗藥性。 10.2.3 用藥臨界點 EUCAST將Levolosacin易感與中度易感菌種分開，中度易感與抗藥性菌種分開，其建議之MIC用藥臨界點列在下面的MIC檢測(mg/L)表中。 EUCAST的Levolosacin用藥臨床MIC臨界點(2006-06-20) ： 病 原 易感性 抗藥性 腸桿菌（Enterobacteriaceae) ≦1mg/L > 2mg/L 假單胞菌屬(Pseudomonas spp.) ≦1mg/L > 2mg/L 不動桿菌屬(Acinetobacter spp.) ≦1mg/L > 2mg/L 葡萄球菌屬(Staphylococcus spp.) ≦1mg/L > 2mg/L 肺炎鏈球菌(S. pneumoniae) ≦1mg/L > 2mg/L A,B,C,G型鏈球菌 ≦1mg/L > 2mg/L 感冒嗜血桿菌(H. influenzae) 黏膜炎莫氏菌(M. catarrhalis) ≦1mg/L > 1mg/L 與菌種無關之用藥臨界點 ≦1mg/L > 2mg/L 1. S/I用藥臨界點從1.0增加到2.0，以避免將野生種MIC分布分開。該用藥臨界點與高劑量治療有關。 2. MIC數值超過S/I用藥臨界點的菌株很罕見或尚未見諸報告。這些菌種的辨識與抗微生物藥物易感性檢測，必須再度進行，如果確認結果，菌種必須送到參考實驗室。 3. 與菌種無關之用藥臨界點，主要依據藥物動力學/藥物效力學資料決定，與具體菌株的MIC分布無關。這些僅用於還沒有提供菌種專用用藥臨界點的菌種，而非用於易感性檢測顯示不建議使用，或證據不足以證實該菌種為良好標的菌種(腸球菌，奈瑟氏菌屬，革蘭氏陰性厭氧菌)。 CLSI (臨床與實驗室標準機構，前身為NCCLS)將Levolosacin易感與中度易感菌種分開，中度易感與抗藥性菌種分開，其建議之MIC用藥臨界點列在下面的MIC檢測(µg/mL)或培養皿擴散檢測(使用5 µg Levolosacin培養皿的區域直徑(mm))表中。 CLSI建議的Levolosacin MIC與培養皿擴散臨界點(M100-S17, 2007)： 病 原 易感性 抗藥性 腸桿菌(Enterobacteriaceae) ≦ 2 µg/mL ≧ 17mm ≦ 8 µg/mL ≧ 13mm 非腸桿菌(Non Enterobacteriaceae) ≦ 2 µg/mL ≧ 17mm ≦ 8 µg/mL ≧ 13mm 不動桿菌屬(Acinetobacter spp.) ≦ 2 µg/mL ≧ 17mm ≦ 8 µg/mL ≧ 13mm Stenotrophomonas maltophilia ≦ 2 µg/mL ≧ 17mm ≦ 8 µg/mL ≧13mm 葡萄球菌屬(Staphylococcus spp.) ≦ 1 µg/mL ≧ 19mm ≦ 4 µg/mL ≧ 15mm 腸球菌屬（Enterococcus spp.) ≦ 2 µg/mL ≧ 17mm ≦ 8 µg/mL ≧ 13mm 感冒嗜血桿菌(H. Influenzae) 黏膜炎莫氏菌(M. Catarrhalis) ≦ 2 µg/mL ≧ 17mm 肺炎鏈球菌 ≦ 2 µg/mL ≧ 17mm ≦ 8 µg/mL ≧ 13mm Beta溶血性 鏈球菌 ≦ 2 µg/mL ≧ 17mm ≦ 8 µg/mL ≧ 13mm 1. 若抗藥性菌株不存在或罕見，則預先排除《易感性》以外的所有結果類別。若菌種出現結果顯示屬於《非易感性》類別，應由參考實驗室使用 CLSI參照稀釋方法確認菌種辨識與抗微生物藥物易感性檢測結果。 【抗菌範圍】 特定菌種不同地區時間的抗藥性發生率可能有差異，最好能取得當地抗藥性資訊，尤其是治療嚴重感染的時候。在當地抗藥性發生率達到將藥物用於至少某些類型感染效果存疑時，應視需要尋求專家建議。 【常見易感性菌種】 〔好氧革蘭氏陽性菌〕 甲氧苯青黴素(methicillin)有效之金黃色葡萄球菌* 腐生性葡萄球菌(Staphylococcus saprophyticus) C型及G型鏈球菌 無乳鏈球菌（Streptococcus agalactiae) 肺炎鏈球菌 化膿性鏈球菌（Streptococcus pyogenes)* 〔好氧性革蘭氏陰性菌〕 Burkholderia cepacia $ 囓蝕艾肯氏菌(Eikenella corrodens) 感冒嗜血桿菌(Haemophilus influenzae)* 副流感嗜血桿菌(Haemophilus para- influenzae)* 產酸克雷伯氏菌(Klebsiella oxytoca) 肺炎克雷伯氏菌(Klebsiella pneumoniae)* Moraxella catarrhalis* 巴斯德桿菌(Pasteurella multocida) 普通變形桿菌(Proteus vulgaris) Providencia rettgeri 厭氧菌 消化鏈球菌屬(Peptost reptococcus) 〔其 他〕 肺炎披衣菌(Chlamydophila pneumoniae) * 鸚鵡熱披衣菌(Chlamydophila psittaci) 砂眼披衣菌(Chlamydia trachomatis) 肺炎退伍軍人桿菌(Legionella pneumophila) * 肺炎黴漿菌(Mycoplasma pneumoniae) * 人型黴漿菌(Mycoplasma hominis) 尿溶性尿漿菌(Ureaplasma urealyticum) 【獲得抗藥性後可能造成問題的菌種】 〔好氧革蘭氏陽性菌〕 糞腸球菌(Enterococcus faecalis)* 具甲氧苯青黴素抗藥性之金黃色葡萄球菌 凝血酶陰性之葡萄球菌屬 〔好氧性革蘭氏陰性菌〕 鮑氏不動桿菌(Acinetobacter baumannii)* 弗氏檸檬酸菌(Citrobacter freundii)* 產氣桿菌(Enterobacter aerogenes) Enterobacter agglomerans 陰溝腸桿菌(Enterobacter cloacae)* 大腸桿菌(Escherichia coli)* Morganella morganii* 奇異變形桿菌(Proteus mirabilis)* Providencia stuartii 綠膿桿菌(Pseudomonas aeruginosa) * 沙雷氏黏質菌(Serratia marcescens)* 〔厭氧菌〕 鬆脆桿菌(Bacteroides fragilis) 卵形類桿菌(Bacteroides ovatus) $ 多形類桿菌(Bacteroides thetaiotamicron) $ 普通類桿菌(Bacteroides vulgatus) $ 芽胞桿菌(Clostridium difficile) $ *經證實在核可臨床適應症中，對易感性菌種有臨床藥效。 $天然的中度易感性。 [其他資訊] 綠膿桿菌(P. Aeruginosa)引起的院內感染可能需要合倂治療。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "10.3",
+          "parent_id": "10",
+          "level": 2,
+          "number": "10.3",
+          "title": "臨床前安全性資料",
+          "title_html": "臨床前安全性資料",
+          "path": [
+            "藥理特性",
+            "臨床前安全性資料"
+          ],
+          "content_text": "10.3.1 急性毒性 小鼠與大鼠靜脈注射施用Levolosacin的中位致死劑量(LD50)數值介於250-400mg/kg；狗的LD50數值大約為200mg/kg，接受這個劑量的動物有一半會死亡。 10.3.2 重複給藥毒性 在大鼠(20, 60，180mg/kg/day)與猴子(10,25,63mg/kg/day)進行過靜脈注射施用一個月研究，而大鼠進行過三個月研究(10,30,90mg/kg/day)。大鼠研究中，一個月與三個月沒有觀察到不良事件的濃度(NOEL)分別為20與30mg/kg/day。兩組研究在劑量，20mg/kg/day及更高時，尿液中都觀察到結晶狀殘留物。高劑量(一個月研究中180mg/kg/day或三個月研究中30mg/kg/day及更高)會略微降低食物消耗量與體重。血液檢査顯示1個月結束時，紅血球減少而白血球及網狀血球增加，但是3個月研究沒變化。猴子研究中的NOEL為63mg/kg/day ，這個劑量時，只會略微降低食物與飲水消耗量。 10.3.3 生殖系統毒性 口服劑量高達360mg/kg/day，或靜脈注射劑量高達100mg/kg/day的Levolosacin，不會導致大鼠的生育力或生殖能力受到影響。 口服劑量高達810mg/kg/day，或靜脈注射高達160mg/kg/day，不會對大鼠造成致畸胎影響。兔子口服高達50mg/kg/day或靜脈注射高達 25mg/kg/day時，沒有觀察到畸胎性。Levolosacin對生育力沒有影響，而對於胚胎的唯一影響是生長遲緩，這是母體毒性造成的結果。 10.3.4 基因毒性 Levolosacin不會對細菌或哺乳類細胞造成基因毒性，但是在100µg/ mL或更高濃度時，會在沒有經過代謝活化的情形下，誘發體外的中國倉鼠肺細胞(CHL)產生染色體異常。體內試驗(微核，姐妹染色體交換，未排定DNA合成，顯性致命試驗)沒有發現任何致基因毒性能力。 10.3.5 光毒性能力 小鼠靜脈注射及口服研究顯示，Levolosacin只會在很高劑量具有光毒性活性。Levolosacin在光致突變檢測中，沒有觀察到任何基因毒性，且在光致癌性檢測中，減緩腫瘤的發展。 10.3.6 致癌可能性 老鼠飲食施用兩年的研究中，沒有發現任何致癌可能性(0,10,30 and 100mg/kg/day)。 10.3.7 對關節的毒性 如同其他Fluoroquinolones類，Levolosacin對於大鼠與狗的軟骨有影響(出現氣泡與空腔)。 這些結果在幼年動物中較明顯。",
+          "content_html": "<p style=\"text-align:justify;\">10.3.1&nbsp;<span style=\"font-family:標楷體;\">急性毒性</span></p><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">小鼠與大鼠靜脈注射施用</span>Levolosacin<span style=\"font-family:標楷體;\">的中位致死劑量</span>(LD50)<span style=\"font-family:標楷體;\">數值介於</span>250-400mg/kg<span style=\"font-family:標楷體;\">；狗的</span>LD50<span style=\"font-family:標楷體;\">數值大約為</span>200mg/kg<span style=\"font-family:標楷體;\">，接受這個劑量的動物有一半會死亡。</span></p><p style=\"text-align:justify;\">10.3.2&nbsp;<span style=\"font-family:標楷體;\">重複給藥毒性</span></p><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">在大鼠</span>(20, 60<span style=\"font-family:標楷體;\">，</span>180mg/kg/day)<span style=\"font-family:標楷體;\">與猴子</span>(10,25,63mg/kg/day)<span style=\"font-family:標楷體;\">進行過靜脈注射施用一個月研究，而大鼠進行過三個月研究</span>(10,30,90mg/kg/day)<span style=\"font-family:標楷體;\">。大鼠研究中，一個月與三個月沒有觀察到不良事件的濃度</span>(NOEL)<span style=\"font-family:標楷體;\">分別為</span>20<span style=\"font-family:標楷體;\">與</span>30mg/kg/day<span style=\"font-family:標楷體;\">。兩組研究在劑量，</span>20mg/kg/day<span style=\"font-family:標楷體;\">及更高時，尿液中都觀察到結晶狀殘留物。高劑量</span>(<span style=\"font-family:標楷體;\">一個月研究中</span>180mg/kg/day<span style=\"font-family:標楷體;\">或三個月研究中</span>30mg/kg/day<span style=\"font-family:標楷體;\">及更高</span>)<span style=\"font-family:標楷體;\">會略微降低食物消耗量與體重。血液檢査顯示</span>1<span style=\"font-family:標楷體;\">個月結束時，紅血球減少而白血球及網狀血球增加，但是</span>3<span style=\"font-family:標楷體;\">個月研究沒變化。猴子研究中的</span>NOEL<span style=\"font-family:標楷體;\">為</span>63mg/kg/day&nbsp;<span style=\"font-family:標楷體;\">，這個劑量時，只會略微降低食物與飲水消耗量。</span></p><p style=\"text-align:justify;\">10.3.3&nbsp;<span style=\"font-family:標楷體;\">生殖系統毒性</span></p><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">口服劑量高達</span>360mg/kg/day<span style=\"font-family:標楷體;\">，或靜脈注射劑量高達</span>100mg/kg/day<span style=\"font-family:標楷體;\">的</span>Levolosacin<span style=\"font-family:標楷體;\">，不會導致大鼠的生育力或生殖能力受到影響。</span></p><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">口服劑量高達</span>810mg/kg/day<span style=\"font-family:標楷體;\">，或靜脈注射高達</span>160mg/kg/day<span style=\"font-family:標楷體;\">，不會對大鼠造成致畸胎影響。兔子口服高達</span>50mg/kg/day<span style=\"font-family:標楷體;\">或靜脈注射高達</span> 25mg/kg/day<span style=\"font-family:標楷體;\">時，沒有觀察到畸胎性。</span>Levolosacin<span style=\"font-family:標楷體;\">對生育力沒有影響，而對於胚胎的唯一影響是生長遲緩，這是母體毒性造成的結果。</span></p><p style=\"text-align:justify;\">10.3.4&nbsp;<span style=\"font-family:標楷體;\">基因毒性</span></p><p style=\"text-align:justify;\">Levolosacin<span style=\"font-family:標楷體;\">不會對細菌或哺乳類細胞造成基因毒性，但是在</span>100µg/ mL<span style=\"font-family:標楷體;\">或更高濃度時，會在沒有經過代謝活化的情形下，誘發體外的中國倉鼠肺細胞</span>(CHL)<span style=\"font-family:標楷體;\">產生染色體異常。體內試驗</span>(<span style=\"font-family:標楷體;\">微核，姐妹染色體交換，未排定</span>DNA<span style=\"font-family:標楷體;\">合成，顯性致命試驗</span>)<span style=\"font-family:標楷體;\">沒有發現任何致基因毒性能力。</span></p><p style=\"text-align:justify;\">10.3.5&nbsp;<span style=\"font-family:標楷體;\">光毒性能力</span></p><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">小鼠靜脈注射及口服研究顯示，</span>Levolosacin<span style=\"font-family:標楷體;\">只會在很高劑量具有光毒性活性。</span>Levolosacin<span style=\"font-family:標楷體;\">在光致突變檢測中，沒有觀察到任何基因毒性，且在光致癌性檢測中，減緩腫瘤的發展。</span></p><p style=\"text-align:justify;\">10.3.6&nbsp;<span style=\"font-family:標楷體;\">致癌可能性</span>&nbsp;</p><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">老鼠飲食施用兩年的研究中，沒有發現任何致癌可能性</span>(0,10,30 and 100mg/kg/day)<span style=\"font-family:標楷體;\">。</span></p><p style=\"text-align:justify;\">10.3.7&nbsp;<span style=\"font-family:標楷體;\">對關節的毒性</span></p><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">如同其他</span>Fluoroquinolones<span style=\"font-family:標楷體;\">類，</span>Levolosacin<span style=\"font-family:標楷體;\">對於大鼠與狗的軟骨有影響</span>(<span style=\"font-family:標楷體;\">出現氣泡與空腔</span>)<span style=\"font-family:標楷體;\">。</span></p><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">這些結果在幼年動物中較明顯。</span></p>",
+          "search_text": "10.3\n臨床前安全性資料\n10.3.1 急性毒性 小鼠與大鼠靜脈注射施用Levolosacin的中位致死劑量(LD50)數值介於250-400mg/kg；狗的LD50數值大約為200mg/kg，接受這個劑量的動物有一半會死亡。 10.3.2 重複給藥毒性 在大鼠(20, 60，180mg/kg/day)與猴子(10,25,63mg/kg/day)進行過靜脈注射施用一個月研究，而大鼠進行過三個月研究(10,30,90mg/kg/day)。大鼠研究中，一個月與三個月沒有觀察到不良事件的濃度(NOEL)分別為20與30mg/kg/day。兩組研究在劑量，20mg/kg/day及更高時，尿液中都觀察到結晶狀殘留物。高劑量(一個月研究中180mg/kg/day或三個月研究中30mg/kg/day及更高)會略微降低食物消耗量與體重。血液檢査顯示1個月結束時，紅血球減少而白血球及網狀血球增加，但是3個月研究沒變化。猴子研究中的NOEL為63mg/kg/day ，這個劑量時，只會略微降低食物與飲水消耗量。 10.3.3 生殖系統毒性 口服劑量高達360mg/kg/day，或靜脈注射劑量高達100mg/kg/day的Levolosacin，不會導致大鼠的生育力或生殖能力受到影響。 口服劑量高達810mg/kg/day，或靜脈注射高達160mg/kg/day，不會對大鼠造成致畸胎影響。兔子口服高達50mg/kg/day或靜脈注射高達 25mg/kg/day時，沒有觀察到畸胎性。Levolosacin對生育力沒有影響，而對於胚胎的唯一影響是生長遲緩，這是母體毒性造成的結果。 10.3.4 基因毒性 Levolosacin不會對細菌或哺乳類細胞造成基因毒性，但是在100µg/ mL或更高濃度時，會在沒有經過代謝活化的情形下，誘發體外的中國倉鼠肺細胞(CHL)產生染色體異常。體內試驗(微核，姐妹染色體交換，未排定DNA合成，顯性致命試驗)沒有發現任何致基因毒性能力。 10.3.5 光毒性能力 小鼠靜脈注射及口服研究顯示，Levolosacin只會在很高劑量具有光毒性活性。Levolosacin在光致突變檢測中，沒有觀察到任何基因毒性，且在光致癌性檢測中，減緩腫瘤的發展。 10.3.6 致癌可能性 老鼠飲食施用兩年的研究中，沒有發現任何致癌可能性(0,10,30 and 100mg/kg/day)。 10.3.7 對關節的毒性 如同其他Fluoroquinolones類，Levolosacin對於大鼠與狗的軟骨有影響(出現氣泡與空腔)。 這些結果在幼年動物中較明顯。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "11",
+          "parent_id": null,
+          "level": 1,
+          "number": "11",
+          "title": "藥物動力學特性",
+          "title_html": "藥物動力學特性",
+          "path": [
+            "藥物動力學特性"
+          ],
+          "content_text": "11.1 吸收 口服施用Levolosacin會迅速並幾乎完全吸收，1小時內達到最高血中濃度。對生體可用率幾乎為100%。 食物對Levolosacin吸收的影響很小。 11.2 分佈 大約30〜40%的Levolosacin與血中蛋白質結合。每日一次500毫克 Levolosacin多次給藥後，藥量累積可以忽略不計。每日兩次500毫克給藥後，Levolosacin出現中度但可預測的藥量累積情形。3天內會達到穩定狀態。 11.3 穿透進入組織與體液 穿透進入支氣管黏膜，上皮內襯液體(Epithelial Lining Fluid，ELF)。 11.4 支氣管黏膜與上皮內襯液體經過 口服500毫克後的最大Levolosacin濃度分別為8.3µg/g與10.8µg /mL。這些大約會在施用後一小時達到。 11.5 穿透進入肺組織 口服500毫克Levolosacin後，肺組織的最大Levolosacin濃度大約為11.3µg/g，在施用後4到6小時之間達到。肺部濃度持續超過血中濃度。 11.6 穿透進入氣泡液體 毎日給藥一次或兩次500毫克，給藥三天，施用後2〜4小時，水泡液體中的最大Levolosacin濃度大約分別為4.0與6. 7 µg/mL。 11.7 穿透進入腦脊髓液 Levolosacin穿透到腦脊髓液的能力很差。 11.8 穿透進入前列腺組織 每日口服施用一次500毫克Levolosacin三天後，施用2小時，6小時，及24小時後，前列腺組織的平均濃度為8.7µg/g，8.2µg/g；平均前列腺/血中濃度比為1.84。 11.9 尿液中的濃度 單次口服施用150毫克，300毫克或500毫克Levolosacin 8-12小時後，平均尿液中濃度分別為44mg/L，91mg/L與200mg/L。 11.10生體轉換 Levolosacin被代謝的比例很低，代謝物為desmethyl-Levolosacin與 Levolosacin N-oxide。這些代謝物佔尿液排出劑量的5%以下。 Levolosacin的立體化學性質穩定，不會進行鏡像異構物轉換。 11.11排除 口服與靜脈施用Levolosacin後，會以相對較慢的速率從血中排出(t1/2: 6〜8小時)。主要經由腎臓途徑排除(＞85%的施用劑量)。靜脈注射與口服施用Levolosacin後，藥物動力學沒有重大差異，顯示口服與靜脈注射給藥方式可以互換。 11.12線性 Levolosacin在50到600毫克劑量範圍內，遵循線性藥物動力學。 11.13腎功能不足患者 Levolosacin的藥物動力學可能會受到腎功能不足的影響。腎功能下降時，腎臟的排出與清除量會下降，而排除半衰期會如下表所示增加： Clcr (mL/min) <20 20-40 50-80 Clk (mL/min) 13 26 57 T1/2 (小時） 35 27 9 11.14 年長患者 年輕與年長受試者的Levolosacin藥物動力學沒有顯著差異，與肌酸酐清除率有關的參數除外。 11.15 性別差異 男性與女性受試者的獨立分析顯示，Levolosacin藥物動力學有很小到 最低限度的性別差異。沒有證據顯示這些性別差異在臨床上有任何重要性。",
+          "content_html": "<p style=\"text-align:justify;\">11.1&nbsp;<span style=\"font-family:標楷體;\">吸收</span></p><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">口服施用</span>Levolosacin<span style=\"font-family:標楷體;\">會迅速並幾乎完全吸收，</span>1<span style=\"font-family:標楷體;\">小時內達到最高血中濃度。對生體可用率幾乎為</span>100%<span style=\"font-family:標楷體;\">。</span></p><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">食物對</span>Levolosacin<span style=\"font-family:標楷體;\">吸收的影響很小。</span></p><p style=\"text-align:justify;\">11.2&nbsp;<span style=\"font-family:標楷體;\">分佈</span></p><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">大約</span>30<span style=\"font-family:標楷體;\">〜</span>40%<span style=\"font-family:標楷體;\">的</span>Levolosacin<span style=\"font-family:標楷體;\">與血中蛋白質結合。每日一次</span>500<span style=\"font-family:標楷體;\">毫克</span> Levolosacin<span style=\"font-family:標楷體;\">多次給藥後，藥量累積可以忽略不計。每日兩次</span>500<span style=\"font-family:標楷體;\">毫克給藥後，</span>Levolosacin<span style=\"font-family:標楷體;\">出現中度但可預測的藥量累積情形。</span>3<span style=\"font-family:標楷體;\">天內會達到穩定狀態。</span></p><p style=\"text-align:justify;\">11.3&nbsp;<span style=\"font-family:標楷體;\">穿透進入組織與體液</span></p><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">穿透進入支氣管黏膜，上皮內襯液體</span>(Epithelial Lining Fluid<span style=\"font-family:標楷體;\">，</span>ELF)<span style=\"font-family:標楷體;\">。</span></p><p style=\"text-align:justify;\">11.4&nbsp;<span style=\"font-family:標楷體;\">支氣管黏膜與上皮內襯液體經過</span></p><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">口服</span>500<span style=\"font-family:標楷體;\">毫克後的最大</span>Levolosacin<span style=\"font-family:標楷體;\">濃度分別為</span>8.3µg/g<span style=\"font-family:標楷體;\">與</span>10.8µg /mL<span style=\"font-family:標楷體;\">。這些大約會在施用後一小時達到。</span></p><p style=\"text-align:justify;\">11.5&nbsp;<span style=\"font-family:標楷體;\">穿透進入肺組織</span></p><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">口服</span>500<span style=\"font-family:標楷體;\">毫克</span>Levolosacin<span style=\"font-family:標楷體;\">後，肺組織的最大</span>Levolosacin<span style=\"font-family:標楷體;\">濃度大約為</span>11.3µg/g<span style=\"font-family:標楷體;\">，在施用後</span>4<span style=\"font-family:標楷體;\">到</span>6<span style=\"font-family:標楷體;\">小時之間達到。肺部濃度持續超過血中濃度。</span></p><p style=\"text-align:justify;\">11.6&nbsp;<span style=\"font-family:標楷體;\">穿透進入氣泡液體</span>&nbsp;</p><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">毎日給藥一次或兩次</span>500<span style=\"font-family:標楷體;\">毫克，給藥三天，施用後</span>2<span style=\"font-family:標楷體;\">〜</span>4<span style=\"font-family:標楷體;\">小時，水泡液體中的最大</span>Levolosacin<span style=\"font-family:標楷體;\">濃度大約分別為</span>4.0<span style=\"font-family:標楷體;\">與</span>6. 7 µg/mL<span style=\"font-family:標楷體;\">。</span></p><p style=\"text-align:justify;\">11.7&nbsp;<span style=\"font-family:標楷體;\">穿透進入腦脊髓液</span></p><p style=\"text-align:justify;\">Levolosacin<span style=\"font-family:標楷體;\">穿透到腦脊髓液的能力很差。</span></p><p style=\"text-align:justify;\">11.8&nbsp;<span style=\"font-family:標楷體;\">穿透進入前列腺組織</span></p><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">每日口服施用一次</span>500<span style=\"font-family:標楷體;\">毫克</span>Levolosacin<span style=\"font-family:標楷體;\">三天後，施用</span>2<span style=\"font-family:標楷體;\">小時，</span>6<span style=\"font-family:標楷體;\">小時，及</span>24<span style=\"font-family:標楷體;\">小時後，前列腺組織的平均濃度為</span>8.7µg/g<span style=\"font-family:標楷體;\">，</span>8.2µg/g<span style=\"font-family:標楷體;\">；平均前列腺</span>/<span style=\"font-family:標楷體;\">血中濃度比為</span>1.84<span style=\"font-family:標楷體;\">。</span></p><p style=\"text-align:justify;\">11.9&nbsp;<span style=\"font-family:標楷體;\">尿液中的濃度</span>&nbsp;</p><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">單次口服施用</span>150<span style=\"font-family:標楷體;\">毫克，</span>300<span style=\"font-family:標楷體;\">毫克或</span>500<span style=\"font-family:標楷體;\">毫克</span>Levolosacin 8-12<span style=\"font-family:標楷體;\">小時後，平均尿液中濃度分別為</span>44mg/L<span style=\"font-family:標楷體;\">，</span>91mg/L<span style=\"font-family:標楷體;\">與</span>200mg/L<span style=\"font-family:標楷體;\">。</span></p><p style=\"text-align:justify;\">11.10<span style=\"font-family:標楷體;\">生體轉換</span>&nbsp;</p><p style=\"text-align:justify;\">Levolosacin<span style=\"font-family:標楷體;\">被代謝的比例很低，代謝物為</span>desmethyl-Levolosacin<span style=\"font-family:標楷體;\">與</span> Levolosacin N-oxide<span style=\"font-family:標楷體;\">。這些代謝物佔尿液排出劑量的</span>5%<span style=\"font-family:標楷體;\">以下。</span></p><p style=\"text-align:justify;\">Levolosacin<span style=\"font-family:標楷體;\">的立體化學性質穩定，不會進行鏡像異構物轉換。</span></p><p style=\"text-align:justify;\">11.11<span style=\"font-family:標楷體;\">排除</span></p><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">口服與靜脈施用</span>Levolosacin<span style=\"font-family:標楷體;\">後，會以相對較慢的速率從血中排出</span>(t1/2: 6<span style=\"font-family:標楷體;\">〜</span>8<span style=\"font-family:標楷體;\">小時</span>)<span style=\"font-family:標楷體;\">。主要經由腎臓途徑排除</span>(<span style=\"font-family:標楷體;\">＞</span>85%<span style=\"font-family:標楷體;\">的施用劑量</span>)<span style=\"font-family:標楷體;\">。靜脈注射與口服施用</span>Levolosacin<span style=\"font-family:標楷體;\">後，藥物動力學沒有重大差異，顯示口服與靜脈注射給藥方式可以互換。</span></p><p style=\"text-align:justify;\">11.12<span style=\"font-family:標楷體;\">線性</span></p><p style=\"text-align:justify;\">Levolosacin<span style=\"font-family:標楷體;\">在</span>50<span style=\"font-family:標楷體;\">到</span>600<span style=\"font-family:標楷體;\">毫克劑量範圍內，遵循線性藥物動力學。</span></p><p style=\"text-align:justify;\">11.13<span style=\"font-family:標楷體;\">腎功能不足患者</span></p><p style=\"text-align:justify;\">Levolosacin<span style=\"font-family:標楷體;\">的藥物動力學可能會受到腎功能不足的影響。腎功能下降時，腎臟的排出與清除量會下降，而排除半衰期會如下表所示增加：</span>&nbsp;</p><figure class=\"table\" style=\"float:left;\"><table><tbody><tr><td style=\"background-color:white;border-bottom-style:none;border-left:1.0pt solid windowtext;border-right-style:none;border-top:1.0pt solid windowtext;height:11.35pt;padding:0cm .5pt;width:55.95pt;\"><p style=\"text-align:center;\">Clcr (mL/min)</p></td><td style=\"background-color:white;border-bottom-style:none;border-left:1.0pt solid windowtext;border-right-style:none;border-top:1.0pt solid windowtext;height:11.35pt;padding:0cm .5pt;width:55.95pt;\"><p style=\"text-align:center;\">&lt;20</p></td><td style=\"background-color:white;border-bottom-style:none;border-left:1.0pt solid windowtext;border-right-style:none;border-top:1.0pt solid windowtext;height:11.35pt;padding:0cm .5pt;width:55.95pt;\"><p style=\"text-align:center;\">20-40</p></td><td style=\"background-color:white;border-bottom-style:none;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:solid;border-width:1.0pt;height:11.35pt;padding:0cm .5pt;width:55.95pt;\"><p style=\"text-align:center;\">50-80</p></td></tr><tr><td style=\"background-color:white;border-bottom-style:none;border-left:1.0pt solid windowtext;border-right-style:none;border-top:1.0pt solid windowtext;height:11.35pt;padding:0cm .5pt;width:55.95pt;\"><p style=\"text-align:center;\">Clk (mL/min)</p></td><td style=\"background-color:white;border-bottom-style:none;border-left:1.0pt solid windowtext;border-right-style:none;border-top:1.0pt solid windowtext;height:11.35pt;padding:0cm .5pt;width:55.95pt;\"><p style=\"text-align:center;\">13</p></td><td style=\"background-color:white;border-bottom-style:none;border-left:1.0pt solid windowtext;border-right-style:none;border-top:1.0pt solid windowtext;height:11.35pt;padding:0cm .5pt;width:55.95pt;\"><p style=\"text-align:center;\">26</p></td><td style=\"background-color:white;border-bottom-style:none;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:solid;border-width:1.0pt;height:11.35pt;padding:0cm .5pt;width:55.95pt;\"><p style=\"text-align:center;\">57</p></td></tr><tr><td style=\"background-color:white;border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:none;border-top-style:solid;border-width:1.0pt;height:11.35pt;padding:0cm .5pt;width:55.95pt;\"><p style=\"text-align:center;\">T1/2 (<span style=\"font-family:標楷體;\">小時）</span></p></td><td style=\"background-color:white;border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:none;border-top-style:solid;border-width:1.0pt;height:11.35pt;padding:0cm .5pt;width:55.95pt;\"><p style=\"text-align:center;\">35</p></td><td style=\"background-color:white;border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:none;border-top-style:solid;border-width:1.0pt;height:11.35pt;padding:0cm .5pt;width:55.95pt;\"><p style=\"text-align:center;\">27</p></td><td style=\"background-color:white;border:1.0pt solid windowtext;height:11.35pt;padding:0cm .5pt;width:55.95pt;\"><p style=\"text-align:center;\">9</p></td></tr></tbody></table></figure><p style=\"text-align:justify;\">11.14&nbsp;<span style=\"font-family:標楷體;\">年長患者</span>&nbsp;</p><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">年輕與年長受試者的</span>Levolosacin<span style=\"font-family:標楷體;\">藥物動力學沒有顯著差異，與肌酸酐清除率有關的參數除外。</span></p><p style=\"text-align:justify;\">11.15&nbsp;<span style=\"font-family:標楷體;\">性別差異</span>&nbsp;</p><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">男性與女性受試者的獨立分析顯示，</span>Levolosacin<span style=\"font-family:標楷體;\">藥物動力學有很小到</span>&nbsp;<span style=\"font-family:標楷體;\">最低限度的性別差異。沒有證據顯示這些性別差異在臨床上有任何重要性。</span></p>",
+          "search_text": "11\n藥物動力學特性\n11.1 吸收 口服施用Levolosacin會迅速並幾乎完全吸收，1小時內達到最高血中濃度。對生體可用率幾乎為100%。 食物對Levolosacin吸收的影響很小。 11.2 分佈 大約30〜40%的Levolosacin與血中蛋白質結合。每日一次500毫克 Levolosacin多次給藥後，藥量累積可以忽略不計。每日兩次500毫克給藥後，Levolosacin出現中度但可預測的藥量累積情形。3天內會達到穩定狀態。 11.3 穿透進入組織與體液 穿透進入支氣管黏膜，上皮內襯液體(Epithelial Lining Fluid，ELF)。 11.4 支氣管黏膜與上皮內襯液體經過 口服500毫克後的最大Levolosacin濃度分別為8.3µg/g與10.8µg /mL。這些大約會在施用後一小時達到。 11.5 穿透進入肺組織 口服500毫克Levolosacin後，肺組織的最大Levolosacin濃度大約為11.3µg/g，在施用後4到6小時之間達到。肺部濃度持續超過血中濃度。 11.6 穿透進入氣泡液體 毎日給藥一次或兩次500毫克，給藥三天，施用後2〜4小時，水泡液體中的最大Levolosacin濃度大約分別為4.0與6. 7 µg/mL。 11.7 穿透進入腦脊髓液 Levolosacin穿透到腦脊髓液的能力很差。 11.8 穿透進入前列腺組織 每日口服施用一次500毫克Levolosacin三天後，施用2小時，6小時，及24小時後，前列腺組織的平均濃度為8.7µg/g，8.2µg/g；平均前列腺/血中濃度比為1.84。 11.9 尿液中的濃度 單次口服施用150毫克，300毫克或500毫克Levolosacin 8-12小時後，平均尿液中濃度分別為44mg/L，91mg/L與200mg/L。 11.10生體轉換 Levolosacin被代謝的比例很低，代謝物為desmethyl-Levolosacin與 Levolosacin N-oxide。這些代謝物佔尿液排出劑量的5%以下。 Levolosacin的立體化學性質穩定，不會進行鏡像異構物轉換。 11.11排除 口服與靜脈施用Levolosacin後，會以相對較慢的速率從血中排出(t1/2: 6〜8小時)。主要經由腎臓途徑排除(＞85%的施用劑量)。靜脈注射與口服施用Levolosacin後，藥物動力學沒有重大差異，顯示口服與靜脈注射給藥方式可以互換。 11.12線性 Levolosacin在50到600毫克劑量範圍內，遵循線性藥物動力學。 11.13腎功能不足患者 Levolosacin的藥物動力學可能會受到腎功能不足的影響。腎功能下降時，腎臟的排出與清除量會下降，而排除半衰期會如下表所示增加： Clcr (mL/min) <20 20-40 50-80 Clk (mL/min) 13 26 57 T1/2 (小時） 35 27 9 11.14 年長患者 年輕與年長受試者的Levolosacin藥物動力學沒有顯著差異，與肌酸酐清除率有關的參數除外。 11.15 性別差異 男性與女性受試者的獨立分析顯示，Levolosacin藥物動力學有很小到 最低限度的性別差異。沒有證據顯示這些性別差異在臨床上有任何重要性。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "12",
+          "parent_id": null,
+          "level": 1,
+          "number": "12",
+          "title": "臨床試驗資料",
+          "title_html": "臨床試驗資料",
+          "path": [
+            "臨床試驗資料"
+          ],
+          "content_text": "目前尚無資訊 。",
+          "content_html": "<p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">目前尚無資訊</span>&nbsp;<span style=\"font-family:標楷體;\">。</span></p>",
+          "search_text": "12\n臨床試驗資料\n目前尚無資訊 。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "13",
+          "parent_id": null,
+          "level": 1,
+          "number": "13",
+          "title": "包裝及儲存",
+          "title_html": "包裝及儲存",
+          "path": [
+            "包裝及儲存"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "13\n包裝及儲存",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "13.1",
+          "parent_id": "13",
+          "level": 2,
+          "number": "13.1",
+          "title": "包裝",
+          "title_html": "包裝",
+          "path": [
+            "包裝及儲存",
+            "包裝"
+          ],
+          "content_text": "50、100、150毫升玻璃小瓶裝，100支以下盒裝。",
+          "content_html": "<p style=\"text-align:justify;\">50<span style=\"font-family:標楷體;\">、</span>100<span style=\"font-family:標楷體;\">、</span>150<span style=\"font-family:標楷體;\">毫升玻璃小瓶裝，</span>100<span style=\"font-family:標楷體;\">支以下盒裝。</span></p>",
+          "search_text": "13.1\n包裝\n50、100、150毫升玻璃小瓶裝，100支以下盒裝。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "13.2",
+          "parent_id": "13",
+          "level": 2,
+          "number": "13.2",
+          "title": "效期",
+          "title_html": "效期",
+          "path": [
+            "包裝及儲存",
+            "效期"
+          ],
+          "content_text": "如外包裝所示 。 移除外包裝後保存期限：3天(室內照明下)。 橡膠塞子穿孔後保存期限：立即使用(見第15節)。 從微生物學觀點來看，注射液應立即使用。如果沒有立即使用，使用中儲存時間與條件為使用者應承擔之責任。",
+          "content_html": "<p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">如外包裝所示</span>&nbsp;<span style=\"font-family:標楷體;\">。</span></p><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">移除外包裝後保存期限：</span>3<span style=\"font-family:標楷體;\">天</span>(<span style=\"font-family:標楷體;\">室內照明下</span>)<span style=\"font-family:標楷體;\">。</span></p><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">橡膠塞子穿孔後保存期限：立即使用</span>(<span style=\"font-family:標楷體;\">見第</span>15<span style=\"font-family:標楷體;\">節</span>)<span style=\"font-family:標楷體;\">。</span></p><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">從微生物學觀點來看，注射液應立即使用。如果沒有立即使用，使用中儲存時間與條件為使用者應承擔之責任。</span></p>",
+          "search_text": "13.2\n效期\n如外包裝所示 。 移除外包裝後保存期限：3天(室內照明下)。 橡膠塞子穿孔後保存期限：立即使用(見第15節)。 從微生物學觀點來看，注射液應立即使用。如果沒有立即使用，使用中儲存時間與條件為使用者應承擔之責任。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "13.3",
+          "parent_id": "13",
+          "level": 2,
+          "number": "13.3",
+          "title": "儲存條件",
+          "title_html": "儲存條件",
+          "path": [
+            "包裝及儲存",
+            "儲存條件"
+          ],
+          "content_text": "請儲存於30°C以下。",
+          "content_html": "<p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">請儲存於</span>30°C<span style=\"font-family:標楷體;\">以下。</span></p>",
+          "search_text": "13.3\n儲存條件\n請儲存於30°C以下。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "13.4",
+          "parent_id": "13",
+          "level": 2,
+          "number": "13.4",
+          "title": "儲存注意事項",
+          "title_html": "儲存注意事項",
+          "path": [
+            "包裝及儲存",
+            "儲存注意事項"
+          ],
+          "content_text": "將瓶子放在外盒中，以防止光照(見第13.2節)。使用前先檢査外觀。只應使用不含顆粒的清澈溶液。",
+          "content_html": "<p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">將瓶子放在外盒中，以防止光照</span>(<span style=\"font-family:標楷體;\">見第</span>13.2<span style=\"font-family:標楷體;\">節</span>)<span style=\"font-family:標楷體;\">。使用前先檢査外觀。只應使用不含顆粒的清澈溶液。</span></p>",
+          "search_text": "13.4\n儲存注意事項\n將瓶子放在外盒中，以防止光照(見第13.2節)。使用前先檢査外觀。只應使用不含顆粒的清澈溶液。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "14",
+          "parent_id": null,
+          "level": 1,
+          "number": "14",
+          "title": "病人使用須知",
+          "title_html": "病人使用須知",
+          "path": [
+            "病人使用須知"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "14\n病人使用須知",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "15",
+          "parent_id": null,
+          "level": 1,
+          "number": "15",
+          "title": "其他",
+          "title_html": "其他",
+          "path": [
+            "其他"
+          ],
+          "content_text": "1.容器本質與內容物 具有鋁質封膜，氯化丁基橡膠塞及可撕開聚丙烯蓋的50毫升第I型玻璃小瓶。每瓶包含50毫升注射液。有1瓶及5瓶裝。 具有鋁質封膜，氯化丁基橡膠塞及可撕開聚丙烯蓋的100毫升第I型玻璃小瓶。每瓶包含100毫升注射液。有1、5及20瓶裝。 2.Levolosacin注射液應在橡膠塞子穿孔後立即使用(3小時內)，以避免任何細菌污染。注射時不須避免光照。 如同所有藥物，任何未使用的藥品應依據並符合當地環保法規棄置。",
+          "content_html": "<p style=\"text-align:justify;\"><span style=\"color:Black;\">1.</span><span style=\"background-color:white;color:Black;font-family:標楷體;\">容器本質與內容物</span></p><p style=\"margin-left:10.45pt;text-align:justify;\"><span style=\"background-color:white;color:Black;font-family:標楷體;\">具有鋁質封膜，氯化丁基橡膠塞及可撕開聚丙烯蓋的50毫升第I型玻璃小瓶。每瓶包含50毫升注射液。有1瓶及5瓶裝。</span></p><p style=\"margin-left:10.45pt;text-align:justify;\"><span style=\"background-color:white;color:Black;font-family:標楷體;\">具有鋁質封膜，氯化丁基橡膠塞及可撕開聚丙烯蓋的100毫升第I型玻璃小瓶。每瓶包含100毫升注射液。有1、5及20瓶裝。</span></p><p style=\"text-align:justify;\">2.Levolosacin<span style=\"font-family:標楷體;\">注射液應在橡膠塞子穿孔後立即使用</span>(3<span style=\"font-family:標楷體;\">小時內</span>)<span style=\"font-family:標楷體;\">，以避免任何細菌污染。注射時不須避免光照。</span></p><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">&nbsp;如同所有藥物，任何未使用的藥品應依據並符合當地環保法規棄置。</span>&nbsp;</p>",
+          "search_text": "15\n其他\n1.容器本質與內容物 具有鋁質封膜，氯化丁基橡膠塞及可撕開聚丙烯蓋的50毫升第I型玻璃小瓶。每瓶包含50毫升注射液。有1瓶及5瓶裝。 具有鋁質封膜，氯化丁基橡膠塞及可撕開聚丙烯蓋的100毫升第I型玻璃小瓶。每瓶包含100毫升注射液。有1、5及20瓶裝。 2.Levolosacin注射液應在橡膠塞子穿孔後立即使用(3小時內)，以避免任何細菌污染。注射時不須避免光照。 如同所有藥物，任何未使用的藥品應依據並符合當地環保法規棄置。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        }
+      ],
+      "full_text": "使用本藥治療下列適應症時，應保留於沒有其他替代治療選擇時：慢性支氣管炎急性惡化、急性非複雜性膀胱炎、非複雜性泌尿道感染、急性鼻竇炎。 Fluoroquinolone 類藥品可能與發生長期、失能及潛在不可逆嚴重不良反應相關，不同系統之不良反應可能同時發生，包括肌腱炎、肌腱斷裂、周邊神經炎及中樞神經系統作用(如精神及中樞神經系統不良反應)。過去使用fluoroquinolone或quinolone類藥品曾發生嚴重不良反應的病人，應避免使用本藥。\n1\n性狀\n1.1\n有效成分及含量\n每毫升中含 : Levofloxacin Hemihydrate………5.1246mg (eq. to Levofloxacin………5mg)\n1.2\n賦形劑\nSodium Chloride, Water for Injection.\n1.3\n劑型\n注射劑。\n1.4\n藥品外觀\n黃色至黃綠色澄清液體。\n2\n適應症\n治療成人因對Levof loxacin有感受性的致病菌所引起之下列感染： 社區性肺炎、複雜性尿道感染(包括：腎盂腎炎)、皮膚和軟組織感染、慢性細菌性前列腺炎。 說明：開立Levolosacin處方前，應考慮國家及/或當地適當使用 fluoroquinolones抗生素之準則。\n3\n用法及用量\n3.1\n用法用量\nLevolosacin注射液每天經由靜脈緩慢注射一或兩次。劑量依據感染類型與嚴重性，及假定致病病原的敏感性而定。通常可以依據患者狀況，在幾天内由一開始的靜脈注射治療轉換為口服治療(Levolosacin膜衣錠500毫克)。由於非腸道與口服形式具有生體等效性，可以使用相同的劑量。 3.1.1 治療持續時間 治療持續時間視病情而有差異。如同一般抗生素治療，患者復原或有證據顯示細菌根除後，應持續施用Levolosacin(注射液或錠劑)至少 48到72小時。 3.1.2 施用方法 Levolosacin注射液僅適用於緩慢靜脈注射；每日施用一或兩次。250 毫克的注射時間必須至少30 分鐘，而500毫克Levolosacin注射液至少為60分鐘(見第5節)。依據患者狀況，可以在一開始施用靜脈注射幾天後，轉換為口服。不相容性與其他注射液的相容性請見第3.2.1, 3.2.2節。 3.1.3劑量 建議施用下列劑量的Levolosacin。 腎功能正常患者的使用劑量(肌酸酐清除率＞50mL/min)。 適 應 症 每日給藥劑量(依據嚴重性) 社區性肺炎 每日兩次500毫克 複雜性尿道感染(包括：腎盂腎炎) 每日一次250毫克 慢性細菌性前列腺炎 每日一次500毫克 皮膚和軟组織感染 每日兩次500毫克 嚴重感染案例應考慮增加劑量。\n3.2\n調製方式\n3.2.1 Levolosacin 5mg/mL注射液不應與肝素或鹼性溶液混合(如碳酸氫鈉)。 除了第3.2.2節所列產品外，本藥品不得與其他藥品混合。 3.2.2 Levolosacin注射液與下列注射液相容： 0. 9%氯化鈉溶液USP 。 5%葡萄糖注射液USP。 含2. 5%葡萄糖林格氏液。 與非腸道營養劑併用(胺基酸，碳水化合物，電解質)。 不相容性請參見第3.2.1節。\n3.3\n特殊族群用法用量\n3.3.1 腎功能受損(肌酸酐清除率≦50mL/min) 給 藥 方 式 250mg/24h 500mg/24h 500mg/12h 肌酸酐清除率 首次劑量：250毫克 首次劑量：500毫克 首次劑量：500毫克 50-20mL/min 之後：125mg /24h 之後：250mg/24h 之後：250mg/12h 19-10mL/min 之後：125mg /48h 之後：125mg/24h 之後：125mg/12h <10mL/min (包含血液透析及腹膜透析) 之後：125mg/48h 之後：125mg/24h 之後：125mg/24h 血液透析或腹膜透析(CAPD)後不須用後續劑。 3.3.2肝功能受損 不須調整劑量，因為Levolosacin並非由肝臟任何部位代謝，主要由腎臟排除。 3.3.3年長者 年長患者不須調整劑量，只需考量腎功能(見第5.1.16節QT間隔延長)。\n4\n禁忌\nLevolosacin注射液不得用於： ■對Levolosacin或任何其他Quinolone及任何賦形劑過敏的患者。 ■癲癇患者。 ■患有施用Fluoroquinolone有關的肌腱病變病史的患者。 ■懷孕期間。 ■哺乳女性。\n5\n警語及注意事項\n5.1\n警語/注意事項\n5.1.1 本藥品具有使重症肌無力惡化之風險，具有重症肌無力患者應避免使用。 5.1.2觀察到使用levofloxacin兒童患者，比起未使用者更易發生肌肉骨骼疾病(關節痛，關節炎，肌腱和步態異常)之不良反應。動物實驗中在未成年的大鼠和幼犬，給予口服和靜脈注射之levofloxacin 皆會導致骨軟骨病(osteochondrosis)增加，且於幼犬組織病理學檢查顯示，其承受重量的關節(weight-bearing joint)軟骨持續病變。其他氟喹諾酮類藥物亦會造成未成年動物承受重量的關節軟骨病變及關節病等不良反應。 5.1.3 過去使用quinolone或fluoroquinolone類藥品曾發生嚴重不良反應的病人，應避免使用本藥。 5.1.4 肌腱炎及肌腱斷裂 肌腱炎及肌腱斷裂(好發於阿基里斯腱)，有時為雙側，可能在開始使用fluoroquinolone類藥品的48小時內很快發生，也可能甚至在停藥數個月後才發生。老年人、腎功能不良、曾進行器官移植或同時併用皮質類固醇的病人會增加肌腱炎及肌腱斷裂的風險，故使用本藥應避免併用皮質類固醇。 當出現肌腱炎的初期徵兆(如疼痛腫脹、發炎)，應停用本藥並考慮使用替代藥物。受到影響的肢體應加以適當的治療(如加以固定)。倘出現肌腱病變的徵兆應避免使用皮質類固醇。 5.1.5 中樞神經系統作用 (1)精神相關不良反應 Fluoroquinolone類藥品可能增加精神相關不良反應，包括中毒性精神病、精神病反應進展至自殺意念/想法、幻覺或妄想；憂鬱或自殘行為如企圖自殺或完成自殺；焦慮、躁動或緊張；精神混亂、瞻妄、失去方向感或注意力無法集中；失眠或做惡夢；記憶力受損。這些反應可能發生在第一次投藥後。建議使用本藥之病人倘出現前述不良反應，應立即告知醫療人員，停用此藥並開始適當的治療。 (2)中樞神經系統不良反應 Fluoroquinolone類藥品可能與增加癲癇(痙攣)風險、增加顱內壓(假性腦腫瘤)、頭暈和顫抖有關。此類藥物已知會誘發癲癇或降低癲癇閥值。曾有癲癇重積狀態的通報案例。應小心使用於癲癇病人及已知或疑似患有可能會誘發癲癇或降低癲癇閥值之中樞神經疾病(如嚴重腦動脈硬化、有痙攣病史、腦部血流減少、腦部結構改變或中風)，或具其他可能會誘發癲癇或降低癲癇閥值危險因子(如藥物、腎功能不全)的病人。如發生癲癇應停用本藥並開始適當的治療。 5.1.6 血糖異常 Fluoroquinolone類藥品可能與血糖異常有關，包括有症狀的高血糖和低血糖，通常發生於同時使用口服降血糖藥物(如glyburide)或胰島素之糖尿病病人，建議針對這些病人要小心監控血糖值。 曾有嚴重低血糖導致昏迷或死亡的通報案例。如使用本藥之病人發生低血糖反應，應停用本藥並立即開始適當的治療。 5.1.7 流行病學研究報告顯示，使用fluoroquinolone類藥品可能增加主動脈瘤及主動脈剝離相關風險，尤其是老年人。 當病人有動脈瘤疾病之家族史，或經診斷已有主動脈瘤及/或主動脈剝離，或具有加重主動脈瘤及主動脈剝離之危險因子(如：Marfan syndrome、Vascular Ehlers-Danlos syndrome、 Takayasu arteritis、giant cell arteritis、Behcet’s disease、高血壓、已知有動脈粥樣硬化)時，fluoroquinolone類藥品需經謹慎評估其效益及風險與其他治療方式後方得使用。建議病人如有突發性腹痛、胸或背痛，應立即就醫。 5.1.8 對於肺炎球菌引發的嚴重肺炎，Levolosacin可能不是最佳治療方式。綠膿桿菌(P.aeruginosa)引起的院內感染可能需要合併治療。 5.1.9 注射時間 250毫克Levolosacin注射液的建議注射時間為至少30分鐘，而500毫克為至少60分鐘。已知使用ofloxacin時，注射期間可能會發展出心跳過快及暫時性血壓降。在罕見情況下，由於血壓大幅降低，可能發生循環性虛脫。如果懷疑注射Levolosacin(of- loxacin的L異構物)期間血壓降低，必須立即暫停注射。 5.1.10梭狀芽胞桿菌(Clostridium difficile)引起的疾病 Levolosacin注射液治療期間或之後發生的下痢，尤其是嚴重、持續及/或出血，可能是梭狀芽胞桿菌引起的疾病症狀，最嚴重的症狀是偽膜性大腸炎(pseudomem-branous colitis)。如果懷疑發生偽膜性大腸炎，應立即停用Levolosacin注射液，並立即針對患者進行支持性治療(如：口服萬古黴素)。在這種臨床情況下，禁用抑制腸蠕動的藥物。 5.1.11肌腱炎及肌腱破裂 罕見情況下可能會發生肌腱炎。最常發生在Achilles tendon，並可能導致肌腱破裂。在年長患者及使用皮質類固醇的患者身上，肌腱炎及肌腱破裂的風險會增加。因此如果為這類患者開立Levolosacin 處方，應密切觀察。如果發生肌腱炎症狀，所有患者均應諮詢醫師。如果懷疑發生肌腱炎，必須立即停止Levolosacin治療，並針對發病的肌腱，開始進行適當的治療。 5.1.12過敏反應 Levolosacin可能導致嚴重，甚至致命的過敏反應(如：導致過敏性休克的血管性水腫)，有時在初次給藥後就會發生(見第8節)。患者應立即停止治療，並聯繫醫師或急診室醫師，醫師會進行適當的緊急醫療處置。 5.1.13血醣過低 如同所有Quinolone類藥物，曾發生過血醣過低事件，通常在併用口服降血醣藥物(如glibenclamide)或胰島素治療的糖尿病患者身上發生。用於這些糖尿病患者時，建議小心監測血醣。(見第8節) 5.1.14預防光過敏反應 雖然Levolosacin引發的光過敏反應很罕見，建議患者應儘量不要接觸強烈日光或人工紫外光(如：白熾燈或日光浴)，以避免發生光過敏反應。 5.1.15精神病反應 服用Quinolone類藥物的患者曾發生過精神病反應，包含Levolosacin。在極罕見情況下，這些精神病反應會發展出自殺念頭及自殘行為-有時候僅施用一劑Levolosacin就會發生(見第8節)。患者發展出這些反應時，應停用Levolosacin並採取適當的措施。如果要將 Levolosacin用於精神病患，或具有精神病史的患者，應特別注意。 5.1.16 QT間隔延長 將包含Levolosacin在內的fluoroquinolones用於已知有QT間隔延長風險因子的患者時，應特別注意。這些風險因子包含： -先天性QT症候群。 -併用已知會延長QT間隔的藥物(如：類別IA與III抗心律不整藥物，三環抗憂鬱藥物，巨環黴素等)。 -電解質失衡尚未回復(如：血鉀過低症，血鎂過低症)。 -年長患者。 -心臟疾病(如：心臟衰竭，心肌梗塞，心跳過慢)(見第3節，第7節，第8節，第9節)。 5.1.17周邊神經病變 曾有使用fluoroquinolone類抗生素發生感覺或感覺運動神經產生多發性神經病變，造成感覺異常、感覺遲鈍或無力等症狀之案例。醫療人員應提醒病人，在持續處方本品(或成分名)前，若出現神經病變之相關症狀如疼痛、燒灼感、針刺感、發麻或無力症狀時應告知醫師，以避免潛在不可逆之情況發生。當病人出現神經病變症狀時應立即停藥。 5.1.18鴉片類麻醉藥劑 使用Levolosacin治療的患者，尿液鴉片類麻醉劑檢測可能會出現偽陽性結果。可能需要使用專一性更高的方法，確認陽性藥物篩檢結果。 5.1.19肝膽管疾病 使用Levolosacin曾發生過肝臟壞死案例，甚至產生危及生命的肝衰竭，這些案例主要發生在患有潛在嚴重疾病的患者身上，如敗血症(見第8節)。如果發展出肝臟疾病徵兆與症狀， 如食慾不振、黃疸、尿液暗沈、腹部搔癢或易痛感，應建議患者停止治療並聯繫其醫師。 5.1.20腎臟受損患者 由於Levolosacin主要由腎臟排除，應調整腎臟受損患者的Levolosacin劑量(見第3節)。 5.1.21缺乏G-6-磷酸去氫酶的患者 患在潛在或實際葡萄糖-6-磷酸去氫酶活性缺失的患者，使用Quinolone抗細菌感染藥物治療時，可能會發生溶血反應，因此使用Levolosacin時應特別注意。 5.1.22使用維他命K拮抗劑治療的患者 由於使用Levolosacin治療的患者併用維他命K拮抗劑(如warfarin)時，可能會增加凝血檢測參數(PT/INR)及/或出血，同時施用這些藥物時，應進行凝血檢測(見第7.4節)。\n5.2\n藥物濫用及依賴性\n5.3\n操作機械能力\n某些不良影響(如暈眩、嗜睡、視覺模糊)，可能影響患者的集中力與反應能力，因此在這些能力特別重要的情況下，可能會造成風險(如，開車或操作機器)。\n5.4\n實驗室檢測\n5.5\n其他注意事項\n6\n特殊族群注意事項\n6.1\n懷孕\n動物生殖研究沒有發生具體的問題。不過在缺乏人類資料，且Fluoroquinolones具有破壞成長生物承重軟骨的可能實驗風險的情況下，Levolosacin不應用於懷孕女性(見第4與第10.3節)。\n6.2\n哺乳\n在缺乏人類資料，且Fluoroquinolones具有破壞成長生物承重軟骨的可能實驗風險的情況下，Levolosacin不應用於哺乳女性(見第4與10.3節)。\n6.3\n有生育能力的女性與男性\n6.4\n小兒\n6.5\n老年人\n6.6\n肝功能不全\n6.7\n腎功能不全\n6.8\n其他族群\n容易發生癲癇的患者 Levolosacin靜脈輸液和其他Quinolone類藥物一樣，禁用於具有癲癇病史的患者，且用於容易發生痙攣的患者時，應特別小心，例如：具有中樞神經灶的患者，併用fenbufen與類似的非固醇類抗發炎時，或降低大腦痙攣閾值的藥物，如茶鹼的患者(見第5.1.5節)。抽搐發作時，應停用Levolosacin治療。\n7\n交互作用\n7.1 Theophylline、fenbufen或類似的非皮質類固醇抗發炎藥物 臨床研究中沒有發現到Levolosacin和theophylline會產生藥物動力學交互作用。不過quinolones與theophylline、非皮質類固醇發炎藥物、或降低痙攣閾值的藥物同時施用時，可能會導致大腦痙攣閾值大幅降低。在fenbufen存在的情況下，Levolosacin的濃度大約比單獨施用時高13%。 7.2 Probenecid與cimetidine Probenecid與cimetidine在統計上會顯著影響Levolosacin的排除。 Cimetidine與Probenecid分別會降Levolosacin的腎臟排除率24%與34%。這是因為這兩種藥物都能阻斷Levolosacin透過腎管分泌。不過，使用研究測試過的劑量時，統計上有顯著的動力學差異，但不太可能產生臨床上重要的影響。同時施用Levolosacin及影響腎管分泌的藥物，如probenecid與cimetidine時，應特別注意，尤其是用在腎臟受損的患者身上時。 7.3 其他重要資訊 臨床藥理學研究已經顯示，Levolosacin與下列藥物同時施用時，其藥物動力學不會受到臨床上重要的影響：碳酸鈣、毛地黃、glibenclamide、ranitidine。 Levolosacin對於其他藥物的影響 Ciclosporin Ciclosporin與levofloxacin同時施用時，半衰期會增加33%。 7.4 維他命K拮抗劑 併用Levolosacin與維他命K拮抗劑(如warfarin)的患者，曾發生凝血檢測參數(PT/INR)及/或出血增加的情況，這些情況可能很嚴重。因此，應密切監測使用維他命K拮抗劑治療患者的凝血參數(見第5.1.22節)。 7.5 已知延長QT間隔的藥物 Levolosacin和其他fluoroquinolones一樣，用於服用已知延長QT間隔藥物的患者時，應特別小心(如：類IA及III抗心律不整藥物、三環抗憂鬱劑、巨環黴素)。(見第5.1.16節)。\n8\n副作用/不良反應\n8.1\n臨床重要副作用/不良反應\n下列資訊來自超過5000位患者參與的臨床研究，及上市後的廣泛用藥經驗。不良反應依據下表的MedDRA系統器官類別描述。表中列出的頻率定義如下：很常見(≧1/10)，常見(≧1/100，<1/10)，不常見(≧1/1000，<1/100)，罕見(≧1/10000，<1/1000)，很罕見(<1/ 10000)，未知(無法依據現有資料推估)。在每個頻率分群中，不良反應依據遞減的嚴重性排序。 a.傳染與感染 不常見：真菌感染(及其他具抗藥性生物增生)。 b.血液與淋巴系統疾病 不常見：白血球減少，嗜伊紅血球增加(eosinophilia)。 罕 見：血小板減少，嗜中性白血球減少。 很罕見：粒性白血球缺乏症。 未 知：各類血球細胞減少，溶血性貧血。 c.免疫系統疾病 很罕見：過敏性休克(見第5.1.12節)。 過敏性與類過敏性反應有時可能在第一劑後就發生。 未 知：過敏(見第5.1.12節)。 d.代謝與營養疾病 不常見：食慾不振。 很罕見：血醣過低，尤其是糖尿病患者(見第5.1.6節)。 e.精神疾病 不常見：失眠，神經質。 罕 見：精神疾病，憂鬱，意識混淆，易感易怒，焦慮。 很罕見：具有自殘行為的精神病反應，包含自殺念頭或行為(見第 5.1.15節)，幻覺。 f.神經系統疾病 不常見：暈眩，頭痛，嗜睡。 罕 見：抽搐，顫抖，感覺異常。 很罕見：感覺或感覺運動周邊神經病變，包含喪失味覺在內的味覺障礙，包含喪失嗅覺在內的嗅覺錯亂。 g.眼疾 很罕見：視覺模糊。 h.耳朵與迷路病變 不常見：暈眩。 很罕見：聽力受損。 未 知：耳鳴。 i.心臟疾病 罕 見：心跳過快。 未 知：心電圖QT間隔延長(見第5.1.16節QT間隔延長及第7.5節)。 j.血管疾病 常 見：靜脈炎。 罕 見：低血壓。 k.呼吸、胸部與縱膈疾病 罕 見：支氣管痙攣，呼吸困難。 很罕見：過敏性肺炎。 l.胃腸道疾病 常 見：下痢，噁心。 不常見：嘔吐，腹部疼痛，消化不良，脹氣，便秘。 罕 見：極罕見的出血性下痢案例顯示可能患有腸炎，包含偽膜性大腸炎。 m.肝膽管疾病 常 見：肝臟酵素增加(ALT/AST，鹼性磷酸酶，GGT)。 不常見：血中膽紅素增加。 很罕見：肝炎。 未 知：使用Levolosacin的患者曾發生過黃疸與嚴重肝受損，包含急性肝衰竭，主要發生在患有嚴重潛在疾病的患者(見第5.1.19節)。 n.皮膚與皮下組織疾病 不常見：出疹，搔癢症。 罕 見：蕁麻疹。 很罕見：血管神經性血腫，光過敏反應。 未 知：毒性表皮壞死，Stevens-Johnson症候群，多形性紅斑，多汗症黏膜皮膚反應有時候在第一劑後就會發生。 o.肌肉骨骼與結締組織疾病 罕 見：肌腱病變(見第5.1.4, 5.1.11節)，包含肌腱炎(如，阿基里斯腱 Achilles tendon)，關節痛，肌肉痛。 很罕見：肌腱破裂(見第5.1.4, 5.1.11節)。這項不良效果可能開始治療後48小時發生，並可能兩側同時發生，肌肉虛弱對患有重症肌無力的患者可能特別重要。 未 知：橫紋肌溶解。 p.腎臟與尿道疾病 不常見：血中肌酸酐增加。 很罕見：急性腎衰竭(如，導因於間質性腎炎)。 q.一般疾病與施用部位症狀 常 見：注射部位反應。 不常見：虛弱。 很罕見：發熱。 未 知：疼痛(包含背部、胸腔及四肢疼痛)。 r.其他與施用Fluoroquinolones類藥物有關的不良作用包含： ■ 錐體外徑症狀及其他肌肉協調疾病。 ■ 過敏性血管炎。 ■ 紫質症患者紫質沈積發作。 有案例報告指出使用fluoroquinolone類抗生素可能導致長期(長達數月甚至數年)、失能及潛在性不可逆之嚴重藥品不良反應。這些不良反應涉及多個器官系統和感官，症狀包括肌腱炎、肌腱斷裂、關節疼痛、四肢疼痛、步態不穩，與感覺異常有關聯之神經病變、疲勞、精神症狀、記憶受損，及聽力、視覺、味覺和嗅覺受損，且有部分案例無相關風險因子(詳警語及注意事項段落)。可能發生之精神症狀包含但不限於睡眠疾病、焦慮、恐慌發作、混淆或憂鬱等。對於fluoroquinolones 引起之長期或失能嚴重不良反應症狀，目前尚無明確的藥品治療建議。依現有資料尚無法確定fluoroquinolone類抗生素引起長期、失能及潛在不可逆嚴重不良反應之發生率，但根據國際間藥品不良反應通報資料，其通報率至少在1/1,000和1/10,000之間(對應到罕見之發生頻率範圍)。\n8.2\n臨床試驗經驗\n8.3\n上市後經驗\n9\n過量\n依據超過治療劑量的動物研究或臨床藥理學研究，最重要的Levolosacin注射液急性劑量過量徵兆為中樞神經系統症狀，例如精神混亂，暈眩，意識模糊，及抽搐性痙攣，QT間隔增加。 劑量過量時，應針對症狀進行治療。應進行心電圖監測，因為可能發生QT間隔延長。血液透析，包含腹部透析與CAPL，不足以將Levolosacin 從身體排除。目前沒有專用的解毒劑。\n10\n藥理特性\n10.1\n作用機轉\n作為一種Fluoroquinolones類抗細菌感染藥物，levofloxacin作用在 DNA-DNA-促旋酶(gyrase)複合體與第四型拓樸異構酶(topoisomerase IV)。\n10.2\n藥效藥理特性\n藥物治療分類：Quinolones類抗細菌藥物，Fluoroquinolones ATC代碼：J01MA12 Levolosacin是一類合成Fluoroquinolones類抗細菌感染藥物，是左右旋混合藥物ofloxacin的S (-)對映異構體。 10.2.1 PK/PD關連性 Levolosacin的殺菌活性，與血中最大濃度(Cmax)或曲線下面積(AUC) 和最低抑制濃度(MIC)之間的比例有關。 10.2.2 抗藥性產生機制 主要抗藥性機制來自一個gyr-A基因突變。在體外研究中，Levolosacin與其他Fluoroquinolones之間有交叉抗藥性。 基於其作用機制，Levolosacin與其他類別的抗細菌感染藥物之間，通常沒有交叉抗藥性。 10.2.3 用藥臨界點 EUCAST將Levolosacin易感與中度易感菌種分開，中度易感與抗藥性菌種分開，其建議之MIC用藥臨界點列在下面的MIC檢測(mg/L)表中。 EUCAST的Levolosacin用藥臨床MIC臨界點(2006-06-20) ： 病 原 易感性 抗藥性 腸桿菌（Enterobacteriaceae) ≦1mg/L > 2mg/L 假單胞菌屬(Pseudomonas spp.) ≦1mg/L > 2mg/L 不動桿菌屬(Acinetobacter spp.) ≦1mg/L > 2mg/L 葡萄球菌屬(Staphylococcus spp.) ≦1mg/L > 2mg/L 肺炎鏈球菌(S. pneumoniae) ≦1mg/L > 2mg/L A,B,C,G型鏈球菌 ≦1mg/L > 2mg/L 感冒嗜血桿菌(H. influenzae) 黏膜炎莫氏菌(M. catarrhalis) ≦1mg/L > 1mg/L 與菌種無關之用藥臨界點 ≦1mg/L > 2mg/L 1. S/I用藥臨界點從1.0增加到2.0，以避免將野生種MIC分布分開。該用藥臨界點與高劑量治療有關。 2. MIC數值超過S/I用藥臨界點的菌株很罕見或尚未見諸報告。這些菌種的辨識與抗微生物藥物易感性檢測，必須再度進行，如果確認結果，菌種必須送到參考實驗室。 3. 與菌種無關之用藥臨界點，主要依據藥物動力學/藥物效力學資料決定，與具體菌株的MIC分布無關。這些僅用於還沒有提供菌種專用用藥臨界點的菌種，而非用於易感性檢測顯示不建議使用，或證據不足以證實該菌種為良好標的菌種(腸球菌，奈瑟氏菌屬，革蘭氏陰性厭氧菌)。 CLSI (臨床與實驗室標準機構，前身為NCCLS)將Levolosacin易感與中度易感菌種分開，中度易感與抗藥性菌種分開，其建議之MIC用藥臨界點列在下面的MIC檢測(µg/mL)或培養皿擴散檢測(使用5 µg Levolosacin培養皿的區域直徑(mm))表中。 CLSI建議的Levolosacin MIC與培養皿擴散臨界點(M100-S17, 2007)： 病 原 易感性 抗藥性 腸桿菌(Enterobacteriaceae) ≦ 2 µg/mL ≧ 17mm ≦ 8 µg/mL ≧ 13mm 非腸桿菌(Non Enterobacteriaceae) ≦ 2 µg/mL ≧ 17mm ≦ 8 µg/mL ≧ 13mm 不動桿菌屬(Acinetobacter spp.) ≦ 2 µg/mL ≧ 17mm ≦ 8 µg/mL ≧ 13mm Stenotrophomonas maltophilia ≦ 2 µg/mL ≧ 17mm ≦ 8 µg/mL ≧13mm 葡萄球菌屬(Staphylococcus spp.) ≦ 1 µg/mL ≧ 19mm ≦ 4 µg/mL ≧ 15mm 腸球菌屬（Enterococcus spp.) ≦ 2 µg/mL ≧ 17mm ≦ 8 µg/mL ≧ 13mm 感冒嗜血桿菌(H. Influenzae) 黏膜炎莫氏菌(M. Catarrhalis) ≦ 2 µg/mL ≧ 17mm 肺炎鏈球菌 ≦ 2 µg/mL ≧ 17mm ≦ 8 µg/mL ≧ 13mm Beta溶血性 鏈球菌 ≦ 2 µg/mL ≧ 17mm ≦ 8 µg/mL ≧ 13mm 1. 若抗藥性菌株不存在或罕見，則預先排除《易感性》以外的所有結果類別。若菌種出現結果顯示屬於《非易感性》類別，應由參考實驗室使用 CLSI參照稀釋方法確認菌種辨識與抗微生物藥物易感性檢測結果。 【抗菌範圍】 特定菌種不同地區時間的抗藥性發生率可能有差異，最好能取得當地抗藥性資訊，尤其是治療嚴重感染的時候。在當地抗藥性發生率達到將藥物用於至少某些類型感染效果存疑時，應視需要尋求專家建議。 【常見易感性菌種】 〔好氧革蘭氏陽性菌〕 甲氧苯青黴素(methicillin)有效之金黃色葡萄球菌* 腐生性葡萄球菌(Staphylococcus saprophyticus) C型及G型鏈球菌 無乳鏈球菌（Streptococcus agalactiae) 肺炎鏈球菌 化膿性鏈球菌（Streptococcus pyogenes)* 〔好氧性革蘭氏陰性菌〕 Burkholderia cepacia $ 囓蝕艾肯氏菌(Eikenella corrodens) 感冒嗜血桿菌(Haemophilus influenzae)* 副流感嗜血桿菌(Haemophilus para- influenzae)* 產酸克雷伯氏菌(Klebsiella oxytoca) 肺炎克雷伯氏菌(Klebsiella pneumoniae)* Moraxella catarrhalis* 巴斯德桿菌(Pasteurella multocida) 普通變形桿菌(Proteus vulgaris) Providencia rettgeri 厭氧菌 消化鏈球菌屬(Peptost reptococcus) 〔其 他〕 肺炎披衣菌(Chlamydophila pneumoniae) * 鸚鵡熱披衣菌(Chlamydophila psittaci) 砂眼披衣菌(Chlamydia trachomatis) 肺炎退伍軍人桿菌(Legionella pneumophila) * 肺炎黴漿菌(Mycoplasma pneumoniae) * 人型黴漿菌(Mycoplasma hominis) 尿溶性尿漿菌(Ureaplasma urealyticum) 【獲得抗藥性後可能造成問題的菌種】 〔好氧革蘭氏陽性菌〕 糞腸球菌(Enterococcus faecalis)* 具甲氧苯青黴素抗藥性之金黃色葡萄球菌 凝血酶陰性之葡萄球菌屬 〔好氧性革蘭氏陰性菌〕 鮑氏不動桿菌(Acinetobacter baumannii)* 弗氏檸檬酸菌(Citrobacter freundii)* 產氣桿菌(Enterobacter aerogenes) Enterobacter agglomerans 陰溝腸桿菌(Enterobacter cloacae)* 大腸桿菌(Escherichia coli)* Morganella morganii* 奇異變形桿菌(Proteus mirabilis)* Providencia stuartii 綠膿桿菌(Pseudomonas aeruginosa) * 沙雷氏黏質菌(Serratia marcescens)* 〔厭氧菌〕 鬆脆桿菌(Bacteroides fragilis) 卵形類桿菌(Bacteroides ovatus) $ 多形類桿菌(Bacteroides thetaiotamicron) $ 普通類桿菌(Bacteroides vulgatus) $ 芽胞桿菌(Clostridium difficile) $ *經證實在核可臨床適應症中，對易感性菌種有臨床藥效。 $天然的中度易感性。 [其他資訊] 綠膿桿菌(P. Aeruginosa)引起的院內感染可能需要合倂治療。\n10.3\n臨床前安全性資料\n10.3.1 急性毒性 小鼠與大鼠靜脈注射施用Levolosacin的中位致死劑量(LD50)數值介於250-400mg/kg；狗的LD50數值大約為200mg/kg，接受這個劑量的動物有一半會死亡。 10.3.2 重複給藥毒性 在大鼠(20, 60，180mg/kg/day)與猴子(10,25,63mg/kg/day)進行過靜脈注射施用一個月研究，而大鼠進行過三個月研究(10,30,90mg/kg/day)。大鼠研究中，一個月與三個月沒有觀察到不良事件的濃度(NOEL)分別為20與30mg/kg/day。兩組研究在劑量，20mg/kg/day及更高時，尿液中都觀察到結晶狀殘留物。高劑量(一個月研究中180mg/kg/day或三個月研究中30mg/kg/day及更高)會略微降低食物消耗量與體重。血液檢査顯示1個月結束時，紅血球減少而白血球及網狀血球增加，但是3個月研究沒變化。猴子研究中的NOEL為63mg/kg/day ，這個劑量時，只會略微降低食物與飲水消耗量。 10.3.3 生殖系統毒性 口服劑量高達360mg/kg/day，或靜脈注射劑量高達100mg/kg/day的Levolosacin，不會導致大鼠的生育力或生殖能力受到影響。 口服劑量高達810mg/kg/day，或靜脈注射高達160mg/kg/day，不會對大鼠造成致畸胎影響。兔子口服高達50mg/kg/day或靜脈注射高達 25mg/kg/day時，沒有觀察到畸胎性。Levolosacin對生育力沒有影響，而對於胚胎的唯一影響是生長遲緩，這是母體毒性造成的結果。 10.3.4 基因毒性 Levolosacin不會對細菌或哺乳類細胞造成基因毒性，但是在100µg/ mL或更高濃度時，會在沒有經過代謝活化的情形下，誘發體外的中國倉鼠肺細胞(CHL)產生染色體異常。體內試驗(微核，姐妹染色體交換，未排定DNA合成，顯性致命試驗)沒有發現任何致基因毒性能力。 10.3.5 光毒性能力 小鼠靜脈注射及口服研究顯示，Levolosacin只會在很高劑量具有光毒性活性。Levolosacin在光致突變檢測中，沒有觀察到任何基因毒性，且在光致癌性檢測中，減緩腫瘤的發展。 10.3.6 致癌可能性 老鼠飲食施用兩年的研究中，沒有發現任何致癌可能性(0,10,30 and 100mg/kg/day)。 10.3.7 對關節的毒性 如同其他Fluoroquinolones類，Levolosacin對於大鼠與狗的軟骨有影響(出現氣泡與空腔)。 這些結果在幼年動物中較明顯。\n11\n藥物動力學特性\n11.1 吸收 口服施用Levolosacin會迅速並幾乎完全吸收，1小時內達到最高血中濃度。對生體可用率幾乎為100%。 食物對Levolosacin吸收的影響很小。 11.2 分佈 大約30〜40%的Levolosacin與血中蛋白質結合。每日一次500毫克 Levolosacin多次給藥後，藥量累積可以忽略不計。每日兩次500毫克給藥後，Levolosacin出現中度但可預測的藥量累積情形。3天內會達到穩定狀態。 11.3 穿透進入組織與體液 穿透進入支氣管黏膜，上皮內襯液體(Epithelial Lining Fluid，ELF)。 11.4 支氣管黏膜與上皮內襯液體經過 口服500毫克後的最大Levolosacin濃度分別為8.3µg/g與10.8µg /mL。這些大約會在施用後一小時達到。 11.5 穿透進入肺組織 口服500毫克Levolosacin後，肺組織的最大Levolosacin濃度大約為11.3µg/g，在施用後4到6小時之間達到。肺部濃度持續超過血中濃度。 11.6 穿透進入氣泡液體 毎日給藥一次或兩次500毫克，給藥三天，施用後2〜4小時，水泡液體中的最大Levolosacin濃度大約分別為4.0與6. 7 µg/mL。 11.7 穿透進入腦脊髓液 Levolosacin穿透到腦脊髓液的能力很差。 11.8 穿透進入前列腺組織 每日口服施用一次500毫克Levolosacin三天後，施用2小時，6小時，及24小時後，前列腺組織的平均濃度為8.7µg/g，8.2µg/g；平均前列腺/血中濃度比為1.84。 11.9 尿液中的濃度 單次口服施用150毫克，300毫克或500毫克Levolosacin 8-12小時後，平均尿液中濃度分別為44mg/L，91mg/L與200mg/L。 11.10生體轉換 Levolosacin被代謝的比例很低，代謝物為desmethyl-Levolosacin與 Levolosacin N-oxide。這些代謝物佔尿液排出劑量的5%以下。 Levolosacin的立體化學性質穩定，不會進行鏡像異構物轉換。 11.11排除 口服與靜脈施用Levolosacin後，會以相對較慢的速率從血中排出(t1/2: 6〜8小時)。主要經由腎臓途徑排除(＞85%的施用劑量)。靜脈注射與口服施用Levolosacin後，藥物動力學沒有重大差異，顯示口服與靜脈注射給藥方式可以互換。 11.12線性 Levolosacin在50到600毫克劑量範圍內，遵循線性藥物動力學。 11.13腎功能不足患者 Levolosacin的藥物動力學可能會受到腎功能不足的影響。腎功能下降時，腎臟的排出與清除量會下降，而排除半衰期會如下表所示增加： Clcr (mL/min) <20 20-40 50-80 Clk (mL/min) 13 26 57 T1/2 (小時） 35 27 9 11.14 年長患者 年輕與年長受試者的Levolosacin藥物動力學沒有顯著差異，與肌酸酐清除率有關的參數除外。 11.15 性別差異 男性與女性受試者的獨立分析顯示，Levolosacin藥物動力學有很小到 最低限度的性別差異。沒有證據顯示這些性別差異在臨床上有任何重要性。\n12\n臨床試驗資料\n目前尚無資訊 。\n13\n包裝及儲存\n13.1\n包裝\n50、100、150毫升玻璃小瓶裝，100支以下盒裝。\n13.2\n效期\n如外包裝所示 。 移除外包裝後保存期限：3天(室內照明下)。 橡膠塞子穿孔後保存期限：立即使用(見第15節)。 從微生物學觀點來看，注射液應立即使用。如果沒有立即使用，使用中儲存時間與條件為使用者應承擔之責任。\n13.3\n儲存條件\n請儲存於30°C以下。\n13.4\n儲存注意事項\n將瓶子放在外盒中，以防止光照(見第13.2節)。使用前先檢査外觀。只應使用不含顆粒的清澈溶液。\n14\n病人使用須知\n15\n其他\n1.容器本質與內容物 具有鋁質封膜，氯化丁基橡膠塞及可撕開聚丙烯蓋的50毫升第I型玻璃小瓶。每瓶包含50毫升注射液。有1瓶及5瓶裝。 具有鋁質封膜，氯化丁基橡膠塞及可撕開聚丙烯蓋的100毫升第I型玻璃小瓶。每瓶包含100毫升注射液。有1、5及20瓶裝。 2.Levolosacin注射液應在橡膠塞子穿孔後立即使用(3小時內)，以避免任何細菌污染。注射時不須避免光照。 如同所有藥物，任何未使用的藥品應依據並符合當地環保法規棄置。",
+      "main_factories": [
+        {
+          "number": "1",
+          "name": "壽元化學工業股份有限公司",
+          "address": "嘉義市西區新民路１２８號"
+        }
+      ],
+      "sub_factories": [],
+      "companies": [
+        {
+          "number": "1",
+          "name": "壽元化學工業股份有限公司",
+          "address": "嘉義市西區湖內里新民路128號"
+        }
+      ]
+    }
+  ]
+}
