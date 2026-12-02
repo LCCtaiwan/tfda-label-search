@@ -50,6 +50,13 @@ class FormularyPriorityTests(unittest.TestCase):
         _, counts = prioritize(["E"], active, SOURCES, "藥名,ATC碼,狀態\nSomething（Brandx）,L01XC41,使用中\n".encode())
         self.assertEqual(counts["tier1"], 1)
 
+    def test_ingredient_tier_prefers_closer_hospital_name(self):
+        active = self.active()
+        active.update({"F": {"license_code": "", "drug_name_en": "Alpha"}, "G": {"license_code": "", "drug_name_en": "Alpha Beta Gamma"}})
+        ordered, counts = prioritize(["F", "G"], active, SOURCES, "藥名,ATC碼,狀態\nAlpha Beta Gamma,,使用中\n".encode())
+        self.assertEqual(ordered, ["G", "F"])
+        self.assertEqual(counts["tier2"], 2)
+
     def test_secret_unset_download_error_or_invalid_csv_falls_back_without_leaks(self):
         for secret, download in [
             ("", lambda _: self.fail("unset secret must not download")),

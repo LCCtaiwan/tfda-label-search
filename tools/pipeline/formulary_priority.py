@@ -49,6 +49,7 @@ def prioritize(pending: list[str], active: dict, source_dir: Path, payload: byte
         raise ValueError("CSV headers missing")
     # 院內藥名：括號內視為商品名，其餘視為成分名；ATC 只作輔助（院內碼可能是舊版或空白）。
     brands, ingredients_hospital, hospital_codes = set(), set(), set()
+    row_tokens = []
     for row in rows:
         if str(row.get("狀態") or "").strip() == "停用":
             continue
@@ -56,6 +57,8 @@ def prioritize(pending: list[str], active: dict, source_dir: Path, payload: byte
         for part in BRACKETED.findall(name):
             brands.update(english_tokens(part))
         ingredients_hospital.update(english_tokens(BRACKETED.sub(" ", name)))
+        if english_tokens(name):
+            row_tokens.append(english_tokens(name))
         hospital_codes.update(atc_codes(str(row.get("ATC碼") or "")))
 
     # Both enrichment sources are already validated official snapshot files.
@@ -100,6 +103,20 @@ def prioritize(pending: list[str], active: dict, source_dir: Path, payload: byte
         else:
             tier = 4
         tiers[tier].append(number)
+    # 成分層很大（含外院學名藥）：越像某一筆院內藥名（命中該筆字詞比例越高）越先抓。
+    rows_by_token = defaultdict(list)
+    for index, words in enumerate(row_tokens):
+        for word in words:
+            rows_by_token[word].append(index)
+
+    def closeness(number: str) -> float:
+        hits = defaultdict(int)
+        for word in tokens[number]:
+            for index in rows_by_token.get(word, ()):
+                hits[index] += 1
+        return max((count / len(row_tokens[index]) for index, count in hits.items()), default=0.0)
+
+    tiers[2].sort(key=closeness, reverse=True)
     return [number for tier in tiers.values() for number in tier], {
         f"tier{tier}": len(numbers) for tier, numbers in tiers.items()
     }
