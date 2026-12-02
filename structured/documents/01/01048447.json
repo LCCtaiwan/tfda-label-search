@@ -1,0 +1,987 @@
+{
+  "schema_version": 1,
+  "retrieved_at": "2026-12-02T14:00:02.343859+00:00",
+  "source": {
+    "provider": "衛生福利部食品藥物管理署",
+    "endpoint": "https://mcp.fda.gov.tw/Serv/Query.asmx/GetDrugDoc",
+    "query": {
+      "license": "01048447",
+      "s_code": "",
+      "startdate": "",
+      "enddate": ""
+    }
+  },
+  "document_count": 1,
+  "invalid_xml_chars_removed": 0,
+  "documents": [
+    {
+      "id": "衛署藥製字第048447號:2",
+      "source_kind": "tfda_structured_insert",
+      "license_no": "衛署藥製字第048447號",
+      "matched_license_code": "01048447",
+      "matched_nhi_code": "",
+      "drug_name_zh": "優若亭 膜衣錠2毫克",
+      "drug_name_en": "Uridin F.C. Tablets 2mg",
+      "drug_category": "須由醫師處方使用",
+      "display_category": "",
+      "version": "2",
+      "approved_at": "2026-09-30",
+      "characteristics": {
+        "html": "",
+        "text": ""
+      },
+      "warning": {
+        "html": "",
+        "text": ""
+      },
+      "sections": [
+        {
+          "id": "1",
+          "parent_id": null,
+          "level": 1,
+          "number": "1",
+          "title": "性狀",
+          "title_html": "性狀",
+          "path": [
+            "性狀"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "1\n性狀",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.1",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.1",
+          "title": "有效成分及含量",
+          "title_html": "有效成分及含量",
+          "path": [
+            "性狀",
+            "有效成分及含量"
+          ],
+          "content_text": "每一膜衣錠含Tolterodine L-tartrate 2毫克，分別相當於tolterodine 1.37毫克。",
+          "content_html": "<p>每一膜衣錠含Tolterodine L-tartrate 2毫克，分別相當於tolterodine 1.37毫克。</p>",
+          "search_text": "1.1\n有效成分及含量\n每一膜衣錠含Tolterodine L-tartrate 2毫克，分別相當於tolterodine 1.37毫克。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.2",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.2",
+          "title": "賦形劑",
+          "title_html": "賦形劑",
+          "path": [
+            "性狀",
+            "賦形劑"
+          ],
+          "content_text": "colloidal silicon dioxide, dicalcium phosphate, magnesium stearate, microcrystalline cellulose, sodium starch glycolate. Coating aluminum oxide, calcium oxide, ferric oxide, hypromellose, magnesium stearate, polyethylene glycol, silicon dioxide.",
+          "content_html": "<p><span style=\"color:black;\">colloidal silicon dioxide, dicalcium phosphate, magnesium stearate, microcrystalline cellulose, sodium starch glycolate.&nbsp;</span></p><p><span style=\"color:black;\">Coating</span></p><p><span style=\"color:black;\">aluminum oxide, calcium oxide, ferric oxide, hypromellose, magnesium stearate, polyethylene glycol, silicon dioxide.&nbsp;</span></p>",
+          "search_text": "1.2\n賦形劑\ncolloidal silicon dioxide, dicalcium phosphate, magnesium stearate, microcrystalline cellulose, sodium starch glycolate. Coating aluminum oxide, calcium oxide, ferric oxide, hypromellose, magnesium stearate, polyethylene glycol, silicon dioxide.",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.3",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.3",
+          "title": "劑型",
+          "title_html": "劑型",
+          "path": [
+            "性狀",
+            "劑型"
+          ],
+          "content_text": "膜衣錠",
+          "content_html": "<p>膜衣錠</p>",
+          "search_text": "1.3\n劑型\n膜衣錠",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.4",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.4",
+          "title": "藥品外觀",
+          "title_html": "藥品外觀",
+          "path": [
+            "性狀",
+            "藥品外觀"
+          ],
+          "content_text": "白色圓形淺凸膜衣錠，一面印有018字樣。",
+          "content_html": "<p><span style=\"color:black;\">白色圓形淺凸膜衣錠，一面印有018字樣。</span></p>",
+          "search_text": "1.4\n藥品外觀\n白色圓形淺凸膜衣錠，一面印有018字樣。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "2",
+          "parent_id": null,
+          "level": 1,
+          "number": "2",
+          "title": "適應症",
+          "title_html": "適應症",
+          "path": [
+            "適應症"
+          ],
+          "content_text": "治療伴有急尿、頻尿或急迫性尿失禁症狀的膀胱過動症。",
+          "content_html": "<p>治療伴有急尿、頻尿或急迫性尿失禁症狀的膀胱過動症。</p>",
+          "search_text": "2\n適應症\n治療伴有急尿、頻尿或急迫性尿失禁症狀的膀胱過動症。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3",
+          "parent_id": null,
+          "level": 1,
+          "number": "3",
+          "title": "用法及用量",
+          "title_html": "用法及用量",
+          "path": [
+            "用法及用量"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3\n用法及用量",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.1",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.1",
+          "title": "用法用量",
+          "title_html": "用法用量",
+          "path": [
+            "用法及用量",
+            "用法用量"
+          ],
+          "content_text": "本藥須由醫師處方使用。 成人（包括老年人） 除了肝功能受損或腎功能嚴重損壞（腎絲球過濾率每分鐘小於等於30毫升）病患的建議劑量是每次1毫克、一天二次外，一般的建議劑量是每次2毫克、一天二次。倘若不易處理的副作用發生時，可以將劑量由每次2毫克、一天二次調降至每次1毫克、一天二次六個月後必須考慮進一步治療的需要。 孩童 本藥在兒童的安全性和有效性尙未確立。因此在獲得更多資料之前，不推薦兒童使用本品。",
+          "content_html": "<p style=\"text-align:justify;\"><span style=\"color:black;\">本藥須由醫師處方使用。</span></p><p style=\"text-align:justify;\"><strong>成人（包括老年人）</strong></p><p style=\"text-align:justify;\">除了肝功能受損或腎功能嚴重損壞（腎絲球過濾率每分鐘小於等於30毫升）病患的建議劑量是每次1毫克、一天二次外，一般的建議劑量是每次2毫克、一天二次。倘若不易處理的副作用發生時，可以將劑量由每次2毫克、一天二次調降至每次1毫克、一天二次六個月後必須考慮進一步治療的需要。</p><p style=\"text-align:justify;\"><strong>孩童</strong></p><p>本藥在兒童的安全性和有效性尙未確立。因此在獲得更多資料之前，不推薦兒童使用本品。</p>",
+          "search_text": "3.1\n用法用量\n本藥須由醫師處方使用。 成人（包括老年人） 除了肝功能受損或腎功能嚴重損壞（腎絲球過濾率每分鐘小於等於30毫升）病患的建議劑量是每次1毫克、一天二次外，一般的建議劑量是每次2毫克、一天二次。倘若不易處理的副作用發生時，可以將劑量由每次2毫克、一天二次調降至每次1毫克、一天二次六個月後必須考慮進一步治療的需要。 孩童 本藥在兒童的安全性和有效性尙未確立。因此在獲得更多資料之前，不推薦兒童使用本品。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.2",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.2",
+          "title": "調製方式",
+          "title_html": "調製方式",
+          "path": [
+            "用法及用量",
+            "調製方式"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.2\n調製方式",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.3",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.3",
+          "title": "特殊族群用法用量",
+          "title_html": "特殊族群用法用量",
+          "path": [
+            "用法及用量",
+            "特殊族群用法用量"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.3\n特殊族群用法用量",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "4",
+          "parent_id": null,
+          "level": 1,
+          "number": "4",
+          "title": "禁忌",
+          "title_html": "禁忌",
+          "path": [
+            "禁忌"
+          ],
+          "content_text": "Tolterodine禁用於具有下列情況的病患： －尿液滯留 －對tolterodine或本品中之賦形劑過敏 －重症肌無力症 －未控制的狹角性青光眼 －嚴重的潰瘍性結腸炎 －毒性巨腸症",
+          "content_html": "<p style=\"text-align:justify;\">Tolterodine禁用於具有下列情況的病患：</p><p style=\"text-align:justify;\">－尿液滯留</p><p style=\"text-align:justify;\">－對tolterodine或本品中之賦形劑過敏</p><p style=\"text-align:justify;\">－重症肌無力症</p><p style=\"text-align:justify;\">－未控制的狹角性青光眼</p><p style=\"text-align:justify;\">－嚴重的潰瘍性結腸炎</p><p style=\"text-align:justify;\">－毒性巨腸症</p>",
+          "search_text": "4\n禁忌\nTolterodine禁用於具有下列情況的病患： －尿液滯留 －對tolterodine或本品中之賦形劑過敏 －重症肌無力症 －未控制的狹角性青光眼 －嚴重的潰瘍性結腸炎 －毒性巨腸症",
+          "images": [],
+          "style": {
+            "border": true,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5",
+          "parent_id": null,
+          "level": 1,
+          "number": "5",
+          "title": "警語及注意事項",
+          "title_html": "警語及注意事項",
+          "path": [
+            "警語及注意事項"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "5\n警語及注意事項",
+          "images": [],
+          "style": {
+            "border": true,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.1",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.1",
+          "title": "警語/注意事項",
+          "title_html": "警語/注意事項",
+          "path": [
+            "警語及注意事項",
+            "警語/注意事項"
+          ],
+          "content_text": "Tolterodine用於具有下列症狀的病患時必須小心： －可能導致尿液滯留之明顯膀胱排泄口阻塞 －自主神經病變 －胃腸道阻塞性疾病，如幽門狹窄 －食道裂孔疝氣 －腎臟疾病（參閱用法用量） －具有減少胃腸道活動力的風險 －肝臟疾病，劑量不可以超出每次1毫克、一天二次（參閱用法用量） 警語：在開始藥物治療前必須考慮器官因素所造成的急尿和頻尿。 不建議與強力的CYP3A4抑制劑併用（參閱交互作用）。",
+          "content_html": "<p style=\"text-align:justify;\">Tolterodine用於具有下列症狀的病患時必須小心：</p><p style=\"text-align:justify;\">－可能導致尿液滯留之明顯膀胱排泄口阻塞</p><p style=\"text-align:justify;\">－自主神經病變</p><p style=\"text-align:justify;\">－胃腸道阻塞性疾病，如幽門狹窄</p><p style=\"text-align:justify;\">－食道裂孔疝氣</p><p style=\"text-align:justify;\">－腎臟疾病（參閱用法用量）</p><p style=\"text-align:justify;\">－具有減少胃腸道活動力的風險</p><p style=\"text-align:justify;\">－肝臟疾病，劑量不可以超出每次1毫克、一天二次（參閱用法用量）</p><p style=\"text-align:justify;\">警語：在開始藥物治療前必須考慮器官因素所造成的急尿和頻尿。</p><p>不建議與強力的CYP3A4抑制劑併用（參閱交互作用）。</p>",
+          "search_text": "5.1\n警語/注意事項\nTolterodine用於具有下列症狀的病患時必須小心： －可能導致尿液滯留之明顯膀胱排泄口阻塞 －自主神經病變 －胃腸道阻塞性疾病，如幽門狹窄 －食道裂孔疝氣 －腎臟疾病（參閱用法用量） －具有減少胃腸道活動力的風險 －肝臟疾病，劑量不可以超出每次1毫克、一天二次（參閱用法用量） 警語：在開始藥物治療前必須考慮器官因素所造成的急尿和頻尿。 不建議與強力的CYP3A4抑制劑併用（參閱交互作用）。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.2",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.2",
+          "title": "藥物濫用及依賴性",
+          "title_html": "藥物濫用及依賴性",
+          "path": [
+            "警語及注意事項",
+            "藥物濫用及依賴性"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "5.2\n藥物濫用及依賴性",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.3",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.3",
+          "title": "操作機械能力",
+          "title_html": "操作機械能力",
+          "path": [
+            "警語及注意事項",
+            "操作機械能力"
+          ],
+          "content_text": "因為tolterodine可能會造成調節障礙和影響反應時間，對於開車及機械操作可能產生負面的影響。",
+          "content_html": "<p>因為tolterodine可能會造成調節障礙和影響反應時間，對於開車及機械操作可能產生負面的影響。</p>",
+          "search_text": "5.3\n操作機械能力\n因為tolterodine可能會造成調節障礙和影響反應時間，對於開車及機械操作可能產生負面的影響。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.4",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.4",
+          "title": "實驗室檢測",
+          "title_html": "實驗室檢測",
+          "path": [
+            "警語及注意事項",
+            "實驗室檢測"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "5.4\n實驗室檢測",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.5",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.5",
+          "title": "其他注意事項",
+          "title_html": "其他注意事項",
+          "path": [
+            "警語及注意事項",
+            "其他注意事項"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "5.5\n其他注意事項",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6",
+          "parent_id": null,
+          "level": 1,
+          "number": "6",
+          "title": "特殊族群注意事項",
+          "title_html": "特殊族群注意事項",
+          "path": [
+            "特殊族群注意事項"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "6\n特殊族群注意事項",
+          "images": [],
+          "style": {
+            "border": true,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.1",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.1",
+          "title": "懷孕",
+          "title_html": "懷孕",
+          "path": [
+            "特殊族群注意事項",
+            "懷孕"
+          ],
+          "content_text": "在臨床試驗中並未包括孕婦。在受孕小鼠的試驗顯示高劑量的tolterodine會造成胎兒體重降低、胚胎致死性和增加胎兒畸形的發生率。在獲得進一步的資料之前，孕婦不可以接受tolterodine的治療。 只有在採取適當的避孕措施時，正值生育年齡的婦女才可考慮接受tolterodine的治療。",
+          "content_html": "<p style=\"text-align:justify;\">在臨床試驗中並未包括孕婦。在受孕小鼠的試驗顯示高劑量的tolterodine會造成胎兒體重降低、胚胎致死性和增加胎兒畸形的發生率。在獲得進一步的資料之前，孕婦不可以接受tolterodine的治療。</p><p>只有在採取適當的避孕措施時，正值生育年齡的婦女才可考慮接受tolterodine的治療。</p><p>&nbsp;</p>",
+          "search_text": "6.1\n懷孕\n在臨床試驗中並未包括孕婦。在受孕小鼠的試驗顯示高劑量的tolterodine會造成胎兒體重降低、胚胎致死性和增加胎兒畸形的發生率。在獲得進一步的資料之前，孕婦不可以接受tolterodine的治療。 只有在採取適當的避孕措施時，正值生育年齡的婦女才可考慮接受tolterodine的治療。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.2",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.2",
+          "title": "哺乳",
+          "title_html": "哺乳",
+          "path": [
+            "特殊族群注意事項",
+            "哺乳"
+          ],
+          "content_text": "使用tolterodine時必須避免授乳，因為尚不知tolterodine是否分泌至人類的乳汁中。",
+          "content_html": "<p>使用tolterodine時必須避免授乳，因為尚不知tolterodine是否分泌至人類的乳汁中。</p>",
+          "search_text": "6.2\n哺乳\n使用tolterodine時必須避免授乳，因為尚不知tolterodine是否分泌至人類的乳汁中。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.3",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.3",
+          "title": "有生育能力的女性與男性",
+          "title_html": "有生育能力的女性與男性",
+          "path": [
+            "特殊族群注意事項",
+            "有生育能力的女性與男性"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "6.3\n有生育能力的女性與男性",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.4",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.4",
+          "title": "小兒",
+          "title_html": "小兒",
+          "path": [
+            "特殊族群注意事項",
+            "小兒"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "6.4\n小兒",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.5",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.5",
+          "title": "老年人",
+          "title_html": "老年人",
+          "path": [
+            "特殊族群注意事項",
+            "老年人"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "6.5\n老年人",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.6",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.6",
+          "title": "肝功能不全",
+          "title_html": "肝功能不全",
+          "path": [
+            "特殊族群注意事項",
+            "肝功能不全"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "6.6\n肝功能不全",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.7",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.7",
+          "title": "腎功能不全",
+          "title_html": "腎功能不全",
+          "path": [
+            "特殊族群注意事項",
+            "腎功能不全"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "6.7\n腎功能不全",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.8",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.8",
+          "title": "其他族群",
+          "title_html": "其他族群",
+          "path": [
+            "特殊族群注意事項",
+            "其他族群"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "6.8\n其他族群",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "7",
+          "parent_id": null,
+          "level": 1,
+          "number": "7",
+          "title": "交互作用",
+          "title_html": "交互作用",
+          "path": [
+            "交互作用"
+          ],
+          "content_text": "與其他具有抗乙醯膽鹼（anticholinergic）性質之藥物併用時，可能會產生更顯著的療效和副作用。相反地，與蕈毒鹼膽鹼性接受器催動劑（muscarinic cholinergic receptor agonists）併用時，可能會降低tolterodine的療效。Tolterodine可能降低像metoclopramide和cisapride等類藥物對消化道蠕動的作用。 Tolterodine併用其他經由細胞色素（cytochrome） P450 2D6 （CYP2D6）或CYP3A4代謝的藥物或併用抑制細胞色素P450 2D6（CYP2D6）或CYP3A4的藥物時，可能會有藥物動力學上的交互作用。然而與fluoxetine（一強力的CYP2D6抑制劑，會被代謝成norfluoxetine；norfluoxetine是一CYP3A4抑制劑）併用時，僅有些微增加未結合型tolterodine和等效力的5-hydroxymethyl代謝物兩者的濃度。這並不產生具臨床重要性之交互作用。 不建議病患併用更強力的CYP3A4抑制劑【如巨環類抗生素（erythromycin和clarithromycin）或抗黴菌製劑（ketoconazole, itraconazole和miconazole）】以及抗蛋白酵素（antiproteases)因爲可能會因CYP2D6代謝產物而增加tolterodine的血中濃度過量的風險。 臨床試驗顯示，tolterodine與warfarin或複方的口服避孕藥（ethinyl estradiol /levonorgestrel）並無交互作用。 在一個代謝探針藥物之臨床試驗中，並未顯示tolterodine會抑制CYP2D6, 2C19, 3A4或1A2的活性。",
+          "content_html": "<p>與其他具有抗乙醯膽鹼（anticholinergic）性質之藥物併用時，可能會產生更顯著的療效和副作用。相反地，與蕈毒鹼膽鹼性接受器催動劑（muscarinic cholinergic receptor agonists）併用時，可能會降低tolterodine的療效。Tolterodine可能降低像metoclopramide和cisapride等類藥物對消化道蠕動的作用。</p><p>Tolterodine併用其他經由細胞色素（cytochrome） P450 2D6&nbsp;（CYP2D6）或CYP3A4代謝的藥物或併用抑制細胞色素P450 2D6（CYP2D6）或CYP3A4的藥物時，可能會有藥物動力學上的交互作用。然而與fluoxetine（一強力的CYP2D6抑制劑，會被代謝成norfluoxetine；norfluoxetine是一CYP3A4抑制劑）併用時，僅有些微增加未結合型tolterodine和等效力的5-hydroxymethyl代謝物兩者的濃度。這並不產生具臨床重要性之交互作用。</p><p>不建議病患併用更強力的CYP3A4抑制劑【如巨環類抗生素（erythromycin和clarithromycin）或抗黴菌製劑（ketoconazole, itraconazole和miconazole）】以及抗蛋白酵素（antiproteases)因爲可能會因CYP2D6代謝產物而增加tolterodine的血中濃度過量的風險。</p><p>臨床試驗顯示，tolterodine與warfarin或複方的口服避孕藥（ethinyl estradiol /levonorgestrel）並無交互作用。</p><p>在一個代謝探針藥物之臨床試驗中，並未顯示tolterodine會抑制CYP2D6, 2C19, 3A4或1A2的活性。</p>",
+          "search_text": "7\n交互作用\n與其他具有抗乙醯膽鹼（anticholinergic）性質之藥物併用時，可能會產生更顯著的療效和副作用。相反地，與蕈毒鹼膽鹼性接受器催動劑（muscarinic cholinergic receptor agonists）併用時，可能會降低tolterodine的療效。Tolterodine可能降低像metoclopramide和cisapride等類藥物對消化道蠕動的作用。 Tolterodine併用其他經由細胞色素（cytochrome） P450 2D6 （CYP2D6）或CYP3A4代謝的藥物或併用抑制細胞色素P450 2D6（CYP2D6）或CYP3A4的藥物時，可能會有藥物動力學上的交互作用。然而與fluoxetine（一強力的CYP2D6抑制劑，會被代謝成norfluoxetine；norfluoxetine是一CYP3A4抑制劑）併用時，僅有些微增加未結合型tolterodine和等效力的5-hydroxymethyl代謝物兩者的濃度。這並不產生具臨床重要性之交互作用。 不建議病患併用更強力的CYP3A4抑制劑【如巨環類抗生素（erythromycin和clarithromycin）或抗黴菌製劑（ketoconazole, itraconazole和miconazole）】以及抗蛋白酵素（antiproteases)因爲可能會因CYP2D6代謝產物而增加tolterodine的血中濃度過量的風險。 臨床試驗顯示，tolterodine與warfarin或複方的口服避孕藥（ethinyl estradiol /levonorgestrel）並無交互作用。 在一個代謝探針藥物之臨床試驗中，並未顯示tolterodine會抑制CYP2D6, 2C19, 3A4或1A2的活性。",
+          "images": [],
+          "style": {
+            "border": true,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "8",
+          "parent_id": null,
+          "level": 1,
+          "number": "8",
+          "title": "副作用/不良反應",
+          "title_html": "副作用/不良反應",
+          "path": [
+            "副作用/不良反應"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "8\n副作用/不良反應",
+          "images": [],
+          "style": {
+            "border": true,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "8.1",
+          "parent_id": "8",
+          "level": 2,
+          "number": "8.1",
+          "title": "臨床重要副作用/不良反應",
+          "title_html": "臨床重要副作用/不良反應",
+          "path": [
+            "副作用/不良反應",
+            "臨床重要副作用/不良反應"
+          ],
+          "content_text": "Tolterodine可能造成輕度至中度的抗乙醯膽鹼效應，例如口乾、消化不良和減少淚液分泌。 下表中的資料反映出臨床試驗及上市的經驗。最常見的不良反應是口乾，在給與tolterodine的病人中有35%會發生，給與安慰劑的病人有10%出現口乾的情況。 常見（>1∕100, <1∕10）少見（>1∕1000, <1∕100）罕見（>1∕10000, <1∕1000） 免疫系統 非特異性的過敏 精神方面神經質困惑幻覺 神經系統頭昏眼花，困倦皮膚感覺異常 視覺乾眼症，不正常視覺包括調節不正常 心臟 心跳加快 胃腸系統消化不良、便祕、腹痛、脹氣、嘔吐 皮膚及皮下組織皮膚乾燥、皮膚發紅 泌尿系統尿滯留、排尿困難 一般性疲倦、頭痛、胸痛（悶）週邊水腫 使用tolterodine出現中毒反應(anaphylactoid reaction敏感的人吃了會有過敏性反應的東西，不敏感的人服用過量亦會有中毒反應的)也曾被報導(非常罕見)。",
+          "content_html": "<p>Tolterodine可能造成輕度至中度的抗乙醯膽鹼效應，例如口乾、消化不良和減少淚液分泌。</p><p>下表中的資料反映出臨床試驗及上市的經驗。最常見的不良反應是口乾，在給與tolterodine的病人中有35%會發生，給與安慰劑的病人有10%出現口乾的情況。</p><figure class=\"table\"><table><tbody><tr><td style=\"border:1.0pt solid windowtext;padding:0cm 5.4pt;vertical-align:top;width:79.7pt;\">&nbsp;</td><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:none;border-right-style:solid;border-top-style:solid;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:111.7pt;\">常見（&gt;1∕100, &lt;1∕10）</td><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:none;border-right-style:solid;border-top-style:solid;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:119.65pt;\">少見（&gt;1∕1000, &lt;1∕100）</td><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:none;border-right-style:solid;border-top-style:solid;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:127.55pt;\">罕見（&gt;1∕10000, &lt;1∕1000）</td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:79.7pt;\">免疫系統</td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:111.7pt;\">&nbsp;</td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:119.65pt;\">非特異性的過敏</td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:127.55pt;\">&nbsp;</td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:79.7pt;\">精神方面</td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:111.7pt;\">神經質</td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:119.65pt;\">困惑</td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:127.55pt;\">幻覺</td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:79.7pt;\">神經系統</td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:111.7pt;\">頭昏眼花，困倦</td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:119.65pt;\">皮膚感覺異常</td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:127.55pt;\">&nbsp;</td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:79.7pt;\">視覺</td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:111.7pt;\">乾眼症，不正常視覺包括調節不正常</td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:119.65pt;\">&nbsp;</td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:127.55pt;\">&nbsp;</td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:79.7pt;\">心臟</td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:111.7pt;\">&nbsp;</td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:119.65pt;\">&nbsp;</td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:127.55pt;\">心跳加快</td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:79.7pt;\">胃腸系統</td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:111.7pt;\">消化不良、便祕、腹痛、脹氣、嘔吐</td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:119.65pt;\">&nbsp;</td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:127.55pt;\">&nbsp;</td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:79.7pt;\">皮膚及皮下組織</td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:111.7pt;\">皮膚乾燥、皮膚發紅</td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:119.65pt;\">&nbsp;</td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:127.55pt;\">&nbsp;</td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:79.7pt;\">泌尿系統</td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:111.7pt;\">尿滯留、排尿困難</td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:119.65pt;\">&nbsp;</td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:127.55pt;\">&nbsp;</td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:79.7pt;\">一般性</td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:111.7pt;\">疲倦、頭痛、胸痛（悶）</td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:119.65pt;\">週邊水腫</td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:127.55pt;\">&nbsp;</td></tr></tbody></table></figure><p>使用tolterodine出現中毒反應(anaphylactoid reaction敏感的人吃了會有過敏性反應的東西，不敏感的人服用過量亦會有中毒反應的)也曾被報導(非常罕見)。</p>",
+          "search_text": "8.1\n臨床重要副作用/不良反應\nTolterodine可能造成輕度至中度的抗乙醯膽鹼效應，例如口乾、消化不良和減少淚液分泌。 下表中的資料反映出臨床試驗及上市的經驗。最常見的不良反應是口乾，在給與tolterodine的病人中有35%會發生，給與安慰劑的病人有10%出現口乾的情況。 常見（>1∕100, <1∕10）少見（>1∕1000, <1∕100）罕見（>1∕10000, <1∕1000） 免疫系統 非特異性的過敏 精神方面神經質困惑幻覺 神經系統頭昏眼花，困倦皮膚感覺異常 視覺乾眼症，不正常視覺包括調節不正常 心臟 心跳加快 胃腸系統消化不良、便祕、腹痛、脹氣、嘔吐 皮膚及皮下組織皮膚乾燥、皮膚發紅 泌尿系統尿滯留、排尿困難 一般性疲倦、頭痛、胸痛（悶）週邊水腫 使用tolterodine出現中毒反應(anaphylactoid reaction敏感的人吃了會有過敏性反應的東西，不敏感的人服用過量亦會有中毒反應的)也曾被報導(非常罕見)。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "8.2",
+          "parent_id": "8",
+          "level": 2,
+          "number": "8.2",
+          "title": "臨床試驗經驗",
+          "title_html": "臨床試驗經驗",
+          "path": [
+            "副作用/不良反應",
+            "臨床試驗經驗"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "8.2\n臨床試驗經驗",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "8.3",
+          "parent_id": "8",
+          "level": 2,
+          "number": "8.3",
+          "title": "上市後經驗",
+          "title_html": "上市後經驗",
+          "path": [
+            "副作用/不良反應",
+            "上市後經驗"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "8.3\n上市後經驗",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "9",
+          "parent_id": null,
+          "level": 1,
+          "number": "9",
+          "title": "過量",
+          "title_html": "過量",
+          "path": [
+            "過量"
+          ],
+          "content_text": "《依文獻記載》 在人類的自願受試者中，tolterodine L-tartrate最高的使用劑量是一次服用12.8毫克。觀察到最嚴重的不良反應是調節障礙和排尿困難。 Tolterodine過量時，應採取洗胃和投與活性碳方式處理。治療症狀的方式如下： 嚴重的中樞抗乙醯膽鹼效應（如幻覺、嚴重的精神激動）：使用physostigmine治療 痙攣或明顯的精神激動：使用benzodiazepine治療 呼吸困難：使用人工呼吸器 心跳過速：使用乙型阻斷劑（beta-blockers） 尿液滯留：使用導尿法",
+          "content_html": "<p><span style=\"color:black;\"><strong>《依文獻記載》</strong></span></p><p>在人類的自願受試者中，tolterodine L-tartrate最高的使用劑量是一次服用12.8毫克。觀察到最嚴重的不良反應是調節障礙和排尿困難。</p><p>Tolterodine過量時，應採取洗胃和投與活性碳方式處理。治療症狀的方式如下：</p><ul><li>嚴重的中樞抗乙醯膽鹼效應（如幻覺、嚴重的精神激動）：使用physostigmine治療</li><li>痙攣或明顯的精神激動：使用benzodiazepine治療</li><li>呼吸困難：使用人工呼吸器</li><li>心跳過速：使用乙型阻斷劑（beta-blockers）</li></ul><p>&nbsp;尿液滯留：使用導尿法</p>",
+          "search_text": "9\n過量\n《依文獻記載》 在人類的自願受試者中，tolterodine L-tartrate最高的使用劑量是一次服用12.8毫克。觀察到最嚴重的不良反應是調節障礙和排尿困難。 Tolterodine過量時，應採取洗胃和投與活性碳方式處理。治療症狀的方式如下： 嚴重的中樞抗乙醯膽鹼效應（如幻覺、嚴重的精神激動）：使用physostigmine治療 痙攣或明顯的精神激動：使用benzodiazepine治療 呼吸困難：使用人工呼吸器 心跳過速：使用乙型阻斷劑（beta-blockers） 尿液滯留：使用導尿法",
+          "images": [],
+          "style": {
+            "border": true,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "10",
+          "parent_id": null,
+          "level": 1,
+          "number": "10",
+          "title": "藥理特性",
+          "title_html": "藥理特性",
+          "path": [
+            "藥理特性"
+          ],
+          "content_text": "《依文獻記載》",
+          "content_html": "<p><span style=\"color:black;\"><strong>《依文獻記載》</strong></span></p>",
+          "search_text": "10\n藥理特性\n《依文獻記載》",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "10.1",
+          "parent_id": "10",
+          "level": 2,
+          "number": "10.1",
+          "title": "作用機轉",
+          "title_html": "作用機轉",
+          "path": [
+            "藥理特性",
+            "作用機轉"
+          ],
+          "content_text": "目前尚無資訊。",
+          "content_html": "<p><span style=\"color:black;\">目前尚無資訊。</span></p>",
+          "search_text": "10.1\n作用機轉\n目前尚無資訊。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "10.2",
+          "parent_id": "10",
+          "level": 2,
+          "number": "10.2",
+          "title": "藥效藥理特性",
+          "title_html": "藥效藥理特性",
+          "path": [
+            "藥理特性",
+            "藥效藥理特性"
+          ],
+          "content_text": "Tolterodine是一競爭性、專一性的乙醯膽鹼接受器拮抗劑，在體內試驗中其對膀胱的選擇性超過唾液腺。Tolterodine的代謝物之一（5-hydorxymethyl衍生物）具有和原始藥物相似的藥理活性。在代謝功能良好者中，此代謝物負責主要的治療效果（參見：藥物動力學特性）。 預期在四星期內能獲得治療效果。 每次Tolterodine 2毫克，每天二次，經過4個和12個星期後的治療效果分別與安慰劑組(混合後的數據)進行比較。與基準線比較所得的絕對改變值和改變百分比。 變異數 4個星期試驗 12個星期試驗 Tolterodine 2毫克 每天二次 安慰劑與安慰劑比較時之統計意義 Tolterodine 2毫克 每天二次 安慰劑 與安慰劑 比較時之 統計意義 每24小時內 排尿的次數 -1.6 （-14%）n=392 -0.9 （-0.8%）n=189 ∗ -2.3 （-20%）n=354 -1.4 （-12%）n=176 ∗∗ 每24小時內 尿失禁的次數 -1.3 （-38%）n=288 -1.0 （-26%）n=151 n.s -1.6 （-47%）n=299 -1.1 （-32%）n=145 ∗ 每次平均 排尿量（ml） +25 （+17%）n=385 +12 （+8%）n=185 ∗∗∗ +35 （+22%）n=354 +10 （+6%）n=176 ∗∗∗ 治療後沒有或 僅有輕微膀胱問題的病患數目（%） 16% n=394 7% n=190 ∗∗ 19% n=356 15% n=177 n.s n.s.=not significant；∗=p≦0.05；∗∗=p≦0.01；∗∗∗= p≦0.001",
+          "content_html": "<p style=\"text-align:justify;\">Tolterodine是一競爭性、專一性的乙醯膽鹼接受器拮抗劑，在體內試驗中其對膀胱的選擇性超過唾液腺。Tolterodine的代謝物之一（5-hydorxymethyl衍生物）具有和原始藥物相似的藥理活性。在代謝功能良好者中，此代謝物負責主要的治療效果（參見：藥物動力學特性）。</p><p style=\"text-align:justify;\">預期在四星期內能獲得治療效果。</p><p>每次Tolterodine 2毫克，每天二次，經過4個和12個星期後的治療效果分別與安慰劑組(混合後的數據)進行比較。與基準線比較所得的絕對改變值和改變百分比。</p><figure class=\"table\"><table><tbody><tr><td style=\"border:1.0pt solid windowtext;padding:0cm 5.4pt;vertical-align:top;width:109.9pt;\"><p style=\"text-align:center;\">變異數</p></td><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:none;border-right-style:solid;border-top-style:solid;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:181.75pt;\" colspan=\"3\"><p style=\"text-align:center;\">4個星期試驗</p></td><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:none;border-right-style:solid;border-top-style:solid;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:198.95pt;\" colspan=\"3\"><p style=\"text-align:center;\">12個星期試驗</p></td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:109.9pt;\">&nbsp;</td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:59.05pt;\"><p style=\"text-align:center;\">Tolterodine&nbsp;</p><p style=\"text-align:center;\">2毫克</p><p style=\"text-align:center;\">每天二次</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:53.6pt;\">安慰劑</td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:69.1pt;\">與安慰劑比較時之統計意義</td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:2.0cm;\"><p>Tolterodine</p><p>&nbsp;2毫克</p><p>每天二次</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:50.1pt;\"><p style=\"text-align:center;\">安慰劑</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:92.15pt;\"><p style=\"text-align:center;\">與安慰劑</p><p style=\"text-align:center;\">比較時之</p><p style=\"text-align:center;\">統計意義</p></td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:109.9pt;\"><p style=\"text-align:center;\">每24小時內</p><p style=\"text-align:center;\">排尿的次數</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:59.05pt;\"><p style=\"text-align:center;\">-1.6</p><p style=\"text-align:center;\">（-14%）n=392</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:53.6pt;\"><p style=\"text-align:center;\">-0.9</p><p style=\"text-align:center;\">（-0.8%）n=189</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:69.1pt;\"><p style=\"text-align:center;\">∗</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:2.0cm;\"><p style=\"text-align:center;\">-2.3</p><p style=\"text-align:center;\">（-20%）n=354</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:50.1pt;\"><p style=\"text-align:center;\">-1.4</p><p style=\"text-align:center;\">（-12%）n=176</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:92.15pt;\"><p style=\"text-align:center;\">∗∗</p></td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:109.9pt;\"><p style=\"text-align:center;\">每24小時內</p><p style=\"text-align:center;\">尿失禁的次數</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:59.05pt;\"><p style=\"text-align:center;\">-1.3</p><p style=\"text-align:center;\">（-38%）n=288</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:53.6pt;\"><p style=\"text-align:center;\">-1.0</p><p style=\"text-align:center;\">（-26%）n=151</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:69.1pt;\"><p style=\"text-align:center;\">n.s</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:2.0cm;\"><p style=\"text-align:center;\">-1.6</p><p style=\"text-align:center;\">（-47%）n=299</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:50.1pt;\"><p style=\"text-align:center;\">-1.1</p><p style=\"text-align:center;\">（-32%）n=145</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:92.15pt;\"><p style=\"text-align:center;\">∗</p></td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:109.9pt;\"><p style=\"text-align:center;\">每次平均</p><p style=\"text-align:center;\">排尿量（ml）</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:59.05pt;\"><p style=\"text-align:center;\">+25</p><p style=\"text-align:center;\">（+17%）n=385</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:53.6pt;\"><p style=\"text-align:center;\">+12</p><p style=\"text-align:center;\">（+8%）n=185</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:69.1pt;\"><p style=\"text-align:center;\">∗∗∗</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:2.0cm;\"><p style=\"text-align:center;\">+35</p><p style=\"text-align:center;\">（+22%）n=354</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:50.1pt;\"><p style=\"text-align:center;\">+10</p><p style=\"text-align:center;\">（+6%）n=176</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:92.15pt;\"><p style=\"text-align:center;\">∗∗∗</p></td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:109.9pt;\"><p style=\"text-align:center;\">治療後沒有或</p><p style=\"text-align:center;\">僅有輕微膀胱問題的病患數目（%）</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:59.05pt;\"><p style=\"text-align:center;\">16%</p><p style=\"text-align:center;\">n=394</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:53.6pt;\"><p style=\"text-align:center;\">7%</p><p style=\"text-align:center;\">n=190</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:69.1pt;\"><p style=\"text-align:center;\">∗∗</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:2.0cm;\"><p style=\"text-align:center;\">19%</p><p style=\"text-align:center;\">n=356</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:50.1pt;\"><p style=\"text-align:center;\">15%</p><p style=\"text-align:center;\">n=177</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:92.15pt;\"><p style=\"text-align:center;\">n.s</p></td></tr></tbody></table></figure><p>n.s.=not significant；∗=p≦0.05；∗∗=p≦0.01；∗∗∗= p≦0.001</p><p>&nbsp;</p><p>&nbsp;</p>",
+          "search_text": "10.2\n藥效藥理特性\nTolterodine是一競爭性、專一性的乙醯膽鹼接受器拮抗劑，在體內試驗中其對膀胱的選擇性超過唾液腺。Tolterodine的代謝物之一（5-hydorxymethyl衍生物）具有和原始藥物相似的藥理活性。在代謝功能良好者中，此代謝物負責主要的治療效果（參見：藥物動力學特性）。 預期在四星期內能獲得治療效果。 每次Tolterodine 2毫克，每天二次，經過4個和12個星期後的治療效果分別與安慰劑組(混合後的數據)進行比較。與基準線比較所得的絕對改變值和改變百分比。 變異數 4個星期試驗 12個星期試驗 Tolterodine 2毫克 每天二次 安慰劑與安慰劑比較時之統計意義 Tolterodine 2毫克 每天二次 安慰劑 與安慰劑 比較時之 統計意義 每24小時內 排尿的次數 -1.6 （-14%）n=392 -0.9 （-0.8%）n=189 ∗ -2.3 （-20%）n=354 -1.4 （-12%）n=176 ∗∗ 每24小時內 尿失禁的次數 -1.3 （-38%）n=288 -1.0 （-26%）n=151 n.s -1.6 （-47%）n=299 -1.1 （-32%）n=145 ∗ 每次平均 排尿量（ml） +25 （+17%）n=385 +12 （+8%）n=185 ∗∗∗ +35 （+22%）n=354 +10 （+6%）n=176 ∗∗∗ 治療後沒有或 僅有輕微膀胱問題的病患數目（%） 16% n=394 7% n=190 ∗∗ 19% n=356 15% n=177 n.s n.s.=not significant；∗=p≦0.05；∗∗=p≦0.01；∗∗∗= p≦0.001",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "10.3",
+          "parent_id": "10",
+          "level": 2,
+          "number": "10.3",
+          "title": "臨床前安全性資料",
+          "title_html": "臨床前安全性資料",
+          "path": [
+            "藥理特性",
+            "臨床前安全性資料"
+          ],
+          "content_text": "在毒性、基因毒性丶致癌性和安全性藥理臨床試驗中，除了藥物本身的藥理作用外，並未觀察到其他臨床相關的作用。 受孕小鼠以高劑量的tolterodine處理時，曾觀察到胎兒體重降低、胚胎致死性和增加胎兒畸形的發生率。當身體接受高於人類最高建議使用劑量時血中藥物濃度的9-50倍（以測量未結合的tolterodine及其活性代謝物的血中最高濃度或血中濃度曲線下面積為參考）時，並未觀察任何影響。 在狗曾觀察到在高濃度的tolterodine或其主要代謝物時(治療劑量的50-100倍)，有輕微的QT波間隔延長的情形。在臨床試驗，使用推薦劑量的tolterodine情況下，在廣大和具代表性的病患中，並未觀察到QT波間隔延長的情形。",
+          "content_html": "<p style=\"text-align:justify;\">在毒性、基因毒性丶致癌性和安全性藥理臨床試驗中，除了藥物本身的藥理作用外，並未觀察到其他臨床相關的作用。</p><p style=\"text-align:justify;\">受孕小鼠以高劑量的tolterodine處理時，曾觀察到胎兒體重降低、胚胎致死性和增加胎兒畸形的發生率。當身體接受高於人類最高建議使用劑量時血中藥物濃度的9-50倍（以測量未結合的tolterodine及其活性代謝物的血中最高濃度或血中濃度曲線下面積為參考）時，並未觀察任何影響。</p><p>在狗曾觀察到在高濃度的tolterodine或其主要代謝物時(治療劑量的50-100倍)，有輕微的QT波間隔延長的情形。在臨床試驗，使用推薦劑量的tolterodine情況下，在廣大和具代表性的病患中，並未觀察到QT波間隔延長的情形。</p>",
+          "search_text": "10.3\n臨床前安全性資料\n在毒性、基因毒性丶致癌性和安全性藥理臨床試驗中，除了藥物本身的藥理作用外，並未觀察到其他臨床相關的作用。 受孕小鼠以高劑量的tolterodine處理時，曾觀察到胎兒體重降低、胚胎致死性和增加胎兒畸形的發生率。當身體接受高於人類最高建議使用劑量時血中藥物濃度的9-50倍（以測量未結合的tolterodine及其活性代謝物的血中最高濃度或血中濃度曲線下面積為參考）時，並未觀察任何影響。 在狗曾觀察到在高濃度的tolterodine或其主要代謝物時(治療劑量的50-100倍)，有輕微的QT波間隔延長的情形。在臨床試驗，使用推薦劑量的tolterodine情況下，在廣大和具代表性的病患中，並未觀察到QT波間隔延長的情形。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "11",
+          "parent_id": null,
+          "level": 1,
+          "number": "11",
+          "title": "藥物動力學特性",
+          "title_html": "藥物動力學特性",
+          "path": [
+            "藥物動力學特性"
+          ],
+          "content_text": "《依文獻記載》 Tolterodine口服吸收快速。在給藥後1-3小時，tolterodine和5-hydroxymethyl代謝物逹到最高血清濃度。在1-4毫克的劑量範圍內，tolterodine和5-hydroxymethyl代謝物的平均最高血清濃度隨劑量之增加而成正比例增加。Tolterodine主要是經由多形態的CYP2D6酵素代謝，進而形成具藥理活性的 5-hydroxymethyl代謝物。在代謝功能良好者中，tolterodine的身體血清廓清率大約爲30L/h，而末端半衰期爲2-3小時。5-hydroxymethyl代謝物的半衰期爲3-4小時。在代謝功能不良者中(缺乏CYP2D6)，tolterodine會被CYP3A同功酵素(isoenzyme)去烴化(dealkylated)，藉由此法而形成N-dealkylated tolterodine。這代謝物並不具臨床效能。在代謝功能不良者中，tolterodine的廓清率降低和半衰期延長造成tolterodine的血中濃度升高(約七倍)，並且測不到5-hydroxymethyl代謝物的血中濃度。結果，在投與相同劑量時，在代謝功能不良者中未結合型 tolterodine之血中濃度曲線下面積與在具CYP2D6活性的病患中未結合型tolterodine和5-hydroxymethyl代謝物之血中濃度曲線下面積總和相似。不論表現型（phenotype），藥品的安全性、耐受性和臨床反應均相似。在二天內，血中濃度達到穩定狀態。 在代謝功能不良者中(缺乏CYP2D6)，tolterodine的絕對生體可用率為65%，而在代謝功能良好者(大部分的病患)則為17%。雖然與食物併用時tolterodine的血中濃度會升高，在代謝功能良好者中食物並不會影響未結合型tolterodine和5-hydroxymethyl代謝物的血中濃度曲線下面積。在代謝功能不良者中，不預期會有臨床相關的改變。 Tolterodine和5-hydroxymethyl 代謝物主要與血清類黏蛋白(orosomucoid)結合。未結合的部分分別占3.7%和36%。Tolterodine的分佈體積113公升。投與碳-14標記的tolterodine後，放射性的排附大約有77%在尿液及17%在糞便。低於1%的劑量是以未經代謝的形態排除，而約有4%以hydroxymethyl代謝物排除。羧化（carboxylated）代謝物和相關的dealkylated代謝物分別約占尿液回收的51%和29%。 在肝硬化的病患中，未結合型tolterodine和5-hydroxymethyl代謝物之血中濃度曲線下面積大約增高二倍。 腎臟功能受損：在腎臟功能嚴重受損(菊糖廓清率GFR≦30ml/min)的病患中，未結合型tolterodine和5-hydroxymethyl代謝物之藥物分佈曲線面積大約增高二倍。在這些病人中，其它代謝物之血清濃度顯著的增高(高達12倍)。這些代謝物濃度增高的臨床相關性尙未知。對於腎臟功能輕度或中度受損的病患無其資料。(參閱用法用量)",
+          "content_html": "<p><span style=\"color:black;\"><strong>《依文獻記載》</strong></span></p><p style=\"text-align:justify;\">Tolterodine口服吸收快速。在給藥後1-3小時，tolterodine和5-hydroxymethyl代謝物逹到最高血清濃度。在1-4毫克的劑量範圍內，tolterodine和5-hydroxymethyl代謝物的平均最高血清濃度隨劑量之增加而成正比例增加。Tolterodine主要是經由多形態的CYP2D6酵素代謝，進而形成具藥理活性的<s>&nbsp;</s>5-hydroxymethyl代謝物。在代謝功能良好者中，tolterodine的身體血清廓清率大約爲30L/h，而末端半衰期爲2-3小時。5-hydroxymethyl代謝物的半衰期爲3-4小時。在代謝功能不良者中(缺乏CYP2D6)，tolterodine會被CYP3A同功酵素(isoenzyme)去烴化(dealkylated)，藉由此法而形成N-dealkylated tolterodine。這代謝物並不具臨床效能。在代謝功能不良者中，tolterodine的廓清率降低和半衰期延長造成tolterodine的血中濃度升高(約七倍)，並且測不到5-hydroxymethyl代謝物的血中濃度。結果，在投與相同劑量時，在代謝功能不良者中未結合型<s>&nbsp;</s>tolterodine之血中濃度曲線下面積與在具CYP2D6活性的病患中未結合型tolterodine和5-hydroxymethyl代謝物之血中濃度曲線下面積總和相似。不論表現型（phenotype），藥品的安全性、耐受性和臨床反應均相似。在二天內，血中濃度達到穩定狀態。</p><p style=\"text-align:justify;\">在代謝功能不良者中(缺乏CYP2D6)，tolterodine的絕對生體可用率為65%，而在代謝功能良好者(大部分的病患)則為17%。雖然與食物併用時tolterodine的血中濃度會升高，在代謝功能良好者中食物並不會影響未結合型tolterodine和5-hydroxymethyl代謝物的血中濃度曲線下面積。在代謝功能不良者中，不預期會有臨床相關的改變。</p><p style=\"text-align:justify;\">Tolterodine和5-hydroxymethyl<s>&nbsp;</s>代謝物主要與血清類黏蛋白(orosomucoid)結合。未結合的部分分別占3.7%和36%。Tolterodine的分佈體積113公升。投與碳-14標記的tolterodine後，放射性的排附大約有77%在尿液及17%在糞便。低於1%的劑量是以未經代謝的形態排除，而約有4%以hydroxymethyl代謝物排除。羧化（carboxylated）代謝物和相關的dealkylated代謝物分別約占尿液回收的51%和29%。</p><p style=\"text-align:justify;\">在肝硬化的病患中，未結合型tolterodine和5-hydroxymethyl代謝物之血中濃度曲線下面積大約增高二倍。</p><p>腎臟功能受損：在腎臟功能嚴重受損(菊糖廓清率GFR≦30ml/min)的病患中，未結合型tolterodine和5-hydroxymethyl代謝物之藥物分佈曲線面積大約增高二倍。在這些病人中，其它代謝物之血清濃度顯著的增高(高達12倍)。這些代謝物濃度增高的臨床相關性尙未知。對於腎臟功能輕度或中度受損的病患無其資料。(參閱用法用量)</p>",
+          "search_text": "11\n藥物動力學特性\n《依文獻記載》 Tolterodine口服吸收快速。在給藥後1-3小時，tolterodine和5-hydroxymethyl代謝物逹到最高血清濃度。在1-4毫克的劑量範圍內，tolterodine和5-hydroxymethyl代謝物的平均最高血清濃度隨劑量之增加而成正比例增加。Tolterodine主要是經由多形態的CYP2D6酵素代謝，進而形成具藥理活性的 5-hydroxymethyl代謝物。在代謝功能良好者中，tolterodine的身體血清廓清率大約爲30L/h，而末端半衰期爲2-3小時。5-hydroxymethyl代謝物的半衰期爲3-4小時。在代謝功能不良者中(缺乏CYP2D6)，tolterodine會被CYP3A同功酵素(isoenzyme)去烴化(dealkylated)，藉由此法而形成N-dealkylated tolterodine。這代謝物並不具臨床效能。在代謝功能不良者中，tolterodine的廓清率降低和半衰期延長造成tolterodine的血中濃度升高(約七倍)，並且測不到5-hydroxymethyl代謝物的血中濃度。結果，在投與相同劑量時，在代謝功能不良者中未結合型 tolterodine之血中濃度曲線下面積與在具CYP2D6活性的病患中未結合型tolterodine和5-hydroxymethyl代謝物之血中濃度曲線下面積總和相似。不論表現型（phenotype），藥品的安全性、耐受性和臨床反應均相似。在二天內，血中濃度達到穩定狀態。 在代謝功能不良者中(缺乏CYP2D6)，tolterodine的絕對生體可用率為65%，而在代謝功能良好者(大部分的病患)則為17%。雖然與食物併用時tolterodine的血中濃度會升高，在代謝功能良好者中食物並不會影響未結合型tolterodine和5-hydroxymethyl代謝物的血中濃度曲線下面積。在代謝功能不良者中，不預期會有臨床相關的改變。 Tolterodine和5-hydroxymethyl 代謝物主要與血清類黏蛋白(orosomucoid)結合。未結合的部分分別占3.7%和36%。Tolterodine的分佈體積113公升。投與碳-14標記的tolterodine後，放射性的排附大約有77%在尿液及17%在糞便。低於1%的劑量是以未經代謝的形態排除，而約有4%以hydroxymethyl代謝物排除。羧化（carboxylated）代謝物和相關的dealkylated代謝物分別約占尿液回收的51%和29%。 在肝硬化的病患中，未結合型tolterodine和5-hydroxymethyl代謝物之血中濃度曲線下面積大約增高二倍。 腎臟功能受損：在腎臟功能嚴重受損(菊糖廓清率GFR≦30ml/min)的病患中，未結合型tolterodine和5-hydroxymethyl代謝物之藥物分佈曲線面積大約增高二倍。在這些病人中，其它代謝物之血清濃度顯著的增高(高達12倍)。這些代謝物濃度增高的臨床相關性尙未知。對於腎臟功能輕度或中度受損的病患無其資料。(參閱用法用量)",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "12",
+          "parent_id": null,
+          "level": 1,
+          "number": "12",
+          "title": "臨床試驗資料",
+          "title_html": "臨床試驗資料",
+          "path": [
+            "臨床試驗資料"
+          ],
+          "content_text": "目前尚無資訊。",
+          "content_html": "<p><span style=\"color:black;\">目前尚無資訊。</span></p>",
+          "search_text": "12\n臨床試驗資料\n目前尚無資訊。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "13",
+          "parent_id": null,
+          "level": 1,
+          "number": "13",
+          "title": "包裝及儲存",
+          "title_html": "包裝及儲存",
+          "path": [
+            "包裝及儲存"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "13\n包裝及儲存",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "13.1",
+          "parent_id": "13",
+          "level": 2,
+          "number": "13.1",
+          "title": "包裝",
+          "title_html": "包裝",
+          "path": [
+            "包裝及儲存",
+            "包裝"
+          ],
+          "content_text": "4-1000錠，塑膠瓶裝、鋁箔盒裝。",
+          "content_html": "<p>4-1000錠，塑膠瓶裝、鋁箔盒裝。</p>",
+          "search_text": "13.1\n包裝\n4-1000錠，塑膠瓶裝、鋁箔盒裝。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "13.2",
+          "parent_id": "13",
+          "level": 2,
+          "number": "13.2",
+          "title": "效期",
+          "title_html": "效期",
+          "path": [
+            "包裝及儲存",
+            "效期"
+          ],
+          "content_text": "效期請詳見產品外盒標示。",
+          "content_html": "<p><span style=\"color:black;\">效期請詳見產品外盒標示。</span></p>",
+          "search_text": "13.2\n效期\n效期請詳見產品外盒標示。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "13.3",
+          "parent_id": "13",
+          "level": 2,
+          "number": "13.3",
+          "title": "儲存條件",
+          "title_html": "儲存條件",
+          "path": [
+            "包裝及儲存",
+            "儲存條件"
+          ],
+          "content_text": "25℃以下。",
+          "content_html": "<p>25℃以下。</p>",
+          "search_text": "13.3\n儲存條件\n25℃以下。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "13.4",
+          "parent_id": "13",
+          "level": 2,
+          "number": "13.4",
+          "title": "儲存注意事項",
+          "title_html": "儲存注意事項",
+          "path": [
+            "包裝及儲存",
+            "儲存注意事項"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "13.4\n儲存注意事項",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "14",
+          "parent_id": null,
+          "level": 1,
+          "number": "14",
+          "title": "病人使用須知",
+          "title_html": "病人使用須知",
+          "path": [
+            "病人使用須知"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "14\n病人使用須知",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "15",
+          "parent_id": null,
+          "level": 1,
+          "number": "15",
+          "title": "其他",
+          "title_html": "其他",
+          "path": [
+            "其他"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "15\n其他",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        }
+      ],
+      "full_text": "1\n性狀\n1.1\n有效成分及含量\n每一膜衣錠含Tolterodine L-tartrate 2毫克，分別相當於tolterodine 1.37毫克。\n1.2\n賦形劑\ncolloidal silicon dioxide, dicalcium phosphate, magnesium stearate, microcrystalline cellulose, sodium starch glycolate. Coating aluminum oxide, calcium oxide, ferric oxide, hypromellose, magnesium stearate, polyethylene glycol, silicon dioxide.\n1.3\n劑型\n膜衣錠\n1.4\n藥品外觀\n白色圓形淺凸膜衣錠，一面印有018字樣。\n2\n適應症\n治療伴有急尿、頻尿或急迫性尿失禁症狀的膀胱過動症。\n3\n用法及用量\n3.1\n用法用量\n本藥須由醫師處方使用。 成人（包括老年人） 除了肝功能受損或腎功能嚴重損壞（腎絲球過濾率每分鐘小於等於30毫升）病患的建議劑量是每次1毫克、一天二次外，一般的建議劑量是每次2毫克、一天二次。倘若不易處理的副作用發生時，可以將劑量由每次2毫克、一天二次調降至每次1毫克、一天二次六個月後必須考慮進一步治療的需要。 孩童 本藥在兒童的安全性和有效性尙未確立。因此在獲得更多資料之前，不推薦兒童使用本品。\n3.2\n調製方式\n3.3\n特殊族群用法用量\n4\n禁忌\nTolterodine禁用於具有下列情況的病患： －尿液滯留 －對tolterodine或本品中之賦形劑過敏 －重症肌無力症 －未控制的狹角性青光眼 －嚴重的潰瘍性結腸炎 －毒性巨腸症\n5\n警語及注意事項\n5.1\n警語/注意事項\nTolterodine用於具有下列症狀的病患時必須小心： －可能導致尿液滯留之明顯膀胱排泄口阻塞 －自主神經病變 －胃腸道阻塞性疾病，如幽門狹窄 －食道裂孔疝氣 －腎臟疾病（參閱用法用量） －具有減少胃腸道活動力的風險 －肝臟疾病，劑量不可以超出每次1毫克、一天二次（參閱用法用量） 警語：在開始藥物治療前必須考慮器官因素所造成的急尿和頻尿。 不建議與強力的CYP3A4抑制劑併用（參閱交互作用）。\n5.2\n藥物濫用及依賴性\n5.3\n操作機械能力\n因為tolterodine可能會造成調節障礙和影響反應時間，對於開車及機械操作可能產生負面的影響。\n5.4\n實驗室檢測\n5.5\n其他注意事項\n6\n特殊族群注意事項\n6.1\n懷孕\n在臨床試驗中並未包括孕婦。在受孕小鼠的試驗顯示高劑量的tolterodine會造成胎兒體重降低、胚胎致死性和增加胎兒畸形的發生率。在獲得進一步的資料之前，孕婦不可以接受tolterodine的治療。 只有在採取適當的避孕措施時，正值生育年齡的婦女才可考慮接受tolterodine的治療。\n6.2\n哺乳\n使用tolterodine時必須避免授乳，因為尚不知tolterodine是否分泌至人類的乳汁中。\n6.3\n有生育能力的女性與男性\n6.4\n小兒\n6.5\n老年人\n6.6\n肝功能不全\n6.7\n腎功能不全\n6.8\n其他族群\n7\n交互作用\n與其他具有抗乙醯膽鹼（anticholinergic）性質之藥物併用時，可能會產生更顯著的療效和副作用。相反地，與蕈毒鹼膽鹼性接受器催動劑（muscarinic cholinergic receptor agonists）併用時，可能會降低tolterodine的療效。Tolterodine可能降低像metoclopramide和cisapride等類藥物對消化道蠕動的作用。 Tolterodine併用其他經由細胞色素（cytochrome） P450 2D6 （CYP2D6）或CYP3A4代謝的藥物或併用抑制細胞色素P450 2D6（CYP2D6）或CYP3A4的藥物時，可能會有藥物動力學上的交互作用。然而與fluoxetine（一強力的CYP2D6抑制劑，會被代謝成norfluoxetine；norfluoxetine是一CYP3A4抑制劑）併用時，僅有些微增加未結合型tolterodine和等效力的5-hydroxymethyl代謝物兩者的濃度。這並不產生具臨床重要性之交互作用。 不建議病患併用更強力的CYP3A4抑制劑【如巨環類抗生素（erythromycin和clarithromycin）或抗黴菌製劑（ketoconazole, itraconazole和miconazole）】以及抗蛋白酵素（antiproteases)因爲可能會因CYP2D6代謝產物而增加tolterodine的血中濃度過量的風險。 臨床試驗顯示，tolterodine與warfarin或複方的口服避孕藥（ethinyl estradiol /levonorgestrel）並無交互作用。 在一個代謝探針藥物之臨床試驗中，並未顯示tolterodine會抑制CYP2D6, 2C19, 3A4或1A2的活性。\n8\n副作用/不良反應\n8.1\n臨床重要副作用/不良反應\nTolterodine可能造成輕度至中度的抗乙醯膽鹼效應，例如口乾、消化不良和減少淚液分泌。 下表中的資料反映出臨床試驗及上市的經驗。最常見的不良反應是口乾，在給與tolterodine的病人中有35%會發生，給與安慰劑的病人有10%出現口乾的情況。 常見（>1∕100, <1∕10）少見（>1∕1000, <1∕100）罕見（>1∕10000, <1∕1000） 免疫系統 非特異性的過敏 精神方面神經質困惑幻覺 神經系統頭昏眼花，困倦皮膚感覺異常 視覺乾眼症，不正常視覺包括調節不正常 心臟 心跳加快 胃腸系統消化不良、便祕、腹痛、脹氣、嘔吐 皮膚及皮下組織皮膚乾燥、皮膚發紅 泌尿系統尿滯留、排尿困難 一般性疲倦、頭痛、胸痛（悶）週邊水腫 使用tolterodine出現中毒反應(anaphylactoid reaction敏感的人吃了會有過敏性反應的東西，不敏感的人服用過量亦會有中毒反應的)也曾被報導(非常罕見)。\n8.2\n臨床試驗經驗\n8.3\n上市後經驗\n9\n過量\n《依文獻記載》 在人類的自願受試者中，tolterodine L-tartrate最高的使用劑量是一次服用12.8毫克。觀察到最嚴重的不良反應是調節障礙和排尿困難。 Tolterodine過量時，應採取洗胃和投與活性碳方式處理。治療症狀的方式如下： 嚴重的中樞抗乙醯膽鹼效應（如幻覺、嚴重的精神激動）：使用physostigmine治療 痙攣或明顯的精神激動：使用benzodiazepine治療 呼吸困難：使用人工呼吸器 心跳過速：使用乙型阻斷劑（beta-blockers） 尿液滯留：使用導尿法\n10\n藥理特性\n《依文獻記載》\n10.1\n作用機轉\n目前尚無資訊。\n10.2\n藥效藥理特性\nTolterodine是一競爭性、專一性的乙醯膽鹼接受器拮抗劑，在體內試驗中其對膀胱的選擇性超過唾液腺。Tolterodine的代謝物之一（5-hydorxymethyl衍生物）具有和原始藥物相似的藥理活性。在代謝功能良好者中，此代謝物負責主要的治療效果（參見：藥物動力學特性）。 預期在四星期內能獲得治療效果。 每次Tolterodine 2毫克，每天二次，經過4個和12個星期後的治療效果分別與安慰劑組(混合後的數據)進行比較。與基準線比較所得的絕對改變值和改變百分比。 變異數 4個星期試驗 12個星期試驗 Tolterodine 2毫克 每天二次 安慰劑與安慰劑比較時之統計意義 Tolterodine 2毫克 每天二次 安慰劑 與安慰劑 比較時之 統計意義 每24小時內 排尿的次數 -1.6 （-14%）n=392 -0.9 （-0.8%）n=189 ∗ -2.3 （-20%）n=354 -1.4 （-12%）n=176 ∗∗ 每24小時內 尿失禁的次數 -1.3 （-38%）n=288 -1.0 （-26%）n=151 n.s -1.6 （-47%）n=299 -1.1 （-32%）n=145 ∗ 每次平均 排尿量（ml） +25 （+17%）n=385 +12 （+8%）n=185 ∗∗∗ +35 （+22%）n=354 +10 （+6%）n=176 ∗∗∗ 治療後沒有或 僅有輕微膀胱問題的病患數目（%） 16% n=394 7% n=190 ∗∗ 19% n=356 15% n=177 n.s n.s.=not significant；∗=p≦0.05；∗∗=p≦0.01；∗∗∗= p≦0.001\n10.3\n臨床前安全性資料\n在毒性、基因毒性丶致癌性和安全性藥理臨床試驗中，除了藥物本身的藥理作用外，並未觀察到其他臨床相關的作用。 受孕小鼠以高劑量的tolterodine處理時，曾觀察到胎兒體重降低、胚胎致死性和增加胎兒畸形的發生率。當身體接受高於人類最高建議使用劑量時血中藥物濃度的9-50倍（以測量未結合的tolterodine及其活性代謝物的血中最高濃度或血中濃度曲線下面積為參考）時，並未觀察任何影響。 在狗曾觀察到在高濃度的tolterodine或其主要代謝物時(治療劑量的50-100倍)，有輕微的QT波間隔延長的情形。在臨床試驗，使用推薦劑量的tolterodine情況下，在廣大和具代表性的病患中，並未觀察到QT波間隔延長的情形。\n11\n藥物動力學特性\n《依文獻記載》 Tolterodine口服吸收快速。在給藥後1-3小時，tolterodine和5-hydroxymethyl代謝物逹到最高血清濃度。在1-4毫克的劑量範圍內，tolterodine和5-hydroxymethyl代謝物的平均最高血清濃度隨劑量之增加而成正比例增加。Tolterodine主要是經由多形態的CYP2D6酵素代謝，進而形成具藥理活性的 5-hydroxymethyl代謝物。在代謝功能良好者中，tolterodine的身體血清廓清率大約爲30L/h，而末端半衰期爲2-3小時。5-hydroxymethyl代謝物的半衰期爲3-4小時。在代謝功能不良者中(缺乏CYP2D6)，tolterodine會被CYP3A同功酵素(isoenzyme)去烴化(dealkylated)，藉由此法而形成N-dealkylated tolterodine。這代謝物並不具臨床效能。在代謝功能不良者中，tolterodine的廓清率降低和半衰期延長造成tolterodine的血中濃度升高(約七倍)，並且測不到5-hydroxymethyl代謝物的血中濃度。結果，在投與相同劑量時，在代謝功能不良者中未結合型 tolterodine之血中濃度曲線下面積與在具CYP2D6活性的病患中未結合型tolterodine和5-hydroxymethyl代謝物之血中濃度曲線下面積總和相似。不論表現型（phenotype），藥品的安全性、耐受性和臨床反應均相似。在二天內，血中濃度達到穩定狀態。 在代謝功能不良者中(缺乏CYP2D6)，tolterodine的絕對生體可用率為65%，而在代謝功能良好者(大部分的病患)則為17%。雖然與食物併用時tolterodine的血中濃度會升高，在代謝功能良好者中食物並不會影響未結合型tolterodine和5-hydroxymethyl代謝物的血中濃度曲線下面積。在代謝功能不良者中，不預期會有臨床相關的改變。 Tolterodine和5-hydroxymethyl 代謝物主要與血清類黏蛋白(orosomucoid)結合。未結合的部分分別占3.7%和36%。Tolterodine的分佈體積113公升。投與碳-14標記的tolterodine後，放射性的排附大約有77%在尿液及17%在糞便。低於1%的劑量是以未經代謝的形態排除，而約有4%以hydroxymethyl代謝物排除。羧化（carboxylated）代謝物和相關的dealkylated代謝物分別約占尿液回收的51%和29%。 在肝硬化的病患中，未結合型tolterodine和5-hydroxymethyl代謝物之血中濃度曲線下面積大約增高二倍。 腎臟功能受損：在腎臟功能嚴重受損(菊糖廓清率GFR≦30ml/min)的病患中，未結合型tolterodine和5-hydroxymethyl代謝物之藥物分佈曲線面積大約增高二倍。在這些病人中，其它代謝物之血清濃度顯著的增高(高達12倍)。這些代謝物濃度增高的臨床相關性尙未知。對於腎臟功能輕度或中度受損的病患無其資料。(參閱用法用量)\n12\n臨床試驗資料\n目前尚無資訊。\n13\n包裝及儲存\n13.1\n包裝\n4-1000錠，塑膠瓶裝、鋁箔盒裝。\n13.2\n效期\n效期請詳見產品外盒標示。\n13.3\n儲存條件\n25℃以下。\n13.4\n儲存注意事項\n14\n病人使用須知\n15\n其他",
+      "main_factories": [
+        {
+          "number": "1",
+          "name": "衛達化學製藥股份有限公司",
+          "address": "台中市南屯區寶山里工業區２３路２１號"
+        }
+      ],
+      "sub_factories": [],
+      "companies": [
+        {
+          "number": "1",
+          "name": "瑩碩生技醫藥股份有限公司",
+          "address": "台北市中山區南京東路二段206號8樓之3"
+        }
+      ]
+    }
+  ]
+}

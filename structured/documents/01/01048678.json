@@ -1,0 +1,987 @@
+{
+  "schema_version": 1,
+  "retrieved_at": "2026-12-02T14:01:20.374636+00:00",
+  "source": {
+    "provider": "衛生福利部食品藥物管理署",
+    "endpoint": "https://mcp.fda.gov.tw/Serv/Query.asmx/GetDrugDoc",
+    "query": {
+      "license": "01048678",
+      "s_code": "",
+      "startdate": "",
+      "enddate": ""
+    }
+  },
+  "document_count": 1,
+  "invalid_xml_chars_removed": 0,
+  "documents": [
+    {
+      "id": "衛署藥製字第048678號:5",
+      "source_kind": "tfda_structured_insert",
+      "license_no": "衛署藥製字第048678號",
+      "matched_license_code": "01048678",
+      "matched_nhi_code": "",
+      "drug_name_zh": "息癲適液",
+      "drug_name_en": "Hecalis Solution",
+      "drug_category": "須由醫師處方使用",
+      "display_category": "",
+      "version": "5",
+      "approved_at": "2026-11-24",
+      "characteristics": {
+        "html": "",
+        "text": ""
+      },
+      "warning": {
+        "html": "<p>使用本藥可能會導致重大的先天性畸形,特別是神經管畸形(如:脊柱裂、spina bifida),且可能會導致胎兒智商下降。故本藥應僅限用於無法以其它藥物控制症狀,或有其它原因無法使用其它藥物治療之孕婦。</p>",
+        "text": "使用本藥可能會導致重大的先天性畸形,特別是神經管畸形(如:脊柱裂、spina bifida),且可能會導致胎兒智商下降。故本藥應僅限用於無法以其它藥物控制症狀,或有其它原因無法使用其它藥物治療之孕婦。"
+      },
+      "sections": [
+        {
+          "id": "1",
+          "parent_id": null,
+          "level": 1,
+          "number": "1",
+          "title": "性狀",
+          "title_html": "性狀",
+          "path": [
+            "性狀"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "1\n性狀",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.1",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.1",
+          "title": "有效成分及含量",
+          "title_html": "有效成分及含量",
+          "path": [
+            "性狀",
+            "有效成分及含量"
+          ],
+          "content_text": "每毫升澄明溶液含 valproate sodium 200 mg",
+          "content_html": "<p style=\"margin-left:18.55pt;text-align:justify;\"><span style=\"color:black;\">每毫升澄明溶液含 valproate sodium 200 mg</span></p>",
+          "search_text": "1.1\n有效成分及含量\n每毫升澄明溶液含 valproate sodium 200 mg",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.2",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.2",
+          "title": "賦形劑",
+          "title_html": "賦形劑",
+          "path": [
+            "性狀",
+            "賦形劑"
+          ],
+          "content_text": "Urea, Sodium Hydroxide, Purified Water﻿",
+          "content_html": "<p><span lang=\"EN-US\" style=\"font-size:12.0pt;mso-bidi-font-size:\n11.0pt;font-family:&quot;Times New Roman&quot;,serif;mso-fareast-font-family:標楷體;\nmso-ansi-language:EN-US;mso-fareast-language:ZH-TW;mso-bidi-language:AR-SA\">Urea,\nSodium Hydroxide, Purified Water</span>﻿</p>",
+          "search_text": "1.2\n賦形劑\nUrea, Sodium Hydroxide, Purified Water﻿",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.3",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.3",
+          "title": "劑型",
+          "title_html": "劑型",
+          "path": [
+            "性狀",
+            "劑型"
+          ],
+          "content_text": "內服液劑",
+          "content_html": "<p style=\"margin-left:42.55pt;text-align:justify;\">內服液劑</p>",
+          "search_text": "1.3\n劑型\n內服液劑",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.4",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.4",
+          "title": "藥品外觀",
+          "title_html": "藥品外觀",
+          "path": [
+            "性狀",
+            "藥品外觀"
+          ],
+          "content_text": "無色澄清液體",
+          "content_html": "<p style=\"margin-left:42.55pt;text-align:justify;\">無色澄清液體</p>",
+          "search_text": "1.4\n藥品外觀\n無色澄清液體",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "2",
+          "parent_id": null,
+          "level": 1,
+          "number": "2",
+          "title": "適應症",
+          "title_html": "適應症",
+          "path": [
+            "適應症"
+          ],
+          "content_text": "各種癲癇之大發作、小發作、混合型及顳葉癲癇。 成人及兒童:可以單藥治療或與其它抗癲癇藥物併用治療下列癲癇: -全面性癲癇發作:陣攣性癲癇發作、強直性癲癇發作、大發作、小發作、肌陣攣性或失張性癲癇發作、Lennox-Gastaut 症候群。 -局部性癲癇發作:局部性癲癇發作或局部性癲癇發作後繼發全面性癲癇發作。",
+          "content_html": "<p style=\"text-align:justify;\"><span style=\"color:black;\">各種癲癇之大發作、小發作、混合型及顳葉癲癇。</span></p><p style=\"text-align:justify;\"><span style=\"color:black;\">成人及兒童:可以單藥治療或與其它抗癲癇藥物併用治療下列癲癇:</span></p><p style=\"text-align:justify;\"><span style=\"color:black;\"><strong>-</strong>全面性癲癇發作:陣攣性癲癇發作、強直性癲癇發作、大發作、小發作、肌陣攣性或失張性癲癇發作、Lennox-Gastaut&nbsp;症候群。</span><span style=\"color:black;\"></span></p><p style=\"text-align:justify;\"><span style=\"color:black;\"><strong>-</strong>局部性癲癇發作:局部性癲癇發作或局部性癲癇發作後繼發全面性癲癇發作。</span></p>",
+          "search_text": "2\n適應症\n各種癲癇之大發作、小發作、混合型及顳葉癲癇。 成人及兒童:可以單藥治療或與其它抗癲癇藥物併用治療下列癲癇: -全面性癲癇發作:陣攣性癲癇發作、強直性癲癇發作、大發作、小發作、肌陣攣性或失張性癲癇發作、Lennox-Gastaut 症候群。 -局部性癲癇發作:局部性癲癇發作或局部性癲癇發作後繼發全面性癲癇發作。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3",
+          "parent_id": null,
+          "level": 1,
+          "number": "3",
+          "title": "用法及用量",
+          "title_html": "用法及用量",
+          "path": [
+            "用法及用量"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3\n用法及用量",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.1",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.1",
+          "title": "用法用量",
+          "title_html": "用法用量",
+          "path": [
+            "用法及用量",
+            "用法用量"
+          ],
+          "content_text": "本藥須由醫師處方使用。 劑量 每 24 小時平均劑量如下: 嬰兒: 30 mg/Kg (建議使用口服液劑型)。 青少年及成人: 20-30 mg/Kg 處方應以 mg 為單位,每瓶 valproate 附有一支有劑量 (mL) 刻度指示的調劑針筒。 用法 口服使用,僅可使用瓶內所附的調劑針筒量取。 每日劑量分次服用如下,建議與餐點同時服用。 一歲以下的病人分兩次服用。 一歲以上的病人分三次服用。",
+          "content_html": "<p style=\"margin-left:49.6pt;text-align:justify;\"><span style=\"color:black;\">本藥須由醫師處方使用。</span></p><p style=\"margin-left:49.6pt;text-align:justify;\"><span style=\"color:black;\"><u>劑量</u></span></p><p style=\"margin-left:49.6pt;text-align:justify;\"><span style=\"color:black;\">每 24&nbsp;小時平均劑量如下:</span></p><p style=\"margin-left:49.6pt;text-align:justify;\"><span style=\"color:black;\">嬰兒: 30 mg/Kg (建議使用口服液劑型)。</span></p><p style=\"margin-left:48.0pt;text-align:justify;\"><span style=\"color:black;\">青少年及成人: 20-30 mg/Kg</span></p><p style=\"margin-left:48.0pt;text-align:justify;\"><span style=\"color:black;\">處方應以 mg&nbsp;為單位,每瓶 valproate 附有一支有劑量 (mL)&nbsp;刻度指示的調劑針筒。</span></p><p style=\"margin-left:48.0pt;text-align:justify;\"><span style=\"color:black;\"><u>用法</u></span></p><p style=\"margin-left:48.0pt;text-align:justify;\"><span style=\"color:black;\">口服使用,僅可使用瓶內所附的調劑針筒量取。</span></p><p style=\"margin-left:48.0pt;text-align:justify;\"><span style=\"color:black;\">每日劑量分次服用如下,建議與餐點同時服用。</span></p><p style=\"margin-left:48.0pt;text-align:justify;\"><span style=\"color:black;\">一歲以下的病人分兩次服用。</span></p><p style=\"margin-left:49.6pt;text-align:justify;\"><span style=\"color:black;\">一歲以上的病人分三次服用。</span></p>",
+          "search_text": "3.1\n用法用量\n本藥須由醫師處方使用。 劑量 每 24 小時平均劑量如下: 嬰兒: 30 mg/Kg (建議使用口服液劑型)。 青少年及成人: 20-30 mg/Kg 處方應以 mg 為單位,每瓶 valproate 附有一支有劑量 (mL) 刻度指示的調劑針筒。 用法 口服使用,僅可使用瓶內所附的調劑針筒量取。 每日劑量分次服用如下,建議與餐點同時服用。 一歲以下的病人分兩次服用。 一歲以上的病人分三次服用。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.2",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.2",
+          "title": "調製方式",
+          "title_html": "調製方式",
+          "path": [
+            "用法及用量",
+            "調製方式"
+          ],
+          "content_text": "Valproate 應以少量非發泡性飲料稀釋後服用。",
+          "content_html": "<p style=\"margin-left:49.6pt;text-align:justify;\"><span style=\"color:black;\">Valproate 應以少量非發泡性飲料稀釋後服用。</span></p>",
+          "search_text": "3.2\n調製方式\nValproate 應以少量非發泡性飲料稀釋後服用。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.3",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.3",
+          "title": "特殊族群用法用量",
+          "title_html": "特殊族群用法用量",
+          "path": [
+            "用法及用量",
+            "特殊族群用法用量"
+          ],
+          "content_text": "-若病人已服用其它抗癲癇藥物治療時,應以漸進方式增加 valproate sodium,在二星期內增加至最適當的劑量。若有需要,原先的抗癲癇藥物可在病情控制下慢慢減量。 -沒有服用其它抗癲癇藥物的人,每隔二到三天逐次增加 valproate sodium 的劑量,約在一星期內可達到最適當的治療劑量。 -如果需要加入其它的抗癲癇藥物,應以漸進方式逐漸加入。(請參考【交互作用】)",
+          "content_html": "<p style=\"margin-left:48.0pt;\"><span style=\"color:black;\">-若病人已服用其它抗癲癇藥物治療時,應以漸進方式增加 valproate sodium,在二星期內增加至最適當的劑量。若有需要,原先的抗癲癇藥物可在病情控制下慢慢減量。</span></p><p style=\"margin-left:48.0pt;\"><span style=\"color:black;\">-沒有服用其它抗癲癇藥物的人,每隔二到三天逐次增加 valproate sodium&nbsp;的劑量,約在一星期內可達到最適當的治療劑量。</span></p><p style=\"margin-left:48.0pt;\"><span style=\"color:black;\">-如果需要加入其它的抗癲癇藥物,應以漸進方式逐漸加入。(請參考【交互作用】)</span></p>",
+          "search_text": "3.3\n特殊族群用法用量\n-若病人已服用其它抗癲癇藥物治療時,應以漸進方式增加 valproate sodium,在二星期內增加至最適當的劑量。若有需要,原先的抗癲癇藥物可在病情控制下慢慢減量。 -沒有服用其它抗癲癇藥物的人,每隔二到三天逐次增加 valproate sodium 的劑量,約在一星期內可達到最適當的治療劑量。 -如果需要加入其它的抗癲癇藥物,應以漸進方式逐漸加入。(請參考【交互作用】)",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "4",
+          "parent_id": null,
+          "level": 1,
+          "number": "4",
+          "title": "禁忌",
+          "title_html": "禁忌",
+          "path": [
+            "禁忌"
+          ],
+          "content_text": "【禁忌】《依文獻記載》 本藥禁用於以下情況: -治療癲癇 在懷孕狀態下,除非沒有適合的替代療法具有生育能力的婦女,除非能確實履行避孕計畫 -治療躁鬱症 在懷孕狀態下,除非沒有適合的替代療法具有生育能力的婦女,除非能確實履行避孕計畫 -對 valproate、divalproate、valpromide或本藥其它成分過敏者。 -急性肝炎病人 -慢性肝炎病人 -有嚴重肝炎之個人或家族病史者，特別是藥物引起的肝炎。 -肝性吡咯紫質沉著症 (hepatic porphyria) -和 mefloquine 合併使用。 -和 St-John's-Wort 合併使用。",
+          "content_html": "<p style=\"margin-left:49.6pt;\"><span style=\"color:black;font-family:標楷體;\"><strong>【禁忌】《依文獻記載》</strong></span></p><p style=\"margin-left:49.6pt;\"><span style=\"color:black;font-family:標楷體;\"><strong>本藥禁用於以下情況</strong></span><span style=\"color:black;\"><strong>:</strong></span></p><p style=\"margin-left:49.6pt;\"><span style=\"color:black;\"><strong>-</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>治療癲癇</strong></span></p><p style=\"margin-left:49.6pt;\"><span style=\"color:black;font-family:標楷體;\"><strong>在懷孕狀態下</strong></span><span style=\"color:black;\"><strong>,</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>除非沒有適合的替代療法</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>具有生育能力的婦女</strong></span><span style=\"color:black;\"><strong>,</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>除非能確實履行避孕計畫</strong></span></p><p style=\"margin-left:49.6pt;\"><span style=\"color:black;\"><strong>-</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>治療躁鬱症</strong></span></p><p style=\"margin-left:49.6pt;\"><span style=\"color:black;font-family:標楷體;\"><strong>在懷孕狀態下</strong></span><span style=\"color:black;\"><strong>,</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>除非沒有適合的替代療法</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>具有生育能力的婦女</strong></span><span style=\"color:black;\"><strong>,</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>除非能確實履行避孕計畫</strong></span></p><p style=\"margin-left:49.6pt;\"><span style=\"color:black;\"><strong>-</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>對</strong></span><span style=\"color:black;\"><strong> valproate</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>、</strong></span><span style=\"color:black;\"><strong>divalproate</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>、</strong></span><span style=\"color:black;\"><strong>valpromide</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>或本藥其它成分過敏者。</strong></span></p><p style=\"margin-left:49.6pt;\"><span style=\"color:black;\"><strong>-</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>急性肝炎病人</strong></span></p><p style=\"margin-left:49.6pt;\"><span style=\"color:black;\"><strong>-</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>慢性肝炎病人</strong></span></p><p style=\"margin-left:49.6pt;\"><span style=\"color:black;\"><strong>-</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>有嚴重肝炎之個人或家族病史者，特別是藥物引起的肝炎。</strong></span></p><p style=\"margin-left:49.6pt;\"><span style=\"color:black;\"><strong>-</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>肝性吡咯紫質沉著症</strong></span><span style=\"color:black;\"><strong> (hepatic porphyria)</strong></span></p><p style=\"margin-left:49.6pt;\"><span style=\"color:black;\"><strong>-</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>和</strong></span><span style=\"color:black;\"><strong> mefloquine&nbsp;</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>合併使用。</strong></span></p><p style=\"margin-left:49.6pt;\"><span style=\"color:black;\"><strong>-</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>和</strong></span><span style=\"color:black;\"><strong> St-John's-Wort&nbsp;</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>合併使用。</strong></span></p>",
+          "search_text": "4\n禁忌\n【禁忌】《依文獻記載》 本藥禁用於以下情況: -治療癲癇 在懷孕狀態下,除非沒有適合的替代療法具有生育能力的婦女,除非能確實履行避孕計畫 -治療躁鬱症 在懷孕狀態下,除非沒有適合的替代療法具有生育能力的婦女,除非能確實履行避孕計畫 -對 valproate、divalproate、valpromide或本藥其它成分過敏者。 -急性肝炎病人 -慢性肝炎病人 -有嚴重肝炎之個人或家族病史者，特別是藥物引起的肝炎。 -肝性吡咯紫質沉著症 (hepatic porphyria) -和 mefloquine 合併使用。 -和 St-John's-Wort 合併使用。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": true
+          }
+        },
+        {
+          "id": "5",
+          "parent_id": null,
+          "level": 1,
+          "number": "5",
+          "title": "警語及注意事項",
+          "title_html": "警語及注意事項",
+          "path": [
+            "警語及注意事項"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "5\n警語及注意事項",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": true
+          }
+        },
+        {
+          "id": "5.1",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.1",
+          "title": "警語/注意事項",
+          "title_html": "警語/注意事項",
+          "path": [
+            "警語及注意事項",
+            "警語/注意事項"
+          ],
+          "content_text": "開始使用抗癲癇藥物治療,在極罕見的情況下,病人可能會改變原來癲癇發作的頻率或產生新的癲癇發作形態,和原有的癲癇發作形態完全不同。 關於valproate,上述情況的發生通常會牽涉到其它併用藥物的改變或藥動學的交互作用 (請參考【交互作用】)、毒性 (肝功能異常或腦病變,請參考【警語】及【不良反應】) 或過量。 本藥進入人體後,會在體內轉化成 valproic acid,因此不應該併用經相同轉化途徑裡的其它藥物,以防止 valproic acid (divalproate，valpromide) 的過量。 -本藥使用於孕婦可能傷害胎兒,依據國外資料顯示,使用本藥可能造成胎兒神經管缺陷和其它結構異常 (例如:顱面缺陷、心血管畸形,且畸形可能涉及全身多個系統)。使用本藥治療相較於單一使用其它抗癲癇藥物治療的婦女,其所生嬰兒發生先天畸形之比率高出約四倍。 另,有證據顯示,於一般人群中,在懷孕前以及於懷孕的頭三個月補充葉酸,可降低胎兒發生先天性神經管缺陷的風險。 -使用本藥可能導致孩童有較低的智商。流行病學研究顯示,懷孕期間使用本藥治療之婦女,比起使用其它抗癲癇藥物或未使用癲癇藥物之婦女,其孩童有較低的認知測驗分數。一篇於美國及英國進行之大型前瞻性世代研究中發現,懷孕期間使用 valproate 治療之母親,其孩童 (n=62) 比起單一使用其它抗癲癇藥物母親之孩童,於 6 歲時有較低的智商 [valproate: 97 (95% C.I. 94-101); lamotrigine: 108 (95% C.I. 105-110); carbamazepine: 105 (95% C.I. 102-108); phenytoin: 108 (95% C.I. 104-112)],但因該研究之婦女於整個懷孕期間使用抗癲癇藥物,故尚無法評估特定懷孕期間使用抗癲癇藥物與孩童智商下降風險之關聯性,然所有研究均有其限制,但證據仍支持使用 valproate 可能導致胎兒智商的下降。在動物實驗中,懷孕時使用 valproate 所造成之後代畸形 (神經行為缺陷),與人類相似。故對於有生育能力或計畫懷孕之女性皆不應使用本藥，除非使用其它治療皆無法有效控制症狀,或有其它原因無法接受其它治療方法,於該等情況下,使用本藥之治療效益可能仍大於風險。 考量本藥有造成孩童智商降低及發生重大先天畸形(含先天性神經管缺陷)的風險,且該等風險可能發生於懷孕早期,故除非因醫療考量必要使用,否則不應使用於具生育能力或有懷孕可能性之婦女,特別是被使用在不會伴有永久性傷害或死亡(例如偏頭痛)的情況下。女性在使用本藥時應有效避孕。而對於有計畫懷孕的婦女,應告知使用本藥之風險與治療效益,並考慮使用其它替代療法。 為避免癲癇發作,正接受本藥治療者不應突然中斷使用,因其可能誘發癲癇重積狀態,並導致孕產婦和胎兒缺氧之生命威脅。有證據顯示,在一般族群中,受孕前及懷孕頭三個月補充葉酸,可降低發生先天性神經管缺陷的風險。雖然目前尚未瞭解使用本藥治療的婦女是否可藉由補充葉酸來降低胎兒發生神經管缺陷或智商下降的風險,仍建議於受孕前和懷孕期間應膳食補充葉酸。 肝病 好發條件:在特殊情況下,有極少數因嚴重的肝衰竭惡化甚至於導致死亡之個案曾被報告過。患有嚴重癲癇之嬰兒和三歲以下的兒童,特別是那些伴隨有腦部受傷,心智遲緩(mental retardation),以及患有代謝異常或基因變性疾病者,都屬於高危險群的病人。三歲以上,發生機率便隨著年齡的增長而明顯下降。大部份的案例中,此種肝傷害多發生在治療期的最初六個月,最常發生在治療期的第二至第十二週,尤其常發生在同時使用多種抗癲癇藥物治療時。 可能發生之症狀:早期診斷主要依據病人之臨床症狀。醫師要特別注意下述兩種類型的症狀,此症狀可能在黃疸發生之前出現,尤其是高危險群的病人(請參考好發條件)。 *首先會出現一般非特定症狀,通常會突然發作,如:衰弱無力、厭食、疲憊、昏昏欲睡、有時並伴隨有反覆性嘔吐和腹痛。 *在適當的治療下,癲癇反覆發作。 要告知病人(或兒童病人的家屬)若發生任何上述症狀時應馬上告訴醫師,並且立即接受臨床檢驗和實驗室肝功能指數檢查。 檢測:在開始治療的最初六個月應定期做肝功能檢測,在一般檢驗項目中,PL (prothrombin level)檢測,最能反應出蛋白質合成的功能。若證實PL過低,又伴有其它生化檢驗項目異常時(凝血因子和纖維蛋白原顯著減少,或是膽紅素以及transaminases 的濃度增加,請參考【警語】及【注意事項】),則需停止valproate sodium的治療,因水楊酸類(salicylates)藥物和valproate sodium是經由同一個代謝途徑代謝,為了小心起見,兩者不可同時使用。 胰臟炎 有極少數的胰臟炎病例被報告,某些病例甚至有致死的結果。此併發症可能發生在任何的年齡層及治療期的任何時間。幼童、嚴重癲癇病人、腦部受傷癲癇病人及同時使用多種抗癲癇藥物治療的病人,一旦發生胰臟炎,其癒後大多不佳。胰臟炎病人併發肝臟功能不良時會增加死亡的危險。病人出現急性腹痛或抱怨胃腸不適,如噁心、嘔吐或厭食時,則應診斷是否為胰臟炎。若血中胰臟酵素濃度增高,應停藥並改用其它合適的治療方式。 高血氨症 使用valproic acid可能導致高血氨症,且肝功能檢查結果可能呈現正常。患者如有不明原因嗜睡、嘔吐或精神狀態異常,須懷疑為高血氨腦病變症狀,應考慮測量血氨濃度。若血氨增加,應停用valproic acid,當高血氨症開始出現,應當儘快採取適當治療措施,同時應檢查患者是否患有尿素循環障礙。較常見的是無症狀之高血氨症,這時需要密切監測血氨濃度。若血氨持續增加,應考慮停用valproic acid。 高血氨症及併用topiramate之相關腦病變: 併用topiramate和valproic acid對單獨使用任一種藥物具耐受性的患者發生併有或不併有腦病變之高血氨症有關。高血氨腦病變的臨床症狀包括意識或認知能力的變化、嗜睡和嘔吐。在大多數的情況下,當停用兩種藥中任一種,症狀可得到緩和。此不良反應並非因藥物動力學間的影響所引起,若患者有先天性代謝障礙或肝粒線體活動障礙,可能增加高血氨症(併有或不併有腦病變)的風險。雖缺乏相關研究,topiramate和valproic acid的交互作用可能會加劇或呈現出敏感者本身已有的缺陷。患者如有原因不明的嗜睡、嘔吐或心智狀態改變的症狀,應考慮測量血氨濃度來判斷是否為高血氨腦病變。 自殺的風險 因不同病因而接受抗癲癇藥物治療的病人曾有出現自殺念頭及行為的徵兆。根據一項隨機、有安慰劑對照組的抗癲癇藥物研究之統合分析數據指出,接受抗癲癇藥物治療者產生自殺念頭及行為的比例稍高於使用安慰劑者,造成該風險的原因不明,現有的數據亦無法排除 valproate 會提高該風險的可能性。 因此,病人應接受嚴密監測以發現是否有任何自殺念頭及行為的徵兆,同時也可以考慮給予適當的治療。若有自殺的念頭及行為之徵兆,病人 (及其看護者) 應尋求醫療方面的諮詢。 與其它藥物的併用 本藥不建議與 lamotrigine 併用 (請參考【交互作用】)。 Carbapenems 製劑: Valproate 不建議與 carbapenem 製劑併用。 男性病人 一項歐洲回溯性觀察研究發現，父親在母親受孕前3個月內使用valproate，相對於使用lamotrigine或levetiracetam之父親，其生育之孩童發生神經發育障礙風險增加。 作為預防性措施，處方醫師應告知男性病人此潛在風險，使用valproate治療期間與停藥後3個月內，該病人與其女性伴侶應採取有效之避孕手段，且在此期間不應捐贈精子。 處方醫師應定期評估男性病人使用valproate治療之適當性。若男性病人計畫生育，應考慮合適之替代治療方案。應個別考量不同案例之情況，建議尋求熟悉治療癲癇、躁鬱症或偏頭痛之專科醫師之建議。",
+          "content_html": "<p style=\"margin-left:49.6pt;\"><span style=\"color:black;font-family:標楷體;\"><strong>開始使用抗癲癇藥物治療</strong></span><span style=\"color:black;\"><strong>,</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>在極罕見的情況下</strong></span><span style=\"color:black;\"><strong>,</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>病人可能會改變原來癲癇發作的頻率或產生新的癲癇發作形態</strong></span><span style=\"color:black;\"><strong>,</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>和原有的癲癇發作形態完全不同。</strong></span></p><p style=\"margin-left:49.6pt;\"><span style=\"color:black;font-family:標楷體;\"><strong>關於</strong></span><span style=\"color:black;\"><strong>valproate,</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>上述情況的發生通常會牽涉到其它併用藥物的改變或藥動學的交互作用</strong></span><span style=\"color:black;\"><strong> (</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>請參考【交互作用】</strong></span><span style=\"color:black;\"><strong>)</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>、毒性</strong></span><span style=\"color:black;\"><strong> (</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>肝功能異常或腦病變</strong></span><span style=\"color:black;\"><strong>,</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>請參考【警語】及【不良反應】</strong></span><span style=\"color:black;\"><strong>)&nbsp;</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>或過量。</strong></span></p><p style=\"margin-left:49.6pt;\"><span style=\"color:black;font-family:標楷體;\"><strong>本藥進入人體後</strong></span><span style=\"color:black;\"><strong>,</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>會在體內轉化成</strong></span><span style=\"color:black;\"><strong> valproic acid,</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>因此不應該併用經相同轉化途徑裡的其它藥物</strong></span><span style=\"color:black;\"><strong>,</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>以防止</strong></span><span style=\"color:black;\"><strong> valproic acid (divalproate</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>，</strong></span><span style=\"color:black;\"><strong>valpromide)&nbsp;</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>的過量。</strong></span></p><p style=\"margin-left:49.6pt;\"><strong>-</strong><span style=\"font-family:標楷體;\"><strong>本藥使用於孕婦可能傷害胎兒</strong></span><strong>,</strong><span style=\"font-family:標楷體;\"><strong>依據國外資料顯示</strong></span><strong>,</strong><span style=\"font-family:標楷體;\"><strong>使用本藥可能造成胎兒神經管缺陷和其它結構異常</strong></span><strong> (</strong><span style=\"font-family:標楷體;\"><strong>例如</strong></span><strong>:</strong><span style=\"font-family:標楷體;\"><strong>顱面缺陷、心血管畸形</strong></span><strong>,</strong><span style=\"font-family:標楷體;\"><strong>且畸形可能涉及全身多個系統</strong></span><strong>)</strong><span style=\"font-family:標楷體;\"><strong>。使用本藥治療相較於單一使用其它抗癲癇藥物治療的婦女</strong></span><strong>,</strong><span style=\"font-family:標楷體;\"><strong>其所生嬰兒發生先天畸形之比率高出約四倍。</strong></span></p><p style=\"margin-left:49.6pt;\"><span style=\"font-family:標楷體;\"><strong>另</strong></span><strong>,</strong><span style=\"font-family:標楷體;\"><strong>有證據顯示</strong></span><strong>,</strong><span style=\"font-family:標楷體;\"><strong>於一般人群中</strong></span><strong>,</strong><span style=\"font-family:標楷體;\"><strong>在懷孕前以及於懷孕的頭三個月補充葉酸</strong></span><strong>,</strong><span style=\"font-family:標楷體;\"><strong>可降低胎兒發生先天性神經管缺陷的風險。</strong></span></p><p style=\"margin-left:49.6pt;\"><strong>-</strong><span style=\"font-family:標楷體;\"><strong>使用本藥可能導致孩童有較低的智商。流行病學研究顯示</strong></span><strong>,</strong><span style=\"font-family:標楷體;\"><strong>懷孕期間使用本藥治療之婦女</strong></span><strong>,</strong><span style=\"font-family:標楷體;\"><strong>比起使用其它抗癲癇藥物或未使用癲癇藥物之婦女</strong></span><strong>,</strong><span style=\"font-family:標楷體;\"><strong>其孩童有較低的認知測驗分數。一篇於美國及英國進行之大型前瞻性世代研究中發現</strong></span><strong>,</strong><span style=\"font-family:標楷體;\"><strong>懷孕期間使用</strong></span><strong> valproate&nbsp;</strong><span style=\"font-family:標楷體;\"><strong>治療之母親</strong></span><strong>,</strong><span style=\"font-family:標楷體;\"><strong>其孩童</strong></span><strong> (n=62)&nbsp;</strong><span style=\"font-family:標楷體;\"><strong>比起單一使用其它抗癲癇藥物母親之孩童</strong></span><strong>,</strong><span style=\"font-family:標楷體;\"><strong>於</strong></span><strong> 6&nbsp;</strong><span style=\"font-family:標楷體;\"><strong>歲時有較低的智商</strong></span><strong> [valproate: 97 (95% C.I. 94-101); lamotrigine: 108 (95% C.I. 105-110); carbamazepine: 105 (95% C.I. 102-108); phenytoin: 108 (95% C.I. 104-112)],</strong><span style=\"font-family:標楷體;\"><strong>但因該研究之婦女於整個懷孕期間使用抗癲癇藥物</strong></span><strong>,</strong><span style=\"font-family:標楷體;\"><strong>故尚無法評估特定懷孕期間使用抗癲癇藥物與孩童智商下降風險之關聯性</strong></span><strong>,</strong><span style=\"font-family:標楷體;\"><strong>然所有研究均有其限制</strong></span><strong>,</strong><span style=\"font-family:標楷體;\"><strong>但證據仍支持使用</strong></span><strong> valproate&nbsp;</strong><span style=\"font-family:標楷體;\"><strong>可能導致胎兒智商的下降。在動物實驗中</strong></span><strong>,</strong><span style=\"font-family:標楷體;\"><strong>懷孕時使用</strong></span><strong> valproate&nbsp;</strong><span style=\"font-family:標楷體;\"><strong>所造成之後代畸形</strong></span><strong> (</strong><span style=\"font-family:標楷體;\"><strong>神經行為缺陷</strong></span><strong>),</strong><span style=\"font-family:標楷體;\"><strong>與人類相似。故對於有生育能力或計畫懷孕之女性皆不應使用本藥，除非使用其它治療皆無法有效控制症狀</strong></span><strong>,</strong><span style=\"font-family:標楷體;\"><strong>或有其它原因無法接受其它治療方法</strong></span><strong>,</strong><span style=\"font-family:標楷體;\"><strong>於該等情況下</strong></span><strong>,</strong><span style=\"font-family:標楷體;\"><strong>使用本藥之治療效益可能仍大於風險。</strong></span></p><p style=\"margin-left:49.6pt;\"><span style=\"font-family:標楷體;\"><strong>考量本藥有造成孩童智商降低及發</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>生重大先天畸形</strong></span><span style=\"color:black;\"><strong>(</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>含先天性神經管缺陷</strong></span><span style=\"color:black;\"><strong>)</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>的風險</strong></span><span style=\"color:black;\"><strong>,</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>且該等風險可能發生於懷孕早期</strong></span><span style=\"color:black;\"><strong>,</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>故除非因醫療考量必要使用</strong></span><span style=\"color:black;\"><strong>,</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>否則不應使用於具生育能力或有懷孕可能性之婦女</strong></span><span style=\"color:black;\"><strong>,</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>特別是被使用在不會伴有永久性傷害或死亡</strong></span><span style=\"color:black;\"><strong>(</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>例如偏頭痛</strong></span><span style=\"color:black;\"><strong>)</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>的情況下。女性在使用本藥時應有效避孕。而對於有計畫懷孕的婦女</strong></span><span style=\"color:black;\"><strong>,</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>應告知使用本藥之風險與治療效益</strong></span><span style=\"color:black;\"><strong>,</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>並考慮使用其它替代療法。</strong></span></p><p style=\"margin-left:49.6pt;\"><span style=\"color:black;font-family:標楷體;\"><strong>為避免癲癇發作</strong></span><span style=\"color:black;\"><strong>,</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>正接受本藥治療者不應突然中斷使用</strong></span><span style=\"color:black;\"><strong>,</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>因其可能誘發癲癇重積狀態</strong></span><span style=\"color:black;\"><strong>,</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>並導致孕產婦和胎兒缺氧之生命威脅。有證據顯示</strong></span><span style=\"color:black;\"><strong>,</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>在一般族群中</strong></span><span style=\"color:black;\"><strong>,</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>受孕前及懷孕頭三個月補充葉酸</strong></span><span style=\"color:black;\"><strong>,</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>可降低發生先天性神經管缺陷的風險。雖然目前尚未瞭解使用本藥治療的婦女是否可藉由補充葉酸來降低胎兒發生神經管缺陷或智商下降的風險</strong></span><span style=\"color:black;\"><strong>,</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>仍建議於受孕前和懷孕期間應膳食補充葉酸。</strong></span></p><p style=\"margin-left:49.6pt;\"><span style=\"color:black;font-family:標楷體;\"><strong><u>肝病</u></strong></span></p><p style=\"margin-left:49.6pt;\"><span style=\"color:black;font-family:標楷體;\"><strong>好發條件</strong></span><span style=\"color:black;\"><strong>:</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>在特殊情況下</strong></span><span style=\"color:black;\"><strong>,</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>有極少數因嚴重的肝衰竭惡化甚至於導致死亡之個案曾被報告過。患有嚴重癲癇之嬰兒和三歲以下的兒童</strong></span><span style=\"color:black;\"><strong>,</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>特別是那些伴隨有腦部受傷</strong></span><span style=\"color:black;\"><strong>,</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>心智遲緩</strong></span><span style=\"color:black;\"><strong>(mental retardation),</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>以及患有代謝異常或基因變性疾病者</strong></span><span style=\"color:black;\"><strong>,</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>都屬於高危險群的病人。三歲以上</strong></span><span style=\"color:black;\"><strong>,</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>發生機率便隨著年齡的增長而明顯下降。大部份的案例中</strong></span><span style=\"color:black;\"><strong>,</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>此種肝傷害多發生在治療期的最初六個月</strong></span><span style=\"color:black;\"><strong>,</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>最常發生在治療期的第二至第十二週</strong></span><span style=\"color:black;\"><strong>,</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>尤其常發生在同時使用多種抗癲癇藥物治療時。</strong></span></p><p style=\"margin-left:49.6pt;\"><span style=\"color:black;font-family:標楷體;\"><strong>可能發生之症狀</strong></span><span style=\"color:black;\"><strong>:</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>早期診斷主要依據病人之臨床症狀。醫師要特別注意下述兩種類型的症狀</strong></span><span style=\"color:black;\"><strong>,</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>此症狀可能在黃疸發生之</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>前出現</strong></span><span style=\"color:black;\"><strong>,</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>尤其是高危險群的病人</strong></span><span style=\"color:black;\"><strong>(</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>請參考好發條件</strong></span><span style=\"color:black;\"><strong>)</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>。</strong></span></p><p style=\"margin-left:49.6pt;\"><span style=\"color:black;\"><strong>*</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>首先會出現一般非特定症狀</strong></span><span style=\"color:black;\"><strong>,</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>通常會突然發作</strong></span><span style=\"color:black;\"><strong>,</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>如</strong></span><span style=\"color:black;\"><strong>:</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>衰弱無</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>力、厭食、疲憊、昏昏欲睡、有時並伴隨有反覆性嘔吐和腹痛。</strong></span></p><p style=\"margin-left:49.6pt;\"><span style=\"color:black;\"><strong>*</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>在適當的治療下</strong></span><span style=\"color:black;\"><strong>,</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>癲癇反覆發作。</strong></span></p><p style=\"margin-left:49.6pt;\"><span style=\"color:black;font-family:標楷體;\"><strong>要告知病人</strong></span><span style=\"color:black;\"><strong>(</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>或兒童病人的家屬</strong></span><span style=\"color:black;\"><strong>)</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>若發生任何上述症狀時應馬上告訴醫師</strong></span><span style=\"color:black;\"><strong>,</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>並且立即接受臨床檢驗和實驗室肝功能指數檢查。</strong></span></p><p style=\"margin-left:49.6pt;\"><span style=\"color:black;font-family:標楷體;\"><strong>檢測</strong></span><span style=\"color:black;\"><strong>:</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>在開始治療的最初六個月應定期做肝功能檢測</strong></span><span style=\"color:black;\"><strong>,</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>在一般檢驗項目中</strong></span><span style=\"color:black;\"><strong>,PL (prothrombin level)</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>檢測</strong></span><span style=\"color:black;\"><strong>,</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>最能反應出蛋白質合成的功能。若證實</strong></span><span style=\"color:black;\"><strong>PL</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>過低</strong></span><span style=\"color:black;\"><strong>,</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>又伴有其它生化檢驗項目異常時</strong></span><span style=\"color:black;\"><strong>(</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>凝血因子和纖維蛋白原顯著減少</strong></span><span style=\"color:black;\"><strong>,</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>或是膽紅素以及</strong></span><span style=\"color:black;\"><strong>transaminases&nbsp;</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>的濃度增加</strong></span><span style=\"color:black;\"><strong>,</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>請參考【警語】及【注意事項】</strong></span><span style=\"color:black;\"><strong>),</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>則需停止</strong></span><span style=\"color:black;\"><strong>valproate sodium</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>的治療</strong></span><span style=\"color:black;\"><strong>,</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>因水楊酸類</strong></span><span style=\"color:black;\"><strong>(salicylates)</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>藥物和</strong></span><span style=\"color:black;\"><strong>valproate sodium</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>是經由同一個代謝途徑代謝</strong></span><span style=\"color:black;\"><strong>,</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>為了小心起見</strong></span><span style=\"color:black;\"><strong>,</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>兩者不可同時使用。</strong></span></p><p style=\"margin-left:49.6pt;\"><span style=\"color:black;font-family:標楷體;\"><strong><u>胰臟炎</u></strong></span></p><p style=\"margin-left:49.6pt;\"><span style=\"color:black;font-family:標楷體;\"><strong>有極少數的胰臟炎病例被報告</strong></span><span style=\"color:black;\"><strong>,</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>某些病例甚至有致死的結果。此併發症可能發生在任何的年齡層及治療期的任何時間。幼童、嚴重癲癇病人、腦部受傷癲癇病人及同時使用多種抗癲癇藥物治療的病人</strong></span><span style=\"color:black;\"><strong>,</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>一旦發生胰臟炎</strong></span><span style=\"color:black;\"><strong>,</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>其癒後大多不佳。胰臟炎病人併發肝臟功能不良時會增加死亡的危險。病人出現急性腹痛或抱怨胃腸不適</strong></span><span style=\"color:black;\"><strong>,</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>如噁心、嘔吐或厭食時</strong></span><span style=\"color:black;\"><strong>,</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>則應診斷是否為胰臟炎。若血中胰臟酵素濃度增高</strong></span><span style=\"color:black;\"><strong>,</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>應停藥並改用其它合適的治療方式。</strong></span></p><p style=\"margin-left:49.6pt;\"><span style=\"color:black;font-family:標楷體;\"><strong><u>高血氨症</u></strong></span></p><p style=\"margin-left:49.6pt;\"><span style=\"color:black;font-family:標楷體;\"><strong>使用</strong></span><span style=\"color:black;\"><strong>valproic acid</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>可能導致高血氨症</strong></span><span style=\"color:black;\"><strong>,</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>且肝功能檢查結果可能呈現正常。患者如有不明原因嗜睡、嘔吐或精神狀態異常</strong></span><span style=\"color:black;\"><strong>,</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>須懷疑為高血氨腦病變症狀</strong></span><span style=\"color:black;\"><strong>,</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>應考慮測量血氨濃度。若血氨增加</strong></span><span style=\"color:black;\"><strong>,</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>應停用</strong></span><span style=\"color:black;\"><strong>valproic acid,</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>當高血氨症開始出現</strong></span><span style=\"color:black;\"><strong>,</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>應當儘快採取適當治療措施</strong></span><span style=\"color:black;\"><strong>,</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>同時應檢查患者是否患有尿素循環障礙。較常見的是無症狀之高血氨症</strong></span><span style=\"color:black;\"><strong>,</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>這時需要密切監測血氨濃度。若血氨持續增加</strong></span><span style=\"color:black;\"><strong>,</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>應考慮停用</strong></span><span style=\"color:black;\"><strong>valproic acid</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>。</strong></span></p><p style=\"margin-left:49.6pt;\"><span style=\"color:black;font-family:標楷體;\"><strong><u>高血氨症及併用</u></strong></span><span style=\"color:black;\"><strong><u>topiramate</u></strong></span><span style=\"color:black;font-family:標楷體;\"><strong><u>之相關腦病變</u></strong></span><span style=\"color:black;\"><strong>:</strong></span></p><p style=\"margin-left:49.6pt;\"><span style=\"color:black;font-family:標楷體;\"><strong>併用</strong></span><span style=\"color:black;\"><strong>topiramate</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>和</strong></span><span style=\"color:black;\"><strong>valproic acid</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>對單獨使用任一種藥物具耐受性的患者發生併有或不併有腦病變之高血氨症有關。高血氨腦病變的臨床症狀包括意識或認知能力的變化、嗜睡和嘔吐。在大多數的情況下</strong></span><span style=\"color:black;\"><strong>,</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>當停用兩種藥中任一種</strong></span><span style=\"color:black;\"><strong>,</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>症狀可得到緩和。此不良反應並非因藥物動力學間的影響所引起</strong></span><span style=\"color:black;\"><strong>,</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>若患者有先天性代謝障礙或肝粒線體活動障礙</strong></span><span style=\"color:black;\"><strong>,</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>可能增加高血氨症</strong></span><span style=\"color:black;\"><strong>(</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>併有或不併有腦病變</strong></span><span style=\"color:black;\"><strong>)</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>的風險。雖缺乏相關研究</strong></span><span style=\"color:black;\"><strong>,topiramate</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>和</strong></span><span style=\"color:black;\"><strong>valproic acid</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>的交互作用可能會加劇或呈現出敏感者本身已有的缺陷。患者如有原因不明的嗜睡、嘔吐或心智狀態改變的症狀</strong></span><span style=\"color:black;\"><strong>,</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>應考慮測量血氨濃度來判斷是否為高血氨腦病變。</strong></span></p><p style=\"margin-left:49.6pt;\"><span style=\"color:black;font-family:標楷體;\"><strong><u>自殺的風險</u></strong></span></p><p style=\"margin-left:49.6pt;\"><span style=\"color:black;font-family:標楷體;\"><strong>因不同病因而接受抗癲癇藥物治療的病人曾有出現自殺念頭及行為的徵兆。根據一項隨機、有安慰劑對照組的抗癲癇藥物研究之統合分析數據指出</strong></span><span style=\"color:black;\"><strong>,</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>接受抗癲癇藥物治療者產生自殺念頭及行為的比例稍高於使用安慰劑者</strong></span><span style=\"color:black;\"><strong>,</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>造成該風險的原因不明</strong></span><span style=\"color:black;\"><strong>,</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>現有的數據亦無法排除</strong></span><span style=\"color:black;\"><strong> valproate&nbsp;</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>會提高該風險的可能性。</strong></span></p><p style=\"margin-left:49.6pt;\"><span style=\"color:black;font-family:標楷體;\"><strong>因此</strong></span><span style=\"color:black;\"><strong>,</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>病人應接受嚴密監測以發現是否有任何自殺念頭及行為的徵兆</strong></span><span style=\"color:black;\"><strong>,</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>同時也可以考慮給予適當的治療。若有自殺的念頭及行為之徵兆</strong></span><span style=\"color:black;\"><strong>,</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>病人</strong></span><span style=\"color:black;\"><strong> (</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>及其看護者</strong></span><span style=\"color:black;\"><strong>)&nbsp;</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>應尋求醫療方面的諮詢。</strong></span></p><p style=\"margin-left:49.6pt;\"><span style=\"color:black;font-family:標楷體;\"><strong><u>與其它藥物的併用</u></strong></span></p><p style=\"margin-left:49.6pt;\"><span style=\"color:black;font-family:標楷體;\"><strong>本藥不建議與</strong></span><span style=\"color:black;\"><strong> lamotrigine&nbsp;</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>併用</strong></span><span style=\"color:black;\"><strong> (</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>請參考【交互作用】</strong></span><span style=\"color:black;\"><strong>)</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>。</strong></span></p><p style=\"margin-left:49.6pt;\"><span style=\"color:black;\"><strong>Carbapenems&nbsp;</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>製劑</strong></span><span style=\"color:black;\"><strong>: Valproate&nbsp;</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>不建議與</strong></span><span style=\"color:black;\"><strong> carbapenem&nbsp;</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>製劑併用。</strong></span></p><p style=\"margin-left:49.6pt;\"><span style=\"color:black;font-family:標楷體;\"><strong><u>男性病人</u></strong></span></p><p style=\"margin-left:48.0pt;\"><span style=\"color:black;font-family:標楷體;\"><strong>一項歐洲回溯性觀察研究發現，父親在母親受孕前</strong></span><span style=\"color:black;\"><strong>3</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>個月內使用</strong></span><span style=\"color:black;\"><strong>valproate</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>，相對於使用</strong></span><span style=\"color:black;\"><strong>lamotrigine</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>或</strong></span><span style=\"color:black;\"><strong>levetiracetam</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>之父親，其生育之孩童發生神經發育障礙風險增加。</strong></span></p><p style=\"margin-left:48.0pt;\"><span style=\"color:black;font-family:標楷體;\"><strong>作為預防性措施，處方醫師應告知男性病人此潛在風險，使用</strong></span><span style=\"color:black;\"><strong>valproate</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>治療期間與停藥後</strong></span><span style=\"color:black;\"><strong>3</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>個月內，該病人與其女性伴侶應採取有效之避孕手段，且在此期間不應捐贈精子。</strong></span></p><p style=\"margin-left:49.6pt;\"><span style=\"color:black;font-family:標楷體;\"><strong>處方醫師應定期評估男性病人使用</strong></span><span style=\"color:black;\"><strong>valproate</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>治療之適當性。若男性病人計畫生育，應考慮合適之替代治療方案。應個別考量不同案例之情況，建議尋求熟悉治療癲癇、躁鬱症或偏頭痛之專科醫師之建議。</strong></span></p>",
+          "search_text": "5.1\n警語/注意事項\n開始使用抗癲癇藥物治療,在極罕見的情況下,病人可能會改變原來癲癇發作的頻率或產生新的癲癇發作形態,和原有的癲癇發作形態完全不同。 關於valproate,上述情況的發生通常會牽涉到其它併用藥物的改變或藥動學的交互作用 (請參考【交互作用】)、毒性 (肝功能異常或腦病變,請參考【警語】及【不良反應】) 或過量。 本藥進入人體後,會在體內轉化成 valproic acid,因此不應該併用經相同轉化途徑裡的其它藥物,以防止 valproic acid (divalproate，valpromide) 的過量。 -本藥使用於孕婦可能傷害胎兒,依據國外資料顯示,使用本藥可能造成胎兒神經管缺陷和其它結構異常 (例如:顱面缺陷、心血管畸形,且畸形可能涉及全身多個系統)。使用本藥治療相較於單一使用其它抗癲癇藥物治療的婦女,其所生嬰兒發生先天畸形之比率高出約四倍。 另,有證據顯示,於一般人群中,在懷孕前以及於懷孕的頭三個月補充葉酸,可降低胎兒發生先天性神經管缺陷的風險。 -使用本藥可能導致孩童有較低的智商。流行病學研究顯示,懷孕期間使用本藥治療之婦女,比起使用其它抗癲癇藥物或未使用癲癇藥物之婦女,其孩童有較低的認知測驗分數。一篇於美國及英國進行之大型前瞻性世代研究中發現,懷孕期間使用 valproate 治療之母親,其孩童 (n=62) 比起單一使用其它抗癲癇藥物母親之孩童,於 6 歲時有較低的智商 [valproate: 97 (95% C.I. 94-101); lamotrigine: 108 (95% C.I. 105-110); carbamazepine: 105 (95% C.I. 102-108); phenytoin: 108 (95% C.I. 104-112)],但因該研究之婦女於整個懷孕期間使用抗癲癇藥物,故尚無法評估特定懷孕期間使用抗癲癇藥物與孩童智商下降風險之關聯性,然所有研究均有其限制,但證據仍支持使用 valproate 可能導致胎兒智商的下降。在動物實驗中,懷孕時使用 valproate 所造成之後代畸形 (神經行為缺陷),與人類相似。故對於有生育能力或計畫懷孕之女性皆不應使用本藥，除非使用其它治療皆無法有效控制症狀,或有其它原因無法接受其它治療方法,於該等情況下,使用本藥之治療效益可能仍大於風險。 考量本藥有造成孩童智商降低及發生重大先天畸形(含先天性神經管缺陷)的風險,且該等風險可能發生於懷孕早期,故除非因醫療考量必要使用,否則不應使用於具生育能力或有懷孕可能性之婦女,特別是被使用在不會伴有永久性傷害或死亡(例如偏頭痛)的情況下。女性在使用本藥時應有效避孕。而對於有計畫懷孕的婦女,應告知使用本藥之風險與治療效益,並考慮使用其它替代療法。 為避免癲癇發作,正接受本藥治療者不應突然中斷使用,因其可能誘發癲癇重積狀態,並導致孕產婦和胎兒缺氧之生命威脅。有證據顯示,在一般族群中,受孕前及懷孕頭三個月補充葉酸,可降低發生先天性神經管缺陷的風險。雖然目前尚未瞭解使用本藥治療的婦女是否可藉由補充葉酸來降低胎兒發生神經管缺陷或智商下降的風險,仍建議於受孕前和懷孕期間應膳食補充葉酸。 肝病 好發條件:在特殊情況下,有極少數因嚴重的肝衰竭惡化甚至於導致死亡之個案曾被報告過。患有嚴重癲癇之嬰兒和三歲以下的兒童,特別是那些伴隨有腦部受傷,心智遲緩(mental retardation),以及患有代謝異常或基因變性疾病者,都屬於高危險群的病人。三歲以上,發生機率便隨著年齡的增長而明顯下降。大部份的案例中,此種肝傷害多發生在治療期的最初六個月,最常發生在治療期的第二至第十二週,尤其常發生在同時使用多種抗癲癇藥物治療時。 可能發生之症狀:早期診斷主要依據病人之臨床症狀。醫師要特別注意下述兩種類型的症狀,此症狀可能在黃疸發生之前出現,尤其是高危險群的病人(請參考好發條件)。 *首先會出現一般非特定症狀,通常會突然發作,如:衰弱無力、厭食、疲憊、昏昏欲睡、有時並伴隨有反覆性嘔吐和腹痛。 *在適當的治療下,癲癇反覆發作。 要告知病人(或兒童病人的家屬)若發生任何上述症狀時應馬上告訴醫師,並且立即接受臨床檢驗和實驗室肝功能指數檢查。 檢測:在開始治療的最初六個月應定期做肝功能檢測,在一般檢驗項目中,PL (prothrombin level)檢測,最能反應出蛋白質合成的功能。若證實PL過低,又伴有其它生化檢驗項目異常時(凝血因子和纖維蛋白原顯著減少,或是膽紅素以及transaminases 的濃度增加,請參考【警語】及【注意事項】),則需停止valproate sodium的治療,因水楊酸類(salicylates)藥物和valproate sodium是經由同一個代謝途徑代謝,為了小心起見,兩者不可同時使用。 胰臟炎 有極少數的胰臟炎病例被報告,某些病例甚至有致死的結果。此併發症可能發生在任何的年齡層及治療期的任何時間。幼童、嚴重癲癇病人、腦部受傷癲癇病人及同時使用多種抗癲癇藥物治療的病人,一旦發生胰臟炎,其癒後大多不佳。胰臟炎病人併發肝臟功能不良時會增加死亡的危險。病人出現急性腹痛或抱怨胃腸不適,如噁心、嘔吐或厭食時,則應診斷是否為胰臟炎。若血中胰臟酵素濃度增高,應停藥並改用其它合適的治療方式。 高血氨症 使用valproic acid可能導致高血氨症,且肝功能檢查結果可能呈現正常。患者如有不明原因嗜睡、嘔吐或精神狀態異常,須懷疑為高血氨腦病變症狀,應考慮測量血氨濃度。若血氨增加,應停用valproic acid,當高血氨症開始出現,應當儘快採取適當治療措施,同時應檢查患者是否患有尿素循環障礙。較常見的是無症狀之高血氨症,這時需要密切監測血氨濃度。若血氨持續增加,應考慮停用valproic acid。 高血氨症及併用topiramate之相關腦病變: 併用topiramate和valproic acid對單獨使用任一種藥物具耐受性的患者發生併有或不併有腦病變之高血氨症有關。高血氨腦病變的臨床症狀包括意識或認知能力的變化、嗜睡和嘔吐。在大多數的情況下,當停用兩種藥中任一種,症狀可得到緩和。此不良反應並非因藥物動力學間的影響所引起,若患者有先天性代謝障礙或肝粒線體活動障礙,可能增加高血氨症(併有或不併有腦病變)的風險。雖缺乏相關研究,topiramate和valproic acid的交互作用可能會加劇或呈現出敏感者本身已有的缺陷。患者如有原因不明的嗜睡、嘔吐或心智狀態改變的症狀,應考慮測量血氨濃度來判斷是否為高血氨腦病變。 自殺的風險 因不同病因而接受抗癲癇藥物治療的病人曾有出現自殺念頭及行為的徵兆。根據一項隨機、有安慰劑對照組的抗癲癇藥物研究之統合分析數據指出,接受抗癲癇藥物治療者產生自殺念頭及行為的比例稍高於使用安慰劑者,造成該風險的原因不明,現有的數據亦無法排除 valproate 會提高該風險的可能性。 因此,病人應接受嚴密監測以發現是否有任何自殺念頭及行為的徵兆,同時也可以考慮給予適當的治療。若有自殺的念頭及行為之徵兆,病人 (及其看護者) 應尋求醫療方面的諮詢。 與其它藥物的併用 本藥不建議與 lamotrigine 併用 (請參考【交互作用】)。 Carbapenems 製劑: Valproate 不建議與 carbapenem 製劑併用。 男性病人 一項歐洲回溯性觀察研究發現，父親在母親受孕前3個月內使用valproate，相對於使用lamotrigine或levetiracetam之父親，其生育之孩童發生神經發育障礙風險增加。 作為預防性措施，處方醫師應告知男性病人此潛在風險，使用valproate治療期間與停藥後3個月內，該病人與其女性伴侶應採取有效之避孕手段，且在此期間不應捐贈精子。 處方醫師應定期評估男性病人使用valproate治療之適當性。若男性病人計畫生育，應考慮合適之替代治療方案。應個別考量不同案例之情況，建議尋求熟悉治療癲癇、躁鬱症或偏頭痛之專科醫師之建議。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.2",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.2",
+          "title": "藥物濫用及依賴性",
+          "title_html": "藥物濫用及依賴性",
+          "path": [
+            "警語及注意事項",
+            "藥物濫用及依賴性"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "5.2\n藥物濫用及依賴性",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.3",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.3",
+          "title": "操作機械能力",
+          "title_html": "操作機械能力",
+          "path": [
+            "警語及注意事項",
+            "操作機械能力"
+          ],
+          "content_text": "應警告病人可能有昏昏欲睡的危險,特別是在使用多種抗癲癇藥物治療或和其它可加強昏昏欲睡症狀藥物併用治療時。",
+          "content_html": "<p><span style=\"color:black;font-family:標楷體;\"><strong>應警告病人可能有昏昏欲睡的危險</strong></span><span style=\"color:black;\"><strong>,</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>特別是在使用多種抗癲癇藥物治療或和其它可加強昏昏欲睡症狀藥物併用治療時。</strong></span></p>",
+          "search_text": "5.3\n操作機械能力\n應警告病人可能有昏昏欲睡的危險,特別是在使用多種抗癲癇藥物治療或和其它可加強昏昏欲睡症狀藥物併用治療時。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.4",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.4",
+          "title": "實驗室檢測",
+          "title_html": "實驗室檢測",
+          "path": [
+            "警語及注意事項",
+            "實驗室檢測"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "5.4\n實驗室檢測",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.5",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.5",
+          "title": "其他注意事項",
+          "title_html": "其他注意事項",
+          "path": [
+            "警語及注意事項",
+            "其他注意事項"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "5.5\n其他注意事項",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6",
+          "parent_id": null,
+          "level": 1,
+          "number": "6",
+          "title": "特殊族群注意事項",
+          "title_html": "特殊族群注意事項",
+          "path": [
+            "特殊族群注意事項"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "6\n特殊族群注意事項",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": true
+          }
+        },
+        {
+          "id": "6.1",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.1",
+          "title": "懷孕",
+          "title_html": "懷孕",
+          "path": [
+            "特殊族群注意事項",
+            "懷孕"
+          ],
+          "content_text": "與癲癇相關的風險 在懷孕期間,孕婦的癲癇大發作或癲癇重積狀態所產生的缺氧情形,對母體及胎兒可能造成死亡的風險。 valproate相關的風險 在動物:在小鼠、大鼠和兔子已證實有致畸胎作用。 在人類: 母親或患有癲癇並服用valproate sodium所生的小孩,被報告指出,畸形的比例是一般小孩(約3%)的三至四倍。常見畸形有神經管閉合不全(約2%-3%)、顏面畸形、唇顎裂、顱縫狹窄 (craniostenosis)、心臟缺陷、腎臟及泌尿生殖器畸形以及四肢方面畸形。 劑量大於每天1000 mg且併用其它抗癲癇藥物會顯著增加此類畸形的危險。 Valproate單方治療或合併其它抗癲癇藥物治療與胎兒異常的發生相關。目前資料顯示,valproate合併其它抗癲癇藥物治療比起valproate單方治療,有較高的致畸胎率。 資料顯示於懷孕期間(in uterol)暴露於valproate sodium的胎兒,可能與發展遲緩的發生機率相關,尤其是語言能力。發育遲緩經常與胎兒畸形或形體異常有關,然而,包括:母親或父親的低智商、基因、社會或環境因素,懷孕期間癲癇控制不佳等複雜因素尚無法釐清,尚未確立其因果關係。 懷孕時子宮內暴露valproate的嬰幼兒,曾有自閉症(autism)個案的報告。 基於上述資料,應審慎考下列建議:除非明確必要(即其它治療無效或不能耐受之情況下),懷孕期間或生育能力之婦女不應使用本藥物。在第一次開始使用valproate治療之前,或使用valproate之女性計畫懷孕時,應審慎進行評估。生育年齡婦女在治療期間必須進行有效之避孕措施。育齡婦女應告知懷孕期服用valproate可能的風險與效益。 計畫懷孕或懷孕婦女 不論何種適應症,valproate治療應被重新評估: -Bipolar disorder:應考慮停止valproate治療。 -癲癇:不應在重新評估治療風險/效益之前貿然停藥,若經審慎評估治療風險/效益,於懷孕期間仍需持續valproate治療,建議每日給予最低的有效劑量並分多次服用,緩釋劑型藥物可能為較佳的選擇。 -此外,如果合適,懷孕應儘早開始補充葉酸(5毫克/每日),可能可以降低神經管缺陷的風險。 -應進行專門的產前評估,以檢測可能的神經管缺陷或其它形式的胎兒畸形。 新生兒相關的風險 懷孕時母親服用valproate sodium有極少數的新生兒有出血的症狀,此valproate sodium所引起的出血症狀可能和Vitamin K缺乏無關,在母親生產前所進行的凝血試驗、測量之結果正常也並不能完全排除新生兒之凝血異常。 故新生兒仍應進行血小板計數、纖維蛋白原的血漿濃度、凝血時間(aPTT)檢測。 此外,懷孕第三期使用valproate治療的孕婦,曾有新生兒在出生後第一個星期發生低血糖的報告。",
+          "content_html": "<p style=\"margin-left:49.6pt;\"><span style=\"color:black;font-family:標楷體;\"><strong><u>與癲癇相關的風險</u></strong></span></p><p style=\"margin-left:49.6pt;\"><span style=\"color:black;font-family:標楷體;\"><strong>在懷孕期間</strong></span><span style=\"color:black;\"><strong>,</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>孕婦的癲癇大發作或癲癇重積狀態所產生的缺氧情形</strong></span><span style=\"color:black;\"><strong>,</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>對母體及胎兒可能造成死亡的風險。</strong></span></p><p style=\"margin-left:49.6pt;\"><span style=\"color:black;\"><strong><u>valproate</u></strong></span><span style=\"color:black;font-family:標楷體;\"><strong><u>相關的風險</u></strong></span></p><p style=\"margin-left:49.6pt;\"><span style=\"color:black;font-family:標楷體;\"><strong>在動物</strong></span><span style=\"color:black;\"><strong>:</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>在小鼠、大鼠和兔子已證實有致畸胎作用。</strong></span></p><p style=\"margin-left:49.6pt;\"><span style=\"color:black;font-family:標楷體;\"><strong>在人類</strong></span><span style=\"color:black;\"><strong>:</strong></span></p><p style=\"margin-left:49.6pt;\"><span style=\"color:black;font-family:標楷體;\"><strong>母親或患有癲癇並服用</strong></span><span style=\"color:black;\"><strong>valproate sodium</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>所生的小孩</strong></span><span style=\"color:black;\"><strong>,</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>被報告指出</strong></span><span style=\"color:black;\"><strong>,</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>畸形的比例是一般小孩</strong></span><span style=\"color:black;\"><strong>(</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>約</strong></span><span style=\"color:black;\"><strong>3%)</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>的三至四倍。常見畸形有神經管閉合不全</strong></span><span style=\"color:black;\"><strong>(</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>約</strong></span><span style=\"color:black;\"><strong>2%-3%)</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>、顏面畸形、唇顎裂、</strong></span><span style=\"font-family:標楷體;\"><strong>顱縫狹窄</strong></span><span style=\"color:black;\"><strong> (craniostenosis)</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>、心臟缺陷、腎臟及泌尿生殖器畸形以及四肢方面畸形。</strong></span></p><p style=\"margin-left:49.6pt;\"><span style=\"color:black;font-family:標楷體;\"><strong>劑量大於每天</strong></span><span style=\"color:black;\"><strong>1000 mg</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>且併用其它抗癲癇藥物會顯著增加此類畸形的危險。</strong></span></p><p style=\"margin-left:49.6pt;\"><span style=\"color:black;\"><strong>Valproate</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>單方治療或合併其它抗癲癇藥物治療與胎兒異常的發生相關。目前資料顯示</strong></span><span style=\"color:black;\"><strong>,valproate</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>合併其它抗癲癇藥物治療比起</strong></span><span style=\"color:black;\"><strong>valproate</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>單方治療</strong></span><span style=\"color:black;\"><strong>,</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>有較高的致畸胎率。</strong></span></p><p style=\"margin-left:49.6pt;\"><span style=\"color:black;font-family:標楷體;\"><strong>資料顯示於懷孕期間</strong></span><span style=\"color:black;\"><strong>(in uterol)</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>暴露於</strong></span><span style=\"color:black;\"><strong>valproate sodium</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>的胎兒</strong></span><span style=\"color:black;\"><strong>,</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>可能與發展遲緩的發生機率相關</strong></span><span style=\"color:black;\"><strong>,</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>尤其是語言能力。發育遲緩經常與胎兒畸形或形體異常有關</strong></span><span style=\"color:black;\"><strong>,</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>然而</strong></span><span style=\"color:black;\"><strong>,</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>包括</strong></span><span style=\"color:black;\"><strong>:</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>母親或父親的低智商、基因、社會或環境因素</strong></span><span style=\"color:black;\"><strong>,</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>懷孕期間癲癇控制不佳等複雜因素尚無法釐清</strong></span><span style=\"color:black;\"><strong>,</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>尚未確立其因果關係。</strong></span></p><p style=\"margin-left:49.6pt;\"><span style=\"color:black;font-family:標楷體;\"><strong>懷孕時子宮內暴露</strong></span><span style=\"color:black;\"><strong>valproate</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>的嬰幼兒</strong></span><span style=\"color:black;\"><strong>,</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>曾有自閉症</strong></span><span style=\"color:black;\"><strong>(autism)</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>個案的報告。</strong></span></p><p style=\"margin-left:49.6pt;\"><span style=\"color:black;font-family:標楷體;\"><strong>基於上述資料</strong></span><span style=\"color:black;\"><strong>,</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>應審慎考下列建議</strong></span><span style=\"color:black;\"><strong>:</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>除非明確必要</strong></span><span style=\"color:black;\"><strong>(</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>即其它治療無效或不能耐受之情況下</strong></span><span style=\"color:black;\"><strong>),</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>懷孕期間或生育能力之婦女不應使用本藥物。在第一次開始使用</strong></span><span style=\"color:black;\"><strong>valproate</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>治療之前</strong></span><span style=\"color:black;\"><strong>,</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>或使用</strong></span><span style=\"color:black;\"><strong>valproate</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>之女性計畫懷孕時</strong></span><span style=\"color:black;\"><strong>,</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>應審慎進行評估。生育年齡婦女在治療期間必須進行有效之避孕措施。育齡婦女應告知懷孕期服用</strong></span><span style=\"color:black;\"><strong>valproate</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>可能的風險與效益。</strong></span></p><p style=\"margin-left:49.6pt;\"><span style=\"color:black;font-family:標楷體;\"><strong><u>計畫懷孕或懷孕婦女</u></strong></span></p><p style=\"margin-left:49.6pt;\"><span style=\"color:black;font-family:標楷體;\"><strong>不論何種適應症</strong></span><span style=\"color:black;\"><strong>,valproate</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>治療應被重新評估</strong></span><span style=\"color:black;\"><strong>:</strong></span></p><p style=\"margin-left:49.6pt;\"><span style=\"color:black;\"><strong>-Bipolar disorder:</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>應考慮停止</strong></span><span style=\"color:black;\"><strong>valproate</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>治療。</strong></span></p><p style=\"margin-left:49.6pt;\"><span style=\"color:black;\"><strong>-</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>癲癇</strong></span><span style=\"color:black;\"><strong>:</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>不應在重新評估治療風險</strong></span><span style=\"color:black;\"><strong>/</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>效益之前貿然停藥</strong></span><span style=\"color:black;\"><strong>,</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>若經審慎評估治療風險</strong></span><span style=\"color:black;\"><strong>/</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>效益</strong></span><span style=\"color:black;\"><strong>,</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>於懷孕期間仍需持續</strong></span><span style=\"color:black;\"><strong>valproate</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>治療</strong></span><span style=\"color:black;\"><strong>,</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>建議每日給予最低的有效劑量並分多次服用</strong></span><span style=\"color:black;\"><strong>,</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>緩釋劑型藥物可能為較佳的選擇。</strong></span></p><p style=\"margin-left:49.6pt;\"><span style=\"color:black;\"><strong>-</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>此外</strong></span><span style=\"color:black;\"><strong>,</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>如果合適</strong></span><span style=\"color:black;\"><strong>,</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>懷孕應儘早開始補充葉酸</strong></span><span style=\"color:black;\"><strong>(5</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>毫克</strong></span><span style=\"color:black;\"><strong>/</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>每日</strong></span><span style=\"color:black;\"><strong>),</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>可能可以降低神經管缺陷的風險。</strong></span></p><p style=\"margin-left:49.6pt;\"><span style=\"color:black;\"><strong>-</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>應進行專門的產前評估</strong></span><span style=\"color:black;\"><strong>,</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>以檢測可能的神經管缺陷或其它形式的胎兒畸形。</strong></span></p><p style=\"margin-left:49.6pt;\"><span style=\"color:black;font-family:標楷體;\"><strong><u>新生兒相關的風險</u></strong></span></p><p style=\"margin-left:49.6pt;\"><span style=\"color:black;font-family:標楷體;\"><strong>懷孕時母親服用</strong></span><span style=\"color:black;\"><strong>valproate sodium</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>有極少數的新生兒有出血的症狀</strong></span><span style=\"color:black;\"><strong>,</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>此</strong></span><span style=\"color:black;\"><strong>valproate sodium</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>所引起的出血症狀可能和</strong></span><span style=\"color:black;\"><strong>Vitamin K</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>缺乏無關</strong></span><span style=\"color:black;\"><strong>,</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>在母親生產前所進行的凝血試驗、測量之結果正常也並不能完全排除新生兒之凝血異常。</strong></span></p><p style=\"margin-left:49.6pt;\"><span style=\"color:black;font-family:標楷體;\"><strong>故新生兒仍應進行血小板計數、纖維蛋白原的血漿濃度、凝血時間</strong></span><span style=\"color:black;\"><strong>(aPTT)</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>檢測。</strong></span></p><p style=\"margin-left:49.6pt;\"><span style=\"color:black;font-family:標楷體;\"><strong>此外</strong></span><span style=\"color:black;\"><strong>,</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>懷孕第三期使用</strong></span><span style=\"color:black;\"><strong>valproate</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>治療的孕婦</strong></span><span style=\"color:black;\"><strong>,</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>曾有新生兒在出生後第一個星期發生低血糖的報告。</strong></span></p>",
+          "search_text": "6.1\n懷孕\n與癲癇相關的風險 在懷孕期間,孕婦的癲癇大發作或癲癇重積狀態所產生的缺氧情形,對母體及胎兒可能造成死亡的風險。 valproate相關的風險 在動物:在小鼠、大鼠和兔子已證實有致畸胎作用。 在人類: 母親或患有癲癇並服用valproate sodium所生的小孩,被報告指出,畸形的比例是一般小孩(約3%)的三至四倍。常見畸形有神經管閉合不全(約2%-3%)、顏面畸形、唇顎裂、顱縫狹窄 (craniostenosis)、心臟缺陷、腎臟及泌尿生殖器畸形以及四肢方面畸形。 劑量大於每天1000 mg且併用其它抗癲癇藥物會顯著增加此類畸形的危險。 Valproate單方治療或合併其它抗癲癇藥物治療與胎兒異常的發生相關。目前資料顯示,valproate合併其它抗癲癇藥物治療比起valproate單方治療,有較高的致畸胎率。 資料顯示於懷孕期間(in uterol)暴露於valproate sodium的胎兒,可能與發展遲緩的發生機率相關,尤其是語言能力。發育遲緩經常與胎兒畸形或形體異常有關,然而,包括:母親或父親的低智商、基因、社會或環境因素,懷孕期間癲癇控制不佳等複雜因素尚無法釐清,尚未確立其因果關係。 懷孕時子宮內暴露valproate的嬰幼兒,曾有自閉症(autism)個案的報告。 基於上述資料,應審慎考下列建議:除非明確必要(即其它治療無效或不能耐受之情況下),懷孕期間或生育能力之婦女不應使用本藥物。在第一次開始使用valproate治療之前,或使用valproate之女性計畫懷孕時,應審慎進行評估。生育年齡婦女在治療期間必須進行有效之避孕措施。育齡婦女應告知懷孕期服用valproate可能的風險與效益。 計畫懷孕或懷孕婦女 不論何種適應症,valproate治療應被重新評估: -Bipolar disorder:應考慮停止valproate治療。 -癲癇:不應在重新評估治療風險/效益之前貿然停藥,若經審慎評估治療風險/效益,於懷孕期間仍需持續valproate治療,建議每日給予最低的有效劑量並分多次服用,緩釋劑型藥物可能為較佳的選擇。 -此外,如果合適,懷孕應儘早開始補充葉酸(5毫克/每日),可能可以降低神經管缺陷的風險。 -應進行專門的產前評估,以檢測可能的神經管缺陷或其它形式的胎兒畸形。 新生兒相關的風險 懷孕時母親服用valproate sodium有極少數的新生兒有出血的症狀,此valproate sodium所引起的出血症狀可能和Vitamin K缺乏無關,在母親生產前所進行的凝血試驗、測量之結果正常也並不能完全排除新生兒之凝血異常。 故新生兒仍應進行血小板計數、纖維蛋白原的血漿濃度、凝血時間(aPTT)檢測。 此外,懷孕第三期使用valproate治療的孕婦,曾有新生兒在出生後第一個星期發生低血糖的報告。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.2",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.2",
+          "title": "哺乳",
+          "title_html": "哺乳",
+          "path": [
+            "特殊族群注意事項",
+            "哺乳"
+          ],
+          "content_text": "Valproate經乳汁中排除的量很低,懷孕期間(in utero)valproate sodium的嬰幼兒,可能降低語言能力(如上述)。建議治療時不要授乳。",
+          "content_html": "<p style=\"margin-left:45.25pt;\"><span style=\"color:black;\"><strong>Valproate</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>經乳汁中排除的量很低</strong></span><span style=\"color:black;\"><strong>,</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>懷孕期間</strong></span><span style=\"color:black;\"><strong>(in utero)valproate sodium</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>的嬰幼兒</strong></span><span style=\"color:black;\"><strong>,</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>可能降低語言能力</strong></span><span style=\"color:black;\"><strong>(</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>如上述</strong></span><span style=\"color:black;\"><strong>)</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>。建議治療時不要授乳。</strong></span></p>",
+          "search_text": "6.2\n哺乳\nValproate經乳汁中排除的量很低,懷孕期間(in utero)valproate sodium的嬰幼兒,可能降低語言能力(如上述)。建議治療時不要授乳。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.3",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.3",
+          "title": "有生育能力的女性與男性",
+          "title_html": "有生育能力的女性與男性",
+          "path": [
+            "特殊族群注意事項",
+            "有生育能力的女性與男性"
+          ],
+          "content_text": "具生育能力之婦女 除非明確必要(即其它治療無效或不能耐受之情況下),本藥物不應使用於具生育潛力之女性。在第一次開始使用valproate治療之前,或使用valproate之女性計畫懷孕時,應進行此項評估。具生育潛力之女性在治療過程中,必須使用有效的避孕措施。 一旦決定要開始治療,須確定該孕齡婦女並未懷孕,並且在開始治療前進行有效的避孕 (請參考【懷孕與哺乳】)。 男性以及父親於母親受孕前3個月內使用valproate治療，其後代潛在神經發育障礙風險 歐洲一項回溯性觀察研究顯示，在母親受孕前3個月內單獨使用valproate治療之父親，相對於使用lamotrigine或levetiracetam之父親，其孩童(0到11歲)發生神經發育障礙風險增加(pooled adjusted hazard ratio: 1.50, 95% CI: 1.09-2.07)；valproate組發生神經發育障礙之調整累積風險介於4.0%至5.6%，lamotrigine/levetiracetam組則為2.3% 1 至3.2%。該研究規模不足以確認valproate與特定神經發育障礙亞型之關聯性，研究限制包含各組間藥物使用情形與追蹤時間不同，及其他潛在之干擾因子。Valproate組之孩童平均追蹤歲數為5.0至9.2歲，而lamotrigine/levetiracetam組為4.8至6.6歲。雖然父親於母親受孕前3個月內使用valproate治療之孩童神經發育障礙風險可能增加，但尚未證實該風險與使用valproate治療之因果關係。除此之外，該研究並未評估父親於母親受孕前停用valproate超過3個月，即在未暴露於valproate之下進行精子生成後，所生之孩童之神經發育障礙風險。 作為預防性措施，處方醫師應告知男性病人此潛在風險，使用valproate治療期間與停藥後3個月內，該病人與其女性伴侶應採取有效之避孕手段，且在這段期間不應捐贈精子。 處方醫師應定期評估男性病人使用valproate治療之適當性。若男性病人計畫生育，應考慮合適之替代治療方案。應個別考量不同案例之情況，建議尋求熟悉治療癲癇、躁鬱症或偏頭痛之專科醫師之建議。 有生育能力的女性與男性 曾有使用valproate的女性發生停經、多囊性卵巢和睪固酮升高之案例報告。男性使用valproate亦可能使生育能力受損，部分案例停用至少3個月valproate治療可能逆轉生育障礙，少數案例顯示降低劑量可能改善生育功能，但部分案例未知男性生育障礙是否可逆。",
+          "content_html": "<p style=\"margin-left:49.6pt;\"><span style=\"color:black;font-family:標楷體;\"><strong><u>具生育能力之婦女</u></strong></span></p><p style=\"margin-left:49.6pt;\"><span style=\"color:black;font-family:標楷體;\"><strong>除非明確必要</strong></span><span style=\"color:black;\"><strong>(</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>即其它治療無效或不能耐受之情況下</strong></span><span style=\"color:black;\"><strong>),</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>本藥物不應使用於具生育潛力之女性。在第一次開始使用</strong></span><span style=\"color:black;\"><strong>valproate</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>治療之前</strong></span><span style=\"color:black;\"><strong>,</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>或使用</strong></span><span style=\"color:black;\"><strong>valproate</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>之女性計畫懷孕時</strong></span><span style=\"color:black;\"><strong>,</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>應進行此項評估。具生育潛力之女性在治療過程中</strong></span><span style=\"color:black;\"><strong>,</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>必須使用有效的避孕措施。</strong></span></p><p style=\"margin-left:49.6pt;\"><span style=\"color:black;font-family:標楷體;\"><strong>一旦決定要開始治療</strong></span><span style=\"color:black;\"><strong>,</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>須確定該孕齡婦女並未懷孕</strong></span><span style=\"color:black;\"><strong>,</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>並且在開始治療前進行有效的避孕</strong></span><span style=\"color:black;\"><strong> (</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>請參考【懷孕與哺乳】</strong></span><span style=\"color:black;\"><strong>)</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>。</strong></span></p><p style=\"margin-left:49.6pt;\"><span style=\"color:black;font-family:標楷體;\"><strong><u>男性以及父親於母親受孕前</u></strong></span><span style=\"color:black;\"><strong><u>3</u></strong></span><span style=\"color:black;font-family:標楷體;\"><strong><u>個月內使用</u></strong></span><span style=\"color:black;\"><strong><u>valproate</u></strong></span><span style=\"color:black;font-family:標楷體;\"><strong><u>治療，其後代潛在神經發育障礙風險</u></strong></span></p><p style=\"margin-left:49.6pt;\"><span style=\"color:black;font-family:標楷體;\"><strong>歐洲一項回溯性觀察研究顯示，在母親受孕前</strong></span><span style=\"color:black;\"><strong>3</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>個月內單獨使用</strong></span><span style=\"color:black;\"><strong>valproate</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>治療之父親，相對於使用</strong></span><span style=\"color:black;\"><strong>lamotrigine</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>或</strong></span><span style=\"color:black;\"><strong>levetiracetam</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>之父親，其孩童</strong></span><span style=\"color:black;\"><strong>(0</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>到</strong></span><span style=\"color:black;\"><strong>11</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>歲</strong></span><span style=\"color:black;\"><strong>)</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>發生神經發育障礙風險增加</strong></span><span style=\"color:black;\"><strong>(pooled adjusted hazard ratio: 1.50, 95% CI: 1.09-2.07)</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>；</strong></span><span style=\"color:black;\"><strong>valproate</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>組發生神經發育障礙之調整累積風險介於</strong></span><span style=\"color:black;\"><strong>4.0%</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>至</strong></span><span style=\"color:black;\"><strong>5.6%</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>，</strong></span><span style=\"color:black;\"><strong>lamotrigine/levetiracetam</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>組則為</strong></span><span style=\"color:black;\"><strong>2.3% 1&nbsp;</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>至</strong></span><span style=\"color:black;\"><strong>3.2%</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>。該研究規模不足以確認</strong></span><span style=\"color:black;\"><strong>valproate</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>與特定神經發育障礙亞型之關聯性，研究限制包含各組間藥物使用情形與追蹤時間不同，及其他潛在之干擾因子。</strong></span><span style=\"color:black;\"><strong>Valproate</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>組之孩童平均追蹤歲數為</strong></span><span style=\"color:black;\"><strong>5.0</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>至</strong></span><span style=\"color:black;\"><strong>9.2</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>歲，而</strong></span><span style=\"color:black;\"><strong>lamotrigine/levetiracetam</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>組為</strong></span><span style=\"color:black;\"><strong>4.8</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>至</strong></span><span style=\"color:black;\"><strong>6.6</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>歲。雖然父親於母親受孕前</strong></span><span style=\"color:black;\"><strong>3</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>個月內使用</strong></span><span style=\"color:black;\"><strong>valproate</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>治療之孩童神經發育障礙風險可能增加，但尚未證實該風險與使用</strong></span><span style=\"color:black;\"><strong>valproate</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>治療之因果關係。除此之外，該研究並未評估父親於母親受孕前停用</strong></span><span style=\"color:black;\"><strong>valproate</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>超過</strong></span><span style=\"color:black;\"><strong>3</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>個月，即在未暴露於</strong></span><span style=\"color:black;\"><strong>valproate</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>之下進行精子生成後，所生之孩童之神經發育障礙風險。</strong></span></p><p style=\"margin-left:49.6pt;\"><span style=\"color:black;font-family:標楷體;\"><strong>作為預防性措施，處方醫師應告知男性病人此潛在風險，使用</strong></span><span style=\"color:black;\"><strong>valproate</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>治療期間與停藥後</strong></span><span style=\"color:black;\"><strong>3</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>個月內，該病人與其女性伴侶應採取有效之避孕手段，且在這段期間不應捐贈精子。</strong></span></p><p style=\"margin-left:49.6pt;\"><span style=\"color:black;font-family:標楷體;\"><strong>處方醫師應定期評估男性病人使用</strong></span><span style=\"color:black;\"><strong>valproate</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>治療之適當性。若男性病人計畫生育，應考慮合適之替代治療方案。應個別考量不同案例之情況，建議尋求熟悉治療癲癇、躁鬱症或偏頭痛之專科醫師之建議。</strong></span></p><p style=\"margin-left:49.6pt;\"><span style=\"color:black;font-family:標楷體;\"><strong><u>有生育能力的女性與男性</u></strong></span></p><p style=\"margin-left:49.6pt;\"><span style=\"color:black;font-family:標楷體;\"><strong>曾有使用</strong></span><span style=\"color:black;\"><strong>valproate</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>的女性發生停經、多囊性卵巢和睪固酮升高之案例報告。男性使用</strong></span><span style=\"color:black;\"><strong>valproate</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>亦可能使生育能力受損，部分案例停用至少</strong></span><span style=\"color:black;\"><strong>3</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>個月</strong></span><span style=\"color:black;\"><strong>valproate</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>治療可能逆轉生育障礙，少數案例顯示降低劑量可能改善生育功能，但部分案例未知男性生育障礙是否可逆。</strong></span></p>",
+          "search_text": "6.3\n有生育能力的女性與男性\n具生育能力之婦女 除非明確必要(即其它治療無效或不能耐受之情況下),本藥物不應使用於具生育潛力之女性。在第一次開始使用valproate治療之前,或使用valproate之女性計畫懷孕時,應進行此項評估。具生育潛力之女性在治療過程中,必須使用有效的避孕措施。 一旦決定要開始治療,須確定該孕齡婦女並未懷孕,並且在開始治療前進行有效的避孕 (請參考【懷孕與哺乳】)。 男性以及父親於母親受孕前3個月內使用valproate治療，其後代潛在神經發育障礙風險 歐洲一項回溯性觀察研究顯示，在母親受孕前3個月內單獨使用valproate治療之父親，相對於使用lamotrigine或levetiracetam之父親，其孩童(0到11歲)發生神經發育障礙風險增加(pooled adjusted hazard ratio: 1.50, 95% CI: 1.09-2.07)；valproate組發生神經發育障礙之調整累積風險介於4.0%至5.6%，lamotrigine/levetiracetam組則為2.3% 1 至3.2%。該研究規模不足以確認valproate與特定神經發育障礙亞型之關聯性，研究限制包含各組間藥物使用情形與追蹤時間不同，及其他潛在之干擾因子。Valproate組之孩童平均追蹤歲數為5.0至9.2歲，而lamotrigine/levetiracetam組為4.8至6.6歲。雖然父親於母親受孕前3個月內使用valproate治療之孩童神經發育障礙風險可能增加，但尚未證實該風險與使用valproate治療之因果關係。除此之外，該研究並未評估父親於母親受孕前停用valproate超過3個月，即在未暴露於valproate之下進行精子生成後，所生之孩童之神經發育障礙風險。 作為預防性措施，處方醫師應告知男性病人此潛在風險，使用valproate治療期間與停藥後3個月內，該病人與其女性伴侶應採取有效之避孕手段，且在這段期間不應捐贈精子。 處方醫師應定期評估男性病人使用valproate治療之適當性。若男性病人計畫生育，應考慮合適之替代治療方案。應個別考量不同案例之情況，建議尋求熟悉治療癲癇、躁鬱症或偏頭痛之專科醫師之建議。 有生育能力的女性與男性 曾有使用valproate的女性發生停經、多囊性卵巢和睪固酮升高之案例報告。男性使用valproate亦可能使生育能力受損，部分案例停用至少3個月valproate治療可能逆轉生育障礙，少數案例顯示降低劑量可能改善生育功能，但部分案例未知男性生育障礙是否可逆。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.4",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.4",
+          "title": "小兒",
+          "title_html": "小兒",
+          "path": [
+            "特殊族群注意事項",
+            "小兒"
+          ],
+          "content_text": "三歲以下的孩童若接受 valproate sodium 治療,在治療前應先評估治療效益和可能引起病人發生肝病的危險,若評估後仍需使用本藥治療,則建議採取單一藥物的治療方式 (請參考【警語】及【注意事項】)。 兒童有不明原因的肝臟及消化系統症狀 (厭食、嘔吐、細胞溶解發作)、嗜睡或昏迷、心智遲緩或有新生兒或兒童死亡之家族病史,在使用 valproate sodium 治療之前應監測禁食及餐後之血漿氨濃度。",
+          "content_html": "<p style=\"margin-left:49.6pt;\"><span style=\"color:black;font-family:標楷體;\"><strong>三歲以下的孩童若接受</strong></span><span style=\"color:black;\"><strong> valproate sodium </strong></span><span style=\"color:black;font-family:標楷體;\"><strong>治療</strong></span><span style=\"color:black;\"><strong>,</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>在治療前應先評估治療效益和可能引起病人發生肝病的危險</strong></span><span style=\"color:black;\"><strong>,</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>若評估後仍需使用本藥治療</strong></span><span style=\"color:black;\"><strong>,</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>則建議採取單一藥物的治療方式</strong></span><span style=\"color:black;\"><strong> (</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>請參考【警語】及【注意事項】</strong></span><span style=\"color:black;\"><strong>)</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>。</strong></span></p><p style=\"margin-left:49.6pt;\"><span style=\"color:black;font-family:標楷體;\"><strong>兒童有不明原因的肝臟及消化系統症狀</strong></span><span style=\"color:black;\"><strong> (</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>厭食、嘔吐、細胞溶解發作</strong></span><span style=\"color:black;\"><strong>)</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>、嗜睡或昏迷、心智遲緩或有新生兒或兒童死亡之家族病史</strong></span><span style=\"color:black;\"><strong>,</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>在使用</strong></span><span style=\"color:black;\"><strong> valproate sodium&nbsp;</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>治療之前應監測禁食及餐後之血漿氨濃度。</strong></span></p>",
+          "search_text": "6.4\n小兒\n三歲以下的孩童若接受 valproate sodium 治療,在治療前應先評估治療效益和可能引起病人發生肝病的危險,若評估後仍需使用本藥治療,則建議採取單一藥物的治療方式 (請參考【警語】及【注意事項】)。 兒童有不明原因的肝臟及消化系統症狀 (厭食、嘔吐、細胞溶解發作)、嗜睡或昏迷、心智遲緩或有新生兒或兒童死亡之家族病史,在使用 valproate sodium 治療之前應監測禁食及餐後之血漿氨濃度。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.5",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.5",
+          "title": "老年人",
+          "title_html": "老年人",
+          "path": [
+            "特殊族群注意事項",
+            "老年人"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "6.5\n老年人",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.6",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.6",
+          "title": "肝功能不全",
+          "title_html": "肝功能不全",
+          "path": [
+            "特殊族群注意事項",
+            "肝功能不全"
+          ],
+          "content_text": "在接受 valproate 治療前應先做肝功能測試 (請參考【禁忌】),並在治療期的最初六個月內作定期監測,特別是高危險群的病人 (請參考【警語】及【注意事項】)。 Valproate 治療期間不建議服用酒精性飲料。 基於其肝毒性 (請參考【警語】) 和出血的危險,孩童接受 valproate sodium 治療時應避免同時服用水楊酸類藥物 (salicylates)。",
+          "content_html": "<p style=\"margin-left:49.6pt;\"><span style=\"color:black;font-family:標楷體;\"><strong>在接受</strong></span><span style=\"color:black;\"><strong> valproate&nbsp;</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>治療前應先做肝功能測試</strong></span><span style=\"color:black;\"><strong> (</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>請參考【禁忌】</strong></span><span style=\"color:black;\"><strong>),</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>並在治療期的最初六個月內作定期監測</strong></span><span style=\"color:black;\"><strong>,</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>特別是高危險群的病人</strong></span><span style=\"color:black;\"><strong> (</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>請參考【警語】及【注意事項】</strong></span><span style=\"color:black;\"><strong>)</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>。</strong></span></p><p style=\"margin-left:49.6pt;\"><span style=\"color:black;\"><strong>Valproate&nbsp;</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>治療期間不建議服用酒精性飲料。</strong></span></p><p style=\"margin-left:49.6pt;\"><span style=\"color:black;font-family:標楷體;\"><strong>基於其肝毒性</strong></span><span style=\"color:black;\"><strong> (</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>請參考【警語】</strong></span><span style=\"color:black;\"><strong>)&nbsp;</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>和出血的危險</strong></span><span style=\"color:black;\"><strong>,</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>孩童接受</strong></span><span style=\"color:black;\"><strong> valproate sodium&nbsp;</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>治療時應避免同時服用水楊酸類藥物</strong></span><span style=\"color:black;\"><strong> (salicylates)</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>。</strong></span></p>",
+          "search_text": "6.6\n肝功能不全\n在接受 valproate 治療前應先做肝功能測試 (請參考【禁忌】),並在治療期的最初六個月內作定期監測,特別是高危險群的病人 (請參考【警語】及【注意事項】)。 Valproate 治療期間不建議服用酒精性飲料。 基於其肝毒性 (請參考【警語】) 和出血的危險,孩童接受 valproate sodium 治療時應避免同時服用水楊酸類藥物 (salicylates)。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.7",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.7",
+          "title": "腎功能不全",
+          "title_html": "腎功能不全",
+          "path": [
+            "特殊族群注意事項",
+            "腎功能不全"
+          ],
+          "content_text": "腎功能不全之病人,考量游離型 valproic acid 血中濃度的增加,應減低劑量。 Valproate sodium 不建議使用於有 urea cycle 酵素缺乏的病人,此類病人有高血氨症併發昏迷之病例被報告。",
+          "content_html": "<p style=\"margin-left:49.6pt;\"><span style=\"color:black;font-family:標楷體;\"><strong>腎功能不全之病人</strong></span><span style=\"color:black;\"><strong>,</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>考量游離型</strong></span><span style=\"color:black;\"><strong> valproic acid&nbsp;</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>血中濃度的增加</strong></span><span style=\"color:black;\"><strong>,</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>應減低劑量。</strong></span></p><p style=\"margin-left:49.6pt;\"><span style=\"color:black;\"><strong>Valproate sodium&nbsp;</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>不建議使用於有</strong></span><span style=\"color:black;\"><strong> urea cycle&nbsp;</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>酵素缺乏的病人</strong></span><span style=\"color:black;\"><strong>,</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>此類病人有高血氨症併發昏迷之病例被報告。</strong></span></p>",
+          "search_text": "6.7\n腎功能不全\n腎功能不全之病人,考量游離型 valproic acid 血中濃度的增加,應減低劑量。 Valproate sodium 不建議使用於有 urea cycle 酵素缺乏的病人,此類病人有高血氨症併發昏迷之病例被報告。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.8",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.8",
+          "title": "其他族群",
+          "title_html": "其他族群",
+          "path": [
+            "特殊族群注意事項",
+            "其他族群"
+          ],
+          "content_text": "如同大部份抗癲癇藥物,在治療初期可觀察到胺基轉移酵素 (transaminase) 單獨而暫時性的增加,而無任何臨床效兆。這時病人應建議其做進一步的生化檢測 (特別應包括 prothrombin level),可能需要給予適當之劑量調整及重覆之生化檢驗。 治療前以及因自發性血腫或出血而需接受手術前 (請參考【不良反應】) 建議做血液檢驗 (包括血球計數,血小板計數,出血時間和凝血試驗)。 雖然 valproate sodium 只在特殊的情況下,可能導致免疫功能的異常,患有紅斑性狼瘡的病人,仍須小心評估利弊得失後才可使用。 一旦決定要開始治療,須告知病人體重可能增加以及以適當的方法 (主要是飲食控制) 來減少這種情形。 本藥含鈉,每 100 mg 的 valproate sodium 含有 13.88 mg 的鈉,對於須嚴格限制低鈉飲食的病人,此點應納入考量。",
+          "content_html": "<p style=\"margin-left:49.6pt;\"><span style=\"color:black;font-family:標楷體;\"><strong>如同大部份抗癲癇藥物</strong></span><span style=\"color:black;\"><strong>,</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>在治療初期可觀察到胺基轉移酵素</strong></span><span style=\"color:black;\"><strong> (transaminase)&nbsp;</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>單獨而暫時性的增加</strong></span><span style=\"color:black;\"><strong>,</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>而無任何臨床效兆。這時病人應建議其做進一步的生化檢測</strong></span><span style=\"color:black;\"><strong> (</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>特別應包括</strong></span><span style=\"color:black;\"><strong> prothrombin level),</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>可能需要給予適當之劑量調整及重覆之生化檢驗。</strong></span></p><p style=\"margin-left:49.6pt;\"><span style=\"color:black;font-family:標楷體;\"><strong>治療前以及因自發性血腫或出血而需接受手術前</strong></span><span style=\"color:black;\"><strong> (</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>請參考【不良反應】</strong></span><span style=\"color:black;\"><strong>)&nbsp;</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>建議做血液檢驗</strong></span><span style=\"color:black;\"><strong> (</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>包括血球計數</strong></span><span style=\"color:black;\"><strong>,</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>血小板計數</strong></span><span style=\"color:black;\"><strong>,</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>出血時間和凝血試驗</strong></span><span style=\"color:black;\"><strong>)</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>。</strong></span></p><p style=\"margin-left:49.6pt;\"><span style=\"color:black;font-family:標楷體;\"><strong>雖然</strong></span><span style=\"color:black;\"><strong> valproate sodium </strong></span><span style=\"color:black;font-family:標楷體;\"><strong>只在特殊的情況下</strong></span><span style=\"color:black;\"><strong>,</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>可能導致免疫功能的異常</strong></span><span style=\"color:black;\"><strong>,</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>患有紅斑性狼瘡的病人</strong></span><span style=\"color:black;\"><strong>,</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>仍須小心評估利弊得失後才可使用。</strong></span></p><p style=\"margin-left:49.6pt;\"><span style=\"color:black;font-family:標楷體;\"><strong>一旦決定要開始治療</strong></span><span style=\"color:black;\"><strong>,</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>須告知病人體重可能增加以及以適當的方法</strong></span><span style=\"color:black;\"><strong> (</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>主要是飲食控制</strong></span><span style=\"color:black;\"><strong>)&nbsp;</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>來減少這種情形。</strong></span></p><p style=\"margin-left:49.6pt;\"><span style=\"color:black;font-family:標楷體;\"><strong>本藥含鈉</strong></span><span style=\"color:black;\"><strong>,</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>每</strong></span><span style=\"color:black;\"><strong> 100 mg&nbsp;</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>的</strong></span><span style=\"color:black;\"><strong> valproate sodium&nbsp;</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>含有</strong></span><span style=\"color:black;\"><strong> 13.88 mg&nbsp;</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>的鈉</strong></span><span style=\"color:black;\"><strong>,</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>對於須嚴格限制低鈉飲食的病人</strong></span><span style=\"color:black;\"><strong>,</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>此點應納入考量。</strong></span></p>",
+          "search_text": "6.8\n其他族群\n如同大部份抗癲癇藥物,在治療初期可觀察到胺基轉移酵素 (transaminase) 單獨而暫時性的增加,而無任何臨床效兆。這時病人應建議其做進一步的生化檢測 (特別應包括 prothrombin level),可能需要給予適當之劑量調整及重覆之生化檢驗。 治療前以及因自發性血腫或出血而需接受手術前 (請參考【不良反應】) 建議做血液檢驗 (包括血球計數,血小板計數,出血時間和凝血試驗)。 雖然 valproate sodium 只在特殊的情況下,可能導致免疫功能的異常,患有紅斑性狼瘡的病人,仍須小心評估利弊得失後才可使用。 一旦決定要開始治療,須告知病人體重可能增加以及以適當的方法 (主要是飲食控制) 來減少這種情形。 本藥含鈉,每 100 mg 的 valproate sodium 含有 13.88 mg 的鈉,對於須嚴格限制低鈉飲食的病人,此點應納入考量。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "7",
+          "parent_id": null,
+          "level": 1,
+          "number": "7",
+          "title": "交互作用",
+          "title_html": "交互作用",
+          "path": [
+            "交互作用"
+          ],
+          "content_text": "考量與某些會誘發癲癇發作或使癲癇發作閾值降低的藥物併用的危險,依危險的嚴重性分為應小心考量、應小心併用、不建議併用及不可併用,這些藥物主要包括大部份的抗憂鬱劑 (imipramine 抗憂鬱劑、選擇性血清素回收抑制劑)、抗精神病藥 (phenothiazines 及 butyrophenones)、mefloquine (如下述)、chloroquine 、bupropion 和 tramadol。 不可與下列藥物併用 ⚫Mefloquine 由於 mefloquine 本身有致痙攣作用且會加速 valproic acid 的代謝,有導致癲癇發作的危險。 ⚫St.-John's-Wort 會降低抗癲癇藥物的濃度和效果。 不建議與下列藥物併用 ⚫Lamotrigine Valproate 和 lamotrigine 併用會增加嚴重皮膚反應的危險 (Lyell's syndrome)。 Valproate 會降低 lamotrigine 的代謝並使其平均半衰期延長近兩倍,此交互作用會使 lamotrigine 的毒性增加,尤其是嚴重的皮膚紅疹。因此,若必須併用此兩藥物時,應嚴密監測臨床症狀並降低 lamotrigine 使用劑量。 併用時應小心使用 ⚫Carbapenem (panipenem, aztreonam, imipenem, meropenem) 與 carbapenem 併用時曾有 valproic acid 血漿濃度降低的報告。此併用會使 valproic acid 的血中濃度在兩天內降低 60%-100%,可能導致癲癇發作的危險。由於此併用使 valproic acid 的血中濃度快速且大量降低,對於已使用valproic acid 治療的病人,應避免使用carbapenem抗生素、若無法避免使用此類抗生素,應嚴密監測valproic acid 的血中濃度。 ⚫Carbamazepine 由於valproate可能會增加carbamazepine的活性代謝產物進而產生過量的徵兆。此外,因carbamazepine可能會增加valproic acid在肝臟的代謝而減低血漿valproic acid的濃度。因此,valproate和carbamazepine併用時應進行臨床監測及測量血藥濃度,並適時調整兩藥的劑量。 ⚫ Felbamate 增加的血漿濃度，導致過量的危險。 Valproic acid可能降低felbamate的清除率平均達16%。另一方面,併用felbamate與 valproate 會使valproic acid的清除率降低22%-50% ，導致valproic acid的血漿濃度上升,應監控valproic acid劑量。 應做臨床監測及實驗室檢查，在併用felbamate治療前及停藥後可能須調整valproic acid的劑量。 ⚫ Phenobarbital•primidone 因Valproate會抑制phenobarbital或primidone之肝臟代謝,進而增加phenobarbital 和primidone之血漿濃度,進而產生過量的徵兆,特別容易發生在孩童身上。此外,因phenobarbital 和primidone會增加valproate sodium的代謝而減低血漿valproic acid濃度。因此,在合併治療期間的最初15天,應做臨床監測,若產生鎮靜作用應立刻降低phenobarbital或 primidone之劑量,並適時測定兩併用藥物的血藥濃度。 ⚫ Phenytoin Valproate會改變phenytoin的血漿濃度。此外,phenytoin加valproate sodium的代謝進而減低血漿valproic acid濃度亦可能發生,應嚴密監測臨床症狀及測量血藥濃度,並適時調整兩藥的劑量。 ⚫ Topiramate 併用Valproic acid and Topiramate可能發生併有或不併有腦病變之高血氨症。 在開始治療的第一個月,若發生可疑症狀,應進行臨床及實驗室檢查。 ⚫ Rifampicin Rifampicin會加速valproate的肝臟代謝,因此可能會提高癲癇發作的風險。 抗癲癇藥物與rifampicin併用的治療期間及停藥後,應進行臨床及實驗檢驗之監測,並進行可能的劑量調整。 ⚫ Zidovudine Valproic acid會降低zidovudine的代謝,因此會提高zidovudine不良反應之風險,特別是在血液學方面。定期進行臨床及實驗檢驗之監測,藥物併用後的最初兩個月應檢驗血球數目以確定是否有貧血的情況發生。 併用時應小心考量 ⚫ Nimodipine (口服或注射藥) Valproic acid可能會減低nimodipine的代謝導致nimodipine的血漿濃度增加進而加強nimodipine的降血壓的效果。 ⚫ Valproate與高蛋白結合率的藥物併用(如:aspirin)、血中游離的valproic acid濃度可能上升。 ⚫ 與cimetidine或erythromycin併用,valproic acid的血中濃度可能上升(因肝臟代謝的降低)。 其它交互作用 ⚫ 口服避孕藥 Valproate sodium沒有酵素活化作用,不會降低女性使用荷爾蒙類避孕藥之動情素-黃體素(oestrogen-progestogens)的效果。 ⚫ 鋰鹽:Valproate不會影響血中lithium的濃度。",
+          "content_html": "<p style=\"margin-left:49.6pt;\"><span style=\"color:black;font-family:標楷體;\"><strong>考量與某些會誘發癲癇發作或使癲癇發作閾值降低的藥物併用的危險</strong></span><span style=\"color:black;\"><strong>,</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>依危險的嚴重性分為應小心考量、應小心併用、不建議併用及不可併用</strong></span><span style=\"color:black;\"><strong>,</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>這些藥物主要包括大部份的抗憂鬱劑</strong></span><span style=\"color:black;\"><strong> (imipramine&nbsp;</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>抗憂鬱劑、選擇性血清素回收抑制劑</strong></span><span style=\"color:black;\"><strong>)</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>、抗精神病藥</strong></span><span style=\"color:black;\"><strong> (phenothiazines&nbsp;</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>及</strong></span><span style=\"color:black;\"><strong> butyrophenones)</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>、</strong></span><span style=\"color:black;\"><strong>mefloquine (</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>如下述</strong></span><span style=\"color:black;\"><strong>)</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>、</strong></span><span style=\"color:black;\"><strong>chloroquine&nbsp;</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>、</strong></span><span style=\"color:black;\"><strong>bupropion&nbsp;</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>和</strong></span><span style=\"color:black;\"><strong> tramadol</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>。</strong></span></p><p style=\"margin-left:49.6pt;\"><span style=\"color:black;font-family:標楷體;\"><strong><u>不可與下列藥物併用</u></strong></span></p><p style=\"margin-left:49.6pt;\"><span style=\"color:black;\"><strong>⚫Mefloquine</strong></span></p><p style=\"margin-left:49.6pt;\"><span style=\"color:black;font-family:標楷體;\"><strong>由於</strong></span><span style=\"color:black;\"><strong> mefloquine&nbsp;</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>本身有致</strong></span><span style=\"font-family:標楷體;\"><strong>痙攣</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>作用且會加速</strong></span><span style=\"color:black;\"><strong> valproic acid&nbsp;</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>的代謝</strong></span><span style=\"color:black;\"><strong>,</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>有導致癲癇發作的危險。</strong></span></p><p style=\"margin-left:49.6pt;\"><span style=\"color:black;\"><strong>⚫St.-John's-Wort</strong></span></p><p style=\"margin-left:49.6pt;\"><span style=\"color:black;font-family:標楷體;\"><strong>會降低抗癲癇藥物的濃度和效果。</strong></span></p><p style=\"margin-left:49.6pt;\"><span style=\"color:black;font-family:標楷體;\"><strong><u>不建議與下列藥物併用</u></strong></span></p><p style=\"margin-left:49.6pt;\"><span style=\"color:black;\"><strong>⚫Lamotrigine</strong></span></p><p style=\"margin-left:49.6pt;\"><span style=\"color:black;\"><strong>Valproate&nbsp;</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>和</strong></span><span style=\"color:black;\"><strong> lamotrigine&nbsp;</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>併用會增加嚴重皮膚反應的危險</strong></span><span style=\"color:black;\"><strong> (Lyell's syndrome)</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>。</strong></span></p><p style=\"margin-left:49.6pt;\"><span style=\"color:black;\"><strong>Valproate&nbsp;</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>會降低</strong></span><span style=\"color:black;\"><strong> lamotrigine&nbsp;</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>的代謝並使其平均半衰期延長近兩倍</strong></span><span style=\"color:black;\"><strong>,</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>此交互作用會使</strong></span><span style=\"color:black;\"><strong> lamotrigine&nbsp;</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>的毒性增加</strong></span><span style=\"color:black;\"><strong>,</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>尤其是嚴重的皮膚紅疹。因此</strong></span><span style=\"color:black;\"><strong>,</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>若必須併用此兩藥物時</strong></span><span style=\"color:black;\"><strong>,</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>應嚴密監測臨床症狀並降低</strong></span><span style=\"color:black;\"><strong> lamotrigine&nbsp;</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>使用劑量。</strong></span></p><p style=\"margin-left:49.6pt;\"><span style=\"color:black;font-family:標楷體;\"><strong><u>併用時應小心使用</u></strong></span></p><p style=\"margin-left:49.6pt;\"><span style=\"color:black;\"><strong>⚫Carbapenem (panipenem, aztreonam, imipenem, meropenem)</strong></span></p><p style=\"margin-left:49.6pt;\"><span style=\"color:black;font-family:標楷體;\"><strong>與</strong></span><span style=\"color:black;\"><strong> carbapenem&nbsp;</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>併用時曾有</strong></span><span style=\"color:black;\"><strong> valproic acid&nbsp;</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>血漿濃度降低的報告。此併用會使</strong></span><span style=\"color:black;\"><strong> valproic acid&nbsp;</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>的血中濃度在兩天內降低</strong></span><span style=\"color:black;\"><strong> 60%-100%,</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>可能導致癲癇發作的危險。由於此併用使</strong></span><span style=\"color:black;\"><strong> valproic acid&nbsp;</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>的血中濃度快速且大量降低</strong></span><span style=\"color:black;\"><strong>,</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>對於已使用</strong></span><span style=\"color:black;\"><strong>valproic acid&nbsp;</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>治療的病人</strong></span><span style=\"color:black;\"><strong>,</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>應避免使用</strong></span><span style=\"color:black;\"><strong>carbapenem</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>抗生素、若無法避免使用此類抗生素</strong></span><span style=\"color:black;\"><strong>,</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>應嚴密監測</strong></span><span style=\"color:black;\"><strong>valproic acid&nbsp;</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>的血中濃度。</strong></span></p><p style=\"margin-left:49.6pt;\"><span style=\"color:black;\"><strong>⚫Carbamazepine</strong></span></p><p style=\"margin-left:49.6pt;\"><span style=\"color:black;font-family:標楷體;\"><strong>由於</strong></span><span style=\"color:black;\"><strong>valproate</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>可能會增加</strong></span><span style=\"color:black;\"><strong>carbamazepine</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>的活性代謝產物進而產生過量的徵兆。此外</strong></span><span style=\"color:black;\"><strong>,</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>因</strong></span><span style=\"color:black;\"><strong>carbamazepine</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>可能會增加</strong></span><span style=\"color:black;\"><strong>valproic acid</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>在肝臟的代謝而減低血漿</strong></span><span style=\"color:black;\"><strong>valproic acid</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>的濃度。因此</strong></span><span style=\"color:black;\"><strong>,valproate</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>和</strong></span><span style=\"color:black;\"><strong>carbamazepine</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>併用時應進行臨床監測及測量血藥濃度</strong></span><span style=\"color:black;\"><strong>,</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>並適時調整兩藥的劑量。</strong></span></p><p style=\"margin-left:49.6pt;\"><span style=\"color:black;\"><strong>⚫ Felbamate</strong></span></p><p style=\"margin-left:49.6pt;\"><span style=\"color:black;font-family:標楷體;\"><strong>增加的血漿濃度，導致過量的危險。</strong></span></p><p style=\"margin-left:49.6pt;\"><span style=\"color:black;\"><strong>Valproic acid</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>可能降低</strong></span><span style=\"color:black;\"><strong>felbamate</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>的清除率平均達</strong></span><span style=\"color:black;\"><strong>16%</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>。另一方面</strong></span><span style=\"color:black;\"><strong>,</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>併用</strong></span><span style=\"color:black;\"><strong>felbamate</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>與</strong></span><span style=\"color:black;\"><strong> valproate&nbsp;</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>會使</strong></span><span style=\"color:black;\"><strong>valproic acid</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>的清除率降低</strong></span><span style=\"color:black;\"><strong>22%-50%&nbsp;</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>，導致</strong></span><span style=\"color:black;\"><strong>valproic acid</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>的血漿濃度上升</strong></span><span style=\"color:black;\"><strong>,</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>應監控</strong></span><span style=\"color:black;\"><strong>valproic acid</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>劑量。</strong></span></p><p style=\"margin-left:49.6pt;\"><span style=\"color:black;font-family:標楷體;\"><strong>應做臨床監測及實驗室檢查，在</strong></span><span style=\"font-family:標楷體;\"><strong>併</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>用</strong></span><span style=\"color:black;\"><strong>felbamate</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>治療前及停藥後可能須調整</strong></span><span style=\"color:black;\"><strong>valproic acid</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>的劑量。</strong></span></p><p style=\"margin-left:49.6pt;\"><span style=\"color:black;\"><strong>⚫ Phenobarbital</strong></span><span style=\"font-family:標楷體;\"><strong>•</strong></span><span style=\"color:black;\"><strong>primidone</strong></span></p><p style=\"margin-left:49.6pt;\"><span style=\"color:black;font-family:標楷體;\"><strong>因</strong></span><span style=\"color:black;\"><strong>Valproate</strong></span><span style=\"font-family:標楷體;\"><strong>會</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>抑制</strong></span><span style=\"color:black;\"><strong>phenobarbital</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>或</strong></span><span style=\"color:black;\"><strong>primidone</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>之肝臟代謝</strong></span><span style=\"color:black;\"><strong>,</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>進而增加</strong></span><span style=\"color:black;\"><strong>phenobarbital&nbsp;</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>和</strong></span><span style=\"color:black;\"><strong>primidone</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>之血漿濃度</strong></span><span style=\"color:black;\"><strong>,</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>進而產生過量的徵兆</strong></span><span style=\"color:black;\"><strong>,</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>特別容易發生在孩童身上。此外</strong></span><span style=\"color:black;\"><strong>,</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>因</strong></span><span style=\"color:black;\"><strong>phenobarbital&nbsp;</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>和</strong></span><span style=\"color:black;\"><strong>primidone</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>會增加</strong></span><span style=\"color:black;\"><strong>valproate sodium</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>的代謝而減低血漿</strong></span><span style=\"color:black;\"><strong>valproic acid</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>濃度。因此</strong></span><span style=\"color:black;\"><strong>,</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>在合併治療期間的最初</strong></span><span style=\"color:black;\"><strong>15</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>天</strong></span><span style=\"color:black;\"><strong>,</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>應做臨床監測</strong></span><span style=\"color:black;\"><strong>,</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>若產生鎮靜作用應立刻降低</strong></span><span style=\"color:black;\"><strong>phenobarbital</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>或</strong></span><span style=\"color:black;\"><strong> primidone</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>之劑量</strong></span><span style=\"color:black;\"><strong>,</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>並適時測定兩併用藥物的血藥濃度。</strong></span></p><p style=\"margin-left:49.6pt;\"><span style=\"color:black;\"><strong>⚫ &nbsp;Phenytoin</strong></span></p><p style=\"margin-left:49.6pt;\"><span style=\"color:black;\"><strong>Valproate</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>會改變</strong></span><span style=\"color:black;\"><strong>phenytoin</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>的血漿濃度。此外</strong></span><span style=\"color:black;\"><strong>,phenytoin</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>加</strong></span><span style=\"color:black;\"><strong>valproate sodium</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>的代謝進而減低血漿</strong></span><span style=\"color:black;\"><strong>valproic acid</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>濃度亦可能發生</strong></span><span style=\"color:black;\"><strong>,</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>應嚴密監測臨床症狀及測量血藥濃度</strong></span><span style=\"color:black;\"><strong>,</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>並適時調整兩藥的劑量。</strong></span></p><p style=\"margin-left:49.6pt;\"><span style=\"color:black;\"><strong>⚫ Topiramate</strong></span></p><p style=\"margin-left:49.6pt;\"><span style=\"color:black;font-family:標楷體;\"><strong>併用</strong></span><span style=\"color:black;\"><strong>Valproic acid and Topiramate</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>可能發生併有或不併有腦病變之高血氨症。</strong></span></p><p style=\"margin-left:49.6pt;\"><span style=\"color:black;font-family:標楷體;\"><strong>在開始治療的第一個月</strong></span><span style=\"color:black;\"><strong>,</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>若發生可疑症狀</strong></span><span style=\"color:black;\"><strong>,</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>應進行臨床及實驗室檢查。</strong></span></p><p style=\"margin-left:49.6pt;\"><span style=\"color:black;\"><strong>⚫ Rifampicin</strong></span></p><p style=\"margin-left:49.6pt;\"><span style=\"color:black;\"><strong>Rifampicin</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>會加速</strong></span><span style=\"color:black;\"><strong>valproate</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>的肝臟代謝</strong></span><span style=\"color:black;\"><strong>,</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>因此可能會提高癲癇發作的風險。</strong></span></p><p style=\"margin-left:49.6pt;\"><span style=\"color:black;font-family:標楷體;\"><strong>抗癲癇藥物與</strong></span><span style=\"color:black;\"><strong>rifampicin</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>併用的治療期間及停藥後</strong></span><span style=\"color:black;\"><strong>,</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>應進行臨床及實驗檢驗之監測</strong></span><span style=\"color:black;\"><strong>,</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>並進行可能的劑量調整。</strong></span></p><p style=\"margin-left:49.6pt;\"><span style=\"color:black;\"><strong>⚫ Zidovudine</strong></span></p><p style=\"margin-left:49.6pt;\"><span style=\"color:black;\"><strong>Valproic acid</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>會降低</strong></span><span style=\"color:black;\"><strong>zidovudine</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>的代謝</strong></span><span style=\"color:black;\"><strong>,</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>因此會提高</strong></span><span style=\"color:black;\"><strong>zidovudine</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>不良反應之風險</strong></span><span style=\"color:black;\"><strong>,</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>特別是在血液學方面。定期進行臨床及實驗檢驗之監測</strong></span><span style=\"color:black;\"><strong>,</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>藥物併用後的最初兩個月應檢驗血球數目以確定是否有貧血的情況發生。</strong></span></p><p style=\"margin-left:49.6pt;\"><span style=\"color:black;font-family:標楷體;\"><strong><u>併用時應小心考量</u></strong></span></p><p style=\"margin-left:49.6pt;\"><span style=\"color:black;\"><strong>⚫ Nimodipine (</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>口服或注射藥</strong></span><span style=\"color:black;\"><strong>)</strong></span></p><p style=\"margin-left:49.6pt;\"><span style=\"color:black;\"><strong>Valproic acid</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>可能會減低</strong></span><span style=\"color:black;\"><strong>nimodipine</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>的代謝導致</strong></span><span style=\"color:black;\"><strong>nimodipine</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>的血漿濃度增加進而加強</strong></span><span style=\"color:black;\"><strong>nimodipine</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>的降血壓的效果。</strong></span></p><p style=\"margin-left:49.6pt;\"><span style=\"color:black;\"><strong>⚫ Valproate</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>與高蛋白結合率的藥物併用</strong></span><span style=\"color:black;\"><strong>(</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>如</strong></span><span style=\"color:black;\"><strong>:aspirin)</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>、血中游離的</strong></span><span style=\"color:black;\"><strong>valproic acid</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>濃度可能上升。</strong></span></p><p style=\"margin-left:49.6pt;\"><span style=\"color:black;\"><strong>⚫&nbsp;</strong></span><span style=\"font-family:標楷體;\"><strong>與</strong></span><span style=\"color:black;\"><strong>cimetidine</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>或</strong></span><span style=\"color:black;\"><strong>erythromycin</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>併用</strong></span><span style=\"color:black;\"><strong>,valproic acid</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>的血中濃度可能上升</strong></span><span style=\"color:black;\"><strong>(</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>因肝臟代謝的降低</strong></span><span style=\"color:black;\"><strong>)</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>。</strong></span></p><p style=\"margin-left:49.6pt;\"><span style=\"color:black;font-family:標楷體;\"><strong><u>其它交互作用</u></strong></span></p><p style=\"margin-left:49.6pt;\"><span style=\"color:black;\"><strong>⚫&nbsp;</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>口服避孕藥</strong></span></p><p style=\"margin-left:49.6pt;\"><span style=\"color:black;\"><strong>Valproate sodium</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>沒有酵素活化作用</strong></span><span style=\"color:black;\"><strong>,</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>不會降低女性使用荷爾蒙類避孕藥之動情素</strong></span><span style=\"color:black;\"><strong>-</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>黃體素</strong></span><span style=\"color:black;\"><strong>(oestrogen-progestogens)</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>的效果。</strong></span></p><p style=\"margin-left:49.6pt;\"><span style=\"color:black;\"><strong>⚫&nbsp;</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>鋰鹽</strong></span><span style=\"color:black;\"><strong>:Valproate</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>不會影響血中</strong></span><span style=\"color:black;\"><strong>lithium</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>的濃度。</strong></span></p>",
+          "search_text": "7\n交互作用\n考量與某些會誘發癲癇發作或使癲癇發作閾值降低的藥物併用的危險,依危險的嚴重性分為應小心考量、應小心併用、不建議併用及不可併用,這些藥物主要包括大部份的抗憂鬱劑 (imipramine 抗憂鬱劑、選擇性血清素回收抑制劑)、抗精神病藥 (phenothiazines 及 butyrophenones)、mefloquine (如下述)、chloroquine 、bupropion 和 tramadol。 不可與下列藥物併用 ⚫Mefloquine 由於 mefloquine 本身有致痙攣作用且會加速 valproic acid 的代謝,有導致癲癇發作的危險。 ⚫St.-John's-Wort 會降低抗癲癇藥物的濃度和效果。 不建議與下列藥物併用 ⚫Lamotrigine Valproate 和 lamotrigine 併用會增加嚴重皮膚反應的危險 (Lyell's syndrome)。 Valproate 會降低 lamotrigine 的代謝並使其平均半衰期延長近兩倍,此交互作用會使 lamotrigine 的毒性增加,尤其是嚴重的皮膚紅疹。因此,若必須併用此兩藥物時,應嚴密監測臨床症狀並降低 lamotrigine 使用劑量。 併用時應小心使用 ⚫Carbapenem (panipenem, aztreonam, imipenem, meropenem) 與 carbapenem 併用時曾有 valproic acid 血漿濃度降低的報告。此併用會使 valproic acid 的血中濃度在兩天內降低 60%-100%,可能導致癲癇發作的危險。由於此併用使 valproic acid 的血中濃度快速且大量降低,對於已使用valproic acid 治療的病人,應避免使用carbapenem抗生素、若無法避免使用此類抗生素,應嚴密監測valproic acid 的血中濃度。 ⚫Carbamazepine 由於valproate可能會增加carbamazepine的活性代謝產物進而產生過量的徵兆。此外,因carbamazepine可能會增加valproic acid在肝臟的代謝而減低血漿valproic acid的濃度。因此,valproate和carbamazepine併用時應進行臨床監測及測量血藥濃度,並適時調整兩藥的劑量。 ⚫ Felbamate 增加的血漿濃度，導致過量的危險。 Valproic acid可能降低felbamate的清除率平均達16%。另一方面,併用felbamate與 valproate 會使valproic acid的清除率降低22%-50% ，導致valproic acid的血漿濃度上升,應監控valproic acid劑量。 應做臨床監測及實驗室檢查，在併用felbamate治療前及停藥後可能須調整valproic acid的劑量。 ⚫ Phenobarbital•primidone 因Valproate會抑制phenobarbital或primidone之肝臟代謝,進而增加phenobarbital 和primidone之血漿濃度,進而產生過量的徵兆,特別容易發生在孩童身上。此外,因phenobarbital 和primidone會增加valproate sodium的代謝而減低血漿valproic acid濃度。因此,在合併治療期間的最初15天,應做臨床監測,若產生鎮靜作用應立刻降低phenobarbital或 primidone之劑量,並適時測定兩併用藥物的血藥濃度。 ⚫ Phenytoin Valproate會改變phenytoin的血漿濃度。此外,phenytoin加valproate sodium的代謝進而減低血漿valproic acid濃度亦可能發生,應嚴密監測臨床症狀及測量血藥濃度,並適時調整兩藥的劑量。 ⚫ Topiramate 併用Valproic acid and Topiramate可能發生併有或不併有腦病變之高血氨症。 在開始治療的第一個月,若發生可疑症狀,應進行臨床及實驗室檢查。 ⚫ Rifampicin Rifampicin會加速valproate的肝臟代謝,因此可能會提高癲癇發作的風險。 抗癲癇藥物與rifampicin併用的治療期間及停藥後,應進行臨床及實驗檢驗之監測,並進行可能的劑量調整。 ⚫ Zidovudine Valproic acid會降低zidovudine的代謝,因此會提高zidovudine不良反應之風險,特別是在血液學方面。定期進行臨床及實驗檢驗之監測,藥物併用後的最初兩個月應檢驗血球數目以確定是否有貧血的情況發生。 併用時應小心考量 ⚫ Nimodipine (口服或注射藥) Valproic acid可能會減低nimodipine的代謝導致nimodipine的血漿濃度增加進而加強nimodipine的降血壓的效果。 ⚫ Valproate與高蛋白結合率的藥物併用(如:aspirin)、血中游離的valproic acid濃度可能上升。 ⚫ 與cimetidine或erythromycin併用,valproic acid的血中濃度可能上升(因肝臟代謝的降低)。 其它交互作用 ⚫ 口服避孕藥 Valproate sodium沒有酵素活化作用,不會降低女性使用荷爾蒙類避孕藥之動情素-黃體素(oestrogen-progestogens)的效果。 ⚫ 鋰鹽:Valproate不會影響血中lithium的濃度。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": true
+          }
+        },
+        {
+          "id": "8",
+          "parent_id": null,
+          "level": 1,
+          "number": "8",
+          "title": "副作用/不良反應",
+          "title_html": "副作用/不良反應",
+          "path": [
+            "副作用/不良反應"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "8\n副作用/不良反應",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": true
+          }
+        },
+        {
+          "id": "8.1",
+          "parent_id": "8",
+          "level": 2,
+          "number": "8.1",
+          "title": "臨床重要副作用/不良反應",
+          "title_html": "臨床重要副作用/不良反應",
+          "path": [
+            "副作用/不良反應",
+            "臨床重要副作用/不良反應"
+          ],
+          "content_text": "先天性、家族性及遺傳性疾病 ⚫致畸性的風險(請參考【懷孕與哺乳】) 血液及淋巴系統 ⚫曾有與劑量相關之血小板減少症的報告,這通常為全身性反應且沒有任何臨床上的影響。 若病人的血小板減少症沒有症狀,在可行的情形下,可根據血小板的數目及疾病可控制的範圍內降低本藥物之劑量,通常能使血小板減少的情況獲得緩解。 ⚫曾有纖維蛋白原減少或出血時間延長的報告,特別是在高劑量的情形下。這通常並無臨床反應， Valproate會抑制血小板凝集的第二階段。 其它較為罕見的個案包括貧血、巨紅血球症、白血球減少症及更罕見的全血球減少症。 ⚫骨髓再生不全或單純紅血球再生不良。 ⚫顆粒性白血球缺乏症。 ⚫高血氨症 神經系統 ⚫曾有暫時性及/或與劑量相關之不良反應的報告:輕微的姿勢性顫抖及昏睡感。 ⚫曾有運動失調的報告,但不常見。 ⚫錐體外系統失調可能為不可逆性,包括可逆性的帕金森氏症狀。 ⚫曾有極罕見的個案出現潛伏性及進展性的認知干擾,這種狀況有可能惡化至伴隨大腦萎縮的完全失智症的狀態,但其為可逆,在停藥後數週至數個月之後就會消失。 ⚫混淆或痙攣: 接受 valproate 治療的病人,有些曾出現過昏迷或昏睡,有時則會導致暫時性的昏厥(腦病),這有可能單獨發生,也有可能伴隨著癲癇的發作增加,但在治療停藥或劑量降低後情況就會好轉,這些狀態最常發生於多重藥物併用(特別是phenobarbital 或topiramate)或valproate 劑量突然增加的情況下。 ⚫肝功能檢查結果正常,但卻只出現中度高血氨症的情形很常見、特別是在多重藥物併用治療的情況下,但這並不會導致治療的中斷。然而,曾有病人同時出現高血氨症及神經方面的症狀(甚至可能惡化而導致昏厥),這就需要進行額外的檢查(請參考【警語】及【注意事項】)。 ⚫頭痛也曾被報告過。 ⚫靜脈投予 valproate 後幾分鐘內,可能發生頭暈的症狀,該症狀於幾分鐘內即緩解。 耳朵及內耳 ⚫某些特殊的個案,曾出現可逆或不可逆的聽力喪失。 ⚫腸胃道 ⚫有些病人在治療剛開始時會出現腸胃道不適(噁心、嘔吐、胃痛、腹瀉),這些症狀通常在幾天之後就會消失,不需要停藥。 ⚫曾有非常罕見的胰臟炎個案而導致提前停藥的報告。這種情況有時可能會致命(請參考【警語】及【注意事項】)。 腎臟及泌尿道 ⚫曾有腎臟受損的特殊個案報告。 ⚫曾有非常罕見的遺尿及尿失禁個案報告。 ⚫曾有可逆性Fanconi's syndrome的零星報告,目前未知其作用機轉。 皮膚及皮下組織 ⚫曾有暫時性及/或與劑量有關的掉髮報告。 ⚫皮膚反應曾出現過皮疹。較特殊的個案,如Lyell's症候群、Steven-Johnson症候群及多形性紅斑也曾被報告過。 代謝及營養失調 ⚫有極罕見的低血鈉個案。 ⚫不適當的抗利尿激素分泌症候群。 血管系統 ⚫血管炎 全身不適及注射部位的情況 ⚫曾有體重增加的報告,體重增加是多囊性卵巢症候群的危險因子,因此應密切監測病人的體重(請參考【警語】及【注意事項】)。 ⚫曾有不嚴重的周邊水腫之極罕見個案報告。 免疫系統 ⚫血管水腫、DRESS 症候群(藥物療疹伴隨嗜伊紅血球過多及全身性症狀)或藥物過敏症候群。 肝膽異常 ⚫肝臟疾病(請參考【警語】及【注意事項】)。 生殖器官及乳房 ⚫停經及月經失調也曾被報告過 ⚫罕見:男性不孕症 食慾改變 ⚫國內曾有厭食(anorexia)之通報個案",
+          "content_html": "<p style=\"text-align: justify; margin-left: 60px;\"><span style=\"color:black;font-family:標楷體;\"><strong><u>先天性、家族性及遺傳性疾病</u></strong></span></p><p style=\"margin-left:48.0pt;text-align:justify;\"><span style=\"color:black;\"><strong>⚫</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>致畸性的風險</strong></span><span style=\"color:black;\"><strong>(</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>請參考【懷孕與哺乳】</strong></span><span style=\"color:black;\"><strong>)</strong></span></p><p style=\"margin-left:48.0pt;text-align:justify;\"><span style=\"color:black;font-family:標楷體;\"><strong><u>血液及淋巴系統</u></strong></span></p><p style=\"margin-left:48.0pt;text-align:justify;\"><span style=\"color:black;\"><strong>⚫</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>曾有與劑量相關之血小板減少症的報告</strong></span><span style=\"color:black;\"><strong>,</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>這通常為全身性反應且沒有任何臨床上的影響。</strong></span></p><p style=\"margin-left:48.0pt;text-align:justify;\"><span style=\"color:black;font-family:標楷體;\"><strong>若病人的血小板減少症沒有症狀</strong></span><span style=\"color:black;\"><strong>,</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>在可行的情形下</strong></span><span style=\"color:black;\"><strong>,</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>可根據血小板的數目及疾病可控制的範圍內降低本藥物之劑量</strong></span><span style=\"color:black;\"><strong>,</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>通常能使血小板減少的情況獲得緩解。</strong></span></p><p style=\"margin-left:48.0pt;text-align:justify;\"><span style=\"color:black;\"><strong>⚫</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>曾有纖維蛋白原減少或出血時間延長的報告</strong></span><span style=\"color:black;\"><strong>,</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>特別是在高劑量的情形下。這通常並無臨床反應，</strong></span><span style=\"color:black;\"><strong> Valproate</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>會抑制血小板凝集的第二階段。</strong></span></p><p style=\"margin-left:48.0pt;text-align:justify;\"><span style=\"color:black;font-family:標楷體;\"><strong>其它較為罕見的個案包括貧血、巨紅血球症、白血球減少症及更罕見的全血球減少症。</strong></span></p><p style=\"margin-left:48.0pt;text-align:justify;\"><span style=\"color:black;\"><strong>⚫</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>骨髓再生不全或單純紅血球再生不良。</strong></span></p><p style=\"margin-left:48.0pt;text-align:justify;\"><span style=\"color:black;\"><strong>⚫</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>顆粒性白血球缺乏症。</strong></span></p><p style=\"margin-left:48.0pt;text-align:justify;\"><span style=\"color:black;\"><strong>⚫</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>高血氨症</strong></span></p><p style=\"margin-left:48.0pt;text-align:justify;\"><span style=\"color:black;font-family:標楷體;\"><strong><u>神經系統</u></strong></span></p><p style=\"margin-left:48.0pt;text-align:justify;\"><span style=\"color:black;\"><strong>⚫</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>曾有暫時性及</strong></span><span style=\"color:black;\"><strong>/</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>或與劑量相關之不良反應的報告</strong></span><span style=\"color:black;\"><strong>:</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>輕微的姿勢性顫抖及昏睡感。</strong></span></p><p style=\"margin-left:48.0pt;text-align:justify;\"><span style=\"color:black;\"><strong>⚫</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>曾有運動失調的報告</strong></span><span style=\"color:black;\"><strong>,</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>但不常見。</strong></span></p><p style=\"margin-left:48.0pt;text-align:justify;\"><span style=\"color:black;\"><strong>⚫</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>錐體外系統失調可能為不可逆性</strong></span><span style=\"color:black;\"><strong>,</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>包括可逆性的帕金森氏症狀。</strong></span></p><p style=\"margin-left:48.0pt;text-align:justify;\"><span style=\"color:black;\"><strong>⚫</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>曾有極罕見的個案出現潛伏性及進展性的認知干擾</strong></span><span style=\"color:black;\"><strong>,</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>這種狀況有可能惡化至伴隨大腦萎縮的完全失智症的狀態</strong></span><span style=\"color:black;\"><strong>,</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>但其為可逆</strong></span><span style=\"color:black;\"><strong>,</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>在停藥後數週至數個月之後就會消失。</strong></span></p><p style=\"margin-left:48.0pt;text-align:justify;\"><span style=\"color:black;\"><strong>⚫</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>混淆或痙攣</strong></span><span style=\"color:black;\"><strong>:&nbsp;</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>接受</strong></span><span style=\"color:black;\"><strong> valproate&nbsp;</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>治療的病人</strong></span><span style=\"color:black;\"><strong>,</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>有些曾出現過昏迷或昏睡</strong></span><span style=\"color:black;\"><strong>,</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>有時則會導致暫時性的昏厥</strong></span><span style=\"color:black;\"><strong>(</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>腦病</strong></span><span style=\"color:black;\"><strong>),</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>這有可能單獨發生</strong></span><span style=\"color:black;\"><strong>,</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>也有可能伴隨著癲癇的發作增加</strong></span><span style=\"color:black;\"><strong>,</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>但在治療停藥或劑量降低後情況就會好轉</strong></span><span style=\"color:black;\"><strong>,</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>這些狀態最常發生於多重藥物併用</strong></span><span style=\"color:black;\"><strong>(</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>特別是</strong></span><span style=\"color:black;\"><strong>phenobarbital&nbsp;</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>或</strong></span><span style=\"color:black;\"><strong>topiramate)</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>或</strong></span><span style=\"color:black;\"><strong>valproate&nbsp;</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>劑量突然增加的情況下。</strong></span></p><p style=\"margin-left:48.0pt;text-align:justify;\"><span style=\"color:black;\"><strong>⚫</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>肝功能檢查結果正常</strong></span><span style=\"color:black;\"><strong>,</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>但卻只出現中度高血氨症的情形很常見、特別是在多重藥物併用治療的情況下</strong></span><span style=\"color:black;\"><strong>,</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>但這並不會導致治療的中斷。</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>然而</strong></span><span style=\"color:black;\"><strong>,</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>曾有病人同時出現高血氨症及神經方面的症狀</strong></span><span style=\"color:black;\"><strong>(</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>甚至可能惡化而導致昏厥</strong></span><span style=\"color:black;\"><strong>),</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>這就需要進行額外的檢查</strong></span><span style=\"color:black;\"><strong>(</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>請參考【警語】及【注意事項】</strong></span><span style=\"color:black;\"><strong>)</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>。</strong></span></p><p style=\"margin-left:48.0pt;text-align:justify;\"><span style=\"color:black;\"><strong>⚫</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>頭痛也曾被報告過。</strong></span></p><p style=\"margin-left:48.0pt;text-align:justify;\"><span style=\"color:black;\"><strong>⚫</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>靜脈投予</strong></span><span style=\"color:black;\"><strong> valproate&nbsp;</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>後幾分鐘內</strong></span><span style=\"color:black;\"><strong>,</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>可能發生頭暈的症狀</strong></span><span style=\"color:black;\"><strong>,</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>該症狀於幾分鐘內即緩解。</strong></span></p><p style=\"margin-left:48.0pt;text-align:justify;\"><span style=\"color:black;font-family:標楷體;\"><strong><u>耳朵及內耳</u></strong></span></p><p style=\"margin-left:48.0pt;text-align:justify;\"><span style=\"color:black;\"><strong>⚫</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>某些特殊的個案</strong></span><span style=\"color:black;\"><strong>,</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>曾出現可逆或不可逆的聽力喪失。</strong></span></p><p style=\"margin-left:48.0pt;text-align:justify;\"><span style=\"color:black;\"><strong>⚫</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>腸胃道</strong></span></p><p style=\"margin-left:48.0pt;text-align:justify;\"><span style=\"color:black;\"><strong>⚫</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>有些病人在治療剛開始時會出現腸胃道不適</strong></span><span style=\"color:black;\"><strong>(</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>噁心、嘔吐、胃痛、腹瀉</strong></span><span style=\"color:black;\"><strong>),</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>這些症狀通常在幾天之後就會消失</strong></span><span style=\"color:black;\"><strong>,</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>不需要停藥。</strong></span></p><p style=\"margin-left:48.0pt;text-align:justify;\"><span style=\"color:black;\"><strong>⚫</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>曾有非常罕見的胰臟炎個案而導致提前停藥的報告。這種情況有時可能會致命</strong></span><span style=\"color:black;\"><strong>(</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>請參考【警語】及【注意事項】</strong></span><span style=\"color:black;\"><strong>)</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>。</strong></span></p><p style=\"margin-left:48.0pt;text-align:justify;\"><span style=\"color:black;font-family:標楷體;\"><strong><u>腎臟及泌尿道</u></strong></span></p><p style=\"margin-left:48.0pt;text-align:justify;\"><span style=\"color:black;\"><strong>⚫</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>曾有腎臟受損的特殊個案報告。</strong></span></p><p style=\"margin-left:48.0pt;text-align:justify;\"><span style=\"color:black;\"><strong>⚫</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>曾有非常罕見的遺尿及尿失禁個案報告。</strong></span></p><p style=\"margin-left:48.0pt;text-align:justify;\"><span style=\"color:black;\"><strong>⚫</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>曾有可逆性</strong></span><span style=\"color:black;\"><strong>Fanconi's syndrome</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>的零星報告</strong></span><span style=\"color:black;\"><strong>,</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>目前未知其作用機轉。</strong></span></p><p style=\"margin-left:48.0pt;text-align:justify;\"><span style=\"color:black;font-family:標楷體;\"><strong><u>皮膚及皮下組織</u></strong></span></p><p style=\"margin-left:48.0pt;text-align:justify;\"><span style=\"color:black;\"><strong>⚫</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>曾有暫時性及</strong></span><span style=\"color:black;\"><strong>/</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>或與劑量有關的掉髮報告。</strong></span></p><p style=\"margin-left:48.0pt;text-align:justify;\"><span style=\"color:black;\"><strong>⚫</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>皮膚反應曾出現過皮疹。較特殊的個案</strong></span><span style=\"color:black;\"><strong>,</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>如</strong></span><span style=\"color:black;\"><strong>Lyell's</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>症候群、</strong></span><span style=\"color:black;\"><strong>Steven-Johnson</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>症候群及多形性紅斑也曾被報告過。</strong></span></p><p style=\"margin-left:48.0pt;text-align:justify;\"><span style=\"color:black;font-family:標楷體;\"><strong><u>代謝及營養失調</u></strong></span></p><p style=\"margin-left:48.0pt;text-align:justify;\"><span style=\"color:black;\"><strong>⚫</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>有極罕見的低血鈉個案。</strong></span></p><p style=\"margin-left:48.0pt;text-align:justify;\"><span style=\"color:black;\"><strong>⚫</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>不適當的抗利尿激素分泌症候群。</strong></span></p><p style=\"margin-left:48.0pt;text-align:justify;\"><span style=\"color:black;font-family:標楷體;\"><strong><u>血管系統</u></strong></span></p><p style=\"margin-left:48.0pt;text-align:justify;\"><span style=\"color:black;\"><strong>⚫</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>血管炎</strong></span></p><p style=\"margin-left:48.0pt;text-align:justify;\"><span style=\"color:black;font-family:標楷體;\"><strong><u>全身不適及注射部位的情況</u></strong></span></p><p style=\"margin-left:48.0pt;text-align:justify;\"><span style=\"color:black;\"><strong>⚫</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>曾有體重增加的報告</strong></span><span style=\"color:black;\"><strong>,</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>體重增加是多囊性卵巢症候群的危險因子</strong></span><span style=\"color:black;\"><strong>,</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>因此應密切監測病人的體重</strong></span><span style=\"color:black;\"><strong>(</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>請參考【警語】及【注意事項】</strong></span><span style=\"color:black;\"><strong>)</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>。</strong></span></p><p style=\"margin-left:48.0pt;text-align:justify;\"><span style=\"color:black;\"><strong>⚫</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>曾有不嚴重的周邊水腫之極罕見個案報告。</strong></span></p><p style=\"margin-left:48.0pt;text-align:justify;\"><span style=\"color:black;font-family:標楷體;\"><strong><u>免疫系統</u></strong></span></p><p style=\"margin-left:48.0pt;text-align:justify;\"><span style=\"color:black;\"><strong>⚫</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>血管水腫、</strong></span><span style=\"color:black;\"><strong>DRESS&nbsp;</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>症候群</strong></span><span style=\"color:black;\"><strong>(</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>藥物療疹伴隨嗜伊紅血球過多及全身性症狀</strong></span><span style=\"color:black;\"><strong>)</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>或藥物過敏症候群。</strong></span></p><p style=\"margin-left:48.0pt;text-align:justify;\"><span style=\"color:black;font-family:標楷體;\"><strong><u>肝膽異常</u></strong></span></p><p style=\"margin-left:48.0pt;text-align:justify;\"><span style=\"color:black;\"><strong>⚫</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>肝臟疾病</strong></span><span style=\"color:black;\"><strong>(</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>請參考【警語】及【注意事項】</strong></span><span style=\"color:black;\"><strong>)</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>。</strong></span></p><p style=\"margin-left:48.0pt;text-align:justify;\"><span style=\"color:black;font-family:標楷體;\"><strong><u>生殖器官及乳房</u></strong></span></p><p style=\"margin-left:48.0pt;text-align:justify;\"><span style=\"color:black;\"><strong>⚫</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>停經及月經失調也曾被報告過</strong></span></p><p style=\"margin-left:48.0pt;text-align:justify;\"><span style=\"color:black;\"><strong>⚫</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>罕見</strong></span><span style=\"color:black;\"><strong>:</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>男性不孕症</strong></span></p><p style=\"margin-left:48.0pt;text-align:justify;\"><span style=\"color:black;font-family:標楷體;\"><strong><u>食慾改變</u></strong></span></p><p style=\"margin-left:48.0pt;text-align:justify;\"><span style=\"color:black;\"><strong>⚫</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>國內曾有厭食</strong></span><span style=\"color:black;\"><strong>(anorexia)</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>之通報個案</strong></span></p>",
+          "search_text": "8.1\n臨床重要副作用/不良反應\n先天性、家族性及遺傳性疾病 ⚫致畸性的風險(請參考【懷孕與哺乳】) 血液及淋巴系統 ⚫曾有與劑量相關之血小板減少症的報告,這通常為全身性反應且沒有任何臨床上的影響。 若病人的血小板減少症沒有症狀,在可行的情形下,可根據血小板的數目及疾病可控制的範圍內降低本藥物之劑量,通常能使血小板減少的情況獲得緩解。 ⚫曾有纖維蛋白原減少或出血時間延長的報告,特別是在高劑量的情形下。這通常並無臨床反應， Valproate會抑制血小板凝集的第二階段。 其它較為罕見的個案包括貧血、巨紅血球症、白血球減少症及更罕見的全血球減少症。 ⚫骨髓再生不全或單純紅血球再生不良。 ⚫顆粒性白血球缺乏症。 ⚫高血氨症 神經系統 ⚫曾有暫時性及/或與劑量相關之不良反應的報告:輕微的姿勢性顫抖及昏睡感。 ⚫曾有運動失調的報告,但不常見。 ⚫錐體外系統失調可能為不可逆性,包括可逆性的帕金森氏症狀。 ⚫曾有極罕見的個案出現潛伏性及進展性的認知干擾,這種狀況有可能惡化至伴隨大腦萎縮的完全失智症的狀態,但其為可逆,在停藥後數週至數個月之後就會消失。 ⚫混淆或痙攣: 接受 valproate 治療的病人,有些曾出現過昏迷或昏睡,有時則會導致暫時性的昏厥(腦病),這有可能單獨發生,也有可能伴隨著癲癇的發作增加,但在治療停藥或劑量降低後情況就會好轉,這些狀態最常發生於多重藥物併用(特別是phenobarbital 或topiramate)或valproate 劑量突然增加的情況下。 ⚫肝功能檢查結果正常,但卻只出現中度高血氨症的情形很常見、特別是在多重藥物併用治療的情況下,但這並不會導致治療的中斷。然而,曾有病人同時出現高血氨症及神經方面的症狀(甚至可能惡化而導致昏厥),這就需要進行額外的檢查(請參考【警語】及【注意事項】)。 ⚫頭痛也曾被報告過。 ⚫靜脈投予 valproate 後幾分鐘內,可能發生頭暈的症狀,該症狀於幾分鐘內即緩解。 耳朵及內耳 ⚫某些特殊的個案,曾出現可逆或不可逆的聽力喪失。 ⚫腸胃道 ⚫有些病人在治療剛開始時會出現腸胃道不適(噁心、嘔吐、胃痛、腹瀉),這些症狀通常在幾天之後就會消失,不需要停藥。 ⚫曾有非常罕見的胰臟炎個案而導致提前停藥的報告。這種情況有時可能會致命(請參考【警語】及【注意事項】)。 腎臟及泌尿道 ⚫曾有腎臟受損的特殊個案報告。 ⚫曾有非常罕見的遺尿及尿失禁個案報告。 ⚫曾有可逆性Fanconi's syndrome的零星報告,目前未知其作用機轉。 皮膚及皮下組織 ⚫曾有暫時性及/或與劑量有關的掉髮報告。 ⚫皮膚反應曾出現過皮疹。較特殊的個案,如Lyell's症候群、Steven-Johnson症候群及多形性紅斑也曾被報告過。 代謝及營養失調 ⚫有極罕見的低血鈉個案。 ⚫不適當的抗利尿激素分泌症候群。 血管系統 ⚫血管炎 全身不適及注射部位的情況 ⚫曾有體重增加的報告,體重增加是多囊性卵巢症候群的危險因子,因此應密切監測病人的體重(請參考【警語】及【注意事項】)。 ⚫曾有不嚴重的周邊水腫之極罕見個案報告。 免疫系統 ⚫血管水腫、DRESS 症候群(藥物療疹伴隨嗜伊紅血球過多及全身性症狀)或藥物過敏症候群。 肝膽異常 ⚫肝臟疾病(請參考【警語】及【注意事項】)。 生殖器官及乳房 ⚫停經及月經失調也曾被報告過 ⚫罕見:男性不孕症 食慾改變 ⚫國內曾有厭食(anorexia)之通報個案",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "8.2",
+          "parent_id": "8",
+          "level": 2,
+          "number": "8.2",
+          "title": "臨床試驗經驗",
+          "title_html": "臨床試驗經驗",
+          "path": [
+            "副作用/不良反應",
+            "臨床試驗經驗"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "8.2\n臨床試驗經驗",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "8.3",
+          "parent_id": "8",
+          "level": 2,
+          "number": "8.3",
+          "title": "上市後經驗",
+          "title_html": "上市後經驗",
+          "path": [
+            "副作用/不良反應",
+            "上市後經驗"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "8.3\n上市後經驗",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "9",
+          "parent_id": null,
+          "level": 1,
+          "number": "9",
+          "title": "過量",
+          "title_html": "過量",
+          "path": [
+            "過量"
+          ],
+          "content_text": "急性的valproate過量所引起的臨床症狀為不同深淺度的昏迷伴有肌肉張力降低、反射減弱、縮瞳、自主性的呼吸減弱及代謝性酸中毒等。有少數因腦水腫導致顱內高血壓的病例亦曾被報告過。 醫院對藥物過量的處理應包括：若需要時可進行洗胃、維持有效的利尿，並監測心臟和呼吸系統功能，在極嚴重的病例可能須進行腎臟透析。一般過量之癒後尚佳，但也有因過量而致死的案例被報告過。",
+          "content_html": "<p style=\"margin-left:23.9pt;\"><span style=\"color:black;font-family:標楷體;\"><strong>急性的valproate過量所引起的臨床症狀為不同深淺度的昏迷伴有肌肉張力降低、反射減弱、縮瞳、自主性的呼吸減弱及代謝性酸中毒等。有少數因腦水腫導致顱內高血壓的病例亦曾被報告過。</strong></span></p><p style=\"margin-left:23.9pt;\"><span style=\"color:black;font-family:標楷體;\"><strong>醫院對藥物過量的處理應包括：若需要時可進行洗胃、維持有效的利尿，並監測心臟和呼吸系統功能，在極嚴重的病例可能須進行腎臟透析。一般過量之癒後尚佳，但也有因過量而致死的案例被報告過。</strong></span></p>",
+          "search_text": "9\n過量\n急性的valproate過量所引起的臨床症狀為不同深淺度的昏迷伴有肌肉張力降低、反射減弱、縮瞳、自主性的呼吸減弱及代謝性酸中毒等。有少數因腦水腫導致顱內高血壓的病例亦曾被報告過。 醫院對藥物過量的處理應包括：若需要時可進行洗胃、維持有效的利尿，並監測心臟和呼吸系統功能，在極嚴重的病例可能須進行腎臟透析。一般過量之癒後尚佳，但也有因過量而致死的案例被報告過。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": true
+          }
+        },
+        {
+          "id": "10",
+          "parent_id": null,
+          "level": 1,
+          "number": "10",
+          "title": "藥理特性",
+          "title_html": "藥理特性",
+          "path": [
+            "藥理特性"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "10\n藥理特性",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "10.1",
+          "parent_id": "10",
+          "level": 2,
+          "number": "10.1",
+          "title": "作用機轉",
+          "title_html": "作用機轉",
+          "path": [
+            "藥理特性",
+            "作用機轉"
+          ],
+          "content_text": "抗癲癇劑(ATC code: N03AG01) Valproate主要作用在中樞神經系統。動物及人體試驗已證實valproate對許多種類型的癲癇具有抗痙攣的作用。",
+          "content_html": "<p style=\"text-align:justify;\"><span style=\"color:black;\">抗癲癇劑(ATC code: N03AG01)</span></p><p style=\"text-align:justify;\"><span style=\"color:black;\">Valproate主要作用在中樞神經系統。動物及人體試驗已證實valproate對許多種類型的癲癇具有抗痙攣的作用。</span></p>",
+          "search_text": "10.1\n作用機轉\n抗癲癇劑(ATC code: N03AG01) Valproate主要作用在中樞神經系統。動物及人體試驗已證實valproate對許多種類型的癲癇具有抗痙攣的作用。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "10.2",
+          "parent_id": "10",
+          "level": 2,
+          "number": "10.2",
+          "title": "藥效藥理特性",
+          "title_html": "藥效藥理特性",
+          "path": [
+            "藥理特性",
+            "藥效藥理特性"
+          ],
+          "content_text": "Valproate主要具有兩種抗痙攣作用。第一種為直接的藥理作用，和腦內及血漿中的valproate濃度相關，第二種為間接的作用，可能和留存在腦內valproate代謝產物改變神經傳導物質或對細胞膜的直接作用相關。此假說可由服用valproate後gamma aminobutyric acid (GABA)濃度增加有關。 Valproate會降低睡眠的intermediate phase同時增加slow-wave sleep。",
+          "content_html": "<p style=\"margin-left:42.5pt;text-align:justify;\"><span style=\"color:black;\">Valproate主要具有兩種抗痙攣作用。第一種為直接的藥理作用，和腦內及血漿中的valproate濃度相關，第二種為間接的作用，可能和留存在腦內valproate代謝產物改變神經傳導物質或對細胞膜的直接作用相關。此假說可由服用valproate後gamma aminobutyric acid (GABA)濃度增加有關。</span></p><p style=\"margin-left:42.5pt;text-align:justify;\"><span style=\"color:black;\">Valproate會降低睡眠的intermediate phase同時增加slow-wave sleep。</span></p>",
+          "search_text": "10.2\n藥效藥理特性\nValproate主要具有兩種抗痙攣作用。第一種為直接的藥理作用，和腦內及血漿中的valproate濃度相關，第二種為間接的作用，可能和留存在腦內valproate代謝產物改變神經傳導物質或對細胞膜的直接作用相關。此假說可由服用valproate後gamma aminobutyric acid (GABA)濃度增加有關。 Valproate會降低睡眠的intermediate phase同時增加slow-wave sleep。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "10.3",
+          "parent_id": "10",
+          "level": 2,
+          "number": "10.3",
+          "title": "臨床前安全性資料",
+          "title_html": "臨床前安全性資料",
+          "path": [
+            "藥理特性",
+            "臨床前安全性資料"
+          ],
+          "content_text": "目前尚無資訊。",
+          "content_html": "<p style=\"margin-left:42.55pt;text-align:justify;\">目前尚無資訊。</p>",
+          "search_text": "10.3\n臨床前安全性資料\n目前尚無資訊。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "11",
+          "parent_id": null,
+          "level": 1,
+          "number": "11",
+          "title": "藥物動力學特性",
+          "title_html": "藥物動力學特性",
+          "path": [
+            "藥物動力學特性"
+          ],
+          "content_text": "Valproate的藥動學試驗證實： Valproate sodium之口服給藥，生體可用率接近100%。 分佈容積主要為血液和快速變換的細胞外液。Valproic acid會進入腦脊髓液和腦中。 半衰期約為15-17小時。 最低有效之血清濃度為40-50 mg/L，一般有效之血清濃度為40-100 mg/L，若需較高血清濃度，則必須評估預期效果與發生不良反應的可能，尤其是與劑量有關之作用。若超過150 mg/L，應降低劑量。 口服給藥，血中濃度在三至四天內可達到穩定狀態。 Valproate與血漿蛋白有很高的結合率，且與劑量有關，並能達到飽和的狀態。 Valproate在經由葡萄糖醛酸結合作用和β-氧化作用的代謝後，主要由尿液排除。 Valproate分子能被透析，但僅游離型(free form)藥物(約10%)被排除。 不像其它抗癲癇藥物，由於沒有cytochrome P450酵素誘導的作用，valproate sodium不會增加本身的代謝，也不會使其它藥物如口服避孕藥(oestrogen-progestogens)及口服抗凝血劑(antivitamins K)代謝加速。",
+          "content_html": "<p style=\"text-align:justify;\"><span style=\"color:black;\">Valproate的藥動學試驗證實：</span></p><p style=\"text-align:justify;\"><span style=\"color:black;\">Valproate sodium之口服給藥，生體可用率接近100%。</span></p><p style=\"text-align:justify;\"><span style=\"color:black;\">分佈容積主要為血液和快速變換的細胞外液。Valproic acid會進入腦脊髓液和腦中。</span></p><p style=\"text-align:justify;\"><span style=\"color:black;\">半衰期約為15-17小時。</span></p><p style=\"text-align:justify;\"><span style=\"color:black;\">最低有效之血清濃度為40-50 mg/L，一般有效之血清濃度為40-100 mg/L，若需較高血清濃度，則必須評估預期效果與發生不良反應的可能，尤其是與劑量有關之作用。若超過150 mg/L，應降低劑量。</span></p><p style=\"text-align:justify;\"><span style=\"color:black;\">口服給藥，血中濃度在三至四天內可達到穩定狀態。</span></p><p style=\"text-align:justify;\"><span style=\"color:black;\">Valproate與血漿蛋白有很高的結合率，且與劑量有關，並能達到飽和的狀態。</span></p><p style=\"text-align:justify;\"><span style=\"color:black;\">Valproate在經由葡萄糖醛酸結合作用和β-氧化作用的代謝後，主要由尿液排除。</span></p><p style=\"text-align:justify;\"><span style=\"color:black;\">Valproate分子能被透析，但僅游離型(free form)藥物(約10%)被排除。</span></p><p style=\"text-align:justify;\"><span style=\"color:black;\">不像其它抗癲癇藥物，由於沒有cytochrome P450酵素誘導的作用，valproate sodium不會增加本身的代謝，也不會使其它藥物如口服避孕藥(oestrogen-progestogens)及口服抗凝血劑(antivitamins K)代謝加速。</span></p>",
+          "search_text": "11\n藥物動力學特性\nValproate的藥動學試驗證實： Valproate sodium之口服給藥，生體可用率接近100%。 分佈容積主要為血液和快速變換的細胞外液。Valproic acid會進入腦脊髓液和腦中。 半衰期約為15-17小時。 最低有效之血清濃度為40-50 mg/L，一般有效之血清濃度為40-100 mg/L，若需較高血清濃度，則必須評估預期效果與發生不良反應的可能，尤其是與劑量有關之作用。若超過150 mg/L，應降低劑量。 口服給藥，血中濃度在三至四天內可達到穩定狀態。 Valproate與血漿蛋白有很高的結合率，且與劑量有關，並能達到飽和的狀態。 Valproate在經由葡萄糖醛酸結合作用和β-氧化作用的代謝後，主要由尿液排除。 Valproate分子能被透析，但僅游離型(free form)藥物(約10%)被排除。 不像其它抗癲癇藥物，由於沒有cytochrome P450酵素誘導的作用，valproate sodium不會增加本身的代謝，也不會使其它藥物如口服避孕藥(oestrogen-progestogens)及口服抗凝血劑(antivitamins K)代謝加速。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "12",
+          "parent_id": null,
+          "level": 1,
+          "number": "12",
+          "title": "臨床試驗資料",
+          "title_html": "臨床試驗資料",
+          "path": [
+            "臨床試驗資料"
+          ],
+          "content_text": "目前尚無資訊。",
+          "content_html": "<p>目前尚無資訊。</p>",
+          "search_text": "12\n臨床試驗資料\n目前尚無資訊。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "13",
+          "parent_id": null,
+          "level": 1,
+          "number": "13",
+          "title": "包裝及儲存",
+          "title_html": "包裝及儲存",
+          "path": [
+            "包裝及儲存"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "13\n包裝及儲存",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "13.1",
+          "parent_id": "13",
+          "level": 2,
+          "number": "13.1",
+          "title": "包裝",
+          "title_html": "包裝",
+          "path": [
+            "包裝及儲存",
+            "包裝"
+          ],
+          "content_text": "4000ml以下(附量器) 玻璃瓶、HDPE﻿塑膠瓶裝。﻿",
+          "content_html": "<p><span lang=\"EN-US\" style=\"font-size:12.0pt;mso-bidi-font-size:\n11.0pt;font-family:&quot;Times New Roman&quot;,serif;mso-fareast-font-family:標楷體;\nmso-ansi-language:EN-US;mso-fareast-language:ZH-TW;mso-bidi-language:AR-SA\">4000ml</span><span style=\"font-size:12.0pt;mso-bidi-font-size:11.0pt;font-family:標楷體;mso-ascii-font-family:\n&quot;Times New Roman&quot;;mso-hansi-font-family:&quot;Times New Roman&quot;;mso-bidi-font-family:\n&quot;Times New Roman&quot;;mso-ansi-language:EN-US;mso-fareast-language:ZH-TW;\nmso-bidi-language:AR-SA\">以下</span><span lang=\"EN-US\" style=\"font-size:12.0pt;\nmso-bidi-font-size:11.0pt;font-family:&quot;Times New Roman&quot;,serif;mso-fareast-font-family:\n標楷體;mso-ansi-language:EN-US;mso-fareast-language:ZH-TW;mso-bidi-language:AR-SA\">(</span><span style=\"font-size:12.0pt;mso-bidi-font-size:11.0pt;font-family:標楷體;mso-ascii-font-family:\n&quot;Times New Roman&quot;;mso-hansi-font-family:&quot;Times New Roman&quot;;mso-bidi-font-family:\n&quot;Times New Roman&quot;;mso-ansi-language:EN-US;mso-fareast-language:ZH-TW;\nmso-bidi-language:AR-SA\">附量器</span><span lang=\"EN-US\" style=\"font-size:12.0pt;\nmso-bidi-font-size:11.0pt;font-family:&quot;Times New Roman&quot;,serif;mso-fareast-font-family:\n標楷體;mso-ansi-language:EN-US;mso-fareast-language:ZH-TW;mso-bidi-language:AR-SA\">)\n</span><span style=\"font-size:12.0pt;mso-bidi-font-size:11.0pt;font-family:\n標楷體;mso-ascii-font-family:&quot;Times New Roman&quot;;mso-hansi-font-family:&quot;Times New Roman&quot;;\nmso-bidi-font-family:&quot;Times New Roman&quot;;mso-ansi-language:EN-US;mso-fareast-language:\nZH-TW;mso-bidi-language:AR-SA\">玻璃瓶、<span lang=\"EN-US\" style=\"font-size:12.0pt;mso-bidi-font-size:\n11.0pt;font-family:&quot;Times New Roman&quot;,serif;mso-fareast-font-family:新細明體;\nmso-fareast-theme-font:minor-fareast;mso-ansi-language:EN-US;mso-fareast-language:\nZH-TW;mso-bidi-language:AR-SA\">HDPE</span>﻿塑膠瓶裝。</span>﻿</p>",
+          "search_text": "13.1\n包裝\n4000ml以下(附量器) 玻璃瓶、HDPE﻿塑膠瓶裝。﻿",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "13.2",
+          "parent_id": "13",
+          "level": 2,
+          "number": "13.2",
+          "title": "效期",
+          "title_html": "效期",
+          "path": [
+            "包裝及儲存",
+            "效期"
+          ],
+          "content_text": "如外包裝所示。",
+          "content_html": "<p style=\"margin-left:49.6pt;text-align:justify;\"><span style=\"color:black;\">如外包裝所示。</span></p>",
+          "search_text": "13.2\n效期\n如外包裝所示。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "13.3",
+          "parent_id": "13",
+          "level": 2,
+          "number": "13.3",
+          "title": "儲存條件",
+          "title_html": "儲存條件",
+          "path": [
+            "包裝及儲存",
+            "儲存條件"
+          ],
+          "content_text": "請存放在室溫25℃以下，並避免陽光直射",
+          "content_html": "<p style=\"margin-left:49.6pt;text-align:justify;\"><span style=\"color:black;\">請存放在室溫25</span>℃<span style=\"color:black;\">以下，並避免陽光直射</span></p>",
+          "search_text": "13.3\n儲存條件\n請存放在室溫25℃以下，並避免陽光直射",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "13.4",
+          "parent_id": "13",
+          "level": 2,
+          "number": "13.4",
+          "title": "儲存注意事項",
+          "title_html": "儲存注意事項",
+          "path": [
+            "包裝及儲存",
+            "儲存注意事項"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "13.4\n儲存注意事項",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "14",
+          "parent_id": null,
+          "level": 1,
+          "number": "14",
+          "title": "病人使用須知",
+          "title_html": "病人使用須知",
+          "path": [
+            "病人使用須知"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "14\n病人使用須知",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "15",
+          "parent_id": null,
+          "level": 1,
+          "number": "15",
+          "title": "其他",
+          "title_html": "其他",
+          "path": [
+            "其他"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "15\n其他",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        }
+      ],
+      "full_text": "使用本藥可能會導致重大的先天性畸形,特別是神經管畸形(如:脊柱裂、spina bifida),且可能會導致胎兒智商下降。故本藥應僅限用於無法以其它藥物控制症狀,或有其它原因無法使用其它藥物治療之孕婦。\n1\n性狀\n1.1\n有效成分及含量\n每毫升澄明溶液含 valproate sodium 200 mg\n1.2\n賦形劑\nUrea, Sodium Hydroxide, Purified Water﻿\n1.3\n劑型\n內服液劑\n1.4\n藥品外觀\n無色澄清液體\n2\n適應症\n各種癲癇之大發作、小發作、混合型及顳葉癲癇。 成人及兒童:可以單藥治療或與其它抗癲癇藥物併用治療下列癲癇: -全面性癲癇發作:陣攣性癲癇發作、強直性癲癇發作、大發作、小發作、肌陣攣性或失張性癲癇發作、Lennox-Gastaut 症候群。 -局部性癲癇發作:局部性癲癇發作或局部性癲癇發作後繼發全面性癲癇發作。\n3\n用法及用量\n3.1\n用法用量\n本藥須由醫師處方使用。 劑量 每 24 小時平均劑量如下: 嬰兒: 30 mg/Kg (建議使用口服液劑型)。 青少年及成人: 20-30 mg/Kg 處方應以 mg 為單位,每瓶 valproate 附有一支有劑量 (mL) 刻度指示的調劑針筒。 用法 口服使用,僅可使用瓶內所附的調劑針筒量取。 每日劑量分次服用如下,建議與餐點同時服用。 一歲以下的病人分兩次服用。 一歲以上的病人分三次服用。\n3.2\n調製方式\nValproate 應以少量非發泡性飲料稀釋後服用。\n3.3\n特殊族群用法用量\n-若病人已服用其它抗癲癇藥物治療時,應以漸進方式增加 valproate sodium,在二星期內增加至最適當的劑量。若有需要,原先的抗癲癇藥物可在病情控制下慢慢減量。 -沒有服用其它抗癲癇藥物的人,每隔二到三天逐次增加 valproate sodium 的劑量,約在一星期內可達到最適當的治療劑量。 -如果需要加入其它的抗癲癇藥物,應以漸進方式逐漸加入。(請參考【交互作用】)\n4\n禁忌\n【禁忌】《依文獻記載》 本藥禁用於以下情況: -治療癲癇 在懷孕狀態下,除非沒有適合的替代療法具有生育能力的婦女,除非能確實履行避孕計畫 -治療躁鬱症 在懷孕狀態下,除非沒有適合的替代療法具有生育能力的婦女,除非能確實履行避孕計畫 -對 valproate、divalproate、valpromide或本藥其它成分過敏者。 -急性肝炎病人 -慢性肝炎病人 -有嚴重肝炎之個人或家族病史者，特別是藥物引起的肝炎。 -肝性吡咯紫質沉著症 (hepatic porphyria) -和 mefloquine 合併使用。 -和 St-John's-Wort 合併使用。\n5\n警語及注意事項\n5.1\n警語/注意事項\n開始使用抗癲癇藥物治療,在極罕見的情況下,病人可能會改變原來癲癇發作的頻率或產生新的癲癇發作形態,和原有的癲癇發作形態完全不同。 關於valproate,上述情況的發生通常會牽涉到其它併用藥物的改變或藥動學的交互作用 (請參考【交互作用】)、毒性 (肝功能異常或腦病變,請參考【警語】及【不良反應】) 或過量。 本藥進入人體後,會在體內轉化成 valproic acid,因此不應該併用經相同轉化途徑裡的其它藥物,以防止 valproic acid (divalproate，valpromide) 的過量。 -本藥使用於孕婦可能傷害胎兒,依據國外資料顯示,使用本藥可能造成胎兒神經管缺陷和其它結構異常 (例如:顱面缺陷、心血管畸形,且畸形可能涉及全身多個系統)。使用本藥治療相較於單一使用其它抗癲癇藥物治療的婦女,其所生嬰兒發生先天畸形之比率高出約四倍。 另,有證據顯示,於一般人群中,在懷孕前以及於懷孕的頭三個月補充葉酸,可降低胎兒發生先天性神經管缺陷的風險。 -使用本藥可能導致孩童有較低的智商。流行病學研究顯示,懷孕期間使用本藥治療之婦女,比起使用其它抗癲癇藥物或未使用癲癇藥物之婦女,其孩童有較低的認知測驗分數。一篇於美國及英國進行之大型前瞻性世代研究中發現,懷孕期間使用 valproate 治療之母親,其孩童 (n=62) 比起單一使用其它抗癲癇藥物母親之孩童,於 6 歲時有較低的智商 [valproate: 97 (95% C.I. 94-101); lamotrigine: 108 (95% C.I. 105-110); carbamazepine: 105 (95% C.I. 102-108); phenytoin: 108 (95% C.I. 104-112)],但因該研究之婦女於整個懷孕期間使用抗癲癇藥物,故尚無法評估特定懷孕期間使用抗癲癇藥物與孩童智商下降風險之關聯性,然所有研究均有其限制,但證據仍支持使用 valproate 可能導致胎兒智商的下降。在動物實驗中,懷孕時使用 valproate 所造成之後代畸形 (神經行為缺陷),與人類相似。故對於有生育能力或計畫懷孕之女性皆不應使用本藥，除非使用其它治療皆無法有效控制症狀,或有其它原因無法接受其它治療方法,於該等情況下,使用本藥之治療效益可能仍大於風險。 考量本藥有造成孩童智商降低及發生重大先天畸形(含先天性神經管缺陷)的風險,且該等風險可能發生於懷孕早期,故除非因醫療考量必要使用,否則不應使用於具生育能力或有懷孕可能性之婦女,特別是被使用在不會伴有永久性傷害或死亡(例如偏頭痛)的情況下。女性在使用本藥時應有效避孕。而對於有計畫懷孕的婦女,應告知使用本藥之風險與治療效益,並考慮使用其它替代療法。 為避免癲癇發作,正接受本藥治療者不應突然中斷使用,因其可能誘發癲癇重積狀態,並導致孕產婦和胎兒缺氧之生命威脅。有證據顯示,在一般族群中,受孕前及懷孕頭三個月補充葉酸,可降低發生先天性神經管缺陷的風險。雖然目前尚未瞭解使用本藥治療的婦女是否可藉由補充葉酸來降低胎兒發生神經管缺陷或智商下降的風險,仍建議於受孕前和懷孕期間應膳食補充葉酸。 肝病 好發條件:在特殊情況下,有極少數因嚴重的肝衰竭惡化甚至於導致死亡之個案曾被報告過。患有嚴重癲癇之嬰兒和三歲以下的兒童,特別是那些伴隨有腦部受傷,心智遲緩(mental retardation),以及患有代謝異常或基因變性疾病者,都屬於高危險群的病人。三歲以上,發生機率便隨著年齡的增長而明顯下降。大部份的案例中,此種肝傷害多發生在治療期的最初六個月,最常發生在治療期的第二至第十二週,尤其常發生在同時使用多種抗癲癇藥物治療時。 可能發生之症狀:早期診斷主要依據病人之臨床症狀。醫師要特別注意下述兩種類型的症狀,此症狀可能在黃疸發生之前出現,尤其是高危險群的病人(請參考好發條件)。 *首先會出現一般非特定症狀,通常會突然發作,如:衰弱無力、厭食、疲憊、昏昏欲睡、有時並伴隨有反覆性嘔吐和腹痛。 *在適當的治療下,癲癇反覆發作。 要告知病人(或兒童病人的家屬)若發生任何上述症狀時應馬上告訴醫師,並且立即接受臨床檢驗和實驗室肝功能指數檢查。 檢測:在開始治療的最初六個月應定期做肝功能檢測,在一般檢驗項目中,PL (prothrombin level)檢測,最能反應出蛋白質合成的功能。若證實PL過低,又伴有其它生化檢驗項目異常時(凝血因子和纖維蛋白原顯著減少,或是膽紅素以及transaminases 的濃度增加,請參考【警語】及【注意事項】),則需停止valproate sodium的治療,因水楊酸類(salicylates)藥物和valproate sodium是經由同一個代謝途徑代謝,為了小心起見,兩者不可同時使用。 胰臟炎 有極少數的胰臟炎病例被報告,某些病例甚至有致死的結果。此併發症可能發生在任何的年齡層及治療期的任何時間。幼童、嚴重癲癇病人、腦部受傷癲癇病人及同時使用多種抗癲癇藥物治療的病人,一旦發生胰臟炎,其癒後大多不佳。胰臟炎病人併發肝臟功能不良時會增加死亡的危險。病人出現急性腹痛或抱怨胃腸不適,如噁心、嘔吐或厭食時,則應診斷是否為胰臟炎。若血中胰臟酵素濃度增高,應停藥並改用其它合適的治療方式。 高血氨症 使用valproic acid可能導致高血氨症,且肝功能檢查結果可能呈現正常。患者如有不明原因嗜睡、嘔吐或精神狀態異常,須懷疑為高血氨腦病變症狀,應考慮測量血氨濃度。若血氨增加,應停用valproic acid,當高血氨症開始出現,應當儘快採取適當治療措施,同時應檢查患者是否患有尿素循環障礙。較常見的是無症狀之高血氨症,這時需要密切監測血氨濃度。若血氨持續增加,應考慮停用valproic acid。 高血氨症及併用topiramate之相關腦病變: 併用topiramate和valproic acid對單獨使用任一種藥物具耐受性的患者發生併有或不併有腦病變之高血氨症有關。高血氨腦病變的臨床症狀包括意識或認知能力的變化、嗜睡和嘔吐。在大多數的情況下,當停用兩種藥中任一種,症狀可得到緩和。此不良反應並非因藥物動力學間的影響所引起,若患者有先天性代謝障礙或肝粒線體活動障礙,可能增加高血氨症(併有或不併有腦病變)的風險。雖缺乏相關研究,topiramate和valproic acid的交互作用可能會加劇或呈現出敏感者本身已有的缺陷。患者如有原因不明的嗜睡、嘔吐或心智狀態改變的症狀,應考慮測量血氨濃度來判斷是否為高血氨腦病變。 自殺的風險 因不同病因而接受抗癲癇藥物治療的病人曾有出現自殺念頭及行為的徵兆。根據一項隨機、有安慰劑對照組的抗癲癇藥物研究之統合分析數據指出,接受抗癲癇藥物治療者產生自殺念頭及行為的比例稍高於使用安慰劑者,造成該風險的原因不明,現有的數據亦無法排除 valproate 會提高該風險的可能性。 因此,病人應接受嚴密監測以發現是否有任何自殺念頭及行為的徵兆,同時也可以考慮給予適當的治療。若有自殺的念頭及行為之徵兆,病人 (及其看護者) 應尋求醫療方面的諮詢。 與其它藥物的併用 本藥不建議與 lamotrigine 併用 (請參考【交互作用】)。 Carbapenems 製劑: Valproate 不建議與 carbapenem 製劑併用。 男性病人 一項歐洲回溯性觀察研究發現，父親在母親受孕前3個月內使用valproate，相對於使用lamotrigine或levetiracetam之父親，其生育之孩童發生神經發育障礙風險增加。 作為預防性措施，處方醫師應告知男性病人此潛在風險，使用valproate治療期間與停藥後3個月內，該病人與其女性伴侶應採取有效之避孕手段，且在此期間不應捐贈精子。 處方醫師應定期評估男性病人使用valproate治療之適當性。若男性病人計畫生育，應考慮合適之替代治療方案。應個別考量不同案例之情況，建議尋求熟悉治療癲癇、躁鬱症或偏頭痛之專科醫師之建議。\n5.2\n藥物濫用及依賴性\n5.3\n操作機械能力\n應警告病人可能有昏昏欲睡的危險,特別是在使用多種抗癲癇藥物治療或和其它可加強昏昏欲睡症狀藥物併用治療時。\n5.4\n實驗室檢測\n5.5\n其他注意事項\n6\n特殊族群注意事項\n6.1\n懷孕\n與癲癇相關的風險 在懷孕期間,孕婦的癲癇大發作或癲癇重積狀態所產生的缺氧情形,對母體及胎兒可能造成死亡的風險。 valproate相關的風險 在動物:在小鼠、大鼠和兔子已證實有致畸胎作用。 在人類: 母親或患有癲癇並服用valproate sodium所生的小孩,被報告指出,畸形的比例是一般小孩(約3%)的三至四倍。常見畸形有神經管閉合不全(約2%-3%)、顏面畸形、唇顎裂、顱縫狹窄 (craniostenosis)、心臟缺陷、腎臟及泌尿生殖器畸形以及四肢方面畸形。 劑量大於每天1000 mg且併用其它抗癲癇藥物會顯著增加此類畸形的危險。 Valproate單方治療或合併其它抗癲癇藥物治療與胎兒異常的發生相關。目前資料顯示,valproate合併其它抗癲癇藥物治療比起valproate單方治療,有較高的致畸胎率。 資料顯示於懷孕期間(in uterol)暴露於valproate sodium的胎兒,可能與發展遲緩的發生機率相關,尤其是語言能力。發育遲緩經常與胎兒畸形或形體異常有關,然而,包括:母親或父親的低智商、基因、社會或環境因素,懷孕期間癲癇控制不佳等複雜因素尚無法釐清,尚未確立其因果關係。 懷孕時子宮內暴露valproate的嬰幼兒,曾有自閉症(autism)個案的報告。 基於上述資料,應審慎考下列建議:除非明確必要(即其它治療無效或不能耐受之情況下),懷孕期間或生育能力之婦女不應使用本藥物。在第一次開始使用valproate治療之前,或使用valproate之女性計畫懷孕時,應審慎進行評估。生育年齡婦女在治療期間必須進行有效之避孕措施。育齡婦女應告知懷孕期服用valproate可能的風險與效益。 計畫懷孕或懷孕婦女 不論何種適應症,valproate治療應被重新評估: -Bipolar disorder:應考慮停止valproate治療。 -癲癇:不應在重新評估治療風險/效益之前貿然停藥,若經審慎評估治療風險/效益,於懷孕期間仍需持續valproate治療,建議每日給予最低的有效劑量並分多次服用,緩釋劑型藥物可能為較佳的選擇。 -此外,如果合適,懷孕應儘早開始補充葉酸(5毫克/每日),可能可以降低神經管缺陷的風險。 -應進行專門的產前評估,以檢測可能的神經管缺陷或其它形式的胎兒畸形。 新生兒相關的風險 懷孕時母親服用valproate sodium有極少數的新生兒有出血的症狀,此valproate sodium所引起的出血症狀可能和Vitamin K缺乏無關,在母親生產前所進行的凝血試驗、測量之結果正常也並不能完全排除新生兒之凝血異常。 故新生兒仍應進行血小板計數、纖維蛋白原的血漿濃度、凝血時間(aPTT)檢測。 此外,懷孕第三期使用valproate治療的孕婦,曾有新生兒在出生後第一個星期發生低血糖的報告。\n6.2\n哺乳\nValproate經乳汁中排除的量很低,懷孕期間(in utero)valproate sodium的嬰幼兒,可能降低語言能力(如上述)。建議治療時不要授乳。\n6.3\n有生育能力的女性與男性\n具生育能力之婦女 除非明確必要(即其它治療無效或不能耐受之情況下),本藥物不應使用於具生育潛力之女性。在第一次開始使用valproate治療之前,或使用valproate之女性計畫懷孕時,應進行此項評估。具生育潛力之女性在治療過程中,必須使用有效的避孕措施。 一旦決定要開始治療,須確定該孕齡婦女並未懷孕,並且在開始治療前進行有效的避孕 (請參考【懷孕與哺乳】)。 男性以及父親於母親受孕前3個月內使用valproate治療，其後代潛在神經發育障礙風險 歐洲一項回溯性觀察研究顯示，在母親受孕前3個月內單獨使用valproate治療之父親，相對於使用lamotrigine或levetiracetam之父親，其孩童(0到11歲)發生神經發育障礙風險增加(pooled adjusted hazard ratio: 1.50, 95% CI: 1.09-2.07)；valproate組發生神經發育障礙之調整累積風險介於4.0%至5.6%，lamotrigine/levetiracetam組則為2.3% 1 至3.2%。該研究規模不足以確認valproate與特定神經發育障礙亞型之關聯性，研究限制包含各組間藥物使用情形與追蹤時間不同，及其他潛在之干擾因子。Valproate組之孩童平均追蹤歲數為5.0至9.2歲，而lamotrigine/levetiracetam組為4.8至6.6歲。雖然父親於母親受孕前3個月內使用valproate治療之孩童神經發育障礙風險可能增加，但尚未證實該風險與使用valproate治療之因果關係。除此之外，該研究並未評估父親於母親受孕前停用valproate超過3個月，即在未暴露於valproate之下進行精子生成後，所生之孩童之神經發育障礙風險。 作為預防性措施，處方醫師應告知男性病人此潛在風險，使用valproate治療期間與停藥後3個月內，該病人與其女性伴侶應採取有效之避孕手段，且在這段期間不應捐贈精子。 處方醫師應定期評估男性病人使用valproate治療之適當性。若男性病人計畫生育，應考慮合適之替代治療方案。應個別考量不同案例之情況，建議尋求熟悉治療癲癇、躁鬱症或偏頭痛之專科醫師之建議。 有生育能力的女性與男性 曾有使用valproate的女性發生停經、多囊性卵巢和睪固酮升高之案例報告。男性使用valproate亦可能使生育能力受損，部分案例停用至少3個月valproate治療可能逆轉生育障礙，少數案例顯示降低劑量可能改善生育功能，但部分案例未知男性生育障礙是否可逆。\n6.4\n小兒\n三歲以下的孩童若接受 valproate sodium 治療,在治療前應先評估治療效益和可能引起病人發生肝病的危險,若評估後仍需使用本藥治療,則建議採取單一藥物的治療方式 (請參考【警語】及【注意事項】)。 兒童有不明原因的肝臟及消化系統症狀 (厭食、嘔吐、細胞溶解發作)、嗜睡或昏迷、心智遲緩或有新生兒或兒童死亡之家族病史,在使用 valproate sodium 治療之前應監測禁食及餐後之血漿氨濃度。\n6.5\n老年人\n6.6\n肝功能不全\n在接受 valproate 治療前應先做肝功能測試 (請參考【禁忌】),並在治療期的最初六個月內作定期監測,特別是高危險群的病人 (請參考【警語】及【注意事項】)。 Valproate 治療期間不建議服用酒精性飲料。 基於其肝毒性 (請參考【警語】) 和出血的危險,孩童接受 valproate sodium 治療時應避免同時服用水楊酸類藥物 (salicylates)。\n6.7\n腎功能不全\n腎功能不全之病人,考量游離型 valproic acid 血中濃度的增加,應減低劑量。 Valproate sodium 不建議使用於有 urea cycle 酵素缺乏的病人,此類病人有高血氨症併發昏迷之病例被報告。\n6.8\n其他族群\n如同大部份抗癲癇藥物,在治療初期可觀察到胺基轉移酵素 (transaminase) 單獨而暫時性的增加,而無任何臨床效兆。這時病人應建議其做進一步的生化檢測 (特別應包括 prothrombin level),可能需要給予適當之劑量調整及重覆之生化檢驗。 治療前以及因自發性血腫或出血而需接受手術前 (請參考【不良反應】) 建議做血液檢驗 (包括血球計數,血小板計數,出血時間和凝血試驗)。 雖然 valproate sodium 只在特殊的情況下,可能導致免疫功能的異常,患有紅斑性狼瘡的病人,仍須小心評估利弊得失後才可使用。 一旦決定要開始治療,須告知病人體重可能增加以及以適當的方法 (主要是飲食控制) 來減少這種情形。 本藥含鈉,每 100 mg 的 valproate sodium 含有 13.88 mg 的鈉,對於須嚴格限制低鈉飲食的病人,此點應納入考量。\n7\n交互作用\n考量與某些會誘發癲癇發作或使癲癇發作閾值降低的藥物併用的危險,依危險的嚴重性分為應小心考量、應小心併用、不建議併用及不可併用,這些藥物主要包括大部份的抗憂鬱劑 (imipramine 抗憂鬱劑、選擇性血清素回收抑制劑)、抗精神病藥 (phenothiazines 及 butyrophenones)、mefloquine (如下述)、chloroquine 、bupropion 和 tramadol。 不可與下列藥物併用 ⚫Mefloquine 由於 mefloquine 本身有致痙攣作用且會加速 valproic acid 的代謝,有導致癲癇發作的危險。 ⚫St.-John's-Wort 會降低抗癲癇藥物的濃度和效果。 不建議與下列藥物併用 ⚫Lamotrigine Valproate 和 lamotrigine 併用會增加嚴重皮膚反應的危險 (Lyell's syndrome)。 Valproate 會降低 lamotrigine 的代謝並使其平均半衰期延長近兩倍,此交互作用會使 lamotrigine 的毒性增加,尤其是嚴重的皮膚紅疹。因此,若必須併用此兩藥物時,應嚴密監測臨床症狀並降低 lamotrigine 使用劑量。 併用時應小心使用 ⚫Carbapenem (panipenem, aztreonam, imipenem, meropenem) 與 carbapenem 併用時曾有 valproic acid 血漿濃度降低的報告。此併用會使 valproic acid 的血中濃度在兩天內降低 60%-100%,可能導致癲癇發作的危險。由於此併用使 valproic acid 的血中濃度快速且大量降低,對於已使用valproic acid 治療的病人,應避免使用carbapenem抗生素、若無法避免使用此類抗生素,應嚴密監測valproic acid 的血中濃度。 ⚫Carbamazepine 由於valproate可能會增加carbamazepine的活性代謝產物進而產生過量的徵兆。此外,因carbamazepine可能會增加valproic acid在肝臟的代謝而減低血漿valproic acid的濃度。因此,valproate和carbamazepine併用時應進行臨床監測及測量血藥濃度,並適時調整兩藥的劑量。 ⚫ Felbamate 增加的血漿濃度，導致過量的危險。 Valproic acid可能降低felbamate的清除率平均達16%。另一方面,併用felbamate與 valproate 會使valproic acid的清除率降低22%-50% ，導致valproic acid的血漿濃度上升,應監控valproic acid劑量。 應做臨床監測及實驗室檢查，在併用felbamate治療前及停藥後可能須調整valproic acid的劑量。 ⚫ Phenobarbital•primidone 因Valproate會抑制phenobarbital或primidone之肝臟代謝,進而增加phenobarbital 和primidone之血漿濃度,進而產生過量的徵兆,特別容易發生在孩童身上。此外,因phenobarbital 和primidone會增加valproate sodium的代謝而減低血漿valproic acid濃度。因此,在合併治療期間的最初15天,應做臨床監測,若產生鎮靜作用應立刻降低phenobarbital或 primidone之劑量,並適時測定兩併用藥物的血藥濃度。 ⚫ Phenytoin Valproate會改變phenytoin的血漿濃度。此外,phenytoin加valproate sodium的代謝進而減低血漿valproic acid濃度亦可能發生,應嚴密監測臨床症狀及測量血藥濃度,並適時調整兩藥的劑量。 ⚫ Topiramate 併用Valproic acid and Topiramate可能發生併有或不併有腦病變之高血氨症。 在開始治療的第一個月,若發生可疑症狀,應進行臨床及實驗室檢查。 ⚫ Rifampicin Rifampicin會加速valproate的肝臟代謝,因此可能會提高癲癇發作的風險。 抗癲癇藥物與rifampicin併用的治療期間及停藥後,應進行臨床及實驗檢驗之監測,並進行可能的劑量調整。 ⚫ Zidovudine Valproic acid會降低zidovudine的代謝,因此會提高zidovudine不良反應之風險,特別是在血液學方面。定期進行臨床及實驗檢驗之監測,藥物併用後的最初兩個月應檢驗血球數目以確定是否有貧血的情況發生。 併用時應小心考量 ⚫ Nimodipine (口服或注射藥) Valproic acid可能會減低nimodipine的代謝導致nimodipine的血漿濃度增加進而加強nimodipine的降血壓的效果。 ⚫ Valproate與高蛋白結合率的藥物併用(如:aspirin)、血中游離的valproic acid濃度可能上升。 ⚫ 與cimetidine或erythromycin併用,valproic acid的血中濃度可能上升(因肝臟代謝的降低)。 其它交互作用 ⚫ 口服避孕藥 Valproate sodium沒有酵素活化作用,不會降低女性使用荷爾蒙類避孕藥之動情素-黃體素(oestrogen-progestogens)的效果。 ⚫ 鋰鹽:Valproate不會影響血中lithium的濃度。\n8\n副作用/不良反應\n8.1\n臨床重要副作用/不良反應\n先天性、家族性及遺傳性疾病 ⚫致畸性的風險(請參考【懷孕與哺乳】) 血液及淋巴系統 ⚫曾有與劑量相關之血小板減少症的報告,這通常為全身性反應且沒有任何臨床上的影響。 若病人的血小板減少症沒有症狀,在可行的情形下,可根據血小板的數目及疾病可控制的範圍內降低本藥物之劑量,通常能使血小板減少的情況獲得緩解。 ⚫曾有纖維蛋白原減少或出血時間延長的報告,特別是在高劑量的情形下。這通常並無臨床反應， Valproate會抑制血小板凝集的第二階段。 其它較為罕見的個案包括貧血、巨紅血球症、白血球減少症及更罕見的全血球減少症。 ⚫骨髓再生不全或單純紅血球再生不良。 ⚫顆粒性白血球缺乏症。 ⚫高血氨症 神經系統 ⚫曾有暫時性及/或與劑量相關之不良反應的報告:輕微的姿勢性顫抖及昏睡感。 ⚫曾有運動失調的報告,但不常見。 ⚫錐體外系統失調可能為不可逆性,包括可逆性的帕金森氏症狀。 ⚫曾有極罕見的個案出現潛伏性及進展性的認知干擾,這種狀況有可能惡化至伴隨大腦萎縮的完全失智症的狀態,但其為可逆,在停藥後數週至數個月之後就會消失。 ⚫混淆或痙攣: 接受 valproate 治療的病人,有些曾出現過昏迷或昏睡,有時則會導致暫時性的昏厥(腦病),這有可能單獨發生,也有可能伴隨著癲癇的發作增加,但在治療停藥或劑量降低後情況就會好轉,這些狀態最常發生於多重藥物併用(特別是phenobarbital 或topiramate)或valproate 劑量突然增加的情況下。 ⚫肝功能檢查結果正常,但卻只出現中度高血氨症的情形很常見、特別是在多重藥物併用治療的情況下,但這並不會導致治療的中斷。然而,曾有病人同時出現高血氨症及神經方面的症狀(甚至可能惡化而導致昏厥),這就需要進行額外的檢查(請參考【警語】及【注意事項】)。 ⚫頭痛也曾被報告過。 ⚫靜脈投予 valproate 後幾分鐘內,可能發生頭暈的症狀,該症狀於幾分鐘內即緩解。 耳朵及內耳 ⚫某些特殊的個案,曾出現可逆或不可逆的聽力喪失。 ⚫腸胃道 ⚫有些病人在治療剛開始時會出現腸胃道不適(噁心、嘔吐、胃痛、腹瀉),這些症狀通常在幾天之後就會消失,不需要停藥。 ⚫曾有非常罕見的胰臟炎個案而導致提前停藥的報告。這種情況有時可能會致命(請參考【警語】及【注意事項】)。 腎臟及泌尿道 ⚫曾有腎臟受損的特殊個案報告。 ⚫曾有非常罕見的遺尿及尿失禁個案報告。 ⚫曾有可逆性Fanconi's syndrome的零星報告,目前未知其作用機轉。 皮膚及皮下組織 ⚫曾有暫時性及/或與劑量有關的掉髮報告。 ⚫皮膚反應曾出現過皮疹。較特殊的個案,如Lyell's症候群、Steven-Johnson症候群及多形性紅斑也曾被報告過。 代謝及營養失調 ⚫有極罕見的低血鈉個案。 ⚫不適當的抗利尿激素分泌症候群。 血管系統 ⚫血管炎 全身不適及注射部位的情況 ⚫曾有體重增加的報告,體重增加是多囊性卵巢症候群的危險因子,因此應密切監測病人的體重(請參考【警語】及【注意事項】)。 ⚫曾有不嚴重的周邊水腫之極罕見個案報告。 免疫系統 ⚫血管水腫、DRESS 症候群(藥物療疹伴隨嗜伊紅血球過多及全身性症狀)或藥物過敏症候群。 肝膽異常 ⚫肝臟疾病(請參考【警語】及【注意事項】)。 生殖器官及乳房 ⚫停經及月經失調也曾被報告過 ⚫罕見:男性不孕症 食慾改變 ⚫國內曾有厭食(anorexia)之通報個案\n8.2\n臨床試驗經驗\n8.3\n上市後經驗\n9\n過量\n急性的valproate過量所引起的臨床症狀為不同深淺度的昏迷伴有肌肉張力降低、反射減弱、縮瞳、自主性的呼吸減弱及代謝性酸中毒等。有少數因腦水腫導致顱內高血壓的病例亦曾被報告過。 醫院對藥物過量的處理應包括：若需要時可進行洗胃、維持有效的利尿，並監測心臟和呼吸系統功能，在極嚴重的病例可能須進行腎臟透析。一般過量之癒後尚佳，但也有因過量而致死的案例被報告過。\n10\n藥理特性\n10.1\n作用機轉\n抗癲癇劑(ATC code: N03AG01) Valproate主要作用在中樞神經系統。動物及人體試驗已證實valproate對許多種類型的癲癇具有抗痙攣的作用。\n10.2\n藥效藥理特性\nValproate主要具有兩種抗痙攣作用。第一種為直接的藥理作用，和腦內及血漿中的valproate濃度相關，第二種為間接的作用，可能和留存在腦內valproate代謝產物改變神經傳導物質或對細胞膜的直接作用相關。此假說可由服用valproate後gamma aminobutyric acid (GABA)濃度增加有關。 Valproate會降低睡眠的intermediate phase同時增加slow-wave sleep。\n10.3\n臨床前安全性資料\n目前尚無資訊。\n11\n藥物動力學特性\nValproate的藥動學試驗證實： Valproate sodium之口服給藥，生體可用率接近100%。 分佈容積主要為血液和快速變換的細胞外液。Valproic acid會進入腦脊髓液和腦中。 半衰期約為15-17小時。 最低有效之血清濃度為40-50 mg/L，一般有效之血清濃度為40-100 mg/L，若需較高血清濃度，則必須評估預期效果與發生不良反應的可能，尤其是與劑量有關之作用。若超過150 mg/L，應降低劑量。 口服給藥，血中濃度在三至四天內可達到穩定狀態。 Valproate與血漿蛋白有很高的結合率，且與劑量有關，並能達到飽和的狀態。 Valproate在經由葡萄糖醛酸結合作用和β-氧化作用的代謝後，主要由尿液排除。 Valproate分子能被透析，但僅游離型(free form)藥物(約10%)被排除。 不像其它抗癲癇藥物，由於沒有cytochrome P450酵素誘導的作用，valproate sodium不會增加本身的代謝，也不會使其它藥物如口服避孕藥(oestrogen-progestogens)及口服抗凝血劑(antivitamins K)代謝加速。\n12\n臨床試驗資料\n目前尚無資訊。\n13\n包裝及儲存\n13.1\n包裝\n4000ml以下(附量器) 玻璃瓶、HDPE﻿塑膠瓶裝。﻿\n13.2\n效期\n如外包裝所示。\n13.3\n儲存條件\n請存放在室溫25℃以下，並避免陽光直射\n13.4\n儲存注意事項\n14\n病人使用須知\n15\n其他",
+      "main_factories": [
+        {
+          "number": "1",
+          "name": "健康化學製藥股份有限公司",
+          "address": "台中市大甲區日南里幼四路12號"
+        }
+      ],
+      "sub_factories": [],
+      "companies": [
+        {
+          "number": "1",
+          "name": "健喬信元醫藥生技股份有限公司",
+          "address": "303新竹縣湖口鄉工業一路6號"
+        }
+      ]
+    }
+  ]
+}
