@@ -1,0 +1,607 @@
+{
+  "schema_version": 1,
+  "retrieved_at": "2026-12-02T12:11:25.091664+00:00",
+  "source": {
+    "provider": "衛生福利部食品藥物管理署",
+    "endpoint": "https://mcp.fda.gov.tw/Serv/Query.asmx/GetDrugDoc",
+    "query": {
+      "license": "01005945",
+      "s_code": "",
+      "startdate": "",
+      "enddate": ""
+    }
+  },
+  "document_count": 1,
+  "invalid_xml_chars_removed": 0,
+  "documents": [
+    {
+      "id": "衛署藥製字第005945號:2",
+      "source_kind": "tfda_structured_insert",
+      "license_no": "衛署藥製字第005945號",
+      "matched_license_code": "01005945",
+      "matched_nhi_code": "",
+      "drug_name_zh": "\"人生\"咳利止錠",
+      "drug_name_en": "DEXTROMETHORPHAN TABLETS \"JEN SHENG\"",
+      "drug_category": "醫師藥師藥劑生指示藥品",
+      "display_category": "",
+      "version": "2",
+      "approved_at": "2022-05-06",
+      "characteristics": {
+        "html": "",
+        "text": ""
+      },
+      "warning": {
+        "html": "",
+        "text": ""
+      },
+      "sections": [
+        {
+          "id": "1",
+          "parent_id": null,
+          "level": 1,
+          "number": "1",
+          "title": "成分",
+          "title_html": "成分",
+          "path": [
+            "成分"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "1\n成分",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.1",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.1",
+          "title": "有效成分及含量",
+          "title_html": "有效成分及含量",
+          "path": [
+            "成分",
+            "有效成分及含量"
+          ],
+          "content_text": "Each Tablet Contains: Dextromethorphan HBr.........................10mg",
+          "content_html": "<p>Each Tablet Contains: Dextromethorphan HBr.........................10mg</p>",
+          "search_text": "1.1\n有效成分及含量\nEach Tablet Contains: Dextromethorphan HBr.........................10mg",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.2",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.2",
+          "title": "其他成分(賦形劑)",
+          "title_html": "其他成分(賦形劑)",
+          "path": [
+            "成分",
+            "其他成分(賦形劑)"
+          ],
+          "content_text": "Lactose、Starch、Magnesium Stearate、Polyvinyl Pyrrolidone K-30。",
+          "content_html": "<p>Lactose、Starch、Magnesium Stearate、Polyvinyl Pyrrolidone K-30。</p>",
+          "search_text": "1.2\n其他成分(賦形劑)\nLactose、Starch、Magnesium Stearate、Polyvinyl Pyrrolidone K-30。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "2",
+          "parent_id": null,
+          "level": 1,
+          "number": "2",
+          "title": "用途(適應症)",
+          "title_html": "用途(適應症)",
+          "path": [
+            "用途(適應症)"
+          ],
+          "content_text": "鎮咳。",
+          "content_html": "<p>鎮咳。</p>",
+          "search_text": "2\n用途(適應症)\n鎮咳。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3",
+          "parent_id": null,
+          "level": 1,
+          "number": "3",
+          "title": "使用上注意事項",
+          "title_html": "使用上注意事項",
+          "path": [
+            "使用上注意事項"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3\n使用上注意事項",
+          "images": [],
+          "style": {
+            "border": true,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.1",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.1",
+          "title": "有下列情形者，請勿使用",
+          "title_html": "有下列情形者，請勿使用",
+          "path": [
+            "使用上注意事項",
+            "有下列情形者，請勿使用"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.1\n有下列情形者，請勿使用",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "section-7",
+          "parent_id": "3.1",
+          "level": 3,
+          "number": "",
+          "title": "（一）曾因本藥成分引起過敏的人。",
+          "title_html": "（一）曾因本藥成分引起過敏的人。",
+          "path": [
+            "使用上注意事項",
+            "有下列情形者，請勿使用",
+            "（一）曾因本藥成分引起過敏的人。"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "（一）曾因本藥成分引起過敏的人。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "section-8",
+          "parent_id": "3.1",
+          "level": 3,
+          "number": "",
+          "title": "（二）服用單胺氧化酶抑制劑（MAOI）或血清素回收抑制劑的抗憂鬱劑（SSRI）的人。",
+          "title_html": "（二）服用單胺氧化酶抑制劑（MAOI）或血清素回收抑制劑的抗憂鬱劑（SSRI）的人。",
+          "path": [
+            "使用上注意事項",
+            "有下列情形者，請勿使用",
+            "（二）服用單胺氧化酶抑制劑（MAOI）或血清素回收抑制劑的抗憂鬱劑（SSRI）的人。"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "（二）服用單胺氧化酶抑制劑（MAOI）或血清素回收抑制劑的抗憂鬱劑（SSRI）的人。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.2",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.2",
+          "title": "有下列情形者，使用前請洽醫師診治",
+          "title_html": "有下列情形者，使用前請洽醫師診治",
+          "path": [
+            "使用上注意事項",
+            "有下列情形者，使用前請洽醫師診治"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.2\n有下列情形者，使用前請洽醫師診治",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "section-10",
+          "parent_id": "3.2",
+          "level": 3,
+          "number": "",
+          "title": "（一）吸菸、氣喘、慢性阻塞性肺疾（慢性支氣管炎、肺氣腫）所引起的咳嗽及咳嗽有濃痰的人。",
+          "title_html": "（一）吸菸、氣喘、慢性阻塞性肺疾（慢性支氣管炎、肺氣腫）所引起的咳嗽及咳嗽有濃痰的人。",
+          "path": [
+            "使用上注意事項",
+            "有下列情形者，使用前請洽醫師診治",
+            "（一）吸菸、氣喘、慢性阻塞性肺疾（慢性支氣管炎、肺氣腫）所引起的咳嗽及咳嗽有濃痰的人。"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "（一）吸菸、氣喘、慢性阻塞性肺疾（慢性支氣管炎、肺氣腫）所引起的咳嗽及咳嗽有濃痰的人。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "section-11",
+          "parent_id": "3.2",
+          "level": 3,
+          "number": "",
+          "title": "（二）3歲以下。",
+          "title_html": "（二）3歲以下。",
+          "path": [
+            "使用上注意事項",
+            "有下列情形者，使用前請洽醫師診治",
+            "（二）3歲以下。"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "（二）3歲以下。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.3",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.3",
+          "title": "有下列情形者，使用前請先諮詢醫師藥師藥劑生",
+          "title_html": "有下列情形者，使用前請先諮詢醫師藥師藥劑生",
+          "path": [
+            "使用上注意事項",
+            "有下列情形者，使用前請先諮詢醫師藥師藥劑生"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.3\n有下列情形者，使用前請先諮詢醫師藥師藥劑生",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "section-13",
+          "parent_id": "3.3",
+          "level": 3,
+          "number": "",
+          "title": "（一）孕婦、可能懷孕婦女及哺乳婦。",
+          "title_html": "（一）孕婦、可能懷孕婦女及哺乳婦。",
+          "path": [
+            "使用上注意事項",
+            "有下列情形者，使用前請先諮詢醫師藥師藥劑生",
+            "（一）孕婦、可能懷孕婦女及哺乳婦。"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "（一）孕婦、可能懷孕婦女及哺乳婦。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.4",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.4",
+          "title": "其他使用上注意事項",
+          "title_html": "其他使用上注意事項",
+          "path": [
+            "使用上注意事項",
+            "其他使用上注意事項"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.4\n其他使用上注意事項",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "section-15",
+          "parent_id": "3.4",
+          "level": 3,
+          "number": "",
+          "title": "（一）為防止兒童誤食，本藥請妥善保管。",
+          "title_html": "（一）為防止兒童誤食，本藥請妥善保管。",
+          "path": [
+            "使用上注意事項",
+            "其他使用上注意事項",
+            "（一）為防止兒童誤食，本藥請妥善保管。"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "（一）為防止兒童誤食，本藥請妥善保管。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "section-16",
+          "parent_id": "3.4",
+          "level": 3,
+          "number": "",
+          "title": "（二）避免陽光直射。",
+          "title_html": "（二）避免陽光直射。",
+          "path": [
+            "使用上注意事項",
+            "其他使用上注意事項",
+            "（二）避免陽光直射。"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "（二）避免陽光直射。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "section-17",
+          "parent_id": "3.4",
+          "level": 3,
+          "number": "",
+          "title": "（三）勿超過建議使用量。",
+          "title_html": "（三）勿超過建議使用量。",
+          "path": [
+            "使用上注意事項",
+            "其他使用上注意事項",
+            "（三）勿超過建議使用量。"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "（三）勿超過建議使用量。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "section-18",
+          "parent_id": "3.4",
+          "level": 3,
+          "number": "",
+          "title": "（四）不得與含酒精飲料併用。",
+          "title_html": "（四）不得與含酒精飲料併用。",
+          "path": [
+            "使用上注意事項",
+            "其他使用上注意事項",
+            "（四）不得與含酒精飲料併用。"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "（四）不得與含酒精飲料併用。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "4",
+          "parent_id": null,
+          "level": 1,
+          "number": "4",
+          "title": "用法用量",
+          "title_html": "用法用量",
+          "path": [
+            "用法用量"
+          ],
+          "content_text": "年齡用法用量 成人及12歲以上一天3次1次1-2錠。 6歲以上未滿12歲1次1/2-1錠。 3歲以上未滿6歲1次1/4-1/2錠。 3歲以下使用前請洽醫師診治。",
+          "content_html": "<figure class=\"table\"><table><tbody><tr><td style=\"vertical-align:top;\">年齡</td><td>用法</td><td style=\"vertical-align:top;\">用量</td></tr><tr><td>成人及12歲以上</td><td rowspan=\"3\">一天3次</td><td>1次1-2錠。</td></tr><tr><td>6歲以上未滿12歲</td><td>1次1/2-1錠。</td></tr><tr><td>3歲以上未滿6歲</td><td>1次1/4-1/2錠。</td></tr><tr><td>3歲以下</td><td colspan=\"2\">使用前請洽醫師診治。</td></tr></tbody></table></figure>",
+          "search_text": "4\n用法用量\n年齡用法用量 成人及12歲以上一天3次1次1-2錠。 6歲以上未滿12歲1次1/2-1錠。 3歲以上未滿6歲1次1/4-1/2錠。 3歲以下使用前請洽醫師診治。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5",
+          "parent_id": null,
+          "level": 1,
+          "number": "5",
+          "title": "警語",
+          "title_html": "警語",
+          "path": [
+            "警語"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "5\n警語",
+          "images": [],
+          "style": {
+            "border": true,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.1",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.1",
+          "title": "服用/使用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生",
+          "title_html": "服用/使用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生",
+          "path": [
+            "警語",
+            "服用/使用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "5.1\n服用/使用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.2",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.2",
+          "title": "服用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治",
+          "title_html": "服用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治",
+          "path": [
+            "警語",
+            "服用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "5.2\n服用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "section-23",
+          "parent_id": "5.2",
+          "level": 3,
+          "number": "",
+          "title": "（一）若有任何不適情形產生。",
+          "title_html": "（一）若有任何不適情形產生。",
+          "path": [
+            "警語",
+            "服用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治",
+            "（一）若有任何不適情形產生。"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "（一）若有任何不適情形產生。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "section-24",
+          "parent_id": "5.2",
+          "level": 3,
+          "number": "",
+          "title": "（二）有高燒、出疹、持續性頭痛，及持續達一星期以上的咳嗽，或有復發情形。",
+          "title_html": "（二）有高燒、出疹、持續性頭痛，及持續達一星期以上的咳嗽，或有復發情形。",
+          "path": [
+            "警語",
+            "服用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治",
+            "（二）有高燒、出疹、持續性頭痛，及持續達一星期以上的咳嗽，或有復發情形。"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "（二）有高燒、出疹、持續性頭痛，及持續達一星期以上的咳嗽，或有復發情形。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6",
+          "parent_id": null,
+          "level": 1,
+          "number": "6",
+          "title": "包裝",
+          "title_html": "包裝",
+          "path": [
+            "包裝"
+          ],
+          "content_text": "6~1000錠塑膠瓶裝。",
+          "content_html": "<p>6~1000錠塑膠瓶裝。</p>",
+          "search_text": "6\n包裝\n6~1000錠塑膠瓶裝。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "7",
+          "parent_id": null,
+          "level": 1,
+          "number": "7",
+          "title": "儲存方式",
+          "title_html": "儲存方式",
+          "path": [
+            "儲存方式"
+          ],
+          "content_text": "儲存於25℃以下。",
+          "content_html": "<p>儲存於25℃以下。</p>",
+          "search_text": "7\n儲存方式\n儲存於25℃以下。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        }
+      ],
+      "full_text": "1\n成分\n1.1\n有效成分及含量\nEach Tablet Contains: Dextromethorphan HBr.........................10mg\n1.2\n其他成分(賦形劑)\nLactose、Starch、Magnesium Stearate、Polyvinyl Pyrrolidone K-30。\n2\n用途(適應症)\n鎮咳。\n3\n使用上注意事項\n3.1\n有下列情形者，請勿使用\n（一）曾因本藥成分引起過敏的人。\n（二）服用單胺氧化酶抑制劑（MAOI）或血清素回收抑制劑的抗憂鬱劑（SSRI）的人。\n3.2\n有下列情形者，使用前請洽醫師診治\n（一）吸菸、氣喘、慢性阻塞性肺疾（慢性支氣管炎、肺氣腫）所引起的咳嗽及咳嗽有濃痰的人。\n（二）3歲以下。\n3.3\n有下列情形者，使用前請先諮詢醫師藥師藥劑生\n（一）孕婦、可能懷孕婦女及哺乳婦。\n3.4\n其他使用上注意事項\n（一）為防止兒童誤食，本藥請妥善保管。\n（二）避免陽光直射。\n（三）勿超過建議使用量。\n（四）不得與含酒精飲料併用。\n4\n用法用量\n年齡用法用量 成人及12歲以上一天3次1次1-2錠。 6歲以上未滿12歲1次1/2-1錠。 3歲以上未滿6歲1次1/4-1/2錠。 3歲以下使用前請洽醫師診治。\n5\n警語\n5.1\n服用/使用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生\n5.2\n服用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治\n（一）若有任何不適情形產生。\n（二）有高燒、出疹、持續性頭痛，及持續達一星期以上的咳嗽，或有復發情形。\n6\n包裝\n6~1000錠塑膠瓶裝。\n7\n儲存方式\n儲存於25℃以下。",
+      "main_factories": [
+        {
+          "number": "1",
+          "name": "人生製藥股份有限公司",
+          "address": "台中市西屯區工業區五路３號"
+        }
+      ],
+      "sub_factories": [],
+      "companies": [
+        {
+          "number": "1",
+          "name": "人生製藥股份有限公司",
+          "address": "台中市西屯區工業區五路３號"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,385 @@
+{
+  "schema_version": 1,
+  "retrieved_at": "2026-12-02T12:10:56.302413+00:00",
+  "source": {
+    "provider": "衛生福利部食品藥物管理署",
+    "endpoint": "https://mcp.fda.gov.tw/Serv/Query.asmx/GetDrugDoc",
+    "query": {
+      "license": "01005247",
+      "s_code": "",
+      "startdate": "",
+      "enddate": ""
+    }
+  },
+  "document_count": 1,
+  "invalid_xml_chars_removed": 0,
+  "documents": [
+    {
+      "id": "衛署藥製字第005247號:2",
+      "source_kind": "tfda_structured_insert",
+      "license_no": "衛署藥製字第005247號",
+      "matched_license_code": "01005247",
+      "matched_nhi_code": "",
+      "drug_name_zh": "鹽酸甲基麻黃素錠",
+      "drug_name_en": "METHYLEPHEDRINE HCL TABLETS \"ASTAR\"",
+      "drug_category": "須由醫師處方使用",
+      "display_category": "",
+      "version": "2",
+      "approved_at": "2022-05-06",
+      "characteristics": {
+        "html": "<p><span style=\"font-family:標楷體;\">&nbsp; &nbsp; 本劑係由</span><span style=\"font-family:'Times New Roman';\">DL-Methylephedrine HCl</span><span style=\"font-family:標楷體;\">製成。對中樞興奮等副作用比 </span><span style=\"font-family:'Times New Roman';\">Ephedrin HCl</span><span style=\"font-family:標楷體;\">少。在臨床上使用</span><span style=\"font-family:'Times New Roman';\">Ephedrin HCl</span><span style=\"font-family:標楷體;\">所發生之心悸亢進、不眠、興奮、頭痛、血壓上昇等之副作用，使用本劑時甚為少見，對於瞳孔、脈搏等亦無影響,實為一效果良好之支氣管喘息、咳嗽治療劑。</span></p>",
+        "text": "本劑係由DL-Methylephedrine HCl製成。對中樞興奮等副作用比 Ephedrin HCl少。在臨床上使用Ephedrin HCl所發生之心悸亢進、不眠、興奮、頭痛、血壓上昇等之副作用，使用本劑時甚為少見，對於瞳孔、脈搏等亦無影響,實為一效果良好之支氣管喘息、咳嗽治療劑。"
+      },
+      "warning": {
+        "html": "",
+        "text": ""
+      },
+      "sections": [
+        {
+          "id": "1",
+          "parent_id": null,
+          "level": 1,
+          "number": "1",
+          "title": "成分",
+          "title_html": "成分",
+          "path": [
+            "成分"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "1\n成分",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.1",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.1",
+          "title": "有效成分及含量",
+          "title_html": "有效成分及含量",
+          "path": [
+            "成分",
+            "有效成分及含量"
+          ],
+          "content_text": "每錠中含有: DL-Methylephedrine HCl…………………………………………………25mg",
+          "content_html": "<p><span style=\"font-family:標楷體;\">每錠中含有:&nbsp;</span></p><p><span style=\"font-family:'Times New Roman';\">DL-Methylephedrine HCl…………………………………………………25mg</span></p>",
+          "search_text": "1.1\n有效成分及含量\n每錠中含有: DL-Methylephedrine HCl…………………………………………………25mg",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.2",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.2",
+          "title": "其他成分(賦形劑)",
+          "title_html": "其他成分(賦形劑)",
+          "path": [
+            "成分",
+            "其他成分(賦形劑)"
+          ],
+          "content_text": "Lactose、Potato Starch、Sodium Starch Glycolate、National 1551、 Food color Blue No.1 、 Magnesium Stearate 。",
+          "content_html": "<p><span style=\"font-family:'Times New Roman';\">Lactose、Potato Starch、Sodium Starch Glycolate、National 1551、 Food color Blue No.1&nbsp;、 Magnesium Stearate&nbsp;。</span></p>",
+          "search_text": "1.2\n其他成分(賦形劑)\nLactose、Potato Starch、Sodium Starch Glycolate、National 1551、 Food color Blue No.1 、 Magnesium Stearate 。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "2",
+          "parent_id": null,
+          "level": 1,
+          "number": "2",
+          "title": "用途(適應症)",
+          "title_html": "用途(適應症)",
+          "path": [
+            "用途(適應症)"
+          ],
+          "content_text": "支氣管喘息、蕁麻疹、過敏性疾患、支氣管炎、咳嗽。",
+          "content_html": "<p><span style=\"font-family:標楷體;\">支氣管喘息、蕁麻疹、過敏性疾患、支氣管炎、咳嗽。</span></p>",
+          "search_text": "2\n用途(適應症)\n支氣管喘息、蕁麻疹、過敏性疾患、支氣管炎、咳嗽。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3",
+          "parent_id": null,
+          "level": 1,
+          "number": "",
+          "title": "使用上注意事項",
+          "title_html": "使用上注意事項",
+          "path": [
+            "使用上注意事項"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "使用上注意事項",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": true
+          }
+        },
+        {
+          "id": "3.1",
+          "parent_id": "3",
+          "level": 2,
+          "number": "",
+          "title": "有下列情形者，請勿使用",
+          "title_html": "有下列情形者，請勿使用",
+          "path": [
+            "使用上注意事項",
+            "有下列情形者，請勿使用"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "有下列情形者，請勿使用",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.2",
+          "parent_id": "3",
+          "level": 2,
+          "number": "",
+          "title": "有下列情形者，使用前請洽醫師診治",
+          "title_html": "有下列情形者，使用前請洽醫師診治",
+          "path": [
+            "使用上注意事項",
+            "有下列情形者，使用前請洽醫師診治"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "有下列情形者，使用前請洽醫師診治",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.3",
+          "parent_id": "3",
+          "level": 2,
+          "number": "",
+          "title": "有下列情形者，使用前請先諮詢醫師藥師藥劑生",
+          "title_html": "有下列情形者，使用前請先諮詢醫師藥師藥劑生",
+          "path": [
+            "使用上注意事項",
+            "有下列情形者，使用前請先諮詢醫師藥師藥劑生"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "有下列情形者，使用前請先諮詢醫師藥師藥劑生",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.4",
+          "parent_id": "3",
+          "level": 2,
+          "number": "",
+          "title": "其他使用上注意事項",
+          "title_html": "其他使用上注意事項",
+          "path": [
+            "使用上注意事項",
+            "其他使用上注意事項"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "其他使用上注意事項",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "4",
+          "parent_id": null,
+          "level": 1,
+          "number": "3",
+          "title": "用法用量",
+          "title_html": "用法用量",
+          "path": [
+            "用法用量"
+          ],
+          "content_text": "通常成人一回25~50mg(1~2錠)一日三回服用，視年齡症狀適宜增減其用量。 本藥須由醫師處方使用。",
+          "content_html": "<p><span style=\"font-family:標楷體;\">通常成人一回</span><span style=\"font-family:'Times New Roman';\">25~50mg(1~2</span><span style=\"font-family:標楷體;\">錠</span><span style=\"font-family:'Times New Roman';\">)</span><span style=\"font-family:標楷體;\">一日三回服用，視年齡症狀適宜增減其用量。</span></p><p><span style=\"font-family:標楷體;\">本藥須由醫師處方使用。</span></p>",
+          "search_text": "3\n用法用量\n通常成人一回25~50mg(1~2錠)一日三回服用，視年齡症狀適宜增減其用量。 本藥須由醫師處方使用。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5",
+          "parent_id": null,
+          "level": 1,
+          "number": "",
+          "title": "警語",
+          "title_html": "警語",
+          "path": [
+            "警語"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "警語",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": true
+          }
+        },
+        {
+          "id": "5.1",
+          "parent_id": "5",
+          "level": 2,
+          "number": "",
+          "title": "服用/使用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生",
+          "title_html": "服用/使用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生",
+          "path": [
+            "警語",
+            "服用/使用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "服用/使用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.2",
+          "parent_id": "5",
+          "level": 2,
+          "number": "",
+          "title": "服用/使用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治",
+          "title_html": "服用/使用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治",
+          "path": [
+            "警語",
+            "服用/使用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "服用/使用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6",
+          "parent_id": null,
+          "level": 1,
+          "number": "4",
+          "title": "包裝",
+          "title_html": "包裝",
+          "path": [
+            "包裝"
+          ],
+          "content_text": "50錠 100錠 500錠 1000錠。",
+          "content_html": "<p><span style=\"font-family:'Times New Roman';\">50</span><span style=\"font-family:標楷體;\">錠</span><span style=\"font-family:'Times New Roman';\">&nbsp; &nbsp; 100</span><span style=\"font-family:標楷體;\">錠</span><span style=\"font-family:'Times New Roman';\">&nbsp; &nbsp; 500</span><span style=\"font-family:標楷體;\">錠&nbsp;</span><span style=\"font-family:'Times New Roman';\"> &nbsp; 1000</span><span style=\"font-family:標楷體;\">錠。</span></p>",
+          "search_text": "4\n包裝\n50錠 100錠 500錠 1000錠。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "7",
+          "parent_id": null,
+          "level": 1,
+          "number": "5",
+          "title": "儲存方式",
+          "title_html": "儲存方式",
+          "path": [
+            "儲存方式"
+          ],
+          "content_text": "本品應置於密蓋遮光容器內。",
+          "content_html": "<p><span style=\"font-family:標楷體;\">本品應置於密蓋遮光容器內。</span></p>",
+          "search_text": "5\n儲存方式\n本品應置於密蓋遮光容器內。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6",
+          "parent_id": null,
+          "level": 1,
+          "number": "6",
+          "title": "作用",
+          "title_html": "作用",
+          "path": [
+            "作用"
+          ],
+          "content_text": "本劑具有抗Histamin抗Acetylcholin抗Anaphylaxis作用及支氣管擴張作用。",
+          "content_html": "<p><span style=\"font-family:標楷體;\">本劑具有抗</span><span style=\"font-family:'Times New Roman';\">Histamin</span><span style=\"font-family:標楷體;\">抗</span><span style=\"font-family:'Times New Roman';\">Acetylcholin</span><span style=\"font-family:標楷體;\">抗</span><span style=\"font-family:'Times New Roman';\">Anaphylaxis</span><span style=\"font-family:標楷體;\">作用及支氣管擴張作用。</span></p>",
+          "search_text": "6\n作用\n本劑具有抗Histamin抗Acetylcholin抗Anaphylaxis作用及支氣管擴張作用。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        }
+      ],
+      "full_text": "本劑係由DL-Methylephedrine HCl製成。對中樞興奮等副作用比 Ephedrin HCl少。在臨床上使用Ephedrin HCl所發生之心悸亢進、不眠、興奮、頭痛、血壓上昇等之副作用，使用本劑時甚為少見，對於瞳孔、脈搏等亦無影響,實為一效果良好之支氣管喘息、咳嗽治療劑。\n1\n成分\n1.1\n有效成分及含量\n每錠中含有: DL-Methylephedrine HCl…………………………………………………25mg\n1.2\n其他成分(賦形劑)\nLactose、Potato Starch、Sodium Starch Glycolate、National 1551、 Food color Blue No.1 、 Magnesium Stearate 。\n2\n用途(適應症)\n支氣管喘息、蕁麻疹、過敏性疾患、支氣管炎、咳嗽。\n使用上注意事項\n有下列情形者，請勿使用\n有下列情形者，使用前請洽醫師診治\n有下列情形者，使用前請先諮詢醫師藥師藥劑生\n其他使用上注意事項\n3\n用法用量\n通常成人一回25~50mg(1~2錠)一日三回服用，視年齡症狀適宜增減其用量。 本藥須由醫師處方使用。\n警語\n服用/使用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生\n服用/使用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治\n4\n包裝\n50錠 100錠 500錠 1000錠。\n5\n儲存方式\n本品應置於密蓋遮光容器內。\n6\n作用\n本劑具有抗Histamin抗Acetylcholin抗Anaphylaxis作用及支氣管擴張作用。",
+      "main_factories": [
+        {
+          "number": "1",
+          "name": "安星製藥股份有限公司",
+          "address": "新竹縣新豐鄉鳳坑村坑子口６７３號"
+        }
+      ],
+      "sub_factories": [],
+      "companies": [
+        {
+          "number": "1",
+          "name": "安星製藥股份有限公司",
+          "address": "新竹縣新豐鄉鳳坑村坑子口６７３號"
+        }
+      ]
+    }
+  ]
+}
