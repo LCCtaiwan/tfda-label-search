@@ -187,3 +187,20 @@ a:focus-visible, button:focus-visible, input:focus-visible, summary:focus-visibl
 .nhi-checklist-item input { width: 20px; height: 20px; min-height: 0; margin: 6px 0 0; padding: 0; accent-color: var(--accent); }
 .nhi-item-text { min-width: 0; }
 .nhi-prior-review { background: var(--warning); color: var(--ink); text-decoration: underline; text-decoration-color: var(--warning-line); text-underline-offset: 3px; }
+
+/* Keep desktop notices readable while bringing search/results into view. */
+@media (min-width: 561px) {
+  main { padding-top: 16px; }
+  main > header { margin-bottom: 8px; }
+  main > header .eyebrow { margin: 0; font-size: 0.8rem; line-height: 1.4; }
+  main > header h1 { margin: 4px 0; font-size: clamp(1.6rem, 3vw, 2rem); line-height: 1.35; }
+  main > header .subtitle { margin: 0; font-size: 0.9rem; line-height: 1.5; }
+  .notice { padding: 5px 10px; font-size: 0.875rem; line-height: 1.5; }
+  .freshness-warning { margin: 8px 0; padding: 6px 10px; font-size: 0.875rem; line-height: 1.5; }
+  .coverage-banner { margin: 8px 0; padding: 5px 8px; font-size: 0.8rem; line-height: 1.5; }
+  #search-form { grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: 6px 12px; margin: 8px 0; padding: 12px; }
+  #search-form label { grid-column: 1 / -1; font-size: 0.9rem; }
+  #search-form button { margin: 0; min-height: 46px; padding: 6px 20px; }
+  .query-hint { margin-bottom: 8px; font-size: 0.8rem; }
+  #status { margin: 6px 0; font-size: 0.875rem; line-height: 1.5; }
+}

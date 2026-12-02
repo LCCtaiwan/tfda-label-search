@@ -6,7 +6,6 @@ Ported from LCCtaiwan/chemodrugstable-query@3d4f4e3; see docs/nhi-port.md.
 from __future__ import annotations
 import argparse
 import hashlib
-import html
 import http.client
 import json
 import re
@@ -21,7 +20,6 @@ import zipfile
 import zlib
 from typing import Callable
 from datetime import date, datetime, timezone
-from html.parser import HTMLParser
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
@@ -47,31 +45,6 @@ class TransientDownloadError(RuntimeError):
 
 class DownloadIntegrityError(RuntimeError):
     """下載內容不完整；重試同一官方來源，不放寬資料驗證。"""
-
-
-class LinkParser(HTMLParser):
-    def __init__(self) -> None:
-        super().__init__(convert_charrefs=True)
-        self.links: list[tuple[str, str]] = []
-        self._href = ""
-        self._text: list[str] = []
-
-    def handle_starttag(self, tag: str, attrs: list[tuple[str, str | None]]) -> None:
-        if tag.lower() != "a":
-            return
-        values = dict(attrs)
-        self._href = values.get("href") or ""
-        self._text = []
-
-    def handle_data(self, data: str) -> None:
-        if self._href:
-            self._text.append(data)
-
-    def handle_endtag(self, tag: str) -> None:
-        if tag.lower() == "a" and self._href:
-            self.links.append((self._href, " ".join(self._text).strip()))
-            self._href = ""
-            self._text = []
 
 
 def checked_url(value: str) -> str:
@@ -313,32 +286,16 @@ def write_status(path: Path | None, status: str, message: str, **details: object
     )
 
 
-def find_whole_rules_file(page_html: str, page_url: str, suffix: str) -> str:
-    parser = LinkParser()
-    parser.feed(page_html)
-    candidates = []
-    for href, label in parser.links:
-        url = urllib.parse.urljoin(page_url, html.unescape(href))
-        if "整份" not in re.sub(r"\s+", "", label) or not urllib.parse.urlsplit(url).path.lower().endswith(suffix):
-            continue
-        candidates.append(checked_url(url))
-    candidates = list(dict.fromkeys(candidates))
-    if len(candidates) != 1:
-        raise RuntimeError(f"無法唯一辨識健保署整份給付規定 {suffix}：{len(candidates)} 個；請人工核對官網")
-    return candidates[0]
-
-
 def update_rules(output: Path, source: dict, *, fetch=download, expected_chapters: set[str] | None = None) -> dict:
-    from tools.nhi.build_nhi_lookup import extract_docx_text, extract_chapters, read_rules, validate_rules, HEADING
+    from tools.nhi.build_nhi_lookup import extract_docx_text, extract_chapters, read_rules, validate_rules
     # Validate prior state before downloading; corruption must never reset history.
     previous = read_rules(output) if output.exists() else None
+    if not expected_chapters:
+        raise RuntimeError("健保品項未提供任何給付章號，停止更新")
+    docx_url = checked_url(source["rulesDocx"])
+    pdf_url = checked_url(source["rulesPdf"])
     with tempfile.TemporaryDirectory(prefix="nhi-rules-") as directory:
         temp = Path(directory)
-        page = temp / "page.html"
-        fetch(source["rulesPage"], page)
-        page_html = page.read_text(encoding="utf-8")
-        docx_url = find_whole_rules_file(page_html, source["rulesPage"], ".docx")
-        pdf_url = find_whole_rules_file(page_html, source["rulesPage"], ".pdf")
         docx = temp / "rules.docx"
         pdf = temp / "rules.pdf"
         final_docx, _ = fetch(docx_url, docx, validator=inspect_rules_docx)
@@ -357,17 +314,12 @@ def update_rules(output: Path, source: dict, *, fetch=download, expected_chapter
                 if previous["meta"][field] != digest:
                     raise RuntimeError(f"健保規定同版內容雜湊改變：{field}，請人工核對")
         text = extract_docx_text(docx)
-        expected = {match[1] for match in HEADING.finditer(text)}
-        chapters, missing = extract_chapters(text, expected)
+        chapters, missing = extract_chapters(text, expected_chapters)
         if missing or len(chapters) < 100:
-            raise RuntimeError(f"健保條文章節不完整：{len(chapters)} 章；缺漏或重複：{missing[:20]}")
-        if previous and (len(chapters) < len(previous["chapters"]) * 0.9
+            raise RuntimeError(f"健保條文章節不完整：{len(chapters)} 章；未找到：{missing}")
+        if previous and (len(chapters) < len(expected_chapters & previous["chapters"].keys()) * 0.9
                          or len(text) < previous["meta"]["text_chars"] * 0.9):
             raise RuntimeError("健保條文較上一版減少超過 10%，請人工核對")
-        if expected_chapters:
-            absent = sorted(expected_chapters - chapters.keys())
-            if absent:
-                raise RuntimeError(f"健保品項所列給付章節在 Word 找不到：{absent[:20]}")
         meta = {
             "version": version,
             "version_date": date(version_key(version)[0] + 1911, *version_key(version)[1:]).isoformat(),
@@ -379,6 +331,8 @@ def update_rules(output: Path, source: dict, *, fetch=download, expected_chapter
             "pdf_pages": pdf_facts.get("pages"),
             "pdf_printed_version": printed_version, "pdf_metadata_version": pdf_facts["metadataVersion"],
             "chapter_count": len(chapters), "text_chars": len(text),
+            "expected_chapter_count": len(expected_chapters), "missing_chapters": missing,
+            "parent_fallback_count": sum(bool(chapter["matchedChapter"]) for chapter in chapters.values()),
         }
         payload = validate_rules({"schema_version": 1, "meta": meta, "chapters": chapters})
         output.parent.mkdir(parents=True, exist_ok=True)

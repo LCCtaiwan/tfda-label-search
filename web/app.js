@@ -96,9 +96,10 @@ let nhiIndexPromise;
 let nhiRulesPromise;
 const NHI_PAGE = "https://www.nhi.gov.tw/ch/np-2508-1.html";
 
-function renderNhiChapter(section, number, source) {
+function renderNhiChapter(section, number, source, matchedChapter) {
   const header = element("header", undefined, "nhi-chapter-header");
   header.append(element("h3", `給付章節 ${number}`));
+  if (matchedChapter) header.append(element("p", `品項列章節 ${number} 未有獨立條文，顯示父章節 ${matchedChapter} 原文。`, "nhi-matched-chapter"));
   const sentences = priorReviewSentences(source);
   if (sentences.length) {
     header.append(element("span", "需事前審查", "nhi-prior-review-tag"));
@@ -194,7 +195,7 @@ async function showNhi(item, panel, token) {
     }
     for (const number of numbers) {
       const section = element("section", undefined, "nhi-chapter");
-      renderNhiChapter(section, number, rules.chapters[number].text);
+      renderNhiChapter(section, number, rules.chapters[number].text, rules.chapters[number].matchedChapter);
       content.append(section);
     }
   } catch (error) {

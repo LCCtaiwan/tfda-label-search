@@ -14,7 +14,7 @@ async function search(page, q) {
     await page.locator("#search-panel > summary").click();
   }
   await page.locator("#query").fill(q);
-  await page.getByRole("button", { name: "查詢仿單" }).click();
+  await page.getByRole("button", { name: "查詢", exact: true }).click();
   await expect(page).toHaveURL(url => url.searchParams.get("q") === q && !url.searchParams.has("license"));
   await expect(page.locator("#status")).toHaveText(/^(?:找到 \d+ 張藥證，已顯示 \d+ 張。|已開啟仿單：.+|查無符合的藥證。.*|請輸入 2 到 100 個字元。)$/u);
 }
@@ -580,4 +580,23 @@ test("健保最近更新失敗時顯示舊版警告，首次失敗顯示尚未�
     }
   }
   expect(errors).toEqual([]);
+});
+
+test("桌機頁首精簡，網站名稱一致，過期警告與搜尋結果留在首屏", async ({ page }) => {
+  await page.setViewportSize({ width: 1280, height: 800 });
+  await page.clock.setFixedTime("2026-10-01T08:00:00+08:00");
+  await page.goto("/?q=TEST%20INGREDIENT");
+  await expect(page).toHaveTitle("藥品仿單與健保給付查詢");
+  await expect(page.getByRole("heading", { level: 1 })).toHaveText("藥品仿單與健保給付查詢");
+  await expect(page.getByRole("button", { name: "查詢", exact: true })).toBeInViewport();
+  await expect(page.locator("#freshness-warning")).toBeVisible();
+  await expect(page.locator("#freshness-warning")).toContainText("16 天沒有更新");
+  await expect(page.locator("#freshness-warning")).toBeInViewport();
+  await expect(page.locator(".notice > div")).toBeVisible();
+  await expect(page.locator(".coverage-full")).toBeVisible();
+  await expect(page.locator("#results article")).toHaveCount(2);
+  await expect(page.locator("#results .drug-name").first()).toBeInViewport();
+  const firstResult = await page.locator("#results .drug-name").first().boundingBox();
+  expect(firstResult.y + firstResult.height).toBeLessThanOrEqual(640);
+  expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
 });

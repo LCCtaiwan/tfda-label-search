@@ -2,7 +2,7 @@
 
 ## Current Goal
 
-目前為基本資料查藥 → 同頁查看健保給付規定與結構化仿單。搜尋不包含條文全文；歷史 Pagefind 紀錄保留作決策證據，現行不使用。
+「藥品仿單與健保給付查詢」：基本資料查藥 → 同頁查看健保給付規定與結構化仿單。搜尋不包含條文全文；歷史 Pagefind 紀錄保留作決策證據，現行不使用。
 
 ## Stack And Run Commands
 
@@ -37,6 +37,53 @@ npm run serve
 - 未經另外明確授權，不推送、部署、建立付費資源或大量呼叫官方 API。
 
 ## Completed Work
+
+### 2026-12-02：C-045 固定來源、章號回歸與桌機頁首
+
+- Checkpoint：先讀 AGENTS、README、PROGRESS、相關開發紀錄及來源／前端／測試。機器 air；分支與 HEAD 採使用者提供 `air/nhi-merge`／`a4aba00`，沒有讀寫 `.git`、fetch／切分支／commit／push／部署或連網，也沒有 TFDA API。開工來源副本與 SHA-256 清單在 `/tmp/tfda-c045-before`，原有修改保留。未修改 chemodrugstable-query。
+- A 依據與變更：協調者提供規定網頁 403／Cloudflare challenge、固定檔案 200 的實測結果，本輪未連線重驗。rules_source.json 恢復指定的 rulesDocx／rulesPdf，rulesPage 僅保留官方連結，不 fetch；移除 find_whole_rules_file、LinkParser 與不使用的 HTML imports。版本防倒退、同版 Word／PDF 雜湊不得改變、PDF 日期／頁數／完整性檢查保留。README、部署及移植維護文件明示：健保署換檔案網址時由維護者更新設定，不自動找頁面或繞 challenge。
+- B 章節：Word HEADING 要求完整章號後立即接句點，避免 0.2×、2.5毫克、2.5xULN、3.1歲、8.1~7 等內文誤當標題；預期章號只來自品項 benefit_chapter，update_rules 不再把所有偵測標題當成必需章。依使用者指定的舊行為，重複章號採第一段，缺子章回退父章，matchedChapter 記錄實際章號，前端顯示父章說明。Python／JS 驗證對照須為合法祖先；既有 schema-1 JSON 可讀取省略標點的歷史標題，只有新 Word 標題偵測採嚴格格式，不改寫原文。縮減檢查改以新預期章號與舊版鍵的交集比較，避免由全文件選取改為品項選取後，單因選取範圍改變而誤報；文字量／版本檢查保留。
+- 回歸 fixture：tests/fixtures/nhi/heading-regressions.txt 只有 1,368 bytes，從本機 Word 取短行片段並移除行尾空白，沒有放入整份文件。涵蓋 0.2／0.3／0.4／0.5／2.5／2.18／3.1／3.2／4.1／8.1／9.32.1／9.32.2，另測首次優先、父章、未被品項引用的標題不強制收錄，以及固定 fetch 白名單只允許設定中的 Word／PDF，不允許規定頁。
+- C 網站：統一 title／h1／description／文件中的現行名稱為「藥品仿單與健保給付查詢」，按鈕為「查詢」；歷史開發紀錄與真實路徑不改寫。桌機精簡 header、免責／過期／涵蓋區的字級、padding、margin，搜尋框與按鈕並排；免責全文仍可見，過期警告未隱藏，手機既有行為保留。開工比對確認原 E2E 全部檢查保留，只替換按鈕 selector；新增桌機首屏／過期可見／網站名稱測試，另加父章 metadata 的 Node 測試。
+
+真實資料驗證（B：revise，離線執行，沒有放寬缺章）：
+
+```sh
+python3 /tmp/tfda-c045-real-check.py
+# exit 1；真實 Word／PDF／品項來源均為 output/nhi-real，fetch 注入只作本機 copy
+# expected_chapter_count=545, chapter_count=544, not_found=["7.1"]
+# Word extracted text_chars=522545；六個 parent fallbacks，見下
+# rules_json_bytes=null；更新在驗證時失敗，沒有產生 output/nhi-real/c045-verified/rules.json
+```
+
+- 六個父章對照：1.3.2.6 → 1.3.2；2.1.1.6 → 2.1.1；2.1.5.2 → 2.1.5；2.6.4.2 → 2.6.4；5.2.2.1 → 5.2.2；13.3.3 → 13.3。
+- `7.1` 原始行為 `7.1\t.消化性潰瘍用藥：`，號碼與點之間有 tab，與本輪「立即接點」規格不同。依使用者明確要求不 hack、不略過、不產生少一章的成功版本，待協調者決定。完整 update_rules 已使用實際 inspect_docx、pdfinfo、pdftotext、日期與版本檢查，只替換 fetch 為白名單本機複製；呼叫恰為設定中兩個固定官方 URL，沒有規定頁或任何網路。輸入文件未修改；沒有 rules.json，因此容量不是 0-byte 空檔，而是無新檔可量測。離線腳本與報告在 `/tmp/tfda-c045-real-check.py`、`/tmp/tfda-c045-real-report.json`。
+
+工具檢查（離線，pass）：
+
+```sh
+python3 -m unittest discover -s tests -p 'test_nhi_rules.py'
+# 初輪 13 tests, OK；後續另加品項選取測試納入全套
+python3 -m unittest discover -s tests -p 'test_*.py'
+# 初輪 156，最後 157 tests in 6.448s, OK
+node --test tests/*.test.mjs
+# 30 passed, 0 failed，約 2.78 秒
+node scripts/build-lookup.mjs --input tests/fixtures/lookup-sample.json --input tests/fixtures/structured-real-sample.json --nhi-rules tests/fixtures/nhi/rules.json --output site
+# exit 0，5 張藥證、56 個仿單章節，catalog 812 bytes
+node scripts/prepare-e2e.mjs
+# exit 0，114 張藥證、5,506 個仿單章節，catalog 16,114 bytes
+node --check web/nhi-data.js
+node --check web/app.js
+node --check tests/e2e/search.spec.mjs
+# 全部 exit 0
+node node_modules/@playwright/test/cli.js test --list
+# 25 tests，可載入，不是實跑通過
+```
+
+- 工具檢查受阻：`node node_modules/@playwright/test/cli.js test` exit 1，webServer 在 127.0.0.1:4173 socket.bind 得 PermissionError: [Errno 1] Operation not permitted，Chromium 未啟動。沒有繞過 sandbox，不能宣稱桌機內容首屏、免責／過期可見、手機橫捲、console、視覺或使用者驗收通過。
+- 自己檢查：以開工副本檢查範圍與新行空白；既有 E2E 除查詢按鈕 selector 外保持逐字不變，CSS 只調桌機間距及表單配置；健保失敗仍沿 C-044 保留上一個成功版與獨立仿單更新。正式檔案沒有提交，所有來源修改未提交。
+- 7.1 決定：章號與句點之間允許空白／tab（`HEADING` 改為 `[ \t]*\.`），加回歸測試。真實離線重跑 update_rules：545／545 章全部找到（6 章回退父章），版本 115.12.1（2026-12-01），rules.json 1,114,219 bytes，226 章提及事前審查。Python 全部、Node 30、Playwright 25／25 本機通過；已核對桌機首屏截圖。尚未合併 main、未觸發正式排程。
+- 未完成／接續：合併 main 後由正式排程首次抓取真實條文並發布；請確認執行摘要的健保狀態。
 
 ### 2026-12-02：C-044 健保更新失敗與仿單流程分離
 

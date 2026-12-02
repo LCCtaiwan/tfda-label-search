@@ -10,6 +10,7 @@ from tools.nhi import build_nhi_lookup as builder
 from tools.nhi import update_from_official as updater
 
 FIXTURES = Path(__file__).parent / "fixtures/nhi"
+SOURCE = json.loads((Path(__file__).resolve().parents[1] / "tools/nhi/rules_source.json").read_text())
 
 
 class NhiRulesTests(unittest.TestCase):
@@ -22,13 +23,41 @@ class NhiRulesTests(unittest.TestCase):
         self.assertNotIn("9.27", chapters["9.26"]["text"])
         self.assertNotIn("1.10", chapters["1.1"]["text"])
 
-    def test_never_guess_parent_or_select_ambiguous_contents_heading(self):
-        chapters, missing = builder.extract_chapters("9.26.Title\nRule\n9.26.Title\nOther", {"9.26", "9.26.1"})
-        self.assertEqual(chapters, {})
-        self.assertEqual(set(missing), {"9.26", "9.26.1"})
+    def test_first_occurrence_and_parent_fallback_keep_source_mapping(self):
+        text = "9.26.Title\nCurrent rule\n9.27.Next\nNext rule\n9.26.Title\nOld appendix"
+        chapters, missing = builder.extract_chapters(text, {"9.26", "9.26.1", "8.999"})
+        self.assertEqual(missing, ["8.999"])
+        self.assertEqual(chapters["9.26"]["text"], "9.26.Title\nCurrent rule")
+        self.assertEqual(chapters["9.26.1"]["text"], chapters["9.26"]["text"])
+        self.assertEqual(chapters["9.26.1"]["matchedChapter"], "9.26")
+        self.assertEqual(chapters["9.26"]["matchedChapter"], "")
         self.assertEqual(builder.chapter_tokens("9.26.、 1.1；9.26"), ["9.26", "1.1"])
         with self.assertRaises(ValueError):
             builder.chapter_tokens("9.26 未知")
+
+    def test_real_heading_regressions_exclude_doses_ages_and_old_appendix(self):
+        text = (FIXTURES / "heading-regressions.txt").read_text()
+        headings = [match[1] for match in builder.HEADING.finditer(text)]
+        for fake in ["0.2", "0.3", "0.4", "0.5"]:
+            self.assertNotIn(fake, headings)
+        for number in ["2.5", "2.18", "3.1", "3.2", "4.1", "8.1"]:
+            self.assertEqual(headings.count(number), 1, number)
+        chapters, missing = builder.extract_chapters(text, {"2.5", "2.18", "3.1", "3.2", "4.1", "8.1", "9.32.1", "9.32.2"})
+        self.assertEqual(missing, [])
+        self.assertIn("2.5.(刪除)", chapters["2.5"]["text"])
+        self.assertIn("115/2/1", chapters["9.32.1"]["text"])
+        self.assertIn("113/6/1", chapters["9.32.2"]["text"])
+        self.assertNotIn("Nilotinib200mg", chapters["9.32.1"]["text"])
+        for body in ["2.5毫克/公斤/天", "0.2×（___）", "2.5xULN", "3.1歲以下…", "8.1~7項規定…"]:
+            self.assertIsNone(builder.HEADING.match(body), body)
+
+    def test_real_heading_with_tab_before_dot(self):
+        # 健保署 Word 原文：章號與句點之間夾 tab（7.1\t.消化性潰瘍用藥）
+        text = "7.1\t.消化性潰瘍用藥：\n1.藥品種類：\n7.2.其他\n"
+        chapters, missing = builder.extract_chapters(text, {"7.1"})
+        self.assertEqual(missing, [])
+        self.assertIn("消化性潰瘍用藥", chapters["7.1"]["text"])
+        self.assertNotIn("7.2.其他", chapters["7.1"]["text"])
 
     def test_calendar_dates_regression_and_pdf_newer_are_rejected(self):
         for invalid in ["115.2.30", "115.13.1", "2026-07-23", "", "115.0.1"]:
@@ -40,11 +69,10 @@ class NhiRulesTests(unittest.TestCase):
         with self.assertRaisesRegex(RuntimeError, "新於"):
             updater.assess_source_versions("115.7.23", "115.7.24", "115.7.20")
 
-    def test_source_discovery_and_redirect_allowlist(self):
-        page = '<a href="/whole.docx">整份給付規定內容 Word</a><a href="/whole.pdf">整份 PDF</a>'
-        self.assertEqual(updater.find_whole_rules_file(page, builder.OFFICIAL_RULES_PAGE, ".docx"), "https://www.nhi.gov.tw/whole.docx")
-        with self.assertRaisesRegex(RuntimeError, "唯一"):
-            updater.find_whole_rules_file(page.replace("整份", "部分"), builder.OFFICIAL_RULES_PAGE, ".pdf")
+    def test_fixed_source_and_redirect_allowlist(self):
+        self.assertNotEqual(SOURCE["rulesDocx"], SOURCE["rulesPage"])
+        self.assertTrue(SOURCE["rulesDocx"].endswith(".docx"))
+        self.assertTrue(SOURCE["rulesPdf"].endswith(".pdf"))
         for url in ["http://www.nhi.gov.tw/a", "https://evil.example/a", "https://user@www.nhi.gov.tw/a", "https://www.nhi.gov.tw:444/a"]:
             with self.subTest(url=url), self.assertRaises(RuntimeError):
                 updater.checked_url(url)
@@ -85,7 +113,7 @@ class NhiRulesTests(unittest.TestCase):
             prior = (FIXTURES / "rules.json").read_bytes()
             path.write_bytes(prior)
             with self.assertRaisesRegex(RuntimeError, "fixture download failure"):
-                updater.update_rules(path, {"rulesPage": builder.OFFICIAL_RULES_PAGE},
+                updater.update_rules(path, SOURCE, expected_chapters={"1.1"},
                                      fetch=Mock(side_effect=RuntimeError("fixture download failure")))
             self.assertEqual(path.read_bytes(), prior)
             with self.assertRaisesRegex(RuntimeError, "同版內容"):
@@ -95,15 +123,27 @@ class NhiRulesTests(unittest.TestCase):
     def run_mock_update(self, path, *, version="115.7.23", text=None, expected=None):
         # Mock only transport/document inspectors; splitting/validation/atomic write are real.
         def fetch(url, target, **kwargs):
-            target.write_text('<a href="/whole.docx">整份 Word</a><a href="/whole.pdf">整份 PDF</a>')
+            self.assertIn(url, {SOURCE["rulesDocx"], SOURCE["rulesPdf"]})
+            target.write_text("fixture")
             return url, ""
         if text is None:
-            text = "\n".join(f"1.{i} Title\n原文條文。" for i in range(1, 101))
+            text = "\n".join(f"1.{i}. Title\n原文條文。" for i in range(1, 101))
         with patch.object(updater, "inspect_rules_docx", return_value={"modifiedVersion": version, "sha256": "c" * 64}), \
              patch.object(updater, "inspect_rules_pdf", return_value={"metadataVersion": version, "sha256": "d" * 64}), \
              patch.object(updater, "detect_rules_version", return_value=version), \
              patch.object(builder, "extract_docx_text", return_value=text):
-            return updater.update_rules(path, {"rulesPage": builder.OFFICIAL_RULES_PAGE}, fetch=fetch, expected_chapters=expected)
+            return updater.update_rules(path, SOURCE, fetch=fetch, expected_chapters=expected if expected is not None else {f"1.{i}" for i in range(1, 101)})
+
+    def test_fixed_download_uses_only_item_chapters_not_every_heading(self):
+        with tempfile.TemporaryDirectory() as directory:
+            path = Path(directory) / "rules.json"
+            text = "0.2×（___）\n" + "\n".join(f"1.{i}. Title\n原文條文。" for i in range(1, 101))
+            text += "\n9.99.Not listed by NHI items\nThis is not a required chapter."
+            self.run_mock_update(path, text=text)
+            payload = builder.read_rules(path)
+            self.assertEqual(len(payload["chapters"]), 100)
+            self.assertNotIn("9.99", payload["chapters"])
+            self.assertNotIn("0.2", payload["chapters"])
 
     def test_update_success_and_missing_chapters_never_replace_prior(self):
         with tempfile.TemporaryDirectory() as directory:

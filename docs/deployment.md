@@ -96,3 +96,10 @@ Required reviewer 的可用性取決於 repository 可見度與 GitHub 方案；
 refresh 在九來源預檢後，用 Poppler 核對整份健保 PDF，並以 Word 條文及修改日期建立 `nhi/rules.json`。健保工具安裝、下載或驗證失敗時，留下 warning、步驟摘要及 `nhi/status.json`，保留既有 rules；首次沒有 rules 也照常同步仿單，不建立空規定。新版部署預檢與 release 同時傳入 `--nhi-rules state/nhi/rules.json`、`--nhi-status state/nhi/status.json`，後者明確失敗時可接受前者缺檔。先成功執行一次新版 refresh，才會有 status；不要把缺少狀態紀錄當作更新成功。
 
 仿單自己的失敗、部分進度保存及是否可自動發布判定保持原樣。仿單成功而健保失敗的排程可發布更新的仿單，公開 `release.json` 保留健保失敗欄位；網站顯示舊版警告或「健保條文尚未取得」。綠色 job 不代表健保最新，主管判讀見 README。Word／PDF 只作暫存，不公開鏡像；JSON 欄位見 [data-api](data-api.md)。本輪未下載官方檔案或執行 Actions，正式流程仍需維護者在授權環境確認。
+
+
+## C-045 固定檔案網址與章節維護
+
+網站名稱為「藥品仿單與健保給付查詢」。健保規定下載只讀 `tools/nhi/rules_source.json` 的 `rulesDocx`／`rulesPdf`，不 fetch `rulesPage`，後者只作公開官方連結。若健保署變更檔案網址，由維護者更新這兩欄，再沿既有版本與雜湊檢查；不以 browser UA 或 challenge 繞過方式處理。章號依品項檔選取，第一次出現優先，找不到回退父章並保留 matchedChapter；仍缺章則維持 C-044 的失敗 warning／沿用舊版，仿單獨立更新。
+
+本機真實資料離線演練目前為 revise：545 章找到 544 章，缺 `7.1`，因實際章號與句點之間有 tab，不符合本輪要求的立即接點格式。沒有放寬或跳過，也沒有產生新 rules.json；協調者決定格式前，不得把這批宣稱為成功更新。

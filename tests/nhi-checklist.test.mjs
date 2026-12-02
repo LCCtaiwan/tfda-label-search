@@ -64,3 +64,14 @@ test("sentence highlights intersect item slices and preserve decimals, punctuati
   assert.ok(sentences.some(sentence => sentence.text.includes("4.5 mg")));
   assert.equal(highlightNhiSlice(source, 0, source.length, []).map(slice => slice.text).join(""), source);
 });
+
+test("parent fallback metadata is validated without changing the parent's original text", async () => {
+  const { readFile } = await import("node:fs/promises");
+  const { validateRules } = await import("../web/nhi-data.js");
+  const payload = JSON.parse(await readFile(new URL("./fixtures/nhi/rules.json", import.meta.url), "utf8"));
+  const original = payload.chapters["1.1"].text;
+  payload.chapters["1.1.9"] = { ...payload.chapters["1.1"], matchedChapter: "1.1" };
+  assert.equal(validateRules(payload).chapters["1.1.9"].text, original);
+  payload.chapters["1.1.9"].matchedChapter = "1.10";
+  assert.throws(() => validateRules(payload), /原文缺漏/u);
+});

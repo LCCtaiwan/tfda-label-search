@@ -21,8 +21,11 @@ export function validateRules(payload) {
     throw new Error("健保規定版本日期不一致");
   }
   for (const [number, rule] of Object.entries(payload.chapters)) {
-    if (chapterTokens(number)[0] !== number || typeof rule?.text !== "string" || !rule.text.trim()
-      || !rule.text.trimStart().startsWith(number)) {
+    const matched = rule?.matchedChapter || number;
+    if (chapterTokens(number)[0] !== number || chapterTokens(matched)[0] !== matched
+      || (matched !== number && !number.startsWith(`${matched}.`))
+      || typeof rule?.text !== "string" || !rule.text.trim()
+      || !new RegExp(`^\\s*${matched.replaceAll(".", "\\.")}(?:\\.(?!\\d)|(?=\\s|$))`, "u").test(rule.text)) {
       throw new Error(`健保規定章節原文缺漏：${number}`);
     }
   }

@@ -31,8 +31,8 @@ class NhiStatusTests(unittest.TestCase):
                 if has_previous:
                     rules_path.write_bytes(FIXTURE.read_bytes())
                 with self.assertRaisesRegex(RuntimeError, "fixture failure"):
-                    update_rules(rules_path, {"rulesPage": "https://www.nhi.gov.tw/ch/np-2508-1.html"},
-                                 fetch=Mock(side_effect=RuntimeError("fixture failure")))
+                    update_rules(rules_path, json.loads((Path(__file__).resolve().parents[1] / "tools/nhi/rules_source.json").read_text()),
+                                 expected_chapters={"1.1"}, fetch=Mock(side_effect=RuntimeError("fixture failure")))
                 result_path = root / "result.json"
                 result_path.write_text(json.dumps({"status": "failed", "message": "fixture failure"}))
                 status_path = root / "status.json"

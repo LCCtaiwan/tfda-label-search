@@ -59,37 +59,39 @@ def extract_docx_text(docx_path: Path, minimum_chars: int = MIN_RULES_TEXT_CHARS
     return text
 
 
-# A chapter heading must occupy the start of a line. The complete number is
-# captured before title text, so 9.2 cannot match 9.20 or 9.2.1.
-HEADING = re.compile(r"(?m)^[ \t]*(\d{1,2}(?:\.\d{1,3}){1,5})(?:[ \t]*\.)?[ \t]*(?=[^\d\s.])")
+# A real Word heading has a period immediately after its complete number.
+# This excludes doses/ages/references such as 2.5毫克, 0.2× and 8.1~7項.
+HEADING = re.compile(r"(?m)^[ \t]*(\d{1,2}(?:\.\d{1,3}){1,5})[ \t]*\.(?!\d)[ \t]*(?=\S)")
 
 
 def extract_chapters(text: str, expected: set[str]) -> tuple[dict, list[str]]:
-    # Keep Word's extracted text verbatim, including punctuation and line breaks.
+    # The first occurrence is current text; later repeats may be old appendices.
     headings = list(HEADING.finditer(text))
-    by_number = {}
+    first = {}
     for heading in headings:
-        by_number.setdefault(heading[1], []).append(heading)
+        first.setdefault(heading[1], heading)
     chapters = {}
     missing = []
     for number in sorted(expected, key=lambda key: tuple(map(int, key.split(".")))):
         chapter_tokens(number)
-        matches = by_number.get(number, [])
-        # Repeated headings can be a contents page. Fail rather than select one.
-        if len(matches) != 1:
+        matched = number
+        while "." in matched and matched not in first:
+            matched = matched.rsplit(".", 1)[0]
+        if matched not in first:
             missing.append(number)
             continue
-        start = matches[0]
+        start = first[matched]
         end = len(text)
         for heading in headings:
-            if heading.start() > start.start() and not heading[1].startswith(number + "."):
+            if heading.start() > start.start() and not heading[1].startswith(matched + "."):
                 end = heading.start()
                 break
         content = text[start.start():end].rstrip("\n")
         if not content[start.end() - start.start():].strip():
             missing.append(number)
             continue
-        chapters[number] = {"title": content.splitlines()[0], "text": content}
+        chapters[number] = {"title": content.splitlines()[0], "text": content,
+                            "matchedChapter": matched if matched != number else ""}
     return chapters, missing
 
 
@@ -112,8 +114,13 @@ def validate_rules(payload: dict) -> dict:
     for number, chapter in payload["chapters"].items():
         if chapter_tokens(number) != [number] or not isinstance(chapter.get("text"), str):
             raise ValueError("健保規定章節格式錯誤")
-        heading = HEADING.match(chapter["text"])
-        if not heading or heading[1] != number or not chapter["text"][heading.end():].strip():
+        matched = chapter.get("matchedChapter") or number
+        if chapter_tokens(matched) != [matched] or (matched != number and not number.startswith(matched + ".")):
+            raise ValueError(f"健保父章節對照錯誤：{number}")
+        # Existing schema-1 snapshots may omit the final heading period. Reading
+        # those is compatible; discovering new headings in Word remains strict.
+        heading = re.match(rf"^[ \t]*{re.escape(matched)}(?:\.(?!\d)|(?=[ \t]|$))[ \t]*", chapter["text"])
+        if not heading or not chapter["text"][heading.end():].strip():
             raise ValueError(f"健保規定章節原文錯誤：{number}")
     return payload
 
