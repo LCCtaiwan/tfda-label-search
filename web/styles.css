@@ -55,6 +55,9 @@ a:focus-visible, button:focus-visible, input:focus-visible, summary:focus-visibl
 .label-section { margin: 0; border-top: 1px solid var(--line); scroll-margin-top: 12px; }
 .label-section > summary { padding: 14px 0; color: var(--ink); cursor: pointer; font-weight: 700; }
 .label-section > summary h3 { display: inline; font-size: 15px; }
+.label-subsection { margin-left: 14px; }
+.label-subsection > summary { padding: 10px 0; font-weight: 600; }
+.label-subsection > summary h4 { display: inline; font-size: 14px; margin: 0; }
 .original-text { max-width: 38em; margin: 0 auto 20px; white-space: pre-wrap; overflow-wrap: anywhere; font-size: 16px; line-height: 1.8; }
 .original-text p { margin: 0 0 1em; }
 .original-text h4 { margin: 1em 0 0.5em; font-size: 1em; color: var(--ink); }

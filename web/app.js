@@ -321,15 +321,20 @@ function appendLabel(container, doc, prefix) {
   quick.setAttribute("aria-label", "常用章節");
   container.append(quick, controls, toc);
   const chapters = [];
+  // 子節（path 有兩層以上）收進同一個上層章節，避免「用法及用量」「用法及用量 › 用法用量」重複出現。
+  let parent = null;
   doc.sections.forEach((section, i) => {
-    const title = sectionTitle(section, i);
-    const block = element("details", undefined, "label-section");
+    const path = section.path?.length ? section.path : null;
+    const nested = path && path.length > 1 && parent?.top === path[0];
+    const text = section.content_text || "";
+    if (!text.trim() && !(path && path.length === 1)) return; // 官方只列標題、沒有內文的子節不顯示
+    const title = nested ? path.slice(1).join(" › ") : sectionTitle(section, i);
+    const block = element("details", undefined, nested ? "label-section label-subsection" : "label-section");
     block.id = `${prefix}-section-${i + 1}`;
-    block.open = QUICK_CHAPTERS[1].matches.test(title);
     const summary = element("summary");
-    summary.append(element("h3", title));
+    summary.append(element(nested ? "h4" : "h3", title));
     const original = element("div", undefined, "original-text");
-    for (const part of splitLabelText(section.content_text || "")) {
+    for (const part of splitLabelText(text)) {
       const paragraph = element(part.heading ? "h4" : "p", undefined, part.heading ? "original-subheading" : part.marker ? "numbered-item" : "");
       if (part.marker && !part.heading) paragraph.append(element("strong", part.marker), document.createTextNode(part.text.slice(part.marker.length)));
       else paragraph.textContent = part.text;
@@ -338,9 +343,23 @@ function appendLabel(container, doc, prefix) {
     block.append(summary, original);
     const li = element("li");
     li.append(jumpLink(title, block));
-    list.append(li);
-    container.append(block);
-    chapters.push({ title, block });
+    if (nested) {
+      parent.body.append(block);
+      if (!parent.list) {
+        parent.list = element("ol");
+        parent.li.append(parent.list);
+      }
+      parent.list.append(li);
+      block.open = parent.block.open && !parent.hasOpenChild;
+      parent.hasOpenChild ||= block.open;
+    } else {
+      block.open = QUICK_CHAPTERS[1].matches.test(title);
+      list.append(li);
+      container.append(block);
+      parent = path ? { top: path[0], block, body: original, li, list: null, hasOpenChild: false } : null;
+      if (path && path.length > 1) parent = null;
+    }
+    chapters.push({ title: nested ? `${path[0]} › ${title}` : title, block });
   });
   for (const chapter of QUICK_CHAPTERS) {
     const target = chapters.find(({ title }) => chapter.matches.test(title));
