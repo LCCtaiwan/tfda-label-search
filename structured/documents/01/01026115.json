@@ -1,0 +1,365 @@
+{
+  "schema_version": 1,
+  "retrieved_at": "2026-12-02T12:42:42.941406+00:00",
+  "source": {
+    "provider": "衛生福利部食品藥物管理署",
+    "endpoint": "https://mcp.fda.gov.tw/Serv/Query.asmx/GetDrugDoc",
+    "query": {
+      "license": "01026115",
+      "s_code": "",
+      "startdate": "",
+      "enddate": ""
+    }
+  },
+  "document_count": 1,
+  "invalid_xml_chars_removed": 0,
+  "documents": [
+    {
+      "id": "衛署藥製字第026115號:4",
+      "source_kind": "tfda_structured_insert",
+      "license_no": "衛署藥製字第026115號",
+      "matched_license_code": "01026115",
+      "matched_nhi_code": "",
+      "drug_name_zh": "\"陽生\"宜痢定膠囊２公絲（樂必寧）",
+      "drug_name_en": "IRIDINE CAPSULES 2MG (LOPERAMIDE) \"Y.S.\"",
+      "drug_category": "醫師藥師藥劑生指示藥品",
+      "display_category": "",
+      "version": "4",
+      "approved_at": "2026-05-07",
+      "characteristics": {
+        "html": "",
+        "text": ""
+      },
+      "warning": {
+        "html": "",
+        "text": ""
+      },
+      "sections": [
+        {
+          "id": "1",
+          "parent_id": null,
+          "level": 1,
+          "number": "1",
+          "title": "成分",
+          "title_html": "成分",
+          "path": [
+            "成分"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "1\n成分",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.1",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.1",
+          "title": "有效成分及含量",
+          "title_html": "有效成分及含量",
+          "path": [
+            "成分",
+            "有效成分及含量"
+          ],
+          "content_text": "每膠囊含： Loperamide Hydrochloride…………2mg",
+          "content_html": "<p><span style=\"font-family:標楷體;\"><strong>每膠囊含：</strong></span></p><p><span style=\"font-family:標楷體;\"><strong>Loperamide Hydrochloride…………2mg&nbsp;</strong></span></p>",
+          "search_text": "1.1\n有效成分及含量\n每膠囊含： Loperamide Hydrochloride…………2mg",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.2",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.2",
+          "title": "其他成分(賦形劑)",
+          "title_html": "其他成分(賦形劑)",
+          "path": [
+            "成分",
+            "其他成分(賦形劑)"
+          ],
+          "content_text": "Lactose、Starch、Magnesium Stearate、Capsule(Gelatin、Sodium Lauryl Sulfate、Titanium Dioxide、Purified Water、Brilliant Blue FCF、Tartrazine、New Coccin)",
+          "content_html": "<p>Lactose、Starch、Magnesium Stearate、Capsule(Gelatin、Sodium Lauryl Sulfate、Titanium Dioxide、Purified Water、Brilliant Blue FCF、Tartrazine、New Coccin)</p>",
+          "search_text": "1.2\n其他成分(賦形劑)\nLactose、Starch、Magnesium Stearate、Capsule(Gelatin、Sodium Lauryl Sulfate、Titanium Dioxide、Purified Water、Brilliant Blue FCF、Tartrazine、New Coccin)",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "2",
+          "parent_id": null,
+          "level": 1,
+          "number": "2",
+          "title": "用途(適應症)",
+          "title_html": "用途(適應症)",
+          "path": [
+            "用途(適應症)"
+          ],
+          "content_text": "暫時緩解輕微或中度急性腹瀉。",
+          "content_html": "<p>暫時緩解輕微或中度急性腹瀉。</p>",
+          "search_text": "2\n用途(適應症)\n暫時緩解輕微或中度急性腹瀉。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3",
+          "parent_id": null,
+          "level": 1,
+          "number": "3",
+          "title": "使用上注意事項",
+          "title_html": "使用上注意事項",
+          "path": [
+            "使用上注意事項"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3\n使用上注意事項",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": true
+          }
+        },
+        {
+          "id": "3.1",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.1",
+          "title": "有下列情形者，請勿使用",
+          "title_html": "有下列情形者，請勿使用",
+          "path": [
+            "使用上注意事項",
+            "有下列情形者，請勿使用"
+          ],
+          "content_text": "3.1.1 曾因本藥成分引起過敏的人。 3.1.2 腸道發炎的人（如服用抗生素所引起的潰瘍性結腸炎或假膜性結腸炎）。 3.1.3 便祕的人。 3.1.4 腹部腫脹的人。 3.1.5 血便或高燒的人。",
+          "content_html": "<p><span style=\"font-family:標楷體;\"><strong>3.1.1 曾因本藥成分引起過敏的人。</strong></span></p><p><span style=\"font-family:標楷體;\"><strong>3.1.2 腸道發炎的人（如服用抗生素所引起的潰瘍性結腸炎或假膜性結腸炎）。</strong></span></p><p><span style=\"font-family:標楷體;\"><strong>3.1.3 便祕的人。</strong></span></p><p><span style=\"font-family:標楷體;\"><strong>3.1.4 腹部腫脹的人。</strong></span></p><p><span style=\"font-family:標楷體;\"><strong>3.1.5 血便或高燒的人。</strong></span></p>",
+          "search_text": "3.1\n有下列情形者，請勿使用\n3.1.1 曾因本藥成分引起過敏的人。 3.1.2 腸道發炎的人（如服用抗生素所引起的潰瘍性結腸炎或假膜性結腸炎）。 3.1.3 便祕的人。 3.1.4 腹部腫脹的人。 3.1.5 血便或高燒的人。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.2",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.2",
+          "title": "有下列情形者，使用前請洽醫師診治",
+          "title_html": "有下列情形者，使用前請洽醫師診治",
+          "path": [
+            "使用上注意事項",
+            "有下列情形者，使用前請洽醫師診治"
+          ],
+          "content_text": "3.2.1 6歲以下。 3.2.2 哺乳婦。 3.2.3 同時服用其他藥品，例如：降低腸胃蠕動的藥品(如抗膽鹼藥品)，因可能使本藥藥效過強。 3.2.4 肝功能異常的人。",
+          "content_html": "<p><span style=\"font-family:標楷體;\"><strong>3.2.1 6歲以下。</strong></span></p><p><span style=\"font-family:標楷體;\"><strong>3.2.2 哺乳婦。</strong></span></p><p><span style=\"font-family:標楷體;\"><strong>3.2.3 同時服用其他藥品，例如：降低腸胃蠕動的藥品(如抗膽鹼藥品)，因可能使本藥藥效過強。</strong></span></p><p><span style=\"font-family:標楷體;\"><strong>3.2.4&nbsp;肝功能異常的人。</strong></span></p>",
+          "search_text": "3.2\n有下列情形者，使用前請洽醫師診治\n3.2.1 6歲以下。 3.2.2 哺乳婦。 3.2.3 同時服用其他藥品，例如：降低腸胃蠕動的藥品(如抗膽鹼藥品)，因可能使本藥藥效過強。 3.2.4 肝功能異常的人。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.3",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.3",
+          "title": "有下列情形者，使用前請先諮詢醫師藥師藥劑生",
+          "title_html": "有下列情形者，使用前請先諮詢醫師藥師藥劑生",
+          "path": [
+            "使用上注意事項",
+            "有下列情形者，使用前請先諮詢醫師藥師藥劑生"
+          ],
+          "content_text": "3.3.1 孕婦、可能懷孕婦女。",
+          "content_html": "<p><span style=\"font-family:標楷體;\"><strong>3.3.1 孕婦、可能懷孕婦女。</strong></span></p>",
+          "search_text": "3.3\n有下列情形者，使用前請先諮詢醫師藥師藥劑生\n3.3.1 孕婦、可能懷孕婦女。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.4",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.4",
+          "title": "其他使用上注意事項",
+          "title_html": "其他使用上注意事項",
+          "path": [
+            "使用上注意事項",
+            "其他使用上注意事項"
+          ],
+          "content_text": "3.4.1 為防止兒童誤食請妥善保管。 3.4.2 避免陽光直射。 3.4.3 勿超過建議使用量。 3.4.4 一天內不可服用超過一日最大使用量。 3.4.5 服用過量，可能會有便祕、腹脹的現象。",
+          "content_html": "<p><span style=\"font-family:標楷體;\"><strong>3.4.1 為防止兒童誤食請妥善保管。</strong></span></p><p><span style=\"font-family:標楷體;\"><strong>3.4.2 避免陽光直射。</strong></span></p><p><span style=\"font-family:標楷體;\"><strong>3.4.3 勿超過建議使用量。</strong></span></p><p><span style=\"font-family:標楷體;\"><strong>3.4.4 一天內不可服用超過一日最大使用量。</strong></span></p><p><span style=\"font-family:標楷體;\"><strong>3.4.5 服用過量，可能會有便祕、腹脹的現象。</strong></span></p>",
+          "search_text": "3.4\n其他使用上注意事項\n3.4.1 為防止兒童誤食請妥善保管。 3.4.2 避免陽光直射。 3.4.3 勿超過建議使用量。 3.4.4 一天內不可服用超過一日最大使用量。 3.4.5 服用過量，可能會有便祕、腹脹的現象。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "4",
+          "parent_id": null,
+          "level": 1,
+          "number": "4",
+          "title": "用法用量",
+          "title_html": "用法用量",
+          "path": [
+            "用法用量"
+          ],
+          "content_text": "成人及12歲以上 急性腹瀉一次2粒。之後每次腹瀉一次1粒，如果糞便變硬或24小時不曾排便，就不要再服藥了。一日24小時內請勿超過 8 粒。 6歲以上12歲以下 急性腹瀉一次1粒。之後每次腹瀉一次1粒，如果糞便變硬或24小時不曾排便，就不要再服藥了。 依照小孩體重，請注意不得超過下表所列之每日最高限量 小孩體重(公斤) 20-26 27-33 34-39 40-46 47-53 54以上 每日最高劑量 3粒 4粒 5粒 6粒 7粒 8粒",
+          "content_html": "<figure class=\"table\"><table><tbody><tr><td style=\"border:1.0pt solid windowtext;padding:0cm 5.4pt;width:120.5pt;\"><p style=\"text-align:center;\">成人及12歲以上</p></td><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:none;border-right-style:solid;border-top-style:solid;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:280.35pt;\">急性腹瀉一次2粒。之後每次腹瀉一次1粒，如果糞便變硬或24小時不曾排便，就不要再服藥了。一日24小時內請勿超過 8&nbsp;粒。</td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;width:120.5pt;\"><p style=\"text-align:center;\">6歲以上12歲以下</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:280.35pt;\">急性腹瀉一次1粒。之後每次腹瀉一次1粒，如果糞便變硬或24小時不曾排便，就不要再服藥了。</td></tr></tbody></table></figure><p style=\"margin-left:70.0pt;\">依照小孩體重，請注意不得超過下表所列之每日最高限量</p><figure class=\"table\"><table><tbody><tr><td style=\"border:1.0pt solid windowtext;padding:0cm 5.4pt;vertical-align:top;width:99.2pt;\"><p style=\"text-align:center;\">小孩體重(公斤)</p></td><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:none;border-right-style:solid;border-top-style:solid;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:50.25pt;\"><p style=\"text-align:center;\">20-26</p></td><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:none;border-right-style:solid;border-top-style:solid;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:50.3pt;\"><p style=\"text-align:center;\">27-33</p></td><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:none;border-right-style:solid;border-top-style:solid;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:50.25pt;\"><p style=\"text-align:center;\">34-39</p></td><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:none;border-right-style:solid;border-top-style:solid;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:50.3pt;\"><p style=\"text-align:center;\">40-46</p></td><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:none;border-right-style:solid;border-top-style:solid;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:50.25pt;\"><p style=\"text-align:center;\">47-53</p></td><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:none;border-right-style:solid;border-top-style:solid;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:50.3pt;\"><p style=\"text-align:center;\">54以上</p></td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:99.2pt;\"><p style=\"text-align:center;\">每日最高劑量</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:50.25pt;\"><p style=\"text-align:center;\">3粒</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:50.3pt;\"><p style=\"text-align:center;\">4粒</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:50.25pt;\"><p style=\"text-align:center;\">5粒</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:50.3pt;\"><p style=\"text-align:center;\">6粒</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:50.25pt;\"><p style=\"text-align:center;\">7粒</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:50.3pt;\"><p style=\"text-align:center;\">8粒</p></td></tr></tbody></table></figure><p>&nbsp;</p>",
+          "search_text": "4\n用法用量\n成人及12歲以上 急性腹瀉一次2粒。之後每次腹瀉一次1粒，如果糞便變硬或24小時不曾排便，就不要再服藥了。一日24小時內請勿超過 8 粒。 6歲以上12歲以下 急性腹瀉一次1粒。之後每次腹瀉一次1粒，如果糞便變硬或24小時不曾排便，就不要再服藥了。 依照小孩體重，請注意不得超過下表所列之每日最高限量 小孩體重(公斤) 20-26 27-33 34-39 40-46 47-53 54以上 每日最高劑量 3粒 4粒 5粒 6粒 7粒 8粒",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5",
+          "parent_id": null,
+          "level": 1,
+          "number": "5",
+          "title": "警語",
+          "title_html": "警語",
+          "path": [
+            "警語"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "5\n警語",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": true
+          }
+        },
+        {
+          "id": "5.1",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.1",
+          "title": "服用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生",
+          "title_html": "服用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生",
+          "path": [
+            "警語",
+            "服用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生"
+          ],
+          "content_text": "身體部位副作用 胃腸道便祕、腹瀉、腹脹、腹痛、噁心、嘔吐、口乾 神經系統疲倦、頭暈、頭痛、嗜睡 其他過敏反應偶有過敏(皮膚發疹、搔癢症、紅疹)",
+          "content_html": "<figure class=\"table\" style=\"float:left;\"><table><tbody><tr><td style=\"border:1.0pt solid windowtext;height:21.0pt;padding:0cm 5.4pt;vertical-align:top;width:106.1pt;\"><span style=\"font-family:標楷體;\"><strong>身體部位</strong></span></td><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:none;border-right-style:solid;border-top-style:solid;border-width:1.0pt;height:21.0pt;padding:0cm 5.4pt;vertical-align:top;width:297.95pt;\"><span style=\"font-family:標楷體;\"><strong>副作用</strong></span></td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:106.1pt;\"><span style=\"font-family:標楷體;\"><strong>胃腸道</strong></span></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:297.95pt;\"><span style=\"font-family:標楷體;\"><strong>便祕、腹瀉、腹脹、腹痛、噁心、嘔吐、口乾</strong></span></td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:106.1pt;\"><span style=\"font-family:標楷體;\"><strong>神經系統</strong></span></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:297.95pt;\"><span style=\"font-family:標楷體;\"><strong>疲倦、頭暈、頭痛、嗜睡</strong></span></td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:106.1pt;\"><span style=\"font-family:標楷體;\"><strong>其他過敏反應</strong></span></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:297.95pt;\"><span style=\"font-family:標楷體;\"><strong>偶有過敏(皮膚發疹、搔癢症、紅疹)</strong></span></td></tr></tbody></table></figure>",
+          "search_text": "5.1\n服用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生\n身體部位副作用 胃腸道便祕、腹瀉、腹脹、腹痛、噁心、嘔吐、口乾 神經系統疲倦、頭暈、頭痛、嗜睡 其他過敏反應偶有過敏(皮膚發疹、搔癢症、紅疹)",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.2",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.2",
+          "title": "服用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治",
+          "title_html": "服用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治",
+          "path": [
+            "警語",
+            "服用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治"
+          ],
+          "content_text": "5.2.1 若有任何不適情況產生。 5.2.2 連續服用本藥48小時後，腹瀉症狀沒有改善。 5.2.3 有肌肉僵硬、動作不協調、思睡或呼吸減弱時。",
+          "content_html": "<p><span style=\"font-family:標楷體;\"><strong>5.2.1&nbsp;若有任何不適情況產生。</strong></span></p><p><span style=\"font-family:標楷體;\"><strong>5.2.2&nbsp;連續服用本藥48小時後，腹瀉症狀沒有改善。</strong></span></p><p><span style=\"font-family:標楷體;\"><strong>5.2.3&nbsp;有肌肉僵硬、動作不協調、思睡或呼吸減弱時。</strong></span></p>",
+          "search_text": "5.2\n服用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治\n5.2.1 若有任何不適情況產生。 5.2.2 連續服用本藥48小時後，腹瀉症狀沒有改善。 5.2.3 有肌肉僵硬、動作不協調、思睡或呼吸減弱時。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6",
+          "parent_id": null,
+          "level": 1,
+          "number": "6",
+          "title": "包裝",
+          "title_html": "包裝",
+          "path": [
+            "包裝"
+          ],
+          "content_text": "2-1000粒塑膠(PE)瓶裝、鋁箔 (PTP)盒裝。",
+          "content_html": "<p>2-1000粒塑膠(PE)瓶裝、鋁箔 (PTP)盒裝。</p>",
+          "search_text": "6\n包裝\n2-1000粒塑膠(PE)瓶裝、鋁箔 (PTP)盒裝。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "7",
+          "parent_id": null,
+          "level": 1,
+          "number": "7",
+          "title": "儲存方式",
+          "title_html": "儲存方式",
+          "path": [
+            "儲存方式"
+          ],
+          "content_text": "25°C以下。",
+          "content_html": "<p>25°C以下。</p>",
+          "search_text": "7\n儲存方式\n25°C以下。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        }
+      ],
+      "full_text": "1\n成分\n1.1\n有效成分及含量\n每膠囊含： Loperamide Hydrochloride…………2mg\n1.2\n其他成分(賦形劑)\nLactose、Starch、Magnesium Stearate、Capsule(Gelatin、Sodium Lauryl Sulfate、Titanium Dioxide、Purified Water、Brilliant Blue FCF、Tartrazine、New Coccin)\n2\n用途(適應症)\n暫時緩解輕微或中度急性腹瀉。\n3\n使用上注意事項\n3.1\n有下列情形者，請勿使用\n3.1.1 曾因本藥成分引起過敏的人。 3.1.2 腸道發炎的人（如服用抗生素所引起的潰瘍性結腸炎或假膜性結腸炎）。 3.1.3 便祕的人。 3.1.4 腹部腫脹的人。 3.1.5 血便或高燒的人。\n3.2\n有下列情形者，使用前請洽醫師診治\n3.2.1 6歲以下。 3.2.2 哺乳婦。 3.2.3 同時服用其他藥品，例如：降低腸胃蠕動的藥品(如抗膽鹼藥品)，因可能使本藥藥效過強。 3.2.4 肝功能異常的人。\n3.3\n有下列情形者，使用前請先諮詢醫師藥師藥劑生\n3.3.1 孕婦、可能懷孕婦女。\n3.4\n其他使用上注意事項\n3.4.1 為防止兒童誤食請妥善保管。 3.4.2 避免陽光直射。 3.4.3 勿超過建議使用量。 3.4.4 一天內不可服用超過一日最大使用量。 3.4.5 服用過量，可能會有便祕、腹脹的現象。\n4\n用法用量\n成人及12歲以上 急性腹瀉一次2粒。之後每次腹瀉一次1粒，如果糞便變硬或24小時不曾排便，就不要再服藥了。一日24小時內請勿超過 8 粒。 6歲以上12歲以下 急性腹瀉一次1粒。之後每次腹瀉一次1粒，如果糞便變硬或24小時不曾排便，就不要再服藥了。 依照小孩體重，請注意不得超過下表所列之每日最高限量 小孩體重(公斤) 20-26 27-33 34-39 40-46 47-53 54以上 每日最高劑量 3粒 4粒 5粒 6粒 7粒 8粒\n5\n警語\n5.1\n服用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生\n身體部位副作用 胃腸道便祕、腹瀉、腹脹、腹痛、噁心、嘔吐、口乾 神經系統疲倦、頭暈、頭痛、嗜睡 其他過敏反應偶有過敏(皮膚發疹、搔癢症、紅疹)\n5.2\n服用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治\n5.2.1 若有任何不適情況產生。 5.2.2 連續服用本藥48小時後，腹瀉症狀沒有改善。 5.2.3 有肌肉僵硬、動作不協調、思睡或呼吸減弱時。\n6\n包裝\n2-1000粒塑膠(PE)瓶裝、鋁箔 (PTP)盒裝。\n7\n儲存方式\n25°C以下。",
+      "main_factories": [
+        {
+          "number": "1",
+          "name": "台灣陽生製藥工業股份有限公司",
+          "address": "屏東縣屏東市龍華路３８１號"
+        }
+      ],
+      "sub_factories": [],
+      "companies": [
+        {
+          "number": "1",
+          "name": "台灣陽生製藥工業股份有限公司",
+          "address": "屏東縣屏東市龍華路３８１號"
+        }
+      ]
+    }
+  ]
+}

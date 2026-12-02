@@ -1,0 +1,823 @@
+{
+  "schema_version": 1,
+  "retrieved_at": "2026-12-02T12:42:53.310065+00:00",
+  "source": {
+    "provider": "衛生福利部食品藥物管理署",
+    "endpoint": "https://mcp.fda.gov.tw/Serv/Query.asmx/GetDrugDoc",
+    "query": {
+      "license": "01026136",
+      "s_code": "",
+      "startdate": "",
+      "enddate": ""
+    }
+  },
+  "document_count": 1,
+  "invalid_xml_chars_removed": 0,
+  "documents": [
+    {
+      "id": "衛署藥製字第026136號:2",
+      "source_kind": "tfda_structured_insert",
+      "license_no": "衛署藥製字第026136號",
+      "matched_license_code": "01026136",
+      "matched_nhi_code": "",
+      "drug_name_zh": "博敏安膠囊",
+      "drug_name_en": "POMIAN CAPSULES",
+      "drug_category": "醫師藥師藥劑生指示藥品",
+      "display_category": "",
+      "version": "2",
+      "approved_at": "2022-05-06",
+      "characteristics": {
+        "html": "<p>本品由三種分別且有強肝、解毒、抗過敏作用之藥劑，而能發揮相乘之功效。</p><p>【作　　用】</p><figure class=\"table\"><table><tbody><tr><td style=\"border:1.0pt solid black;padding:0cm 5.4pt;vertical-align:top;width:111.75pt;\"><span style=\"font-family:標楷體;\">Glycyrrhizin</span></td><td style=\"border-bottom-style:solid;border-color:black;border-left-style:none;border-right-style:solid;border-top-style:solid;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:304.75pt;\"><span style=\"font-family:標楷體;\">促進副腎皮質激素活化作用，對蕁麻疹、濕疹相關症狀有緩解作用。</span></td></tr><tr><td style=\"border-bottom-style:solid;border-color:black;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:111.75pt;\"><span style=\"font-family:標楷體;\">Orotic Acid</span></td><td style=\"border-bottom:1.0pt solid black;border-left-style:none;border-right:1.0pt solid black;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:304.75pt;\"><span style=\"font-family:標楷體;\">在體內可以生成特有物質 UDG ( uridine diphosphate glucuronic acid )，可協助肝臟解毒作用，協助緩解過敏等症狀。</span></td></tr><tr><td style=\"border-bottom-style:solid;border-color:black;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:111.75pt;\"><span style=\"font-family:標楷體;\">Chlorpheniramine Maleate</span></td><td style=\"border-bottom:1.0pt solid black;border-left-style:none;border-right:1.0pt solid black;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:304.75pt;\"><span style=\"font-family:標楷體;\">能拮抗導致過敏的組織胺 ( Histamine )&nbsp;或類似物質，以達到抗過敏的效果。</span></td></tr></tbody></table></figure>",
+        "text": "本品由三種分別且有強肝、解毒、抗過敏作用之藥劑，而能發揮相乘之功效。 【作 用】 Glycyrrhizin促進副腎皮質激素活化作用，對蕁麻疹、濕疹相關症狀有緩解作用。 Orotic Acid在體內可以生成特有物質 UDG ( uridine diphosphate glucuronic acid )，可協助肝臟解毒作用，協助緩解過敏等症狀。 Chlorpheniramine Maleate能拮抗導致過敏的組織胺 ( Histamine ) 或類似物質，以達到抗過敏的效果。"
+      },
+      "warning": {
+        "html": "",
+        "text": ""
+      },
+      "sections": [
+        {
+          "id": "1",
+          "parent_id": null,
+          "level": 1,
+          "number": "1",
+          "title": "成分",
+          "title_html": "成分",
+          "path": [
+            "成分"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "1\n成分",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.1",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.1",
+          "title": "有效成分及含量",
+          "title_html": "有效成分及含量",
+          "path": [
+            "成分",
+            "有效成分及含量"
+          ],
+          "content_text": "每粒膠囊含: Ammonium Glycyrrhizinate............................................. 100mg Orotic Acid........................................................... 60mg Chlorpheniramine Maleate............................................ 5mg",
+          "content_html": "<p>每粒膠囊含:</p><p>Ammonium Glycyrrhizinate............................................. 100mg</p><p>Orotic Acid........................................................... 60mg</p><p>Chlorpheniramine Maleate............................................ 5mg</p>",
+          "search_text": "1.1\n有效成分及含量\n每粒膠囊含: Ammonium Glycyrrhizinate............................................. 100mg Orotic Acid........................................................... 60mg Chlorpheniramine Maleate............................................ 5mg",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.2",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.2",
+          "title": "其他成分(賦形劑)",
+          "title_html": "其他成分(賦形劑)",
+          "path": [
+            "成分",
+            "其他成分(賦形劑)"
+          ],
+          "content_text": "Dried Potato Starch、Brilliant Blue FCF Tartrazine、Titanium Dioxide、Gelatin、Purified Water、Glycerol、Sodium Lauryl Sulfate、Tartrazine",
+          "content_html": "<p>Dried Potato Starch、Brilliant Blue FCF Tartrazine、Titanium Dioxide、Gelatin、Purified Water、Glycerol、Sodium Lauryl Sulfate、Tartrazine</p>",
+          "search_text": "1.2\n其他成分(賦形劑)\nDried Potato Starch、Brilliant Blue FCF Tartrazine、Titanium Dioxide、Gelatin、Purified Water、Glycerol、Sodium Lauryl Sulfate、Tartrazine",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "2",
+          "parent_id": null,
+          "level": 1,
+          "number": "2",
+          "title": "用途(適應症)",
+          "title_html": "用途(適應症)",
+          "path": [
+            "用途(適應症)"
+          ],
+          "content_text": "暫時緩解過敏性鼻炎，枯草熱所引起之相關症狀( 流鼻涕，打噴嚏，眼睛及喉部搔癢 )及過敏所引起之搔癢，皮膚癢疹。",
+          "content_html": "<p>暫時緩解過敏性鼻炎，枯草熱所引起之相關症狀( 流鼻涕，打噴嚏，眼睛及喉部搔癢 )及過敏所引起之搔癢，皮膚癢疹。</p>",
+          "search_text": "2\n用途(適應症)\n暫時緩解過敏性鼻炎，枯草熱所引起之相關症狀( 流鼻涕，打噴嚏，眼睛及喉部搔癢 )及過敏所引起之搔癢，皮膚癢疹。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3",
+          "parent_id": null,
+          "level": 1,
+          "number": "3",
+          "title": "使用上注意事項",
+          "title_html": "使用上注意事項",
+          "path": [
+            "使用上注意事項"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3\n使用上注意事項",
+          "images": [],
+          "style": {
+            "border": true,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.1",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.1",
+          "title": "有下列情形者，請勿使用",
+          "title_html": "有下列情形者，請勿使用",
+          "path": [
+            "使用上注意事項",
+            "有下列情形者，請勿使用"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.1\n有下列情形者，請勿使用",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.1.1",
+          "parent_id": "3.1",
+          "level": 3,
+          "number": "3.1.1",
+          "title": "曾因本藥成分引起過敏的人。",
+          "title_html": "曾因本藥成分引起過敏的人。",
+          "path": [
+            "使用上注意事項",
+            "有下列情形者，請勿使用",
+            "曾因本藥成分引起過敏的人。"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.1.1\n曾因本藥成分引起過敏的人。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.1.2",
+          "parent_id": "3.1",
+          "level": 3,
+          "number": "3.1.2",
+          "title": "高醛固酮的人 ( Aldosteronism )。",
+          "title_html": "高醛固酮的人 ( Aldosteronism )。",
+          "path": [
+            "使用上注意事項",
+            "有下列情形者，請勿使用",
+            "高醛固酮的人 ( Aldosteronism )。"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.1.2\n高醛固酮的人 ( Aldosteronism )。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.1.3",
+          "parent_id": "3.1",
+          "level": 3,
+          "number": "3.1.3",
+          "title": "肌肉病變的人 ( Myopathy )。",
+          "title_html": "肌肉病變的人 ( Myopathy )。",
+          "path": [
+            "使用上注意事項",
+            "有下列情形者，請勿使用",
+            "肌肉病變的人 ( Myopathy )。"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.1.3\n肌肉病變的人 ( Myopathy )。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.1.4",
+          "parent_id": "3.1",
+          "level": 3,
+          "number": "3.1.4",
+          "title": "低血鉀症的人。",
+          "title_html": "低血鉀症的人。",
+          "path": [
+            "使用上注意事項",
+            "有下列情形者，請勿使用",
+            "低血鉀症的人。"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.1.4\n低血鉀症的人。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.2",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.2",
+          "title": "有下列情形者，使用前請洽醫師診治",
+          "title_html": "有下列情形者，使用前請洽醫師診治",
+          "path": [
+            "使用上注意事項",
+            "有下列情形者，使用前請洽醫師診治"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.2\n有下列情形者，使用前請洽醫師診治",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.2.1",
+          "parent_id": "3.2",
+          "level": 3,
+          "number": "3.2.1",
+          "title": "正在服用以下藥品的人： Fyrisenude，Ethacrynic Acid 以及Thiazide 類利尿劑的人。",
+          "title_html": "正在服用以下藥品的人： Fyrisenude，Ethacrynic Acid 以及Thiazide 類利尿劑的人。",
+          "path": [
+            "使用上注意事項",
+            "有下列情形者，使用前請洽醫師診治",
+            "正在服用以下藥品的人： Fyrisenude，Ethacrynic Acid 以及Thiazide 類利尿劑的人。"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.2.1\n正在服用以下藥品的人： Fyrisenude，Ethacrynic Acid 以及Thiazide 類利尿劑的人。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.2.2",
+          "parent_id": "3.2",
+          "level": 3,
+          "number": "3.2.2",
+          "title": "3 歲以下。",
+          "title_html": "3 歲以下。",
+          "path": [
+            "使用上注意事項",
+            "有下列情形者，使用前請洽醫師診治",
+            "3 歲以下。"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.2.2\n3 歲以下。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.2.3",
+          "parent_id": "3.2",
+          "level": 3,
+          "number": "3.2.3",
+          "title": "嚴重代謝性肝腎疾病的人。",
+          "title_html": "嚴重代謝性肝腎疾病的人。",
+          "path": [
+            "使用上注意事項",
+            "有下列情形者，使用前請洽醫師診治",
+            "嚴重代謝性肝腎疾病的人。"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.2.3\n嚴重代謝性肝腎疾病的人。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.2.4",
+          "parent_id": "3.2",
+          "level": 3,
+          "number": "3.2.4",
+          "title": "有呼吸疾病的人：如慢性支氣管炎、肺氣腫、慢性肺疾病、呼吸急促、呼吸困難、青光眼的人、以及因前列腺肥大引起排尿困難的人。",
+          "title_html": "有呼吸疾病的人：如慢性支氣管炎、肺氣腫、慢性肺疾病、呼吸急促、呼吸困難、青光眼的人、以及因前列腺肥大引起排尿困難的人。",
+          "path": [
+            "使用上注意事項",
+            "有下列情形者，使用前請洽醫師診治",
+            "有呼吸疾病的人：如慢性支氣管炎、肺氣腫、慢性肺疾病、呼吸急促、呼吸困難、青光眼的人、以及因前列腺肥大引起排尿困難的人。"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.2.4\n有呼吸疾病的人：如慢性支氣管炎、肺氣腫、慢性肺疾病、呼吸急促、呼吸困難、青光眼的人、以及因前列腺肥大引起排尿困難的人。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.3",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.3",
+          "title": "有下列情形者，使用前請先諮詢醫師藥師藥劑生",
+          "title_html": "有下列情形者，使用前請先諮詢醫師藥師藥劑生",
+          "path": [
+            "使用上注意事項",
+            "有下列情形者，使用前請先諮詢醫師藥師藥劑生"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.3\n有下列情形者，使用前請先諮詢醫師藥師藥劑生",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.3.1",
+          "parent_id": "3.3",
+          "level": 3,
+          "number": "3.3.1",
+          "title": "孕婦、可能懷孕婦女及哺乳婦。",
+          "title_html": "孕婦、可能懷孕婦女及哺乳婦。",
+          "path": [
+            "使用上注意事項",
+            "有下列情形者，使用前請先諮詢醫師藥師藥劑生",
+            "孕婦、可能懷孕婦女及哺乳婦。"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.3.1\n孕婦、可能懷孕婦女及哺乳婦。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.3.2",
+          "parent_id": "3.3",
+          "level": 3,
+          "number": "3.3.2",
+          "title": "65 歲以上。",
+          "title_html": "65 歲以上。",
+          "path": [
+            "使用上注意事項",
+            "有下列情形者，使用前請先諮詢醫師藥師藥劑生",
+            "65 歲以上。"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.3.2\n65 歲以上。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.3.3",
+          "parent_id": "3.3",
+          "level": 3,
+          "number": "3.3.3",
+          "title": "服用鎮靜藥或安眠藥的人。",
+          "title_html": "服用鎮靜藥或安眠藥的人。",
+          "path": [
+            "使用上注意事項",
+            "有下列情形者，使用前請先諮詢醫師藥師藥劑生",
+            "服用鎮靜藥或安眠藥的人。"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.3.3\n服用鎮靜藥或安眠藥的人。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.3.4",
+          "parent_id": "3.3",
+          "level": 3,
+          "number": "3.3.4",
+          "title": "服用其他綜合感冒藥、鎮咳祛痰藥、鎮暈藥、鼻炎藥或抗過敏藥等的人。",
+          "title_html": "服用其他綜合感冒藥、鎮咳祛痰藥、鎮暈藥、鼻炎藥或抗過敏藥等的人。",
+          "path": [
+            "使用上注意事項",
+            "有下列情形者，使用前請先諮詢醫師藥師藥劑生",
+            "服用其他綜合感冒藥、鎮咳祛痰藥、鎮暈藥、鼻炎藥或抗過敏藥等的人。"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.3.4\n服用其他綜合感冒藥、鎮咳祛痰藥、鎮暈藥、鼻炎藥或抗過敏藥等的人。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.4",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.4",
+          "title": "其他使用上注意事項",
+          "title_html": "其他使用上注意事項",
+          "path": [
+            "使用上注意事項",
+            "其他使用上注意事項"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.4\n其他使用上注意事項",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.4.1",
+          "parent_id": "3.4",
+          "level": 3,
+          "number": "3.4.1",
+          "title": "為防止兒童誤食請妥善保管。",
+          "title_html": "為防止兒童誤食請妥善保管。",
+          "path": [
+            "使用上注意事項",
+            "其他使用上注意事項",
+            "為防止兒童誤食請妥善保管。"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.4.1\n為防止兒童誤食請妥善保管。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.4.2",
+          "parent_id": "3.4",
+          "level": 3,
+          "number": "3.4.2",
+          "title": "避免陽光直射。",
+          "title_html": "避免陽光直射。",
+          "path": [
+            "使用上注意事項",
+            "其他使用上注意事項",
+            "避免陽光直射。"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.4.2\n避免陽光直射。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.4.3",
+          "parent_id": "3.4",
+          "level": 3,
+          "number": "3.4.3",
+          "title": "勿超過建議使用量。",
+          "title_html": "勿超過建議使用量。",
+          "path": [
+            "使用上注意事項",
+            "其他使用上注意事項",
+            "勿超過建議使用量。"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.4.3\n勿超過建議使用量。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.4.4",
+          "parent_id": "3.4",
+          "level": 3,
+          "number": "3.4.4",
+          "title": "不得與酒精性飲料併用。",
+          "title_html": "不得與酒精性飲料併用。",
+          "path": [
+            "使用上注意事項",
+            "其他使用上注意事項",
+            "不得與酒精性飲料併用。"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.4.4\n不得與酒精性飲料併用。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.4.5",
+          "parent_id": "3.4",
+          "level": 3,
+          "number": "3.4.5",
+          "title": "可能引起嗜睡，勿駕車或操作危險性機械。",
+          "title_html": "可能引起嗜睡，勿駕車或操作危險性機械。",
+          "path": [
+            "使用上注意事項",
+            "其他使用上注意事項",
+            "可能引起嗜睡，勿駕車或操作危險性機械。"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.4.5\n可能引起嗜睡，勿駕車或操作危險性機械。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "4",
+          "parent_id": null,
+          "level": 1,
+          "number": "4",
+          "title": "用法用量",
+          "title_html": "用法用量",
+          "path": [
+            "用法用量"
+          ],
+          "content_text": "成人一日 2 次，1 次 1 錠 小兒依年齡適當減量",
+          "content_html": "<figure class=\"table\"><table><tbody><tr><td style=\"border:1.0pt solid black;padding:0cm 5.4pt;vertical-align:top;width:111.75pt;\"><span style=\"font-family:標楷體;\">成人</span></td><td style=\"border-bottom-style:solid;border-color:black;border-left-style:none;border-right-style:solid;border-top-style:solid;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:304.75pt;\"><span style=\"font-family:標楷體;\">一日 2&nbsp;次，1&nbsp;次 1&nbsp;錠</span></td></tr><tr><td style=\"border-bottom-style:solid;border-color:black;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:111.75pt;\"><span style=\"font-family:標楷體;\">小兒</span></td><td style=\"border-bottom:1.0pt solid black;border-left-style:none;border-right:1.0pt solid black;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:304.75pt;\"><span style=\"font-family:標楷體;\">依年齡適當減量</span></td></tr></tbody></table></figure>",
+          "search_text": "4\n用法用量\n成人一日 2 次，1 次 1 錠 小兒依年齡適當減量",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5",
+          "parent_id": null,
+          "level": 1,
+          "number": "5",
+          "title": "警語",
+          "title_html": "警語",
+          "path": [
+            "警語"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "5\n警語",
+          "images": [],
+          "style": {
+            "border": true,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.1",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.1",
+          "title": "服用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生",
+          "title_html": "服用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生",
+          "path": [
+            "警語",
+            "服用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生"
+          ],
+          "content_text": "身體部位副作用 神經系統倦怠感、興奮。 其他口乾、視覺上之困擾。",
+          "content_html": "<figure class=\"table\"><table><tbody><tr><td style=\"border:1.0pt solid black;padding:0cm 5.4pt;vertical-align:top;width:111.75pt;\"><span style=\"font-family:標楷體;\">身體部位</span></td><td style=\"border-bottom-style:solid;border-color:black;border-left-style:none;border-right-style:solid;border-top-style:solid;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:304.75pt;\"><span style=\"color:black;font-family:標楷體;\">副作用</span></td></tr><tr><td style=\"border-bottom-style:solid;border-color:black;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:111.75pt;\"><span style=\"font-family:標楷體;\">神經系統</span></td><td style=\"border-bottom:1.0pt solid black;border-left-style:none;border-right:1.0pt solid black;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:304.75pt;\"><span style=\"font-family:標楷體;\">倦怠感、興奮。</span></td></tr><tr><td style=\"border-bottom-style:solid;border-color:black;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:111.75pt;\"><span style=\"font-family:標楷體;\">其他</span></td><td style=\"border-bottom:1.0pt solid black;border-left-style:none;border-right:1.0pt solid black;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:304.75pt;\"><span style=\"font-family:標楷體;\">口乾、視覺上之困擾。</span></td></tr></tbody></table></figure>",
+          "search_text": "5.1\n服用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生\n身體部位副作用 神經系統倦怠感、興奮。 其他口乾、視覺上之困擾。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.2",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.2",
+          "title": "服用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治",
+          "title_html": "服用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治",
+          "path": [
+            "警語",
+            "服用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "5.2\n服用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.2.1",
+          "parent_id": "5.2",
+          "level": 3,
+          "number": "5.2.1",
+          "title": "電解質代謝：偶而有低血鉀症、血壓上升、Na+ 體液滯留浮腫、體重增加等 Pseudoaldosteronism 症之出現時，應作血中 K+ 值測定，並停止用藥。",
+          "title_html": "電解質代謝：偶而有低血鉀症、血壓上升、Na+ 體液滯留浮腫、體重增加等 Pseudoaldosteronism 症之出現時，應作血中 K+ 值測定，並停止用藥。",
+          "path": [
+            "警語",
+            "服用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治",
+            "電解質代謝：偶而有低血鉀症、血壓上升、Na+ 體液滯留浮腫、體重增加等 Pseudoaldosteronism 症之出現時，應作血中 K+ 值測定，並停止用藥。"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "5.2.1\n電解質代謝：偶而有低血鉀症、血壓上升、Na+ 體液滯留浮腫、體重增加等 Pseudoaldosteronism 症之出現時，應作血中 K+ 值測定，並停止用藥。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.2.2",
+          "parent_id": "5.2",
+          "level": 3,
+          "number": "5.2.2",
+          "title": "神經肌肉：低血鉀症偶爾曾造成肌肉病變，可能有無力感，四肢痙攣，麻痺等現象。",
+          "title_html": "神經肌肉：低血鉀症偶爾曾造成肌肉病變，可能有無力感，四肢痙攣，麻痺等現象。",
+          "path": [
+            "警語",
+            "服用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治",
+            "神經肌肉：低血鉀症偶爾曾造成肌肉病變，可能有無力感，四肢痙攣，麻痺等現象。"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "5.2.2\n神經肌肉：低血鉀症偶爾曾造成肌肉病變，可能有無力感，四肢痙攣，麻痺等現象。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6",
+          "parent_id": null,
+          "level": 1,
+          "number": "6",
+          "title": "包裝",
+          "title_html": "包裝",
+          "path": [
+            "包裝"
+          ],
+          "content_text": "4 ~ 1000 粒鋁箔盒裝、塑膠瓶裝。",
+          "content_html": "<p>4 ~ 1000 粒鋁箔盒裝、塑膠瓶裝。</p>",
+          "search_text": "6\n包裝\n4 ~ 1000 粒鋁箔盒裝、塑膠瓶裝。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "7",
+          "parent_id": null,
+          "level": 1,
+          "number": "7",
+          "title": "儲存方式",
+          "title_html": "儲存方式",
+          "path": [
+            "儲存方式"
+          ],
+          "content_text": "請置於緊閉容器內、並於 25℃以下存放。",
+          "content_html": "<p>請置於緊閉容器內、並於 25℃以下存放。</p>",
+          "search_text": "7\n儲存方式\n請置於緊閉容器內、並於 25℃以下存放。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "8",
+          "parent_id": null,
+          "level": 1,
+          "number": "8",
+          "title": "類別",
+          "title_html": "類別",
+          "path": [
+            "類別"
+          ],
+          "content_text": "醫師藥師藥劑生指示藥品。",
+          "content_html": "<p>醫師藥師藥劑生指示藥品。</p>",
+          "search_text": "8\n類別\n醫師藥師藥劑生指示藥品。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "9",
+          "parent_id": null,
+          "level": 1,
+          "number": "9",
+          "title": "Code No.",
+          "title_html": "Code No.",
+          "path": [
+            "Code No."
+          ],
+          "content_text": "TKP-017",
+          "content_html": "<p>TKP-017</p>",
+          "search_text": "9\nCode No.\nTKP-017",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        }
+      ],
+      "full_text": "本品由三種分別且有強肝、解毒、抗過敏作用之藥劑，而能發揮相乘之功效。 【作 用】 Glycyrrhizin促進副腎皮質激素活化作用，對蕁麻疹、濕疹相關症狀有緩解作用。 Orotic Acid在體內可以生成特有物質 UDG ( uridine diphosphate glucuronic acid )，可協助肝臟解毒作用，協助緩解過敏等症狀。 Chlorpheniramine Maleate能拮抗導致過敏的組織胺 ( Histamine ) 或類似物質，以達到抗過敏的效果。\n1\n成分\n1.1\n有效成分及含量\n每粒膠囊含: Ammonium Glycyrrhizinate............................................. 100mg Orotic Acid........................................................... 60mg Chlorpheniramine Maleate............................................ 5mg\n1.2\n其他成分(賦形劑)\nDried Potato Starch、Brilliant Blue FCF Tartrazine、Titanium Dioxide、Gelatin、Purified Water、Glycerol、Sodium Lauryl Sulfate、Tartrazine\n2\n用途(適應症)\n暫時緩解過敏性鼻炎，枯草熱所引起之相關症狀( 流鼻涕，打噴嚏，眼睛及喉部搔癢 )及過敏所引起之搔癢，皮膚癢疹。\n3\n使用上注意事項\n3.1\n有下列情形者，請勿使用\n3.1.1\n曾因本藥成分引起過敏的人。\n3.1.2\n高醛固酮的人 ( Aldosteronism )。\n3.1.3\n肌肉病變的人 ( Myopathy )。\n3.1.4\n低血鉀症的人。\n3.2\n有下列情形者，使用前請洽醫師診治\n3.2.1\n正在服用以下藥品的人： Fyrisenude，Ethacrynic Acid 以及Thiazide 類利尿劑的人。\n3.2.2\n3 歲以下。\n3.2.3\n嚴重代謝性肝腎疾病的人。\n3.2.4\n有呼吸疾病的人：如慢性支氣管炎、肺氣腫、慢性肺疾病、呼吸急促、呼吸困難、青光眼的人、以及因前列腺肥大引起排尿困難的人。\n3.3\n有下列情形者，使用前請先諮詢醫師藥師藥劑生\n3.3.1\n孕婦、可能懷孕婦女及哺乳婦。\n3.3.2\n65 歲以上。\n3.3.3\n服用鎮靜藥或安眠藥的人。\n3.3.4\n服用其他綜合感冒藥、鎮咳祛痰藥、鎮暈藥、鼻炎藥或抗過敏藥等的人。\n3.4\n其他使用上注意事項\n3.4.1\n為防止兒童誤食請妥善保管。\n3.4.2\n避免陽光直射。\n3.4.3\n勿超過建議使用量。\n3.4.4\n不得與酒精性飲料併用。\n3.4.5\n可能引起嗜睡，勿駕車或操作危險性機械。\n4\n用法用量\n成人一日 2 次，1 次 1 錠 小兒依年齡適當減量\n5\n警語\n5.1\n服用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生\n身體部位副作用 神經系統倦怠感、興奮。 其他口乾、視覺上之困擾。\n5.2\n服用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治\n5.2.1\n電解質代謝：偶而有低血鉀症、血壓上升、Na+ 體液滯留浮腫、體重增加等 Pseudoaldosteronism 症之出現時，應作血中 K+ 值測定，並停止用藥。\n5.2.2\n神經肌肉：低血鉀症偶爾曾造成肌肉病變，可能有無力感，四肢痙攣，麻痺等現象。\n6\n包裝\n4 ~ 1000 粒鋁箔盒裝、塑膠瓶裝。\n7\n儲存方式\n請置於緊閉容器內、並於 25℃以下存放。\n8\n類別\n醫師藥師藥劑生指示藥品。\n9\nCode No.\nTKP-017",
+      "main_factories": [
+        {
+          "number": "1",
+          "name": "杏林新生製藥股份有限公司",
+          "address": "桃園市龍潭區三和村店湖一路２３７號"
+        }
+      ],
+      "sub_factories": [],
+      "companies": [
+        {
+          "number": "1",
+          "name": "杏林新生製藥股份有限公司",
+          "address": "桃園市龍潭區三和里店湖一路237號  (03)4703248．4703249"
+        }
+      ]
+    }
+  ]
+}

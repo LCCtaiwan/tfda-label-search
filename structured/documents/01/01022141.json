@@ -1,0 +1,365 @@
+{
+  "schema_version": 1,
+  "retrieved_at": "2026-12-02T12:33:59.258161+00:00",
+  "source": {
+    "provider": "衛生福利部食品藥物管理署",
+    "endpoint": "https://mcp.fda.gov.tw/Serv/Query.asmx/GetDrugDoc",
+    "query": {
+      "license": "01022141",
+      "s_code": "",
+      "startdate": "",
+      "enddate": ""
+    }
+  },
+  "document_count": 1,
+  "invalid_xml_chars_removed": 0,
+  "documents": [
+    {
+      "id": "衛署藥製字第022141號:2",
+      "source_kind": "tfda_structured_insert",
+      "license_no": "衛署藥製字第022141號",
+      "matched_license_code": "01022141",
+      "matched_nhi_code": "",
+      "drug_name_zh": "\"華興\"欣立平錠50毫克",
+      "drug_name_en": "SILIPIN TABLETS 50MG \"H.S.\"",
+      "drug_category": "醫師藥師藥劑生指示藥品",
+      "display_category": "",
+      "version": "2",
+      "approved_at": "2026-11-12",
+      "characteristics": {
+        "html": "<p>本製劑主成分Simethicone為Activated（活化）Dimethicone，即是Dimethicone和細小微粒的Silicon dioxide之混和物。Silicon dioxide可以增加Dimethicone消泡活性，故作用比原來之Dimethicone良好。本藥可以改變氣泡的表面張力來達到驅除氣體效果，可用於緩解因為腹部脹氣引起的不舒服症狀。</p>",
+        "text": "本製劑主成分Simethicone為Activated（活化）Dimethicone，即是Dimethicone和細小微粒的Silicon dioxide之混和物。Silicon dioxide可以增加Dimethicone消泡活性，故作用比原來之Dimethicone良好。本藥可以改變氣泡的表面張力來達到驅除氣體效果，可用於緩解因為腹部脹氣引起的不舒服症狀。"
+      },
+      "warning": {
+        "html": "",
+        "text": ""
+      },
+      "sections": [
+        {
+          "id": "1",
+          "parent_id": null,
+          "level": 1,
+          "number": "1",
+          "title": "成分",
+          "title_html": "成分",
+          "path": [
+            "成分"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "1\n成分",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.1",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.1",
+          "title": "有效成分及含量",
+          "title_html": "有效成分及含量",
+          "path": [
+            "成分",
+            "有效成分及含量"
+          ],
+          "content_text": "每錠含Simethicone………………………………………………………..50mg",
+          "content_html": "<p><strong>每錠含Simethicone………………………………………………………..50mg</strong></p>",
+          "search_text": "1.1\n有效成分及含量\n每錠含Simethicone………………………………………………………..50mg",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.2",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.2",
+          "title": "其他成分(賦形劑)",
+          "title_html": "其他成分(賦形劑)",
+          "path": [
+            "成分",
+            "其他成分(賦形劑)"
+          ],
+          "content_text": "Magnesium Aluminometasilicate(US2)、Magnesium Aluminometasilicate(NS2N)、Hydrotalcite、Microcrystalline Cellulose、Carboxymethylcellulose Calcium、Hydrogenated Oil、Polysorbate 80.",
+          "content_html": "<p>Magnesium Aluminometasilicate(US<sub>2</sub>)、Magnesium Aluminometasilicate(NS<sub>2</sub>N)、Hydrotalcite、Microcrystalline Cellulose、Carboxymethylcellulose Calcium、Hydrogenated Oil、Polysorbate 80.</p>",
+          "search_text": "1.2\n其他成分(賦形劑)\nMagnesium Aluminometasilicate(US2)、Magnesium Aluminometasilicate(NS2N)、Hydrotalcite、Microcrystalline Cellulose、Carboxymethylcellulose Calcium、Hydrogenated Oil、Polysorbate 80.",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "2",
+          "parent_id": null,
+          "level": 1,
+          "number": "2",
+          "title": "用途(適應症)",
+          "title_html": "用途(適應症)",
+          "path": [
+            "用途(適應症)"
+          ],
+          "content_text": "解除脹氣、緩解氣脹相關症狀。",
+          "content_html": "<p>解除脹氣、緩解氣脹相關症狀。</p>",
+          "search_text": "2\n用途(適應症)\n解除脹氣、緩解氣脹相關症狀。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3",
+          "parent_id": null,
+          "level": 1,
+          "number": "3",
+          "title": "使用上注意事項",
+          "title_html": "使用上注意事項",
+          "path": [
+            "使用上注意事項"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3\n使用上注意事項",
+          "images": [],
+          "style": {
+            "border": true,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.1",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.1",
+          "title": "有下列情形者，請勿使用",
+          "title_html": "有下列情形者，請勿使用",
+          "path": [
+            "使用上注意事項",
+            "有下列情形者，請勿使用"
+          ],
+          "content_text": "（一）曾因本藥成分引起過敏的人。",
+          "content_html": "<p><strong>（一）曾因本藥成分引起過敏的人。</strong></p>",
+          "search_text": "3.1\n有下列情形者，請勿使用\n（一）曾因本藥成分引起過敏的人。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.2",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.2",
+          "title": "有下列情形者，使用前請洽醫師診治",
+          "title_html": "有下列情形者，使用前請洽醫師診治",
+          "path": [
+            "使用上注意事項",
+            "有下列情形者，使用前請洽醫師診治"
+          ],
+          "content_text": "（一）3歲以下。",
+          "content_html": "<p><strong>（一）3歲以下。</strong></p>",
+          "search_text": "3.2\n有下列情形者，使用前請洽醫師診治\n（一）3歲以下。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.3",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.3",
+          "title": "有下列情形者，使用前請先諮詢醫師藥師藥劑生",
+          "title_html": "有下列情形者，使用前請先諮詢醫師藥師藥劑生",
+          "path": [
+            "使用上注意事項",
+            "有下列情形者，使用前請先諮詢醫師藥師藥劑生"
+          ],
+          "content_text": "（一）孕婦、可能懷孕婦女及哺乳婦。",
+          "content_html": "<p><strong>（一）孕婦、可能懷孕婦女及哺乳婦。</strong></p>",
+          "search_text": "3.3\n有下列情形者，使用前請先諮詢醫師藥師藥劑生\n（一）孕婦、可能懷孕婦女及哺乳婦。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.4",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.4",
+          "title": "其他使用上注意事項",
+          "title_html": "其他使用上注意事項",
+          "path": [
+            "使用上注意事項",
+            "其他使用上注意事項"
+          ],
+          "content_text": "（一）為防止兒童誤食請妥善保管。 （二）避免陽光直射。 （三）勿超過建議使用量。",
+          "content_html": "<p><strong>（一）為防止兒童誤食請妥善保管。</strong></p><p><strong>（二）避免陽光直射。</strong></p><p><strong>（三）勿超過建議使用量。</strong></p>",
+          "search_text": "3.4\n其他使用上注意事項\n（一）為防止兒童誤食請妥善保管。 （二）避免陽光直射。 （三）勿超過建議使用量。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "4",
+          "parent_id": null,
+          "level": 1,
+          "number": "4",
+          "title": "用法用量",
+          "title_html": "用法用量",
+          "path": [
+            "用法用量"
+          ],
+          "content_text": "年齡劑量 成人及3歲(含)以上每次1錠，一天3至4次，或需要時服用。 3歲以下請洽醫師診治。",
+          "content_html": "<figure class=\"table\"><table><tbody><tr><td style=\"border:1.0pt solid windowtext;padding:0cm 1.4pt;vertical-align:top;width:91.4pt;\">年齡</td><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:none;border-right-style:solid;border-top-style:solid;border-width:1.0pt;padding:0cm 1.4pt;vertical-align:top;width:207.0pt;\">劑量</td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 1.4pt;vertical-align:top;width:91.4pt;\">成人及3歲(含)以上</td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 1.4pt;vertical-align:top;width:207.0pt;\">每次1錠，一天3至4次，或需要時服用。</td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 1.4pt;vertical-align:top;width:91.4pt;\">3歲以下</td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 1.4pt;vertical-align:top;width:207.0pt;\">請洽醫師診治。</td></tr></tbody></table></figure>",
+          "search_text": "4\n用法用量\n年齡劑量 成人及3歲(含)以上每次1錠，一天3至4次，或需要時服用。 3歲以下請洽醫師診治。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5",
+          "parent_id": null,
+          "level": 1,
+          "number": "5",
+          "title": "警語",
+          "title_html": "警語",
+          "path": [
+            "警語"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "5\n警語",
+          "images": [],
+          "style": {
+            "border": true,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.1",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.1",
+          "title": "服用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生",
+          "title_html": "服用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生",
+          "path": [
+            "警語",
+            "服用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "5.1\n服用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.2",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.2",
+          "title": "服用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治",
+          "title_html": "服用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治",
+          "path": [
+            "警語",
+            "服用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治"
+          ],
+          "content_text": "（一）若有任何不適情況產生。 （二）連續服用本藥數日後，若症狀沒有改善。",
+          "content_html": "<p><strong>（一）若有任何不適情況產生。</strong></p><p><strong>（二）連續服用本藥數日後，若症狀沒有改善。</strong></p>",
+          "search_text": "5.2\n服用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治\n（一）若有任何不適情況產生。 （二）連續服用本藥數日後，若症狀沒有改善。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6",
+          "parent_id": null,
+          "level": 1,
+          "number": "6",
+          "title": "包裝",
+          "title_html": "包裝",
+          "path": [
+            "包裝"
+          ],
+          "content_text": "6~1000錠塑膠瓶裝、PTP鋁箔盒裝。",
+          "content_html": "<p>6~1000錠塑膠瓶裝、PTP鋁箔盒裝。</p>",
+          "search_text": "6\n包裝\n6~1000錠塑膠瓶裝、PTP鋁箔盒裝。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "7",
+          "parent_id": null,
+          "level": 1,
+          "number": "7",
+          "title": "儲存方式",
+          "title_html": "儲存方式",
+          "path": [
+            "儲存方式"
+          ],
+          "content_text": "儲存於25℃以下。",
+          "content_html": "<p style=\"text-align:justify;\">儲存於25℃以下。</p>",
+          "search_text": "7\n儲存方式\n儲存於25℃以下。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        }
+      ],
+      "full_text": "本製劑主成分Simethicone為Activated（活化）Dimethicone，即是Dimethicone和細小微粒的Silicon dioxide之混和物。Silicon dioxide可以增加Dimethicone消泡活性，故作用比原來之Dimethicone良好。本藥可以改變氣泡的表面張力來達到驅除氣體效果，可用於緩解因為腹部脹氣引起的不舒服症狀。\n1\n成分\n1.1\n有效成分及含量\n每錠含Simethicone………………………………………………………..50mg\n1.2\n其他成分(賦形劑)\nMagnesium Aluminometasilicate(US2)、Magnesium Aluminometasilicate(NS2N)、Hydrotalcite、Microcrystalline Cellulose、Carboxymethylcellulose Calcium、Hydrogenated Oil、Polysorbate 80.\n2\n用途(適應症)\n解除脹氣、緩解氣脹相關症狀。\n3\n使用上注意事項\n3.1\n有下列情形者，請勿使用\n（一）曾因本藥成分引起過敏的人。\n3.2\n有下列情形者，使用前請洽醫師診治\n（一）3歲以下。\n3.3\n有下列情形者，使用前請先諮詢醫師藥師藥劑生\n（一）孕婦、可能懷孕婦女及哺乳婦。\n3.4\n其他使用上注意事項\n（一）為防止兒童誤食請妥善保管。 （二）避免陽光直射。 （三）勿超過建議使用量。\n4\n用法用量\n年齡劑量 成人及3歲(含)以上每次1錠，一天3至4次，或需要時服用。 3歲以下請洽醫師診治。\n5\n警語\n5.1\n服用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生\n5.2\n服用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治\n（一）若有任何不適情況產生。 （二）連續服用本藥數日後，若症狀沒有改善。\n6\n包裝\n6~1000錠塑膠瓶裝、PTP鋁箔盒裝。\n7\n儲存方式\n儲存於25℃以下。",
+      "main_factories": [
+        {
+          "number": "1",
+          "name": "華興化學製藥廠股份有限公司",
+          "address": "彰化縣田尾鄉饒平村四維巷１２８號"
+        }
+      ],
+      "sub_factories": [],
+      "companies": [
+        {
+          "number": "1",
+          "name": "華興化學製藥廠股份有限公司",
+          "address": "彰化縣田尾鄉饒平村四維巷１２８號"
+        }
+      ]
+    }
+  ]
+}
