@@ -152,6 +152,16 @@ async function showNhi(item, panel, token) {
       throw new Error("健保對照資料格式錯誤，請至健保署確認。");
     }
     content.replaceChildren();
+    if (index.nhi_rules_status === "failed") {
+      const message = index.available && index.meta
+        ? `健保條文最近一次更新失敗，目前顯示 ${index.meta.version} 版本（${index.meta.version_date}）`
+        : "健保條文尚未取得";
+      const warning = element("div", undefined, "nhi-update-warning nhi-error");
+      warning.setAttribute("role", "status");
+      warning.append(element("p", message));
+      warning.append(element("p", `最近檢查：${index.nhi_rules_last_checked_at || "未提供"}｜原因：${index.nhi_rules_last_error || "未提供"}`));
+      content.append(warning);
+    }
     const numbers = new Set();
     for (const code of item.nhi_codes) {
       const entries = index.items[code];
@@ -162,11 +172,15 @@ async function showNhi(item, panel, token) {
       chapters.forEach(number => numbers.add(number));
     }
     if (!item.nhi_codes.length) content.append(element("p", "此藥證未連結健保碼；健保品項檔未列給付規定章節。"));
-    if (!index.available || !validCalendarDate(index.meta?.version_date)) {
-      throw new Error("健保規定尚無已驗證版本，請至健保署確認；不可視為沒有給付限制。");
+    if (!index.available) {
+      if (index.nhi_rules_status !== "failed") content.append(element("p", "健保條文尚未取得", "nhi-error"));
+      return;
     }
+    if (!validCalendarDate(index.meta?.version_date)) throw new Error("健保規定版本日期錯誤，請至健保署確認。");
     content.append(element("p", `規定版本：${index.meta.version_date}｜來源擷取：${index.meta.retrieved_at}`, "nhi-version"));
     if (!numbers.size) return;
+    const missing = [...numbers].filter(number => index.missing_chapters?.includes(number));
+    if (missing.length) throw new Error(`保留的健保規定未含章節 ${missing.join("、")}，請至健保署確認。`);
     nhiRulesPromise ??= loadJson("./data/nhi/rules.json", "健保條文讀取失敗，請至健保署確認。")
       .then(validateRules).catch(error => { nhiRulesPromise = undefined; throw error; });
     const rules = await nhiRulesPromise;

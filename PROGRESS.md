@@ -1,5 +1,16 @@
 # 進度
 
+## 目前停點：C-044（2026-12-02，健保失敗不阻擋仿單更新）
+
+- 機器 air，分支及 HEAD 依使用者提供 `air/nhi-merge`／`9b2e292`；未讀寫 `.git`、連網、提交、推送或部署。接續 C-043。
+- 健保失敗後保留既有 `nhi/rules.json`，另存 `nhi/status.json`，以 warning／步驟摘要揭露；仿單步驟、失敗及 partial-progress／發布判定不變。
+- data-state manifest、release 與前端 index 保存 `nhi_rules_status`、`nhi_rules_last_error`、`nhi_rules_last_checked_at`。有舊版顯示失敗警告及版本；首次無舊版則顯示「健保條文尚未取得」，仍有仿單，沒有空規定檔。
+- 工具檢查 pass：Python 155／155、Node 29／29、README fixture build、prepare-e2e、4 個 JS 語法檢查、3 份 workflow YAML／37 個 bash run block。新增測試實際執行 workflow shell（官方下載／label API 用本地 stub），涵蓋有／無舊版、Poppler 安裝失敗及仿單失敗仍回失敗。
+- Playwright 受阻：`socket.bind` 得 PermissionError，Chromium 未啟動。24 項可列出，不能視為畫面或操作通過。使用者驗收、正式 Actions 與官方檔案下載皆未驗證。
+- 下一步：協調者在可開 server 的環境重跑 README 五個命令及新警告 E2E，再於授權環境驗證新版 refresh 將 status 保存到 data-state、仿單成功時仍能發布並顯示健保警告。
+
+## 以下為 C-043 以前的歷史停點
+
 ## 目前停點：C-043（2026-12-02，條件清單與 ATC fixture 修正）
 
 - 機器 air，依使用者指定沿用 `air/nhi-merge`，未讀寫 `.git`、提交、推送、部署或連網；接續 C-042。協調者回報前版 21 項 E2E 有 1 項失敗，此為外部提供的驗收結果。

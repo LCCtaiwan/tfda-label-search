@@ -38,6 +38,44 @@ npm run serve
 
 ## Completed Work
 
+### 2026-12-02：C-044 健保更新失敗與仿單流程分離
+
+- Checkpoint：先讀 AGENTS、README、PROGRESS、相關開發紀錄與 workflow／NHI／release／前端程式。機器 air；分支／HEAD 採使用者提供的 `air/nhi-merge`／`9b2e292`，未查 Git。依限制未讀寫 `.git`、提交／推送／部署／連網／呼叫 TFDA 或下載官方檔案。開工來源副本及 SHA-256 清單在 `/tmp/tfda-c044-before`，保留既有工作。
+- 根因：健保 updater 的 exit 1 直接變成 refresh step 失敗，後續仿單步驟被預設 success 條件略過；state／release 也要求規定檔存在。因此不能只吞 exit code，必須把獨立失敗狀態一路帶到公開資料。
+- workflow 修正：NHI 專用工具安裝與下載放在明確 if／else，保存真實 exit code；不是對整個 job 使用 continue-on-error。新增 `tools/nhi/status.py` 將 updater 結果（或崩潰／工具安裝失敗的替代失敗訊息）原子寫入 `nhi/status.json`，同時輸出 `::warning::` 和 GITHUB_STEP_SUMMARY。raw updater 仍 exit 1，既有 `rules.json` 不動。健保失敗可繼續仿單；仿單 shell、partial-progress、commit gate 和成功排程發布條件未更改。
+- 資料狀態：status 單獨記錄 `nhi_rules_status`（ready／failed）、`nhi_rules_last_error`、`nhi_rules_last_checked_at`，納入 data-state manifest 的內容、容量及 hash。release 與 public index／manifest 帶同一組欄位。失敗且有舊版時重新驗證並沿用；失敗且沒有舊版時 `available:false`／`meta:null`，不寫公開空 rules。舊版缺少新章號會寫 `missing_chapters` 並在頁面報錯，不阻擋新仿單、不製造條文。沒有狀態的歷史資料標 unknown、無健保輸入的離線建置標 unavailable，都不假裝最近檢查成功；新成功狀態清除舊錯誤。
+- 前端：從同一份 index 取得狀態，不多加 fetch。有舊版時明示「健保條文最近一次更新失敗，目前顯示 X 版本（日期）」及原因／檢查時間；首次無版時顯示「健保條文尚未取得」，不請求不存在的規定檔，仿單正常顯示。規定版本與最後檢查時間分開，避免拿失敗日期冒充資料更新。沿用既有錯誤樣式，沒有擴張 UI 功能。
+- 新測試：依 `test_workflow_guards.py` 的 shell 執行風格，實際抽出 workflow 的下載／狀態／仿單步驟，以本地 sudo／downloader／label API stub 模擬有舊版、首次、Poppler 安裝失敗，以及仿單步驟自己 exit 1，核對 warning、summary、持久化狀態與規定原始 bytes。另用真實 release／manifest／Node builder 測試失敗傳遞、保留舊版、首次不輸出空規定、舊版缺新章、狀態雜湊及成功後清錯誤。沒有執行 GitHub 或真實下載。
+
+工具檢查（離線，pass）：
+
+```sh
+python3 -m unittest discover -s tests -p 'test_nhi_status.py'
+# 5 tests, OK
+python3 -m unittest discover -s tests -p 'test_workflow_guards.py'
+# 11 tests, OK
+python3 -m unittest discover -s tests -p 'test_*.py'
+# 155 tests in 3.758s, OK
+node --test tests/*.test.mjs
+# 29 passed, 0 failed，約 1.28 秒
+node scripts/build-lookup.mjs --input tests/fixtures/lookup-sample.json --input tests/fixtures/structured-real-sample.json --nhi-rules tests/fixtures/nhi/rules.json --output site
+# exit 0，5 張藥證、56 個仿單章節，catalog 812 bytes
+node scripts/prepare-e2e.mjs
+# exit 0，114 張藥證、5,506 個仿單章節，catalog 16,114 bytes
+node --check scripts/build-lookup.mjs
+node --check web/app.js
+node --check web/nhi-data.js
+node --check tests/e2e/search.spec.mjs
+# 全部 exit 0
+node node_modules/@playwright/test/cli.js test --list
+# 24 tests，只確認可載入
+```
+
+- 另以 PyYAML BaseLoader 解析 3 份 workflow，替換 GitHub expressions 後以 bash -n 檢查 37 段 run script，全部 pass；只做語法檢查，未執行 Actions／apt／官方下載。
+- 工具檢查受阻：`node node_modules/@playwright/test/cli.js test` exit 1，server 於 `127.0.0.1:4173` 的 socket.bind 得 `PermissionError: [Errno 1] Operation not permitted`，尚未啟動 Chromium。24 項未實跑；新增 E2E 的舊版警告／首次尚未取得、正常仿單、無額外規定請求與 1280／320／360px 無橫捲，都尚未取得本輪瀏覽器通過證據。沒有繞過限制，視覺及使用者驗收未完成。
+- 自己檢查：開工副本比對；仿單 sync step 及原驗證／提交／排程發布 gates 保留，變更只限健保分支及必要資料傳遞。`update_from_official.py` 與已驗證條文寫入程式不變；沒有覆寫失敗版 rules 的路徑。README 說明綠色 job 不代表健保成功，相關 API／部署／資料分支文件同步更新。
+- 未完成／下一步：協調者在允許本機 server 的環境重跑 README 五個離線命令與新前端警告測試；再於授權環境測一次健保來源失敗但仿單成功的 Actions／data-state／發布，確認公開狀態與畫面。所有來源變更未提交，由 Claude 審閱及提交。
+
 ### 2026-12-02：C-043 條件清單與合成資料 ATC 修正
 
 - Checkpoint：接續 C-042，先讀 AGENTS、README、PROGRESS、相關開發紀錄及現有 label-text／NHI／E2E。機器 air；分支依使用者提供 `air/nhi-merge`。未讀寫 `.git`、commit／push／部署／連網或呼叫 TFDA，未修改來源專案；開工來源副本及 SHA-256 清單在 `/tmp/tfda-c043-before`，保留前輪與使用者變更。

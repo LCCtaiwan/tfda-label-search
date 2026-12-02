@@ -2,7 +2,7 @@ import { createHash } from "node:crypto";
 import { cp, mkdir, readFile, rename, rm, stat, writeFile } from "node:fs/promises";
 import path from "node:path";
 import process from "node:process";
-import { chapterTokens, validateRules } from "../web/nhi-data.js";
+import { chapterTokens, validateRules, validateNhiStatus } from "../web/nhi-data.js";
 import { CATALOG_COLUMNS } from "../web/lookup.js";
 
 import { validateFile as validateSynonymFile } from "./validate-synonyms.mjs";
@@ -23,6 +23,7 @@ function parseArgs(argv) {
   for (let index = 0; index < argv.length; index += 1) {
     const value = argv[index];
     if (value === "--input") options.inputs.push(argv[++index]);
+    else if (value === "--nhi-status") options.nhiStatus = argv[++index];
     else if (value === "--nhi-rules") options.nhiRules = argv[++index];
     else if (value === "--output") options.output = argv[++index];
     else if (value === "--synonyms") options.synonyms = argv[++index];
@@ -197,7 +198,7 @@ async function assertReplaceable(outputPath) {
   }
 }
 
-async function build({ inputs, output, synonyms, nhiRules }) {
+async function build({ inputs, output, synonyms, nhiRules, nhiStatus }) {
   const outputPath = path.resolve(output);
   const tempPath = `${outputPath}.tmp-${process.pid}`;
   await assertReplaceable(outputPath);
@@ -224,8 +225,12 @@ async function build({ inputs, output, synonyms, nhiRules }) {
       }
     }
     const rules = nhiRules ? validateRules(JSON.parse(await readFile(nhiRules, "utf8"))) : null;
-    const nhiIndex = { schema_version: 1, available: Boolean(rules), meta: rules?.meta ?? null, items: {} };
+    const nhiResult = nhiStatus ? validateNhiStatus(JSON.parse(await readFile(nhiStatus, "utf8")))
+      : { nhi_rules_status: rules ? "unknown" : "unavailable", nhi_rules_last_error: "", nhi_rules_last_checked_at: "" };
+    if (!rules && nhiResult.nhi_rules_status === "ready") throw new Error("健保狀態顯示成功但條文缺檔");
+    const nhiIndex = { schema_version: 1, available: Boolean(rules), meta: rules?.meta ?? null, ...nhiResult, items: {} };
     const usedChapters = {};
+    const missingChapters = new Set();
     const rows = [];
     let sectionCount = 0;
     let textCount = 0;
@@ -243,7 +248,10 @@ async function build({ inputs, output, synonyms, nhiRules }) {
         const entries = nhiIndex.items[item.code] ??= [];
         if (!entries.some(old => JSON.stringify(old) === JSON.stringify(entry))) entries.push(entry);
         if (rules) for (const number of chapters) {
-          if (!rules.chapters[number]?.text?.trim()) throw new Error(`健保規定缺少章節：${number}；保留上一版網站`);
+          if (!rules.chapters[number]?.text?.trim()) {
+            if (nhiResult.nhi_rules_status === "failed") { missingChapters.add(number); continue; }
+            throw new Error(`健保規定缺少章節：${number}；保留上一版網站`);
+          }
           usedChapters[number] = rules.chapters[number];
         }
       }
@@ -282,6 +290,7 @@ async function build({ inputs, output, synonyms, nhiRules }) {
       dataset_sha256: createHash("sha256").update(sourceInputs.map(item => item.sha256).join("\n")).digest("hex"),
       document_count: rows.length, section_count: sectionCount,
       source_files: inputs.map(item => path.basename(item)), source_inputs: sourceInputs,
+      ...nhiResult,
       nhi_rules_version_date: rules?.meta.version_date ?? "",
       lookup_index_bytes: catalogBytes, structured_label_bytes: labelBytes,
       mean_structured_label_bytes: textCount ? labelBytes / textCount : 0,
@@ -289,10 +298,13 @@ async function build({ inputs, output, synonyms, nhiRules }) {
     const coverage = { schema_version: 1, document_count: rows.length,
       searchable_text_documents: textCount, metadata_only_documents: rows.length - textCount };
     await mkdir(path.join(tempPath, "data/nhi"), { recursive: true });
+    nhiIndex.missing_chapters = [...missingChapters];
     await writeFile(path.join(tempPath, "data/nhi/index.json"), JSON.stringify(nhiIndex));
-    await writeFile(path.join(tempPath, "data/nhi/rules.json"), JSON.stringify({
-      schema_version: 1, meta: rules?.meta ?? null, chapters: usedChapters,
-    }));
+    if (Object.keys(usedChapters).length) {
+      await writeFile(path.join(tempPath, "data/nhi/rules.json"), JSON.stringify({
+        schema_version: 1, meta: rules.meta, chapters: usedChapters,
+      }));
+    }
     await writeFile(path.join(tempPath, "data/catalog.json"), catalog);
     await writeFile(path.join(tempPath, "data/coverage.json"), JSON.stringify(coverage));
     await writeFile(path.join(tempPath, "data/manifest.json"), JSON.stringify(manifest));

@@ -541,3 +541,43 @@ test("未編號健保條文完整呈現，事前審核仍標原句，不強拆�
   expect(await chapter.locator(".nhi-original-text").textContent()).toBe(source);
   await expect(chapter.locator("mark")).toHaveText("須事前審核。");
 });
+
+test("健保最近更新失敗時顯示舊版警告，首次失敗顯示尚未取得，仿單正常", async ({ page }) => {
+  const failure = JSON.parse(await readFile(new URL("../fixtures/nhi/failed-status.json", import.meta.url), "utf8"));
+  let hasPrevious = true;
+  const ruleRequests = [];
+  const errors = [];
+  page.on("request", request => { if (request.url().includes("/data/nhi/rules.json")) ruleRequests.push(request.url()); });
+  page.on("pageerror", error => errors.push(error.message));
+  page.on("console", message => { if (message.type() === "error") errors.push(message.text()); });
+  await page.route("**/data/nhi/index.json", async route => {
+    const response = await route.fetch();
+    const index = { ...await response.json(), ...failure };
+    index.available = hasPrevious;
+    if (!hasPrevious) index.meta = null;
+    await route.fulfill({ response, json: index });
+  });
+  for (const width of [1280, 320, 360]) {
+    await page.setViewportSize({ width, height: 844 });
+    for (hasPrevious of [true, false]) {
+      ruleRequests.length = 0;
+      await page.goto(`/?license=${encodeURIComponent(license)}`);
+      await expect(page.locator("#status")).toHaveText(`已開啟仿單：${license}`);
+      await expect(page.locator(".label-version")).toBeVisible();
+      const warning = page.locator(".nhi-update-warning");
+      await expect(warning).toContainText("fixture：健保 Word 下載失敗");
+      await expect(warning).toContainText(failure.nhi_rules_last_checked_at);
+      if (hasPrevious) {
+        await expect(warning).toContainText("健保條文最近一次更新失敗，目前顯示 115.7.23 版本（2026-07-23）");
+        await expect(page.locator(".nhi-original-text")).toContainText("限符合官方條文所列條件者使用。");
+        expect(ruleRequests).toHaveLength(1);
+      } else {
+        await expect(warning).toContainText("健保條文尚未取得");
+        await expect(page.locator(".nhi-chapter")).toHaveCount(0);
+        expect(ruleRequests).toHaveLength(0);
+      }
+      expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
+    }
+  }
+  expect(errors).toEqual([]);
+});

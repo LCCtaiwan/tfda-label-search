@@ -264,3 +264,31 @@ test("prepared E2E NHI mapping does not add unrelated ATCs to another license", 
   assert.deepEqual(other.nhi_codes, ["A000000004", "A000000005"]);
   assert.deepEqual(other.atc_codes, []);
 });
+
+test("failed NHI update publishes its status alongside labels, without an empty rule file", async () => {
+  const temporary = await mkdtemp(path.join(os.tmpdir(), "tfda-nhi-status-build-"));
+  try {
+    for (const hasPrevious of [true, false]) {
+      const output = path.join(temporary, hasPrevious ? "retained" : "unavailable");
+      execFileSync(process.execPath, ["scripts/build-lookup.mjs", "--input", "tests/fixtures/lookup-sample.json",
+        "--nhi-status", "tests/fixtures/nhi/failed-status.json",
+        ...(hasPrevious ? ["--nhi-rules", "tests/fixtures/nhi/rules.json"] : []), "--output", output],
+      { cwd: root, stdio: "pipe" });
+      const index = JSON.parse(await readFile(path.join(output, "data/nhi/index.json"), "utf8"));
+      const manifest = JSON.parse(await readFile(path.join(output, "data/manifest.json"), "utf8"));
+      assert.equal(index.nhi_rules_status, "failed");
+      assert.match(index.nhi_rules_last_error, /Word 下載失敗/u);
+      assert.equal(manifest.nhi_rules_last_checked_at, index.nhi_rules_last_checked_at);
+      assert.equal(index.available, hasPrevious);
+      assert.equal((await readdir(path.join(output, "data/documents"))).length, 3);
+      if (hasPrevious) {
+        const rules = JSON.parse(await readFile(path.join(output, "data/nhi/rules.json"), "utf8"));
+        assert.equal(rules.meta.version_date, "2026-07-23");
+        assert.match(rules.chapters["1.1"].text, /限符合官方條文/u);
+      } else {
+        assert.equal(index.meta, null);
+        await assert.rejects(stat(path.join(output, "data/nhi/rules.json")), { code: "ENOENT" });
+      }
+    }
+  } finally { await rm(temporary, { recursive: true, force: true }); }
+});

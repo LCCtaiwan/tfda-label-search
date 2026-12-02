@@ -28,3 +28,14 @@ export function validateRules(payload) {
   }
   return payload;
 }
+
+export function validateNhiStatus(payload) {
+  const state = payload?.nhi_rules_status;
+  const error = payload?.nhi_rules_last_error;
+  const checked = payload?.nhi_rules_last_checked_at;
+  if (payload?.schema_version !== 1 || !["ready", "failed"].includes(state)
+    || typeof error !== "string" || (state === "failed") !== Boolean(error.trim())
+    || typeof checked !== "string" || !/(?:Z|[+-]\d{2}:\d{2})$/u.test(checked)
+    || Number.isNaN(Date.parse(checked))) throw new Error("健保更新狀態格式錯誤");
+  return { nhi_rules_status: state, nhi_rules_last_error: error, nhi_rules_last_checked_at: checked };
+}

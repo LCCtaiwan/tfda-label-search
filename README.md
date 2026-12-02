@@ -43,9 +43,11 @@
 
 每日更新沿用既有排程與授權鎖。九來源快照驗證後，從健保署規定頁尋找「整份」Word 與 PDF：Word 是條文及版本主來源，PDF 檔案完整性、頁首與檔案日期交叉核對。解析章節並核對品項檔所列章節，不再下載另一份健保品項或 TFDA 清單，不產生 39 MB HTML。runner 需 Poppler（workflow 已安裝）。
 
-`data-state` 的 `nhi/rules.json` 只在下載、版本、文字量與章節驗證全部成功後原子替換；整批仍須原有 manifest 關卡才保存。版本倒退、同版雜湊改變、章節缺漏、文字量明顯縮減或下載失敗都以失敗結束；失敗不發布，線上保留上一個已驗證版本。初次沒有健保規定時，正式發布會停止，不能把缺檔當作無給付限制。
+`data-state` 的 `nhi/rules.json` 只在下載、版本、文字量與章節驗證全部成功後原子替換。健保下載或驗證失敗時，保留最後成功的原檔，另外把本輪失敗寫入 `nhi/status.json`；仿單同步、完整性檢查及發布照常執行，仿單自己的失敗規則不變。初次尚無舊版時，不產生空條文檔，仍可發布仿單，健保區顯示「健保條文尚未取得」。保留的舊規定若缺少新章節，會明示缺章，不用空文字補上。
 
-到 GitHub Actions 查看 **Refresh TFDA data state**：紅色失敗表示該輪未完成；步驟摘要的健保狀態為 `failed` 時有具體原因。`ready` 只代表健保資料通過，仍要整輪及發布成功才算線上更新。公開 `data/release.json` 的 `nhi_rules_version_date` 是條文版本日期，`nhi_rules.retrieved_at` 是最近成功擷取時間；不是網站建置時間。藥品頁會顯示兩種日期，讀不到資料時顯示錯誤。條文版本可以長期不變，不能只靠版本日期判斷更新有沒有執行。
+到 GitHub Actions 查看 **Refresh TFDA data state**：健保失敗會有 `::warning::` 註記及步驟摘要中的具體原因；**整輪綠色不代表健保也更新成功**，可能是仿單成功、健保沿用舊版。公開 `data/release.json` 與 `data/nhi/index.json` 都有 `nhi_rules_status`（`ready`／`failed`）、`nhi_rules_last_error`、`nhi_rules_last_checked_at`。舊資料未記錄檢查結果時為 `unknown`，離線未提供任何規定或狀態時為 `unavailable`，都不冒充最近更新成功。再次成功更新後會清除舊錯誤。
+
+健保區會醒目顯示「健保條文最近一次更新失敗，目前顯示 X 版本（日期）」、失敗原因與最近檢查時間；沒有舊版則顯示「健保條文尚未取得」。`nhi_rules_version_date` 是目前顯示的條文版本日期，`nhi_rules.retrieved_at` 是該版本最近成功擷取時間；`nhi_rules_last_checked_at` 才是最近一次嘗試時間。官方版本可以長期不變，不要用建置日期或單一版本日期判斷是否更新成功。
 
 本輪只用合成 fixture，尚未下載或確認正式整份 Word／PDF 的現行版型、版本及章節可解析性。正式接入前須由維護者在授權環境執行首次更新。靜態 JSON 欄位見 [data-api](docs/data-api.md)，移植出處見 [nhi-port](docs/nhi-port.md)。
 

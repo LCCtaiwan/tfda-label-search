@@ -171,22 +171,28 @@ jobs:
           --max-age-days 14
           --output "${{ runner.temp }}/official-preflight.json"
 
-      - name: Install NHI PDF cross-check tools
-        run: sudo apt-get update && sudo apt-get install -y poppler-utils
-
       - name: Download and validate NHI rules before label API calls
-        run: >-
-          python3 "$APP_COPY/tools/nhi/update_from_official.py"
-          --items official/current/raw/nhi_items.raw
-          --output nhi/rules.json
-          --status-file "${{ runner.temp }}/nhi-status.json"
+        id: nhi_rules
+        run: |
+          if (sudo apt-get update && sudo apt-get install -y poppler-utils &&
+              python3 "$APP_COPY/tools/nhi/update_from_official.py" \
+                --items official/current/raw/nhi_items.raw \
+                --output nhi/rules.json \
+                --status-file "$RUNNER_TEMP/nhi-status.json"); then
+            echo 'exit_code=0' >> "$GITHUB_OUTPUT"
+          else
+            echo "exit_code=$?" >> "$GITHUB_OUTPUT"
+          fi
 
       - name: Report NHI update status including failures
-        if: ${{ always() }}
-        run: |
-          if [ -f "$RUNNER_TEMP/nhi-status.json" ]; then
-            cat "$RUNNER_TEMP/nhi-status.json" >> "$GITHUB_STEP_SUMMARY"
-          fi
+        if: ${{ !cancelled() && steps.nhi_rules.outcome == 'success' }}
+        env:
+          NHI_EXIT_CODE: ${{ steps.nhi_rules.outputs.exit_code }}
+        run: >-
+          python3 "$APP_COPY/tools/nhi/status.py"
+          --result "$RUNNER_TEMP/nhi-status.json"
+          --exit-code "$NHI_EXIT_CODE"
+          --output nhi/status.json
 
       - name: Build initial labels or fetch bounded incremental windows
         id: structured_sync
@@ -221,6 +227,7 @@ jobs:
             --official-dir official/current \
             --structured-dir structured \
             --nhi-rules nhi/rules.json \
+            --nhi-status nhi/status.json \
             --output data-state-manifest.json "${checkpoint_args[@]}"
 
       - name: Commit the complete batch atomically

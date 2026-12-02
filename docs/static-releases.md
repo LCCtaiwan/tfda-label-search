@@ -50,7 +50,7 @@ python3 tools/pipeline/static_release.py \
   --activate
 ```
 
-正式流程不可使用 `--allow-small-fixtures`，而且必須提供兩個完整 40 碼 Git SHA、`--source-manifest` 及 C-042 的 `--nhi-rules <data-state/nhi/rules.json>`。程式會重新核對九個 raw 檔與 snapshot manifest；C-029 起預設不設涵蓋率下限，保留涵蓋報告並明示逐步補齊；其他完整性關卡照常檢查。`--min-structured-coverage` 僅保留作離線試驗的可選限制，正式 workflow 不設定。尚無結構化文字的有效藥證會保留一張明確標示的資料卡與官方入口，但不能冒充全文可搜尋仿單。
+正式流程不可使用 `--allow-small-fixtures`，而且必須提供兩個完整 40 碼 Git SHA、`--source-manifest` 及健保 `--nhi-rules <data-state/nhi/rules.json>`／`--nhi-status <data-state/nhi/status.json>`。C-044 起最近健保檢查失敗可保留舊條文；首次失敗無舊條文時仍可發布仿單，但必須有明確失敗狀態，不發布空規定。程式會重新核對九個 raw 檔與 snapshot manifest；C-029 起預設不設涵蓋率下限，保留涵蓋報告並明示逐步補齊；其他完整性關卡照常檢查。`--min-structured-coverage` 僅保留作離線試驗的可選限制，正式 workflow 不設定。尚無結構化文字的有效藥證會保留一張明確標示的資料卡與官方入口，但不能冒充全文可搜尋仿單。
 
 正式 Pages workflow 另傳入 `--max-official-snapshot-age-days 14`。release manifest 會保存 `official_snapshot_age_days`；超過門檻或快照日期不可信時，候選版在產生前停止。
 
