@@ -1,0 +1,998 @@
+{
+  "schema_version": 1,
+  "retrieved_at": "2026-12-02T17:37:35.838256+00:00",
+  "source": {
+    "provider": "衛生福利部食品藥物管理署",
+    "endpoint": "https://mcp.fda.gov.tw/Serv/Query.asmx/GetDrugDoc",
+    "query": {
+      "license": "10000308",
+      "s_code": "",
+      "startdate": "",
+      "enddate": ""
+    }
+  },
+  "document_count": 1,
+  "invalid_xml_chars_removed": 0,
+  "documents": [
+    {
+      "id": "衛署菌疫輸字第000308號:5",
+      "source_kind": "tfda_structured_insert",
+      "license_no": "衛署菌疫輸字第000308號",
+      "matched_license_code": "10000308",
+      "matched_nhi_code": "",
+      "drug_name_zh": "兔抗胸腺細胞免疫球蛋白",
+      "drug_name_en": "THYMOGLOBULINE (ANTITHYMOCYTE IMMUNOGLOBULIN OF RABBIT ORIGIN)",
+      "drug_category": "限由醫師使用",
+      "display_category": "",
+      "version": "5",
+      "approved_at": "2026-05-25",
+      "characteristics": {
+        "html": "",
+        "text": ""
+      },
+      "warning": {
+        "html": "",
+        "text": ""
+      },
+      "sections": [
+        {
+          "id": "1",
+          "parent_id": null,
+          "level": 1,
+          "number": "1",
+          "title": "性狀",
+          "title_html": "性狀",
+          "path": [
+            "性狀"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "1\n性狀",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.1",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.1",
+          "title": "有效成分及含量",
+          "title_html": "有效成分及含量",
+          "path": [
+            "性狀",
+            "有效成分及含量"
+          ],
+          "content_text": "含量組成 加入5 mL注射用水（WFI）溶解後，濃縮液濃度為5 mg rabbit-ATG /ml。 相當於每瓶含25 mg/5ml兔抗人類胸腺細胞免疫球蛋白（rabbit anti-human thymocyte immunoglobulin, rabbit-ATG）",
+          "content_html": "<p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\"><strong>含量組成</strong></span></p><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">加入</span>5 mL<span style=\"font-family:標楷體;\">注射用水（</span>WFI<span style=\"font-family:標楷體;\">）溶解後，濃縮液濃度為</span>5 mg rabbit-ATG /ml<span style=\"font-family:標楷體;\">。</span></p><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">相當於每瓶含</span>25 mg/5ml<span style=\"font-family:標楷體;\">兔抗人類胸腺細胞免疫球蛋白（</span>rabbit anti-human thymocyte immunoglobulin, rabbit-ATG<span style=\"font-family:標楷體;\">）</span></p>",
+          "search_text": "1.1\n有效成分及含量\n含量組成 加入5 mL注射用水（WFI）溶解後，濃縮液濃度為5 mg rabbit-ATG /ml。 相當於每瓶含25 mg/5ml兔抗人類胸腺細胞免疫球蛋白（rabbit anti-human thymocyte immunoglobulin, rabbit-ATG）",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.2",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.2",
+          "title": "賦形劑",
+          "title_html": "賦形劑",
+          "path": [
+            "性狀",
+            "賦形劑"
+          ],
+          "content_text": "甘氨酸、氯化鈉及甘露醇。",
+          "content_html": "<p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">甘氨酸、氯化鈉及甘露醇。</span></p><p style=\"text-align:justify;\">&nbsp;</p><p style=\"text-align:justify;\">&nbsp;</p>",
+          "search_text": "1.2\n賦形劑\n甘氨酸、氯化鈉及甘露醇。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.3",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.3",
+          "title": "劑型",
+          "title_html": "劑型",
+          "path": [
+            "性狀",
+            "劑型"
+          ],
+          "content_text": "凍晶注射劑。 說明: 調配濃縮輸注溶液之粉末注射劑。",
+          "content_html": "<p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">凍晶注射劑。</span></p><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">說明</span>:&nbsp;<span style=\"font-family:標楷體;\">調配濃縮輸注溶液之粉末注射劑。</span></p>",
+          "search_text": "1.3\n劑型\n凍晶注射劑。 說明: 調配濃縮輸注溶液之粉末注射劑。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.4",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.4",
+          "title": "藥品外觀",
+          "title_html": "藥品外觀",
+          "path": [
+            "性狀",
+            "藥品外觀"
+          ],
+          "content_text": "乳白色之凍晶粉末。",
+          "content_html": "<p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">乳白色之凍晶粉末。</span></p>",
+          "search_text": "1.4\n藥品外觀\n乳白色之凍晶粉末。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "2",
+          "parent_id": null,
+          "level": 1,
+          "number": "2",
+          "title": "適應症",
+          "title_html": "適應症",
+          "path": [
+            "適應症"
+          ],
+          "content_text": "預防及治療移植物之排斥〈如腎臟移植、心臟移植及骨髓移植〉，嚴重再生不良性貧血。 說明： 器官移植：預防或治療腎臟、心臟、胰臟及肝臟移植手術後之排斥。 血液科：治療再生不良性貧血，治療移植物反宿主反應。",
+          "content_html": "<p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">預防及治療移植物之排斥〈如腎臟移植、心臟移植及骨髓移植〉，嚴重再生不良性貧血。</span></p><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">說明：</span></p><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">器官移植：預防或治療腎臟、心臟、胰臟及肝臟移植手術後之排斥。</span></p><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">血液科：治療再生不良性貧血，治療移植物反宿主反應。</span></p>",
+          "search_text": "2\n適應症\n預防及治療移植物之排斥〈如腎臟移植、心臟移植及骨髓移植〉，嚴重再生不良性貧血。 說明： 器官移植：預防或治療腎臟、心臟、胰臟及肝臟移植手術後之排斥。 血液科：治療再生不良性貧血，治療移植物反宿主反應。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3",
+          "parent_id": null,
+          "level": 1,
+          "number": "3",
+          "title": "用法及用量",
+          "title_html": "用法及用量",
+          "path": [
+            "用法及用量"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3\n用法及用量",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.1",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.1",
+          "title": "用法用量",
+          "title_html": "用法用量",
+          "path": [
+            "用法及用量",
+            "用法用量"
+          ],
+          "content_text": "劑量 本品用量依各適應症、治療療程以及和其他可能配合的免疫抑制藥物合併使用而定。下列為參考建議劑量，使用本品治療可立即停藥，無須逐漸降低劑量。 移植免疫抑制： 預防急性排斥： 1~1.5mg/kg/day，預防腎臟、胰臟或肝臟移植手術後之排斥持續2~9天，預防心臟移植手術後之排斥持續2~5天。心臟移植累積劑量為2~7.5mg/kg，其他器官移植累積劑量為2~13.5mg/kg。 治療急性排斥: 1.5mg/kg/day持續3~14天，累積劑量為4.5~21mg/kg。 預防急性和慢性移植物反宿主疾病： 由不吻合親屬或吻合非親屬捐贈者而來之移植物〈骨髓或末梢血液的造血幹細胞〉，成人的建議初始劑量，從移植前四天為 2.5mg/kg/day，至移植前二或一天，累積劑量為7.5~10mg/kg。 治療類固醇抗性，急性移植物反宿主疾病： 劑量依個體而定，建議2~5mg/kg/day持續5天。 再生不良性貧血: 2.5~3.5mg/kg/day持續5天，或給累積劑量12.5~17.5mg/kg。 本建議劑量尚未建立比較性的臨床試驗資料。 劑量調整 曾發生血小板減少症及/或白血球減少症 (包含淋巴球減少症及嗜中性白血球減少症)的副作用，經由劑量調後情況可恢復。當血小板減少及/或白血球減少並非潛在疾病造成，或是與給予Thymoglobuline的病況無關時，建議依下述情形調降劑量： 如果血小板數介於50,000~75,000 cells/mm3，或白血球數介於2,000~3,000 cells/mm3，需考慮降低劑量。 如果發生持續且嚴重的血小板減少症（< 50,000 cells/mm3）及/或白血球減少症（< 2,000 cells/mm3），需考慮停止Thymoglobuline的治療。 投予方法 本品通常與其他免疫抑制藥物合併用於治療療程。 在輸注本品之前應先投予靜脈注射的類固醇及抗組織胺藥物。 溶解後的濃縮液為澄清或帶有輕微的乳光色。 經由高流量的大靜脈輸注，調整輸注速率使總輸注時間至少大於4小時。",
+          "content_html": "<p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\"><u>劑量</u></span></p><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">本品用量依各適應症、治療療程以及和其他可能配合的免疫抑制藥物合併使用而定。下列為參考建議劑量，使用本品治療可立即停藥，無須逐漸降低劑量。</span></p><ul><li style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">移植免疫抑制：</span></li></ul><p style=\"margin-left:40px;text-align:justify;\"><span style=\"font-family:標楷體;\"><i>預防急性排斥：</i></span></p><p style=\"margin-left:40px;text-align:justify;\">1~1.5mg/kg/day<span style=\"font-family:標楷體;\">，預防腎臟、胰臟或肝臟移植手術後之排斥持續</span>2~9<span style=\"font-family:標楷體;\">天，預防心臟移植手術後之排斥持續</span>2~5<span style=\"font-family:標楷體;\">天。心臟移植累積劑量為</span>2~7.5mg/kg<span style=\"font-family:標楷體;\">，其他器官移植累積劑量為</span>2~13.5mg/kg<span style=\"font-family:標楷體;\">。</span></p><p style=\"margin-left:40px;text-align:justify;\"><span style=\"font-family:標楷體;\"><i>治療急性排斥</i></span><i>:</i></p><p style=\"margin-left:40px;text-align:justify;\">1.5mg/kg/day<span style=\"font-family:標楷體;\">持續</span>3~14<span style=\"font-family:標楷體;\">天，累積劑量為</span>4.5~21mg/kg<span style=\"font-family:標楷體;\">。</span></p><ul><li style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">預防急性和慢性移植物反宿主疾病：</span></li></ul><p style=\"margin-left:40px;text-align:justify;\"><span style=\"font-family:標楷體;\">由不吻合親屬或吻合非親屬捐贈者而來之移植物〈骨髓或末梢血液的造血幹細胞〉，成人的建議初始劑量，從移植前四天為</span> 2.5mg/kg/day<span style=\"font-family:標楷體;\">，至移植前二或一天，累積劑量為</span>7.5~10mg/kg<span style=\"font-family:標楷體;\">。</span></p><ul><li style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">治療類固醇抗性，急性移植物反宿主疾病：</span></li></ul><p style=\"margin-left:40px;text-align:justify;\"><span style=\"font-family:標楷體;\">劑量依個體而定，建議</span>2~5mg/kg/day<span style=\"font-family:標楷體;\">持續</span>5<span style=\"font-family:標楷體;\">天。</span></p><ul><li style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">再生不良性貧血</span>:</li></ul><p style=\"margin-left:40px;text-align:justify;\">2.5~3.5mg/kg/day<span style=\"font-family:標楷體;\">持續</span>5<span style=\"font-family:標楷體;\">天，或給累積劑量</span>12.5~17.5mg/kg<span style=\"font-family:標楷體;\">。</span></p><p style=\"margin-left:40px;text-align:justify;\"><span style=\"font-family:標楷體;\">本建議劑量尚未建立比較性的臨床試驗資料。</span></p><p style=\"margin-left:40px;text-align:justify;\">&nbsp;</p><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\"><strong><u>劑量調整</u></strong></span></p><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">曾發生血小板減少症及</span>/<span style=\"font-family:標楷體;\">或白血球減少症</span> (<span style=\"font-family:標楷體;\">包含淋巴球減少症及嗜中性白血球減少症</span>)<span style=\"font-family:標楷體;\">的副作用，經由劑量調後情況可恢復。當血小板減少及</span>/<span style=\"font-family:標楷體;\">或白血球減少並非潛在疾病造成，或是與給予</span>Thymoglobuline<span style=\"font-family:標楷體;\">的病況無關時，建議依下述情形調降劑量：</span></p><ul><li style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">如果血小板數介於</span>50,000~75,000 cells/mm<sup>3</sup><span style=\"font-family:標楷體;\">，或白血球數介於</span>2,000~3,000 cells/mm<sup>3</sup><span style=\"font-family:標楷體;\">，需考慮降低劑量。</span></li></ul><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">如果發生持續且嚴重的血小板減少症（</span>&lt; 50,000 cells/mm<sup>3</sup><span style=\"font-family:標楷體;\">）及</span>/<span style=\"font-family:標楷體;\">或白血球減少症（</span>&lt; 2,000 cells/mm<sup>3</sup><span style=\"font-family:標楷體;\">），需考慮停止</span>Thymoglobuline<span style=\"font-family:標楷體;\">的治療。</span></p><p style=\"text-align:justify;\">&nbsp;</p><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\"><strong><u>投予方法</u></strong></span></p><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">本品通常與其他免疫抑制藥物合併用於治療療程。</span></p><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">在輸注本品之前應先投予靜脈注射的類固醇及抗組織胺藥物。</span></p><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">溶解後的濃縮液為澄清或帶有輕微的乳光色。</span></p><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">經由高流量的大靜脈輸注，調整輸注速率使總輸注時間至少大於</span>4<span style=\"font-family:標楷體;\">小時。</span></p>",
+          "search_text": "3.1\n用法用量\n劑量 本品用量依各適應症、治療療程以及和其他可能配合的免疫抑制藥物合併使用而定。下列為參考建議劑量，使用本品治療可立即停藥，無須逐漸降低劑量。 移植免疫抑制： 預防急性排斥： 1~1.5mg/kg/day，預防腎臟、胰臟或肝臟移植手術後之排斥持續2~9天，預防心臟移植手術後之排斥持續2~5天。心臟移植累積劑量為2~7.5mg/kg，其他器官移植累積劑量為2~13.5mg/kg。 治療急性排斥: 1.5mg/kg/day持續3~14天，累積劑量為4.5~21mg/kg。 預防急性和慢性移植物反宿主疾病： 由不吻合親屬或吻合非親屬捐贈者而來之移植物〈骨髓或末梢血液的造血幹細胞〉，成人的建議初始劑量，從移植前四天為 2.5mg/kg/day，至移植前二或一天，累積劑量為7.5~10mg/kg。 治療類固醇抗性，急性移植物反宿主疾病： 劑量依個體而定，建議2~5mg/kg/day持續5天。 再生不良性貧血: 2.5~3.5mg/kg/day持續5天，或給累積劑量12.5~17.5mg/kg。 本建議劑量尚未建立比較性的臨床試驗資料。 劑量調整 曾發生血小板減少症及/或白血球減少症 (包含淋巴球減少症及嗜中性白血球減少症)的副作用，經由劑量調後情況可恢復。當血小板減少及/或白血球減少並非潛在疾病造成，或是與給予Thymoglobuline的病況無關時，建議依下述情形調降劑量： 如果血小板數介於50,000~75,000 cells/mm3，或白血球數介於2,000~3,000 cells/mm3，需考慮降低劑量。 如果發生持續且嚴重的血小板減少症（< 50,000 cells/mm3）及/或白血球減少症（< 2,000 cells/mm3），需考慮停止Thymoglobuline的治療。 投予方法 本品通常與其他免疫抑制藥物合併用於治療療程。 在輸注本品之前應先投予靜脈注射的類固醇及抗組織胺藥物。 溶解後的濃縮液為澄清或帶有輕微的乳光色。 經由高流量的大靜脈輸注，調整輸注速率使總輸注時間至少大於4小時。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.2",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.2",
+          "title": "調製方式",
+          "title_html": "調製方式",
+          "path": [
+            "用法及用量",
+            "調製方式"
+          ],
+          "content_text": "將粉末以5 mL的無菌注射用水溶解，所得的溶液濃度為5 mg蛋白質/mL，其為澄清或輕微乳光色。 調配過程應符合優良操作準則規定，特別需要注意無菌操作手續。 溶解後的藥品必須目測是否含有微粒及變色。如果仍有微粒，持續輕輕旋轉瓶身直至微粒消失。如果微粒持續存在，則丟棄此瓶藥。溶解後的藥品建議立即使用。每瓶藥僅供單次使用。視每日的劑量而定，也許需要溶解許多瓶Thymoglobuline粉末。 決定需用的瓶數後，取最接近的瓶數。為避免不小心給予含有微粒的溶解液，建議以內置0.22 mm濾器的注射管線給藥。每日的劑量以輸注溶液（生理食鹽水或5%葡萄糖液）稀釋成總體積50~500 mL（通常50 mL/vial）。 稀釋後的藥品須在同一天給藥。 任何未使用藥品必須根據當地的規定處理。 不相容性： 根據一個相容性的研究，將Thymoglobuline、heparin及hydrocortisone一起加入葡萄糖輸注溶液中，發現會產生沉澱，因此不建議如此使用。此外，因為缺乏其他相容性研究，本產品不可在輸注液中與其他藥品混合。",
+          "content_html": "<p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">將粉末以</span>5 mL<span style=\"font-family:標楷體;\">的無菌注射用水溶解，所得的溶液濃度為</span>5 mg<span style=\"font-family:標楷體;\">蛋白質</span>/mL<span style=\"font-family:標楷體;\">，其為澄清或輕微乳光色。</span></p><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">調配過程應符合優良操作準則規定，特別需要注意無菌操作手續。</span></p><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">溶解後的藥品必須目測是否含有微粒及變色。如果仍有微粒，持續輕輕旋轉瓶身直至微粒消失。如果微粒持續存在，則丟棄此瓶藥。溶解後的藥品建議立即使用。每瓶藥僅供單次使用。視每日的劑量而定，也許需要溶解許多瓶</span>Thymoglobuline<span style=\"font-family:標楷體;\">粉末。</span>&nbsp;<span style=\"font-family:標楷體;\">決定需用的瓶數後，取最接近的瓶數。為避免不小心給予含有微粒的溶解液，建議以內置</span>0.22&nbsp;mm<span style=\"font-family:標楷體;\">濾器的注射管線給藥。每日的劑量以輸注溶液（生理食鹽水或</span>5%<span style=\"font-family:標楷體;\">葡萄糖液）稀釋成總體積</span>50~500 mL<span style=\"font-family:標楷體;\">（通常</span>50 mL/vial<span style=\"font-family:標楷體;\">）。</span></p><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">稀釋後的藥品須在同一天給藥。</span></p><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">任何未使用藥品必須根據當地的規定處理。</span></p><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\"><strong><u>不相容性</u></strong>：</span></p><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">根據一個相容性的研究，將</span>Thymoglobuline<span style=\"font-family:標楷體;\">、</span>heparin<span style=\"font-family:標楷體;\">及</span>hydrocortisone<span style=\"font-family:標楷體;\">一起加入葡萄糖輸注溶液中，發現會產生沉澱，因此不建議如此使用。此外，因為缺乏其他相容性研究，本產品不可在輸注液中與其他藥品混合。</span></p>",
+          "search_text": "3.2\n調製方式\n將粉末以5 mL的無菌注射用水溶解，所得的溶液濃度為5 mg蛋白質/mL，其為澄清或輕微乳光色。 調配過程應符合優良操作準則規定，特別需要注意無菌操作手續。 溶解後的藥品必須目測是否含有微粒及變色。如果仍有微粒，持續輕輕旋轉瓶身直至微粒消失。如果微粒持續存在，則丟棄此瓶藥。溶解後的藥品建議立即使用。每瓶藥僅供單次使用。視每日的劑量而定，也許需要溶解許多瓶Thymoglobuline粉末。 決定需用的瓶數後，取最接近的瓶數。為避免不小心給予含有微粒的溶解液，建議以內置0.22 mm濾器的注射管線給藥。每日的劑量以輸注溶液（生理食鹽水或5%葡萄糖液）稀釋成總體積50~500 mL（通常50 mL/vial）。 稀釋後的藥品須在同一天給藥。 任何未使用藥品必須根據當地的規定處理。 不相容性： 根據一個相容性的研究，將Thymoglobuline、heparin及hydrocortisone一起加入葡萄糖輸注溶液中，發現會產生沉澱，因此不建議如此使用。此外，因為缺乏其他相容性研究，本產品不可在輸注液中與其他藥品混合。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.3",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.3",
+          "title": "特殊族群用法用量",
+          "title_html": "特殊族群用法用量",
+          "path": [
+            "用法及用量",
+            "特殊族群用法用量"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.3\n特殊族群用法用量",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "4",
+          "parent_id": null,
+          "level": 1,
+          "number": "4",
+          "title": "禁忌",
+          "title_html": "禁忌",
+          "path": [
+            "禁忌"
+          ],
+          "content_text": "活動性、急性或慢性感染者應避免進行任何免疫抑制療程。 已知對兔子蛋白或是本品賦形劑成分過敏者。",
+          "content_html": "<ul><li style=\"text-align:justify;\"><strong>活動性、急性或慢性感染者應避免進行任何免疫抑制療程。</strong></li><li style=\"text-align:justify;\"><strong>已知對兔子蛋白或是本品賦形劑成分過敏者。</strong></li></ul>",
+          "search_text": "4\n禁忌\n活動性、急性或慢性感染者應避免進行任何免疫抑制療程。 已知對兔子蛋白或是本品賦形劑成分過敏者。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": true
+          }
+        },
+        {
+          "id": "5",
+          "parent_id": null,
+          "level": 1,
+          "number": "5",
+          "title": "警語及注意事項",
+          "title_html": "警語及注意事項",
+          "path": [
+            "警語及注意事項"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "5\n警語及注意事項",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": true
+          }
+        },
+        {
+          "id": "5.1",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.1",
+          "title": "警語/注意事項",
+          "title_html": "警語/注意事項",
+          "path": [
+            "警語及注意事項",
+            "警語/注意事項"
+          ],
+          "content_text": "使用警語及注意事項 Thymoglobuline應在醫院設備的嚴密醫療監督下使用，同時在輸注期間需小心監測病人。 警語 免疫介導反應（Immune-mediated reactions） 使用Thymoglobuline曾發生嚴重免疫介導反應的罕見報告，包括過敏性反應（anaphylaxis）或嚴重的細胞激素釋放症候群（cytokine release syndrome, CRS）。當中曾發生更為罕見的致死性過敏性反應。如果發生過敏性反應，必須立即停止輸注，並採取適當緊急處置。對於曾有Thymoglobuline過敏史的病人，需經過審慎嚴謹考慮後才能再次給藥。 嚴重急性的輸注相關反應（infusion-associated reactions,IARs）症狀與細胞激素釋放症候群一致，乃因單核球及淋巴球活化，導致細胞激素釋放而引起。罕見案例中，曾發生與嚴重的心臟呼吸系統事件及/或死亡有關的報告。 感染 Thymoglobuline常規性地與其他免疫抑制劑併用。Thymoglobuline併用多種免疫抑制劑，曾發生感染（細菌性、黴菌性、病毒性和寄生蟲性感染）、感染再活化（reactivation）（特別是巨細胞病毒（cytomegalovirus））及敗血病的報告。當中有罕見的致死性感染報告。 注意事項 一般注意事項 Thymoglobuline適當的給藥劑量和其他的抗胸腺球蛋白（ATG）產品不同，因為不同的ATG來源，所含的蛋白質組成及濃度也不同。因此，醫師處方ATG產品時須小心，需確保使用的劑量是恰當的。在Thymoglobuline單ㄧ療程的第一次或第二次給藥時很可能快速發生與輸注有關的不良反應(IARs)。 密切配合建議劑量及輸注時間，可減少輸注相關反應的發生率及嚴重度。此外，減少輸注速率可以使許多的輸注相關反應減至最少。輸注前給予退燒藥、皮質類固醇、及/或抗組織胺可降低這些不良反應的發生率及嚴重度。 因快速輸注速率而發生的不良事件案例報告症狀與CRS一致。當中罕見案例，發生致死性的嚴重CRS。 血液學影響（Haematological effects） 曾發生血小板減少症及/或白血球減少症 (包含淋巴球減少症及嗜中性白血球減少症)的副作用，經由劑量調後情況可恢復。當血小板減少及/或白血球減少並非潛在疾病造成，或是與給予Thymoglobuline的病況無關時，建議調降劑量。 Thymoglobuline治療期間及治療完成後，必須監測白血球及血小板數目。 感染 Thymoglobuline與多種免疫抑制劑併用，曾發生感染、感染再活化（reactivation）及敗血症的報告。建議小心監測病人，並給予適當的抗感染預防。 腫瘤（Malignancy） 使用免疫抑制劑（包括Thymoglobuline）可能增加產生腫瘤的機率，包括淋巴瘤或移植後淋巴增生性疾病（post-transplant lymphoproliferative disease, PTLD）。 血栓性微血管病變 (TMA) 接受抗胸腺細胞球蛋白 (ATG) 治療進行實體器官移植或造血幹細胞移植 (HSCT) 的病人可能發生血栓性微血管病變 (TMA)，特別是與鈣調磷酸酶抑制劑併用時。 傳播感染性介質的危險性 使用人體成份來製造兔子免疫球蛋白的過程中。許多標準方法用來預防因使用人血成份製成的藥品而導致的感染，包括篩選原料、有效將病毒去活化/移除的製程。儘管有這些方法，仍無法完全排除傳遞感染性介質的可能性。這些危險也包括未知或新產生的病毒及其他感染原。 所採用的方法被認為對下述病毒有效，包含套膜型病毒（enveloped viruses），例如HIV、HBV及HCV。及無套膜病毒（non-enveloped virus）中的HAV。 但採用的方法對無套膜病毒中Parvovirus B19只有有限的效果。Parvovirus B19對孕婦（胎兒感染）及某些類型的貧血病人或免疫系統不全的病人，可能造成嚴重的感染。 為了方便產品背景的追蹤，強烈建議每次給予Thymoglobuline時要記錄使用病人的姓名與所用產品的批號。 Thymoglobuline輸注之特殊考量 就如其他任何藥品的輸注，會有輸注部位的局部反應，包括疼痛、腫脹及發紅。 免疫接種（Immunisations） Thymoglobuline治療後接種活性減毒疫苗（attenuated live vaccines）的安全性尚未確定，因此，對於最近剛接受Thymoglobuline治療的病人，不建議接種活性減毒疫苗。",
+          "content_html": "<p style=\"text-align:justify;\"><strong><u>使用警語及注意事項</u></strong></p><p style=\"text-align:justify;\"><strong>Thymoglobuline應在醫院設備的嚴密醫療監督下使用，同時在輸注期間需小心監測病人。</strong></p><p style=\"text-align:justify;\">&nbsp;</p><p style=\"text-align:justify;\"><strong>警語</strong></p><p style=\"text-align:justify;\"><i><strong>免疫介導反應（Immune-mediated reactions）</strong></i></p><p style=\"text-align:justify;\"><strong>使用Thymoglobuline曾發生嚴重免疫介導反應的罕見報告，包括過敏性反應（anaphylaxis）或嚴重的細胞激素釋放症候群（cytokine release syndrome, CRS）。當中曾發生更為罕見的致死性過敏性反應。如果發生過敏性反應，必須立即停止輸注，並採取適當緊急處置。對於曾有Thymoglobuline過敏史的病人，需經過審慎嚴謹考慮後才能再次給藥。</strong></p><p style=\"text-align:justify;\"><strong>嚴重急性的輸注相關反應（infusion-associated reactions,IARs）症狀與細胞激素釋放症候群一致，乃因單核球及淋巴球活化，導致細胞激素釋放而引起。罕見案例中，曾發生與嚴重的心臟呼吸系統事件及/或死亡有關的報告。</strong></p><p style=\"text-align:justify;\"><i><strong>感染</strong></i></p><p style=\"text-align:justify;\"><strong>Thymoglobuline常規性地與其他免疫抑制劑併用。Thymoglobuline併用多種免疫抑制劑，曾發生感染（細菌性、黴菌性、病毒性和寄生蟲性感染）、感染再活化（reactivation）（特別是巨細胞病毒（cytomegalovirus））及敗血病的報告。當中有罕見的致死性感染報告。</strong></p><p style=\"text-align:justify;\">&nbsp;</p><p style=\"text-align:justify;\"><strong>注意事項</strong></p><p style=\"text-align:justify;\"><i><strong>一般注意事項</strong></i></p><p style=\"text-align:justify;\"><strong>Thymoglobuline適當的給藥劑量和其他的抗胸腺球蛋白（ATG）產品不同，因為不同的ATG來源，所含的蛋白質組成及濃度也不同。因此，醫師處方ATG產品時須小心，需確保使用的劑量是恰當的。在Thymoglobuline單ㄧ療程的第一次或第二次給藥時很可能快速發生與輸注有關的不良反應(IARs)。</strong></p><p style=\"text-align:justify;\"><strong>密切配合建議劑量及輸注時間，可減少輸注相關反應的發生率及嚴重度。此外，減少輸注速率可以使許多的輸注相關反應減至最少。輸注前給予退燒藥、皮質類固醇、及/或抗組織胺可降低這些不良反應的發生率及嚴重度。</strong></p><p style=\"text-align:justify;\"><strong>因快速輸注速率而發生的不良事件案例報告症狀與CRS一致。當中罕見案例，發生致死性的嚴重CRS。</strong></p><p style=\"text-align:justify;\"><i><strong>血液學影響（Haematological effects）</strong></i></p><p style=\"text-align:justify;\"><strong>曾發生血小板減少症及/或白血球減少症 (包含淋巴球減少症及嗜中性白血球減少症)的副作用，經由劑量調後情況可恢復。當血小板減少及/或白血球減少並非潛在疾病造成，或是與給予Thymoglobuline的病況無關時，建議調降劑量。</strong></p><p style=\"text-align:justify;\"><strong>Thymoglobuline治療期間及治療完成後，必須監測白血球及血小板數目。</strong></p><p style=\"text-align:justify;\"><i><strong>感染</strong></i></p><p style=\"text-align:justify;\"><strong>Thymoglobuline與多種免疫抑制劑併用，曾發生感染、感染再活化（reactivation）及敗血症的報告。建議小心監測病人，並給予適當的抗感染預防。</strong></p><p style=\"text-align:justify;\"><i><strong>腫瘤（Malignancy）</strong></i></p><p style=\"text-align:justify;\"><strong>使用免疫抑制劑（包括Thymoglobuline）可能增加產生腫瘤的機率，包括淋巴瘤或移植後淋巴增生性疾病（post-transplant lymphoproliferative disease, PTLD）。</strong></p><p style=\"text-align:justify;\"><i><strong>血栓性微血管病變 (TMA)</strong></i></p><p style=\"text-align:justify;\"><strong>接受抗胸腺細胞球蛋白 (ATG)&nbsp;治療進行實體器官移植或造血幹細胞移植 (HSCT)&nbsp;的病人可能發生血栓性微血管病變 (TMA)，特別是與鈣調磷酸酶抑制劑併用時。</strong></p><p style=\"text-align:justify;\"><i><strong>傳播感染性介質的危險性</strong></i></p><p style=\"text-align:justify;\"><strong>使用人體成份來製造兔子免疫球蛋白的過程中。許多標準方法用來預防因使用人血成份製成的藥品而導致的感染，包括篩選原料、有效將病毒去活化/移除的製程。儘管有這些方法，仍無法完全排除傳遞感染性介質的可能性。這些危險也包括未知或新產生的病毒及其他感染原。</strong></p><p style=\"text-align:justify;\"><strong>所採用的方法被認為對下述病毒有效，包含套膜型病毒（enveloped viruses），例如HIV、HBV及HCV。及無套膜病毒（non-enveloped virus）中的HAV。</strong></p><p style=\"text-align:justify;\"><strong>但採用的方法對無套膜病毒中Parvovirus B19只有有限的效果。Parvovirus B19對孕婦（胎兒感染）及某些類型的貧血病人或免疫系統不全的病人，可能造成嚴重的感染。</strong></p><p style=\"text-align:justify;\"><strong>為了方便產品背景的追蹤，強烈建議每次給予Thymoglobuline時要記錄使用病人的姓名與所用產品的批號。</strong></p><p style=\"text-align:justify;\"><i><strong>Thymoglobuline輸注之特殊考量</strong></i></p><p style=\"text-align:justify;\"><strong>就如其他任何藥品的輸注，會有輸注部位的局部反應，包括疼痛、腫脹及發紅。</strong></p><p style=\"text-align:justify;\"><i><strong>免疫接種（Immunisations）</strong></i></p><p style=\"text-align:justify;\"><strong>Thymoglobuline治療後接種活性減毒疫苗（attenuated live vaccines）的安全性尚未確定，因此，對於最近剛接受Thymoglobuline治療的病人，不建議接種活性減毒疫苗。</strong></p>",
+          "search_text": "5.1\n警語/注意事項\n使用警語及注意事項 Thymoglobuline應在醫院設備的嚴密醫療監督下使用，同時在輸注期間需小心監測病人。 警語 免疫介導反應（Immune-mediated reactions） 使用Thymoglobuline曾發生嚴重免疫介導反應的罕見報告，包括過敏性反應（anaphylaxis）或嚴重的細胞激素釋放症候群（cytokine release syndrome, CRS）。當中曾發生更為罕見的致死性過敏性反應。如果發生過敏性反應，必須立即停止輸注，並採取適當緊急處置。對於曾有Thymoglobuline過敏史的病人，需經過審慎嚴謹考慮後才能再次給藥。 嚴重急性的輸注相關反應（infusion-associated reactions,IARs）症狀與細胞激素釋放症候群一致，乃因單核球及淋巴球活化，導致細胞激素釋放而引起。罕見案例中，曾發生與嚴重的心臟呼吸系統事件及/或死亡有關的報告。 感染 Thymoglobuline常規性地與其他免疫抑制劑併用。Thymoglobuline併用多種免疫抑制劑，曾發生感染（細菌性、黴菌性、病毒性和寄生蟲性感染）、感染再活化（reactivation）（特別是巨細胞病毒（cytomegalovirus））及敗血病的報告。當中有罕見的致死性感染報告。 注意事項 一般注意事項 Thymoglobuline適當的給藥劑量和其他的抗胸腺球蛋白（ATG）產品不同，因為不同的ATG來源，所含的蛋白質組成及濃度也不同。因此，醫師處方ATG產品時須小心，需確保使用的劑量是恰當的。在Thymoglobuline單ㄧ療程的第一次或第二次給藥時很可能快速發生與輸注有關的不良反應(IARs)。 密切配合建議劑量及輸注時間，可減少輸注相關反應的發生率及嚴重度。此外，減少輸注速率可以使許多的輸注相關反應減至最少。輸注前給予退燒藥、皮質類固醇、及/或抗組織胺可降低這些不良反應的發生率及嚴重度。 因快速輸注速率而發生的不良事件案例報告症狀與CRS一致。當中罕見案例，發生致死性的嚴重CRS。 血液學影響（Haematological effects） 曾發生血小板減少症及/或白血球減少症 (包含淋巴球減少症及嗜中性白血球減少症)的副作用，經由劑量調後情況可恢復。當血小板減少及/或白血球減少並非潛在疾病造成，或是與給予Thymoglobuline的病況無關時，建議調降劑量。 Thymoglobuline治療期間及治療完成後，必須監測白血球及血小板數目。 感染 Thymoglobuline與多種免疫抑制劑併用，曾發生感染、感染再活化（reactivation）及敗血症的報告。建議小心監測病人，並給予適當的抗感染預防。 腫瘤（Malignancy） 使用免疫抑制劑（包括Thymoglobuline）可能增加產生腫瘤的機率，包括淋巴瘤或移植後淋巴增生性疾病（post-transplant lymphoproliferative disease, PTLD）。 血栓性微血管病變 (TMA) 接受抗胸腺細胞球蛋白 (ATG) 治療進行實體器官移植或造血幹細胞移植 (HSCT) 的病人可能發生血栓性微血管病變 (TMA)，特別是與鈣調磷酸酶抑制劑併用時。 傳播感染性介質的危險性 使用人體成份來製造兔子免疫球蛋白的過程中。許多標準方法用來預防因使用人血成份製成的藥品而導致的感染，包括篩選原料、有效將病毒去活化/移除的製程。儘管有這些方法，仍無法完全排除傳遞感染性介質的可能性。這些危險也包括未知或新產生的病毒及其他感染原。 所採用的方法被認為對下述病毒有效，包含套膜型病毒（enveloped viruses），例如HIV、HBV及HCV。及無套膜病毒（non-enveloped virus）中的HAV。 但採用的方法對無套膜病毒中Parvovirus B19只有有限的效果。Parvovirus B19對孕婦（胎兒感染）及某些類型的貧血病人或免疫系統不全的病人，可能造成嚴重的感染。 為了方便產品背景的追蹤，強烈建議每次給予Thymoglobuline時要記錄使用病人的姓名與所用產品的批號。 Thymoglobuline輸注之特殊考量 就如其他任何藥品的輸注，會有輸注部位的局部反應，包括疼痛、腫脹及發紅。 免疫接種（Immunisations） Thymoglobuline治療後接種活性減毒疫苗（attenuated live vaccines）的安全性尚未確定，因此，對於最近剛接受Thymoglobuline治療的病人，不建議接種活性減毒疫苗。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.2",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.2",
+          "title": "藥物濫用及依賴性",
+          "title_html": "藥物濫用及依賴性",
+          "path": [
+            "警語及注意事項",
+            "藥物濫用及依賴性"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "5.2\n藥物濫用及依賴性",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.3",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.3",
+          "title": "操作機械能力",
+          "title_html": "操作機械能力",
+          "path": [
+            "警語及注意事項",
+            "操作機械能力"
+          ],
+          "content_text": "因為已知Thymoglobuline輸注期間可能發生的不良事件，特別是細胞激素釋放症候群，建議病人於Thymoglobuline治療期間不可開車或操作機械。",
+          "content_html": "<p style=\"text-align:justify;\"><strong>因為已知Thymoglobuline輸注期間可能發生的不良事件，特別是細胞激素釋放症候群，建議病人於Thymoglobuline治療期間不可開車或操作機械。</strong></p>",
+          "search_text": "5.3\n操作機械能力\n因為已知Thymoglobuline輸注期間可能發生的不良事件，特別是細胞激素釋放症候群，建議病人於Thymoglobuline治療期間不可開車或操作機械。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.4",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.4",
+          "title": "實驗室檢測",
+          "title_html": "實驗室檢測",
+          "path": [
+            "警語及注意事項",
+            "實驗室檢測"
+          ],
+          "content_text": "Thymoglobuline未曾顯示會干擾一般臨床上使用免疫球蛋白的實驗檢測方法。然而，Thymoglobuline會干擾以兔抗體為基礎的免疫檢測法（rabbit antibody-based immunoassays）、交叉配合檢測法（cross-match assays）或群體反應性抗體細胞毒性檢測法（panel-reactive antibody cytotoxicity assays）。",
+          "content_html": "<p style=\"text-align:justify;\"><strong>Thymoglobuline未曾顯示會干擾一般臨床上使用免疫球蛋白的實驗檢測方法。然而，Thymoglobuline會干擾以兔抗體為基礎的免疫檢測法（rabbit antibody-based immunoassays）、交叉配合檢測法（cross-match assays）或群體反應性抗體細胞毒性檢測法（panel-reactive antibody cytotoxicity assays）。</strong></p>",
+          "search_text": "5.4\n實驗室檢測\nThymoglobuline未曾顯示會干擾一般臨床上使用免疫球蛋白的實驗檢測方法。然而，Thymoglobuline會干擾以兔抗體為基礎的免疫檢測法（rabbit antibody-based immunoassays）、交叉配合檢測法（cross-match assays）或群體反應性抗體細胞毒性檢測法（panel-reactive antibody cytotoxicity assays）。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.5",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.5",
+          "title": "其他注意事項",
+          "title_html": "其他注意事項",
+          "path": [
+            "警語及注意事項",
+            "其他注意事項"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "5.5\n其他注意事項",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6",
+          "parent_id": null,
+          "level": 1,
+          "number": "6",
+          "title": "特殊族群注意事項",
+          "title_html": "特殊族群注意事項",
+          "path": [
+            "特殊族群注意事項"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "6\n特殊族群注意事項",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": true
+          }
+        },
+        {
+          "id": "6.1",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.1",
+          "title": "懷孕",
+          "title_html": "懷孕",
+          "path": [
+            "特殊族群注意事項",
+            "懷孕"
+          ],
+          "content_text": "尚未進行有關Thymoglobuline對懷孕生殖影響的研究。因此，對人類潛在的危險性未知。除非絕對必要，否則不可於懷孕期間使用。",
+          "content_html": "<p style=\"text-align:justify;\"><strong>尚未進行有關Thymoglobuline對懷孕生殖影響的研究。因此，對人類潛在的危險性未知。除非絕對必要，否則不可於懷孕期間使用。</strong></p><p style=\"text-align:justify;\">&nbsp;</p>",
+          "search_text": "6.1\n懷孕\n尚未進行有關Thymoglobuline對懷孕生殖影響的研究。因此，對人類潛在的危險性未知。除非絕對必要，否則不可於懷孕期間使用。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.2",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.2",
+          "title": "哺乳",
+          "title_html": "哺乳",
+          "path": [
+            "特殊族群注意事項",
+            "哺乳"
+          ],
+          "content_text": "兔抗人類胸腺細胞免疫球蛋白是否分泌至人類乳汁中仍未知。但因為其他免疫球蛋白會分泌至人類乳汁，Thymoglobuline治療期間必須停止授乳。",
+          "content_html": "<p style=\"text-align:justify;\"><strong>兔抗人類胸腺細胞免疫球蛋白是否分泌至人類乳汁中仍未知。但因為其他免疫球蛋白會分泌至人類乳汁，Thymoglobuline治療期間必須停止授乳。</strong></p>",
+          "search_text": "6.2\n哺乳\n兔抗人類胸腺細胞免疫球蛋白是否分泌至人類乳汁中仍未知。但因為其他免疫球蛋白會分泌至人類乳汁，Thymoglobuline治療期間必須停止授乳。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.3",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.3",
+          "title": "有生育能力的女性與男性",
+          "title_html": "有生育能力的女性與男性",
+          "path": [
+            "特殊族群注意事項",
+            "有生育能力的女性與男性"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "6.3\n有生育能力的女性與男性",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.4",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.4",
+          "title": "小兒",
+          "title_html": "小兒",
+          "path": [
+            "特殊族群注意事項",
+            "小兒"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "6.4\n小兒",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.5",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.5",
+          "title": "老年人",
+          "title_html": "老年人",
+          "path": [
+            "特殊族群注意事項",
+            "老年人"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "6.5\n老年人",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.6",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.6",
+          "title": "肝功能不全",
+          "title_html": "肝功能不全",
+          "path": [
+            "特殊族群注意事項",
+            "肝功能不全"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "6.6\n肝功能不全",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.7",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.7",
+          "title": "腎功能不全",
+          "title_html": "腎功能不全",
+          "path": [
+            "特殊族群注意事項",
+            "腎功能不全"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "6.7\n腎功能不全",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.8",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.8",
+          "title": "其他族群",
+          "title_html": "其他族群",
+          "path": [
+            "特殊族群注意事項",
+            "其他族群"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "6.8\n其他族群",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "7",
+          "parent_id": null,
+          "level": 1,
+          "number": "7",
+          "title": "交互作用",
+          "title_html": "交互作用",
+          "path": [
+            "交互作用"
+          ],
+          "content_text": "和以下藥物併用時需注意： cyclosporine、tacrolimus、mycophenolate mofetil：產生過度免疫抑制的危險，使淋巴增生的危險性提高。 活性減毒疫苗：可能產生全身性感染而致死。對於因潛在疾病而免疫功能不全的病人 (如再生不良性貧血)，此危險性可能增加。 兔抗人類胸腺細胞免疫球蛋白會誘導抗體形成，而與其他兔免疫球蛋白產生反應。",
+          "content_html": "<p style=\"text-align:justify;\"><strong>和以下藥物併用時需注意：</strong></p><ul><li style=\"text-align:justify;\"><strong>cyclosporine、tacrolimus、mycophenolate mofetil：產生過度免疫抑制的危險，使淋巴增生的危險性提高。</strong></li><li style=\"text-align:justify;\"><strong>活性減毒疫苗：可能產生全身性感染而致死。對於因潛在疾病而免疫功能不全的病人 (如再生不良性貧血)，此危險性可能增加。</strong></li></ul><p style=\"text-align:justify;\">&nbsp;</p><p style=\"text-align:justify;\"><strong>兔抗人類胸腺細胞免疫球蛋白會誘導抗體形成，而與其他兔免疫球蛋白產生反應。</strong></p><p style=\"text-align:justify;\">&nbsp;</p>",
+          "search_text": "7\n交互作用\n和以下藥物併用時需注意： cyclosporine、tacrolimus、mycophenolate mofetil：產生過度免疫抑制的危險，使淋巴增生的危險性提高。 活性減毒疫苗：可能產生全身性感染而致死。對於因潛在疾病而免疫功能不全的病人 (如再生不良性貧血)，此危險性可能增加。 兔抗人類胸腺細胞免疫球蛋白會誘導抗體形成，而與其他兔免疫球蛋白產生反應。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": true
+          }
+        },
+        {
+          "id": "8",
+          "parent_id": null,
+          "level": 1,
+          "number": "8",
+          "title": "副作用/不良反應",
+          "title_html": "副作用/不良反應",
+          "path": [
+            "副作用/不良反應"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "8\n副作用/不良反應",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": true
+          }
+        },
+        {
+          "id": "8.1",
+          "parent_id": "8",
+          "level": 2,
+          "number": "8.1",
+          "title": "臨床重要副作用/不良反應",
+          "title_html": "臨床重要副作用/不良反應",
+          "path": [
+            "副作用/不良反應",
+            "臨床重要副作用/不良反應"
+          ],
+          "content_text": "法國多中心上市後監視研究所列出的不良反應報告。 自1997年6月至1998年3月止有18所法國移植中心加入此法國多中心上市後監視研究計劃00PTF01。 共有240位病人加入此一前瞻性、單臂、觀測群組研究。所有病人皆因腎臟移植接受Thymoglobuline作為預防急性排斥的治療。 下面列出研究中發現的所有不良反應，並未探討此反應是否與Thymoglobuline有關。 以下以CIOMS定義發生頻率：極常見（≥ 1/10）；常見（≥ 1/100, <1/10）；不常見（≥ 1/1,000, <1/100）；罕見（≥ 1/10,000, <1/1,000）；非常罕見（<1/10,000）；未知（無法由目前資料預測）。 血液及淋巴系統功能障礙 淋巴球減少症、嗜中性白血球減少症和血小板減少症：極常見 嗜中性球低下發燒：常見 彌散性血管內凝血：未知 凝血障礙：不常見 貧血：極常見 呼吸道、胸部和縱膈功能障礙 常見：呼吸困難 胃腸道功能障礙 常見：腹瀉、吞嚥困難、噁心、嘔吐 皮膚及皮下組織功能障礙 常見：搔癢、紅疹 肌肉骨頭及結締組織功能障礙 常見：肌肉疼痛 感染及寄生蟲感染 感染(含感染再復發)：極常見 敗血症：常見 良性腫瘤，惡性及未明者(包括囊腫和息肉) 淋巴增殖性疾病：不常見 淋巴瘤（可能由病毒造成）：常見 腫瘤惡性（實體瘤）：常見 血管功能障礙 常見：低血壓 全身不適及施打部位狀況 極常見：發燒 常見：冷顫 輸液相關反應（Infusion associated Reactions, IARs）：不常見 臨床表癥包括下列症狀：發燒、冷顫、呼吸困難、噁心/嘔吐、腹瀉、低血壓或高血壓、全身不適、紅疹、蕁麻疹、血氧飽和度降低及/或頭痛。 免疫系統功能障礙 細胞激素釋放症候群（cytokine release syndrome, CRS）：不常見 針對嚴重CRS的上市後報告發現都與心肺功能障礙有關(包括低血壓、急性呼吸窘迫症候群(ARDS)、肺水腫、心肌梗塞、心律過快、及/或死亡)。 全身性過敏反應：不常見 血清病（包括反應如發熱，皮疹，蕁麻疹，關節痛，和/或肌痛）：不常見 肝膽疾病 轉氨酶增高：常見 肝細胞損傷：不常見 肝毒性：不常見 肝衰竭：不常見 在有血液疾病及/或接受幹細胞移植的病人，有過敏性肝炎及肝炎復發發展為肝衰竭之案例報告。 高膽紅素血症：未知",
+          "content_html": "<p style=\"text-align:justify;\"><strong>法國多中心上市後監視研究所列出的不良反應報告。</strong></p><p style=\"text-align:justify;\"><strong>自1997年6月至1998年3月止有18所法國移植中心加入此法國多中心上市後監視研究計劃00PTF01。</strong></p><p style=\"text-align:justify;\"><strong>共有240位病人加入此一前瞻性、單臂、觀測群組研究。所有病人皆因腎臟移植接受Thymoglobuline作為預防急性排斥的治療。</strong></p><p style=\"text-align:justify;\"><strong>下面列出研究中發現的所有不良反應，並未探討此反應是否與Thymoglobuline有關。</strong></p><p style=\"text-align:justify;\">&nbsp;</p><p style=\"text-align:justify;\"><strong>以下以CIOMS定義發生頻率：極常見（≥ 1/10）；常見（≥ 1/100, &lt;1/10）；不常見（≥ 1/1,000, &lt;1/100）；罕見（≥ 1/10,000, &lt;1/1,000）；非常罕見（&lt;1/10,000）；未知（無法由目前資料預測）。</strong></p><p style=\"text-align:justify;\">&nbsp;</p><p style=\"text-align:justify;\"><i><strong>血液及淋巴系統</strong></i><strong>功能障礙</strong></p><ul><li style=\"text-align:justify;\"><strong>淋巴球減少症、嗜中性白血球減少症和血小板減少症：極常見</strong></li><li style=\"text-align:justify;\"><strong>嗜中性球低下發燒：常見</strong></li><li style=\"text-align:justify;\"><strong>彌散性血管內凝血：未知</strong></li><li style=\"text-align:justify;\"><strong>凝血障礙：不常見</strong></li><li style=\"text-align:justify;\"><strong>貧血：極常見</strong></li></ul><p style=\"text-align:justify;\"><i><strong>呼吸道、胸部和縱膈</strong></i><strong>功能障礙</strong></p><p style=\"margin-left:40px;text-align:justify;\"><strong>常見：呼吸困難</strong></p><p style=\"text-align:justify;\"><i><strong>胃腸道功能障礙</strong></i></p><p style=\"margin-left:40px;text-align:justify;\"><strong>常見：腹瀉、吞嚥困難、噁心、嘔吐</strong></p><p style=\"text-align:justify;\"><i><strong>皮膚及皮下組織功能障礙</strong></i></p><p style=\"margin-left:40px;text-align:justify;\"><strong>常見：搔癢、紅疹</strong></p><p style=\"text-align:justify;\"><i><strong>肌肉骨頭及結締組織功能障礙</strong></i></p><p style=\"margin-left:40px;text-align:justify;\"><strong>常見：肌肉疼痛</strong></p><p style=\"text-align:justify;\"><i><strong>感染及寄生蟲感染</strong></i></p><ul><li style=\"text-align:justify;\"><strong>感染(含感染再復發)：極常見</strong></li><li style=\"text-align:justify;\"><strong>敗血症：常見</strong></li></ul><p style=\"text-align:justify;\"><i><strong>良性腫瘤，惡性及未明者(包括囊腫和息肉)</strong></i></p><ul><li style=\"text-align:justify;\"><strong>淋巴增殖性疾病：不常見</strong></li><li style=\"text-align:justify;\"><strong>淋巴瘤（可能由病毒造成）：常見</strong></li><li style=\"text-align:justify;\"><strong>腫瘤惡性（實體瘤）：常見</strong></li></ul><p style=\"text-align:justify;\"><i><strong>血管功能障礙</strong></i></p><p style=\"margin-left:40px;text-align:justify;\"><strong>常見：低血壓</strong></p><p style=\"text-align:justify;\"><i><strong>全身不適及施打部位狀況</strong></i></p><p style=\"margin-left:40px;text-align:justify;\"><strong>極常見：發燒</strong></p><p style=\"margin-left:40px;text-align:justify;\"><strong>常見：冷顫</strong></p><ul><li style=\"text-align:justify;\"><strong>輸液相關反應（Infusion associated Reactions, IARs）：不常見</strong></li></ul><p style=\"margin-left:11.35pt;text-align:justify;\"><strong>臨床表癥包括下列症狀：發燒、冷顫、呼吸困難、噁心/嘔吐、腹瀉、低血壓或高血壓、全身不適、紅疹、蕁麻疹、血氧飽和度降低及/或頭痛。</strong></p><p style=\"text-align:justify;\"><i><strong>免疫系統功能障礙</strong></i></p><ul><li style=\"text-align:justify;\"><strong>細胞激素釋放症候群（cytokine release syndrome, CRS）：不常見</strong></li></ul><p style=\"text-align:justify;\"><strong>針對嚴重CRS的上市後報告發現都與心肺功能障礙有關(包括低血壓、急性呼吸窘迫症候群(ARDS)、肺水腫、心肌梗塞、心律過快、及/或死亡)。</strong></p><ul><li style=\"text-align:justify;\"><strong>全身性過敏反應：不常見</strong></li><li style=\"text-align:justify;\"><strong>血清病（包括反應如發熱，皮疹，蕁麻疹，關節痛，和/或肌痛）：不常見</strong></li></ul><p style=\"text-align:justify;\"><i><strong>肝膽疾病</strong></i></p><ul><li style=\"text-align:justify;\"><strong>轉氨酶增高：常見</strong></li><li style=\"text-align:justify;\"><strong>肝細胞損傷：不常見</strong></li><li style=\"text-align:justify;\"><strong>肝毒性：不常見</strong></li><li style=\"text-align:justify;\"><strong>肝衰竭：不常見</strong></li></ul><p style=\"text-align:justify;\"><strong>在有血液疾病及/或接受幹細胞移植的病人，有過敏性肝炎及肝炎復發發展為肝衰竭之案例報告。</strong></p><ul><li style=\"text-align:justify;\"><strong>高膽紅素血症：未知</strong></li></ul>",
+          "search_text": "8.1\n臨床重要副作用/不良反應\n法國多中心上市後監視研究所列出的不良反應報告。 自1997年6月至1998年3月止有18所法國移植中心加入此法國多中心上市後監視研究計劃00PTF01。 共有240位病人加入此一前瞻性、單臂、觀測群組研究。所有病人皆因腎臟移植接受Thymoglobuline作為預防急性排斥的治療。 下面列出研究中發現的所有不良反應，並未探討此反應是否與Thymoglobuline有關。 以下以CIOMS定義發生頻率：極常見（≥ 1/10）；常見（≥ 1/100, <1/10）；不常見（≥ 1/1,000, <1/100）；罕見（≥ 1/10,000, <1/1,000）；非常罕見（<1/10,000）；未知（無法由目前資料預測）。 血液及淋巴系統功能障礙 淋巴球減少症、嗜中性白血球減少症和血小板減少症：極常見 嗜中性球低下發燒：常見 彌散性血管內凝血：未知 凝血障礙：不常見 貧血：極常見 呼吸道、胸部和縱膈功能障礙 常見：呼吸困難 胃腸道功能障礙 常見：腹瀉、吞嚥困難、噁心、嘔吐 皮膚及皮下組織功能障礙 常見：搔癢、紅疹 肌肉骨頭及結締組織功能障礙 常見：肌肉疼痛 感染及寄生蟲感染 感染(含感染再復發)：極常見 敗血症：常見 良性腫瘤，惡性及未明者(包括囊腫和息肉) 淋巴增殖性疾病：不常見 淋巴瘤（可能由病毒造成）：常見 腫瘤惡性（實體瘤）：常見 血管功能障礙 常見：低血壓 全身不適及施打部位狀況 極常見：發燒 常見：冷顫 輸液相關反應（Infusion associated Reactions, IARs）：不常見 臨床表癥包括下列症狀：發燒、冷顫、呼吸困難、噁心/嘔吐、腹瀉、低血壓或高血壓、全身不適、紅疹、蕁麻疹、血氧飽和度降低及/或頭痛。 免疫系統功能障礙 細胞激素釋放症候群（cytokine release syndrome, CRS）：不常見 針對嚴重CRS的上市後報告發現都與心肺功能障礙有關(包括低血壓、急性呼吸窘迫症候群(ARDS)、肺水腫、心肌梗塞、心律過快、及/或死亡)。 全身性過敏反應：不常見 血清病（包括反應如發熱，皮疹，蕁麻疹，關節痛，和/或肌痛）：不常見 肝膽疾病 轉氨酶增高：常見 肝細胞損傷：不常見 肝毒性：不常見 肝衰竭：不常見 在有血液疾病及/或接受幹細胞移植的病人，有過敏性肝炎及肝炎復發發展為肝衰竭之案例報告。 高膽紅素血症：未知",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "8.2",
+          "parent_id": "8",
+          "level": 2,
+          "number": "8.2",
+          "title": "臨床試驗經驗",
+          "title_html": "臨床試驗經驗",
+          "path": [
+            "副作用/不良反應",
+            "臨床試驗經驗"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "8.2\n臨床試驗經驗",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "8.3",
+          "parent_id": "8",
+          "level": 2,
+          "number": "8.3",
+          "title": "上市後經驗",
+          "title_html": "上市後經驗",
+          "path": [
+            "副作用/不良反應",
+            "上市後經驗"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "8.3\n上市後經驗",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "9",
+          "parent_id": null,
+          "level": 1,
+          "number": "9",
+          "title": "過量",
+          "title_html": "過量",
+          "path": [
+            "過量"
+          ],
+          "content_text": "不小心過量使用可能導致白血球減少症和血小板減少症。這些反應在劑量調整或停止治療後即可回復。本品沒有拮抗劑。",
+          "content_html": "<p><strong>不小心過量使用可能導致白血球減少症和血小板減少症。這些反應在劑量調整或停止治療後即可回復。本品沒有拮抗劑。</strong></p>",
+          "search_text": "9\n過量\n不小心過量使用可能導致白血球減少症和血小板減少症。這些反應在劑量調整或停止治療後即可回復。本品沒有拮抗劑。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": true
+          }
+        },
+        {
+          "id": "10",
+          "parent_id": null,
+          "level": 1,
+          "number": "10",
+          "title": "藥理特性",
+          "title_html": "藥理特性",
+          "path": [
+            "藥理特性"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "10\n藥理特性",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "10.1",
+          "parent_id": "10",
+          "level": 2,
+          "number": "10.1",
+          "title": "作用機轉",
+          "title_html": "作用機轉",
+          "path": [
+            "藥理特性",
+            "作用機轉"
+          ],
+          "content_text": "見10.2 藥效學特性。",
+          "content_html": "<p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">見</span>10.2&nbsp;<span style=\"font-family:標楷體;\">藥效學特性。</span></p>",
+          "search_text": "10.1\n作用機轉\n見10.2 藥效學特性。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "10.2",
+          "parent_id": "10",
+          "level": 2,
+          "number": "10.2",
+          "title": "藥效藥理特性",
+          "title_html": "藥效藥理特性",
+          "path": [
+            "藥理特性",
+            "藥效藥理特性"
+          ],
+          "content_text": "藥理學性質 藥理治療學分類：選擇性免疫抑制劑，ATC碼：L04AA04。 藥效學特性 本品是選擇性免疫抑制劑（作用於T淋巴細胞），作用機轉如下： 本品主要免疫抑制機轉是造成體內淋巴球清除。本品可辨識大部分在移植時T細胞活化系統的分子，如CD2、CD3、CD4、CD8、CD11a、CD18、CD25、HLA-DR和HLA class I。T細胞經單核球和吞噬細胞系統調控的補體-依賴性溶解和Fc-依賴性調和作用在循環系統中被清除。 本品除造成T細胞清除以外，也能引發其他淋巴球的免疫抑制反應。體外試驗中，低濃度的Thymoglobuline 0.1 mg/mL可活化T細胞和促進CD4+、CD8+系列細胞增生，刺激IL-2、IFN-γ的合成和CD25的表現。此細胞分裂活性主要經由CD2途徑。在高濃度時，本品藉阻斷IFN-γ和CD25合成的後轉錄期（但非減少IL-2分泌）進而抑制淋巴球對其他細胞分裂原的增生反應。 在體外試驗中，Thymoglobuline並不活化B細胞。 使用Thymoglobuline治療的病人發生B細胞淋巴癌的危險性低，可以下列機轉解釋： - 本品不活化B細胞，因此漿細胞並不分化。 - 抗B細胞和類淋巴球母細胞株增生。 在器官移植的免疫療程中，病人接受本品產生淋巴球減少症（淋巴球較輸注前減少50%以上）可在首次輸注一天後發生。淋巴球低下情形可持續整個療程以及療程完畢之後。平均40%病人於3個月後淋巴球數目回復到輸注前的50%以上。 監測淋巴球系列（CD2、CD3、CD4、CD8、CD14、CD19和CD25）可確立Thymoglobuline對各種T細胞的廣泛影響。治療的前兩週，免疫細胞的絕對計數（除B淋巴球和單核球外）呈現對CD2、CD3、CD4、CD8、CD25、CD56和CD57有超過85%的清除。 治療初期單核球較少被清除，B淋巴球幾乎不被影響。大部分細胞在第二個月底以前可回復至輸注前的50%以上。CD4細胞清除則長期持續，可達6個月之久，因此有CD4/CD8值反轉的現象。",
+          "content_html": "<p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\"><strong><u>藥理學性質</u></strong></span></p><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">藥理治療學分類：選擇性免疫抑制劑，</span>ATC<span style=\"font-family:標楷體;\">碼：</span>L04AA04<span style=\"font-family:標楷體;\">。</span></p><p style=\"text-align:justify;\">&nbsp;</p><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\"><strong><u>藥效學特性</u></strong></span></p><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">本品是選擇性免疫抑制劑（作用於</span>T<span style=\"font-family:標楷體;\">淋巴細胞），作用機轉如下：</span></p><ul><li style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">本品主要免疫抑制機轉是造成體內淋巴球清除。本品可辨識大部分在移植時</span>T<span style=\"font-family:標楷體;\">細胞活化系統的分子，如</span>CD2<span style=\"font-family:標楷體;\">、</span>CD3<span style=\"font-family:標楷體;\">、</span>CD4<span style=\"font-family:標楷體;\">、</span>CD8<span style=\"font-family:標楷體;\">、</span>CD11a<span style=\"font-family:標楷體;\">、</span>CD18<span style=\"font-family:標楷體;\">、</span>CD25<span style=\"font-family:標楷體;\">、</span>HLA-DR<span style=\"font-family:標楷體;\">和</span>HLA class I<span style=\"font-family:標楷體;\">。</span>T<span style=\"font-family:標楷體;\">細胞經單核球和吞噬細胞系統調控的補體</span>-<span style=\"font-family:標楷體;\">依賴性溶解和</span>Fc-<span style=\"font-family:標楷體;\">依賴性調和作用在循環系統中被清除。</span></li><li style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">本品除造成</span>T<span style=\"font-family:標楷體;\">細胞清除以外，也能引發其他淋巴球的免疫抑制反應。體外試驗中，低濃度的</span>Thymoglobuline 0.1 mg/mL<span style=\"font-family:標楷體;\">可活化</span>T<span style=\"font-family:標楷體;\">細胞和促進</span>CD4<sup>+</sup><span style=\"font-family:標楷體;\">、</span>CD8<sup>+</sup><span style=\"font-family:標楷體;\">系列細胞增生，刺激</span>IL-2<span style=\"font-family:標楷體;\">、</span>IFN-<span style=\"background-color:rgb(255,255,255);color:rgb(71,71,71);\">γ</span><span style=\"font-family:標楷體;\">的合成和</span>CD25<span style=\"font-family:標楷體;\">的表現。此細胞分裂活性主要經由</span>CD2<span style=\"font-family:標楷體;\">途徑。在高濃度時，本品藉阻斷</span>IFN-<span style=\"background-color:rgb(255,255,255);color:rgb(71,71,71);\">γ</span><span style=\"font-family:標楷體;\">和</span>CD25<span style=\"font-family:標楷體;\">合成的後轉錄期（但非減少</span>IL-2<span style=\"font-family:標楷體;\">分泌）進而抑制淋巴球對其他細胞分裂原的增生反應。</span></li><li style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">在體外試驗中，</span>Thymoglobuline<span style=\"font-family:標楷體;\">並不活化</span>B<span style=\"font-family:標楷體;\">細胞。</span></li></ul><p style=\"margin-left:40px;text-align:justify;\"><span style=\"font-family:標楷體;\">使用</span>Thymoglobuline<span style=\"font-family:標楷體;\">治療的病人發生</span>B<span style=\"font-family:標楷體;\">細胞淋巴癌的危險性低，可以下列機轉解釋：</span></p><p style=\"margin-left:40px;text-align:justify;\"><span style=\"font-family:標楷體;\">- 本品不活化</span>B<span style=\"font-family:標楷體;\">細胞，因此漿細胞並不分化。</span></p><p style=\"margin-left:40px;text-align:justify;\"><span style=\"font-family:標楷體;\">- 抗</span>B<span style=\"font-family:標楷體;\">細胞和類淋巴球母細胞株增生。</span></p><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">在器官移植的免疫療程中，病人接受本品產生淋巴球減少症（淋巴球較輸注前減少</span>50%<span style=\"font-family:標楷體;\">以上）可在首次輸注一天後發生。淋巴球低下情形可持續整個療程以及療程完畢之後。平均</span>40%病人<span style=\"font-family:標楷體;\">於</span>3<span style=\"font-family:標楷體;\">個月後淋巴球數目回復到輸注前的</span>50%<span style=\"font-family:標楷體;\">以上。</span></p><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">監測淋巴球系列（</span>CD2<span style=\"font-family:標楷體;\">、</span>CD3<span style=\"font-family:標楷體;\">、</span>CD4<span style=\"font-family:標楷體;\">、</span>CD8<span style=\"font-family:標楷體;\">、</span>CD14<span style=\"font-family:標楷體;\">、</span>CD19<span style=\"font-family:標楷體;\">和</span>CD25<span style=\"font-family:標楷體;\">）可確立</span>Thymoglobuline<span style=\"font-family:標楷體;\">對各種</span>T<span style=\"font-family:標楷體;\">細胞的廣泛影響。治療的前兩週，免疫細胞的絕對計數（除</span>B<span style=\"font-family:標楷體;\">淋巴球和單核球外）呈現對</span>CD2<span style=\"font-family:標楷體;\">、</span>CD3<span style=\"font-family:標楷體;\">、</span>CD4<span style=\"font-family:標楷體;\">、</span>CD8<span style=\"font-family:標楷體;\">、</span>CD25<span style=\"font-family:標楷體;\">、</span>CD56<span style=\"font-family:標楷體;\">和</span>CD57<span style=\"font-family:標楷體;\">有超過</span>85%<span style=\"font-family:標楷體;\">的清除。</span></p><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">治療初期單核球較少被清除，</span>B<span style=\"font-family:標楷體;\">淋巴球幾乎不被影響。大部分細胞在第二個月底以前可回復至輸注前的</span>50%<span style=\"font-family:標楷體;\">以上。</span>CD4<span style=\"font-family:標楷體;\">細胞清除則長期持續，可達</span>6<span style=\"font-family:標楷體;\">個月之久，因此有</span>CD4/CD8<span style=\"font-family:標楷體;\">值反轉的現象。</span></p>",
+          "search_text": "10.2\n藥效藥理特性\n藥理學性質 藥理治療學分類：選擇性免疫抑制劑，ATC碼：L04AA04。 藥效學特性 本品是選擇性免疫抑制劑（作用於T淋巴細胞），作用機轉如下： 本品主要免疫抑制機轉是造成體內淋巴球清除。本品可辨識大部分在移植時T細胞活化系統的分子，如CD2、CD3、CD4、CD8、CD11a、CD18、CD25、HLA-DR和HLA class I。T細胞經單核球和吞噬細胞系統調控的補體-依賴性溶解和Fc-依賴性調和作用在循環系統中被清除。 本品除造成T細胞清除以外，也能引發其他淋巴球的免疫抑制反應。體外試驗中，低濃度的Thymoglobuline 0.1 mg/mL可活化T細胞和促進CD4+、CD8+系列細胞增生，刺激IL-2、IFN-γ的合成和CD25的表現。此細胞分裂活性主要經由CD2途徑。在高濃度時，本品藉阻斷IFN-γ和CD25合成的後轉錄期（但非減少IL-2分泌）進而抑制淋巴球對其他細胞分裂原的增生反應。 在體外試驗中，Thymoglobuline並不活化B細胞。 使用Thymoglobuline治療的病人發生B細胞淋巴癌的危險性低，可以下列機轉解釋： - 本品不活化B細胞，因此漿細胞並不分化。 - 抗B細胞和類淋巴球母細胞株增生。 在器官移植的免疫療程中，病人接受本品產生淋巴球減少症（淋巴球較輸注前減少50%以上）可在首次輸注一天後發生。淋巴球低下情形可持續整個療程以及療程完畢之後。平均40%病人於3個月後淋巴球數目回復到輸注前的50%以上。 監測淋巴球系列（CD2、CD3、CD4、CD8、CD14、CD19和CD25）可確立Thymoglobuline對各種T細胞的廣泛影響。治療的前兩週，免疫細胞的絕對計數（除B淋巴球和單核球外）呈現對CD2、CD3、CD4、CD8、CD25、CD56和CD57有超過85%的清除。 治療初期單核球較少被清除，B淋巴球幾乎不被影響。大部分細胞在第二個月底以前可回復至輸注前的50%以上。CD4細胞清除則長期持續，可達6個月之久，因此有CD4/CD8值反轉的現象。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "10.3",
+          "parent_id": "10",
+          "level": 2,
+          "number": "10.3",
+          "title": "臨床前安全性資料",
+          "title_html": "臨床前安全性資料",
+          "path": [
+            "藥理特性",
+            "臨床前安全性資料"
+          ],
+          "content_text": "單一及多次給藥的非臨床毒性試驗並未顯現出Thymoglobuline有特定的毒性。 Thymoglobuline未進行致突變性、生殖或基因毒性的研究。",
+          "content_html": "<p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">單一及多次給藥的非臨床毒性試驗並未顯現出</span>Thymoglobuline<span style=\"font-family:標楷體;\">有特定的毒性。</span></p><p style=\"text-align:justify;\">Thymoglobuline<span style=\"font-family:標楷體;\">未進行致突變性、生殖或基因毒性的研究。</span></p>",
+          "search_text": "10.3\n臨床前安全性資料\n單一及多次給藥的非臨床毒性試驗並未顯現出Thymoglobuline有特定的毒性。 Thymoglobuline未進行致突變性、生殖或基因毒性的研究。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "11",
+          "parent_id": null,
+          "level": 1,
+          "number": "11",
+          "title": "藥物動力學特性",
+          "title_html": "藥物動力學特性",
+          "path": [
+            "藥物動力學特性"
+          ],
+          "content_text": "藥動學性質 對於腎臟移植病人首次輸注Thymoglobuline 1.25mg/kg後，血清中兔IgG濃度在10~40μg/ml。後續輸注時濃度持續降低，清除半衰期約2~3天。 在一項11天的療程中，兔IgG濃度由最低持續上升，結束時達20~170μg/ml。在停藥後，濃度持續下降。然而2個月後，仍有80%病人可偵測到血清中兔IgG濃度。 約40%病人有顯著的對於兔IgG的反應，大部分在接受治療的前15天產生。這些產生免疫反應的病人通常較快降低至最低血清兔IgG濃度。",
+          "content_html": "<p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\"><strong><u>藥動學性質</u></strong></span></p><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">對於腎臟移植病人首次輸注</span>Thymoglobuline 1.25mg/kg<span style=\"font-family:標楷體;\">後，血清中兔</span>IgG<span style=\"font-family:標楷體;\">濃度在</span>10~40μg/ml<span style=\"font-family:標楷體;\">。後續輸注時濃度持續降低，清除半衰期約</span>2~3<span style=\"font-family:標楷體;\">天。</span></p><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">在一項</span>11<span style=\"font-family:標楷體;\">天的療程中，兔</span>IgG<span style=\"font-family:標楷體;\">濃度由最低持續上升，結束時達</span>20~170μg/ml<span style=\"font-family:標楷體;\">。在停藥後，濃度持續下降。然而</span>2<span style=\"font-family:標楷體;\">個月後，仍有</span>80%<span style=\"font-family:標楷體;\">病人可偵測到血清中兔</span>IgG<span style=\"font-family:標楷體;\">濃度。</span></p><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">約</span>40%<span style=\"font-family:標楷體;\">病人有顯著的對於兔</span>IgG<span style=\"font-family:標楷體;\">的反應，大部分在接受治療的前</span>15<span style=\"font-family:標楷體;\">天產生。這些產生免疫反應的病人通常較快降低至最低血清兔</span>IgG<span style=\"font-family:標楷體;\">濃度。</span></p><p style=\"text-align:justify;\">&nbsp;</p>",
+          "search_text": "11\n藥物動力學特性\n藥動學性質 對於腎臟移植病人首次輸注Thymoglobuline 1.25mg/kg後，血清中兔IgG濃度在10~40μg/ml。後續輸注時濃度持續降低，清除半衰期約2~3天。 在一項11天的療程中，兔IgG濃度由最低持續上升，結束時達20~170μg/ml。在停藥後，濃度持續下降。然而2個月後，仍有80%病人可偵測到血清中兔IgG濃度。 約40%病人有顯著的對於兔IgG的反應，大部分在接受治療的前15天產生。這些產生免疫反應的病人通常較快降低至最低血清兔IgG濃度。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "12",
+          "parent_id": null,
+          "level": 1,
+          "number": "12",
+          "title": "臨床試驗資料",
+          "title_html": "臨床試驗資料",
+          "path": [
+            "臨床試驗資料"
+          ],
+          "content_text": "目前尚無資訊。",
+          "content_html": "<p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">目前尚無資訊。</span></p>",
+          "search_text": "12\n臨床試驗資料\n目前尚無資訊。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "13",
+          "parent_id": null,
+          "level": 1,
+          "number": "13",
+          "title": "包裝及儲存",
+          "title_html": "包裝及儲存",
+          "path": [
+            "包裝及儲存"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "13\n包裝及儲存",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "13.1",
+          "parent_id": "13",
+          "level": 2,
+          "number": "13.1",
+          "title": "包裝",
+          "title_html": "包裝",
+          "path": [
+            "包裝及儲存",
+            "包裝"
+          ],
+          "content_text": "單盒包裝：含有粉末的橡膠塞玻璃小瓶(type I)及注射用水。",
+          "content_html": "<p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">單盒包裝：含有粉末的橡膠塞玻璃小瓶</span>(type I)<span style=\"font-family:標楷體;\">及注射用水。</span></p><p style=\"text-align:justify;\">&nbsp;</p>",
+          "search_text": "13.1\n包裝\n單盒包裝：含有粉末的橡膠塞玻璃小瓶(type I)及注射用水。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "13.2",
+          "parent_id": "13",
+          "level": 2,
+          "number": "13.2",
+          "title": "效期",
+          "title_html": "效期",
+          "path": [
+            "包裝及儲存",
+            "效期"
+          ],
+          "content_text": "參見包裝上標示。 建議稀釋後立即使用，以避免微生物污染。然而本品在使用時顯示其化學性及物理性在2 ~8 °C下可穩定24小時。",
+          "content_html": "<p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">參見包裝上標示。</span></p><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">建議稀釋後立即使用，以避免微生物污染。然而本品在使用時顯示其化學性及物理性在</span>2 ~8 °C<span style=\"font-family:標楷體;\">下可穩定</span>24<span style=\"font-family:標楷體;\">小時。</span></p>",
+          "search_text": "13.2\n效期\n參見包裝上標示。 建議稀釋後立即使用，以避免微生物污染。然而本品在使用時顯示其化學性及物理性在2 ~8 °C下可穩定24小時。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "13.3",
+          "parent_id": "13",
+          "level": 2,
+          "number": "13.3",
+          "title": "儲存條件",
+          "title_html": "儲存條件",
+          "path": [
+            "包裝及儲存",
+            "儲存條件"
+          ],
+          "content_text": "冷藏儲存在2~8 ℃。本品重新調製後請立即使用。 藥品運輸期間建議溫度保持在2 ~8 °C，但期間若短暫的超溫達到25°C仍不會影響本品品質。",
+          "content_html": "<p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">冷藏儲存在</span>2~8&nbsp;<span style=\"color:black;font-family:細明體;\">℃</span><span style=\"font-family:標楷體;\">。本品重新調製後請立即使用。</span></p><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">藥品運輸期間建議溫度保持在</span>2 ~8 °C<span style=\"font-family:標楷體;\">，但期間若短暫的超溫達到</span>25°C<span style=\"font-family:標楷體;\">仍不會影響本品品質。</span></p>",
+          "search_text": "13.3\n儲存條件\n冷藏儲存在2~8 ℃。本品重新調製後請立即使用。 藥品運輸期間建議溫度保持在2 ~8 °C，但期間若短暫的超溫達到25°C仍不會影響本品品質。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "13.4",
+          "parent_id": "13",
+          "level": 2,
+          "number": "13.4",
+          "title": "儲存注意事項",
+          "title_html": "儲存注意事項",
+          "path": [
+            "包裝及儲存",
+            "儲存注意事項"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "13.4\n儲存注意事項",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "14",
+          "parent_id": null,
+          "level": 1,
+          "number": "14",
+          "title": "病人使用須知",
+          "title_html": "病人使用須知",
+          "path": [
+            "病人使用須知"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "14\n病人使用須知",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "15",
+          "parent_id": null,
+          "level": 1,
+          "number": "15",
+          "title": "其他",
+          "title_html": "其他",
+          "path": [
+            "其他"
+          ],
+          "content_text": "Ref. CCDS V3 + CCDS V4, 30 Oct 2025",
+          "content_html": "<p>Ref. &nbsp;CCDS V3 + CCDS V4, 30 Oct 2025</p><p>&nbsp;</p><p>&nbsp;</p><p>&nbsp;</p>",
+          "search_text": "15\n其他\nRef. CCDS V3 + CCDS V4, 30 Oct 2025",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        }
+      ],
+      "full_text": "1\n性狀\n1.1\n有效成分及含量\n含量組成 加入5 mL注射用水（WFI）溶解後，濃縮液濃度為5 mg rabbit-ATG /ml。 相當於每瓶含25 mg/5ml兔抗人類胸腺細胞免疫球蛋白（rabbit anti-human thymocyte immunoglobulin, rabbit-ATG）\n1.2\n賦形劑\n甘氨酸、氯化鈉及甘露醇。\n1.3\n劑型\n凍晶注射劑。 說明: 調配濃縮輸注溶液之粉末注射劑。\n1.4\n藥品外觀\n乳白色之凍晶粉末。\n2\n適應症\n預防及治療移植物之排斥〈如腎臟移植、心臟移植及骨髓移植〉，嚴重再生不良性貧血。 說明： 器官移植：預防或治療腎臟、心臟、胰臟及肝臟移植手術後之排斥。 血液科：治療再生不良性貧血，治療移植物反宿主反應。\n3\n用法及用量\n3.1\n用法用量\n劑量 本品用量依各適應症、治療療程以及和其他可能配合的免疫抑制藥物合併使用而定。下列為參考建議劑量，使用本品治療可立即停藥，無須逐漸降低劑量。 移植免疫抑制： 預防急性排斥： 1~1.5mg/kg/day，預防腎臟、胰臟或肝臟移植手術後之排斥持續2~9天，預防心臟移植手術後之排斥持續2~5天。心臟移植累積劑量為2~7.5mg/kg，其他器官移植累積劑量為2~13.5mg/kg。 治療急性排斥: 1.5mg/kg/day持續3~14天，累積劑量為4.5~21mg/kg。 預防急性和慢性移植物反宿主疾病： 由不吻合親屬或吻合非親屬捐贈者而來之移植物〈骨髓或末梢血液的造血幹細胞〉，成人的建議初始劑量，從移植前四天為 2.5mg/kg/day，至移植前二或一天，累積劑量為7.5~10mg/kg。 治療類固醇抗性，急性移植物反宿主疾病： 劑量依個體而定，建議2~5mg/kg/day持續5天。 再生不良性貧血: 2.5~3.5mg/kg/day持續5天，或給累積劑量12.5~17.5mg/kg。 本建議劑量尚未建立比較性的臨床試驗資料。 劑量調整 曾發生血小板減少症及/或白血球減少症 (包含淋巴球減少症及嗜中性白血球減少症)的副作用，經由劑量調後情況可恢復。當血小板減少及/或白血球減少並非潛在疾病造成，或是與給予Thymoglobuline的病況無關時，建議依下述情形調降劑量： 如果血小板數介於50,000~75,000 cells/mm3，或白血球數介於2,000~3,000 cells/mm3，需考慮降低劑量。 如果發生持續且嚴重的血小板減少症（< 50,000 cells/mm3）及/或白血球減少症（< 2,000 cells/mm3），需考慮停止Thymoglobuline的治療。 投予方法 本品通常與其他免疫抑制藥物合併用於治療療程。 在輸注本品之前應先投予靜脈注射的類固醇及抗組織胺藥物。 溶解後的濃縮液為澄清或帶有輕微的乳光色。 經由高流量的大靜脈輸注，調整輸注速率使總輸注時間至少大於4小時。\n3.2\n調製方式\n將粉末以5 mL的無菌注射用水溶解，所得的溶液濃度為5 mg蛋白質/mL，其為澄清或輕微乳光色。 調配過程應符合優良操作準則規定，特別需要注意無菌操作手續。 溶解後的藥品必須目測是否含有微粒及變色。如果仍有微粒，持續輕輕旋轉瓶身直至微粒消失。如果微粒持續存在，則丟棄此瓶藥。溶解後的藥品建議立即使用。每瓶藥僅供單次使用。視每日的劑量而定，也許需要溶解許多瓶Thymoglobuline粉末。 決定需用的瓶數後，取最接近的瓶數。為避免不小心給予含有微粒的溶解液，建議以內置0.22 mm濾器的注射管線給藥。每日的劑量以輸注溶液（生理食鹽水或5%葡萄糖液）稀釋成總體積50~500 mL（通常50 mL/vial）。 稀釋後的藥品須在同一天給藥。 任何未使用藥品必須根據當地的規定處理。 不相容性： 根據一個相容性的研究，將Thymoglobuline、heparin及hydrocortisone一起加入葡萄糖輸注溶液中，發現會產生沉澱，因此不建議如此使用。此外，因為缺乏其他相容性研究，本產品不可在輸注液中與其他藥品混合。\n3.3\n特殊族群用法用量\n4\n禁忌\n活動性、急性或慢性感染者應避免進行任何免疫抑制療程。 已知對兔子蛋白或是本品賦形劑成分過敏者。\n5\n警語及注意事項\n5.1\n警語/注意事項\n使用警語及注意事項 Thymoglobuline應在醫院設備的嚴密醫療監督下使用，同時在輸注期間需小心監測病人。 警語 免疫介導反應（Immune-mediated reactions） 使用Thymoglobuline曾發生嚴重免疫介導反應的罕見報告，包括過敏性反應（anaphylaxis）或嚴重的細胞激素釋放症候群（cytokine release syndrome, CRS）。當中曾發生更為罕見的致死性過敏性反應。如果發生過敏性反應，必須立即停止輸注，並採取適當緊急處置。對於曾有Thymoglobuline過敏史的病人，需經過審慎嚴謹考慮後才能再次給藥。 嚴重急性的輸注相關反應（infusion-associated reactions,IARs）症狀與細胞激素釋放症候群一致，乃因單核球及淋巴球活化，導致細胞激素釋放而引起。罕見案例中，曾發生與嚴重的心臟呼吸系統事件及/或死亡有關的報告。 感染 Thymoglobuline常規性地與其他免疫抑制劑併用。Thymoglobuline併用多種免疫抑制劑，曾發生感染（細菌性、黴菌性、病毒性和寄生蟲性感染）、感染再活化（reactivation）（特別是巨細胞病毒（cytomegalovirus））及敗血病的報告。當中有罕見的致死性感染報告。 注意事項 一般注意事項 Thymoglobuline適當的給藥劑量和其他的抗胸腺球蛋白（ATG）產品不同，因為不同的ATG來源，所含的蛋白質組成及濃度也不同。因此，醫師處方ATG產品時須小心，需確保使用的劑量是恰當的。在Thymoglobuline單ㄧ療程的第一次或第二次給藥時很可能快速發生與輸注有關的不良反應(IARs)。 密切配合建議劑量及輸注時間，可減少輸注相關反應的發生率及嚴重度。此外，減少輸注速率可以使許多的輸注相關反應減至最少。輸注前給予退燒藥、皮質類固醇、及/或抗組織胺可降低這些不良反應的發生率及嚴重度。 因快速輸注速率而發生的不良事件案例報告症狀與CRS一致。當中罕見案例，發生致死性的嚴重CRS。 血液學影響（Haematological effects） 曾發生血小板減少症及/或白血球減少症 (包含淋巴球減少症及嗜中性白血球減少症)的副作用，經由劑量調後情況可恢復。當血小板減少及/或白血球減少並非潛在疾病造成，或是與給予Thymoglobuline的病況無關時，建議調降劑量。 Thymoglobuline治療期間及治療完成後，必須監測白血球及血小板數目。 感染 Thymoglobuline與多種免疫抑制劑併用，曾發生感染、感染再活化（reactivation）及敗血症的報告。建議小心監測病人，並給予適當的抗感染預防。 腫瘤（Malignancy） 使用免疫抑制劑（包括Thymoglobuline）可能增加產生腫瘤的機率，包括淋巴瘤或移植後淋巴增生性疾病（post-transplant lymphoproliferative disease, PTLD）。 血栓性微血管病變 (TMA) 接受抗胸腺細胞球蛋白 (ATG) 治療進行實體器官移植或造血幹細胞移植 (HSCT) 的病人可能發生血栓性微血管病變 (TMA)，特別是與鈣調磷酸酶抑制劑併用時。 傳播感染性介質的危險性 使用人體成份來製造兔子免疫球蛋白的過程中。許多標準方法用來預防因使用人血成份製成的藥品而導致的感染，包括篩選原料、有效將病毒去活化/移除的製程。儘管有這些方法，仍無法完全排除傳遞感染性介質的可能性。這些危險也包括未知或新產生的病毒及其他感染原。 所採用的方法被認為對下述病毒有效，包含套膜型病毒（enveloped viruses），例如HIV、HBV及HCV。及無套膜病毒（non-enveloped virus）中的HAV。 但採用的方法對無套膜病毒中Parvovirus B19只有有限的效果。Parvovirus B19對孕婦（胎兒感染）及某些類型的貧血病人或免疫系統不全的病人，可能造成嚴重的感染。 為了方便產品背景的追蹤，強烈建議每次給予Thymoglobuline時要記錄使用病人的姓名與所用產品的批號。 Thymoglobuline輸注之特殊考量 就如其他任何藥品的輸注，會有輸注部位的局部反應，包括疼痛、腫脹及發紅。 免疫接種（Immunisations） Thymoglobuline治療後接種活性減毒疫苗（attenuated live vaccines）的安全性尚未確定，因此，對於最近剛接受Thymoglobuline治療的病人，不建議接種活性減毒疫苗。\n5.2\n藥物濫用及依賴性\n5.3\n操作機械能力\n因為已知Thymoglobuline輸注期間可能發生的不良事件，特別是細胞激素釋放症候群，建議病人於Thymoglobuline治療期間不可開車或操作機械。\n5.4\n實驗室檢測\nThymoglobuline未曾顯示會干擾一般臨床上使用免疫球蛋白的實驗檢測方法。然而，Thymoglobuline會干擾以兔抗體為基礎的免疫檢測法（rabbit antibody-based immunoassays）、交叉配合檢測法（cross-match assays）或群體反應性抗體細胞毒性檢測法（panel-reactive antibody cytotoxicity assays）。\n5.5\n其他注意事項\n6\n特殊族群注意事項\n6.1\n懷孕\n尚未進行有關Thymoglobuline對懷孕生殖影響的研究。因此，對人類潛在的危險性未知。除非絕對必要，否則不可於懷孕期間使用。\n6.2\n哺乳\n兔抗人類胸腺細胞免疫球蛋白是否分泌至人類乳汁中仍未知。但因為其他免疫球蛋白會分泌至人類乳汁，Thymoglobuline治療期間必須停止授乳。\n6.3\n有生育能力的女性與男性\n6.4\n小兒\n6.5\n老年人\n6.6\n肝功能不全\n6.7\n腎功能不全\n6.8\n其他族群\n7\n交互作用\n和以下藥物併用時需注意： cyclosporine、tacrolimus、mycophenolate mofetil：產生過度免疫抑制的危險，使淋巴增生的危險性提高。 活性減毒疫苗：可能產生全身性感染而致死。對於因潛在疾病而免疫功能不全的病人 (如再生不良性貧血)，此危險性可能增加。 兔抗人類胸腺細胞免疫球蛋白會誘導抗體形成，而與其他兔免疫球蛋白產生反應。\n8\n副作用/不良反應\n8.1\n臨床重要副作用/不良反應\n法國多中心上市後監視研究所列出的不良反應報告。 自1997年6月至1998年3月止有18所法國移植中心加入此法國多中心上市後監視研究計劃00PTF01。 共有240位病人加入此一前瞻性、單臂、觀測群組研究。所有病人皆因腎臟移植接受Thymoglobuline作為預防急性排斥的治療。 下面列出研究中發現的所有不良反應，並未探討此反應是否與Thymoglobuline有關。 以下以CIOMS定義發生頻率：極常見（≥ 1/10）；常見（≥ 1/100, <1/10）；不常見（≥ 1/1,000, <1/100）；罕見（≥ 1/10,000, <1/1,000）；非常罕見（<1/10,000）；未知（無法由目前資料預測）。 血液及淋巴系統功能障礙 淋巴球減少症、嗜中性白血球減少症和血小板減少症：極常見 嗜中性球低下發燒：常見 彌散性血管內凝血：未知 凝血障礙：不常見 貧血：極常見 呼吸道、胸部和縱膈功能障礙 常見：呼吸困難 胃腸道功能障礙 常見：腹瀉、吞嚥困難、噁心、嘔吐 皮膚及皮下組織功能障礙 常見：搔癢、紅疹 肌肉骨頭及結締組織功能障礙 常見：肌肉疼痛 感染及寄生蟲感染 感染(含感染再復發)：極常見 敗血症：常見 良性腫瘤，惡性及未明者(包括囊腫和息肉) 淋巴增殖性疾病：不常見 淋巴瘤（可能由病毒造成）：常見 腫瘤惡性（實體瘤）：常見 血管功能障礙 常見：低血壓 全身不適及施打部位狀況 極常見：發燒 常見：冷顫 輸液相關反應（Infusion associated Reactions, IARs）：不常見 臨床表癥包括下列症狀：發燒、冷顫、呼吸困難、噁心/嘔吐、腹瀉、低血壓或高血壓、全身不適、紅疹、蕁麻疹、血氧飽和度降低及/或頭痛。 免疫系統功能障礙 細胞激素釋放症候群（cytokine release syndrome, CRS）：不常見 針對嚴重CRS的上市後報告發現都與心肺功能障礙有關(包括低血壓、急性呼吸窘迫症候群(ARDS)、肺水腫、心肌梗塞、心律過快、及/或死亡)。 全身性過敏反應：不常見 血清病（包括反應如發熱，皮疹，蕁麻疹，關節痛，和/或肌痛）：不常見 肝膽疾病 轉氨酶增高：常見 肝細胞損傷：不常見 肝毒性：不常見 肝衰竭：不常見 在有血液疾病及/或接受幹細胞移植的病人，有過敏性肝炎及肝炎復發發展為肝衰竭之案例報告。 高膽紅素血症：未知\n8.2\n臨床試驗經驗\n8.3\n上市後經驗\n9\n過量\n不小心過量使用可能導致白血球減少症和血小板減少症。這些反應在劑量調整或停止治療後即可回復。本品沒有拮抗劑。\n10\n藥理特性\n10.1\n作用機轉\n見10.2 藥效學特性。\n10.2\n藥效藥理特性\n藥理學性質 藥理治療學分類：選擇性免疫抑制劑，ATC碼：L04AA04。 藥效學特性 本品是選擇性免疫抑制劑（作用於T淋巴細胞），作用機轉如下： 本品主要免疫抑制機轉是造成體內淋巴球清除。本品可辨識大部分在移植時T細胞活化系統的分子，如CD2、CD3、CD4、CD8、CD11a、CD18、CD25、HLA-DR和HLA class I。T細胞經單核球和吞噬細胞系統調控的補體-依賴性溶解和Fc-依賴性調和作用在循環系統中被清除。 本品除造成T細胞清除以外，也能引發其他淋巴球的免疫抑制反應。體外試驗中，低濃度的Thymoglobuline 0.1 mg/mL可活化T細胞和促進CD4+、CD8+系列細胞增生，刺激IL-2、IFN-γ的合成和CD25的表現。此細胞分裂活性主要經由CD2途徑。在高濃度時，本品藉阻斷IFN-γ和CD25合成的後轉錄期（但非減少IL-2分泌）進而抑制淋巴球對其他細胞分裂原的增生反應。 在體外試驗中，Thymoglobuline並不活化B細胞。 使用Thymoglobuline治療的病人發生B細胞淋巴癌的危險性低，可以下列機轉解釋： - 本品不活化B細胞，因此漿細胞並不分化。 - 抗B細胞和類淋巴球母細胞株增生。 在器官移植的免疫療程中，病人接受本品產生淋巴球減少症（淋巴球較輸注前減少50%以上）可在首次輸注一天後發生。淋巴球低下情形可持續整個療程以及療程完畢之後。平均40%病人於3個月後淋巴球數目回復到輸注前的50%以上。 監測淋巴球系列（CD2、CD3、CD4、CD8、CD14、CD19和CD25）可確立Thymoglobuline對各種T細胞的廣泛影響。治療的前兩週，免疫細胞的絕對計數（除B淋巴球和單核球外）呈現對CD2、CD3、CD4、CD8、CD25、CD56和CD57有超過85%的清除。 治療初期單核球較少被清除，B淋巴球幾乎不被影響。大部分細胞在第二個月底以前可回復至輸注前的50%以上。CD4細胞清除則長期持續，可達6個月之久，因此有CD4/CD8值反轉的現象。\n10.3\n臨床前安全性資料\n單一及多次給藥的非臨床毒性試驗並未顯現出Thymoglobuline有特定的毒性。 Thymoglobuline未進行致突變性、生殖或基因毒性的研究。\n11\n藥物動力學特性\n藥動學性質 對於腎臟移植病人首次輸注Thymoglobuline 1.25mg/kg後，血清中兔IgG濃度在10~40μg/ml。後續輸注時濃度持續降低，清除半衰期約2~3天。 在一項11天的療程中，兔IgG濃度由最低持續上升，結束時達20~170μg/ml。在停藥後，濃度持續下降。然而2個月後，仍有80%病人可偵測到血清中兔IgG濃度。 約40%病人有顯著的對於兔IgG的反應，大部分在接受治療的前15天產生。這些產生免疫反應的病人通常較快降低至最低血清兔IgG濃度。\n12\n臨床試驗資料\n目前尚無資訊。\n13\n包裝及儲存\n13.1\n包裝\n單盒包裝：含有粉末的橡膠塞玻璃小瓶(type I)及注射用水。\n13.2\n效期\n參見包裝上標示。 建議稀釋後立即使用，以避免微生物污染。然而本品在使用時顯示其化學性及物理性在2 ~8 °C下可穩定24小時。\n13.3\n儲存條件\n冷藏儲存在2~8 ℃。本品重新調製後請立即使用。 藥品運輸期間建議溫度保持在2 ~8 °C，但期間若短暫的超溫達到25°C仍不會影響本品品質。\n13.4\n儲存注意事項\n14\n病人使用須知\n15\n其他\nRef. CCDS V3 + CCDS V4, 30 Oct 2025",
+      "main_factories": [
+        {
+          "number": "1",
+          "name": "SANOFI WINTHROP INDUSTRIE",
+          "address": "23 BOULEVARD CHAMBAUD DE LA BRUYERE, LYON, 69007, FRANCE"
+        }
+      ],
+      "sub_factories": [
+        {
+          "number": "1",
+          "name": "GENZYME IRELAND LIMITED",
+          "address": "IDA INDUSTRIAL PARK, OLD KILMEADEN ROAD, WATERFORD, IRELAND"
+        },
+        {
+          "number": "2",
+          "name": "GENZYME IRELAND LIMITED",
+          "address": "IDA INDUSTRIAL PARK, OLD KILMEADEN ROAD, WATERFORD, IRELAND"
+        }
+      ],
+      "companies": [
+        {
+          "number": "1",
+          "name": "賽諾菲股份有限公司",
+          "address": "台北市信義區松高路77號38樓、38樓之1、39樓"
+        }
+      ]
+    }
+  ]
+}
