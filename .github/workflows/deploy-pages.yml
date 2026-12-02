@@ -120,6 +120,7 @@ jobs:
         run: >-
           python3 app/tools/pipeline/state_manifest.py
           --official-dir state/official/current
+          --nhi-rules state/nhi/rules.json
           --structured-dir state/structured
           --require-incremental
           --allow-initial-building
@@ -139,6 +140,7 @@ jobs:
             --release-root candidate \
             --source-dir state/official/current/raw \
             --source-manifest state/official/current/manifest.json \
+            --nhi-rules state/nhi/rules.json \
             --structured-dir state/structured/documents \
             --app-revision "$APP_SHA" \
             --data-revision "$DATA_SHA" \

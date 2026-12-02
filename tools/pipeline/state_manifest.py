@@ -250,6 +250,7 @@ def build_manifest(
     max_incremental_lag_days: int | None = None,
     max_official_snapshot_age_days: int | None = None,
     checkpoint_report: Path | None = None,
+    nhi_rules: Path | None = None,
 ) -> dict:
     if checkpoint_report and (require_incremental or allow_initial_building):
         raise StaticReleaseError("部分進度只可保存，不可作為發布預檢")
@@ -315,7 +316,13 @@ def build_manifest(
         *(path for path in official_dir.rglob("*") if path.is_file()),
         *(path for path in structured_dir.rglob("*") if path.is_file()),
     ]
-    common_root = Path(os.path.commonpath([official_dir, structured_dir]))
+    nhi_meta = None
+    if nhi_rules:
+        from tools.nhi.build_nhi_lookup import read_rules
+        nhi_rules = nhi_rules.resolve()
+        nhi_meta = read_rules(nhi_rules)["meta"]
+        files.append(nhi_rules)
+    common_root = Path(os.path.commonpath([official_dir, structured_dir, *([nhi_rules.parent] if nhi_rules else [])]))
     payload = validate_git_payload(files, common_root)
     return {
         "schema_version": 1,
@@ -325,6 +332,8 @@ def build_manifest(
         "official_snapshot_age_days": snapshot_age_days,
         "catalog_hash": license_bundle["content_hash"],
         "data_sha256": tree_hash(files, common_root),
+        "nhi_rules": nhi_meta,
+        "nhi_rules_version_date": nhi_meta["version_date"] if nhi_meta else "",
         "partial_progress": checkpoint is not None,
         **payload,
         **summary,
@@ -342,6 +351,7 @@ def main() -> None:
     parser.add_argument("--require-incremental", action="store_true")
     parser.add_argument("--allow-initial-building", action="store_true")
     parser.add_argument("--max-incremental-lag-days", type=int)
+    parser.add_argument("--nhi-rules", type=Path)
     parser.add_argument("--checkpoint-report", type=Path)
     parser.add_argument("--max-official-snapshot-age-days", type=int)
     args = parser.parse_args()
@@ -354,6 +364,7 @@ def main() -> None:
         max_incremental_lag_days=args.max_incremental_lag_days,
         max_official_snapshot_age_days=args.max_official_snapshot_age_days,
         checkpoint_report=args.checkpoint_report,
+        nhi_rules=args.nhi_rules,
     )
     atomic_json(args.output, manifest)
     print(json.dumps(manifest, ensure_ascii=False))

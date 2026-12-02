@@ -1,6 +1,6 @@
-# TFDA 仿單查詢
+# 藥品仿單與健保給付規定查詢
 
-獨立於 ChemoDrugStable 的臺灣藥品仿單查詢網站。依中英文藥名、成分、許可證、健保碼或 ATC 找到藥證，再顯示結構化仿單各章原文。現行核准範圍見 [查詢顯示版規格](docs/spec-lookup.html)；原全文搜尋及 Pagefind 已移除。
+獨立於 ChemoDrugStable 的臺灣藥品仿單查詢網站。依中英文藥名、成分、許可證、健保碼或 ATC 找到藥證，再在同一頁顯示健保給付規定與結構化仿單原文。現行核准範圍見 [查詢顯示版規格](docs/spec-lookup.html)；原全文搜尋及 Pagefind 已移除。
 
 本網站不是食藥署官方網站。查到某張藥證不代表因果、適用、禁用、藥品可互換或符合健保給付。資料只使用可追溯的官方來源，不收集、處理或儲存病人資料。
 
@@ -10,15 +10,18 @@
 - `?q=<文字>` 保留 OE 入口。精確藥證／健保碼優先，其次藥名前綴，再來是欄位包含文字；不搜尋仿單內文、不展開同義詞。
 - `?license=<許可證字號>` 直接開啟該藥證。`q` 只找到一張藥證時也直接開啟；清單與仿單切換支援瀏覽器上一頁／下一頁。
 - 清單包含中英文品名、藥證、成分、健保碼、ATC 與有／無結構化仿單標籤，每次顯示 50 張。
-- 仿單頁有章節目錄、各章原文、版本與日期，以及「食藥署仿單頁」與「健保給付」連結。尚無結構化文字時，只顯示基本資料及食藥署入口，不保證官方頁有仿單。
+- 藥品頁在寬螢幕左右並排「健保給付規定」與「仿單」，手機上下排列。列出所有已連結健保碼、給付章節（條文去重）、Word 章節原文、規定版本與官方入口；未列章節明示「健保品項檔未列給付規定章節」。無結構化仿單仍有健保區塊及食藥署入口，不保證官方頁有仿單。
+- 「事前審查條件清單」依健保條文原有編號提供勾選：`1.`、`(1)`、`（1）`、`①`、`一、` 等須位於段落／句子邊界。每項直接切取原文字串，不改寫；`1.1`、`第3.2節` 或小數劑量不當成清單編號，無編號則保留整段。
+- 含「事前審查」或「事前審核」的完整原句會標示，章節標頭另列「需事前審查」及該原句。標籤只表示原文提到這些字，仍須讀原句的限制、例外與條件。勾選只存在當前頁面的記憶體，不使用任何儲存或傳送；重新整理／切換藥品清除。畫面明示「勾選僅供核對、不儲存、不代表符合給付」。
 - 保留頁首涵蓋率、實際資料日期、超過 14 天警告、免責及官方資料與授權署名。公開網站不產生 PDF 或檔案備援。
 
-`chemodrugstable-query` 與 OE 本輪均未修改。健保給付連結只開啟既有 `https://lcctaiwan.github.io/chemodrugstable-query/nhi/?q=...`，不代表查到的藥符合給付；反向仿單串接屬第 3 階段，仍須另行確認。
+`chemodrugstable-query` 與 OE 未修改。「健保給付」改跳到同頁區塊，不再依賴外站的大型 HTML。顯示健保碼與條文不代表符合給付，仍須核對現行官方規定。
 
 ## 靜態資料與容量
 
 - GitHub Pages 提供公開網站；GitHub Actions 驗證官方 snapshot、更新仿單、建立不可變候選版。
 - `data/catalog.json` 是 schema 2 的精簡索引：欄位名稱只記一次，每列只含藥證、中英文名、成分名稱、健保碼、ATC、可選的仿單路徑。沒有重複 metadata、健保價格／歷史事件或仿單全文。
+- `data/nhi/index.json` 保存健保碼 → 章節與原始官方連結；`data/nhi/rules.json` 保存所需條文及版本。藥品頁最多額外讀取這兩個檔案，全文不進 `catalog.json`。
 - `data/documents/*.json` 只為有結構化原文的藥證產生，包含藥證、版本、日期、官方入口與章節原文；不重複儲存 `search_text`。
 - 查詢索引超過 **10,000,000 bytes** 時建置失敗，須先分片；目前既有 22,494 張藥證離線重建約 3.83 MB，無須分片。
 - 公開網站超過 **900,000,000 bytes（900 MB）** 時 release 與 publication preflight 都停止，不切換上一版。`release.json`、release manifest、preflight 及核准摘要均有網站、索引與平均每份仿單容量。
@@ -36,6 +39,16 @@
 
 授權鎖不變：`TFDA_API_CALLS_AUTHORIZED=true`；手動必須勾 `authorization_ack`，日期回補與增量還要勾 `incremental_authorization_ack`；排程另需 `TFDA_SCHEDULE_AUTHORIZED=true`。完整操作見 [部署手冊](docs/deployment.md)。
 
+## 主管如何確認每日更新
+
+每日更新沿用既有排程與授權鎖。九來源快照驗證後，從健保署規定頁尋找「整份」Word 與 PDF：Word 是條文及版本主來源，PDF 檔案完整性、頁首與檔案日期交叉核對。解析章節並核對品項檔所列章節，不再下載另一份健保品項或 TFDA 清單，不產生 39 MB HTML。runner 需 Poppler（workflow 已安裝）。
+
+`data-state` 的 `nhi/rules.json` 只在下載、版本、文字量與章節驗證全部成功後原子替換；整批仍須原有 manifest 關卡才保存。版本倒退、同版雜湊改變、章節缺漏、文字量明顯縮減或下載失敗都以失敗結束；失敗不發布，線上保留上一個已驗證版本。初次沒有健保規定時，正式發布會停止，不能把缺檔當作無給付限制。
+
+到 GitHub Actions 查看 **Refresh TFDA data state**：紅色失敗表示該輪未完成；步驟摘要的健保狀態為 `failed` 時有具體原因。`ready` 只代表健保資料通過，仍要整輪及發布成功才算線上更新。公開 `data/release.json` 的 `nhi_rules_version_date` 是條文版本日期，`nhi_rules.retrieved_at` 是最近成功擷取時間；不是網站建置時間。藥品頁會顯示兩種日期，讀不到資料時顯示錯誤。條文版本可以長期不變，不能只靠版本日期判斷更新有沒有執行。
+
+本輪只用合成 fixture，尚未下載或確認正式整份 Word／PDF 的現行版型、版本及章節可解析性。正式接入前須由維護者在授權環境執行首次更新。靜態 JSON 欄位見 [data-api](docs/data-api.md)，移植出處見 [nhi-port](docs/nhi-port.md)。
+
 ## 本機離線驗證
 
 需求：Python 3、Node.js 20 以上；已安裝的 Playwright 套件及 Chromium。首次安裝依賴／瀏覽器需要另外允許網路，本輪不執行。
@@ -46,6 +59,7 @@ node --test tests/*.test.mjs
 node scripts/build-lookup.mjs \
   --input tests/fixtures/lookup-sample.json \
   --input tests/fixtures/structured-real-sample.json \
+  --nhi-rules tests/fixtures/nhi/rules.json \
   --output site
 node scripts/prepare-e2e.mjs
 node node_modules/@playwright/test/cli.js test

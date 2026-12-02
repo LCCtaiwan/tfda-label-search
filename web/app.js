@@ -1,4 +1,6 @@
 import { decodeCatalog, lookup, normalized, officialUrl } from "./lookup.js";
+import { splitNhiItems, priorReviewSentences, highlightNhiSlice } from "./nhi-checklist.js";
+import { validateRules } from "./nhi-data.js";
 import { QUICK_CHAPTERS, sectionTitle, splitLabelText } from "./label-text.js";
 
 const form = document.querySelector("#search-form");
@@ -90,6 +92,103 @@ function showMore() {
   loadMoreButton.hidden = shown >= matches.length;
 }
 
+let nhiIndexPromise;
+let nhiRulesPromise;
+const NHI_PAGE = "https://www.nhi.gov.tw/ch/np-2508-1.html";
+
+function renderNhiChapter(section, number, source) {
+  const header = element("header", undefined, "nhi-chapter-header");
+  header.append(element("h3", `給付章節 ${number}`));
+  const sentences = priorReviewSentences(source);
+  if (sentences.length) {
+    header.append(element("span", "需事前審查", "nhi-prior-review-tag"));
+    for (const sentence of sentences) {
+      header.append(element("blockquote", sentence.text, "nhi-prior-review-sentence"));
+    }
+  }
+  section.append(header);
+  const parts = splitNhiItems(source);
+  const original = element("div", undefined, "nhi-original-text");
+  if (parts.some(part => part.marker)) {
+    section.append(element("h4", "條件核對清單"));
+    original.setAttribute("role", "group");
+    original.setAttribute("aria-label", `給付章節 ${number} 條件核對清單`);
+  }
+  let itemNumber = 0;
+  for (const part of parts) {
+    const text = element("span", undefined, "nhi-item-text");
+    for (const slice of highlightNhiSlice(source, part.start, part.end, sentences)) {
+      text.append(slice.highlight ? element("mark", slice.text, "nhi-prior-review") : document.createTextNode(slice.text));
+    }
+    if (part.marker) {
+      const label = element("label", undefined, "nhi-checklist-item");
+      const checkbox = element("input");
+      checkbox.type = "checkbox";
+      checkbox.autocomplete = "off";
+      checkbox.checked = false;
+      checkbox.setAttribute("aria-label", `核對給付章節 ${number} 第 ${++itemNumber} 項：${part.marker}`);
+      label.append(checkbox, text);
+      original.append(label);
+    } else original.append(text);
+  }
+  section.append(original);
+}
+
+async function showNhi(item, panel, token) {
+  panel.append(element("h2", "健保給付規定"));
+  panel.append(element("p", `健保碼：${item.nhi_codes.join("、") || "未列健保碼"}`));
+  panel.append(element("p", "顯示健保碼、章節與條文不代表符合健保給付，請依官方現行規定確認。", "nhi-disclaimer"));
+  panel.append(element("p", "勾選僅供核對、不儲存、不代表符合給付", "nhi-checklist-note"));
+  panel.append(externalLink("健保署官方給付規定", NHI_PAGE));
+  const content = element("div");
+  content.textContent = "健保規定讀取中…";
+  panel.append(content);
+  try {
+    nhiIndexPromise ??= loadJson("./data/nhi/index.json", "健保對照資料讀取失敗，請至健保署確認。")
+      .catch(error => { nhiIndexPromise = undefined; throw error; });
+    const index = await nhiIndexPromise;
+    if (token !== generation) return;
+    if (index.schema_version !== 1 || !index.items || typeof index.available !== "boolean") {
+      throw new Error("健保對照資料格式錯誤，請至健保署確認。");
+    }
+    content.replaceChildren();
+    const numbers = new Set();
+    for (const code of item.nhi_codes) {
+      const entries = index.items[code];
+      if (!Array.isArray(entries) || !entries.length) throw new Error(`健保對照資料缺少 ${code}，請至健保署確認。`);
+      const chapters = [...new Set(entries.flatMap(entry => entry.chapters))];
+      if (!chapters.every(number => typeof number === "string")) throw new Error("健保章節資料格式錯誤。");
+      content.append(element("p", `${code}：${chapters.length ? `給付章節 ${chapters.join("、")}` : "健保品項檔未列給付規定章節"}`));
+      chapters.forEach(number => numbers.add(number));
+    }
+    if (!item.nhi_codes.length) content.append(element("p", "此藥證未連結健保碼；健保品項檔未列給付規定章節。"));
+    if (!index.available || !validCalendarDate(index.meta?.version_date)) {
+      throw new Error("健保規定尚無已驗證版本，請至健保署確認；不可視為沒有給付限制。");
+    }
+    content.append(element("p", `規定版本：${index.meta.version_date}｜來源擷取：${index.meta.retrieved_at}`, "nhi-version"));
+    if (!numbers.size) return;
+    nhiRulesPromise ??= loadJson("./data/nhi/rules.json", "健保條文讀取失敗，請至健保署確認。")
+      .then(validateRules).catch(error => { nhiRulesPromise = undefined; throw error; });
+    const rules = await nhiRulesPromise;
+    if (token !== generation) return;
+    if (rules.meta.version_date !== index.meta.version_date || rules.meta.docx_sha256 !== index.meta.docx_sha256) {
+      throw new Error("健保條文與對照資料版本不一致，請重新整理或至健保署確認。");
+    }
+    // Validate every requested chapter before showing any text.
+    for (const number of numbers) {
+      if (!rules.chapters[number]?.text?.trim()) throw new Error(`健保規定缺少章節 ${number}，請至健保署確認。`);
+    }
+    for (const number of numbers) {
+      const section = element("section", undefined, "nhi-chapter");
+      renderNhiChapter(section, number, rules.chapters[number].text);
+      content.append(section);
+    }
+  } catch (error) {
+    if (token !== generation) return;
+    content.append(element("p", error instanceof Error ? error.message : "健保規定讀取失敗，請至健保署確認。", "nhi-error"));
+  }
+}
+
 async function showLabel(item, token) {
   document.body.classList.add("reading-label");
   updateCompactLayout();
@@ -101,9 +200,25 @@ async function showLabel(item, token) {
   const back = internalLink("返回查詢", new URLSearchParams());
   const links = element("p", undefined, "resource-links");
   links.append(externalLink("食藥署仿單頁", officialUrl(item.license_no)));
+  const nhiJump = element("a", "健保給付");
+  nhiJump.href = "#nhi-rules";
+  links.append(nhiJump);
   article.append(links);
+  const panels = element("div", undefined, "drug-panels");
+  const nhiPanel = element("section", undefined, "nhi-panel");
+  nhiPanel.id = "nhi-rules";
+  nhiPanel.setAttribute("aria-label", "健保給付規定");
+  const labelPanel = element("section", undefined, "label-panel");
+  labelPanel.setAttribute("aria-label", "仿單");
+  labelPanel.append(element("h2", "仿單"));
+  panels.append(nhiPanel, labelPanel);
+  article.append(panels);
   results.append(back, article);
+  const nhiReady = showNhi(item, nhiPanel, token);
   if (!item.document_path) {
+    labelPanel.append(element("p", "尚無結構化仿單，請至食藥署確認；不保證該頁有仿單。"));
+    await nhiReady;
+    if (token !== generation) return;
     status.textContent = "尚無結構化仿單，請至食藥署確認；不保證該頁有仿單。";
     return;
   }
@@ -114,10 +229,7 @@ async function showLabel(item, token) {
     || !doc.sections.some(section => typeof section.content_text === "string" && section.content_text.trim())) {
     throw new Error("仿單內容與藥證不一致或沒有原文，請至食藥署確認。");
   }
-  const nhi = new URL("https://lcctaiwan.github.io/chemodrugstable-query/nhi/");
-  nhi.searchParams.set("q", item.nhi_codes[0] || item.drug_name_zh || item.drug_name_en);
-  links.append(externalLink("健保給付", nhi.href));
-  article.append(element("p", `仿單版本：${doc.version || "未提供"}｜仿單日期：${doc.approved_at || "未提供"}`, "label-version"));
+  labelPanel.append(element("p", `仿單版本：${doc.version || "未提供"}｜仿單日期：${doc.approved_at || "未提供"}`, "label-version"));
   const chips = element("nav", undefined, "quick-chapters");
   chips.setAttribute("aria-label", "常用章節");
   readerHeader.append(chips);
@@ -134,7 +246,7 @@ async function showLabel(item, token) {
   const collapse = element("button", "全部收合");
   expand.type = collapse.type = "button";
   controls.append(expand, collapse);
-  article.append(controls, toc);
+  labelPanel.append(controls, toc);
   const chapters = [];
   function jumpLink(text, blocks) {
     const a = element("a", text);
@@ -173,7 +285,7 @@ async function showLabel(item, token) {
     li.append(jumpLink(title, [block]));
     list.append(li);
     chapters.push({ block, title });
-    article.append(block);
+    labelPanel.append(block);
   });
   for (const chapter of QUICK_CHAPTERS) {
     const blocks = chapters.filter(({ title }) => chapter.matches.test(title)).map(({ block }) => block);
@@ -189,6 +301,8 @@ async function showLabel(item, token) {
   measureHeader();
   readerObserver = new ResizeObserver(measureHeader);
   readerObserver.observe(readerHeader);
+  await nhiReady;
+  if (token !== generation) return;
   status.textContent = `已開啟仿單：${item.license_no}`;
   if (/^#(?:section-\d+|label-toc)$/u.test(location.hash)) {
     const target = document.getElementById(location.hash.slice(1));

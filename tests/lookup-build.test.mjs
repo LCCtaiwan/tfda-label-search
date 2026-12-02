@@ -4,7 +4,7 @@ import { mkdtemp, readFile, readdir, rm, stat, writeFile } from "node:fs/promise
 import os from "node:os";
 import path from "node:path";
 import test from "node:test";
-import { decodeCatalog, officialUrl } from "../web/lookup.js";
+import { decodeCatalog, officialUrl, lookup } from "../web/lookup.js";
 
 const root = path.resolve(import.meta.dirname, "..");
 
@@ -223,4 +223,44 @@ test("rejects oversized lookup data and duplicate licenses while preserving prio
     assert.throws(run, error => { assert.match(error.stderr.toString(), /重複藥證/u); return true; });
     assert.equal(await readFile(path.join(output, "data/catalog.json"), "utf8"), before);
   } finally { await rm(temporary, { recursive: true, force: true }); }
+});
+
+test("NHI mapping and rules stay outside catalog; missing chapter preserves prior site", async () => {
+  const temporary = await mkdtemp(path.join(os.tmpdir(), "tfda-nhi-build-"));
+  const output = path.join(temporary, "site");
+  const input = path.join(temporary, "input.json");
+  const run = () => execFileSync(process.execPath, ["scripts/build-lookup.mjs", "--input", input,
+    "--nhi-rules", "tests/fixtures/nhi/rules.json", "--output", output], { cwd: root, stdio: "pipe" });
+  try {
+    const payload = JSON.parse(await readFile("tests/fixtures/lookup-sample.json", "utf8"));
+    payload.documents[3].nhi_items = [{ code: "NO_CHAPTER", benefit_chapter: "" }];
+    await writeFile(input, JSON.stringify(payload));
+    run();
+    const index = JSON.parse(await readFile(path.join(output, "data/nhi/index.json"), "utf8"));
+    const rules = JSON.parse(await readFile(path.join(output, "data/nhi/rules.json"), "utf8"));
+    assert.equal(index.meta.version_date, "2026-07-23");
+    assert.deepEqual(index.items.A000000001[0].chapters, ["1.1"]);
+    assert.equal(index.items.A000000001.length, 1);
+    assert.deepEqual(index.items.NO_CHAPTER[0].chapters, []);
+    assert.match(rules.chapters["1.1"].text, /限符合官方條文/u);
+    const before = await readFile(path.join(output, "data/catalog.json"), "utf8");
+    assert.doesNotMatch(before, /限符合官方|benefit_chapter|rule_url/u);
+    payload.documents[0].nhi_items[0].benefit_chapter = "8.999";
+    await writeFile(input, JSON.stringify(payload));
+    assert.throws(run, error => { assert.match(error.stderr.toString(), /缺少章節：8.999/u); return true; });
+    assert.equal(await readFile(path.join(output, "data/catalog.json"), "utf8"), before);
+  } finally { await rm(temporary, { recursive: true, force: true }); }
+});
+
+
+test("prepared E2E NHI mapping does not add unrelated ATCs to another license", async () => {
+  execFileSync(process.execPath, ["scripts/prepare-e2e.mjs"], { cwd: root, stdio: "pipe" });
+  const catalog = decodeCatalog(JSON.parse(await readFile(path.join(root, "output/e2e/site/data/catalog.json"), "utf8")));
+  const license = "測試藥證字第000001號";
+  for (const q of [license, "甲測試錠", "ａｌｐｈａ ｔｅｓｔ", "a000000001", "ａ０１ａａ０１"]) {
+    assert.deepEqual(lookup(catalog, q).map(item => item.license_no), [license], q);
+  }
+  const other = catalog.find(item => item.license_no === "測試藥證字第000004號");
+  assert.deepEqual(other.nhi_codes, ["A000000004", "A000000005"]);
+  assert.deepEqual(other.atc_codes, []);
 });

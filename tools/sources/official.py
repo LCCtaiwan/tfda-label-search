@@ -22,7 +22,7 @@ HERE = Path(__file__).resolve().parent
 SOURCES_PATH = HERE / "official_sources.json"
 MAX_DOWNLOAD = 256 * 1024 * 1024
 MAX_UNCOMPRESSED = 512 * 1024 * 1024
-ALLOWED_HOSTS = {"data.fda.gov.tw", "info.nhi.gov.tw"}
+ALLOWED_HOSTS = {"data.fda.gov.tw", "info.nhi.gov.tw", "www.nhi.gov.tw"}
 FULL_LICENSE_RE = re.compile(r"(?:衛署|衛部|內衛)[^\s,，;；、]{1,12}字第(?:R?\d{5,6})號")
 
 class SourceError(ValueError):

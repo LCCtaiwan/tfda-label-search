@@ -5,6 +5,7 @@
 - 不要直接編輯這個分支。
 - 不要把病人資料、密碼或 token 放進來。
 - `official/current/raw/` 是九組同一次驗證通過的官方原始 ZIP／JSON／CSV；不保存可由原始檔重建的 normalized 複本。
+- `nhi/rules.json` 是本專案已驗證的健保給付規定，含 Word 章節原文、版本、來源網址及 Word／PDF 雜湊；每日先下載驗證，再和整批資料一起保存。失敗不提交、不發布，保留前一版。`data-state-manifest.json` 也涵蓋它的雜湊、容量與版本日期。正式部署缺此檔就停止。
 - `structured/` 是依藥證分片保存的結構化仿單與續傳狀態。
 - `data-state-manifest.json` 記錄分母、完成數、涵蓋率與資料雜湊；產生前會重驗九個 raw，也會逐張核對 downloaded 狀態、分片路徑與內容藥證。
 - `structured/backfill-state.json` 記錄手動日期回補的原起始日、固定完整日終點、下一日期、完成狀態及最後完成窗文件數／bytes。完成才把無已知文件的有效藥證設 no_document，並銜接 updates-state；日期回補不用院內排序。另有明確手動向前跳日的 cursor_skips 紀錄。後續窗失敗時可驗證並原子保存前面成功日，狀態 last_error 保留失敗日期與原因；下一輪從失敗起日續跑。

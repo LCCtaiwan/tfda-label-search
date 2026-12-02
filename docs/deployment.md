@@ -36,7 +36,7 @@
 
 資料完整性關卡仍包括九來源網址、SHA-256、原始／整理筆數、downloaded 仿單路徑及藥證一致、結構化文字來源、無 PDF／官方檔案備援連結、食藥署備援頁僅允許 `https://mcp.fda.gov.tw/im_detail_1/<編碼藥證>`、95 MiB 單檔保護、同義詞及發布權利／署名檢查。九來源 snapshot 必須不超過 14 天。初次建庫尚未完成且沒有增量游標時，允許先發布；一旦已有游標，就算有新增藥證尚未補完，也須通過游標格式、來源版本、無未解決錯誤及落後不超過 14 天。初次建庫完成卻沒有游標仍會停止，須再跑一次獲授權的增量更新。
 
-GitHub Actions cache 不是權威資料。`data-state` 只保存官方 raw、續傳狀態、結構化仿單及核准紀錄，不重複保存 normalized 資料；超過 95 MiB 先停下評估儲存方式，不能繞過保護。失敗不會用空資料覆蓋上一個已驗證版本。
+GitHub Actions cache 不是權威資料。`data-state` 只保存官方 raw、續傳狀態、結構化仿單、已驗證健保規定 `nhi/rules.json` 及核准紀錄，不重複保存 normalized 資料；超過 95 MiB 先停下評估儲存方式，不能繞過保護。失敗不會用空資料覆蓋上一個已驗證版本。
 
 依使用者提供的 GetDrugDoc 實測：2024-03-05 為 9 份／8.6 MB／5.6 秒，2025-06-10 為 6 份／19 MB／8 秒，2026-11-20 為 23 份／23 MB／13.6 秒。2022-04-30..2022-05-09 的十日查詢約兩分鐘後回 HTML 錯誤頁（HTTP 200，或 302 至 aspxerrorpath），因此不再使用多日窗；這些是使用者量測，本輪沒有連外重測。
 
@@ -89,3 +89,8 @@ Required reviewer 的可用性取決於 repository 可見度與 GitHub 方案；
 網站每天按臺灣日期檢查官方 snapshot，超過 14 天、缺少日期或在未來會警告；重新建置不會把舊資料冒充新資料。`coverage.json` 保留缺件數，未有內文只連食藥署仿單頁，不保證官方頁有仿單。
 
 本機本輪未呼叫網路、commit、push、配置 environment 或發布。正式排程、reviewer 與 Pages 須由 Claude／使用者照上述步驟驗收。
+
+
+## C-042 健保規定首次接入
+
+refresh 在九來源預檢後、仿單 API 請求前，用 Poppler 核對整份健保 PDF，並以 Word 條文及修改日期建立 `nhi/rules.json`。原有 data-state 起初沒有這個檔案時，必須先在授權環境成功執行 refresh，再執行新版發布；不可把缺檔視為無限制或使用合成 fixture 發布。正式 state 預檢及 release 都傳入 `--nhi-rules state/nhi/rules.json`。版本倒退、同版雜湊改變或缺章會停止，請在 run summary 查看健保 `failed` 與原因。Word／PDF 只作暫存，不公開鏡像；兩份公開 JSON 欄位與版本核對見 [data-api](data-api.md)。本輪尚未下載正式檔案或執行 Actions，此為待維護者核對的接入步驟。

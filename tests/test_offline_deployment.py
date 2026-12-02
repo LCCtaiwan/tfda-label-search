@@ -241,9 +241,16 @@ class OfflineDeploymentTests(unittest.TestCase):
                 data_revision="b" * 40,
                 allow_small_fixtures=True,
                 activate=False,
+                nhi_rules=FIXTURES / "nhi/rules.json",
             ))
             release_dir = release_root / "releases" / "offline-v1"
             site = release_dir / "site"
+            identity = json.loads((site / "data/release.json").read_text())
+            self.assertEqual(identity["nhi_rules_version_date"], "2026-07-23")
+            mapping = json.loads((site / "data/nhi/index.json").read_text())
+            rules = json.loads((site / "data/nhi/rules.json").read_text())
+            self.assertEqual(mapping["items"]["A016162100"][0]["chapters"], ["1.1"])
+            self.assertIn("限符合官方條文", rules["chapters"]["1.1"]["text"])
             catalog = json.loads((site / "data" / "catalog.json").read_text(encoding="utf-8"))
             preflight = run_preflight(
                 ROOT / "config" / "publication-policy.json", site, ROOT

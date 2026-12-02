@@ -483,6 +483,14 @@ def build_release(args: argparse.Namespace) -> dict:
             "node", "scripts/build-lookup.mjs", "--input",
             str(temporary / "documents.json"), "--output", str(temporary / "site"),
         ]
+        nhi_rules_path = getattr(args, "nhi_rules", None)
+        if not nhi_rules_path and not args.allow_small_fixtures:
+            raise StaticReleaseError("正式 release 必須提供已驗證健保規定 --nhi-rules")
+        nhi_meta = None
+        if nhi_rules_path:
+            from tools.nhi.build_nhi_lookup import read_rules
+            nhi_meta = read_rules(Path(nhi_rules_path))["meta"]
+            command.extend(["--nhi-rules", str(Path(nhi_rules_path).resolve())])
         completed = subprocess.run(
             command, cwd=PROJECT_ROOT, capture_output=True, text=True, timeout=600
         )
@@ -513,6 +521,8 @@ def build_release(args: argparse.Namespace) -> dict:
             "official_snapshot_id": source_snapshot["snapshot_id"] if source_snapshot else "",
             "official_snapshot_age_days": snapshot_age,
             "data_retrieved_at": data_retrieved_at,
+            "nhi_rules_version_date": nhi_meta["version_date"] if nhi_meta else "",
+            "nhi_rules": nhi_meta,
             "coverage": coverage,
             "source_hashes": {name: bundle["content_hash"] for name, bundle in bundles.items()},
         }
@@ -555,6 +565,7 @@ def parse_args() -> argparse.Namespace:
     parser.add_argument("--release-root", type=Path, required=True)
     parser.add_argument("--source-dir", type=Path, required=True)
     parser.add_argument("--source-manifest", type=Path)
+    parser.add_argument("--nhi-rules", type=Path)
     parser.add_argument("--structured", type=Path, action="append", default=[])
     parser.add_argument("--structured-dir", type=Path)
     parser.add_argument("--min-structured-coverage", type=float, default=0)

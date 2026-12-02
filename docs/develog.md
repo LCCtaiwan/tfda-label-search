@@ -2,15 +2,15 @@
 
 ## Current Goal
 
-建立獨立、可正式上線且可交接的「TFDA仿單搜尋」成品。第一個可驗證功能成果是 Pagefind 小型概念驗證：以真實結構化仿單章節證明繁體中文短詞、英文、結果原文及來源資訊可以在 GitHub Pages 架構中正確運作。
+目前為基本資料查藥 → 同頁查看健保給付規定與結構化仿單。搜尋不包含條文全文；歷史 Pagefind 紀錄保留作決策證據，現行不使用。
 
 ## Stack And Run Commands
 
-預定技術：
+現行技術：
 
 - 靜態前端：HTML、CSS、JavaScript。
 - 資料更新：Python 3、GitHub Actions。
-- 全文搜尋：Pagefind。
+- 查詢：精簡藥品基本資料索引；健保原文獨立 JSON。
 - 發布：GitHub Pages。
 
 實際使用命令：
@@ -37,6 +37,77 @@ npm run serve
 - 未經另外明確授權，不推送、部署、建立付費資源或大量呼叫官方 API。
 
 ## Completed Work
+
+### 2026-12-02：C-043 條件清單與合成資料 ATC 修正
+
+- Checkpoint：接續 C-042，先讀 AGENTS、README、PROGRESS、相關開發紀錄及現有 label-text／NHI／E2E。機器 air；分支依使用者提供 `air/nhi-merge`。未讀寫 `.git`、commit／push／部署／連網或呼叫 TFDA，未修改來源專案；開工來源副本及 SHA-256 清單在 `/tmp/tfda-c043-before`，保留前輪與使用者變更。
+- 協調者驗收：使用者回報前版 Python 149、Node 23、build 通過；本機 Playwright 21 項有 1 項 q 單筆測試失敗。這是協調者提供的結果，與本輪沙箱工具結果分開記錄。
+- 根因工具證據：直接讀前版 `output/e2e/site/data/catalog.json`，以真實 `lookup` 逐一檢查原測試的五個 q。`測試藥證字第000001號`、`甲測試錠`、`ａｌｐｈａ ｔｅｓｔ`、`a000000001` 皆只命中第一張；`ａ０１ａａ０１` 命中第一／第四張。catalog 顯示兩張都有 ATC `A01AA01`，來自 prepare-e2e 把第一張 nhi_items 整筆 spread 給第四張。程式只索引藥品基本名、成分、代碼與 ATC，沒有把 NHI item names 索引進去。屬 fixture 汙染，非查詢邏輯損壞。
+- 最小修正：prepare-e2e 新增的健保品項改為明列 `code`／`benefit_chapter`，不複製原品項其他欄位。新增 Node 整合回歸重建實際 E2E catalog，確認五個 q 都只命中原藥證、第四張仍有兩碼但無不相關 ATC。原 q 測試的輸入與期待逐字不變，`web/lookup.js` 未修改。
+- 新功能：`web/nhi-checklist.js` 共用 `web/label-text.js` 的編號邊界判斷；只用 source offsets／slice，辨識 `1.`／`1．`、`(1)`、`（1）`、`①` 至 `⑳`、`一、` 等。小數劑量、`1.1`／`第3.2節`、內文參照不切；只有原始編號才有 checkbox，前言及無編號章節完整保留。句子以原文句末標點／Word 換行作範圍，含事前審查或事前審核的原句加 mark，並在章節標頭列出原句與「需事前審查」。未判斷例外或給付資格；標籤僅依原文出現關鍵字。
+- 勾選狀態：只用新建 checkbox 的 DOM checked 狀態，初始 false、autocomplete off；沒有 storage、後端或傳送。頁面有指定註記。E2E 以合成條文 route 驗證 5 種編號、原文 textContent 逐字一致、標籤及 3 段標示、勾選、重新整理清除、阻擋 localStorage／sessionStorage／IndexedDB 存取，並檢查 1280／320／360／390px 寬度；另驗證無清單仍保留全文及事前審核標示。這些為新增測試內容，本輪尚無瀏覽器執行通過證據。
+
+工具檢查（離線，pass）：
+
+```sh
+node --test tests/nhi-checklist.test.mjs
+# 4 passed, 0 failed
+python3 -m unittest discover -s tests -p 'test_*.py'
+# 149 tests in 2.665s, OK
+node --test tests/*.test.mjs
+# 28 passed, 0 failed，約 1.22 秒
+node scripts/build-lookup.mjs --input tests/fixtures/lookup-sample.json --input tests/fixtures/structured-real-sample.json --nhi-rules tests/fixtures/nhi/rules.json --output site
+# exit 0，5 張藥證、56 個仿單章節；catalog 812 bytes
+node scripts/prepare-e2e.mjs
+# exit 0，114 張藥證、5,506 個仿單章節；catalog 16,114 bytes
+node --check web/app.js
+node --check web/nhi-checklist.js
+node --check web/label-text.js
+node --check tests/e2e/search.spec.mjs
+# 全部 exit 0
+node node_modules/@playwright/test/cli.js test --list
+# 23 tests，僅證明可以載入
+```
+
+- 工具檢查受阻：`node node_modules/@playwright/test/cli.js test` exit 1，本機 server 的 `127.0.0.1:4173` 綁定被沙箱拒絕 `PermissionError: [Errno 1] Operation not permitted`，Chromium 未啟動，23 項未執行。未繞過沙箱；手機橫捲、勾選／重整、console 及視覺／使用者驗收仍未驗證。沒有以單元測試冒充完整瀏覽器通過。
+- 自己檢查：開工副本對照確認原 q 測試及 query logic 未變，既有編號邊界只是抽成共用函式；原仿單分段測試全保留。正式條文 JSON 與資料管線不變，新增條文 fixture 只供 E2E 本機回應測試。未建立儲存或送出資料的行為。
+- 本輪來源檔：scripts/prepare-e2e.mjs；web/{app.js,label-text.js,styles.css,nhi-checklist.js}；tests/{lookup-build.test.mjs,nhi-checklist.test.mjs,e2e/search.spec.mjs,fixtures/nhi/checklist.txt}；README、CHANGELOG、PROGRESS、本紀錄。全部未提交。
+- 下一步：協調者於可開本機 server 的環境重跑 README 全套，確認原 q 測試與兩項新 E2E，人工驗收寬／窄版；正式 NHI 來源／容量與提交仍接續 C-042，由維護者處理。
+
+### 2026-12-02：C-042 健保規定與仿單同頁
+
+- Checkpoint：接續 C-041，讀取 AGENTS、README、PROGRESS、開發紀錄與既有移植材料。`~/.machine-role` 為 air；工作分支依使用者提供的 `air/nhi-merge`。依明確限制未讀寫 `.git`、fetch／pull／切分支／commit／push，沒有部署、TFDA API 或官方檔案下載，也未修改來源專案。以 `/tmp/tfda-c042-before` 的允許來源副本及 SHA-256 清單比對；保留開工前使用者既有變更。
+- 可驗證成果：藥品目錄取出全部健保碼，一份健保 index 取得章號，另一份 rules 取得去重原文。正文不進 `catalog.json`。頁面保留仿單目錄與捷徑，健保區有各碼章號、原文、規定日期、擷取日期與官方入口；無章號明示指定文字，無仿單也顯示健保區。既有健保跳轉改頁內 anchor。桌機用等寬兩欄、800px 以下上下排列。
+- 移植：來源 `LCCtaiwan/chemodrugstable-query@3d4f4e3`，同作者、本輪明確授權；範圍與署名見 `docs/nhi-port.md`。刪除另一套 TFDA／健保清單抓取、舊 HTML 建置、模板、參考 workflow 與原 `tests/nhi_port`。保留並改寫 Word 解析、完整下載、PDF 頁數／日期檢查與版本防倒退；只讀本專案舊規定 JSON，不讀舊站版本。
+- 更新保護：每日九來源預檢後、TFDA 仿單請求前執行健保更新。官方 host 加入 `www.nhi.gov.tw`，下載與轉址均驗證 host／HTTPS；規定檔上限 64 MiB。Word／PDF 至少 2 MB、PDF 至少 300 頁；Word 文字至少 500,000 字元、至少 100 章。精確辨識章號，不以 1.1 配 1.10、不猜父章；重複／缺章停止。PDF 日期不得新於 Word、版本不得倒退、同版來源 SHA 不得改變；章數／文字下降超過 10% 停止。與既有品項檔章號交叉核對。失敗 exit 1 並留下 status 及原因，單一 JSON 原子寫入；refresh 失敗不 commit，正式站保留上一版。
+- 保存與發布：data-state `nhi/rules.json` 納入既有容量、hash、原子整批提交；正式 release 必填已驗證來源，將 Word 版本日期／來源 meta 寫到 release 身分證。公開兩檔只保留必要對照及被用到的章節；讀取錯誤、版本不一致或缺章顯示錯誤，不當作無限制。沒有規定來源的離線測試建置明示 `available:false`，正式發布不接受。
+
+工具檢查（離線，pass）：
+
+```sh
+python3 -m unittest discover -s tests -p 'test_nhi_rules.py'
+# 初輪 9 tests, OK；後續新增 3 項納入全套
+python3 -m unittest discover -s tests -p 'test_*.py'
+# 初輪 146；最後 149 tests in 2.677s, OK
+node --test tests/*.test.mjs
+# 23 passed, 0 failed；最後 985ms
+node scripts/build-lookup.mjs --input tests/fixtures/lookup-sample.json --input tests/fixtures/structured-real-sample.json --nhi-rules tests/fixtures/nhi/rules.json --output site
+# exit 0，5 張藥證，56 個仿單章節；catalog 812 bytes
+node scripts/prepare-e2e.mjs
+# exit 0，114 張藥證、5,506 個仿單章節；catalog 16,123 bytes
+node --check web/app.js
+node --check web/nhi-data.js
+node --check tests/e2e/search.spec.mjs
+# 全部 exit 0
+node node_modules/@playwright/test/cli.js test --list
+# 21 tests，可載入，不代表互動通過
+```
+
+- 另用本機 PyYAML BaseLoader 解析 3 份 workflow；GitHub expressions 以 placeholder 取代後，38 個 run block 的 `bash -n` 全數通過，沒有執行 workflow shell 或官方下載。
+- 工具檢查受阻：`node node_modules/@playwright/test/cli.js test` exit 1；webServer 在 `127.0.0.1:4173` 的 `socket.bind` 回 `PermissionError: [Errno 1] Operation not permitted`。21 項尚未進入 Chromium，無視覺、手機橫捲或 console 通過證據。沒有繞過沙箱。使用者驗收亦未進行。
+- 工具容量：README fixture `data/nhi/index.json` 595 bytes、`rules.json` 743 bytes；E2E fixture 分別 865、743 bytes。條文只 1 個被引用章節，皆為合成測試資料，不能代表全臺容量或正式章節解析品質。正式資料需首次授權更新後量測。
+- 自己檢查：比對開工來源副本，確認未修改其他專案；檢視兩個 workflow 的失敗停止／partial-progress 條件，健保失敗不會進入整批提交。既有 `.gitignore` 已涵蓋 node_modules、output、test-results、__pycache__，只補 `.part`。交接候選只列在 `docs/handover-cleanup.md`，沒有刪除歷史專案資料或分支。
+- 未完成／接續：Claude 在允許 server 的環境重跑 README 五個命令及人工寬／窄版驗收；授權後首次正式健保下載核對整份連結／Word 與 PDF 日期／章號／容量，再依既有發布流程處理。所有來源修改保持未提交，由 Claude commit。
 
 ### 2026-12-01：C-041 超量單日回應與回補續跑
 

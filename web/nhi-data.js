@@ -1,0 +1,30 @@
+// Shared by the static builder and browser. Rule text never enters the catalog.
+export function chapterTokens(value) {
+  if (!value.trim()) return [];
+  return [...new Set(value.split(/[,;，；、]/u).map(raw => {
+    const token = raw.replace(/\s+/gu, "").replace(/\.$/u, "");
+    if (!/^\d{1,2}(?:\.\d{1,3}){1,5}$/u.test(token)) throw new Error(`無法辨識健保給付章節：${value}`);
+    return token;
+  }))];
+}
+
+export function validateRules(payload) {
+  const meta = payload?.meta;
+  const parsed = new Date(`${meta?.version_date}T00:00:00Z`);
+  if (payload?.schema_version !== 1 || !payload.chapters || !meta
+    || !/^\d{4}-\d{2}-\d{2}$/u.test(meta.version_date ?? "")
+    || Number.isNaN(parsed.valueOf()) || parsed.toISOString().slice(0, 10) !== meta.version_date
+    || !/^[a-f0-9]{64}$/u.test(meta.docx_sha256 ?? "")
+    || !Object.keys(payload.chapters).length) throw new Error("健保規定版本資料不完整");
+  const version = /^(\d{3})[.\-/](\d{1,2})[.\-/](\d{1,2})$/u.exec(meta.version ?? "");
+  if (!version || `${Number(version[1]) + 1911}-${version[2].padStart(2, "0")}-${version[3].padStart(2, "0")}` !== meta.version_date) {
+    throw new Error("健保規定版本日期不一致");
+  }
+  for (const [number, rule] of Object.entries(payload.chapters)) {
+    if (chapterTokens(number)[0] !== number || typeof rule?.text !== "string" || !rule.text.trim()
+      || !rule.text.trimStart().startsWith(number)) {
+      throw new Error(`健保規定章節原文缺漏：${number}`);
+    }
+  }
+  return payload;
+}

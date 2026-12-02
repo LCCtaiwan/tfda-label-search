@@ -1,3 +1,4 @@
+import { readFile } from "node:fs/promises";
 import { expect as baseExpect, test } from "@playwright/test";
 import { verifyDeployment } from "../../scripts/verify-deployed.mjs";
 
@@ -72,7 +73,7 @@ test("license 深連結有目錄、各章原文、版本日期及兩個指定外
   await expect(page.getByRole("link", { name: "食藥署仿單頁", exact: true }))
     .toHaveAttribute("href", `https://mcp.fda.gov.tw/im_detail_1/${encodeURIComponent(license)}`);
   await expect(page.getByRole("link", { name: "健保給付", exact: true }))
-    .toHaveAttribute("href", "https://lcctaiwan.github.io/chemodrugstable-query/nhi/?q=A000000001");
+    .toHaveAttribute("href", "#nhi-rules");
   await toc.locator("a").nth(1).click();
   await expect(page.locator("#section-2")).toHaveAttribute("open", "");
   await expect(page).toHaveURL(/#section-2$/u);
@@ -98,7 +99,7 @@ test("清單、仿單與其他查詢之間可用瀏覽器上一頁及下一頁",
   await expect(page.locator(".label-version")).toBeVisible();
 });
 
-test("沒有結構化仿單只顯示基本資料和食藥署連結，不請求內容檔", async ({ page }) => {
+test("沒有結構化仿單仍顯示健保區塊，不請求仿單內容檔", async ({ page }) => {
   const requests = [];
   page.on("request", request => requests.push(request.url()));
   for (const width of [1280, 360]) {
@@ -107,7 +108,7 @@ test("沒有結構化仿單只顯示基本資料和食藥署連結，不請求�
     await expect(page.locator("#status")).toHaveText("尚無結構化仿單，請至食藥署確認；不保證該頁有仿單。");
     await expect(page.locator(".badge")).toHaveText("尚無結構化仿單（連食藥署）");
     await expect(page.locator("#results article")).toContainText("丁測試口服液");
-    await expect(page.locator("#results .resource-links a")).toHaveCount(1);
+    await expect(page.locator("#results .resource-links a")).toHaveCount(2);
     await expect(page.locator(".label-section")).toHaveCount(0);
     if (width === 1280) await expect(page.locator("#query")).toBeVisible();
     else await expect(page.locator("#query")).toBeHidden();
@@ -423,4 +424,120 @@ test("所有外連有新分頁與隔離屬性；清單內連結留在 iframe，�
   // Browser history is shared with the child frame; this is the Back button action.
   await page.evaluate(() => history.back());
   await expect(panel.locator("#results article")).toHaveCount(2);
+});
+
+
+test("同一藥證顯示健保條文和仿單，多碼去重、版本、手機無橫捲", async ({ page }) => {
+  const errors = [];
+  page.on("pageerror", error => errors.push(error.message));
+  page.on("console", message => { if (message.type() === "error") errors.push(message.text()); });
+  for (const width of [1280, 320, 360, 390]) {
+    await page.setViewportSize({ width, height: 844 });
+    const nhiRequests = [];
+    const onRequest = request => { if (request.url().includes("/data/nhi/")) nhiRequests.push(request.url()); };
+    page.on("request", onRequest);
+    await page.goto(`/?license=${encodeURIComponent(license)}`);
+    await expect(page.locator("#status")).toHaveText(`已開啟仿單：${license}`);
+    await expect(page.getByRole("region", { name: "健保給付規定", exact: true })).toBeVisible();
+    await expect(page.getByRole("region", { name: "仿單", exact: true })).toBeVisible();
+    await expect(page.locator(".nhi-panel")).toContainText("A000000001");
+    await expect(page.locator(".nhi-panel")).toContainText("A000000002");
+    await expect(page.locator(".nhi-chapter")).toHaveCount(1);
+    await expect(page.locator(".nhi-original-text")).toHaveText("1.1. 測試藥品給付規定（合成測試，非醫療資料）\n限符合官方條文所列條件者使用。\n1.1.1 子章節\n保留子章節及標點「原文」。");
+    await expect(page.locator(".nhi-version")).toContainText("2026-07-23");
+    await expect(page.locator(".nhi-disclaimer")).toContainText("不代表符合健保給付");
+    await expect(page.getByRole("link", { name: "健保署官方給付規定" }))
+      .toHaveAttribute("href", "https://www.nhi.gov.tw/ch/np-2508-1.html");
+    await expect(page.locator(".label-version")).toBeVisible();
+    expect(nhiRequests).toHaveLength(2);
+    page.off("request", onRequest);
+    expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
+    const bounds = await page.locator(".drug-panels > section").evaluateAll(nodes => nodes.map(node => {
+      const rect = node.getBoundingClientRect();
+      return { x: rect.x, y: rect.y, right: rect.right, bottom: rect.bottom };
+    }));
+    if (width > 800) { expect(bounds[0].right).toBeLessThan(bounds[1].x); expect(bounds[0].y).toBe(bounds[1].y); }
+    else expect(bounds[1].y).toBeGreaterThan(bounds[0].bottom);
+  }
+  await page.goto(`/?license=${encodeURIComponent(noLabel)}`);
+  await expect(page.locator(".nhi-original-text")).toBeVisible();
+  await expect(page.locator(".nhi-panel")).toContainText("A000000005：健保品項檔未列給付規定章節");
+  await expect(page.locator(".label-panel")).toContainText("尚無結構化仿單");
+  expect(errors).toEqual([]);
+});
+
+test("健保條文失敗仍保留仿單並明示錯誤，不把失敗當無章節", async ({ page }) => {
+  await page.route("**/data/nhi/rules.json", route => route.fulfill({ status: 503, body: "fixture failure" }));
+  await page.goto(`/?license=${encodeURIComponent(license)}`);
+  await expect(page.locator(".label-version")).toBeVisible();
+  await expect(page.locator(".nhi-error")).toContainText("健保條文讀取失敗");
+  await expect(page.locator(".nhi-chapter")).toHaveCount(0);
+  await expect(page.locator(".nhi-panel")).not.toContainText("健保品項檔未列給付規定章節");
+});
+
+
+test("健保條件逐項勾選、原句標示與章節標籤，重整清除且手機無橫捲", async ({ page }) => {
+  const source = await readFile(new URL("../fixtures/nhi/checklist.txt", import.meta.url), "utf8");
+  const errors = [];
+  page.on("pageerror", error => errors.push(error.message));
+  page.on("console", message => { if (message.type() === "error") errors.push(message.text()); });
+  await page.addInitScript(() => {
+    window.storageAccesses = [];
+    for (const name of ["localStorage", "sessionStorage", "indexedDB"]) {
+      Object.defineProperty(window, name, { get() {
+        window.storageAccesses.push(name);
+        throw new Error(`Checklist must not access ${name}`);
+      } });
+    }
+  });
+  await page.route("**/data/nhi/rules.json", async route => {
+    const response = await route.fetch();
+    const rules = await response.json();
+    rules.chapters["1.1"].text = source;
+    await route.fulfill({ response, json: rules });
+  });
+  for (const width of [1280, 320, 360, 390]) {
+    await page.setViewportSize({ width, height: 844 });
+    await page.goto(`/?license=${encodeURIComponent(license)}`);
+    const chapter = page.locator(".nhi-chapter");
+    await expect(chapter.locator(".nhi-prior-review-tag")).toHaveText("需事前審查");
+    await expect(chapter.locator(".nhi-prior-review-sentence")).toHaveCount(3);
+    await expect(chapter.locator(".nhi-prior-review-sentence").first()).toHaveText("本章須事前審查。");
+    await expect(chapter.locator("mark")).toHaveCount(3);
+    await expect(chapter.locator("mark").nth(1)).toContainText("須事前審核");
+    await expect(page.locator(".nhi-checklist-note")).toHaveText("勾選僅供核對、不儲存、不代表符合給付");
+    await expect(chapter.getByRole("checkbox")).toHaveCount(5);
+    expect(await chapter.locator(".nhi-original-text").textContent()).toBe(source);
+    const checkboxes = chapter.getByRole("checkbox");
+    await expect(checkboxes.first()).not.toBeChecked();
+    await checkboxes.first().check();
+    await expect(checkboxes.first()).toBeChecked();
+    // Clicking original text also toggles its associated checkbox.
+    await chapter.locator(".nhi-checklist-item").nth(1).locator(".nhi-item-text").click();
+    await expect(checkboxes.nth(1)).toBeChecked();
+    expect(await page.evaluate(() => window.storageAccesses)).toEqual([]);
+    expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
+    await page.reload();
+    await expect(chapter.getByRole("checkbox")).toHaveCount(5);
+    await expect(chapter.locator('input:checked')).toHaveCount(0);
+    expect(await chapter.locator(".nhi-original-text").textContent()).toBe(source);
+    expect(await page.evaluate(() => window.storageAccesses)).toEqual([]);
+  }
+  expect(errors).toEqual([]);
+});
+
+test("未編號健保條文完整呈現，事前審核仍標原句，不強拆清單", async ({ page }) => {
+  const source = "1.1 測試章節\n須事前審核。保留 1.1 與第3.2節，以及 4.5 mg。";
+  await page.route("**/data/nhi/rules.json", async route => {
+    const response = await route.fetch();
+    const rules = await response.json();
+    rules.chapters["1.1"].text = source;
+    await route.fulfill({ response, json: rules });
+  });
+  await page.goto(`/?license=${encodeURIComponent(license)}`);
+  const chapter = page.locator(".nhi-chapter");
+  await expect(chapter.locator(".nhi-prior-review-tag")).toHaveText("需事前審查");
+  await expect(chapter.getByRole("checkbox")).toHaveCount(0);
+  expect(await chapter.locator(".nhi-original-text").textContent()).toBe(source);
+  await expect(chapter.locator("mark")).toHaveText("須事前審核。");
 });
