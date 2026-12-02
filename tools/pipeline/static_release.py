@@ -357,6 +357,7 @@ def tree_hash(root: Path) -> str:
 
 SITE_LIMIT_BYTES = 900_000_000
 LOOKUP_LIMIT_BYTES = 10_000_000
+LOOKUP_PART_SIZE = 1000  # 每片藥證數；避免 Node 單一字串超過上限
 
 
 def site_size_report(site: Path) -> dict:
@@ -479,10 +480,17 @@ def build_release(args: argparse.Namespace) -> dict:
         atomic_json(temporary / "documents.json", document_bundle)
         atomic_json(temporary / "coverage.json", {"schema_version": 1, **coverage})
 
-        command = [
-            "node", "scripts/build-lookup.mjs", "--input",
-            str(temporary / "documents.json"), "--output", str(temporary / "site"),
-        ]
+        # Node 單一字串上限約 512 MB；全量仿單會超過，故分片交給 build-lookup（每片仍是完整 payload）。
+        parts_dir = Path(tempfile.mkdtemp(prefix="lookup-parts-"))
+        command = ["node", "scripts/build-lookup.mjs"]
+        for start in range(0, max(len(documents), 1), LOOKUP_PART_SIZE):
+            part = parts_dir / f"part-{start // LOOKUP_PART_SIZE:04d}.json"
+            with part.open("w", encoding="utf-8") as handle:
+                json.dump({**document_bundle, "document_count": len(documents[start:start + LOOKUP_PART_SIZE]),
+                           "documents": documents[start:start + LOOKUP_PART_SIZE]},
+                          handle, ensure_ascii=False, separators=(",", ":"))
+            command.extend(["--input", str(part)])
+        command.extend(["--output", str(temporary / "site")])
         from tools.nhi.status import read_state
         nhi_rules_path = getattr(args, "nhi_rules", None)
         nhi_status_path = getattr(args, "nhi_status", None)
@@ -494,9 +502,12 @@ def build_release(args: argparse.Namespace) -> dict:
             command.extend(["--nhi-rules", str(Path(nhi_rules_path).resolve())])
         if nhi_status_path:
             command.extend(["--nhi-status", str(Path(nhi_status_path).resolve())])
-        completed = subprocess.run(
-            command, cwd=PROJECT_ROOT, capture_output=True, text=True, timeout=600
-        )
+        try:
+            completed = subprocess.run(
+                command, cwd=PROJECT_ROOT, capture_output=True, text=True, timeout=600
+            )
+        finally:
+            shutil.rmtree(parts_dir, ignore_errors=True)
         if completed.returncode:
             raise StaticReleaseError(f"查詢網站建置失敗：{completed.stderr.strip()}")
 
