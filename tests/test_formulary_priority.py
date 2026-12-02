@@ -27,10 +27,12 @@ class FormularyPriorityTests(unittest.TestCase):
 
     def test_stable_tiers_brand_then_ingredient_then_atc(self):
         active = self.active()
-        active.update({"C": {"license_code": "", "drug_name_en": "Other"}, "D": {"license_code": "", "drug_name_en": "Other"}})
-        csv = "藥名,ATC碼,狀態\nSomething (New),,使用中\nIngredient,,使用中\nOther,,停用\n"
-        ordered, counts = prioritize(["C", A, "D", B], active, SOURCES, csv.encode())
-        self.assertEqual(ordered, [B, A, "C", "D"])
+        active.update({"C": {"license_code": "", "drug_name_en": "Other"}, "D": {"license_code": "", "drug_name_en": "Other"},
+                       "E": {"license_code": "", "drug_name_en": "Brandx Tablet"}})
+        # (Test) 是官方成分詞，只算成分層；(Brandx) 才是商品名。
+        csv = "藥名,ATC碼,狀態\nSomething (Brandx),,使用中\nZzz (Test),,使用中\nOther,,停用\n"
+        ordered, counts = prioritize(["C", A, "D", "E"], active, SOURCES, csv.encode())
+        self.assertEqual(ordered, ["E", A, "C", "D"])
         self.assertEqual(counts, {"tier1": 1, "tier2": 1, "tier3": 0, "tier4": 2})
 
     def test_disabled_partial_atc_and_generic_names_do_not_promote(self):
@@ -43,7 +45,9 @@ class FormularyPriorityTests(unittest.TestCase):
         _, counts = prioritize([A], self.active(), SOURCES, "藥名,ATC碼,狀態\nZzz (Qqq),A01AA01,使用中\n".encode())
         self.assertEqual(counts["tier3"], 1)
         # 院內 ATC 為舊碼（如 L01XC41）時，商品名仍可優先。
-        _, counts = prioritize([A], self.active(), SOURCES, "藥名,ATC碼,狀態\nSomething（Test）,L01XC41,使用中\n".encode())
+        active = self.active()
+        active["E"] = {"license_code": "", "drug_name_en": "Brandx"}
+        _, counts = prioritize(["E"], active, SOURCES, "藥名,ATC碼,狀態\nSomething（Brandx）,L01XC41,使用中\n".encode())
         self.assertEqual(counts["tier1"], 1)
 
     def test_secret_unset_download_error_or_invalid_csv_falls_back_without_leaks(self):

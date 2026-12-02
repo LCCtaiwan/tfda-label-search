@@ -64,9 +64,11 @@ def prioritize(pending: list[str], active: dict, source_dir: Path, payload: byte
     licenses = official.build_bundle("licenses", (source_dir / "licenses.raw").read_bytes(), allow_small=True)
     codes = defaultdict(set)
     tokens = defaultdict(set)
+    names = defaultdict(set)
     by_code = {item["license_code"]: number for number, item in active.items() if item.get("license_code")}
     for number, item in active.items():
-        tokens[number].update(english_tokens(item.get("drug_name_en", "")))
+        names[number].update(english_tokens(item.get("drug_name_en", "")))
+        tokens[number].update(names[number])
     for item in licenses["records"]:
         number = item.get("許可證字號")
         codes[number].update(atc_codes(str(item.get("ATC代碼") or item.get("ATC碼") or "")))
@@ -76,12 +78,20 @@ def prioritize(pending: list[str], active: dict, source_dir: Path, payload: byte
         number = by_code.get(item["official_license_id"])
         if number:
             codes[number].update(atc_codes(item["atc_code"]))
+            names[number].update(english_tokens(item["drug_name_en"]))
             tokens[number].update(english_tokens(item["drug_name_en"] + " " + item["ingredient_text"]))
+
+    # 括號內若其實是成分名（如 Saline、Ingredient）就不算商品名，避免整群學名藥被拉到第一層。
+    official_ingredients = set()
+    for item in ingredients["records"]:
+        official_ingredients.update(english_tokens(item["ingredient_name"]))
+    ingredients_hospital |= brands & official_ingredients
+    brands -= ingredients_hospital | official_ingredients
 
     # 1 商品名相符 → 2 成分名相符 → 3 僅 ATC 相符 → 4 其他；同層維持原順序。
     tiers = {1: [], 2: [], 3: [], 4: []}
     for number in pending:
-        if tokens[number] & brands:
+        if names[number] & brands:
             tier = 1
         elif tokens[number] & ingredients_hospital:
             tier = 2
