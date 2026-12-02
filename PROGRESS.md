@@ -152,7 +152,7 @@
 
 - 機器：air；分支：`air/structured-only`。保留使用者既有目標文件差異；未切分支、commit、push、部署或呼叫網路，由 Claude 審查及提交。
 - 已實作每日臺灣 10:23 排程、5／500 張選項、雙 TFDA 授權鎖、snapshot 缺少／超過 14 天自動更新；手動授權與增量另行授權、2 秒間隔、Retry-After 及續傳保留。
-- 可選 Secret `FORMULARY_CSV_URL` 只在記憶體排序院內優先（ATC＋英文名稱／成分 → ATC → 其他）；停用列忽略、同層穩定、只記合計，失敗照原順序。
+- 可選 Secret `FORMULARY_CSV_URL` 只在記憶體排序院內優先（商品名 → 成分名 → 僅 ATC → 其他）；停用列忽略、同層穩定、只記合計，失敗照原順序。
 - 正式發布取消 98% 下限，保留完整性與新鮮度檢查。依使用者本輪澄清：初次建庫未完成且尚無增量游標可先上線；已有游標仍須不超過 14 天，完成卻缺游標仍拒絕。網頁顯示逐步補齊數量、百分比與最後更新日；`coverage.json` 保留，空文字不灌水。
 - 首次、程式 SHA 改變及手動發布走 `github-pages` reviewer；相同最後核准 app SHA 的成功排程資料更新才可走 `github-pages-auto`。人工部署及 smoke 成功後才寫入 `data-state/approved-app.json`；排程 artifact 固定 upstream run 與 app/data SHA。
 - 操作文件已列出四個 repository variables、可選 secret、兩個 environment、本人核准與停機步驟。見 `docs/deployment.md`、`docs/supervisor-guide.md`。

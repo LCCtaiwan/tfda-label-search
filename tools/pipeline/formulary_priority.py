@@ -40,16 +40,23 @@ def download_csv(url: str) -> bytes:
     return payload
 
 
+BRACKETED = re.compile(r"[(（]([^)）]*)[)）]")
+
+
 def prioritize(pending: list[str], active: dict, source_dir: Path, payload: bytes) -> tuple[list[str], dict]:
     rows = csv.DictReader(io.StringIO(payload.decode("utf-8-sig")))
     if not {"藥名", "ATC碼", "狀態"}.issubset(rows.fieldnames or []):
         raise ValueError("CSV headers missing")
-    hospital = defaultdict(set)
+    # 院內藥名：括號內視為商品名，其餘視為成分名；ATC 只作輔助（院內碼可能是舊版或空白）。
+    brands, ingredients_hospital, hospital_codes = set(), set(), set()
     for row in rows:
         if str(row.get("狀態") or "").strip() == "停用":
             continue
-        for code in atc_codes(str(row.get("ATC碼") or "")):
-            hospital[code].update(english_tokens(str(row.get("藥名") or "")))
+        name = str(row.get("藥名") or "")
+        for part in BRACKETED.findall(name):
+            brands.update(english_tokens(part))
+        ingredients_hospital.update(english_tokens(BRACKETED.sub(" ", name)))
+        hospital_codes.update(atc_codes(str(row.get("ATC碼") or "")))
 
     # Both enrichment sources are already validated official snapshot files.
     nhi = official.build_bundle("nhi_items", (source_dir / "nhi_items.raw").read_bytes(), allow_small=True)
@@ -71,10 +78,17 @@ def prioritize(pending: list[str], active: dict, source_dir: Path, payload: byte
             codes[number].update(atc_codes(item["atc_code"]))
             tokens[number].update(english_tokens(item["drug_name_en"] + " " + item["ingredient_text"]))
 
-    tiers = {1: [], 2: [], 3: []}
+    # 1 商品名相符 → 2 成分名相符 → 3 僅 ATC 相符 → 4 其他；同層維持原順序。
+    tiers = {1: [], 2: [], 3: [], 4: []}
     for number in pending:
-        matching = codes[number] & hospital.keys()
-        tier = 1 if any(tokens[number] & hospital[code] for code in matching) else 2 if matching else 3
+        if tokens[number] & brands:
+            tier = 1
+        elif tokens[number] & ingredients_hospital:
+            tier = 2
+        elif codes[number] & hospital_codes:
+            tier = 3
+        else:
+            tier = 4
         tiers[tier].append(number)
     return [number for tier in tiers.values() for number in tier], {
         f"tier{tier}": len(numbers) for tier, numbers in tiers.items()

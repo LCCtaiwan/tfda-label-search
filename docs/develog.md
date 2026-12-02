@@ -587,7 +587,7 @@ python3 tools/pipeline/static_release.py --release-id structured-only-c028 \
 
 - 機器：air；分支：`air/structured-only`。先讀既有 C-028 checkpoint 與本輪目標；使用者既有 `docs/goal-2026-11-25-structured-first-run.md` 差異保留，未切分支、commit、push、設定 GitHub、部署或呼叫任何外部服務。Claude 負責審查及提交。
 - 可驗證成果：手動有 5／25／50／100／500 張，預設 25。臺灣 10:23（`23 2 * * *`）排程固定 500 張、reuse_existing、一個增量窗，API／schedule variables 都為 true 才放行；缺少／超過既有 14 天 snapshot 才自動重抓九來源，其他格式或完整性錯誤仍停止。手動保留本輪勾選與獨立增量授權。初次與增量維持兩階段、2 秒間隔、Retry-After 及續傳。
-- `FORMULARY_CSV_URL` 可選 Secret 只經環境傳給下載程序；UTF-8（含 BOM）CSV 在記憶體讀取，忽略停用列。依官方 NHI／藥證 ATC 完全相符＋同 ATC 院內英文藥名／成分 token → 僅 ATC → 其他，同層穩定。採完整 token、不分大小寫、排除通用劑型詞。下載／格式失敗只給不含網址與原始例外的警告並回原順序；不落地 CSV、不保存比對欄位或明細，只列 tier 合計。
+- `FORMULARY_CSV_URL` 可選 Secret 只經環境傳給下載程序；UTF-8（含 BOM）CSV 在記憶體讀取，忽略停用列。依院內括號內商品名 token → 其餘英文成分名 token → 僅 ATC → 其他（2026-12-03 改藥名優先），同層穩定。採完整 token、不分大小寫、排除通用劑型詞。下載／格式失敗只給不含網址與原始例外的警告並回原順序；不落地 CSV、不保存比對欄位或明細，只列 tier 合計。
 - 正式 workflow 移除 98% 下限，CLI 預設門檻改 0（可選離線試驗參數保留），保留完整性、九來源 SHA／筆數、14 天 snapshot、指定食藥署頁、無 PDF、權利／署名／同義詞等關卡。依使用者本輪明確選項 2：初次未完成可先發布而暫無增量游標；已有游標仍需驗證且最多落後 14 天，初次完成卻缺游標拒絕。續傳狀態一旦進過增量就留下旗標，後續游標遺失不可退回初次例外。已下載但空文字不計入 `structured_text_licenses`，讓 data-state 與公開 coverage 一致。
 - 網頁維持 `coverage.json`，顯示「逐步補齊中：已有結構化仿單 X／有效藥證 Y（Z%）」及官方最後更新日；沒有內文仍只連指定 `im_detail_1/` 頁面。
 - 成功 schedule refresh 產生只含 run ID／event／app/data SHA 的小型 provenance artifact。部署核對同 repository、預設分支、成功 schedule run 與兩個不可變 SHA，並讀當前 data-state 的最後核准紀錄；同 app SHA 才可走無 reviewer 的 `github-pages-auto`。首次、變更或缺少／損壞核准紀錄走原 `github-pages`，手動發布一律 reviewer；證據不符直接停止。兩道 publication variables 與 post-deploy smoke 保留。

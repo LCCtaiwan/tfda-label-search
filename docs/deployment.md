@@ -57,7 +57,7 @@ GitHub Actions cache 不是權威資料。`data-state` 只保存官方 raw、續
 
 6. 同頁 **Secrets** 可選設 **`FORMULARY_CSV_URL`**：能回傳 UTF-8 CSV 的 HTTPS 網址，包含 `藥名,ATC碼,狀態` 表頭，可有額外欄位。此網址只存 secret，不放 repository variable、程式或文件。沒有 secret、下載失敗、過大或格式錯誤會警告後照原順序，不停止官方更新。
 
-院內 CSV 僅在下載程序記憶體中使用；`狀態=停用` 忽略。待處理藥證依「官方 ATC 完全相符＋英文藥名／成分完整 token 相符 → 僅 ATC 相符 → 其餘」排序，每層維持原順序。英文比對不分大小寫，排除 tablet 等通用劑型詞；名稱與 ATC 必須來自同一筆院內對應。官方 ATC／名稱來自已驗證 NHI、藥證與成分資料，不用院內清單修改公開內容。CSV、網址、藥名及比對明細不寫 repo、`data-state`、artifact、release 或 log；只輸出 `priority tier1: N` 等合計，網站不標示院內品項。
+院內 CSV 僅在下載程序記憶體中使用；`狀態=停用` 忽略。待處理藥證依「院內藥名括號內商品名相符 → 其餘英文成分名相符 → 僅 ATC 相符 → 其餘」排序，每層維持原順序（院內 ATC 可能是舊碼或空白，故只作輔助）。英文比對為完整 token、不分大小寫，排除 tablet 等通用劑型詞。官方 ATC／名稱來自已驗證 NHI、藥證與成分資料，不用院內清單修改公開內容。CSV、網址、藥名及比對明細不寫 repo、`data-state`、artifact、release 或 log；只輸出 `priority tier1: N` 等合計，網站不標示院內品項。
 
 Required reviewer 的可用性取決於 repository 可見度與 GitHub 方案；若設定頁沒有這個功能，先解決環境保護，不可直接把確認變數設為 `true`。
 
