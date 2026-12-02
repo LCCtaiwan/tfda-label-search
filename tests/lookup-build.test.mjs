@@ -292,3 +292,38 @@ test("failed NHI update publishes its status alongside labels, without an empty 
     }
   } finally { await rm(temporary, { recursive: true, force: true }); }
 });
+
+test("indication fits inline or moves to per-license text files under the unchanged 10MB gate", async () => {
+  const temporary = await mkdtemp(path.join(os.tmpdir(), "tfda-indication-budget-"));
+  try {
+    const input = path.join(temporary, "input.json");
+    const output = path.join(temporary, "site");
+    const payload = JSON.parse(await readFile("tests/fixtures/lookup-sample.json", "utf8"));
+    const run = () => execFileSync(process.execPath, ["scripts/build-lookup.mjs", "--input", input, "--output", output], { cwd: root, stdio: "pipe" });
+    const source = "  適應症原文\r\n保留所有標點。  ";
+    payload.documents[0].approved_indication = source;
+    await writeFile(input, JSON.stringify(payload));
+    run();
+    let catalog = decodeCatalog(JSON.parse(await readFile(path.join(output, "data/catalog.json"), "utf8")));
+    assert.equal(catalog[0].approved_indication, source);
+    assert.equal(catalog[0].indication_path, "");
+    const large = `${source}${"原文🙂".repeat(1_100_000)}`;
+    payload.documents[0].approved_indication = large;
+    await writeFile(input, JSON.stringify(payload));
+    run();
+    catalog = decodeCatalog(JSON.parse(await readFile(path.join(output, "data/catalog.json"), "utf8")));
+    const item = catalog.find(row => row.license_no === payload.documents[0].license_no);
+    assert.equal(item.approved_indication, "");
+    assert.equal(item.indication_preview, Array.from(large).slice(0, 80).join(""));
+    assert.match(item.indication_path, /^data\/indications\/[a-f0-9]{20}\.json$/u);
+    const file = JSON.parse(await readFile(path.join(output, item.indication_path), "utf8"));
+    assert.equal(file.approved_indication, large);
+    assert.equal(file.license_no, item.license_no);
+    assert.equal(file.source_field, "適應症");
+    assert.ok((await stat(path.join(output, "data/catalog.json"))).size <= 10_000_000);
+    const manifest = JSON.parse(await readFile(path.join(output, "data/manifest.json"), "utf8"));
+    assert.equal(manifest.indication_file_count, 1);
+    assert.equal(manifest.indication_file_bytes, (await stat(path.join(output, item.indication_path))).size);
+    assert.equal(manifest.lookup_index_bytes, (await stat(path.join(output, "data/catalog.json"))).size);
+  } finally { await rm(temporary, { recursive: true, force: true }); }
+});

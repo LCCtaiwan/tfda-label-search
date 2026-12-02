@@ -22,6 +22,7 @@ await writeFile(capacityFile, `${JSON.stringify(capacity)}\n`, "utf8");
 const lookupFile = path.join(outputRoot, "lookup.json");
 const lookupFixture = JSON.parse(await readFile(path.join(root, "tests/fixtures/lookup-sample.json"), "utf8"));
 lookupFixture.documents[0].nhi_items.push({ code: "A000000002", benefit_chapter: "1.1" });
+lookupFixture.documents[1].nhi_items = [{ code: "A000000006", benefit_chapter: "1.1" }];
 lookupFixture.documents[3].nhi_items = [{ code: "A000000004", benefit_chapter: "1.1" },
   { code: "A000000005", benefit_chapter: "" }];
 await writeFile(lookupFile, JSON.stringify(lookupFixture));

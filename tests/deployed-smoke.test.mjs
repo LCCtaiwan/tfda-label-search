@@ -76,7 +76,7 @@ test("deployment smoke requires catalog, public coverage and approved release to
     schema_version: 2, columns: CATALOG_COLUMNS,
     document_count: 4,
     rows: Array.from({ length: 4 }, (_, index) => [String(index), "", "", [], [], [],
-      index < 3 ? `data/documents/${String(index).padStart(20, "0")}.json` : ""]),
+      index < 3 ? `data/documents/${String(index).padStart(20, "0")}.json` : "", "", "", ""]),
   };
   assert.doesNotThrow(() => assertCoverage(coverage, identityCoverage, catalog));
   assert.throws(

@@ -99,6 +99,16 @@ def license_code(license_no: str) -> str:
     return LICENSE_PREFIX_CODES[match.group(1)] + serial if len(serial) == 6 else ""
 
 
+def approved_indication(row: dict) -> str:
+    """TFDA InfoId 36 field; never derive, strip or summarize its text."""
+    value = row.get("適應症")
+    if value is None:
+        return ""
+    if not isinstance(value, str):
+        raise StaticReleaseError("官方藥證的適應症不是文字")
+    return value
+
+
 def active_catalog(bundle: dict) -> dict[str, dict]:
     active: dict[str, dict] = {}
     for row in bundle.get("records", []):
@@ -109,6 +119,7 @@ def active_catalog(bundle: dict) -> dict[str, dict]:
         active[number] = {
             "license_no": number,
             "license_code": license_code(number),
+            "approved_indication": approved_indication(row),
             "drug_name_zh": str(row.get("中文品名") or "").strip(),
             "drug_name_en": str(row.get("英文品名") or "").strip(),
         }
@@ -287,6 +298,7 @@ def make_release_documents(
         document["drug_name_zh"] = str(document.get("drug_name_zh") or catalog["drug_name_zh"])
         document["drug_name_en"] = str(document.get("drug_name_en") or catalog["drug_name_en"])
         document["license_code"] = catalog["license_code"]
+        document["approved_indication"] = catalog.get("approved_indication", "")
         document["ingredients"] = [
             {"name": item["ingredient_name"], "amount_description": item["amount_description"]}
             for item in ingredients[number]

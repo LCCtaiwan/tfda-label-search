@@ -7,6 +7,7 @@ import { CATALOG_COLUMNS } from "../web/lookup.js";
 
 import { validateFile as validateSynonymFile } from "./validate-synonyms.mjs";
 
+const LOOKUP_LIMIT_BYTES = 10_000_000;
 const GENERATED_MARKER = ".tfda-label-search-generated";
 const OFFICIAL_EVENT_TYPES = new Set([
   "recall",
@@ -278,12 +279,46 @@ async function build({ inputs, output, synonyms, nhiRules, nhiStatus }) {
       }
       rows.push([number, plain(document.drug_name_zh), plain(document.drug_name_en),
         ingredients, stringList(nhi.map(item => item.code)),
-        stringList(nhi.map(item => item.atc_code)), documentPath]);
+        stringList(nhi.map(item => item.atc_code)), documentPath,
+        document.approved_indication == null ? "" : document.approved_indication, "", ""]);
+      if (typeof rows.at(-1)[7] !== "string") throw new Error(`${number} 的 TFDA 核准適應症不是文字`);
     }
-    const catalog = `${JSON.stringify({ schema_version: 2, columns: CATALOG_COLUMNS,
+    const serializeCatalog = () => `${JSON.stringify({ schema_version: 2, columns: CATALOG_COLUMNS,
       document_count: rows.length, rows })}\n`;
-    const catalogBytes = Buffer.byteLength(catalog);
-    if (catalogBytes > 10_000_000) throw new Error(`精簡查詢索引 ${catalogBytes} bytes 超過 10 MB；請先分片再發布`);
+    let catalog = serializeCatalog();
+    let catalogBytes = Buffer.byteLength(catalog);
+    const indicationFiles = [];
+    if (catalogBytes > LOOKUP_LIMIT_BYTES) {
+      // Only move enough large texts to fit the existing gate. Previews are exact
+      // original prefixes; full external text is fetched only on explicit expand.
+      const largestFirst = rows.filter(row => row[7].trim()).sort((a, b) => Buffer.byteLength(b[7]) - Buffer.byteLength(a[7]));
+      for (const row of largestFirst) {
+        if (catalogBytes <= LOOKUP_LIMIT_BYTES) break;
+        const oldBytes = Buffer.byteLength(JSON.stringify(row));
+        const original = row[7];
+        const preview = Array.from(original).slice(0, 80).join("");
+        const file = `data/indications/${stableId(row[0])}.json`;
+        const candidate = [...row.slice(0, 7), "", preview, file];
+        const newBytes = Buffer.byteLength(JSON.stringify(candidate));
+        if (newBytes >= oldBytes) continue;
+        row.splice(7, 3, "", preview, file);
+        indicationFiles.push({ file, payload: { schema_version: 1, license_no: row[0],
+          approved_indication: original, source_field: "適應症",
+          source_url: "https://data.fda.gov.tw/data/opendata/export/36/json",
+          retrieved_at: sourceInputs.map(item => item.retrieved_at).filter(Boolean).sort().at(-1) ?? "" } });
+        catalogBytes += newBytes - oldBytes;
+      }
+      catalog = serializeCatalog();
+      catalogBytes = Buffer.byteLength(catalog);
+    }
+    if (catalogBytes > LOOKUP_LIMIT_BYTES) throw new Error(`精簡查詢索引 ${catalogBytes} bytes 超過 10 MB；請先分片再發布`);
+    let indicationFileBytes = 0;
+    if (indicationFiles.length) await mkdir(path.join(tempPath, "data/indications"), { recursive: true });
+    for (const { file, payload } of indicationFiles) {
+      const serialized = `${JSON.stringify(payload)}\n`;
+      await writeFile(path.join(tempPath, file), serialized);
+      indicationFileBytes += Buffer.byteLength(serialized);
+    }
     const manifest = {
       schema_version: 1, built_at: new Date().toISOString(),
       data_retrieved_at: sourceInputs.map(item => item.retrieved_at).filter(Boolean).sort().at(-1) ?? "",
@@ -293,6 +328,8 @@ async function build({ inputs, output, synonyms, nhiRules, nhiStatus }) {
       ...nhiResult,
       nhi_rules_version_date: rules?.meta.version_date ?? "",
       lookup_index_bytes: catalogBytes, structured_label_bytes: labelBytes,
+      indication_file_count: indicationFiles.length, indication_file_bytes: indicationFileBytes,
+      indication_source_field: "適應症",
       mean_structured_label_bytes: textCount ? labelBytes / textCount : 0,
     };
     const coverage = { schema_version: 1, document_count: rows.length,

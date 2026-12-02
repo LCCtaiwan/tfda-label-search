@@ -1,5 +1,26 @@
 # 進度
 
+## 目前停點：C-047（2026-12-02，結果分頁與核准適應症）
+
+- 機器 air；接續使用者指定 `air/classic-layout`，未操作 `.git`、main、網路、提交、推送或部署。開工檔案雜湊與副本在 `/tmp/tfda-c047-before`，保留 C-046 既有變更。
+- 兩分頁原地切換，預設健保，`tab=label` 可重載／分享，q／license、歷史紀錄與仿單目錄捷徑保留；ARIA 與鍵盤已實作。
+- 適應症直接取九來源驗證快照的 `適應症` 欄，不改原文；兩行收合、缺值提示，catalog 超過 10 MB 時自動移出必要長文到按需分檔。查詢規則及資料完整性關卡不變。
+- 工具檢查 pass：Python 160／160、Node 30／30、README fixture build、prepare-e2e、5 個 JS 語法檢查，22 項 E2E 可載入。實際快照量測：22,494 張藥證 catalog 6,455,636 bytes，適應症分檔 0 個／0 bytes。
+- 工具檢查受阻：Playwright webServer 的 socket.bind 得 PermissionError，Chromium 未啟動。畫面、實際鍵盤／分頁／手機操作與使用者驗收仍為未驗證。
+- 下一步：允許啟動本機 server 的環境重跑 README Playwright 22 項，再由使用者驗收桌機與手機兩分頁、適應症兩行展開。通過後由 Claude 審查差異與提交。本機容量輸出在 `output/indications-c047/`（忽略，不提交官方原檔）。
+
+## 以下為 C-046 以前的歷史停點
+
+## 目前停點：C-046（2026-12-02，恢復原健保頁版型）
+
+- 機器 air；依使用者提供已切到 `air/classic-layout`，基於 main `467fa12`。未讀寫 `.git`、main、推送、部署或連網；開工副本 `/tmp/tfda-classic-before` 保留原有工作。
+- 已依 output/classic-ref/template.html 與兩張截圖重用舊 CSS／卡片結構：深色頁首、黃色提醒、搜尋、統計、去重健保章節卡與下方藥證卡。名稱「健保給付與電子仿單查詢」，q／license 比對規則不變。
+- 條文保留原文、換行與條款縮排；展開對應品項才填入代碼／藥證，展開仿單全文才抓文件，保留目錄、全部展開收合與捷徑。移除事前審查 UI 模組／測試／fixture。公開 JSON 無獨立 TFDA 核准適應症與藥證劑型欄位，因此不顯示；沒有日期篩選，不以符合日期條件宣稱對照數。
+- 工具檢查 pass：Python 158／158、Node 28／28、README fixture build、prepare-e2e、4 個 JS 語法檢查。18 項重寫 E2E 可列出；實跑因 127.0.0.1:4173 socket.bind PermissionError 而未啟動 Chromium。功能單元通過，視覺／操作為未驗證，不能宣稱已與截圖驗收一致。
+- 下一步：協調者在允許本機 server 的環境重跑 README 五個命令與 18 項 Chromium，依兩張舊頁截圖比較寬／窄版；確認章節去重、條款縮排、展開才抓仿單、深連結與警告後，再由使用者驗收及 Claude 提交。本輪不動資料更新／7.1 規則與每週排程。
+
+## 以下為 C-045 以前的歷史停點
+
 ## 目前停點：C-045（2026-12-02，固定健保網址、章節與頁首調整）
 
 - 機器 air；分支／HEAD 依使用者提供 `air/nhi-merge`／`a4aba00`。未讀寫 `.git`、連網、呼叫 TFDA API、推送或部署。接續 C-044，既有獨立失敗狀態與仿單更新流程不變。

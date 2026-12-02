@@ -2,7 +2,7 @@
 
 ## Current Goal
 
-「藥品仿單與健保給付查詢」：基本資料查藥 → 同頁查看健保給付規定與結構化仿單。搜尋不包含條文全文；歷史 Pagefind 紀錄保留作決策證據，現行不使用。
+「健保給付與電子仿單查詢」：基本資料查藥 → 健保／仿單兩分頁，去重健保章節卡、藥證適應症與展開後載入的仿單。搜尋不包含條文全文；歷史 Pagefind 紀錄保留作決策證據，現行不使用。
 
 ## Stack And Run Commands
 
@@ -37,6 +37,79 @@ npm run serve
 - 未經另外明確授權，不推送、部署、建立付費資源或大量呼叫官方 API。
 
 ## Completed Work
+
+### 2026-12-02：C-047 結果分頁與官方核准適應症
+
+- Checkpoint：接續 C-046；依使用者指定仍在 air/classic-layout，不操作 `.git`、main 或遠端。機器 `~/.machine-role` 為 air。使用 `/tmp/tfda-c047-before/baseline.json` 和開工副本比對來源，不使用 Git。
+- 成果：結果頂端健保／仿單分頁，預設健保；切換只改 hidden／ARIA／網址，保留現有 DOM 與已載入仿單、不重載或呼叫捲動。tab=label 可分享／重載，q／license 限定範圍及上一頁下一頁保留。方向鍵環繞切換、Home／End、roving tabindex、tablist／tabpanel 關聯齊全。
+- 官方資料：驗證本機 `output/authorized-real-20260916/official/current` 九來源 snapshot 的 SHA／來源／筆數。實際欄名是 `適應症`（InfoId 36），active_catalog 逐字帶入每張 public catalog row；不 trim、不從仿單／英文欄推論、不加入搜尋。二行 clamp 只改顯示，原文仍在 DOM；缺值為來源未提供。
+- 容量：catalog schema 2 以 columns 新增 approved_indication／indication_preview／indication_path，前端相容舊七欄。先嘗試全部內嵌；超過既有 10,000,000 bytes 時只移出必要的長文，前 80 Unicode 字元作原文預覽、完整原文按藥證分檔，展開才讀；仍超限則失敗並保留上次輸出，網站 900 MB 關卡保留。分檔驗證藥證／source_field／預覽一致，失敗有訊息可重試，不當成無資料。
+- 真實離線量測：snapshot authorized-20260916-01（2026-09-16），22,494 張唯一有效藥證，22,493 張有適應症、1 張缺值；原文合計 2,418,551 UTF-8 bytes。以既有同版 release documents 加官方適應症，catalog 6,455,636 bytes，分檔 0 個／0 bytes。結果存 output/indications-c047/measurement.json。這是容量建置，不是今日官方更新或正式可發布 release。
+- 量測過程第一個暫存分批輸入誤留總 document_count，builder 正確拒絕，沒有輸出成功站；改為各批實際筆數後成功，沒有改產品驗證或放寬關卡。命令為 python3 /tmp/tfda-c047-measure.py（驗證成功，暫存 count 失敗）及 python3 /tmp/tfda-c047-measure-build.py（重用已驗證輸入、修正各批 count，成功）。未連網。
+
+工具檢查（離線）：
+
+```sh
+python3 -m unittest discover -s tests -p 'test_indications.py'
+# 2 tests，OK；官方欄位／空值／非字串、逐字保留及正式 fixture release 公開欄位
+node --test tests/lookup.test.mjs tests/deployed-smoke.test.mjs tests/lookup-build.test.mjs
+# 17 passed，0 failed
+python3 -m unittest discover -s tests -p 'test_*.py'
+# 160 tests，OK，260.628s
+node --test tests/*.test.mjs
+# 30 passed，0 failed
+node scripts/build-lookup.mjs --input tests/fixtures/lookup-sample.json --input tests/fixtures/structured-real-sample.json --nhi-rules tests/fixtures/nhi/rules.json --output site
+# exit 0；catalog 1,890 bytes，indication files 0
+node scripts/prepare-e2e.mjs
+# exit 0；114 張，catalog 18,185 bytes，indication files 0
+node node_modules/@playwright/test/cli.js test
+# exit 1；127.0.0.1:4173 socket.bind PermissionError，Chromium 未啟動
+node node_modules/@playwright/test/cli.js test --list
+# exit 0；22 tests，只證明測試可載入，不等於實跑通過
+```
+
+- `node --check`：web/app.js、web/lookup.js、scripts/build-lookup.mjs、scripts/verify-deployed.mjs、tests/e2e/search.spec.mjs 共 5 檔成功。Node 容量案例實際產生超過 10 MB 的長文、驗證回退分檔、完整原文／emoji 前綴／實際 bytes 及保留舊輸出。既有搜尋與深連結檢查保留，E2E 依新分頁改選擇器；沒有刪除保留行為的檢查。
+- 自己檢查：適應症使用 textContent，不插入 innerHTML；沒有新增儲存、API、套件或官方下載。使用者驗收／瀏覽器視覺及操作／console／手機橫捲尚未驗證。沙箱限制未繞過；需協調者在允許 localhost 的環境重跑 22 項，再由使用者驗收。
+
+### 2026-12-02：C-046 原健保頁版型與按需仿單
+
+- Checkpoint：讀取 AGENTS、README、PROGRESS、相關開發紀錄與現有資料／前端／測試。機器 air；分支／base 依使用者提供 `air/classic-layout`／main `467fa12`，未讀寫 `.git` 或切動 main。開工來源副本及 hash 在 `/tmp/tfda-classic-before`。未連網、TFDA API、push 或部署，也未修改 chemodrugstable-query。C-045 的 7.1 決定及每週排程已由協調者接續處理，本輪不改資料流程。
+- 參考檢查：實際閱讀本機 output/classic-ref/template.html，並用 view_image 看 old-nhi.png 與 old-nhi-2.png。按使用者明確授權重用原模板 CSS 色票、header、notice、search、meta/pill、group/rule/details 與 labels/label-row，參照卡片上下排列、章號 badge、品項計數與官方連結；不自創新風格、不搬入 39 MB HTML 資料、日期篩選或 innerHTML 字串 renderer。來源與改動範圍補在 docs/nhi-port.md。
+- 查詢：web/lookup.js 與 catalog schema 不變。所有命中藥證的健保碼透過 index 對應章節，Map 依章號去重、依健保碼去重、保留該碼的全部命中藥證。章節卡的品項 details 展開才建立代碼與藥證連結。章節原文沿舊 ruleLineKind 分為 chapter-title／section／subsection／detail，web/rule-text.js 僅按 offset 切片並使用 textContent，保留原字、空白及換行；max-height 520px 捲動框。raw rule_url 只接受指定健保官方 HTTPS 主機；沒有章節連結就連規定頁，不捏造章節 PDF。
+- 仿單：下方每藥證一張舊樣式卡，50 張一批；有 document_path 才有收合的「仿單全文」，toggle 展開才 fetch，loading 防重複、成功後重開不重抓、失敗可收合後重試。沿用 splitLabelText、原文／版本／日期、章節目錄、捷徑與展開／收合操作。多張仿單 id 加入 document hash 前綴避免衝突，明確章節 hash 深連結可展開自己的仿單；普通 q／license 不預抓文件。正式 verify-deployed smoke 同步改為檢查藥證卡、展開全文後核對目錄、原文、q／license 兩個入口及手機寬度。
+- 資料界線：目前公開 catalog 僅 7 欄；document JSON 是 license／版本／章節，沒有獨立 TFDA 核准適應症或藥證劑型欄位。原始資料或部分仿單有「適應症」「劑型」文字，不在卡片補造或改以 NHI 劑型冒充。對照含歷史列、沒有公開有效起迄日期篩選，所以摘要用「本次對應健保碼 N 筆」而不是「符合健保日期條件」；仍維持原查詢規則。
+- 移除：刪 web/nhi-checklist.js、tests/nhi-checklist.test.mjs、tests/fixtures/nhi/checklist.txt，移除所有 checkbox、事前審查 tag、mark 與原句摘要。原試驗中的父章 metadata 驗證測試保留到新 rule-text 測試，原正式條文若含相關字詞仍原樣顯示。README 移除操作文件；無其他獨立清單文件可刪，歷史 changelog/develog 保留決策記錄。
+- 保留：健保更新失敗／尚未取得與錯誤原因、版本／檢查時間、過期警告、非官方免責、署名、q／license 深連結／上一頁／下一頁、iframe 內連結與資料載入失敗提示；NHI 缺檔或缺章不影響藥證卡及仿單展開。網站 title、h1、README 與現行文件名稱統一「健保給付與電子仿單查詢」。不再保留已被新版取代的雙欄閱讀器、黏住頁首、窄版收合搜尋與暗色模式測試。
+- E2E：重寫 18 項，涵蓋 reference 色票／版型、未改的 5 種精確查詢、跨碼與跨藥證章節去重、品項 details、階層縮排／逐字原文／捲動框、展開才抓仿單及重開不重抓、多份 id、版本／原文／TOC／鍵盤／hash reload、license 優先、歷史導覽、50→100→110、320–680px 無橫捲、XSS、錯誤／重試、NHI 警告與首次無版、日期新鮮度、外連隔離／iframe 及正式 smoke。刪除的舊檢查限於移除的 UI；搜尋與深連結驗收保留。
+
+工具檢查（離線）：
+
+```sh
+node --test tests/rule-text.test.mjs
+# 3 passed, 0 failed
+python3 -m unittest discover -s tests -p 'test_*.py'
+# 初輪 158 中有 5 個署名預檢 error：新聲明插入「或健保署」破壞固定必要字串。
+# 已改回完整「本網站不是食藥署官方網站」並另說非健保署，沒有放寬預檢。
+# 最後 158 tests in 5.894s, OK
+node --test tests/*.test.mjs
+# 28 passed, 0 failed，最後約 2.09 秒
+node scripts/build-lookup.mjs --input tests/fixtures/lookup-sample.json --input tests/fixtures/structured-real-sample.json --nhi-rules tests/fixtures/nhi/rules.json --output site
+# exit 0，5 張藥證、56 個仿單章節，catalog 812 bytes
+node scripts/prepare-e2e.mjs
+# exit 0，114 張藥證、5,506 個仿單章節，catalog 16,126 bytes
+# E2E 新增第二張命中藥證的獨立測試健保碼，未複製 ATC，原 q 回歸仍通過。
+node --check web/app.js
+node --check web/rule-text.js
+node --check scripts/verify-deployed.mjs
+node --check tests/e2e/search.spec.mjs
+# 全部 exit 0
+node node_modules/@playwright/test/cli.js test --list
+# 18 tests，可載入，不代表執行通過
+```
+
+- 工具檢查受阻：`node node_modules/@playwright/test/cli.js test` exit 1，webServer 的 127.0.0.1:4173 socket.bind 得 PermissionError: [Errno 1] Operation not permitted，Chromium 未啟動。未繞過環境限制，沒有新頁截圖／手機／console／lazy fetch／操作通過證據；只看過 reference，不能宣稱已完成視覺驗收。使用者驗收尚未進行。
+- 自己檢查：以開工副本比對來源範圍，確認 web/lookup.js、catalog builder、官方資料工具與 workflow 不變；搜尋規則不變、只調整 E2E fixture 的最小章節關聯。程式插入資料均用 DOM/textContent；已無 prior-review module 依賴或 innerHTML，原文單元測試逐字通過。新頁產物未提交，原參考 HTML／截圖未修改。
+- 未完成／接續：協調者於可啟動本機 server 的環境跑 README 全套及 18 項 Chromium，對照兩張舊頁截圖檢查桌機／手機、條文縮排與全文 lazy fetch，再交使用者驗收。所有變更未提交，由 Claude 審查及提交，這輪不改 main 或外部網站。
 
 ### 2026-12-02：C-045 固定來源、章號回歸與桌機頁首
 

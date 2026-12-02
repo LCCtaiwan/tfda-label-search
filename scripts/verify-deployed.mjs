@@ -171,18 +171,21 @@ export async function verifyDeployment(options) {
       if (parameter === "q" && await page.locator("#query").inputValue() !== document.license_no) {
         throw new Error("正式網站沒有把 q 深連結帶入查詢欄");
       }
-      await page.waitForFunction(() => /^(已開啟仿單|尚無結構化仿單，)/u.test(document.querySelector("#status")?.textContent ?? ""));
-      const rendered = page.locator("#results article");
+      await page.waitForFunction(() => /^本次對應健保碼/u.test(document.querySelector("#status")?.textContent ?? ""));
+      const rendered = page.locator("#results .label-row");
       if (await rendered.count() !== 1 || await rendered.getAttribute("data-license") !== document.license_no) {
         throw new Error(`${parameter} 沒有直接開啟指定藥證`);
       }
+      await page.getByRole("tab", { name: /^仿單/u }).click();
       if (document.document_path) {
+        await rendered.locator(".label-full > summary").click();
+        await rendered.locator(".label-version").waitFor();
         await page.getByRole("link", { name: "全部章節", exact: true }).click();
         const toc = page.getByRole("navigation", { name: "仿單章節目錄" });
         await toc.waitFor();
         const chapter = toc.getByRole("link").first();
         const href = await chapter.getAttribute("href");
-        if (!/^#section-\d+$/u.test(href ?? "")) throw new Error("目錄缺少章節頁內連結");
+        if (!/^#doc-[a-f0-9]{20}-section-\d+$/u.test(href ?? "")) throw new Error("目錄缺少章節頁內連結");
         await chapter.click();
         await page.locator(`${href}[open] > summary`).waitFor();
         const texts = await page.locator(".label-section .original-text").allTextContents();

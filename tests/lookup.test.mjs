@@ -24,9 +24,20 @@ test("lookup treats spaces as name text, checks length, and never searches label
 });
 
 test("compact catalog rejects duplicate licenses and unsafe document paths", () => {
-  const row = ["證", "中", "English", [], [], [], ""];
+  const row = ["證", "中", "English", [], [], [], "", "", "", ""];
   const payload = { schema_version: 2, columns: CATALOG_COLUMNS, document_count: 1, rows: [row] };
   assert.equal(decodeCatalog(payload)[0].license_no, "證");
   assert.throws(() => decodeCatalog({ ...payload, document_count: 2, rows: [row, row] }), /重複/u);
-  assert.throws(() => decodeCatalog({ ...payload, rows: [[...row.slice(0, 6), "https://example.com"]] }), /無效/u);
+  assert.throws(() => decodeCatalog({ ...payload, rows: [[...row.slice(0, 6), "https://example.com", ...row.slice(7)]] }), /無效/u);
+});
+
+
+test("catalog supports legacy columns and rejects unsafe indication paths", () => {
+  const legacy = { schema_version: 2, columns: CATALOG_COLUMNS.slice(0, 7), document_count: 1,
+    rows: [["證", "中", "English", [], [], [], ""]] };
+  assert.equal(decodeCatalog(legacy)[0].approved_indication, "");
+  const row = ["證", "中", "English", [], [], [], "", "", "原文", "https://evil.example/text.json"];
+  assert.throws(() => decodeCatalog({ ...legacy, columns: CATALOG_COLUMNS, rows: [row] }), /無效/u);
+  const item = { ...drug("證", "Drug"), approved_indication: "肝損傷", indication_preview: "肝損傷" };
+  assert.deepEqual(lookup([item], "肝損傷"), [], "Approved indications must not change lookup matching");
 });

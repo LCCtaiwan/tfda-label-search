@@ -1,56 +1,45 @@
 <!doctype html>
-<html lang="zh-TW">
-  <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-    <link rel="icon" href="data:,">
-    <meta name="description" content="藥品仿單與健保給付查詢：依藥名、成分或代碼查藥，同頁核對官方仿單與健保給付規定。">
-    <meta name="referrer" content="no-referrer">
-    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; connect-src 'self'; img-src 'self' data:; object-src 'none'; base-uri 'none'; form-action 'none'">
-    <title>藥品仿單與健保給付查詢</title>
-    <link rel="stylesheet" href="./styles.css">
-  </head>
-  <body>
-    <main>
-      <header>
-        <p class="eyebrow">臺灣官方藥品資料查詢工具</p>
-        <h1>藥品仿單與健保給付查詢</h1>
-        <p class="subtitle">查藥名、成分、藥證、健保碼或 ATC，同頁核對仿單與健保給付規定。</p>
-      </header>
-
-      <details class="notice" aria-label="使用限制" open>
-        <summary>非官方網站・使用限制</summary>
-        <div>本網站不是食藥署官方網站。搜尋命中不代表因果、適用、禁用、藥品可互換或符合健保給付；請勿輸入病人資料。</div>
-      </details>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="description" content="健保給付與電子仿單查詢：一次查藥，分別查看健保給付原文、對應健保碼與 TFDA 仿單。">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; connect-src 'self'; img-src 'self' data:; object-src 'none'; base-uri 'none'; form-action 'none'">
+  <link rel="icon" href="data:,">
+  <title>健保給付與電子仿單查詢</title>
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <header><h1>健保給付與電子仿單查詢</h1><p>同一次搜尋，分別呈現健保署給付原文與 TFDA 官方電子仿單</p></header>
+  <main>
+    <section class="panel" aria-label="藥品查詢">
+      <div class="notice"><b>核對提醒：</b><span>本網站不是食藥署官方網站，也不是健保署官方網站。僅整理健保給付原文與仿單；搜尋命中不代表因果、適用、禁用、藥品可互換或符合健保給付。申報或臨床使用前，仍須查閱最新官方公告；請勿輸入病人資料。</span></div>
       <p id="freshness-warning" class="freshness-warning" role="alert" hidden></p>
-
-      <p id="coverage-summary" class="coverage-banner">資料涵蓋：讀取中…</p>
-      <details id="search-panel" open>
-        <summary>重新查詢</summary>
-        <form id="search-form" novalidate>
-          <label for="query">藥品查詢</label>
-          <input id="query" name="q" autocomplete="off" maxlength="100" placeholder="輸入藥名、成分、藥證、健保碼或 ATC">
-          <button type="submit">查詢</button>
-        </form>
-        <p class="query-hint">至少 2 個字元，不分英文大小寫與全半形。可複製網址分享。</p>
-      </details>
-      <p id="status" role="status">請輸入至少兩個中文字或兩個英文字母。</p>
-      <section id="results" aria-label="搜尋結果"></section>
-      <button id="load-more" class="load-more" type="button" hidden>載入更多結果</button>
-      <footer>
-        <p id="data-version">資料版本：讀取中…</p>
-        <p>
-          資料提供機關：衛生福利部食品藥物管理署（藥品電子仿單與食品藥物開放資料）、
-          衛生福利部中央健康保險署（健保用藥品項查詢項目檔）；資料日期與版本以上方顯示為準。
-        </p>
-        <p>
-          此開放資料依<a href="https://data.gov.tw/license" target="_blank" rel="noopener noreferrer">政府資料開放授權條款-第1版</a>進行公眾釋出。
-          官方出處：<a href="https://mcp.fda.gov.tw/noticedata/2" target="_blank" rel="noopener noreferrer">TFDA 藥品電子仿單交換格式</a>、
-          <a href="https://data.fda.gov.tw/" target="_blank" rel="noopener noreferrer">食品藥物開放資料平臺</a>、
-          <a href="https://data.gov.tw/dataset/23715" target="_blank" rel="noopener noreferrer">健保用藥品項資料</a>。
-        </p>
-      </footer>
-    </main>
-    <script type="module" src="./app.js"></script>
-  </body>
+      <form id="search-form" class="search" novalidate>
+        <label class="sr-only" for="query">藥品查詢</label>
+        <input id="query" type="search" name="q" autocomplete="off" spellcheck="false" maxlength="100" placeholder="輸入成分、中文／英文品名、健保碼、許可證或 ATC 碼">
+        <button type="submit">查詢</button>
+      </form>
+      <p class="help">至少 2、最多 100 個字元，不分英文大小寫與全半形；網址中的 ?q= 可自動帶入。健保碼對照包含歷史列，並未篩選給付有效日期。</p>
+      <div class="meta" aria-label="資料統計">
+        <span class="pill" id="nhi-version-stat">規定版本：讀取中</span>
+        <span class="pill" id="snapshot-date">資料日期：讀取中</span>
+        <span class="pill" id="chapter-count">已解析：讀取中</span>
+        <p class="coverage-banner" id="coverage-summary">資料涵蓋：讀取中…</p>
+      </div>
+      <div id="nhi-update-notice" class="nhi-update-warning" role="status" hidden></div>
+    </section>
+    <p id="status" class="result-summary" role="status">查詢介面載入中…</p>
+    <section id="results" aria-label="搜尋結果"></section>
+    <footer>
+      <p id="data-version">資料版本：讀取中…</p>
+      <p>資料提供機關：衛生福利部食品藥物管理署（藥品電子仿單與食品藥物開放資料）、衛生福利部中央健康保險署（健保用藥品項及給付規定）；日期與版本以上方顯示為準。</p>
+      <p>此開放資料依<a href="https://data.gov.tw/license" target="_blank" rel="noopener noreferrer">政府資料開放授權條款-第1版</a>進行公眾釋出。
+      官方出處：<a href="https://mcp.fda.gov.tw/noticedata/2" target="_blank" rel="noopener noreferrer">TFDA 藥品電子仿單交換格式</a>、<a href="https://data.fda.gov.tw/" target="_blank" rel="noopener noreferrer">食品藥物開放資料平臺</a>、<a href="https://data.gov.tw/dataset/23715" target="_blank" rel="noopener noreferrer">健保用藥品項資料</a>。</p>
+    </footer>
+  </main>
+  <script type="module" src="./app.js"></script>
+</body>
 </html>

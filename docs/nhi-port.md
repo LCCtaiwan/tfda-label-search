@@ -11,3 +11,12 @@ C-045 依原專案行為修正：只以品項檔列出的章號為預期，Word 
 `tests/nhi_port/` 原有整頁 HTML、舊藥證連接與跨站連結測試不適用，已刪除；必要的章節、版本、Word 擷取、下載保留與失敗停止條件重寫至 `tests/test_nhi_rules.py`，以本地合成 fixture 驗證。刪除不使用的 `template.html` 與僅供參考的 `SOURCE-update-nhi-lookup.yml`。
 
 官方條文提供機關：衛生福利部中央健康保險署；網頁保留官方來源與政府資料開放授權署名。本輪無官方下載；已以協調者提供的本機官方檔案驗證。545 個預期章號找到 544 個，`7.1` 的 tab 分隔格式仍待協調者決定，不產生未通過的規定版本。
+
+
+## C-046 原頁版型重用
+
+使用者明確要求依 `output/classic-ref/template.html` 與兩張 Herceptin 截圖恢復舊頁。材料由同作者提供、屬本輪授權範圍；來源仍為 LCCtaiwan/chemodrugstable-query 的原健保頁，未讀寫或修改該 repo。直接重用模板的色票、深色頁首、提醒、搜尋列、pill、章節卡、條文框與藥證卡 CSS；只補現有仿單閱讀器、可及性、錯誤提示及手機防橫捲規則。沒有搬入大 HTML 資料包、日期篩選或原 innerHTML renderer。
+
+條文的 chapter-title／section／subsection／detail 分類參考原 `ruleLineKind`；新版 `web/rule-text.js` 以來源 offset 切片，不採用原模板 trim／joinWrappedLine，確保原文、空白與換行不變。原文不插入 innerHTML。完整資料仍從現有 catalog → NHI index／rules 與按需 document JSON 取得，沒有新增 API。C-047 起核准適應症直接取官方驗證快照 `licenses.raw` 的 `適應症` 欄；藥證劑型仍未發布，也沒有健保日期篩選，卡片及統計不補造這些值。
+
+已移除事前審查 UI 模組、對應測試與專用 fixture，以及 README 的操作說明；歷史 CHANGELOG／develog 保留決策記錄。正式條文中的原句仍保留，不因移除 UI 而刪改。
