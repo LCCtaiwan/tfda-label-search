@@ -1,0 +1,993 @@
+{
+  "schema_version": 1,
+  "retrieved_at": "2026-12-02T14:40:48.679161+00:00",
+  "source": {
+    "provider": "衛生福利部食品藥物管理署",
+    "endpoint": "https://mcp.fda.gov.tw/Serv/Query.asmx/GetDrugDoc",
+    "query": {
+      "license": "02023808",
+      "s_code": "",
+      "startdate": "",
+      "enddate": ""
+    }
+  },
+  "document_count": 1,
+  "invalid_xml_chars_removed": 0,
+  "documents": [
+    {
+      "id": "衛署藥輸字第023808號:2",
+      "source_kind": "tfda_structured_insert",
+      "license_no": "衛署藥輸字第023808號",
+      "matched_license_code": "02023808",
+      "matched_nhi_code": "",
+      "drug_name_zh": "艾瑞莎 膜衣錠２５０公絲",
+      "drug_name_en": "IRESSA FILM-COATED TABLETS 250MG",
+      "drug_category": "須由醫師處方使用",
+      "display_category": "",
+      "version": "2",
+      "approved_at": "2026-09-29",
+      "characteristics": {
+        "html": "",
+        "text": ""
+      },
+      "warning": {
+        "html": "",
+        "text": ""
+      },
+      "sections": [
+        {
+          "id": "1",
+          "parent_id": null,
+          "level": 1,
+          "number": "1",
+          "title": "性狀",
+          "title_html": "性狀",
+          "path": [
+            "性狀"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "1\n性狀",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.1",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.1",
+          "title": "有效成分及含量",
+          "title_html": "有效成分及含量",
+          "path": [
+            "性狀",
+            "有效成分及含量"
+          ],
+          "content_text": "每一錠劑中含有250mg之gefitinib。",
+          "content_html": "<p>每一錠劑中含有250mg之gefitinib。</p>",
+          "search_text": "1.1\n有效成分及含量\n每一錠劑中含有250mg之gefitinib。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.2",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.2",
+          "title": "賦形劑",
+          "title_html": "賦形劑",
+          "path": [
+            "性狀",
+            "賦形劑"
+          ],
+          "content_text": "Lactose monohydrate, Microcrystalline cellulose, Croscaramellose sodium, Povidone, Sodium laurylsulfate, Magnesium stearate, Hypromellose, Macrogol, Titanium dioxide, Iron oxide yellow, Iron oxide red",
+          "content_html": "<p>Lactose monohydrate, Microcrystalline cellulose, Croscaramellose sodium, Povidone, Sodium laurylsulfate, Magnesium stearate, Hypromellose, Macrogol, Titanium dioxide, Iron oxide yellow, Iron oxide red</p>",
+          "search_text": "1.2\n賦形劑\nLactose monohydrate, Microcrystalline cellulose, Croscaramellose sodium, Povidone, Sodium laurylsulfate, Magnesium stearate, Hypromellose, Macrogol, Titanium dioxide, Iron oxide yellow, Iron oxide red",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.3",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.3",
+          "title": "劑型",
+          "title_html": "劑型",
+          "path": [
+            "性狀",
+            "劑型"
+          ],
+          "content_text": "膜衣錠劑",
+          "content_html": "<p>膜衣錠劑</p>",
+          "search_text": "1.3\n劑型\n膜衣錠劑",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.4",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.4",
+          "title": "藥品外觀",
+          "title_html": "藥品外觀",
+          "path": [
+            "性狀",
+            "藥品外觀"
+          ],
+          "content_text": "棕色，圓形，兩面凸出，一側壓印有”IRESSA 250”，另一側空白。",
+          "content_html": "<p>棕色，圓形，兩面凸出，一側壓印有”IRESSA 250”，另一側空白。</p>",
+          "search_text": "1.4\n藥品外觀\n棕色，圓形，兩面凸出，一側壓印有”IRESSA 250”，另一側空白。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "2",
+          "parent_id": null,
+          "level": 1,
+          "number": "2",
+          "title": "適應症",
+          "title_html": "適應症",
+          "path": [
+            "適應症"
+          ],
+          "content_text": "IRESSA適用於具有 EGFR-TK突變之局部侵犯性或轉移性之非小細胞肺癌(NSCLC)病人之第一線治療(參閱「警語及注意事項」章節)。 IRESSA適用於先前已接受過化學治療後，但仍局部惡化或轉移之肺腺癌病人之第二線用藥。",
+          "content_html": "<p>IRESSA適用於具有 EGFR-TK突變之局部侵犯性或轉移性之非小細胞肺癌(NSCLC)病人之第一線治療(參閱「警語及注意事項」章節)。</p><p>IRESSA適用於先前已接受過化學治療後，但仍局部惡化或轉移之肺腺癌病人之第二線用藥。</p>",
+          "search_text": "2\n適應症\nIRESSA適用於具有 EGFR-TK突變之局部侵犯性或轉移性之非小細胞肺癌(NSCLC)病人之第一線治療(參閱「警語及注意事項」章節)。 IRESSA適用於先前已接受過化學治療後，但仍局部惡化或轉移之肺腺癌病人之第二線用藥。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3",
+          "parent_id": null,
+          "level": 1,
+          "number": "3",
+          "title": "用法及用量",
+          "title_html": "用法及用量",
+          "path": [
+            "用法及用量"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3\n用法及用量",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.1",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.1",
+          "title": "用法用量",
+          "title_html": "用法用量",
+          "path": [
+            "用法及用量",
+            "用法用量"
+          ],
+          "content_text": "IRESSA之劑量為250mg錠劑，口服，每天一次，可空腹或與食物併用。 如忘記服藥時，想起時應立刻補服一次劑量，若是離下次服藥時間不到12小時，則跳過忘記的劑量，不可同時服用兩倍的劑量。 無法整粒吞服錠劑時，例如病人只能吞嚥液體，可將錠劑於水中崩散後服用。應將錠劑放入半杯飲用水(非碳酸類)中，不要壓碎，攪拌直到錠劑崩散(約15分鐘)後，立即喝下此溶液，再以半杯水沖洗杯緣並喝下。另外，此溶液也可用鼻胃管餵食。 IRESSA並不建議供兒童或青少年使用，因尚未對此族群進行安全性及有效性之研究。 無論病人之年齡、體重、性別、種族或腎功能狀況如何，或病人因肝臟之轉移而有中度至重度之肝功能受損，均無須調整劑量(參閱「藥物動力學特性」章節)。 劑量調整：若病人對藥物引起之腹瀉或皮膚不良反應，難以耐受時，可藉著短期地中斷治療(直到14天)來解決，其後再以250mg之劑量重新開始(參閱「臨床重要副作用/不良反應」章節)。",
+          "content_html": "<p>IRESSA之劑量為250mg錠劑，口服，每天一次，可空腹或與食物併用。<br>如忘記服藥時，想起時應立刻補服一次劑量，若是離下次服藥時間不到12小時，則跳過忘記的劑量，不可同時服用兩倍的劑量。<br>無法整粒吞服錠劑時，例如病人只能吞嚥液體，可將錠劑於水中崩散後服用。應將錠劑放入半杯飲用水(非碳酸類)中，不要壓碎，攪拌直到錠劑崩散(約15分鐘)後，立即喝下此溶液，再以半杯水沖洗杯緣並喝下。另外，此溶液也可用鼻胃管餵食。<br>IRESSA並不建議供兒童或青少年使用，因尚未對此族群進行安全性及有效性之研究。<br>無論病人之年齡、體重、性別、種族或腎功能狀況如何，或病人因肝臟之轉移而有中度至重度之肝功能受損，均無須調整劑量(參閱「藥物動力學特性」章節)。<br><strong>劑量調整</strong>：若病人對藥物引起之腹瀉或皮膚不良反應，難以耐受時，可藉著短期地中斷治療(直到14天)來解決，其後再以250mg之劑量重新開始(參閱「臨床重要副作用/不良反應」章節)。</p>",
+          "search_text": "3.1\n用法用量\nIRESSA之劑量為250mg錠劑，口服，每天一次，可空腹或與食物併用。 如忘記服藥時，想起時應立刻補服一次劑量，若是離下次服藥時間不到12小時，則跳過忘記的劑量，不可同時服用兩倍的劑量。 無法整粒吞服錠劑時，例如病人只能吞嚥液體，可將錠劑於水中崩散後服用。應將錠劑放入半杯飲用水(非碳酸類)中，不要壓碎，攪拌直到錠劑崩散(約15分鐘)後，立即喝下此溶液，再以半杯水沖洗杯緣並喝下。另外，此溶液也可用鼻胃管餵食。 IRESSA並不建議供兒童或青少年使用，因尚未對此族群進行安全性及有效性之研究。 無論病人之年齡、體重、性別、種族或腎功能狀況如何，或病人因肝臟之轉移而有中度至重度之肝功能受損，均無須調整劑量(參閱「藥物動力學特性」章節)。 劑量調整：若病人對藥物引起之腹瀉或皮膚不良反應，難以耐受時，可藉著短期地中斷治療(直到14天)來解決，其後再以250mg之劑量重新開始(參閱「臨床重要副作用/不良反應」章節)。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.2",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.2",
+          "title": "調製方式",
+          "title_html": "調製方式",
+          "path": [
+            "用法及用量",
+            "調製方式"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.2\n調製方式",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.3",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.3",
+          "title": "特殊族群用法用量",
+          "title_html": "特殊族群用法用量",
+          "path": [
+            "用法及用量",
+            "特殊族群用法用量"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.3\n特殊族群用法用量",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "4",
+          "parent_id": null,
+          "level": 1,
+          "number": "4",
+          "title": "禁忌",
+          "title_html": "禁忌",
+          "path": [
+            "禁忌"
+          ],
+          "content_text": "禁用於已知對此藥品之有效成分或任何組成會嚴重過敏之病人。",
+          "content_html": "<p>禁用於已知對此藥品之有效成分或任何組成會嚴重過敏之病人。</p>",
+          "search_text": "4\n禁忌\n禁用於已知對此藥品之有效成分或任何組成會嚴重過敏之病人。",
+          "images": [],
+          "style": {
+            "border": true,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5",
+          "parent_id": null,
+          "level": 1,
+          "number": "5",
+          "title": "警語及注意事項",
+          "title_html": "警語及注意事項",
+          "path": [
+            "警語及注意事項"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "5\n警語及注意事項",
+          "images": [],
+          "style": {
+            "border": true,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.1",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.1",
+          "title": "警語/注意事項",
+          "title_html": "警語/注意事項",
+          "path": [
+            "警語及注意事項",
+            "警語/注意事項"
+          ],
+          "content_text": "考慮使用IRESSA 作為晚期或轉移之非小細胞肺癌的第一線治療時，建議對一切能取得腫瘤組織樣本的病人實施EGFR突變檢測。檢測病人的突變狀態時，要選擇效度良好且堅定的檢驗方法是非常重要的，儘可能的將偽陰性或偽陽性測定減到最低。IRESSA對於EGFR突變陽性病人是恰當的治療選擇。 用於診斷晚期非小細胞肺癌的腫瘤組織切片，較適合用於EGFR突變檢測，應盡可能採集腫瘤組織切片並檢測。若腫瘤組織切片無法取得或無法用於評估，則可以血液 (血漿) 中採集之循環腫瘤DNA (ctDNA, circulating tumour DNA)來評估。唯有健全、可信、靈敏且已證實有效的ctDNA檢測，才能用於判斷ctDNA中的EGFR突變情形。於ctDNA中所測得的EGFR突變，對於腫瘤組織本身的EGFR突變具有高預測性，但並非所有的EGFR突變都可以藉由這個方法檢測出來 (0.2%偽陽性, 34.3%偽陰性)。見「臨床試驗資料」。 服用IRESSA之病人，曾發生間質性肺病(ILD)，其可能係急性發作，有些病人因而致命(參閱「臨床重要副作用/不良反應」章節)。如果病人出現呼吸症狀之惡化，如呼吸困難、咳嗽及發燒時，應停止用IRESSA治療，並立即著手調查。當確認是間質性肺病時，應停用IRESSA，並給病人適當之治療。 在一項日本之藥物流行病學研究中(參閱「臨床重要副作用/不良反應」章節)，追蹤3159位非小細胞肺癌病人在接受IRESSA或化學治療12週後，其後所產生會發展成間質性肺病(ILD)(不論該病人為接受IRESSA或是化學治療者)之危險因子被定義如下：抽煙、表現狀態差(PS≧2)、電腦斷層掃描下正常肺部覆蓋範圍≦50%、近期內被診斷為非小細胞肺癌(＜6個月)、之前已存在有間質性肺炎、年紀較大(≧55歲)並存在有心臟疾病。在接受這兩種治療時發展成間質性肺炎的病人當中，有下列危險因子的病人的死亡風險比較高：吸煙、電腦斷層掃描下正常肺部覆蓋範圍≦50%、之前已存在有間質性肺炎、年紀較大(≧65歲)、附著胸膜的面積廣泛(≧50%)。 曾發現肝功能試驗異常(包括丙胺酸轉氨酶[ALT]、天門冬胺酸轉氨酶[AST]、膽紅素上升)(參閱「臨床重要副作用/不良反應」章節)之狀況，但很少造成肝炎。有個別分離的肝衰竭報告，在某些情況下造成致命的結果。因此，建議定期檢查肝功能。對肝功能輕度至中度變化者，使用IRESSA應特別謹慎。若變化較嚴重時，應考慮停藥。 在IRESSA的臨床試驗中，曾有發生腦血管事件之報告，但並未確立此種事件與IRESSA的因果關係。 會誘發CYP3A4活性之物質可能會促進代謝且降低血漿中gefitinib之濃度。因此，與CYP3A4誘發物質(如phenytoin、carbamazepine、rifampicin、巴比妥類或St John’s草)併用時，可能會降低效力(參閱「交互作用」章節)。 有報告指出：服用warfarin病人，有些發生國際標準化比值(INR)上升及/或出血(參閱「臨床重要副作用/不良反應」章節)。服用warfarin之病人，應定期檢查凝血酵素原時間(PT)或INR之變化。 會使胃酸之pH值持續上升之藥物，可能會降低血漿中gefitinib之濃度，並因而降低其效力(參閱「交互作用」及「藥物動力學特性」章節)。 應教育病人在發生下列狀況時，應立即尋求醫療上之協助： • 嚴重或持續之腹瀉、噁心、嘔吐或食慾缺乏。 這些症狀應依臨床上之需要來處理(參閱「臨床重要副作用/不良反應」章節)。 病人如出現有急性角膜炎或惡化眼睛疾病現象(如: 眼部發炎、流淚、光敏感、視覺模糊、眼睛痛和/或紅眼)應立即求助眼科專科醫生。 如診斷一旦確認為潰瘍性角膜炎，應中斷IRESSA治療。如症狀不能消除或再使用IRESSA後仍復發，應考慮停止使用IRESSA治療。 在一項以IRESSA及放射治療於新診斷出腦幹神經膠質瘤(brain stem glioma)或不完全切除大腦天幕上惡性神經膠質瘤(incompletely resected supratentorial malignant glioma)之幼兒病人的第一、二期試驗中，45位收案病人中有4例(其中1例為致命性)出現中樞神經出血的現象。另一個中樞神經出血的例子出現在一位罹患室管膜瘤(ependymoma)單獨以IRESSA治療的兒童。在接受IRESSA治療之非小細胞肺癌之成人病人中，並未被證實有增加腦出血的風險。 在第二期臨床試驗資料中，IRESSA及vinorelbine曾一起併用，資料顯示IRESSA可能會使vinorelbine噬中性白血球減少的現象惡化。 服用IRESSA的病人曾有胃腸穿孔的報告，大多數病例還有其他已知危險因子，包括年紀大、併用藥物如類固醇或NSAIDs、潛在的胃腸潰瘍的病史、吸煙或在穿孔部位有腸轉移。 亦請參閱「懷孕」及「哺乳」及「操作機械能力」章節。",
+          "content_html": "<p>考慮使用IRESSA 作為晚期或轉移之非小細胞肺癌的第一線治療時，建議對一切能取得腫瘤組織樣本的病人實施EGFR突變檢測。檢測病人的突變狀態時，要選擇效度良好且堅定的檢驗方法是非常重要的，儘可能的將偽陰性或偽陽性測定減到最低。IRESSA對於EGFR突變陽性病人是恰當的治療選擇。<br>用於診斷晚期非小細胞肺癌的腫瘤組織切片，較適合用於EGFR突變檢測，應盡可能採集腫瘤組織切片並檢測。若腫瘤組織切片無法取得或無法用於評估，則可以血液 (血漿) 中採集之循環腫瘤DNA (ctDNA, circulating tumour DNA)來評估。唯有健全、可信、靈敏且已證實有效的ctDNA檢測，才能用於判斷ctDNA中的EGFR突變情形。於ctDNA中所測得的EGFR突變，對於腫瘤組織本身的EGFR突變具有高預測性，但並非所有的EGFR突變都可以藉由這個方法檢測出來 (0.2%偽陽性, 34.3%偽陰性)。見「臨床試驗資料」。<br>服用IRESSA之病人，曾發生間質性肺病(ILD)，其可能係急性發作，有些病人因而致命(參閱「臨床重要副作用/不良反應」章節)。如果病人出現呼吸症狀之惡化，如呼吸困難、咳嗽及發燒時，應停止用IRESSA治療，並立即著手調查。當確認是間質性肺病時，應停用IRESSA，並給病人適當之治療。<br>在一項日本之藥物流行病學研究中(參閱「臨床重要副作用/不良反應」章節)，追蹤3159位非小細胞肺癌病人在接受IRESSA或化學治療12週後，其後所產生會發展成間質性肺病(ILD)(不論該病人為接受IRESSA或是化學治療者)之危險因子被定義如下：抽煙、表現狀態差(PS≧2)、電腦斷層掃描下正常肺部覆蓋範圍≦50%、近期內被診斷為非小細胞肺癌(＜6個月)、之前已存在有間質性肺炎、年紀較大(≧55歲)並存在有心臟疾病。在接受這兩種治療時發展成間質性肺炎的病人當中，有下列危險因子的病人的死亡風險比較高：吸煙、電腦斷層掃描下正常肺部覆蓋範圍≦50%、之前已存在有間質性肺炎、年紀較大(≧65歲)、附著胸膜的面積廣泛(≧50%)。<br>曾發現肝功能試驗異常(包括丙胺酸轉氨酶[ALT]、天門冬胺酸轉氨酶[AST]、膽紅素上升)(參閱「臨床重要副作用/不良反應」章節)之狀況，但很少造成肝炎。有個別分離的肝衰竭報告，在某些情況下造成致命的結果。因此，建議定期檢查肝功能。對肝功能輕度至中度變化者，使用IRESSA應特別謹慎。若變化較嚴重時，應考慮停藥。<br>在IRESSA的臨床試驗中，曾有發生腦血管事件之報告，但並未確立此種事件與IRESSA的因果關係。<br>會誘發CYP3A4活性之物質可能會促進代謝且降低血漿中gefitinib之濃度。因此，與CYP3A4誘發物質(如phenytoin、carbamazepine、rifampicin、巴比妥類或St John’s草)併用時，可能會降低效力(參閱「交互作用」章節)。<br>有報告指出：服用warfarin病人，有些發生國際標準化比值(INR)上升及/或出血(參閱「臨床重要副作用/不良反應」章節)。服用warfarin之病人，應定期檢查凝血酵素原時間(PT)或INR之變化。<br>會使胃酸之pH值持續上升之藥物，可能會降低血漿中gefitinib之濃度，並因而降低其效力(參閱「交互作用」及「藥物動力學特性」章節)。<br>應教育病人在發生下列狀況時，應立即尋求醫療上之協助：<br>• 嚴重或持續之腹瀉、噁心、嘔吐或食慾缺乏。<br>這些症狀應依臨床上之需要來處理(參閱「臨床重要副作用/不良反應」章節)。<br>病人如出現有急性角膜炎或惡化眼睛疾病現象(如: 眼部發炎、流淚、光敏感、視覺模糊、眼睛痛和/或紅眼)應立即求助眼科專科醫生。<br>如診斷一旦確認為潰瘍性角膜炎，應中斷IRESSA治療。如症狀不能消除或再使用IRESSA後仍復發，應考慮停止使用IRESSA治療。<br>在一項以IRESSA及放射治療於新診斷出腦幹神經膠質瘤(brain stem glioma)或不完全切除大腦天幕上惡性神經膠質瘤(incompletely resected supratentorial malignant glioma)之幼兒病人的第一、二期試驗中，45位收案病人中有4例(其中1例為致命性)出現中樞神經出血的現象。另一個中樞神經出血的例子出現在一位罹患室管膜瘤(ependymoma)單獨以IRESSA治療的兒童。在接受IRESSA治療之非小細胞肺癌之成人病人中，並未被證實有增加腦出血的風險。<br>在第二期臨床試驗資料中，IRESSA及vinorelbine曾一起併用，資料顯示IRESSA可能會使vinorelbine噬中性白血球減少的現象惡化。<br>服用IRESSA的病人曾有胃腸穿孔的報告，大多數病例還有其他已知危險因子，包括年紀大、併用藥物如類固醇或NSAIDs、潛在的胃腸潰瘍的病史、吸煙或在穿孔部位有腸轉移。<br>亦請參閱「懷孕」及「哺乳」及「操作機械能力」章節。</p>",
+          "search_text": "5.1\n警語/注意事項\n考慮使用IRESSA 作為晚期或轉移之非小細胞肺癌的第一線治療時，建議對一切能取得腫瘤組織樣本的病人實施EGFR突變檢測。檢測病人的突變狀態時，要選擇效度良好且堅定的檢驗方法是非常重要的，儘可能的將偽陰性或偽陽性測定減到最低。IRESSA對於EGFR突變陽性病人是恰當的治療選擇。 用於診斷晚期非小細胞肺癌的腫瘤組織切片，較適合用於EGFR突變檢測，應盡可能採集腫瘤組織切片並檢測。若腫瘤組織切片無法取得或無法用於評估，則可以血液 (血漿) 中採集之循環腫瘤DNA (ctDNA, circulating tumour DNA)來評估。唯有健全、可信、靈敏且已證實有效的ctDNA檢測，才能用於判斷ctDNA中的EGFR突變情形。於ctDNA中所測得的EGFR突變，對於腫瘤組織本身的EGFR突變具有高預測性，但並非所有的EGFR突變都可以藉由這個方法檢測出來 (0.2%偽陽性, 34.3%偽陰性)。見「臨床試驗資料」。 服用IRESSA之病人，曾發生間質性肺病(ILD)，其可能係急性發作，有些病人因而致命(參閱「臨床重要副作用/不良反應」章節)。如果病人出現呼吸症狀之惡化，如呼吸困難、咳嗽及發燒時，應停止用IRESSA治療，並立即著手調查。當確認是間質性肺病時，應停用IRESSA，並給病人適當之治療。 在一項日本之藥物流行病學研究中(參閱「臨床重要副作用/不良反應」章節)，追蹤3159位非小細胞肺癌病人在接受IRESSA或化學治療12週後，其後所產生會發展成間質性肺病(ILD)(不論該病人為接受IRESSA或是化學治療者)之危險因子被定義如下：抽煙、表現狀態差(PS≧2)、電腦斷層掃描下正常肺部覆蓋範圍≦50%、近期內被診斷為非小細胞肺癌(＜6個月)、之前已存在有間質性肺炎、年紀較大(≧55歲)並存在有心臟疾病。在接受這兩種治療時發展成間質性肺炎的病人當中，有下列危險因子的病人的死亡風險比較高：吸煙、電腦斷層掃描下正常肺部覆蓋範圍≦50%、之前已存在有間質性肺炎、年紀較大(≧65歲)、附著胸膜的面積廣泛(≧50%)。 曾發現肝功能試驗異常(包括丙胺酸轉氨酶[ALT]、天門冬胺酸轉氨酶[AST]、膽紅素上升)(參閱「臨床重要副作用/不良反應」章節)之狀況，但很少造成肝炎。有個別分離的肝衰竭報告，在某些情況下造成致命的結果。因此，建議定期檢查肝功能。對肝功能輕度至中度變化者，使用IRESSA應特別謹慎。若變化較嚴重時，應考慮停藥。 在IRESSA的臨床試驗中，曾有發生腦血管事件之報告，但並未確立此種事件與IRESSA的因果關係。 會誘發CYP3A4活性之物質可能會促進代謝且降低血漿中gefitinib之濃度。因此，與CYP3A4誘發物質(如phenytoin、carbamazepine、rifampicin、巴比妥類或St John’s草)併用時，可能會降低效力(參閱「交互作用」章節)。 有報告指出：服用warfarin病人，有些發生國際標準化比值(INR)上升及/或出血(參閱「臨床重要副作用/不良反應」章節)。服用warfarin之病人，應定期檢查凝血酵素原時間(PT)或INR之變化。 會使胃酸之pH值持續上升之藥物，可能會降低血漿中gefitinib之濃度，並因而降低其效力(參閱「交互作用」及「藥物動力學特性」章節)。 應教育病人在發生下列狀況時，應立即尋求醫療上之協助： • 嚴重或持續之腹瀉、噁心、嘔吐或食慾缺乏。 這些症狀應依臨床上之需要來處理(參閱「臨床重要副作用/不良反應」章節)。 病人如出現有急性角膜炎或惡化眼睛疾病現象(如: 眼部發炎、流淚、光敏感、視覺模糊、眼睛痛和/或紅眼)應立即求助眼科專科醫生。 如診斷一旦確認為潰瘍性角膜炎，應中斷IRESSA治療。如症狀不能消除或再使用IRESSA後仍復發，應考慮停止使用IRESSA治療。 在一項以IRESSA及放射治療於新診斷出腦幹神經膠質瘤(brain stem glioma)或不完全切除大腦天幕上惡性神經膠質瘤(incompletely resected supratentorial malignant glioma)之幼兒病人的第一、二期試驗中，45位收案病人中有4例(其中1例為致命性)出現中樞神經出血的現象。另一個中樞神經出血的例子出現在一位罹患室管膜瘤(ependymoma)單獨以IRESSA治療的兒童。在接受IRESSA治療之非小細胞肺癌之成人病人中，並未被證實有增加腦出血的風險。 在第二期臨床試驗資料中，IRESSA及vinorelbine曾一起併用，資料顯示IRESSA可能會使vinorelbine噬中性白血球減少的現象惡化。 服用IRESSA的病人曾有胃腸穿孔的報告，大多數病例還有其他已知危險因子，包括年紀大、併用藥物如類固醇或NSAIDs、潛在的胃腸潰瘍的病史、吸煙或在穿孔部位有腸轉移。 亦請參閱「懷孕」及「哺乳」及「操作機械能力」章節。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.2",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.2",
+          "title": "藥物濫用及依賴性",
+          "title_html": "藥物濫用及依賴性",
+          "path": [
+            "警語及注意事項",
+            "藥物濫用及依賴性"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "5.2\n藥物濫用及依賴性",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.3",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.3",
+          "title": "操作機械能力",
+          "title_html": "操作機械能力",
+          "path": [
+            "警語及注意事項",
+            "操作機械能力"
+          ],
+          "content_text": "在接受IRESSA治療期間，曾有衰弱之現象；曾有此症狀之病人駕駛及機器操作時，應細心監看。",
+          "content_html": "<p>在接受IRESSA治療期間，曾有衰弱之現象；曾有此症狀之病人駕駛及機器操作時，應細心監看。</p>",
+          "search_text": "5.3\n操作機械能力\n在接受IRESSA治療期間，曾有衰弱之現象；曾有此症狀之病人駕駛及機器操作時，應細心監看。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.4",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.4",
+          "title": "實驗室檢測",
+          "title_html": "實驗室檢測",
+          "path": [
+            "警語及注意事項",
+            "實驗室檢測"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "5.4\n實驗室檢測",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.5",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.5",
+          "title": "其他注意事項",
+          "title_html": "其他注意事項",
+          "path": [
+            "警語及注意事項",
+            "其他注意事項"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "5.5\n其他注意事項",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6",
+          "parent_id": null,
+          "level": 1,
+          "number": "6",
+          "title": "特殊族群注意事項",
+          "title_html": "特殊族群注意事項",
+          "path": [
+            "特殊族群注意事項"
+          ],
+          "content_text": "依據族群分析癌症病人的結果，預期之穩定態最低濃度，與病人之年齡、體重、性別、種族或肌氨酸酐清除率之間，並無顯著關係存在。",
+          "content_html": "<p>依據族群分析癌症病人的結果，預期之穩定態最低濃度，與病人之年齡、體重、性別、種族或肌氨酸酐清除率之間，並無顯著關係存在。</p>",
+          "search_text": "6\n特殊族群注意事項\n依據族群分析癌症病人的結果，預期之穩定態最低濃度，與病人之年齡、體重、性別、種族或肌氨酸酐清除率之間，並無顯著關係存在。",
+          "images": [],
+          "style": {
+            "border": true,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.1",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.1",
+          "title": "懷孕",
+          "title_html": "懷孕",
+          "path": [
+            "特殊族群注意事項",
+            "懷孕"
+          ],
+          "content_text": "IRESSA並無在懷孕婦女使用之資料。動物實驗顯示有生殖毒性。 育齡婦女應告知避免懷孕。",
+          "content_html": "<p>IRESSA並無在懷孕婦女使用之資料。動物實驗顯示有生殖毒性。<br>育齡婦女應告知避免懷孕。</p>",
+          "search_text": "6.1\n懷孕\nIRESSA並無在懷孕婦女使用之資料。動物實驗顯示有生殖毒性。 育齡婦女應告知避免懷孕。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.2",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.2",
+          "title": "哺乳",
+          "title_html": "哺乳",
+          "path": [
+            "特殊族群注意事項",
+            "哺乳"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "6.2\n哺乳",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.3",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.3",
+          "title": "有生育能力的女性與男性",
+          "title_html": "有生育能力的女性與男性",
+          "path": [
+            "特殊族群注意事項",
+            "有生育能力的女性與男性"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "6.3\n有生育能力的女性與男性",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.4",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.4",
+          "title": "小兒",
+          "title_html": "小兒",
+          "path": [
+            "特殊族群注意事項",
+            "小兒"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "6.4\n小兒",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.5",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.5",
+          "title": "老年人",
+          "title_html": "老年人",
+          "path": [
+            "特殊族群注意事項",
+            "老年人"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "6.5\n老年人",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.6",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.6",
+          "title": "肝功能不全",
+          "title_html": "肝功能不全",
+          "path": [
+            "特殊族群注意事項",
+            "肝功能不全"
+          ],
+          "content_text": "在一項phase I、open-label的研究中，以單劑量gefitinib 250mg投予因肝硬化(依據Child-Pugh分級)而導致之輕、中或重度肝功能損傷之病人，與健康之控制組比較，所有肝功能損傷之受試群皆有較高的暴露量。在中度及重度肝功能損傷之病人觀察到平均有3.1倍gefitinib暴露量的增加。所有受試之病人皆無癌症，但都有肝硬化且有些病人有肝炎。此一暴露量增加的現象可能為臨床相關的，因為不良反應是與藥物劑量及gefitinib暴露量相關的。 Gefitinib在臨床研究中，已於41位罹患固態腫瘤，且肝功能呈現正常或因肝臟之轉移而肝功能中、重度不良之病人中，進行過評估。結果顯示每日給予250mg之IRESSA下，至血中穩定狀態所需之時間、血漿總清除率、及穩定狀態下之暴露量【Cmaxss(穩定狀態之最高濃度)、AUC24ss(穩定狀態24小時內之曲線下面積)】在肝功能正常及中度不良之兩組病人中，均非常相近。4位因肝臟之轉移而肝功能重度不良病人之數據顯示，其在穩定狀態下之暴露量也與肝功能正常者相似。",
+          "content_html": "<p>在一項phase I、open-label的研究中，以單劑量gefitinib 250mg投予因肝硬化(依據Child-Pugh分級)而導致之輕、中或重度肝功能損傷之病人，與健康之控制組比較，所有肝功能損傷之受試群皆有較高的暴露量。在中度及重度肝功能損傷之病人觀察到平均有3.1倍gefitinib暴露量的增加。所有受試之病人皆無癌症，但都有肝硬化且有些病人有肝炎。此一暴露量增加的現象可能為臨床相關的，因為不良反應是與藥物劑量及gefitinib暴露量相關的。<br>Gefitinib在臨床研究中，已於41位罹患固態腫瘤，且肝功能呈現正常或因肝臟之轉移而肝功能中、重度不良之病人中，進行過評估。結果顯示每日給予250mg之IRESSA下，至血中穩定狀態所需之時間、血漿總清除率、及穩定狀態下之暴露量【Cmaxss(穩定狀態之最高濃度)、AUC24ss(穩定狀態24小時內之曲線下面積)】在肝功能正常及中度不良之兩組病人中，均非常相近。4位因肝臟之轉移而肝功能重度不良病人之數據顯示，其在穩定狀態下之暴露量也與肝功能正常者相似。</p>",
+          "search_text": "6.6\n肝功能不全\n在一項phase I、open-label的研究中，以單劑量gefitinib 250mg投予因肝硬化(依據Child-Pugh分級)而導致之輕、中或重度肝功能損傷之病人，與健康之控制組比較，所有肝功能損傷之受試群皆有較高的暴露量。在中度及重度肝功能損傷之病人觀察到平均有3.1倍gefitinib暴露量的增加。所有受試之病人皆無癌症，但都有肝硬化且有些病人有肝炎。此一暴露量增加的現象可能為臨床相關的，因為不良反應是與藥物劑量及gefitinib暴露量相關的。 Gefitinib在臨床研究中，已於41位罹患固態腫瘤，且肝功能呈現正常或因肝臟之轉移而肝功能中、重度不良之病人中，進行過評估。結果顯示每日給予250mg之IRESSA下，至血中穩定狀態所需之時間、血漿總清除率、及穩定狀態下之暴露量【Cmaxss(穩定狀態之最高濃度)、AUC24ss(穩定狀態24小時內之曲線下面積)】在肝功能正常及中度不良之兩組病人中，均非常相近。4位因肝臟之轉移而肝功能重度不良病人之數據顯示，其在穩定狀態下之暴露量也與肝功能正常者相似。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.7",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.7",
+          "title": "腎功能不全",
+          "title_html": "腎功能不全",
+          "path": [
+            "特殊族群注意事項",
+            "腎功能不全"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "6.7\n腎功能不全",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.8",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.8",
+          "title": "其他族群",
+          "title_html": "其他族群",
+          "path": [
+            "特殊族群注意事項",
+            "其他族群"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "6.8\n其他族群",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "7",
+          "parent_id": null,
+          "level": 1,
+          "number": "7",
+          "title": "交互作用",
+          "title_html": "交互作用",
+          "path": [
+            "交互作用"
+          ],
+          "content_text": "體外研究顯示gefitinib主要係經由CYP3A4代謝。 健康志願者併用rifampicin(強效的3A4誘導劑)時，其gefitinib之AUC平均值，比未併用rifampicin者降低達83%(參閱「警語及注意事項」章節)。 健康志願者併用itraconazole(為CYP3A4抑制劑)時，其gefitinib之AUC平均值，比未併用者增加達80%。此種增加在臨床上可能有其影響，因為不良反應的發生與劑量及藥物有關。 健康志願者併用ranitidine，其劑量使胃液pH值持續上升(達到≧5)時，會導致gefitinib之AUC平均值降低達47%(參閱「警語及注意事項」及「藥物動力學特性」章節)。 曾有報告指出，有些服用warfarin病人發生INR上升及/或出血事件(參閱「警語及注意事項」章節)。",
+          "content_html": "<p>體外研究顯示gefitinib主要係經由CYP3A4代謝。<br>健康志願者併用rifampicin(強效的3A4誘導劑)時，其gefitinib之AUC平均值，比未併用rifampicin者降低達83%(參閱「警語及注意事項」章節)。<br>健康志願者併用itraconazole(為CYP3A4抑制劑)時，其gefitinib之AUC平均值，比未併用者增加達80%。此種增加在臨床上可能有其影響，因為不良反應的發生與劑量及藥物有關。<br>健康志願者併用ranitidine，其劑量使胃液pH值持續上升(達到≧5)時，會導致gefitinib之AUC平均值降低達47%(參閱「警語及注意事項」及「藥物動力學特性」章節)。<br>曾有報告指出，有些服用warfarin病人發生INR上升及/或出血事件(參閱「警語及注意事項」章節)。</p>",
+          "search_text": "7\n交互作用\n體外研究顯示gefitinib主要係經由CYP3A4代謝。 健康志願者併用rifampicin(強效的3A4誘導劑)時，其gefitinib之AUC平均值，比未併用rifampicin者降低達83%(參閱「警語及注意事項」章節)。 健康志願者併用itraconazole(為CYP3A4抑制劑)時，其gefitinib之AUC平均值，比未併用者增加達80%。此種增加在臨床上可能有其影響，因為不良反應的發生與劑量及藥物有關。 健康志願者併用ranitidine，其劑量使胃液pH值持續上升(達到≧5)時，會導致gefitinib之AUC平均值降低達47%(參閱「警語及注意事項」及「藥物動力學特性」章節)。 曾有報告指出，有些服用warfarin病人發生INR上升及/或出血事件(參閱「警語及注意事項」章節)。",
+          "images": [],
+          "style": {
+            "border": true,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "8",
+          "parent_id": null,
+          "level": 1,
+          "number": "8",
+          "title": "副作用/不良反應",
+          "title_html": "副作用/不良反應",
+          "path": [
+            "副作用/不良反應"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "8\n副作用/不良反應",
+          "images": [],
+          "style": {
+            "border": true,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "8.1",
+          "parent_id": "8",
+          "level": 2,
+          "number": "8.1",
+          "title": "臨床重要副作用/不良反應",
+          "title_html": "臨床重要副作用/不良反應",
+          "path": [
+            "副作用/不良反應",
+            "臨床重要副作用/不良反應"
+          ],
+          "content_text": "最常報告之藥物不良反應，發生於20%以上之病人，包括腹瀉及皮膚方面的反應(包括皮疹、面皰、皮膚乾燥及皮癢)。不良反應通常發生於治療之第一個月，且通常為可逆性。約有10%之病人有嚴重之ADR(共同毒性標準(Common Toxicity Criteria，CTC)第3或4級)。大約有3%之病人因為ADR而停止治療。 根據從ISEL、INTEREST及IPASS等 phase III臨床試驗 (2462名接受IRESSA治療的病人)的綜合資料組中得到的相當不良事件報告的發生率，將不良藥物反應 (ADRs) 依頻率區分列於表1；區分這些頻率時，不考慮比較性治療組內的報告頻率，或者研究人員是否認為它與研究藥物有關。 與實驗室檢驗值異常有關的ADRs頻率是以相關檢驗參數相較於基線值有兩種或更多CTC分級變化的病人為依據。 表1按照頻率與系統/器官區分之不良藥物反應： 很常見 (≥ 10%) 胃腸異常： 腹瀉(34.9%)：多為輕或中度本質(CTC第1或2級)，重度(CTC第3或4級)則較少見。 噁心：多為輕度本質(CTC第1級)。 嘔吐(13.8%)：多為輕或中度(CTC第1或2級)。 口腔炎(11.0%)：多為輕度(CTC第1級)。 肝膽異常： 丙胺酸轉胺酶上升(11.4%)：多為輕或中度。 代謝與營養異常： 食慾缺乏(19.7%)：輕或中度(CTC第1或2級)。 皮膚與皮下組織異常： 皮膚反應(57.9%)：多為輕度或中度(CTC第1或2級)紅斑性膿皰疹，部分呈現癢及乾燥，包括皮膚皸裂。 一般異常與給藥部位狀況： 虛弱(17.7%)：多為輕度(CTC第1級)。 常見(≥ 1-<10%) 胃腸異常： 脫水(1.8%)：續發於腹瀉、噁心、嘔吐或食慾缺乏。 口乾＊ (2.0%)：多為輕度(CTC第1級)。 血管異常： 出血(4.3%)，如鼻出血及血尿。 肝膽異常： 天門冬胺酸轉胺酶上升(7.9%)：多為輕或中度(CTC第1或2級)。 總膽固醇上升(2.7%)：多為輕或中度。 腎與泌尿異常： 無症狀之血中肌酸酐實驗室數值上升(1.5%) 蛋白尿(7.7%) 膀胱炎(1.1%) 皮膚與皮下組織異常： 指甲異常(7.9%) 脫髮症(4.7%) 過敏反應(1.1%)，包括血管性水腫和蕁麻疹。 一般異常與給藥部位狀況： 發燒(8.7%) 眼睛異常： 結膜炎、瞼緣炎及乾眼症* (6.7%)：多為輕度本質(CTC第1級)。 呼吸、胸腔與縱隔異常： 間質性肺病(1.3%)：常為重度(CTC第3-4級)。曾有致死之報告。 少見(≥ 0.1-<1%) 胃腸異常： 胰臟炎(0.1%) 胃腸穿孔(0.2%) 肝膽異常： 肝炎** (0.2%) 眼睛異常： 角膜炎(0.12%)、角膜糜爛(0.3%)：可逆性，且有時與睫毛雜亂有關。 皮膚與皮下組織異常： 肢端紅腫症候群 (Palmar-plantar erythrodysesthesia syndrome) 罕見 (≥ 0.01-<0.1%) 皮膚與皮下組織異常： 水泡性狀況包括毒性表皮壞死、史帝文生強生症候群(Stevens Johnson syndrome)及多形性紅斑(0.04%) 皮膚血管炎*** 腎與泌尿異常： 出血性膀胱炎*** *此項反應的發生可能合併其他IRESSA所引起的乾燥症狀(主要為皮膚的反應)。 **這包括個別分離的肝衰竭報告，在某些情況下造成致命的結果。 ***不可能根據phase III臨床試驗區分皮膚血管炎和出血性膀胱炎的頻率，因為可檢測它們的臨床試驗並沒有這些反應的報告，因此頻率是根據歐盟委員會指引(2009年9月)估計的，該指引假設橫跨單一治療臨床試驗有3例報告。",
+          "content_html": "<p>&nbsp;</p><p>&nbsp;</p><p>最常報告之藥物不良反應，發生於20%以上之病人，包括腹瀉及皮膚方面的反應(包括皮疹、面皰、皮膚乾燥及皮癢)。不良反應通常發生於治療之第一個月，且通常為可逆性。約有10%之病人有嚴重之ADR(共同毒性標準(Common Toxicity Criteria，CTC)第3或4級)。大約有3%之病人因為ADR而停止治療。<br>根據從ISEL、INTEREST及IPASS等 phase III臨床試驗 (2462名接受IRESSA治療的病人)的綜合資料組中得到的相當不良事件報告的發生率，將不良藥物反應 (ADRs) 依頻率區分列於表1；區分這些頻率時，不考慮比較性治療組內的報告頻率，或者研究人員是否認為它與研究藥物有關。<br>與實驗室檢驗值異常有關的ADRs頻率是以相關檢驗參數相較於基線值有兩種或更多CTC分級變化的病人為依據。<br>表1按照頻率與系統/器官區分之不良藥物反應：</p><figure class=\"table\"><table><tbody><tr><td style=\"border:1.0pt solid black;height:55.15pt;padding:0cm 1.4pt;vertical-align:top;width:56.95pt;\" rowspan=\"5\"><p>很常見</p><p>(≥ 10%)</p><p>&nbsp;</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid black;border-top:1.0pt solid black;height:55.15pt;padding:0cm 1.4pt;vertical-align:top;width:95.7pt;\"><p>胃腸異常：</p><p>&nbsp;</p><p>&nbsp;</p><p>&nbsp;</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid black;border-top:1.0pt solid black;height:55.15pt;padding:0cm 1.4pt;vertical-align:top;width:358.4pt;\"><ul><li>腹瀉(34.9%)：多為輕或中度本質(CTC第1或2級)，重度(CTC第3或4級)則較少見。</li><li>噁心：多為輕度本質(CTC第1級)。</li><li>嘔吐(13.8%)：多為輕或中度(CTC第1或2級)。</li><li>口腔炎(11.0%)：多為輕度(CTC第1級)。</li></ul></td></tr><tr><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid black;border-top-style:none;height:7.5pt;padding:0cm 1.4pt;vertical-align:top;width:95.7pt;\">肝膽異常：</td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid black;border-top-style:none;height:7.5pt;padding:0cm 1.4pt;vertical-align:top;width:358.4pt;\"><ul><li>丙胺酸轉胺酶上升(11.4%)：多為輕或中度。</li></ul></td></tr><tr><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid black;border-top-style:none;height:14.25pt;padding:0cm 1.4pt;vertical-align:top;width:95.7pt;\">代謝與營養異常：</td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid black;border-top-style:none;height:14.25pt;padding:0cm 1.4pt;vertical-align:top;width:358.4pt;\"><ul><li>食慾缺乏(19.7%)：輕或中度(CTC第1或2級)。</li></ul></td></tr><tr><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid black;border-top-style:none;height:18.0pt;padding:0cm 1.4pt;vertical-align:top;width:95.7pt;\">皮膚與皮下組織異常：</td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid black;border-top-style:none;height:18.0pt;padding:0cm 1.4pt;vertical-align:top;width:358.4pt;\"><ul><li>皮膚反應(57.9%)：多為輕度或中度(CTC第1或2級)紅斑性膿皰疹，部分呈現癢及乾燥，包括皮膚皸裂。</li></ul></td></tr><tr><td style=\"border-bottom:1.0pt solid black;border-left-style:none;border-right:1.0pt solid black;border-top-style:none;height:25.5pt;padding:0cm 1.4pt;vertical-align:top;width:95.7pt;\">一般異常與給藥部位狀況：</td><td style=\"border-bottom:1.0pt solid black;border-left-style:none;border-right:1.0pt solid black;border-top-style:none;height:25.5pt;padding:0cm 1.4pt;vertical-align:top;width:358.4pt;\"><ul><li>虛弱(17.7%)：多為輕度(CTC第1級)。</li></ul></td></tr><tr><td style=\"border-bottom-style:solid;border-color:black;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;height:17.25pt;padding:0cm 1.4pt;vertical-align:top;width:56.95pt;\" rowspan=\"8\"><p>常見(≥ 1-&lt;10%)</p><p>&nbsp;</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid black;border-top-style:none;height:17.25pt;padding:0cm 1.4pt;vertical-align:top;width:95.7pt;\"><p>胃腸異常：</p><p>&nbsp;</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid black;border-top-style:none;height:17.25pt;padding:0cm 1.4pt;vertical-align:top;width:358.4pt;\"><ul><li>脫水(1.8%)：續發於腹瀉、噁心、嘔吐或食慾缺乏。</li><li>口乾<sup>＊</sup> (2.0%)：多為輕度(CTC第1級)。</li></ul></td></tr><tr><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid black;border-top-style:none;height:9.75pt;padding:0cm 1.4pt;vertical-align:top;width:95.7pt;\">血管異常：</td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid black;border-top-style:none;height:9.75pt;padding:0cm 1.4pt;vertical-align:top;width:358.4pt;\"><ul><li>出血(4.3%)，如鼻出血及血尿。</li></ul></td></tr><tr><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid black;border-top-style:none;height:18.0pt;padding:0cm 1.4pt;vertical-align:top;width:95.7pt;\"><p>肝膽異常：</p><p>&nbsp;</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid black;border-top-style:none;height:18.0pt;padding:0cm 1.4pt;vertical-align:top;width:358.4pt;\"><ul><li>天門冬胺酸轉胺酶上升(7.9%)：多為輕或中度(CTC第1或2級)。</li><li>總膽固醇上升(2.7%)：多為輕或中度。</li></ul></td></tr><tr><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid black;border-top-style:none;height:27.75pt;padding:0cm 1.4pt;vertical-align:top;width:95.7pt;\"><p>腎與泌尿異常：</p><p>&nbsp;</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid black;border-top-style:none;height:27.75pt;padding:0cm 1.4pt;vertical-align:top;width:358.4pt;\"><ul><li>無症狀之血中肌酸酐實驗室數值上升(1.5%)</li><li>蛋白尿(7.7%)</li><li>膀胱炎(1.1%)</li></ul></td></tr><tr><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid black;border-top-style:none;height:28.5pt;padding:0cm 1.4pt;vertical-align:top;width:95.7pt;\"><p>皮膚與皮下組織異常：</p><p>&nbsp;</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid black;border-top-style:none;height:28.5pt;padding:0cm 1.4pt;vertical-align:top;width:358.4pt;\"><ul><li>指甲異常(7.9%)</li><li>脫髮症(4.7%)</li><li><span style=\"color:black;\">過敏反應(1.1%)，包括血管性水腫和蕁麻疹。</span></li></ul></td></tr><tr><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid black;border-top-style:none;height:15.75pt;padding:0cm 1.4pt;vertical-align:top;width:95.7pt;\">一般異常與給藥部位狀況：</td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid black;border-top-style:none;height:15.75pt;padding:0cm 1.4pt;vertical-align:top;width:358.4pt;\"><ul><li>發燒(8.7%)</li></ul><p style=\"margin-left:24.0pt;\">&nbsp;</p></td></tr><tr><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid black;border-top-style:none;height:6.75pt;padding:0cm 1.4pt;vertical-align:top;width:95.7pt;\">眼睛異常：</td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid black;border-top-style:none;height:6.75pt;padding:0cm 1.4pt;vertical-align:top;width:358.4pt;\"><ul><li>結膜炎、瞼緣炎及乾眼症* (6.7%)：多為輕度本質(CTC第1級)。</li></ul></td></tr><tr><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid black;border-top-style:none;height:22.85pt;padding:0cm 1.4pt;vertical-align:top;width:95.7pt;\">呼吸、胸腔與縱隔異常：</td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid black;border-top-style:none;height:22.85pt;padding:0cm 1.4pt;vertical-align:top;width:358.4pt;\"><ul><li>間質性肺病(1.3%)：常為重度(CTC第3-4級)。曾有致死之報告。</li></ul></td></tr><tr><td style=\"border-bottom:1.0pt solid windowtext;border-left:1.0pt solid black;border-right:1.0pt solid black;border-top-style:none;height:19.5pt;padding:0cm 1.4pt;vertical-align:top;width:56.95pt;\">少見(≥ 0.1-&lt;1%)</td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid black;border-top-style:none;height:19.5pt;padding:0cm 1.4pt;vertical-align:top;width:95.7pt;\"><p>胃腸異常：</p><p>&nbsp;</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid black;border-top-style:none;height:19.5pt;padding:0cm 1.4pt;vertical-align:top;width:358.4pt;\"><ul><li>胰臟炎(0.1%)</li><li>胃腸穿孔(0.2%)</li></ul></td></tr><tr><td style=\"border-bottom-style:solid;border-color:black;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;height:5.25pt;padding:0cm 1.4pt;vertical-align:top;width:56.95pt;\" rowspan=\"2\">&nbsp;</td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid black;border-top-style:none;height:5.25pt;padding:0cm 1.4pt;vertical-align:top;width:95.7pt;\">肝膽異常：</td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid black;border-top-style:none;height:5.25pt;padding:0cm 1.4pt;vertical-align:top;width:358.4pt;\"><ul><li><span style=\"color:black;\">肝炎** (0.2%)</span></li></ul></td></tr><tr><td style=\"border-bottom:1.0pt solid black;border-left-style:none;border-right:1.0pt solid black;border-top-style:none;height:13.8pt;padding:0cm 1.4pt;vertical-align:top;width:95.7pt;\">眼睛異常：</td><td style=\"border-bottom:1.0pt solid black;border-left-style:none;border-right:1.0pt solid black;border-top-style:none;height:13.8pt;padding:0cm 1.4pt;vertical-align:top;width:358.4pt;\"><ul><li><span style=\"color:black;\">角膜炎(0.12%)、角膜糜爛(0.3%)：可逆性，且有時與睫毛雜亂有關。</span></li></ul></td></tr><tr><td style=\"border-bottom-style:solid;border-color:black;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;height:13.8pt;padding:0cm 1.4pt;vertical-align:top;width:56.95pt;\">&nbsp;</td><td style=\"border-bottom:1.0pt solid black;border-left-style:none;border-right:1.0pt solid black;border-top-style:none;height:13.8pt;padding:0cm 1.4pt;vertical-align:top;width:95.7pt;\">皮膚與皮下組織異常：</td><td style=\"border-bottom:1.0pt solid black;border-left-style:none;border-right:1.0pt solid black;border-top-style:none;height:13.8pt;padding:0cm 1.4pt;vertical-align:top;width:358.4pt;\"><ul><li><span style=\"color:black;\">肢端紅腫症候群 (Palmar-plantar erythrodysesthesia syndrome)</span></li></ul></td></tr><tr><td style=\"border-bottom-style:solid;border-color:black;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;height:27.75pt;padding:0cm 1.4pt;vertical-align:top;width:56.95pt;\" rowspan=\"2\"><p>罕見</p><p>(≥ 0.01-&lt;0.1%)</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid black;border-top-style:none;height:27.75pt;padding:0cm 1.4pt;vertical-align:top;width:95.7pt;\"><p>皮膚與皮下組織異常：</p><p>&nbsp;</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid black;border-top-style:none;height:27.75pt;padding:0cm 1.4pt;vertical-align:top;width:358.4pt;\"><ul><li><span style=\"color:black;\">水泡性狀況包括毒性表皮壞死、史帝文生強生症候群(Stevens Johnson syndrome)及多形性紅斑(0.04%)</span></li><li><span style=\"color:black;\">皮膚血管炎***</span></li></ul></td></tr><tr><td style=\"border-bottom:1.0pt solid black;border-left-style:none;border-right:1.0pt solid black;border-top-style:none;height:15.0pt;padding:0cm 1.4pt;vertical-align:top;width:95.7pt;\">腎與泌尿異常：</td><td style=\"border-bottom:1.0pt solid black;border-left-style:none;border-right:1.0pt solid black;border-top-style:none;height:15.0pt;padding:0cm 1.4pt;vertical-align:top;width:358.4pt;\"><ul><li><span style=\"color:black;\">出血性膀胱炎***</span></li></ul></td></tr></tbody></table></figure><p>*此項反應的發生可能合併其他IRESSA所引起的乾燥症狀(主要為皮膚的反應)。</p><p><span style=\"color:black;\">**這包括個別分離的肝衰竭報告，在某些情況下造成致命的結果。</span></p><p><span style=\"color:black;\">***不可</span>能根據phase III臨床試驗區分皮膚血管炎和出血性膀胱炎的頻率，因為可檢測它們的臨床試驗並沒有這些反應的報告，因此頻率是根據歐盟委員會指引(2009年9月)估計的，該指引假設橫跨單一治療臨床試驗有3例報告。</p>",
+          "search_text": "8.1\n臨床重要副作用/不良反應\n最常報告之藥物不良反應，發生於20%以上之病人，包括腹瀉及皮膚方面的反應(包括皮疹、面皰、皮膚乾燥及皮癢)。不良反應通常發生於治療之第一個月，且通常為可逆性。約有10%之病人有嚴重之ADR(共同毒性標準(Common Toxicity Criteria，CTC)第3或4級)。大約有3%之病人因為ADR而停止治療。 根據從ISEL、INTEREST及IPASS等 phase III臨床試驗 (2462名接受IRESSA治療的病人)的綜合資料組中得到的相當不良事件報告的發生率，將不良藥物反應 (ADRs) 依頻率區分列於表1；區分這些頻率時，不考慮比較性治療組內的報告頻率，或者研究人員是否認為它與研究藥物有關。 與實驗室檢驗值異常有關的ADRs頻率是以相關檢驗參數相較於基線值有兩種或更多CTC分級變化的病人為依據。 表1按照頻率與系統/器官區分之不良藥物反應： 很常見 (≥ 10%) 胃腸異常： 腹瀉(34.9%)：多為輕或中度本質(CTC第1或2級)，重度(CTC第3或4級)則較少見。 噁心：多為輕度本質(CTC第1級)。 嘔吐(13.8%)：多為輕或中度(CTC第1或2級)。 口腔炎(11.0%)：多為輕度(CTC第1級)。 肝膽異常： 丙胺酸轉胺酶上升(11.4%)：多為輕或中度。 代謝與營養異常： 食慾缺乏(19.7%)：輕或中度(CTC第1或2級)。 皮膚與皮下組織異常： 皮膚反應(57.9%)：多為輕度或中度(CTC第1或2級)紅斑性膿皰疹，部分呈現癢及乾燥，包括皮膚皸裂。 一般異常與給藥部位狀況： 虛弱(17.7%)：多為輕度(CTC第1級)。 常見(≥ 1-<10%) 胃腸異常： 脫水(1.8%)：續發於腹瀉、噁心、嘔吐或食慾缺乏。 口乾＊ (2.0%)：多為輕度(CTC第1級)。 血管異常： 出血(4.3%)，如鼻出血及血尿。 肝膽異常： 天門冬胺酸轉胺酶上升(7.9%)：多為輕或中度(CTC第1或2級)。 總膽固醇上升(2.7%)：多為輕或中度。 腎與泌尿異常： 無症狀之血中肌酸酐實驗室數值上升(1.5%) 蛋白尿(7.7%) 膀胱炎(1.1%) 皮膚與皮下組織異常： 指甲異常(7.9%) 脫髮症(4.7%) 過敏反應(1.1%)，包括血管性水腫和蕁麻疹。 一般異常與給藥部位狀況： 發燒(8.7%) 眼睛異常： 結膜炎、瞼緣炎及乾眼症* (6.7%)：多為輕度本質(CTC第1級)。 呼吸、胸腔與縱隔異常： 間質性肺病(1.3%)：常為重度(CTC第3-4級)。曾有致死之報告。 少見(≥ 0.1-<1%) 胃腸異常： 胰臟炎(0.1%) 胃腸穿孔(0.2%) 肝膽異常： 肝炎** (0.2%) 眼睛異常： 角膜炎(0.12%)、角膜糜爛(0.3%)：可逆性，且有時與睫毛雜亂有關。 皮膚與皮下組織異常： 肢端紅腫症候群 (Palmar-plantar erythrodysesthesia syndrome) 罕見 (≥ 0.01-<0.1%) 皮膚與皮下組織異常： 水泡性狀況包括毒性表皮壞死、史帝文生強生症候群(Stevens Johnson syndrome)及多形性紅斑(0.04%) 皮膚血管炎*** 腎與泌尿異常： 出血性膀胱炎*** *此項反應的發生可能合併其他IRESSA所引起的乾燥症狀(主要為皮膚的反應)。 **這包括個別分離的肝衰竭報告，在某些情況下造成致命的結果。 ***不可能根據phase III臨床試驗區分皮膚血管炎和出血性膀胱炎的頻率，因為可檢測它們的臨床試驗並沒有這些反應的報告，因此頻率是根據歐盟委員會指引(2009年9月)估計的，該指引假設橫跨單一治療臨床試驗有3例報告。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "8.2",
+          "parent_id": "8",
+          "level": 2,
+          "number": "8.2",
+          "title": "臨床試驗經驗",
+          "title_html": "臨床試驗經驗",
+          "path": [
+            "副作用/不良反應",
+            "臨床試驗經驗"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "8.2\n臨床試驗經驗",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "8.3",
+          "parent_id": "8",
+          "level": 2,
+          "number": "8.3",
+          "title": "上市後經驗",
+          "title_html": "上市後經驗",
+          "path": [
+            "副作用/不良反應",
+            "上市後經驗"
+          ],
+          "content_text": "曾報告有貧血、血小板低下之不良反應。 在一項phase III雙盲臨床試驗中(1692位病人)，比較 IRESSA加上最佳支持性照護(BSC)以及安慰劑加上最佳支持性照護(BSC)使用於先前已接受過1或2個化學療程而對於最近一次療程有抵抗性或不耐受之晚期非小細胞肺癌病人，其間質性肺病(ILD)之總發生率為相似的，在兩個治療組皆為約1%。大部分發生間質性肺病(ILD)的病人為東方人種，且在這些接受IRESSA治療之東方人種中，比較接受IRESSA治療及接受安慰劑治療之病人，其間質性肺病(ILD)的發生率是相似的，分別各為約3%及4%。其中一例為致命性案例，此案例發生於接受安慰劑治療之病人。 在一項日本執行之上市後監視研究中(3350位病人)，間質性肺病(ILD)在接受IRESSA治療之病人的通報率為5.8%。 在一項日本之藥物流行病學研究中(參閱「警語及注意事項」章節)，追蹤罹患非小細胞肺癌之病人為期12週，其間質性肺病(ILD)累積起來的發生率(未以病人特徵不平衡校正過)在接受IRESSA治療的病人組為4.0%，而在接受化學治療的病人組為2.1%；若以接受IRESSA治療的病人組比上接受化學治療的病人組，其發展成間質性肺病(ILD)之校正勝算比(OR)為3.2(95%信賴區間(CI)1.9 – 5.4)。在治療的前四週，接受IRESSA治療的病人組明顯地比接受化學治療的病人組有增加間質性肺病(ILD)的危險性(校正勝算比為3.8；95% CI 1.9 – 7.7)；但在之後其相對危險性就較低(校正勝算比為2.5；95% CI 1.1 – 5.8)。 在一項phase III臨床試驗中(1217名病人)，比較IRESSA與carboplatin/ paclitaxel雙重化學治療作為第一線治療，使用治療於亞洲地區之晚期非小細胞肺癌病人，ILD類型事件的發生率在接受IRESSA治療的病人組為2.6%，而在接受carboplatin/paclitaxel雙重治療的病人組為1.4%。",
+          "content_html": "<p>曾報告有貧血、血小板低下之不良反應。<br>在一項phase III雙盲臨床試驗中(1692位病人)，比較 IRESSA加上最佳支持性照護(BSC)以及安慰劑加上最佳支持性照護(BSC)使用於先前已接受過1或2個化學療程而對於最近一次療程有抵抗性或不耐受之晚期非小細胞肺癌病人，其間質性肺病(ILD)之總發生率為相似的，在兩個治療組皆為約1%。大部分發生間質性肺病(ILD)的病人為東方人種，且在這些接受IRESSA治療之東方人種中，比較接受IRESSA治療及接受安慰劑治療之病人，其間質性肺病(ILD)的發生率是相似的，分別各為約3%及4%。其中一例為致命性案例，此案例發生於接受安慰劑治療之病人。<br>在一項日本執行之上市後監視研究中(3350位病人)，間質性肺病(ILD)在接受IRESSA治療之病人的通報率為5.8%。<br>在一項日本之藥物流行病學研究中(參閱「警語及注意事項」章節)，追蹤罹患非小細胞肺癌之病人為期12週，其間質性肺病(ILD)累積起來的發生率(未以病人特徵不平衡校正過)在接受IRESSA治療的病人組為4.0%，而在接受化學治療的病人組為2.1%；若以接受IRESSA治療的病人組比上接受化學治療的病人組，其發展成間質性肺病(ILD)之校正勝算比(OR)為3.2(95%信賴區間(CI)1.9 – 5.4)。在治療的前四週，接受IRESSA治療的病人組明顯地比接受化學治療的病人組有增加間質性肺病(ILD)的危險性(校正勝算比為3.8；95% CI 1.9 – 7.7)；但在之後其相對危險性就較低(校正勝算比為2.5；95% CI 1.1 – 5.8)。<br>在一項phase III臨床試驗中(1217名病人)，比較IRESSA與carboplatin/ paclitaxel雙重化學治療作為第一線治療，使用治療於亞洲地區之晚期非小細胞肺癌病人，ILD類型事件的發生率在接受IRESSA治療的病人組為2.6%，而在接受carboplatin/paclitaxel雙重治療的病人組為1.4%。</p>",
+          "search_text": "8.3\n上市後經驗\n曾報告有貧血、血小板低下之不良反應。 在一項phase III雙盲臨床試驗中(1692位病人)，比較 IRESSA加上最佳支持性照護(BSC)以及安慰劑加上最佳支持性照護(BSC)使用於先前已接受過1或2個化學療程而對於最近一次療程有抵抗性或不耐受之晚期非小細胞肺癌病人，其間質性肺病(ILD)之總發生率為相似的，在兩個治療組皆為約1%。大部分發生間質性肺病(ILD)的病人為東方人種，且在這些接受IRESSA治療之東方人種中，比較接受IRESSA治療及接受安慰劑治療之病人，其間質性肺病(ILD)的發生率是相似的，分別各為約3%及4%。其中一例為致命性案例，此案例發生於接受安慰劑治療之病人。 在一項日本執行之上市後監視研究中(3350位病人)，間質性肺病(ILD)在接受IRESSA治療之病人的通報率為5.8%。 在一項日本之藥物流行病學研究中(參閱「警語及注意事項」章節)，追蹤罹患非小細胞肺癌之病人為期12週，其間質性肺病(ILD)累積起來的發生率(未以病人特徵不平衡校正過)在接受IRESSA治療的病人組為4.0%，而在接受化學治療的病人組為2.1%；若以接受IRESSA治療的病人組比上接受化學治療的病人組，其發展成間質性肺病(ILD)之校正勝算比(OR)為3.2(95%信賴區間(CI)1.9 – 5.4)。在治療的前四週，接受IRESSA治療的病人組明顯地比接受化學治療的病人組有增加間質性肺病(ILD)的危險性(校正勝算比為3.8；95% CI 1.9 – 7.7)；但在之後其相對危險性就較低(校正勝算比為2.5；95% CI 1.1 – 5.8)。 在一項phase III臨床試驗中(1217名病人)，比較IRESSA與carboplatin/ paclitaxel雙重化學治療作為第一線治療，使用治療於亞洲地區之晚期非小細胞肺癌病人，ILD類型事件的發生率在接受IRESSA治療的病人組為2.6%，而在接受carboplatin/paclitaxel雙重治療的病人組為1.4%。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "9",
+          "parent_id": null,
+          "level": 1,
+          "number": "9",
+          "title": "過量",
+          "title_html": "過量",
+          "path": [
+            "過量"
+          ],
+          "content_text": "IRESSA藥物過量時，並無專一性之療法。與藥物過量有關之不良反應，應給予症狀療法，尤其是嚴重腹瀉應按照臨床需要處理。在第一階段臨床研究中，有少數病人曾已每日高達1000mg之劑量治療。發現有些不良反應之發生頻率及嚴重度會增加，主為腹瀉及皮疹為主。在一項研究中，數量有限的病人每週接受1500 mg至3500 mg之治療。在這項研究中，IRESSA的暴露量並未隨劑量的增加而增加，不良反應的嚴重度多為輕度到中度，與已知的IRESSA安全性一致。",
+          "content_html": "<p>IRESSA藥物過量時，並無專一性之療法。與藥物過量有關之不良反應，應給予症狀療法，尤其是嚴重腹瀉應按照臨床需要處理。在第一階段臨床研究中，有少數病人曾已每日高達1000mg之劑量治療。發現有些不良反應之發生頻率及嚴重度會增加，主為腹瀉及皮疹為主。在一項研究中，數量有限的病人每週接受1500 mg至3500 mg之治療。在這項研究中，IRESSA的暴露量並未隨劑量的增加而增加，不良反應的嚴重度多為輕度到中度，與已知的IRESSA安全性一致。</p>",
+          "search_text": "9\n過量\nIRESSA藥物過量時，並無專一性之療法。與藥物過量有關之不良反應，應給予症狀療法，尤其是嚴重腹瀉應按照臨床需要處理。在第一階段臨床研究中，有少數病人曾已每日高達1000mg之劑量治療。發現有些不良反應之發生頻率及嚴重度會增加，主為腹瀉及皮疹為主。在一項研究中，數量有限的病人每週接受1500 mg至3500 mg之治療。在這項研究中，IRESSA的暴露量並未隨劑量的增加而增加，不良反應的嚴重度多為輕度到中度，與已知的IRESSA安全性一致。",
+          "images": [],
+          "style": {
+            "border": true,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "10",
+          "parent_id": null,
+          "level": 1,
+          "number": "10",
+          "title": "藥理特性",
+          "title_html": "藥理特性",
+          "path": [
+            "藥理特性"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "10\n藥理特性",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "10.1",
+          "parent_id": "10",
+          "level": 2,
+          "number": "10.1",
+          "title": "作用機轉",
+          "title_html": "作用機轉",
+          "path": [
+            "藥理特性",
+            "作用機轉"
+          ],
+          "content_text": "Gefitinib為表皮生長因子接受體(epidermal growth factor receptor，EGFR)酪胺酸激酶酵素(tyrosine kinase)之專一性抑制劑，通常表現於上皮細胞源頭之人類實體腫瘤。抑制EGFR酪胺酸激酶酵素之活性，便抑制了腫瘤之生長、轉移及血管增生，並促進癌細胞之凋亡。",
+          "content_html": "<p>Gefitinib為表皮生長因子接受體(epidermal growth factor receptor，EGFR)酪胺酸激酶酵素(tyrosine kinase)之專一性抑制劑，通常表現於上皮細胞源頭之人類實體腫瘤。抑制EGFR酪胺酸激酶酵素之活性，便抑制了腫瘤之生長、轉移及血管增生，並促進癌細胞之凋亡。</p>",
+          "search_text": "10.1\n作用機轉\nGefitinib為表皮生長因子接受體(epidermal growth factor receptor，EGFR)酪胺酸激酶酵素(tyrosine kinase)之專一性抑制劑，通常表現於上皮細胞源頭之人類實體腫瘤。抑制EGFR酪胺酸激酶酵素之活性，便抑制了腫瘤之生長、轉移及血管增生，並促進癌細胞之凋亡。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "10.2",
+          "parent_id": "10",
+          "level": 2,
+          "number": "10.2",
+          "title": "藥效藥理特性",
+          "title_html": "藥效藥理特性",
+          "path": [
+            "藥理特性",
+            "藥效藥理特性"
+          ],
+          "content_text": "服用IRESSA治療對於未曾吸煙，組織學為腺癌之女性或亞洲族群病人更為有益。 抗藥性 大部份具有敏化EGFR激酶突變的NSCLC腫瘤最後會在IRESSA治療中位時間1年後產生抗藥性。在約60%的病例中，抗藥性與繼發的T790M突變有關，因此標靶T790M的酪胺酸激酶酵素抑制劑(TKIs)可能被認為是下一線的治療選擇。其他經由旁路訊號HER2、MET基因擴增和PIK3CA突變等EGFR訊息阻斷試劑治療，可能也是導致抗藥性的潛在機轉。有5-10%的病例有表現型(Phenotypic)轉換成小細胞肺癌的情形。",
+          "content_html": "<p>服用IRESSA治療對於未曾吸煙，組織學為腺癌之女性或亞洲族群病人更為有益。<br><strong>抗藥性</strong><br>大部份具有敏化EGFR激酶突變的NSCLC腫瘤最後會在IRESSA治療中位時間1年後產生抗藥性。在約60%的病例中，抗藥性與繼發的T790M突變有關，因此標靶T790M的酪胺酸激酶酵素抑制劑(TKIs)可能被認為是下一線的治療選擇。其他經由旁路訊號HER2、MET基因擴增和PIK3CA突變等EGFR訊息阻斷試劑治療，可能也是導致抗藥性的潛在機轉。有5-10%的病例有表現型(Phenotypic)轉換成小細胞肺癌的情形。</p>",
+          "search_text": "10.2\n藥效藥理特性\n服用IRESSA治療對於未曾吸煙，組織學為腺癌之女性或亞洲族群病人更為有益。 抗藥性 大部份具有敏化EGFR激酶突變的NSCLC腫瘤最後會在IRESSA治療中位時間1年後產生抗藥性。在約60%的病例中，抗藥性與繼發的T790M突變有關，因此標靶T790M的酪胺酸激酶酵素抑制劑(TKIs)可能被認為是下一線的治療選擇。其他經由旁路訊號HER2、MET基因擴增和PIK3CA突變等EGFR訊息阻斷試劑治療，可能也是導致抗藥性的潛在機轉。有5-10%的病例有表現型(Phenotypic)轉換成小細胞肺癌的情形。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "10.3",
+          "parent_id": "10",
+          "level": 2,
+          "number": "10.3",
+          "title": "臨床前安全性資料",
+          "title_html": "臨床前安全性資料",
+          "path": [
+            "藥理特性",
+            "臨床前安全性資料"
+          ],
+          "content_text": "Gefitinib顯示出其並無導致基因毒性之可能性。 如同對gefitinib藥理活性之期待一樣，在每天每公斤20mg之劑量下，雌性大鼠之生殖力會降低。在其器官形成期間，以較高之劑量(每天每公斤30mg)，對大鼠胚胎之發育並無影響；然而在兔子，每天每公斤20mg之劑量(及更高之劑量)。此化合物並不會導致這兩種動物之畸形。以每天每公斤20mg之劑量，在懷孕至生產之期間給藥時，會使幼胎之存活率下降(參閱「懷孕及哺乳」章節)。 產後14天之老鼠，口服給予以碳-14標示之gefitinib，結果乳汁中放射性活性之濃度，比血液中還要高(參閱「懷孕及哺乳」章節)。 由非臨床研究(體外)之資料顯示：gefitinib對心臟動作電位再極化之程序(如QT間距)，有抑制之可能性存在。臨床經驗未顯示QT間距延長與gefitinib間有因果關係。 由一個歷時兩年、作用於大鼠(rat)之致癌性之研究結果顯示，同時在雄鼠及雌鼠發現少數但統計上有意義之增加肝細胞腺瘤發生率；而在高劑量時(10mg/kg/day)在雌鼠發現少數但統計上有意義之增加腸系膜淋巴結血管瘤發生率。同樣增加肝細胞腺瘤發生率的情形也發生在另一項歷時兩年、作用於小鼠(mice)之致癌性之研究，給予雄鼠50mg/kg/day之劑量發現有小量增加其發生率，而當以90mg/kg/day高劑量給予時(自第22禮拜、從劑量125mg/kg/day開始遞減)，同時在雄鼠、雌鼠發現有小量增加其發生率。此作用在雌鼠有達到統計上顯著意義，但並非雄鼠。此發現對臨床之意義，目前尚未清楚。",
+          "content_html": "<p>Gefitinib顯示出其並無導致基因毒性之可能性。<br>如同對gefitinib藥理活性之期待一樣，在每天每公斤20mg之劑量下，雌性大鼠之生殖力會降低。在其器官形成期間，以較高之劑量(每天每公斤30mg)，對大鼠胚胎之發育並無影響；然而在兔子，每天每公斤20mg之劑量(及更高之劑量)。此化合物並不會導致這兩種動物之畸形。以每天每公斤20mg之劑量，在懷孕至生產之期間給藥時，會使幼胎之存活率下降(參閱「懷孕及哺乳」章節)。<br>產後14天之老鼠，口服給予以碳-14標示之gefitinib，結果乳汁中放射性活性之濃度，比血液中還要高(參閱「懷孕及哺乳」章節)。<br>由非臨床研究(體外)之資料顯示：gefitinib對心臟動作電位再極化之程序(如QT間距)，有抑制之可能性存在。臨床經驗未顯示QT間距延長與gefitinib間有因果關係。<br>由一個歷時兩年、作用於大鼠(rat)之致癌性之研究結果顯示，同時在雄鼠及雌鼠發現少數但統計上有意義之增加肝細胞腺瘤發生率；而在高劑量時(10mg/kg/day)在雌鼠發現少數但統計上有意義之增加腸系膜淋巴結血管瘤發生率。同樣增加肝細胞腺瘤發生率的情形也發生在另一項歷時兩年、作用於小鼠(mice)之致癌性之研究，給予雄鼠50mg/kg/day之劑量發現有小量增加其發生率，而當以90mg/kg/day高劑量給予時(自第22禮拜、從劑量125mg/kg/day開始遞減)，同時在雄鼠、雌鼠發現有小量增加其發生率。此作用在雌鼠有達到統計上顯著意義，但並非雄鼠。此發現對臨床之意義，目前尚未清楚。</p>",
+          "search_text": "10.3\n臨床前安全性資料\nGefitinib顯示出其並無導致基因毒性之可能性。 如同對gefitinib藥理活性之期待一樣，在每天每公斤20mg之劑量下，雌性大鼠之生殖力會降低。在其器官形成期間，以較高之劑量(每天每公斤30mg)，對大鼠胚胎之發育並無影響；然而在兔子，每天每公斤20mg之劑量(及更高之劑量)。此化合物並不會導致這兩種動物之畸形。以每天每公斤20mg之劑量，在懷孕至生產之期間給藥時，會使幼胎之存活率下降(參閱「懷孕及哺乳」章節)。 產後14天之老鼠，口服給予以碳-14標示之gefitinib，結果乳汁中放射性活性之濃度，比血液中還要高(參閱「懷孕及哺乳」章節)。 由非臨床研究(體外)之資料顯示：gefitinib對心臟動作電位再極化之程序(如QT間距)，有抑制之可能性存在。臨床經驗未顯示QT間距延長與gefitinib間有因果關係。 由一個歷時兩年、作用於大鼠(rat)之致癌性之研究結果顯示，同時在雄鼠及雌鼠發現少數但統計上有意義之增加肝細胞腺瘤發生率；而在高劑量時(10mg/kg/day)在雌鼠發現少數但統計上有意義之增加腸系膜淋巴結血管瘤發生率。同樣增加肝細胞腺瘤發生率的情形也發生在另一項歷時兩年、作用於小鼠(mice)之致癌性之研究，給予雄鼠50mg/kg/day之劑量發現有小量增加其發生率，而當以90mg/kg/day高劑量給予時(自第22禮拜、從劑量125mg/kg/day開始遞減)，同時在雄鼠、雌鼠發現有小量增加其發生率。此作用在雌鼠有達到統計上顯著意義，但並非雄鼠。此發現對臨床之意義，目前尚未清楚。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "11",
+          "parent_id": null,
+          "level": 1,
+          "number": "11",
+          "title": "藥物動力學特性",
+          "title_html": "藥物動力學特性",
+          "path": [
+            "藥物動力學特性"
+          ],
+          "content_text": "在靜脈給藥後，gefitinib迅速地由血中清除，廣泛地分布於體內，排除半衰期之平均值為48小時。癌症病人口服後，吸收較慢，其排除半衰期為41小時。Gefitinib每日給藥1次，會造成2-8倍的蓄積，在7-10次劑量之後，可達到血中穩定狀態濃度。造成在穩定狀態下，於24小時給藥間隔中，血漿中之藥物濃度通常會維持在2-3倍的濃度變化範圍之內。 吸收： IRESSA在口服後，gefitinib在血漿中之最高濃度，通常發生於在給藥後3-7小時。癌症病人之絕對生體可用率，平均為59%。食物對gefitinib之暴露量(exposure)並無顯著之影響。然在一項研究中，健康志願者之胃液酸鹼度維持在5以上時，gefitinib之暴露量降低達47%(參閱「警語及注意事項」及「交互作用」章節)。 分布： 在穩定態濃度下，gefitinib分布體積之平均值為1400L，表示其廣泛地進入組織之內。其與血漿蛋白結合率約為90%；Gefitinib主要與血清中之白蛋白及α1-酸性醣蛋白結合。 代謝： 由體外實驗之資料顯示：在P450異酵素中，主要是CYP3A4參予了gefitinib之氧化性代謝。 由體外實驗顯示出gefitinib對CYP2D6有一定程度之抑制作用。在臨床研究中，將gefitinib與metoprolol(為CYP2D6之受質)同時給予病人後，導致metoprolol之暴露量小幅增加(35%)，一般認為對臨床上並無重大之影響。 在動物實驗中，Gefitinib並無誘導酵素之作用；且對任何其他細胞色素P450酵素，並無顯著之抑制作用(體外實驗)。 Gefitinib之代謝中，其生體轉化已鑑定出三個位置：包括N-propylmorpholino基團之代謝、quinazoline甲氧基取代物之去甲基作用，及鹵化苯基團之去氟化作用。已有五種代謝物自糞便萃取物中被完全鑑定出，最主要的成分為O-desmethyl gefitinib，雖然此一成分只負責了藥物劑量的14%。 在人類血漿中已有8種代謝物被完全鑑定出來。在人類血漿中所鑑定出的主要代謝物為o-desmethyl gefitinib，其對EGFR刺激細胞生長之抑制能力，比gefitinib低14倍，且對老鼠腫瘤細胞生長並無抑制作用，因此認為其不太可能對gefitinib之臨床活性有影響。 從體外試驗顯示，O-desmethyl gefitinib是經由CYP2D6代謝而生成。在一項做於健康志願者的臨床試驗，根據CYP2D6的基因型狀態，評估CYP2D6在代謝清除gefitinib上所扮演的角色。在代謝較差的受試者，O-desmethyl gefitinib的生成未達可測量的量。Gefitinib暴露量從代謝好的到代謝差的受試群其範圍廣且有重疊，但在代謝較差的受試群，gefitinib的平均暴露量較高且達兩倍。一些CYP2D6不活化的受試者可能達到較高的平均暴露量，此一現象可能為臨床相關的，因為不良反應是與藥物劑量及暴露量相關的。 排除： Gefitinib之血漿總清除率約為500公撮/分。主經由糞便排出，其經由腎臟排出之藥物及代謝產物，比投予劑量之4%還低。",
+          "content_html": "<p>在靜脈給藥後，gefitinib迅速地由血中清除，廣泛地分布於體內，排除半衰期之平均值為48小時。癌症病人口服後，吸收較慢，其排除半衰期為41小時。Gefitinib每日給藥1次，會造成2-8倍的蓄積，在7-10次劑量之後，可達到血中穩定狀態濃度。造成在穩定狀態下，於24小時給藥間隔中，血漿中之藥物濃度通常會維持在2-3倍的濃度變化範圍之內。<br><strong>吸收：</strong><br>IRESSA在口服後，gefitinib在血漿中之最高濃度，通常發生於在給藥後3-7小時。癌症病人之絕對生體可用率，平均為59%。食物對gefitinib之暴露量(exposure)並無顯著之影響。然在一項研究中，健康志願者之胃液酸鹼度維持在5以上時，gefitinib之暴露量降低達47%(參閱「警語及注意事項」及「交互作用」章節)。<br><strong>分布：</strong><br>在穩定態濃度下，gefitinib分布體積之平均值為1400L，表示其廣泛地進入組織之內。其與血漿蛋白結合率約為90%；Gefitinib主要與血清中之白蛋白及α1-酸性醣蛋白結合。<br><strong>代謝：</strong><br>由體外實驗之資料顯示：在P450異酵素中，主要是CYP3A4參予了gefitinib之氧化性代謝。<br>由體外實驗顯示出gefitinib對CYP2D6有一定程度之抑制作用。在臨床研究中，將gefitinib與metoprolol(為CYP2D6之受質)同時給予病人後，導致metoprolol之暴露量小幅增加(35%)，一般認為對臨床上並無重大之影響。<br>在動物實驗中，Gefitinib並無誘導酵素之作用；且對任何其他細胞色素P450酵素，並無顯著之抑制作用(體外實驗)。<br>Gefitinib之代謝中，其生體轉化已鑑定出三個位置：包括N-propylmorpholino基團之代謝、quinazoline甲氧基取代物之去甲基作用，及鹵化苯基團之去氟化作用。已有五種代謝物自糞便萃取物中被完全鑑定出，最主要的成分為O-desmethyl gefitinib，雖然此一成分只負責了藥物劑量的14%。<br>在人類血漿中已有8種代謝物被完全鑑定出來。在人類血漿中所鑑定出的主要代謝物為o-desmethyl gefitinib，其對EGFR刺激細胞生長之抑制能力，比gefitinib低14倍，且對老鼠腫瘤細胞生長並無抑制作用，因此認為其不太可能對gefitinib之臨床活性有影響。<br>從體外試驗顯示，O-desmethyl gefitinib是經由CYP2D6代謝而生成。在一項做於健康志願者的臨床試驗，根據CYP2D6的基因型狀態，評估CYP2D6在代謝清除gefitinib上所扮演的角色。在代謝較差的受試者，O-desmethyl gefitinib的生成未達可測量的量。Gefitinib暴露量從代謝好的到代謝差的受試群其範圍廣且有重疊，但在代謝較差的受試群，gefitinib的平均暴露量較高且達兩倍。一些CYP2D6不活化的受試者可能達到較高的平均暴露量，此一現象可能為臨床相關的，因為不良反應是與藥物劑量及暴露量相關的。<br><strong>排除：</strong><br>Gefitinib之血漿總清除率約為500公撮/分。主經由糞便排出，其經由腎臟排出之藥物及代謝產物，比投予劑量之4%還低。</p>",
+          "search_text": "11\n藥物動力學特性\n在靜脈給藥後，gefitinib迅速地由血中清除，廣泛地分布於體內，排除半衰期之平均值為48小時。癌症病人口服後，吸收較慢，其排除半衰期為41小時。Gefitinib每日給藥1次，會造成2-8倍的蓄積，在7-10次劑量之後，可達到血中穩定狀態濃度。造成在穩定狀態下，於24小時給藥間隔中，血漿中之藥物濃度通常會維持在2-3倍的濃度變化範圍之內。 吸收： IRESSA在口服後，gefitinib在血漿中之最高濃度，通常發生於在給藥後3-7小時。癌症病人之絕對生體可用率，平均為59%。食物對gefitinib之暴露量(exposure)並無顯著之影響。然在一項研究中，健康志願者之胃液酸鹼度維持在5以上時，gefitinib之暴露量降低達47%(參閱「警語及注意事項」及「交互作用」章節)。 分布： 在穩定態濃度下，gefitinib分布體積之平均值為1400L，表示其廣泛地進入組織之內。其與血漿蛋白結合率約為90%；Gefitinib主要與血清中之白蛋白及α1-酸性醣蛋白結合。 代謝： 由體外實驗之資料顯示：在P450異酵素中，主要是CYP3A4參予了gefitinib之氧化性代謝。 由體外實驗顯示出gefitinib對CYP2D6有一定程度之抑制作用。在臨床研究中，將gefitinib與metoprolol(為CYP2D6之受質)同時給予病人後，導致metoprolol之暴露量小幅增加(35%)，一般認為對臨床上並無重大之影響。 在動物實驗中，Gefitinib並無誘導酵素之作用；且對任何其他細胞色素P450酵素，並無顯著之抑制作用(體外實驗)。 Gefitinib之代謝中，其生體轉化已鑑定出三個位置：包括N-propylmorpholino基團之代謝、quinazoline甲氧基取代物之去甲基作用，及鹵化苯基團之去氟化作用。已有五種代謝物自糞便萃取物中被完全鑑定出，最主要的成分為O-desmethyl gefitinib，雖然此一成分只負責了藥物劑量的14%。 在人類血漿中已有8種代謝物被完全鑑定出來。在人類血漿中所鑑定出的主要代謝物為o-desmethyl gefitinib，其對EGFR刺激細胞生長之抑制能力，比gefitinib低14倍，且對老鼠腫瘤細胞生長並無抑制作用，因此認為其不太可能對gefitinib之臨床活性有影響。 從體外試驗顯示，O-desmethyl gefitinib是經由CYP2D6代謝而生成。在一項做於健康志願者的臨床試驗，根據CYP2D6的基因型狀態，評估CYP2D6在代謝清除gefitinib上所扮演的角色。在代謝較差的受試者，O-desmethyl gefitinib的生成未達可測量的量。Gefitinib暴露量從代謝好的到代謝差的受試群其範圍廣且有重疊，但在代謝較差的受試群，gefitinib的平均暴露量較高且達兩倍。一些CYP2D6不活化的受試者可能達到較高的平均暴露量，此一現象可能為臨床相關的，因為不良反應是與藥物劑量及暴露量相關的。 排除： Gefitinib之血漿總清除率約為500公撮/分。主經由糞便排出，其經由腎臟排出之藥物及代謝產物，比投予劑量之4%還低。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "12",
+          "parent_id": null,
+          "level": 1,
+          "number": "12",
+          "title": "臨床試驗資料",
+          "title_html": "臨床試驗資料",
+          "path": [
+            "臨床試驗資料"
+          ],
+          "content_text": "IPASS 研究： 自一項以亞洲1217名晚期NSCLC (IIIB或IV期)，組織學是腺癌，而且以前少量吸煙 (停止吸煙超過15年，而且吸煙<10包年) 或從不吸煙，以及也未曾接受化學治療的病人為對象的phase III臨床試驗中，IRESSA對試驗主要療效指標疾病無惡化存活期(PFS) (風險率 [HR] 0.741，95% CI 0.652-0.845，p<0.0001) 的療效優於carboplatin (AUC 5.0或6.0)/paclitaxel (200 mg/m2 )。治療效果並不固定，起初carboplatin/paclitaxel較好，但後來IRESSA較佳，可能是EGFR突變狀態造成不同的PFS結果。EGFR突變狀態對於比較IRESSA與carboplatin/ paclitaxel的效果來說，是很強的預測生物標記。 IRESSA組的客觀反應率(43.0%)也優於carboplatin/paclitaxel 組(32.2%) (OR 1.59， 95% CI 1.25-2.01，p=0.0001)。接受IRESSA治療的病人明顯比接受carboplatin/paclitaxel治療的病人在生活品質(QOL)上得到較重要的改善(癌症治療功能性評估—肺癌 [FACT-L] 總分；48% 比 41%，OR 1.34，95% CI 1.06-1.69，p=0.0148; 試驗結果指數 [TOI]) 46%比33%，OR 1.78，95% CI 1.40-2.26，p<0.0001)。兩組經歷到肺癌症狀改善病人的比例相似 (FACT-L 肺癌分量表 [LCS])，IRESSA 組 52%，carboplatin/paclitaxel組49% (OR 1.13，95% CI 0.90-1.42，p=0.3037)。 進行初步分析時，對生物標記數據進行事先計畫的探索性分析。總共437名病人可評估的EGFR突變分析數據。在EGFR突變陽性病人中，IRESSA組的PFS明顯比carboplatin/paclitaxel組長 (n=261，HR 0.48，95% CI 0.36-0.64，p<0.0001)；而在EGFR突變陰性病人中，carboplatin/paclitaxel組的PFS明顯比IRESSA組長 (n=176，HR 2.85，95% CI 2.05-3.98，p<0.0001)。若以使用DxS EGFR 29突變檢測組的突變特異性擴增系統 (ARMS) 檢測出29種EGFR突變之中ㄧ種，就被視為EGFR突變陽性。倘若樣本完全分析成功，而且未檢測到29種EGFR突變之中任何一種，病人就被視為EGFR突變陰性。在EGFR突變狀態未知的病人中，PFS結果(gefitinib風險率0.68，95% CI 0.58-0.81，p <0.0001)與整體族群相似。 在EGFR突變陽性病人中，IRESSA組的客觀反應率 (71.2%) 優於carboplatin/ paclitaxel 組(47.3%) (OR 2.751，95% CI 1.646-4.596，p=0.0001)；在EGFR突變陰性病人中，carboplatin/paclitaxel組的客觀反應率(23.5%)優於IRESSA 組(1.1%) (OR 0.036，95% CI 0.005-0.273，p=0.0013)。 在EGFR突變陽性病人中，接受IRESSA治療的病人明顯比接受carboplatin/ paclitaxel 治療的病人得到較佳的生活品質(QOL)和肺癌症狀改善(FACT-L 總分；70.2% 比44.5%，p<0.0001) (TOI 70.2% 比38.3%，p<0.0001) (LCS 75.6%比53.9%， p=0.0003)。而在EGFR突變陰性病人中，生活品質(QOL)和肺癌症狀得到改善者，接受carboplatin/paclitaxel治療的病人反而比接受IRESSA治療的病人多(FACT-L 總分；36.3% 比14.6%，p=0.0021) (TOI 28.8%比12.4%，p=0.0111) (LCS 47.5%比20.2%，p=0.0002)。 於954人死亡(78% 到期)後執行整體存活率(OS)分析，表明在整體研究族群中，IRESSA組的OS與carboplatin/paclitaxel組的差異沒有統計學意義(HR 0.901，95% CI 0.793-1.023，P=0.1087)。中位OS：IRESSA組18.8個月，carboplatin/paclitaxel組17.4個月。 按照EGFR突變狀態進行的OS分析顯示，在已知為突變陽性的腫瘤病人中，IRESSA組的OS與carboplatin/paclitaxel組沒有顯著差異(HR 1.002，95% CI 0.756-1.328；中位OS 21.6個月比21.9個月)；在已知為突變陰性的病人中，IRESSA組的OS與carboplatin/paclitaxel組也沒有顯著差異(HR 1.181，95% CI 0.857-1.628，中位OS 11.2個月比12.7個月)。在突變狀態未知的病人中，OS的結果(HR 0.818，95% CI 0.696-0.962，中位OS18.9個月比17.2個月)與整體族群一致。 IPASS的試驗顯示，在未曾接受過治療，腫瘤有EGFR酪胺酸激酶酵素活化突變的局部晚期或轉移性NSCLC病人中，IRESSA對PFS、ORR、QOL及症狀緩解的療效優於carboplatin/paclitaxel，整體存活率則無顯著差異。 INTEREST 研究： 在一項包含1466名罹患局部惡化或轉移之非小細胞肺癌，以前接受過以platinum為基礎的化學治療，而且有資格進一步接受治療的病人的phase III臨床試驗中，證明IRESSA在整體存活期方面不劣於docetaxel (75 mg/m2 ) (風險率 [HR] 1.020，96% 信賴區間 [CI] 0.905-1.150 [CI全然低於非劣效性限值1.154]，中位數為7.6個月及8.0個月)。 IRESSA 與docetaxel相比，疾病無惡化存活期類似 (HR 1.04，95% CI 0.93-1.18，p=0.466，中位數為2.2個月及2.7 個月)，客觀反應率也相似 (9.1%比7.6%，勝算比 [OR] 1.22，95% CI 0.82-1.84，p=0.3257)。在臨床上接受IRESSA治療的病人明顯比接受docetaxel治療的病人有較佳的QOL改善(癌症治療功能性評估—肺癌 [FACT-L] 試驗結果指數[TOI]：17%比10%，p=0.0026；FACT-L 總分：25%比15%，p<0.0001)。這兩個治療組中肺癌症狀有改善的病人比例相類似(FACT-L 肺癌分量表 [LCS] 20%比17%，p=0.1329)。 在共同主要分析中，評估174名基因拷貝數較高之病人之整體存活期時並未證明IRESSA優於docetaxel，即兩組中基因拷貝數較高之病人的存活期結果相似 (HR 1.087，95% CI 0.782-1.510，p=0.6199，中位數為8.4 個月及7.5 個月)。 ISEL研究： 在一項包含1692名病人的phase III雙盲臨床試驗中，比較 IRESSA加上最佳支持性照護(BSC)以及安慰劑加上最佳支持性照護(BSC)使用於先前已接受過1或2個化學治療療程，而對於最近一次療程有抵抗性或不耐受之晚期非小細胞肺癌病人之療效，發現IRESSA在整體族群中(HR 0.89，CI 0.77-1.02，p=0.09，IRESSA組及安慰劑組的中位數分別為5.6個月及5.1個月)，或是腺癌病人中(HR 0.84，CI 0.68-1.03，p=0.09，IRESSA組及安慰劑組之中位數分別為6.3個月及5.4個月)並沒有顯著的延長存活期。在比較IRESSA與安慰劑之療效的事先計劃的次族群分析，顯示出IRESSA在東方人種(HR=0.66，CI 0.48-0.91，p=0.01，中位數為9.5個月及5.5個月)，以及從未吸煙的病人(HR=0.67, CI 0.49-0.92, p=0.01，中位數為8.9個月及6.1個月)，其存活期的在統計上有顯著意義的增加。 探索性分析EGFR之基因拷貝數，以IRESSA與安慰劑來做比較，其資料顯示基因拷貝數較高之病人比基因拷貝數低的病人有較大的存活療效(干擾p值=0.0448)。基因拷貝數高之病人，其IRESSA對安慰劑之風險率為0.61(N=114，95% CI 0.36-1.04，p=0.067)，而基因拷貝數低之病人其風險率為1.16(N=256，95% CI 0.81-1.64，p=0.42)。對於那些未測量EGFR之基因拷貝數(gene copy number)的病人(N=1322，HR=0.85，CI 0.73-0.99，p=0.032)，如同預期，其風險率與整體研究族群相似。 IFUM研究： IFUM研究是一個單一治療組多中心研究，在罹患活化、敏化EGFR突變陽性NSCLC的白人病人(n =106)中進行的，要確認gefitinib的活性在白人和亞洲人中是類似的。根據研究主持人的審查，ORR為70%，中位PFS為9.7個月。這些數據與IPASS研究的報告類似。 循環腫瘤DNA (ctDNA) 在IFUM試驗中，分析了腫瘤組織切片與血中採集的ctDNA的突變。兩種樣本共有1060位接受篩檢的病人，其中共有652位病人的樣本可供分析。用Qiagen Therascreen EGFR RGO PCR組套檢測ctDNA中的EGFR突變，其敏感度(真陽性率)(sensitivity)為65.7%，特異度(真陰性率)(specificity)為99.8%，陽性預測值 (positive predictive value) 為98.6%，陰性預測值 (negative predictive value) 為93.8%。見表2。 整個IFUM試驗中受測者的客觀反應率(objective response rate, ORR) 為69.8% (95% CI: 60.5% - 77.7%)，其中ctDNA突變陽性的ORR為77.3% (95% CI: 65.8 - 85.7)。 表2 所有接受篩檢且可評估的病人中，以腫瘤組織切片與ctDNA兩種檢測方法所測得的突變結果摘要 Summary of baseline Mutation for Tumour and ctDNA Samples in All Screened Patients evaluable for both samples 測量Measure 定義Definition IFUM Rate %(CI) IFUM N 一致性比例 (Proportion of Concordance) 腫瘤組織切片與ctDNA結果相同的次數 Number of times that the ctDNA and tumour results agree 94.3 (92.3, 96.0) 652 敏感度 (Sensitivity) 腫瘤組織切片突變(+) 且 ctDNA突變(+) 的比例 Proportion of tumour M+ that are M+ by ctDNA 65.7 (55.8, 74.7) 105 特異度 (Specificity) 腫瘤組織切片突變(-) 且 ctDNA突變(-) 的比例 Proportion of tumour M- that are M- by ctDNA) 99.8 (99.0, 100.0) 547 陽性預測值 (Positive Predictive Value) ctDNA突變(+)且腫瘤組織切片突變(+)的比例 Proportion of ctDNA M+ that are M+ by tumour 98.6 (92.3, 100.0) 70 陰性預測值 (Negative Predictive Value) ctDNA突變(-)且腫瘤組織切片突變(-)的比例 Proportion of ctDNA M- that are M- by tumour 93.8 (91.5, 95.6) 582 這些資料與IPASS中計劃的日本族群的探索性次群組分析得到的結果一致。在IPASS試驗中，ctDNA是由血液而非血漿中取得，以EGFR突變檢測組套(DxS)進行EGFR突變分析(N= 86)。其一致性為66%，敏感度為43.1%，特異度為100%，陽性預測值 (positive predictive value) 為100%，陰性預測值 (negative predictive value) 為54.7%。",
+          "content_html": "<p><strong>IPASS&nbsp;研究：</strong></p><p>自一項以亞洲1217名晚期NSCLC (IIIB或IV期)，組織學是腺癌，而且以前少量吸煙 (停止吸煙超過15年，而且吸煙&lt;10包年)&nbsp;或從不吸煙，以及也未曾接受化學治療的病人為對象的phase&nbsp;III臨床試驗中，IRESSA對試驗主要療效指標疾病無惡化存活期(PFS) (風險率 [HR] 0.741，95% CI 0.652-0.845，p&lt;0.0001)&nbsp;的療效優於carboplatin (AUC 5.0或6.0)/paclitaxel (200 mg/m2 )。治療效果並不固定，起初carboplatin/paclitaxel較好，但後來IRESSA較佳，可能是EGFR突變狀態造成不同的PFS結果。EGFR突變狀態對於比較IRESSA與carboplatin/ paclitaxel的效果來說，是很強的預測生物標記。</p><p>IRESSA組的客觀反應率(43.0%)也優於carboplatin/paclitaxel&nbsp;組(32.2%) (OR 1.59， 95% CI 1.25-2.01，p=0.0001)。接受IRESSA治療的病人明顯比接受carboplatin/paclitaxel治療的病人在生活品質(QOL)上得到較重要的改善(癌症治療功能性評估—肺癌 [FACT-L]&nbsp;總分；48%&nbsp;比 41%，OR 1.34，95% CI 1.06-1.69，p=0.0148;&nbsp;試驗結果指數 [TOI]) 46%比33%，OR 1.78，95% CI 1.40-2.26，p&lt;0.0001)。兩組經歷到肺癌症狀改善病人的比例相似 (FACT-L&nbsp;肺癌分量表 [LCS])，IRESSA&nbsp;組 52%，carboplatin/paclitaxel組49% (OR 1.13，95% CI 0.90-1.42，p=0.3037)。</p><p>進行初步分析時，對生物標記數據進行事先計畫的探索性分析。總共437名病人可評估的EGFR突變分析數據。在EGFR突變陽性病人中，IRESSA組的PFS明顯比carboplatin/paclitaxel組長 (n=261，HR 0.48，95% CI 0.36-0.64，p&lt;0.0001)；而在EGFR突變陰性病人中，carboplatin/paclitaxel組的PFS明顯比IRESSA組長 (n=176，HR 2.85，95% CI 2.05-3.98，p&lt;0.0001)。若以使用DxS EGFR 29突變檢測組的突變特異性擴增系統 (ARMS)&nbsp;檢測出29種EGFR突變之中ㄧ種，就被視為EGFR突變陽性。倘若樣本完全分析成功，而且未檢測到29種EGFR突變之中任何一種，病人就被視為EGFR突變陰性。在EGFR突變狀態未知的病人中，PFS結果(gefitinib風險率0.68，95% CI 0.58-0.81，p &lt;0.0001)與整體族群相似。</p><p>在EGFR突變陽性病人中，IRESSA組的客觀反應率 (71.2%)&nbsp;優於carboplatin/ paclitaxel&nbsp;組(47.3%) (OR 2.751，95% CI 1.646-4.596，p=0.0001)；在EGFR突變陰性病人中，carboplatin/paclitaxel組的客觀反應率(23.5%)優於IRESSA&nbsp;組(1.1%) (OR 0.036，95% CI 0.005-0.273，p=0.0013)。</p><p>在EGFR突變陽性病人中，接受IRESSA治療的病人明顯比接受carboplatin/ paclitaxel&nbsp;治療的病人得到較佳的生活品質(QOL)和肺癌症狀改善(FACT-L&nbsp;總分；70.2%&nbsp;比44.5%，p&lt;0.0001) (TOI 70.2%&nbsp;比38.3%，p&lt;0.0001) (LCS 75.6%比53.9%， p=0.0003)。而在EGFR突變陰性病人中，生活品質(QOL)和肺癌症狀得到改善者，接受carboplatin/paclitaxel治療的病人反而比接受IRESSA治療的病人多(FACT-L&nbsp;總分；36.3%&nbsp;比14.6%，p=0.0021) (TOI 28.8%比12.4%，p=0.0111) (LCS 47.5%比20.2%，p=0.0002)。</p><p>於954人死亡(78%&nbsp;到期)後執行整體存活率(OS)分析，表明在整體研究族群中，IRESSA組的OS與carboplatin/paclitaxel組的差異沒有統計學意義(HR 0.901，95% CI 0.793-1.023，P=0.1087)。中位OS：IRESSA組18.8個月，carboplatin/paclitaxel組17.4個月。</p><p>按照EGFR突變狀態進行的OS分析顯示，在已知為突變陽性的腫瘤病人中，IRESSA組的OS與carboplatin/paclitaxel組沒有顯著差異(HR 1.002，95% CI 0.756-1.328；中位OS 21.6個月比21.9個月)；在已知為突變陰性的病人中，IRESSA組的OS與carboplatin/paclitaxel組也沒有顯著差異(HR 1.181，95% CI 0.857-1.628，中位OS 11.2個月比12.7個月)。在突變狀態未知的病人中，OS的結果(HR 0.818，95% CI 0.696-0.962，中位OS18.9個月比17.2個月)與整體族群一致。</p><p>IPASS的試驗顯示，在未曾接受過治療，腫瘤有EGFR酪胺酸激酶酵素活化突變的局部晚期或轉移性NSCLC病人中，IRESSA對PFS、ORR、QOL及症狀緩解的療效優於carboplatin/paclitaxel，整體存活率則無顯著差異。</p><p><strong>INTEREST&nbsp;研究：</strong></p><p>在一項包含1466名罹患局部惡化或轉移之非小細胞肺癌，以前接受過以platinum為基礎的化學治療，而且有資格進一步接受治療的病人的phase&nbsp;III臨床試驗中，證明IRESSA在整體存活期方面不劣於docetaxel (75 mg/m2 ) (風險率 [HR] 1.020，96%&nbsp;信賴區間 [CI] 0.905-1.150 [CI全然低於非劣效性限值1.154]，中位數為7.6個月及8.0個月)。</p><p>IRESSA&nbsp;與docetaxel相比，疾病無惡化存活期類似 (HR 1.04，95% CI 0.93-1.18，p=0.466，中位數為2.2個月及2.7&nbsp;個月)，客觀反應率也相似 (9.1%比7.6%，勝算比 [OR] 1.22，95% CI 0.82-1.84，p=0.3257)。在臨床上接受IRESSA治療的病人明顯比接受docetaxel治療的病人有較佳的QOL改善(癌症治療功能性評估—肺癌 [FACT-L]&nbsp;試驗結果指數[TOI]：17%比10%，p=0.0026；FACT-L&nbsp;總分：25%比15%，p&lt;0.0001)。這兩個治療組中肺癌症狀有改善的病人比例相類似(FACT-L&nbsp;肺癌分量表 [LCS] 20%比17%，p=0.1329)。</p><p>在共同主要分析中，評估174名基因拷貝數較高之病人之整體存活期時並未證明IRESSA優於docetaxel，即兩組中基因拷貝數較高之病人的存活期結果相似 (HR 1.087，95% CI 0.782-1.510，p=0.6199，中位數為8.4&nbsp;個月及7.5 個月)。</p><p><strong>ISEL研究：</strong></p><p>在一項包含1692名病人的phase&nbsp;III雙盲臨床試驗中，比較&nbsp;IRESSA加上最佳支持性照護(BSC)以及安慰劑加上最佳支持性照護(BSC)使用於先前已接受過1或2個化學治療療程，而對於最近一次療程有抵抗性或不耐受之晚期非小細胞肺癌病人之療效，發現IRESSA在整體族群中(HR 0.89，CI 0.77-1.02，p=0.09，IRESSA組及安慰劑組的中位數分別為5.6個月及5.1個月)，或是腺癌病人中(HR 0.84，CI 0.68-1.03，p=0.09，IRESSA組及安慰劑組之中位數分別為6.3個月及5.4個月)並沒有顯著的延長存活期。在比較IRESSA與安慰劑之療效的事先計劃的次族群分析，顯示出IRESSA在東方人種(HR=0.66，CI 0.48-0.91，p=0.01，中位數為9.5個月及5.5個月)，以及從未吸煙的病人(HR=0.67, CI 0.49-0.92, p=0.01，中位數為8.9個月及6.1個月)，其存活期的在統計上有顯著意義的增加。</p><p>&nbsp;</p><p>探索性分析EGFR之基因拷貝數，以IRESSA與安慰劑來做比較，其資料顯示基因拷貝數較高之病人比基因拷貝數低的病人有較大的存活療效(干擾p值=0.0448)。基因拷貝數高之病人，其IRESSA對安慰劑之風險率為0.61(N=114，95% CI 0.36-1.04，p=0.067)，而基因拷貝數低之病人其風險率為1.16(N=256，95% CI 0.81-1.64，p=0.42)。對於那些未測量EGFR之基因拷貝數(gene copy number)的病人(N=1322，HR=0.85，CI 0.73-0.99，p=0.032)，如同預期，其風險率與整體研究族群相似。</p><p>&nbsp;</p><p><strong>IFUM研究：</strong></p><p>IFUM研究是一個單一治療組多中心研究，在罹患活化、敏化EGFR突變陽性NSCLC的白人病人(n =106)中進行的，要確認gefitinib的活性在白人和亞洲人中是類似的。根據研究主持人的審查，ORR為70%，中位PFS為9.7個月。這些數據與IPASS研究的報告類似。</p><p><u>循環腫瘤DNA (ctDNA)</u></p><p>在IFUM試驗中，分析了腫瘤組織切片與血中採集的ctDNA的突變。兩種樣本共有1060位接受篩檢的病人，其中共有652位病人的樣本可供分析。用Qiagen Therascreen EGFR RGO PCR組套檢測ctDNA中的EGFR突變，其敏感度(真陽性率)(sensitivity)為65.7%，特異度(真陰性率)(specificity)為99.8%，陽性預測值 (positive predictive value)&nbsp;為98.6%，陰性預測值 (negative predictive value)&nbsp;為93.8%。見表2。</p><p>整個IFUM試驗中受測者的客觀反應率(objective response rate, ORR)&nbsp;為69.8% (95% CI: 60.5% - 77.7%)，其中ctDNA突變陽性的ORR為77.3% (95% CI: 65.8 - 85.7)。</p><p>表2&nbsp;所有接受篩檢且可評估的病人中，以腫瘤組織切片與ctDNA兩種檢測方法所測得的突變結果摘要</p><p>Summary of baseline Mutation for Tumour and ctDNA Samples in All Screened Patients evaluable for both samples</p><figure class=\"table\"><table style=\";\"><tbody><tr><td style=\"border:1.0pt solid windowtext;padding:0cm 5.4pt;width:92.15pt;\">測量Measure</td><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:none;border-right-style:solid;border-top-style:solid;border-width:1.0pt;padding:0cm 5.4pt;width:9.0cm;\"><p style=\"text-align:center;\">定義Definition</p></td><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:none;border-right-style:solid;border-top-style:solid;border-width:1.0pt;padding:0cm 5.4pt;width:70.9pt;\"><p style=\"text-align:center;\">IFUM Rate</p><p style=\"text-align:center;\">%(CI)</p></td><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:none;border-right-style:solid;border-top-style:solid;border-width:1.0pt;padding:0cm 5.4pt;width:35.4pt;\"><p style=\"text-align:center;\">IFUM</p><p style=\"text-align:center;\">N</p></td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;height:33.0pt;padding:0cm 5.4pt;width:92.15pt;\"><p>一致性比例</p><p>(Proportion of Concordance)</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;height:33.0pt;padding:0cm 5.4pt;width:9.0cm;\"><p>腫瘤組織切片與ctDNA結果相同的次數</p><p>Number of times that the ctDNA and tumour results agree</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;height:33.0pt;padding:0cm 5.4pt;width:70.9pt;\"><p style=\"text-align:justify;\">94.3</p><p style=\"text-align:justify;\">(92.3, 96.0)</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;height:33.0pt;padding:0cm 5.4pt;width:35.4pt;\"><p style=\"text-align:justify;\">652</p></td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;height:33.0pt;padding:0cm 5.4pt;width:92.15pt;\">敏感度 (Sensitivity)</td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;height:33.0pt;padding:0cm 5.4pt;width:9.0cm;\"><p>腫瘤組織切片突變(+)&nbsp;且 ctDNA突變(+)&nbsp;的比例</p><p>Proportion of tumour M+ that are M+ by ctDNA</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;height:33.0pt;padding:0cm 5.4pt;width:70.9pt;\"><p style=\"text-align:justify;\">65.7</p><p style=\"text-align:justify;\">(55.8, 74.7)</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;height:33.0pt;padding:0cm 5.4pt;width:35.4pt;\"><p style=\"text-align:justify;\">105</p></td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;height:33.0pt;padding:0cm 5.4pt;width:92.15pt;\">特異度&nbsp;(Specificity)</td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;height:33.0pt;padding:0cm 5.4pt;width:9.0cm;\"><p>腫瘤組織切片突變(-)&nbsp;且 ctDNA突變(-)&nbsp;的比例</p><p>Proportion of tumour M- that are M- by ctDNA)</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;height:33.0pt;padding:0cm 5.4pt;width:70.9pt;\"><p style=\"text-align:justify;\">99.8</p><p style=\"text-align:justify;\">(99.0, 100.0)</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;height:33.0pt;padding:0cm 5.4pt;width:35.4pt;\"><p style=\"text-align:justify;\">547</p></td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;height:33.0pt;padding:0cm 5.4pt;width:92.15pt;\"><p>陽性預測值</p><p>(Positive Predictive Value)</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;height:33.0pt;padding:0cm 5.4pt;width:9.0cm;\"><p>ctDNA突變(+)且腫瘤組織切片突變(+)的比例</p><p>Proportion of ctDNA M+ that are M+ by tumour</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;height:33.0pt;padding:0cm 5.4pt;width:70.9pt;\"><p style=\"text-align:justify;\">98.6</p><p style=\"text-align:justify;\">(92.3, 100.0)</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;height:33.0pt;padding:0cm 5.4pt;width:35.4pt;\"><p style=\"text-align:justify;\">70</p></td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;height:33.0pt;padding:0cm 5.4pt;width:92.15pt;\">陰性預測值 (Negative Predictive Value)</td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;height:33.0pt;padding:0cm 5.4pt;width:9.0cm;\"><p>ctDNA突變(-)且腫瘤組織切片突變(-)的比例</p><p>Proportion of ctDNA M- that are M- by tumour</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;height:33.0pt;padding:0cm 5.4pt;width:70.9pt;\"><p style=\"text-align:justify;\">93.8</p><p style=\"text-align:justify;\">(91.5, 95.6)</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;height:33.0pt;padding:0cm 5.4pt;width:35.4pt;\"><p style=\"text-align:justify;\">582</p></td></tr></tbody></table></figure><p>這些資料與IPASS中計劃的日本族群的探索性次群組分析得到的結果一致。在IPASS試驗中，ctDNA是由血液而非血漿中取得，以EGFR突變檢測組套(DxS)進行EGFR突變分析(N= 86)。其一致性為66%，敏感度為43.1%，特異度為100%，陽性預測值 (positive predictive value)&nbsp;為100%，陰性預測值 (negative predictive value)&nbsp;為54.7%。</p>",
+          "search_text": "12\n臨床試驗資料\nIPASS 研究： 自一項以亞洲1217名晚期NSCLC (IIIB或IV期)，組織學是腺癌，而且以前少量吸煙 (停止吸煙超過15年，而且吸煙<10包年) 或從不吸煙，以及也未曾接受化學治療的病人為對象的phase III臨床試驗中，IRESSA對試驗主要療效指標疾病無惡化存活期(PFS) (風險率 [HR] 0.741，95% CI 0.652-0.845，p<0.0001) 的療效優於carboplatin (AUC 5.0或6.0)/paclitaxel (200 mg/m2 )。治療效果並不固定，起初carboplatin/paclitaxel較好，但後來IRESSA較佳，可能是EGFR突變狀態造成不同的PFS結果。EGFR突變狀態對於比較IRESSA與carboplatin/ paclitaxel的效果來說，是很強的預測生物標記。 IRESSA組的客觀反應率(43.0%)也優於carboplatin/paclitaxel 組(32.2%) (OR 1.59， 95% CI 1.25-2.01，p=0.0001)。接受IRESSA治療的病人明顯比接受carboplatin/paclitaxel治療的病人在生活品質(QOL)上得到較重要的改善(癌症治療功能性評估—肺癌 [FACT-L] 總分；48% 比 41%，OR 1.34，95% CI 1.06-1.69，p=0.0148; 試驗結果指數 [TOI]) 46%比33%，OR 1.78，95% CI 1.40-2.26，p<0.0001)。兩組經歷到肺癌症狀改善病人的比例相似 (FACT-L 肺癌分量表 [LCS])，IRESSA 組 52%，carboplatin/paclitaxel組49% (OR 1.13，95% CI 0.90-1.42，p=0.3037)。 進行初步分析時，對生物標記數據進行事先計畫的探索性分析。總共437名病人可評估的EGFR突變分析數據。在EGFR突變陽性病人中，IRESSA組的PFS明顯比carboplatin/paclitaxel組長 (n=261，HR 0.48，95% CI 0.36-0.64，p<0.0001)；而在EGFR突變陰性病人中，carboplatin/paclitaxel組的PFS明顯比IRESSA組長 (n=176，HR 2.85，95% CI 2.05-3.98，p<0.0001)。若以使用DxS EGFR 29突變檢測組的突變特異性擴增系統 (ARMS) 檢測出29種EGFR突變之中ㄧ種，就被視為EGFR突變陽性。倘若樣本完全分析成功，而且未檢測到29種EGFR突變之中任何一種，病人就被視為EGFR突變陰性。在EGFR突變狀態未知的病人中，PFS結果(gefitinib風險率0.68，95% CI 0.58-0.81，p <0.0001)與整體族群相似。 在EGFR突變陽性病人中，IRESSA組的客觀反應率 (71.2%) 優於carboplatin/ paclitaxel 組(47.3%) (OR 2.751，95% CI 1.646-4.596，p=0.0001)；在EGFR突變陰性病人中，carboplatin/paclitaxel組的客觀反應率(23.5%)優於IRESSA 組(1.1%) (OR 0.036，95% CI 0.005-0.273，p=0.0013)。 在EGFR突變陽性病人中，接受IRESSA治療的病人明顯比接受carboplatin/ paclitaxel 治療的病人得到較佳的生活品質(QOL)和肺癌症狀改善(FACT-L 總分；70.2% 比44.5%，p<0.0001) (TOI 70.2% 比38.3%，p<0.0001) (LCS 75.6%比53.9%， p=0.0003)。而在EGFR突變陰性病人中，生活品質(QOL)和肺癌症狀得到改善者，接受carboplatin/paclitaxel治療的病人反而比接受IRESSA治療的病人多(FACT-L 總分；36.3% 比14.6%，p=0.0021) (TOI 28.8%比12.4%，p=0.0111) (LCS 47.5%比20.2%，p=0.0002)。 於954人死亡(78% 到期)後執行整體存活率(OS)分析，表明在整體研究族群中，IRESSA組的OS與carboplatin/paclitaxel組的差異沒有統計學意義(HR 0.901，95% CI 0.793-1.023，P=0.1087)。中位OS：IRESSA組18.8個月，carboplatin/paclitaxel組17.4個月。 按照EGFR突變狀態進行的OS分析顯示，在已知為突變陽性的腫瘤病人中，IRESSA組的OS與carboplatin/paclitaxel組沒有顯著差異(HR 1.002，95% CI 0.756-1.328；中位OS 21.6個月比21.9個月)；在已知為突變陰性的病人中，IRESSA組的OS與carboplatin/paclitaxel組也沒有顯著差異(HR 1.181，95% CI 0.857-1.628，中位OS 11.2個月比12.7個月)。在突變狀態未知的病人中，OS的結果(HR 0.818，95% CI 0.696-0.962，中位OS18.9個月比17.2個月)與整體族群一致。 IPASS的試驗顯示，在未曾接受過治療，腫瘤有EGFR酪胺酸激酶酵素活化突變的局部晚期或轉移性NSCLC病人中，IRESSA對PFS、ORR、QOL及症狀緩解的療效優於carboplatin/paclitaxel，整體存活率則無顯著差異。 INTEREST 研究： 在一項包含1466名罹患局部惡化或轉移之非小細胞肺癌，以前接受過以platinum為基礎的化學治療，而且有資格進一步接受治療的病人的phase III臨床試驗中，證明IRESSA在整體存活期方面不劣於docetaxel (75 mg/m2 ) (風險率 [HR] 1.020，96% 信賴區間 [CI] 0.905-1.150 [CI全然低於非劣效性限值1.154]，中位數為7.6個月及8.0個月)。 IRESSA 與docetaxel相比，疾病無惡化存活期類似 (HR 1.04，95% CI 0.93-1.18，p=0.466，中位數為2.2個月及2.7 個月)，客觀反應率也相似 (9.1%比7.6%，勝算比 [OR] 1.22，95% CI 0.82-1.84，p=0.3257)。在臨床上接受IRESSA治療的病人明顯比接受docetaxel治療的病人有較佳的QOL改善(癌症治療功能性評估—肺癌 [FACT-L] 試驗結果指數[TOI]：17%比10%，p=0.0026；FACT-L 總分：25%比15%，p<0.0001)。這兩個治療組中肺癌症狀有改善的病人比例相類似(FACT-L 肺癌分量表 [LCS] 20%比17%，p=0.1329)。 在共同主要分析中，評估174名基因拷貝數較高之病人之整體存活期時並未證明IRESSA優於docetaxel，即兩組中基因拷貝數較高之病人的存活期結果相似 (HR 1.087，95% CI 0.782-1.510，p=0.6199，中位數為8.4 個月及7.5 個月)。 ISEL研究： 在一項包含1692名病人的phase III雙盲臨床試驗中，比較 IRESSA加上最佳支持性照護(BSC)以及安慰劑加上最佳支持性照護(BSC)使用於先前已接受過1或2個化學治療療程，而對於最近一次療程有抵抗性或不耐受之晚期非小細胞肺癌病人之療效，發現IRESSA在整體族群中(HR 0.89，CI 0.77-1.02，p=0.09，IRESSA組及安慰劑組的中位數分別為5.6個月及5.1個月)，或是腺癌病人中(HR 0.84，CI 0.68-1.03，p=0.09，IRESSA組及安慰劑組之中位數分別為6.3個月及5.4個月)並沒有顯著的延長存活期。在比較IRESSA與安慰劑之療效的事先計劃的次族群分析，顯示出IRESSA在東方人種(HR=0.66，CI 0.48-0.91，p=0.01，中位數為9.5個月及5.5個月)，以及從未吸煙的病人(HR=0.67, CI 0.49-0.92, p=0.01，中位數為8.9個月及6.1個月)，其存活期的在統計上有顯著意義的增加。 探索性分析EGFR之基因拷貝數，以IRESSA與安慰劑來做比較，其資料顯示基因拷貝數較高之病人比基因拷貝數低的病人有較大的存活療效(干擾p值=0.0448)。基因拷貝數高之病人，其IRESSA對安慰劑之風險率為0.61(N=114，95% CI 0.36-1.04，p=0.067)，而基因拷貝數低之病人其風險率為1.16(N=256，95% CI 0.81-1.64，p=0.42)。對於那些未測量EGFR之基因拷貝數(gene copy number)的病人(N=1322，HR=0.85，CI 0.73-0.99，p=0.032)，如同預期，其風險率與整體研究族群相似。 IFUM研究： IFUM研究是一個單一治療組多中心研究，在罹患活化、敏化EGFR突變陽性NSCLC的白人病人(n =106)中進行的，要確認gefitinib的活性在白人和亞洲人中是類似的。根據研究主持人的審查，ORR為70%，中位PFS為9.7個月。這些數據與IPASS研究的報告類似。 循環腫瘤DNA (ctDNA) 在IFUM試驗中，分析了腫瘤組織切片與血中採集的ctDNA的突變。兩種樣本共有1060位接受篩檢的病人，其中共有652位病人的樣本可供分析。用Qiagen Therascreen EGFR RGO PCR組套檢測ctDNA中的EGFR突變，其敏感度(真陽性率)(sensitivity)為65.7%，特異度(真陰性率)(specificity)為99.8%，陽性預測值 (positive predictive value) 為98.6%，陰性預測值 (negative predictive value) 為93.8%。見表2。 整個IFUM試驗中受測者的客觀反應率(objective response rate, ORR) 為69.8% (95% CI: 60.5% - 77.7%)，其中ctDNA突變陽性的ORR為77.3% (95% CI: 65.8 - 85.7)。 表2 所有接受篩檢且可評估的病人中，以腫瘤組織切片與ctDNA兩種檢測方法所測得的突變結果摘要 Summary of baseline Mutation for Tumour and ctDNA Samples in All Screened Patients evaluable for both samples 測量Measure 定義Definition IFUM Rate %(CI) IFUM N 一致性比例 (Proportion of Concordance) 腫瘤組織切片與ctDNA結果相同的次數 Number of times that the ctDNA and tumour results agree 94.3 (92.3, 96.0) 652 敏感度 (Sensitivity) 腫瘤組織切片突變(+) 且 ctDNA突變(+) 的比例 Proportion of tumour M+ that are M+ by ctDNA 65.7 (55.8, 74.7) 105 特異度 (Specificity) 腫瘤組織切片突變(-) 且 ctDNA突變(-) 的比例 Proportion of tumour M- that are M- by ctDNA) 99.8 (99.0, 100.0) 547 陽性預測值 (Positive Predictive Value) ctDNA突變(+)且腫瘤組織切片突變(+)的比例 Proportion of ctDNA M+ that are M+ by tumour 98.6 (92.3, 100.0) 70 陰性預測值 (Negative Predictive Value) ctDNA突變(-)且腫瘤組織切片突變(-)的比例 Proportion of ctDNA M- that are M- by tumour 93.8 (91.5, 95.6) 582 這些資料與IPASS中計劃的日本族群的探索性次群組分析得到的結果一致。在IPASS試驗中，ctDNA是由血液而非血漿中取得，以EGFR突變檢測組套(DxS)進行EGFR突變分析(N= 86)。其一致性為66%，敏感度為43.1%，特異度為100%，陽性預測值 (positive predictive value) 為100%，陰性預測值 (negative predictive value) 為54.7%。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "13",
+          "parent_id": null,
+          "level": 1,
+          "number": "13",
+          "title": "包裝及儲存",
+          "title_html": "包裝及儲存",
+          "path": [
+            "包裝及儲存"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "13\n包裝及儲存",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "13.1",
+          "parent_id": "13",
+          "level": 2,
+          "number": "13.1",
+          "title": "包裝",
+          "title_html": "包裝",
+          "path": [
+            "包裝及儲存",
+            "包裝"
+          ],
+          "content_text": "請參閱外包裝上之包裝規格。",
+          "content_html": "<p>請參閱外包裝上之包裝規格。</p>",
+          "search_text": "13.1\n包裝\n請參閱外包裝上之包裝規格。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "13.2",
+          "parent_id": "13",
+          "level": 2,
+          "number": "13.2",
+          "title": "效期",
+          "title_html": "效期",
+          "path": [
+            "包裝及儲存",
+            "效期"
+          ],
+          "content_text": "請參閱外包裝上之有效期限。",
+          "content_html": "<p>請參閱外包裝上之有效期限。</p>",
+          "search_text": "13.2\n效期\n請參閱外包裝上之有效期限。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "13.3",
+          "parent_id": "13",
+          "level": 2,
+          "number": "13.3",
+          "title": "儲存條件",
+          "title_html": "儲存條件",
+          "path": [
+            "包裝及儲存",
+            "儲存條件"
+          ],
+          "content_text": "貯存於30℃以下。",
+          "content_html": "<p>貯存於30℃以下。</p>",
+          "search_text": "13.3\n儲存條件\n貯存於30℃以下。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "13.4",
+          "parent_id": "13",
+          "level": 2,
+          "number": "13.4",
+          "title": "儲存注意事項",
+          "title_html": "儲存注意事項",
+          "path": [
+            "包裝及儲存",
+            "儲存注意事項"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "13.4\n儲存注意事項",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "14",
+          "parent_id": null,
+          "level": 1,
+          "number": "14",
+          "title": "病人使用須知",
+          "title_html": "病人使用須知",
+          "path": [
+            "病人使用須知"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "14\n病人使用須知",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "15",
+          "parent_id": null,
+          "level": 1,
+          "number": "15",
+          "title": "其他",
+          "title_html": "其他",
+          "path": [
+            "其他"
+          ],
+          "content_text": "本版修定日期：2020年08月31日 (CDS) 本註冊商標屬AstraZeneca集團之財產。",
+          "content_html": "<p>本版修定日期：2020年08月31日 (CDS)<br>本註冊商標屬AstraZeneca集團之財產。</p>",
+          "search_text": "15\n其他\n本版修定日期：2020年08月31日 (CDS) 本註冊商標屬AstraZeneca集團之財產。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        }
+      ],
+      "full_text": "1\n性狀\n1.1\n有效成分及含量\n每一錠劑中含有250mg之gefitinib。\n1.2\n賦形劑\nLactose monohydrate, Microcrystalline cellulose, Croscaramellose sodium, Povidone, Sodium laurylsulfate, Magnesium stearate, Hypromellose, Macrogol, Titanium dioxide, Iron oxide yellow, Iron oxide red\n1.3\n劑型\n膜衣錠劑\n1.4\n藥品外觀\n棕色，圓形，兩面凸出，一側壓印有”IRESSA 250”，另一側空白。\n2\n適應症\nIRESSA適用於具有 EGFR-TK突變之局部侵犯性或轉移性之非小細胞肺癌(NSCLC)病人之第一線治療(參閱「警語及注意事項」章節)。 IRESSA適用於先前已接受過化學治療後，但仍局部惡化或轉移之肺腺癌病人之第二線用藥。\n3\n用法及用量\n3.1\n用法用量\nIRESSA之劑量為250mg錠劑，口服，每天一次，可空腹或與食物併用。 如忘記服藥時，想起時應立刻補服一次劑量，若是離下次服藥時間不到12小時，則跳過忘記的劑量，不可同時服用兩倍的劑量。 無法整粒吞服錠劑時，例如病人只能吞嚥液體，可將錠劑於水中崩散後服用。應將錠劑放入半杯飲用水(非碳酸類)中，不要壓碎，攪拌直到錠劑崩散(約15分鐘)後，立即喝下此溶液，再以半杯水沖洗杯緣並喝下。另外，此溶液也可用鼻胃管餵食。 IRESSA並不建議供兒童或青少年使用，因尚未對此族群進行安全性及有效性之研究。 無論病人之年齡、體重、性別、種族或腎功能狀況如何，或病人因肝臟之轉移而有中度至重度之肝功能受損，均無須調整劑量(參閱「藥物動力學特性」章節)。 劑量調整：若病人對藥物引起之腹瀉或皮膚不良反應，難以耐受時，可藉著短期地中斷治療(直到14天)來解決，其後再以250mg之劑量重新開始(參閱「臨床重要副作用/不良反應」章節)。\n3.2\n調製方式\n3.3\n特殊族群用法用量\n4\n禁忌\n禁用於已知對此藥品之有效成分或任何組成會嚴重過敏之病人。\n5\n警語及注意事項\n5.1\n警語/注意事項\n考慮使用IRESSA 作為晚期或轉移之非小細胞肺癌的第一線治療時，建議對一切能取得腫瘤組織樣本的病人實施EGFR突變檢測。檢測病人的突變狀態時，要選擇效度良好且堅定的檢驗方法是非常重要的，儘可能的將偽陰性或偽陽性測定減到最低。IRESSA對於EGFR突變陽性病人是恰當的治療選擇。 用於診斷晚期非小細胞肺癌的腫瘤組織切片，較適合用於EGFR突變檢測，應盡可能採集腫瘤組織切片並檢測。若腫瘤組織切片無法取得或無法用於評估，則可以血液 (血漿) 中採集之循環腫瘤DNA (ctDNA, circulating tumour DNA)來評估。唯有健全、可信、靈敏且已證實有效的ctDNA檢測，才能用於判斷ctDNA中的EGFR突變情形。於ctDNA中所測得的EGFR突變，對於腫瘤組織本身的EGFR突變具有高預測性，但並非所有的EGFR突變都可以藉由這個方法檢測出來 (0.2%偽陽性, 34.3%偽陰性)。見「臨床試驗資料」。 服用IRESSA之病人，曾發生間質性肺病(ILD)，其可能係急性發作，有些病人因而致命(參閱「臨床重要副作用/不良反應」章節)。如果病人出現呼吸症狀之惡化，如呼吸困難、咳嗽及發燒時，應停止用IRESSA治療，並立即著手調查。當確認是間質性肺病時，應停用IRESSA，並給病人適當之治療。 在一項日本之藥物流行病學研究中(參閱「臨床重要副作用/不良反應」章節)，追蹤3159位非小細胞肺癌病人在接受IRESSA或化學治療12週後，其後所產生會發展成間質性肺病(ILD)(不論該病人為接受IRESSA或是化學治療者)之危險因子被定義如下：抽煙、表現狀態差(PS≧2)、電腦斷層掃描下正常肺部覆蓋範圍≦50%、近期內被診斷為非小細胞肺癌(＜6個月)、之前已存在有間質性肺炎、年紀較大(≧55歲)並存在有心臟疾病。在接受這兩種治療時發展成間質性肺炎的病人當中，有下列危險因子的病人的死亡風險比較高：吸煙、電腦斷層掃描下正常肺部覆蓋範圍≦50%、之前已存在有間質性肺炎、年紀較大(≧65歲)、附著胸膜的面積廣泛(≧50%)。 曾發現肝功能試驗異常(包括丙胺酸轉氨酶[ALT]、天門冬胺酸轉氨酶[AST]、膽紅素上升)(參閱「臨床重要副作用/不良反應」章節)之狀況，但很少造成肝炎。有個別分離的肝衰竭報告，在某些情況下造成致命的結果。因此，建議定期檢查肝功能。對肝功能輕度至中度變化者，使用IRESSA應特別謹慎。若變化較嚴重時，應考慮停藥。 在IRESSA的臨床試驗中，曾有發生腦血管事件之報告，但並未確立此種事件與IRESSA的因果關係。 會誘發CYP3A4活性之物質可能會促進代謝且降低血漿中gefitinib之濃度。因此，與CYP3A4誘發物質(如phenytoin、carbamazepine、rifampicin、巴比妥類或St John’s草)併用時，可能會降低效力(參閱「交互作用」章節)。 有報告指出：服用warfarin病人，有些發生國際標準化比值(INR)上升及/或出血(參閱「臨床重要副作用/不良反應」章節)。服用warfarin之病人，應定期檢查凝血酵素原時間(PT)或INR之變化。 會使胃酸之pH值持續上升之藥物，可能會降低血漿中gefitinib之濃度，並因而降低其效力(參閱「交互作用」及「藥物動力學特性」章節)。 應教育病人在發生下列狀況時，應立即尋求醫療上之協助： • 嚴重或持續之腹瀉、噁心、嘔吐或食慾缺乏。 這些症狀應依臨床上之需要來處理(參閱「臨床重要副作用/不良反應」章節)。 病人如出現有急性角膜炎或惡化眼睛疾病現象(如: 眼部發炎、流淚、光敏感、視覺模糊、眼睛痛和/或紅眼)應立即求助眼科專科醫生。 如診斷一旦確認為潰瘍性角膜炎，應中斷IRESSA治療。如症狀不能消除或再使用IRESSA後仍復發，應考慮停止使用IRESSA治療。 在一項以IRESSA及放射治療於新診斷出腦幹神經膠質瘤(brain stem glioma)或不完全切除大腦天幕上惡性神經膠質瘤(incompletely resected supratentorial malignant glioma)之幼兒病人的第一、二期試驗中，45位收案病人中有4例(其中1例為致命性)出現中樞神經出血的現象。另一個中樞神經出血的例子出現在一位罹患室管膜瘤(ependymoma)單獨以IRESSA治療的兒童。在接受IRESSA治療之非小細胞肺癌之成人病人中，並未被證實有增加腦出血的風險。 在第二期臨床試驗資料中，IRESSA及vinorelbine曾一起併用，資料顯示IRESSA可能會使vinorelbine噬中性白血球減少的現象惡化。 服用IRESSA的病人曾有胃腸穿孔的報告，大多數病例還有其他已知危險因子，包括年紀大、併用藥物如類固醇或NSAIDs、潛在的胃腸潰瘍的病史、吸煙或在穿孔部位有腸轉移。 亦請參閱「懷孕」及「哺乳」及「操作機械能力」章節。\n5.2\n藥物濫用及依賴性\n5.3\n操作機械能力\n在接受IRESSA治療期間，曾有衰弱之現象；曾有此症狀之病人駕駛及機器操作時，應細心監看。\n5.4\n實驗室檢測\n5.5\n其他注意事項\n6\n特殊族群注意事項\n依據族群分析癌症病人的結果，預期之穩定態最低濃度，與病人之年齡、體重、性別、種族或肌氨酸酐清除率之間，並無顯著關係存在。\n6.1\n懷孕\nIRESSA並無在懷孕婦女使用之資料。動物實驗顯示有生殖毒性。 育齡婦女應告知避免懷孕。\n6.2\n哺乳\n6.3\n有生育能力的女性與男性\n6.4\n小兒\n6.5\n老年人\n6.6\n肝功能不全\n在一項phase I、open-label的研究中，以單劑量gefitinib 250mg投予因肝硬化(依據Child-Pugh分級)而導致之輕、中或重度肝功能損傷之病人，與健康之控制組比較，所有肝功能損傷之受試群皆有較高的暴露量。在中度及重度肝功能損傷之病人觀察到平均有3.1倍gefitinib暴露量的增加。所有受試之病人皆無癌症，但都有肝硬化且有些病人有肝炎。此一暴露量增加的現象可能為臨床相關的，因為不良反應是與藥物劑量及gefitinib暴露量相關的。 Gefitinib在臨床研究中，已於41位罹患固態腫瘤，且肝功能呈現正常或因肝臟之轉移而肝功能中、重度不良之病人中，進行過評估。結果顯示每日給予250mg之IRESSA下，至血中穩定狀態所需之時間、血漿總清除率、及穩定狀態下之暴露量【Cmaxss(穩定狀態之最高濃度)、AUC24ss(穩定狀態24小時內之曲線下面積)】在肝功能正常及中度不良之兩組病人中，均非常相近。4位因肝臟之轉移而肝功能重度不良病人之數據顯示，其在穩定狀態下之暴露量也與肝功能正常者相似。\n6.7\n腎功能不全\n6.8\n其他族群\n7\n交互作用\n體外研究顯示gefitinib主要係經由CYP3A4代謝。 健康志願者併用rifampicin(強效的3A4誘導劑)時，其gefitinib之AUC平均值，比未併用rifampicin者降低達83%(參閱「警語及注意事項」章節)。 健康志願者併用itraconazole(為CYP3A4抑制劑)時，其gefitinib之AUC平均值，比未併用者增加達80%。此種增加在臨床上可能有其影響，因為不良反應的發生與劑量及藥物有關。 健康志願者併用ranitidine，其劑量使胃液pH值持續上升(達到≧5)時，會導致gefitinib之AUC平均值降低達47%(參閱「警語及注意事項」及「藥物動力學特性」章節)。 曾有報告指出，有些服用warfarin病人發生INR上升及/或出血事件(參閱「警語及注意事項」章節)。\n8\n副作用/不良反應\n8.1\n臨床重要副作用/不良反應\n最常報告之藥物不良反應，發生於20%以上之病人，包括腹瀉及皮膚方面的反應(包括皮疹、面皰、皮膚乾燥及皮癢)。不良反應通常發生於治療之第一個月，且通常為可逆性。約有10%之病人有嚴重之ADR(共同毒性標準(Common Toxicity Criteria，CTC)第3或4級)。大約有3%之病人因為ADR而停止治療。 根據從ISEL、INTEREST及IPASS等 phase III臨床試驗 (2462名接受IRESSA治療的病人)的綜合資料組中得到的相當不良事件報告的發生率，將不良藥物反應 (ADRs) 依頻率區分列於表1；區分這些頻率時，不考慮比較性治療組內的報告頻率，或者研究人員是否認為它與研究藥物有關。 與實驗室檢驗值異常有關的ADRs頻率是以相關檢驗參數相較於基線值有兩種或更多CTC分級變化的病人為依據。 表1按照頻率與系統/器官區分之不良藥物反應： 很常見 (≥ 10%) 胃腸異常： 腹瀉(34.9%)：多為輕或中度本質(CTC第1或2級)，重度(CTC第3或4級)則較少見。 噁心：多為輕度本質(CTC第1級)。 嘔吐(13.8%)：多為輕或中度(CTC第1或2級)。 口腔炎(11.0%)：多為輕度(CTC第1級)。 肝膽異常： 丙胺酸轉胺酶上升(11.4%)：多為輕或中度。 代謝與營養異常： 食慾缺乏(19.7%)：輕或中度(CTC第1或2級)。 皮膚與皮下組織異常： 皮膚反應(57.9%)：多為輕度或中度(CTC第1或2級)紅斑性膿皰疹，部分呈現癢及乾燥，包括皮膚皸裂。 一般異常與給藥部位狀況： 虛弱(17.7%)：多為輕度(CTC第1級)。 常見(≥ 1-<10%) 胃腸異常： 脫水(1.8%)：續發於腹瀉、噁心、嘔吐或食慾缺乏。 口乾＊ (2.0%)：多為輕度(CTC第1級)。 血管異常： 出血(4.3%)，如鼻出血及血尿。 肝膽異常： 天門冬胺酸轉胺酶上升(7.9%)：多為輕或中度(CTC第1或2級)。 總膽固醇上升(2.7%)：多為輕或中度。 腎與泌尿異常： 無症狀之血中肌酸酐實驗室數值上升(1.5%) 蛋白尿(7.7%) 膀胱炎(1.1%) 皮膚與皮下組織異常： 指甲異常(7.9%) 脫髮症(4.7%) 過敏反應(1.1%)，包括血管性水腫和蕁麻疹。 一般異常與給藥部位狀況： 發燒(8.7%) 眼睛異常： 結膜炎、瞼緣炎及乾眼症* (6.7%)：多為輕度本質(CTC第1級)。 呼吸、胸腔與縱隔異常： 間質性肺病(1.3%)：常為重度(CTC第3-4級)。曾有致死之報告。 少見(≥ 0.1-<1%) 胃腸異常： 胰臟炎(0.1%) 胃腸穿孔(0.2%) 肝膽異常： 肝炎** (0.2%) 眼睛異常： 角膜炎(0.12%)、角膜糜爛(0.3%)：可逆性，且有時與睫毛雜亂有關。 皮膚與皮下組織異常： 肢端紅腫症候群 (Palmar-plantar erythrodysesthesia syndrome) 罕見 (≥ 0.01-<0.1%) 皮膚與皮下組織異常： 水泡性狀況包括毒性表皮壞死、史帝文生強生症候群(Stevens Johnson syndrome)及多形性紅斑(0.04%) 皮膚血管炎*** 腎與泌尿異常： 出血性膀胱炎*** *此項反應的發生可能合併其他IRESSA所引起的乾燥症狀(主要為皮膚的反應)。 **這包括個別分離的肝衰竭報告，在某些情況下造成致命的結果。 ***不可能根據phase III臨床試驗區分皮膚血管炎和出血性膀胱炎的頻率，因為可檢測它們的臨床試驗並沒有這些反應的報告，因此頻率是根據歐盟委員會指引(2009年9月)估計的，該指引假設橫跨單一治療臨床試驗有3例報告。\n8.2\n臨床試驗經驗\n8.3\n上市後經驗\n曾報告有貧血、血小板低下之不良反應。 在一項phase III雙盲臨床試驗中(1692位病人)，比較 IRESSA加上最佳支持性照護(BSC)以及安慰劑加上最佳支持性照護(BSC)使用於先前已接受過1或2個化學療程而對於最近一次療程有抵抗性或不耐受之晚期非小細胞肺癌病人，其間質性肺病(ILD)之總發生率為相似的，在兩個治療組皆為約1%。大部分發生間質性肺病(ILD)的病人為東方人種，且在這些接受IRESSA治療之東方人種中，比較接受IRESSA治療及接受安慰劑治療之病人，其間質性肺病(ILD)的發生率是相似的，分別各為約3%及4%。其中一例為致命性案例，此案例發生於接受安慰劑治療之病人。 在一項日本執行之上市後監視研究中(3350位病人)，間質性肺病(ILD)在接受IRESSA治療之病人的通報率為5.8%。 在一項日本之藥物流行病學研究中(參閱「警語及注意事項」章節)，追蹤罹患非小細胞肺癌之病人為期12週，其間質性肺病(ILD)累積起來的發生率(未以病人特徵不平衡校正過)在接受IRESSA治療的病人組為4.0%，而在接受化學治療的病人組為2.1%；若以接受IRESSA治療的病人組比上接受化學治療的病人組，其發展成間質性肺病(ILD)之校正勝算比(OR)為3.2(95%信賴區間(CI)1.9 – 5.4)。在治療的前四週，接受IRESSA治療的病人組明顯地比接受化學治療的病人組有增加間質性肺病(ILD)的危險性(校正勝算比為3.8；95% CI 1.9 – 7.7)；但在之後其相對危險性就較低(校正勝算比為2.5；95% CI 1.1 – 5.8)。 在一項phase III臨床試驗中(1217名病人)，比較IRESSA與carboplatin/ paclitaxel雙重化學治療作為第一線治療，使用治療於亞洲地區之晚期非小細胞肺癌病人，ILD類型事件的發生率在接受IRESSA治療的病人組為2.6%，而在接受carboplatin/paclitaxel雙重治療的病人組為1.4%。\n9\n過量\nIRESSA藥物過量時，並無專一性之療法。與藥物過量有關之不良反應，應給予症狀療法，尤其是嚴重腹瀉應按照臨床需要處理。在第一階段臨床研究中，有少數病人曾已每日高達1000mg之劑量治療。發現有些不良反應之發生頻率及嚴重度會增加，主為腹瀉及皮疹為主。在一項研究中，數量有限的病人每週接受1500 mg至3500 mg之治療。在這項研究中，IRESSA的暴露量並未隨劑量的增加而增加，不良反應的嚴重度多為輕度到中度，與已知的IRESSA安全性一致。\n10\n藥理特性\n10.1\n作用機轉\nGefitinib為表皮生長因子接受體(epidermal growth factor receptor，EGFR)酪胺酸激酶酵素(tyrosine kinase)之專一性抑制劑，通常表現於上皮細胞源頭之人類實體腫瘤。抑制EGFR酪胺酸激酶酵素之活性，便抑制了腫瘤之生長、轉移及血管增生，並促進癌細胞之凋亡。\n10.2\n藥效藥理特性\n服用IRESSA治療對於未曾吸煙，組織學為腺癌之女性或亞洲族群病人更為有益。 抗藥性 大部份具有敏化EGFR激酶突變的NSCLC腫瘤最後會在IRESSA治療中位時間1年後產生抗藥性。在約60%的病例中，抗藥性與繼發的T790M突變有關，因此標靶T790M的酪胺酸激酶酵素抑制劑(TKIs)可能被認為是下一線的治療選擇。其他經由旁路訊號HER2、MET基因擴增和PIK3CA突變等EGFR訊息阻斷試劑治療，可能也是導致抗藥性的潛在機轉。有5-10%的病例有表現型(Phenotypic)轉換成小細胞肺癌的情形。\n10.3\n臨床前安全性資料\nGefitinib顯示出其並無導致基因毒性之可能性。 如同對gefitinib藥理活性之期待一樣，在每天每公斤20mg之劑量下，雌性大鼠之生殖力會降低。在其器官形成期間，以較高之劑量(每天每公斤30mg)，對大鼠胚胎之發育並無影響；然而在兔子，每天每公斤20mg之劑量(及更高之劑量)。此化合物並不會導致這兩種動物之畸形。以每天每公斤20mg之劑量，在懷孕至生產之期間給藥時，會使幼胎之存活率下降(參閱「懷孕及哺乳」章節)。 產後14天之老鼠，口服給予以碳-14標示之gefitinib，結果乳汁中放射性活性之濃度，比血液中還要高(參閱「懷孕及哺乳」章節)。 由非臨床研究(體外)之資料顯示：gefitinib對心臟動作電位再極化之程序(如QT間距)，有抑制之可能性存在。臨床經驗未顯示QT間距延長與gefitinib間有因果關係。 由一個歷時兩年、作用於大鼠(rat)之致癌性之研究結果顯示，同時在雄鼠及雌鼠發現少數但統計上有意義之增加肝細胞腺瘤發生率；而在高劑量時(10mg/kg/day)在雌鼠發現少數但統計上有意義之增加腸系膜淋巴結血管瘤發生率。同樣增加肝細胞腺瘤發生率的情形也發生在另一項歷時兩年、作用於小鼠(mice)之致癌性之研究，給予雄鼠50mg/kg/day之劑量發現有小量增加其發生率，而當以90mg/kg/day高劑量給予時(自第22禮拜、從劑量125mg/kg/day開始遞減)，同時在雄鼠、雌鼠發現有小量增加其發生率。此作用在雌鼠有達到統計上顯著意義，但並非雄鼠。此發現對臨床之意義，目前尚未清楚。\n11\n藥物動力學特性\n在靜脈給藥後，gefitinib迅速地由血中清除，廣泛地分布於體內，排除半衰期之平均值為48小時。癌症病人口服後，吸收較慢，其排除半衰期為41小時。Gefitinib每日給藥1次，會造成2-8倍的蓄積，在7-10次劑量之後，可達到血中穩定狀態濃度。造成在穩定狀態下，於24小時給藥間隔中，血漿中之藥物濃度通常會維持在2-3倍的濃度變化範圍之內。 吸收： IRESSA在口服後，gefitinib在血漿中之最高濃度，通常發生於在給藥後3-7小時。癌症病人之絕對生體可用率，平均為59%。食物對gefitinib之暴露量(exposure)並無顯著之影響。然在一項研究中，健康志願者之胃液酸鹼度維持在5以上時，gefitinib之暴露量降低達47%(參閱「警語及注意事項」及「交互作用」章節)。 分布： 在穩定態濃度下，gefitinib分布體積之平均值為1400L，表示其廣泛地進入組織之內。其與血漿蛋白結合率約為90%；Gefitinib主要與血清中之白蛋白及α1-酸性醣蛋白結合。 代謝： 由體外實驗之資料顯示：在P450異酵素中，主要是CYP3A4參予了gefitinib之氧化性代謝。 由體外實驗顯示出gefitinib對CYP2D6有一定程度之抑制作用。在臨床研究中，將gefitinib與metoprolol(為CYP2D6之受質)同時給予病人後，導致metoprolol之暴露量小幅增加(35%)，一般認為對臨床上並無重大之影響。 在動物實驗中，Gefitinib並無誘導酵素之作用；且對任何其他細胞色素P450酵素，並無顯著之抑制作用(體外實驗)。 Gefitinib之代謝中，其生體轉化已鑑定出三個位置：包括N-propylmorpholino基團之代謝、quinazoline甲氧基取代物之去甲基作用，及鹵化苯基團之去氟化作用。已有五種代謝物自糞便萃取物中被完全鑑定出，最主要的成分為O-desmethyl gefitinib，雖然此一成分只負責了藥物劑量的14%。 在人類血漿中已有8種代謝物被完全鑑定出來。在人類血漿中所鑑定出的主要代謝物為o-desmethyl gefitinib，其對EGFR刺激細胞生長之抑制能力，比gefitinib低14倍，且對老鼠腫瘤細胞生長並無抑制作用，因此認為其不太可能對gefitinib之臨床活性有影響。 從體外試驗顯示，O-desmethyl gefitinib是經由CYP2D6代謝而生成。在一項做於健康志願者的臨床試驗，根據CYP2D6的基因型狀態，評估CYP2D6在代謝清除gefitinib上所扮演的角色。在代謝較差的受試者，O-desmethyl gefitinib的生成未達可測量的量。Gefitinib暴露量從代謝好的到代謝差的受試群其範圍廣且有重疊，但在代謝較差的受試群，gefitinib的平均暴露量較高且達兩倍。一些CYP2D6不活化的受試者可能達到較高的平均暴露量，此一現象可能為臨床相關的，因為不良反應是與藥物劑量及暴露量相關的。 排除： Gefitinib之血漿總清除率約為500公撮/分。主經由糞便排出，其經由腎臟排出之藥物及代謝產物，比投予劑量之4%還低。\n12\n臨床試驗資料\nIPASS 研究： 自一項以亞洲1217名晚期NSCLC (IIIB或IV期)，組織學是腺癌，而且以前少量吸煙 (停止吸煙超過15年，而且吸煙<10包年) 或從不吸煙，以及也未曾接受化學治療的病人為對象的phase III臨床試驗中，IRESSA對試驗主要療效指標疾病無惡化存活期(PFS) (風險率 [HR] 0.741，95% CI 0.652-0.845，p<0.0001) 的療效優於carboplatin (AUC 5.0或6.0)/paclitaxel (200 mg/m2 )。治療效果並不固定，起初carboplatin/paclitaxel較好，但後來IRESSA較佳，可能是EGFR突變狀態造成不同的PFS結果。EGFR突變狀態對於比較IRESSA與carboplatin/ paclitaxel的效果來說，是很強的預測生物標記。 IRESSA組的客觀反應率(43.0%)也優於carboplatin/paclitaxel 組(32.2%) (OR 1.59， 95% CI 1.25-2.01，p=0.0001)。接受IRESSA治療的病人明顯比接受carboplatin/paclitaxel治療的病人在生活品質(QOL)上得到較重要的改善(癌症治療功能性評估—肺癌 [FACT-L] 總分；48% 比 41%，OR 1.34，95% CI 1.06-1.69，p=0.0148; 試驗結果指數 [TOI]) 46%比33%，OR 1.78，95% CI 1.40-2.26，p<0.0001)。兩組經歷到肺癌症狀改善病人的比例相似 (FACT-L 肺癌分量表 [LCS])，IRESSA 組 52%，carboplatin/paclitaxel組49% (OR 1.13，95% CI 0.90-1.42，p=0.3037)。 進行初步分析時，對生物標記數據進行事先計畫的探索性分析。總共437名病人可評估的EGFR突變分析數據。在EGFR突變陽性病人中，IRESSA組的PFS明顯比carboplatin/paclitaxel組長 (n=261，HR 0.48，95% CI 0.36-0.64，p<0.0001)；而在EGFR突變陰性病人中，carboplatin/paclitaxel組的PFS明顯比IRESSA組長 (n=176，HR 2.85，95% CI 2.05-3.98，p<0.0001)。若以使用DxS EGFR 29突變檢測組的突變特異性擴增系統 (ARMS) 檢測出29種EGFR突變之中ㄧ種，就被視為EGFR突變陽性。倘若樣本完全分析成功，而且未檢測到29種EGFR突變之中任何一種，病人就被視為EGFR突變陰性。在EGFR突變狀態未知的病人中，PFS結果(gefitinib風險率0.68，95% CI 0.58-0.81，p <0.0001)與整體族群相似。 在EGFR突變陽性病人中，IRESSA組的客觀反應率 (71.2%) 優於carboplatin/ paclitaxel 組(47.3%) (OR 2.751，95% CI 1.646-4.596，p=0.0001)；在EGFR突變陰性病人中，carboplatin/paclitaxel組的客觀反應率(23.5%)優於IRESSA 組(1.1%) (OR 0.036，95% CI 0.005-0.273，p=0.0013)。 在EGFR突變陽性病人中，接受IRESSA治療的病人明顯比接受carboplatin/ paclitaxel 治療的病人得到較佳的生活品質(QOL)和肺癌症狀改善(FACT-L 總分；70.2% 比44.5%，p<0.0001) (TOI 70.2% 比38.3%，p<0.0001) (LCS 75.6%比53.9%， p=0.0003)。而在EGFR突變陰性病人中，生活品質(QOL)和肺癌症狀得到改善者，接受carboplatin/paclitaxel治療的病人反而比接受IRESSA治療的病人多(FACT-L 總分；36.3% 比14.6%，p=0.0021) (TOI 28.8%比12.4%，p=0.0111) (LCS 47.5%比20.2%，p=0.0002)。 於954人死亡(78% 到期)後執行整體存活率(OS)分析，表明在整體研究族群中，IRESSA組的OS與carboplatin/paclitaxel組的差異沒有統計學意義(HR 0.901，95% CI 0.793-1.023，P=0.1087)。中位OS：IRESSA組18.8個月，carboplatin/paclitaxel組17.4個月。 按照EGFR突變狀態進行的OS分析顯示，在已知為突變陽性的腫瘤病人中，IRESSA組的OS與carboplatin/paclitaxel組沒有顯著差異(HR 1.002，95% CI 0.756-1.328；中位OS 21.6個月比21.9個月)；在已知為突變陰性的病人中，IRESSA組的OS與carboplatin/paclitaxel組也沒有顯著差異(HR 1.181，95% CI 0.857-1.628，中位OS 11.2個月比12.7個月)。在突變狀態未知的病人中，OS的結果(HR 0.818，95% CI 0.696-0.962，中位OS18.9個月比17.2個月)與整體族群一致。 IPASS的試驗顯示，在未曾接受過治療，腫瘤有EGFR酪胺酸激酶酵素活化突變的局部晚期或轉移性NSCLC病人中，IRESSA對PFS、ORR、QOL及症狀緩解的療效優於carboplatin/paclitaxel，整體存活率則無顯著差異。 INTEREST 研究： 在一項包含1466名罹患局部惡化或轉移之非小細胞肺癌，以前接受過以platinum為基礎的化學治療，而且有資格進一步接受治療的病人的phase III臨床試驗中，證明IRESSA在整體存活期方面不劣於docetaxel (75 mg/m2 ) (風險率 [HR] 1.020，96% 信賴區間 [CI] 0.905-1.150 [CI全然低於非劣效性限值1.154]，中位數為7.6個月及8.0個月)。 IRESSA 與docetaxel相比，疾病無惡化存活期類似 (HR 1.04，95% CI 0.93-1.18，p=0.466，中位數為2.2個月及2.7 個月)，客觀反應率也相似 (9.1%比7.6%，勝算比 [OR] 1.22，95% CI 0.82-1.84，p=0.3257)。在臨床上接受IRESSA治療的病人明顯比接受docetaxel治療的病人有較佳的QOL改善(癌症治療功能性評估—肺癌 [FACT-L] 試驗結果指數[TOI]：17%比10%，p=0.0026；FACT-L 總分：25%比15%，p<0.0001)。這兩個治療組中肺癌症狀有改善的病人比例相類似(FACT-L 肺癌分量表 [LCS] 20%比17%，p=0.1329)。 在共同主要分析中，評估174名基因拷貝數較高之病人之整體存活期時並未證明IRESSA優於docetaxel，即兩組中基因拷貝數較高之病人的存活期結果相似 (HR 1.087，95% CI 0.782-1.510，p=0.6199，中位數為8.4 個月及7.5 個月)。 ISEL研究： 在一項包含1692名病人的phase III雙盲臨床試驗中，比較 IRESSA加上最佳支持性照護(BSC)以及安慰劑加上最佳支持性照護(BSC)使用於先前已接受過1或2個化學治療療程，而對於最近一次療程有抵抗性或不耐受之晚期非小細胞肺癌病人之療效，發現IRESSA在整體族群中(HR 0.89，CI 0.77-1.02，p=0.09，IRESSA組及安慰劑組的中位數分別為5.6個月及5.1個月)，或是腺癌病人中(HR 0.84，CI 0.68-1.03，p=0.09，IRESSA組及安慰劑組之中位數分別為6.3個月及5.4個月)並沒有顯著的延長存活期。在比較IRESSA與安慰劑之療效的事先計劃的次族群分析，顯示出IRESSA在東方人種(HR=0.66，CI 0.48-0.91，p=0.01，中位數為9.5個月及5.5個月)，以及從未吸煙的病人(HR=0.67, CI 0.49-0.92, p=0.01，中位數為8.9個月及6.1個月)，其存活期的在統計上有顯著意義的增加。 探索性分析EGFR之基因拷貝數，以IRESSA與安慰劑來做比較，其資料顯示基因拷貝數較高之病人比基因拷貝數低的病人有較大的存活療效(干擾p值=0.0448)。基因拷貝數高之病人，其IRESSA對安慰劑之風險率為0.61(N=114，95% CI 0.36-1.04，p=0.067)，而基因拷貝數低之病人其風險率為1.16(N=256，95% CI 0.81-1.64，p=0.42)。對於那些未測量EGFR之基因拷貝數(gene copy number)的病人(N=1322，HR=0.85，CI 0.73-0.99，p=0.032)，如同預期，其風險率與整體研究族群相似。 IFUM研究： IFUM研究是一個單一治療組多中心研究，在罹患活化、敏化EGFR突變陽性NSCLC的白人病人(n =106)中進行的，要確認gefitinib的活性在白人和亞洲人中是類似的。根據研究主持人的審查，ORR為70%，中位PFS為9.7個月。這些數據與IPASS研究的報告類似。 循環腫瘤DNA (ctDNA) 在IFUM試驗中，分析了腫瘤組織切片與血中採集的ctDNA的突變。兩種樣本共有1060位接受篩檢的病人，其中共有652位病人的樣本可供分析。用Qiagen Therascreen EGFR RGO PCR組套檢測ctDNA中的EGFR突變，其敏感度(真陽性率)(sensitivity)為65.7%，特異度(真陰性率)(specificity)為99.8%，陽性預測值 (positive predictive value) 為98.6%，陰性預測值 (negative predictive value) 為93.8%。見表2。 整個IFUM試驗中受測者的客觀反應率(objective response rate, ORR) 為69.8% (95% CI: 60.5% - 77.7%)，其中ctDNA突變陽性的ORR為77.3% (95% CI: 65.8 - 85.7)。 表2 所有接受篩檢且可評估的病人中，以腫瘤組織切片與ctDNA兩種檢測方法所測得的突變結果摘要 Summary of baseline Mutation for Tumour and ctDNA Samples in All Screened Patients evaluable for both samples 測量Measure 定義Definition IFUM Rate %(CI) IFUM N 一致性比例 (Proportion of Concordance) 腫瘤組織切片與ctDNA結果相同的次數 Number of times that the ctDNA and tumour results agree 94.3 (92.3, 96.0) 652 敏感度 (Sensitivity) 腫瘤組織切片突變(+) 且 ctDNA突變(+) 的比例 Proportion of tumour M+ that are M+ by ctDNA 65.7 (55.8, 74.7) 105 特異度 (Specificity) 腫瘤組織切片突變(-) 且 ctDNA突變(-) 的比例 Proportion of tumour M- that are M- by ctDNA) 99.8 (99.0, 100.0) 547 陽性預測值 (Positive Predictive Value) ctDNA突變(+)且腫瘤組織切片突變(+)的比例 Proportion of ctDNA M+ that are M+ by tumour 98.6 (92.3, 100.0) 70 陰性預測值 (Negative Predictive Value) ctDNA突變(-)且腫瘤組織切片突變(-)的比例 Proportion of ctDNA M- that are M- by tumour 93.8 (91.5, 95.6) 582 這些資料與IPASS中計劃的日本族群的探索性次群組分析得到的結果一致。在IPASS試驗中，ctDNA是由血液而非血漿中取得，以EGFR突變檢測組套(DxS)進行EGFR突變分析(N= 86)。其一致性為66%，敏感度為43.1%，特異度為100%，陽性預測值 (positive predictive value) 為100%，陰性預測值 (negative predictive value) 為54.7%。\n13\n包裝及儲存\n13.1\n包裝\n請參閱外包裝上之包裝規格。\n13.2\n效期\n請參閱外包裝上之有效期限。\n13.3\n儲存條件\n貯存於30℃以下。\n13.4\n儲存注意事項\n14\n病人使用須知\n15\n其他\n本版修定日期：2020年08月31日 (CDS) 本註冊商標屬AstraZeneca集團之財產。",
+      "main_factories": [
+        {
+          "number": "1",
+          "name": "NIPRO PHARMA CORPORATION KAGAMIISHI PLANT",
+          "address": "428, OKANOUCHI, KAGAMIISHI-MACHI, IWASE-GUN, FUKUSHIMA, JAPAN"
+        }
+      ],
+      "sub_factories": [
+        {
+          "number": "1",
+          "name": "ASTRAZENECA UK LIMITED",
+          "address": "SILK ROAD BUSINESS PARK,MACCLESFIELD,CHESHIRE,SK10 2NA, UK"
+        }
+      ],
+      "companies": [
+        {
+          "number": "1",
+          "name": "臺灣阿斯特捷利康股份有限公司",
+          "address": "台北市大安區敦化南路二段207號21樓"
+        }
+      ]
+    }
+  ]
+}
