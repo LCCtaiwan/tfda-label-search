@@ -1,0 +1,582 @@
+{
+  "schema_version": 1,
+  "retrieved_at": "2026-12-02T18:09:03.615761+00:00",
+  "source": {
+    "provider": "衛生福利部食品藥物管理署",
+    "endpoint": "https://mcp.fda.gov.tw/Serv/Query.asmx/GetDrugDoc",
+    "query": {
+      "license": "01049468",
+      "s_code": "",
+      "startdate": "",
+      "enddate": ""
+    }
+  },
+  "document_count": 1,
+  "invalid_xml_chars_removed": 0,
+  "documents": [
+    {
+      "id": "衛署藥製字第049468號:2",
+      "source_kind": "tfda_structured_insert",
+      "license_no": "衛署藥製字第049468號",
+      "matched_license_code": "01049468",
+      "matched_nhi_code": "",
+      "drug_name_zh": "\"台灣大塚\"莎林生理食鹽水(沖洗液)",
+      "drug_name_en": "Normal saline solution\"TWOP\"",
+      "drug_category": "醫師藥師藥劑生指示藥品",
+      "display_category": "",
+      "version": "2",
+      "approved_at": "2022-05-06",
+      "characteristics": {
+        "html": "<p><span style=\"font-family:標楷體;\">本品係日本藥局方收載</span><span style=\"font-family:'Times New Roman';\"> Isotonic Sodium Chloride Solution</span><span style=\"font-family:標楷體;\"> 之製品。為組成最簡單的體液等張液，具有補給水分、供應鈉離子及氯離子、利尿等作用，在手術、火傷、脫水等喪失大量體液的場合，治療上不可或缺的製劑。因此適用於皮膚、表淺創傷面、黏膜的洗淨。</span></p>",
+        "text": "本品係日本藥局方收載 Isotonic Sodium Chloride Solution 之製品。為組成最簡單的體液等張液，具有補給水分、供應鈉離子及氯離子、利尿等作用，在手術、火傷、脫水等喪失大量體液的場合，治療上不可或缺的製劑。因此適用於皮膚、表淺創傷面、黏膜的洗淨。"
+      },
+      "warning": {
+        "html": "",
+        "text": ""
+      },
+      "sections": [
+        {
+          "id": "1",
+          "parent_id": null,
+          "level": 1,
+          "number": "1",
+          "title": "成分",
+          "title_html": "成分",
+          "path": [
+            "成分"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "1\n成分",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.1",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.1",
+          "title": "有效成分及含量",
+          "title_html": "有效成分及含量",
+          "path": [
+            "成分",
+            "有效成分及含量"
+          ],
+          "content_text": "每毫升含Sodium Chloride 9mg",
+          "content_html": "<p><span style=\"color:black;font-family:標楷體;\"><strong>每毫升含</strong></span><span style=\"color:black;font-family:'Times New Roman';\"><strong>Sodium Chloride 9mg</strong></span></p>",
+          "search_text": "1.1\n有效成分及含量\n每毫升含Sodium Chloride 9mg",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.2",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.2",
+          "title": "其他成分(賦形劑)",
+          "title_html": "其他成分(賦形劑)",
+          "path": [
+            "成分",
+            "其他成分(賦形劑)"
+          ],
+          "content_text": "Water for injection",
+          "content_html": "<p><span style=\"font-family:'Times New Roman';\">Water for injection</span></p>",
+          "search_text": "1.2\n其他成分(賦形劑)\nWater for injection",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "2",
+          "parent_id": null,
+          "level": 1,
+          "number": "2",
+          "title": "用途(適應症)",
+          "title_html": "用途(適應症)",
+          "path": [
+            "用途(適應症)"
+          ],
+          "content_text": "用於皮膚、表淺創傷面、黏膜的洗淨。",
+          "content_html": "<p><span style=\"font-family:標楷體;\">用於皮膚、表淺創傷面、黏膜的洗淨。</span></p>",
+          "search_text": "2\n用途(適應症)\n用於皮膚、表淺創傷面、黏膜的洗淨。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3",
+          "parent_id": null,
+          "level": 1,
+          "number": "3",
+          "title": "使用上注意事項",
+          "title_html": "使用上注意事項",
+          "path": [
+            "使用上注意事項"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3\n使用上注意事項",
+          "images": [],
+          "style": {
+            "border": true,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.1",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.1",
+          "title": "有下列情形者，請勿使用",
+          "title_html": "有下列情形者，請勿使用",
+          "path": [
+            "使用上注意事項",
+            "有下列情形者，請勿使用"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.1\n有下列情形者，請勿使用",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.1.1",
+          "parent_id": "3.1",
+          "level": 3,
+          "number": "3.1.1",
+          "title": "曾因本藥成分引起過敏的人。",
+          "title_html": "曾因本藥成分引起過敏的人。",
+          "path": [
+            "使用上注意事項",
+            "有下列情形者，請勿使用",
+            "曾因本藥成分引起過敏的人。"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.1.1\n曾因本藥成分引起過敏的人。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.2",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.2",
+          "title": "有下列情形者，使用前請洽醫師診治",
+          "title_html": "有下列情形者，使用前請洽醫師診治",
+          "path": [
+            "使用上注意事項",
+            "有下列情形者，使用前請洽醫師診治"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.2\n有下列情形者，使用前請洽醫師診治",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.3",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.3",
+          "title": "有下列情形者，使用前請先諮詢醫師藥師藥劑生",
+          "title_html": "有下列情形者，使用前請先諮詢醫師藥師藥劑生",
+          "path": [
+            "使用上注意事項",
+            "有下列情形者，使用前請先諮詢醫師藥師藥劑生"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.3\n有下列情形者，使用前請先諮詢醫師藥師藥劑生",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.4",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.2",
+          "title": "其他使用上注意事項",
+          "title_html": "其他使用上注意事項",
+          "path": [
+            "使用上注意事項",
+            "其他使用上注意事項"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.2\n其他使用上注意事項",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.2.1",
+          "parent_id": "3.4",
+          "level": 3,
+          "number": "3.2.1",
+          "title": "本製品於運銷過程中，可能因受撞擊，致使容器產生破裂、縫隙、藥品受汙染，固有藥液不澄清或有異物時，請勿使用。",
+          "title_html": "本製品於運銷過程中，可能因受撞擊，致使容器產生破裂、縫隙、藥品受汙染，固有藥液不澄清或有異物時，請勿使用。",
+          "path": [
+            "使用上注意事項",
+            "其他使用上注意事項",
+            "本製品於運銷過程中，可能因受撞擊，致使容器產生破裂、縫隙、藥品受汙染，固有藥液不澄清或有異物時，請勿使用。"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.2.1\n本製品於運銷過程中，可能因受撞擊，致使容器產生破裂、縫隙、藥品受汙染，固有藥液不澄清或有異物時，請勿使用。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.2.2",
+          "parent_id": "3.4",
+          "level": 3,
+          "number": "3.2.2",
+          "title": "當日未使用完的藥液，請勿繼續使用。",
+          "title_html": "當日未使用完的藥液，請勿繼續使用。",
+          "path": [
+            "使用上注意事項",
+            "其他使用上注意事項",
+            "當日未使用完的藥液，請勿繼續使用。"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.2.2\n當日未使用完的藥液，請勿繼續使用。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.2.3",
+          "parent_id": "3.4",
+          "level": 3,
+          "number": "3.2.3",
+          "title": "為防止兒童誤食請妥善保管。",
+          "title_html": "為防止兒童誤食請妥善保管。",
+          "path": [
+            "使用上注意事項",
+            "其他使用上注意事項",
+            "為防止兒童誤食請妥善保管。"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.2.3\n為防止兒童誤食請妥善保管。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.2.4",
+          "parent_id": "3.4",
+          "level": 3,
+          "number": "3.2.4",
+          "title": "使用前請洗淨雙手。",
+          "title_html": "使用前請洗淨雙手。",
+          "path": [
+            "使用上注意事項",
+            "其他使用上注意事項",
+            "使用前請洗淨雙手。"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.2.4\n使用前請洗淨雙手。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.2.5",
+          "parent_id": "3.4",
+          "level": 3,
+          "number": "3.2.5",
+          "title": "請勿直接碰觸藥液沖出口或分裝使用，以防污染。",
+          "title_html": "請勿直接碰觸藥液沖出口或分裝使用，以防污染。",
+          "path": [
+            "使用上注意事項",
+            "其他使用上注意事項",
+            "請勿直接碰觸藥液沖出口或分裝使用，以防污染。"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.2.5\n請勿直接碰觸藥液沖出口或分裝使用，以防污染。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.2.6",
+          "parent_id": "3.4",
+          "level": 3,
+          "number": "3.2.6",
+          "title": "蓋子請保持潔淨，使用後請蓋緊瓶蓋。",
+          "title_html": "蓋子請保持潔淨，使用後請蓋緊瓶蓋。",
+          "path": [
+            "使用上注意事項",
+            "其他使用上注意事項",
+            "蓋子請保持潔淨，使用後請蓋緊瓶蓋。"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.2.6\n蓋子請保持潔淨，使用後請蓋緊瓶蓋。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "4",
+          "parent_id": null,
+          "level": 1,
+          "number": "4",
+          "title": "用法用量",
+          "title_html": "用法用量",
+          "path": [
+            "用法用量"
+          ],
+          "content_text": "依傷口需要、適量沖洗、一日數回。",
+          "content_html": "<p><span style=\"font-family:標楷體;\">依傷口需要、適量沖洗、一日數回。</span></p>",
+          "search_text": "4\n用法用量\n依傷口需要、適量沖洗、一日數回。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5",
+          "parent_id": null,
+          "level": 1,
+          "number": "5",
+          "title": "警語",
+          "title_html": "警語",
+          "path": [
+            "警語"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "5\n警語",
+          "images": [],
+          "style": {
+            "border": true,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.1",
+          "parent_id": "5",
+          "level": 2,
+          "number": "",
+          "title": "服用/使用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生",
+          "title_html": "服用/使用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生",
+          "path": [
+            "警語",
+            "服用/使用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "服用/使用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.2",
+          "parent_id": "5",
+          "level": 2,
+          "number": "",
+          "title": "使用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治",
+          "title_html": "使用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治",
+          "path": [
+            "警語",
+            "使用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "使用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.1",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.1",
+          "title": "使用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治",
+          "title_html": "使用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治",
+          "path": [
+            "警語",
+            "使用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "5.1\n使用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.1.1",
+          "parent_id": "5.1",
+          "level": 3,
+          "number": "5.1.1",
+          "title": "有任何不適情況發生",
+          "title_html": "有任何不適情況發生",
+          "path": [
+            "警語",
+            "使用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治",
+            "有任何不適情況發生"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "5.1.1\n有任何不適情況發生",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6",
+          "parent_id": null,
+          "level": 1,
+          "number": "6",
+          "title": "包裝",
+          "title_html": "包裝",
+          "path": [
+            "包裝"
+          ],
+          "content_text": "4000毫升以下塑膠瓶裝。",
+          "content_html": "<p><span style=\"font-family:'Times New Roman';\">4000</span><span style=\"font-family:標楷體;\">毫升以下塑膠瓶裝。</span></p>",
+          "search_text": "6\n包裝\n4000毫升以下塑膠瓶裝。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "7",
+          "parent_id": null,
+          "level": 1,
+          "number": "7",
+          "title": "貯存",
+          "title_html": "貯存",
+          "path": [
+            "貯存"
+          ],
+          "content_text": "30°C以下貯存",
+          "content_html": "<p><span style=\"font-family:'Times New Roman';\">30°C</span><span style=\"font-family:標楷體;\">以下貯存</span></p>",
+          "search_text": "7\n貯存\n30°C以下貯存",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "8",
+          "parent_id": null,
+          "level": 1,
+          "number": "8",
+          "title": "有效期限",
+          "title_html": "有效期限",
+          "path": [
+            "有效期限"
+          ],
+          "content_text": "請見外箱或標籤上之標示",
+          "content_html": "<p><span style=\"font-family:標楷體;\">請見外箱或標籤上之標示</span></p>",
+          "search_text": "8\n有效期限\n請見外箱或標籤上之標示",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        }
+      ],
+      "full_text": "本品係日本藥局方收載 Isotonic Sodium Chloride Solution 之製品。為組成最簡單的體液等張液，具有補給水分、供應鈉離子及氯離子、利尿等作用，在手術、火傷、脫水等喪失大量體液的場合，治療上不可或缺的製劑。因此適用於皮膚、表淺創傷面、黏膜的洗淨。\n1\n成分\n1.1\n有效成分及含量\n每毫升含Sodium Chloride 9mg\n1.2\n其他成分(賦形劑)\nWater for injection\n2\n用途(適應症)\n用於皮膚、表淺創傷面、黏膜的洗淨。\n3\n使用上注意事項\n3.1\n有下列情形者，請勿使用\n3.1.1\n曾因本藥成分引起過敏的人。\n3.2\n有下列情形者，使用前請洽醫師診治\n3.3\n有下列情形者，使用前請先諮詢醫師藥師藥劑生\n3.2\n其他使用上注意事項\n3.2.1\n本製品於運銷過程中，可能因受撞擊，致使容器產生破裂、縫隙、藥品受汙染，固有藥液不澄清或有異物時，請勿使用。\n3.2.2\n當日未使用完的藥液，請勿繼續使用。\n3.2.3\n為防止兒童誤食請妥善保管。\n3.2.4\n使用前請洗淨雙手。\n3.2.5\n請勿直接碰觸藥液沖出口或分裝使用，以防污染。\n3.2.6\n蓋子請保持潔淨，使用後請蓋緊瓶蓋。\n4\n用法用量\n依傷口需要、適量沖洗、一日數回。\n5\n警語\n服用/使用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生\n使用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治\n5.1\n使用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治\n5.1.1\n有任何不適情況發生\n6\n包裝\n4000毫升以下塑膠瓶裝。\n7\n貯存\n30°C以下貯存\n8\n有效期限\n請見外箱或標籤上之標示",
+      "main_factories": [
+        {
+          "number": "1",
+          "name": "台灣大塚製藥股份有限公司中壢工廠",
+          "address": "桃園市中壢區吉林路15號"
+        }
+      ],
+      "sub_factories": [],
+      "companies": [
+        {
+          "number": "1",
+          "name": "台灣大塚製藥股份有限公司",
+          "address": "台北市中山區復興北路378號11樓"
+        }
+      ]
+    }
+  ]
+}

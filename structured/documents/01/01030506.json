@@ -1,0 +1,365 @@
+{
+  "schema_version": 1,
+  "retrieved_at": "2026-12-02T17:55:00.783086+00:00",
+  "source": {
+    "provider": "衛生福利部食品藥物管理署",
+    "endpoint": "https://mcp.fda.gov.tw/Serv/Query.asmx/GetDrugDoc",
+    "query": {
+      "license": "01030506",
+      "s_code": "",
+      "startdate": "",
+      "enddate": ""
+    }
+  },
+  "document_count": 1,
+  "invalid_xml_chars_removed": 0,
+  "documents": [
+    {
+      "id": "衛署藥製字第030506號:2",
+      "source_kind": "tfda_structured_insert",
+      "license_no": "衛署藥製字第030506號",
+      "matched_license_code": "01030506",
+      "matched_nhi_code": "",
+      "drug_name_zh": "\"華興\" 潔樂消毒液",
+      "drug_name_en": "ZERO LIQUID \"H.S.\"",
+      "drug_category": "醫師藥師藥劑生指示藥品",
+      "display_category": "",
+      "version": "2",
+      "approved_at": "2022-05-06",
+      "characteristics": {
+        "html": "<p><span style=\"font-family:新細明體;\">本品因Cetrimide及Chlorhexidine Gluconate之加乘作用，故對革蘭氏陽性菌及革蘭氏陰性菌均有良好之殺菌效果。</span></p>",
+        "text": "本品因Cetrimide及Chlorhexidine Gluconate之加乘作用，故對革蘭氏陽性菌及革蘭氏陰性菌均有良好之殺菌效果。"
+      },
+      "warning": {
+        "html": "",
+        "text": ""
+      },
+      "sections": [
+        {
+          "id": "1",
+          "parent_id": null,
+          "level": 1,
+          "number": "1",
+          "title": "成分",
+          "title_html": "成分",
+          "path": [
+            "成分"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "1\n成分",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.1",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.1",
+          "title": "有效成分及含量",
+          "title_html": "有效成分及含量",
+          "path": [
+            "成分",
+            "有效成分及含量"
+          ],
+          "content_text": "本品中Each ml contains： Cetrimide……….……….……………………………150mg(15.0%W/V) Chlorhexidine Gluconate……….……….………………15mg(1.5%W/V)",
+          "content_html": "<p style=\"text-align:center;\"><span style=\"font-family:新細明體;\">本品中Each ml contains：</span></p><p style=\"text-align:center;\"><span style=\"font-family:新細明體;\">Cetrimide……….……….……………………………150mg(15.0%W/V)</span></p><p style=\"text-align:center;\"><span style=\"font-family:新細明體;\">Chlorhexidine Gluconate……….……….………………15mg(1.5%W/V)</span></p>",
+          "search_text": "1.1\n有效成分及含量\n本品中Each ml contains： Cetrimide……….……….……………………………150mg(15.0%W/V) Chlorhexidine Gluconate……….……….………………15mg(1.5%W/V)",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.2",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.2",
+          "title": "其他成分(賦形劑)",
+          "title_html": "其他成分(賦形劑)",
+          "path": [
+            "成分",
+            "其他成分(賦形劑)"
+          ],
+          "content_text": "Tartrazine、Alcohol、SOLO PIN Extract、Purified Water 。",
+          "content_html": "<p style=\"text-align:center;\"><span style=\"font-family:新細明體;\">Tartrazine、Alcohol、SOLO PIN Extract、Purified Water&nbsp;。</span></p>",
+          "search_text": "1.2\n其他成分(賦形劑)\nTartrazine、Alcohol、SOLO PIN Extract、Purified Water 。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "2",
+          "parent_id": null,
+          "level": 1,
+          "number": "2",
+          "title": "用途(適應症)",
+          "title_html": "用途(適應症)",
+          "path": [
+            "用途(適應症)"
+          ],
+          "content_text": "ㄧ般外用消毒劑，可當作初步傷口處理。",
+          "content_html": "<p style=\"text-align:center;\"><span style=\"font-family:新細明體;\">ㄧ般外用消毒劑，可當作初步傷口處理。</span></p>",
+          "search_text": "2\n用途(適應症)\nㄧ般外用消毒劑，可當作初步傷口處理。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3",
+          "parent_id": null,
+          "level": 1,
+          "number": "3",
+          "title": "使用上注意事項",
+          "title_html": "使用上注意事項",
+          "path": [
+            "使用上注意事項"
+          ],
+          "content_text": "不得內服。",
+          "content_html": "<p style=\"text-align:center;\"><span style=\"font-family:新細明體;\">不得內服。</span></p>",
+          "search_text": "3\n使用上注意事項\n不得內服。",
+          "images": [],
+          "style": {
+            "border": true,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.1",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.1",
+          "title": "有下列情形者，請勿使用",
+          "title_html": "有下列情形者，請勿使用",
+          "path": [
+            "使用上注意事項",
+            "有下列情形者，請勿使用"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.1\n有下列情形者，請勿使用",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.2",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.2",
+          "title": "有下列情形者，使用前請洽醫師診治",
+          "title_html": "有下列情形者，使用前請洽醫師診治",
+          "path": [
+            "使用上注意事項",
+            "有下列情形者，使用前請洽醫師診治"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.2\n有下列情形者，使用前請洽醫師診治",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.3",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.3",
+          "title": "有下列情形者，使用前請先諮詢醫師藥師藥劑生",
+          "title_html": "有下列情形者，使用前請先諮詢醫師藥師藥劑生",
+          "path": [
+            "使用上注意事項",
+            "有下列情形者，使用前請先諮詢醫師藥師藥劑生"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.3\n有下列情形者，使用前請先諮詢醫師藥師藥劑生",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.4",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.4",
+          "title": "其他使用上注意事項",
+          "title_html": "其他使用上注意事項",
+          "path": [
+            "使用上注意事項",
+            "其他使用上注意事項"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.4\n其他使用上注意事項",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "4",
+          "parent_id": null,
+          "level": 1,
+          "number": "4",
+          "title": "用法用量",
+          "title_html": "用法用量",
+          "path": [
+            "用法用量"
+          ],
+          "content_text": "外傷消毒：以本品1比100用清水稀釋使用。 房間消毒：以本品1比200用清水稀釋使用。 ＊醫師藥師藥劑生指示藥品。",
+          "content_html": "<p style=\"text-align:center;\"><span style=\"font-family:新細明體;\">外傷消毒：以本品1比100用清水稀釋使用。</span></p><p style=\"text-align:center;\"><span style=\"font-family:新細明體;\">房間消毒：以本品1比200用清水稀釋使用。</span></p><p style=\"text-align:center;\"><span style=\"font-family:新細明體;\"><strong>＊醫師藥師藥劑生指示藥品。</strong></span></p>",
+          "search_text": "4\n用法用量\n外傷消毒：以本品1比100用清水稀釋使用。 房間消毒：以本品1比200用清水稀釋使用。 ＊醫師藥師藥劑生指示藥品。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5",
+          "parent_id": null,
+          "level": 1,
+          "number": "5",
+          "title": "警語",
+          "title_html": "警語",
+          "path": [
+            "警語"
+          ],
+          "content_text": "皮膚過敏者請停止使用，並請醫師診治",
+          "content_html": "<p style=\"text-align:center;\"><span style=\"font-family:新細明體;\">皮膚過敏者請停止使用，並請醫師診治</span></p>",
+          "search_text": "5\n警語\n皮膚過敏者請停止使用，並請醫師診治",
+          "images": [],
+          "style": {
+            "border": true,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.1",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.1",
+          "title": "使用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生",
+          "title_html": "使用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生",
+          "path": [
+            "警語",
+            "使用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "5.1\n使用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.2",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.2",
+          "title": "使用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治",
+          "title_html": "使用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治",
+          "path": [
+            "警語",
+            "使用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "5.2\n使用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6",
+          "parent_id": null,
+          "level": 1,
+          "number": "6",
+          "title": "包裝",
+          "title_html": "包裝",
+          "path": [
+            "包裝"
+          ],
+          "content_text": "4000c.c.以下瓶裝。",
+          "content_html": "<p style=\"text-align:center;\"><span style=\"font-family:新細明體;\">4000c.c.以下瓶裝。</span></p>",
+          "search_text": "6\n包裝\n4000c.c.以下瓶裝。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "7",
+          "parent_id": null,
+          "level": 1,
+          "number": "7",
+          "title": "儲存方式",
+          "title_html": "儲存方式",
+          "path": [
+            "儲存方式"
+          ],
+          "content_text": "25℃以下",
+          "content_html": "<p style=\"text-align:center;\"><span style=\"font-family:新細明體;\">25℃以下</span></p><p>&nbsp;</p>",
+          "search_text": "7\n儲存方式\n25℃以下",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        }
+      ],
+      "full_text": "本品因Cetrimide及Chlorhexidine Gluconate之加乘作用，故對革蘭氏陽性菌及革蘭氏陰性菌均有良好之殺菌效果。\n1\n成分\n1.1\n有效成分及含量\n本品中Each ml contains： Cetrimide……….……….……………………………150mg(15.0%W/V) Chlorhexidine Gluconate……….……….………………15mg(1.5%W/V)\n1.2\n其他成分(賦形劑)\nTartrazine、Alcohol、SOLO PIN Extract、Purified Water 。\n2\n用途(適應症)\nㄧ般外用消毒劑，可當作初步傷口處理。\n3\n使用上注意事項\n不得內服。\n3.1\n有下列情形者，請勿使用\n3.2\n有下列情形者，使用前請洽醫師診治\n3.3\n有下列情形者，使用前請先諮詢醫師藥師藥劑生\n3.4\n其他使用上注意事項\n4\n用法用量\n外傷消毒：以本品1比100用清水稀釋使用。 房間消毒：以本品1比200用清水稀釋使用。 ＊醫師藥師藥劑生指示藥品。\n5\n警語\n皮膚過敏者請停止使用，並請醫師診治\n5.1\n使用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生\n5.2\n使用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治\n6\n包裝\n4000c.c.以下瓶裝。\n7\n儲存方式\n25℃以下",
+      "main_factories": [
+        {
+          "number": "1",
+          "name": "華興化學製藥廠股份有限公司",
+          "address": "彰化縣田尾鄉饒平村四維巷１２８號"
+        }
+      ],
+      "sub_factories": [],
+      "companies": [
+        {
+          "number": "1",
+          "name": "華興化學製藥廠股份有限公司",
+          "address": "彰化縣田尾鄉饒平村四維巷１２８號"
+        }
+      ]
+    }
+  ]
+}

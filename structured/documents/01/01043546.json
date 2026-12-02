@@ -1,0 +1,533 @@
+{
+  "schema_version": 1,
+  "retrieved_at": "2026-12-02T18:05:48.170447+00:00",
+  "source": {
+    "provider": "衛生福利部食品藥物管理署",
+    "endpoint": "https://mcp.fda.gov.tw/Serv/Query.asmx/GetDrugDoc",
+    "query": {
+      "license": "01043546",
+      "s_code": "",
+      "startdate": "",
+      "enddate": ""
+    }
+  },
+  "document_count": 1,
+  "invalid_xml_chars_removed": 0,
+  "documents": [
+    {
+      "id": "衛署藥製字第043546號:2",
+      "source_kind": "tfda_structured_insert",
+      "license_no": "衛署藥製字第043546號",
+      "matched_license_code": "01043546",
+      "matched_nhi_code": "",
+      "drug_name_zh": "\"東洲\" 漱可康漱口水　０．１２％",
+      "drug_name_en": "SUKACON ORAL RINSE SOLUTION 0.12% \"ORIENTAL\"",
+      "drug_category": "乙類成藥",
+      "display_category": "",
+      "version": "2",
+      "approved_at": "2022-05-06",
+      "characteristics": {
+        "html": "",
+        "text": ""
+      },
+      "warning": {
+        "html": "",
+        "text": ""
+      },
+      "sections": [
+        {
+          "id": "1",
+          "parent_id": null,
+          "level": 1,
+          "number": "1",
+          "title": "成分",
+          "title_html": "成分",
+          "path": [
+            "成分"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "1\n成分",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.1",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.1",
+          "title": "有效成分及含量",
+          "title_html": "有效成分及含量",
+          "path": [
+            "成分",
+            "有效成分及含量"
+          ],
+          "content_text": "Each 100ml contains： Chlorhexidine Gluconate(I.C.I or Zeneca)………..……......…0.12% %標示指重量濃度(G/100ml)",
+          "content_html": "<p style=\"margin-left:0cm;text-align:justify;\"><span style=\"font-family:標楷體;\">Each 100ml contains：</span></p><p style=\"margin-left:0cm;text-align:justify;\"><span style=\"font-family:標楷體;\">Chlorhexidine Gluconate(I.C.I or Zeneca)………..……......…0.12%</span></p><p><span style=\"font-family:標楷體;\">&nbsp; %標示指重量濃度(G/100ml)</span></p>",
+          "search_text": "1.1\n有效成分及含量\nEach 100ml contains： Chlorhexidine Gluconate(I.C.I or Zeneca)………..……......…0.12% %標示指重量濃度(G/100ml)",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.2",
+          "parent_id": "1",
+          "level": 2,
+          "number": "",
+          "title": "其他成分(賦形劑)",
+          "title_html": "其他成分(賦形劑)",
+          "path": [
+            "成分",
+            "其他成分(賦形劑)"
+          ],
+          "content_text": "賦形劑: Sorbital Solution, Sodium Citrate, Peppermint Oil, Distilled Water.",
+          "content_html": "<p><span style=\"font-family:標楷體;\">賦形劑: Sorbital Solution, Sodium Citrate, Peppermint Oil, Distilled Water.</span></p>",
+          "search_text": "其他成分(賦形劑)\n賦形劑: Sorbital Solution, Sodium Citrate, Peppermint Oil, Distilled Water.",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "2",
+          "parent_id": null,
+          "level": 1,
+          "number": "2",
+          "title": "用途(適應症)",
+          "title_html": "用途(適應症)",
+          "path": [
+            "用途(適應症)"
+          ],
+          "content_text": "口腔內之殺菌、消毒、清潔、去除口臭。",
+          "content_html": "<p style=\"margin-left:17.6pt;\"><span style=\"font-family:標楷體;\">口腔內之殺菌、消毒、清潔、去除口臭。</span></p>",
+          "search_text": "2\n用途(適應症)\n口腔內之殺菌、消毒、清潔、去除口臭。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3",
+          "parent_id": null,
+          "level": 1,
+          "number": "3",
+          "title": "使用上注意事項",
+          "title_html": "使用上注意事項",
+          "path": [
+            "使用上注意事項"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3\n使用上注意事項",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": true
+          }
+        },
+        {
+          "id": "3.1",
+          "parent_id": "3",
+          "level": 2,
+          "number": "",
+          "title": "有下列情形者，請勿使用",
+          "title_html": "有下列情形者，請勿使用",
+          "path": [
+            "使用上注意事項",
+            "有下列情形者，請勿使用"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "有下列情形者，請勿使用",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.2",
+          "parent_id": "3",
+          "level": 2,
+          "number": "",
+          "title": "有下列情形者，使用前請洽醫師診治",
+          "title_html": "有下列情形者，使用前請洽醫師診治",
+          "path": [
+            "使用上注意事項",
+            "有下列情形者，使用前請洽醫師診治"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "有下列情形者，使用前請洽醫師診治",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.3",
+          "parent_id": "3",
+          "level": 2,
+          "number": "",
+          "title": "有下列情形者，使用前請先諮詢醫師藥師藥劑生",
+          "title_html": "有下列情形者，使用前請先諮詢醫師藥師藥劑生",
+          "path": [
+            "使用上注意事項",
+            "有下列情形者，使用前請先諮詢醫師藥師藥劑生"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "有下列情形者，使用前請先諮詢醫師藥師藥劑生",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.4",
+          "parent_id": "3",
+          "level": 2,
+          "number": "",
+          "title": "其他使用上注意事項",
+          "title_html": "其他使用上注意事項",
+          "path": [
+            "使用上注意事項",
+            "其他使用上注意事項"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "其他使用上注意事項",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.1",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.1",
+          "title": "為防止兒童誤食請妥善保管。",
+          "title_html": "為防止兒童誤食請妥善保管。",
+          "path": [
+            "使用上注意事項",
+            "為防止兒童誤食請妥善保管。"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.1\n為防止兒童誤食請妥善保管。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.2",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.2",
+          "title": "避免陽光直射，宜保存於陰涼之處。",
+          "title_html": "避免陽光直射，宜保存於陰涼之處。",
+          "path": [
+            "使用上注意事項",
+            "避免陽光直射，宜保存於陰涼之處。"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.2\n避免陽光直射，宜保存於陰涼之處。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.3",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.3",
+          "title": "未滿六歲兒童不得使用，六歲以上十二歲以下兒童需在大人指導下使用。",
+          "title_html": "未滿六歲兒童不得使用，六歲以上十二歲以下兒童需在大人指導下使用。",
+          "path": [
+            "使用上注意事項",
+            "未滿六歲兒童不得使用，六歲以上十二歲以下兒童需在大人指導下使用。"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.3\n未滿六歲兒童不得使用，六歲以上十二歲以下兒童需在大人指導下使用。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.4",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.4",
+          "title": "僅供漱洗，請勿吞服。",
+          "title_html": "僅供漱洗，請勿吞服。",
+          "path": [
+            "使用上注意事項",
+            "僅供漱洗，請勿吞服。"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.4\n僅供漱洗，請勿吞服。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.5",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.5",
+          "title": "本產品在正常使用下是最安全的，但如有副作用的情形發生時(如灼熱感及刺痛感等) ，請立即停用。",
+          "title_html": "本產品在正常使用下是最安全的，但如有副作用的情形發生時(如灼熱感及刺痛感等) ，請立即停用。",
+          "path": [
+            "使用上注意事項",
+            "本產品在正常使用下是最安全的，但如有副作用的情形發生時(如灼熱感及刺痛感等) ，請立即停用。"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.5\n本產品在正常使用下是最安全的，但如有副作用的情形發生時(如灼熱感及刺痛感等) ，請立即停用。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.6",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.6",
+          "title": "口腔潰瘍者，請勿使用含酒精成分之本類製劑。",
+          "title_html": "口腔潰瘍者，請勿使用含酒精成分之本類製劑。",
+          "path": [
+            "使用上注意事項",
+            "口腔潰瘍者，請勿使用含酒精成分之本類製劑。"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.6\n口腔潰瘍者，請勿使用含酒精成分之本類製劑。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.7",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.7",
+          "title": "如不慎過量使用及吞服後，感覺不適者，請立即就醫。",
+          "title_html": "如不慎過量使用及吞服後，感覺不適者，請立即就醫。",
+          "path": [
+            "使用上注意事項",
+            "如不慎過量使用及吞服後，感覺不適者，請立即就醫。"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.7\n如不慎過量使用及吞服後，感覺不適者，請立即就醫。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.8",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.8",
+          "title": "使用後三十分鐘內請勿進食、吸煙或服用飲料。",
+          "title_html": "使用後三十分鐘內請勿進食、吸煙或服用飲料。",
+          "path": [
+            "使用上注意事項",
+            "使用後三十分鐘內請勿進食、吸煙或服用飲料。"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.8\n使用後三十分鐘內請勿進食、吸煙或服用飲料。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "4",
+          "parent_id": null,
+          "level": 1,
+          "number": "4",
+          "title": "用法用量",
+          "title_html": "用法用量",
+          "path": [
+            "用法用量"
+          ],
+          "content_text": "每次以10ml之漱口水劑於口腔內漱洗並停留三十秒至六十秒後吐出，可於早晚或需要時使用。本類製劑須刊載具體使用方法及用量。",
+          "content_html": "<p style=\"margin-left:24.0pt;\"><span style=\"font-family:標楷體;\">每次以10ml之漱口水劑於口腔內漱洗並停留三十秒至六十秒後吐出，可於早晚或需要時使用。本類製劑須刊載具體使用方法及用量。</span></p>",
+          "search_text": "4\n用法用量\n每次以10ml之漱口水劑於口腔內漱洗並停留三十秒至六十秒後吐出，可於早晚或需要時使用。本類製劑須刊載具體使用方法及用量。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5",
+          "parent_id": null,
+          "level": 1,
+          "number": "",
+          "title": "警語",
+          "title_html": "警語",
+          "path": [
+            "警語"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "警語",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": true
+          }
+        },
+        {
+          "id": "5.1",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.1",
+          "title": "服用/使用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生",
+          "title_html": "服用/使用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生",
+          "path": [
+            "警語",
+            "服用/使用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "5.1\n服用/使用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.2",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.2",
+          "title": "服用/使用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治",
+          "title_html": "服用/使用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治",
+          "path": [
+            "警語",
+            "服用/使用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "5.2\n服用/使用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6",
+          "parent_id": null,
+          "level": 1,
+          "number": "5",
+          "title": "包裝",
+          "title_html": "包裝",
+          "path": [
+            "包裝"
+          ],
+          "content_text": "4000毫升以下塑膠瓶裝。 20公升醫院分裝用[塑膠袋附出水口]。",
+          "content_html": "<p style=\"margin-left:0cm;\"><span style=\"font-family:標楷體;\">4000毫升以下塑膠瓶裝。</span></p><p style=\"margin-left:0cm;\"><span style=\"font-family:標楷體;\">20公升醫院分裝用[塑膠袋附出水口]。</span></p>",
+          "search_text": "5\n包裝\n4000毫升以下塑膠瓶裝。 20公升醫院分裝用[塑膠袋附出水口]。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "7",
+          "parent_id": null,
+          "level": 1,
+          "number": "6",
+          "title": "乙類成藥",
+          "title_html": "乙類成藥",
+          "path": [
+            "乙類成藥"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "6\n乙類成藥",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        }
+      ],
+      "full_text": "1\n成分\n1.1\n有效成分及含量\nEach 100ml contains： Chlorhexidine Gluconate(I.C.I or Zeneca)………..……......…0.12% %標示指重量濃度(G/100ml)\n其他成分(賦形劑)\n賦形劑: Sorbital Solution, Sodium Citrate, Peppermint Oil, Distilled Water.\n2\n用途(適應症)\n口腔內之殺菌、消毒、清潔、去除口臭。\n3\n使用上注意事項\n有下列情形者，請勿使用\n有下列情形者，使用前請洽醫師診治\n有下列情形者，使用前請先諮詢醫師藥師藥劑生\n其他使用上注意事項\n3.1\n為防止兒童誤食請妥善保管。\n3.2\n避免陽光直射，宜保存於陰涼之處。\n3.3\n未滿六歲兒童不得使用，六歲以上十二歲以下兒童需在大人指導下使用。\n3.4\n僅供漱洗，請勿吞服。\n3.5\n本產品在正常使用下是最安全的，但如有副作用的情形發生時(如灼熱感及刺痛感等) ，請立即停用。\n3.6\n口腔潰瘍者，請勿使用含酒精成分之本類製劑。\n3.7\n如不慎過量使用及吞服後，感覺不適者，請立即就醫。\n3.8\n使用後三十分鐘內請勿進食、吸煙或服用飲料。\n4\n用法用量\n每次以10ml之漱口水劑於口腔內漱洗並停留三十秒至六十秒後吐出，可於早晚或需要時使用。本類製劑須刊載具體使用方法及用量。\n警語\n5.1\n服用/使用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生\n5.2\n服用/使用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治\n5\n包裝\n4000毫升以下塑膠瓶裝。 20公升醫院分裝用[塑膠袋附出水口]。\n6\n乙類成藥",
+      "main_factories": [
+        {
+          "number": "1",
+          "name": "明大化學製藥股份有限公司",
+          "address": "台中市外埔區水美村水美路５２號"
+        }
+      ],
+      "sub_factories": [],
+      "companies": [
+        {
+          "number": "1",
+          "name": "東洲化學製藥廠股份有限公司",
+          "address": "新北市蘆洲區中山二路195巷12號1-2樓"
+        }
+      ]
+    }
+  ]
+}

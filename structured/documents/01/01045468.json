@@ -1,0 +1,960 @@
+{
+  "schema_version": 1,
+  "retrieved_at": "2026-12-02T18:06:55.112526+00:00",
+  "source": {
+    "provider": "衛生福利部食品藥物管理署",
+    "endpoint": "https://mcp.fda.gov.tw/Serv/Query.asmx/GetDrugDoc",
+    "query": {
+      "license": "01045468",
+      "s_code": "",
+      "startdate": "",
+      "enddate": ""
+    }
+  },
+  "document_count": 1,
+  "invalid_xml_chars_removed": 0,
+  "documents": [
+    {
+      "id": "衛署藥製字第045468號:5",
+      "source_kind": "tfda_structured_insert",
+      "license_no": "衛署藥製字第045468號",
+      "matched_license_code": "01045468",
+      "matched_nhi_code": "",
+      "drug_name_zh": "咳辛糖漿",
+      "drug_name_en": "COF-HARD SYRUP",
+      "drug_category": "醫師藥師藥劑生指示藥品",
+      "display_category": "",
+      "version": "5",
+      "approved_at": "2026-09-16",
+      "characteristics": {
+        "html": "<p>本劑由具有鎮咳作用的 Codeine Phosphate、袪痰作用的Bromhexine\nHydrochloride、支氣管擴張作用的DL-Methylephedrine Hydrochloride、抗過敏作用的Chlorpheniramine Maleate 所組成，結合了以上各種作用乃呈現出對由感冒或\n急慢性支氣管炎所引起的咳嗽、氣喘具有良好療效。</p>",
+        "text": "本劑由具有鎮咳作用的 Codeine Phosphate、袪痰作用的Bromhexine Hydrochloride、支氣管擴張作用的DL-Methylephedrine Hydrochloride、抗過敏作用的Chlorpheniramine Maleate 所組成，結合了以上各種作用乃呈現出對由感冒或 急慢性支氣管炎所引起的咳嗽、氣喘具有良好療效。"
+      },
+      "warning": {
+        "html": "",
+        "text": ""
+      },
+      "sections": [
+        {
+          "id": "1",
+          "parent_id": null,
+          "level": 1,
+          "number": "1",
+          "title": "成分",
+          "title_html": "成分",
+          "path": [
+            "成分"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "1\n成分",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.1",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.1",
+          "title": "有效成分及含量",
+          "title_html": "有效成分及含量",
+          "path": [
+            "成分",
+            "有效成分及含量"
+          ],
+          "content_text": "Each ml contains： Codeine Phosphate…………………………………0.48 mg Bromhexine HCl………………………………………0.2 mg DL-Methylephedrine HCl……………………………0.8 mg Chlorpheniramine Maleate…………………………0.2 mg Caffeine Anhydrous…………………………………1.0 mg",
+          "content_html": "<p style=\"margin-left:35.4pt;\"><strong>Each ml contains：</strong></p><p style=\"margin-left:35.4pt;\"><strong>Codeine Phosphate…………………………………0.48 mg</strong></p><p style=\"margin-left:35.4pt;\"><strong>Bromhexine HCl………………………………………0.2 mg</strong></p><p style=\"margin-left:35.4pt;\"><strong>DL-Methylephedrine HCl……………………………0.8 mg</strong></p><p style=\"margin-left:35.4pt;\"><strong>Chlorpheniramine Maleate…………………………0.2 mg</strong></p><p style=\"margin-left:35.4pt;\"><strong>Caffeine Anhydrous…………………………………1.0 mg</strong></p>",
+          "search_text": "1.1\n有效成分及含量\nEach ml contains： Codeine Phosphate…………………………………0.48 mg Bromhexine HCl………………………………………0.2 mg DL-Methylephedrine HCl……………………………0.8 mg Chlorpheniramine Maleate…………………………0.2 mg Caffeine Anhydrous…………………………………1.0 mg",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.2",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.2",
+          "title": "其他成分(賦形劑)",
+          "title_html": "其他成分(賦形劑)",
+          "path": [
+            "成分",
+            "其他成分(賦形劑)"
+          ],
+          "content_text": "Sodium Citrate、Citric Acid、Sugar、Sorbitol 70% Solution、Alcohol、E.D.T.A. Disodium、New Coccine、Strawberry Essence、Sodium D.H.A.C.(Sodium Dehydroacetate)、U.F. Water",
+          "content_html": "<p>Sodium Citrate、Citric Acid、Sugar、Sorbitol 70% Solution、Alcohol、E.D.T.A. Disodium、New Coccine、Strawberry Essence、Sodium D.H.A.C.(Sodium Dehydroacetate)、U.F. Water</p>",
+          "search_text": "1.2\n其他成分(賦形劑)\nSodium Citrate、Citric Acid、Sugar、Sorbitol 70% Solution、Alcohol、E.D.T.A. Disodium、New Coccine、Strawberry Essence、Sodium D.H.A.C.(Sodium Dehydroacetate)、U.F. Water",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "2",
+          "parent_id": null,
+          "level": 1,
+          "number": "2",
+          "title": "用途(適應症)",
+          "title_html": "用途(適應症)",
+          "path": [
+            "用途(適應症)"
+          ],
+          "content_text": "鎮咳、袪痰（支氣管炎、咽喉炎等所引起之咳嗽及喀痰）。",
+          "content_html": "<p>鎮咳、袪痰（支氣管炎、咽喉炎等所引起之咳嗽及喀痰）。</p>",
+          "search_text": "2\n用途(適應症)\n鎮咳、袪痰（支氣管炎、咽喉炎等所引起之咳嗽及喀痰）。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3",
+          "parent_id": null,
+          "level": 1,
+          "number": "3",
+          "title": "使用上注意事項",
+          "title_html": "使用上注意事項",
+          "path": [
+            "使用上注意事項"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3\n使用上注意事項",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": true
+          }
+        },
+        {
+          "id": "3.1",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.1",
+          "title": "有下列情形者，請勿使用",
+          "title_html": "有下列情形者，請勿使用",
+          "path": [
+            "使用上注意事項",
+            "有下列情形者，請勿使用"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.1\n有下列情形者，請勿使用",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.1.1",
+          "parent_id": "3.1",
+          "level": 3,
+          "number": "3.1.1",
+          "title": "曾因本藥成分引起過敏的人。",
+          "title_html": "曾因本藥成分引起過敏的人。",
+          "path": [
+            "使用上注意事項",
+            "有下列情形者，請勿使用",
+            "曾因本藥成分引起過敏的人。"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.1.1\n曾因本藥成分引起過敏的人。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.1.2",
+          "parent_id": "3.1",
+          "level": 3,
+          "number": "3.1.2",
+          "title": "具有CYP2D6超級快速藥物代謝酵素的人 (ultra-rapid metabolizers)。",
+          "title_html": "具有CYP2D6超級快速藥物代謝酵素的人 (ultra-rapid metabolizers)。",
+          "path": [
+            "使用上注意事項",
+            "有下列情形者，請勿使用",
+            "具有CYP2D6超級快速藥物代謝酵素的人 (ultra-rapid metabolizers)。"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.1.2\n具有CYP2D6超級快速藥物代謝酵素的人 (ultra-rapid metabolizers)。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.1.3",
+          "parent_id": "3.1",
+          "level": 3,
+          "number": "3.1.3",
+          "title": "哺乳婦。",
+          "title_html": "哺乳婦。",
+          "path": [
+            "使用上注意事項",
+            "有下列情形者，請勿使用",
+            "哺乳婦。"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.1.3\n哺乳婦。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.1.4",
+          "parent_id": "3.1",
+          "level": 3,
+          "number": "3.1.4",
+          "title": "未滿12歲。",
+          "title_html": "未滿12歲。",
+          "path": [
+            "使用上注意事項",
+            "有下列情形者，請勿使用",
+            "未滿12歲。"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.1.4\n未滿12歲。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.2",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.2",
+          "title": "有下列情形者，使用前請洽醫師診治",
+          "title_html": "有下列情形者，使用前請洽醫師診治",
+          "path": [
+            "使用上注意事項",
+            "有下列情形者，使用前請洽醫師診治"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.2\n有下列情形者，使用前請洽醫師診治",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.2.1",
+          "parent_id": "3.2",
+          "level": 3,
+          "number": "3.2.1",
+          "title": "產婦。",
+          "title_html": "產婦。",
+          "path": [
+            "使用上注意事項",
+            "有下列情形者，使用前請洽醫師診治",
+            "產婦。"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.2.1\n產婦。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.2.2",
+          "parent_id": "3.2",
+          "level": 3,
+          "number": "3.2.2",
+          "title": "肝、腎功能不全者。",
+          "title_html": "肝、腎功能不全者。",
+          "path": [
+            "使用上注意事項",
+            "有下列情形者，使用前請洽醫師診治",
+            "肝、腎功能不全者。"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.2.2\n肝、腎功能不全者。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.2.3",
+          "parent_id": "3.2",
+          "level": 3,
+          "number": "3.2.3",
+          "title": "正在服用血清素作用劑藥品(serotonergic drugs)的人，包括服用抗抑鬱藥及偏頭痛藥。",
+          "title_html": "正在服用血清素作用劑藥品(serotonergic drugs)的人，包括服用抗抑鬱藥及偏頭痛藥。",
+          "path": [
+            "使用上注意事項",
+            "有下列情形者，使用前請洽醫師診治",
+            "正在服用血清素作用劑藥品(serotonergic drugs)的人，包括服用抗抑鬱藥及偏頭痛藥。"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.2.3\n正在服用血清素作用劑藥品(serotonergic drugs)的人，包括服用抗抑鬱藥及偏頭痛藥。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.2.4",
+          "parent_id": "3.2",
+          "level": 3,
+          "number": "3.2.4",
+          "title": "12至18歲，並有下列情形的人：",
+          "title_html": "12至18歲，並有下列情形的人：",
+          "path": [
+            "使用上注意事項",
+            "有下列情形者，使用前請洽醫師診治",
+            "12至18歲，並有下列情形的人："
+          ],
+          "content_text": "呼吸功能不全(可能症狀：呼吸困難)。 神經肌肉疾病(可能症狀：肌肉無力)。 嚴重心臟或呼吸系統疾病(可能症狀：流鼻水、鼻塞、咳嗽、喉嚨痛)。 多重創傷或近期曾進行大範圍外科手術。",
+          "content_html": "<p class=\"Default\" style=\"line-height:18.0pt;mso-line-height-rule:exactly\"><span style=\"color: rgb(0, 0, 0);\"><span style=\"font-family:&quot;華康粗黑體(P)&quot;,sans-serif !msorm\"><strong><span lang=\"EN-US\" style=\"font-family: &quot;Wingdings 2&quot;;\"><span style=\"mso-char-type:symbol;mso-symbol-font-family:&quot;Wingdings 2&quot;\"></span></span></strong></span><strong><span style=\"font-family: &quot;華康粗黑體(P)&quot;, sans-serif;\">呼吸功能不全<span lang=\"EN-US\">(</span>可能症狀：呼吸困難<span lang=\"EN-US\">)</span>。<span lang=\"EN-US\"><o:p></o:p></span></span></strong></span></p>\n\n<p class=\"Default\" style=\"line-height:18.0pt;mso-line-height-rule:exactly\"><span style=\"color: rgb(0, 0, 0);\"><span style=\"font-family:&quot;華康粗黑體(P)&quot;,sans-serif !msorm\"><strong><span lang=\"EN-US\" style=\"font-family: &quot;Wingdings 2&quot;;\"><span style=\"mso-char-type:symbol;mso-symbol-font-family:&quot;Wingdings 2&quot;\"></span></span></strong></span><strong><span style=\"font-family: &quot;華康粗黑體(P)&quot;, sans-serif;\">神經肌肉疾病<span lang=\"EN-US\">(</span>可能症狀：肌肉無力<span lang=\"EN-US\">)</span>。<span lang=\"EN-US\"><o:p></o:p></span></span></strong></span></p>\n\n<p class=\"Default\" style=\"line-height:18.0pt;mso-line-height-rule:exactly\"><span style=\"color: rgb(0, 0, 0);\"><span style=\"font-family:&quot;華康粗黑體(P)&quot;,sans-serif !msorm\"><strong><span lang=\"EN-US\" style=\"font-family: &quot;Wingdings 2&quot;;\"><span style=\"mso-char-type:symbol;mso-symbol-font-family:&quot;Wingdings 2&quot;\"></span></span></strong></span><strong><span style=\"font-family: &quot;華康粗黑體(P)&quot;, sans-serif;\">嚴重心臟或呼吸系統疾病<span lang=\"EN-US\">(</span>可能症狀：流鼻水、鼻塞、咳嗽、喉嚨痛<span lang=\"EN-US\">)</span>。<span lang=\"EN-US\"><o:p></o:p></span></span></strong></span></p>\n\n<p><span style=\"color: rgb(0, 0, 0);\"><span style=\"font-family:&quot;華康粗黑體(P)&quot;,sans-serif !msorm\"><strong><span lang=\"EN-US\" style=\"font-family: &quot;Wingdings 2&quot;; font-size: 12pt;\"><span style=\"mso-char-type:symbol;mso-symbol-font-family:&quot;Wingdings 2&quot;\"></span></span></strong></span><strong><span style=\"font-family: &quot;華康粗黑體(P)&quot;, sans-serif; font-size: 12pt;\">多重創傷或近期曾進行大範圍外科手術。</span></strong></span></p>",
+          "search_text": "3.2.4\n12至18歲，並有下列情形的人：\n呼吸功能不全(可能症狀：呼吸困難)。 神經肌肉疾病(可能症狀：肌肉無力)。 嚴重心臟或呼吸系統疾病(可能症狀：流鼻水、鼻塞、咳嗽、喉嚨痛)。 多重創傷或近期曾進行大範圍外科手術。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.2.5",
+          "parent_id": "3.2",
+          "level": 3,
+          "number": "3.2.5",
+          "title": "吸菸、氣喘、慢性阻塞性肺疾(慢性支氣管炎、肺氣腫)所引起的咳嗽及咳嗽有濃痰的人。",
+          "title_html": "吸菸、氣喘、慢性阻塞性肺疾(慢性支氣管炎、肺氣腫)所引起的咳嗽及咳嗽有濃痰的人。",
+          "path": [
+            "使用上注意事項",
+            "有下列情形者，使用前請洽醫師診治",
+            "吸菸、氣喘、慢性阻塞性肺疾(慢性支氣管炎、肺氣腫)所引起的咳嗽及咳嗽有濃痰的人。"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.2.5\n吸菸、氣喘、慢性阻塞性肺疾(慢性支氣管炎、肺氣腫)所引起的咳嗽及咳嗽有濃痰的人。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.2.6",
+          "parent_id": "3.2",
+          "level": 3,
+          "number": "3.2.6",
+          "title": "有心臟病及65歲以上的人。",
+          "title_html": "有心臟病及65歲以上的人。",
+          "path": [
+            "使用上注意事項",
+            "有下列情形者，使用前請洽醫師診治",
+            "有心臟病及65歲以上的人。"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.2.6\n有心臟病及65歲以上的人。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.2.7",
+          "parent_id": "3.2",
+          "level": 3,
+          "number": "3.2.7",
+          "title": "有呼吸疾病的人：如慢性支氣管炎、肺氣腫、慢性肺疾病、呼吸急促、呼吸困難，及青光眼的人、因前列腺肥大引起排尿困難的人。",
+          "title_html": "有呼吸疾病的人：如慢性支氣管炎、肺氣腫、慢性肺疾病、呼吸急促、呼吸困難，及青光眼的人、因前列腺肥大引起排尿困難的人。",
+          "path": [
+            "使用上注意事項",
+            "有下列情形者，使用前請洽醫師診治",
+            "有呼吸疾病的人：如慢性支氣管炎、肺氣腫、慢性肺疾病、呼吸急促、呼吸困難，及青光眼的人、因前列腺肥大引起排尿困難的人。"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.2.7\n有呼吸疾病的人：如慢性支氣管炎、肺氣腫、慢性肺疾病、呼吸急促、呼吸困難，及青光眼的人、因前列腺肥大引起排尿困難的人。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.3",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.3",
+          "title": "有下列情形者，使用前請先諮詢醫師藥師藥劑生",
+          "title_html": "有下列情形者，使用前請先諮詢醫師藥師藥劑生",
+          "path": [
+            "使用上注意事項",
+            "有下列情形者，使用前請先諮詢醫師藥師藥劑生"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.3\n有下列情形者，使用前請先諮詢醫師藥師藥劑生",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.3.1",
+          "parent_id": "3.3",
+          "level": 3,
+          "number": "3.3.1",
+          "title": "孕婦、可能懷孕婦女。",
+          "title_html": "孕婦、可能懷孕婦女。",
+          "path": [
+            "使用上注意事項",
+            "有下列情形者，使用前請先諮詢醫師藥師藥劑生",
+            "孕婦、可能懷孕婦女。"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.3.1\n孕婦、可能懷孕婦女。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.3.2",
+          "parent_id": "3.3",
+          "level": 3,
+          "number": "3.3.2",
+          "title": "服用鎮靜藥或安眠藥的人。",
+          "title_html": "服用鎮靜藥或安眠藥的人。",
+          "path": [
+            "使用上注意事項",
+            "有下列情形者，使用前請先諮詢醫師藥師藥劑生",
+            "服用鎮靜藥或安眠藥的人。"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.3.2\n服用鎮靜藥或安眠藥的人。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.4",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.4",
+          "title": "其他使用上注意事項",
+          "title_html": "其他使用上注意事項",
+          "path": [
+            "使用上注意事項",
+            "其他使用上注意事項"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.4\n其他使用上注意事項",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.4.1",
+          "parent_id": "3.4",
+          "level": 3,
+          "number": "3.4.1",
+          "title": "為防止兒童誤食，本藥請妥善保管。",
+          "title_html": "為防止兒童誤食，本藥請妥善保管。",
+          "path": [
+            "使用上注意事項",
+            "其他使用上注意事項",
+            "為防止兒童誤食，本藥請妥善保管。"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.4.1\n為防止兒童誤食，本藥請妥善保管。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.4.2",
+          "parent_id": "3.4",
+          "level": 3,
+          "number": "3.4.2",
+          "title": "避免陽光直射。",
+          "title_html": "避免陽光直射。",
+          "path": [
+            "使用上注意事項",
+            "其他使用上注意事項",
+            "避免陽光直射。"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.4.2\n避免陽光直射。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.4.3",
+          "parent_id": "3.4",
+          "level": 3,
+          "number": "3.4.3",
+          "title": "本品含有劇藥，請依規定用法用量服用，勿超過建議使用量。",
+          "title_html": "本品含有劇藥，請依規定用法用量服用，勿超過建議使用量。",
+          "path": [
+            "使用上注意事項",
+            "其他使用上注意事項",
+            "本品含有劇藥，請依規定用法用量服用，勿超過建議使用量。"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.4.3\n本品含有劇藥，請依規定用法用量服用，勿超過建議使用量。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.4.4",
+          "parent_id": "3.4",
+          "level": 3,
+          "number": "3.4.4",
+          "title": "使用前須振搖均勻，並使用廠商所附量器量取藥量。",
+          "title_html": "使用前須振搖均勻，並使用廠商所附量器量取藥量。",
+          "path": [
+            "使用上注意事項",
+            "其他使用上注意事項",
+            "使用前須振搖均勻，並使用廠商所附量器量取藥量。"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.4.4\n使用前須振搖均勻，並使用廠商所附量器量取藥量。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.4.5",
+          "parent_id": "3.4",
+          "level": 3,
+          "number": "3.4.5",
+          "title": "不得與中樞神經系統抑制劑、含酒精之藥品及飲料併用。",
+          "title_html": "不得與中樞神經系統抑制劑、含酒精之藥品及飲料併用。",
+          "path": [
+            "使用上注意事項",
+            "其他使用上注意事項",
+            "不得與中樞神經系統抑制劑、含酒精之藥品及飲料併用。"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.4.5\n不得與中樞神經系統抑制劑、含酒精之藥品及飲料併用。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.4.6",
+          "parent_id": "3.4",
+          "level": 3,
+          "number": "3.4.6",
+          "title": "可能引起嗜睡，勿駕車或操作危險性機械。",
+          "title_html": "可能引起嗜睡，勿駕車或操作危險性機械。",
+          "path": [
+            "使用上注意事項",
+            "其他使用上注意事項",
+            "可能引起嗜睡，勿駕車或操作危險性機械。"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.4.6\n可能引起嗜睡，勿駕車或操作危險性機械。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.4.7",
+          "parent_id": "3.4",
+          "level": 3,
+          "number": "3.4.7",
+          "title": "避免再服用咖啡因藥品、飲料，過多的咖啡因會引起神經緊張，興奮與失眠，且常會引起心搏過速。為避免造成依賴性及肝腎傷害，不可長期使用。",
+          "title_html": "避免再服用咖啡因藥品、飲料，過多的咖啡因會引起神經緊張，興奮與失眠，且常會引起心搏過速。為避免造成依賴性及肝腎傷害，不可長期使用。",
+          "path": [
+            "使用上注意事項",
+            "其他使用上注意事項",
+            "避免再服用咖啡因藥品、飲料，過多的咖啡因會引起神經緊張，興奮與失眠，且常會引起心搏過速。為避免造成依賴性及肝腎傷害，不可長期使用。"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.4.7\n避免再服用咖啡因藥品、飲料，過多的咖啡因會引起神經緊張，興奮與失眠，且常會引起心搏過速。為避免造成依賴性及肝腎傷害，不可長期使用。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.4.8",
+          "parent_id": "3.4",
+          "level": 3,
+          "number": "3.4.8",
+          "title": "懷孕期間長期使用含鴉片類藥品可能會造成新生兒產生類似鴉片類藥品戒斷症候群。",
+          "title_html": "懷孕期間長期使用含鴉片類藥品可能會造成新生兒產生類似鴉片類藥品戒斷症候群。",
+          "path": [
+            "使用上注意事項",
+            "其他使用上注意事項",
+            "懷孕期間長期使用含鴉片類藥品可能會造成新生兒產生類似鴉片類藥品戒斷症候群。"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.4.8\n懷孕期間長期使用含鴉片類藥品可能會造成新生兒產生類似鴉片類藥品戒斷症候群。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "4",
+          "parent_id": null,
+          "level": 1,
+          "number": "4",
+          "title": "用法用量",
+          "title_html": "用法用量",
+          "path": [
+            "用法用量"
+          ],
+          "content_text": "年齡 劑量 使用次數 成人(及14歲以上) 10毫升 每天3次，飯後服用(附量杯一個) 12-14歲 6.5毫升 未滿12歲 請洽醫師診治 ﻿﻿",
+          "content_html": "<p>\n\n</p><table class=\"MsoNormalTable\" border=\"1\" cellspacing=\"0\" cellpadding=\"0\" width=\"631\" style=\"margin-left:-5.4pt;border-collapse:collapse;mso-table-layout-alt:fixed;\n border:none;mso-padding-alt:0cm 5.4pt 0cm 5.4pt\">\n <tbody><tr style=\"mso-yfti-irow:0;mso-yfti-firstrow:yes;height:7.05pt\">\n  <td width=\"202\" valign=\"top\" style=\"width:151.85pt;border:solid windowtext 1.0pt;\n  mso-border-alt:solid windowtext .5pt;padding:0cm 5.4pt 0cm 5.4pt;height:7.05pt\">\n  <p class=\"MsoNormal\" style=\"mso-layout-grid-align:none;text-autospace:none\"><span style=\"font-size:11.0pt;font-family:&quot;華康粗黑體(P)&quot;,sans-serif;mso-bidi-font-family:\n  &quot;Microsoft JhengHei UI&quot;;color:black;mso-font-kerning:0pt\">年齡<span lang=\"EN-US\"><o:p></o:p></span></span></p>\n  </td>\n  <td width=\"202\" valign=\"top\" style=\"width:151.85pt;border:solid windowtext 1.0pt;\n  border-left:none;mso-border-left-alt:solid windowtext .5pt;mso-border-alt:\n  solid windowtext .5pt;padding:0cm 5.4pt 0cm 5.4pt;height:7.05pt\">\n  <p class=\"MsoNormal\" style=\"mso-layout-grid-align:none;text-autospace:none\"><span style=\"font-size:11.0pt;font-family:&quot;華康粗黑體(P)&quot;,sans-serif;mso-bidi-font-family:\n  &quot;Microsoft JhengHei UI&quot;;color:black;mso-font-kerning:0pt\">劑量<span lang=\"EN-US\"><o:p></o:p></span></span></p>\n  </td>\n  <td width=\"226\" valign=\"top\" style=\"width:169.25pt;border:solid windowtext 1.0pt;\n  border-left:none;mso-border-left-alt:solid windowtext .5pt;mso-border-alt:\n  solid windowtext .5pt;padding:0cm 5.4pt 0cm 5.4pt;height:7.05pt\">\n  <p class=\"MsoNormal\" style=\"mso-layout-grid-align:none;text-autospace:none\"><span style=\"font-size:11.0pt;font-family:&quot;華康粗黑體(P)&quot;,sans-serif;mso-bidi-font-family:\n  &quot;Microsoft JhengHei UI&quot;;color:black;mso-font-kerning:0pt\">使用次數<span lang=\"EN-US\"><o:p></o:p></span></span></p>\n  </td>\n </tr>\n <tr style=\"mso-yfti-irow:1;height:15.65pt\">\n  <td width=\"202\" valign=\"top\" style=\"width:151.85pt;border:solid windowtext 1.0pt;\n  border-top:none;mso-border-top-alt:solid windowtext .5pt;mso-border-alt:solid windowtext .5pt;\n  padding:0cm 5.4pt 0cm 5.4pt;height:15.65pt\">\n  <p class=\"MsoNormal\" style=\"mso-layout-grid-align:none;text-autospace:none\"><span style=\"font-size:11.0pt;font-family:&quot;華康粗黑體(P)&quot;,sans-serif;mso-bidi-font-family:\n  &quot;Microsoft JhengHei UI&quot;;color:black;mso-font-kerning:0pt\">成人<span lang=\"EN-US\">(</span>及<span lang=\"EN-US\">14</span>歲以上<span lang=\"EN-US\">)<o:p></o:p></span></span></p>\n  </td>\n  <td width=\"202\" valign=\"top\" style=\"width:151.85pt;border-top:none;border-left:\n  none;border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;\n  mso-border-top-alt:solid windowtext .5pt;mso-border-left-alt:solid windowtext .5pt;\n  mso-border-alt:solid windowtext .5pt;padding:0cm 5.4pt 0cm 5.4pt;height:15.65pt\">\n  <p class=\"MsoNormal\" style=\"mso-layout-grid-align:none;text-autospace:none\"><span lang=\"EN-US\" style=\"font-size:11.0pt;font-family:&quot;華康粗黑體(P)&quot;,sans-serif;\n  mso-bidi-font-family:&quot;Microsoft JhengHei UI&quot;;color:black;mso-font-kerning:\n  0pt\">10</span><span style=\"font-size:11.0pt;font-family:&quot;華康粗黑體(P)&quot;,sans-serif;\n  mso-bidi-font-family:&quot;Microsoft JhengHei UI&quot;;color:black;mso-font-kerning:\n  0pt\">毫升<span lang=\"EN-US\"><o:p></o:p></span></span></p>\n  </td>\n  <td width=\"226\" rowspan=\"3\" valign=\"top\" style=\"width:169.25pt;border-top:none;\n  border-left:none;border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;\n  mso-border-top-alt:solid windowtext .5pt;mso-border-left-alt:solid windowtext .5pt;\n  mso-border-alt:solid windowtext .5pt;padding:0cm 5.4pt 0cm 5.4pt;height:15.65pt\">\n  <p class=\"MsoNormal\" style=\"mso-layout-grid-align:none;text-autospace:none\"><span style=\"font-size:11.0pt;font-family:&quot;華康粗黑體(P)&quot;,sans-serif;mso-bidi-font-family:\n  &quot;Microsoft JhengHei UI&quot;;color:black;mso-font-kerning:0pt\">每天<span lang=\"EN-US\">3</span>次，飯後服用<span lang=\"EN-US\">(</span>附量杯一個<span lang=\"EN-US\">)<o:p></o:p></span></span></p>\n  </td>\n </tr>\n <tr style=\"mso-yfti-irow:2;height:7.05pt\">\n  <td width=\"202\" valign=\"top\" style=\"width:151.85pt;border:solid windowtext 1.0pt;\n  border-top:none;mso-border-top-alt:solid windowtext .5pt;mso-border-alt:solid windowtext .5pt;\n  padding:0cm 5.4pt 0cm 5.4pt;height:7.05pt\">\n  <p class=\"MsoNormal\" style=\"mso-layout-grid-align:none;text-autospace:none\"><span lang=\"EN-US\" style=\"font-size:11.0pt;font-family:&quot;華康粗黑體(P)&quot;,sans-serif;\n  mso-bidi-font-family:&quot;Microsoft JhengHei UI&quot;;color:black;mso-font-kerning:\n  0pt\">12-14</span><span style=\"font-size:11.0pt;font-family:&quot;華康粗黑體(P)&quot;,sans-serif;\n  mso-bidi-font-family:&quot;Microsoft JhengHei UI&quot;;color:black;mso-font-kerning:\n  0pt\">歲<span lang=\"EN-US\"><o:p></o:p></span></span></p>\n  </td>\n  <td width=\"202\" valign=\"top\" style=\"width:151.85pt;border-top:none;border-left:\n  none;border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;\n  mso-border-top-alt:solid windowtext .5pt;mso-border-left-alt:solid windowtext .5pt;\n  mso-border-alt:solid windowtext .5pt;padding:0cm 5.4pt 0cm 5.4pt;height:7.05pt\">\n  <p class=\"MsoNormal\" style=\"mso-layout-grid-align:none;text-autospace:none\"><span lang=\"EN-US\" style=\"font-size:11.0pt;font-family:&quot;華康粗黑體(P)&quot;,sans-serif;\n  mso-bidi-font-family:&quot;Microsoft JhengHei UI&quot;;color:black;mso-font-kerning:\n  0pt\">6.5</span><span style=\"font-size:11.0pt;font-family:&quot;華康粗黑體(P)&quot;,sans-serif;\n  mso-bidi-font-family:&quot;Microsoft JhengHei UI&quot;;color:black;mso-font-kerning:\n  0pt\">毫升<span lang=\"EN-US\"><o:p></o:p></span></span></p>\n  </td>\n </tr>\n <tr style=\"mso-yfti-irow:3;mso-yfti-lastrow:yes;height:7.05pt\">\n  <td width=\"202\" valign=\"top\" style=\"width:151.85pt;border:solid windowtext 1.0pt;\n  border-top:none;mso-border-top-alt:solid windowtext .5pt;mso-border-alt:solid windowtext .5pt;\n  padding:0cm 5.4pt 0cm 5.4pt;height:7.05pt\">\n  <p class=\"MsoNormal\" style=\"mso-layout-grid-align:none;text-autospace:none\"><span style=\"font-size:11.0pt;font-family:&quot;華康粗黑體(P)&quot;,sans-serif;mso-bidi-font-family:\n  &quot;Microsoft JhengHei UI&quot;;color:black;mso-font-kerning:0pt\">未滿<span lang=\"EN-US\">12</span>歲<span lang=\"EN-US\"><o:p></o:p></span></span></p>\n  </td>\n  <td width=\"202\" valign=\"top\" style=\"width:151.85pt;border-top:none;border-left:\n  none;border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;\n  mso-border-top-alt:solid windowtext .5pt;mso-border-left-alt:solid windowtext .5pt;\n  mso-border-alt:solid windowtext .5pt;padding:0cm 5.4pt 0cm 5.4pt;height:7.05pt\">\n  <p class=\"MsoNormal\" style=\"mso-layout-grid-align:none;text-autospace:none\"><span style=\"font-size:11.0pt;font-family:&quot;華康粗黑體(P)&quot;,sans-serif;mso-bidi-font-family:\n  &quot;Microsoft JhengHei UI&quot;;color:black;mso-font-kerning:0pt\">請洽醫師診治<span lang=\"EN-US\"><o:p></o:p></span></span></p>\n  </td>\n </tr>\n</tbody></table>\n\n﻿﻿<p></p>",
+          "search_text": "4\n用法用量\n年齡 劑量 使用次數 成人(及14歲以上) 10毫升 每天3次，飯後服用(附量杯一個) 12-14歲 6.5毫升 未滿12歲 請洽醫師診治 ﻿﻿",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5",
+          "parent_id": null,
+          "level": 1,
+          "number": "5",
+          "title": "警語",
+          "title_html": "警語",
+          "path": [
+            "警語"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "5\n警語",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": true
+          }
+        },
+        {
+          "id": "5.1",
+          "parent_id": "5",
+          "level": 2,
+          "number": "",
+          "title": "服用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生",
+          "title_html": "服用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生",
+          "path": [
+            "警語",
+            "服用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "服用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.2",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.1",
+          "title": "服用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治",
+          "title_html": "服用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治",
+          "path": [
+            "警語",
+            "服用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "5.1\n服用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.1.1",
+          "parent_id": "5.2",
+          "level": 3,
+          "number": "5.1.1",
+          "title": "若有任何不適情形產生。",
+          "title_html": "若有任何不適情形產生。",
+          "path": [
+            "警語",
+            "服用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治",
+            "若有任何不適情形產生。"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "5.1.1\n若有任何不適情形產生。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.1.2",
+          "parent_id": "5.2",
+          "level": 3,
+          "number": "5.1.2",
+          "title": "服藥後出現下列症狀：意識混亂、昏昏欲睡、癱軟、呼吸緩慢或微弱、瞳孔變小、噁心、嘔吐、便祕、食慾不振、厭食及低血壓、性慾低下、陽痿或無月經等。",
+          "title_html": "服藥後出現下列症狀：意識混亂、昏昏欲睡、癱軟、呼吸緩慢或微弱、瞳孔變小、噁心、嘔吐、便祕、食慾不振、厭食及低血壓、性慾低下、陽痿或無月經等。",
+          "path": [
+            "警語",
+            "服用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治",
+            "服藥後出現下列症狀：意識混亂、昏昏欲睡、癱軟、呼吸緩慢或微弱、瞳孔變小、噁心、嘔吐、便祕、食慾不振、厭食及低血壓、性慾低下、陽痿或無月經等。"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "5.1.2\n服藥後出現下列症狀：意識混亂、昏昏欲睡、癱軟、呼吸緩慢或微弱、瞳孔變小、噁心、嘔吐、便祕、食慾不振、厭食及低血壓、性慾低下、陽痿或無月經等。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.1.3",
+          "parent_id": "5.2",
+          "level": 3,
+          "number": "5.1.3",
+          "title": "正在服用血清素作用劑藥品(serotonergic drugs)，包括服用抗抑鬱藥及偏頭痛藥，可能出現躁動、幻覺、昏迷、心搏過速、體溫過高、協調困難或僵直等症狀。",
+          "title_html": "正在服用血清素作用劑藥品(serotonergic drugs)，包括服用抗抑鬱藥及偏頭痛藥，可能出現躁動、幻覺、昏迷、心搏過速、體溫過高、協調困難或僵直等症狀。",
+          "path": [
+            "警語",
+            "服用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治",
+            "正在服用血清素作用劑藥品(serotonergic drugs)，包括服用抗抑鬱藥及偏頭痛藥，可能出現躁動、幻覺、昏迷、心搏過速、體溫過高、協調困難或僵直等症狀。"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "5.1.3\n正在服用血清素作用劑藥品(serotonergic drugs)，包括服用抗抑鬱藥及偏頭痛藥，可能出現躁動、幻覺、昏迷、心搏過速、體溫過高、協調困難或僵直等症狀。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.2",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.2",
+          "title": "如需使用本品，應避免用藥期間以母乳哺餵嬰兒。",
+          "title_html": "如需使用本品，應避免用藥期間以母乳哺餵嬰兒。",
+          "path": [
+            "警語",
+            "如需使用本品，應避免用藥期間以母乳哺餵嬰兒。"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "5.2\n如需使用本品，應避免用藥期間以母乳哺餵嬰兒。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.4",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.4",
+          "title": "長期使用本藥品易導致成癮。",
+          "title_html": "長期使用本藥品易導致成癮。",
+          "path": [
+            "警語",
+            "長期使用本藥品易導致成癮。"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "5.4\n長期使用本藥品易導致成癮。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6",
+          "parent_id": null,
+          "level": 1,
+          "number": "6",
+          "title": "包裝",
+          "title_html": "包裝",
+          "path": [
+            "包裝"
+          ],
+          "content_text": "10 ~ 90毫升塑膠瓶裝、3800毫升塑膠瓶裝、10 ~ 90毫升玻璃瓶裝、3800毫升玻璃瓶裝、10 ~ 90毫升茶色PET塑膠瓶裝。",
+          "content_html": "<p>10 ~ 90毫升<span style=\"color:Black;\">塑膠瓶裝</span>、3800毫<span style=\"color:Black;\">升塑膠瓶裝、10 ~ 90毫升玻璃瓶裝、3800毫升玻璃瓶裝、10 ~ 90毫升茶色PET塑膠瓶裝。</span></p>",
+          "search_text": "6\n包裝\n10 ~ 90毫升塑膠瓶裝、3800毫升塑膠瓶裝、10 ~ 90毫升玻璃瓶裝、3800毫升玻璃瓶裝、10 ~ 90毫升茶色PET塑膠瓶裝。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "7",
+          "parent_id": null,
+          "level": 1,
+          "number": "7",
+          "title": "儲存方式",
+          "title_html": "儲存方式",
+          "path": [
+            "儲存方式"
+          ],
+          "content_text": "25℃以下儲存。﻿",
+          "content_html": "<p>25℃以下儲存。﻿</p>",
+          "search_text": "7\n儲存方式\n25℃以下儲存。﻿",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "8",
+          "parent_id": null,
+          "level": 1,
+          "number": "8",
+          "title": "類別",
+          "title_html": "類別",
+          "path": [
+            "類別"
+          ],
+          "content_text": "醫師藥師藥劑生指示藥品",
+          "content_html": "<p>醫師藥師藥劑生指示藥品</p>",
+          "search_text": "8\n類別\n醫師藥師藥劑生指示藥品",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        }
+      ],
+      "full_text": "本劑由具有鎮咳作用的 Codeine Phosphate、袪痰作用的Bromhexine Hydrochloride、支氣管擴張作用的DL-Methylephedrine Hydrochloride、抗過敏作用的Chlorpheniramine Maleate 所組成，結合了以上各種作用乃呈現出對由感冒或 急慢性支氣管炎所引起的咳嗽、氣喘具有良好療效。\n1\n成分\n1.1\n有效成分及含量\nEach ml contains： Codeine Phosphate…………………………………0.48 mg Bromhexine HCl………………………………………0.2 mg DL-Methylephedrine HCl……………………………0.8 mg Chlorpheniramine Maleate…………………………0.2 mg Caffeine Anhydrous…………………………………1.0 mg\n1.2\n其他成分(賦形劑)\nSodium Citrate、Citric Acid、Sugar、Sorbitol 70% Solution、Alcohol、E.D.T.A. Disodium、New Coccine、Strawberry Essence、Sodium D.H.A.C.(Sodium Dehydroacetate)、U.F. Water\n2\n用途(適應症)\n鎮咳、袪痰（支氣管炎、咽喉炎等所引起之咳嗽及喀痰）。\n3\n使用上注意事項\n3.1\n有下列情形者，請勿使用\n3.1.1\n曾因本藥成分引起過敏的人。\n3.1.2\n具有CYP2D6超級快速藥物代謝酵素的人 (ultra-rapid metabolizers)。\n3.1.3\n哺乳婦。\n3.1.4\n未滿12歲。\n3.2\n有下列情形者，使用前請洽醫師診治\n3.2.1\n產婦。\n3.2.2\n肝、腎功能不全者。\n3.2.3\n正在服用血清素作用劑藥品(serotonergic drugs)的人，包括服用抗抑鬱藥及偏頭痛藥。\n3.2.4\n12至18歲，並有下列情形的人：\n呼吸功能不全(可能症狀：呼吸困難)。 神經肌肉疾病(可能症狀：肌肉無力)。 嚴重心臟或呼吸系統疾病(可能症狀：流鼻水、鼻塞、咳嗽、喉嚨痛)。 多重創傷或近期曾進行大範圍外科手術。\n3.2.5\n吸菸、氣喘、慢性阻塞性肺疾(慢性支氣管炎、肺氣腫)所引起的咳嗽及咳嗽有濃痰的人。\n3.2.6\n有心臟病及65歲以上的人。\n3.2.7\n有呼吸疾病的人：如慢性支氣管炎、肺氣腫、慢性肺疾病、呼吸急促、呼吸困難，及青光眼的人、因前列腺肥大引起排尿困難的人。\n3.3\n有下列情形者，使用前請先諮詢醫師藥師藥劑生\n3.3.1\n孕婦、可能懷孕婦女。\n3.3.2\n服用鎮靜藥或安眠藥的人。\n3.4\n其他使用上注意事項\n3.4.1\n為防止兒童誤食，本藥請妥善保管。\n3.4.2\n避免陽光直射。\n3.4.3\n本品含有劇藥，請依規定用法用量服用，勿超過建議使用量。\n3.4.4\n使用前須振搖均勻，並使用廠商所附量器量取藥量。\n3.4.5\n不得與中樞神經系統抑制劑、含酒精之藥品及飲料併用。\n3.4.6\n可能引起嗜睡，勿駕車或操作危險性機械。\n3.4.7\n避免再服用咖啡因藥品、飲料，過多的咖啡因會引起神經緊張，興奮與失眠，且常會引起心搏過速。為避免造成依賴性及肝腎傷害，不可長期使用。\n3.4.8\n懷孕期間長期使用含鴉片類藥品可能會造成新生兒產生類似鴉片類藥品戒斷症候群。\n4\n用法用量\n年齡 劑量 使用次數 成人(及14歲以上) 10毫升 每天3次，飯後服用(附量杯一個) 12-14歲 6.5毫升 未滿12歲 請洽醫師診治 ﻿﻿\n5\n警語\n服用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生\n5.1\n服用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治\n5.1.1\n若有任何不適情形產生。\n5.1.2\n服藥後出現下列症狀：意識混亂、昏昏欲睡、癱軟、呼吸緩慢或微弱、瞳孔變小、噁心、嘔吐、便祕、食慾不振、厭食及低血壓、性慾低下、陽痿或無月經等。\n5.1.3\n正在服用血清素作用劑藥品(serotonergic drugs)，包括服用抗抑鬱藥及偏頭痛藥，可能出現躁動、幻覺、昏迷、心搏過速、體溫過高、協調困難或僵直等症狀。\n5.2\n如需使用本品，應避免用藥期間以母乳哺餵嬰兒。\n5.4\n長期使用本藥品易導致成癮。\n6\n包裝\n10 ~ 90毫升塑膠瓶裝、3800毫升塑膠瓶裝、10 ~ 90毫升玻璃瓶裝、3800毫升玻璃瓶裝、10 ~ 90毫升茶色PET塑膠瓶裝。\n7\n儲存方式\n25℃以下儲存。﻿\n8\n類別\n醫師藥師藥劑生指示藥品",
+      "main_factories": [
+        {
+          "number": "1",
+          "name": "瑞士藥廠股份有限公司新市廠",
+          "address": "台南市新市區中山路182號"
+        }
+      ],
+      "sub_factories": [],
+      "companies": [
+        {
+          "number": "1",
+          "name": "瑞士藥廠股份有限公司",
+          "address": "台南市新市區中山路182號"
+        },
+        {
+          "number": "2",
+          "name": "SWISS PHARMACEUTICAL CO., LTD.",
+          "address": ""
+        }
+      ]
+    }
+  ]
+}

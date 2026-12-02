@@ -1,0 +1,581 @@
+{
+  "schema_version": 1,
+  "retrieved_at": "2026-12-02T18:07:10.033273+00:00",
+  "source": {
+    "provider": "衛生福利部食品藥物管理署",
+    "endpoint": "https://mcp.fda.gov.tw/Serv/Query.asmx/GetDrugDoc",
+    "query": {
+      "license": "01045800",
+      "s_code": "",
+      "startdate": "",
+      "enddate": ""
+    }
+  },
+  "document_count": 1,
+  "invalid_xml_chars_removed": 0,
+  "documents": [
+    {
+      "id": "衛署藥製字第045800號:2",
+      "source_kind": "tfda_structured_insert",
+      "license_no": "衛署藥製字第045800號",
+      "matched_license_code": "01045800",
+      "matched_nhi_code": "",
+      "drug_name_zh": "\"十全\" 鎮咳能膠囊",
+      "drug_name_en": "CHENCOUGH CAPSULES \"S.C.\"",
+      "drug_category": "醫師藥師藥劑生指示藥品",
+      "display_category": "",
+      "version": "2",
+      "approved_at": "2022-05-06",
+      "characteristics": {
+        "html": "",
+        "text": ""
+      },
+      "warning": {
+        "html": "",
+        "text": ""
+      },
+      "sections": [
+        {
+          "id": "1",
+          "parent_id": null,
+          "level": 1,
+          "number": "1",
+          "title": "成分",
+          "title_html": "成分",
+          "path": [
+            "成分"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "1\n成分",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.1",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.1",
+          "title": "有效成分及含量",
+          "title_html": "有效成分及含量",
+          "path": [
+            "成分",
+            "有效成分及含量"
+          ],
+          "content_text": "Each capsule contains: Noscapine ......................................................20 mg Dextromethorphan Hydrobromide ..................................20 mg dl-Methylephedrine Hydrochloride ...............................25 mg Carbinoxamine maleate ...........................................4 mg Potassium Guaiacol sulfonate ...................................90 mg",
+          "content_html": "<p>Each capsule contains:<br>Noscapine ......................................................20 mg<br>Dextromethorphan Hydrobromide ..................................20 mg<br>dl-Methylephedrine Hydrochloride ...............................25 mg<br>Carbinoxamine maleate ...........................................4 mg<br>Potassium Guaiacol sulfonate ...................................90 mg</p>",
+          "search_text": "1.1\n有效成分及含量\nEach capsule contains: Noscapine ......................................................20 mg Dextromethorphan Hydrobromide ..................................20 mg dl-Methylephedrine Hydrochloride ...............................25 mg Carbinoxamine maleate ...........................................4 mg Potassium Guaiacol sulfonate ...................................90 mg",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.2",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.2",
+          "title": "其他成分(賦形劑)",
+          "title_html": "其他成分(賦形劑)",
+          "path": [
+            "成分",
+            "其他成分(賦形劑)"
+          ],
+          "content_text": "Lactose(Milk Sugar)、Silicon Dioxide、Magnesium Stearate、Gelatin、Sodium Lauryl Sulfate、Brilliant Blue FCF、New Coccine、Titanium Dioxide",
+          "content_html": "<p>Lactose(Milk Sugar)、Silicon Dioxide、Magnesium Stearate、Gelatin、Sodium Lauryl Sulfate、Brilliant Blue FCF、New Coccine、Titanium Dioxide</p>",
+          "search_text": "1.2\n其他成分(賦形劑)\nLactose(Milk Sugar)、Silicon Dioxide、Magnesium Stearate、Gelatin、Sodium Lauryl Sulfate、Brilliant Blue FCF、New Coccine、Titanium Dioxide",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "2",
+          "parent_id": null,
+          "level": 1,
+          "number": "2",
+          "title": "用途(適應症)",
+          "title_html": "用途(適應症)",
+          "path": [
+            "用途(適應症)"
+          ],
+          "content_text": "鎮咳、袪痰（感冒、咽喉炎、急慢性支氣管炎、支氣管擴張、支氣管氣喘引起之咳嗽及咳痰困難）。",
+          "content_html": "<p>鎮咳、袪痰（感冒、咽喉炎、急慢性支氣管炎、支氣管擴張、支氣管氣喘引起之咳嗽及咳痰困難）。</p>",
+          "search_text": "2\n用途(適應症)\n鎮咳、袪痰（感冒、咽喉炎、急慢性支氣管炎、支氣管擴張、支氣管氣喘引起之咳嗽及咳痰困難）。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3",
+          "parent_id": null,
+          "level": 1,
+          "number": "3",
+          "title": "使用上注意事項",
+          "title_html": "使用上注意事項",
+          "path": [
+            "使用上注意事項"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3\n使用上注意事項",
+          "images": [],
+          "style": {
+            "border": true,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.1",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.1",
+          "title": "有下列情形者，請勿使用",
+          "title_html": "有下列情形者，請勿使用",
+          "path": [
+            "使用上注意事項",
+            "有下列情形者，請勿使用"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.1\n有下列情形者，請勿使用",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.1.1",
+          "parent_id": "3.1",
+          "level": 3,
+          "number": "3.1.1",
+          "title": "新生兒、幼兒、曾對本品各成分過敏者、服用MAO抑制劑或血清素回收抑制劑型之抗憂鬱劑的人。",
+          "title_html": "新生兒、幼兒、曾對本品各成分過敏者、服用MAO抑制劑或血清素回收抑制劑型之抗憂鬱劑的人。",
+          "path": [
+            "使用上注意事項",
+            "有下列情形者，請勿使用",
+            "新生兒、幼兒、曾對本品各成分過敏者、服用MAO抑制劑或血清素回收抑制劑型之抗憂鬱劑的人。"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.1.1\n新生兒、幼兒、曾對本品各成分過敏者、服用MAO抑制劑或血清素回收抑制劑型之抗憂鬱劑的人。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.2",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.2",
+          "title": "有下列情形者，使用前請洽醫師診治",
+          "title_html": "有下列情形者，使用前請洽醫師診治",
+          "path": [
+            "使用上注意事項",
+            "有下列情形者，使用前請洽醫師診治"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.2\n有下列情形者，使用前請洽醫師診治",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.2.1",
+          "parent_id": "3.2",
+          "level": 3,
+          "number": "3.2.1",
+          "title": "青光眼、肺氣腫、呼吸急促或呼吸困難、因前列腺腫大引起之排尿困難等。",
+          "title_html": "青光眼、肺氣腫、呼吸急促或呼吸困難、因前列腺腫大引起之排尿困難等。",
+          "path": [
+            "使用上注意事項",
+            "有下列情形者，使用前請洽醫師診治",
+            "青光眼、肺氣腫、呼吸急促或呼吸困難、因前列腺腫大引起之排尿困難等。"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.2.1\n青光眼、肺氣腫、呼吸急促或呼吸困難、因前列腺腫大引起之排尿困難等。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.3",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.3",
+          "title": "有下列情形者，使用前請先諮詢醫師藥師藥劑生",
+          "title_html": "有下列情形者，使用前請先諮詢醫師藥師藥劑生",
+          "path": [
+            "使用上注意事項",
+            "有下列情形者，使用前請先諮詢醫師藥師藥劑生"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.3\n有下列情形者，使用前請先諮詢醫師藥師藥劑生",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.3.1",
+          "parent_id": "3.3",
+          "level": 3,
+          "number": "3.3.1",
+          "title": "曾有過因服用藥物而引起過敏症狀（如發疹、發紅、搔癢等）。",
+          "title_html": "曾有過因服用藥物而引起過敏症狀（如發疹、發紅、搔癢等）。",
+          "path": [
+            "使用上注意事項",
+            "有下列情形者，使用前請先諮詢醫師藥師藥劑生",
+            "曾有過因服用藥物而引起過敏症狀（如發疹、發紅、搔癢等）。"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.3.1\n曾有過因服用藥物而引起過敏症狀（如發疹、發紅、搔癢等）。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.3.2",
+          "parent_id": "3.3",
+          "level": 3,
+          "number": "3.3.2",
+          "title": "過量服用可能會導致呼吸及中樞興奮，懷孕或可能懷孕之婦女及授乳婦避免使用。",
+          "title_html": "過量服用可能會導致呼吸及中樞興奮，懷孕或可能懷孕之婦女及授乳婦避免使用。",
+          "path": [
+            "使用上注意事項",
+            "有下列情形者，使用前請先諮詢醫師藥師藥劑生",
+            "過量服用可能會導致呼吸及中樞興奮，懷孕或可能懷孕之婦女及授乳婦避免使用。"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.3.2\n過量服用可能會導致呼吸及中樞興奮，懷孕或可能懷孕之婦女及授乳婦避免使用。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.3.3",
+          "parent_id": "3.3",
+          "level": 3,
+          "number": "3.3.3",
+          "title": "吸煙、慢性阻塞性肺疾(Chronic Obstructive Pulmonary Disease，包括氣喘、慢性氣管炎及肺氣腫)所引起之持續或慢性咳嗽，及伴有濃痰之咳嗽患者請勿自行使用。",
+          "title_html": "吸煙、慢性阻塞性肺疾(Chronic Obstructive Pulmonary Disease，包括氣喘、慢性氣管炎及肺氣腫)所引起之持續或慢性咳嗽，及伴有濃痰之咳嗽患者請勿自行使用。",
+          "path": [
+            "使用上注意事項",
+            "有下列情形者，使用前請先諮詢醫師藥師藥劑生",
+            "吸煙、慢性阻塞性肺疾(Chronic Obstructive Pulmonary Disease，包括氣喘、慢性氣管炎及肺氣腫)所引起之持續或慢性咳嗽，及伴有濃痰之咳嗽患者請勿自行使用。"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.3.3\n吸煙、慢性阻塞性肺疾(Chronic Obstructive Pulmonary Disease，包括氣喘、慢性氣管炎及肺氣腫)所引起之持續或慢性咳嗽，及伴有濃痰之咳嗽患者請勿自行使用。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.4",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.4",
+          "title": "其他使用上注意事項",
+          "title_html": "其他使用上注意事項",
+          "path": [
+            "使用上注意事項",
+            "其他使用上注意事項"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.4\n其他使用上注意事項",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.4.1",
+          "parent_id": "3.4",
+          "level": 3,
+          "number": "3.4.1",
+          "title": "服用本品後，可能引起嗜睡現象，駕車或操作危險器械時要小心。不要飲用含酒精之飲料，亦不要服用安眠藥、鎮靜劑之類的藥品。",
+          "title_html": "服用本品後，可能引起嗜睡現象，駕車或操作危險器械時要小心。不要飲用含酒精之飲料，亦不要服用安眠藥、鎮靜劑之類的藥品。",
+          "path": [
+            "使用上注意事項",
+            "其他使用上注意事項",
+            "服用本品後，可能引起嗜睡現象，駕車或操作危險器械時要小心。不要飲用含酒精之飲料，亦不要服用安眠藥、鎮靜劑之類的藥品。"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.4.1\n服用本品後，可能引起嗜睡現象，駕車或操作危險器械時要小心。不要飲用含酒精之飲料，亦不要服用安眠藥、鎮靜劑之類的藥品。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.4.2",
+          "parent_id": "3.4",
+          "level": 3,
+          "number": "3.4.2",
+          "title": "請放置於陰涼乾燥處及孩童伸手不及處儲存。",
+          "title_html": "請放置於陰涼乾燥處及孩童伸手不及處儲存。",
+          "path": [
+            "使用上注意事項",
+            "其他使用上注意事項",
+            "請放置於陰涼乾燥處及孩童伸手不及處儲存。"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.4.2\n請放置於陰涼乾燥處及孩童伸手不及處儲存。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "4",
+          "parent_id": null,
+          "level": 1,
+          "number": "4",
+          "title": "用法用量",
+          "title_html": "用法用量",
+          "path": [
+            "用法用量"
+          ],
+          "content_text": "年齡 每次使用量 每日使用次數 成人 1粒 3次 小孩之劑量依體重、年齡，症狀酌予增減之",
+          "content_html": "<figure class=\"table\"><table><tbody><tr><td style=\"border:1.0pt solid black;padding:0cm 5.4pt;vertical-align:top;width:111.75pt;\"><p style=\"text-align:center;\"><span style=\"color:black;font-family:標楷體;\">年齡</span></p></td><td style=\"border-bottom-style:solid;border-color:black;border-left-style:none;border-right-style:solid;border-top-style:solid;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:127.55pt;\"><p style=\"text-align:center;\"><span style=\"color:black;font-family:標楷體;\">每次使用量</span></p></td><td style=\"border-bottom-style:solid;border-color:black;border-left-style:none;border-right-style:solid;border-top-style:solid;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:184.3pt;\"><span style=\"color:black;font-family:標楷體;\">每日使用次數</span></td></tr><tr><td style=\"border-bottom-style:solid;border-color:black;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:111.75pt;\"><p style=\"text-align:center;\"><span style=\"color:black;font-family:標楷體;\">成人</span></p></td><td style=\"border-bottom:1.0pt solid black;border-left-style:none;border-right:1.0pt solid black;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:127.55pt;\"><p style=\"text-align:center;\"><span style=\"color:black;font-family:標楷體;\">1粒</span></p></td><td style=\"border-bottom:1.0pt solid black;border-left-style:none;border-right:1.0pt solid black;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:184.3pt;\"><span style=\"color:black;font-family:標楷體;\">3次</span></td></tr><tr><td style=\"border-bottom-style:solid;border-color:black;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:423.6pt;\" colspan=\"3\"><span style=\"color:black;font-family:標楷體;\">小孩之劑量依體重、年齡，症狀酌予增減之</span></td></tr></tbody></table></figure>",
+          "search_text": "4\n用法用量\n年齡 每次使用量 每日使用次數 成人 1粒 3次 小孩之劑量依體重、年齡，症狀酌予增減之",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5",
+          "parent_id": null,
+          "level": 1,
+          "number": "5",
+          "title": "警語",
+          "title_html": "警語",
+          "path": [
+            "警語"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "5\n警語",
+          "images": [],
+          "style": {
+            "border": true,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.1",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.1",
+          "title": "服用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生",
+          "title_html": "服用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生",
+          "path": [
+            "警語",
+            "服用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生"
+          ],
+          "content_text": "身體部位副作用 胃腸道噁心嘔吐、便秘、食慾不振 泌尿道排尿困難 眼 睛視覺糢糊 其 它嗜睡、頭痛、暈眩、口乾",
+          "content_html": "<figure class=\"table\"><table><tbody><tr><td style=\"border:1.0pt solid black;padding:0cm 5.4pt;vertical-align:top;width:90.45pt;\"><span style=\"color:black;font-family:標楷體;\">身體部位</span></td><td style=\"border-bottom-style:solid;border-color:black;border-left-style:none;border-right-style:solid;border-top-style:solid;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:9.0cm;\"><span style=\"color:black;font-family:標楷體;\">副作用</span></td></tr><tr><td style=\"border-bottom-style:solid;border-color:black;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:90.45pt;\"><span style=\"color:black;font-family:標楷體;\">胃腸道</span></td><td style=\"border-bottom:1.0pt solid black;border-left-style:none;border-right:1.0pt solid black;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:9.0cm;\"><span style=\"color:black;font-family:標楷體;\">噁心嘔吐、便秘、食慾不振</span></td></tr><tr><td style=\"border-bottom-style:solid;border-color:black;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:90.45pt;\"><span style=\"color:black;font-family:標楷體;\">泌尿道</span></td><td style=\"border-bottom:1.0pt solid black;border-left-style:none;border-right:1.0pt solid black;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:9.0cm;\"><span style=\"color:black;font-family:標楷體;\">排尿困難</span></td></tr><tr><td style=\"border-bottom-style:solid;border-color:black;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:90.45pt;\"><span style=\"color:black;font-family:標楷體;\">眼 睛</span></td><td style=\"border-bottom:1.0pt solid black;border-left-style:none;border-right:1.0pt solid black;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:9.0cm;\"><span style=\"color:black;font-family:標楷體;\">視覺糢糊</span></td></tr><tr><td style=\"border-bottom-style:solid;border-color:black;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:90.45pt;\"><span style=\"color:black;font-family:標楷體;\">其 它</span></td><td style=\"border-bottom:1.0pt solid black;border-left-style:none;border-right:1.0pt solid black;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:9.0cm;\"><span style=\"color:black;font-family:標楷體;\">嗜睡、頭痛、暈眩、口乾</span></td></tr></tbody></table></figure>",
+          "search_text": "5.1\n服用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生\n身體部位副作用 胃腸道噁心嘔吐、便秘、食慾不振 泌尿道排尿困難 眼 睛視覺糢糊 其 它嗜睡、頭痛、暈眩、口乾",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.2",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.2",
+          "title": "服用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治",
+          "title_html": "服用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治",
+          "path": [
+            "警語",
+            "服用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "5.2\n服用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.2.1",
+          "parent_id": "5.2",
+          "level": 3,
+          "number": "5.2.1",
+          "title": "因服用藥物而引起過敏症狀（如發疹、發紅、搔癢等）。",
+          "title_html": "因服用藥物而引起過敏症狀（如發疹、發紅、搔癢等）。",
+          "path": [
+            "警語",
+            "服用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治",
+            "因服用藥物而引起過敏症狀（如發疹、發紅、搔癢等）。"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "5.2.1\n因服用藥物而引起過敏症狀（如發疹、發紅、搔癢等）。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6",
+          "parent_id": null,
+          "level": 1,
+          "number": "6",
+          "title": "包裝",
+          "title_html": "包裝",
+          "path": [
+            "包裝"
+          ],
+          "content_text": "6 〜 1000粒塑膠瓶裝與鋁箔盒裝",
+          "content_html": "<p>6 〜 1000粒塑膠瓶裝與鋁箔盒裝</p>",
+          "search_text": "6\n包裝\n6 〜 1000粒塑膠瓶裝與鋁箔盒裝",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "7",
+          "parent_id": null,
+          "level": 1,
+          "number": "7",
+          "title": "儲存方式",
+          "title_html": "儲存方式",
+          "path": [
+            "儲存方式"
+          ],
+          "content_text": "25℃以下儲存",
+          "content_html": "<p>25℃以下儲存</p>",
+          "search_text": "7\n儲存方式\n25℃以下儲存",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "8",
+          "parent_id": null,
+          "level": 1,
+          "number": "8",
+          "title": "類別",
+          "title_html": "類別",
+          "path": [
+            "類別"
+          ],
+          "content_text": "醫師藥師藥劑生指示藥品",
+          "content_html": "<p>醫師藥師藥劑生指示藥品</p>",
+          "search_text": "8\n類別\n醫師藥師藥劑生指示藥品",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "10",
+          "parent_id": null,
+          "level": 1,
+          "number": "10",
+          "title": "作用",
+          "title_html": "作用",
+          "path": [
+            "作用"
+          ],
+          "content_text": "(1)Noscapine:為一種與Papaverine相關的生物鹼，可減少過敏性咳嗽的次數。其鎮咳作用與Codeine相同，且無成癮性，同時也有支氣管擴張作用，故可治療氣 喘。 (2)Dextromethorphan Hydrobromide:作用於咳嗽中樞，可提高咳嗽的閥值，其鎮咳作用與Codeine相同且無成癮性，對病理性咳嗽相當有效。 (3)Dl-Methylephedrine Hydrochloride:刺激交感神經，對支氣管平滑肌之弛緩擴張作用與ephedrine同，但對血壓升高僅為ephedrine之十分之一，用於支氣管氣喘、咳 嗽、支氣管炎、鼻炎均有效。 (4)Carbinoxamine maleate:具抗組織胺及抗serotonin作用，少有鎮靜抗膽鹼激性及局部麻醉作用，應用於上呼吸道疾病患者的鼻塞、流鼻水等。 (5)Potassium Guaiacol sulfate:能直接促進黏液細胞分泌，而達袪痰效果。 本品對於感冒引起的咳嗽及痰均有袪除作用。",
+          "content_html": "<p>(1)Noscapine:為一種與Papaverine相關的生物鹼，可減少過敏性咳嗽的次數。其鎮咳作用與Codeine相同，且無成癮性，同時也有支氣管擴張作用，故可治療氣<br>喘。<br>(2)Dextromethorphan Hydrobromide:作用於咳嗽中樞，可提高咳嗽的閥值，其鎮咳作用與Codeine相同且無成癮性，對病理性咳嗽相當有效。<br>(3)Dl-Methylephedrine Hydrochloride:刺激交感神經，對支氣管平滑肌之弛緩擴張作用與ephedrine同，但對血壓升高僅為ephedrine之十分之一，用於支氣管氣喘、咳<br>嗽、支氣管炎、鼻炎均有效。<br>(4)Carbinoxamine maleate:具抗組織胺及抗serotonin作用，少有鎮靜抗膽鹼激性及局部麻醉作用，應用於上呼吸道疾病患者的鼻塞、流鼻水等。<br>(5)Potassium Guaiacol sulfate:能直接促進黏液細胞分泌，而達袪痰效果。</p><p>本品對於感冒引起的咳嗽及痰均有袪除作用。</p>",
+          "search_text": "10\n作用\n(1)Noscapine:為一種與Papaverine相關的生物鹼，可減少過敏性咳嗽的次數。其鎮咳作用與Codeine相同，且無成癮性，同時也有支氣管擴張作用，故可治療氣 喘。 (2)Dextromethorphan Hydrobromide:作用於咳嗽中樞，可提高咳嗽的閥值，其鎮咳作用與Codeine相同且無成癮性，對病理性咳嗽相當有效。 (3)Dl-Methylephedrine Hydrochloride:刺激交感神經，對支氣管平滑肌之弛緩擴張作用與ephedrine同，但對血壓升高僅為ephedrine之十分之一，用於支氣管氣喘、咳 嗽、支氣管炎、鼻炎均有效。 (4)Carbinoxamine maleate:具抗組織胺及抗serotonin作用，少有鎮靜抗膽鹼激性及局部麻醉作用，應用於上呼吸道疾病患者的鼻塞、流鼻水等。 (5)Potassium Guaiacol sulfate:能直接促進黏液細胞分泌，而達袪痰效果。 本品對於感冒引起的咳嗽及痰均有袪除作用。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        }
+      ],
+      "full_text": "1\n成分\n1.1\n有效成分及含量\nEach capsule contains: Noscapine ......................................................20 mg Dextromethorphan Hydrobromide ..................................20 mg dl-Methylephedrine Hydrochloride ...............................25 mg Carbinoxamine maleate ...........................................4 mg Potassium Guaiacol sulfonate ...................................90 mg\n1.2\n其他成分(賦形劑)\nLactose(Milk Sugar)、Silicon Dioxide、Magnesium Stearate、Gelatin、Sodium Lauryl Sulfate、Brilliant Blue FCF、New Coccine、Titanium Dioxide\n2\n用途(適應症)\n鎮咳、袪痰（感冒、咽喉炎、急慢性支氣管炎、支氣管擴張、支氣管氣喘引起之咳嗽及咳痰困難）。\n3\n使用上注意事項\n3.1\n有下列情形者，請勿使用\n3.1.1\n新生兒、幼兒、曾對本品各成分過敏者、服用MAO抑制劑或血清素回收抑制劑型之抗憂鬱劑的人。\n3.2\n有下列情形者，使用前請洽醫師診治\n3.2.1\n青光眼、肺氣腫、呼吸急促或呼吸困難、因前列腺腫大引起之排尿困難等。\n3.3\n有下列情形者，使用前請先諮詢醫師藥師藥劑生\n3.3.1\n曾有過因服用藥物而引起過敏症狀（如發疹、發紅、搔癢等）。\n3.3.2\n過量服用可能會導致呼吸及中樞興奮，懷孕或可能懷孕之婦女及授乳婦避免使用。\n3.3.3\n吸煙、慢性阻塞性肺疾(Chronic Obstructive Pulmonary Disease，包括氣喘、慢性氣管炎及肺氣腫)所引起之持續或慢性咳嗽，及伴有濃痰之咳嗽患者請勿自行使用。\n3.4\n其他使用上注意事項\n3.4.1\n服用本品後，可能引起嗜睡現象，駕車或操作危險器械時要小心。不要飲用含酒精之飲料，亦不要服用安眠藥、鎮靜劑之類的藥品。\n3.4.2\n請放置於陰涼乾燥處及孩童伸手不及處儲存。\n4\n用法用量\n年齡 每次使用量 每日使用次數 成人 1粒 3次 小孩之劑量依體重、年齡，症狀酌予增減之\n5\n警語\n5.1\n服用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生\n身體部位副作用 胃腸道噁心嘔吐、便秘、食慾不振 泌尿道排尿困難 眼 睛視覺糢糊 其 它嗜睡、頭痛、暈眩、口乾\n5.2\n服用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治\n5.2.1\n因服用藥物而引起過敏症狀（如發疹、發紅、搔癢等）。\n6\n包裝\n6 〜 1000粒塑膠瓶裝與鋁箔盒裝\n7\n儲存方式\n25℃以下儲存\n8\n類別\n醫師藥師藥劑生指示藥品\n10\n作用\n(1)Noscapine:為一種與Papaverine相關的生物鹼，可減少過敏性咳嗽的次數。其鎮咳作用與Codeine相同，且無成癮性，同時也有支氣管擴張作用，故可治療氣 喘。 (2)Dextromethorphan Hydrobromide:作用於咳嗽中樞，可提高咳嗽的閥值，其鎮咳作用與Codeine相同且無成癮性，對病理性咳嗽相當有效。 (3)Dl-Methylephedrine Hydrochloride:刺激交感神經，對支氣管平滑肌之弛緩擴張作用與ephedrine同，但對血壓升高僅為ephedrine之十分之一，用於支氣管氣喘、咳 嗽、支氣管炎、鼻炎均有效。 (4)Carbinoxamine maleate:具抗組織胺及抗serotonin作用，少有鎮靜抗膽鹼激性及局部麻醉作用，應用於上呼吸道疾病患者的鼻塞、流鼻水等。 (5)Potassium Guaiacol sulfate:能直接促進黏液細胞分泌，而達袪痰效果。 本品對於感冒引起的咳嗽及痰均有袪除作用。",
+      "main_factories": [
+        {
+          "number": "1",
+          "name": "十全實業股份有限公司",
+          "address": "南投縣南投市南崗工業區仁和路２７號"
+        }
+      ],
+      "sub_factories": [],
+      "companies": [
+        {
+          "number": "1",
+          "name": "十全實業股份有限公司",
+          "address": "南投縣南投市仁和路２７號"
+        }
+      ]
+    }
+  ]
+}

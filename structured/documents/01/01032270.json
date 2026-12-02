@@ -1,0 +1,693 @@
+{
+  "schema_version": 1,
+  "retrieved_at": "2026-12-02T17:56:56.265378+00:00",
+  "source": {
+    "provider": "衛生福利部食品藥物管理署",
+    "endpoint": "https://mcp.fda.gov.tw/Serv/Query.asmx/GetDrugDoc",
+    "query": {
+      "license": "01032270",
+      "s_code": "",
+      "startdate": "",
+      "enddate": ""
+    }
+  },
+  "document_count": 1,
+  "invalid_xml_chars_removed": 0,
+  "documents": [
+    {
+      "id": "衛署藥製字第032270號:2",
+      "source_kind": "tfda_structured_insert",
+      "license_no": "衛署藥製字第032270號",
+      "matched_license_code": "01032270",
+      "matched_nhi_code": "",
+      "drug_name_zh": "佛記保衛胃補錠",
+      "drug_name_en": "FOR-CHI OAINE TABLETS",
+      "drug_category": "醫師藥師藥劑生指示藥品",
+      "display_category": "",
+      "version": "2",
+      "approved_at": "2022-05-06",
+      "characteristics": {
+        "html": "<p>本品含有局部麻醉劑Oxethazaine，對胃酸過多伴隨之症狀(如：胃痛、胃灼熱、胃部不適)有緩解效果。<br>另本品含有Dried Aluminum Hydroxide Gel及Magnesium Carbonate可中和胃酸、減少因鋁鹽引起之便秘。</p>",
+        "text": "本品含有局部麻醉劑Oxethazaine，對胃酸過多伴隨之症狀(如：胃痛、胃灼熱、胃部不適)有緩解效果。 另本品含有Dried Aluminum Hydroxide Gel及Magnesium Carbonate可中和胃酸、減少因鋁鹽引起之便秘。"
+      },
+      "warning": {
+        "html": "",
+        "text": ""
+      },
+      "sections": [
+        {
+          "id": "1",
+          "parent_id": null,
+          "level": 1,
+          "number": "1",
+          "title": "成分",
+          "title_html": "成分",
+          "path": [
+            "成分"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "1\n成分",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.1",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.1",
+          "title": "有效成分及含量",
+          "title_html": "有效成分及含量",
+          "path": [
+            "成分",
+            "有效成分及含量"
+          ],
+          "content_text": "Each Tablet Contains： 有效成分及含量： Oxethazaine 5mg Dried Aluminum Hydroxide Gel 164.77mg Magnesium Carbonate 87.5mg",
+          "content_html": "<p>Each Tablet Contains：<br><strong>有效成分及含量：</strong><br><strong>Oxethazaine &nbsp;5mg</strong><br><strong>Dried Aluminum Hydroxide Gel &nbsp;164.77mg</strong><br><strong>Magnesium Carbonate &nbsp;87.5mg</strong></p>",
+          "search_text": "1.1\n有效成分及含量\nEach Tablet Contains： 有效成分及含量： Oxethazaine 5mg Dried Aluminum Hydroxide Gel 164.77mg Magnesium Carbonate 87.5mg",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.2",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.2",
+          "title": "其他成分(賦形劑)",
+          "title_html": "其他成分(賦形劑)",
+          "path": [
+            "成分",
+            "其他成分(賦形劑)"
+          ],
+          "content_text": "Lactose Monohydrate、Arbocel、Methylcellulose、Primojel、Magnesium Stearate、Talc",
+          "content_html": "<p>Lactose Monohydrate、Arbocel、Methylcellulose、Primojel、Magnesium Stearate、Talc</p>",
+          "search_text": "1.2\n其他成分(賦形劑)\nLactose Monohydrate、Arbocel、Methylcellulose、Primojel、Magnesium Stearate、Talc",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "2",
+          "parent_id": null,
+          "level": 1,
+          "number": "2",
+          "title": "用途(適應症)",
+          "title_html": "用途(適應症)",
+          "path": [
+            "用途(適應症)"
+          ],
+          "content_text": "胃炎、腸炎、食道炎所伴隨之胃痛、胃酸過多、胃部不適或灼熱感。",
+          "content_html": "<p>胃炎、腸炎、食道炎所伴隨之胃痛、胃酸過多、胃部不適或灼熱感。</p>",
+          "search_text": "2\n用途(適應症)\n胃炎、腸炎、食道炎所伴隨之胃痛、胃酸過多、胃部不適或灼熱感。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3",
+          "parent_id": null,
+          "level": 1,
+          "number": "3",
+          "title": "使用上注意事項",
+          "title_html": "使用上注意事項",
+          "path": [
+            "使用上注意事項"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3\n使用上注意事項",
+          "images": [],
+          "style": {
+            "border": true,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.1",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.1",
+          "title": "有下列情形者，請勿使用",
+          "title_html": "有下列情形者，請勿使用",
+          "path": [
+            "使用上注意事項",
+            "有下列情形者，請勿使用"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.1\n有下列情形者，請勿使用",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.1.1",
+          "parent_id": "3.1",
+          "level": 3,
+          "number": "3.1.1",
+          "title": "未滿12歲兒童。",
+          "title_html": "未滿12歲兒童。",
+          "path": [
+            "使用上注意事項",
+            "有下列情形者，請勿使用",
+            "未滿12歲兒童。"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.1.1\n未滿12歲兒童。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.2",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.2",
+          "title": "有下列情形者，使用前請洽醫師診治",
+          "title_html": "有下列情形者，使用前請洽醫師診治",
+          "path": [
+            "使用上注意事項",
+            "有下列情形者，使用前請洽醫師診治"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.2\n有下列情形者，使用前請洽醫師診治",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.2.1",
+          "parent_id": "3.2",
+          "level": 3,
+          "number": "3.2.1",
+          "title": "慢性胃痛、消化道潰瘍患者。",
+          "title_html": "慢性胃痛、消化道潰瘍患者。",
+          "path": [
+            "使用上注意事項",
+            "有下列情形者，使用前請洽醫師診治",
+            "慢性胃痛、消化道潰瘍患者。"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.2.1\n慢性胃痛、消化道潰瘍患者。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.2.2",
+          "parent_id": "3.2",
+          "level": 3,
+          "number": "3.2.2",
+          "title": "腎衰竭的人長期服用含鋁胃藥可能導致或加重透析治療引起之透析性骨軟化症(Dialysis Osteomalacia)、透析性腦病變(Dialysis encephalopathy)及低磷血症，應謹慎小心使用。",
+          "title_html": "腎衰竭的人長期服用含鋁胃藥可能導致或加重透析治療引起之透析性骨軟化症(Dialysis Osteomalacia)、透析性腦病變(Dialysis encephalopathy)及低磷血症，應謹慎小心使用。",
+          "path": [
+            "使用上注意事項",
+            "有下列情形者，使用前請洽醫師診治",
+            "腎衰竭的人長期服用含鋁胃藥可能導致或加重透析治療引起之透析性骨軟化症(Dialysis Osteomalacia)、透析性腦病變(Dialysis encephalopathy)及低磷血症，應謹慎小心使用。"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.2.2\n腎衰竭的人長期服用含鋁胃藥可能導致或加重透析治療引起之透析性骨軟化症(Dialysis Osteomalacia)、透析性腦病變(Dialysis encephalopathy)及低磷血症，應謹慎小心使用。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.3",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.3",
+          "title": "有下列情形者，使用前請先諮詢醫師藥師藥劑生",
+          "title_html": "有下列情形者，使用前請先諮詢醫師藥師藥劑生",
+          "path": [
+            "使用上注意事項",
+            "有下列情形者，使用前請先諮詢醫師藥師藥劑生"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.3\n有下列情形者，使用前請先諮詢醫師藥師藥劑生",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.3.1",
+          "parent_id": "3.3",
+          "level": 3,
+          "number": "3.3.1",
+          "title": "孕婦、哺乳婦。",
+          "title_html": "孕婦、哺乳婦。",
+          "path": [
+            "使用上注意事項",
+            "有下列情形者，使用前請先諮詢醫師藥師藥劑生",
+            "孕婦、哺乳婦。"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.3.1\n孕婦、哺乳婦。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.4",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.4",
+          "title": "其他使用上注意事項",
+          "title_html": "其他使用上注意事項",
+          "path": [
+            "使用上注意事項",
+            "其他使用上注意事項"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.4\n其他使用上注意事項",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.4.1",
+          "parent_id": "3.4",
+          "level": 3,
+          "number": "3.4.1",
+          "title": "為防止兒童誤食請妥善保管。",
+          "title_html": "為防止兒童誤食請妥善保管。",
+          "path": [
+            "使用上注意事項",
+            "其他使用上注意事項",
+            "為防止兒童誤食請妥善保管。"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.4.1\n為防止兒童誤食請妥善保管。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.4.2",
+          "parent_id": "3.4",
+          "level": 3,
+          "number": "3.4.2",
+          "title": "避免陽光直射。",
+          "title_html": "避免陽光直射。",
+          "path": [
+            "使用上注意事項",
+            "其他使用上注意事項",
+            "避免陽光直射。"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.4.2\n避免陽光直射。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.4.3",
+          "parent_id": "3.4",
+          "level": 3,
+          "number": "3.4.3",
+          "title": "勿超過建議劑量，若有不適情況產生，應立即停藥就醫。",
+          "title_html": "勿超過建議劑量，若有不適情況產生，應立即停藥就醫。",
+          "path": [
+            "使用上注意事項",
+            "其他使用上注意事項",
+            "勿超過建議劑量，若有不適情況產生，應立即停藥就醫。"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.4.3\n勿超過建議劑量，若有不適情況產生，應立即停藥就醫。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.4.4",
+          "parent_id": "3.4",
+          "level": 3,
+          "number": "3.4.4",
+          "title": "如有慢性胃痛、胃部不適或灼熱感，應先就醫確定診斷後再行服用。",
+          "title_html": "如有慢性胃痛、胃部不適或灼熱感，應先就醫確定診斷後再行服用。",
+          "path": [
+            "使用上注意事項",
+            "其他使用上注意事項",
+            "如有慢性胃痛、胃部不適或灼熱感，應先就醫確定診斷後再行服用。"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.4.4\n如有慢性胃痛、胃部不適或灼熱感，應先就醫確定診斷後再行服用。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.4.5",
+          "parent_id": "3.4",
+          "level": 3,
+          "number": "3.4.5",
+          "title": "本藥含鋁之制酸成分可能會引起便秘，偶有噁心、嘔吐。",
+          "title_html": "本藥含鋁之制酸成分可能會引起便秘，偶有噁心、嘔吐。",
+          "path": [
+            "使用上注意事項",
+            "其他使用上注意事項",
+            "本藥含鋁之制酸成分可能會引起便秘，偶有噁心、嘔吐。"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.4.5\n本藥含鋁之制酸成分可能會引起便秘，偶有噁心、嘔吐。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.4.6",
+          "parent_id": "3.4",
+          "level": 3,
+          "number": "3.4.6",
+          "title": "本藥含鎂之制酸成分可能會引起腹瀉。",
+          "title_html": "本藥含鎂之制酸成分可能會引起腹瀉。",
+          "path": [
+            "使用上注意事項",
+            "其他使用上注意事項",
+            "本藥含鎂之制酸成分可能會引起腹瀉。"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.4.6\n本藥含鎂之制酸成分可能會引起腹瀉。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.4.7",
+          "parent_id": "3.4",
+          "level": 3,
+          "number": "3.4.7",
+          "title": "本藥含碳酸鹽之制酸成分，可能引起腹脹、打嗝。",
+          "title_html": "本藥含碳酸鹽之制酸成分，可能引起腹脹、打嗝。",
+          "path": [
+            "使用上注意事項",
+            "其他使用上注意事項",
+            "本藥含碳酸鹽之制酸成分，可能引起腹脹、打嗝。"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.4.7\n本藥含碳酸鹽之制酸成分，可能引起腹脹、打嗝。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.4.8",
+          "parent_id": "3.4",
+          "level": 3,
+          "number": "3.4.8",
+          "title": "含Oxethazaine之胃腸製劑，只建議在成人使用，孕婦、哺乳婦不建議使用。",
+          "title_html": "含Oxethazaine之胃腸製劑，只建議在成人使用，孕婦、哺乳婦不建議使用。",
+          "path": [
+            "使用上注意事項",
+            "其他使用上注意事項",
+            "含Oxethazaine之胃腸製劑，只建議在成人使用，孕婦、哺乳婦不建議使用。"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.4.8\n含Oxethazaine之胃腸製劑，只建議在成人使用，孕婦、哺乳婦不建議使用。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "4",
+          "parent_id": null,
+          "level": 1,
+          "number": "4",
+          "title": "用法用量",
+          "title_html": "用法用量",
+          "path": [
+            "用法用量"
+          ],
+          "content_text": "年齡每日使用次數 成人每次1錠，一天4次(或需要時服用) 12歲以上適用成人劑量，一天4次(或需要時服用)",
+          "content_html": "<figure class=\"table\"><table><tbody><tr><td style=\"border:1.0pt solid black;height:9.75pt;padding:0cm 1.4pt;vertical-align:top;width:96.0pt;\"><span style=\"font-family:標楷體;\">年齡</span></td><td style=\"border-bottom-style:solid;border-color:black;border-left-style:none;border-right-style:solid;border-top-style:solid;border-width:1.0pt;height:9.75pt;padding:0cm 1.4pt;vertical-align:top;width:156.3pt;\"><span style=\"font-family:標楷體;\">每日使用次數</span></td></tr><tr><td style=\"border-bottom-style:solid;border-color:black;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;height:13.55pt;padding:0cm 1.4pt;vertical-align:top;width:96.0pt;\"><span style=\"font-family:標楷體;\">成人</span></td><td style=\"border-bottom:1.0pt solid black;border-left-style:none;border-right:1.0pt solid black;border-top-style:none;height:13.55pt;padding:0cm 1.4pt;vertical-align:top;width:156.3pt;\"><span style=\"font-family:標楷體;\">每次1錠，一天4次(或需要時服用)</span></td></tr><tr><td style=\"border-bottom-style:solid;border-color:black;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;height:13.75pt;padding:0cm 1.4pt;vertical-align:top;width:96.0pt;\"><span style=\"font-family:標楷體;\">12歲以上</span></td><td style=\"border-bottom:1.0pt solid black;border-left-style:none;border-right:1.0pt solid black;border-top-style:none;height:13.75pt;padding:0cm 1.4pt;vertical-align:top;width:156.3pt;\"><span style=\"font-family:標楷體;\">適用成人劑量，一天4次(或需要時服用)</span></td></tr></tbody></table></figure>",
+          "search_text": "4\n用法用量\n年齡每日使用次數 成人每次1錠，一天4次(或需要時服用) 12歲以上適用成人劑量，一天4次(或需要時服用)",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5",
+          "parent_id": null,
+          "level": 1,
+          "number": "5",
+          "title": "警語",
+          "title_html": "警語",
+          "path": [
+            "警語"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "5\n警語",
+          "images": [],
+          "style": {
+            "border": true,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.1",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.1",
+          "title": "服用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生",
+          "title_html": "服用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生",
+          "path": [
+            "警語",
+            "服用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生"
+          ],
+          "content_text": "關係部位 症狀 消化系統 便秘、腹瀉、腹脹、打嗝 神經系統 噁心、嘔吐、眩暈昏厥、嗜睡",
+          "content_html": "<figure class=\"table\"><table><tbody><tr><td style=\"border:1.0pt solid black;height:9.15pt;padding:0cm 1.4pt;vertical-align:top;width:72.0pt;\"><p style=\"margin-left:-2.85pt;text-align:center;\"><span style=\"font-family:標楷體;\"><strong>關係部位</strong></span></p></td><td style=\"border-bottom-style:solid;border-color:black;border-left-style:none;border-right-style:solid;border-top-style:solid;border-width:1.0pt;height:9.15pt;padding:0cm 1.4pt;vertical-align:top;width:166.15pt;\"><p style=\"margin-left:-2.85pt;text-align:center;\"><span style=\"font-family:標楷體;\"><strong>症狀</strong></span></p></td></tr><tr><td style=\"border-bottom-style:solid;border-color:black;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;height:10.75pt;padding:0cm 1.4pt;vertical-align:top;width:72.0pt;\"><p style=\"margin-left:-2.85pt;text-align:center;\"><span style=\"font-family:標楷體;\"><strong>消化系統</strong></span></p></td><td style=\"border-bottom:1.0pt solid black;border-left-style:none;border-right:1.0pt solid black;border-top-style:none;height:10.75pt;padding:0cm 1.4pt;vertical-align:top;width:166.15pt;\"><p style=\"margin-left:-2.85pt;text-align:center;\"><span style=\"font-family:標楷體;\"><strong>便秘、腹瀉、腹脹、打嗝</strong></span></p></td></tr><tr><td style=\"border-bottom-style:solid;border-color:black;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;height:12.35pt;padding:0cm 1.4pt;vertical-align:top;width:72.0pt;\"><p style=\"margin-left:-2.85pt;text-align:center;\"><span style=\"font-family:標楷體;\"><strong>神經系統</strong></span></p></td><td style=\"border-bottom:1.0pt solid black;border-left-style:none;border-right:1.0pt solid black;border-top-style:none;height:12.35pt;padding:0cm 1.4pt;vertical-align:top;width:166.15pt;\"><p style=\"margin-left:-2.85pt;text-align:center;\"><span style=\"font-family:標楷體;\"><strong>噁心、嘔吐、眩暈昏厥、嗜睡</strong></span></p></td></tr></tbody></table></figure>",
+          "search_text": "5.1\n服用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生\n關係部位 症狀 消化系統 便秘、腹瀉、腹脹、打嗝 神經系統 噁心、嘔吐、眩暈昏厥、嗜睡",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.2",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.2",
+          "title": "服用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治",
+          "title_html": "服用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治",
+          "path": [
+            "警語",
+            "服用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "5.2\n服用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.2.1",
+          "parent_id": "5.2",
+          "level": 3,
+          "number": "5.2.1",
+          "title": "有些病人可能對Oxethazaine過敏，偶有過敏現象。過敏症狀如：皮膚發疹、搔癢症、舌炎、血管水腫(突發性深部皮膚或黏膜水腫)。",
+          "title_html": "有些病人可能對Oxethazaine過敏，偶有過敏現象。過敏症狀如：皮膚發疹、搔癢症、舌炎、血管水腫(突發性深部皮膚或黏膜水腫)。",
+          "path": [
+            "警語",
+            "服用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治",
+            "有些病人可能對Oxethazaine過敏，偶有過敏現象。過敏症狀如：皮膚發疹、搔癢症、舌炎、血管水腫(突發性深部皮膚或黏膜水腫)。"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "5.2.1\n有些病人可能對Oxethazaine過敏，偶有過敏現象。過敏症狀如：皮膚發疹、搔癢症、舌炎、血管水腫(突發性深部皮膚或黏膜水腫)。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.2.2",
+          "parent_id": "5.2",
+          "level": 3,
+          "number": "5.2.2",
+          "title": "Oxethazaine服用過量，有些病人可能會有眩暈昏厥，嗜睡的情形。",
+          "title_html": "Oxethazaine服用過量，有些病人可能會有眩暈昏厥，嗜睡的情形。",
+          "path": [
+            "警語",
+            "服用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治",
+            "Oxethazaine服用過量，有些病人可能會有眩暈昏厥，嗜睡的情形。"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "5.2.2\nOxethazaine服用過量，有些病人可能會有眩暈昏厥，嗜睡的情形。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6",
+          "parent_id": null,
+          "level": 1,
+          "number": "6",
+          "title": "包裝",
+          "title_html": "包裝",
+          "path": [
+            "包裝"
+          ],
+          "content_text": "8 -1000錠塑膠瓶裝、PTP鋁箔盒裝。",
+          "content_html": "<p>8 -1000錠塑膠瓶裝、PTP鋁箔盒裝。</p>",
+          "search_text": "6\n包裝\n8 -1000錠塑膠瓶裝、PTP鋁箔盒裝。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "7",
+          "parent_id": null,
+          "level": 1,
+          "number": "7",
+          "title": "儲存方式",
+          "title_html": "儲存方式",
+          "path": [
+            "儲存方式"
+          ],
+          "content_text": "儲存於25℃以下，避光存放。",
+          "content_html": "<p>儲存於25℃以下，避光存放。</p>",
+          "search_text": "7\n儲存方式\n儲存於25℃以下，避光存放。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "8",
+          "parent_id": null,
+          "level": 1,
+          "number": "8",
+          "title": "類別",
+          "title_html": "類別",
+          "path": [
+            "類別"
+          ],
+          "content_text": "醫師藥師藥劑生指示藥品。",
+          "content_html": "<p>醫師藥師藥劑生指示藥品。</p>",
+          "search_text": "8\n類別\n醫師藥師藥劑生指示藥品。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        }
+      ],
+      "full_text": "本品含有局部麻醉劑Oxethazaine，對胃酸過多伴隨之症狀(如：胃痛、胃灼熱、胃部不適)有緩解效果。 另本品含有Dried Aluminum Hydroxide Gel及Magnesium Carbonate可中和胃酸、減少因鋁鹽引起之便秘。\n1\n成分\n1.1\n有效成分及含量\nEach Tablet Contains： 有效成分及含量： Oxethazaine 5mg Dried Aluminum Hydroxide Gel 164.77mg Magnesium Carbonate 87.5mg\n1.2\n其他成分(賦形劑)\nLactose Monohydrate、Arbocel、Methylcellulose、Primojel、Magnesium Stearate、Talc\n2\n用途(適應症)\n胃炎、腸炎、食道炎所伴隨之胃痛、胃酸過多、胃部不適或灼熱感。\n3\n使用上注意事項\n3.1\n有下列情形者，請勿使用\n3.1.1\n未滿12歲兒童。\n3.2\n有下列情形者，使用前請洽醫師診治\n3.2.1\n慢性胃痛、消化道潰瘍患者。\n3.2.2\n腎衰竭的人長期服用含鋁胃藥可能導致或加重透析治療引起之透析性骨軟化症(Dialysis Osteomalacia)、透析性腦病變(Dialysis encephalopathy)及低磷血症，應謹慎小心使用。\n3.3\n有下列情形者，使用前請先諮詢醫師藥師藥劑生\n3.3.1\n孕婦、哺乳婦。\n3.4\n其他使用上注意事項\n3.4.1\n為防止兒童誤食請妥善保管。\n3.4.2\n避免陽光直射。\n3.4.3\n勿超過建議劑量，若有不適情況產生，應立即停藥就醫。\n3.4.4\n如有慢性胃痛、胃部不適或灼熱感，應先就醫確定診斷後再行服用。\n3.4.5\n本藥含鋁之制酸成分可能會引起便秘，偶有噁心、嘔吐。\n3.4.6\n本藥含鎂之制酸成分可能會引起腹瀉。\n3.4.7\n本藥含碳酸鹽之制酸成分，可能引起腹脹、打嗝。\n3.4.8\n含Oxethazaine之胃腸製劑，只建議在成人使用，孕婦、哺乳婦不建議使用。\n4\n用法用量\n年齡每日使用次數 成人每次1錠，一天4次(或需要時服用) 12歲以上適用成人劑量，一天4次(或需要時服用)\n5\n警語\n5.1\n服用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生\n關係部位 症狀 消化系統 便秘、腹瀉、腹脹、打嗝 神經系統 噁心、嘔吐、眩暈昏厥、嗜睡\n5.2\n服用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治\n5.2.1\n有些病人可能對Oxethazaine過敏，偶有過敏現象。過敏症狀如：皮膚發疹、搔癢症、舌炎、血管水腫(突發性深部皮膚或黏膜水腫)。\n5.2.2\nOxethazaine服用過量，有些病人可能會有眩暈昏厥，嗜睡的情形。\n6\n包裝\n8 -1000錠塑膠瓶裝、PTP鋁箔盒裝。\n7\n儲存方式\n儲存於25℃以下，避光存放。\n8\n類別\n醫師藥師藥劑生指示藥品。",
+      "main_factories": [
+        {
+          "number": "1",
+          "name": "正和製藥股份有限公司新營廠",
+          "address": "台南市新營區嘉芳里新工路２３號"
+        }
+      ],
+      "sub_factories": [],
+      "companies": [
+        {
+          "number": "1",
+          "name": "正和製藥股份有限公司新營廠",
+          "address": "台南市新營區嘉芳里新工路２３號"
+        }
+      ]
+    }
+  ]
+}

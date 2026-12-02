@@ -1,0 +1,754 @@
+{
+  "schema_version": 1,
+  "retrieved_at": "2026-12-02T18:10:41.732471+00:00",
+  "source": {
+    "provider": "衛生福利部食品藥物管理署",
+    "endpoint": "https://mcp.fda.gov.tw/Serv/Query.asmx/GetDrugDoc",
+    "query": {
+      "license": "01057310",
+      "s_code": "",
+      "startdate": "",
+      "enddate": ""
+    }
+  },
+  "document_count": 1,
+  "invalid_xml_chars_removed": 0,
+  "documents": [
+    {
+      "id": "衛署藥製字第057310號:2",
+      "source_kind": "tfda_structured_insert",
+      "license_no": "衛署藥製字第057310號",
+      "matched_license_code": "01057310",
+      "matched_nhi_code": "",
+      "drug_name_zh": "樂得護咀嚼錠",
+      "drug_name_en": "NOARL ADC CHEWABLE",
+      "drug_category": "醫師藥師藥劑生指示藥品",
+      "display_category": "",
+      "version": "2",
+      "approved_at": "2022-05-06",
+      "characteristics": {
+        "html": "<p style=\"text-align:center;\">維生素A、D補充劑</p><p><span style=\"font-family:標楷體;\">●本藥含有維生素A可以緩和因使用電腦或駕駛汽車所引起的眼睛乾澀感。</span></p><p><span style=\"font-family:標楷體;\">●本藥含有維生素D<sub>3</sub>及碳酸鈣，適合發育期兒童的骨骼及牙齒保健。</span></p><hr>",
+        "text": "維生素A、D補充劑 ●本藥含有維生素A可以緩和因使用電腦或駕駛汽車所引起的眼睛乾澀感。 ●本藥含有維生素D3及碳酸鈣，適合發育期兒童的骨骼及牙齒保健。"
+      },
+      "warning": {
+        "html": "",
+        "text": ""
+      },
+      "sections": [
+        {
+          "id": "1",
+          "parent_id": null,
+          "level": 1,
+          "number": "1",
+          "title": "成分",
+          "title_html": "成分",
+          "path": [
+            "成分"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "1\n成分",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.1",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.1",
+          "title": "有效成分及含量",
+          "title_html": "有效成分及含量",
+          "path": [
+            "成分",
+            "有效成分及含量"
+          ],
+          "content_text": "每錠含有： Vitamin A2500I.U. Vitamin D3250I.U. Vitamin C50mg Vitamin C Sodium14.06mg 相當於Vitamin C12.5mg Precipitated Calcium Carbonate25mg 相當於Calcium10mg",
+          "content_html": "<p style=\"margin-left:40px;\"><span style=\"font-family:標楷體;\"><strong>每錠含有：</strong></span></p><figure class=\"table\" style=\"float:left;\"><table><tbody><tr><td style=\"border:1.0pt solid black;height:11.3pt;padding:0cm 5.65pt;vertical-align:top;width:243.25pt;\"><span style=\"font-family:標楷體;\"><strong>Vitamin A</strong></span></td><td style=\"border-bottom-style:solid;border-color:black;border-left-style:none;border-right-style:solid;border-top-style:solid;border-width:1.0pt;height:11.3pt;padding:0cm 5.65pt;vertical-align:top;width:61.15pt;\"><span style=\"font-family:標楷體;\"><strong>2500I.U.</strong></span></td></tr><tr><td style=\"border-bottom-style:solid;border-color:black;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;height:11.3pt;padding:0cm 5.65pt;vertical-align:top;width:243.25pt;\"><span style=\"font-family:標楷體;\"><strong>Vitamin D<sub>3</sub></strong></span></td><td style=\"border-bottom:1.0pt solid black;border-left-style:none;border-right:1.0pt solid black;border-top-style:none;height:11.3pt;padding:0cm 5.65pt;vertical-align:top;width:61.15pt;\"><span style=\"font-family:標楷體;\"><strong>250I.U.</strong></span></td></tr><tr><td style=\"border-bottom-style:solid;border-color:black;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;height:11.3pt;padding:0cm 5.65pt;vertical-align:top;width:243.25pt;\"><span style=\"font-family:標楷體;\"><strong>Vitamin C</strong></span></td><td style=\"border-bottom:1.0pt solid black;border-left-style:none;border-right:1.0pt solid black;border-top-style:none;height:11.3pt;padding:0cm 5.65pt;vertical-align:top;width:61.15pt;\"><span style=\"font-family:標楷體;\"><strong>50mg</strong></span></td></tr><tr><td style=\"border-bottom-style:solid;border-color:black;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;height:11.3pt;padding:0cm 5.65pt;vertical-align:top;width:243.25pt;\"><span style=\"font-family:標楷體;\"><strong>Vitamin C Sodium</strong></span></td><td style=\"border-bottom:1.0pt solid black;border-left-style:none;border-right:1.0pt solid black;border-top-style:none;height:11.3pt;padding:0cm 5.65pt;vertical-align:top;width:61.15pt;\"><span style=\"font-family:標楷體;\"><strong>14.06mg</strong></span></td></tr><tr><td style=\"border-bottom-style:solid;border-color:black;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;height:11.3pt;padding:0cm 5.65pt;vertical-align:top;width:243.25pt;\"><span style=\"font-family:標楷體;\"><strong>相當於Vitamin C</strong></span></td><td style=\"border-bottom:1.0pt solid black;border-left-style:none;border-right:1.0pt solid black;border-top-style:none;height:11.3pt;padding:0cm 5.65pt;vertical-align:top;width:61.15pt;\"><span style=\"font-family:標楷體;\"><strong>12.5mg</strong></span></td></tr><tr><td style=\"border-bottom-style:solid;border-color:black;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;height:11.3pt;padding:0cm 5.65pt;vertical-align:top;width:243.25pt;\"><span style=\"font-family:標楷體;\"><strong>Precipitated Calcium Carbonate</strong></span></td><td style=\"border-bottom:1.0pt solid black;border-left-style:none;border-right:1.0pt solid black;border-top-style:none;height:11.3pt;padding:0cm 5.65pt;vertical-align:top;width:61.15pt;\"><span style=\"font-family:標楷體;\"><strong>25mg</strong></span></td></tr><tr><td style=\"border-bottom-style:solid;border-color:black;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;height:11.3pt;padding:0cm 5.65pt;vertical-align:top;width:243.25pt;\"><span style=\"font-family:標楷體;\"><strong>相當於Calcium</strong></span></td><td style=\"border-bottom:1.0pt solid black;border-left-style:none;border-right:1.0pt solid black;border-top-style:none;height:11.3pt;padding:0cm 5.65pt;vertical-align:top;width:61.15pt;\"><span style=\"font-family:標楷體;\"><strong>10mg</strong></span></td></tr></tbody></table></figure>",
+          "search_text": "1.1\n有效成分及含量\n每錠含有： Vitamin A2500I.U. Vitamin D3250I.U. Vitamin C50mg Vitamin C Sodium14.06mg 相當於Vitamin C12.5mg Precipitated Calcium Carbonate25mg 相當於Calcium10mg",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.2",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.2",
+          "title": "其他成分(賦形劑)",
+          "title_html": "其他成分(賦形劑)",
+          "path": [
+            "成分",
+            "其他成分(賦形劑)"
+          ],
+          "content_text": "Powdered Purified Sucrose, Lactose, Erythritol, Hydroxypropylcellulose, Sunset Yellow FCF, Orange Oil, Magnesium Stearate。",
+          "content_html": "<p style=\"margin-left:40px;\"><span style=\"font-family:標楷體;\">Powdered Purified Sucrose, Lactose, Erythritol, Hydroxypropylcellulose, Sunset Yellow FCF, Orange Oil, Magnesium Stearate。</span></p>",
+          "search_text": "1.2\n其他成分(賦形劑)\nPowdered Purified Sucrose, Lactose, Erythritol, Hydroxypropylcellulose, Sunset Yellow FCF, Orange Oil, Magnesium Stearate。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "2",
+          "parent_id": null,
+          "level": 1,
+          "number": "2",
+          "title": "用途(適應症)",
+          "title_html": "用途(適應症)",
+          "path": [
+            "用途(適應症)"
+          ],
+          "content_text": "維生素A、D、C及鈣質缺乏症。",
+          "content_html": "<p style=\"margin-left:40px;\"><span style=\"font-family:標楷體;\">維生素A、D、C及鈣質缺乏症。</span></p>",
+          "search_text": "2\n用途(適應症)\n維生素A、D、C及鈣質缺乏症。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3",
+          "parent_id": null,
+          "level": 1,
+          "number": "3",
+          "title": "使用上注意事項",
+          "title_html": "使用上注意事項",
+          "path": [
+            "使用上注意事項"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3\n使用上注意事項",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": true
+          }
+        },
+        {
+          "id": "3.1",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.1",
+          "title": "有下列情形者，請勿使用",
+          "title_html": "有下列情形者，請勿使用",
+          "path": [
+            "使用上注意事項",
+            "有下列情形者，請勿使用"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.1\n有下列情形者，請勿使用",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.1.1",
+          "parent_id": "3.1",
+          "level": 3,
+          "number": "3.1.1",
+          "title": "曾因本藥成分引起過敏的人。",
+          "title_html": "曾因本藥成分引起過敏的人。",
+          "path": [
+            "使用上注意事項",
+            "有下列情形者，請勿使用",
+            "曾因本藥成分引起過敏的人。"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.1.1\n曾因本藥成分引起過敏的人。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.1.2",
+          "parent_id": "3.1",
+          "level": 3,
+          "number": "3.1.2",
+          "title": "3個月以下的嬰兒。",
+          "title_html": "3個月以下的嬰兒。",
+          "path": [
+            "使用上注意事項",
+            "有下列情形者，請勿使用",
+            "3個月以下的嬰兒。"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.1.2\n3個月以下的嬰兒。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.2",
+          "parent_id": "3",
+          "level": 2,
+          "number": "",
+          "title": "有下列情形者，使用前請洽醫師診治",
+          "title_html": "有下列情形者，使用前請洽醫師診治",
+          "path": [
+            "使用上注意事項",
+            "有下列情形者，使用前請洽醫師診治"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "有下列情形者，使用前請洽醫師診治",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.3",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.2",
+          "title": "有下列情形者，使用前請先諮詢醫師藥師藥劑生",
+          "title_html": "有下列情形者，使用前請先諮詢醫師藥師藥劑生",
+          "path": [
+            "使用上注意事項",
+            "有下列情形者，使用前請先諮詢醫師藥師藥劑生"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.2\n有下列情形者，使用前請先諮詢醫師藥師藥劑生",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.2.1",
+          "parent_id": "3.3",
+          "level": 3,
+          "number": "3.2.1",
+          "title": "目前正在接受醫師診治的人。",
+          "title_html": "目前正在接受醫師診治的人。",
+          "path": [
+            "使用上注意事項",
+            "有下列情形者，使用前請先諮詢醫師藥師藥劑生",
+            "目前正在接受醫師診治的人。"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.2.1\n目前正在接受醫師診治的人。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.2.2",
+          "parent_id": "3.3",
+          "level": 3,
+          "number": "3.2.2",
+          "title": "懷孕3個月以內或希望懷孕的女性（有報告指出：懷孕前3個月至懷孕3個月為止的期間內，若每日攝取維生素A超過10,000國際單位的孕婦，所產下的新生兒患有先天異常的比例會升高）。",
+          "title_html": "懷孕3個月以內或希望懷孕的女性（有報告指出：懷孕前3個月至懷孕3個月為止的期間內，若每日攝取維生素A超過10,000國際單位的孕婦，所產下的新生兒患有先天異常的比例會升高）。",
+          "path": [
+            "使用上注意事項",
+            "有下列情形者，使用前請先諮詢醫師藥師藥劑生",
+            "懷孕3個月以內或希望懷孕的女性（有報告指出：懷孕前3個月至懷孕3個月為止的期間內，若每日攝取維生素A超過10,000國際單位的孕婦，所產下的新生兒患有先天異常的比例會升高）。"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.2.2\n懷孕3個月以內或希望懷孕的女性（有報告指出：懷孕前3個月至懷孕3個月為止的期間內，若每日攝取維生素A超過10,000國際單位的孕婦，所產下的新生兒患有先天異常的比例會升高）。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.4",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.3",
+          "title": "其他使用上注意事項",
+          "title_html": "其他使用上注意事項",
+          "path": [
+            "使用上注意事項",
+            "其他使用上注意事項"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.3\n其他使用上注意事項",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.3.1",
+          "parent_id": "3.4",
+          "level": 3,
+          "number": "3.3.1",
+          "title": "為防止兒童誤食，本藥請妥善保管。",
+          "title_html": "為防止兒童誤食，本藥請妥善保管。",
+          "path": [
+            "使用上注意事項",
+            "其他使用上注意事項",
+            "為防止兒童誤食，本藥請妥善保管。"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.3.1\n為防止兒童誤食，本藥請妥善保管。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.3.2",
+          "parent_id": "3.4",
+          "level": 3,
+          "number": "3.3.2",
+          "title": "避免陽光直射。",
+          "title_html": "避免陽光直射。",
+          "path": [
+            "使用上注意事項",
+            "其他使用上注意事項",
+            "避免陽光直射。"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.3.2\n避免陽光直射。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.3.3",
+          "parent_id": "3.4",
+          "level": 3,
+          "number": "3.3.3",
+          "title": "請遵守規定的用法用量服藥。",
+          "title_html": "請遵守規定的用法用量服藥。",
+          "path": [
+            "使用上注意事項",
+            "其他使用上注意事項",
+            "請遵守規定的用法用量服藥。"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.3.3\n請遵守規定的用法用量服藥。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.3.4",
+          "parent_id": "3.4",
+          "level": 3,
+          "number": "3.3.4",
+          "title": "小孩應在家長的督導下服藥。",
+          "title_html": "小孩應在家長的督導下服藥。",
+          "path": [
+            "使用上注意事項",
+            "其他使用上注意事項",
+            "小孩應在家長的督導下服藥。"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.3.4\n小孩應在家長的督導下服藥。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.3.5",
+          "parent_id": "3.4",
+          "level": 3,
+          "number": "3.3.5",
+          "title": "為保持品質安定及避免誤用，請勿將本藥改裝於其他容器內。",
+          "title_html": "為保持品質安定及避免誤用，請勿將本藥改裝於其他容器內。",
+          "path": [
+            "使用上注意事項",
+            "其他使用上注意事項",
+            "為保持品質安定及避免誤用，請勿將本藥改裝於其他容器內。"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.3.5\n為保持品質安定及避免誤用，請勿將本藥改裝於其他容器內。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.3.6",
+          "parent_id": "3.4",
+          "level": 3,
+          "number": "3.3.6",
+          "title": "超過保存期限的藥品，請勿使用。",
+          "title_html": "超過保存期限的藥品，請勿使用。",
+          "path": [
+            "使用上注意事項",
+            "其他使用上注意事項",
+            "超過保存期限的藥品，請勿使用。"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.3.6\n超過保存期限的藥品，請勿使用。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "4",
+          "parent_id": null,
+          "level": 1,
+          "number": "4",
+          "title": "用法用量",
+          "title_html": "用法用量",
+          "path": [
+            "用法用量"
+          ],
+          "content_text": "每次用量用法 成人1次2錠每日2次，咬碎後吞服或含在口中慢慢溶化吸收 7歲以上1次1錠",
+          "content_html": "<figure class=\"table\"><table><tbody><tr><td style=\"border:1.0pt solid windowtext;padding:0cm 5.4pt;vertical-align:top;width:35.6pt;\">&nbsp;</td><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:none;border-right-style:solid;border-top-style:solid;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:2.0cm;\">每次用量</td><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:none;border-right-style:solid;border-top-style:solid;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:173.55pt;\">用法</td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:35.6pt;\">成人</td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:2.0cm;\">1次2錠</td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;width:173.55pt;\" rowspan=\"2\">每日2次，咬碎後吞服或含在口中慢慢溶化吸收</td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:35.6pt;\">7歲以上</td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:2.0cm;\">1次1錠</td></tr></tbody></table></figure>",
+          "search_text": "4\n用法用量\n每次用量用法 成人1次2錠每日2次，咬碎後吞服或含在口中慢慢溶化吸收 7歲以上1次1錠",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5",
+          "parent_id": null,
+          "level": 1,
+          "number": "5",
+          "title": "警語",
+          "title_html": "警語",
+          "path": [
+            "警語"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "5\n警語",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": true
+          }
+        },
+        {
+          "id": "5.1",
+          "parent_id": "5",
+          "level": 2,
+          "number": "",
+          "title": "服用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生",
+          "title_html": "服用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生",
+          "path": [
+            "警語",
+            "服用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "服用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.2",
+          "parent_id": "5",
+          "level": 2,
+          "number": "",
+          "title": "使用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治",
+          "title_html": "使用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治",
+          "path": [
+            "警語",
+            "使用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "使用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.1",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.1",
+          "title": "服用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生",
+          "title_html": "服用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生",
+          "path": [
+            "警語",
+            "服用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生"
+          ],
+          "content_text": "身體部位副作用 胃腸道噁心、嘔吐、腹瀉、搔癢。",
+          "content_html": "<figure class=\"table\"><table><tbody><tr><td style=\"border:1.0pt solid windowtext;height:14.7pt;padding:0cm 5.4pt;vertical-align:top;width:25.25pt;\">身體部位</td><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:none;border-right-style:solid;border-top-style:solid;border-width:1.0pt;height:14.7pt;padding:0cm 5.4pt;vertical-align:top;width:239.5pt;\">副作用</td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;height:15.5pt;padding:0cm 5.4pt;width:25.25pt;\">胃腸道</td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;height:15.5pt;padding:0cm 5.4pt;vertical-align:top;width:239.5pt;\">噁心、嘔吐、腹瀉、搔癢。</td></tr></tbody></table></figure>",
+          "search_text": "5.1\n服用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生\n身體部位副作用 胃腸道噁心、嘔吐、腹瀉、搔癢。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.2",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.2",
+          "title": "服用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治",
+          "title_html": "服用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治",
+          "path": [
+            "警語",
+            "服用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "5.2\n服用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.2.1",
+          "parent_id": "5.2",
+          "level": 3,
+          "number": "5.2.1",
+          "title": "若有任何不適情況產生。",
+          "title_html": "若有任何不適情況產生。",
+          "path": [
+            "警語",
+            "服用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治",
+            "若有任何不適情況產生。"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "5.2.1\n若有任何不適情況產生。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.2.2",
+          "parent_id": "5.2",
+          "level": 3,
+          "number": "5.2.2",
+          "title": "持續服用本藥一個月後，症狀仍未有所改善。",
+          "title_html": "持續服用本藥一個月後，症狀仍未有所改善。",
+          "path": [
+            "警語",
+            "服用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治",
+            "持續服用本藥一個月後，症狀仍未有所改善。"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "5.2.2\n持續服用本藥一個月後，症狀仍未有所改善。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6",
+          "parent_id": null,
+          "level": 1,
+          "number": "6",
+          "title": "包裝",
+          "title_html": "包裝",
+          "path": [
+            "包裝"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "6\n包裝",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "section-29",
+          "parent_id": "6",
+          "level": 2,
+          "number": "",
+          "title": "8～1000錠玻璃瓶裝。",
+          "title_html": "8～1000錠玻璃瓶裝。",
+          "path": [
+            "包裝",
+            "8～1000錠玻璃瓶裝。"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "8～1000錠玻璃瓶裝。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "7",
+          "parent_id": null,
+          "level": 1,
+          "number": "7",
+          "title": "儲存方式",
+          "title_html": "儲存方式",
+          "path": [
+            "儲存方式"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "7\n儲存方式",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "section-31",
+          "parent_id": "7",
+          "level": 2,
+          "number": "",
+          "title": "25℃以下儲藏。",
+          "title_html": "25℃以下儲藏。",
+          "path": [
+            "儲存方式",
+            "25℃以下儲藏。"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "25℃以下儲藏。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "8",
+          "parent_id": null,
+          "level": 1,
+          "number": "8",
+          "title": "類別",
+          "title_html": "類別",
+          "path": [
+            "類別"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "8\n類別",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "section-33",
+          "parent_id": "8",
+          "level": 2,
+          "number": "",
+          "title": "醫師藥師藥劑生指示藥品。",
+          "title_html": "醫師藥師藥劑生指示藥品。",
+          "path": [
+            "類別",
+            "醫師藥師藥劑生指示藥品。"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "醫師藥師藥劑生指示藥品。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        }
+      ],
+      "full_text": "維生素A、D補充劑 ●本藥含有維生素A可以緩和因使用電腦或駕駛汽車所引起的眼睛乾澀感。 ●本藥含有維生素D3及碳酸鈣，適合發育期兒童的骨骼及牙齒保健。\n1\n成分\n1.1\n有效成分及含量\n每錠含有： Vitamin A2500I.U. Vitamin D3250I.U. Vitamin C50mg Vitamin C Sodium14.06mg 相當於Vitamin C12.5mg Precipitated Calcium Carbonate25mg 相當於Calcium10mg\n1.2\n其他成分(賦形劑)\nPowdered Purified Sucrose, Lactose, Erythritol, Hydroxypropylcellulose, Sunset Yellow FCF, Orange Oil, Magnesium Stearate。\n2\n用途(適應症)\n維生素A、D、C及鈣質缺乏症。\n3\n使用上注意事項\n3.1\n有下列情形者，請勿使用\n3.1.1\n曾因本藥成分引起過敏的人。\n3.1.2\n3個月以下的嬰兒。\n有下列情形者，使用前請洽醫師診治\n3.2\n有下列情形者，使用前請先諮詢醫師藥師藥劑生\n3.2.1\n目前正在接受醫師診治的人。\n3.2.2\n懷孕3個月以內或希望懷孕的女性（有報告指出：懷孕前3個月至懷孕3個月為止的期間內，若每日攝取維生素A超過10,000國際單位的孕婦，所產下的新生兒患有先天異常的比例會升高）。\n3.3\n其他使用上注意事項\n3.3.1\n為防止兒童誤食，本藥請妥善保管。\n3.3.2\n避免陽光直射。\n3.3.3\n請遵守規定的用法用量服藥。\n3.3.4\n小孩應在家長的督導下服藥。\n3.3.5\n為保持品質安定及避免誤用，請勿將本藥改裝於其他容器內。\n3.3.6\n超過保存期限的藥品，請勿使用。\n4\n用法用量\n每次用量用法 成人1次2錠每日2次，咬碎後吞服或含在口中慢慢溶化吸收 7歲以上1次1錠\n5\n警語\n服用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生\n使用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治\n5.1\n服用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生\n身體部位副作用 胃腸道噁心、嘔吐、腹瀉、搔癢。\n5.2\n服用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治\n5.2.1\n若有任何不適情況產生。\n5.2.2\n持續服用本藥一個月後，症狀仍未有所改善。\n6\n包裝\n8～1000錠玻璃瓶裝。\n7\n儲存方式\n25℃以下儲藏。\n8\n類別\n醫師藥師藥劑生指示藥品。",
+      "main_factories": [
+        {
+          "number": "1",
+          "name": "佐藤製藥股份有限公司新竹廠",
+          "address": "新竹縣湖口鄉湖南村十鄰光復北路７號"
+        }
+      ],
+      "sub_factories": [],
+      "companies": [
+        {
+          "number": "1",
+          "name": "佐藤製藥股份有限公司",
+          "address": "臺北市信義區基隆路一段333號4樓"
+        }
+      ]
+    }
+  ]
+}

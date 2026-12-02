@@ -1,0 +1,385 @@
+{
+  "schema_version": 1,
+  "retrieved_at": "2026-12-02T18:06:47.216984+00:00",
+  "source": {
+    "provider": "衛生福利部食品藥物管理署",
+    "endpoint": "https://mcp.fda.gov.tw/Serv/Query.asmx/GetDrugDoc",
+    "query": {
+      "license": "01045043",
+      "s_code": "",
+      "startdate": "",
+      "enddate": ""
+    }
+  },
+  "document_count": 1,
+  "invalid_xml_chars_removed": 0,
+  "documents": [
+    {
+      "id": "衛署藥製字第045043號:2",
+      "source_kind": "tfda_structured_insert",
+      "license_no": "衛署藥製字第045043號",
+      "matched_license_code": "01045043",
+      "matched_nhi_code": "",
+      "drug_name_zh": "甜胃好錠",
+      "drug_name_en": "TEWEHO TABLET",
+      "drug_category": "醫師藥師藥劑生指示藥品",
+      "display_category": "",
+      "version": "2",
+      "approved_at": "2022-05-06",
+      "characteristics": {
+        "html": "<p><span style=\"color:black;\"><strong>【作用特性】本藥所含的成分以及作用特性如下：</strong></span></p><p><br>&nbsp;</p><p>&nbsp;</p><figure class=\"table\"><table><tbody><tr><td style=\"border:1.0pt solid black;height:13.4pt;padding:0cm;vertical-align:top;width:194.4pt;\"><p style=\"margin-left:4.5pt;\"><span style=\"color:black;\"><strong>成分</strong></span></p></td><td style=\"border-bottom-style:solid;border-color:black;border-left-style:none;border-right-style:solid;border-top-style:solid;border-width:1.0pt;height:13.4pt;padding:0cm;vertical-align:top;width:195.4pt;\"><p style=\"margin-left:3.7pt;\"><span style=\"color:black;\"><strong>作用特性</strong></span></p></td></tr><tr><td style=\"border-bottom-style:solid;border-color:black;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;height:12.6pt;padding:0cm;vertical-align:top;width:194.4pt;\"><p style=\"margin-left:4.5pt;\"><span style=\"color:black;\">Aluminum</span>&nbsp;<span style=\"color:black;\">Hydroxide</span>&nbsp;<span style=\"color:black;\">Hexitol</span>&nbsp;<span style=\"color:black;\">Compound</span></p></td><td style=\"border-bottom:1.0pt solid black;border-left-style:none;border-right:1.0pt solid black;border-top-style:none;height:12.6pt;padding:0cm;vertical-align:top;width:195.4pt;\"><p style=\"margin-left:3.7pt;\"><span style=\"color:black;\">具有中和胃酸的效果</span></p></td></tr><tr><td style=\"border-bottom-style:solid;border-color:black;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;height:13.6pt;padding:0cm;vertical-align:top;width:194.4pt;\"><p style=\"margin-left:4.5pt;\"><span style=\"color:black;\">Homatropine</span>&nbsp;<span style=\"color:black;\">Methylbromide</span></p></td><td style=\"border-bottom:1.0pt solid black;border-left-style:none;border-right:1.0pt solid black;border-top-style:none;height:13.6pt;padding:0cm;vertical-align:top;width:195.4pt;\"><p style=\"margin-left:3.7pt;\"><span style=\"color:black;\">可以緩解腸胃道痙攣引起的不舒服</span></p></td></tr></tbody></table></figure><p>&nbsp;</p>",
+        "text": "【作用特性】本藥所含的成分以及作用特性如下： 成分 作用特性 Aluminum Hydroxide Hexitol Compound 具有中和胃酸的效果 Homatropine Methylbromide 可以緩解腸胃道痙攣引起的不舒服"
+      },
+      "warning": {
+        "html": "",
+        "text": ""
+      },
+      "sections": [
+        {
+          "id": "1",
+          "parent_id": null,
+          "level": 1,
+          "number": "1",
+          "title": "成分",
+          "title_html": "成分",
+          "path": [
+            "成分"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "1\n成分",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.1",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.1",
+          "title": "有效成分及含量",
+          "title_html": "有效成分及含量",
+          "path": [
+            "成分",
+            "有效成分及含量"
+          ],
+          "content_text": "每錠含 (Each Tablet Contains)： Aluminum hydroxide hexitol compound.................................................230mg Homatropine methylbromide.......................................................................1mg",
+          "content_html": "<p style=\"margin-left:7.1pt;\"><span style=\"color:black;\"><strong>每錠含</strong></span><strong>&nbsp;</strong><span style=\"color:black;\"><strong>(Each</strong></span><strong> </strong><span style=\"color:black;\"><strong>Tablet</strong></span><strong> </strong><span style=\"color:black;\"><strong>Contains)：</strong></span></p><p style=\"margin-left:7.1pt;\"><span style=\"color:black;\"><strong>Aluminum hydroxide hexitol compound.................................................230mg</strong></span></p><p style=\"margin-left:7.1pt;\"><span style=\"color:black;\"><strong>Homatropine methylbromide.......................................................................1mg</strong></span></p>",
+          "search_text": "1.1\n有效成分及含量\n每錠含 (Each Tablet Contains)： Aluminum hydroxide hexitol compound.................................................230mg Homatropine methylbromide.......................................................................1mg",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.2",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.2",
+          "title": "其他成分(賦形劑)",
+          "title_html": "其他成分(賦形劑)",
+          "path": [
+            "成分",
+            "其他成分(賦形劑)"
+          ],
+          "content_text": "Lactose Monohydrate、Potato Starch、Mannitol、Saccharin Soluble、Sodium Starch Glycolate、Erythrosine Aluminum Lake、Magnesium Stearate、Strawberry Flavor、Starch Pregelatinized、Menthol L-、Aspartame Powder、Water Purified.",
+          "content_html": "<p style=\"margin-left:7.1pt;\"><span style=\"color:black;\">Lactose</span>&nbsp;<span style=\"color:black;\">Monohydrate、Potato</span>&nbsp;<span style=\"color:black;\">Starch、Mannitol、Saccharin</span> <span style=\"color:black;\">Soluble、Sodium</span>&nbsp;<span style=\"color:black;\">Starch</span>&nbsp;<span style=\"color:black;\">Glycolate、Erythrosine</span>&nbsp;<span style=\"color:black;\">Aluminum</span>&nbsp;<span style=\"color:black;\">Lake、Magnesium</span> <span style=\"color:black;\">Stearate、Strawberry</span>&nbsp;<span style=\"color:black;\">Flavor、Starch</span>&nbsp;<span style=\"color:black;\">Pregelatinized、Menthol</span>&nbsp;<span style=\"color:black;\">L-、Aspartame</span> <span style=\"color:black;\">Powder、Water</span> <span style=\"color:black;\">Purified.</span></p>",
+          "search_text": "1.2\n其他成分(賦形劑)\nLactose Monohydrate、Potato Starch、Mannitol、Saccharin Soluble、Sodium Starch Glycolate、Erythrosine Aluminum Lake、Magnesium Stearate、Strawberry Flavor、Starch Pregelatinized、Menthol L-、Aspartame Powder、Water Purified.",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "2",
+          "parent_id": null,
+          "level": 1,
+          "number": "2",
+          "title": "用途(適應症)",
+          "title_html": "用途(適應症)",
+          "path": [
+            "用途(適應症)"
+          ],
+          "content_text": "緩解胃部不適或灼熱感、胃酸過多、消化不良。",
+          "content_html": "<p><span style=\"color:black;\">緩解胃部不適或灼熱感、胃酸過多、消化不良。</span></p>",
+          "search_text": "2\n用途(適應症)\n緩解胃部不適或灼熱感、胃酸過多、消化不良。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3",
+          "parent_id": null,
+          "level": 1,
+          "number": "3",
+          "title": "使用上注意事項",
+          "title_html": "使用上注意事項",
+          "path": [
+            "使用上注意事項"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3\n使用上注意事項",
+          "images": [],
+          "style": {
+            "border": true,
+            "redfont": false,
+            "strong": true
+          }
+        },
+        {
+          "id": "3.1",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.1",
+          "title": "有下列情形者，請勿使用",
+          "title_html": "有下列情形者，請勿使用",
+          "path": [
+            "使用上注意事項",
+            "有下列情形者，請勿使用"
+          ],
+          "content_text": "曾因本藥成分引起過敏的人。 苯酮尿症的人。 未滿3個月的嬰兒。",
+          "content_html": "<ol><li><span style=\"color:black;\"><strong>曾因本藥成分引起過敏的人。</strong></span></li><li><span style=\"color:black;\"><strong>苯酮尿症的人。</strong></span></li><li><span style=\"color:black;\"><strong>未滿3個月的嬰兒。</strong></span></li></ol>",
+          "search_text": "3.1\n有下列情形者，請勿使用\n曾因本藥成分引起過敏的人。 苯酮尿症的人。 未滿3個月的嬰兒。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.2",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.2",
+          "title": "有下列情形者，使用前請洽醫師診治",
+          "title_html": "有下列情形者，使用前請洽醫師診治",
+          "path": [
+            "使用上注意事項",
+            "有下列情形者，使用前請洽醫師診治"
+          ],
+          "content_text": "消化道潰瘍的人。 腎衰竭病患(長期服用含鋁胃藥可能導致或加重透析治療引起之透析性骨軟化症、透析性腦病變及低磷血症，應謹慎小心使用。) 有慢性胃痛的人。",
+          "content_html": "<ol><li><span style=\"color:black;\"><strong>消化道潰瘍的人。</strong></span></li><li><span style=\"color:black;\"><strong>腎衰竭病患(長期服用含鋁胃藥可能導致或加重透析治療引起之透析性骨軟化症、透析性腦病變及低磷血症，應謹慎小心使用。)</strong></span></li><li><span style=\"color:black;\"><strong>有慢性胃痛的人。</strong></span></li></ol>",
+          "search_text": "3.2\n有下列情形者，使用前請洽醫師診治\n消化道潰瘍的人。 腎衰竭病患(長期服用含鋁胃藥可能導致或加重透析治療引起之透析性骨軟化症、透析性腦病變及低磷血症，應謹慎小心使用。) 有慢性胃痛的人。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.3",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.3",
+          "title": "有下列情形者，使用前請先諮詢醫師藥師藥劑生",
+          "title_html": "有下列情形者，使用前請先諮詢醫師藥師藥劑生",
+          "path": [
+            "使用上注意事項",
+            "有下列情形者，使用前請先諮詢醫師藥師藥劑生"
+          ],
+          "content_text": "孕婦、可能懷孕婦女及哺乳婦。 與其他藥品併用時。",
+          "content_html": "<ol><li><span style=\"color:black;\"><strong>孕婦、可能懷孕婦女及哺乳婦。</strong></span></li><li><span style=\"color:black;\"><strong>與其他藥品併用時。</strong></span></li></ol>",
+          "search_text": "3.3\n有下列情形者，使用前請先諮詢醫師藥師藥劑生\n孕婦、可能懷孕婦女及哺乳婦。 與其他藥品併用時。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.4",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.4",
+          "title": "其他使用上注意事項",
+          "title_html": "其他使用上注意事項",
+          "path": [
+            "使用上注意事項",
+            "其他使用上注意事項"
+          ],
+          "content_text": "為防止兒童誤食請妥善保管。 避免陽光直射。 勿超過建議使用量。 一天內不可服用超過一日最大使用量，也不可連續服用一日最大使用量兩週以上。 制酸劑之錠劑應嚼碎後吞服。",
+          "content_html": "<ol><li><span style=\"color:black;\"><strong>為防止兒童誤食請妥善保管。</strong></span></li><li><span style=\"color:black;\"><strong>避免陽光直射。</strong></span></li><li><span style=\"color:black;\"><strong>勿超過建議使用量。</strong></span></li><li><span style=\"color:black;\"><strong>一天內不可服用超過一日最大使用量，也不可連續服用一日最大使用量兩週以上。</strong></span></li><li><span style=\"color:black;\"><strong>制酸劑之錠劑應嚼碎後吞服。</strong></span></li></ol>",
+          "search_text": "3.4\n其他使用上注意事項\n為防止兒童誤食請妥善保管。 避免陽光直射。 勿超過建議使用量。 一天內不可服用超過一日最大使用量，也不可連續服用一日最大使用量兩週以上。 制酸劑之錠劑應嚼碎後吞服。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "4",
+          "parent_id": null,
+          "level": 1,
+          "number": "4",
+          "title": "用法用量",
+          "title_html": "用法用量",
+          "path": [
+            "用法用量"
+          ],
+          "content_text": "消化性潰瘍 每 3-4 小時，服 2-4 錠。 胃酸過多 餐後半小時服 1-2 錠，必要時重複之。",
+          "content_html": "<figure class=\"table\"><table><tbody><tr><td style=\"border:1.0pt solid black;height:14.15pt;padding:0cm;width:63.8pt;\"><p style=\"margin-left:4.35pt;\"><span style=\"color:black;\">消化性潰瘍</span></p></td><td style=\"border-bottom-style:solid;border-color:black;border-left-style:none;border-right-style:solid;border-top-style:solid;border-width:1.0pt;height:14.15pt;padding:0cm;width:296.3pt;\"><p style=\"margin-left:3.8pt;\"><span style=\"color:black;\">每</span>&nbsp;<span style=\"color:black;\">3-4</span>&nbsp;小<span style=\"color:black;\">時，服</span>&nbsp;<span style=\"color:black;\">2-4</span>&nbsp;<span style=\"color:black;\">錠。</span></p></td></tr><tr><td style=\"border-bottom-style:solid;border-color:black;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;height:14.15pt;padding:0cm;width:63.8pt;\"><p style=\"margin-left:4.35pt;\"><span style=\"color:black;\">胃酸過多</span></p></td><td style=\"border-bottom:1.0pt solid black;border-left-style:none;border-right:1.0pt solid black;border-top-style:none;height:14.15pt;padding:0cm;width:296.3pt;\"><p style=\"margin-left:3.8pt;\"><span style=\"color:black;\">餐後半小時服</span>&nbsp;<span style=\"color:black;\">1-2</span>&nbsp;<span style=\"color:black;\">錠，必要時重複之。</span></p></td></tr></tbody></table></figure><p>&nbsp;</p>",
+          "search_text": "4\n用法用量\n消化性潰瘍 每 3-4 小時，服 2-4 錠。 胃酸過多 餐後半小時服 1-2 錠，必要時重複之。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5",
+          "parent_id": null,
+          "level": 1,
+          "number": "5",
+          "title": "警語",
+          "title_html": "警語",
+          "path": [
+            "警語"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "5\n警語",
+          "images": [],
+          "style": {
+            "border": true,
+            "redfont": false,
+            "strong": true
+          }
+        },
+        {
+          "id": "5.1",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.1",
+          "title": "服用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生",
+          "title_html": "服用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生",
+          "path": [
+            "警語",
+            "服用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生"
+          ],
+          "content_text": "身體部位 副作用 胃腸道 便祕、噁心、嘔吐",
+          "content_html": "<figure class=\"table\" style=\"float:left;\"><table><tbody><tr><td style=\"border:1.0pt solid black;height:14.15pt;padding:0cm;width:49.15pt;\"><p style=\"text-align:justify;\"><span style=\"color:black;\"><strong>身體部位</strong></span></p></td><td style=\"border-bottom-style:solid;border-color:black;border-left-style:none;border-right-style:solid;border-top-style:solid;border-width:1.0pt;height:14.15pt;padding:0cm;width:88.1pt;\"><p style=\"text-align:justify;\"><span style=\"color:black;\"><strong>副作用</strong></span></p></td></tr><tr><td style=\"border-bottom-style:solid;border-color:black;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;height:14.15pt;padding:0cm;width:49.15pt;\"><p style=\"text-align:justify;\"><span style=\"color:black;\"><strong>胃腸道</strong></span></p></td><td style=\"border-bottom:1.0pt solid black;border-left-style:none;border-right:1.0pt solid black;border-top-style:none;height:14.15pt;padding:0cm;width:88.1pt;\"><p style=\"text-align:justify;\"><span style=\"color:black;\"><strong>便祕、噁心、嘔吐</strong></span></p></td></tr></tbody></table></figure>",
+          "search_text": "5.1\n服用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生\n身體部位 副作用 胃腸道 便祕、噁心、嘔吐",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.2",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.2",
+          "title": "服用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治",
+          "title_html": "服用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治",
+          "path": [
+            "警語",
+            "服用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治"
+          ],
+          "content_text": "若有任何不適情況產生。 連續服用本藥數日後，若症狀沒有改善。",
+          "content_html": "<ol><li><span style=\"color:black;\"><strong>若有任何不適情況產生。</strong></span></li><li><span style=\"color:black;\"><strong>連續服用本藥數日後，若症狀沒有改善。</strong></span></li></ol>",
+          "search_text": "5.2\n服用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治\n若有任何不適情況產生。 連續服用本藥數日後，若症狀沒有改善。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6",
+          "parent_id": null,
+          "level": 1,
+          "number": "6",
+          "title": "包裝",
+          "title_html": "包裝",
+          "path": [
+            "包裝"
+          ],
+          "content_text": "12-1000錠塑膠瓶裝、鋁箔盒裝。",
+          "content_html": "<p><span style=\"color:black;\">12-1000錠塑膠瓶裝、鋁箔盒裝。</span></p>",
+          "search_text": "6\n包裝\n12-1000錠塑膠瓶裝、鋁箔盒裝。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "7",
+          "parent_id": null,
+          "level": 1,
+          "number": "7",
+          "title": "儲存方式",
+          "title_html": "儲存方式",
+          "path": [
+            "儲存方式"
+          ],
+          "content_text": "請置於25℃以下，避光存放。",
+          "content_html": "<p><span style=\"color:black;\">請置於25℃以下，避光存放。</span></p>",
+          "search_text": "7\n儲存方式\n請置於25℃以下，避光存放。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "8",
+          "parent_id": null,
+          "level": 1,
+          "number": "8",
+          "title": "類別",
+          "title_html": "類別",
+          "path": [
+            "類別"
+          ],
+          "content_text": "醫師藥師藥劑生指示藥品。",
+          "content_html": "<p><span style=\"color:black;\">醫師藥師藥劑生指示藥品。</span></p>",
+          "search_text": "8\n類別\n醫師藥師藥劑生指示藥品。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        }
+      ],
+      "full_text": "【作用特性】本藥所含的成分以及作用特性如下： 成分 作用特性 Aluminum Hydroxide Hexitol Compound 具有中和胃酸的效果 Homatropine Methylbromide 可以緩解腸胃道痙攣引起的不舒服\n1\n成分\n1.1\n有效成分及含量\n每錠含 (Each Tablet Contains)： Aluminum hydroxide hexitol compound.................................................230mg Homatropine methylbromide.......................................................................1mg\n1.2\n其他成分(賦形劑)\nLactose Monohydrate、Potato Starch、Mannitol、Saccharin Soluble、Sodium Starch Glycolate、Erythrosine Aluminum Lake、Magnesium Stearate、Strawberry Flavor、Starch Pregelatinized、Menthol L-、Aspartame Powder、Water Purified.\n2\n用途(適應症)\n緩解胃部不適或灼熱感、胃酸過多、消化不良。\n3\n使用上注意事項\n3.1\n有下列情形者，請勿使用\n曾因本藥成分引起過敏的人。 苯酮尿症的人。 未滿3個月的嬰兒。\n3.2\n有下列情形者，使用前請洽醫師診治\n消化道潰瘍的人。 腎衰竭病患(長期服用含鋁胃藥可能導致或加重透析治療引起之透析性骨軟化症、透析性腦病變及低磷血症，應謹慎小心使用。) 有慢性胃痛的人。\n3.3\n有下列情形者，使用前請先諮詢醫師藥師藥劑生\n孕婦、可能懷孕婦女及哺乳婦。 與其他藥品併用時。\n3.4\n其他使用上注意事項\n為防止兒童誤食請妥善保管。 避免陽光直射。 勿超過建議使用量。 一天內不可服用超過一日最大使用量，也不可連續服用一日最大使用量兩週以上。 制酸劑之錠劑應嚼碎後吞服。\n4\n用法用量\n消化性潰瘍 每 3-4 小時，服 2-4 錠。 胃酸過多 餐後半小時服 1-2 錠，必要時重複之。\n5\n警語\n5.1\n服用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生\n身體部位 副作用 胃腸道 便祕、噁心、嘔吐\n5.2\n服用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治\n若有任何不適情況產生。 連續服用本藥數日後，若症狀沒有改善。\n6\n包裝\n12-1000錠塑膠瓶裝、鋁箔盒裝。\n7\n儲存方式\n請置於25℃以下，避光存放。\n8\n類別\n醫師藥師藥劑生指示藥品。",
+      "main_factories": [
+        {
+          "number": "1",
+          "name": "井田國際醫藥廠股份有限公司",
+          "address": "台中市大甲區幼獅路32號"
+        }
+      ],
+      "sub_factories": [],
+      "companies": [
+        {
+          "number": "1",
+          "name": "天下生物科技股份有限公司",
+          "address": "臺中市大甲區工九路9號"
+        }
+      ]
+    }
+  ]
+}
