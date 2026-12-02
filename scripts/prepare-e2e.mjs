@@ -19,10 +19,18 @@ const capacity = JSON.parse(await readFile(capacityFile, "utf8"));
 capacity.retrieved_at = "2026-09-15T00:00:00Z";
 await writeFile(capacityFile, `${JSON.stringify(capacity)}\n`, "utf8");
 
+const lookupFile = path.join(outputRoot, "lookup.json");
+const lookupFixture = JSON.parse(await readFile(path.join(root, "tests/fixtures/lookup-sample.json"), "utf8"));
+lookupFixture.documents[0].nhi_items.push({ code: "A000000002", benefit_chapter: "1.1" });
+lookupFixture.documents[3].nhi_items = [{ code: "A000000004", benefit_chapter: "1.1" },
+  { code: "A000000005", benefit_chapter: "" }];
+await writeFile(lookupFile, JSON.stringify(lookupFixture));
+
 execFileSync(process.execPath, [
   "scripts/build-lookup.mjs",
-  "--input", "tests/fixtures/lookup-sample.json",
+  "--input", lookupFile,
   "--input", capacityFile,
+  "--nhi-rules", "tests/fixtures/nhi/rules.json",
   "--output", site,
 ], { cwd: root, stdio: "inherit" });
 
@@ -37,6 +45,7 @@ await writeFile(path.join(site, "data", "release.json"), `${JSON.stringify({
   app_revision: "a".repeat(40),
   data_revision: "b".repeat(40),
   official_snapshot_id: "e2e-snapshot",
+  nhi_rules_version_date: "2026-07-23",
   data_retrieved_at: "2026-09-15T00:00:00+08:00",
   coverage: {
     active_licenses: publicCoverage.document_count,

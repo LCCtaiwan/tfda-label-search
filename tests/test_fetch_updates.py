@@ -34,11 +34,11 @@ def seed_initial_state(output: Path, *, no_document: str = "") -> None:
 
 
 class StructuredUpdateTests(unittest.TestCase):
-    def test_incremental_three_day_limit_and_catchup_cursor(self):
+    def test_incremental_window_limit_and_catchup_cursor(self):
         with tempfile.TemporaryDirectory() as directory:
             output = Path(directory)
             seed_initial_state(output)
-            for limit in (0, 4, 100):
+            for limit in (0, 9, 100):  # 增量上限 8 天（每週排程）
                 with self.assertRaises(ValueError):
                     fetch_updates(LICENSES, output, start_date=date(2026, 9, 1),
                                   through_date=date(2026, 9, 5), max_windows=limit,

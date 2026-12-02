@@ -36,7 +36,7 @@
 
 資料完整性關卡仍包括九來源網址、SHA-256、原始／整理筆數、downloaded 仿單路徑及藥證一致、結構化文字來源、無 PDF／官方檔案備援連結、食藥署備援頁僅允許 `https://mcp.fda.gov.tw/im_detail_1/<編碼藥證>`、95 MiB 單檔保護、同義詞及發布權利／署名檢查。九來源 snapshot 必須不超過 14 天。初次建庫尚未完成且沒有增量游標時，允許先發布；一旦已有游標，就算有新增藥證尚未補完，也須通過游標格式、來源版本、無未解決錯誤及落後不超過 14 天。初次建庫完成卻沒有游標仍會停止，須再跑一次獲授權的增量更新。
 
-GitHub Actions cache 不是權威資料。`data-state` 只保存官方 raw、續傳狀態、結構化仿單及核准紀錄，不重複保存 normalized 資料；超過 95 MiB 先停下評估儲存方式，不能繞過保護。失敗不會用空資料覆蓋上一個已驗證版本。
+GitHub Actions cache 不是權威資料。`data-state` 只保存官方 raw、續傳狀態、結構化仿單、已驗證健保規定 `nhi/rules.json` 及核准紀錄，不重複保存 normalized 資料；超過 95 MiB 先停下評估儲存方式，不能繞過保護。失敗不會用空資料覆蓋上一個已驗證版本。
 
 依使用者提供的 GetDrugDoc 實測：2024-03-05 為 9 份／8.6 MB／5.6 秒，2025-06-10 為 6 份／19 MB／8 秒，2026-11-20 為 23 份／23 MB／13.6 秒。2022-04-30..2022-05-09 的十日查詢約兩分鐘後回 HTML 錯誤頁（HTTP 200，或 302 至 aspxerrorpath），因此不再使用多日窗；這些是使用者量測，本輪沒有連外重測。
 
@@ -89,3 +89,17 @@ Required reviewer 的可用性取決於 repository 可見度與 GitHub 方案；
 網站每天按臺灣日期檢查官方 snapshot，超過 14 天、缺少日期或在未來會警告；重新建置不會把舊資料冒充新資料。`coverage.json` 保留缺件數，未有內文只連食藥署仿單頁，不保證官方頁有仿單。
 
 本機本輪未呼叫網路、commit、push、配置 environment 或發布。正式排程、reviewer 與 Pages 須由 Claude／使用者照上述步驟驗收。
+
+
+## C-044 健保規定獨立更新
+
+refresh 在九來源預檢後，用 Poppler 核對整份健保 PDF，並以 Word 條文及修改日期建立 `nhi/rules.json`。健保工具安裝、下載或驗證失敗時，留下 warning、步驟摘要及 `nhi/status.json`，保留既有 rules；首次沒有 rules 也照常同步仿單，不建立空規定。新版部署預檢與 release 同時傳入 `--nhi-rules state/nhi/rules.json`、`--nhi-status state/nhi/status.json`，後者明確失敗時可接受前者缺檔。先成功執行一次新版 refresh，才會有 status；不要把缺少狀態紀錄當作更新成功。
+
+仿單自己的失敗、部分進度保存及是否可自動發布判定保持原樣。仿單成功而健保失敗的排程可發布更新的仿單，公開 `release.json` 保留健保失敗欄位；網站顯示舊版警告或「健保條文尚未取得」。綠色 job 不代表健保最新，主管判讀見 README。Word／PDF 只作暫存，不公開鏡像；JSON 欄位見 [data-api](data-api.md)。本輪未下載官方檔案或執行 Actions，正式流程仍需維護者在授權環境確認。
+
+
+## C-045 固定檔案網址與章節維護
+
+網站名稱為「藥品仿單與健保給付查詢」。健保規定下載只讀 `tools/nhi/rules_source.json` 的 `rulesDocx`／`rulesPdf`，不 fetch `rulesPage`，後者只作公開官方連結。若健保署變更檔案網址，由維護者更新這兩欄，再沿既有版本與雜湊檢查；不以 browser UA 或 challenge 繞過方式處理。章號依品項檔選取，第一次出現優先，找不到回退父章並保留 matchedChapter；仍缺章則維持 C-044 的失敗 warning／沿用舊版，仿單獨立更新。
+
+本機真實資料離線演練目前為 revise：545 章找到 544 章，缺 `7.1`，因實際章號與句點之間有 tab，不符合本輪要求的立即接點格式。沒有放寬或跳過，也沒有產生新 rules.json；協調者決定格式前，不得把這批宣稱為成功更新。

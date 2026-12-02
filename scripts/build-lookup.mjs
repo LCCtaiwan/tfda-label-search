@@ -2,6 +2,7 @@ import { createHash } from "node:crypto";
 import { cp, mkdir, readFile, rename, rm, stat, writeFile } from "node:fs/promises";
 import path from "node:path";
 import process from "node:process";
+import { chapterTokens, validateRules, validateNhiStatus } from "../web/nhi-data.js";
 import { CATALOG_COLUMNS } from "../web/lookup.js";
 
 import { validateFile as validateSynonymFile } from "./validate-synonyms.mjs";
@@ -22,6 +23,8 @@ function parseArgs(argv) {
   for (let index = 0; index < argv.length; index += 1) {
     const value = argv[index];
     if (value === "--input") options.inputs.push(argv[++index]);
+    else if (value === "--nhi-status") options.nhiStatus = argv[++index];
+    else if (value === "--nhi-rules") options.nhiRules = argv[++index];
     else if (value === "--output") options.output = argv[++index];
     else if (value === "--synonyms") options.synonyms = argv[++index];
     else throw new Error(`未知參數：${value}`);
@@ -116,7 +119,7 @@ function officialNhiUrl(value, allowedHost, field, sourcePath) {
   }
   if (
     url.protocol !== "https:"
-    || url.hostname !== allowedHost
+    || !(Array.isArray(allowedHost) ? allowedHost : [allowedHost]).includes(url.hostname)
     || url.username
     || url.password
     || !["", "443"].includes(url.port)
@@ -141,7 +144,7 @@ function safeNhiItems(value, sourcePath) {
       company: plain(item?.company),
       dosage_form: plain(item?.dosage_form),
       item_url: officialNhiUrl(item?.item_url, "lmspiq.fda.gov.tw", "官方藥品資料", sourcePath),
-      rule_url: officialNhiUrl(item?.rule_url, "info.nhi.gov.tw", "健保給付規定", sourcePath),
+      rule_url: officialNhiUrl(item?.rule_url, ["info.nhi.gov.tw", "www.nhi.gov.tw"], "健保給付規定", sourcePath),
     };
     if (!safe.code) throw new Error(`${sourcePath} 含缺少健保碼的健保品項`);
     for (const field of ["effective_from", "effective_until"]) {
@@ -195,7 +198,7 @@ async function assertReplaceable(outputPath) {
   }
 }
 
-async function build({ inputs, output, synonyms }) {
+async function build({ inputs, output, synonyms, nhiRules, nhiStatus }) {
   const outputPath = path.resolve(output);
   const tempPath = `${outputPath}.tmp-${process.pid}`;
   await assertReplaceable(outputPath);
@@ -221,17 +224,37 @@ async function build({ inputs, output, synonyms }) {
         current.set(number, document);
       }
     }
+    const rules = nhiRules ? validateRules(JSON.parse(await readFile(nhiRules, "utf8"))) : null;
+    const nhiResult = nhiStatus ? validateNhiStatus(JSON.parse(await readFile(nhiStatus, "utf8")))
+      : { nhi_rules_status: rules ? "unknown" : "unavailable", nhi_rules_last_error: "", nhi_rules_last_checked_at: "" };
+    if (!rules && nhiResult.nhi_rules_status === "ready") throw new Error("健保狀態顯示成功但條文缺檔");
+    const nhiIndex = { schema_version: 1, available: Boolean(rules), meta: rules?.meta ?? null, ...nhiResult, items: {} };
+    const usedChapters = {};
+    const missingChapters = new Set();
     const rows = [];
     let sectionCount = 0;
     let textCount = 0;
     let labelBytes = 0;
     for (const [number, document] of [...current].sort(([a], [b]) => a.localeCompare(b))) {
-      // Validate the existing enrichment even though it is no longer published.
+      // Validate source enrichment; publish NHI mapping separately from the catalog.
       officialEvents(document.official_events, number);
       for (const type of stringList(document.event_types)) {
         if (!OFFICIAL_EVENT_TYPES.has(type)) throw new Error(`${number} 含未知的 TFDA 事件類型：${type}`);
       }
       const nhi = safeNhiItems(document.nhi_items, number);
+      for (const item of nhi) {
+        const chapters = chapterTokens(item.benefit_chapter);
+        const entry = { benefit_chapter: item.benefit_chapter, chapters, rule_url: item.rule_url };
+        const entries = nhiIndex.items[item.code] ??= [];
+        if (!entries.some(old => JSON.stringify(old) === JSON.stringify(entry))) entries.push(entry);
+        if (rules) for (const number of chapters) {
+          if (!rules.chapters[number]?.text?.trim()) {
+            if (nhiResult.nhi_rules_status === "failed") { missingChapters.add(number); continue; }
+            throw new Error(`健保規定缺少章節：${number}；保留上一版網站`);
+          }
+          usedChapters[number] = rules.chapters[number];
+        }
+      }
       const ingredients = stringList((document.ingredients ?? []).map(item => item?.name ?? item?.ingredient_name));
       const hasText = !["metadata_only", "no_document"].includes(document.source_kind)
         && document.sections.some(section => plain(section.content_text));
@@ -267,11 +290,21 @@ async function build({ inputs, output, synonyms }) {
       dataset_sha256: createHash("sha256").update(sourceInputs.map(item => item.sha256).join("\n")).digest("hex"),
       document_count: rows.length, section_count: sectionCount,
       source_files: inputs.map(item => path.basename(item)), source_inputs: sourceInputs,
+      ...nhiResult,
+      nhi_rules_version_date: rules?.meta.version_date ?? "",
       lookup_index_bytes: catalogBytes, structured_label_bytes: labelBytes,
       mean_structured_label_bytes: textCount ? labelBytes / textCount : 0,
     };
     const coverage = { schema_version: 1, document_count: rows.length,
       searchable_text_documents: textCount, metadata_only_documents: rows.length - textCount };
+    await mkdir(path.join(tempPath, "data/nhi"), { recursive: true });
+    nhiIndex.missing_chapters = [...missingChapters];
+    await writeFile(path.join(tempPath, "data/nhi/index.json"), JSON.stringify(nhiIndex));
+    if (Object.keys(usedChapters).length) {
+      await writeFile(path.join(tempPath, "data/nhi/rules.json"), JSON.stringify({
+        schema_version: 1, meta: rules.meta, chapters: usedChapters,
+      }));
+    }
     await writeFile(path.join(tempPath, "data/catalog.json"), catalog);
     await writeFile(path.join(tempPath, "data/coverage.json"), JSON.stringify(coverage));
     await writeFile(path.join(tempPath, "data/manifest.json"), JSON.stringify(manifest));

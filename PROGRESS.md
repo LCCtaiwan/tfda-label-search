@@ -1,5 +1,54 @@
 # 進度
 
+## 目前停點：C-045（2026-12-02，固定健保網址、章節與頁首調整）
+
+- 機器 air；分支／HEAD 依使用者提供 `air/nhi-merge`／`a4aba00`。未讀寫 `.git`、連網、呼叫 TFDA API、推送或部署。接續 C-044，既有獨立失敗狀態與仿單更新流程不變。
+- A 完成程式修改：直接用 rules_source.json 的固定官方 Word／PDF URL，不下載 rulesPage；網頁只作官方入口，刪除不再使用的頁面尋找函式。版本倒退／同版雜湊變動檢查保留；官網換檔案網址需維護設定。
+- B 判定 revise：章號要求立即接句點、排除劑量／年齡，依品項章號選取，重複取第一段，子章回退父章並保留 matchedChapter。以提供的本機真實檔案完成一次 update_rules 嘗試，545 個章號找到 544 個，6 個回退父章，仍缺 7.1。實際行為 `7.1\t.消化性潰瘍用藥：`，號碼與句點之間有 tab；沒有放寬或略過，更新失敗且沒有產生新 rules.json，大小不適用。
+- C 程式完成：名稱「藥品仿單與健保給付查詢」、按鈕「查詢」；桌機縮小頁首、三個提示區與表單，免責全文、過期警告和涵蓋資訊保留。舊 E2E 只改按鈕選擇器，未刪檢查，另加桌機首屏測試。
+- 工具檢查 pass：Python 157／157、Node 30／30、README fixture build、prepare-e2e、3 個 JS 語法檢查。25 項 Playwright 可列出；實跑受 sandbox socket.bind PermissionError 阻擋，Chromium 未啟動，未驗證畫面／使用者驗收。
+- 7.1 決定：章號與句點之間允許空白／tab（`HEADING` 改為 `[ \t]*\.`），加回歸測試。真實離線重跑 update_rules：545／545 章全部找到（6 章回退父章），版本 115.12.1（2026-12-01），rules.json 1,114,219 bytes，226 章提及事前審查。Python 全部、Node 30、Playwright 25／25 本機通過；已核對桌機首屏截圖。尚未合併 main、未觸發正式排程。
+
+## 以下為 C-044 以前的歷史停點
+
+## 目前停點：C-044（2026-12-02，健保失敗不阻擋仿單更新）
+
+- 機器 air，分支及 HEAD 依使用者提供 `air/nhi-merge`／`9b2e292`；未讀寫 `.git`、連網、提交、推送或部署。接續 C-043。
+- 健保失敗後保留既有 `nhi/rules.json`，另存 `nhi/status.json`，以 warning／步驟摘要揭露；仿單步驟、失敗及 partial-progress／發布判定不變。
+- data-state manifest、release 與前端 index 保存 `nhi_rules_status`、`nhi_rules_last_error`、`nhi_rules_last_checked_at`。有舊版顯示失敗警告及版本；首次無舊版則顯示「健保條文尚未取得」，仍有仿單，沒有空規定檔。
+- 工具檢查 pass：Python 155／155、Node 29／29、README fixture build、prepare-e2e、4 個 JS 語法檢查、3 份 workflow YAML／37 個 bash run block。新增測試實際執行 workflow shell（官方下載／label API 用本地 stub），涵蓋有／無舊版、Poppler 安裝失敗及仿單失敗仍回失敗。
+- Playwright 受阻：`socket.bind` 得 PermissionError，Chromium 未啟動。24 項可列出，不能視為畫面或操作通過。使用者驗收、正式 Actions 與官方檔案下載皆未驗證。
+- 下一步：協調者在可開 server 的環境重跑 README 五個命令及新警告 E2E，再於授權環境驗證新版 refresh 將 status 保存到 data-state、仿單成功時仍能發布並顯示健保警告。
+
+## 以下為 C-043 以前的歷史停點
+
+## 目前停點：C-043（2026-12-02，條件清單與 ATC fixture 修正）
+
+- 機器 air，依使用者指定沿用 `air/nhi-merge`，未讀寫 `.git`、提交、推送、部署或連網；接續 C-042。協調者回報前版 21 項 E2E 有 1 項失敗，此為外部提供的驗收結果。
+- 精確根因：`ａ０１ａａ０１` 正規化為 `A01AA01`，被 E2E fixture 複製到第一及第四張藥證；其餘四個 q 只有第一張。已改為只設定必要的健保碼／章節，五個 q 的離線回歸全部單筆。沒有修改查詢邏輯或舊測試預期。
+- 健保章節依原始編號切片成可勾選條件，無清單保留全文；事前審查／事前審核原句標示，章節標頭附標籤及原句。切片與標示均使用 source offsets／slice；勾選只在 DOM 記憶體，無任何儲存，重整清除。
+- 工具檢查 pass：Python 149／149、Node 28／28、README fixture build、prepare-e2e；4 個 JS 語法檢查及 23 項 Playwright 列表成功。瀏覽器實跑受阻：`socket.bind` 的 PermissionError，Chromium 未啟動，不能宣稱新清單操作／手機／視覺通過。
+- 下一步：協調者先重跑 README 五個命令，驗證原有 q 測試及新清單的勾選、重整、原句標籤、320px 無橫捲；其餘 C-042 正式健保來源與容量核對仍待授權環境進行。
+
+## 以下為 C-042 以前的歷史停點
+
+## 目前停點：C-042（2026-12-02，健保規定與仿單同頁）
+
+- 機器 air，依使用者提供在已切好的 `air/nhi-merge` 工作；未讀寫 `.git`、未 commit／push／部署，未呼叫 TFDA API 或下載官方檔案。接續 C-041；不修改 `chemodrugstable-query`。
+- 功能程式完成：健保整份 Word → 章節原文，以 PDF 核對日期及完整性；接入每日 refresh、data-state manifest 與 release。失敗保留舊版，正式 release 必須提供已驗證 `nhi/rules.json`。
+- 公開新增 `data/nhi/index.json`（健保碼對照）及 `data/nhi/rules.json`（所需條文），全文不進 catalog；藥品頁並排兩區，窄版上下排列，無結構化仿單仍顯示健保區塊。多碼列出、章節去重、版本／擷取時間／官方連結及免責保留。
+- 工具檢查 pass：README 的 Python 149／149、Node 23／23、fixture 網站建置及 prepare-e2e；3 份 workflow YAML／38 個 bash block、3 個 JS 語法檢查通過。21 項 E2E 可列出，不能視為執行通過。
+- 工具檢查受阻：README 的 Playwright 執行 exit 1，webServer 綁定 `127.0.0.1:4173` 被沙箱拒絕 `PermissionError: [Errno 1] Operation not permitted`，Chromium 尚未啟動。手機橫捲、雙欄實際版面、console 與使用者驗收尚未驗證。沒有繞過限制。
+- API 文件見 `docs/data-api.md`；來源與刪除的移植材料見 `docs/nhi-port.md`；僅列出、不刪除的交接清理候選見 `docs/handover-cleanup.md`。正式資料容量未知，小型 fixture 新增健保兩檔共 1,338 bytes。
+
+### 下一步（C-042）
+
+1. Claude 審查本輪未提交差異；在允許本機 server 的環境重跑 README 全部五個離線命令，尤其 21 項 Chromium，並人工驗收寬／窄版。
+2. 獲授權後執行首次正式健保更新，核對官網「整份」連結、Word／PDF 日期、重複／缺漏章號及實際容量；格式不符時應修正 parser 與 fixtures，不能放寬成空資料成功。
+3. 更新成功的 data-state 有 `nhi/rules.json` 後，再依既有發布流程建立候選版；本輪未執行外部更新、提交或部署。
+
+## 以下為 C-041 以前的歷史停點
+
 ## 目前停點：C-041（2026-12-01，超量回應與回補續跑）
 
 - 接續 C-039 失敗日處理與 C-040 XML 清理；機器 air，分支 `air/oversize-day`。回應上限提高到 256 MiB，三處超量檢查統一拋出 `ResponseTooLargeError`；日期回補遇超量只嘗試一次，記錄失敗日後沿既有流程繼續，未取得藥證留待逐張補齊。

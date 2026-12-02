@@ -160,3 +160,47 @@ a:focus-visible, button:focus-visible, input:focus-visible, summary:focus-visibl
     --error-ink: #ffb9b9;
   }
 }
+
+/* The selected drug keeps its NHI rules and insert together. */
+.reading-label main { width: min(1320px, calc(100% - 32px)); }
+.drug-panels { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 28px; align-items: start; }
+.drug-panels > section { min-width: 0; }
+.drug-panels h2 { margin: 8px 0 16px; font-size: 1.3rem; color: var(--accent); }
+.nhi-panel { padding-right: 24px; border-right: 1px solid var(--line); scroll-margin-top: var(--reader-header-height); }
+.nhi-original-text { white-space: pre-wrap; overflow-wrap: anywhere; line-height: 1.8; }
+.nhi-disclaimer, .nhi-version { color: var(--muted); font-size: 0.9rem; }
+.nhi-error { border-left: 4px solid var(--error-ink); padding: 10px; color: var(--error-ink); background: var(--error-bg); }
+@media (max-width: 800px) {
+  .drug-panels { grid-template-columns: minmax(0, 1fr); gap: 24px; }
+  .nhi-panel { border-right: 0; padding-right: 0; padding-bottom: 20px; border-bottom: 1px solid var(--line); }
+}
+@media (max-width: 560px) {
+  .reading-label main { width: calc(100% - 20px); }
+}
+
+.nhi-chapter-header { margin: 22px 0 12px; }
+.nhi-chapter-header h3 { display: inline; margin-right: 10px; }
+.nhi-prior-review-tag { display: inline-block; padding: 2px 9px; border: 1px solid var(--warning-line); border-radius: 6px; background: var(--warning); font-weight: 700; }
+.nhi-prior-review-sentence { margin: 10px 0; padding: 8px 12px; border-left: 3px solid var(--warning-line); background: var(--warning); white-space: pre-wrap; }
+.nhi-checklist-note { color: var(--muted); font-size: 0.9rem; }
+.nhi-checklist-item { display: grid; grid-template-columns: 22px minmax(0, 1fr); align-items: start; gap: 10px; padding: 8px 0; font-weight: 400; cursor: pointer; }
+.nhi-checklist-item input { width: 20px; height: 20px; min-height: 0; margin: 6px 0 0; padding: 0; accent-color: var(--accent); }
+.nhi-item-text { min-width: 0; }
+.nhi-prior-review { background: var(--warning); color: var(--ink); text-decoration: underline; text-decoration-color: var(--warning-line); text-underline-offset: 3px; }
+
+/* Keep desktop notices readable while bringing search/results into view. */
+@media (min-width: 561px) {
+  main { padding-top: 16px; }
+  main > header { margin-bottom: 8px; }
+  main > header .eyebrow { margin: 0; font-size: 0.8rem; line-height: 1.4; }
+  main > header h1 { margin: 4px 0; font-size: clamp(1.6rem, 3vw, 2rem); line-height: 1.35; }
+  main > header .subtitle { margin: 0; font-size: 0.9rem; line-height: 1.5; }
+  .notice { padding: 5px 10px; font-size: 0.875rem; line-height: 1.5; }
+  .freshness-warning { margin: 8px 0; padding: 6px 10px; font-size: 0.875rem; line-height: 1.5; }
+  .coverage-banner { margin: 8px 0; padding: 5px 8px; font-size: 0.8rem; line-height: 1.5; }
+  #search-form { grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: 6px 12px; margin: 8px 0; padding: 12px; }
+  #search-form label { grid-column: 1 / -1; font-size: 0.9rem; }
+  #search-form button { margin: 0; min-height: 46px; padding: 6px 20px; }
+  .query-hint { margin-bottom: 8px; font-size: 0.8rem; }
+  #status { margin: 6px 0; font-size: 0.875rem; line-height: 1.5; }
+}

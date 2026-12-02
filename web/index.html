@@ -4,17 +4,18 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
     <link rel="icon" href="data:,">
+    <meta name="description" content="藥品仿單與健保給付查詢：依藥名、成分或代碼查藥，同頁核對官方仿單與健保給付規定。">
     <meta name="referrer" content="no-referrer">
     <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; connect-src 'self'; img-src 'self' data:; object-src 'none'; base-uri 'none'; form-action 'none'">
-    <title>TFDA仿單查詢</title>
+    <title>藥品仿單與健保給付查詢</title>
     <link rel="stylesheet" href="./styles.css">
   </head>
   <body>
     <main>
       <header>
         <p class="eyebrow">臺灣官方藥品資料查詢工具</p>
-        <h1>TFDA仿單查詢</h1>
-        <p class="subtitle">用藥名、成分、許可證、健保碼或 ATC 找藥，再開啟仿單章節原文。</p>
+        <h1>藥品仿單與健保給付查詢</h1>
+        <p class="subtitle">查藥名、成分、藥證、健保碼或 ATC，同頁核對仿單與健保給付規定。</p>
       </header>
 
       <details class="notice" aria-label="使用限制" open>
@@ -29,7 +30,7 @@
         <form id="search-form" novalidate>
           <label for="query">藥品查詢</label>
           <input id="query" name="q" autocomplete="off" maxlength="100" placeholder="輸入藥名、成分、藥證、健保碼或 ATC">
-          <button type="submit">查詢仿單</button>
+          <button type="submit">查詢</button>
         </form>
         <p class="query-hint">至少 2 個字元，不分英文大小寫與全半形。可複製網址分享。</p>
       </details>

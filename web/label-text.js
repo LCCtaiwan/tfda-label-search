@@ -1,3 +1,8 @@
+// A list can begin at a paragraph/sentence boundary, never inside a reference.
+export function isNumberedItemBoundary(source, offset) {
+  return /(?:^|[\r\n。；;：:！？!?])\s*$/u.test(source.slice(0, offset));
+}
+
 // Offsets only: every output character is sliced from the original, never rewritten.
 export function splitLabelText(source) {
   const starts = new Set([0]);
@@ -5,7 +10,7 @@ export function splitLabelText(source) {
   const pattern = /\d+(?:\.\d+)+(?![\d.])(?=\s|[\p{Script=Han}])|[（(]\d+[）)]|\d+[.．](?!\d)(?=\s|[\p{Script=Han}])|[一二三四五六七八九十百]+、/gu;
   for (const match of source.matchAll(pattern)) {
     // Only a paragraph/sentence boundary can introduce an item, never a reference.
-    if (!/(?:^|[\r\n。；;：:！？!?])\s*$/u.test(source.slice(0, match.index))) continue;
+    if (!isNumberedItemBoundary(source, match.index)) continue;
     const after = source.slice(match.index + match[0].length);
     if (/^[\]）)】、，,。；;：:！？!?．.]/u.test(after)) continue;
     // Do not mistake decimal doses, percentages, dates or references for titles.

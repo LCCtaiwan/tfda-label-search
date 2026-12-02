@@ -2,7 +2,7 @@ name: Refresh TFDA data state
 
 on:
   schedule:
-    - cron: "23 2 * * *" # 10:23 Asia/Taipei
+    - cron: "23 2 * * 1" # 每週一 10:23 Asia/Taipei
   workflow_dispatch:
     inputs:
       fetch_mode:
@@ -92,7 +92,7 @@ jobs:
       BACKFILL_SKIP_TO_DATE: ${{ github.event_name == 'workflow_dispatch' && inputs.backfill_skip_to_date || '' }}
       MAX_BACKFILL_WINDOWS: ${{ github.event_name == 'schedule' && '1' || inputs.max_backfill_windows }}
       MAX_ITEMS: ${{ github.event_name == 'schedule' && '500' || inputs.max_items }}
-      MAX_UPDATE_WINDOWS: ${{ github.event_name == 'schedule' && '3' || inputs.max_update_windows }}
+      MAX_UPDATE_WINDOWS: ${{ github.event_name == 'schedule' && '8' || inputs.max_update_windows }}
       INCREMENTAL_AUTHORIZATION: ${{ ((github.event_name == 'schedule' && vars.TFDA_SCHEDULE_AUTHORIZED == 'true') || (github.event_name == 'workflow_dispatch' && inputs.incremental_authorization_ack == true)) && 'authorized' || 'not_authorized' }}
     steps:
       - name: Initialize runner paths and snapshot ID
@@ -171,6 +171,29 @@ jobs:
           --max-age-days 14
           --output "${{ runner.temp }}/official-preflight.json"
 
+      - name: Download and validate NHI rules before label API calls
+        id: nhi_rules
+        run: |
+          if (sudo apt-get update && sudo apt-get install -y poppler-utils &&
+              python3 "$APP_COPY/tools/nhi/update_from_official.py" \
+                --items official/current/raw/nhi_items.raw \
+                --output nhi/rules.json \
+                --status-file "$RUNNER_TEMP/nhi-status.json"); then
+            echo 'exit_code=0' >> "$GITHUB_OUTPUT"
+          else
+            echo "exit_code=$?" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Report NHI update status including failures
+        if: ${{ !cancelled() && steps.nhi_rules.outcome == 'success' }}
+        env:
+          NHI_EXIT_CODE: ${{ steps.nhi_rules.outputs.exit_code }}
+        run: >-
+          python3 "$APP_COPY/tools/nhi/status.py"
+          --result "$RUNNER_TEMP/nhi-status.json"
+          --exit-code "$NHI_EXIT_CODE"
+          --output nhi/status.json
+
       - name: Build initial labels or fetch bounded incremental windows
         id: structured_sync
         env:
@@ -203,6 +226,8 @@ jobs:
           python3 "$APP_COPY/tools/pipeline/state_manifest.py" \
             --official-dir official/current \
             --structured-dir structured \
+            --nhi-rules nhi/rules.json \
+            --nhi-status nhi/status.json \
             --output data-state-manifest.json "${checkpoint_args[@]}"
 
       - name: Commit the complete batch atomically
@@ -212,7 +237,7 @@ jobs:
           cp "$APP_COPY/docs/data-state-branch.md" README.md
           git config user.name github-actions[bot]
           git config user.email 41898282+github-actions[bot]@users.noreply.github.com
-          git add README.md official structured data-state-manifest.json
+          git add README.md official structured nhi data-state-manifest.json
           git commit -m "data: refresh TFDA state run $GITHUB_RUN_ID"
           git push origin HEAD:data-state
 

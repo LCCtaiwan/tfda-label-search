@@ -31,6 +31,75 @@ class WorkflowGuardTests(unittest.TestCase):
                 "SNAPSHOT_ID": "run-45544611718-2",
             })
 
+    def test_nhi_failure_is_persisted_and_does_not_skip_labels(self):
+        import json
+        workflow = (ROOT / ".github/workflows/refresh-data.yml").read_text()
+
+        def block(name):
+            return workflow.split(f"      - name: {name}\n", 1)[1].split("\n      - ", 1)[0]
+
+        def script(name, directory):
+            value = block(name).split("        run: ", 1)[1]
+            style, body = value.split("\n", 1)
+            body = textwrap.dedent(body).replace("${{ runner.temp }}", str(directory))
+            return " ".join(body.splitlines()) if style == ">-" else body
+
+        download_name = "Download and validate NHI rules before label API calls"
+        report_name = "Report NHI update status including failures"
+        label_name = "Build initial labels or fetch bounded incremental windows"
+        # Run the real workflow shell with local stand-ins for network and label API work.
+        for has_previous, tools_fail, label_exit in [(True, False, 0), (False, False, 0), (True, True, 0), (True, False, 1)]:
+            with self.subTest(previous=has_previous, tools_fail=tools_fail, label_exit=label_exit), tempfile.TemporaryDirectory(prefix="nhi workflow ") as directory:
+                root = Path(directory)
+                app = root / "app"
+                (app / "tools/nhi").mkdir(parents=True)
+                (app / "tools/pipeline").mkdir(parents=True)
+                (app / "tools/nhi/status.py").symlink_to(ROOT / "tools/nhi/status.py")
+                (app / "tools/nhi/update_from_official.py").write_text(
+                    "import os,json\nfrom pathlib import Path\n"
+                    "Path(os.environ['RUNNER_TEMP'],'nhi-status.json').write_text(json.dumps({'status':'failed','message':'fixture NHI download failed'}))\n"
+                    "raise SystemExit(1)\n")
+                (app / "tools/pipeline/sync_structured.py").write_text(
+                    "import os\nfrom pathlib import Path\nPath('label-ran').write_text('labels ran')\n"
+                    "raise SystemExit(int(os.environ['LABEL_EXIT_CODE']))\n")
+                binaries = root / "bin"
+                binaries.mkdir()
+                sudo = binaries / "sudo"
+                sudo.write_text("#!/bin/sh\nexit " + ("100" if tools_fail else "0") + "\n")
+                sudo.chmod(0o755)
+                rules = root / "nhi/rules.json"
+                if has_previous:
+                    rules.parent.mkdir()
+                    rules.write_bytes((ROOT / "tests/fixtures/nhi/rules.json").read_bytes())
+                env = {**os.environ, "APP_COPY": str(app), "RUNNER_TEMP": str(root),
+                       "GITHUB_OUTPUT": str(root / "step-output"), "GITHUB_STEP_SUMMARY": str(root / "summary"),
+                       "PATH": str(binaries) + os.pathsep + os.environ["PATH"], "LABEL_EXIT_CODE": str(label_exit)}
+                result = subprocess.run(["bash", "-e", "-c", script(download_name, root)],
+                                        cwd=root, env=env, capture_output=True, text=True)
+                self.assertEqual(result.returncode, 0, result.stderr)
+                env["NHI_EXIT_CODE"] = (root / "step-output").read_text().strip().split("=", 1)[1]
+                self.assertNotEqual(env["NHI_EXIT_CODE"], "0")
+                result = subprocess.run(["bash", "-e", "-c", script(report_name, root)],
+                                        cwd=root, env=env, capture_output=True, text=True)
+                self.assertEqual(result.returncode, 0, result.stderr)
+                self.assertIn("::warning::", result.stdout)
+                status = json.loads((root / "nhi/status.json").read_text())
+                self.assertEqual(status["nhi_rules_status"], "failed")
+                self.assertTrue(status["nhi_rules_last_error"])
+                self.assertIn(status["nhi_rules_last_error"], (root / "summary").read_text())
+                self.assertEqual(rules.exists(), has_previous)
+                if has_previous:
+                    self.assertEqual(rules.read_bytes(), (ROOT / "tests/fixtures/nhi/rules.json").read_bytes())
+                result = subprocess.run(["bash", "-e", "-c", script(label_name, root)],
+                                        cwd=root, env=env, capture_output=True, text=True)
+                self.assertEqual(result.returncode, label_exit, result.stderr)
+                self.assertTrue((root / "label-ran").exists())
+        self.assertNotIn("        if:", block(label_name))
+        self.assertNotIn("continue-on-error", block(label_name))
+        deploy = (ROOT / ".github/workflows/deploy-pages.yml").read_text()
+        self.assertEqual(deploy.count("--nhi-status state/nhi/status.json"), 2)
+        self.assertIn("--nhi-status nhi/status.json", workflow)
+
     def test_job_level_env_and_conditions_do_not_use_unavailable_contexts(self):
         for path in (ROOT / ".github/workflows").glob("*.yml"):
             workflow = path.read_text(encoding="utf-8")
@@ -41,7 +110,7 @@ class WorkflowGuardTests(unittest.TestCase):
 
     def test_schedule_limits_and_authorization_truth_table(self):
         workflow = (ROOT / ".github/workflows/refresh-data.yml").read_text()
-        self.assertIn('cron: "23 2 * * *"', workflow)
+        self.assertIn('cron: "23 2 * * 1"', workflow)
         for choice in ("5", "25", "50", "100", "500"):
             self.assertIn(f'          - "{choice}"', workflow)
         self.assertIn('--request-delay 2', workflow)
@@ -72,7 +141,7 @@ class WorkflowGuardTests(unittest.TestCase):
                             self.assertEqual(evaluate(guard, values), not (api and (authorized if scheduled else ack)))
                             self.assertEqual(evaluate(incremental, values), 'authorized' if (authorized if scheduled else incremental_ack) else 'not_authorized')
                             self.assertEqual(evaluate(max_items, values), '500' if scheduled else '5')
-                            self.assertEqual(evaluate(max_windows, values), '3' if scheduled else '2')
+                            self.assertEqual(evaluate(max_windows, values), '8' if scheduled else '2')
 
     def test_date_backfill_is_manual_bounded_authorized_and_atomically_committed(self):
         workflow = (ROOT / ".github/workflows/refresh-data.yml").read_text()
