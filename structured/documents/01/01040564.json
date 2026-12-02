@@ -1,0 +1,370 @@
+{
+  "schema_version": 1,
+  "retrieved_at": "2026-12-02T13:26:55.000269+00:00",
+  "source": {
+    "provider": "衛生福利部食品藥物管理署",
+    "endpoint": "https://mcp.fda.gov.tw/Serv/Query.asmx/GetDrugDoc",
+    "query": {
+      "license": "01040564",
+      "s_code": "",
+      "startdate": "",
+      "enddate": ""
+    }
+  },
+  "document_count": 1,
+  "invalid_xml_chars_removed": 0,
+  "documents": [
+    {
+      "id": "衛署藥製字第040564號:4",
+      "source_kind": "tfda_structured_insert",
+      "license_no": "衛署藥製字第040564號",
+      "matched_license_code": "01040564",
+      "matched_nhi_code": "",
+      "drug_name_zh": "\"瑞士\" 伊普膜衣錠４００毫克",
+      "drug_name_en": "IBUPROFEN F.C.TABLETS 400MG \"SWISS\"",
+      "drug_category": "醫師藥師藥劑生指示藥品",
+      "display_category": "",
+      "version": "4",
+      "approved_at": "2026-05-06",
+      "characteristics": {
+        "html": "<p style=\"text-align:justify;\"><span style=\"color:blue;font-family:細明體;\">使用本藥會增加發生嚴重心血管栓塞之機率，包括心肌梗塞和中風，且嚴重的話可能會致命。上述症狀可能發生使用此藥品的早期階段，且使用的時間越長，機率越大。</span></p><p style=\"text-align:justify;\"><span style=\"color:blue;font-family:細明體;\">進行冠狀動脈繞道手術之後14天內禁用此藥。</span></p><p style=\"text-align:justify;\"><span style=\"color:blue;\">【作用】</span></p><p style=\"text-align:justify;\"><span style=\"color:blue;\">本品為非類固醇製劑，具有消炎、鎮痛作⽤。</span></p><p style=\"text-align:justify;\"><span style=\"color:blue;\">⼝服後，30-60分鐘可以達到⾎中最⾼濃度，並可持續達4至6個小時。</span></p>",
+        "text": "使用本藥會增加發生嚴重心血管栓塞之機率，包括心肌梗塞和中風，且嚴重的話可能會致命。上述症狀可能發生使用此藥品的早期階段，且使用的時間越長，機率越大。 進行冠狀動脈繞道手術之後14天內禁用此藥。 【作用】 本品為非類固醇製劑，具有消炎、鎮痛作⽤。 ⼝服後，30-60分鐘可以達到⾎中最⾼濃度，並可持續達4至6個小時。"
+      },
+      "warning": {
+        "html": "",
+        "text": ""
+      },
+      "sections": [
+        {
+          "id": "1",
+          "parent_id": null,
+          "level": 1,
+          "number": "1",
+          "title": "成分",
+          "title_html": "成分",
+          "path": [
+            "成分"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "1\n成分",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.1",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.1",
+          "title": "有效成分及含量",
+          "title_html": "有效成分及含量",
+          "path": [
+            "成分",
+            "有效成分及含量"
+          ],
+          "content_text": "每膜衣錠含： Ibuprofen ....................... 400mg",
+          "content_html": "<p style=\"text-align:justify;\"><span style=\"color:blue;\"><strong>每膜衣錠含：</strong></span></p><p><span style=\"color:blue;\"><strong>Ibuprofen ....................... 400mg</strong></span></p>",
+          "search_text": "1.1\n有效成分及含量\n每膜衣錠含： Ibuprofen ....................... 400mg",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.2",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.2",
+          "title": "其他成分(賦形劑)",
+          "title_html": "其他成分(賦形劑)",
+          "path": [
+            "成分",
+            "其他成分(賦形劑)"
+          ],
+          "content_text": "L-HPC、Avicel、Glyceryl Behenate、Magnesium Stearate、Talc、Aerosil Silicone Dioxide、H.P.M.C.、Kollicoat Ir、Avicel 102、Erythrosine Aluminum Lake、Titanium Dioxide、Sunset Yellow FCF Aluminum Lake",
+          "content_html": "<p><span style=\"color:blue;\">L-HPC、Avicel、Glyceryl Behenate、Magnesium Stearate、Talc、Aerosil Silicone Dioxide、H.P.M.C.、Kollicoat Ir、Avicel 102、Erythrosine Aluminum Lake、Titanium Dioxide、Sunset Yellow FCF Aluminum Lake</span></p>",
+          "search_text": "1.2\n其他成分(賦形劑)\nL-HPC、Avicel、Glyceryl Behenate、Magnesium Stearate、Talc、Aerosil Silicone Dioxide、H.P.M.C.、Kollicoat Ir、Avicel 102、Erythrosine Aluminum Lake、Titanium Dioxide、Sunset Yellow FCF Aluminum Lake",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "2",
+          "parent_id": null,
+          "level": 1,
+          "number": "2",
+          "title": "用途(適應症)",
+          "title_html": "用途(適應症)",
+          "path": [
+            "用途(適應症)"
+          ],
+          "content_text": "(僅用於成人)解熱 、下列疾患及症狀之消炎、鎮痛：慢性風濕關節炎、關節痛及關節炎、神經痛及神經炎、背腰痛、手術及外傷後之消炎、鎮痛。",
+          "content_html": "<p style=\"margin-left:21.25pt;text-align:justify;\"><span style=\"color:blue;\">(僅用於成人)解熱&nbsp;、下列疾患及症狀之消炎、鎮痛：慢性風濕關節炎、關節痛及關節炎、神經痛及神經炎、背腰痛、手術及外傷後之消炎、鎮痛。</span></p>",
+          "search_text": "2\n用途(適應症)\n(僅用於成人)解熱 、下列疾患及症狀之消炎、鎮痛：慢性風濕關節炎、關節痛及關節炎、神經痛及神經炎、背腰痛、手術及外傷後之消炎、鎮痛。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3",
+          "parent_id": null,
+          "level": 1,
+          "number": "3",
+          "title": "使用上注意事項",
+          "title_html": "使用上注意事項",
+          "path": [
+            "使用上注意事項"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3\n使用上注意事項",
+          "images": [],
+          "style": {
+            "border": true,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.1",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.1",
+          "title": "有下列情形者，請勿使用",
+          "title_html": "有下列情形者，請勿使用",
+          "path": [
+            "使用上注意事項",
+            "有下列情形者，請勿使用"
+          ],
+          "content_text": "3.1.1 曾因本藥成分引起過敏的人。 3.1.2 目前有消化性潰瘍、出血或穿孔的人。曾因使用非類固醇消炎藥導致腸胃道出血或穿孔的人。具反覆發作之消化性潰瘍或出血病史的人。 3.1.3 嚴重出血傾向（包括嘔吐時出血、通便出血、血便或黑便）。 3.1.4 嚴重肝衰竭。 3.1.5 嚴重腎衰竭。 3.1.6 服用阿斯匹靈（aspirin）或其他非類固醇消炎藥之後曾發生氣喘、蕁麻疹、或其他過敏反應的人。 3.1.7 進行冠狀動脈繞道手術之後 14 天內。",
+          "content_html": "<p style=\"text-align:justify;\"><span style=\"color:blue;\"><strong>3.1.1 曾因本藥成分引起過敏的人。</strong></span></p><p style=\"text-align:justify;\"><span style=\"color:blue;\"><strong>3.1.2 目前有消化性潰瘍、出血或穿孔的人。曾因使用非類固醇消炎藥導致腸胃道出血或穿孔的人。具反覆發作之消化性潰瘍或出血病史的人。</strong></span></p><p style=\"text-align:justify;\"><span style=\"color:blue;\"><strong>3.1.3 嚴重出血傾向（包括嘔吐時出血、通便出血、血便或黑便）。</strong></span></p><p style=\"text-align:justify;\"><span style=\"color:blue;\"><strong>3.1.4 嚴重肝衰竭。</strong></span></p><p style=\"text-align:justify;\"><span style=\"color:blue;\"><strong>3.1.5 嚴重腎衰竭。</strong></span></p><p style=\"text-align:justify;\"><span style=\"color:blue;\"><strong>3.1.6 服用阿斯匹靈（aspirin）或其他非類固醇消炎藥之後曾發生氣喘、蕁麻疹、或其他過敏反應的人。</strong></span></p><p style=\"text-align:justify;\"><span style=\"color:blue;\"><strong>3.1.7 進行冠狀動脈繞道手術之後 14&nbsp;天內。</strong></span></p>",
+          "search_text": "3.1\n有下列情形者，請勿使用\n3.1.1 曾因本藥成分引起過敏的人。 3.1.2 目前有消化性潰瘍、出血或穿孔的人。曾因使用非類固醇消炎藥導致腸胃道出血或穿孔的人。具反覆發作之消化性潰瘍或出血病史的人。 3.1.3 嚴重出血傾向（包括嘔吐時出血、通便出血、血便或黑便）。 3.1.4 嚴重肝衰竭。 3.1.5 嚴重腎衰竭。 3.1.6 服用阿斯匹靈（aspirin）或其他非類固醇消炎藥之後曾發生氣喘、蕁麻疹、或其他過敏反應的人。 3.1.7 進行冠狀動脈繞道手術之後 14 天內。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.2",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.2",
+          "title": "有下列情形者，使用前請洽醫師診治",
+          "title_html": "有下列情形者，使用前請洽醫師診治",
+          "path": [
+            "使用上注意事項",
+            "有下列情形者，使用前請洽醫師診治"
+          ],
+          "content_text": "3.2.1 未滿12歲，65 歲以上。 3.2.2 孕婦、計畫懷孕或可能懷孕婦女及哺乳婦。 3.2.3 曾有消化性潰瘍的人。 3.2.4 有凝血功能異常或曾有相關病史的人。 3.2.5 有肝臟疾病或曾有相關病史的人。 3.2.6 有心臟疾病（例如心肌梗塞、心臟衰竭）或曾有相關病史的人。 3.2.7 曾有藥物過敏的人。 3.2.8 支氣管氣喘的人。 3.2.9 懷孕20週以上之孕婦。（請參見【警語】）",
+          "content_html": "<p style=\"text-align:justify;\"><span style=\"color:blue;\"><strong>3.2.1 未滿12歲，65&nbsp;歲以上。</strong></span></p><p style=\"text-align:justify;\"><span style=\"color:blue;\"><strong>3.2.2 孕婦、計畫懷孕或可能懷孕婦女及哺乳婦。</strong></span></p><p style=\"text-align:justify;\"><span style=\"color:blue;\"><strong>3.2.3 曾有消化性潰瘍的人。</strong></span></p><p style=\"text-align:justify;\"><span style=\"color:blue;\"><strong>3.2.4 有凝血功能異常或曾有相關病史的人。</strong></span></p><p style=\"text-align:justify;\"><span style=\"color:blue;\"><strong>3.2.5 有肝臟疾病或曾有相關病史的人。</strong></span></p><p style=\"text-align:justify;\"><span style=\"color:blue;\"><strong>3.2.6 有心臟疾病（例如心肌梗塞、心臟衰竭）或曾有相關病史的人。</strong></span></p><p style=\"text-align:justify;\"><span style=\"color:blue;\"><strong>3.2.7 曾有藥物過敏的人。</strong></span></p><p style=\"text-align:justify;\"><span style=\"color:blue;\"><strong>3.2.8 支氣管氣喘的人。</strong></span></p><p style=\"text-align:justify;\"><span style=\"color:blue;\"><strong>3.2.9 懷孕20週以上之孕婦。（請參見【警語】）</strong></span></p>",
+          "search_text": "3.2\n有下列情形者，使用前請洽醫師診治\n3.2.1 未滿12歲，65 歲以上。 3.2.2 孕婦、計畫懷孕或可能懷孕婦女及哺乳婦。 3.2.3 曾有消化性潰瘍的人。 3.2.4 有凝血功能異常或曾有相關病史的人。 3.2.5 有肝臟疾病或曾有相關病史的人。 3.2.6 有心臟疾病（例如心肌梗塞、心臟衰竭）或曾有相關病史的人。 3.2.7 曾有藥物過敏的人。 3.2.8 支氣管氣喘的人。 3.2.9 懷孕20週以上之孕婦。（請參見【警語】）",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.3",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.3",
+          "title": "有下列情形者，使用前請先諮詢醫師藥師藥劑生",
+          "title_html": "有下列情形者，使用前請先諮詢醫師藥師藥劑生",
+          "path": [
+            "使用上注意事項",
+            "有下列情形者，使用前請先諮詢醫師藥師藥劑生"
+          ],
+          "content_text": "3.3.1 正在使用任何藥品。 3.3.2 高血壓、高血脂、糖尿病、吸菸的人。 3.3.3 時常飲用酒精性飲料的人。 3.3.4 懷孕未滿20週之孕婦及可能懷孕婦女。（請參見【警語】）",
+          "content_html": "<p style=\"text-align:justify;\"><span style=\"color:blue;\"><strong>3.3.1 正在使用任何藥品。</strong></span></p><p style=\"text-align:justify;\"><span style=\"color:blue;\"><strong>3.3.2 高血壓、高血脂、糖尿病、吸菸的人。</strong></span></p><p style=\"text-align:justify;\"><span style=\"color:blue;\"><strong>3.3.3 時常飲用酒精性飲料的人。</strong></span></p><p style=\"text-align:justify;\"><span style=\"color:blue;\"><strong>3.3.4 懷孕未滿20週之孕婦及可能懷孕婦女。（請參見【警語】）</strong></span></p>",
+          "search_text": "3.3\n有下列情形者，使用前請先諮詢醫師藥師藥劑生\n3.3.1 正在使用任何藥品。 3.3.2 高血壓、高血脂、糖尿病、吸菸的人。 3.3.3 時常飲用酒精性飲料的人。 3.3.4 懷孕未滿20週之孕婦及可能懷孕婦女。（請參見【警語】）",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.4",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.4",
+          "title": "其他使用上注意事項",
+          "title_html": "其他使用上注意事項",
+          "path": [
+            "使用上注意事項",
+            "其他使用上注意事項"
+          ],
+          "content_text": "3.4.1 服用本藥只能緩解症狀，無法治療病因。 3.4.2 勿超過建議之使用量，若不慎服用過量，應立即停藥就醫，並攜帶外盒包裝以出示給醫師參考。 3.4.3 長期服用可能增加心臟疾病發作或中風的風險。 3.4.4 本藥未經醫師處方或指示，不得長期服用。 3.4.5 若經醫師處方長期使用本藥，應定期回診進行臨床檢查。 3.4.6 酒精警語：不得與酒精性飲料併用，可能造成胃出血。",
+          "content_html": "<p style=\"text-align:justify;\"><span style=\"color:blue;\"><strong>3.4.1 服用本藥只能緩解症狀，無法治療病因。</strong></span></p><p style=\"text-align:justify;\"><span style=\"color:blue;\"><strong>3.4.2 勿超過建議之使用量，若不慎服用過量，應立即停藥就醫，並攜帶外盒包裝以出示給醫師參考。</strong></span></p><p style=\"text-align:justify;\"><span style=\"color:blue;\"><strong>3.4.3 長期服用可能增加心臟疾病發作或中風的風險。</strong></span></p><p style=\"text-align:justify;\"><span style=\"color:blue;\"><strong>3.4.4 本藥未經醫師處方或指示，不得長期服用。</strong></span></p><p style=\"text-align:justify;\"><span style=\"color:blue;\"><strong>3.4.5 若經醫師處方長期使用本藥，應定期回診進行臨床檢查。</strong></span></p><p style=\"text-align:justify;\"><span style=\"color:blue;\"><strong>3.4.6 酒精警語：不得與酒精性飲料併用，可能造成胃出血。</strong></span></p>",
+          "search_text": "3.4\n其他使用上注意事項\n3.4.1 服用本藥只能緩解症狀，無法治療病因。 3.4.2 勿超過建議之使用量，若不慎服用過量，應立即停藥就醫，並攜帶外盒包裝以出示給醫師參考。 3.4.3 長期服用可能增加心臟疾病發作或中風的風險。 3.4.4 本藥未經醫師處方或指示，不得長期服用。 3.4.5 若經醫師處方長期使用本藥，應定期回診進行臨床檢查。 3.4.6 酒精警語：不得與酒精性飲料併用，可能造成胃出血。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "4",
+          "parent_id": null,
+          "level": 1,
+          "number": "4",
+          "title": "用法用量",
+          "title_html": "用法用量",
+          "path": [
+            "用法用量"
+          ],
+          "content_text": "年齡 用法用量 成人 一次1錠，一日3次服用，每日最高劑量為1200 mg",
+          "content_html": "<figure class=\"table\" style=\"width:361.45pt !msorm;\"><table style=\"border-color:!msorm;\"><tbody><tr><td style=\"border:1.0pt outset Black;padding:0cm 5.4pt;vertical-align:top;width:63.75pt;\"><p style=\"text-align:justify;\"><span style=\"color:blue;\"><strong>年齡</strong></span></p></td><td style=\"border-bottom-style:solid;border-color:!msorm;border-left-style:none;border-right-style:solid;border-top-style:solid;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:297.7pt;\"><p style=\"text-align:justify;\"><span style=\"color:blue;\"><strong>用法用量</strong></span></p></td></tr><tr><td style=\"border-bottom-style:solid;border-color:!msorm;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:63.75pt;\"><p style=\"text-align:justify;\"><span style=\"color:blue;\"><strong>成人</strong></span></p></td><td style=\"border-bottom-style:solid;border-bottom-width:1.0pt;border-color:!msorm;border-left-style:none;border-right-style:solid;border-right-width:1.0pt;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:297.7pt;\"><p style=\"text-align:justify;\"><span style=\"color:blue;\"><strong>一次1錠，一日3次服用，每日最高劑量為1200 mg</strong></span></p></td></tr></tbody></table></figure>",
+          "search_text": "4\n用法用量\n年齡 用法用量 成人 一次1錠，一日3次服用，每日最高劑量為1200 mg",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5",
+          "parent_id": null,
+          "level": 1,
+          "number": "5",
+          "title": "警語",
+          "title_html": "警語",
+          "path": [
+            "警語"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "5\n警語",
+          "images": [],
+          "style": {
+            "border": true,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.1",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.1",
+          "title": "服用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生",
+          "title_html": "服用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生",
+          "path": [
+            "警語",
+            "服用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生"
+          ],
+          "content_text": "皮膚 皮膚癢、起疹子 消化系統 胃部(肚臍上方)不舒服、胃腸脹氣、便秘、拉肚子 精神及神經系統 抑鬱 其他 頭痛、頭暈",
+          "content_html": "<figure class=\"table\"><table style=\"border-color:!msorm;\"><tbody><tr><td style=\"border:1.0pt outset Black;padding:0cm 5.4pt;vertical-align:top;width:111.75pt;\"><p style=\"text-align:justify;\"><span style=\"color:blue;\"><strong>皮膚</strong></span></p></td><td style=\"border-bottom-style:solid;border-color:!msorm;border-left-style:none;border-right-style:solid;border-top-style:solid;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:246.35pt;\"><p style=\"text-align:justify;\"><span style=\"color:blue;\"><strong>皮膚癢、起疹子</strong></span></p></td></tr><tr><td style=\"border-bottom-style:solid;border-color:!msorm;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:111.75pt;\"><p style=\"text-align:justify;\"><span style=\"color:blue;\"><strong>消化系統</strong></span></p></td><td style=\"border-bottom-style:solid;border-bottom-width:1.0pt;border-color:!msorm;border-left-style:none;border-right-style:solid;border-right-width:1.0pt;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:246.35pt;\"><p style=\"text-align:justify;\"><span style=\"color:blue;\"><strong>胃部(肚臍上方)不舒服、胃腸脹氣、便秘、拉肚子</strong></span></p></td></tr><tr><td style=\"border-bottom-style:solid;border-color:!msorm;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:111.75pt;\"><p style=\"text-align:justify;\"><span style=\"color:blue;\"><strong>精神及神經系統</strong></span></p></td><td style=\"border-bottom-style:solid;border-bottom-width:1.0pt;border-color:!msorm;border-left-style:none;border-right-style:solid;border-right-width:1.0pt;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:246.35pt;\"><p style=\"text-align:justify;\"><span style=\"color:blue;\"><strong>抑鬱</strong></span></p></td></tr><tr><td style=\"border-bottom-style:solid;border-color:!msorm;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:111.75pt;\"><p style=\"text-align:justify;\"><span style=\"color:blue;\"><strong>其他</strong></span></p></td><td style=\"border-bottom-style:solid;border-bottom-width:1.0pt;border-color:!msorm;border-left-style:none;border-right-style:solid;border-right-width:1.0pt;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:246.35pt;\"><p style=\"text-align:justify;\"><span style=\"color:blue;\"><strong>頭痛、頭暈</strong></span></p></td></tr></tbody></table></figure>",
+          "search_text": "5.1\n服用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生\n皮膚 皮膚癢、起疹子 消化系統 胃部(肚臍上方)不舒服、胃腸脹氣、便秘、拉肚子 精神及神經系統 抑鬱 其他 頭痛、頭暈",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.2",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.2",
+          "title": "服用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治",
+          "title_html": "服用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治",
+          "path": [
+            "警語",
+            "服用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治"
+          ],
+          "content_text": "5.2.1 已使用本藥用來退燒超過3天或用來止痛超過5天，症狀未緩解或更惡化時。 5.2.2 有下列症狀： 身體部位 副作用 血液 再生不良性貧血（可能症狀：出血、傷口出血不止、容易感染、發燒、寒顫）、顆粒性白血球缺乏（可能症狀：容易感染、發燒、寒顫）、血小板減少（可能症狀：出血、傷口出血不止） 過敏症 史蒂文生氏－強生症候群/毒性表皮壞死溶解症（可能症狀:皮膚紅疹、搔癢或水泡；口腔潰瘍；喉嚨痛；眼睛紅腫、灼熱；臉部、嘴唇、舌頭或喉嚨出現腫脹；發燒）、氣喘（可能症狀:呼吸出現喘鳴聲、呼吸短促、呼吸困難） 眼睛 視覺異常 耳朵 重聽、耳鳴 肝臟 黃疸（眼白變黃）、肝功能指數GOT/GPT（AST/ALT）異常 消化系統 胃痛或有灼熱感、血便 口腔 口內炎（口腔潰瘍或發炎） 心臟血管系統 心臟衰竭與水腫（可能症狀：疲倦、心跳加速、呼吸困難、浮腫）、心肌梗塞（可能症狀：胸部隱約疼痛、胸悶、呼吸不順暢）、低血壓（可能症狀：暈厥）。 其他 體溫過度下降、四肢冰冷 5.2.3 非類固醇抗發炎藥(NSAIDs)可能會影響懷孕和/或胚胎/胎兒發育。用於懷孕30 週以上之孕婦可能導致胎兒心臟導管過早閉合和肺動脈高壓；用於懷孕20 週以上之孕婦可能導致胎兒腎臟功能不全、羊水過少，甚至新生兒腎臟損傷；在懷孕早期使用則可能提高流產、心臟畸形之風險，故請遵循以下建議： 懷孕30 週以上之孕婦，應避免使用。 懷孕20至30週之孕婦，用藥前須經醫師確認有使用必要，並以最低有效劑量及最短期間治療；若治療時間超過48 小時，可能需要以超音波監測羊水狀態。 懷孕未滿20 週之孕婦及可能懷孕婦女，使用前請先諮詢醫師藥師藥劑生。",
+          "content_html": "<p style=\"text-align:justify;\"><span style=\"color:blue;\"><strong>5.2.1 已使用本藥用來退燒超過3天或用來止痛超過5天，症狀未緩解或更惡化時。</strong></span></p><p style=\"text-align:justify;\"><span style=\"color:blue;\"><strong>5.2.2 有下列症狀：</strong></span></p><figure class=\"table\"><table style=\"border-color:!msorm;\"><tbody><tr><td style=\"border:1.0pt solid Black;padding:0cm 5.4pt;vertical-align:top;width:62.1pt;\"><p style=\"text-align:justify;\"><span style=\"color:blue;\"><strong>身體部位</strong></span></p></td><td style=\"border-bottom-style:solid;border-color:!msorm;border-left-style:none;border-right-style:solid;border-top-style:solid;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:269.3pt;\"><p style=\"text-align:justify;\"><span style=\"color:blue;\"><strong>副作用</strong></span></p></td></tr><tr><td style=\"border-bottom-style:solid;border-color:!msorm;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:62.1pt;\"><p style=\"text-align:justify;\"><span style=\"color:blue;\"><strong>血液</strong></span></p></td><td style=\"border-bottom-style:solid;border-bottom-width:1.0pt;border-color:!msorm;border-left-style:none;border-right-style:solid;border-right-width:1.0pt;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:269.3pt;\"><p style=\"text-align:justify;\"><span style=\"color:blue;\"><strong>再生不良性貧血（可能症狀：出血、傷口出血不止、容易感染、發燒、寒顫）、顆粒性白血球缺乏（可能症狀：容易感染、發燒、寒顫）、血小板減少（可能症狀：出血、傷口出血不止）</strong></span></p></td></tr><tr><td style=\"border-bottom-style:solid;border-color:!msorm;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:62.1pt;\"><p style=\"text-align:justify;\"><span style=\"color:blue;\"><strong>過敏症</strong></span></p></td><td style=\"border-bottom-style:solid;border-bottom-width:1.0pt;border-color:!msorm;border-left-style:none;border-right-style:solid;border-right-width:1.0pt;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:269.3pt;\"><p style=\"text-align:justify;\"><span style=\"color:blue;\"><strong>史蒂文生氏－強生症候群/毒性表皮壞死溶解症（可能症狀:皮膚紅疹、搔癢或水泡；口腔潰瘍；喉嚨痛；眼睛紅腫、灼熱；臉部、嘴唇、舌頭或喉嚨出現腫脹；發燒）、氣喘（可能症狀:呼吸出現喘鳴聲、呼吸短促、呼吸困難）</strong></span></p></td></tr><tr><td style=\"border-bottom-style:solid;border-color:!msorm;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:62.1pt;\"><p style=\"text-align:justify;\"><span style=\"color:blue;\"><strong>眼睛</strong></span></p></td><td style=\"border-bottom-style:solid;border-bottom-width:1.0pt;border-color:!msorm;border-left-style:none;border-right-style:solid;border-right-width:1.0pt;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:269.3pt;\"><p style=\"text-align:justify;\"><span style=\"color:blue;\"><strong>視覺異常</strong></span></p></td></tr><tr><td style=\"border-bottom-style:solid;border-color:!msorm;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:62.1pt;\"><p style=\"text-align:justify;\"><span style=\"color:blue;\"><strong>耳朵</strong></span></p></td><td style=\"border-bottom-style:solid;border-bottom-width:1.0pt;border-color:!msorm;border-left-style:none;border-right-style:solid;border-right-width:1.0pt;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:269.3pt;\"><p style=\"text-align:justify;\"><span style=\"color:blue;\"><strong>重聽、耳鳴</strong></span></p></td></tr><tr><td style=\"border-bottom-style:solid;border-color:!msorm;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:62.1pt;\"><p style=\"text-align:justify;\"><span style=\"color:blue;\"><strong>肝臟</strong></span></p></td><td style=\"border-bottom-style:solid;border-bottom-width:1.0pt;border-color:!msorm;border-left-style:none;border-right-style:solid;border-right-width:1.0pt;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:269.3pt;\"><p style=\"text-align:justify;\"><span style=\"color:blue;\"><strong>黃疸（眼白變黃）、肝功能指數GOT/GPT（AST/ALT）異常</strong></span></p></td></tr><tr><td style=\"border-bottom-style:solid;border-color:!msorm;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:62.1pt;\"><p style=\"text-align:justify;\"><span style=\"color:blue;\"><strong>消化系統</strong></span></p></td><td style=\"border-bottom-style:solid;border-bottom-width:1.0pt;border-color:!msorm;border-left-style:none;border-right-style:solid;border-right-width:1.0pt;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:269.3pt;\"><p style=\"text-align:justify;\"><span style=\"color:blue;\"><strong>胃痛或有灼熱感、血便</strong></span></p></td></tr><tr><td style=\"border-bottom-style:solid;border-color:!msorm;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:62.1pt;\"><p style=\"text-align:justify;\"><span style=\"color:blue;\"><strong>口腔</strong></span></p></td><td style=\"border-bottom-style:solid;border-bottom-width:1.0pt;border-color:!msorm;border-left-style:none;border-right-style:solid;border-right-width:1.0pt;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:269.3pt;\"><p style=\"text-align:justify;\"><span style=\"color:blue;\"><strong>口內炎（口腔潰瘍或發炎）</strong></span></p></td></tr><tr><td style=\"border-bottom-style:solid;border-color:!msorm;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:62.1pt;\"><p style=\"text-align:justify;\"><span style=\"color:blue;\"><strong>心臟血管系統</strong></span></p></td><td style=\"border-bottom-style:solid;border-bottom-width:1.0pt;border-color:!msorm;border-left-style:none;border-right-style:solid;border-right-width:1.0pt;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:269.3pt;\"><p style=\"text-align:justify;\"><span style=\"color:blue;\"><strong>心臟衰竭與水腫（可能症狀：疲倦、心跳加速、呼吸困難、浮腫）、心肌梗塞（可能症狀：胸部隱約疼痛、胸悶、呼吸不順暢）、低血壓（可能症狀：暈厥）。</strong></span></p></td></tr><tr><td style=\"border-bottom-style:solid;border-color:!msorm;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:62.1pt;\"><p style=\"text-align:justify;\"><span style=\"color:blue;\"><strong>其他</strong></span></p></td><td style=\"border-bottom-style:solid;border-bottom-width:1.0pt;border-color:!msorm;border-left-style:none;border-right-style:solid;border-right-width:1.0pt;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:269.3pt;\"><p style=\"text-align:justify;\"><span style=\"color:blue;\"><strong>體溫過度下降、四肢冰冷</strong></span></p></td></tr></tbody></table></figure><p style=\"text-align:justify;\"><span style=\"color:blue;\"><strong>5.2.3 非類固醇抗發炎藥(NSAIDs)可能會影響懷孕和/或胚胎/胎兒發育。用於懷孕30&nbsp;週以上之孕婦可能導致胎兒心臟導管過早閉合和肺動脈高壓；用於懷孕20&nbsp;週以上之孕婦可能導致胎兒腎臟功能不全、羊水過少，甚至新生兒腎臟損傷；在懷孕早期使用則可能提高流產、心臟畸形之風險，故請遵循以下建議：</strong></span></p><ul><li style=\"text-align:justify;\"><span style=\"color:blue;\"><strong>懷孕30&nbsp;週以上之孕婦，應避免使用。</strong></span></li><li style=\"text-align:justify;\"><span style=\"color:blue;\"><strong>懷孕20至30週之孕婦，用藥前須經醫師確認有使用必要，並以最低有效劑量及最短期間治療；若治療時間超過48&nbsp;小時，可能需要以超音波監測羊水狀態。</strong></span></li><li style=\"text-align:justify;\"><span style=\"color:blue;\"><strong>懷孕未滿20&nbsp;週之孕婦及可能懷孕婦女，使用前請先諮詢醫師藥師藥劑生。</strong></span></li></ul>",
+          "search_text": "5.2\n服用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治\n5.2.1 已使用本藥用來退燒超過3天或用來止痛超過5天，症狀未緩解或更惡化時。 5.2.2 有下列症狀： 身體部位 副作用 血液 再生不良性貧血（可能症狀：出血、傷口出血不止、容易感染、發燒、寒顫）、顆粒性白血球缺乏（可能症狀：容易感染、發燒、寒顫）、血小板減少（可能症狀：出血、傷口出血不止） 過敏症 史蒂文生氏－強生症候群/毒性表皮壞死溶解症（可能症狀:皮膚紅疹、搔癢或水泡；口腔潰瘍；喉嚨痛；眼睛紅腫、灼熱；臉部、嘴唇、舌頭或喉嚨出現腫脹；發燒）、氣喘（可能症狀:呼吸出現喘鳴聲、呼吸短促、呼吸困難） 眼睛 視覺異常 耳朵 重聽、耳鳴 肝臟 黃疸（眼白變黃）、肝功能指數GOT/GPT（AST/ALT）異常 消化系統 胃痛或有灼熱感、血便 口腔 口內炎（口腔潰瘍或發炎） 心臟血管系統 心臟衰竭與水腫（可能症狀：疲倦、心跳加速、呼吸困難、浮腫）、心肌梗塞（可能症狀：胸部隱約疼痛、胸悶、呼吸不順暢）、低血壓（可能症狀：暈厥）。 其他 體溫過度下降、四肢冰冷 5.2.3 非類固醇抗發炎藥(NSAIDs)可能會影響懷孕和/或胚胎/胎兒發育。用於懷孕30 週以上之孕婦可能導致胎兒心臟導管過早閉合和肺動脈高壓；用於懷孕20 週以上之孕婦可能導致胎兒腎臟功能不全、羊水過少，甚至新生兒腎臟損傷；在懷孕早期使用則可能提高流產、心臟畸形之風險，故請遵循以下建議： 懷孕30 週以上之孕婦，應避免使用。 懷孕20至30週之孕婦，用藥前須經醫師確認有使用必要，並以最低有效劑量及最短期間治療；若治療時間超過48 小時，可能需要以超音波監測羊水狀態。 懷孕未滿20 週之孕婦及可能懷孕婦女，使用前請先諮詢醫師藥師藥劑生。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6",
+          "parent_id": null,
+          "level": 1,
+          "number": "6",
+          "title": "包裝",
+          "title_html": "包裝",
+          "path": [
+            "包裝"
+          ],
+          "content_text": "6－1000錠塑膠罐裝、鋁箔盒裝。",
+          "content_html": "<p><span style=\"color:blue;\">6－1000錠塑膠罐裝、鋁箔盒裝。</span></p>",
+          "search_text": "6\n包裝\n6－1000錠塑膠罐裝、鋁箔盒裝。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "7",
+          "parent_id": null,
+          "level": 1,
+          "number": "7",
+          "title": "儲存方式",
+          "title_html": "儲存方式",
+          "path": [
+            "儲存方式"
+          ],
+          "content_text": "請儲存於25℃以下。",
+          "content_html": "<p style=\"text-align:justify;\"><span style=\"color:blue;\">&nbsp; &nbsp; 請儲存於25℃以下。</span></p>",
+          "search_text": "7\n儲存方式\n請儲存於25℃以下。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        }
+      ],
+      "full_text": "使用本藥會增加發生嚴重心血管栓塞之機率，包括心肌梗塞和中風，且嚴重的話可能會致命。上述症狀可能發生使用此藥品的早期階段，且使用的時間越長，機率越大。 進行冠狀動脈繞道手術之後14天內禁用此藥。 【作用】 本品為非類固醇製劑，具有消炎、鎮痛作⽤。 ⼝服後，30-60分鐘可以達到⾎中最⾼濃度，並可持續達4至6個小時。\n1\n成分\n1.1\n有效成分及含量\n每膜衣錠含： Ibuprofen ....................... 400mg\n1.2\n其他成分(賦形劑)\nL-HPC、Avicel、Glyceryl Behenate、Magnesium Stearate、Talc、Aerosil Silicone Dioxide、H.P.M.C.、Kollicoat Ir、Avicel 102、Erythrosine Aluminum Lake、Titanium Dioxide、Sunset Yellow FCF Aluminum Lake\n2\n用途(適應症)\n(僅用於成人)解熱 、下列疾患及症狀之消炎、鎮痛：慢性風濕關節炎、關節痛及關節炎、神經痛及神經炎、背腰痛、手術及外傷後之消炎、鎮痛。\n3\n使用上注意事項\n3.1\n有下列情形者，請勿使用\n3.1.1 曾因本藥成分引起過敏的人。 3.1.2 目前有消化性潰瘍、出血或穿孔的人。曾因使用非類固醇消炎藥導致腸胃道出血或穿孔的人。具反覆發作之消化性潰瘍或出血病史的人。 3.1.3 嚴重出血傾向（包括嘔吐時出血、通便出血、血便或黑便）。 3.1.4 嚴重肝衰竭。 3.1.5 嚴重腎衰竭。 3.1.6 服用阿斯匹靈（aspirin）或其他非類固醇消炎藥之後曾發生氣喘、蕁麻疹、或其他過敏反應的人。 3.1.7 進行冠狀動脈繞道手術之後 14 天內。\n3.2\n有下列情形者，使用前請洽醫師診治\n3.2.1 未滿12歲，65 歲以上。 3.2.2 孕婦、計畫懷孕或可能懷孕婦女及哺乳婦。 3.2.3 曾有消化性潰瘍的人。 3.2.4 有凝血功能異常或曾有相關病史的人。 3.2.5 有肝臟疾病或曾有相關病史的人。 3.2.6 有心臟疾病（例如心肌梗塞、心臟衰竭）或曾有相關病史的人。 3.2.7 曾有藥物過敏的人。 3.2.8 支氣管氣喘的人。 3.2.9 懷孕20週以上之孕婦。（請參見【警語】）\n3.3\n有下列情形者，使用前請先諮詢醫師藥師藥劑生\n3.3.1 正在使用任何藥品。 3.3.2 高血壓、高血脂、糖尿病、吸菸的人。 3.3.3 時常飲用酒精性飲料的人。 3.3.4 懷孕未滿20週之孕婦及可能懷孕婦女。（請參見【警語】）\n3.4\n其他使用上注意事項\n3.4.1 服用本藥只能緩解症狀，無法治療病因。 3.4.2 勿超過建議之使用量，若不慎服用過量，應立即停藥就醫，並攜帶外盒包裝以出示給醫師參考。 3.4.3 長期服用可能增加心臟疾病發作或中風的風險。 3.4.4 本藥未經醫師處方或指示，不得長期服用。 3.4.5 若經醫師處方長期使用本藥，應定期回診進行臨床檢查。 3.4.6 酒精警語：不得與酒精性飲料併用，可能造成胃出血。\n4\n用法用量\n年齡 用法用量 成人 一次1錠，一日3次服用，每日最高劑量為1200 mg\n5\n警語\n5.1\n服用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生\n皮膚 皮膚癢、起疹子 消化系統 胃部(肚臍上方)不舒服、胃腸脹氣、便秘、拉肚子 精神及神經系統 抑鬱 其他 頭痛、頭暈\n5.2\n服用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治\n5.2.1 已使用本藥用來退燒超過3天或用來止痛超過5天，症狀未緩解或更惡化時。 5.2.2 有下列症狀： 身體部位 副作用 血液 再生不良性貧血（可能症狀：出血、傷口出血不止、容易感染、發燒、寒顫）、顆粒性白血球缺乏（可能症狀：容易感染、發燒、寒顫）、血小板減少（可能症狀：出血、傷口出血不止） 過敏症 史蒂文生氏－強生症候群/毒性表皮壞死溶解症（可能症狀:皮膚紅疹、搔癢或水泡；口腔潰瘍；喉嚨痛；眼睛紅腫、灼熱；臉部、嘴唇、舌頭或喉嚨出現腫脹；發燒）、氣喘（可能症狀:呼吸出現喘鳴聲、呼吸短促、呼吸困難） 眼睛 視覺異常 耳朵 重聽、耳鳴 肝臟 黃疸（眼白變黃）、肝功能指數GOT/GPT（AST/ALT）異常 消化系統 胃痛或有灼熱感、血便 口腔 口內炎（口腔潰瘍或發炎） 心臟血管系統 心臟衰竭與水腫（可能症狀：疲倦、心跳加速、呼吸困難、浮腫）、心肌梗塞（可能症狀：胸部隱約疼痛、胸悶、呼吸不順暢）、低血壓（可能症狀：暈厥）。 其他 體溫過度下降、四肢冰冷 5.2.3 非類固醇抗發炎藥(NSAIDs)可能會影響懷孕和/或胚胎/胎兒發育。用於懷孕30 週以上之孕婦可能導致胎兒心臟導管過早閉合和肺動脈高壓；用於懷孕20 週以上之孕婦可能導致胎兒腎臟功能不全、羊水過少，甚至新生兒腎臟損傷；在懷孕早期使用則可能提高流產、心臟畸形之風險，故請遵循以下建議： 懷孕30 週以上之孕婦，應避免使用。 懷孕20至30週之孕婦，用藥前須經醫師確認有使用必要，並以最低有效劑量及最短期間治療；若治療時間超過48 小時，可能需要以超音波監測羊水狀態。 懷孕未滿20 週之孕婦及可能懷孕婦女，使用前請先諮詢醫師藥師藥劑生。\n6\n包裝\n6－1000錠塑膠罐裝、鋁箔盒裝。\n7\n儲存方式\n請儲存於25℃以下。",
+      "main_factories": [
+        {
+          "number": "1",
+          "name": "瑞士藥廠股份有限公司新市廠",
+          "address": "台南市新市區中山路182號"
+        }
+      ],
+      "sub_factories": [],
+      "companies": [
+        {
+          "number": "1",
+          "name": "SWISS PHARMACEUTICAL CO., LTD",
+          "address": ""
+        },
+        {
+          "number": "2",
+          "name": "瑞士藥廠股份有限公司",
+          "address": "台南市新市區中山路182號"
+        }
+      ]
+    }
+  ]
+}
