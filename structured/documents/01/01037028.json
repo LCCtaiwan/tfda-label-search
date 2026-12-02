@@ -1,0 +1,761 @@
+{
+  "schema_version": 1,
+  "retrieved_at": "2026-12-02T17:11:35.315391+00:00",
+  "source": {
+    "provider": "衛生福利部食品藥物管理署",
+    "endpoint": "https://mcp.fda.gov.tw/Serv/Query.asmx/GetDrugDoc",
+    "query": {
+      "license": "01037028",
+      "s_code": "",
+      "startdate": "",
+      "enddate": ""
+    }
+  },
+  "document_count": 1,
+  "invalid_xml_chars_removed": 0,
+  "documents": [
+    {
+      "id": "衛署藥製字第037028號:2",
+      "source_kind": "tfda_structured_insert",
+      "license_no": "衛署藥製字第037028號",
+      "matched_license_code": "01037028",
+      "matched_nhi_code": "",
+      "drug_name_zh": "美碘軟膏１０％（普維酮碘）〝人生〞",
+      "drug_name_en": "MEIDINE OINTMENT 10% (POVIDONE-IODINE) \"JENSHENG\"",
+      "drug_category": "醫師藥師藥劑生指示藥品",
+      "display_category": "",
+      "version": "2",
+      "approved_at": "2022-05-06",
+      "characteristics": {
+        "html": "<p>本品毒性低，對於創傷之黏膜沒有刺激性，對人體並無傷害，尤其對於使用抗生素已有耐性之細菌，具有療效。<br>&nbsp;</p>",
+        "text": "本品毒性低，對於創傷之黏膜沒有刺激性，對人體並無傷害，尤其對於使用抗生素已有耐性之細菌，具有療效。"
+      },
+      "warning": {
+        "html": "",
+        "text": ""
+      },
+      "sections": [
+        {
+          "id": "1",
+          "parent_id": null,
+          "level": 1,
+          "number": "1",
+          "title": "成分",
+          "title_html": "成分",
+          "path": [
+            "成分"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "1\n成分",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.1",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.1",
+          "title": "有效成分及含量",
+          "title_html": "有效成分及含量",
+          "path": [
+            "成分",
+            "有效成分及含量"
+          ],
+          "content_text": "Povidone-Iodine .........................................................100mg (eq.to available Iodine 10mg)",
+          "content_html": "<p>Povidone-Iodine .........................................................100mg<br>(eq.to available Iodine 10mg)</p>",
+          "search_text": "1.1\n有效成分及含量\nPovidone-Iodine .........................................................100mg (eq.to available Iodine 10mg)",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.2",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.2",
+          "title": "其他成分(賦形劑)",
+          "title_html": "其他成分(賦形劑)",
+          "path": [
+            "成分",
+            "其他成分(賦形劑)"
+          ],
+          "content_text": "Polyethylene Glycol 400、Polyethylene Glycol 3350、Citric Acid、Sodium Phosphate Dibasic Heptahydrate、Purified Water。",
+          "content_html": "<p>Polyethylene Glycol 400、Polyethylene Glycol 3350、Citric Acid、Sodium Phosphate Dibasic Heptahydrate、Purified Water。</p>",
+          "search_text": "1.2\n其他成分(賦形劑)\nPolyethylene Glycol 400、Polyethylene Glycol 3350、Citric Acid、Sodium Phosphate Dibasic Heptahydrate、Purified Water。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "2",
+          "parent_id": null,
+          "level": 1,
+          "number": "2",
+          "title": "用途(適應症)",
+          "title_html": "用途(適應症)",
+          "path": [
+            "用途(適應症)"
+          ],
+          "content_text": "緊急處理擦傷、切傷、刺傷、抓傷等皮外之傷口及傷口周圍的消毒、殺菌來防止傷口的感染。",
+          "content_html": "<p>緊急處理擦傷、切傷、刺傷、抓傷等皮外之傷口及傷口周圍的消毒、殺菌來防止傷口的感染。</p>",
+          "search_text": "2\n用途(適應症)\n緊急處理擦傷、切傷、刺傷、抓傷等皮外之傷口及傷口周圍的消毒、殺菌來防止傷口的感染。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3",
+          "parent_id": null,
+          "level": 1,
+          "number": "3",
+          "title": "使用上注意事項",
+          "title_html": "使用上注意事項",
+          "path": [
+            "使用上注意事項"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3\n使用上注意事項",
+          "images": [],
+          "style": {
+            "border": true,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.1",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.1",
+          "title": "有下列情形者，請勿使用",
+          "title_html": "有下列情形者，請勿使用",
+          "path": [
+            "使用上注意事項",
+            "有下列情形者，請勿使用"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.1\n有下列情形者，請勿使用",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "section-7",
+          "parent_id": "3.1",
+          "level": 3,
+          "number": "",
+          "title": "(一)曾因本藥成分引起過敏。",
+          "title_html": "(一)曾因本藥成分引起過敏。",
+          "path": [
+            "使用上注意事項",
+            "有下列情形者，請勿使用",
+            "(一)曾因本藥成分引起過敏。"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "(一)曾因本藥成分引起過敏。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.2",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.2",
+          "title": "有下列情形者，使用前請洽醫師診治",
+          "title_html": "有下列情形者，使用前請洽醫師診治",
+          "path": [
+            "使用上注意事項",
+            "有下列情形者，使用前請洽醫師診治"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.2\n有下列情形者，使用前請洽醫師診治",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "section-9",
+          "parent_id": "3.2",
+          "level": 3,
+          "number": "",
+          "title": "(一)有深部皮膚組織感染或大面積傷口、動物咬傷、嚴重燒燙傷。",
+          "title_html": "(一)有深部皮膚組織感染或大面積傷口、動物咬傷、嚴重燒燙傷。",
+          "path": [
+            "使用上注意事項",
+            "有下列情形者，使用前請洽醫師診治",
+            "(一)有深部皮膚組織感染或大面積傷口、動物咬傷、嚴重燒燙傷。"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "(一)有深部皮膚組織感染或大面積傷口、動物咬傷、嚴重燒燙傷。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "section-10",
+          "parent_id": "3.2",
+          "level": 3,
+          "number": "",
+          "title": "(二)3歲以下。",
+          "title_html": "(二)3歲以下。",
+          "path": [
+            "使用上注意事項",
+            "有下列情形者，使用前請洽醫師診治",
+            "(二)3歲以下。"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "(二)3歲以下。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.3",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.3",
+          "title": "有下列情形者，使用前請先諮詢醫師藥師藥劑生",
+          "title_html": "有下列情形者，使用前請先諮詢醫師藥師藥劑生",
+          "path": [
+            "使用上注意事項",
+            "有下列情形者，使用前請先諮詢醫師藥師藥劑生"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.3\n有下列情形者，使用前請先諮詢醫師藥師藥劑生",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "section-12",
+          "parent_id": "3.3",
+          "level": 3,
+          "number": "",
+          "title": "(一)兒童、孕婦、可能懷孕婦女及哺乳婦。",
+          "title_html": "(一)兒童、孕婦、可能懷孕婦女及哺乳婦。",
+          "path": [
+            "使用上注意事項",
+            "有下列情形者，使用前請先諮詢醫師藥師藥劑生",
+            "(一)兒童、孕婦、可能懷孕婦女及哺乳婦。"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "(一)兒童、孕婦、可能懷孕婦女及哺乳婦。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.4",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.4",
+          "title": "其他使用上注意事項",
+          "title_html": "其他使用上注意事項",
+          "path": [
+            "使用上注意事項",
+            "其他使用上注意事項"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.4\n其他使用上注意事項",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "section-14",
+          "parent_id": "3.4",
+          "level": 3,
+          "number": "",
+          "title": "(一)為防止兒童誤食請妥善保管。",
+          "title_html": "(一)為防止兒童誤食請妥善保管。",
+          "path": [
+            "使用上注意事項",
+            "其他使用上注意事項",
+            "(一)為防止兒童誤食請妥善保管。"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "(一)為防止兒童誤食請妥善保管。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "section-15",
+          "parent_id": "3.4",
+          "level": 3,
+          "number": "",
+          "title": "(二)避免陽光直射。",
+          "title_html": "(二)避免陽光直射。",
+          "path": [
+            "使用上注意事項",
+            "其他使用上注意事項",
+            "(二)避免陽光直射。"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "(二)避免陽光直射。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "section-16",
+          "parent_id": "3.4",
+          "level": 3,
+          "number": "",
+          "title": "(三)勿超過建議使用量或使用次數。",
+          "title_html": "(三)勿超過建議使用量或使用次數。",
+          "path": [
+            "使用上注意事項",
+            "其他使用上注意事項",
+            "(三)勿超過建議使用量或使用次數。"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "(三)勿超過建議使用量或使用次數。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "section-17",
+          "parent_id": "3.4",
+          "level": 3,
+          "number": "",
+          "title": "(四)使用部位或其周圍髒污時，請洗淨後再用藥。",
+          "title_html": "(四)使用部位或其周圍髒污時，請洗淨後再用藥。",
+          "path": [
+            "使用上注意事項",
+            "其他使用上注意事項",
+            "(四)使用部位或其周圍髒污時，請洗淨後再用藥。"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "(四)使用部位或其周圍髒污時，請洗淨後再用藥。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "section-18",
+          "parent_id": "3.4",
+          "level": 3,
+          "number": "",
+          "title": "(五)使用本藥前後應徹底洗淨雙手。",
+          "title_html": "(五)使用本藥前後應徹底洗淨雙手。",
+          "path": [
+            "使用上注意事項",
+            "其他使用上注意事項",
+            "(五)使用本藥前後應徹底洗淨雙手。"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "(五)使用本藥前後應徹底洗淨雙手。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "section-19",
+          "parent_id": "3.4",
+          "level": 3,
+          "number": "",
+          "title": "(六)本藥限於外用不得內服，亦不得施於眼睛四周或黏膜(如口腔、鼻腔、陰道、陰囊、外陰部等)、濕疹、潰爛、龜裂或嚴重外傷之患部。",
+          "title_html": "(六)本藥限於外用不得內服，亦不得施於眼睛四周或黏膜(如口腔、鼻腔、陰道、陰囊、外陰部等)、濕疹、潰爛、龜裂或嚴重外傷之患部。",
+          "path": [
+            "使用上注意事項",
+            "其他使用上注意事項",
+            "(六)本藥限於外用不得內服，亦不得施於眼睛四周或黏膜(如口腔、鼻腔、陰道、陰囊、外陰部等)、濕疹、潰爛、龜裂或嚴重外傷之患部。"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "(六)本藥限於外用不得內服，亦不得施於眼睛四周或黏膜(如口腔、鼻腔、陰道、陰囊、外陰部等)、濕疹、潰爛、龜裂或嚴重外傷之患部。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "section-20",
+          "parent_id": "3.4",
+          "level": 3,
+          "number": "",
+          "title": "(七)本藥勿使用於大面積之體表(以超過使用者的兩手掌面積為參考)。",
+          "title_html": "(七)本藥勿使用於大面積之體表(以超過使用者的兩手掌面積為參考)。",
+          "path": [
+            "使用上注意事項",
+            "其他使用上注意事項",
+            "(七)本藥勿使用於大面積之體表(以超過使用者的兩手掌面積為參考)。"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "(七)本藥勿使用於大面積之體表(以超過使用者的兩手掌面積為參考)。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "section-21",
+          "parent_id": "3.4",
+          "level": 3,
+          "number": "",
+          "title": "(八)使用後請保持塗抹部位透氣，勿密封，以免增加副作用。",
+          "title_html": "(八)使用後請保持塗抹部位透氣，勿密封，以免增加副作用。",
+          "path": [
+            "使用上注意事項",
+            "其他使用上注意事項",
+            "(八)使用後請保持塗抹部位透氣，勿密封，以免增加副作用。"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "(八)使用後請保持塗抹部位透氣，勿密封，以免增加副作用。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "section-22",
+          "parent_id": "3.4",
+          "level": 3,
+          "number": "",
+          "title": "(九)本藥有全身性吸收之可能性，因此反覆使用新生兒可能出現甲狀腺功能低下，孕婦及其胎兒及哺乳婦有造成甲狀腺腫及甲狀腺功能低下。",
+          "title_html": "(九)本藥有全身性吸收之可能性，因此反覆使用新生兒可能出現甲狀腺功能低下，孕婦及其胎兒及哺乳婦有造成甲狀腺腫及甲狀腺功能低下。",
+          "path": [
+            "使用上注意事項",
+            "其他使用上注意事項",
+            "(九)本藥有全身性吸收之可能性，因此反覆使用新生兒可能出現甲狀腺功能低下，孕婦及其胎兒及哺乳婦有造成甲狀腺腫及甲狀腺功能低下。"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "(九)本藥有全身性吸收之可能性，因此反覆使用新生兒可能出現甲狀腺功能低下，孕婦及其胎兒及哺乳婦有造成甲狀腺腫及甲狀腺功能低下。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "section-23",
+          "parent_id": "3.4",
+          "level": 3,
+          "number": "",
+          "title": "(十)會使皮膚或衣物染色。",
+          "title_html": "(十)會使皮膚或衣物染色。",
+          "path": [
+            "使用上注意事項",
+            "其他使用上注意事項",
+            "(十)會使皮膚或衣物染色。"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "(十)會使皮膚或衣物染色。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "section-24",
+          "parent_id": "3.4",
+          "level": 3,
+          "number": "",
+          "title": "(十一)請注意不要誤入眼睛，萬一誤入眼睛，請立刻以水或溫水沖洗，並立即前往眼科就醫。",
+          "title_html": "(十一)請注意不要誤入眼睛，萬一誤入眼睛，請立刻以水或溫水沖洗，並立即前往眼科就醫。",
+          "path": [
+            "使用上注意事項",
+            "其他使用上注意事項",
+            "(十一)請注意不要誤入眼睛，萬一誤入眼睛，請立刻以水或溫水沖洗，並立即前往眼科就醫。"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "(十一)請注意不要誤入眼睛，萬一誤入眼睛，請立刻以水或溫水沖洗，並立即前往眼科就醫。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "4",
+          "parent_id": null,
+          "level": 1,
+          "number": "4",
+          "title": "用法用量",
+          "title_html": "用法用量",
+          "path": [
+            "用法用量"
+          ],
+          "content_text": "一日數次 塗抹於患部，或以紗布、脫脂棉等沾取塗抹。",
+          "content_html": "<figure class=\"table\"><table><tbody><tr><td>一日數次&nbsp;</td><td>塗抹於患部，或以紗布、脫脂棉等沾取塗抹。</td></tr></tbody></table></figure>",
+          "search_text": "4\n用法用量\n一日數次 塗抹於患部，或以紗布、脫脂棉等沾取塗抹。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5",
+          "parent_id": null,
+          "level": 1,
+          "number": "5",
+          "title": "警語",
+          "title_html": "警語",
+          "path": [
+            "警語"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "5\n警語",
+          "images": [],
+          "style": {
+            "border": true,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.1",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.1",
+          "title": "服用/使用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生",
+          "title_html": "服用/使用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生",
+          "path": [
+            "警語",
+            "服用/使用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "5.1\n服用/使用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.2",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.2",
+          "title": "使用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治",
+          "title_html": "使用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治",
+          "path": [
+            "警語",
+            "使用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "5.2\n使用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "section-29",
+          "parent_id": "5.2",
+          "level": 3,
+          "number": "",
+          "title": "(一)若有任何不適情況產生。",
+          "title_html": "(一)若有任何不適情況產生。",
+          "path": [
+            "警語",
+            "使用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治",
+            "(一)若有任何不適情況產生。"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "(一)若有任何不適情況產生。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "section-30",
+          "parent_id": "5.2",
+          "level": 3,
+          "number": "",
+          "title": "(二)使用7天後，自覺狀況沒有改善或更惡化。",
+          "title_html": "(二)使用7天後，自覺狀況沒有改善或更惡化。",
+          "path": [
+            "警語",
+            "使用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治",
+            "(二)使用7天後，自覺狀況沒有改善或更惡化。"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "(二)使用7天後，自覺狀況沒有改善或更惡化。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "section-31",
+          "parent_id": "5.2",
+          "level": 3,
+          "number": "",
+          "title": "(三)使用後出現蕁麻疹、浮腫、胸悶等狀況，及臉色蒼白、手腳冰冷、冒冷汗、呼吸困難等現象。",
+          "title_html": "(三)使用後出現蕁麻疹、浮腫、胸悶等狀況，及臉色蒼白、手腳冰冷、冒冷汗、呼吸困難等現象。",
+          "path": [
+            "警語",
+            "使用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治",
+            "(三)使用後出現蕁麻疹、浮腫、胸悶等狀況，及臉色蒼白、手腳冰冷、冒冷汗、呼吸困難等現象。"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "(三)使用後出現蕁麻疹、浮腫、胸悶等狀況，及臉色蒼白、手腳冰冷、冒冷汗、呼吸困難等現象。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6",
+          "parent_id": null,
+          "level": 1,
+          "number": "6",
+          "title": "包裝",
+          "title_html": "包裝",
+          "path": [
+            "包裝"
+          ],
+          "content_text": "1000公克以下塑膠軟管、塑膠盒裝。",
+          "content_html": "<p>1000公克以下塑膠軟管、塑膠盒裝。</p>",
+          "search_text": "6\n包裝\n1000公克以下塑膠軟管、塑膠盒裝。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "7",
+          "parent_id": null,
+          "level": 1,
+          "number": "7",
+          "title": "儲存方式",
+          "title_html": "儲存方式",
+          "path": [
+            "儲存方式"
+          ],
+          "content_text": "儲存於25℃以下。",
+          "content_html": "<p>儲存於25℃以下。</p>",
+          "search_text": "7\n儲存方式\n儲存於25℃以下。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        }
+      ],
+      "full_text": "本品毒性低，對於創傷之黏膜沒有刺激性，對人體並無傷害，尤其對於使用抗生素已有耐性之細菌，具有療效。\n1\n成分\n1.1\n有效成分及含量\nPovidone-Iodine .........................................................100mg (eq.to available Iodine 10mg)\n1.2\n其他成分(賦形劑)\nPolyethylene Glycol 400、Polyethylene Glycol 3350、Citric Acid、Sodium Phosphate Dibasic Heptahydrate、Purified Water。\n2\n用途(適應症)\n緊急處理擦傷、切傷、刺傷、抓傷等皮外之傷口及傷口周圍的消毒、殺菌來防止傷口的感染。\n3\n使用上注意事項\n3.1\n有下列情形者，請勿使用\n(一)曾因本藥成分引起過敏。\n3.2\n有下列情形者，使用前請洽醫師診治\n(一)有深部皮膚組織感染或大面積傷口、動物咬傷、嚴重燒燙傷。\n(二)3歲以下。\n3.3\n有下列情形者，使用前請先諮詢醫師藥師藥劑生\n(一)兒童、孕婦、可能懷孕婦女及哺乳婦。\n3.4\n其他使用上注意事項\n(一)為防止兒童誤食請妥善保管。\n(二)避免陽光直射。\n(三)勿超過建議使用量或使用次數。\n(四)使用部位或其周圍髒污時，請洗淨後再用藥。\n(五)使用本藥前後應徹底洗淨雙手。\n(六)本藥限於外用不得內服，亦不得施於眼睛四周或黏膜(如口腔、鼻腔、陰道、陰囊、外陰部等)、濕疹、潰爛、龜裂或嚴重外傷之患部。\n(七)本藥勿使用於大面積之體表(以超過使用者的兩手掌面積為參考)。\n(八)使用後請保持塗抹部位透氣，勿密封，以免增加副作用。\n(九)本藥有全身性吸收之可能性，因此反覆使用新生兒可能出現甲狀腺功能低下，孕婦及其胎兒及哺乳婦有造成甲狀腺腫及甲狀腺功能低下。\n(十)會使皮膚或衣物染色。\n(十一)請注意不要誤入眼睛，萬一誤入眼睛，請立刻以水或溫水沖洗，並立即前往眼科就醫。\n4\n用法用量\n一日數次 塗抹於患部，或以紗布、脫脂棉等沾取塗抹。\n5\n警語\n5.1\n服用/使用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生\n5.2\n使用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治\n(一)若有任何不適情況產生。\n(二)使用7天後，自覺狀況沒有改善或更惡化。\n(三)使用後出現蕁麻疹、浮腫、胸悶等狀況，及臉色蒼白、手腳冰冷、冒冷汗、呼吸困難等現象。\n6\n包裝\n1000公克以下塑膠軟管、塑膠盒裝。\n7\n儲存方式\n儲存於25℃以下。",
+      "main_factories": [
+        {
+          "number": "1",
+          "name": "人生製藥股份有限公司",
+          "address": "台中市西屯區工業區五路３號"
+        }
+      ],
+      "sub_factories": [],
+      "companies": [
+        {
+          "number": "1",
+          "name": "人生製藥股份有限公司",
+          "address": "台中市西屯區工業區五路３號"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,987 @@
+{
+  "schema_version": 1,
+  "retrieved_at": "2026-12-02T17:13:41.273724+00:00",
+  "source": {
+    "provider": "衛生福利部食品藥物管理署",
+    "endpoint": "https://mcp.fda.gov.tw/Serv/Query.asmx/GetDrugDoc",
+    "query": {
+      "license": "01057884",
+      "s_code": "",
+      "startdate": "",
+      "enddate": ""
+    }
+  },
+  "document_count": 1,
+  "invalid_xml_chars_removed": 0,
+  "documents": [
+    {
+      "id": "衛署藥製字第057884號:2",
+      "source_kind": "tfda_structured_insert",
+      "license_no": "衛署藥製字第057884號",
+      "matched_license_code": "01057884",
+      "matched_nhi_code": "",
+      "drug_name_zh": "優鐵注射劑",
+      "drug_name_en": "Ferrum Injection",
+      "drug_category": "限由醫師使用",
+      "display_category": "",
+      "version": "2",
+      "approved_at": "2026-10-29",
+      "characteristics": {
+        "html": "",
+        "text": ""
+      },
+      "warning": {
+        "html": "<p>警語：</p><ol><li style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">本品可能導致嚴重甚至致死之過敏反應。即使先前投予本品時具有良好的耐受性，仍可能發生過敏反應，故每次投予期間及投予後皆應小心地監控病患是否有過敏反應之徵兆及症狀。</span></li><li style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">本品只應在受過過敏反應評估及處理訓練之醫護人員監督下，於備有完整急救設施的醫療環境下投予。每次投予後至少三十分鐘內，應觀察病患是否發生不良反應。</span></li></ol>",
+        "text": "警語： 本品可能導致嚴重甚至致死之過敏反應。即使先前投予本品時具有良好的耐受性，仍可能發生過敏反應，故每次投予期間及投予後皆應小心地監控病患是否有過敏反應之徵兆及症狀。 本品只應在受過過敏反應評估及處理訓練之醫護人員監督下，於備有完整急救設施的醫療環境下投予。每次投予後至少三十分鐘內，應觀察病患是否發生不良反應。"
+      },
+      "sections": [
+        {
+          "id": "1",
+          "parent_id": null,
+          "level": 1,
+          "number": "1",
+          "title": "性狀",
+          "title_html": "性狀",
+          "path": [
+            "性狀"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "1\n性狀",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.1",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.1",
+          "title": "有效成分及含量",
+          "title_html": "有效成分及含量",
+          "path": [
+            "性狀",
+            "有效成分及含量"
+          ],
+          "content_text": "Each ml contains: Ferric-Hydroxide-Sucrose complex……………..400 mg (eq. to Trivalent iron ………………………………20mg)",
+          "content_html": "<p>Each ml contains:&nbsp;<br>Ferric-Hydroxide-Sucrose complex……………..400 mg<br>(eq. to Trivalent iron ………………………………20mg)</p>",
+          "search_text": "1.1\n有效成分及含量\nEach ml contains: Ferric-Hydroxide-Sucrose complex……………..400 mg (eq. to Trivalent iron ………………………………20mg)",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.2",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.2",
+          "title": "賦形劑",
+          "title_html": "賦形劑",
+          "path": [
+            "性狀",
+            "賦形劑"
+          ],
+          "content_text": "Sodium Hydroxide, Water for Injection",
+          "content_html": "<p>Sodium Hydroxide, Water for Injection&nbsp;</p>",
+          "search_text": "1.2\n賦形劑\nSodium Hydroxide, Water for Injection",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.3",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.3",
+          "title": "劑型",
+          "title_html": "劑型",
+          "path": [
+            "性狀",
+            "劑型"
+          ],
+          "content_text": "注射劑",
+          "content_html": "<p><span style=\"font-family:標楷體;\">注射劑</span>&nbsp;</p>",
+          "search_text": "1.3\n劑型\n注射劑",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.4",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.4",
+          "title": "藥品外觀",
+          "title_html": "藥品外觀",
+          "path": [
+            "性狀",
+            "藥品外觀"
+          ],
+          "content_text": "棕色安瓿",
+          "content_html": "<p>棕色安瓿</p>",
+          "search_text": "1.4\n藥品外觀\n棕色安瓿",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "2",
+          "parent_id": null,
+          "level": 1,
+          "number": "2",
+          "title": "適應症",
+          "title_html": "適應症",
+          "path": [
+            "適應症"
+          ],
+          "content_text": "急、慢性失血、貧血、手術後鐵質缺乏症。",
+          "content_html": "<p><span style=\"font-family:標楷體;\">急、慢性失血、貧血、手術後鐵質缺乏症。</span></p>",
+          "search_text": "2\n適應症\n急、慢性失血、貧血、手術後鐵質缺乏症。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3",
+          "parent_id": null,
+          "level": 1,
+          "number": "3",
+          "title": "用法及用量",
+          "title_html": "用法及用量",
+          "path": [
+            "用法及用量"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3\n用法及用量",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.1",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.1",
+          "title": "用法用量",
+          "title_html": "用法用量",
+          "path": [
+            "用法及用量",
+            "用法用量"
+          ],
+          "content_text": "用法[本藥限由醫師使用][依文獻記載] 本品只能以靜脈緩慢的注射或靜脈滴注給藥，不適合肌肉注射。 「靜脈注射」給藥方式： 給予本藥品須緩慢的注射，建議每分鐘注射1毫升本品（等同於20毫克元素鐵/分鐘）。單次注射不要超過10毫升本品（200毫克元素鐵）。 「靜脈滴注」給藥方式： 本品的首選給藥方式是靜脈滴注。建議以0.9%氯化鈉溶液稀釋本品。 Ferrum量建議稀釋體積滴注時間 2.5毫升（等同於50毫克元素鐵）不超過100毫升至少15分鐘 5毫升（等同於100毫克元素鐵）不超過100毫升至少15分鐘 10毫升（等同於200毫克元素鐵）不超過250毫升至少30分鐘 「洗腎患者」給藥方式： 對於洗腎之患者，可以在透析時直接經由透析管的靜脈端緩慢注射本品，建議每分鐘注射1毫升本品（等同於20毫克元素鐵/分鐘）。單次注射不要超過10毫升本品（200毫克元素鐵）。 用量[本藥限由醫師使用][依文獻記載] 「每日最高劑量限制」： 優鐵 體重5公斤以內兒童 1.25毫升 體重5-10公斤兒童 2.5毫升 成人 10毫升 「需補充之元素鐵劑量計算」： 需補充元素鐵之劑量多寡，需根據患者之體重及血紅素值計算而得，因此，人體需補充的元素鐵最大劑量，可依下列公式計算。 體重 > 35公斤者：血紅素目標值 = 15 (克/分升)，體內儲存鐵量 = 500毫克。 體重 ≤ 35公斤者：血紅素目標值 = 13 (克/分升)，體內儲存鐵量 = 15毫克/公斤。 以體重 > 35公斤者，計算最大需補充之元素鐵量（毫克）： =體重(公斤)×[15-血紅素(Hb)實際值] (克/分升)×2.4+500 *因子2.4 = 0.34% × 7% × 1000 × 10。 (血紅素之鐵含量大約為0.34%，血容量大約佔體重的7%，因數1000指由克轉換毫克，10指由升轉換分升) 例如:病患體重70公斤,血紅素值(Hb)=8克/分升 與血紅素結合之鐵不足量=70×(15-8)×2.4≒1200毫克元素鐵 積貯鐵需要量= 500毫克 最大總劑量=1200+500=1700毫克 本品總給藥量(毫升)=總缺鐵量(毫克)/20毫克。給予本品安瓿的總支數如下表: 【兒童】 血紅素實際值 (克/分升) 體重(公斤) 6 7.5 9 10.5 5 1.5 1.5 1.5 1 10 3 3 2.5 2 15 5 4.5 3.5 3 20 6.5 5.5 5 4 25 8 7 6 5.5 30 9.5 8.5 7.5 6.5 【成人】 血紅素實際值 (克/分升) 體重(公斤) 6 7.5 9 10.5 35 12.5 11.5 10 9 40 13.5 12 11 9.5 45 15 13 11.5 10 50 16 14 12 10.5 55 17 15 13 11 60 18 16 13.5 11.5 65 19 16.5 14.5 12 70 20 17.5 15 12.5 75 21 18.5 16 13 80 22.5 19.5 16.5 13.5 85 23.5 20.5 17 14 90 24.5 21.5 18 14.5 若給藥總劑量超過每天給藥的最高劑量，可分次給藥，每星期可給藥1至3次。",
+          "content_html": "<p style=\"margin-left:49.6pt;\"><span style=\"font-family:標楷體;\"><strong>用法</strong></span><strong>[</strong><span style=\"font-family:標楷體;\"><strong>本藥限由醫師使用</strong></span><strong>][</strong><span style=\"font-family:標楷體;\"><strong>依文獻記載</strong></span><strong>]</strong><br><span style=\"font-family:標楷體;\">本品只能以靜脈緩慢的注射或靜脈滴注給藥，不適合肌肉注射。</span></p><p style=\"margin-left:49.6pt;\"><span style=\"font-family:標楷體;\"><strong>「靜脈注射」給藥方式：</strong></span>&nbsp;<br><span style=\"font-family:標楷體;\">給予本藥品須緩慢的注射，建議每分鐘注射</span>1<span style=\"font-family:標楷體;\">毫升本品（等同於</span>20<span style=\"font-family:標楷體;\">毫克元素鐵</span>/<span style=\"font-family:標楷體;\">分鐘）。單次注射不要超過</span>10<span style=\"font-family:標楷體;\">毫升本品（</span>200<span style=\"font-family:標楷體;\">毫克元素鐵）。</span></p><p style=\"margin-left:49.6pt;\"><span style=\"font-family:標楷體;\"><strong>「靜脈滴注」給藥方式：</strong></span>&nbsp;<br><span style=\"font-family:標楷體;\">本品的首選給藥方式是靜脈滴注。建議以</span>0.9%<span style=\"font-family:標楷體;\">氯化鈉溶液稀釋本品。</span></p><figure class=\"table\" style=\"float:none;\"><table style=\";\"><tbody><tr><td style=\"border:1.0pt solid windowtext;padding:0cm 5.4pt;vertical-align:top;width:212.6pt;\"><strong>Ferrum</strong><span style=\"font-family:標楷體;\"><strong>量</strong></span></td><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:none;border-right-style:solid;border-top-style:solid;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:119.75pt;\"><span style=\"font-family:標楷體;\"><strong>建議稀釋體積</strong></span></td><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:none;border-right-style:solid;border-top-style:solid;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:119.8pt;\"><span style=\"font-family:標楷體;\"><strong>滴注時間</strong></span></td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:212.6pt;\">2.5<span style=\"font-family:標楷體;\">毫升（等同於</span>50<span style=\"font-family:標楷體;\">毫克元素鐵）</span></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:119.75pt;\"><span style=\"font-family:標楷體;\">不超過</span>100<span style=\"font-family:標楷體;\">毫升</span></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:119.8pt;\"><span style=\"font-family:標楷體;\">至少</span>15<span style=\"font-family:標楷體;\">分鐘</span></td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:212.6pt;\">5<span style=\"font-family:標楷體;\">毫升（等同於</span>100<span style=\"font-family:標楷體;\">毫克元素鐵）</span></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:119.75pt;\"><span style=\"font-family:標楷體;\">不超過</span>100<span style=\"font-family:標楷體;\">毫升</span></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:119.8pt;\"><span style=\"font-family:標楷體;\">至少</span>15<span style=\"font-family:標楷體;\">分鐘</span></td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:212.6pt;\">10<span style=\"font-family:標楷體;\">毫升（等同於</span>200<span style=\"font-family:標楷體;\">毫克元素鐵）</span></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:119.75pt;\"><span style=\"font-family:標楷體;\">不超過</span>250<span style=\"font-family:標楷體;\">毫升</span></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:119.8pt;\"><span style=\"font-family:標楷體;\">至少</span>30<span style=\"font-family:標楷體;\">分鐘</span></td></tr></tbody></table></figure><p style=\"margin-left:49.6pt;\"><span style=\"font-family:標楷體;\"><strong>「洗腎患者」給藥方式：</strong></span><br><span style=\"font-family:標楷體;\">對於洗腎之患者，可以在透析時直接經由透析管的靜脈端緩慢注射本品，建議每分鐘注射</span>1<span style=\"font-family:標楷體;\">毫升本品（等同於</span>20<span style=\"font-family:標楷體;\">毫克元素鐵</span>/<span style=\"font-family:標楷體;\">分鐘）。單次注射不要超過</span>10<span style=\"font-family:標楷體;\">毫升本品（</span>200<span style=\"font-family:標楷體;\">毫克元素鐵）。</span></p><p style=\"margin-left:49.6pt;\"><span style=\"font-family:標楷體;\"><strong>用量</strong></span><strong>[</strong><span style=\"font-family:標楷體;\"><strong>本藥限由醫師使用</strong></span><strong>][</strong><span style=\"font-family:標楷體;\"><strong>依文獻記載</strong></span><strong>]</strong><br><span style=\"font-family:標楷體;\"><strong>「每日最高劑量限制」：</strong></span></p><figure class=\"table\"><table style=\";\"><tbody><tr><td style=\"border:1.0pt solid windowtext;padding:0cm 5.4pt;vertical-align:top;width:128.5pt;\">&nbsp;</td><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:none;border-right-style:solid;border-top-style:solid;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:70.2pt;\"><span style=\"font-family:標楷體;\"><strong>優鐵</strong></span></td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:128.5pt;\"><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">體重</span>5<span style=\"font-family:標楷體;\">公斤以內兒童</span></p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:70.2pt;\">1.25<span style=\"font-family:標楷體;\">毫升</span></td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:128.5pt;\"><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">體重</span>5-10<span style=\"font-family:標楷體;\">公斤兒童</span></p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:70.2pt;\">2.5<span style=\"font-family:標楷體;\">毫升</span></td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:128.5pt;\"><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">成人</span></p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:70.2pt;\">10<span style=\"font-family:標楷體;\">毫升</span></td></tr></tbody></table></figure><p style=\"margin-left:49.6pt;\"><span style=\"font-family:標楷體;\"><strong>「需補充之元素鐵劑量計算」：</strong></span><br><span style=\"font-family:標楷體;\">需補充元素鐵之劑量多寡，需根據患者之體重及血紅素值計算而得，因此，人體需補充的元素鐵最大劑量，可依下列公式計算。</span>&nbsp;<br><span style=\"font-family:標楷體;\">體重</span> &gt; 35<span style=\"font-family:標楷體;\">公斤者：血紅素目標值</span> = 15 (<span style=\"font-family:標楷體;\">克</span>/<span style=\"font-family:標楷體;\">分升</span>)<span style=\"font-family:標楷體;\">，體內儲存鐵量</span> = 500<span style=\"font-family:標楷體;\">毫克。</span>&nbsp;<br><span style=\"font-family:標楷體;\">體重</span> ≤ 35<span style=\"font-family:標楷體;\">公斤者：血紅素目標值</span> = 13 (<span style=\"font-family:標楷體;\">克</span>/<span style=\"font-family:標楷體;\">分升</span>)<span style=\"font-family:標楷體;\">，體內儲存鐵量</span> = 15<span style=\"font-family:標楷體;\">毫克</span>/<span style=\"font-family:標楷體;\">公斤。</span>&nbsp;<br><span style=\"font-family:標楷體;\">以體重</span> &gt; 35<span style=\"font-family:標楷體;\">公斤者，計算最大需補充之元素鐵量（毫克）：</span><br>=<span style=\"font-family:標楷體;\">體重</span>(<span style=\"font-family:標楷體;\">公斤</span>)×[15-<span style=\"font-family:標楷體;\">血紅素</span>(Hb)<span style=\"font-family:標楷體;\">實際值</span>] (<span style=\"font-family:標楷體;\">克</span>/<span style=\"font-family:標楷體;\">分升</span>)×2.4+500<br>*<span style=\"font-family:標楷體;\">因子</span>2.4 = 0.34% × 7% × 1000 × 10<span style=\"font-family:標楷體;\">。</span><br>(<span style=\"font-family:標楷體;\">血紅素之鐵含量大約為</span>0.34%<span style=\"font-family:標楷體;\">，血容量大約佔體重的</span>7%<span style=\"font-family:標楷體;\">，因數</span>1000<span style=\"font-family:標楷體;\">指由克轉換毫克，</span>10<span style=\"font-family:標楷體;\">指由升轉換分升</span>)&nbsp;<br><span style=\"font-family:標楷體;\">例如</span>:<span style=\"font-family:標楷體;\">病患體重</span>70<span style=\"font-family:標楷體;\">公斤</span>,<span style=\"font-family:標楷體;\">血紅素值</span>(Hb)=8<span style=\"font-family:標楷體;\">克</span>/<span style=\"font-family:標楷體;\">分升</span></p><p style=\"margin-left:49.6pt;\"><span style=\"font-family:標楷體;\">與血紅素結合之鐵不足量</span>=70×(15-8)×2.4≒1200<span style=\"font-family:標楷體;\">毫克元素鐵</span><br><span style=\"font-family:標楷體;\">積貯鐵需要量</span>= 500<span style=\"font-family:標楷體;\">毫克</span>&nbsp;<br><span style=\"font-family:標楷體;\">最大總劑量</span>=1200+500=1700<span style=\"font-family:標楷體;\">毫克</span><br><span style=\"font-family:標楷體;\">本品總給藥量</span>(<span style=\"font-family:標楷體;\">毫升</span>)=<span style=\"font-family:標楷體;\">總缺鐵量</span>(<span style=\"font-family:標楷體;\">毫克</span>)/20<span style=\"font-family:標楷體;\">毫克。給予本品安瓿的總支數如下表</span>:&nbsp;<br><span style=\"font-family:標楷體;\">【兒童】</span></p><figure class=\"table\" style=\"float:none;\"><table style=\";\"><tbody><tr><td style=\"border:1.0pt solid windowtext;padding:0cm 5.4pt;\"><p style=\"text-align:center;\"><strong>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp;</strong><span style=\"font-family:標楷體;\"><strong>血紅素實際值</strong></span></p><p style=\"text-align:center;\"><strong>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;(</strong><span style=\"font-family:標楷體;\"><strong>克</strong></span><strong>/</strong><span style=\"font-family:標楷體;\"><strong>分升</strong></span><strong>)</strong></p><p><span style=\"font-family:標楷體;\"><strong>體重</strong></span><strong>(</strong><span style=\"font-family:標楷體;\"><strong>公斤</strong></span><strong>)</strong></p></td><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:none;border-right-style:solid;border-top-style:solid;border-width:1.0pt;padding:0cm 5.4pt;width:49.25pt;\"><p style=\"text-align:center;\"><strong>6</strong></p></td><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:none;border-right-style:solid;border-top-style:solid;border-width:1.0pt;padding:0cm 5.4pt;width:49.25pt;\"><p style=\"text-align:center;\"><strong>7.5</strong></p></td><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:none;border-right-style:solid;border-top-style:solid;border-width:1.0pt;padding:0cm 5.4pt;width:49.25pt;\"><p style=\"text-align:center;\"><strong>9</strong></p></td><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:none;border-right-style:solid;border-top-style:solid;border-width:1.0pt;padding:0cm 5.4pt;width:49.25pt;\"><p style=\"text-align:center;\"><strong>10.5</strong></p></td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;\"><p style=\"text-align:center;\"><strong>5</strong></p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;width:49.25pt;\"><p style=\"text-align:center;\">1.5</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;width:49.25pt;\"><p style=\"text-align:center;\">1.5</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;width:49.25pt;\"><p style=\"text-align:center;\">1.5</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;width:49.25pt;\"><p style=\"text-align:center;\">1</p></td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;\"><p style=\"text-align:center;\"><strong>10</strong></p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;width:49.25pt;\"><p style=\"text-align:center;\">3</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;width:49.25pt;\"><p style=\"text-align:center;\">3</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;width:49.25pt;\"><p style=\"text-align:center;\">2.5</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;width:49.25pt;\"><p style=\"text-align:center;\">2</p></td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;\"><p style=\"text-align:center;\"><strong>15</strong></p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;width:49.25pt;\"><p style=\"text-align:center;\">5</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;width:49.25pt;\"><p style=\"text-align:center;\">4.5</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;width:49.25pt;\"><p style=\"text-align:center;\">3.5</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;width:49.25pt;\"><p style=\"text-align:center;\">3</p></td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;\"><p style=\"text-align:center;\"><strong>20</strong></p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;width:49.25pt;\"><p style=\"text-align:center;\">6.5</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;width:49.25pt;\"><p style=\"text-align:center;\">5.5</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;width:49.25pt;\"><p style=\"text-align:center;\">5</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;width:49.25pt;\"><p style=\"text-align:center;\">4</p></td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;\"><p style=\"text-align:center;\"><strong>25</strong></p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;width:49.25pt;\"><p style=\"text-align:center;\">8</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;width:49.25pt;\"><p style=\"text-align:center;\">7</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;width:49.25pt;\"><p style=\"text-align:center;\">6</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;width:49.25pt;\"><p style=\"text-align:center;\">5.5</p></td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;\"><p style=\"text-align:center;\"><strong>30</strong></p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;width:49.25pt;\"><p style=\"text-align:center;\">9.5</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;width:49.25pt;\"><p style=\"text-align:center;\">8.5</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;width:49.25pt;\"><p style=\"text-align:center;\">7.5</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;width:49.25pt;\"><p style=\"text-align:center;\">6.5</p></td></tr></tbody></table></figure><p style=\"margin-left:49.6pt;\"><span style=\"font-family:標楷體;\">【成人】</span></p><figure class=\"table\" style=\"float:none;\"><table style=\";\"><tbody><tr><td style=\"border:1.0pt solid windowtext;padding:0cm 5.4pt;\"><p style=\"text-align:center;\"><strong>&nbsp; &nbsp; &nbsp;</strong><span style=\"font-family:標楷體;\"><strong>血紅素實際值</strong></span></p><p style=\"text-align:center;\"><strong>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;(</strong><span style=\"font-family:標楷體;\"><strong>克</strong></span><strong>/</strong><span style=\"font-family:標楷體;\"><strong>分升</strong></span><strong>)</strong></p><p><span style=\"font-family:標楷體;\"><strong>體重</strong></span><strong>(</strong><span style=\"font-family:標楷體;\"><strong>公斤</strong></span><strong>)</strong></p></td><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:none;border-right-style:solid;border-top-style:solid;border-width:1.0pt;padding:0cm 5.4pt;width:49.7pt;\"><p style=\"text-align:center;\"><strong>6</strong></p></td><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:none;border-right-style:solid;border-top-style:solid;border-width:1.0pt;padding:0cm 5.4pt;width:49.7pt;\"><p style=\"text-align:center;\"><strong>7.5</strong></p></td><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:none;border-right-style:solid;border-top-style:solid;border-width:1.0pt;padding:0cm 5.4pt;width:49.7pt;\"><p style=\"text-align:center;\"><strong>9</strong></p></td><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:none;border-right-style:solid;border-top-style:solid;border-width:1.0pt;padding:0cm 5.4pt;width:49.7pt;\"><p style=\"text-align:center;\"><strong>10.5</strong></p></td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;\"><p style=\"text-align:center;\"><strong>35</strong></p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;width:49.7pt;\"><p style=\"text-align:center;\">12.5</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;width:49.7pt;\"><p style=\"text-align:center;\">11.5</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;width:49.7pt;\"><p style=\"text-align:center;\">10</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;width:49.7pt;\"><p style=\"text-align:center;\">9</p></td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;\"><p style=\"text-align:center;\"><strong>40</strong></p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;width:49.7pt;\"><p style=\"text-align:center;\">13.5</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;width:49.7pt;\"><p style=\"text-align:center;\">12</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;width:49.7pt;\"><p style=\"text-align:center;\">11</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;width:49.7pt;\"><p style=\"text-align:center;\">9.5</p></td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;\"><p style=\"text-align:center;\"><strong>45</strong></p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;width:49.7pt;\"><p style=\"text-align:center;\">15</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;width:49.7pt;\"><p style=\"text-align:center;\">13</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;width:49.7pt;\"><p style=\"text-align:center;\">11.5</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;width:49.7pt;\"><p style=\"text-align:center;\">10</p></td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;\"><p style=\"text-align:center;\"><strong>50</strong></p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;width:49.7pt;\"><p style=\"text-align:center;\">16</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;width:49.7pt;\"><p style=\"text-align:center;\">14</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;width:49.7pt;\"><p style=\"text-align:center;\">12</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;width:49.7pt;\"><p style=\"text-align:center;\">10.5</p></td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;\"><p style=\"text-align:center;\"><strong>55</strong></p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;width:49.7pt;\"><p style=\"text-align:center;\">17</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;width:49.7pt;\"><p style=\"text-align:center;\">15</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;width:49.7pt;\"><p style=\"text-align:center;\">13</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;width:49.7pt;\"><p style=\"text-align:center;\">11</p></td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;\"><p style=\"text-align:center;\"><strong>60</strong></p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;width:49.7pt;\"><p style=\"text-align:center;\">18</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;width:49.7pt;\"><p style=\"text-align:center;\">16</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;width:49.7pt;\"><p style=\"text-align:center;\">13.5</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;width:49.7pt;\"><p style=\"text-align:center;\">11.5</p></td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;\"><p style=\"text-align:center;\"><strong>65</strong></p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;width:49.7pt;\"><p style=\"text-align:center;\">19</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;width:49.7pt;\"><p style=\"text-align:center;\">16.5</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;width:49.7pt;\"><p style=\"text-align:center;\">14.5</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;width:49.7pt;\"><p style=\"text-align:center;\">12</p></td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;\"><p style=\"text-align:center;\"><strong>70</strong></p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;width:49.7pt;\"><p style=\"text-align:center;\">20</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;width:49.7pt;\"><p style=\"text-align:center;\">17.5</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;width:49.7pt;\"><p style=\"text-align:center;\">15</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;width:49.7pt;\"><p style=\"text-align:center;\">12.5</p></td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;\"><p style=\"text-align:center;\"><strong>75</strong></p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;width:49.7pt;\"><p style=\"text-align:center;\">21</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;width:49.7pt;\"><p style=\"text-align:center;\">18.5</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;width:49.7pt;\"><p style=\"text-align:center;\">16</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;width:49.7pt;\"><p style=\"text-align:center;\">13</p></td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;\"><p style=\"text-align:center;\"><strong>80</strong></p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;width:49.7pt;\"><p style=\"text-align:center;\">22.5</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;width:49.7pt;\"><p style=\"text-align:center;\">19.5</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;width:49.7pt;\"><p style=\"text-align:center;\">16.5</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;width:49.7pt;\"><p style=\"text-align:center;\">13.5</p></td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;\"><p style=\"text-align:center;\"><strong>85</strong></p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;width:49.7pt;\"><p style=\"text-align:center;\">23.5</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;width:49.7pt;\"><p style=\"text-align:center;\">20.5</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;width:49.7pt;\"><p style=\"text-align:center;\">17</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;width:49.7pt;\"><p style=\"text-align:center;\">14</p></td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;\"><p style=\"text-align:center;\"><strong>90</strong></p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;width:49.7pt;\"><p style=\"text-align:center;\">24.5</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;width:49.7pt;\"><p style=\"text-align:center;\">21.5</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;width:49.7pt;\"><p style=\"text-align:center;\">18</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;width:49.7pt;\"><p style=\"text-align:center;\">14.5</p></td></tr></tbody></table></figure><p><span style=\"color:black;font-family:標楷體;\">若給藥總劑量超過每天給藥的最高劑量，可分次給藥，每星期可給藥</span><span style=\"color:black;\">1</span><span style=\"color:black;font-family:標楷體;\">至</span><span style=\"color:black;\">3</span><span style=\"color:black;font-family:標楷體;\">次。</span></p><p>&nbsp;</p><p>&nbsp;</p><p>&nbsp;</p>",
+          "search_text": "3.1\n用法用量\n用法[本藥限由醫師使用][依文獻記載] 本品只能以靜脈緩慢的注射或靜脈滴注給藥，不適合肌肉注射。 「靜脈注射」給藥方式： 給予本藥品須緩慢的注射，建議每分鐘注射1毫升本品（等同於20毫克元素鐵/分鐘）。單次注射不要超過10毫升本品（200毫克元素鐵）。 「靜脈滴注」給藥方式： 本品的首選給藥方式是靜脈滴注。建議以0.9%氯化鈉溶液稀釋本品。 Ferrum量建議稀釋體積滴注時間 2.5毫升（等同於50毫克元素鐵）不超過100毫升至少15分鐘 5毫升（等同於100毫克元素鐵）不超過100毫升至少15分鐘 10毫升（等同於200毫克元素鐵）不超過250毫升至少30分鐘 「洗腎患者」給藥方式： 對於洗腎之患者，可以在透析時直接經由透析管的靜脈端緩慢注射本品，建議每分鐘注射1毫升本品（等同於20毫克元素鐵/分鐘）。單次注射不要超過10毫升本品（200毫克元素鐵）。 用量[本藥限由醫師使用][依文獻記載] 「每日最高劑量限制」： 優鐵 體重5公斤以內兒童 1.25毫升 體重5-10公斤兒童 2.5毫升 成人 10毫升 「需補充之元素鐵劑量計算」： 需補充元素鐵之劑量多寡，需根據患者之體重及血紅素值計算而得，因此，人體需補充的元素鐵最大劑量，可依下列公式計算。 體重 > 35公斤者：血紅素目標值 = 15 (克/分升)，體內儲存鐵量 = 500毫克。 體重 ≤ 35公斤者：血紅素目標值 = 13 (克/分升)，體內儲存鐵量 = 15毫克/公斤。 以體重 > 35公斤者，計算最大需補充之元素鐵量（毫克）： =體重(公斤)×[15-血紅素(Hb)實際值] (克/分升)×2.4+500 *因子2.4 = 0.34% × 7% × 1000 × 10。 (血紅素之鐵含量大約為0.34%，血容量大約佔體重的7%，因數1000指由克轉換毫克，10指由升轉換分升) 例如:病患體重70公斤,血紅素值(Hb)=8克/分升 與血紅素結合之鐵不足量=70×(15-8)×2.4≒1200毫克元素鐵 積貯鐵需要量= 500毫克 最大總劑量=1200+500=1700毫克 本品總給藥量(毫升)=總缺鐵量(毫克)/20毫克。給予本品安瓿的總支數如下表: 【兒童】 血紅素實際值 (克/分升) 體重(公斤) 6 7.5 9 10.5 5 1.5 1.5 1.5 1 10 3 3 2.5 2 15 5 4.5 3.5 3 20 6.5 5.5 5 4 25 8 7 6 5.5 30 9.5 8.5 7.5 6.5 【成人】 血紅素實際值 (克/分升) 體重(公斤) 6 7.5 9 10.5 35 12.5 11.5 10 9 40 13.5 12 11 9.5 45 15 13 11.5 10 50 16 14 12 10.5 55 17 15 13 11 60 18 16 13.5 11.5 65 19 16.5 14.5 12 70 20 17.5 15 12.5 75 21 18.5 16 13 80 22.5 19.5 16.5 13.5 85 23.5 20.5 17 14 90 24.5 21.5 18 14.5 若給藥總劑量超過每天給藥的最高劑量，可分次給藥，每星期可給藥1至3次。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.2",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.2",
+          "title": "調製方式",
+          "title_html": "調製方式",
+          "path": [
+            "用法及用量",
+            "調製方式"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.2\n調製方式",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.3",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.3",
+          "title": "特殊族群用法用量",
+          "title_html": "特殊族群用法用量",
+          "path": [
+            "用法及用量",
+            "特殊族群用法用量"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.3\n特殊族群用法用量",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "4",
+          "parent_id": null,
+          "level": 1,
+          "number": "4",
+          "title": "禁忌",
+          "title_html": "禁忌",
+          "path": [
+            "禁忌"
+          ],
+          "content_text": "當有證據顯示患者有鐵過量、鐵利用度受干擾，或已知患者對蔗糖鐵注射液或其任何一種成分過敏，或患者並非因缺鐵而引起貧血時，不可使用蔗糖鐵注射液。 嚴重肝腎功能障礙者，不宜使用。 對本品活性成分或賦形劑過敏之病患。 已知對其他含鐵成分針劑曾有嚴重過敏反應之病患。 非因缺鐵引起貧血之病患。 鐵過量或鐵利用率受干擾之病患。",
+          "content_html": "<ol><li><span style=\"font-family:標楷體;\"><strong>當有證據顯示患者有鐵過量、鐵利用度受干擾，或已知患者對蔗糖鐵注射液或其任何一種成分過敏，或患者並非因缺鐵而引起貧血時，不可使用蔗糖鐵注射液。</strong></span></li><li><span style=\"font-family:標楷體;\"><strong>嚴重肝腎功能障礙者，不宜使用。</strong></span></li><li><span style=\"font-family:標楷體;\"><strong>對本品活性成分或賦形劑過敏之病患。</strong></span></li><li><span style=\"font-family:標楷體;\"><strong>已知對其他含鐵成分針劑曾有嚴重過敏反應之病患。</strong></span></li><li><span style=\"font-family:標楷體;\"><strong>非因缺鐵引起貧血之病患。</strong></span></li><li><span style=\"font-family:標楷體;\"><strong>鐵過量或鐵利用率受干擾之病患。</strong></span></li></ol>",
+          "search_text": "4\n禁忌\n當有證據顯示患者有鐵過量、鐵利用度受干擾，或已知患者對蔗糖鐵注射液或其任何一種成分過敏，或患者並非因缺鐵而引起貧血時，不可使用蔗糖鐵注射液。 嚴重肝腎功能障礙者，不宜使用。 對本品活性成分或賦形劑過敏之病患。 已知對其他含鐵成分針劑曾有嚴重過敏反應之病患。 非因缺鐵引起貧血之病患。 鐵過量或鐵利用率受干擾之病患。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": true
+          }
+        },
+        {
+          "id": "5",
+          "parent_id": null,
+          "level": 1,
+          "number": "5",
+          "title": "警語及注意事項",
+          "title_html": "警語及注意事項",
+          "path": [
+            "警語及注意事項"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "5\n警語及注意事項",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": true
+          }
+        },
+        {
+          "id": "5.1",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.1",
+          "title": "警語/注意事項",
+          "title_html": "警語/注意事項",
+          "path": [
+            "警語及注意事項",
+            "警語/注意事項"
+          ],
+          "content_text": "【警語】 鐵劑注射產品曾有過敏反應的報告,請參見注意事項和不良反應。 病患有已知過敏史(包括:藥物過敏、嚴重的氣喘、濕疹或其他特應性過敏)、免疫或發炎狀態(例如:全身性紅斑性狼瘡、類風濕性關節炎)皆會增加本品發生過敏反應之風險。 當投予本品時發生過敏反應或無法耐受之徵兆,應立即停止投予,同時給予適當的治療。 【注意事項】【依文獻記載】 一般事項 使用前請檢查是否已經過期。 有沉澱物者請勿使用。 本品避免與其他製劑混合使用。 由於體內對於鐵的排泄有限,且組織中含鐵過量時將十分危險,如有證據顯示組織中含鐵過量,應小心限制鐵的使用。 使用蔗糖鐵注射之患者應定期監測血液學和補血劑參數(紅血球、血球容積比、血清鐵蛋白和運鐵蛋白飽和度)。當有證據顯示患者的鐵過量時，應停止使用鐵治療。在靜脈注射蔗糖鐵後，運鐵蛋白飽和度值會迅速增加，因此，在靜脈注射48小時後，才可測得可靠的血清鐵數值。(參見『藥物過量』) 過敏反應 接受蔗糖鐵注射液之患者,曾有發生嚴重過敏反應之報告。在研究A、B、C及兩個上市後安全性研究中,均無看到使用蔗糖鐵注射液發生危及生命的過敏反應。在這些研究中,有若干個輕度或中度過敏反應的案例。在1992至2002年間,全球使用過的患者據估計超過200萬名,在上市後自發性的報告中,共有83例過敏反應報告,其中包括嚴重或危及生命的反應。(見『不良反應』)。 低血壓 臨床研究顯示,使用靜脈注射蔗糖鐵之血液透析患者,經常有低血壓的案例報告。使用蔗糖鐵注射液後出現低血壓可能與投藥的速度及總劑量有關。根據建議的治療準則,使用蔗糖鐵注射液應小心。參見『用法與用量』。 致癌性、致突變性、和生殖力損害 尚未有長期的動物研究來評估蔗糖鐵注射液是否可能具有致癌性。在艾姆氏測試法(Ames test)、小鼠淋巴瘤細胞(L5178Y/TK+/-)之正向突變試驗、人類淋巴球染色體異常試驗(the human lymphocyte chromosome aberration test)、或是小鼠的微核試驗(mouse micronucleus test)中,皆顯示蔗糖鐵注射液不具基因毒性。 靜脈注射15毫克元素鐵/公斤/天(以體表面積計算所得之人類最大建議劑量的1.2倍左右)的蔗糖鐵注射液,並未發現對雄性與雌性大鼠的生育能力及繁殖性能有影響。",
+          "content_html": "<p><span style=\"font-family:標楷體;\"><strong>【警語】</strong></span></p><ol><li><span style=\"font-family:標楷體;\"><strong>鐵劑注射產品曾有過敏反應的報告</strong></span><strong>,</strong><span style=\"font-family:標楷體;\"><strong>請參見注意事項和不良反應。</strong></span></li><li><span style=\"font-family:標楷體;\"><strong>病患有已知過敏史</strong></span><strong>(</strong><span style=\"font-family:標楷體;\"><strong>包括</strong></span><strong>:</strong><span style=\"font-family:標楷體;\"><strong>藥物過敏、嚴重的氣喘、濕疹或其他特應性過敏</strong></span><strong>)</strong><span style=\"font-family:標楷體;\"><strong>、免疫或發炎狀態</strong></span><strong>(</strong><span style=\"font-family:標楷體;\"><strong>例如</strong></span><strong>:</strong><span style=\"font-family:標楷體;\"><strong>全身性紅斑性狼瘡、類風濕性關節炎</strong></span><strong>)</strong><span style=\"font-family:標楷體;\"><strong>皆會增加本品發生過敏反應之風險。</strong></span></li><li><span style=\"font-family:標楷體;\"><strong>當投予本品時發生過敏反應或無法耐受之徵兆</strong></span><strong>,</strong><span style=\"font-family:標楷體;\"><strong>應立即停止投予</strong></span><strong>,</strong><span style=\"font-family:標楷體;\"><strong>同時給予適當的治療。</strong></span></li></ol><p><span style=\"font-family:標楷體;\"><strong>【注意事項】【依文獻記載】</strong></span></p><ul><li><span style=\"font-family:標楷體;\"><strong>一般事項</strong></span></li></ul><ol><li><span style=\"font-family:標楷體;\"><strong>使用前請檢查是否已經過期。</strong></span></li><li><span style=\"font-family:標楷體;\"><strong>有沉澱物者請勿使用。</strong></span></li><li><span style=\"font-family:標楷體;\"><strong>本品避免與其他製劑混合使用。</strong></span></li><li><span style=\"font-family:標楷體;\"><strong>由於體內對於鐵的排泄有限</strong></span><strong>,</strong><span style=\"font-family:標楷體;\"><strong>且組織中含鐵過量時將十分危險</strong></span><strong>,</strong><span style=\"font-family:標楷體;\"><strong>如有證據顯示組織中含鐵過量</strong></span><strong>,</strong><span style=\"font-family:標楷體;\"><strong>應小心限制鐵的使用。</strong></span></li><li><span style=\"font-family:標楷體;\"><strong>使用蔗糖鐵注射之患者應定期監測血液學和補血劑參數</strong></span><strong>(</strong><span style=\"font-family:標楷體;\"><strong>紅血球、血球容積比、血清鐵蛋白和運鐵蛋白飽和度</strong></span><strong>)</strong><span style=\"font-family:標楷體;\"><strong>。當有證據顯示患者的鐵過量時，應停止使用鐵治療。在靜脈注射蔗糖鐵後，運鐵蛋白飽和度值會迅速增加，因此，在靜脈注射</strong></span><strong>48</strong><span style=\"font-family:標楷體;\"><strong>小時後，才可測得可靠的血清鐵數值。</strong></span><strong>(</strong><span style=\"font-family:標楷體;\"><strong>參見『藥物過量』</strong></span><strong>)</strong></li></ol><ul><li><span style=\"font-family:標楷體;\"><strong>過敏反應</strong></span><br><span style=\"font-family:標楷體;\"><strong>接受蔗糖鐵注射液之患者</strong></span><strong>,</strong><span style=\"font-family:標楷體;\"><strong>曾有發生嚴重過敏反應之報告。在研究</strong></span><strong>A</strong><span style=\"font-family:標楷體;\"><strong>、</strong></span><strong>B</strong><span style=\"font-family:標楷體;\"><strong>、</strong></span><strong>C</strong><span style=\"font-family:標楷體;\"><strong>及兩個上市後安全性研究中</strong></span><strong>,</strong><span style=\"font-family:標楷體;\"><strong>均無看到使用蔗糖鐵注射液發生危及生命的過敏反應。在這些研究中</strong></span><strong>,</strong><span style=\"font-family:標楷體;\"><strong>有若干個輕度或中度過敏反應的案例。在</strong></span><strong>1992</strong><span style=\"font-family:標楷體;\"><strong>至</strong></span><strong>2002</strong><span style=\"font-family:標楷體;\"><strong>年間</strong></span><strong>,</strong><span style=\"font-family:標楷體;\"><strong>全球使用過的患者據估計超過</strong></span><strong>200</strong><span style=\"font-family:標楷體;\"><strong>萬名</strong></span><strong>,</strong><span style=\"font-family:標楷體;\"><strong>在上市後自發性的報告中</strong></span><strong>,</strong><span style=\"font-family:標楷體;\"><strong>共有</strong></span><strong>83</strong><span style=\"font-family:標楷體;\"><strong>例過敏反應報告</strong></span><strong>,</strong><span style=\"font-family:標楷體;\"><strong>其中包括嚴重或危及生命的反應。</strong></span><strong>(</strong><span style=\"font-family:標楷體;\"><strong>見『不良反應』</strong></span><strong>)</strong><span style=\"font-family:標楷體;\"><strong>。</strong></span></li><li><span style=\"font-family:標楷體;\"><strong>低血壓</strong></span><br><span style=\"font-family:標楷體;\"><strong>臨床研究顯示</strong></span><strong>,</strong><span style=\"font-family:標楷體;\"><strong>使用靜脈注射蔗糖鐵之血液透析患者</strong></span><strong>,</strong><span style=\"font-family:標楷體;\"><strong>經常有低血壓的案例報告。使用蔗糖鐵注射液後出現低血壓可能與投藥的速度及總劑量有關。根據建議的治療準則</strong></span><strong>,</strong><span style=\"font-family:標楷體;\"><strong>使用蔗糖鐵注射液應小心。參見『用法與用量』。</strong></span></li><li><span style=\"font-family:標楷體;\"><strong>致癌性、致突變性、和生殖力損害</strong></span><br><span style=\"font-family:標楷體;\"><strong>尚未有長期的動物研究來評估蔗糖鐵注射液是否可能具有致癌性。在艾姆氏測試法</strong></span><strong>(Ames test)</strong><span style=\"font-family:標楷體;\"><strong>、小鼠淋巴瘤細胞</strong></span><strong>(L5178Y/TK+/-)</strong><span style=\"font-family:標楷體;\"><strong>之正向突變試驗、人類淋巴球染色體異常試驗</strong></span><strong>(the human lymphocyte chromosome aberration test)</strong><span style=\"font-family:標楷體;\"><strong>、或是小鼠的微核試驗</strong></span><strong>(mouse micronucleus test)</strong><span style=\"font-family:標楷體;\"><strong>中</strong></span><strong>,</strong><span style=\"font-family:標楷體;\"><strong>皆顯示蔗糖鐵注射液不具基因毒性。</strong></span><br><span style=\"font-family:標楷體;\"><strong>靜脈注射</strong></span><strong>15</strong><span style=\"font-family:標楷體;\"><strong>毫克元素鐵</strong></span><strong>/</strong><span style=\"font-family:標楷體;\"><strong>公斤</strong></span><strong>/</strong><span style=\"font-family:標楷體;\"><strong>天</strong></span><strong>(</strong><span style=\"font-family:標楷體;\"><strong>以體表面積計算所得之人類最大建議劑量的</strong></span><strong>1.2</strong><span style=\"font-family:標楷體;\"><strong>倍左右</strong></span><strong>)</strong><span style=\"font-family:標楷體;\"><strong>的蔗糖鐵注射液</strong></span><strong>,</strong><span style=\"font-family:標楷體;\"><strong>並未發現對雄性與雌性大鼠的生育能力及繁殖性能有影響。</strong></span></li></ul>",
+          "search_text": "5.1\n警語/注意事項\n【警語】 鐵劑注射產品曾有過敏反應的報告,請參見注意事項和不良反應。 病患有已知過敏史(包括:藥物過敏、嚴重的氣喘、濕疹或其他特應性過敏)、免疫或發炎狀態(例如:全身性紅斑性狼瘡、類風濕性關節炎)皆會增加本品發生過敏反應之風險。 當投予本品時發生過敏反應或無法耐受之徵兆,應立即停止投予,同時給予適當的治療。 【注意事項】【依文獻記載】 一般事項 使用前請檢查是否已經過期。 有沉澱物者請勿使用。 本品避免與其他製劑混合使用。 由於體內對於鐵的排泄有限,且組織中含鐵過量時將十分危險,如有證據顯示組織中含鐵過量,應小心限制鐵的使用。 使用蔗糖鐵注射之患者應定期監測血液學和補血劑參數(紅血球、血球容積比、血清鐵蛋白和運鐵蛋白飽和度)。當有證據顯示患者的鐵過量時，應停止使用鐵治療。在靜脈注射蔗糖鐵後，運鐵蛋白飽和度值會迅速增加，因此，在靜脈注射48小時後，才可測得可靠的血清鐵數值。(參見『藥物過量』) 過敏反應 接受蔗糖鐵注射液之患者,曾有發生嚴重過敏反應之報告。在研究A、B、C及兩個上市後安全性研究中,均無看到使用蔗糖鐵注射液發生危及生命的過敏反應。在這些研究中,有若干個輕度或中度過敏反應的案例。在1992至2002年間,全球使用過的患者據估計超過200萬名,在上市後自發性的報告中,共有83例過敏反應報告,其中包括嚴重或危及生命的反應。(見『不良反應』)。 低血壓 臨床研究顯示,使用靜脈注射蔗糖鐵之血液透析患者,經常有低血壓的案例報告。使用蔗糖鐵注射液後出現低血壓可能與投藥的速度及總劑量有關。根據建議的治療準則,使用蔗糖鐵注射液應小心。參見『用法與用量』。 致癌性、致突變性、和生殖力損害 尚未有長期的動物研究來評估蔗糖鐵注射液是否可能具有致癌性。在艾姆氏測試法(Ames test)、小鼠淋巴瘤細胞(L5178Y/TK+/-)之正向突變試驗、人類淋巴球染色體異常試驗(the human lymphocyte chromosome aberration test)、或是小鼠的微核試驗(mouse micronucleus test)中,皆顯示蔗糖鐵注射液不具基因毒性。 靜脈注射15毫克元素鐵/公斤/天(以體表面積計算所得之人類最大建議劑量的1.2倍左右)的蔗糖鐵注射液,並未發現對雄性與雌性大鼠的生育能力及繁殖性能有影響。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.2",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.2",
+          "title": "藥物濫用及依賴性",
+          "title_html": "藥物濫用及依賴性",
+          "path": [
+            "警語及注意事項",
+            "藥物濫用及依賴性"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "5.2\n藥物濫用及依賴性",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.3",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.3",
+          "title": "操作機械能力",
+          "title_html": "操作機械能力",
+          "path": [
+            "警語及注意事項",
+            "操作機械能力"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "5.3\n操作機械能力",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.4",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.4",
+          "title": "實驗室檢測",
+          "title_html": "實驗室檢測",
+          "path": [
+            "警語及注意事項",
+            "實驗室檢測"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "5.4\n實驗室檢測",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.5",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.5",
+          "title": "其他注意事項",
+          "title_html": "其他注意事項",
+          "path": [
+            "警語及注意事項",
+            "其他注意事項"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "5.5\n其他注意事項",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6",
+          "parent_id": null,
+          "level": 1,
+          "number": "6",
+          "title": "特殊族群注意事項",
+          "title_html": "特殊族群注意事項",
+          "path": [
+            "特殊族群注意事項"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "6\n特殊族群注意事項",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": true
+          }
+        },
+        {
+          "id": "6.1",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.1",
+          "title": "懷孕",
+          "title_html": "懷孕",
+          "path": [
+            "特殊族群注意事項",
+            "懷孕"
+          ],
+          "content_text": "◆懷孕分級:B 在畸胎性研究中,在大鼠靜脈注射13毫克元素鐵/公斤/天(以體表面積計算所得之人體最大建議劑量的0.5倍左右),以及在兔子靜脈注射13毫克元素鐵/公斤/天(以體表面積計算所得之人體最大建議劑量的1.0倍左右),皆未顯示蔗糖鐵注射液會造成不孕或是損害胎兒。但對懷孕婦女尚未有適當且控制良好的研究。由於動物之生殖研究無法完全預測人類之反應,因此,只有在有明確需要時,才可於懷孕期間使用本品。 因針對懷孕婦女尚無充足之臨床試驗,故使用前須嚴密地評估其臨床效益及風險,除非有明確的必要,本品不應使用於懷孕婦女。 懷孕第一期孕婦發生缺鐵性貧血多可以口服鐵劑治療。當臨床效益比對母親及胎兒的風險重要時,本品也僅限於懷孕第二及第三孕期使用。",
+          "content_html": "<p><strong>◆</strong><span style=\"font-family:標楷體;\"><strong>懷孕分級</strong></span><strong>:B</strong></p><ol><li><span style=\"font-family:標楷體;\"><strong>在畸胎性研究中</strong></span><strong>,</strong><span style=\"font-family:標楷體;\"><strong>在大鼠靜脈注射</strong></span><strong>13</strong><span style=\"font-family:標楷體;\"><strong>毫克元素鐵</strong></span><strong>/</strong><span style=\"font-family:標楷體;\"><strong>公斤</strong></span><strong>/</strong><span style=\"font-family:標楷體;\"><strong>天</strong></span><strong>(</strong><span style=\"font-family:標楷體;\"><strong>以體表面積計算所得之人體最大建議劑量的</strong></span><strong>0.5</strong><span style=\"font-family:標楷體;\"><strong>倍左右</strong></span><strong>),</strong><span style=\"font-family:標楷體;\"><strong>以及在兔子靜脈注射</strong></span><strong>13</strong><span style=\"font-family:標楷體;\"><strong>毫克元素鐵</strong></span><strong>/</strong><span style=\"font-family:標楷體;\"><strong>公斤</strong></span><strong>/</strong><span style=\"font-family:標楷體;\"><strong>天</strong></span><strong>(</strong><span style=\"font-family:標楷體;\"><strong>以體表面積計算所得之人體最大建議劑量的</strong></span><strong>1.0</strong><span style=\"font-family:標楷體;\"><strong>倍左右</strong></span><strong>),</strong><span style=\"font-family:標楷體;\"><strong>皆未顯示蔗糖鐵注射液會造成不孕或是損害胎兒。但對懷孕婦女尚未有適當且控制良好的研究。由於動物之生殖研究無法完全預測人類之反應</strong></span><strong>,</strong><span style=\"font-family:標楷體;\"><strong>因此</strong></span><strong>,</strong><span style=\"font-family:標楷體;\"><strong>只有在有明確需要時</strong></span><strong>,</strong><span style=\"font-family:標楷體;\"><strong>才可於懷孕期間使用本品。</strong></span></li><li><span style=\"font-family:標楷體;\"><strong>因針對懷孕婦女尚無充足之臨床試驗</strong></span><strong>,</strong><span style=\"font-family:標楷體;\"><strong>故使用前須嚴密地評估其臨床效益及風險</strong></span><strong>,</strong><span style=\"font-family:標楷體;\"><strong>除非有明確的必要</strong></span><strong>,</strong><span style=\"font-family:標楷體;\"><strong>本品不應使用於懷孕婦女。</strong></span></li><li><span style=\"font-family:標楷體;\"><strong>懷孕第一期孕婦發生缺鐵性貧血多可以口服鐵劑治療。當臨床效益比對母親及胎兒的風險重要時</strong></span><strong>,</strong><span style=\"font-family:標楷體;\"><strong>本品也僅限於懷孕第二及第三孕期使用。</strong></span></li></ol>",
+          "search_text": "6.1\n懷孕\n◆懷孕分級:B 在畸胎性研究中,在大鼠靜脈注射13毫克元素鐵/公斤/天(以體表面積計算所得之人體最大建議劑量的0.5倍左右),以及在兔子靜脈注射13毫克元素鐵/公斤/天(以體表面積計算所得之人體最大建議劑量的1.0倍左右),皆未顯示蔗糖鐵注射液會造成不孕或是損害胎兒。但對懷孕婦女尚未有適當且控制良好的研究。由於動物之生殖研究無法完全預測人類之反應,因此,只有在有明確需要時,才可於懷孕期間使用本品。 因針對懷孕婦女尚無充足之臨床試驗,故使用前須嚴密地評估其臨床效益及風險,除非有明確的必要,本品不應使用於懷孕婦女。 懷孕第一期孕婦發生缺鐵性貧血多可以口服鐵劑治療。當臨床效益比對母親及胎兒的風險重要時,本品也僅限於懷孕第二及第三孕期使用。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.2",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.2",
+          "title": "哺乳",
+          "title_html": "哺乳",
+          "path": [
+            "特殊族群注意事項",
+            "哺乳"
+          ],
+          "content_text": "◆授乳 蔗糖鐵注射液可分泌於大鼠乳汁之中,目前尚不清楚是否會分泌於人類乳汁中。由於許多藥物皆會分泌於人類乳汁之中，授乳婦女使用蔗糖鐵注射液時應小心。",
+          "content_html": "<p><strong>◆</strong><span style=\"font-family:標楷體;\"><strong>授乳</strong></span><br><span style=\"font-family:標楷體;\"><strong>蔗糖鐵注射液可分泌於大鼠乳汁之中</strong></span><strong>,</strong><span style=\"font-family:標楷體;\"><strong>目前尚不清楚是否會分泌於人類乳汁中。由於許多藥物皆會分泌於人類乳汁之中，授乳婦女使用蔗糖鐵注射液時應小心。</strong></span></p>",
+          "search_text": "6.2\n哺乳\n◆授乳 蔗糖鐵注射液可分泌於大鼠乳汁之中,目前尚不清楚是否會分泌於人類乳汁中。由於許多藥物皆會分泌於人類乳汁之中，授乳婦女使用蔗糖鐵注射液時應小心。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.3",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.3",
+          "title": "有生育能力的女性與男性",
+          "title_html": "有生育能力的女性與男性",
+          "path": [
+            "特殊族群注意事項",
+            "有生育能力的女性與男性"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "6.3\n有生育能力的女性與男性",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.4",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.4",
+          "title": "小兒",
+          "title_html": "小兒",
+          "path": [
+            "特殊族群注意事項",
+            "小兒"
+          ],
+          "content_text": "◆兒童使用 蔗糖鐵注射液在兒童患者的安全性和有效性尚未確立。在可供兒童使用蔗糖鐵注射液國家的單一醫療單位,有5位早產嬰兒(體重<1,250克)在使用蔗糖鐵注射液、一些其他藥物以及紅血球生成素期間或是一段時間後,發生壞死性腸炎(necrotizing enterocolitis),其中有兩名已死亡。壞死性腸炎可能是極低體重早產兒容易出現的併發症,對於蔗糖鐵注射液或任何其他藥物,皆無法建立其因果關係。",
+          "content_html": "<p><strong>◆</strong><span style=\"font-family:標楷體;\"><strong>兒童使用</strong></span><br><span style=\"font-family:標楷體;\"><strong>蔗糖鐵注射液在兒童患者的安全性和有效性尚未確立。在可供兒童使用蔗糖鐵注射液國家的單一醫療單位</strong></span><strong>,</strong><span style=\"font-family:標楷體;\"><strong>有</strong></span><strong>5</strong><span style=\"font-family:標楷體;\"><strong>位早產嬰兒</strong></span><strong>(</strong><span style=\"font-family:標楷體;\"><strong>體重</strong></span><strong>&lt;1,250</strong><span style=\"font-family:標楷體;\"><strong>克</strong></span><strong>)</strong><span style=\"font-family:標楷體;\"><strong>在使用蔗糖鐵注射液、一些其他藥物以及紅血球生成素期間或是一段時間後</strong></span><strong>,</strong><span style=\"font-family:標楷體;\"><strong>發生壞死性腸炎</strong></span><strong>(necrotizing enterocolitis),</strong><span style=\"font-family:標楷體;\"><strong>其中有兩名已死亡。壞死性腸炎可能是極低體重早產兒容易出現的併發症</strong></span><strong>,</strong><span style=\"font-family:標楷體;\"><strong>對於蔗糖鐵注射液或任何其他藥物</strong></span><strong>,</strong><span style=\"font-family:標楷體;\"><strong>皆無法建立其因果關係。</strong></span></p>",
+          "search_text": "6.4\n小兒\n◆兒童使用 蔗糖鐵注射液在兒童患者的安全性和有效性尚未確立。在可供兒童使用蔗糖鐵注射液國家的單一醫療單位,有5位早產嬰兒(體重<1,250克)在使用蔗糖鐵注射液、一些其他藥物以及紅血球生成素期間或是一段時間後,發生壞死性腸炎(necrotizing enterocolitis),其中有兩名已死亡。壞死性腸炎可能是極低體重早產兒容易出現的併發症,對於蔗糖鐵注射液或任何其他藥物,皆無法建立其因果關係。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.5",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.5",
+          "title": "老年人",
+          "title_html": "老年人",
+          "path": [
+            "特殊族群注意事項",
+            "老年人"
+          ],
+          "content_text": "◆老人使用 在研究A、B和C中,65歲以上的受試者數目並不多,無法確定他們是否和年輕受試者有不同的反應。在兩個蔗糖鐵注射液上市後的安全性試驗顯示,1,051位患者中,有40%患者年齡≥65歲,其安全性與年輕受試者並無整體上的差異。在其他已報導的臨床經驗中,老年患者和年輕患者在反應上也沒有差異性,但無法排除某些老年人會有較大的敏感性。",
+          "content_html": "<p><strong>◆</strong><span style=\"font-family:標楷體;\"><strong>老人使用</strong></span><br><span style=\"font-family:標楷體;\"><strong>在研究</strong></span><strong>A</strong><span style=\"font-family:標楷體;\"><strong>、</strong></span><strong>B</strong><span style=\"font-family:標楷體;\"><strong>和</strong></span><strong>C</strong><span style=\"font-family:標楷體;\"><strong>中</strong></span><strong>,65</strong><span style=\"font-family:標楷體;\"><strong>歲以上的受試者數目並不多</strong></span><strong>,</strong><span style=\"font-family:標楷體;\"><strong>無法確定他們是否和年輕受試者有不同的反應。在兩個蔗糖鐵注射液上市後的安全性試驗顯示</strong></span><strong>,1,051</strong><span style=\"font-family:標楷體;\"><strong>位患者中</strong></span><strong>,</strong><span style=\"font-family:標楷體;\"><strong>有</strong></span><strong>40%</strong><span style=\"font-family:標楷體;\"><strong>患者年齡</strong></span><strong>≥65</strong><span style=\"font-family:標楷體;\"><strong>歲</strong></span><strong>,</strong><span style=\"font-family:標楷體;\"><strong>其安全性與年輕受試者並無整體上的差異。在其他已報導的臨床經驗中</strong></span><strong>,</strong><span style=\"font-family:標楷體;\"><strong>老年患者和年輕患者在反應上也沒有差異性</strong></span><strong>,</strong><span style=\"font-family:標楷體;\"><strong>但無法排除某些老年人會有較大的敏感性。</strong></span></p>",
+          "search_text": "6.5\n老年人\n◆老人使用 在研究A、B和C中,65歲以上的受試者數目並不多,無法確定他們是否和年輕受試者有不同的反應。在兩個蔗糖鐵注射液上市後的安全性試驗顯示,1,051位患者中,有40%患者年齡≥65歲,其安全性與年輕受試者並無整體上的差異。在其他已報導的臨床經驗中,老年患者和年輕患者在反應上也沒有差異性,但無法排除某些老年人會有較大的敏感性。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.6",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.6",
+          "title": "肝功能不全",
+          "title_html": "肝功能不全",
+          "path": [
+            "特殊族群注意事項",
+            "肝功能不全"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "6.6\n肝功能不全",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.7",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.7",
+          "title": "腎功能不全",
+          "title_html": "腎功能不全",
+          "path": [
+            "特殊族群注意事項",
+            "腎功能不全"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "6.7\n腎功能不全",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.8",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.8",
+          "title": "其他族群",
+          "title_html": "其他族群",
+          "path": [
+            "特殊族群注意事項",
+            "其他族群"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "6.8\n其他族群",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "7",
+          "parent_id": null,
+          "level": 1,
+          "number": "7",
+          "title": "交互作用",
+          "title_html": "交互作用",
+          "path": [
+            "交互作用"
+          ],
+          "content_text": "◆藥物間交互作用 蔗糖鐵注射液之藥物間交互作用尚未被研究。不過正如其它非經腸道給藥之鐵劑,使用蔗糖鐵注射液可能會減少併用口服鐵劑之吸收。蔗糖鐵注射液不應與口服鐵劑併用。",
+          "content_html": "<p><strong>◆</strong><span style=\"font-family:標楷體;\"><strong>藥物間交互作用</strong></span><br><span style=\"font-family:標楷體;\"><strong>蔗糖鐵注射液之藥物間交互作用尚未被研究。不過正如其它非經腸道給藥之鐵劑</strong></span><strong>,</strong><span style=\"font-family:標楷體;\"><strong>使用蔗糖鐵注射液可能會減少併用口服鐵劑之吸收。蔗糖鐵注射液不應與口服鐵劑併用。</strong></span></p>",
+          "search_text": "7\n交互作用\n◆藥物間交互作用 蔗糖鐵注射液之藥物間交互作用尚未被研究。不過正如其它非經腸道給藥之鐵劑,使用蔗糖鐵注射液可能會減少併用口服鐵劑之吸收。蔗糖鐵注射液不應與口服鐵劑併用。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": true
+          }
+        },
+        {
+          "id": "8",
+          "parent_id": null,
+          "level": 1,
+          "number": "8",
+          "title": "副作用/不良反應",
+          "title_html": "副作用/不良反應",
+          "path": [
+            "副作用/不良反應"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "8\n副作用/不良反應",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": true
+          }
+        },
+        {
+          "id": "8.1",
+          "parent_id": "8",
+          "level": 2,
+          "number": "8.1",
+          "title": "臨床重要副作用/不良反應",
+          "title_html": "臨床重要副作用/不良反應",
+          "path": [
+            "副作用/不良反應",
+            "臨床重要副作用/不良反應"
+          ],
+          "content_text": "【不良反應】【依文獻記載】 極少患者有過敏反應、發癢或不快感,遇上述症狀時,宜立即停藥。上述提及的臨床試驗總共涵蓋了231名接受長期血液透析的患者,兩個上市後安全性研究則總共有1,051位接受血液透析的患者參與,這些研究對於蔗糖鐵注射液的使用,提供了充分的證據。在已報告的醫學文獻中,大約有1,600名血液透析患者曾使用過蔗糖鐵注射液治療。這三個療效研究(前面所述的A、B、C)以及兩個上市後研究,已為蔗糖鐵注射液安全性提供了充分的證據,總共涉及了1,282名患者。 第一個上市後安全性研究的評估對象為665名長期血液透析患者,每次透析期間給予100毫克的蔗糖鐵注射液,連續10次透析來治療他們的缺鐵,或是每週1次,為期10週來維持體內的鐵儲存。該研究也收集嚴重不良事件,以及與藥物有關之非嚴重不良事件。第二個上市後安全性研究的評估對象為386名血液透析患者,給予單次劑量的蔗糖鐵注射液(2分鐘緩慢靜脈注射100毫克,或是5分鐘緩慢靜脈注射200毫克) 納入這兩個上市後安全性研究的患者,其平均年齡為59歲,年齡範圍介於20歲至93歲之間。男性佔整個族群的60%。納入這兩個研究的患者,其種族包括黑人(44%)、高加索人(41%)、亞洲人(3%)、西班牙裔(11%)和其他(1%)。 -在研究A、B和C中所觀察到的不良事件: 在這三個研究總共231名接受治療的患者中,不論是否與使用蔗糖鐵注射液有關,有大於5%患者曾被報導出現以下的不良反應:低血壓(36%)、痙攣/腿部痙攣變(23%)、噁心、頭痛、嘔吐和腹瀉。 在這三個研究總共231名接受治療的患者中,不論是否與使用蔗糖鐵注射液有關,有大於1%的患者曾被報導出現不良事件,這些事件可依試驗主持人臨床經驗或COSTART編碼系統,按照身體系統做分類,並在每一個身體系統中,再依發生的比例遞減排列如下。在慢性腎功能衰竭,或是未接受靜脈注射給藥的血液透析患者中某些症狀也可能會看到。 -全身反應:頭痛、發燒、疼痛乏力、不適、疲倦和意外受傷。 -心血管疾病整體:低血壓、胸痛、高血壓、血管內容積增加(hypervolemia)。 -胃腸系統疾患:噁心、嘔吐、腹痛、肝臟酵素升高。 -中樞與週邊神經系統:眩暈。 -肌肉骨骼系統:痙攣/腿部抽筋、肌肉疼痛。 -呼吸系統:呼吸困難、肺炎、咳嗽。 -皮膚及其附屬器官:搔癢、注射部位的反應。 -在兩個上市後安全性研究中所觀察到的不良事件: 這兩個上市後安全性研究的評估對象為665名接受多劑量蔗糖鐵注射液的患者以及386名接受單劑量蔗糖鐵注射液的患者。在多劑量研究中,有72%的患者接受10個劑量的蔗糖鐵注射液,27%接受11至30個劑量,1%接受40至50個劑量,只收集試驗主持人認為與藥物有關的嚴重不良反應及非嚴重不良事件。在1,051名治療的患者中。有大於1%曾被報導出現以下不良事件:充血性心力衰竭、敗血症和味覺異常。 ◆過敏反應 在研究A、B和C,以及兩個上市後安全性研究中,有一些患者曾經經歷輕度或中度的過敏反應,出現哮喘、呼吸困難、低血壓、皮疹或搔癢的症狀。 在這些研究中,並沒有看到與使用蔗糖鐵注射液有關之嚴重或危及生命之反應。在1992至2002年間,使用過蔗糖鐵注射液的患者據估計超過200萬名,在上市後自發性報告系統中,共發現有83例過敏反應的報告,其中包括嚴重或危及生命的反應(過敏性休克、意識喪失或昏倒、支氣管痙攣而呼吸困難、或痙攣) 在這四個美國的臨床試驗總共1,151名患者中,有130名(11%)之前曾經使用過其他的靜脈注射鐵治療,而且據報導是不耐受的(定義為排除進一步使用鐵劑)。當這些患者接受蔗糖鐵注射液治療時,並沒有發生不良事件而排除進一步使用蔗糖鐵注射液。",
+          "content_html": "<p><span style=\"font-family:標楷體;\"><strong>【不良反應】【依文獻記載】</strong></span><br><span style=\"font-family:標楷體;\"><strong>極少患者有過敏反應、發癢或不快感</strong></span><strong>,</strong><span style=\"font-family:標楷體;\"><strong>遇上述症狀時</strong></span><strong>,</strong><span style=\"font-family:標楷體;\"><strong>宜立即停藥。上述提及的臨床試驗總共涵蓋了</strong></span><strong>231</strong><span style=\"font-family:標楷體;\"><strong>名接受長期血液透析的患者</strong></span><strong>,</strong><span style=\"font-family:標楷體;\"><strong>兩個上市後安全性研究則總共有</strong></span><strong>1,051</strong><span style=\"font-family:標楷體;\"><strong>位接受血液透析的患者參與</strong></span><strong>,</strong><span style=\"font-family:標楷體;\"><strong>這些研究對於蔗糖鐵注射液的使用</strong></span><strong>,</strong><span style=\"font-family:標楷體;\"><strong>提供了充分的證據。在已報告的醫學文獻中</strong></span><strong>,</strong><span style=\"font-family:標楷體;\"><strong>大約有</strong></span><strong>1,600</strong><span style=\"font-family:標楷體;\"><strong>名血液透析患者曾使用過蔗糖鐵注射液治療。這三個療效研究</strong></span><strong>(</strong><span style=\"font-family:標楷體;\"><strong>前面所述的</strong></span><strong>A</strong><span style=\"font-family:標楷體;\"><strong>、</strong></span><strong>B</strong><span style=\"font-family:標楷體;\"><strong>、</strong></span><strong>C)</strong><span style=\"font-family:標楷體;\"><strong>以及兩個上市後研究</strong></span><strong>,</strong><span style=\"font-family:標楷體;\"><strong>已為蔗糖鐵注射液安全性提供了充分的證據</strong></span><strong>,</strong><span style=\"font-family:標楷體;\"><strong>總共涉及了</strong></span><strong>1,282</strong><span style=\"font-family:標楷體;\"><strong>名患者。</strong></span><br><span style=\"font-family:標楷體;\"><strong>第一個上市後安全性研究的評估對象為</strong></span><strong>665</strong><span style=\"font-family:標楷體;\"><strong>名長期血液透析患者</strong></span><strong>,</strong><span style=\"font-family:標楷體;\"><strong>每次透析期間給予</strong></span><strong>100</strong><span style=\"font-family:標楷體;\"><strong>毫克的蔗糖鐵注射液</strong></span><strong>,</strong><span style=\"font-family:標楷體;\"><strong>連續</strong></span><strong>10</strong><span style=\"font-family:標楷體;\"><strong>次透析來治療他們的缺鐵</strong></span><strong>,</strong><span style=\"font-family:標楷體;\"><strong>或是每週</strong></span><strong>1</strong><span style=\"font-family:標楷體;\"><strong>次</strong></span><strong>,</strong><span style=\"font-family:標楷體;\"><strong>為期</strong></span><strong>10</strong><span style=\"font-family:標楷體;\"><strong>週來維持體內的鐵儲存。該研究也收集嚴重不良事件</strong></span><strong>,</strong><span style=\"font-family:標楷體;\"><strong>以及與藥物有關之非嚴重不良事件。第二個上市後安全性研究的評估對象為</strong></span><strong>386</strong><span style=\"font-family:標楷體;\"><strong>名血液透析患者</strong></span><strong>,</strong><span style=\"font-family:標楷體;\"><strong>給予單次劑量的蔗糖鐵注射液</strong></span><strong>(2</strong><span style=\"font-family:標楷體;\"><strong>分鐘緩慢靜脈注射</strong></span><strong>100</strong><span style=\"font-family:標楷體;\"><strong>毫克</strong></span><strong>,</strong><span style=\"font-family:標楷體;\"><strong>或是</strong></span><strong>5</strong><span style=\"font-family:標楷體;\"><strong>分鐘緩慢靜脈注射</strong></span><strong>200</strong><span style=\"font-family:標楷體;\"><strong>毫克</strong></span><strong>)&nbsp;</strong><span style=\"font-family:標楷體;\"><strong>納入這兩個上市後安全性研究的患者</strong></span><strong>,</strong><span style=\"font-family:標楷體;\"><strong>其平均年齡為</strong></span><strong>59</strong><span style=\"font-family:標楷體;\"><strong>歲</strong></span><strong>,</strong><span style=\"font-family:標楷體;\"><strong>年齡範圍介於</strong></span><strong>20</strong><span style=\"font-family:標楷體;\"><strong>歲至</strong></span><strong>93</strong><span style=\"font-family:標楷體;\"><strong>歲之間。男性佔整個族群的</strong></span><strong>60%</strong><span style=\"font-family:標楷體;\"><strong>。納入這兩個研究的患者</strong></span><strong>,</strong><span style=\"font-family:標楷體;\"><strong>其種族包括黑人</strong></span><strong>(44%)</strong><span style=\"font-family:標楷體;\"><strong>、高加索人</strong></span><strong>(41%)</strong><span style=\"font-family:標楷體;\"><strong>、亞洲人</strong></span><strong>(3%)</strong><span style=\"font-family:標楷體;\"><strong>、西班牙裔</strong></span><strong>(11%)</strong><span style=\"font-family:標楷體;\"><strong>和其他</strong></span><strong>(1%)</strong><span style=\"font-family:標楷體;\"><strong>。</strong></span><br><strong>-</strong><span style=\"font-family:標楷體;\"><strong>在研究</strong></span><strong>A</strong><span style=\"font-family:標楷體;\"><strong>、</strong></span><strong>B</strong><span style=\"font-family:標楷體;\"><strong>和</strong></span><strong>C</strong><span style=\"font-family:標楷體;\"><strong>中所觀察到的不良事件</strong></span><strong>:</strong><br><span style=\"font-family:標楷體;\"><strong>在這三個研究總共</strong></span><strong>231</strong><span style=\"font-family:標楷體;\"><strong>名接受治療的患者中</strong></span><strong>,</strong><span style=\"font-family:標楷體;\"><strong>不論是否與使用蔗糖鐵注射液有關</strong></span><strong>,</strong><span style=\"font-family:標楷體;\"><strong>有大於</strong></span><strong>5%</strong><span style=\"font-family:標楷體;\"><strong>患者曾被報導出現以下的不良反應</strong></span><strong>:</strong><span style=\"font-family:標楷體;\"><strong>低血壓</strong></span><strong>(36%)</strong><span style=\"font-family:標楷體;\"><strong>、痙攣</strong></span><strong>/</strong><span style=\"font-family:標楷體;\"><strong>腿部痙攣變</strong></span><strong>(23%)</strong><span style=\"font-family:標楷體;\"><strong>、噁心、頭痛、嘔吐和腹瀉。</strong></span><br><span style=\"font-family:標楷體;\"><strong>在這三個研究總共</strong></span><strong>231</strong><span style=\"font-family:標楷體;\"><strong>名接受治療的患者中</strong></span><strong>,</strong><span style=\"font-family:標楷體;\"><strong>不論是否與使用蔗糖鐵注射液有關</strong></span><strong>,</strong><span style=\"font-family:標楷體;\"><strong>有大於</strong></span><strong>1%</strong><span style=\"font-family:標楷體;\"><strong>的患者曾被報導出現不良事件</strong></span><strong>,</strong><span style=\"font-family:標楷體;\"><strong>這些事件可依試驗主持人臨床經驗或</strong></span><strong>COSTART</strong><span style=\"font-family:標楷體;\"><strong>編碼系統</strong></span><strong>,</strong><span style=\"font-family:標楷體;\"><strong>按照身體系統做分類</strong></span><strong>,</strong><span style=\"font-family:標楷體;\"><strong>並在每一個身體系統中</strong></span><strong>,</strong><span style=\"font-family:標楷體;\"><strong>再依發生的比例遞減排列如下。在慢性腎功能衰竭</strong></span><strong>,</strong><span style=\"font-family:標楷體;\"><strong>或是未接受靜脈注射給藥的血液透析患者中某些症狀也可能會看到。</strong></span><br><strong>-</strong><span style=\"font-family:標楷體;\"><strong>全身反應</strong></span><strong>:</strong><span style=\"font-family:標楷體;\"><strong>頭痛、發燒、疼痛乏力、不適、疲倦和意外受傷。</strong></span><br><strong>-</strong><span style=\"font-family:標楷體;\"><strong>心血管疾病整體</strong></span><strong>:</strong><span style=\"font-family:標楷體;\"><strong>低血壓、胸痛、高血壓、血管內容積增加</strong></span><strong>(hypervolemia)</strong><span style=\"font-family:標楷體;\"><strong>。</strong></span><br><strong>-</strong><span style=\"font-family:標楷體;\"><strong>胃腸系統疾患</strong></span><strong>:</strong><span style=\"font-family:標楷體;\"><strong>噁心、嘔吐、腹痛、肝臟酵素升高。</strong></span><br><strong>-</strong><span style=\"font-family:標楷體;\"><strong>中樞與週邊神經系統</strong></span><strong>:</strong><span style=\"font-family:標楷體;\"><strong>眩暈。</strong></span><br><strong>-</strong><span style=\"font-family:標楷體;\"><strong>肌肉骨骼系統</strong></span><strong>:</strong><span style=\"font-family:標楷體;\"><strong>痙攣</strong></span><strong>/</strong><span style=\"font-family:標楷體;\"><strong>腿部抽筋、肌肉疼痛。</strong></span><br><strong>-</strong><span style=\"font-family:標楷體;\"><strong>呼吸系統</strong></span><strong>:</strong><span style=\"font-family:標楷體;\"><strong>呼吸困難、肺炎、咳嗽。</strong></span><br><strong>-</strong><span style=\"font-family:標楷體;\"><strong>皮膚及其附屬器官</strong></span><strong>:</strong><span style=\"font-family:標楷體;\"><strong>搔癢、注射部位的反應。</strong></span><br><strong>-</strong><span style=\"font-family:標楷體;\"><strong>在兩個上市後安全性研究中所觀察到的不良事件</strong></span><strong>:</strong><br><span style=\"font-family:標楷體;\"><strong>這兩個上市後安全性研究的評估對象為</strong></span><strong>665</strong><span style=\"font-family:標楷體;\"><strong>名接受多劑量蔗糖鐵注射液的患者以及</strong></span><strong>386</strong><span style=\"font-family:標楷體;\"><strong>名接受單劑量蔗糖鐵注射液的患者。在多劑量研究中</strong></span><strong>,</strong><span style=\"font-family:標楷體;\"><strong>有</strong></span><strong>72%</strong><span style=\"font-family:標楷體;\"><strong>的患者接受</strong></span><strong>10</strong><span style=\"font-family:標楷體;\"><strong>個劑量的蔗糖鐵注射液</strong></span><strong>,27%</strong><span style=\"font-family:標楷體;\"><strong>接受</strong></span><strong>11</strong><span style=\"font-family:標楷體;\"><strong>至</strong></span><strong>30</strong><span style=\"font-family:標楷體;\"><strong>個劑量</strong></span><strong>,1%</strong><span style=\"font-family:標楷體;\"><strong>接受</strong></span><strong>40</strong><span style=\"font-family:標楷體;\"><strong>至</strong></span><strong>50</strong><span style=\"font-family:標楷體;\"><strong>個劑量</strong></span><strong>,</strong><span style=\"font-family:標楷體;\"><strong>只收集試驗主持人認為與藥物有關的嚴重不良反應及非嚴重不良事件。在</strong></span><strong>1,051</strong><span style=\"font-family:標楷體;\"><strong>名治療的患者中。有大於</strong></span><strong>1%</strong><span style=\"font-family:標楷體;\"><strong>曾被報導出現以下不良事件</strong></span><strong>:</strong><span style=\"font-family:標楷體;\"><strong>充血性心力衰竭、敗血症和味覺異常。</strong></span><br><strong>◆</strong><span style=\"font-family:標楷體;\"><strong>過敏反應</strong></span><br><span style=\"font-family:標楷體;\"><strong>在研究</strong></span><strong>A</strong><span style=\"font-family:標楷體;\"><strong>、</strong></span><strong>B</strong><span style=\"font-family:標楷體;\"><strong>和</strong></span><strong>C,</strong><span style=\"font-family:標楷體;\"><strong>以及兩個上市後安全性研究中</strong></span><strong>,</strong><span style=\"font-family:標楷體;\"><strong>有一些患者曾經經歷輕度或中度的過敏反應</strong></span><strong>,</strong><span style=\"font-family:標楷體;\"><strong>出現哮喘、呼吸困難、低血壓、皮疹或搔癢的症狀。</strong></span><br><span style=\"font-family:標楷體;\"><strong>在這些研究中</strong></span><strong>,</strong><span style=\"font-family:標楷體;\"><strong>並沒有看到與使用蔗糖鐵注射液有關之嚴重或危及生命之反應。在</strong></span><strong>1992</strong><span style=\"font-family:標楷體;\"><strong>至</strong></span><strong>2002</strong><span style=\"font-family:標楷體;\"><strong>年間</strong></span><strong>,</strong><span style=\"font-family:標楷體;\"><strong>使用過蔗糖鐵注射液的患者據估計超過</strong></span><strong>200</strong><span style=\"font-family:標楷體;\"><strong>萬名</strong></span><strong>,</strong><span style=\"font-family:標楷體;\"><strong>在上市後自發性報告系統中</strong></span><strong>,</strong><span style=\"font-family:標楷體;\"><strong>共發現有</strong></span><strong>83</strong><span style=\"font-family:標楷體;\"><strong>例過敏反應的報告</strong></span><strong>,</strong><span style=\"font-family:標楷體;\"><strong>其中包括嚴重或危及生命的反應</strong></span><strong>(</strong><span style=\"font-family:標楷體;\"><strong>過敏性休克、意識喪失或昏倒、支氣管痙攣而呼吸困難、或痙攣</strong></span><strong>)</strong><br><span style=\"font-family:標楷體;\"><strong>在這四個美國的臨床試驗總共</strong></span><strong>1,151</strong><span style=\"font-family:標楷體;\"><strong>名患者中</strong></span><strong>,</strong><span style=\"font-family:標楷體;\"><strong>有</strong></span><strong>130</strong><span style=\"font-family:標楷體;\"><strong>名</strong></span><strong>(11%)</strong><span style=\"font-family:標楷體;\"><strong>之前曾經使用過其他的靜脈注射鐵治療</strong></span><strong>,</strong><span style=\"font-family:標楷體;\"><strong>而且據報導是不耐受的</strong></span><strong>(</strong><span style=\"font-family:標楷體;\"><strong>定義為排除進一步使用鐵劑</strong></span><strong>)</strong><span style=\"font-family:標楷體;\"><strong>。當這些患者接受蔗糖鐵注射液治療時</strong></span><strong>,</strong><span style=\"font-family:標楷體;\"><strong>並沒有發生不良事件而排除進一步使用蔗糖鐵注射液。</strong></span></p>",
+          "search_text": "8.1\n臨床重要副作用/不良反應\n【不良反應】【依文獻記載】 極少患者有過敏反應、發癢或不快感,遇上述症狀時,宜立即停藥。上述提及的臨床試驗總共涵蓋了231名接受長期血液透析的患者,兩個上市後安全性研究則總共有1,051位接受血液透析的患者參與,這些研究對於蔗糖鐵注射液的使用,提供了充分的證據。在已報告的醫學文獻中,大約有1,600名血液透析患者曾使用過蔗糖鐵注射液治療。這三個療效研究(前面所述的A、B、C)以及兩個上市後研究,已為蔗糖鐵注射液安全性提供了充分的證據,總共涉及了1,282名患者。 第一個上市後安全性研究的評估對象為665名長期血液透析患者,每次透析期間給予100毫克的蔗糖鐵注射液,連續10次透析來治療他們的缺鐵,或是每週1次,為期10週來維持體內的鐵儲存。該研究也收集嚴重不良事件,以及與藥物有關之非嚴重不良事件。第二個上市後安全性研究的評估對象為386名血液透析患者,給予單次劑量的蔗糖鐵注射液(2分鐘緩慢靜脈注射100毫克,或是5分鐘緩慢靜脈注射200毫克) 納入這兩個上市後安全性研究的患者,其平均年齡為59歲,年齡範圍介於20歲至93歲之間。男性佔整個族群的60%。納入這兩個研究的患者,其種族包括黑人(44%)、高加索人(41%)、亞洲人(3%)、西班牙裔(11%)和其他(1%)。 -在研究A、B和C中所觀察到的不良事件: 在這三個研究總共231名接受治療的患者中,不論是否與使用蔗糖鐵注射液有關,有大於5%患者曾被報導出現以下的不良反應:低血壓(36%)、痙攣/腿部痙攣變(23%)、噁心、頭痛、嘔吐和腹瀉。 在這三個研究總共231名接受治療的患者中,不論是否與使用蔗糖鐵注射液有關,有大於1%的患者曾被報導出現不良事件,這些事件可依試驗主持人臨床經驗或COSTART編碼系統,按照身體系統做分類,並在每一個身體系統中,再依發生的比例遞減排列如下。在慢性腎功能衰竭,或是未接受靜脈注射給藥的血液透析患者中某些症狀也可能會看到。 -全身反應:頭痛、發燒、疼痛乏力、不適、疲倦和意外受傷。 -心血管疾病整體:低血壓、胸痛、高血壓、血管內容積增加(hypervolemia)。 -胃腸系統疾患:噁心、嘔吐、腹痛、肝臟酵素升高。 -中樞與週邊神經系統:眩暈。 -肌肉骨骼系統:痙攣/腿部抽筋、肌肉疼痛。 -呼吸系統:呼吸困難、肺炎、咳嗽。 -皮膚及其附屬器官:搔癢、注射部位的反應。 -在兩個上市後安全性研究中所觀察到的不良事件: 這兩個上市後安全性研究的評估對象為665名接受多劑量蔗糖鐵注射液的患者以及386名接受單劑量蔗糖鐵注射液的患者。在多劑量研究中,有72%的患者接受10個劑量的蔗糖鐵注射液,27%接受11至30個劑量,1%接受40至50個劑量,只收集試驗主持人認為與藥物有關的嚴重不良反應及非嚴重不良事件。在1,051名治療的患者中。有大於1%曾被報導出現以下不良事件:充血性心力衰竭、敗血症和味覺異常。 ◆過敏反應 在研究A、B和C,以及兩個上市後安全性研究中,有一些患者曾經經歷輕度或中度的過敏反應,出現哮喘、呼吸困難、低血壓、皮疹或搔癢的症狀。 在這些研究中,並沒有看到與使用蔗糖鐵注射液有關之嚴重或危及生命之反應。在1992至2002年間,使用過蔗糖鐵注射液的患者據估計超過200萬名,在上市後自發性報告系統中,共發現有83例過敏反應的報告,其中包括嚴重或危及生命的反應(過敏性休克、意識喪失或昏倒、支氣管痙攣而呼吸困難、或痙攣) 在這四個美國的臨床試驗總共1,151名患者中,有130名(11%)之前曾經使用過其他的靜脈注射鐵治療,而且據報導是不耐受的(定義為排除進一步使用鐵劑)。當這些患者接受蔗糖鐵注射液治療時,並沒有發生不良事件而排除進一步使用蔗糖鐵注射液。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "8.2",
+          "parent_id": "8",
+          "level": 2,
+          "number": "8.2",
+          "title": "臨床試驗經驗",
+          "title_html": "臨床試驗經驗",
+          "path": [
+            "副作用/不良反應",
+            "臨床試驗經驗"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "8.2\n臨床試驗經驗",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "8.3",
+          "parent_id": "8",
+          "level": 2,
+          "number": "8.3",
+          "title": "上市後經驗",
+          "title_html": "上市後經驗",
+          "path": [
+            "副作用/不良反應",
+            "上市後經驗"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "8.3\n上市後經驗",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "9",
+          "parent_id": null,
+          "level": 1,
+          "number": "9",
+          "title": "過量",
+          "title_html": "過量",
+          "path": [
+            "過量"
+          ],
+          "content_text": "【藥物過量】【依文獻記載】 蔗糖鐵的劑量若超過需求,可能造成鐵堆積在儲存部位,導致鐵質沉積症(hemosiderosis) 定期監測鐵參數,例如:血清鐵蛋白和運鐵蛋白飽和度,將有助於鑑別鐵堆積。蔗糖鐵注射液不應給予鐵過量的患者使用,當血清鐵蛋白值等於或超過既定基準時,應停止給藥。 對治療無效之貧血常被誤為缺鐵性貧血來治療,此時應特別小心以避免鐵過量。 與投藥過量或輸注蔗糖鐵注射液太快有關之症狀,包括低血壓、呼吸困難、頭痛、嘔吐、噁心、頭暈、關節疼痛、感覺異常、腹部和肌肉疼痛、水腫、和心血管衰弱(cardiovascular collapse)。 大部分的症狀可經由靜脈注射投與氫羥腎上腺皮質素(hydrocortisone)和/或抗組織胺藥成功地治療。如所建議的輸注溶液,或是使用較慢的速度滴注,也可減輕症狀。 ◆臨床前試驗數據【依文獻記載】 在小鼠單次靜脈注射150毫克元素/公斤的蔗糖鐵注射液(以體表面積計算所得之人類最大建議劑量的3倍左右),以及對大鼠單次靜脈注射100毫克元素鐵/公斤的蔗糖鐵注射液(以體表面積計算所得之人類最大建議劑量的8倍左右),皆會致命。 這些急性中毒症狀有鎮靜、活動力降低(hypoactivity)、眼睛蒼白、胃腸道和肺部出血。﻿﻿",
+          "content_html": "<p><span style=\"font-family:標楷體;\"><strong>【藥物過量】【依文獻記載】</strong></span><br><span style=\"font-family:標楷體;\"><strong>蔗糖鐵的劑量若超過需求</strong></span><strong>,</strong><span style=\"font-family:標楷體;\"><strong>可能造成鐵堆積在儲存部位</strong></span><strong>,</strong><span style=\"font-family:標楷體;\"><strong>導致鐵質沉積症</strong></span><strong>(hemosiderosis) </strong><span style=\"font-family:標楷體;\"><strong>定期監測鐵參數</strong></span><strong>,</strong><span style=\"font-family:標楷體;\"><strong>例如</strong></span><strong>:</strong><span style=\"font-family:標楷體;\"><strong>血清鐵蛋白和運鐵蛋白飽和度</strong></span><strong>,</strong><span style=\"font-family:標楷體;\"><strong>將有助於鑑別鐵堆積。蔗糖鐵注射液不應給予鐵過量的患者使用</strong></span><strong>,</strong><span style=\"font-family:標楷體;\"><strong>當血清鐵蛋白值等於或超過既定基準時</strong></span><strong>,</strong><span style=\"font-family:標楷體;\"><strong>應停止給藥。</strong></span><br><span style=\"font-family:標楷體;\"><strong>對治療無效之貧血常被誤為缺鐵性貧血來治療</strong></span><strong>,</strong><span style=\"font-family:標楷體;\"><strong>此時應特別小心以避免鐵過量。</strong></span><br><span style=\"font-family:標楷體;\"><strong>與投藥過量或輸注蔗糖鐵注射液太快有關之症狀</strong></span><strong>,</strong><span style=\"font-family:標楷體;\"><strong>包括低血壓、呼吸困難、頭痛、嘔吐、噁心、頭暈、關節疼痛、感覺異常、腹部和肌肉疼痛、水腫、和心血管衰弱</strong></span><strong>(cardiovascular collapse)</strong><span style=\"font-family:標楷體;\"><strong>。</strong></span><br><span style=\"font-family:標楷體;\"><strong>大部分的症狀可經由靜脈注射投與氫羥腎上腺皮質素</strong></span><strong>(hydrocortisone)</strong><span style=\"font-family:標楷體;\"><strong>和</strong></span><strong>/</strong><span style=\"font-family:標楷體;\"><strong>或抗組織胺藥成功地治療。如所建議的輸注溶液</strong></span><strong>,</strong><span style=\"font-family:標楷體;\"><strong>或是使用較慢的速度滴注</strong></span><strong>,</strong><span style=\"font-family:標楷體;\"><strong>也可減輕症狀。</strong></span></p><p><span style=\"font-family:標楷體;\"><strong>◆<span>臨床前試驗數據【依文獻記載】</span><br><span>在小鼠單次靜脈注射</span>150<span>毫克元素</span>/<span>公斤的蔗糖鐵注射液</span>(<span>以體表面積計算所得之人類最大建議劑量的</span>3<span>倍左右</span>),<span>以及對大鼠單次靜脈注射</span>100<span>毫克元素鐵</span>/<span>公斤的蔗糖鐵注射液</span>(<span>以體表面積計算所得之人類最大建議劑量的</span>8<span>倍左右</span>),<span>皆會致命。</span><br><span>這些急性中毒症狀有鎮靜、活動力降低</span>(hypoactivity)<span>、眼睛蒼白、胃腸道和肺部出血。</span>﻿﻿</strong></span></p>",
+          "search_text": "9\n過量\n【藥物過量】【依文獻記載】 蔗糖鐵的劑量若超過需求,可能造成鐵堆積在儲存部位,導致鐵質沉積症(hemosiderosis) 定期監測鐵參數,例如:血清鐵蛋白和運鐵蛋白飽和度,將有助於鑑別鐵堆積。蔗糖鐵注射液不應給予鐵過量的患者使用,當血清鐵蛋白值等於或超過既定基準時,應停止給藥。 對治療無效之貧血常被誤為缺鐵性貧血來治療,此時應特別小心以避免鐵過量。 與投藥過量或輸注蔗糖鐵注射液太快有關之症狀,包括低血壓、呼吸困難、頭痛、嘔吐、噁心、頭暈、關節疼痛、感覺異常、腹部和肌肉疼痛、水腫、和心血管衰弱(cardiovascular collapse)。 大部分的症狀可經由靜脈注射投與氫羥腎上腺皮質素(hydrocortisone)和/或抗組織胺藥成功地治療。如所建議的輸注溶液,或是使用較慢的速度滴注,也可減輕症狀。 ◆臨床前試驗數據【依文獻記載】 在小鼠單次靜脈注射150毫克元素/公斤的蔗糖鐵注射液(以體表面積計算所得之人類最大建議劑量的3倍左右),以及對大鼠單次靜脈注射100毫克元素鐵/公斤的蔗糖鐵注射液(以體表面積計算所得之人類最大建議劑量的8倍左右),皆會致命。 這些急性中毒症狀有鎮靜、活動力降低(hypoactivity)、眼睛蒼白、胃腸道和肺部出血。﻿﻿",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": true
+          }
+        },
+        {
+          "id": "10",
+          "parent_id": null,
+          "level": 1,
+          "number": "10",
+          "title": "藥理特性",
+          "title_html": "藥理特性",
+          "path": [
+            "藥理特性"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "10\n藥理特性",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "10.1",
+          "parent_id": "10",
+          "level": 2,
+          "number": "10.1",
+          "title": "作用機轉",
+          "title_html": "作用機轉",
+          "path": [
+            "藥理特性",
+            "作用機轉"
+          ],
+          "content_text": "目前尚無資訊",
+          "content_html": "<p><span style=\"font-family:標楷體;\">目前尚無資訊</span></p>",
+          "search_text": "10.1\n作用機轉\n目前尚無資訊",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "10.2",
+          "parent_id": "10",
+          "level": 2,
+          "number": "10.2",
+          "title": "藥效藥理特性",
+          "title_html": "藥效藥理特性",
+          "path": [
+            "藥理特性",
+            "藥效藥理特性"
+          ],
+          "content_text": "【臨床藥理學】【依文獻記載】 ◆藥效學 靜脈注射蔗糖鐵注射液後,蔗糖鐵經網狀內皮系統(Reticuloendothelial system)解離為鐵和蔗糖。22位接受紅血球生成素(重組人類紅血球生成素)治療的血液透析患者,每週給予三次每次含100毫克元素鐵的蔗糖鐵,為期三週,在使用蔗糖鐵治療後四週,其血清中的鐵(serum iron)和鐵蛋白(serum ferritin)明顯增加,而總鐵結合容量(total iron binding capacity)能力明顯下降。",
+          "content_html": "<p><span style=\"font-family:標楷體;\">【臨床藥理學】【依文獻記載】</span><br>◆<span style=\"font-family:標楷體;\">藥效學</span><br><span style=\"font-family:標楷體;\">靜脈注射蔗糖鐵注射液後</span>,<span style=\"font-family:標楷體;\">蔗糖鐵經網狀內皮系統</span>(Reticuloendothelial system)<span style=\"font-family:標楷體;\">解離為鐵和蔗糖。</span>22<span style=\"font-family:標楷體;\">位接受紅血球生成素</span>(<span style=\"font-family:標楷體;\">重組人類紅血球生成素</span>)<span style=\"font-family:標楷體;\">治療的血液透析患者</span>,<span style=\"font-family:標楷體;\">每週給予三次每次含</span>100<span style=\"font-family:標楷體;\">毫克元素鐵的蔗糖鐵</span>,<span style=\"font-family:標楷體;\">為期三週</span>,<span style=\"font-family:標楷體;\">在使用蔗糖鐵治療後四週</span>,<span style=\"font-family:標楷體;\">其血清中的鐵</span>(serum iron)<span style=\"font-family:標楷體;\">和鐵蛋白</span>(serum ferritin)<span style=\"font-family:標楷體;\">明顯增加</span>,<span style=\"font-family:標楷體;\">而總鐵結合容量</span>(total iron binding capacity)<span style=\"font-family:標楷體;\">能力明顯下降。</span></p>",
+          "search_text": "10.2\n藥效藥理特性\n【臨床藥理學】【依文獻記載】 ◆藥效學 靜脈注射蔗糖鐵注射液後,蔗糖鐵經網狀內皮系統(Reticuloendothelial system)解離為鐵和蔗糖。22位接受紅血球生成素(重組人類紅血球生成素)治療的血液透析患者,每週給予三次每次含100毫克元素鐵的蔗糖鐵,為期三週,在使用蔗糖鐵治療後四週,其血清中的鐵(serum iron)和鐵蛋白(serum ferritin)明顯增加,而總鐵結合容量(total iron binding capacity)能力明顯下降。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "10.3",
+          "parent_id": "10",
+          "level": 2,
+          "number": "10.3",
+          "title": "臨床前安全性資料",
+          "title_html": "臨床前安全性資料",
+          "path": [
+            "藥理特性",
+            "臨床前安全性資料"
+          ],
+          "content_text": "目前尚無資訊﻿﻿",
+          "content_html": "<p><span>目前尚無資訊</span>﻿﻿</p>",
+          "search_text": "10.3\n臨床前安全性資料\n目前尚無資訊﻿﻿",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "11",
+          "parent_id": null,
+          "level": 1,
+          "number": "11",
+          "title": "藥物動力學特性",
+          "title_html": "藥物動力學特性",
+          "path": [
+            "藥物動力學特性"
+          ],
+          "content_text": "【臨床藥理學】【依文獻記載】 ◆藥物動力學 予健康成人靜脈注射蔗糖鐵注射液後,其體內的鐵呈現一級動力學特性。清除半衰期為6小時,總清除率為1.2升/小時,非穩定態的分佈體積為10.0升,穩定態的分佈體積為7.9升。由於鐵在血清中的排除,是視體內鐵儲存與組織利用鐵之需求而定,因此,使用蔗糖鐵注射液治療之缺鐵性患者,其鐵的血清清除率預期會比健康人來得迅速。年齡與性別對蔗糖鐵注射液的藥物動力學影響尚未被研究。 蔗糖鐵注射液無法通過CA210(百特)高效率(CA210(Baxter)High Efficiency)透析膜或費森尤斯F80A高透量(Fresenius F80A High Flux)透析膜。體外研究顯示,在透析液中蔗糖鐵的含量是低於可分析之檢測程度(小於兩百萬分之一)。 ◆分佈 健康成人靜脈注射蔗糖鐵注射液後,其體內的鐵主要分佈在血液中,並有一定程鐵度的鐵分佈於血管外液,一研究評估缺鐵性患者使用含有100毫克已標定之元素鐵(52Fe/59Fe),結果顯示,投予的元素鐵會大量的分佈在肝臟、脾臟和骨髓,其中骨髓亦是鐵的捕集室,且分佈體積為不可逆。 ◆代謝和排除 靜脈注射蔗糖鐵注射液後,蔗糖鐵會被網狀內皮系統(Reticuloendothelial system)解離為鐵和蔗糖,蔗糖部分主要經由尿液排除。12位健康成人(9位女性、3位男性,年齡介於32至52歲)以單劑量注射含有1,510毫克蔗糖和100毫克元素鐵的蔗糖鐵注射液之評估研究,結果發現,在投藥4小時及24小時後,分別有68.3%及75.4%的蔗糖經由尿液排除。有一部份的鐵也經由尿液排除。運鐵蛋白(transferrin)和運鐵蛋白受體的值在投藥後並不會立即改變。另一研究評估26位(23位女性、3位男性,年齡介於16至60歲)接受紅血球生成素治療之貧血患者，以單次靜脈注射含有500至700毫克元素鐵的蔗糖鐵注射液,結果顯示,約5%的鐵在給藥24小時後經由尿液排除。",
+          "content_html": "<p><span style=\"font-family:標楷體;\">【臨床藥理學】【依文獻記載】</span><br>◆<span style=\"font-family:標楷體;\">藥物動力學</span><br><span style=\"font-family:標楷體;\">予健康成人靜脈注射蔗糖鐵注射液後</span>,<span style=\"font-family:標楷體;\">其體內的鐵呈現一級動力學特性。清除半衰期為</span>6<span style=\"font-family:標楷體;\">小時</span>,<span style=\"font-family:標楷體;\">總清除率為</span>1.2<span style=\"font-family:標楷體;\">升</span>/<span style=\"font-family:標楷體;\">小時</span>,<span style=\"font-family:標楷體;\">非穩定態的分佈體積為</span>10.0<span style=\"font-family:標楷體;\">升</span>,<span style=\"font-family:標楷體;\">穩定態的分佈體積為</span>7.9<span style=\"font-family:標楷體;\">升。由於鐵在血清中的排除</span>,<span style=\"font-family:標楷體;\">是視體內鐵儲存與組織利用鐵之需求而定</span>,<span style=\"font-family:標楷體;\">因此</span>,<span style=\"font-family:標楷體;\">使用蔗糖鐵注射液治療之缺鐵性患者</span>,<span style=\"font-family:標楷體;\">其鐵的血清清除率預期會比健康人來得迅速。年齡與性別對蔗糖鐵注射液的藥物動力學影響尚未被研究。</span><br><span style=\"font-family:標楷體;\">蔗糖鐵注射液無法通過</span>CA210(<span style=\"font-family:標楷體;\">百特</span>)<span style=\"font-family:標楷體;\">高效率</span>(CA210(Baxter)High Efficiency)<span style=\"font-family:標楷體;\">透析膜或費森尤斯</span>F80A<span style=\"font-family:標楷體;\">高透量</span>(Fresenius F80A High Flux)<span style=\"font-family:標楷體;\">透析膜。體外研究顯示</span>,<span style=\"font-family:標楷體;\">在透析液中蔗糖鐵的含量是低於可分析之檢測程度</span>(<span style=\"font-family:標楷體;\">小於兩百萬分之一</span>)<span style=\"font-family:標楷體;\">。</span><br>◆<span style=\"font-family:標楷體;\">分佈</span><br><span style=\"font-family:標楷體;\">健康成人靜脈注射蔗糖鐵注射液後</span>,<span style=\"font-family:標楷體;\">其體內的鐵主要分佈在血液中</span>,<span style=\"font-family:標楷體;\">並有一定程鐵度的鐵分佈於血管外液</span>,<span style=\"font-family:標楷體;\">一研究評估缺鐵性患者使用含有</span>100<span style=\"font-family:標楷體;\">毫克已標定之元素鐵</span>(52Fe/59Fe),<span style=\"font-family:標楷體;\">結果顯示</span>,<span style=\"font-family:標楷體;\">投予的元素鐵會大量的分佈在肝臟、脾臟和骨髓</span>,<span style=\"font-family:標楷體;\">其中骨髓亦是鐵的捕集室</span>,<span style=\"font-family:標楷體;\">且分佈體積為不可逆。</span><br>◆<span style=\"font-family:標楷體;\">代謝和排除</span><br><span style=\"font-family:標楷體;\">靜脈注射蔗糖鐵注射液後</span>,<span style=\"font-family:標楷體;\">蔗糖鐵會被網狀內皮系統</span>(Reticuloendothelial system)<span style=\"font-family:標楷體;\">解離為鐵和蔗糖</span>,<span style=\"font-family:標楷體;\">蔗糖部分主要經由尿液排除。</span>12<span style=\"font-family:標楷體;\">位健康成人</span>(9<span style=\"font-family:標楷體;\">位女性、</span>3<span style=\"font-family:標楷體;\">位男性</span>,<span style=\"font-family:標楷體;\">年齡介於</span>32<span style=\"font-family:標楷體;\">至</span>52<span style=\"font-family:標楷體;\">歲</span>)<span style=\"font-family:標楷體;\">以單劑量注射含有</span>1,510<span style=\"font-family:標楷體;\">毫克蔗糖和</span>100<span style=\"font-family:標楷體;\">毫克元素鐵的蔗糖鐵注射液之評估研究</span>,<span style=\"font-family:標楷體;\">結果發現</span>,<span style=\"font-family:標楷體;\">在投藥</span>4<span style=\"font-family:標楷體;\">小時及</span>24<span style=\"font-family:標楷體;\">小時後</span>,<span style=\"font-family:標楷體;\">分別有</span>68.3%<span style=\"font-family:標楷體;\">及</span>75.4%<span style=\"font-family:標楷體;\">的蔗糖經由尿液排除。有一部份的鐵也經由尿液排除。運鐵蛋白</span>(transferrin)<span style=\"font-family:標楷體;\">和運鐵蛋白受體的值在投藥後並不會立即改變。另一研究評估</span>26<span style=\"font-family:標楷體;\">位</span>(23<span style=\"font-family:標楷體;\">位女性、</span>3<span style=\"font-family:標楷體;\">位男性</span>,<span style=\"font-family:標楷體;\">年齡介於</span>16<span style=\"font-family:標楷體;\">至</span>60<span style=\"font-family:標楷體;\">歲</span>)<span style=\"font-family:標楷體;\">接受紅血球生成素治療之貧血患者，以單次靜脈注射含有</span>500<span style=\"font-family:標楷體;\">至</span>700<span style=\"font-family:標楷體;\">毫克元素鐵的蔗糖鐵注射液</span>,<span style=\"font-family:標楷體;\">結果顯示</span>,<span style=\"font-family:標楷體;\">約</span>5%<span style=\"font-family:標楷體;\">的鐵在給藥</span>24<span style=\"font-family:標楷體;\">小時後經由尿液排除。</span></p>",
+          "search_text": "11\n藥物動力學特性\n【臨床藥理學】【依文獻記載】 ◆藥物動力學 予健康成人靜脈注射蔗糖鐵注射液後,其體內的鐵呈現一級動力學特性。清除半衰期為6小時,總清除率為1.2升/小時,非穩定態的分佈體積為10.0升,穩定態的分佈體積為7.9升。由於鐵在血清中的排除,是視體內鐵儲存與組織利用鐵之需求而定,因此,使用蔗糖鐵注射液治療之缺鐵性患者,其鐵的血清清除率預期會比健康人來得迅速。年齡與性別對蔗糖鐵注射液的藥物動力學影響尚未被研究。 蔗糖鐵注射液無法通過CA210(百特)高效率(CA210(Baxter)High Efficiency)透析膜或費森尤斯F80A高透量(Fresenius F80A High Flux)透析膜。體外研究顯示,在透析液中蔗糖鐵的含量是低於可分析之檢測程度(小於兩百萬分之一)。 ◆分佈 健康成人靜脈注射蔗糖鐵注射液後,其體內的鐵主要分佈在血液中,並有一定程鐵度的鐵分佈於血管外液,一研究評估缺鐵性患者使用含有100毫克已標定之元素鐵(52Fe/59Fe),結果顯示,投予的元素鐵會大量的分佈在肝臟、脾臟和骨髓,其中骨髓亦是鐵的捕集室,且分佈體積為不可逆。 ◆代謝和排除 靜脈注射蔗糖鐵注射液後,蔗糖鐵會被網狀內皮系統(Reticuloendothelial system)解離為鐵和蔗糖,蔗糖部分主要經由尿液排除。12位健康成人(9位女性、3位男性,年齡介於32至52歲)以單劑量注射含有1,510毫克蔗糖和100毫克元素鐵的蔗糖鐵注射液之評估研究,結果發現,在投藥4小時及24小時後,分別有68.3%及75.4%的蔗糖經由尿液排除。有一部份的鐵也經由尿液排除。運鐵蛋白(transferrin)和運鐵蛋白受體的值在投藥後並不會立即改變。另一研究評估26位(23位女性、3位男性,年齡介於16至60歲)接受紅血球生成素治療之貧血患者，以單次靜脈注射含有500至700毫克元素鐵的蔗糖鐵注射液,結果顯示,約5%的鐵在給藥24小時後經由尿液排除。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "12",
+          "parent_id": null,
+          "level": 1,
+          "number": "12",
+          "title": "臨床試驗資料",
+          "title_html": "臨床試驗資料",
+          "path": [
+            "臨床試驗資料"
+          ],
+          "content_text": "【臨床試驗】【依文獻記載】 對於長期血液透析和正在接受紅血球生成素的缺鐵性患者,蔗糖鐵注射液可用於補充體內的鐵儲存。這些患者會缺鐵,是由於在透析過程中流失鐵、紅血球生成(erythropoiesis)作用增加,以及腸胃道中鐵吸收不足所造成。鐵為合成血紅素以維持氧氣輸送必須之元素,也是其他生理上重要血基質與非血基質化合物維持運轉及生成不可或缺的。大部份的透析患者,都需要靜脈注射鐵來維持足夠的鐵儲存,以達到並維持11至12克/分升的血紅素。 有三個臨床試驗用來評估蔗糖鐵注射液的安全性和療效。其中有兩個研究是在美國(100名患者)執行,另一個則是在南非進行(131名患者)。 ◆研究A【依文獻記載】 研究A為一多中心、開放性之歷史對照試驗(historically-controlled),共有101位缺鐵性貧血的血液透析患者(77位以蔗糖鐵注射液治療,24位被分派至歷史性對照組)。符合蔗糖鐵注射液治療的患者,包括:1.每週三次進行長期血液透析;2正在接受紅血球生成素治療;3.至少連續兩週血紅素值介於8.0至11.0克/分升;4.運鐵蛋白飽和度(transferrin saturation)小於20%;5.血清鐵蛋白小於300奈克/毫升之患者。治療組患者的平均年齡為65歲,年齡範圍介於31至85歲之間。試驗期間,患者使用的紅血球生成素劑量皆保持不變。該計畫並不需給予測試劑量,但部份患者可經由醫師斟酌考慮下接受測試劑量。患者若有重大的潛在性疾病、氣喘、活動性發炎性疾病、或是嚴重的細菌或病毒感染者,不納入試驗。每次透析期間,會經由透析管緩慢注射5毫升的蔗糖鐵注射液(含100毫克的元素鐵),或是經生理食鹽水稀釋後再緩慢滴注,經過10次的透析後,總共累積1,000毫克劑量的元素鐵。每週蔗糖鐵注射液最大施打劑量為15毫升(300毫克的元素鐵)。若需要額外的鐵劑,必須等到第57天評估後才可使用。在第24天(試驗結束)、第36天和第57天時,評估血紅素相較於基準值之平均變化。 歷史對照組是由24位患者組成,其鐵蛋白(ferritin)之值和使用蔗糖鐵注射液治療之患者相似,在參與試驗前,至少2週未接受靜脈注射元素鐵,而且已接受紅血球生成素治療至少2個月,其血球容積比平均在31至36之間。歷史對照組患者的平均年齡為56歲,年齡範圍介於29至80歲之間。治療組和歷史對照組患者的年齡和血清鐵蛋白(ferritin)之值相似。治療組的77位患者中,有44位男性(57%)、33位女性(43%)。比起蔗糖鐵注射液族群,歷史對照組族群之血紅素和血球容積比的平均基準值高,紅血球生成素的用量較低。 比起歷史對照族群,蔗糖鐵注射液治療之族群,其血紅素和血球容積比(hematocrit, Hct)在統計學上有較顯著增加的現象。見表一。 表一 血紅素和血球容積比與基準值之變化值 療效參數 治療結束 (End of treatment) 後續追蹤2週 (2 week follow-up) 後續追蹤5週 (5 week follow-up) 蔗糖鐵 注射液組 (N=69) 歷史 對照組 (N=18) 蔗糖鐵 注射液組 (N=72) 歷史 對照組 (N=18) 蔗糖鐵 注射液組 (N=71) 歷史 對照組 (N=15) 血紅素 (克/分升) 1.0±0.12** 0.0±0.21 1.3±0.14** -0.6±0.24 1.2±0.17* -0.1±0.23 血球 容積比 (%) 3.1±0.37** -0.3±0.65 3.6±0.44** -1.2±0.76 3.3±0.54 0.2±0.86 **p<0.01，* p<0.05：與歷史對照組比較,把基準值血紅素、血清鐵蛋白和紅血球生成素劑量當成共變數,利用ANCOVA方法分析。 在試驗結束時,相較於歷史對照組(-27.6±9.5奈克/毫升),蔗糖鐵注射液組的血清鐵蛋白(165.3±24.2奈克/毫升)較基準值有明顯增加 (p=0.0001)。 在試驗結束時,相較於歷史對照組(-5.1±4.3%),蔗糖鐵注射液治療組的轉運鐵蛋白飽和度(8.8±1.6%)也較基準值有明顯的增加(p=0.0016) ◆研究B【依文獻記載】 研究B是一個以23位因無法耐受而停用右旋糖酐鐵(iron dextrin)的缺鐵性血液透析患者所進行的多中心、開放試驗。此試驗患者的納入條件和蔗糖鐵注射液的劑量使用方式與研究A相同,試驗患者的平均年齡為53歲,年齡範圍介於21至79歲之間。參加試驗的23位患者中,有10位男性(44%),13位女性(56%),人種分佈如下:高加索人8位(35%),黑人8位(35%)、西班牙裔6位(26%)、亞洲人1位(4%)。在試驗結束時(第24天),評估血紅素、血球容積比、和血清鐵參數相較於基準值之平均變化。 在治療結束時,其平均血紅素(1.1±0.2克/分升)、血球容積比 (3.6±0.6%)、血清鐵蛋白(266.3±30.3奈克/毫升)、和轉鐵蛋白飽和度(8.7±2.0%),在統計上都較基準值顯著增加。 ◆研究C【依文獻記載】 研究C是依多中心、開放性之雙期試驗(觀察期後進入治療)研究、參與試驗的納入條件為:血紅素≤10克/分升的長期血液透析患者,血清運鐵蛋白飽和度≤20%,以及血清鐵蛋白≤200奈克/毫升的患者,這些患者正接受每週2至3次維持性血液透析。納入試驗的患者平均年齡為41歲,年齡範圍介於16至70歲之間。130位患者納入療效評估,其中有68位男性(52%)、62位女性(48%),種族分布如下:高加索人30名(23%)、黑人30名(23%)、亞洲人6名(5%)、其它(混合種族)64名(49%)。其中有48%患者先前曾使用過口服鐵劑治療。排除條件則與研究A和B相似。每次透析時,使用含有100毫克元素鐵的蔗糖鐵注射液,直到給予的總元素鐵劑量達到事先預定(計算)的總元素鐵劑量才停止給藥。 患者在每次透析時接受蔗糖鐵注射液,每週2至3次,每次開始透析後1小時,將5毫升蔗糖鐵(100毫克的元素鐵)以100毫升的0.9%氯化鈉注射液稀釋後,經由透析管給藥。試驗開始的前兩週,患者會接受50毫克的元素鐵(2.5毫升)。患者持續治療。直到達到根據個人的血紅素值和體重之基準值所計算出的總鐵量。有27位患者(20%)正接受紅血球生成素治療，在試驗期間也持續給予相同劑量的紅血球生成素。 療效評估是評估患者在觀察期的第二週和第四週(試驗結束)相較於基準值之變化。修正的意圖治療族群(modified intention-to-treat)患者有131位。在觀察期的第二週,其平均血紅素(1.7克/分升)、血球容積比(5%)、血清鐵蛋白(434.6奈克/毫升)和血清運鐵蛋白飽和度(14%)都較基準值顯著增加(p<0.0001),在觀察期的第四週,這些數值仍然明顯增加(p=0.0001)。",
+          "content_html": "<ol><li><span style=\"font-family:標楷體;\">【臨床試驗】【依文獻記載】</span><br><span style=\"font-family:標楷體;\">對於長期血液透析和正在接受紅血球生成素的缺鐵性患者</span>,<span style=\"font-family:標楷體;\">蔗糖鐵注射液可用於補充體內的鐵儲存。這些患者會缺鐵</span>,<span style=\"font-family:標楷體;\">是由於在透析過程中流失鐵、紅血球生成</span>(erythropoiesis)<span style=\"font-family:標楷體;\">作用增加</span>,<span style=\"font-family:標楷體;\">以及腸胃道中鐵吸收不足所造成。鐵為合成血紅素以維持氧氣輸送必須之元素</span>,<span style=\"font-family:標楷體;\">也是其他生理上重要血基質與非血基質化合物維持運轉及生成不可或缺的。大部份的透析患者</span>,<span style=\"font-family:標楷體;\">都需要靜脈注射鐵來維持足夠的鐵儲存</span>,<span style=\"font-family:標楷體;\">以達到並維持</span>11<span style=\"font-family:標楷體;\">至</span>12<span style=\"font-family:標楷體;\">克</span>/<span style=\"font-family:標楷體;\">分升的血紅素。</span><br><span style=\"font-family:標楷體;\">有三個臨床試驗用來評估蔗糖鐵注射液的安全性和療效。其中有兩個研究是在美國</span>(100<span style=\"font-family:標楷體;\">名患者</span>)<span style=\"font-family:標楷體;\">執行</span>,<span style=\"font-family:標楷體;\">另一個則是在南非進行</span>(131<span style=\"font-family:標楷體;\">名患者</span>)<span style=\"font-family:標楷體;\">。</span><br>◆<span style=\"font-family:標楷體;\">研究</span>A<span style=\"font-family:標楷體;\">【依文獻記載】</span><br><span style=\"font-family:標楷體;\">研究</span>A<span style=\"font-family:標楷體;\">為一多中心、開放性之歷史對照試驗</span>(historically-controlled),<span style=\"font-family:標楷體;\">共有</span>101<span style=\"font-family:標楷體;\">位缺鐵性貧血的血液透析患者</span>(77<span style=\"font-family:標楷體;\">位以蔗糖鐵注射液治療</span>,24<span style=\"font-family:標楷體;\">位被分派至歷史性對照組</span>)<span style=\"font-family:標楷體;\">。符合蔗糖鐵注射液治療的患者</span>,<span style=\"font-family:標楷體;\">包括</span>:1.<span style=\"font-family:標楷體;\">每週三次進行長期血液透析</span>;2<span style=\"font-family:標楷體;\">正在接受紅血球生成素治療</span>;3.<span style=\"font-family:標楷體;\">至少連續兩週血紅素值介於</span>8.0<span style=\"font-family:標楷體;\">至</span>11.0<span style=\"font-family:標楷體;\">克</span>/<span style=\"font-family:標楷體;\">分升</span>;4.<span style=\"font-family:標楷體;\">運鐵蛋白飽和度</span>(transferrin saturation)<span style=\"font-family:標楷體;\">小於</span>20%;5.<span style=\"font-family:標楷體;\">血清鐵蛋白小於</span>300<span style=\"font-family:標楷體;\">奈克</span>/<span style=\"font-family:標楷體;\">毫升之患者。治療組患者的平均年齡為</span>65<span style=\"font-family:標楷體;\">歲</span>,<span style=\"font-family:標楷體;\">年齡範圍介於</span>31<span style=\"font-family:標楷體;\">至</span>85<span style=\"font-family:標楷體;\">歲之間。試驗期間</span>,<span style=\"font-family:標楷體;\">患者使用的紅血球生成素劑量皆保持不變。該計畫並不需給予測試劑量</span>,<span style=\"font-family:標楷體;\">但部份患者可經由醫師斟酌考慮下接受測試劑量。患者若有重大的潛在性疾病、氣喘、活動性發炎性疾病、或是嚴重的細菌或病毒感染者</span>,<span style=\"font-family:標楷體;\">不納入試驗。每次透析期間</span>,<span style=\"font-family:標楷體;\">會經由透析管緩慢注射</span>5<span style=\"font-family:標楷體;\">毫升的蔗糖鐵注射液</span>(<span style=\"font-family:標楷體;\">含</span>100<span style=\"font-family:標楷體;\">毫克的元素鐵</span>),<span style=\"font-family:標楷體;\">或是經生理食鹽水稀釋後再緩慢滴注</span>,<span style=\"font-family:標楷體;\">經過</span>10<span style=\"font-family:標楷體;\">次的透析後</span>,<span style=\"font-family:標楷體;\">總共累積</span>1,000<span style=\"font-family:標楷體;\">毫克劑量的元素鐵。每週蔗糖鐵注射液最大施打劑量為</span>15<span style=\"font-family:標楷體;\">毫升</span>(300<span style=\"font-family:標楷體;\">毫克的元素鐵</span>)<span style=\"font-family:標楷體;\">。若需要額外的鐵劑</span>,<span style=\"font-family:標楷體;\">必須等到第</span>57<span style=\"font-family:標楷體;\">天評估後才可使用。在第</span>24<span style=\"font-family:標楷體;\">天</span>(<span style=\"font-family:標楷體;\">試驗結束</span>)<span style=\"font-family:標楷體;\">、第</span>36<span style=\"font-family:標楷體;\">天和第</span>57<span style=\"font-family:標楷體;\">天時</span>,<span style=\"font-family:標楷體;\">評估血紅素相較於基準值之平均變化。</span><br><span style=\"font-family:標楷體;\">歷史對照組是由</span>24<span style=\"font-family:標楷體;\">位患者組成</span>,<span style=\"font-family:標楷體;\">其鐵蛋白</span>(ferritin)<span style=\"font-family:標楷體;\">之值和使用蔗糖鐵注射液治療之患者相似</span>,<span style=\"font-family:標楷體;\">在參與試驗前</span>,<span style=\"font-family:標楷體;\">至少</span>2<span style=\"font-family:標楷體;\">週未接受靜脈注射元素鐵</span>,<span style=\"font-family:標楷體;\">而且已接受紅血球生成素治療至少</span>2<span style=\"font-family:標楷體;\">個月</span>,<span style=\"font-family:標楷體;\">其血球容積比平均在</span>31<span style=\"font-family:標楷體;\">至</span>36<span style=\"font-family:標楷體;\">之間。歷史對照組患者的平均年齡為</span>56<span style=\"font-family:標楷體;\">歲</span>,<span style=\"font-family:標楷體;\">年齡範圍介於</span>29<span style=\"font-family:標楷體;\">至</span>80<span style=\"font-family:標楷體;\">歲之間。治療組和歷史對照組患者的年齡和血清鐵蛋白</span>(ferritin)<span style=\"font-family:標楷體;\">之值相似。治療組的</span>77<span style=\"font-family:標楷體;\">位患者中</span>,<span style=\"font-family:標楷體;\">有</span>44<span style=\"font-family:標楷體;\">位男性</span>(57%)<span style=\"font-family:標楷體;\">、</span>33<span style=\"font-family:標楷體;\">位女性</span>(43%)<span style=\"font-family:標楷體;\">。比起蔗糖鐵注射液族群</span>,<span style=\"font-family:標楷體;\">歷史對照組族群之血紅素和血球容積比的平均基準值高</span>,<span style=\"font-family:標楷體;\">紅血球生成素的用量較低。</span><br><span style=\"font-family:標楷體;\">比起歷史對照族群</span>,<span style=\"font-family:標楷體;\">蔗糖鐵注射液治療之族群</span>,<span style=\"font-family:標楷體;\">其血紅素和血球容積比</span>(hematocrit, Hct)<span style=\"font-family:標楷體;\">在統計學上有較顯著增加的現象。見表一。</span></li></ol><p style=\"margin-left:21.25pt;text-align:center;\"><span style=\"font-family:標楷體;\"><strong>表一</strong></span><strong>&nbsp;</strong><span style=\"font-family:標楷體;\"><strong>血紅素和血球容積比與基準值之變化值</strong></span></p><figure class=\"table\"><table style=\";\"><tbody><tr><td style=\"border:1.0pt solid windowtext;padding:0cm 5.4pt;width:77.75pt;\" rowspan=\"2\"><p style=\"text-align:center;\"><span style=\"font-family:標楷體;\"><strong>療效參數</strong></span></p></td><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:none;border-right-style:solid;border-top-style:solid;border-width:1.0pt;padding:0cm 5.4pt;width:148.35pt;\" colspan=\"2\"><p style=\"text-align:center;\"><span style=\"font-family:標楷體;\"><strong>治療結束</strong></span><strong> (End of treatment)</strong></p></td><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:none;border-right-style:solid;border-top-style:solid;border-width:1.0pt;padding:0cm 5.4pt;width:148.35pt;\" colspan=\"2\"><p style=\"text-align:center;\"><span style=\"font-family:標楷體;\"><strong>後續追蹤</strong></span><strong>2</strong><span style=\"font-family:標楷體;\"><strong>週</strong></span><strong> (2 week follow-up)</strong></p></td><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:none;border-right-style:solid;border-top-style:solid;border-width:1.0pt;padding:0cm 5.4pt;width:148.35pt;\" colspan=\"2\"><p style=\"text-align:center;\"><span style=\"font-family:標楷體;\"><strong>後續追蹤</strong></span><strong>5</strong><span style=\"font-family:標楷體;\"><strong>週</strong></span><strong> (5 week follow-up)</strong></p></td></tr><tr><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;width:74.15pt;\"><p style=\"text-align:center;\"><span style=\"font-family:標楷體;\"><strong>蔗糖鐵</strong></span></p><p style=\"text-align:center;\"><span style=\"font-family:標楷體;\"><strong>注射液組</strong></span><strong> (N=69)</strong></p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;width:74.2pt;\"><p style=\"text-align:center;\"><span style=\"font-family:標楷體;\"><strong>歷史</strong></span></p><p style=\"text-align:center;\"><span style=\"font-family:標楷體;\"><strong>對照組</strong></span><strong> (N=18)</strong></p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;width:74.15pt;\"><p style=\"text-align:center;\"><span style=\"font-family:標楷體;\"><strong>蔗糖鐵</strong></span></p><p style=\"text-align:center;\"><span style=\"font-family:標楷體;\"><strong>注射液組</strong></span><strong> (N=72)</strong></p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;width:74.2pt;\"><p style=\"text-align:center;\"><span style=\"font-family:標楷體;\"><strong>歷史</strong></span></p><p style=\"text-align:center;\"><span style=\"font-family:標楷體;\"><strong>對照組</strong></span><strong> (N=18)</strong></p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;width:74.15pt;\"><p style=\"text-align:center;\"><span style=\"font-family:標楷體;\"><strong>蔗糖鐵</strong></span></p><p style=\"text-align:center;\"><span style=\"font-family:標楷體;\"><strong>注射液組</strong></span><strong> (N=71)</strong></p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;width:74.2pt;\"><p style=\"text-align:center;\"><span style=\"font-family:標楷體;\"><strong>歷史</strong></span></p><p style=\"text-align:center;\"><span style=\"font-family:標楷體;\"><strong>對照組</strong></span><strong> (N=15)</strong></p></td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;width:77.75pt;\"><p style=\"text-align:center;\"><span style=\"font-family:標楷體;\"><strong>血紅素</strong></span></p><p style=\"text-align:center;\"><strong>(</strong><span style=\"font-family:標楷體;\"><strong>克</strong></span><strong>/</strong><span style=\"font-family:標楷體;\"><strong>分升</strong></span><strong>)</strong></p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;width:74.15pt;\"><p style=\"text-align:center;\">1.0±0.12**</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;width:74.2pt;\"><p style=\"text-align:center;\">0.0±0.21</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;width:74.15pt;\"><p style=\"text-align:center;\">1.3±0.14**</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;width:74.2pt;\"><p style=\"text-align:center;\">-0.6±0.24</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;width:74.15pt;\"><p style=\"text-align:center;\">1.2±0.17*</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;width:74.2pt;\"><p style=\"text-align:center;\">-0.1±0.23</p></td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;width:77.75pt;\"><p style=\"text-align:center;\"><span style=\"font-family:標楷體;\"><strong>血球</strong></span></p><p style=\"text-align:center;\"><span style=\"font-family:標楷體;\"><strong>容積比</strong></span><strong> (%)</strong></p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;width:74.15pt;\"><p style=\"text-align:center;\">3.1±0.37**</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;width:74.2pt;\"><p style=\"text-align:center;\">-0.3±0.65</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;width:74.15pt;\"><p style=\"text-align:center;\">3.6±0.44**</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;width:74.2pt;\"><p style=\"text-align:center;\">-1.2±0.76</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;width:74.15pt;\"><p style=\"text-align:center;\">3.3±0.54</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;width:74.2pt;\"><p style=\"text-align:center;\">0.2±0.86</p></td></tr></tbody></table></figure><p style=\"margin-left:21.25pt;\">**p&lt;0.01<span style=\"font-family:標楷體;\">，</span>* p&lt;0.05<span style=\"font-family:標楷體;\">：與歷史對照組比較</span>,<span style=\"font-family:標楷體;\">把基準值血紅素、血清鐵蛋白和紅血球生成素劑量當成共變數</span>,<span style=\"font-family:標楷體;\">利用</span>ANCOVA<span style=\"font-family:標楷體;\">方法分析。</span><br><span style=\"font-family:標楷體;\">在試驗結束時</span>,<span style=\"font-family:標楷體;\">相較於歷史對照組</span>(-27.6±9.5<span style=\"font-family:標楷體;\">奈克</span>/<span style=\"font-family:標楷體;\">毫升</span>),<span style=\"font-family:標楷體;\">蔗糖鐵注射液組的血清鐵蛋白</span>(165.3±24.2<span style=\"font-family:標楷體;\">奈克</span>/<span style=\"font-family:標楷體;\">毫升</span>)<span style=\"font-family:標楷體;\">較基準值有明顯增加</span> (p=0.0001)<span style=\"font-family:標楷體;\">。</span><br><span style=\"font-family:標楷體;\">在試驗結束時</span>,<span style=\"font-family:標楷體;\">相較於歷史對照組</span>(-5.1±4.3%),<span style=\"font-family:標楷體;\">蔗糖鐵注射液治療組的轉運鐵蛋白飽和度</span>(8.8±1.6%)<span style=\"font-family:標楷體;\">也較基準值有明顯的增加</span>(p=0.0016)<br>◆<span style=\"font-family:標楷體;\">研究</span>B<span style=\"font-family:標楷體;\">【依文獻記載】</span><br><span style=\"font-family:標楷體;\">研究</span>B<span style=\"font-family:標楷體;\">是一個以</span>23<span style=\"font-family:標楷體;\">位因無法耐受而停用右旋糖酐鐵</span>(iron dextrin)<span style=\"font-family:標楷體;\">的缺鐵性血液透析患者所進行的多中心、開放試驗。此試驗患者的納入條件和蔗糖鐵注射液的劑量使用方式與研究</span>A<span style=\"font-family:標楷體;\">相同</span>,<span style=\"font-family:標楷體;\">試驗患者的平均年齡為</span>53<span style=\"font-family:標楷體;\">歲</span>,<span style=\"font-family:標楷體;\">年齡範圍介於</span>21<span style=\"font-family:標楷體;\">至</span>79<span style=\"font-family:標楷體;\">歲之間。參加試驗的</span>23<span style=\"font-family:標楷體;\">位患者中</span>,<span style=\"font-family:標楷體;\">有</span>10<span style=\"font-family:標楷體;\">位男性</span>(44%),13<span style=\"font-family:標楷體;\">位女性</span>(56%),<span style=\"font-family:標楷體;\">人種分佈如下</span>:<span style=\"font-family:標楷體;\">高加索人</span>8<span style=\"font-family:標楷體;\">位</span>(35%),<span style=\"font-family:標楷體;\">黑人</span>8<span style=\"font-family:標楷體;\">位</span>(35%)<span style=\"font-family:標楷體;\">、西班牙裔</span>6<span style=\"font-family:標楷體;\">位</span>(26%)<span style=\"font-family:標楷體;\">、亞洲人</span>1<span style=\"font-family:標楷體;\">位</span>(4%)<span style=\"font-family:標楷體;\">。在試驗結束時</span>(<span style=\"font-family:標楷體;\">第</span>24<span style=\"font-family:標楷體;\">天</span>),<span style=\"font-family:標楷體;\">評估血紅素、血球容積比、和血清鐵參數相較於基準值之平均變化。</span><br><span style=\"font-family:標楷體;\">在治療結束時</span>,<span style=\"font-family:標楷體;\">其平均血紅素</span>(1.1±0.2<span style=\"font-family:標楷體;\">克</span>/<span style=\"font-family:標楷體;\">分升</span>)<span style=\"font-family:標楷體;\">、血球容積比</span> (3.6±0.6%)<span style=\"font-family:標楷體;\">、血清鐵蛋白</span>(266.3±30.3<span style=\"font-family:標楷體;\">奈克</span>/<span style=\"font-family:標楷體;\">毫升</span>)<span style=\"font-family:標楷體;\">、和轉鐵蛋白飽和度</span>(8.7±2.0%),<span style=\"font-family:標楷體;\">在統計上都較基準值顯著增加。</span><br>◆<span style=\"font-family:標楷體;\">研究</span>C<span style=\"font-family:標楷體;\">【依文獻記載】</span><br><span style=\"font-family:標楷體;\">研究</span>C<span style=\"font-family:標楷體;\">是依多中心、開放性之雙期試驗</span>(<span style=\"font-family:標楷體;\">觀察期後進入治療</span>)<span style=\"font-family:標楷體;\">研究、參與試驗的納入條件為</span>:<span style=\"font-family:標楷體;\">血紅素</span>≤10<span style=\"font-family:標楷體;\">克</span>/<span style=\"font-family:標楷體;\">分升的長期血液透析患者</span>,<span style=\"font-family:標楷體;\">血清運鐵蛋白飽和度</span>≤20%,<span style=\"font-family:標楷體;\">以及血清鐵蛋白</span>≤200<span style=\"font-family:標楷體;\">奈克</span>/<span style=\"font-family:標楷體;\">毫升的患者</span>,<span style=\"font-family:標楷體;\">這些患者正接受每週</span>2<span style=\"font-family:標楷體;\">至</span>3<span style=\"font-family:標楷體;\">次維持性血液透析。納入試驗的患者平均年齡為</span>41<span style=\"font-family:標楷體;\">歲</span>,<span style=\"font-family:標楷體;\">年齡範圍介於</span>16<span style=\"font-family:標楷體;\">至</span>70<span style=\"font-family:標楷體;\">歲之間。</span>130<span style=\"font-family:標楷體;\">位患者納入療效評估</span>,<span style=\"font-family:標楷體;\">其中有</span>68<span style=\"font-family:標楷體;\">位男性</span>(52%)<span style=\"font-family:標楷體;\">、</span>62<span style=\"font-family:標楷體;\">位女性</span>(48%),<span style=\"font-family:標楷體;\">種族分布如下</span>:<span style=\"font-family:標楷體;\">高加索人</span>30<span style=\"font-family:標楷體;\">名</span>(23%)<span style=\"font-family:標楷體;\">、黑人</span>30<span style=\"font-family:標楷體;\">名</span>(23%)<span style=\"font-family:標楷體;\">、亞洲人</span>6<span style=\"font-family:標楷體;\">名</span>(5%)<span style=\"font-family:標楷體;\">、其它</span>(<span style=\"font-family:標楷體;\">混合種族</span>)64<span style=\"font-family:標楷體;\">名</span>(49%)<span style=\"font-family:標楷體;\">。其中有</span>48%<span style=\"font-family:標楷體;\">患者先前曾使用過口服鐵劑治療。排除條件則與研究</span>A<span style=\"font-family:標楷體;\">和</span>B<span style=\"font-family:標楷體;\">相似。每次透析時</span>,<span style=\"font-family:標楷體;\">使用含有</span>100<span style=\"font-family:標楷體;\">毫克元素鐵的蔗糖鐵注射液</span>,<span style=\"font-family:標楷體;\">直到給予的總元素鐵劑量達到事先預定</span>(<span style=\"font-family:標楷體;\">計算</span>)<span style=\"font-family:標楷體;\">的總元素鐵劑量才停止給藥。</span><br><span style=\"font-family:標楷體;\">患者在每次透析時接受蔗糖鐵注射液</span>,<span style=\"font-family:標楷體;\">每週</span>2<span style=\"font-family:標楷體;\">至</span>3<span style=\"font-family:標楷體;\">次</span>,<span style=\"font-family:標楷體;\">每次開始透析後</span>1<span style=\"font-family:標楷體;\">小時</span>,<span style=\"font-family:標楷體;\">將</span>5<span style=\"font-family:標楷體;\">毫升蔗糖鐵</span>(100<span style=\"font-family:標楷體;\">毫克的元素鐵</span>)<span style=\"font-family:標楷體;\">以</span>100<span style=\"font-family:標楷體;\">毫升的</span>0.9%<span style=\"font-family:標楷體;\">氯化鈉注射液稀釋後</span>,<span style=\"font-family:標楷體;\">經由透析管給藥。試驗開始的前兩週</span>,<span style=\"font-family:標楷體;\">患者會接受</span>50<span style=\"font-family:標楷體;\">毫克的元素鐵</span>(2.5<span style=\"font-family:標楷體;\">毫升</span>)<span style=\"font-family:標楷體;\">。患者持續治療。直到達到根據個人的血紅素值和體重之基準值所計算出的總鐵量。有</span>27<span style=\"font-family:標楷體;\">位患者</span>(20%)<span style=\"font-family:標楷體;\">正接受紅血球生成素治療，在試驗期間也持續給予相同劑量的紅血球生成素。</span><br><span style=\"font-family:標楷體;\">療效評估是評估患者在觀察期的第二週和第四週</span>(<span style=\"font-family:標楷體;\">試驗結束</span>)<span style=\"font-family:標楷體;\">相較於基準值之變化。修正的意圖治療族群</span>(modified intention-to-treat)<span style=\"font-family:標楷體;\">患者有</span>131<span style=\"font-family:標楷體;\">位。在觀察期的第二週</span>,<span style=\"font-family:標楷體;\">其平均血紅素</span>(1.7<span style=\"font-family:標楷體;\">克</span>/<span style=\"font-family:標楷體;\">分升</span>)<span style=\"font-family:標楷體;\">、血球容積比</span>(5%)<span style=\"font-family:標楷體;\">、血清鐵蛋白</span>(434.6<span style=\"font-family:標楷體;\">奈克</span>/<span style=\"font-family:標楷體;\">毫升</span>)<span style=\"font-family:標楷體;\">和血清運鐵蛋白飽和度</span>(14%)<span style=\"font-family:標楷體;\">都較基準值顯著增加</span>(p&lt;0.0001),<span style=\"font-family:標楷體;\">在觀察期的第四週</span>,<span style=\"font-family:標楷體;\">這些數值仍然明顯增加</span>(p=0.0001)<span style=\"font-family:標楷體;\">。</span></p>",
+          "search_text": "12\n臨床試驗資料\n【臨床試驗】【依文獻記載】 對於長期血液透析和正在接受紅血球生成素的缺鐵性患者,蔗糖鐵注射液可用於補充體內的鐵儲存。這些患者會缺鐵,是由於在透析過程中流失鐵、紅血球生成(erythropoiesis)作用增加,以及腸胃道中鐵吸收不足所造成。鐵為合成血紅素以維持氧氣輸送必須之元素,也是其他生理上重要血基質與非血基質化合物維持運轉及生成不可或缺的。大部份的透析患者,都需要靜脈注射鐵來維持足夠的鐵儲存,以達到並維持11至12克/分升的血紅素。 有三個臨床試驗用來評估蔗糖鐵注射液的安全性和療效。其中有兩個研究是在美國(100名患者)執行,另一個則是在南非進行(131名患者)。 ◆研究A【依文獻記載】 研究A為一多中心、開放性之歷史對照試驗(historically-controlled),共有101位缺鐵性貧血的血液透析患者(77位以蔗糖鐵注射液治療,24位被分派至歷史性對照組)。符合蔗糖鐵注射液治療的患者,包括:1.每週三次進行長期血液透析;2正在接受紅血球生成素治療;3.至少連續兩週血紅素值介於8.0至11.0克/分升;4.運鐵蛋白飽和度(transferrin saturation)小於20%;5.血清鐵蛋白小於300奈克/毫升之患者。治療組患者的平均年齡為65歲,年齡範圍介於31至85歲之間。試驗期間,患者使用的紅血球生成素劑量皆保持不變。該計畫並不需給予測試劑量,但部份患者可經由醫師斟酌考慮下接受測試劑量。患者若有重大的潛在性疾病、氣喘、活動性發炎性疾病、或是嚴重的細菌或病毒感染者,不納入試驗。每次透析期間,會經由透析管緩慢注射5毫升的蔗糖鐵注射液(含100毫克的元素鐵),或是經生理食鹽水稀釋後再緩慢滴注,經過10次的透析後,總共累積1,000毫克劑量的元素鐵。每週蔗糖鐵注射液最大施打劑量為15毫升(300毫克的元素鐵)。若需要額外的鐵劑,必須等到第57天評估後才可使用。在第24天(試驗結束)、第36天和第57天時,評估血紅素相較於基準值之平均變化。 歷史對照組是由24位患者組成,其鐵蛋白(ferritin)之值和使用蔗糖鐵注射液治療之患者相似,在參與試驗前,至少2週未接受靜脈注射元素鐵,而且已接受紅血球生成素治療至少2個月,其血球容積比平均在31至36之間。歷史對照組患者的平均年齡為56歲,年齡範圍介於29至80歲之間。治療組和歷史對照組患者的年齡和血清鐵蛋白(ferritin)之值相似。治療組的77位患者中,有44位男性(57%)、33位女性(43%)。比起蔗糖鐵注射液族群,歷史對照組族群之血紅素和血球容積比的平均基準值高,紅血球生成素的用量較低。 比起歷史對照族群,蔗糖鐵注射液治療之族群,其血紅素和血球容積比(hematocrit, Hct)在統計學上有較顯著增加的現象。見表一。 表一 血紅素和血球容積比與基準值之變化值 療效參數 治療結束 (End of treatment) 後續追蹤2週 (2 week follow-up) 後續追蹤5週 (5 week follow-up) 蔗糖鐵 注射液組 (N=69) 歷史 對照組 (N=18) 蔗糖鐵 注射液組 (N=72) 歷史 對照組 (N=18) 蔗糖鐵 注射液組 (N=71) 歷史 對照組 (N=15) 血紅素 (克/分升) 1.0±0.12** 0.0±0.21 1.3±0.14** -0.6±0.24 1.2±0.17* -0.1±0.23 血球 容積比 (%) 3.1±0.37** -0.3±0.65 3.6±0.44** -1.2±0.76 3.3±0.54 0.2±0.86 **p<0.01，* p<0.05：與歷史對照組比較,把基準值血紅素、血清鐵蛋白和紅血球生成素劑量當成共變數,利用ANCOVA方法分析。 在試驗結束時,相較於歷史對照組(-27.6±9.5奈克/毫升),蔗糖鐵注射液組的血清鐵蛋白(165.3±24.2奈克/毫升)較基準值有明顯增加 (p=0.0001)。 在試驗結束時,相較於歷史對照組(-5.1±4.3%),蔗糖鐵注射液治療組的轉運鐵蛋白飽和度(8.8±1.6%)也較基準值有明顯的增加(p=0.0016) ◆研究B【依文獻記載】 研究B是一個以23位因無法耐受而停用右旋糖酐鐵(iron dextrin)的缺鐵性血液透析患者所進行的多中心、開放試驗。此試驗患者的納入條件和蔗糖鐵注射液的劑量使用方式與研究A相同,試驗患者的平均年齡為53歲,年齡範圍介於21至79歲之間。參加試驗的23位患者中,有10位男性(44%),13位女性(56%),人種分佈如下:高加索人8位(35%),黑人8位(35%)、西班牙裔6位(26%)、亞洲人1位(4%)。在試驗結束時(第24天),評估血紅素、血球容積比、和血清鐵參數相較於基準值之平均變化。 在治療結束時,其平均血紅素(1.1±0.2克/分升)、血球容積比 (3.6±0.6%)、血清鐵蛋白(266.3±30.3奈克/毫升)、和轉鐵蛋白飽和度(8.7±2.0%),在統計上都較基準值顯著增加。 ◆研究C【依文獻記載】 研究C是依多中心、開放性之雙期試驗(觀察期後進入治療)研究、參與試驗的納入條件為:血紅素≤10克/分升的長期血液透析患者,血清運鐵蛋白飽和度≤20%,以及血清鐵蛋白≤200奈克/毫升的患者,這些患者正接受每週2至3次維持性血液透析。納入試驗的患者平均年齡為41歲,年齡範圍介於16至70歲之間。130位患者納入療效評估,其中有68位男性(52%)、62位女性(48%),種族分布如下:高加索人30名(23%)、黑人30名(23%)、亞洲人6名(5%)、其它(混合種族)64名(49%)。其中有48%患者先前曾使用過口服鐵劑治療。排除條件則與研究A和B相似。每次透析時,使用含有100毫克元素鐵的蔗糖鐵注射液,直到給予的總元素鐵劑量達到事先預定(計算)的總元素鐵劑量才停止給藥。 患者在每次透析時接受蔗糖鐵注射液,每週2至3次,每次開始透析後1小時,將5毫升蔗糖鐵(100毫克的元素鐵)以100毫升的0.9%氯化鈉注射液稀釋後,經由透析管給藥。試驗開始的前兩週,患者會接受50毫克的元素鐵(2.5毫升)。患者持續治療。直到達到根據個人的血紅素值和體重之基準值所計算出的總鐵量。有27位患者(20%)正接受紅血球生成素治療，在試驗期間也持續給予相同劑量的紅血球生成素。 療效評估是評估患者在觀察期的第二週和第四週(試驗結束)相較於基準值之變化。修正的意圖治療族群(modified intention-to-treat)患者有131位。在觀察期的第二週,其平均血紅素(1.7克/分升)、血球容積比(5%)、血清鐵蛋白(434.6奈克/毫升)和血清運鐵蛋白飽和度(14%)都較基準值顯著增加(p<0.0001),在觀察期的第四週,這些數值仍然明顯增加(p=0.0001)。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "13",
+          "parent_id": null,
+          "level": 1,
+          "number": "13",
+          "title": "包裝及儲存",
+          "title_html": "包裝及儲存",
+          "path": [
+            "包裝及儲存"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "13\n包裝及儲存",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "13.1",
+          "parent_id": "13",
+          "level": 2,
+          "number": "13.1",
+          "title": "包裝",
+          "title_html": "包裝",
+          "path": [
+            "包裝及儲存",
+            "包裝"
+          ],
+          "content_text": "2、5毫升安瓿裝、小瓶裝,100支以下盒裝。",
+          "content_html": "<p>2<span style=\"font-family:標楷體;\">、</span>5<span style=\"font-family:標楷體;\">毫升安瓿裝、小瓶裝</span>,100<span style=\"font-family:標楷體;\">支以下盒裝。</span></p>",
+          "search_text": "13.1\n包裝\n2、5毫升安瓿裝、小瓶裝,100支以下盒裝。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "13.2",
+          "parent_id": "13",
+          "level": 2,
+          "number": "13.2",
+          "title": "效期",
+          "title_html": "效期",
+          "path": [
+            "包裝及儲存",
+            "效期"
+          ],
+          "content_text": "如外包裝所示",
+          "content_html": "<p><span style=\"background-color:White;font-family:標楷體;\">如外包裝所示</span></p>",
+          "search_text": "13.2\n效期\n如外包裝所示",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "13.3",
+          "parent_id": "13",
+          "level": 2,
+          "number": "13.3",
+          "title": "儲存條件",
+          "title_html": "儲存條件",
+          "path": [
+            "包裝及儲存",
+            "儲存條件"
+          ],
+          "content_text": "本品應於30oC 陰涼處儲之。",
+          "content_html": "<p><span style=\"font-family:標楷體;\">本品應於</span>30<sup>o</sup>C <span style=\"font-family:標楷體;\">陰涼處儲之。</span></p>",
+          "search_text": "13.3\n儲存條件\n本品應於30oC 陰涼處儲之。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "13.4",
+          "parent_id": "13",
+          "level": 2,
+          "number": "13.4",
+          "title": "儲存注意事項",
+          "title_html": "儲存注意事項",
+          "path": [
+            "包裝及儲存",
+            "儲存注意事項"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "13.4\n儲存注意事項",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "14",
+          "parent_id": null,
+          "level": 1,
+          "number": "14",
+          "title": "病人使用須知",
+          "title_html": "病人使用須知",
+          "path": [
+            "病人使用須知"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "14\n病人使用須知",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "15",
+          "parent_id": null,
+          "level": 1,
+          "number": "15",
+          "title": "其他",
+          "title_html": "其他",
+          "path": [
+            "其他"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "15\n其他",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        }
+      ],
+      "full_text": "警語： 本品可能導致嚴重甚至致死之過敏反應。即使先前投予本品時具有良好的耐受性，仍可能發生過敏反應，故每次投予期間及投予後皆應小心地監控病患是否有過敏反應之徵兆及症狀。 本品只應在受過過敏反應評估及處理訓練之醫護人員監督下，於備有完整急救設施的醫療環境下投予。每次投予後至少三十分鐘內，應觀察病患是否發生不良反應。\n1\n性狀\n1.1\n有效成分及含量\nEach ml contains: Ferric-Hydroxide-Sucrose complex……………..400 mg (eq. to Trivalent iron ………………………………20mg)\n1.2\n賦形劑\nSodium Hydroxide, Water for Injection\n1.3\n劑型\n注射劑\n1.4\n藥品外觀\n棕色安瓿\n2\n適應症\n急、慢性失血、貧血、手術後鐵質缺乏症。\n3\n用法及用量\n3.1\n用法用量\n用法[本藥限由醫師使用][依文獻記載] 本品只能以靜脈緩慢的注射或靜脈滴注給藥，不適合肌肉注射。 「靜脈注射」給藥方式： 給予本藥品須緩慢的注射，建議每分鐘注射1毫升本品（等同於20毫克元素鐵/分鐘）。單次注射不要超過10毫升本品（200毫克元素鐵）。 「靜脈滴注」給藥方式： 本品的首選給藥方式是靜脈滴注。建議以0.9%氯化鈉溶液稀釋本品。 Ferrum量建議稀釋體積滴注時間 2.5毫升（等同於50毫克元素鐵）不超過100毫升至少15分鐘 5毫升（等同於100毫克元素鐵）不超過100毫升至少15分鐘 10毫升（等同於200毫克元素鐵）不超過250毫升至少30分鐘 「洗腎患者」給藥方式： 對於洗腎之患者，可以在透析時直接經由透析管的靜脈端緩慢注射本品，建議每分鐘注射1毫升本品（等同於20毫克元素鐵/分鐘）。單次注射不要超過10毫升本品（200毫克元素鐵）。 用量[本藥限由醫師使用][依文獻記載] 「每日最高劑量限制」： 優鐵 體重5公斤以內兒童 1.25毫升 體重5-10公斤兒童 2.5毫升 成人 10毫升 「需補充之元素鐵劑量計算」： 需補充元素鐵之劑量多寡，需根據患者之體重及血紅素值計算而得，因此，人體需補充的元素鐵最大劑量，可依下列公式計算。 體重 > 35公斤者：血紅素目標值 = 15 (克/分升)，體內儲存鐵量 = 500毫克。 體重 ≤ 35公斤者：血紅素目標值 = 13 (克/分升)，體內儲存鐵量 = 15毫克/公斤。 以體重 > 35公斤者，計算最大需補充之元素鐵量（毫克）： =體重(公斤)×[15-血紅素(Hb)實際值] (克/分升)×2.4+500 *因子2.4 = 0.34% × 7% × 1000 × 10。 (血紅素之鐵含量大約為0.34%，血容量大約佔體重的7%，因數1000指由克轉換毫克，10指由升轉換分升) 例如:病患體重70公斤,血紅素值(Hb)=8克/分升 與血紅素結合之鐵不足量=70×(15-8)×2.4≒1200毫克元素鐵 積貯鐵需要量= 500毫克 最大總劑量=1200+500=1700毫克 本品總給藥量(毫升)=總缺鐵量(毫克)/20毫克。給予本品安瓿的總支數如下表: 【兒童】 血紅素實際值 (克/分升) 體重(公斤) 6 7.5 9 10.5 5 1.5 1.5 1.5 1 10 3 3 2.5 2 15 5 4.5 3.5 3 20 6.5 5.5 5 4 25 8 7 6 5.5 30 9.5 8.5 7.5 6.5 【成人】 血紅素實際值 (克/分升) 體重(公斤) 6 7.5 9 10.5 35 12.5 11.5 10 9 40 13.5 12 11 9.5 45 15 13 11.5 10 50 16 14 12 10.5 55 17 15 13 11 60 18 16 13.5 11.5 65 19 16.5 14.5 12 70 20 17.5 15 12.5 75 21 18.5 16 13 80 22.5 19.5 16.5 13.5 85 23.5 20.5 17 14 90 24.5 21.5 18 14.5 若給藥總劑量超過每天給藥的最高劑量，可分次給藥，每星期可給藥1至3次。\n3.2\n調製方式\n3.3\n特殊族群用法用量\n4\n禁忌\n當有證據顯示患者有鐵過量、鐵利用度受干擾，或已知患者對蔗糖鐵注射液或其任何一種成分過敏，或患者並非因缺鐵而引起貧血時，不可使用蔗糖鐵注射液。 嚴重肝腎功能障礙者，不宜使用。 對本品活性成分或賦形劑過敏之病患。 已知對其他含鐵成分針劑曾有嚴重過敏反應之病患。 非因缺鐵引起貧血之病患。 鐵過量或鐵利用率受干擾之病患。\n5\n警語及注意事項\n5.1\n警語/注意事項\n【警語】 鐵劑注射產品曾有過敏反應的報告,請參見注意事項和不良反應。 病患有已知過敏史(包括:藥物過敏、嚴重的氣喘、濕疹或其他特應性過敏)、免疫或發炎狀態(例如:全身性紅斑性狼瘡、類風濕性關節炎)皆會增加本品發生過敏反應之風險。 當投予本品時發生過敏反應或無法耐受之徵兆,應立即停止投予,同時給予適當的治療。 【注意事項】【依文獻記載】 一般事項 使用前請檢查是否已經過期。 有沉澱物者請勿使用。 本品避免與其他製劑混合使用。 由於體內對於鐵的排泄有限,且組織中含鐵過量時將十分危險,如有證據顯示組織中含鐵過量,應小心限制鐵的使用。 使用蔗糖鐵注射之患者應定期監測血液學和補血劑參數(紅血球、血球容積比、血清鐵蛋白和運鐵蛋白飽和度)。當有證據顯示患者的鐵過量時，應停止使用鐵治療。在靜脈注射蔗糖鐵後，運鐵蛋白飽和度值會迅速增加，因此，在靜脈注射48小時後，才可測得可靠的血清鐵數值。(參見『藥物過量』) 過敏反應 接受蔗糖鐵注射液之患者,曾有發生嚴重過敏反應之報告。在研究A、B、C及兩個上市後安全性研究中,均無看到使用蔗糖鐵注射液發生危及生命的過敏反應。在這些研究中,有若干個輕度或中度過敏反應的案例。在1992至2002年間,全球使用過的患者據估計超過200萬名,在上市後自發性的報告中,共有83例過敏反應報告,其中包括嚴重或危及生命的反應。(見『不良反應』)。 低血壓 臨床研究顯示,使用靜脈注射蔗糖鐵之血液透析患者,經常有低血壓的案例報告。使用蔗糖鐵注射液後出現低血壓可能與投藥的速度及總劑量有關。根據建議的治療準則,使用蔗糖鐵注射液應小心。參見『用法與用量』。 致癌性、致突變性、和生殖力損害 尚未有長期的動物研究來評估蔗糖鐵注射液是否可能具有致癌性。在艾姆氏測試法(Ames test)、小鼠淋巴瘤細胞(L5178Y/TK+/-)之正向突變試驗、人類淋巴球染色體異常試驗(the human lymphocyte chromosome aberration test)、或是小鼠的微核試驗(mouse micronucleus test)中,皆顯示蔗糖鐵注射液不具基因毒性。 靜脈注射15毫克元素鐵/公斤/天(以體表面積計算所得之人類最大建議劑量的1.2倍左右)的蔗糖鐵注射液,並未發現對雄性與雌性大鼠的生育能力及繁殖性能有影響。\n5.2\n藥物濫用及依賴性\n5.3\n操作機械能力\n5.4\n實驗室檢測\n5.5\n其他注意事項\n6\n特殊族群注意事項\n6.1\n懷孕\n◆懷孕分級:B 在畸胎性研究中,在大鼠靜脈注射13毫克元素鐵/公斤/天(以體表面積計算所得之人體最大建議劑量的0.5倍左右),以及在兔子靜脈注射13毫克元素鐵/公斤/天(以體表面積計算所得之人體最大建議劑量的1.0倍左右),皆未顯示蔗糖鐵注射液會造成不孕或是損害胎兒。但對懷孕婦女尚未有適當且控制良好的研究。由於動物之生殖研究無法完全預測人類之反應,因此,只有在有明確需要時,才可於懷孕期間使用本品。 因針對懷孕婦女尚無充足之臨床試驗,故使用前須嚴密地評估其臨床效益及風險,除非有明確的必要,本品不應使用於懷孕婦女。 懷孕第一期孕婦發生缺鐵性貧血多可以口服鐵劑治療。當臨床效益比對母親及胎兒的風險重要時,本品也僅限於懷孕第二及第三孕期使用。\n6.2\n哺乳\n◆授乳 蔗糖鐵注射液可分泌於大鼠乳汁之中,目前尚不清楚是否會分泌於人類乳汁中。由於許多藥物皆會分泌於人類乳汁之中，授乳婦女使用蔗糖鐵注射液時應小心。\n6.3\n有生育能力的女性與男性\n6.4\n小兒\n◆兒童使用 蔗糖鐵注射液在兒童患者的安全性和有效性尚未確立。在可供兒童使用蔗糖鐵注射液國家的單一醫療單位,有5位早產嬰兒(體重<1,250克)在使用蔗糖鐵注射液、一些其他藥物以及紅血球生成素期間或是一段時間後,發生壞死性腸炎(necrotizing enterocolitis),其中有兩名已死亡。壞死性腸炎可能是極低體重早產兒容易出現的併發症,對於蔗糖鐵注射液或任何其他藥物,皆無法建立其因果關係。\n6.5\n老年人\n◆老人使用 在研究A、B和C中,65歲以上的受試者數目並不多,無法確定他們是否和年輕受試者有不同的反應。在兩個蔗糖鐵注射液上市後的安全性試驗顯示,1,051位患者中,有40%患者年齡≥65歲,其安全性與年輕受試者並無整體上的差異。在其他已報導的臨床經驗中,老年患者和年輕患者在反應上也沒有差異性,但無法排除某些老年人會有較大的敏感性。\n6.6\n肝功能不全\n6.7\n腎功能不全\n6.8\n其他族群\n7\n交互作用\n◆藥物間交互作用 蔗糖鐵注射液之藥物間交互作用尚未被研究。不過正如其它非經腸道給藥之鐵劑,使用蔗糖鐵注射液可能會減少併用口服鐵劑之吸收。蔗糖鐵注射液不應與口服鐵劑併用。\n8\n副作用/不良反應\n8.1\n臨床重要副作用/不良反應\n【不良反應】【依文獻記載】 極少患者有過敏反應、發癢或不快感,遇上述症狀時,宜立即停藥。上述提及的臨床試驗總共涵蓋了231名接受長期血液透析的患者,兩個上市後安全性研究則總共有1,051位接受血液透析的患者參與,這些研究對於蔗糖鐵注射液的使用,提供了充分的證據。在已報告的醫學文獻中,大約有1,600名血液透析患者曾使用過蔗糖鐵注射液治療。這三個療效研究(前面所述的A、B、C)以及兩個上市後研究,已為蔗糖鐵注射液安全性提供了充分的證據,總共涉及了1,282名患者。 第一個上市後安全性研究的評估對象為665名長期血液透析患者,每次透析期間給予100毫克的蔗糖鐵注射液,連續10次透析來治療他們的缺鐵,或是每週1次,為期10週來維持體內的鐵儲存。該研究也收集嚴重不良事件,以及與藥物有關之非嚴重不良事件。第二個上市後安全性研究的評估對象為386名血液透析患者,給予單次劑量的蔗糖鐵注射液(2分鐘緩慢靜脈注射100毫克,或是5分鐘緩慢靜脈注射200毫克) 納入這兩個上市後安全性研究的患者,其平均年齡為59歲,年齡範圍介於20歲至93歲之間。男性佔整個族群的60%。納入這兩個研究的患者,其種族包括黑人(44%)、高加索人(41%)、亞洲人(3%)、西班牙裔(11%)和其他(1%)。 -在研究A、B和C中所觀察到的不良事件: 在這三個研究總共231名接受治療的患者中,不論是否與使用蔗糖鐵注射液有關,有大於5%患者曾被報導出現以下的不良反應:低血壓(36%)、痙攣/腿部痙攣變(23%)、噁心、頭痛、嘔吐和腹瀉。 在這三個研究總共231名接受治療的患者中,不論是否與使用蔗糖鐵注射液有關,有大於1%的患者曾被報導出現不良事件,這些事件可依試驗主持人臨床經驗或COSTART編碼系統,按照身體系統做分類,並在每一個身體系統中,再依發生的比例遞減排列如下。在慢性腎功能衰竭,或是未接受靜脈注射給藥的血液透析患者中某些症狀也可能會看到。 -全身反應:頭痛、發燒、疼痛乏力、不適、疲倦和意外受傷。 -心血管疾病整體:低血壓、胸痛、高血壓、血管內容積增加(hypervolemia)。 -胃腸系統疾患:噁心、嘔吐、腹痛、肝臟酵素升高。 -中樞與週邊神經系統:眩暈。 -肌肉骨骼系統:痙攣/腿部抽筋、肌肉疼痛。 -呼吸系統:呼吸困難、肺炎、咳嗽。 -皮膚及其附屬器官:搔癢、注射部位的反應。 -在兩個上市後安全性研究中所觀察到的不良事件: 這兩個上市後安全性研究的評估對象為665名接受多劑量蔗糖鐵注射液的患者以及386名接受單劑量蔗糖鐵注射液的患者。在多劑量研究中,有72%的患者接受10個劑量的蔗糖鐵注射液,27%接受11至30個劑量,1%接受40至50個劑量,只收集試驗主持人認為與藥物有關的嚴重不良反應及非嚴重不良事件。在1,051名治療的患者中。有大於1%曾被報導出現以下不良事件:充血性心力衰竭、敗血症和味覺異常。 ◆過敏反應 在研究A、B和C,以及兩個上市後安全性研究中,有一些患者曾經經歷輕度或中度的過敏反應,出現哮喘、呼吸困難、低血壓、皮疹或搔癢的症狀。 在這些研究中,並沒有看到與使用蔗糖鐵注射液有關之嚴重或危及生命之反應。在1992至2002年間,使用過蔗糖鐵注射液的患者據估計超過200萬名,在上市後自發性報告系統中,共發現有83例過敏反應的報告,其中包括嚴重或危及生命的反應(過敏性休克、意識喪失或昏倒、支氣管痙攣而呼吸困難、或痙攣) 在這四個美國的臨床試驗總共1,151名患者中,有130名(11%)之前曾經使用過其他的靜脈注射鐵治療,而且據報導是不耐受的(定義為排除進一步使用鐵劑)。當這些患者接受蔗糖鐵注射液治療時,並沒有發生不良事件而排除進一步使用蔗糖鐵注射液。\n8.2\n臨床試驗經驗\n8.3\n上市後經驗\n9\n過量\n【藥物過量】【依文獻記載】 蔗糖鐵的劑量若超過需求,可能造成鐵堆積在儲存部位,導致鐵質沉積症(hemosiderosis) 定期監測鐵參數,例如:血清鐵蛋白和運鐵蛋白飽和度,將有助於鑑別鐵堆積。蔗糖鐵注射液不應給予鐵過量的患者使用,當血清鐵蛋白值等於或超過既定基準時,應停止給藥。 對治療無效之貧血常被誤為缺鐵性貧血來治療,此時應特別小心以避免鐵過量。 與投藥過量或輸注蔗糖鐵注射液太快有關之症狀,包括低血壓、呼吸困難、頭痛、嘔吐、噁心、頭暈、關節疼痛、感覺異常、腹部和肌肉疼痛、水腫、和心血管衰弱(cardiovascular collapse)。 大部分的症狀可經由靜脈注射投與氫羥腎上腺皮質素(hydrocortisone)和/或抗組織胺藥成功地治療。如所建議的輸注溶液,或是使用較慢的速度滴注,也可減輕症狀。 ◆臨床前試驗數據【依文獻記載】 在小鼠單次靜脈注射150毫克元素/公斤的蔗糖鐵注射液(以體表面積計算所得之人類最大建議劑量的3倍左右),以及對大鼠單次靜脈注射100毫克元素鐵/公斤的蔗糖鐵注射液(以體表面積計算所得之人類最大建議劑量的8倍左右),皆會致命。 這些急性中毒症狀有鎮靜、活動力降低(hypoactivity)、眼睛蒼白、胃腸道和肺部出血。﻿﻿\n10\n藥理特性\n10.1\n作用機轉\n目前尚無資訊\n10.2\n藥效藥理特性\n【臨床藥理學】【依文獻記載】 ◆藥效學 靜脈注射蔗糖鐵注射液後,蔗糖鐵經網狀內皮系統(Reticuloendothelial system)解離為鐵和蔗糖。22位接受紅血球生成素(重組人類紅血球生成素)治療的血液透析患者,每週給予三次每次含100毫克元素鐵的蔗糖鐵,為期三週,在使用蔗糖鐵治療後四週,其血清中的鐵(serum iron)和鐵蛋白(serum ferritin)明顯增加,而總鐵結合容量(total iron binding capacity)能力明顯下降。\n10.3\n臨床前安全性資料\n目前尚無資訊﻿﻿\n11\n藥物動力學特性\n【臨床藥理學】【依文獻記載】 ◆藥物動力學 予健康成人靜脈注射蔗糖鐵注射液後,其體內的鐵呈現一級動力學特性。清除半衰期為6小時,總清除率為1.2升/小時,非穩定態的分佈體積為10.0升,穩定態的分佈體積為7.9升。由於鐵在血清中的排除,是視體內鐵儲存與組織利用鐵之需求而定,因此,使用蔗糖鐵注射液治療之缺鐵性患者,其鐵的血清清除率預期會比健康人來得迅速。年齡與性別對蔗糖鐵注射液的藥物動力學影響尚未被研究。 蔗糖鐵注射液無法通過CA210(百特)高效率(CA210(Baxter)High Efficiency)透析膜或費森尤斯F80A高透量(Fresenius F80A High Flux)透析膜。體外研究顯示,在透析液中蔗糖鐵的含量是低於可分析之檢測程度(小於兩百萬分之一)。 ◆分佈 健康成人靜脈注射蔗糖鐵注射液後,其體內的鐵主要分佈在血液中,並有一定程鐵度的鐵分佈於血管外液,一研究評估缺鐵性患者使用含有100毫克已標定之元素鐵(52Fe/59Fe),結果顯示,投予的元素鐵會大量的分佈在肝臟、脾臟和骨髓,其中骨髓亦是鐵的捕集室,且分佈體積為不可逆。 ◆代謝和排除 靜脈注射蔗糖鐵注射液後,蔗糖鐵會被網狀內皮系統(Reticuloendothelial system)解離為鐵和蔗糖,蔗糖部分主要經由尿液排除。12位健康成人(9位女性、3位男性,年齡介於32至52歲)以單劑量注射含有1,510毫克蔗糖和100毫克元素鐵的蔗糖鐵注射液之評估研究,結果發現,在投藥4小時及24小時後,分別有68.3%及75.4%的蔗糖經由尿液排除。有一部份的鐵也經由尿液排除。運鐵蛋白(transferrin)和運鐵蛋白受體的值在投藥後並不會立即改變。另一研究評估26位(23位女性、3位男性,年齡介於16至60歲)接受紅血球生成素治療之貧血患者，以單次靜脈注射含有500至700毫克元素鐵的蔗糖鐵注射液,結果顯示,約5%的鐵在給藥24小時後經由尿液排除。\n12\n臨床試驗資料\n【臨床試驗】【依文獻記載】 對於長期血液透析和正在接受紅血球生成素的缺鐵性患者,蔗糖鐵注射液可用於補充體內的鐵儲存。這些患者會缺鐵,是由於在透析過程中流失鐵、紅血球生成(erythropoiesis)作用增加,以及腸胃道中鐵吸收不足所造成。鐵為合成血紅素以維持氧氣輸送必須之元素,也是其他生理上重要血基質與非血基質化合物維持運轉及生成不可或缺的。大部份的透析患者,都需要靜脈注射鐵來維持足夠的鐵儲存,以達到並維持11至12克/分升的血紅素。 有三個臨床試驗用來評估蔗糖鐵注射液的安全性和療效。其中有兩個研究是在美國(100名患者)執行,另一個則是在南非進行(131名患者)。 ◆研究A【依文獻記載】 研究A為一多中心、開放性之歷史對照試驗(historically-controlled),共有101位缺鐵性貧血的血液透析患者(77位以蔗糖鐵注射液治療,24位被分派至歷史性對照組)。符合蔗糖鐵注射液治療的患者,包括:1.每週三次進行長期血液透析;2正在接受紅血球生成素治療;3.至少連續兩週血紅素值介於8.0至11.0克/分升;4.運鐵蛋白飽和度(transferrin saturation)小於20%;5.血清鐵蛋白小於300奈克/毫升之患者。治療組患者的平均年齡為65歲,年齡範圍介於31至85歲之間。試驗期間,患者使用的紅血球生成素劑量皆保持不變。該計畫並不需給予測試劑量,但部份患者可經由醫師斟酌考慮下接受測試劑量。患者若有重大的潛在性疾病、氣喘、活動性發炎性疾病、或是嚴重的細菌或病毒感染者,不納入試驗。每次透析期間,會經由透析管緩慢注射5毫升的蔗糖鐵注射液(含100毫克的元素鐵),或是經生理食鹽水稀釋後再緩慢滴注,經過10次的透析後,總共累積1,000毫克劑量的元素鐵。每週蔗糖鐵注射液最大施打劑量為15毫升(300毫克的元素鐵)。若需要額外的鐵劑,必須等到第57天評估後才可使用。在第24天(試驗結束)、第36天和第57天時,評估血紅素相較於基準值之平均變化。 歷史對照組是由24位患者組成,其鐵蛋白(ferritin)之值和使用蔗糖鐵注射液治療之患者相似,在參與試驗前,至少2週未接受靜脈注射元素鐵,而且已接受紅血球生成素治療至少2個月,其血球容積比平均在31至36之間。歷史對照組患者的平均年齡為56歲,年齡範圍介於29至80歲之間。治療組和歷史對照組患者的年齡和血清鐵蛋白(ferritin)之值相似。治療組的77位患者中,有44位男性(57%)、33位女性(43%)。比起蔗糖鐵注射液族群,歷史對照組族群之血紅素和血球容積比的平均基準值高,紅血球生成素的用量較低。 比起歷史對照族群,蔗糖鐵注射液治療之族群,其血紅素和血球容積比(hematocrit, Hct)在統計學上有較顯著增加的現象。見表一。 表一 血紅素和血球容積比與基準值之變化值 療效參數 治療結束 (End of treatment) 後續追蹤2週 (2 week follow-up) 後續追蹤5週 (5 week follow-up) 蔗糖鐵 注射液組 (N=69) 歷史 對照組 (N=18) 蔗糖鐵 注射液組 (N=72) 歷史 對照組 (N=18) 蔗糖鐵 注射液組 (N=71) 歷史 對照組 (N=15) 血紅素 (克/分升) 1.0±0.12** 0.0±0.21 1.3±0.14** -0.6±0.24 1.2±0.17* -0.1±0.23 血球 容積比 (%) 3.1±0.37** -0.3±0.65 3.6±0.44** -1.2±0.76 3.3±0.54 0.2±0.86 **p<0.01，* p<0.05：與歷史對照組比較,把基準值血紅素、血清鐵蛋白和紅血球生成素劑量當成共變數,利用ANCOVA方法分析。 在試驗結束時,相較於歷史對照組(-27.6±9.5奈克/毫升),蔗糖鐵注射液組的血清鐵蛋白(165.3±24.2奈克/毫升)較基準值有明顯增加 (p=0.0001)。 在試驗結束時,相較於歷史對照組(-5.1±4.3%),蔗糖鐵注射液治療組的轉運鐵蛋白飽和度(8.8±1.6%)也較基準值有明顯的增加(p=0.0016) ◆研究B【依文獻記載】 研究B是一個以23位因無法耐受而停用右旋糖酐鐵(iron dextrin)的缺鐵性血液透析患者所進行的多中心、開放試驗。此試驗患者的納入條件和蔗糖鐵注射液的劑量使用方式與研究A相同,試驗患者的平均年齡為53歲,年齡範圍介於21至79歲之間。參加試驗的23位患者中,有10位男性(44%),13位女性(56%),人種分佈如下:高加索人8位(35%),黑人8位(35%)、西班牙裔6位(26%)、亞洲人1位(4%)。在試驗結束時(第24天),評估血紅素、血球容積比、和血清鐵參數相較於基準值之平均變化。 在治療結束時,其平均血紅素(1.1±0.2克/分升)、血球容積比 (3.6±0.6%)、血清鐵蛋白(266.3±30.3奈克/毫升)、和轉鐵蛋白飽和度(8.7±2.0%),在統計上都較基準值顯著增加。 ◆研究C【依文獻記載】 研究C是依多中心、開放性之雙期試驗(觀察期後進入治療)研究、參與試驗的納入條件為:血紅素≤10克/分升的長期血液透析患者,血清運鐵蛋白飽和度≤20%,以及血清鐵蛋白≤200奈克/毫升的患者,這些患者正接受每週2至3次維持性血液透析。納入試驗的患者平均年齡為41歲,年齡範圍介於16至70歲之間。130位患者納入療效評估,其中有68位男性(52%)、62位女性(48%),種族分布如下:高加索人30名(23%)、黑人30名(23%)、亞洲人6名(5%)、其它(混合種族)64名(49%)。其中有48%患者先前曾使用過口服鐵劑治療。排除條件則與研究A和B相似。每次透析時,使用含有100毫克元素鐵的蔗糖鐵注射液,直到給予的總元素鐵劑量達到事先預定(計算)的總元素鐵劑量才停止給藥。 患者在每次透析時接受蔗糖鐵注射液,每週2至3次,每次開始透析後1小時,將5毫升蔗糖鐵(100毫克的元素鐵)以100毫升的0.9%氯化鈉注射液稀釋後,經由透析管給藥。試驗開始的前兩週,患者會接受50毫克的元素鐵(2.5毫升)。患者持續治療。直到達到根據個人的血紅素值和體重之基準值所計算出的總鐵量。有27位患者(20%)正接受紅血球生成素治療，在試驗期間也持續給予相同劑量的紅血球生成素。 療效評估是評估患者在觀察期的第二週和第四週(試驗結束)相較於基準值之變化。修正的意圖治療族群(modified intention-to-treat)患者有131位。在觀察期的第二週,其平均血紅素(1.7克/分升)、血球容積比(5%)、血清鐵蛋白(434.6奈克/毫升)和血清運鐵蛋白飽和度(14%)都較基準值顯著增加(p<0.0001),在觀察期的第四週,這些數值仍然明顯增加(p=0.0001)。\n13\n包裝及儲存\n13.1\n包裝\n2、5毫升安瓿裝、小瓶裝,100支以下盒裝。\n13.2\n效期\n如外包裝所示\n13.3\n儲存條件\n本品應於30oC 陰涼處儲之。\n13.4\n儲存注意事項\n14\n病人使用須知\n15\n其他",
+      "main_factories": [
+        {
+          "number": "1",
+          "name": "壽元化學工業股份有限公司",
+          "address": "嘉義市新民路１２８號"
+        }
+      ],
+      "sub_factories": [],
+      "companies": [
+        {
+          "number": "1",
+          "name": "泰宗生物科技股份有限公司",
+          "address": "新北市汐止區新台五路一段97號24樓之8"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,365 @@
+{
+  "schema_version": 1,
+  "retrieved_at": "2026-12-02T17:27:25.879582+00:00",
+  "source": {
+    "provider": "衛生福利部食品藥物管理署",
+    "endpoint": "https://mcp.fda.gov.tw/Serv/Query.asmx/GetDrugDoc",
+    "query": {
+      "license": "53017001",
+      "s_code": "",
+      "startdate": "",
+      "enddate": ""
+    }
+  },
+  "document_count": 1,
+  "invalid_xml_chars_removed": 0,
+  "documents": [
+    {
+      "id": "衛部成製字第017001號:2",
+      "source_kind": "tfda_structured_insert",
+      "license_no": "衛部成製字第017001號",
+      "matched_license_code": "53017001",
+      "matched_nhi_code": "",
+      "drug_name_zh": "信來浣腸液",
+      "drug_name_en": "Shinrai enema",
+      "drug_category": "成藥",
+      "display_category": "",
+      "version": "2",
+      "approved_at": "2026-08-27",
+      "characteristics": {
+        "html": "",
+        "text": ""
+      },
+      "warning": {
+        "html": "",
+        "text": ""
+      },
+      "sections": [
+        {
+          "id": "1",
+          "parent_id": null,
+          "level": 1,
+          "number": "1",
+          "title": "成分",
+          "title_html": "成分",
+          "path": [
+            "成分"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "1\n成分",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.1",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.1",
+          "title": "有效成分及含量",
+          "title_html": "有效成分及含量",
+          "path": [
+            "成分",
+            "有效成分及含量"
+          ],
+          "content_text": "(每毫升含)： Sodium Chloride........................150 mg Glycerin.....................................300 mg﻿",
+          "content_html": "<p>(每毫升含)：<br>Sodium Chloride........................150 mg<br>Glycerin.....................................300 mg﻿<br></p>",
+          "search_text": "1.1\n有效成分及含量\n(每毫升含)： Sodium Chloride........................150 mg Glycerin.....................................300 mg﻿",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.2",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.2",
+          "title": "其他成分(賦形劑)",
+          "title_html": "其他成分(賦形劑)",
+          "path": [
+            "成分",
+            "其他成分(賦形劑)"
+          ],
+          "content_text": "Sodium Benzoate、Magnesium Sulfate、Benzalkonium Chloride、Purified Water﻿",
+          "content_html": "<p>Sodium Benzoate、Magnesium Sulfate、Benzalkonium Chloride、Purified Water﻿</p>",
+          "search_text": "1.2\n其他成分(賦形劑)\nSodium Benzoate、Magnesium Sulfate、Benzalkonium Chloride、Purified Water﻿",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "2",
+          "parent_id": null,
+          "level": 1,
+          "number": "2",
+          "title": "用途(適應症)",
+          "title_html": "用途(適應症)",
+          "path": [
+            "用途(適應症)"
+          ],
+          "content_text": "緩解便秘。",
+          "content_html": "<p>緩解便秘。</p>",
+          "search_text": "2\n用途(適應症)\n緩解便秘。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3",
+          "parent_id": null,
+          "level": 1,
+          "number": "3",
+          "title": "使用上注意事項",
+          "title_html": "使用上注意事項",
+          "path": [
+            "使用上注意事項"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3\n使用上注意事項",
+          "images": [],
+          "style": {
+            "border": true,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.1",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.1",
+          "title": "有下列情形者，請勿使用",
+          "title_html": "有下列情形者，請勿使用",
+          "path": [
+            "使用上注意事項",
+            "有下列情形者，請勿使用"
+          ],
+          "content_text": "(一)曾因本藥成分引起過敏的人。 (二)胃腸道阻塞、腹痛、嘔吐、噁心的人。﻿",
+          "content_html": "<p>(一)曾因本藥成分引起過敏的人。 (二)胃腸道阻塞、腹痛、嘔吐、噁心的人。﻿</p>",
+          "search_text": "3.1\n有下列情形者，請勿使用\n(一)曾因本藥成分引起過敏的人。 (二)胃腸道阻塞、腹痛、嘔吐、噁心的人。﻿",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.2",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.2",
+          "title": "有下列情形者，使用前請洽醫師診治",
+          "title_html": "有下列情形者，使用前請洽醫師診治",
+          "path": [
+            "使用上注意事項",
+            "有下列情形者，使用前請洽醫師診治"
+          ],
+          "content_text": "(一) 3 歲以下。﻿",
+          "content_html": "<p>(一) 3 歲以下。﻿</p>",
+          "search_text": "3.2\n有下列情形者，使用前請洽醫師診治\n(一) 3 歲以下。﻿",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.3",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.3",
+          "title": "有下列情形者，使用前請先諮詢醫師藥師藥劑生",
+          "title_html": "有下列情形者，使用前請先諮詢醫師藥師藥劑生",
+          "path": [
+            "使用上注意事項",
+            "有下列情形者，使用前請先諮詢醫師藥師藥劑生"
+          ],
+          "content_text": "(一) 孕婦、可能懷孕婦女及哺乳婦。 (二) 併用其他瀉劑。﻿",
+          "content_html": "<p>(一) 孕婦、可能懷孕婦女及哺乳婦。 (二) 併用其他瀉劑。﻿</p>",
+          "search_text": "3.3\n有下列情形者，使用前請先諮詢醫師藥師藥劑生\n(一) 孕婦、可能懷孕婦女及哺乳婦。 (二) 併用其他瀉劑。﻿",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.4",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.4",
+          "title": "其他使用上注意事項",
+          "title_html": "其他使用上注意事項",
+          "path": [
+            "使用上注意事項",
+            "其他使用上注意事項"
+          ],
+          "content_text": "(一) 為防止兒童誤食請妥善保管。 (二) 避免陽光直射。 (三) 勿超過建議使用量。 (四) 本藥劑不應長期使用，一旦排便正常，即應停藥。應儘量以含纖維飲食，充分攝取水分及運動來改善便秘。 (五) 本藥使用期間可能會有腹瀉發生。 (六) 使用時請先塗抹凡士林，並注意管口插入角度並小心緩慢推入，以避免刺傷肛門。 ﻿",
+          "content_html": "<p>(一) 為防止兒童誤食請妥善保管。<br>(二) 避免陽光直射。<br>(三) 勿超過建議使用量。<br>(四) 本藥劑不應長期使用，一旦排便正常，即應停藥。應儘量以含纖維飲食，充分攝取水分及運動來改善便秘。<br>(五) 本藥使用期間可能會有腹瀉發生。<br>(六) 使用時請先塗抹凡士林，並注意管口插入角度並小心緩慢推入，以避免刺傷肛門。<br>﻿<br></p>",
+          "search_text": "3.4\n其他使用上注意事項\n(一) 為防止兒童誤食請妥善保管。 (二) 避免陽光直射。 (三) 勿超過建議使用量。 (四) 本藥劑不應長期使用，一旦排便正常，即應停藥。應儘量以含纖維飲食，充分攝取水分及運動來改善便秘。 (五) 本藥使用期間可能會有腹瀉發生。 (六) 使用時請先塗抹凡士林，並注意管口插入角度並小心緩慢推入，以避免刺傷肛門。 ﻿",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "4",
+          "parent_id": null,
+          "level": 1,
+          "number": "4",
+          "title": "用法用量",
+          "title_html": "用法用量",
+          "path": [
+            "用法用量"
+          ],
+          "content_text": "年齡 劑量 使用方式 6 歲以上 每次 20 毫升(1 粒) 將一劑注入直腸內，若未見效果時可再注入一劑，一天最多可使用二劑。使用時應注意管口插入角度並小心緩慢推入，以避免刺傷肛門。使用後之剩餘液需丟棄，不宜留存。 3 歲以上未滿 6 歲 每次 10 毫升(1/2 粒) 未滿 3 歲 請洽醫師診治",
+          "content_html": "<table class=\"MsoNormalTable\" border=\"1\" cellspacing=\"0\" cellpadding=\"0\" width=\"0\" style=\"width:451.3pt;border-collapse:collapse;border:none;mso-border-alt:solid windowtext .5pt;\n mso-padding-alt:0cm .5pt 0cm .5pt;mso-border-insideh:.5pt solid windowtext;\n mso-border-insidev:.5pt solid windowtext\">\n <tbody><tr style=\"mso-yfti-irow:0;mso-yfti-firstrow:yes\">\n  <td width=\"147\" style=\"width:110.0pt;border:solid windowtext 1.0pt;mso-border-alt:\n  solid windowtext .5pt;padding:0cm .5pt 0cm .5pt\">\n  <p class=\"MsoNormal\" style=\"text-align:justify;text-justify:inter-ideograph;\n  line-height:125%;layout-grid-mode:char\"><span style=\"font-size:12.0pt;\n  line-height:125%;font-family:&quot;新細明體&quot;,serif;mso-ascii-font-family:&quot;Times New Roman&quot;;\n  mso-fareast-font-family:新細明體;mso-fareast-theme-font:minor-fareast;mso-hansi-font-family:\n  &quot;Times New Roman&quot;\">年齡</span><span lang=\"EN-US\" style=\"font-size:12.0pt;\n  line-height:125%\"><o:p></o:p></span></p>\n  </td>\n  <td width=\"153\" style=\"width:115.0pt;border:solid windowtext 1.0pt;border-left:\n  none;mso-border-left-alt:solid windowtext .5pt;mso-border-alt:solid windowtext .5pt;\n  padding:0cm .5pt 0cm .5pt\">\n  <p class=\"MsoNormal\" style=\"text-align:justify;text-justify:inter-ideograph;\n  line-height:125%;layout-grid-mode:char\"><span style=\"font-size:12.0pt;\n  line-height:125%;font-family:&quot;新細明體&quot;,serif;mso-ascii-font-family:&quot;Times New Roman&quot;;\n  mso-fareast-font-family:新細明體;mso-fareast-theme-font:minor-fareast;mso-hansi-font-family:\n  &quot;Times New Roman&quot;\">劑量</span><span lang=\"EN-US\" style=\"font-size:12.0pt;\n  line-height:125%\"><o:p></o:p></span></p>\n  </td>\n  <td width=\"302\" style=\"width:226.3pt;border:solid windowtext 1.0pt;border-left:\n  none;mso-border-left-alt:solid windowtext .5pt;mso-border-alt:solid windowtext .5pt;\n  padding:0cm .5pt 0cm .5pt\">\n  <p class=\"MsoNormal\" style=\"text-align:justify;text-justify:inter-ideograph;\n  line-height:125%;layout-grid-mode:char\"><span style=\"font-size:12.0pt;\n  line-height:125%;font-family:&quot;新細明體&quot;,serif;mso-ascii-font-family:&quot;Times New Roman&quot;;\n  mso-fareast-font-family:新細明體;mso-fareast-theme-font:minor-fareast;mso-hansi-font-family:\n  &quot;Times New Roman&quot;\">使用方式</span><span lang=\"EN-US\" style=\"font-size:12.0pt;\n  line-height:125%\"><o:p></o:p></span></p>\n  </td>\n </tr>\n <tr style=\"mso-yfti-irow:1\">\n  <td width=\"147\" style=\"width:110.0pt;border:solid windowtext 1.0pt;border-top:\n  none;mso-border-top-alt:solid windowtext .5pt;mso-border-alt:solid windowtext .5pt;\n  padding:0cm .5pt 0cm .5pt\">\n  <p class=\"MsoNormal\" align=\"center\" style=\"text-align:center;line-height:125%;\n  layout-grid-mode:char\"><span lang=\"EN-US\" style=\"font-size:12.0pt;line-height:\n  125%\">6 </span><span style=\"font-size:12.0pt;line-height:125%;font-family:\n  &quot;新細明體&quot;,serif;mso-ascii-font-family:&quot;Times New Roman&quot;;mso-fareast-font-family:\n  新細明體;mso-fareast-theme-font:minor-fareast;mso-hansi-font-family:&quot;Times New Roman&quot;\">歲以上</span><span lang=\"EN-US\" style=\"font-size:12.0pt;line-height:125%\"><o:p></o:p></span></p>\n  </td>\n  <td width=\"153\" style=\"width:115.0pt;border-top:none;border-left:none;\n  border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;\n  mso-border-top-alt:solid windowtext .5pt;mso-border-left-alt:solid windowtext .5pt;\n  mso-border-alt:solid windowtext .5pt;padding:0cm .5pt 0cm .5pt\">\n  <p class=\"MsoNormal\" align=\"center\" style=\"text-align:center;line-height:125%;\n  layout-grid-mode:char\"><span style=\"font-size:12.0pt;line-height:125%;\n  font-family:&quot;新細明體&quot;,serif;mso-ascii-font-family:&quot;Times New Roman&quot;;mso-fareast-font-family:\n  新細明體;mso-fareast-theme-font:minor-fareast;mso-hansi-font-family:&quot;Times New Roman&quot;\">每次</span><span lang=\"EN-US\" style=\"font-size:12.0pt;line-height:125%\"> 20 </span><span style=\"font-size:12.0pt;line-height:125%;font-family:&quot;新細明體&quot;,serif;mso-ascii-font-family:\n  &quot;Times New Roman&quot;;mso-fareast-font-family:新細明體;mso-fareast-theme-font:minor-fareast;\n  mso-hansi-font-family:&quot;Times New Roman&quot;\">毫升</span><span lang=\"EN-US\" style=\"font-size:12.0pt;line-height:125%\">(1 </span><span style=\"font-size:\n  12.0pt;line-height:125%;font-family:&quot;新細明體&quot;,serif;mso-ascii-font-family:&quot;Times New Roman&quot;;\n  mso-fareast-font-family:新細明體;mso-fareast-theme-font:minor-fareast;mso-hansi-font-family:\n  &quot;Times New Roman&quot;\">粒</span><span lang=\"EN-US\" style=\"font-size:12.0pt;\n  line-height:125%\">)<o:p></o:p></span></p>\n  </td>\n  <td width=\"302\" rowspan=\"3\" style=\"width:226.3pt;border-top:none;border-left:\n  none;border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;\n  mso-border-top-alt:solid windowtext .5pt;mso-border-left-alt:solid windowtext .5pt;\n  mso-border-alt:solid windowtext .5pt;padding:0cm .5pt 0cm .5pt\">\n  <p class=\"MsoNormal\" style=\"text-align:justify;text-justify:inter-ideograph;\n  line-height:125%;layout-grid-mode:char\"><span style=\"font-size:12.0pt;\n  line-height:125%;font-family:&quot;新細明體&quot;,serif;mso-ascii-font-family:&quot;Times New Roman&quot;;\n  mso-fareast-font-family:新細明體;mso-fareast-theme-font:minor-fareast;mso-hansi-font-family:\n  &quot;Times New Roman&quot;\">將一劑注入直腸內，若未見效果時可再注入一劑，一天最多可使用二劑。使用時應注意管口插入角度並小心緩慢推入，以避免刺傷肛門。使用後之剩餘液需丟棄，不宜留存。</span><span lang=\"EN-US\" style=\"font-size:12.0pt;line-height:125%\"><o:p></o:p></span></p>\n  </td>\n </tr>\n <tr style=\"mso-yfti-irow:2\">\n  <td width=\"147\" style=\"width:110.0pt;border:solid windowtext 1.0pt;border-top:\n  none;mso-border-top-alt:solid windowtext .5pt;mso-border-alt:solid windowtext .5pt;\n  padding:0cm .5pt 0cm .5pt\">\n  <p class=\"MsoNormal\" align=\"center\" style=\"text-align:center;line-height:125%;\n  layout-grid-mode:char\"><span lang=\"EN-US\" style=\"font-size:12.0pt;line-height:\n  125%\">3 </span><span style=\"font-size:12.0pt;line-height:125%;font-family:\n  &quot;新細明體&quot;,serif;mso-ascii-font-family:&quot;Times New Roman&quot;;mso-fareast-font-family:\n  新細明體;mso-fareast-theme-font:minor-fareast;mso-hansi-font-family:&quot;Times New Roman&quot;\">歲以上未滿</span><span lang=\"EN-US\" style=\"font-size:12.0pt;line-height:125%\"> 6 </span><span style=\"font-size:12.0pt;line-height:125%;font-family:&quot;新細明體&quot;,serif;mso-ascii-font-family:\n  &quot;Times New Roman&quot;;mso-fareast-font-family:新細明體;mso-fareast-theme-font:minor-fareast;\n  mso-hansi-font-family:&quot;Times New Roman&quot;\">歲</span><span lang=\"EN-US\" style=\"font-size:12.0pt;line-height:125%\"><o:p></o:p></span></p>\n  </td>\n  <td width=\"153\" style=\"width:115.0pt;border-top:none;border-left:none;\n  border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;\n  mso-border-top-alt:solid windowtext .5pt;mso-border-left-alt:solid windowtext .5pt;\n  mso-border-alt:solid windowtext .5pt;padding:0cm .5pt 0cm .5pt\">\n  <p class=\"MsoNormal\" align=\"center\" style=\"text-align:center;line-height:125%;\n  layout-grid-mode:char\"><span style=\"font-size:12.0pt;line-height:125%;\n  font-family:&quot;新細明體&quot;,serif;mso-ascii-font-family:&quot;Times New Roman&quot;;mso-fareast-font-family:\n  新細明體;mso-fareast-theme-font:minor-fareast;mso-hansi-font-family:&quot;Times New Roman&quot;\">每次</span><span lang=\"EN-US\" style=\"font-size:12.0pt;line-height:125%\"> 10 </span><span style=\"font-size:12.0pt;line-height:125%;font-family:&quot;新細明體&quot;,serif;mso-ascii-font-family:\n  &quot;Times New Roman&quot;;mso-fareast-font-family:新細明體;mso-fareast-theme-font:minor-fareast;\n  mso-hansi-font-family:&quot;Times New Roman&quot;\">毫升</span><span lang=\"EN-US\" style=\"font-size:12.0pt;line-height:125%\">(1/2 </span><span style=\"font-size:\n  12.0pt;line-height:125%;font-family:&quot;新細明體&quot;,serif;mso-ascii-font-family:&quot;Times New Roman&quot;;\n  mso-fareast-font-family:新細明體;mso-fareast-theme-font:minor-fareast;mso-hansi-font-family:\n  &quot;Times New Roman&quot;\">粒</span><span lang=\"EN-US\" style=\"font-size:12.0pt;\n  line-height:125%\">)<o:p></o:p></span></p>\n  </td>\n </tr>\n <tr style=\"mso-yfti-irow:3;mso-yfti-lastrow:yes\">\n  <td width=\"147\" style=\"width:110.0pt;border:solid windowtext 1.0pt;border-top:\n  none;mso-border-top-alt:solid windowtext .5pt;mso-border-alt:solid windowtext .5pt;\n  padding:0cm .5pt 0cm .5pt\">\n  <p class=\"MsoNormal\" align=\"center\" style=\"text-align:center;line-height:125%;\n  layout-grid-mode:char\"><span style=\"font-size:12.0pt;line-height:125%;\n  font-family:&quot;新細明體&quot;,serif;mso-ascii-font-family:&quot;Times New Roman&quot;;mso-fareast-font-family:\n  新細明體;mso-fareast-theme-font:minor-fareast;mso-hansi-font-family:&quot;Times New Roman&quot;\">未滿</span><span lang=\"EN-US\" style=\"font-size:12.0pt;line-height:125%\"> 3 </span><span style=\"font-size:12.0pt;line-height:125%;font-family:&quot;新細明體&quot;,serif;mso-ascii-font-family:\n  &quot;Times New Roman&quot;;mso-fareast-font-family:新細明體;mso-fareast-theme-font:minor-fareast;\n  mso-hansi-font-family:&quot;Times New Roman&quot;\">歲</span><span lang=\"EN-US\" style=\"font-size:12.0pt;line-height:125%\"><o:p></o:p></span></p>\n  </td>\n  <td width=\"153\" style=\"width:115.0pt;border-top:none;border-left:none;\n  border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;\n  mso-border-top-alt:solid windowtext .5pt;mso-border-left-alt:solid windowtext .5pt;\n  mso-border-alt:solid windowtext .5pt;padding:0cm .5pt 0cm .5pt\">\n  <p class=\"MsoNormal\" align=\"center\" style=\"text-align:center;line-height:125%;\n  layout-grid-mode:char\"><span style=\"font-size:12.0pt;line-height:125%;\n  font-family:&quot;新細明體&quot;,serif;mso-ascii-font-family:&quot;Times New Roman&quot;;mso-fareast-font-family:\n  新細明體;mso-fareast-theme-font:minor-fareast;mso-hansi-font-family:&quot;Times New Roman&quot;\">請洽醫師診治</span><span lang=\"EN-US\" style=\"font-size:12.0pt;line-height:125%\"><o:p></o:p></span></p>\n  </td>\n </tr>\n</tbody></table>\n\n<p><br></p>",
+          "search_text": "4\n用法用量\n年齡 劑量 使用方式 6 歲以上 每次 20 毫升(1 粒) 將一劑注入直腸內，若未見效果時可再注入一劑，一天最多可使用二劑。使用時應注意管口插入角度並小心緩慢推入，以避免刺傷肛門。使用後之剩餘液需丟棄，不宜留存。 3 歲以上未滿 6 歲 每次 10 毫升(1/2 粒) 未滿 3 歲 請洽醫師診治",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5",
+          "parent_id": null,
+          "level": 1,
+          "number": "5",
+          "title": "警語",
+          "title_html": "警語",
+          "path": [
+            "警語"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "5\n警語",
+          "images": [],
+          "style": {
+            "border": true,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.1",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.1",
+          "title": "服用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生",
+          "title_html": "服用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生",
+          "path": [
+            "警語",
+            "服用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生"
+          ],
+          "content_text": "身體部位 副作用 腸胃道 直腸刺激感、腹部不適、腹瀉不止",
+          "content_html": "<p>\n\n</p><table class=\"MsoNormalTable\" border=\"1\" cellspacing=\"0\" cellpadding=\"0\" width=\"0\" style=\"width:261.7pt;margin-left:28.8pt;border-collapse:collapse;border:none;\n mso-border-alt:solid windowtext .5pt;mso-padding-alt:0cm .5pt 0cm .5pt;\n mso-border-insideh:.5pt solid windowtext;mso-border-insidev:.5pt solid windowtext\">\n <tbody><tr style=\"mso-yfti-irow:0;mso-yfti-firstrow:yes\">\n  <td width=\"85\" style=\"width:63.8pt;border:solid windowtext 1.0pt;mso-border-alt:\n  solid windowtext .5pt;padding:0cm .5pt 0cm .5pt\">\n  <p class=\"MsoNormal\" style=\"text-align:justify;text-justify:inter-ideograph;\n  line-height:125%;layout-grid-mode:char\"><span style=\"font-size:12.0pt;\n  line-height:125%;font-family:&quot;新細明體&quot;,serif;mso-ascii-font-family:&quot;Times New Roman&quot;;\n  mso-fareast-font-family:新細明體;mso-fareast-theme-font:minor-fareast;mso-hansi-font-family:\n  &quot;Times New Roman&quot;\">身體部位<br></span></p>\n  </td>\n  <td width=\"264\" style=\"width:197.9pt;border:solid windowtext 1.0pt;border-left:\n  none;mso-border-left-alt:solid windowtext .5pt;mso-border-alt:solid windowtext .5pt;\n  padding:0cm .5pt 0cm .5pt\">\n  <p class=\"MsoNormal\" align=\"center\" style=\"text-align:center;line-height:125%;\n  layout-grid-mode:char\"><span style=\"font-size:12.0pt;line-height:125%;\n  font-family:&quot;新細明體&quot;,serif;mso-ascii-font-family:&quot;Times New Roman&quot;;mso-fareast-font-family:\n  新細明體;mso-fareast-theme-font:minor-fareast;mso-hansi-font-family:&quot;Times New Roman&quot;\">副作用</span><span lang=\"EN-US\" style=\"font-size:12.0pt;line-height:125%\"><o:p></o:p></span></p>\n  </td>\n </tr>\n <tr style=\"mso-yfti-irow:1;mso-yfti-lastrow:yes\">\n  <td width=\"85\" style=\"width:63.8pt;border:solid windowtext 1.0pt;border-top:\n  none;mso-border-top-alt:solid windowtext .5pt;mso-border-alt:solid windowtext .5pt;\n  padding:0cm .5pt 0cm .5pt\">\n  <p class=\"MsoNormal\" style=\"text-align:justify;text-justify:inter-ideograph;\n  line-height:125%;layout-grid-mode:char\"><span style=\"font-size:12.0pt;\n  line-height:125%;font-family:&quot;新細明體&quot;,serif;mso-ascii-font-family:&quot;Times New Roman&quot;;\n  mso-fareast-font-family:新細明體;mso-fareast-theme-font:minor-fareast;mso-hansi-font-family:\n  &quot;Times New Roman&quot;\">腸胃道</span><span lang=\"EN-US\" style=\"font-size:12.0pt;\n  line-height:125%\"><o:p></o:p></span></p>\n  </td>\n  <td width=\"264\" style=\"width:197.9pt;border-top:none;border-left:none;\n  border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;\n  mso-border-top-alt:solid windowtext .5pt;mso-border-left-alt:solid windowtext .5pt;\n  mso-border-alt:solid windowtext .5pt;padding:0cm .5pt 0cm .5pt\">\n  <p class=\"MsoNormal\" align=\"center\" style=\"text-align:center;line-height:125%;\n  layout-grid-mode:char\"><span style=\"font-size:12.0pt;line-height:125%;\n  font-family:&quot;新細明體&quot;,serif;mso-ascii-font-family:&quot;Times New Roman&quot;;mso-fareast-font-family:\n  新細明體;mso-fareast-theme-font:minor-fareast;mso-hansi-font-family:&quot;Times New Roman&quot;\">直腸刺激感、腹部不適、腹瀉不止</span><span lang=\"EN-US\" style=\"font-size:12.0pt;line-height:125%\"><o:p></o:p></span></p>\n  </td>\n </tr>\n</tbody></table>\n\n<p></p>",
+          "search_text": "5.1\n服用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生\n身體部位 副作用 腸胃道 直腸刺激感、腹部不適、腹瀉不止",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.2",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.2",
+          "title": "服用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治",
+          "title_html": "服用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治",
+          "path": [
+            "警語",
+            "服用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "5.2\n服用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6",
+          "parent_id": null,
+          "level": 1,
+          "number": "6",
+          "title": "包裝",
+          "title_html": "包裝",
+          "path": [
+            "包裝"
+          ],
+          "content_text": "10 毫升、20 毫升、30 毫升 LDPE 塑膠容器裝，2~25 粒紙盒裝。﻿",
+          "content_html": "<p>10 毫升、20 毫升、30 毫升 LDPE 塑膠容器裝，2~25 粒紙盒裝。﻿</p>",
+          "search_text": "6\n包裝\n10 毫升、20 毫升、30 毫升 LDPE 塑膠容器裝，2~25 粒紙盒裝。﻿",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "7",
+          "parent_id": null,
+          "level": 1,
+          "number": "7",
+          "title": "儲存方式",
+          "title_html": "儲存方式",
+          "path": [
+            "儲存方式"
+          ],
+          "content_text": "25℃以下。﻿",
+          "content_html": "<p>25℃以下。﻿</p>",
+          "search_text": "7\n儲存方式\n25℃以下。﻿",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        }
+      ],
+      "full_text": "1\n成分\n1.1\n有效成分及含量\n(每毫升含)： Sodium Chloride........................150 mg Glycerin.....................................300 mg﻿\n1.2\n其他成分(賦形劑)\nSodium Benzoate、Magnesium Sulfate、Benzalkonium Chloride、Purified Water﻿\n2\n用途(適應症)\n緩解便秘。\n3\n使用上注意事項\n3.1\n有下列情形者，請勿使用\n(一)曾因本藥成分引起過敏的人。 (二)胃腸道阻塞、腹痛、嘔吐、噁心的人。﻿\n3.2\n有下列情形者，使用前請洽醫師診治\n(一) 3 歲以下。﻿\n3.3\n有下列情形者，使用前請先諮詢醫師藥師藥劑生\n(一) 孕婦、可能懷孕婦女及哺乳婦。 (二) 併用其他瀉劑。﻿\n3.4\n其他使用上注意事項\n(一) 為防止兒童誤食請妥善保管。 (二) 避免陽光直射。 (三) 勿超過建議使用量。 (四) 本藥劑不應長期使用，一旦排便正常，即應停藥。應儘量以含纖維飲食，充分攝取水分及運動來改善便秘。 (五) 本藥使用期間可能會有腹瀉發生。 (六) 使用時請先塗抹凡士林，並注意管口插入角度並小心緩慢推入，以避免刺傷肛門。 ﻿\n4\n用法用量\n年齡 劑量 使用方式 6 歲以上 每次 20 毫升(1 粒) 將一劑注入直腸內，若未見效果時可再注入一劑，一天最多可使用二劑。使用時應注意管口插入角度並小心緩慢推入，以避免刺傷肛門。使用後之剩餘液需丟棄，不宜留存。 3 歲以上未滿 6 歲 每次 10 毫升(1/2 粒) 未滿 3 歲 請洽醫師診治\n5\n警語\n5.1\n服用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生\n身體部位 副作用 腸胃道 直腸刺激感、腹部不適、腹瀉不止\n5.2\n服用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治\n6\n包裝\n10 毫升、20 毫升、30 毫升 LDPE 塑膠容器裝，2~25 粒紙盒裝。﻿\n7\n儲存方式\n25℃以下。﻿",
+      "main_factories": [
+        {
+          "number": "1",
+          "name": "健康化學製藥股份有限公司",
+          "address": "台中市大甲區幼獅工業區幼四路１２號"
+        }
+      ],
+      "sub_factories": [],
+      "companies": [
+        {
+          "number": "1",
+          "name": "永茂藥業股份有限公司",
+          "address": "台北市內湖區港墘路82巷7弄13號1樓"
+        }
+      ]
+    }
+  ]
+}
