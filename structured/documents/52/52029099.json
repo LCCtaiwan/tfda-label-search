@@ -1,0 +1,987 @@
+{
+  "schema_version": 1,
+  "retrieved_at": "2026-12-02T15:23:46.472092+00:00",
+  "source": {
+    "provider": "衛生福利部食品藥物管理署",
+    "endpoint": "https://mcp.fda.gov.tw/Serv/Query.asmx/GetDrugDoc",
+    "query": {
+      "license": "52029099",
+      "s_code": "",
+      "startdate": "",
+      "enddate": ""
+    }
+  },
+  "document_count": 1,
+  "invalid_xml_chars_removed": 0,
+  "documents": [
+    {
+      "id": "衛部藥輸字第029099號:2",
+      "source_kind": "tfda_structured_insert",
+      "license_no": "衛部藥輸字第029099號",
+      "matched_license_code": "52029099",
+      "matched_nhi_code": "",
+      "drug_name_zh": "發皰錠膜衣錠 500毫克",
+      "drug_name_en": "Valaciclovir Tablets 500 mg VALAVIR",
+      "drug_category": "須由醫師處方使用",
+      "display_category": "",
+      "version": "2",
+      "approved_at": "2026-11-26",
+      "characteristics": {
+        "html": "",
+        "text": ""
+      },
+      "warning": {
+        "html": "",
+        "text": ""
+      },
+      "sections": [
+        {
+          "id": "1",
+          "parent_id": null,
+          "level": 1,
+          "number": "1",
+          "title": "性狀",
+          "title_html": "性狀",
+          "path": [
+            "性狀"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "1\n性狀",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.1",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.1",
+          "title": "有效成分及含量",
+          "title_html": "有效成分及含量",
+          "path": [
+            "性狀",
+            "有效成分及含量"
+          ],
+          "content_text": "每錠含有Valaciclovir 500毫克。",
+          "content_html": "<p>每錠含有<span style=\"color:black;\">Valaciclovir 500毫克。</span></p>",
+          "search_text": "1.1\n有效成分及含量\n每錠含有Valaciclovir 500毫克。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.2",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.2",
+          "title": "賦形劑",
+          "title_html": "賦形劑",
+          "path": [
+            "性狀",
+            "賦形劑"
+          ],
+          "content_text": "Microcrystalline Cellulose, Crospovidone (Type B), Povidone k 90, Purified water*, Magnesium stearate。 膜衣：Opadry II 85F18422 white, Purified water* *不存在於成品中",
+          "content_html": "<p><span style=\"color:black;\">Microcrystalline Cellulose,&nbsp;Crospovidone (Type B),&nbsp;&nbsp;Povidone k 90,&nbsp;Purified water*,&nbsp;Magnesium stearate</span><span style=\"color:black;font-family:標楷體;\">。</span></p><p><span style=\"font-family:標楷體;\">膜衣：</span>Opadry II&nbsp;<span style=\"color:black;\"><strong>85F18422 white</strong></span>, Purified water*</p><p>*<span style=\"font-family:標楷體;\">不存在於成品中</span></p>",
+          "search_text": "1.2\n賦形劑\nMicrocrystalline Cellulose, Crospovidone (Type B), Povidone k 90, Purified water*, Magnesium stearate。 膜衣：Opadry II 85F18422 white, Purified water* *不存在於成品中",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.3",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.3",
+          "title": "劑型",
+          "title_html": "劑型",
+          "path": [
+            "性狀",
+            "劑型"
+          ],
+          "content_text": "膜衣錠",
+          "content_html": "<p>膜衣錠</p>",
+          "search_text": "1.3\n劑型\n膜衣錠",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.4",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.4",
+          "title": "藥品外觀",
+          "title_html": "藥品外觀",
+          "path": [
+            "性狀",
+            "藥品外觀"
+          ],
+          "content_text": "Valaciclovir Tablets 500 mg VALAVIR為白色長圓柱狀錠劑，錠劑一⾯印有\"500\"，一面有刻痕。",
+          "content_html": "<p>Valaciclovir Tablets 500 mg VALAVIR為白色長圓柱狀錠劑，錠劑一⾯印有\"500\"，一面有刻痕。</p>",
+          "search_text": "1.4\n藥品外觀\nValaciclovir Tablets 500 mg VALAVIR為白色長圓柱狀錠劑，錠劑一⾯印有\"500\"，一面有刻痕。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "2",
+          "parent_id": null,
+          "level": 1,
+          "number": "2",
+          "title": "適應症",
+          "title_html": "適應症",
+          "path": [
+            "適應症"
+          ],
+          "content_text": "帶狀庖疹、復發性生殖器庖疹的預防及治療。",
+          "content_html": "<p><span style=\"background-color:white;color:#43434B;\"><strong>帶狀庖疹、復發性生殖器庖疹的預防及治療。</strong></span></p>",
+          "search_text": "2\n適應症\n帶狀庖疹、復發性生殖器庖疹的預防及治療。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3",
+          "parent_id": null,
+          "level": 1,
+          "number": "3",
+          "title": "用法及用量",
+          "title_html": "用法及用量",
+          "path": [
+            "用法及用量"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3\n用法及用量",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.1",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.1",
+          "title": "用法用量",
+          "title_html": "用法用量",
+          "path": [
+            "用法及用量",
+            "用法用量"
+          ],
+          "content_text": "帶狀疱疹之治療： 成人劑量為一天三次，每次 1000mg，持續七天。 單純疱疹之治療： 成人劑量為一天兩次，每次 500mg。復發性感染應持續治療五天。初次感染可能較為嚴重，療程有時必須持續長達十天。應儘早開始服藥。最好是在單純疱疹復發的前兆或出現復發徵兆時立即服用。 單純疱疹復發之預防(抑制)： 在免疫健全的成人病患，劑量為一天一次，每次 500mg。 在一些復發頻率很高的病人(例如每年 10 次以上)將每天 500mg 的劑量分次服用(一天兩次，每次 250mg)可得更好的治療效益。 對免疫不全的成人病患，劑量為一天二次，每次 500mg。 不可剝半使用",
+          "content_html": "<p><span style=\"color:black;\"><u>帶狀疱疹之治療：</u></span></p><p><span style=\"color:black;\">成人劑量為一天三次，每次&nbsp;1000mg，持續七天。</span></p><p><span style=\"color:black;\"><u>單純疱疹之治療：</u></span></p><p><span style=\"color:black;\">成人劑量為一天兩次，每次&nbsp;500mg。復發性感染應持續治療五天。初次感染可能較為嚴重，療程有時必須持續長達十天。應儘早開始服藥。最好是在單純疱疹復發的前兆或出現復發徵兆時立即服用。</span></p><p><span style=\"color:black;\"><u>單純疱疹復發之預防(抑制)：</u></span></p><p><span style=\"color:black;\">在免疫健全的成人病患，劑量為一天一次，每次&nbsp;500mg。</span></p><p><span style=\"color:black;\">在一些復發頻率很高的病人(例如每年&nbsp;10&nbsp;次以上)將每天&nbsp;500mg&nbsp;的劑量分次服用(一天兩次，每次&nbsp;250mg)可得更好的治療效益。</span></p><p><span style=\"color:black;\">對免疫不全的成人病患，劑量為一天二次，每次&nbsp;500mg。</span></p><p>&nbsp;<br></p><p><span style=\"color:black;\">不可剝半使用</span></p>",
+          "search_text": "3.1\n用法用量\n帶狀疱疹之治療： 成人劑量為一天三次，每次 1000mg，持續七天。 單純疱疹之治療： 成人劑量為一天兩次，每次 500mg。復發性感染應持續治療五天。初次感染可能較為嚴重，療程有時必須持續長達十天。應儘早開始服藥。最好是在單純疱疹復發的前兆或出現復發徵兆時立即服用。 單純疱疹復發之預防(抑制)： 在免疫健全的成人病患，劑量為一天一次，每次 500mg。 在一些復發頻率很高的病人(例如每年 10 次以上)將每天 500mg 的劑量分次服用(一天兩次，每次 250mg)可得更好的治療效益。 對免疫不全的成人病患，劑量為一天二次，每次 500mg。 不可剝半使用",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.2",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.2",
+          "title": "調製方式",
+          "title_html": "調製方式",
+          "path": [
+            "用法及用量",
+            "調製方式"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.2\n調製方式",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.3",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.3",
+          "title": "特殊族群用法用量",
+          "title_html": "特殊族群用法用量",
+          "path": [
+            "用法及用量",
+            "特殊族群用法用量"
+          ],
+          "content_text": "腎功能不全者之劑量： 帶狀疱疹之治療以及單純疱疹之治療與預防(抑制)： 腎功能嚴重低下的患者，請依下表調整劑量： 適應症肌酸酐廓清率valaciclovir 劑量 帶狀疱疹15-30 < 15一天二次，每次 1000mg. 一天一次，每次 1000mg 單純疱疹之治療< 15一天一次 每次 500mg 單純疱疹之預防(抑制)： 免疫健全的病人< 15一天一次 每次250mg 免疫不全的病人< 15一天一次 每次 500mg 作血液透析的患者， valaciclovir 劑量應採用肌酸酐廓清率小於 15ml/min 患者的建議劑量，不過給藥時，應確定於血液透析完成之後。 肝功能不全者的劑量： valaciclovir 1000mg 單位劑量之研究顯示輕度或中度肝硬化的病人(肝臟仍保有合成功能)，無需調整劑量。嚴重肝硬化患者(肝臟合成功能受損且有門脈系統分流現象)依據藥物動力學的數據顯示，也沒有必要調整劑量。不過，這方面的臨床經驗仍然很少。相關預防巨細胞病毒感染疾病給予較高之建議劑量請見【5警語及注意事項】。 兒童劑量： 尚無資料。 老人劑量： 除非腎功能嚴重低下，否則無需調整劑量(請參考腎功能不全者之劑量)。但應持續攝取適量的水份",
+          "content_html": "<p><span><u>腎功能不全者之劑量：</u></span></p><p><span><u>帶狀疱疹之治療以及單純疱疹之治療與預防(抑制)：</u></span></p><p><span>腎功能嚴重低下的患者，請依下表調整劑量：</span></p><figure><table cellspacing=\"0\" border=\"1\" style=\"width: 566px; max-width: 100%; table-layout: auto; border-collapse: collapse; border: 1px solid rgb(51, 51, 51);\"><tbody><tr><th scope=\"col\" style=\"border: 1px solid rgb(51, 51, 51); padding: 6px; white-space: normal; overflow-wrap: break-word; word-break: normal; box-sizing: border-box;\"><span>適應症</span></th><th scope=\"col\" style=\"border: 1px solid rgb(51, 51, 51); padding: 6px; white-space: normal; overflow-wrap: break-word; word-break: normal; box-sizing: border-box;\"><span>肌酸酐廓清率</span></th><th scope=\"col\" style=\"border: 1px solid rgb(51, 51, 51); padding: 6px; white-space: normal; overflow-wrap: break-word; word-break: normal; box-sizing: border-box;\"><span>valaciclovir &nbsp;劑量</span></th></tr><tr><td style=\"border: 1px solid rgb(51, 51, 51); padding: 6px; white-space: normal; overflow-wrap: break-word; word-break: normal; box-sizing: border-box;\"><span>帶狀疱疹</span></td><td style=\"border: 1px solid rgb(51, 51, 51); padding: 6px; white-space: normal; overflow-wrap: break-word; word-break: normal; box-sizing: border-box;\"><span>15-30&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;<br>&nbsp; &lt; 15</span></td><td style=\"border: 1px solid rgb(51, 51, 51); padding: 6px; white-space: normal; overflow-wrap: break-word; word-break: normal; box-sizing: border-box;\"><span>一天二次，每次 1000mg.&nbsp;<br> 一天一次，每次 1000mg</span></td></tr><tr><td style=\"border: 1px solid rgb(51, 51, 51); padding: 6px; white-space: normal; overflow-wrap: break-word; word-break: normal; box-sizing: border-box;\"><span>單純疱疹之治療</span></td><td style=\"border: 1px solid rgb(51, 51, 51); padding: 6px; white-space: normal; overflow-wrap: break-word; word-break: normal; box-sizing: border-box;\"><span>&lt; 15</span></td><td style=\"border: 1px solid rgb(51, 51, 51); padding: 6px; white-space: normal; overflow-wrap: break-word; word-break: normal; box-sizing: border-box;\"><span>一天一次&nbsp;每次 500mg</span></td></tr><tr><td style=\"border: 1px solid rgb(51, 51, 51); padding: 6px; white-space: normal; overflow-wrap: break-word; word-break: normal; box-sizing: border-box;\"><span>單純疱疹之預防(抑制)：</span><br><span>免疫健全的病人</span></td><td style=\"border: 1px solid rgb(51, 51, 51); padding: 6px; white-space: normal; overflow-wrap: break-word; word-break: normal; box-sizing: border-box;\"><span>&lt; 15</span></td><td style=\"border: 1px solid rgb(51, 51, 51); padding: 6px; white-space: normal; overflow-wrap: break-word; word-break: normal; box-sizing: border-box;\"><span>一天一次&nbsp;每次250mg</span></td></tr><tr><td style=\"border: 1px solid rgb(51, 51, 51); padding: 6px; white-space: normal; overflow-wrap: break-word; word-break: normal; box-sizing: border-box;\"><span>免疫不全的病人</span></td><td style=\"border: 1px solid rgb(51, 51, 51); padding: 6px; white-space: normal; overflow-wrap: break-word; word-break: normal; box-sizing: border-box;\"><span>&lt; 15</span></td><td style=\"border: 1px solid rgb(51, 51, 51); padding: 6px; white-space: normal; overflow-wrap: break-word; word-break: normal; box-sizing: border-box;\"><span>一天一次&nbsp;每次 500mg</span></td></tr></tbody></table></figure><p><span>作血液透析的患者，&nbsp;valaciclovir 劑量應採用肌酸酐廓清率小於&nbsp;15ml/min&nbsp;患者的建議劑量，不過給藥時，應確定於血液透析完成之後。</span></p><p><span><u>肝功能不全者的劑量：</u></span></p><p><span>valaciclovir 1000mg&nbsp;單位劑量之研究顯示輕度或中度肝硬化的病人(肝臟仍保有合成功能)，無需調整劑量。嚴重肝硬化患者(肝臟合成功能受損且有門脈系統分流現象)依據藥物動力學的數據顯示，也沒有必要調整劑量。不過，這方面的臨床經驗仍然很少。相關預防巨細胞病毒感染疾病給予較高之建議劑量請見【5</span>警語及注意事項<span>】。</span></p><p><span><u>兒童劑量</u>：</span></p><p><span>尚無資料。</span></p><p><span><u>老人劑量：</u></span></p><p><span>除非腎功能嚴重低下，否則無需調整劑量(請參考腎功能不全者之劑量)。但應持續攝取適量的水份</span></p>",
+          "search_text": "3.3\n特殊族群用法用量\n腎功能不全者之劑量： 帶狀疱疹之治療以及單純疱疹之治療與預防(抑制)： 腎功能嚴重低下的患者，請依下表調整劑量： 適應症肌酸酐廓清率valaciclovir 劑量 帶狀疱疹15-30 < 15一天二次，每次 1000mg. 一天一次，每次 1000mg 單純疱疹之治療< 15一天一次 每次 500mg 單純疱疹之預防(抑制)： 免疫健全的病人< 15一天一次 每次250mg 免疫不全的病人< 15一天一次 每次 500mg 作血液透析的患者， valaciclovir 劑量應採用肌酸酐廓清率小於 15ml/min 患者的建議劑量，不過給藥時，應確定於血液透析完成之後。 肝功能不全者的劑量： valaciclovir 1000mg 單位劑量之研究顯示輕度或中度肝硬化的病人(肝臟仍保有合成功能)，無需調整劑量。嚴重肝硬化患者(肝臟合成功能受損且有門脈系統分流現象)依據藥物動力學的數據顯示，也沒有必要調整劑量。不過，這方面的臨床經驗仍然很少。相關預防巨細胞病毒感染疾病給予較高之建議劑量請見【5警語及注意事項】。 兒童劑量： 尚無資料。 老人劑量： 除非腎功能嚴重低下，否則無需調整劑量(請參考腎功能不全者之劑量)。但應持續攝取適量的水份",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "4",
+          "parent_id": null,
+          "level": 1,
+          "number": "4",
+          "title": "禁忌",
+          "title_html": "禁忌",
+          "path": [
+            "禁忌"
+          ],
+          "content_text": "對valaciclovir、aciclovir 或製劑中任何一種成分過敏者。",
+          "content_html": "<p><span style=\"color:red;\"><strong>對valaciclovir、aciclovir&nbsp;或製劑中任何一種成分過敏者。</strong></span></p>",
+          "search_text": "4\n禁忌\n對valaciclovir、aciclovir 或製劑中任何一種成分過敏者。",
+          "images": [],
+          "style": {
+            "border": true,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5",
+          "parent_id": null,
+          "level": 1,
+          "number": "5",
+          "title": "警語及注意事項",
+          "title_html": "警語及注意事項",
+          "path": [
+            "警語及注意事項"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "5\n警語及注意事項",
+          "images": [],
+          "style": {
+            "border": true,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.1",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.1",
+          "title": "警語/注意事項",
+          "title_html": "警語/注意事項",
+          "path": [
+            "警語及注意事項",
+            "警語/注意事項"
+          ],
+          "content_text": "嚴重皮膚不良反應（Severe cutaneous adverse reactions, SCARs）：在接受 valaciclovir治療之病人中，已有出現急性廣泛性發疹性膿皰症（acute generalized exanthematous pustulosis, AGEP）及藥物反應合併嗜酸性球及全身症狀（drug reaction with eosinophilia and systemic symptoms, DRESS） 等嚴重皮膚不良反應的通報。 此外，在接受aciclovir治療之病人中，亦有報告出現毒性表皮壞死溶解症（toxic epidermal necrolysis, TEN）、史蒂文生強生症候群（Stevens-Johnson syndrome, SJS）及多形性紅斑（erythema multiforme, EM）。給藥後，valaciclovir會迅速且幾乎完全轉化為aciclovir，而aciclovir為valaciclovir的主要代謝產物（參見11藥物動力學特性）。 由於 SCARs可能危及生命或致命，若出現疑似SCARs之徵兆與症狀，必須立即停止使用 valaciclovir，並給予其他替代治療。曾因使用aciclovir或valaciclovir而發生SCARs之病人，禁止再次使用 valaciclovir（參見4禁忌及8副作用/不良反應）。 含水狀態：對脫水的高危險群病人，尤其老人，應特別注意以確保適當的水份攝取。 使用於腎功能不全及老年病人：Aciclovir經由腎清除排除，因此用在腎功能不全病人時，劑量應降低（請參考3用法及用量)。老年病人可能腎功能較差，所以用藥上應考量是否需減少劑量。這兩類病人都會有增加神經性副作用發生的風險，應該密切監控這些副作用的跡象。在報告案例中，這些副作用在停藥後通常是可逆的（請參考8副作用/不良反應）。 高劑量使用於肝功能不全者及肝移植病人：目前尚無肝病病人使用高劑量valaciclovir (4g/day以上)之資料。因此這些病人使用高劑量valaciclovir時應特別小心。尚未針對肝臟移植進行研究；然而高劑量aciclovir用於預防已證實可減少巨細胞病毒（CMV）感染疾病。 用於生殖器皰疹：用 valaciclovir 抑制性治療可減少生殖器皰疹傳染的風險。藥物並不會治癒生殖器皰疹或完全消除感染的風險。除了valaciclovir 治療外，建議病患採取較安全的性行為。",
+          "content_html": "<p>\n<strong><span style=\"font-size:13.5pt;font-family:標楷體;\nmso-bidi-font-family:Arial;color:#EE0000;background:white\">嚴重皮膚不良反應（</span></strong><strong><span lang=\"EN-US\" style=\"font-size:13.5pt;font-family:&quot;Arial&quot;,sans-serif;color:#EE0000\">Severe\ncutaneous adverse reactions, SCARs</span></strong><strong><span style=\"font-size:13.5pt;font-family:標楷體;mso-bidi-font-family:Arial;color:#EE0000;\nbackground:white\">）：</span></strong><span lang=\"EN-US\" style=\"font-size:13.5pt;\nfont-family:&quot;Arial&quot;,sans-serif;color:#EE0000\"><o:p></o:p><span style=\"font-size:13.5pt;font-family:標楷體;\nmso-bidi-font-family:Arial;color:#EE0000;background:white\">在接受</span></span><strong><span lang=\"EN-US\" style=\"font-size:13.5pt;font-family:&quot;Arial&quot;,sans-serif;color:#EE0000\">&nbsp;</span></strong><span lang=\"EN-US\" style=\"font-size:14.0pt;font-family:&quot;Calibri Light&quot;,sans-serif;\ncolor:#EE0000\">valaciclovir</span><strong><span style=\"font-size:13.5pt;\nfont-family:標楷體;mso-bidi-font-family:Arial;color:#EE0000;background:white\">治療之病人中，已有出現急性廣泛性發疹性膿皰症（</span></strong><strong><span lang=\"EN-US\" style=\"font-size:13.5pt;font-family:&quot;Arial&quot;,sans-serif;color:#EE0000\">acute\ngeneralized exanthematous pustulosis, AGEP</span></strong><strong><span style=\"font-size:13.5pt;font-family:標楷體;mso-bidi-font-family:Arial;color:#EE0000;\nbackground:white\">）及藥物反應合併嗜酸性球及全身症狀（</span></strong><strong><span lang=\"EN-US\" style=\"font-size:13.5pt;font-family:&quot;Arial&quot;,sans-serif;color:#EE0000\">drug\nreaction with eosinophilia and systemic symptoms, DRESS</span></strong><strong><span style=\"font-size:13.5pt;font-family:標楷體;mso-bidi-font-family:Arial;color:#EE0000;\nbackground:white\">）</span></strong><strong><span lang=\"EN-US\" style=\"font-size:\n13.5pt;font-family:&quot;Arial&quot;,sans-serif;color:#EE0000\">&nbsp;</span></strong><strong><span style=\"font-size:13.5pt;font-family:標楷體;mso-bidi-font-family:Arial;color:#EE0000;\nbackground:white\">等嚴重皮膚不良反應的通報。</span></strong><span lang=\"EN-US\" style=\"font-size:13.5pt;font-family:&quot;Arial&quot;,sans-serif;color:#EE0000\"><o:p></o:p></span></p><p><strong><span style=\"font-size:13.5pt;font-family:標楷體;\nmso-bidi-font-family:Arial;color:#EE0000;background:white\">此外，在接受</span></strong><strong><span lang=\"EN-US\" style=\"font-size:13.5pt;font-family:&quot;Arial&quot;,sans-serif;color:#EE0000\">aciclovir</span></strong><strong><span style=\"font-size:13.5pt;font-family:標楷體;mso-bidi-font-family:Arial;color:#EE0000;\nbackground:white\">治療之病人中，亦有報告出現毒性表皮壞死溶解症（</span></strong><strong><span lang=\"EN-US\" style=\"font-size:13.5pt;font-family:&quot;Arial&quot;,sans-serif;color:#EE0000\">toxic\nepidermal necrolysis, TEN</span></strong><strong><span style=\"font-size:13.5pt;\nfont-family:標楷體;mso-bidi-font-family:Arial;color:#EE0000;background:white\">）、史蒂文生強生症候群（</span></strong><strong><span lang=\"EN-US\" style=\"font-size:13.5pt;font-family:&quot;Arial&quot;,sans-serif;color:#EE0000\">Stevens-Johnson\nsyndrome, SJS</span></strong><strong><span style=\"font-size:13.5pt;font-family:\n標楷體;mso-bidi-font-family:Arial;color:#EE0000;background:white\">）及多形性紅斑（</span></strong><strong><span lang=\"EN-US\" style=\"font-size:13.5pt;font-family:&quot;Arial&quot;,sans-serif;color:#EE0000\">erythema\nmultiforme, EM</span></strong><strong><span style=\"font-size:13.5pt;font-family:\n標楷體;mso-bidi-font-family:Arial;color:#EE0000;background:white\">）。給藥後，</span></strong><strong><span lang=\"EN-US\" style=\"font-size:13.5pt;font-family:&quot;Arial&quot;,sans-serif;color:#EE0000\">valaciclovir</span></strong><strong><span style=\"font-size:13.5pt;font-family:標楷體;mso-bidi-font-family:Arial;color:#EE0000;\nbackground:white\">會迅速且幾乎完全轉化為</span></strong><strong><span lang=\"EN-US\" style=\"font-size:13.5pt;font-family:&quot;Arial&quot;,sans-serif;color:#EE0000\">aciclovir</span></strong><strong><span style=\"font-size:13.5pt;font-family:標楷體;mso-bidi-font-family:Arial;color:#EE0000;\nbackground:white\">，而</span></strong><strong><span lang=\"EN-US\" style=\"font-size:\n13.5pt;font-family:&quot;Arial&quot;,sans-serif;color:#EE0000\">aciclovir</span></strong><strong><span style=\"font-size:13.5pt;font-family:標楷體;mso-bidi-font-family:Arial;color:#EE0000;\nbackground:white\">為</span></strong><strong><span lang=\"EN-US\" style=\"font-size:\n13.5pt;font-family:&quot;Arial&quot;,sans-serif;color:#EE0000\">valaciclovir</span></strong><strong><span style=\"font-size:13.5pt;font-family:標楷體;mso-bidi-font-family:Arial;color:#EE0000;\nbackground:white\">的主要代謝產物（參見</span></strong><strong><span lang=\"EN-US\" style=\"font-size:13.5pt;font-family:&quot;Arial&quot;,sans-serif;color:#EE0000\">11</span></strong><strong><span style=\"font-size:13.5pt;font-family:標楷體;mso-bidi-font-family:Arial;color:#EE0000;\nbackground:white\">藥物動力學特性）。</span></strong><strong><span lang=\"EN-US\" style=\"font-size:13.5pt;font-family:&quot;Arial&quot;,sans-serif;color:#EE0000\"><o:p></o:p></span></strong></p><p><strong><span style=\"font-size:13.5pt;font-family:標楷體;\nmso-bidi-font-family:Arial;color:#EE0000;background:white\">由於</span></strong><strong><span lang=\"EN-US\" style=\"font-size:13.5pt;font-family:&quot;Arial&quot;,sans-serif;color:#EE0000\">&nbsp;SCARs</span></strong><strong><span style=\"font-size:13.5pt;font-family:標楷體;mso-bidi-font-family:Arial;color:#EE0000;\nbackground:white\">可能危及生命或致命，若出現疑似</span></strong><strong><span lang=\"EN-US\" style=\"font-size:13.5pt;font-family:&quot;Arial&quot;,sans-serif;color:#EE0000\">SCARs</span></strong><strong><span style=\"font-size:13.5pt;font-family:標楷體;mso-bidi-font-family:Arial;color:#EE0000;\nbackground:white\">之徵兆與症狀，必須立即停止使用</span></strong><strong><span lang=\"EN-US\" style=\"font-size:13.5pt;font-family:&quot;Arial&quot;,sans-serif;color:#EE0000\">&nbsp;valaciclovir</span></strong><strong><span style=\"font-size:13.5pt;font-family:標楷體;mso-bidi-font-family:Arial;color:#EE0000;\nbackground:white\">，並給予其他替代治療。</span></strong><span lang=\"EN-US\" style=\"font-size:\n13.5pt;font-family:&quot;Arial&quot;,sans-serif;color:#EE0000\"><o:p></o:p></span><strong><span style=\"font-size:13.5pt;font-family:標楷體;\nmso-bidi-font-family:Arial;color:#EE0000;background:white\">曾因使用</span></strong><strong><span lang=\"EN-US\" style=\"font-size:13.5pt;font-family:&quot;Arial&quot;,sans-serif;color:#EE0000\">aciclovir</span></strong><strong><span style=\"font-size:13.5pt;font-family:標楷體;mso-bidi-font-family:Arial;color:#EE0000;\nbackground:white\">或</span></strong><strong><span lang=\"EN-US\" style=\"font-size:\n13.5pt;font-family:&quot;Arial&quot;,sans-serif;color:#EE0000\">valaciclovir</span></strong><strong><span style=\"font-size:13.5pt;font-family:標楷體;mso-bidi-font-family:Arial;color:#EE0000;\nbackground:white\">而發生</span></strong><strong><span lang=\"EN-US\" style=\"font-size:\n13.5pt;font-family:&quot;Arial&quot;,sans-serif;color:#EE0000\">SCARs</span></strong><strong><span style=\"font-size:13.5pt;font-family:標楷體;mso-bidi-font-family:Arial;color:#EE0000;\nbackground:white\">之病人，禁止再次使用</span></strong><strong><span lang=\"EN-US\" style=\"font-size:13.5pt;font-family:&quot;Arial&quot;,sans-serif;color:#EE0000\">&nbsp;valaciclovir</span></strong><strong><span style=\"font-size:13.5pt;font-family:標楷體;mso-bidi-font-family:Arial;color:#EE0000;\nbackground:white\">（參見</span></strong><strong><span lang=\"EN-US\" style=\"font-size:\n13.5pt;font-family:&quot;Arial&quot;,sans-serif;color:#EE0000\">4</span></strong><strong><span style=\"font-size:13.5pt;font-family:標楷體;mso-bidi-font-family:Arial;color:#EE0000;\nbackground:white\">禁忌及</span></strong><strong><span lang=\"EN-US\" style=\"font-size:\n13.5pt;font-family:&quot;Arial&quot;,sans-serif;color:#EE0000\">8</span></strong><strong><span style=\"font-size:13.5pt;font-family:標楷體;mso-bidi-font-family:Arial;color:#EE0000;\nbackground:white\">副作用</span></strong><strong><span lang=\"EN-US\" style=\"font-size:\n13.5pt;font-family:&quot;Arial&quot;,sans-serif;color:#EE0000\">/</span></strong><strong><span style=\"font-size:13.5pt;font-family:標楷體;mso-bidi-font-family:Arial;color:#EE0000;\nbackground:white\">不良反應）。</span></strong><span lang=\"EN-US\" style=\"font-size:13.5pt;\nfont-family:&quot;Arial&quot;,sans-serif;color:#EE0000\"><o:p></o:p></span></p><p><strong><span style=\"font-size:12.0pt;font-family:&quot;新細明體&quot;,serif;\nmso-ascii-font-family:Helvetica;mso-fareast-theme-font:minor-fareast;\nmso-hansi-font-family:Helvetica;mso-bidi-font-family:Helvetica;color:red;\nmso-fareast-language:ZH-TW\">含水狀態：對脫水的高危險群病人，尤其老人，應特別注意以確保適當的水份攝取。</span></strong><strong><span lang=\"EN-US\" style=\"font-size:12.0pt;font-family:Helvetica;mso-fareast-font-family:\n新細明體;mso-fareast-theme-font:minor-fareast;mso-bidi-font-family:Helvetica;\ncolor:red;mso-fareast-language:ZH-TW\"><o:p></o:p></span></strong></p>\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n<p style=\"margin:0cm;background:white\"><strong><span style=\"font-size:13.5pt;\nfont-family:標楷體;mso-bidi-font-family:Arial;color:#EE0000;background:white\">使用於腎功能不全及老年病人：</span></strong><strong><span lang=\"EN-US\" style=\"font-size:13.5pt;font-family:&quot;Arial&quot;,sans-serif;color:#EE0000\">Aciclovir</span></strong><strong><span style=\"font-size:13.5pt;font-family:標楷體;mso-bidi-font-family:Arial;color:#EE0000;\nbackground:white\">經由腎清除排除，因此用在腎功能不全病人時，劑量應降低（請參考</span></strong><strong><span lang=\"EN-US\" style=\"font-size:13.5pt;font-family:&quot;Arial&quot;,sans-serif;color:#EE0000\">3</span></strong><strong><span style=\"font-size:13.5pt;font-family:標楷體;mso-bidi-font-family:Arial;color:#EE0000;\nbackground:white\">用法及用量</span></strong><strong><span lang=\"EN-US\" style=\"font-size:13.5pt;font-family:&quot;Arial&quot;,sans-serif;color:#EE0000\">)</span></strong><strong><span style=\"font-size:13.5pt;font-family:標楷體;mso-bidi-font-family:Arial;color:#EE0000;\nbackground:white\">。老年病人可能腎功能較差，所以用藥上應考量是否需減少劑量。這兩類病人都會有增加神經性副作用發生的風險，應該密切監控這些副作用的跡象。在報告案例中，這些副作用在停藥後通常是可逆的（請參考</span></strong><strong><span lang=\"EN-US\" style=\"font-size:13.5pt;font-family:&quot;Arial&quot;,sans-serif;color:#EE0000\">8</span></strong><strong><span style=\"font-size:13.5pt;font-family:標楷體;mso-bidi-font-family:Arial;color:#EE0000;\nbackground:white\">副作用</span></strong><strong><span lang=\"EN-US\" style=\"font-size:\n13.5pt;font-family:&quot;Arial&quot;,sans-serif;color:#EE0000\">/</span></strong><strong><span style=\"font-size:13.5pt;font-family:標楷體;mso-bidi-font-family:Arial;color:#EE0000;\nbackground:white\">不良反應）。</span></strong><span lang=\"EN-US\" style=\"font-size:13.5pt;\nfont-family:&quot;Arial&quot;,sans-serif;color:#EE0000\"><o:p></o:p></span></p>\n\n<p style=\"margin:0cm;background:white\"><strong><span style=\"font-size:13.5pt;\nfont-family:標楷體;mso-bidi-font-family:Arial;color:#EE0000;background:white\">高劑量使用於肝功能不全者及肝移植病人：目前尚無肝病病人使用高劑量</span></strong><span lang=\"EN-US\" style=\"font-size:14.0pt;font-family:&quot;Calibri Light&quot;,sans-serif;\ncolor:#EE0000\">valaciclovir</span><strong><span lang=\"EN-US\" style=\"font-size:\n13.5pt;font-family:&quot;Arial&quot;,sans-serif;color:#EE0000\"> (4g/day</span></strong><strong><span style=\"font-size:13.5pt;font-family:標楷體;mso-bidi-font-family:Arial;color:#EE0000;\nbackground:white\">以上</span></strong><strong><span lang=\"EN-US\" style=\"font-size:\n13.5pt;font-family:&quot;Arial&quot;,sans-serif;color:#EE0000\">)</span></strong><strong><span style=\"font-size:13.5pt;font-family:標楷體;mso-bidi-font-family:Arial;color:#EE0000;\nbackground:white\">之資料。因此這些病人使用高劑量</span></strong><span lang=\"EN-US\" style=\"font-size:14.0pt;font-family:&quot;Calibri Light&quot;,sans-serif;color:#EE0000\">valaciclovir</span><strong><span style=\"font-size:13.5pt;font-family:標楷體;mso-bidi-font-family:Arial;color:#EE0000;\nbackground:white\">時應特別小心。尚未針對肝臟移植進行研究；然而高劑量</span></strong><strong><span lang=\"EN-US\" style=\"font-size:13.5pt;font-family:&quot;Arial&quot;,sans-serif;color:#EE0000\">aciclovir</span></strong><strong><span style=\"font-size:13.5pt;font-family:標楷體;mso-bidi-font-family:Arial;color:#EE0000;\nbackground:white\">用於預防已證實可減少巨細胞病毒（</span></strong><strong><span lang=\"EN-US\" style=\"font-size:13.5pt;font-family:&quot;Arial&quot;,sans-serif;color:#EE0000;\nbackground:white\">CMV</span></strong><strong><span style=\"font-size:13.5pt;\nfont-family:標楷體;mso-bidi-font-family:Arial;color:#EE0000;background:white\">）感染疾病。</span></strong><span lang=\"EN-US\" style=\"font-size:13.5pt;font-family:&quot;Arial&quot;,sans-serif;color:#EE0000\"><o:p></o:p></span><strong></strong></p><p style=\"margin:0cm;background:white\"><strong><span style=\"font-size:12.0pt;font-family:&quot;新細明體&quot;,serif;\nmso-ascii-font-family:Helvetica;mso-fareast-theme-font:minor-fareast;\nmso-hansi-font-family:Helvetica;mso-bidi-font-family:Helvetica;color:#EE0000;\nmso-fareast-language:ZH-TW\">用於生殖器皰疹：用</span></strong><strong><span style=\"font-size:12.0pt;\nfont-family:Helvetica;mso-fareast-font-family:新細明體;mso-fareast-theme-font:minor-fareast;\nmso-bidi-font-family:Helvetica;color:#EE0000;mso-fareast-language:ZH-TW\"> </span></strong><strong><span lang=\"EN-US\" style=\"font-size:12.0pt;font-family:&quot;Times New Roman&quot;,serif;\nmso-fareast-font-family:新細明體;mso-fareast-theme-font:minor-fareast;color:#EE0000;\nmso-fareast-language:ZH-TW\">valaciclovir </span></strong><strong><span style=\"font-size:\n12.0pt;font-family:&quot;新細明體&quot;,serif;mso-ascii-font-family:Helvetica;mso-fareast-theme-font:\nminor-fareast;mso-hansi-font-family:Helvetica;mso-bidi-font-family:Helvetica;\ncolor:#EE0000;mso-fareast-language:ZH-TW\">抑制性治療可減少生殖器皰疹傳染的風險。藥物並不會治癒生殖器皰疹或完全消除感染的風險。除了</span></strong><strong><span lang=\"EN-US\" style=\"font-size:12.0pt;font-family:&quot;Times New Roman&quot;,serif;\nmso-fareast-font-family:新細明體;mso-fareast-theme-font:minor-fareast;color:#EE0000;\nmso-fareast-language:ZH-TW\">valaciclovir </span></strong><strong><span style=\"font-size:\n12.0pt;font-family:&quot;新細明體&quot;,serif;mso-ascii-font-family:Helvetica;mso-fareast-theme-font:\nminor-fareast;mso-hansi-font-family:Helvetica;mso-bidi-font-family:Helvetica;\ncolor:#EE0000;mso-fareast-language:ZH-TW\">治療外，建議病患採取較安全的性行為。</span></strong></p>\n\n\n\n<p class=\"MsoListParagraphCxSpLast\" style=\"margin-left:23.5pt;mso-add-space:auto;\ntab-stops:28.0pt 56.0pt 84.0pt 112.0pt 140.0pt 168.0pt 196.0pt 224.0pt 252.0pt 280.0pt 308.0pt 336.0pt;\nmso-layout-grid-align:none\"><strong><span lang=\"EN-US\" style=\"font-size:12.0pt;font-family:Helvetica;mso-fareast-font-family:\n新細明體;mso-fareast-theme-font:minor-fareast;mso-bidi-font-family:Helvetica;\ncolor:#EE0000;mso-fareast-language:ZH-TW\"><o:p></o:p></span></strong><br></p>",
+          "search_text": "5.1\n警語/注意事項\n嚴重皮膚不良反應（Severe cutaneous adverse reactions, SCARs）：在接受 valaciclovir治療之病人中，已有出現急性廣泛性發疹性膿皰症（acute generalized exanthematous pustulosis, AGEP）及藥物反應合併嗜酸性球及全身症狀（drug reaction with eosinophilia and systemic symptoms, DRESS） 等嚴重皮膚不良反應的通報。 此外，在接受aciclovir治療之病人中，亦有報告出現毒性表皮壞死溶解症（toxic epidermal necrolysis, TEN）、史蒂文生強生症候群（Stevens-Johnson syndrome, SJS）及多形性紅斑（erythema multiforme, EM）。給藥後，valaciclovir會迅速且幾乎完全轉化為aciclovir，而aciclovir為valaciclovir的主要代謝產物（參見11藥物動力學特性）。 由於 SCARs可能危及生命或致命，若出現疑似SCARs之徵兆與症狀，必須立即停止使用 valaciclovir，並給予其他替代治療。曾因使用aciclovir或valaciclovir而發生SCARs之病人，禁止再次使用 valaciclovir（參見4禁忌及8副作用/不良反應）。 含水狀態：對脫水的高危險群病人，尤其老人，應特別注意以確保適當的水份攝取。 使用於腎功能不全及老年病人：Aciclovir經由腎清除排除，因此用在腎功能不全病人時，劑量應降低（請參考3用法及用量)。老年病人可能腎功能較差，所以用藥上應考量是否需減少劑量。這兩類病人都會有增加神經性副作用發生的風險，應該密切監控這些副作用的跡象。在報告案例中，這些副作用在停藥後通常是可逆的（請參考8副作用/不良反應）。 高劑量使用於肝功能不全者及肝移植病人：目前尚無肝病病人使用高劑量valaciclovir (4g/day以上)之資料。因此這些病人使用高劑量valaciclovir時應特別小心。尚未針對肝臟移植進行研究；然而高劑量aciclovir用於預防已證實可減少巨細胞病毒（CMV）感染疾病。 用於生殖器皰疹：用 valaciclovir 抑制性治療可減少生殖器皰疹傳染的風險。藥物並不會治癒生殖器皰疹或完全消除感染的風險。除了valaciclovir 治療外，建議病患採取較安全的性行為。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.2",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.2",
+          "title": "藥物濫用及依賴性",
+          "title_html": "藥物濫用及依賴性",
+          "path": [
+            "警語及注意事項",
+            "藥物濫用及依賴性"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "5.2\n藥物濫用及依賴性",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.3",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.3",
+          "title": "操作機械能力",
+          "title_html": "操作機械能力",
+          "path": [
+            "警語及注意事項",
+            "操作機械能力"
+          ],
+          "content_text": "當考量病人開車或操作機械的能力時，病人的臨床情況及valaciclovir的副作用應謹記在心。尚未有調查valaciclovir是否影響開車表現或操作機械能力的研究。 另外，不能由藥品活性物質的藥理學，來預期藥品對上述行為的影響。 ﻿",
+          "content_html": "<p>\n\n</p><p class=\"MsoNormal\" style=\"tab-stops:28.0pt 56.0pt 84.0pt 112.0pt 140.0pt 168.0pt 196.0pt 224.0pt 252.0pt 280.0pt 308.0pt 336.0pt;\nmso-layout-grid-align:none\"><strong><span style=\"font-size:11.5pt;font-family:&quot;新細明體&quot;,serif;\nmso-ascii-font-family:Helvetica;mso-fareast-theme-font:minor-fareast;\nmso-hansi-font-family:Helvetica;mso-bidi-font-family:Helvetica;color:#EE0000;\nmso-fareast-language:ZH-TW\">當考量病人開車或操作機械的能力時，病人的臨床情況及</span></strong><strong><span lang=\"EN-US\" style=\"font-size:12.0pt;font-family:&quot;Times New Roman&quot;,serif;\nmso-fareast-font-family:新細明體;mso-fareast-theme-font:minor-fareast;color:#EE0000;\nmso-fareast-language:ZH-TW\">valaciclovir</span></strong><strong><span style=\"font-size:\n11.5pt;font-family:&quot;新細明體&quot;,serif;mso-ascii-font-family:Helvetica;mso-fareast-theme-font:\nminor-fareast;mso-hansi-font-family:Helvetica;mso-bidi-font-family:Helvetica;\ncolor:#EE0000;mso-fareast-language:ZH-TW\">的副作用應謹記在心。尚未有調查</span></strong><strong><span lang=\"EN-US\" style=\"font-size:11.5pt;font-family:Helvetica;mso-fareast-font-family:\n新細明體;mso-fareast-theme-font:minor-fareast;mso-bidi-font-family:Helvetica;\ncolor:#EE0000;mso-fareast-language:ZH-TW\">valaciclovir</span></strong><strong><span style=\"font-size:11.5pt;font-family:&quot;新細明體&quot;,serif;mso-ascii-font-family:Helvetica;\nmso-fareast-theme-font:minor-fareast;mso-hansi-font-family:Helvetica;\nmso-bidi-font-family:Helvetica;color:#EE0000;mso-fareast-language:ZH-TW\">是否影響開車表現或操作機械能力的研究。</span></strong><span style=\"font-size:11.5pt;font-family:標楷體;mso-hansi-font-family:Helvetica;\nmso-bidi-font-family:標楷體;color:#EE0000;mso-fareast-language:ZH-TW\"> </span><strong><span style=\"font-size:11.5pt;font-family:標楷體;mso-ascii-font-family:Helvetica;\nmso-hansi-font-family:Helvetica;mso-bidi-font-family:Helvetica;color:#EE0000;\nmso-fareast-language:ZH-TW\">另外，不能由藥品活性物質的藥理學，來預期藥品對上述行為的影響。</span></strong><strong><span lang=\"EN-US\" style=\"font-size:11.5pt;font-family:Helvetica;mso-fareast-font-family:\n新細明體;mso-fareast-theme-font:minor-fareast;mso-bidi-font-family:Helvetica;\ncolor:#EE0000;mso-fareast-language:ZH-TW\"><o:p></o:p></span></strong></p>\n\n﻿<p></p>",
+          "search_text": "5.3\n操作機械能力\n當考量病人開車或操作機械的能力時，病人的臨床情況及valaciclovir的副作用應謹記在心。尚未有調查valaciclovir是否影響開車表現或操作機械能力的研究。 另外，不能由藥品活性物質的藥理學，來預期藥品對上述行為的影響。 ﻿",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.4",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.4",
+          "title": "實驗室檢測",
+          "title_html": "實驗室檢測",
+          "path": [
+            "警語及注意事項",
+            "實驗室檢測"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "5.4\n實驗室檢測",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.5",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.5",
+          "title": "其他注意事項",
+          "title_html": "其他注意事項",
+          "path": [
+            "警語及注意事項",
+            "其他注意事項"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "5.5\n其他注意事項",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6",
+          "parent_id": null,
+          "level": 1,
+          "number": "6",
+          "title": "特殊族群注意事項",
+          "title_html": "特殊族群注意事項",
+          "path": [
+            "特殊族群注意事項"
+          ],
+          "content_text": "依文獻記載",
+          "content_html": "<p>依文獻記載</p>",
+          "search_text": "6\n特殊族群注意事項\n依文獻記載",
+          "images": [],
+          "style": {
+            "border": true,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.1",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.1",
+          "title": "懷孕",
+          "title_html": "懷孕",
+          "path": [
+            "特殊族群注意事項",
+            "懷孕"
+          ],
+          "content_text": "懷孕期使用本藥的相關資料有限。懷孕中的婦女，僅能於潛在利益大於潛在危險的情況下使用。 Valaciclovir 及任何劑型之 aciclovir (valaciclovir 之活性代謝物)曾被調查過對懷孕之影響。研究中總共分別收集了 111 及 1246 個案例(其中分別有 29 及 756 個案例是於懷孕後三個月內使用)。結果發現曾使用 aciclovir 之婦女其嬰兒出生時之缺陷與一般人相比並無增加之趨勢，且缺陷亦無獨特性或有相似性產生而證實是aciclovir 所引致。由於研究中使用 valaciclovir 之孕婦數過少，因此沒有可信及確定之結論以推斷 valaciclovir在懷孕中使用之安全性。(請參考11.藥物動力學特性 )",
+          "content_html": "<p><span style=\"color:red;\"><strong>懷孕期使用本藥的相關資料有限。懷孕中的婦女，僅能於潛在利益大於潛在危險的情況下使用。</strong></span></p><p><span style=\"color:red;\"><strong>Valaciclovir&nbsp;及任何劑型之&nbsp;aciclovir (valaciclovir&nbsp;之活性代謝物)曾被調查過對懷孕之影響。研究中總共分別收集了&nbsp;111&nbsp;及&nbsp;1246 個案例(其中分別有&nbsp;29&nbsp;及&nbsp;756&nbsp;個案例是於懷孕後三個月內使用)。結果發現曾使用&nbsp;aciclovir 之婦女其嬰兒出生時之缺陷與一般人相比並無增加之趨勢，且缺陷亦無獨特性或有相似性產生而證實是aciclovir&nbsp;所引致。由於研究中使用&nbsp;valaciclovir 之孕婦數過少，因此沒有可信及確定之結論以推斷&nbsp;valaciclovir在懷孕中使用之安全性。(請參考11.藥物動力學特性&nbsp;)</strong></span></p>",
+          "search_text": "6.1\n懷孕\n懷孕期使用本藥的相關資料有限。懷孕中的婦女，僅能於潛在利益大於潛在危險的情況下使用。 Valaciclovir 及任何劑型之 aciclovir (valaciclovir 之活性代謝物)曾被調查過對懷孕之影響。研究中總共分別收集了 111 及 1246 個案例(其中分別有 29 及 756 個案例是於懷孕後三個月內使用)。結果發現曾使用 aciclovir 之婦女其嬰兒出生時之缺陷與一般人相比並無增加之趨勢，且缺陷亦無獨特性或有相似性產生而證實是aciclovir 所引致。由於研究中使用 valaciclovir 之孕婦數過少，因此沒有可信及確定之結論以推斷 valaciclovir在懷孕中使用之安全性。(請參考11.藥物動力學特性 )",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.2",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.2",
+          "title": "哺乳",
+          "title_html": "哺乳",
+          "path": [
+            "特殊族群注意事項",
+            "哺乳"
+          ],
+          "content_text": "Valaciclovir 的主要代謝產物aciclovir 會分泌到乳汁。口服 valaciclovir 500mg 後，aciclovir 在乳汁的最高濃度(Cmax)，是相對應aciclovir 在母體內血中濃度的0.5-2.3(中間值 1.4)倍。 Aciclovir 在乳汁內對母體內的 AUC 比例是 1.4-2.6(中間值2.2)。Aciclovir 在乳汁的濃度中間值是 2.24 micrograms/mL (9.95 micromoles)。當母親服用valaciclovir 500mg 一天兩次，可能使哺乳中的嬰兒，暴露在口服 0.61mg/kg/day aciclovir 劑量之下。乳汁中 aciclovir 的排除半衰期與血漿中類似。在母親血漿、乳汁，或嬰兒尿液中沒發現原型 valaciclovir。 授乳中的婦女，服用本藥必須小心。然而，aciclovir 靜脈注射30mg/kg/day 的劑量，可以用來治療新生兒的單純疱疹。",
+          "content_html": "<p><span style=\"color:red;\"><strong>Valaciclovir&nbsp;的主要代謝產物aciclovir 會分泌到乳汁。口服&nbsp;valaciclovir 500mg&nbsp;後，aciclovir&nbsp;在乳汁的最高濃度(Cmax)，是相對應aciclovir 在母體內血中濃度的0.5-2.3(中間值&nbsp;1.4)倍。 Aciclovir&nbsp;在乳汁內對母體內的&nbsp;AUC&nbsp;比例是&nbsp;1.4-2.6(中間值2.2)。Aciclovir 在乳汁的濃度中間值是&nbsp;2.24 micrograms/mL (9.95 micromoles)。當母親服用valaciclovir 500mg&nbsp;一天兩次，可能使哺乳中的嬰兒，暴露在口服&nbsp;0.61mg/kg/day aciclovir&nbsp;劑量之下。乳汁中&nbsp;aciclovir 的排除半衰期與血漿中類似。在母親血漿、乳汁，或嬰兒尿液中沒發現原型&nbsp;valaciclovir。</strong></span></p><p><span style=\"color:red;\"><strong>授乳中的婦女，服用本藥必須小心。然而，aciclovir&nbsp;靜脈注射30mg/kg/day 的劑量，可以用來治療新生兒的單純疱疹。</strong></span></p>",
+          "search_text": "6.2\n哺乳\nValaciclovir 的主要代謝產物aciclovir 會分泌到乳汁。口服 valaciclovir 500mg 後，aciclovir 在乳汁的最高濃度(Cmax)，是相對應aciclovir 在母體內血中濃度的0.5-2.3(中間值 1.4)倍。 Aciclovir 在乳汁內對母體內的 AUC 比例是 1.4-2.6(中間值2.2)。Aciclovir 在乳汁的濃度中間值是 2.24 micrograms/mL (9.95 micromoles)。當母親服用valaciclovir 500mg 一天兩次，可能使哺乳中的嬰兒，暴露在口服 0.61mg/kg/day aciclovir 劑量之下。乳汁中 aciclovir 的排除半衰期與血漿中類似。在母親血漿、乳汁，或嬰兒尿液中沒發現原型 valaciclovir。 授乳中的婦女，服用本藥必須小心。然而，aciclovir 靜脈注射30mg/kg/day 的劑量，可以用來治療新生兒的單純疱疹。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.3",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.3",
+          "title": "有生育能力的女性與男性",
+          "title_html": "有生育能力的女性與男性",
+          "path": [
+            "特殊族群注意事項",
+            "有生育能力的女性與男性"
+          ],
+          "content_text": "經動物試驗證實，valaciclovir 不會影響生育力，但大鼠與犬隻經高劑量靜脈注射aciclovir 後，會對睪丸功能造成影響（請參閱10.3臨床前安全性資料 ） 。valaciclovir未曾用於人體生育能力試驗，但先前曾有報告指出在 6 個月內每天接受 400 毫克至 1 克 aciclovir 後，精子數量、活動性或型態並未出現變化。",
+          "content_html": "<p><span style=\"color:red;\"><strong>經動物試驗證實，valaciclovir&nbsp;不會影響生育力，但大鼠與犬隻經高劑量靜脈注射aciclovir&nbsp;後，會對睪丸功能造成影響（請參閱10.3臨床前安全性資料&nbsp;）&nbsp;。valaciclovir未曾用於人體生育能力試驗，但先前曾有報告指出在 6&nbsp;個月內每天接受 400&nbsp;毫克至 1&nbsp;克 aciclovir&nbsp;後，精子數量、活動性或型態並未出現變化。</strong></span></p>",
+          "search_text": "6.3\n有生育能力的女性與男性\n經動物試驗證實，valaciclovir 不會影響生育力，但大鼠與犬隻經高劑量靜脈注射aciclovir 後，會對睪丸功能造成影響（請參閱10.3臨床前安全性資料 ） 。valaciclovir未曾用於人體生育能力試驗，但先前曾有報告指出在 6 個月內每天接受 400 毫克至 1 克 aciclovir 後，精子數量、活動性或型態並未出現變化。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.4",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.4",
+          "title": "小兒",
+          "title_html": "小兒",
+          "path": [
+            "特殊族群注意事項",
+            "小兒"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "6.4\n小兒",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.5",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.5",
+          "title": "老年人",
+          "title_html": "老年人",
+          "path": [
+            "特殊族群注意事項",
+            "老年人"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "6.5\n老年人",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.6",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.6",
+          "title": "肝功能不全",
+          "title_html": "肝功能不全",
+          "path": [
+            "特殊族群注意事項",
+            "肝功能不全"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "6.6\n肝功能不全",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.7",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.7",
+          "title": "腎功能不全",
+          "title_html": "腎功能不全",
+          "path": [
+            "特殊族群注意事項",
+            "腎功能不全"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "6.7\n腎功能不全",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.8",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.8",
+          "title": "其他族群",
+          "title_html": "其他族群",
+          "path": [
+            "特殊族群注意事項",
+            "其他族群"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "6.8\n其他族群",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "7",
+          "parent_id": null,
+          "level": 1,
+          "number": "7",
+          "title": "交互作用",
+          "title_html": "交互作用",
+          "path": [
+            "交互作用"
+          ],
+          "content_text": "目前無已確定具臨床意義之交互作用。 Aciclovir 主要藉由腎小管主動分泌在尿液中以原型排出。同時給予競爭此機轉的藥物可能會在 valaciclovir給藥後導致 aciclovir 血中濃度上升。 Valaciclovir 1g 給藥後，cimetidine 和 probenecid 會透過此機轉減少 aciclovir 的腎廓清率，因而增加 aciclovir 的曲線下面積(AUC)，然而 aciclovir 的治療濃度範圍很大，因此不需要調整劑量。 為預防巨細胞病毒而給予高劑量 valaciclovir (4g/day 以上)的病人，若同時使用與aciclovir 競爭排泄機轉的藥物時，須特別注意，因為不論藥物或其代謝物濃度均可能增高。已證實移植病人同時併用免疫抑制劑 mycophenolate mofentil 時，其非活性代謝物與 aciclovir 在血中的藥物曲線下面積均可見增加。 若高劑量 Valaciclovir (4g/day 以上)與其他會影響腎臟生理的藥物 (如cyclosporin、tacrolimus)併用時，也必須特別注意(監測腎功能變化)。 ﻿",
+          "content_html": "<p>\n\n</p><p class=\"MsoListParagraphCxSpFirst\" style=\"margin-left:23.5pt;mso-add-space:\nauto;tab-stops:28.0pt 56.0pt 84.0pt 112.0pt 140.0pt 168.0pt 196.0pt 224.0pt 252.0pt 280.0pt 308.0pt 336.0pt;\nmso-layout-grid-align:none\"><strong><span style=\"font-size:12.0pt;font-family:&quot;新細明體&quot;,serif;\nmso-ascii-font-family:Helvetica;mso-fareast-theme-font:minor-fareast;\nmso-hansi-font-family:Helvetica;mso-bidi-font-family:Helvetica;color:red;\nmso-fareast-language:ZH-TW\">目前無已確定具臨床意義之交互作用。</span></strong><strong><span lang=\"EN-US\" style=\"font-size:12.0pt;font-family:Helvetica;mso-fareast-font-family:新細明體;\nmso-fareast-theme-font:minor-fareast;mso-bidi-font-family:Helvetica;color:red;\nmso-fareast-language:ZH-TW\"><o:p></o:p></span></strong></p>\n\n<p class=\"MsoListParagraphCxSpMiddle\" style=\"margin-left:23.5pt;mso-add-space:\nauto;tab-stops:28.0pt 56.0pt 84.0pt 112.0pt 140.0pt 168.0pt 196.0pt 224.0pt 252.0pt 280.0pt 308.0pt 336.0pt;\nmso-layout-grid-align:none\"><strong><span lang=\"EN-US\" style=\"font-size:12.0pt;\nfont-family:&quot;Times New Roman&quot;,serif;mso-fareast-font-family:新細明體;mso-fareast-theme-font:\nminor-fareast;color:red;mso-fareast-language:ZH-TW\">Aciclovir </span></strong><strong><span style=\"font-size:12.0pt;font-family:&quot;新細明體&quot;,serif;mso-ascii-font-family:Helvetica;\nmso-fareast-theme-font:minor-fareast;mso-hansi-font-family:Helvetica;\nmso-bidi-font-family:Helvetica;color:red;mso-fareast-language:ZH-TW\">主要藉由腎小管主動分泌在尿液中以原型排出。同時給予競爭此機轉的</span></strong><strong><span lang=\"EN-US\" style=\"font-size:12.0pt;font-family:&quot;新細明體&quot;,serif;mso-ascii-font-family:\nHelvetica;mso-fareast-theme-font:minor-fareast;mso-hansi-font-family:Helvetica;\nmso-bidi-font-family:Helvetica;color:red\">藥物可能會在</span></strong><strong><span lang=\"EN-US\" style=\"font-size:12.0pt;font-family:Helvetica;mso-fareast-font-family:新細明體;\nmso-fareast-theme-font:minor-fareast;mso-bidi-font-family:Helvetica;color:red\">\n</span></strong><strong><span lang=\"EN-US\" style=\"font-size:12.0pt;font-family:&quot;Times New Roman&quot;,serif;\nmso-fareast-font-family:新細明體;mso-fareast-theme-font:minor-fareast;color:red\">valaciclovir</span></strong><strong><span lang=\"EN-US\" style=\"font-size:12.0pt;font-family:&quot;新細明體&quot;,serif;mso-ascii-font-family:\nHelvetica;mso-fareast-theme-font:minor-fareast;mso-hansi-font-family:Helvetica;\nmso-bidi-font-family:Helvetica;color:red\">給藥後導致</span></strong><strong><span lang=\"EN-US\" style=\"font-size:12.0pt;font-family:Helvetica;mso-fareast-font-family:新細明體;\nmso-fareast-theme-font:minor-fareast;mso-bidi-font-family:Helvetica;color:red\">\n</span></strong><strong><span lang=\"EN-US\" style=\"font-size:12.0pt;font-family:&quot;Times New Roman&quot;,serif;\nmso-fareast-font-family:新細明體;mso-fareast-theme-font:minor-fareast;color:red\">aciclovir\n</span></strong><strong><span lang=\"EN-US\" style=\"font-size:12.0pt;font-family:&quot;新細明體&quot;,serif;\nmso-ascii-font-family:Helvetica;mso-fareast-theme-font:minor-fareast;\nmso-hansi-font-family:Helvetica;mso-bidi-font-family:Helvetica;color:red\">血中濃度上升。</span></strong><strong><span lang=\"EN-US\" style=\"font-size:12.0pt;font-family:Helvetica;mso-fareast-font-family:\n新細明體;mso-fareast-theme-font:minor-fareast;mso-bidi-font-family:Helvetica;\ncolor:red;mso-fareast-language:ZH-TW\"><o:p></o:p></span></strong></p>\n\n<p class=\"MsoListParagraphCxSpMiddle\" style=\"margin-left:23.5pt;mso-add-space:\nauto;tab-stops:28.0pt 56.0pt 84.0pt 112.0pt 140.0pt 168.0pt 196.0pt 224.0pt 252.0pt 280.0pt 308.0pt 336.0pt;\nmso-layout-grid-align:none\"><strong><span lang=\"EN-US\" style=\"font-size:12.0pt;\nfont-family:&quot;Times New Roman&quot;,serif;mso-fareast-font-family:新細明體;mso-fareast-theme-font:\nminor-fareast;color:red\">Valaciclovir 1g </span></strong><strong><span lang=\"EN-US\" style=\"font-size:12.0pt;font-family:&quot;新細明體&quot;,serif;mso-ascii-font-family:Helvetica;\nmso-fareast-theme-font:minor-fareast;mso-hansi-font-family:Helvetica;\nmso-bidi-font-family:Helvetica;color:red\">給藥後，</span></strong><strong><span lang=\"EN-US\" style=\"font-size:12.0pt;font-family:&quot;Times New Roman&quot;,serif;mso-fareast-font-family:\n新細明體;mso-fareast-theme-font:minor-fareast;color:red\">cimetidine </span></strong><strong><span lang=\"EN-US\" style=\"font-size:12.0pt;font-family:&quot;新細明體&quot;,serif;mso-ascii-font-family:\nHelvetica;mso-fareast-theme-font:minor-fareast;mso-hansi-font-family:Helvetica;\nmso-bidi-font-family:Helvetica;color:red\">和</span></strong><strong><span lang=\"EN-US\" style=\"font-size:12.0pt;font-family:Helvetica;mso-fareast-font-family:新細明體;\nmso-fareast-theme-font:minor-fareast;mso-bidi-font-family:Helvetica;color:red\">\n</span></strong><strong><span lang=\"EN-US\" style=\"font-size:12.0pt;font-family:&quot;Times New Roman&quot;,serif;\nmso-fareast-font-family:新細明體;mso-fareast-theme-font:minor-fareast;color:red\">probenecid\n</span></strong><strong><span lang=\"EN-US\" style=\"font-size:12.0pt;font-family:&quot;新細明體&quot;,serif;\nmso-ascii-font-family:Helvetica;mso-fareast-theme-font:minor-fareast;\nmso-hansi-font-family:Helvetica;mso-bidi-font-family:Helvetica;color:red\">會透過此機轉減少</span></strong><strong><span lang=\"EN-US\" style=\"font-size:12.0pt;font-family:Helvetica;mso-fareast-font-family:\n新細明體;mso-fareast-theme-font:minor-fareast;mso-bidi-font-family:Helvetica;\ncolor:red\"> </span></strong><strong><span lang=\"EN-US\" style=\"font-size:12.0pt;font-family:\n&quot;Times New Roman&quot;,serif;mso-fareast-font-family:新細明體;mso-fareast-theme-font:\nminor-fareast;color:red\">aciclovir </span></strong><strong><span lang=\"EN-US\" style=\"font-size:12.0pt;font-family:&quot;新細明體&quot;,serif;mso-ascii-font-family:Helvetica;\nmso-fareast-theme-font:minor-fareast;mso-hansi-font-family:Helvetica;\nmso-bidi-font-family:Helvetica;color:red\">的腎廓清率，因而增加</span></strong><strong><span lang=\"EN-US\" style=\"font-size:12.0pt;font-family:Helvetica;mso-fareast-font-family:\n新細明體;mso-fareast-theme-font:minor-fareast;mso-bidi-font-family:Helvetica;\ncolor:red\"> </span></strong><strong><span lang=\"EN-US\" style=\"font-size:12.0pt;font-family:\n&quot;Times New Roman&quot;,serif;mso-fareast-font-family:新細明體;mso-fareast-theme-font:\nminor-fareast;color:red\">aciclovir </span></strong><strong><span lang=\"EN-US\" style=\"font-size:12.0pt;font-family:&quot;新細明體&quot;,serif;mso-ascii-font-family:Helvetica;\nmso-fareast-theme-font:minor-fareast;mso-hansi-font-family:Helvetica;\nmso-bidi-font-family:Helvetica;color:red\">的曲線下面積</span></strong><strong><span lang=\"EN-US\" style=\"font-size:12.0pt;font-family:&quot;Times New Roman&quot;,serif;mso-fareast-font-family:\n新細明體;mso-fareast-theme-font:minor-fareast;color:red\">(AUC)</span></strong><strong><span lang=\"EN-US\" style=\"font-size:12.0pt;font-family:&quot;新細明體&quot;,serif;mso-ascii-font-family:\nHelvetica;mso-fareast-theme-font:minor-fareast;mso-hansi-font-family:Helvetica;\nmso-bidi-font-family:Helvetica;color:red\">，然而</span></strong><strong><span lang=\"EN-US\" style=\"font-size:12.0pt;font-family:Helvetica;mso-fareast-font-family:新細明體;\nmso-fareast-theme-font:minor-fareast;mso-bidi-font-family:Helvetica;color:red\">\n</span></strong><strong><span lang=\"EN-US\" style=\"font-size:12.0pt;font-family:&quot;Times New Roman&quot;,serif;\nmso-fareast-font-family:新細明體;mso-fareast-theme-font:minor-fareast;color:red\">aciclovir\n</span></strong><strong><span lang=\"EN-US\" style=\"font-size:12.0pt;font-family:&quot;新細明體&quot;,serif;\nmso-ascii-font-family:Helvetica;mso-fareast-theme-font:minor-fareast;\nmso-hansi-font-family:Helvetica;mso-bidi-font-family:Helvetica;color:red\">的治療濃度範圍</span></strong><strong><span style=\"font-size:12.0pt;font-family:&quot;新細明體&quot;,serif;mso-ascii-font-family:Helvetica;\nmso-fareast-theme-font:minor-fareast;mso-hansi-font-family:Helvetica;\nmso-bidi-font-family:Helvetica;color:red;mso-fareast-language:ZH-TW\">很大，因此不需要調整劑量。</span></strong><strong><span lang=\"EN-US\" style=\"font-size:12.0pt;font-family:Helvetica;mso-fareast-font-family:\n新細明體;mso-fareast-theme-font:minor-fareast;mso-bidi-font-family:Helvetica;\ncolor:red;mso-fareast-language:ZH-TW\"><o:p></o:p></span></strong></p>\n\n<p class=\"MsoListParagraphCxSpMiddle\" style=\"margin-left:23.5pt;mso-add-space:\nauto;tab-stops:28.0pt 56.0pt 84.0pt 112.0pt 140.0pt 168.0pt 196.0pt 224.0pt 252.0pt 280.0pt 308.0pt 336.0pt;\nmso-layout-grid-align:none\"><strong><span style=\"font-size:12.0pt;font-family:&quot;新細明體&quot;,serif;\nmso-ascii-font-family:Helvetica;mso-fareast-theme-font:minor-fareast;\nmso-hansi-font-family:Helvetica;mso-bidi-font-family:Helvetica;color:red;\nmso-fareast-language:ZH-TW\">為預防巨細胞病毒而給予高劑量</span></strong><strong><span style=\"font-size:\n12.0pt;font-family:Helvetica;mso-fareast-font-family:新細明體;mso-fareast-theme-font:\nminor-fareast;mso-bidi-font-family:Helvetica;color:red;mso-fareast-language:\nZH-TW\"> </span></strong><strong><span lang=\"EN-US\" style=\"font-size:12.0pt;font-family:\n&quot;Times New Roman&quot;,serif;mso-fareast-font-family:新細明體;mso-fareast-theme-font:\nminor-fareast;color:red;mso-fareast-language:ZH-TW\">valaciclovir (4g/day </span></strong><strong><span style=\"font-size:12.0pt;font-family:&quot;新細明體&quot;,serif;mso-ascii-font-family:Helvetica;\nmso-fareast-theme-font:minor-fareast;mso-hansi-font-family:Helvetica;\nmso-bidi-font-family:Helvetica;color:red;mso-fareast-language:ZH-TW\">以上</span></strong><strong><span lang=\"EN-US\" style=\"font-size:12.0pt;font-family:&quot;Times New Roman&quot;,serif;\nmso-fareast-font-family:新細明體;mso-fareast-theme-font:minor-fareast;color:red;\nmso-fareast-language:ZH-TW\">)</span></strong><strong><span style=\"font-size:12.0pt;\nfont-family:&quot;新細明體&quot;,serif;mso-ascii-font-family:Helvetica;mso-fareast-theme-font:\nminor-fareast;mso-hansi-font-family:Helvetica;mso-bidi-font-family:Helvetica;\ncolor:red;mso-fareast-language:ZH-TW\">的病人，若同時使用與</span></strong><strong><span lang=\"EN-US\" style=\"font-size:12.0pt;font-family:&quot;Times New Roman&quot;,serif;mso-fareast-font-family:\n新細明體;mso-fareast-theme-font:minor-fareast;color:red;mso-fareast-language:ZH-TW\">aciclovir\n</span></strong><strong><span style=\"font-size:12.0pt;font-family:&quot;新細明體&quot;,serif;\nmso-ascii-font-family:Helvetica;mso-fareast-theme-font:minor-fareast;\nmso-hansi-font-family:Helvetica;mso-bidi-font-family:Helvetica;color:red;\nmso-fareast-language:ZH-TW\">競爭排泄機轉的藥物時，須特別注意，因為不論藥物或其代謝物濃度均可能增高。已證實移植病人同時併用免疫抑制劑</span></strong><strong><span style=\"font-size:12.0pt;font-family:Helvetica;mso-fareast-font-family:新細明體;\nmso-fareast-theme-font:minor-fareast;mso-bidi-font-family:Helvetica;color:red;\nmso-fareast-language:ZH-TW\"> </span></strong><strong><span lang=\"EN-US\" style=\"font-size:\n12.0pt;font-family:&quot;Times New Roman&quot;,serif;mso-fareast-font-family:新細明體;\nmso-fareast-theme-font:minor-fareast;color:red;mso-fareast-language:ZH-TW\">mycophenolate\nmofentil </span></strong><strong><span style=\"font-size:12.0pt;font-family:&quot;新細明體&quot;,serif;\nmso-ascii-font-family:Helvetica;mso-fareast-theme-font:minor-fareast;\nmso-hansi-font-family:Helvetica;mso-bidi-font-family:Helvetica;color:red;\nmso-fareast-language:ZH-TW\">時，其非活性代謝物與</span></strong><strong><span style=\"font-size:\n12.0pt;font-family:Helvetica;mso-fareast-font-family:新細明體;mso-fareast-theme-font:\nminor-fareast;mso-bidi-font-family:Helvetica;color:red;mso-fareast-language:\nZH-TW\"> </span></strong><strong><span lang=\"EN-US\" style=\"font-size:12.0pt;font-family:\n&quot;Times New Roman&quot;,serif;mso-fareast-font-family:新細明體;mso-fareast-theme-font:\nminor-fareast;color:red;mso-fareast-language:ZH-TW\">aciclovir </span></strong><strong><span style=\"font-size:12.0pt;font-family:&quot;新細明體&quot;,serif;mso-ascii-font-family:Helvetica;\nmso-fareast-theme-font:minor-fareast;mso-hansi-font-family:Helvetica;\nmso-bidi-font-family:Helvetica;color:red;mso-fareast-language:ZH-TW\">在血中的藥物曲線下面積均可見增加。</span></strong><strong><span lang=\"EN-US\" style=\"font-size:12.0pt;font-family:Helvetica;mso-fareast-font-family:\n新細明體;mso-fareast-theme-font:minor-fareast;mso-bidi-font-family:Helvetica;\ncolor:red;mso-fareast-language:ZH-TW\"><o:p></o:p></span></strong></p>\n\n<p class=\"MsoListParagraphCxSpLast\" style=\"margin-left:23.5pt;mso-add-space:auto;\ntab-stops:28.0pt 56.0pt 84.0pt 112.0pt 140.0pt 168.0pt 196.0pt 224.0pt 252.0pt 280.0pt 308.0pt 336.0pt;\nmso-layout-grid-align:none\"><strong><span style=\"font-size:12.0pt;font-family:&quot;新細明體&quot;,serif;\nmso-ascii-font-family:Helvetica;mso-fareast-theme-font:minor-fareast;\nmso-hansi-font-family:Helvetica;mso-bidi-font-family:Helvetica;color:red;\nmso-fareast-language:ZH-TW\">若高劑量</span></strong><strong><span style=\"font-size:12.0pt;\nfont-family:Helvetica;mso-fareast-font-family:新細明體;mso-fareast-theme-font:minor-fareast;\nmso-bidi-font-family:Helvetica;color:red;mso-fareast-language:ZH-TW\"> </span></strong><strong><span lang=\"EN-US\" style=\"font-size:12.0pt;font-family:&quot;Times New Roman&quot;,serif;\nmso-fareast-font-family:新細明體;mso-fareast-theme-font:minor-fareast;color:red;\nmso-fareast-language:ZH-TW\">Valaciclovir (4g/day </span></strong><strong><span style=\"font-size:12.0pt;font-family:&quot;新細明體&quot;,serif;mso-ascii-font-family:Helvetica;\nmso-fareast-theme-font:minor-fareast;mso-hansi-font-family:Helvetica;\nmso-bidi-font-family:Helvetica;color:red;mso-fareast-language:ZH-TW\">以上</span></strong><strong><span lang=\"EN-US\" style=\"font-size:12.0pt;font-family:&quot;Times New Roman&quot;,serif;\nmso-fareast-font-family:新細明體;mso-fareast-theme-font:minor-fareast;color:red;\nmso-fareast-language:ZH-TW\">)</span></strong><strong><span style=\"font-size:12.0pt;\nfont-family:&quot;新細明體&quot;,serif;mso-ascii-font-family:Helvetica;mso-fareast-theme-font:\nminor-fareast;mso-hansi-font-family:Helvetica;mso-bidi-font-family:Helvetica;\ncolor:red;mso-fareast-language:ZH-TW\">與其他會影響腎臟生理的藥物</span></strong><strong><span lang=\"EN-US\" style=\"font-size:12.0pt;font-family:&quot;Times New Roman&quot;,serif;\nmso-fareast-font-family:新細明體;mso-fareast-theme-font:minor-fareast;color:red;\nmso-fareast-language:ZH-TW\"> (</span></strong><strong><span style=\"font-size:12.0pt;\nfont-family:&quot;新細明體&quot;,serif;mso-ascii-font-family:Helvetica;mso-fareast-theme-font:\nminor-fareast;mso-hansi-font-family:Helvetica;mso-bidi-font-family:Helvetica;\ncolor:red;mso-fareast-language:ZH-TW\">如</span></strong><strong><span lang=\"EN-US\" style=\"font-size:12.0pt;font-family:&quot;Times New Roman&quot;,serif;mso-fareast-font-family:\n新細明體;mso-fareast-theme-font:minor-fareast;color:red;mso-fareast-language:ZH-TW\">cyclosporin</span></strong><strong><span style=\"font-size:12.0pt;font-family:&quot;新細明體&quot;,serif;mso-ascii-font-family:Helvetica;\nmso-fareast-theme-font:minor-fareast;mso-hansi-font-family:Helvetica;\nmso-bidi-font-family:Helvetica;color:red;mso-fareast-language:ZH-TW\">、</span></strong><strong><span lang=\"EN-US\" style=\"font-size:12.0pt;font-family:&quot;Times New Roman&quot;,serif;\nmso-fareast-font-family:新細明體;mso-fareast-theme-font:minor-fareast;color:red;\nmso-fareast-language:ZH-TW\">tacrolimus)</span></strong><strong><span style=\"font-size:\n12.0pt;font-family:&quot;新細明體&quot;,serif;mso-ascii-font-family:Helvetica;mso-fareast-theme-font:\nminor-fareast;mso-hansi-font-family:Helvetica;mso-bidi-font-family:Helvetica;\ncolor:red;mso-fareast-language:ZH-TW\">併用時，也必須特別注意</span></strong><strong><span lang=\"EN-US\" style=\"font-size:12.0pt;font-family:&quot;Times New Roman&quot;,serif;\nmso-fareast-font-family:新細明體;mso-fareast-theme-font:minor-fareast;color:red;\nmso-fareast-language:ZH-TW\">(</span></strong><strong><span style=\"font-size:12.0pt;\nfont-family:&quot;新細明體&quot;,serif;mso-ascii-font-family:Helvetica;mso-fareast-theme-font:\nminor-fareast;mso-hansi-font-family:Helvetica;mso-bidi-font-family:Helvetica;\ncolor:red;mso-fareast-language:ZH-TW\">監測腎功能變化</span></strong><strong><span lang=\"EN-US\" style=\"font-size:12.0pt;font-family:&quot;Times New Roman&quot;,serif;mso-fareast-font-family:\n新細明體;mso-fareast-theme-font:minor-fareast;color:red;mso-fareast-language:ZH-TW\">)</span></strong><strong><span style=\"font-size:12.0pt;font-family:&quot;新細明體&quot;,serif;mso-ascii-font-family:Helvetica;\nmso-fareast-theme-font:minor-fareast;mso-hansi-font-family:Helvetica;\nmso-bidi-font-family:Helvetica;color:red;mso-fareast-language:ZH-TW\">。</span></strong><strong><span lang=\"EN-US\" style=\"font-size:12.0pt;font-family:Helvetica;mso-fareast-font-family:\n新細明體;mso-fareast-theme-font:minor-fareast;mso-bidi-font-family:Helvetica;\ncolor:red;mso-fareast-language:ZH-TW\"><o:p></o:p></span></strong></p>\n\n﻿<p></p>",
+          "search_text": "7\n交互作用\n目前無已確定具臨床意義之交互作用。 Aciclovir 主要藉由腎小管主動分泌在尿液中以原型排出。同時給予競爭此機轉的藥物可能會在 valaciclovir給藥後導致 aciclovir 血中濃度上升。 Valaciclovir 1g 給藥後，cimetidine 和 probenecid 會透過此機轉減少 aciclovir 的腎廓清率，因而增加 aciclovir 的曲線下面積(AUC)，然而 aciclovir 的治療濃度範圍很大，因此不需要調整劑量。 為預防巨細胞病毒而給予高劑量 valaciclovir (4g/day 以上)的病人，若同時使用與aciclovir 競爭排泄機轉的藥物時，須特別注意，因為不論藥物或其代謝物濃度均可能增高。已證實移植病人同時併用免疫抑制劑 mycophenolate mofentil 時，其非活性代謝物與 aciclovir 在血中的藥物曲線下面積均可見增加。 若高劑量 Valaciclovir (4g/day 以上)與其他會影響腎臟生理的藥物 (如cyclosporin、tacrolimus)併用時，也必須特別注意(監測腎功能變化)。 ﻿",
+          "images": [],
+          "style": {
+            "border": true,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "8",
+          "parent_id": null,
+          "level": 1,
+          "number": "8",
+          "title": "副作用/不良反應",
+          "title_html": "副作用/不良反應",
+          "path": [
+            "副作用/不良反應"
+          ],
+          "content_text": "依文獻記載",
+          "content_html": "<p>依文獻記載</p><p>&nbsp;<br></p>",
+          "search_text": "8\n副作用/不良反應\n依文獻記載",
+          "images": [],
+          "style": {
+            "border": true,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "8.1",
+          "parent_id": "8",
+          "level": 2,
+          "number": "8.1",
+          "title": "臨床重要副作用/不良反應",
+          "title_html": "臨床重要副作用/不良反應",
+          "path": [
+            "副作用/不良反應",
+            "臨床重要副作用/不良反應"
+          ],
+          "content_text": "下列副作用是依據 MedDRA 身體系統器官分級法與發生頻率分類。 頻率分類如下： 很常見 ≥ 1 in 10 常見 ≥ 1 in 100 and < 1 in 10 不常見 ≥ 1 in 1,000 and < 1 in 100 少見 ≥ 1 in 10,000 and < 1,000 非常少見 < 1 in 10,000 在試驗中，如果副作用經證實與 valaciclovir有關（例如，服用 valaciclovir的病人副作用發生率，與服用安慰劑的病人有統計上的差異），則依照臨床試驗的數據判定發生之頻率。而其他的不良反應，以上市後主動回報的資料做為統計頻率的基礎。",
+          "content_html": "<p><span style=\"color:red;\"><strong>下列副作用是依據&nbsp;MedDRA&nbsp;身體系統器官分級法與發生頻率分類。</strong></span></p><p><span style=\"color:red;\"><strong>頻率分類如下：</strong></span></p><p><span style=\"color:red;\"><strong>很常見 ≥ 1 in 10</strong></span></p><p><span style=\"color:red;\"><strong>常見 ≥ 1 in 100 and &lt; 1 in 10</strong></span></p><p><span style=\"color:red;\"><strong>不常見 ≥ 1 in 1,000 and &lt; 1 in 100</strong></span></p><p><span style=\"color:red;\"><strong>少見 ≥ 1 in 10,000 and &lt; 1,000</strong></span></p><p><span style=\"color:red;\"><strong>非常少見 &lt; 1 in 10,000</strong></span></p><p><span style=\"color:red;\"><strong>在試驗中，如果副作用經證實與&nbsp;valaciclovir有關（例如，服用&nbsp;valaciclovir的病人副作用發生率，與服用安慰劑的病人有統計上的差異），則依照臨床試驗的數據判定發生之頻率。而其他的不良反應，以上市後主動回報的資料做為統計頻率的基礎。</strong></span></p>",
+          "search_text": "8.1\n臨床重要副作用/不良反應\n下列副作用是依據 MedDRA 身體系統器官分級法與發生頻率分類。 頻率分類如下： 很常見 ≥ 1 in 10 常見 ≥ 1 in 100 and < 1 in 10 不常見 ≥ 1 in 1,000 and < 1 in 100 少見 ≥ 1 in 10,000 and < 1,000 非常少見 < 1 in 10,000 在試驗中，如果副作用經證實與 valaciclovir有關（例如，服用 valaciclovir的病人副作用發生率，與服用安慰劑的病人有統計上的差異），則依照臨床試驗的數據判定發生之頻率。而其他的不良反應，以上市後主動回報的資料做為統計頻率的基礎。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "8.2",
+          "parent_id": "8",
+          "level": 2,
+          "number": "8.2",
+          "title": "臨床試驗經驗",
+          "title_html": "臨床試驗經驗",
+          "path": [
+            "副作用/不良反應",
+            "臨床試驗經驗"
+          ],
+          "content_text": "神經系統 常見：頭痛 腸胃道 常見：噁心",
+          "content_html": "<p><span style=\"color:red;\"><strong><u>神經系統</u></strong></span></p><p><span style=\"color:red;\"><strong>常見：頭痛</strong></span></p><p><span style=\"color:red;\"><strong><u>腸胃道</u></strong></span></p><p><span style=\"color:red;\"><strong>常見：噁心</strong></span></p>",
+          "search_text": "8.2\n臨床試驗經驗\n神經系統 常見：頭痛 腸胃道 常見：噁心",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "8.3",
+          "parent_id": "8",
+          "level": 2,
+          "number": "8.3",
+          "title": "上市後經驗",
+          "title_html": "上市後經驗",
+          "path": [
+            "副作用/不良反應",
+            "上市後經驗"
+          ],
+          "content_text": "上市後資料 血液與淋巴系統 非常少見：白血球減少、血小板減少。 白血球減少主要出現在免疫功能不全的病人。 免疫系統 非常少見：過敏性反應。 精神與神經系統 少見：頭昏、混亂、幻覺、意識減退。 非常少見：激動、震顫、運動失調、構音困難、精神病症狀、抽搐、腦病、昏迷。 上述症狀普遍是可逆的，而且通常發生在腎功能不全，或本身併有易引起副作用發生因素的患者（請參考【5.警語及注意事項】）。器官移植病人服用高劑量 Valaciclovir（8g/day）預防巨細胞病毒（CMV）感染，神經方面反應發生的頻率較服用低劑量的患者更為頻繁。 呼吸道、胸部，及縱隔膜 不常見：呼吸困難。 腸胃道 少見：腹部不適、嘔吐、腹瀉。 肝膽 非常少見：可逆性的肝功能檢查值上升。 有時被描述為肝炎。 皮膚與皮下組織 不常見：起疹（包括光敏感性） 。少見：搔癢。 非常少見：急性廣泛性發疹性膿皰症 (AGEP)、藥物反應合併嗜酸性球及全身症狀 (DRESS) (參見5警語及注意事項)、血管性水腫、蕁麻疹。 未知：毒性表皮壞死溶解症 (TEN)*、史蒂文生強生症候群 (SJS)*、多形性紅斑 (EM)* (參見5警語及注意事項)。 * 曾於aciclovir中有報告 (參見5警語及注意事項)。 腎臟及泌尿系統 少見：腎功能損害。 非常少見：急性腎衰竭、腎臟疼痛。 急性腎衰竭可能伴隨著腎臟疼痛。 其他：臨床試驗中，免疫功能嚴重不全的患者（特別是 HIV 末期病人）長期服用高劑量的 Valaciclovir (8g/day)，曾發生腎功能不全、小血管溶血性貧血及血小板減少症等狀況 (有時是合併出現)。這些狀況也可在具有相同病況，卻未接受Valaciclovir 治療的患者中觀察到。 ﻿",
+          "content_html": "<p>\n\n</p><p class=\"MsoNormal\" style=\"tab-stops:28.0pt 56.0pt 84.0pt 112.0pt 140.0pt 168.0pt 196.0pt 224.0pt 252.0pt 280.0pt 308.0pt 336.0pt;\nmso-layout-grid-align:none\"><strong><span style=\"font-family:&quot;新細明體&quot;,serif;\nmso-ascii-font-family:Helvetica;mso-fareast-theme-font:minor-fareast;\nmso-hansi-font-family:Helvetica;mso-bidi-font-family:Helvetica;color:red;\nmso-fareast-language:ZH-TW\">上市後資料</span></strong><strong><span lang=\"EN-US\" style=\"font-family:Helvetica;mso-fareast-font-family:新細明體;mso-fareast-theme-font:\nminor-fareast;mso-bidi-font-family:Helvetica;color:red;mso-fareast-language:\nZH-TW\"><o:p></o:p></span></strong></p>\n\n<p class=\"MsoNormal\" style=\"tab-stops:28.0pt 56.0pt 84.0pt 112.0pt 140.0pt 168.0pt 196.0pt 224.0pt 252.0pt 280.0pt 308.0pt 336.0pt;\nmso-layout-grid-align:none\"><strong><u><span style=\"font-size:12.0pt;font-family:\n&quot;新細明體&quot;,serif;mso-ascii-font-family:Helvetica;mso-fareast-theme-font:minor-fareast;\nmso-hansi-font-family:Helvetica;mso-bidi-font-family:Helvetica;color:red;\nmso-fareast-language:ZH-TW\">血液與淋巴系統</span></u></strong><strong><u><span lang=\"EN-US\" style=\"font-size:12.0pt;font-family:Helvetica;mso-fareast-font-family:新細明體;\nmso-fareast-theme-font:minor-fareast;mso-bidi-font-family:Helvetica;color:red;\nmso-fareast-language:ZH-TW\"><o:p></o:p></span></u></strong></p>\n\n<p class=\"MsoNormal\" style=\"tab-stops:28.0pt 56.0pt 84.0pt 112.0pt 140.0pt 168.0pt 196.0pt 224.0pt 252.0pt 280.0pt 308.0pt 336.0pt;\nmso-layout-grid-align:none\"><strong><span style=\"font-size:12.0pt;font-family:&quot;新細明體&quot;,serif;\nmso-ascii-font-family:Helvetica;mso-fareast-theme-font:minor-fareast;\nmso-hansi-font-family:Helvetica;mso-bidi-font-family:Helvetica;color:red;\nmso-fareast-language:ZH-TW\">非常少見：白血球減少、血小板減少。</span></strong><strong><span lang=\"EN-US\" style=\"font-size:12.0pt;font-family:Helvetica;mso-fareast-font-family:新細明體;\nmso-fareast-theme-font:minor-fareast;mso-bidi-font-family:Helvetica;color:red;\nmso-fareast-language:ZH-TW\"><o:p></o:p></span></strong></p>\n\n<p class=\"MsoNormal\" style=\"tab-stops:28.0pt 56.0pt 84.0pt 112.0pt 140.0pt 168.0pt 196.0pt 224.0pt 252.0pt 280.0pt 308.0pt 336.0pt;\nmso-layout-grid-align:none\"><strong><span style=\"font-size:12.0pt;font-family:&quot;新細明體&quot;,serif;\nmso-ascii-font-family:Helvetica;mso-fareast-theme-font:minor-fareast;\nmso-hansi-font-family:Helvetica;mso-bidi-font-family:Helvetica;color:red;\nmso-fareast-language:ZH-TW\">白血球減少主要出現在免疫功能不全的病人。</span></strong><strong><span lang=\"EN-US\" style=\"font-size:12.0pt;font-family:Helvetica;mso-fareast-font-family:新細明體;\nmso-fareast-theme-font:minor-fareast;mso-bidi-font-family:Helvetica;color:red;\nmso-fareast-language:ZH-TW\"><o:p></o:p></span></strong></p>\n\n<p class=\"MsoNormal\" style=\"tab-stops:28.0pt 56.0pt 84.0pt 112.0pt 140.0pt 168.0pt 196.0pt 224.0pt 252.0pt 280.0pt 308.0pt 336.0pt;\nmso-layout-grid-align:none\"><strong><u><span style=\"font-size:12.0pt;font-family:\n&quot;新細明體&quot;,serif;mso-ascii-font-family:Helvetica;mso-fareast-theme-font:minor-fareast;\nmso-hansi-font-family:Helvetica;mso-bidi-font-family:Helvetica;color:red;\nmso-fareast-language:ZH-TW\">免疫系統</span></u></strong><strong><u><span lang=\"EN-US\" style=\"font-size:12.0pt;font-family:Helvetica;mso-fareast-font-family:新細明體;\nmso-fareast-theme-font:minor-fareast;mso-bidi-font-family:Helvetica;color:red;\nmso-fareast-language:ZH-TW\"><o:p></o:p></span></u></strong></p>\n\n<p class=\"MsoNormal\" style=\"tab-stops:28.0pt 56.0pt 84.0pt 112.0pt 140.0pt 168.0pt 196.0pt 224.0pt 252.0pt 280.0pt 308.0pt 336.0pt;\nmso-layout-grid-align:none\"><strong><span style=\"font-size:12.0pt;font-family:&quot;新細明體&quot;,serif;\nmso-ascii-font-family:Helvetica;mso-fareast-theme-font:minor-fareast;\nmso-hansi-font-family:Helvetica;mso-bidi-font-family:Helvetica;color:red;\nmso-fareast-language:ZH-TW\">非常少見：過敏性反應。</span></strong><strong><span lang=\"EN-US\" style=\"font-size:12.0pt;font-family:Helvetica;mso-fareast-font-family:新細明體;\nmso-fareast-theme-font:minor-fareast;mso-bidi-font-family:Helvetica;color:red;\nmso-fareast-language:ZH-TW\"><o:p></o:p></span></strong></p>\n\n<p class=\"MsoNormal\" style=\"tab-stops:28.0pt 56.0pt 84.0pt 112.0pt 140.0pt 168.0pt 196.0pt 224.0pt 252.0pt 280.0pt 308.0pt 336.0pt;\nmso-layout-grid-align:none\"><strong><u><span style=\"font-size:12.0pt;font-family:\n&quot;新細明體&quot;,serif;mso-ascii-font-family:Helvetica;mso-fareast-theme-font:minor-fareast;\nmso-hansi-font-family:Helvetica;mso-bidi-font-family:Helvetica;color:red;\nmso-fareast-language:ZH-TW\">精神與神經系統</span></u></strong><strong><u><span lang=\"EN-US\" style=\"font-size:12.0pt;font-family:Helvetica;mso-fareast-font-family:新細明體;\nmso-fareast-theme-font:minor-fareast;mso-bidi-font-family:Helvetica;color:red;\nmso-fareast-language:ZH-TW\"><o:p></o:p></span></u></strong></p>\n\n<p class=\"MsoNormal\" style=\"tab-stops:28.0pt 56.0pt 84.0pt 112.0pt 140.0pt 168.0pt 196.0pt 224.0pt 252.0pt 280.0pt 308.0pt 336.0pt;\nmso-layout-grid-align:none\"><strong><span style=\"font-size:12.0pt;font-family:&quot;新細明體&quot;,serif;\nmso-ascii-font-family:Helvetica;mso-fareast-theme-font:minor-fareast;\nmso-hansi-font-family:Helvetica;mso-bidi-font-family:Helvetica;color:red;\nmso-fareast-language:ZH-TW\">少見：頭昏、混亂、幻覺、意識減退。</span></strong><strong><span lang=\"EN-US\" style=\"font-size:12.0pt;font-family:Helvetica;mso-fareast-font-family:新細明體;\nmso-fareast-theme-font:minor-fareast;mso-bidi-font-family:Helvetica;color:red;\nmso-fareast-language:ZH-TW\"><o:p></o:p></span></strong></p>\n\n<p class=\"MsoNormal\" style=\"tab-stops:28.0pt 56.0pt 84.0pt 112.0pt 140.0pt 168.0pt 196.0pt 224.0pt 252.0pt 280.0pt 308.0pt 336.0pt;\nmso-layout-grid-align:none\"><strong><span style=\"font-size:12.0pt;font-family:&quot;新細明體&quot;,serif;\nmso-ascii-font-family:Helvetica;mso-fareast-theme-font:minor-fareast;\nmso-hansi-font-family:Helvetica;mso-bidi-font-family:Helvetica;color:red;\nmso-fareast-language:ZH-TW\">非常少見：激動、震顫、運動失調、構音困難、精神病症狀、抽搐、腦病、昏迷。</span></strong><strong><span lang=\"EN-US\" style=\"font-size:12.0pt;font-family:Helvetica;mso-fareast-font-family:\n新細明體;mso-fareast-theme-font:minor-fareast;mso-bidi-font-family:Helvetica;\ncolor:red;mso-fareast-language:ZH-TW\"><o:p></o:p></span></strong></p>\n\n<p class=\"MsoNormal\" style=\"tab-stops:28.0pt 56.0pt 84.0pt 112.0pt 140.0pt 168.0pt 196.0pt 224.0pt 252.0pt 280.0pt 308.0pt 336.0pt;\nmso-layout-grid-align:none\"><strong><span style=\"font-size:12.0pt;font-family:&quot;新細明體&quot;,serif;\nmso-ascii-font-family:Helvetica;mso-fareast-theme-font:minor-fareast;\nmso-hansi-font-family:Helvetica;mso-bidi-font-family:Helvetica;color:#EE0000;\nmso-fareast-language:ZH-TW\">上述症狀普遍是可逆的，而且通常發生在腎功能不全，或本身併有易引起副作用發生因素的患者（請參考【</span></strong><strong><span lang=\"EN-US\" style=\"font-size:12.0pt;font-family:Helvetica;mso-fareast-font-family:\n新細明體;mso-fareast-theme-font:minor-fareast;mso-bidi-font-family:Helvetica;\ncolor:#EE0000;mso-fareast-language:ZH-TW\">5.</span></strong><strong><span style=\"font-size:11.5pt;font-family:&quot;新細明體&quot;,serif;mso-ascii-font-family:Helvetica;\nmso-fareast-theme-font:minor-fareast;mso-hansi-font-family:Helvetica;\nmso-bidi-font-family:Helvetica;color:#EE0000;mso-fareast-language:ZH-TW\">警語及注意事項</span></strong><strong><span style=\"font-size:12.0pt;font-family:&quot;新細明體&quot;,serif;mso-ascii-font-family:Helvetica;\nmso-fareast-theme-font:minor-fareast;mso-hansi-font-family:Helvetica;\nmso-bidi-font-family:Helvetica;color:#EE0000;mso-fareast-language:ZH-TW\">】）</span></strong><strong><span style=\"font-size:12.0pt;font-family:&quot;新細明體&quot;,serif;mso-ascii-font-family:Helvetica;\nmso-fareast-theme-font:minor-fareast;mso-hansi-font-family:Helvetica;\nmso-bidi-font-family:Helvetica;color:red;mso-fareast-language:ZH-TW\">。器官移植病人服用高劑量</span></strong><strong><span style=\"font-size:12.0pt;font-family:Helvetica;mso-fareast-font-family:新細明體;\nmso-fareast-theme-font:minor-fareast;mso-bidi-font-family:Helvetica;color:red;\nmso-fareast-language:ZH-TW\"> </span></strong><strong><span lang=\"EN-US\" style=\"font-size:\n12.0pt;font-family:&quot;Times New Roman&quot;,serif;mso-fareast-font-family:新細明體;\nmso-fareast-theme-font:minor-fareast;color:red;mso-fareast-language:ZH-TW\">Valaciclovir</span></strong><strong><span style=\"font-size:12.0pt;font-family:&quot;新細明體&quot;,serif;mso-ascii-font-family:Helvetica;\nmso-fareast-theme-font:minor-fareast;mso-hansi-font-family:Helvetica;\nmso-bidi-font-family:Helvetica;color:red;mso-fareast-language:ZH-TW\">（</span></strong><strong><span lang=\"EN-US\" style=\"font-size:12.0pt;font-family:&quot;Times New Roman&quot;,serif;\nmso-fareast-font-family:新細明體;mso-fareast-theme-font:minor-fareast;color:red;\nmso-fareast-language:ZH-TW\">8g/day</span></strong><strong><span style=\"font-size:12.0pt;\nfont-family:&quot;新細明體&quot;,serif;mso-ascii-font-family:Helvetica;mso-fareast-theme-font:\nminor-fareast;mso-hansi-font-family:Helvetica;mso-bidi-font-family:Helvetica;\ncolor:red;mso-fareast-language:ZH-TW\">）預防巨細胞病毒（</span></strong><strong><span lang=\"EN-US\" style=\"font-size:12.0pt;font-family:&quot;Times New Roman&quot;,serif;mso-fareast-font-family:\n新細明體;mso-fareast-theme-font:minor-fareast;color:red;mso-fareast-language:ZH-TW\">CMV</span></strong><strong><span style=\"font-size:12.0pt;font-family:&quot;新細明體&quot;,serif;mso-ascii-font-family:Helvetica;\nmso-fareast-theme-font:minor-fareast;mso-hansi-font-family:Helvetica;\nmso-bidi-font-family:Helvetica;color:red;mso-fareast-language:ZH-TW\">）感染，神經方面反應發生的頻率較服用低劑量的患者更為頻繁。</span></strong><strong><span lang=\"EN-US\" style=\"font-size:12.0pt;font-family:Helvetica;mso-fareast-font-family:\n新細明體;mso-fareast-theme-font:minor-fareast;mso-bidi-font-family:Helvetica;\ncolor:red;mso-fareast-language:ZH-TW\"><o:p></o:p></span></strong></p>\n\n<p class=\"MsoNormal\" style=\"tab-stops:28.0pt 56.0pt 84.0pt 112.0pt 140.0pt 168.0pt 196.0pt 224.0pt 252.0pt 280.0pt 308.0pt 336.0pt;\nmso-layout-grid-align:none\"><strong><u><span style=\"font-size:12.0pt;font-family:\n&quot;新細明體&quot;,serif;mso-ascii-font-family:Helvetica;mso-fareast-theme-font:minor-fareast;\nmso-hansi-font-family:Helvetica;mso-bidi-font-family:Helvetica;color:red;\nmso-fareast-language:ZH-TW\">呼吸道、胸部，及縱隔膜</span></u></strong><strong><u><span lang=\"EN-US\" style=\"font-size:12.0pt;font-family:Helvetica;mso-fareast-font-family:新細明體;\nmso-fareast-theme-font:minor-fareast;mso-bidi-font-family:Helvetica;color:red;\nmso-fareast-language:ZH-TW\"><o:p></o:p></span></u></strong></p>\n\n<p class=\"MsoNormal\" style=\"tab-stops:28.0pt 56.0pt 84.0pt 112.0pt 140.0pt 168.0pt 196.0pt 224.0pt 252.0pt 280.0pt 308.0pt 336.0pt;\nmso-layout-grid-align:none\"><strong><span style=\"font-size:12.0pt;font-family:&quot;新細明體&quot;,serif;\nmso-ascii-font-family:Helvetica;mso-fareast-theme-font:minor-fareast;\nmso-hansi-font-family:Helvetica;mso-bidi-font-family:Helvetica;color:red;\nmso-fareast-language:ZH-TW\">不常見：呼吸困難。</span></strong><strong><span lang=\"EN-US\" style=\"font-size:12.0pt;font-family:Helvetica;mso-fareast-font-family:新細明體;\nmso-fareast-theme-font:minor-fareast;mso-bidi-font-family:Helvetica;color:red;\nmso-fareast-language:ZH-TW\"><o:p></o:p></span></strong></p>\n\n<p class=\"MsoNormal\" style=\"tab-stops:28.0pt 56.0pt 84.0pt 112.0pt 140.0pt 168.0pt 196.0pt 224.0pt 252.0pt 280.0pt 308.0pt 336.0pt;\nmso-layout-grid-align:none\"><strong><u><span style=\"font-size:12.0pt;font-family:\n&quot;新細明體&quot;,serif;mso-ascii-font-family:Helvetica;mso-fareast-theme-font:minor-fareast;\nmso-hansi-font-family:Helvetica;mso-bidi-font-family:Helvetica;color:red;\nmso-fareast-language:ZH-TW\">腸胃道</span></u></strong><strong><u><span lang=\"EN-US\" style=\"font-size:12.0pt;font-family:Helvetica;mso-fareast-font-family:新細明體;\nmso-fareast-theme-font:minor-fareast;mso-bidi-font-family:Helvetica;color:red;\nmso-fareast-language:ZH-TW\"><o:p></o:p></span></u></strong></p>\n\n<p class=\"MsoNormal\" style=\"tab-stops:28.0pt 56.0pt 84.0pt 112.0pt 140.0pt 168.0pt 196.0pt 224.0pt 252.0pt 280.0pt 308.0pt 336.0pt;\nmso-layout-grid-align:none\"><strong><span style=\"font-size:12.0pt;font-family:&quot;新細明體&quot;,serif;\nmso-ascii-font-family:Helvetica;mso-fareast-theme-font:minor-fareast;\nmso-hansi-font-family:Helvetica;mso-bidi-font-family:Helvetica;color:red;\nmso-fareast-language:ZH-TW\">少見：腹部不適、嘔吐、腹瀉。</span></strong><strong><span lang=\"EN-US\" style=\"font-size:12.0pt;font-family:Helvetica;mso-fareast-font-family:新細明體;\nmso-fareast-theme-font:minor-fareast;mso-bidi-font-family:Helvetica;color:red;\nmso-fareast-language:ZH-TW\"><o:p></o:p></span></strong></p>\n\n<p class=\"MsoNormal\" style=\"tab-stops:28.0pt 56.0pt 84.0pt 112.0pt 140.0pt 168.0pt 196.0pt 224.0pt 252.0pt 280.0pt 308.0pt 336.0pt;\nmso-layout-grid-align:none\"><strong><u><span style=\"font-size:12.0pt;font-family:\n&quot;新細明體&quot;,serif;mso-ascii-font-family:Helvetica;mso-fareast-theme-font:minor-fareast;\nmso-hansi-font-family:Helvetica;mso-bidi-font-family:Helvetica;color:red;\nmso-fareast-language:ZH-TW\">肝膽</span></u></strong><strong><u><span lang=\"EN-US\" style=\"font-size:12.0pt;font-family:Helvetica;mso-fareast-font-family:新細明體;\nmso-fareast-theme-font:minor-fareast;mso-bidi-font-family:Helvetica;color:red;\nmso-fareast-language:ZH-TW\"><o:p></o:p></span></u></strong></p>\n\n<p class=\"MsoNormal\" style=\"tab-stops:28.0pt 56.0pt 84.0pt 112.0pt 140.0pt 168.0pt 196.0pt 224.0pt 252.0pt 280.0pt 308.0pt 336.0pt;\nmso-layout-grid-align:none\"><strong><span style=\"font-size:12.0pt;font-family:&quot;新細明體&quot;,serif;\nmso-ascii-font-family:Helvetica;mso-fareast-theme-font:minor-fareast;\nmso-hansi-font-family:Helvetica;mso-bidi-font-family:Helvetica;color:red;\nmso-fareast-language:ZH-TW\">非常少見：可逆性的肝功能檢查值上升。</span></strong><strong><span lang=\"EN-US\" style=\"font-size:12.0pt;font-family:Helvetica;mso-fareast-font-family:新細明體;\nmso-fareast-theme-font:minor-fareast;mso-bidi-font-family:Helvetica;color:red;\nmso-fareast-language:ZH-TW\"><o:p></o:p></span></strong></p>\n\n<p class=\"MsoNormal\" style=\"tab-stops:28.0pt 56.0pt 84.0pt 112.0pt 140.0pt 168.0pt 196.0pt 224.0pt 252.0pt 280.0pt 308.0pt 336.0pt;\nmso-layout-grid-align:none\"><strong><span style=\"font-size:12.0pt;font-family:&quot;新細明體&quot;,serif;\nmso-ascii-font-family:Helvetica;mso-fareast-theme-font:minor-fareast;\nmso-hansi-font-family:Helvetica;mso-bidi-font-family:Helvetica;color:red;\nmso-fareast-language:ZH-TW\">有時被描述為肝炎。</span></strong><strong><span lang=\"EN-US\" style=\"font-size:12.0pt;font-family:Helvetica;mso-fareast-font-family:新細明體;\nmso-fareast-theme-font:minor-fareast;mso-bidi-font-family:Helvetica;color:red;\nmso-fareast-language:ZH-TW\"><o:p></o:p></span></strong></p>\n\n<p class=\"MsoNormal\" style=\"tab-stops:28.0pt 56.0pt 84.0pt 112.0pt 140.0pt 168.0pt 196.0pt 224.0pt 252.0pt 280.0pt 308.0pt 336.0pt;\nmso-layout-grid-align:none\"><strong><u><span style=\"font-size:12.0pt;font-family:\n&quot;新細明體&quot;,serif;mso-ascii-font-family:Helvetica;mso-fareast-theme-font:minor-fareast;\nmso-hansi-font-family:Helvetica;mso-bidi-font-family:Helvetica;color:red;\nmso-fareast-language:ZH-TW\">皮膚與皮下組織</span></u></strong><strong><u><span lang=\"EN-US\" style=\"font-size:12.0pt;font-family:Helvetica;mso-fareast-font-family:新細明體;\nmso-fareast-theme-font:minor-fareast;mso-bidi-font-family:Helvetica;color:red;\nmso-fareast-language:ZH-TW\"><o:p></o:p></span></u></strong></p>\n\n<p class=\"MsoNormal\" style=\"tab-stops:28.0pt 56.0pt 84.0pt 112.0pt 140.0pt 168.0pt 196.0pt 224.0pt 252.0pt 280.0pt 308.0pt 336.0pt;\nmso-layout-grid-align:none\"><strong><span style=\"font-size:12.0pt;font-family:&quot;新細明體&quot;,serif;\nmso-ascii-font-family:Helvetica;mso-fareast-theme-font:minor-fareast;\nmso-hansi-font-family:Helvetica;mso-bidi-font-family:Helvetica;color:red;\nmso-fareast-language:ZH-TW\">不常見：起疹（包括光敏感性）</span></strong><strong><span style=\"font-size:\n12.0pt;font-family:Helvetica;mso-fareast-font-family:新細明體;mso-fareast-theme-font:\nminor-fareast;mso-bidi-font-family:Helvetica;color:red;mso-fareast-language:\nZH-TW\"> </span></strong><strong><span style=\"font-size:12.0pt;font-family:&quot;新細明體&quot;,serif;\nmso-ascii-font-family:Helvetica;mso-fareast-theme-font:minor-fareast;\nmso-hansi-font-family:Helvetica;mso-bidi-font-family:Helvetica;color:red;\nmso-fareast-language:ZH-TW\">。少見：搔癢。</span></strong><strong><span lang=\"EN-US\" style=\"font-size:12.0pt;font-family:Helvetica;mso-fareast-font-family:新細明體;\nmso-fareast-theme-font:minor-fareast;mso-bidi-font-family:Helvetica;color:red;\nmso-fareast-language:ZH-TW\"><o:p></o:p></span></strong></p>\n\n<p class=\"MsoNormal\" style=\"tab-stops:28.0pt 56.0pt 84.0pt 112.0pt 140.0pt 168.0pt 196.0pt 224.0pt 252.0pt 280.0pt 308.0pt 336.0pt;\nmso-layout-grid-align:none\"><strong><span style=\"font-size:12.0pt;font-family:&quot;新細明體&quot;,serif;\nmso-ascii-font-family:Helvetica;mso-fareast-theme-font:minor-fareast;\nmso-hansi-font-family:Helvetica;mso-bidi-font-family:Helvetica;color:#EE0000;\nmso-fareast-language:ZH-TW\">非常少見：</span></strong><strong><span style=\"font-size:11.5pt;\nfont-family:&quot;新細明體&quot;,serif;mso-ascii-font-family:Helvetica;mso-fareast-theme-font:\nminor-fareast;mso-hansi-font-family:Helvetica;mso-bidi-font-family:Helvetica;\ncolor:#EE0000;mso-fareast-language:ZH-TW\">急性廣泛性發疹性膿皰症</span></strong><span style=\"font-size:11.5pt;font-family:標楷體;mso-hansi-font-family:Helvetica;\nmso-bidi-font-family:標楷體;color:#EE0000;mso-fareast-language:ZH-TW\"> </span><strong><span lang=\"EN-US\" style=\"font-size:11.5pt;font-family:Helvetica;mso-fareast-font-family:\n標楷體;mso-bidi-font-family:Helvetica;color:#EE0000;mso-fareast-language:ZH-TW\">(AGEP)</span></strong><strong><span style=\"font-size:11.5pt;font-family:標楷體;mso-ascii-font-family:Helvetica;\nmso-hansi-font-family:Helvetica;mso-bidi-font-family:Helvetica;color:#EE0000;\nmso-fareast-language:ZH-TW\">、藥物反應合併嗜酸性球及全身症狀</span></strong><span style=\"font-size:\n11.5pt;font-family:標楷體;mso-hansi-font-family:Helvetica;mso-bidi-font-family:\n標楷體;color:#EE0000;mso-fareast-language:ZH-TW\"> </span><strong><span lang=\"EN-US\" style=\"font-size:11.5pt;font-family:Helvetica;mso-fareast-font-family:標楷體;\nmso-bidi-font-family:Helvetica;color:#EE0000;mso-fareast-language:ZH-TW\">(DRESS)\n(</span></strong><strong><span style=\"font-size:11.5pt;font-family:標楷體;mso-ascii-font-family:\nHelvetica;mso-hansi-font-family:Helvetica;mso-bidi-font-family:Helvetica;\ncolor:#EE0000;mso-fareast-language:ZH-TW\">參見</span></strong><strong><span lang=\"EN-US\" style=\"font-size:11.5pt;font-family:Helvetica;mso-fareast-font-family:標楷體;\nmso-bidi-font-family:Helvetica;color:#EE0000;mso-fareast-language:ZH-TW\">5</span></strong><strong><span style=\"font-size:11.5pt;font-family:標楷體;mso-ascii-font-family:Helvetica;\nmso-hansi-font-family:Helvetica;mso-bidi-font-family:Helvetica;color:#EE0000;\nmso-fareast-language:ZH-TW\">警語及注意事項</span></strong><strong><span lang=\"EN-US\" style=\"font-size:11.5pt;font-family:Helvetica;mso-fareast-font-family:標楷體;\nmso-bidi-font-family:Helvetica;color:#EE0000;mso-fareast-language:ZH-TW\">)</span></strong><strong><span style=\"font-size:11.5pt;font-family:標楷體;mso-ascii-font-family:Helvetica;\nmso-hansi-font-family:Helvetica;mso-bidi-font-family:Helvetica;color:#EE0000;\nmso-fareast-language:ZH-TW\">、血管性水腫、蕁麻疹。</span></strong><strong><span lang=\"EN-US\" style=\"font-size:11.5pt;font-family:Helvetica;mso-fareast-font-family:標楷體;\nmso-bidi-font-family:Helvetica;color:#EE0000;mso-fareast-language:ZH-TW\"><o:p></o:p></span></strong></p>\n\n<p class=\"MsoNormal\" style=\"tab-stops:28.0pt 56.0pt 84.0pt 112.0pt 140.0pt 168.0pt 196.0pt 224.0pt 252.0pt 280.0pt 308.0pt 336.0pt;\nmso-layout-grid-align:none\"><strong><span style=\"font-size:11.5pt;font-family:標楷體;\nmso-ascii-font-family:Helvetica;mso-hansi-font-family:Helvetica;mso-bidi-font-family:\nHelvetica;color:#EE0000;mso-fareast-language:ZH-TW\">未知：毒性表皮壞死溶解症</span></strong><span style=\"font-size:11.5pt;font-family:標楷體;mso-hansi-font-family:Helvetica;\nmso-bidi-font-family:標楷體;color:#EE0000;mso-fareast-language:ZH-TW\"> </span><strong><span lang=\"EN-US\" style=\"font-size:11.5pt;font-family:Helvetica;mso-fareast-font-family:\n標楷體;mso-bidi-font-family:Helvetica;color:#EE0000;mso-fareast-language:ZH-TW\">(TEN)*</span></strong><strong><span style=\"font-size:11.5pt;font-family:標楷體;mso-ascii-font-family:Helvetica;\nmso-hansi-font-family:Helvetica;mso-bidi-font-family:Helvetica;color:#EE0000;\nmso-fareast-language:ZH-TW\">、史蒂文生強生症候群</span></strong><span style=\"font-size:11.5pt;\nfont-family:標楷體;mso-hansi-font-family:Helvetica;mso-bidi-font-family:標楷體;\ncolor:#EE0000;mso-fareast-language:ZH-TW\"> </span><strong><span lang=\"EN-US\" style=\"font-size:11.5pt;font-family:Helvetica;mso-fareast-font-family:標楷體;\nmso-bidi-font-family:Helvetica;color:#EE0000;mso-fareast-language:ZH-TW\">(SJS)*</span></strong><strong><span style=\"font-size:11.5pt;font-family:標楷體;mso-ascii-font-family:Helvetica;\nmso-hansi-font-family:Helvetica;mso-bidi-font-family:Helvetica;color:#EE0000;\nmso-fareast-language:ZH-TW\">、多形性紅斑</span></strong><strong><span lang=\"EN-US\" style=\"font-size:11.5pt;font-family:Helvetica;mso-fareast-font-family:標楷體;\nmso-bidi-font-family:Helvetica;color:#EE0000;mso-fareast-language:ZH-TW\"><o:p></o:p></span></strong></p>\n\n<p class=\"MsoNormal\" style=\"tab-stops:28.0pt 56.0pt 84.0pt 112.0pt 140.0pt 168.0pt 196.0pt 224.0pt 252.0pt 280.0pt 308.0pt 336.0pt;\nmso-layout-grid-align:none\"><strong><span lang=\"EN-US\" style=\"font-size:11.5pt;\nfont-family:Helvetica;mso-fareast-font-family:標楷體;mso-bidi-font-family:Helvetica;\ncolor:#EE0000;mso-fareast-language:ZH-TW\">(EM)* (</span></strong><strong><span style=\"font-size:11.5pt;font-family:標楷體;mso-ascii-font-family:Helvetica;\nmso-hansi-font-family:Helvetica;mso-bidi-font-family:Helvetica;color:#EE0000;\nmso-fareast-language:ZH-TW\">參見</span></strong><strong><span lang=\"EN-US\" style=\"font-size:\n11.5pt;font-family:Helvetica;mso-fareast-font-family:標楷體;mso-bidi-font-family:\nHelvetica;color:#EE0000;mso-fareast-language:ZH-TW\">5</span></strong><strong><span style=\"font-size:11.5pt;font-family:標楷體;mso-ascii-font-family:Helvetica;\nmso-hansi-font-family:Helvetica;mso-bidi-font-family:Helvetica;color:#EE0000;\nmso-fareast-language:ZH-TW\">警語及注意事項</span></strong><strong><span lang=\"EN-US\" style=\"font-size:11.5pt;font-family:Helvetica;mso-fareast-font-family:標楷體;\nmso-bidi-font-family:Helvetica;color:#EE0000;mso-fareast-language:ZH-TW\">)</span></strong><strong><span style=\"font-size:11.5pt;font-family:標楷體;mso-ascii-font-family:Helvetica;\nmso-hansi-font-family:Helvetica;mso-bidi-font-family:Helvetica;color:#EE0000;\nmso-fareast-language:ZH-TW\">。</span></strong><strong><span lang=\"EN-US\" style=\"font-size:\n11.5pt;font-family:Helvetica;mso-fareast-font-family:標楷體;mso-bidi-font-family:\nHelvetica;color:#EE0000;mso-fareast-language:ZH-TW\"><o:p></o:p></span></strong></p>\n\n<p class=\"MsoNormal\" style=\"tab-stops:28.0pt 56.0pt 84.0pt 112.0pt 140.0pt 168.0pt 196.0pt 224.0pt 252.0pt 280.0pt 308.0pt 336.0pt;\nmso-layout-grid-align:none\"><strong><span lang=\"EN-US\" style=\"font-size:11.5pt;\nfont-family:Helvetica;mso-fareast-font-family:標楷體;mso-bidi-font-family:Helvetica;\ncolor:#EE0000;mso-fareast-language:ZH-TW\">* </span></strong><strong><span style=\"font-size:11.5pt;font-family:標楷體;mso-ascii-font-family:Helvetica;\nmso-hansi-font-family:Helvetica;mso-bidi-font-family:Helvetica;color:#EE0000;\nmso-fareast-language:ZH-TW\">曾於</span></strong><strong><span lang=\"EN-US\" style=\"font-size:\n11.5pt;font-family:Helvetica;mso-fareast-font-family:標楷體;mso-bidi-font-family:\nHelvetica;color:#EE0000;mso-fareast-language:ZH-TW\">aciclovir</span></strong><strong><span style=\"font-size:11.5pt;font-family:標楷體;mso-ascii-font-family:Helvetica;\nmso-hansi-font-family:Helvetica;mso-bidi-font-family:Helvetica;color:#EE0000;\nmso-fareast-language:ZH-TW\">中有報告</span></strong><span style=\"font-size:11.5pt;\nfont-family:標楷體;mso-hansi-font-family:Helvetica;mso-bidi-font-family:標楷體;\ncolor:#EE0000;mso-fareast-language:ZH-TW\"> </span><strong><span lang=\"EN-US\" style=\"font-size:11.5pt;font-family:Helvetica;mso-fareast-font-family:標楷體;\nmso-bidi-font-family:Helvetica;color:#EE0000;mso-fareast-language:ZH-TW\">(</span></strong><strong><span style=\"font-size:11.5pt;font-family:標楷體;mso-ascii-font-family:Helvetica;\nmso-hansi-font-family:Helvetica;mso-bidi-font-family:Helvetica;color:#EE0000;\nmso-fareast-language:ZH-TW\">參見</span></strong><strong><span lang=\"EN-US\" style=\"font-size:\n11.5pt;font-family:Helvetica;mso-fareast-font-family:標楷體;mso-bidi-font-family:\nHelvetica;color:#EE0000;mso-fareast-language:ZH-TW\">5</span></strong><strong><span style=\"font-size:11.5pt;font-family:標楷體;mso-ascii-font-family:Helvetica;\nmso-hansi-font-family:Helvetica;mso-bidi-font-family:Helvetica;color:#EE0000;\nmso-fareast-language:ZH-TW\">警語及注意事項</span></strong><strong><span lang=\"EN-US\" style=\"font-size:11.5pt;font-family:Helvetica;mso-fareast-font-family:標楷體;\nmso-bidi-font-family:Helvetica;color:#EE0000;mso-fareast-language:ZH-TW\">)</span></strong><strong><span style=\"font-size:11.5pt;font-family:標楷體;mso-ascii-font-family:Helvetica;\nmso-hansi-font-family:Helvetica;mso-bidi-font-family:Helvetica;color:#EE0000;\nmso-fareast-language:ZH-TW\">。</span></strong><strong><span lang=\"EN-US\" style=\"font-size:\n12.0pt;font-family:Helvetica;mso-fareast-font-family:新細明體;mso-fareast-theme-font:\nminor-fareast;mso-bidi-font-family:Helvetica;color:#EE0000;mso-fareast-language:\nZH-TW\"><o:p></o:p></span></strong></p>\n\n<p class=\"MsoNormal\" style=\"tab-stops:28.0pt 56.0pt 84.0pt 112.0pt 140.0pt 168.0pt 196.0pt 224.0pt 252.0pt 280.0pt 308.0pt 336.0pt;\nmso-layout-grid-align:none\"><strong><u><span style=\"font-size:12.0pt;font-family:\n&quot;新細明體&quot;,serif;mso-ascii-font-family:Helvetica;mso-fareast-theme-font:minor-fareast;\nmso-hansi-font-family:Helvetica;mso-bidi-font-family:Helvetica;color:red;\nmso-fareast-language:ZH-TW\">腎臟及泌尿系統</span></u></strong><strong><u><span lang=\"EN-US\" style=\"font-size:12.0pt;font-family:Helvetica;mso-fareast-font-family:新細明體;\nmso-fareast-theme-font:minor-fareast;mso-bidi-font-family:Helvetica;color:red;\nmso-fareast-language:ZH-TW\"><o:p></o:p></span></u></strong></p>\n\n<p class=\"MsoNormal\" style=\"tab-stops:28.0pt 56.0pt 84.0pt 112.0pt 140.0pt 168.0pt 196.0pt 224.0pt 252.0pt 280.0pt 308.0pt 336.0pt;\nmso-layout-grid-align:none\"><strong><span style=\"font-size:12.0pt;font-family:&quot;新細明體&quot;,serif;\nmso-ascii-font-family:Helvetica;mso-fareast-theme-font:minor-fareast;\nmso-hansi-font-family:Helvetica;mso-bidi-font-family:Helvetica;color:red;\nmso-fareast-language:ZH-TW\">少見：腎功能損害。</span></strong><strong><span lang=\"EN-US\" style=\"font-size:12.0pt;font-family:Helvetica;mso-fareast-font-family:新細明體;\nmso-fareast-theme-font:minor-fareast;mso-bidi-font-family:Helvetica;color:red;\nmso-fareast-language:ZH-TW\"><o:p></o:p></span></strong></p>\n\n<p class=\"MsoNormal\" style=\"tab-stops:28.0pt 56.0pt 84.0pt 112.0pt 140.0pt 168.0pt 196.0pt 224.0pt 252.0pt 280.0pt 308.0pt 336.0pt;\nmso-layout-grid-align:none\"><strong><span style=\"font-size:12.0pt;font-family:&quot;新細明體&quot;,serif;\nmso-ascii-font-family:Helvetica;mso-fareast-theme-font:minor-fareast;\nmso-hansi-font-family:Helvetica;mso-bidi-font-family:Helvetica;color:red;\nmso-fareast-language:ZH-TW\">非常少見：急性腎衰竭、腎臟疼痛。</span></strong><strong><span lang=\"EN-US\" style=\"font-size:12.0pt;font-family:Helvetica;mso-fareast-font-family:新細明體;\nmso-fareast-theme-font:minor-fareast;mso-bidi-font-family:Helvetica;color:red;\nmso-fareast-language:ZH-TW\"><o:p></o:p></span></strong></p>\n\n<p class=\"MsoNormal\" style=\"tab-stops:28.0pt 56.0pt 84.0pt 112.0pt 140.0pt 168.0pt 196.0pt 224.0pt 252.0pt 280.0pt 308.0pt 336.0pt;\nmso-layout-grid-align:none\"><strong><span style=\"font-size:12.0pt;font-family:&quot;新細明體&quot;,serif;\nmso-ascii-font-family:Helvetica;mso-fareast-theme-font:minor-fareast;\nmso-hansi-font-family:Helvetica;mso-bidi-font-family:Helvetica;color:red;\nmso-fareast-language:ZH-TW\">急性腎衰竭可能伴隨著腎臟疼痛。</span></strong><strong><span lang=\"EN-US\" style=\"font-size:12.0pt;font-family:Helvetica;mso-fareast-font-family:新細明體;\nmso-fareast-theme-font:minor-fareast;mso-bidi-font-family:Helvetica;color:red;\nmso-fareast-language:ZH-TW\"><o:p></o:p></span></strong></p>\n\n<p class=\"MsoNormal\" style=\"tab-stops:28.0pt 56.0pt 84.0pt 112.0pt 140.0pt 168.0pt 196.0pt 224.0pt 252.0pt 280.0pt 308.0pt 336.0pt;\nmso-layout-grid-align:none\"><strong><u><span style=\"font-size:12.0pt;font-family:\n&quot;新細明體&quot;,serif;mso-ascii-font-family:Helvetica;mso-fareast-theme-font:minor-fareast;\nmso-hansi-font-family:Helvetica;mso-bidi-font-family:Helvetica;color:red;\nmso-fareast-language:ZH-TW\">其他</span></u></strong><strong><span style=\"font-size:12.0pt;\nfont-family:&quot;新細明體&quot;,serif;mso-ascii-font-family:Helvetica;mso-fareast-theme-font:\nminor-fareast;mso-hansi-font-family:Helvetica;mso-bidi-font-family:Helvetica;\ncolor:red;mso-fareast-language:ZH-TW\">：臨床試驗中，免疫功能嚴重不全的患者（特別是</span></strong><strong><span style=\"font-size:12.0pt;font-family:Helvetica;mso-fareast-font-family:新細明體;\nmso-fareast-theme-font:minor-fareast;mso-bidi-font-family:Helvetica;color:red;\nmso-fareast-language:ZH-TW\"> </span></strong><strong><span lang=\"EN-US\" style=\"font-size:\n12.0pt;font-family:&quot;Times New Roman&quot;,serif;mso-fareast-font-family:新細明體;\nmso-fareast-theme-font:minor-fareast;color:red;mso-fareast-language:ZH-TW\">HIV </span></strong><strong><span style=\"font-size:12.0pt;font-family:&quot;新細明體&quot;,serif;mso-ascii-font-family:Helvetica;\nmso-fareast-theme-font:minor-fareast;mso-hansi-font-family:Helvetica;\nmso-bidi-font-family:Helvetica;color:red;mso-fareast-language:ZH-TW\">末期病人）長期服用高劑量的</span></strong><strong><span style=\"font-size:12.0pt;font-family:Helvetica;mso-fareast-font-family:新細明體;\nmso-fareast-theme-font:minor-fareast;mso-bidi-font-family:Helvetica;color:red;\nmso-fareast-language:ZH-TW\"> </span></strong><strong><span lang=\"EN-US\" style=\"font-size:\n12.0pt;font-family:&quot;Times New Roman&quot;,serif;mso-fareast-font-family:新細明體;\nmso-fareast-theme-font:minor-fareast;color:red;mso-fareast-language:ZH-TW\">Valaciclovir\n(8g/day)</span></strong><strong><span style=\"font-size:12.0pt;font-family:&quot;新細明體&quot;,serif;\nmso-ascii-font-family:Helvetica;mso-fareast-theme-font:minor-fareast;\nmso-hansi-font-family:Helvetica;mso-bidi-font-family:Helvetica;color:red;\nmso-fareast-language:ZH-TW\">，曾發生腎功能不全、小血管溶血性貧血及血小板減少症等狀況</span></strong><strong><span lang=\"EN-US\" style=\"font-size:12.0pt;font-family:&quot;Times New Roman&quot;,serif;\nmso-fareast-font-family:新細明體;mso-fareast-theme-font:minor-fareast;color:red;\nmso-fareast-language:ZH-TW\"> (</span></strong><strong><span style=\"font-size:12.0pt;\nfont-family:&quot;新細明體&quot;,serif;mso-ascii-font-family:Helvetica;mso-fareast-theme-font:\nminor-fareast;mso-hansi-font-family:Helvetica;mso-bidi-font-family:Helvetica;\ncolor:red;mso-fareast-language:ZH-TW\">有時是合併出現</span></strong><strong><span lang=\"EN-US\" style=\"font-size:12.0pt;font-family:&quot;Times New Roman&quot;,serif;mso-fareast-font-family:\n新細明體;mso-fareast-theme-font:minor-fareast;color:red;mso-fareast-language:ZH-TW\">)</span></strong><strong><span style=\"font-size:12.0pt;font-family:&quot;新細明體&quot;,serif;mso-ascii-font-family:Helvetica;\nmso-fareast-theme-font:minor-fareast;mso-hansi-font-family:Helvetica;\nmso-bidi-font-family:Helvetica;color:red;mso-fareast-language:ZH-TW\">。這些狀況也可在具有相同病況，卻未接受</span></strong><strong><span lang=\"EN-US\" style=\"font-size:12.0pt;font-family:&quot;Times New Roman&quot;,serif;\nmso-fareast-font-family:新細明體;mso-fareast-theme-font:minor-fareast;color:red;\nmso-fareast-language:ZH-TW\">Valaciclovir </span></strong><strong><span style=\"font-size:\n12.0pt;font-family:&quot;新細明體&quot;,serif;mso-ascii-font-family:Helvetica;mso-fareast-theme-font:\nminor-fareast;mso-hansi-font-family:Helvetica;mso-bidi-font-family:Helvetica;\ncolor:red;mso-fareast-language:ZH-TW\">治療的患者中觀察到。</span></strong><strong><span lang=\"EN-US\" style=\"font-size:12.0pt;font-family:Helvetica;mso-fareast-font-family:新細明體;\nmso-fareast-theme-font:minor-fareast;mso-bidi-font-family:Helvetica;color:red;\nmso-fareast-language:ZH-TW\"><o:p></o:p></span></strong></p>\n\n﻿<p></p>",
+          "search_text": "8.3\n上市後經驗\n上市後資料 血液與淋巴系統 非常少見：白血球減少、血小板減少。 白血球減少主要出現在免疫功能不全的病人。 免疫系統 非常少見：過敏性反應。 精神與神經系統 少見：頭昏、混亂、幻覺、意識減退。 非常少見：激動、震顫、運動失調、構音困難、精神病症狀、抽搐、腦病、昏迷。 上述症狀普遍是可逆的，而且通常發生在腎功能不全，或本身併有易引起副作用發生因素的患者（請參考【5.警語及注意事項】）。器官移植病人服用高劑量 Valaciclovir（8g/day）預防巨細胞病毒（CMV）感染，神經方面反應發生的頻率較服用低劑量的患者更為頻繁。 呼吸道、胸部，及縱隔膜 不常見：呼吸困難。 腸胃道 少見：腹部不適、嘔吐、腹瀉。 肝膽 非常少見：可逆性的肝功能檢查值上升。 有時被描述為肝炎。 皮膚與皮下組織 不常見：起疹（包括光敏感性） 。少見：搔癢。 非常少見：急性廣泛性發疹性膿皰症 (AGEP)、藥物反應合併嗜酸性球及全身症狀 (DRESS) (參見5警語及注意事項)、血管性水腫、蕁麻疹。 未知：毒性表皮壞死溶解症 (TEN)*、史蒂文生強生症候群 (SJS)*、多形性紅斑 (EM)* (參見5警語及注意事項)。 * 曾於aciclovir中有報告 (參見5警語及注意事項)。 腎臟及泌尿系統 少見：腎功能損害。 非常少見：急性腎衰竭、腎臟疼痛。 急性腎衰竭可能伴隨著腎臟疼痛。 其他：臨床試驗中，免疫功能嚴重不全的患者（特別是 HIV 末期病人）長期服用高劑量的 Valaciclovir (8g/day)，曾發生腎功能不全、小血管溶血性貧血及血小板減少症等狀況 (有時是合併出現)。這些狀況也可在具有相同病況，卻未接受Valaciclovir 治療的患者中觀察到。 ﻿",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "9",
+          "parent_id": null,
+          "level": 1,
+          "number": "9",
+          "title": "過量",
+          "title_html": "過量",
+          "path": [
+            "過量"
+          ],
+          "content_text": "症狀與徵象 曾有病人服用過量 valaciclovir，出現急性腎衰竭與神經性症狀（包括：混亂、幻覺、激動、意識力減低和昏迷）的報告。噁心與嘔吐也可能發生。需小心預防怠慢造成的過量。許多的案例都與腎功能不全及老年患者，因為缺乏適當的減少劑量，而重複服用過量有關。 治療 應嚴密監測患者的中毒徵象。血液透析可有效自血中移除 aciclovir，因此可作為症狀性過量處置上的選擇。",
+          "content_html": "<p><span style=\"color:red;\"><strong><u>症狀與徵象</u></strong></span></p><p><span style=\"color:red;\"><strong>曾有病人服用過量&nbsp;valaciclovir，出現急性腎衰竭與神經性症狀（包括：混亂、幻覺、激動、意識力減低和昏迷）的報告。噁心與嘔吐也可能發生。需小心預防怠慢造成的過量。許多的案例都與腎功能不全及老年患者，因為缺乏適當的減少劑量，而重複服用過量有關。</strong></span></p><p><span style=\"color:red;\"><strong><u>治療</u></strong></span></p><p><span style=\"color:red;\"><strong>應嚴密監測患者的中毒徵象。血液透析可有效自血中移除&nbsp;aciclovir，因此可作為症狀性過量處置上的選擇。</strong></span></p>",
+          "search_text": "9\n過量\n症狀與徵象 曾有病人服用過量 valaciclovir，出現急性腎衰竭與神經性症狀（包括：混亂、幻覺、激動、意識力減低和昏迷）的報告。噁心與嘔吐也可能發生。需小心預防怠慢造成的過量。許多的案例都與腎功能不全及老年患者，因為缺乏適當的減少劑量，而重複服用過量有關。 治療 應嚴密監測患者的中毒徵象。血液透析可有效自血中移除 aciclovir，因此可作為症狀性過量處置上的選擇。",
+          "images": [],
+          "style": {
+            "border": true,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "10",
+          "parent_id": null,
+          "level": 1,
+          "number": "10",
+          "title": "藥理特性",
+          "title_html": "藥理特性",
+          "path": [
+            "藥理特性"
+          ],
+          "content_text": "依文獻記載 ﻿",
+          "content_html": "<p>\n\n</p><p class=\"MsoBodyText\" style=\"margin-top:3.65pt;margin-right:0cm;margin-bottom:\n0cm;margin-left:0cm;margin-bottom:.0001pt;line-height:18.8pt;mso-line-height-rule:\nexactly\"><span style=\"font-family:&quot;微軟正黑體&quot;,sans-serif;mso-bidi-font-family:微軟正黑體;\nletter-spacing:-.1pt;mso-fareast-language:ZH-TW\">依</span><span style=\"letter-spacing:-.1pt;mso-fareast-language:ZH-TW\">文獻記載</span><span lang=\"EN-US\" style=\"mso-fareast-language:ZH-TW\"><o:p></o:p></span></p>\n\n﻿<p></p>",
+          "search_text": "10\n藥理特性\n依文獻記載 ﻿",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "10.1",
+          "parent_id": "10",
+          "level": 2,
+          "number": "10.1",
+          "title": "作用機轉",
+          "title_html": "作用機轉",
+          "path": [
+            "藥理特性",
+            "作用機轉"
+          ],
+          "content_text": "Valaciclovir 是一種抗病毒藥物，為加上 L-valine 酯的 aciclovir。Aciclovir 是一種嘌呤(鳥糞嘌呤)核苷酸類似物。 Valaciclovir 在人體中會迅速且近完全的轉變為 aciclovir 和 valine，可能是由某種稱為valaciclovir hydrolase 的酵素所致。 Aciclovir 是專門對付疱疹病毒的抑制劑，其生體外活性，能對抗單純疱疹病毒(HSV)第一型和第二型、帶狀疱疹病毒(VZV)、巨細胞病毒(CMV)、Epstein-Barr 病毒(EBV)和人類疱疹-6(HHV-6)。Aciclovir 磷酸化成為活性三磷酸鹽時，能抑制疱疹病毒 DNA 的合成。 在磷酸化的第一個步驟，需要病毒專一性酵素的活化作用。在 HSV、 VZV 和 EBV中，這種專一性酵素為病毒 thymidine kinase(TK)，它們只在被病毒感染的細胞中出現。而 CMV 的磷酸化作用，至少有一部分是 UL97 的磷酸轉移酶基因產物所調節。由於這些磷酸化過程，都需藉由病毒特定的酵素來活化完成。因此可以了解為何 aciclovir 有如此高的選擇性了。 Cellular kinase 完成細胞的磷酸化過程(從單磷酸變成三磷酸)。 Aciclovir 三磷酸鹽競爭性抑制病毒 DNA 聚合酶，並會崁入 DNA 鏈，中止 DNA 的合成，因而阻斷病毒的複製作用。 Aciclovir 的抗藥性通常是因病毒缺少 thymidine kinase 遺傳表型，這種病毒在天然宿主裡非常不利。Aciclovir 敏感度減少的情形很少發生；如果有的話，不是病毒的 thymidine kinase 就是其 DNA 聚合酶發生細微的改變。這些變異病毒的致病力與野生病毒相似。 廣泛觀察從接受 aciclovir 治療或預防之患者上，獨立出來的單純 疱疹病毒（ HSV）及帶狀疱疹病毒（VZV），顯示在免疫功能健全的患者極少發生病毒對 aciclovir敏感度降低。只有在極少數嚴重免疫功能不全的個體出現上述情形，例如：器官或骨髓移植的接受者、接受化學治療的惡性腫瘤病人 、 及感染人類免疫缺乏病毒(HIV)的患者。",
+          "content_html": "<p><span style=\"color:black;\">Valaciclovir&nbsp;是一種抗病毒藥物，為加上&nbsp;L-valine 酯的&nbsp;aciclovir。Aciclovir&nbsp;是一種嘌呤(鳥糞嘌呤)核苷酸類似物。</span></p><p><span style=\"color:black;\">Valaciclovir&nbsp;在人體中會迅速且近完全的轉變為&nbsp;aciclovir 和&nbsp;valine，可能是由某種稱為valaciclovir hydrolase&nbsp;的酵素所致。&nbsp;Aciclovir 是專門對付疱疹病毒的抑制劑，其生體外活性，能對抗單純疱疹病毒(HSV)第一型和第二型、帶狀疱疹病毒(VZV)、巨細胞病毒(CMV)、Epstein-Barr&nbsp;病毒(EBV)和人類疱疹-6(HHV-6)。Aciclovir&nbsp;磷酸化成為活性三磷酸鹽時，能抑制疱疹病毒&nbsp;DNA&nbsp;的合成。</span></p><p><span style=\"color:black;\">在磷酸化的第一個步驟，需要病毒專一性酵素的活化作用。在&nbsp;HSV、&nbsp;VZV&nbsp;和&nbsp;EBV中，這種專一性酵素為病毒&nbsp;thymidine kinase(TK)，它們只在被病毒感染的細胞中出現。而&nbsp;CMV&nbsp;的磷酸化作用，至少有一部分是&nbsp;UL97&nbsp;的磷酸轉移酶基因產物所調節。由於這些磷酸化過程，都需藉由病毒特定的酵素來活化完成。因此可以了解為何&nbsp;aciclovir&nbsp;有如此高的選擇性了。</span></p><p><span style=\"color:black;\">Cellular kinase&nbsp;完成細胞的磷酸化過程(從單磷酸變成三磷酸)。&nbsp;Aciclovir&nbsp;三磷酸鹽競爭性抑制病毒&nbsp;DNA&nbsp;聚合酶，並會崁入&nbsp;DNA&nbsp;鏈，中止&nbsp;DNA&nbsp;的合成，因而阻斷病毒的複製作用。</span></p><p>&nbsp;<br></p><p><span style=\"color:black;\">Aciclovir&nbsp;的抗藥性通常是因病毒缺少&nbsp;thymidine kinase&nbsp;遺傳表型，這種病毒在天然宿主裡非常不利。Aciclovir 敏感度減少的情形很少發生；如果有的話，不是病毒的&nbsp;thymidine kinase&nbsp;就是其&nbsp;DNA 聚合酶發生細微的改變。這些變異病毒的致病力與野生病毒相似。</span></p><p><span style=\"color:black;\">廣泛觀察從接受&nbsp;aciclovir&nbsp;治療或預防之患者上，獨立出來的單純&nbsp;疱疹病毒（&nbsp;HSV）及帶狀疱疹病毒（VZV），顯示在免疫功能健全的患者極少發生病毒對&nbsp;aciclovir敏感度降低。只有在極少數嚴重免疫功能不全的個體出現上述情形，例如：器官或骨髓移植的接受者、接受化學治療的惡性腫瘤病人&nbsp;、&nbsp;及感染人類免疫缺乏病毒(HIV)的患者。</span></p>",
+          "search_text": "10.1\n作用機轉\nValaciclovir 是一種抗病毒藥物，為加上 L-valine 酯的 aciclovir。Aciclovir 是一種嘌呤(鳥糞嘌呤)核苷酸類似物。 Valaciclovir 在人體中會迅速且近完全的轉變為 aciclovir 和 valine，可能是由某種稱為valaciclovir hydrolase 的酵素所致。 Aciclovir 是專門對付疱疹病毒的抑制劑，其生體外活性，能對抗單純疱疹病毒(HSV)第一型和第二型、帶狀疱疹病毒(VZV)、巨細胞病毒(CMV)、Epstein-Barr 病毒(EBV)和人類疱疹-6(HHV-6)。Aciclovir 磷酸化成為活性三磷酸鹽時，能抑制疱疹病毒 DNA 的合成。 在磷酸化的第一個步驟，需要病毒專一性酵素的活化作用。在 HSV、 VZV 和 EBV中，這種專一性酵素為病毒 thymidine kinase(TK)，它們只在被病毒感染的細胞中出現。而 CMV 的磷酸化作用，至少有一部分是 UL97 的磷酸轉移酶基因產物所調節。由於這些磷酸化過程，都需藉由病毒特定的酵素來活化完成。因此可以了解為何 aciclovir 有如此高的選擇性了。 Cellular kinase 完成細胞的磷酸化過程(從單磷酸變成三磷酸)。 Aciclovir 三磷酸鹽競爭性抑制病毒 DNA 聚合酶，並會崁入 DNA 鏈，中止 DNA 的合成，因而阻斷病毒的複製作用。 Aciclovir 的抗藥性通常是因病毒缺少 thymidine kinase 遺傳表型，這種病毒在天然宿主裡非常不利。Aciclovir 敏感度減少的情形很少發生；如果有的話，不是病毒的 thymidine kinase 就是其 DNA 聚合酶發生細微的改變。這些變異病毒的致病力與野生病毒相似。 廣泛觀察從接受 aciclovir 治療或預防之患者上，獨立出來的單純 疱疹病毒（ HSV）及帶狀疱疹病毒（VZV），顯示在免疫功能健全的患者極少發生病毒對 aciclovir敏感度降低。只有在極少數嚴重免疫功能不全的個體出現上述情形，例如：器官或骨髓移植的接受者、接受化學治療的惡性腫瘤病人 、 及感染人類免疫缺乏病毒(HIV)的患者。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "10.2",
+          "parent_id": "10",
+          "level": 2,
+          "number": "10.2",
+          "title": "藥效藥理特性",
+          "title_html": "藥效藥理特性",
+          "path": [
+            "藥理特性",
+            "藥效藥理特性"
+          ],
+          "content_text": "ATC 編碼 J05A B11",
+          "content_html": "<p class=\"MsoNormal\" style=\"text-align:justify;text-justify:inter-ideograph;\nline-height:80%\"><span lang=\"EN-US\" style=\"font-size:12.0pt;line-height:80%;\nfont-family:&quot;Times New Roman&quot;,serif;mso-fareast-font-family:新細明體;mso-fareast-theme-font:\nminor-fareast;color:black\">ATC </span><span lang=\"EN-US\" style=\"font-size:12.0pt;\nline-height:80%;font-family:&quot;新細明體&quot;,serif;mso-ascii-font-family:Helvetica;\nmso-fareast-theme-font:minor-fareast;mso-hansi-font-family:Helvetica;\nmso-bidi-font-family:Helvetica;color:black\">編碼</span><span lang=\"EN-US\" style=\"font-size:12.0pt;line-height:80%;font-family:&quot;Times New Roman&quot;,serif;\nmso-fareast-font-family:新細明體;mso-fareast-theme-font:minor-fareast;color:black\">\nJ05A B11<o:p></o:p></span></p>",
+          "search_text": "10.2\n藥效藥理特性\nATC 編碼 J05A B11",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "10.3",
+          "parent_id": "10",
+          "level": 2,
+          "number": "10.3",
+          "title": "臨床前安全性資料",
+          "title_html": "臨床前安全性資料",
+          "path": [
+            "藥理特性",
+            "臨床前安全性資料"
+          ],
+          "content_text": "體內(in vivo)和體外(in vitro)的致突變性實驗結果指出 valaciclovir 不會對人類造成基因突變的危險。在大白鼠和小白鼠進行的生物實驗中，Valaciclovir 沒有致癌性。 Valaciclovir 口服給藥，不會影響雄鼠或雌鼠的生殖力。 研究顯示大鼠與犬隻經靜脈注射高劑量 aciclovir 後，出現睪丸萎縮及無精症(aspermatogenesis)。",
+          "content_html": "<p><span style=\"color:black;\">體內(in vivo)和體外(in vitro)的致突變性實驗結果指出&nbsp;valaciclovir&nbsp;不會對人類造成基因突變的危險。在大白鼠和小白鼠進行的生物實驗中，Valaciclovir&nbsp;沒有致癌性。</span></p><p><span style=\"color:black;\">Valaciclovir&nbsp;口服給藥，不會影響雄鼠或雌鼠的生殖力。</span></p><p><span style=\"color:black;\">研究顯示大鼠與犬隻經靜脈注射高劑量 aciclovir&nbsp;後，出現睪丸萎縮及無精症(aspermatogenesis)。</span></p><p><br></p>",
+          "search_text": "10.3\n臨床前安全性資料\n體內(in vivo)和體外(in vitro)的致突變性實驗結果指出 valaciclovir 不會對人類造成基因突變的危險。在大白鼠和小白鼠進行的生物實驗中，Valaciclovir 沒有致癌性。 Valaciclovir 口服給藥，不會影響雄鼠或雌鼠的生殖力。 研究顯示大鼠與犬隻經靜脈注射高劑量 aciclovir 後，出現睪丸萎縮及無精症(aspermatogenesis)。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "11",
+          "parent_id": null,
+          "level": 1,
+          "number": "11",
+          "title": "藥物動力學特性",
+          "title_html": "藥物動力學特性",
+          "path": [
+            "藥物動力學特性"
+          ],
+          "content_text": "吸收 口服 valaciclovir 後，它不僅會很快地被吸收，而且幾乎完全轉換成 aciclovir 及valine。此轉換係由可由人類肝臟中分離出稱為 valaciclovir hydrolase 的酵素所媒介。在給予單一 1000mg 劑量的 valaciclovir，aciclovir 生體可用率為 54%，而且此值不會被食物影響。valaciclovir 的藥物動力學特性並未與劑量成比例，劑量上升時，將導致吸收速率及吸收程度降低，因此就治療劑量範圍內而言，最大血漿濃度 (Cmax) 並非呈現正比增加之模式，且劑量高於 500 毫克時，生體可用率將逐漸降低。 單一給予腎功能正常的健康受試者 250-2000mg valaciclovir 的劑量後，aciclovir 的血中濃度約在給藥後中位時間 1-2 小時達到最高值，而平均最高血中濃度為 10-37mM (2.2-8.3mg/ml)。Valaciclovir 的最高血漿濃度僅為 aciclovir濃度的 4%，在給藥後中位時間 30-100 分鐘達到；給藥後 3 小時，valaciclovir 的血漿濃度便低於可測濃度。無論是單次給藥還是多次給藥， valaciclovir 和 aciclovir的藥物動力學圖形都很類似。 口服本藥後，帶狀疱疹和單純疱疹也不會大幅改變 valaciclovir 和 aciclovir 的藥物動力學特性。 分佈 Valaciclovir 和血漿蛋白的結合程度非常低(15%)。Aciclovir 及其代謝物8-hydroxy-aciclovir (8-OH-ACV) 之腦脊液穿透度（定義為腦脊液與血漿之濃度-時間曲線下面積比率）為 25%，而另一代謝物 9-（羧基甲氧基）甲基鳥糞嘌呤(9-(carboxymethoxy)methylguanine, CMMG) 則為 2.5%（請參閱11.藥物動力學特性：特殊族群）。 代謝 Valaciclovir 經口服後，即經腸及/或肝臟首渡代謝作用，轉換為 aciclovir 及左旋纈胺酸 (L-valine)，隨後其中一部分由酒精及醛脫氫酶轉換為 9-（羧基甲氧基）甲基鳥糞嘌呤(CMMG)，以及由醛氧化酶 (aldehyde oxidase) 轉換為8-hydroxy-aciclovir。總血漿暴露量中，Aciclovir 約佔88%、CMMG 為11%，而8-OH-ACV 為 1%。Valaciclovir 及 aciclovir 均非經細胞色素 P450 酵素代謝。 排除 在腎功能健全的患者，不論單次給藥或多次給藥，aciclovir 在血中排除的半衰期大約是 3 小時。在尿中，只有 1%以下給藥劑量的 Valaciclovir 以原型排出。 Valaciclovir 基本上是以 aciclovir(大於 80%的回收劑量)和已知的 aciclovir 代謝物，9-carboxy methoxymethyl guanine (CMMG)從尿中排出。 特殊族群 腎功能不全 Aciclovir 之排除與腎功能有關，因此腎功能不全較嚴重者的 aciclovir 暴露量較高。末期腎 臟病患者接受 valaciclovir 後， aciclover 的平均排除半衰期約為 14 小時，而正常腎功能者約為 3 小時（請參閱3用法用量）。 為探討血漿及腦脊液 (CSF) 中 Aciclover 及其代謝物 CMMG 及 8-OH-ACV 之暴露量，係以 6 名腎功能正常的受試者（肌酸酐清除率平均值為每分鐘 111 mL，介於每分鐘 91-144 mL）每 6 小時接受 2000 mg，以及 3 名患有嚴重腎功能不全的受試者（肌酸酐清除率平均值為每分鐘 26 mL，介於每分鐘 17-31 mL）每 12小時接受 1500 mg，並達到穩定狀態後，再進行評估。相較於腎功能正常者，嚴重腎功能不全者血漿和腦脊液的 aciclovir、CMMG 及 8-OH-ACV 之濃度平均分別高出 2、4 及 5-6 倍。兩族群在 Aciclovir、CMMG 或 8-OH-aciclovir 腦脊液穿透度（定義為腦脊液與血漿之濃度-時間曲線下面積比率）上並無差異（請參閱11.藥物動力學特性：分佈）。 肝功能不全 藥物動力學資料顯示肝功能不全將影響 Valaciclovir 轉換為 aciclovir 的速率 ，但不會影響轉換程度，而 aciclover 的半衰期並不會受到影響。 孕婦 在一項於懷孕末期進行，探討 Valaciclovir 及 aciclovir 藥物動力學特性的試驗中，每天以 1000 mg 劑量使用 Valaciclovir達到穩定狀態後，aciclovir 的濃度-時間曲線下面積 (AUC) 為每天口服 1200 mg aciclovir 的 2 倍。 關於經母乳泌出的資訊，請參閱6.2哺乳一節。 人類免疫不全病毒 (HIV) 感染 人類免疫不全病毒感染者口服單劑或多劑 1000 mg 或 2000 mg Valaciclovir 後，aciclovir 的分布及藥物動力學特性與健康受試者無異。 器官移植 器官移植接受者每天使用 4 次 Valaciclovir 2000mg 後，aciclovir 尖峰濃度近似或高於接受同劑量藥物的健康志願者，而每日濃度-時間曲線下面積(AUC)估算值明顯較高。",
+          "content_html": "<p><span style=\"color:black;\">吸收</span></p><p><span style=\"color:black;\">口服&nbsp;valaciclovir&nbsp;後，它不僅會很快地被吸收，而且幾乎完全轉換成&nbsp;aciclovir 及valine。此轉換係由可由人類肝臟中分離出稱為&nbsp;valaciclovir hydrolase&nbsp;的酵素所媒介。在給予單一&nbsp;1000mg&nbsp;劑量的&nbsp;valaciclovir，aciclovir&nbsp;生體可用率為&nbsp;54%，而且此值不會被食物影響。valaciclovir&nbsp;的藥物動力學特性並未與劑量成比例，劑量上升時，將導致吸收速率及吸收程度降低，因此就治療劑量範圍內而言，最大血漿濃度 (Cmax)&nbsp;並非呈現正比增加之模式，且劑量高於&nbsp;500&nbsp;毫克時，生體可用率將逐漸降低。&nbsp;單一給予腎功能正常的健康受試者&nbsp;250-2000mg valaciclovir&nbsp;的劑量後，aciclovir&nbsp;的血中濃度約在給藥後中位時間&nbsp;1-2&nbsp;小時達到最高值，而平均最高血中濃度為&nbsp;10-37mM (2.2-8.3mg/ml)。Valaciclovir&nbsp;的最高血漿濃度僅為&nbsp;aciclovir濃度的&nbsp;4%，在給藥後中位時間&nbsp;30-100&nbsp;分鐘達到；給藥後&nbsp;3&nbsp;小時，valaciclovir&nbsp;的血漿濃度便低於可測濃度。無論是單次給藥還是多次給藥，&nbsp;valaciclovir&nbsp;和&nbsp;aciclovir的藥物動力學圖形都很類似。</span></p><p><span style=\"color:black;\">口服本藥後，帶狀疱疹和單純疱疹也不會大幅改變&nbsp;valaciclovir&nbsp;和&nbsp;aciclovir&nbsp;的藥物動力學特性。</span></p><p><span style=\"color:black;\">分佈</span></p><p><span style=\"color:black;\">Valaciclovir&nbsp;和血漿蛋白的結合程度非常低(15%)。Aciclovir&nbsp;及其代謝物8-hydroxy-aciclovir (8-OH-ACV)&nbsp;之腦脊液穿透度（定義為腦脊液與血漿之濃度-時間曲線下面積比率）為&nbsp;25%，而另一代謝物 9-（羧基甲氧基）甲基鳥糞嘌呤(9-(carboxymethoxy)methylguanine, CMMG)&nbsp;則為 2.5%（請參閱11.藥物動力學特性：特殊族群）。</span></p><p><span style=\"color:black;\">代謝</span></p><p><span style=\"color:black;\">Valaciclovir&nbsp;經口服後，即經腸及/或肝臟首渡代謝作用，轉換為 aciclovir&nbsp;及左旋纈胺酸&nbsp;(L-valine)，隨後其中一部分由酒精及醛脫氫酶轉換為 9-（羧基甲氧基）甲基鳥糞嘌呤(CMMG)，以及由醛氧化酶 (aldehyde oxidase)&nbsp;轉換為8-hydroxy-aciclovir。總血漿暴露量中，Aciclovir&nbsp;約佔88%、CMMG&nbsp;為11%，而8-OH-ACV 為&nbsp;1%。Valaciclovir&nbsp;及 aciclovir&nbsp;均非經細胞色素 P450&nbsp;酵素代謝。</span></p><p><span style=\"color:black;\">排除</span></p><p><span style=\"color:black;\">在腎功能健全的患者，不論單次給藥或多次給藥，aciclovir&nbsp;在血中排除的半衰期大約是&nbsp;3&nbsp;小時。在尿中，只有&nbsp;1%以下給藥劑量的&nbsp;Valaciclovir&nbsp;以原型排出。</span></p><p><span style=\"color:black;\">Valaciclovir&nbsp;基本上是以&nbsp;aciclovir(大於&nbsp;80%的回收劑量)和已知的&nbsp;aciclovir&nbsp;代謝物，9-carboxy methoxymethyl guanine (CMMG)從尿中排出。</span></p><p><span style=\"color:black;\">特殊族群</span></p><p><span style=\"color:black;\">腎功能不全</span></p><p><span style=\"color:black;\">Aciclovir&nbsp;之排除與腎功能有關，因此腎功能不全較嚴重者的&nbsp;aciclovir&nbsp;暴露量較高。末期腎&nbsp;臟病患者接受 valaciclovir 後，&nbsp;aciclover&nbsp;的平均排除半衰期約為&nbsp;14&nbsp;小時，而正常腎功能者約為 3&nbsp;小時（請參閱3用法用量）。</span></p><p><span style=\"color:black;\">為探討血漿及腦脊液 (CSF)&nbsp;中&nbsp;Aciclover&nbsp;及其代謝物&nbsp;CMMG&nbsp;及&nbsp;8-OH-ACV&nbsp;之暴露量，係以&nbsp;6&nbsp;名腎功能正常的受試者（肌酸酐清除率平均值為每分鐘&nbsp;111 mL，介於每分鐘&nbsp;91-144 mL）每&nbsp;6&nbsp;小時接受&nbsp;2000 mg，以及&nbsp;3&nbsp;名患有嚴重腎功能不全的受試者（肌酸酐清除率平均值為每分鐘&nbsp;26 mL，介於每分鐘&nbsp;17-31 mL）每&nbsp;12小時接受&nbsp;1500 mg，並達到穩定狀態後，再進行評估。相較於腎功能正常者，嚴重腎功能不全者血漿和腦脊液的&nbsp;aciclovir、CMMG&nbsp;及&nbsp;8-OH-ACV&nbsp;之濃度平均分別高出&nbsp;2、4&nbsp;及&nbsp;5-6&nbsp;倍。兩族群在&nbsp;Aciclovir、CMMG&nbsp;或&nbsp;8-OH-aciclovir&nbsp;腦脊液穿透度（定義為腦脊液與血漿之濃度-時間曲線下面積比率）上並無差異（請參閱11.藥物動力學特性：分佈）。</span></p><p><span style=\"color:black;\">肝功能不全</span></p><p><span style=\"color:black;\">藥物動力學資料顯示肝功能不全將影響&nbsp;Valaciclovir&nbsp;轉換為&nbsp;aciclovir&nbsp;的速率&nbsp;，但不會影響轉換程度，而&nbsp;aciclover&nbsp;的半衰期並不會受到影響。</span></p><p><span style=\"color:black;\">孕婦</span></p><p><span style=\"color:black;\">在一項於懷孕末期進行，探討&nbsp;Valaciclovir&nbsp;及&nbsp;aciclovir&nbsp;藥物動力學特性的試驗中，每天以&nbsp;1000 mg&nbsp;劑量使用 Valaciclovir達到穩定狀態後，aciclovir&nbsp;的濃度-時間曲線下面積 (AUC)&nbsp;為每天口服&nbsp;1200 mg aciclovir&nbsp;的&nbsp;2&nbsp;倍。</span></p><p><span style=\"color:black;\">關於經母乳泌出的資訊，請參閱6.2哺乳一節。</span></p><p><span style=\"color:black;\">人類免疫不全病毒<em class=\"active\"> (HIV)&nbsp;</em>感染</span></p><p><span style=\"color:black;\">人類免疫不全病毒感染者口服單劑或多劑&nbsp;1000 mg&nbsp;或&nbsp;2000 mg Valaciclovir</span></p><p><span style=\"color:black;\">後，aciclovir&nbsp;的分布及藥物動力學特性與健康受試者無異。</span></p><p><span style=\"color:black;\">器官移植</span></p><p><span style=\"color:black;\">器官移植接受者每天使用&nbsp;4&nbsp;次&nbsp;Valaciclovir 2000mg&nbsp;後，aciclovir&nbsp;尖峰濃度近似或高於接受同劑量藥物的健康志願者，而每日濃度-時間曲線下面積(AUC)估算值明顯較高。</span></p>",
+          "search_text": "11\n藥物動力學特性\n吸收 口服 valaciclovir 後，它不僅會很快地被吸收，而且幾乎完全轉換成 aciclovir 及valine。此轉換係由可由人類肝臟中分離出稱為 valaciclovir hydrolase 的酵素所媒介。在給予單一 1000mg 劑量的 valaciclovir，aciclovir 生體可用率為 54%，而且此值不會被食物影響。valaciclovir 的藥物動力學特性並未與劑量成比例，劑量上升時，將導致吸收速率及吸收程度降低，因此就治療劑量範圍內而言，最大血漿濃度 (Cmax) 並非呈現正比增加之模式，且劑量高於 500 毫克時，生體可用率將逐漸降低。 單一給予腎功能正常的健康受試者 250-2000mg valaciclovir 的劑量後，aciclovir 的血中濃度約在給藥後中位時間 1-2 小時達到最高值，而平均最高血中濃度為 10-37mM (2.2-8.3mg/ml)。Valaciclovir 的最高血漿濃度僅為 aciclovir濃度的 4%，在給藥後中位時間 30-100 分鐘達到；給藥後 3 小時，valaciclovir 的血漿濃度便低於可測濃度。無論是單次給藥還是多次給藥， valaciclovir 和 aciclovir的藥物動力學圖形都很類似。 口服本藥後，帶狀疱疹和單純疱疹也不會大幅改變 valaciclovir 和 aciclovir 的藥物動力學特性。 分佈 Valaciclovir 和血漿蛋白的結合程度非常低(15%)。Aciclovir 及其代謝物8-hydroxy-aciclovir (8-OH-ACV) 之腦脊液穿透度（定義為腦脊液與血漿之濃度-時間曲線下面積比率）為 25%，而另一代謝物 9-（羧基甲氧基）甲基鳥糞嘌呤(9-(carboxymethoxy)methylguanine, CMMG) 則為 2.5%（請參閱11.藥物動力學特性：特殊族群）。 代謝 Valaciclovir 經口服後，即經腸及/或肝臟首渡代謝作用，轉換為 aciclovir 及左旋纈胺酸 (L-valine)，隨後其中一部分由酒精及醛脫氫酶轉換為 9-（羧基甲氧基）甲基鳥糞嘌呤(CMMG)，以及由醛氧化酶 (aldehyde oxidase) 轉換為8-hydroxy-aciclovir。總血漿暴露量中，Aciclovir 約佔88%、CMMG 為11%，而8-OH-ACV 為 1%。Valaciclovir 及 aciclovir 均非經細胞色素 P450 酵素代謝。 排除 在腎功能健全的患者，不論單次給藥或多次給藥，aciclovir 在血中排除的半衰期大約是 3 小時。在尿中，只有 1%以下給藥劑量的 Valaciclovir 以原型排出。 Valaciclovir 基本上是以 aciclovir(大於 80%的回收劑量)和已知的 aciclovir 代謝物，9-carboxy methoxymethyl guanine (CMMG)從尿中排出。 特殊族群 腎功能不全 Aciclovir 之排除與腎功能有關，因此腎功能不全較嚴重者的 aciclovir 暴露量較高。末期腎 臟病患者接受 valaciclovir 後， aciclover 的平均排除半衰期約為 14 小時，而正常腎功能者約為 3 小時（請參閱3用法用量）。 為探討血漿及腦脊液 (CSF) 中 Aciclover 及其代謝物 CMMG 及 8-OH-ACV 之暴露量，係以 6 名腎功能正常的受試者（肌酸酐清除率平均值為每分鐘 111 mL，介於每分鐘 91-144 mL）每 6 小時接受 2000 mg，以及 3 名患有嚴重腎功能不全的受試者（肌酸酐清除率平均值為每分鐘 26 mL，介於每分鐘 17-31 mL）每 12小時接受 1500 mg，並達到穩定狀態後，再進行評估。相較於腎功能正常者，嚴重腎功能不全者血漿和腦脊液的 aciclovir、CMMG 及 8-OH-ACV 之濃度平均分別高出 2、4 及 5-6 倍。兩族群在 Aciclovir、CMMG 或 8-OH-aciclovir 腦脊液穿透度（定義為腦脊液與血漿之濃度-時間曲線下面積比率）上並無差異（請參閱11.藥物動力學特性：分佈）。 肝功能不全 藥物動力學資料顯示肝功能不全將影響 Valaciclovir 轉換為 aciclovir 的速率 ，但不會影響轉換程度，而 aciclover 的半衰期並不會受到影響。 孕婦 在一項於懷孕末期進行，探討 Valaciclovir 及 aciclovir 藥物動力學特性的試驗中，每天以 1000 mg 劑量使用 Valaciclovir達到穩定狀態後，aciclovir 的濃度-時間曲線下面積 (AUC) 為每天口服 1200 mg aciclovir 的 2 倍。 關於經母乳泌出的資訊，請參閱6.2哺乳一節。 人類免疫不全病毒 (HIV) 感染 人類免疫不全病毒感染者口服單劑或多劑 1000 mg 或 2000 mg Valaciclovir 後，aciclovir 的分布及藥物動力學特性與健康受試者無異。 器官移植 器官移植接受者每天使用 4 次 Valaciclovir 2000mg 後，aciclovir 尖峰濃度近似或高於接受同劑量藥物的健康志願者，而每日濃度-時間曲線下面積(AUC)估算值明顯較高。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "12",
+          "parent_id": null,
+          "level": 1,
+          "number": "12",
+          "title": "臨床試驗資料",
+          "title_html": "臨床試驗資料",
+          "path": [
+            "臨床試驗資料"
+          ],
+          "content_text": "目前尚無資料",
+          "content_html": "<p>目前尚無資料</p>",
+          "search_text": "12\n臨床試驗資料\n目前尚無資料",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "13",
+          "parent_id": null,
+          "level": 1,
+          "number": "13",
+          "title": "包裝及儲存",
+          "title_html": "包裝及儲存",
+          "path": [
+            "包裝及儲存"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "13\n包裝及儲存",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "13.1",
+          "parent_id": "13",
+          "level": 2,
+          "number": "13.1",
+          "title": "包裝",
+          "title_html": "包裝",
+          "path": [
+            "包裝及儲存",
+            "包裝"
+          ],
+          "content_text": "PVDC/PVC-Alu鋁箔盒裝(３片/盒；10錠/片)。",
+          "content_html": "<p>PVDC/PVC-Alu鋁箔盒裝(３片/盒；10錠/片)。</p>",
+          "search_text": "13.1\n包裝\nPVDC/PVC-Alu鋁箔盒裝(３片/盒；10錠/片)。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "13.2",
+          "parent_id": "13",
+          "level": 2,
+          "number": "13.2",
+          "title": "效期",
+          "title_html": "效期",
+          "path": [
+            "包裝及儲存",
+            "效期"
+          ],
+          "content_text": "請⾒外包裝。",
+          "content_html": "<p>請⾒外包裝。</p>",
+          "search_text": "13.2\n效期\n請⾒外包裝。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "13.3",
+          "parent_id": "13",
+          "level": 2,
+          "number": "13.3",
+          "title": "儲存條件",
+          "title_html": "儲存條件",
+          "path": [
+            "包裝及儲存",
+            "儲存條件"
+          ],
+          "content_text": "儲存於25℃以下，並請將藥品置於兒童無法觸及之處",
+          "content_html": "<p>儲存於25℃以下，並請將藥品置於兒童無法觸及之處</p>",
+          "search_text": "13.3\n儲存條件\n儲存於25℃以下，並請將藥品置於兒童無法觸及之處",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "13.4",
+          "parent_id": "13",
+          "level": 2,
+          "number": "13.4",
+          "title": "儲存注意事項",
+          "title_html": "儲存注意事項",
+          "path": [
+            "包裝及儲存",
+            "儲存注意事項"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "13.4\n儲存注意事項",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "14",
+          "parent_id": null,
+          "level": 1,
+          "number": "14",
+          "title": "病人使用須知",
+          "title_html": "病人使用須知",
+          "path": [
+            "病人使用須知"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "14\n病人使用須知",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "15",
+          "parent_id": null,
+          "level": 1,
+          "number": "15",
+          "title": "其他",
+          "title_html": "其他",
+          "path": [
+            "其他"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "15\n其他",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        }
+      ],
+      "full_text": "1\n性狀\n1.1\n有效成分及含量\n每錠含有Valaciclovir 500毫克。\n1.2\n賦形劑\nMicrocrystalline Cellulose, Crospovidone (Type B), Povidone k 90, Purified water*, Magnesium stearate。 膜衣：Opadry II 85F18422 white, Purified water* *不存在於成品中\n1.3\n劑型\n膜衣錠\n1.4\n藥品外觀\nValaciclovir Tablets 500 mg VALAVIR為白色長圓柱狀錠劑，錠劑一⾯印有\"500\"，一面有刻痕。\n2\n適應症\n帶狀庖疹、復發性生殖器庖疹的預防及治療。\n3\n用法及用量\n3.1\n用法用量\n帶狀疱疹之治療： 成人劑量為一天三次，每次 1000mg，持續七天。 單純疱疹之治療： 成人劑量為一天兩次，每次 500mg。復發性感染應持續治療五天。初次感染可能較為嚴重，療程有時必須持續長達十天。應儘早開始服藥。最好是在單純疱疹復發的前兆或出現復發徵兆時立即服用。 單純疱疹復發之預防(抑制)： 在免疫健全的成人病患，劑量為一天一次，每次 500mg。 在一些復發頻率很高的病人(例如每年 10 次以上)將每天 500mg 的劑量分次服用(一天兩次，每次 250mg)可得更好的治療效益。 對免疫不全的成人病患，劑量為一天二次，每次 500mg。 不可剝半使用\n3.2\n調製方式\n3.3\n特殊族群用法用量\n腎功能不全者之劑量： 帶狀疱疹之治療以及單純疱疹之治療與預防(抑制)： 腎功能嚴重低下的患者，請依下表調整劑量： 適應症肌酸酐廓清率valaciclovir 劑量 帶狀疱疹15-30 < 15一天二次，每次 1000mg. 一天一次，每次 1000mg 單純疱疹之治療< 15一天一次 每次 500mg 單純疱疹之預防(抑制)： 免疫健全的病人< 15一天一次 每次250mg 免疫不全的病人< 15一天一次 每次 500mg 作血液透析的患者， valaciclovir 劑量應採用肌酸酐廓清率小於 15ml/min 患者的建議劑量，不過給藥時，應確定於血液透析完成之後。 肝功能不全者的劑量： valaciclovir 1000mg 單位劑量之研究顯示輕度或中度肝硬化的病人(肝臟仍保有合成功能)，無需調整劑量。嚴重肝硬化患者(肝臟合成功能受損且有門脈系統分流現象)依據藥物動力學的數據顯示，也沒有必要調整劑量。不過，這方面的臨床經驗仍然很少。相關預防巨細胞病毒感染疾病給予較高之建議劑量請見【5警語及注意事項】。 兒童劑量： 尚無資料。 老人劑量： 除非腎功能嚴重低下，否則無需調整劑量(請參考腎功能不全者之劑量)。但應持續攝取適量的水份\n4\n禁忌\n對valaciclovir、aciclovir 或製劑中任何一種成分過敏者。\n5\n警語及注意事項\n5.1\n警語/注意事項\n嚴重皮膚不良反應（Severe cutaneous adverse reactions, SCARs）：在接受 valaciclovir治療之病人中，已有出現急性廣泛性發疹性膿皰症（acute generalized exanthematous pustulosis, AGEP）及藥物反應合併嗜酸性球及全身症狀（drug reaction with eosinophilia and systemic symptoms, DRESS） 等嚴重皮膚不良反應的通報。 此外，在接受aciclovir治療之病人中，亦有報告出現毒性表皮壞死溶解症（toxic epidermal necrolysis, TEN）、史蒂文生強生症候群（Stevens-Johnson syndrome, SJS）及多形性紅斑（erythema multiforme, EM）。給藥後，valaciclovir會迅速且幾乎完全轉化為aciclovir，而aciclovir為valaciclovir的主要代謝產物（參見11藥物動力學特性）。 由於 SCARs可能危及生命或致命，若出現疑似SCARs之徵兆與症狀，必須立即停止使用 valaciclovir，並給予其他替代治療。曾因使用aciclovir或valaciclovir而發生SCARs之病人，禁止再次使用 valaciclovir（參見4禁忌及8副作用/不良反應）。 含水狀態：對脫水的高危險群病人，尤其老人，應特別注意以確保適當的水份攝取。 使用於腎功能不全及老年病人：Aciclovir經由腎清除排除，因此用在腎功能不全病人時，劑量應降低（請參考3用法及用量)。老年病人可能腎功能較差，所以用藥上應考量是否需減少劑量。這兩類病人都會有增加神經性副作用發生的風險，應該密切監控這些副作用的跡象。在報告案例中，這些副作用在停藥後通常是可逆的（請參考8副作用/不良反應）。 高劑量使用於肝功能不全者及肝移植病人：目前尚無肝病病人使用高劑量valaciclovir (4g/day以上)之資料。因此這些病人使用高劑量valaciclovir時應特別小心。尚未針對肝臟移植進行研究；然而高劑量aciclovir用於預防已證實可減少巨細胞病毒（CMV）感染疾病。 用於生殖器皰疹：用 valaciclovir 抑制性治療可減少生殖器皰疹傳染的風險。藥物並不會治癒生殖器皰疹或完全消除感染的風險。除了valaciclovir 治療外，建議病患採取較安全的性行為。\n5.2\n藥物濫用及依賴性\n5.3\n操作機械能力\n當考量病人開車或操作機械的能力時，病人的臨床情況及valaciclovir的副作用應謹記在心。尚未有調查valaciclovir是否影響開車表現或操作機械能力的研究。 另外，不能由藥品活性物質的藥理學，來預期藥品對上述行為的影響。 ﻿\n5.4\n實驗室檢測\n5.5\n其他注意事項\n6\n特殊族群注意事項\n依文獻記載\n6.1\n懷孕\n懷孕期使用本藥的相關資料有限。懷孕中的婦女，僅能於潛在利益大於潛在危險的情況下使用。 Valaciclovir 及任何劑型之 aciclovir (valaciclovir 之活性代謝物)曾被調查過對懷孕之影響。研究中總共分別收集了 111 及 1246 個案例(其中分別有 29 及 756 個案例是於懷孕後三個月內使用)。結果發現曾使用 aciclovir 之婦女其嬰兒出生時之缺陷與一般人相比並無增加之趨勢，且缺陷亦無獨特性或有相似性產生而證實是aciclovir 所引致。由於研究中使用 valaciclovir 之孕婦數過少，因此沒有可信及確定之結論以推斷 valaciclovir在懷孕中使用之安全性。(請參考11.藥物動力學特性 )\n6.2\n哺乳\nValaciclovir 的主要代謝產物aciclovir 會分泌到乳汁。口服 valaciclovir 500mg 後，aciclovir 在乳汁的最高濃度(Cmax)，是相對應aciclovir 在母體內血中濃度的0.5-2.3(中間值 1.4)倍。 Aciclovir 在乳汁內對母體內的 AUC 比例是 1.4-2.6(中間值2.2)。Aciclovir 在乳汁的濃度中間值是 2.24 micrograms/mL (9.95 micromoles)。當母親服用valaciclovir 500mg 一天兩次，可能使哺乳中的嬰兒，暴露在口服 0.61mg/kg/day aciclovir 劑量之下。乳汁中 aciclovir 的排除半衰期與血漿中類似。在母親血漿、乳汁，或嬰兒尿液中沒發現原型 valaciclovir。 授乳中的婦女，服用本藥必須小心。然而，aciclovir 靜脈注射30mg/kg/day 的劑量，可以用來治療新生兒的單純疱疹。\n6.3\n有生育能力的女性與男性\n經動物試驗證實，valaciclovir 不會影響生育力，但大鼠與犬隻經高劑量靜脈注射aciclovir 後，會對睪丸功能造成影響（請參閱10.3臨床前安全性資料 ） 。valaciclovir未曾用於人體生育能力試驗，但先前曾有報告指出在 6 個月內每天接受 400 毫克至 1 克 aciclovir 後，精子數量、活動性或型態並未出現變化。\n6.4\n小兒\n6.5\n老年人\n6.6\n肝功能不全\n6.7\n腎功能不全\n6.8\n其他族群\n7\n交互作用\n目前無已確定具臨床意義之交互作用。 Aciclovir 主要藉由腎小管主動分泌在尿液中以原型排出。同時給予競爭此機轉的藥物可能會在 valaciclovir給藥後導致 aciclovir 血中濃度上升。 Valaciclovir 1g 給藥後，cimetidine 和 probenecid 會透過此機轉減少 aciclovir 的腎廓清率，因而增加 aciclovir 的曲線下面積(AUC)，然而 aciclovir 的治療濃度範圍很大，因此不需要調整劑量。 為預防巨細胞病毒而給予高劑量 valaciclovir (4g/day 以上)的病人，若同時使用與aciclovir 競爭排泄機轉的藥物時，須特別注意，因為不論藥物或其代謝物濃度均可能增高。已證實移植病人同時併用免疫抑制劑 mycophenolate mofentil 時，其非活性代謝物與 aciclovir 在血中的藥物曲線下面積均可見增加。 若高劑量 Valaciclovir (4g/day 以上)與其他會影響腎臟生理的藥物 (如cyclosporin、tacrolimus)併用時，也必須特別注意(監測腎功能變化)。 ﻿\n8\n副作用/不良反應\n依文獻記載\n8.1\n臨床重要副作用/不良反應\n下列副作用是依據 MedDRA 身體系統器官分級法與發生頻率分類。 頻率分類如下： 很常見 ≥ 1 in 10 常見 ≥ 1 in 100 and < 1 in 10 不常見 ≥ 1 in 1,000 and < 1 in 100 少見 ≥ 1 in 10,000 and < 1,000 非常少見 < 1 in 10,000 在試驗中，如果副作用經證實與 valaciclovir有關（例如，服用 valaciclovir的病人副作用發生率，與服用安慰劑的病人有統計上的差異），則依照臨床試驗的數據判定發生之頻率。而其他的不良反應，以上市後主動回報的資料做為統計頻率的基礎。\n8.2\n臨床試驗經驗\n神經系統 常見：頭痛 腸胃道 常見：噁心\n8.3\n上市後經驗\n上市後資料 血液與淋巴系統 非常少見：白血球減少、血小板減少。 白血球減少主要出現在免疫功能不全的病人。 免疫系統 非常少見：過敏性反應。 精神與神經系統 少見：頭昏、混亂、幻覺、意識減退。 非常少見：激動、震顫、運動失調、構音困難、精神病症狀、抽搐、腦病、昏迷。 上述症狀普遍是可逆的，而且通常發生在腎功能不全，或本身併有易引起副作用發生因素的患者（請參考【5.警語及注意事項】）。器官移植病人服用高劑量 Valaciclovir（8g/day）預防巨細胞病毒（CMV）感染，神經方面反應發生的頻率較服用低劑量的患者更為頻繁。 呼吸道、胸部，及縱隔膜 不常見：呼吸困難。 腸胃道 少見：腹部不適、嘔吐、腹瀉。 肝膽 非常少見：可逆性的肝功能檢查值上升。 有時被描述為肝炎。 皮膚與皮下組織 不常見：起疹（包括光敏感性） 。少見：搔癢。 非常少見：急性廣泛性發疹性膿皰症 (AGEP)、藥物反應合併嗜酸性球及全身症狀 (DRESS) (參見5警語及注意事項)、血管性水腫、蕁麻疹。 未知：毒性表皮壞死溶解症 (TEN)*、史蒂文生強生症候群 (SJS)*、多形性紅斑 (EM)* (參見5警語及注意事項)。 * 曾於aciclovir中有報告 (參見5警語及注意事項)。 腎臟及泌尿系統 少見：腎功能損害。 非常少見：急性腎衰竭、腎臟疼痛。 急性腎衰竭可能伴隨著腎臟疼痛。 其他：臨床試驗中，免疫功能嚴重不全的患者（特別是 HIV 末期病人）長期服用高劑量的 Valaciclovir (8g/day)，曾發生腎功能不全、小血管溶血性貧血及血小板減少症等狀況 (有時是合併出現)。這些狀況也可在具有相同病況，卻未接受Valaciclovir 治療的患者中觀察到。 ﻿\n9\n過量\n症狀與徵象 曾有病人服用過量 valaciclovir，出現急性腎衰竭與神經性症狀（包括：混亂、幻覺、激動、意識力減低和昏迷）的報告。噁心與嘔吐也可能發生。需小心預防怠慢造成的過量。許多的案例都與腎功能不全及老年患者，因為缺乏適當的減少劑量，而重複服用過量有關。 治療 應嚴密監測患者的中毒徵象。血液透析可有效自血中移除 aciclovir，因此可作為症狀性過量處置上的選擇。\n10\n藥理特性\n依文獻記載 ﻿\n10.1\n作用機轉\nValaciclovir 是一種抗病毒藥物，為加上 L-valine 酯的 aciclovir。Aciclovir 是一種嘌呤(鳥糞嘌呤)核苷酸類似物。 Valaciclovir 在人體中會迅速且近完全的轉變為 aciclovir 和 valine，可能是由某種稱為valaciclovir hydrolase 的酵素所致。 Aciclovir 是專門對付疱疹病毒的抑制劑，其生體外活性，能對抗單純疱疹病毒(HSV)第一型和第二型、帶狀疱疹病毒(VZV)、巨細胞病毒(CMV)、Epstein-Barr 病毒(EBV)和人類疱疹-6(HHV-6)。Aciclovir 磷酸化成為活性三磷酸鹽時，能抑制疱疹病毒 DNA 的合成。 在磷酸化的第一個步驟，需要病毒專一性酵素的活化作用。在 HSV、 VZV 和 EBV中，這種專一性酵素為病毒 thymidine kinase(TK)，它們只在被病毒感染的細胞中出現。而 CMV 的磷酸化作用，至少有一部分是 UL97 的磷酸轉移酶基因產物所調節。由於這些磷酸化過程，都需藉由病毒特定的酵素來活化完成。因此可以了解為何 aciclovir 有如此高的選擇性了。 Cellular kinase 完成細胞的磷酸化過程(從單磷酸變成三磷酸)。 Aciclovir 三磷酸鹽競爭性抑制病毒 DNA 聚合酶，並會崁入 DNA 鏈，中止 DNA 的合成，因而阻斷病毒的複製作用。 Aciclovir 的抗藥性通常是因病毒缺少 thymidine kinase 遺傳表型，這種病毒在天然宿主裡非常不利。Aciclovir 敏感度減少的情形很少發生；如果有的話，不是病毒的 thymidine kinase 就是其 DNA 聚合酶發生細微的改變。這些變異病毒的致病力與野生病毒相似。 廣泛觀察從接受 aciclovir 治療或預防之患者上，獨立出來的單純 疱疹病毒（ HSV）及帶狀疱疹病毒（VZV），顯示在免疫功能健全的患者極少發生病毒對 aciclovir敏感度降低。只有在極少數嚴重免疫功能不全的個體出現上述情形，例如：器官或骨髓移植的接受者、接受化學治療的惡性腫瘤病人 、 及感染人類免疫缺乏病毒(HIV)的患者。\n10.2\n藥效藥理特性\nATC 編碼 J05A B11\n10.3\n臨床前安全性資料\n體內(in vivo)和體外(in vitro)的致突變性實驗結果指出 valaciclovir 不會對人類造成基因突變的危險。在大白鼠和小白鼠進行的生物實驗中，Valaciclovir 沒有致癌性。 Valaciclovir 口服給藥，不會影響雄鼠或雌鼠的生殖力。 研究顯示大鼠與犬隻經靜脈注射高劑量 aciclovir 後，出現睪丸萎縮及無精症(aspermatogenesis)。\n11\n藥物動力學特性\n吸收 口服 valaciclovir 後，它不僅會很快地被吸收，而且幾乎完全轉換成 aciclovir 及valine。此轉換係由可由人類肝臟中分離出稱為 valaciclovir hydrolase 的酵素所媒介。在給予單一 1000mg 劑量的 valaciclovir，aciclovir 生體可用率為 54%，而且此值不會被食物影響。valaciclovir 的藥物動力學特性並未與劑量成比例，劑量上升時，將導致吸收速率及吸收程度降低，因此就治療劑量範圍內而言，最大血漿濃度 (Cmax) 並非呈現正比增加之模式，且劑量高於 500 毫克時，生體可用率將逐漸降低。 單一給予腎功能正常的健康受試者 250-2000mg valaciclovir 的劑量後，aciclovir 的血中濃度約在給藥後中位時間 1-2 小時達到最高值，而平均最高血中濃度為 10-37mM (2.2-8.3mg/ml)。Valaciclovir 的最高血漿濃度僅為 aciclovir濃度的 4%，在給藥後中位時間 30-100 分鐘達到；給藥後 3 小時，valaciclovir 的血漿濃度便低於可測濃度。無論是單次給藥還是多次給藥， valaciclovir 和 aciclovir的藥物動力學圖形都很類似。 口服本藥後，帶狀疱疹和單純疱疹也不會大幅改變 valaciclovir 和 aciclovir 的藥物動力學特性。 分佈 Valaciclovir 和血漿蛋白的結合程度非常低(15%)。Aciclovir 及其代謝物8-hydroxy-aciclovir (8-OH-ACV) 之腦脊液穿透度（定義為腦脊液與血漿之濃度-時間曲線下面積比率）為 25%，而另一代謝物 9-（羧基甲氧基）甲基鳥糞嘌呤(9-(carboxymethoxy)methylguanine, CMMG) 則為 2.5%（請參閱11.藥物動力學特性：特殊族群）。 代謝 Valaciclovir 經口服後，即經腸及/或肝臟首渡代謝作用，轉換為 aciclovir 及左旋纈胺酸 (L-valine)，隨後其中一部分由酒精及醛脫氫酶轉換為 9-（羧基甲氧基）甲基鳥糞嘌呤(CMMG)，以及由醛氧化酶 (aldehyde oxidase) 轉換為8-hydroxy-aciclovir。總血漿暴露量中，Aciclovir 約佔88%、CMMG 為11%，而8-OH-ACV 為 1%。Valaciclovir 及 aciclovir 均非經細胞色素 P450 酵素代謝。 排除 在腎功能健全的患者，不論單次給藥或多次給藥，aciclovir 在血中排除的半衰期大約是 3 小時。在尿中，只有 1%以下給藥劑量的 Valaciclovir 以原型排出。 Valaciclovir 基本上是以 aciclovir(大於 80%的回收劑量)和已知的 aciclovir 代謝物，9-carboxy methoxymethyl guanine (CMMG)從尿中排出。 特殊族群 腎功能不全 Aciclovir 之排除與腎功能有關，因此腎功能不全較嚴重者的 aciclovir 暴露量較高。末期腎 臟病患者接受 valaciclovir 後， aciclover 的平均排除半衰期約為 14 小時，而正常腎功能者約為 3 小時（請參閱3用法用量）。 為探討血漿及腦脊液 (CSF) 中 Aciclover 及其代謝物 CMMG 及 8-OH-ACV 之暴露量，係以 6 名腎功能正常的受試者（肌酸酐清除率平均值為每分鐘 111 mL，介於每分鐘 91-144 mL）每 6 小時接受 2000 mg，以及 3 名患有嚴重腎功能不全的受試者（肌酸酐清除率平均值為每分鐘 26 mL，介於每分鐘 17-31 mL）每 12小時接受 1500 mg，並達到穩定狀態後，再進行評估。相較於腎功能正常者，嚴重腎功能不全者血漿和腦脊液的 aciclovir、CMMG 及 8-OH-ACV 之濃度平均分別高出 2、4 及 5-6 倍。兩族群在 Aciclovir、CMMG 或 8-OH-aciclovir 腦脊液穿透度（定義為腦脊液與血漿之濃度-時間曲線下面積比率）上並無差異（請參閱11.藥物動力學特性：分佈）。 肝功能不全 藥物動力學資料顯示肝功能不全將影響 Valaciclovir 轉換為 aciclovir 的速率 ，但不會影響轉換程度，而 aciclover 的半衰期並不會受到影響。 孕婦 在一項於懷孕末期進行，探討 Valaciclovir 及 aciclovir 藥物動力學特性的試驗中，每天以 1000 mg 劑量使用 Valaciclovir達到穩定狀態後，aciclovir 的濃度-時間曲線下面積 (AUC) 為每天口服 1200 mg aciclovir 的 2 倍。 關於經母乳泌出的資訊，請參閱6.2哺乳一節。 人類免疫不全病毒 (HIV) 感染 人類免疫不全病毒感染者口服單劑或多劑 1000 mg 或 2000 mg Valaciclovir 後，aciclovir 的分布及藥物動力學特性與健康受試者無異。 器官移植 器官移植接受者每天使用 4 次 Valaciclovir 2000mg 後，aciclovir 尖峰濃度近似或高於接受同劑量藥物的健康志願者，而每日濃度-時間曲線下面積(AUC)估算值明顯較高。\n12\n臨床試驗資料\n目前尚無資料\n13\n包裝及儲存\n13.1\n包裝\nPVDC/PVC-Alu鋁箔盒裝(３片/盒；10錠/片)。\n13.2\n效期\n請⾒外包裝。\n13.3\n儲存條件\n儲存於25℃以下，並請將藥品置於兒童無法觸及之處\n13.4\n儲存注意事項\n14\n病人使用須知\n15\n其他",
+      "main_factories": [
+        {
+          "number": "1",
+          "name": "ZYDUS LIFESCIENCES LIMITED",
+          "address": "SURVEY NO. 417, 419, 420, SARKHEJ-BAVLA NATIONAL HIGHWAY NO. 8A, VILLAGE-MORAIYA, TALUKA-SANAND, DIST.-AHMEDABAD - 382 210, GUJARAT STATE, INDIA"
+        }
+      ],
+      "sub_factories": [],
+      "companies": [
+        {
+          "number": "1",
+          "name": "藥商:吉富貿易有限公司",
+          "address": "地址:台北市內湖區行愛路77巷69號7樓"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,517 @@
+{
+  "schema_version": 1,
+  "retrieved_at": "2026-12-02T15:27:07.356344+00:00",
+  "source": {
+    "provider": "衛生福利部食品藥物管理署",
+    "endpoint": "https://mcp.fda.gov.tw/Serv/Query.asmx/GetDrugDoc",
+    "query": {
+      "license": "01029210",
+      "s_code": "",
+      "startdate": "",
+      "enddate": ""
+    }
+  },
+  "document_count": 1,
+  "invalid_xml_chars_removed": 0,
+  "documents": [
+    {
+      "id": "衛署藥製字第029210號:2",
+      "source_kind": "tfda_structured_insert",
+      "license_no": "衛署藥製字第029210號",
+      "matched_license_code": "01029210",
+      "matched_nhi_code": "",
+      "drug_name_zh": "\"大豐\"助消化錠",
+      "drug_name_en": "TRIDIGESTS TABLETS \"T.F.\"",
+      "drug_category": "醫師藥師藥劑生指示藥品",
+      "display_category": "",
+      "version": "2",
+      "approved_at": "2022-05-06",
+      "characteristics": {
+        "html": "<p><span style=\"font-family:標楷體;\">【作用】：</span></p><p><span style=\"font-family:標楷體;\">&nbsp; 本藥含三種消化酵素：</span></p><p><span style=\"font-family:標楷體;\">&nbsp; 1.Biodiastase 1000可消化食物中之澱粉及醣類。</span></p><p><span style=\"font-family:標楷體;\">&nbsp; 2.Lipase AP6&nbsp;主要消化脂肪性物質。</span></p><p><span style=\"font-family:標楷體;\">&nbsp; 3.Newlase&nbsp;負責消化食物中之蛋白質。</span></p><p><span style=\"font-family:標楷體;\">&nbsp; 三者合一的結果能使食物成為易吸收之營養素，幫助食物消化。</span></p>",
+        "text": "【作用】： 本藥含三種消化酵素： 1.Biodiastase 1000可消化食物中之澱粉及醣類。 2.Lipase AP6 主要消化脂肪性物質。 3.Newlase 負責消化食物中之蛋白質。 三者合一的結果能使食物成為易吸收之營養素，幫助食物消化。"
+      },
+      "warning": {
+        "html": "",
+        "text": ""
+      },
+      "sections": [
+        {
+          "id": "1",
+          "parent_id": null,
+          "level": 1,
+          "number": "1",
+          "title": "成分",
+          "title_html": "成分",
+          "path": [
+            "成分"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "1\n成分",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.1",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.1",
+          "title": "有效成分及含量",
+          "title_html": "有效成分及含量",
+          "path": [
+            "成分",
+            "有效成分及含量"
+          ],
+          "content_text": "有效成分及含量（每錠中含有）： Biodiastase 1000........................................... 30mg Lipase AP6.................................................. 5mg Newlase.................................................... 10mg",
+          "content_html": "<p><span style=\"font-family:標楷體;\"><strong>有效成分及含量（每錠中含有）：</strong></span></p><p><span style=\"font-family:標楷體;\"><strong>&nbsp;Biodiastase 1000........................................... 30mg</strong></span></p><p><span style=\"font-family:標楷體;\"><strong>&nbsp;Lipase AP6.................................................. 5mg</strong></span></p><p><span style=\"font-family:標楷體;\"><strong>&nbsp;Newlase.................................................... 10mg</strong></span></p>",
+          "search_text": "1.1\n有效成分及含量\n有效成分及含量（每錠中含有）： Biodiastase 1000........................................... 30mg Lipase AP6.................................................. 5mg Newlase.................................................... 10mg",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.2",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.2",
+          "title": "其他成分(賦形劑)",
+          "title_html": "其他成分(賦形劑)",
+          "path": [
+            "成分",
+            "其他成分(賦形劑)"
+          ],
+          "content_text": "Milk Oil, Cyclamate Sodium, Aerosil 200#, Menthol, Dicalcium phosphate dihydrate, Magnesium Stearate, Dried Starch, Primojel。",
+          "content_html": "<p><span style=\"font-family:標楷體;\">Milk Oil, Cyclamate Sodium, Aerosil 200#, Menthol, Dicalcium phosphate dihydrate, Magnesium Stearate, Dried Starch, Primojel。</span></p>",
+          "search_text": "1.2\n其他成分(賦形劑)\nMilk Oil, Cyclamate Sodium, Aerosil 200#, Menthol, Dicalcium phosphate dihydrate, Magnesium Stearate, Dried Starch, Primojel。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "2",
+          "parent_id": null,
+          "level": 1,
+          "number": "2",
+          "title": "用途(適應症)",
+          "title_html": "用途(適應症)",
+          "path": [
+            "用途(適應症)"
+          ],
+          "content_text": "幫助消化。",
+          "content_html": "<p><span style=\"font-family:標楷體;\">幫助消化。</span></p>",
+          "search_text": "2\n用途(適應症)\n幫助消化。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3",
+          "parent_id": null,
+          "level": 1,
+          "number": "3",
+          "title": "使用上注意事項",
+          "title_html": "使用上注意事項",
+          "path": [
+            "使用上注意事項"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3\n使用上注意事項",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": true
+          }
+        },
+        {
+          "id": "3.1",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.1",
+          "title": "有下列情形者，請勿使用",
+          "title_html": "有下列情形者，請勿使用",
+          "path": [
+            "使用上注意事項",
+            "有下列情形者，請勿使用"
+          ],
+          "content_text": "曾因本藥成分引起過敏的人。",
+          "content_html": "<p><span style=\"font-family:標楷體;\">曾因本藥成分引起過敏的人。</span></p>",
+          "search_text": "3.1\n有下列情形者，請勿使用\n曾因本藥成分引起過敏的人。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.2",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.2",
+          "title": "有下列情形者，使用前請洽醫師診治",
+          "title_html": "有下列情形者，使用前請洽醫師診治",
+          "path": [
+            "使用上注意事項",
+            "有下列情形者，使用前請洽醫師診治"
+          ],
+          "content_text": "3歲以下。",
+          "content_html": "<p><span style=\"font-family:標楷體;\">3歲以下。</span></p>",
+          "search_text": "3.2\n有下列情形者，使用前請洽醫師診治\n3歲以下。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.3",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.3",
+          "title": "有下列情形者，使用前請先諮詢醫師藥師藥劑生",
+          "title_html": "有下列情形者，使用前請先諮詢醫師藥師藥劑生",
+          "path": [
+            "使用上注意事項",
+            "有下列情形者，使用前請先諮詢醫師藥師藥劑生"
+          ],
+          "content_text": "孕婦、可能懷孕婦女及哺乳婦。",
+          "content_html": "<p><span style=\"font-family:標楷體;\">孕婦、可能懷孕婦女及哺乳婦。</span></p>",
+          "search_text": "3.3\n有下列情形者，使用前請先諮詢醫師藥師藥劑生\n孕婦、可能懷孕婦女及哺乳婦。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.4",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.4",
+          "title": "其他使用上注意事項",
+          "title_html": "其他使用上注意事項",
+          "path": [
+            "使用上注意事項",
+            "其他使用上注意事項"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.4\n其他使用上注意事項",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.4.1",
+          "parent_id": "3.4",
+          "level": 3,
+          "number": "3.4.1",
+          "title": "為防止兒童誤食請妥善保管。",
+          "title_html": "為防止兒童誤食請妥善保管。",
+          "path": [
+            "使用上注意事項",
+            "其他使用上注意事項",
+            "為防止兒童誤食請妥善保管。"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.4.1\n為防止兒童誤食請妥善保管。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.4.2",
+          "parent_id": "3.4",
+          "level": 3,
+          "number": "3.4.2",
+          "title": "避免陽光直射，宜保存於陰涼之處。",
+          "title_html": "避免陽光直射，宜保存於陰涼之處。",
+          "path": [
+            "使用上注意事項",
+            "其他使用上注意事項",
+            "避免陽光直射，宜保存於陰涼之處。"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.4.2\n避免陽光直射，宜保存於陰涼之處。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.4.3",
+          "parent_id": "3.4",
+          "level": 3,
+          "number": "3.4.3",
+          "title": "勿超過建議劑量，若有不適情況產生，應立即停藥就醫。",
+          "title_html": "勿超過建議劑量，若有不適情況產生，應立即停藥就醫。",
+          "path": [
+            "使用上注意事項",
+            "其他使用上注意事項",
+            "勿超過建議劑量，若有不適情況產生，應立即停藥就醫。"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.4.3\n勿超過建議劑量，若有不適情況產生，應立即停藥就醫。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.4.4",
+          "parent_id": "3.4",
+          "level": 3,
+          "number": "3.4.4",
+          "title": "對於牛奶或乳製品耐受度低的人，每日服用藥品中之乳糖含量不得超過5g。",
+          "title_html": "對於牛奶或乳製品耐受度低的人，每日服用藥品中之乳糖含量不得超過5g。",
+          "path": [
+            "使用上注意事項",
+            "其他使用上注意事項",
+            "對於牛奶或乳製品耐受度低的人，每日服用藥品中之乳糖含量不得超過5g。"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.4.4\n對於牛奶或乳製品耐受度低的人，每日服用藥品中之乳糖含量不得超過5g。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "4",
+          "parent_id": null,
+          "level": 1,
+          "number": "4",
+          "title": "用法用量",
+          "title_html": "用法用量",
+          "path": [
+            "用法用量"
+          ],
+          "content_text": "年 齡用法用量 成人及12歲以上每次3錠 一天3次，或需要時服用。 6歲以上未滿12歲每次1又1/2錠 3歲以上未滿6歲每次3/4錠 3歲以下之嬰幼兒請洽醫師診治，不宜自行使用。",
+          "content_html": "<figure class=\"table\"><table><tbody><tr><td style=\"border:1.0pt solid black;padding:0cm 5.4pt;vertical-align:top;width:124.8pt;\"><span style=\"font-family:標楷體;\">年 齡</span></td><td style=\"border-bottom-style:solid;border-color:black;border-left-style:none;border-right-style:solid;border-top-style:solid;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:337.2pt;\" colspan=\"2\"><span style=\"font-family:標楷體;\">用法用量</span></td></tr><tr><td style=\"border-bottom-style:solid;border-color:black;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;height:18.0pt;padding:0cm 5.4pt;vertical-align:top;width:124.8pt;\"><span style=\"font-family:標楷體;\">成人及12歲以上</span></td><td style=\"border-bottom:1.0pt solid black;border-left-style:none;border-right:1.0pt solid black;border-top-style:none;height:18.0pt;padding:0cm 5.4pt;vertical-align:top;width:160.7pt;\"><span style=\"font-family:標楷體;\">每次3錠</span></td><td style=\"border-bottom:1.0pt solid black;border-left-style:none;border-right:1.0pt solid black;border-top-style:none;height:18.0pt;padding:0cm 5.4pt;width:176.5pt;\" rowspan=\"3\"><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">一天3次，或需要時服用。</span></p></td></tr><tr><td style=\"border-bottom-style:solid;border-color:black;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:124.8pt;\"><span style=\"font-family:標楷體;\">6歲以上未滿12歲</span></td><td style=\"border-bottom:1.0pt solid black;border-left-style:none;border-right:1.0pt solid black;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:160.7pt;\"><span style=\"font-family:標楷體;\">每次1又1/2錠</span></td></tr><tr><td style=\"border-bottom-style:solid;border-color:black;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:124.8pt;\"><span style=\"font-family:標楷體;\">3歲以上未滿6歲</span></td><td style=\"border-bottom:1.0pt solid black;border-left-style:none;border-right:1.0pt solid black;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:160.7pt;\"><span style=\"font-family:標楷體;\">每次3/4錠</span></td></tr><tr><td style=\"border-bottom-style:solid;border-color:black;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:124.8pt;\"><span style=\"font-family:標楷體;\">3歲以下之嬰幼兒</span></td><td style=\"border-bottom:1.0pt solid black;border-left-style:none;border-right:1.0pt solid black;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:337.2pt;\" colspan=\"2\"><span style=\"font-family:標楷體;\">請洽醫師診治，不宜自行使用。</span></td></tr></tbody></table></figure>",
+          "search_text": "4\n用法用量\n年 齡用法用量 成人及12歲以上每次3錠 一天3次，或需要時服用。 6歲以上未滿12歲每次1又1/2錠 3歲以上未滿6歲每次3/4錠 3歲以下之嬰幼兒請洽醫師診治，不宜自行使用。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5",
+          "parent_id": null,
+          "level": 1,
+          "number": "5",
+          "title": "警語",
+          "title_html": "警語",
+          "path": [
+            "警語"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "5\n警語",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": true
+          }
+        },
+        {
+          "id": "5.1",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.1",
+          "title": "服用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生",
+          "title_html": "服用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生",
+          "path": [
+            "警語",
+            "服用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生"
+          ],
+          "content_text": "身體部位副作用 胃腸道偶有噁心、嘔吐 其他偶有過敏",
+          "content_html": "<figure class=\"table\"><table><tbody><tr><td style=\"border:1.0pt solid black;padding:0cm 5.4pt;vertical-align:top;width:194.5pt;\"><span style=\"font-family:標楷體;\">身體部位</span></td><td style=\"border-bottom-style:solid;border-color:black;border-left-style:none;border-right-style:solid;border-top-style:solid;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:209.05pt;\"><span style=\"font-family:標楷體;\">副作用</span></td></tr><tr><td style=\"border-bottom-style:solid;border-color:black;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:194.5pt;\"><span style=\"font-family:標楷體;\">胃腸道</span></td><td style=\"border-bottom:1.0pt solid black;border-left-style:none;border-right:1.0pt solid black;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:209.05pt;\"><span style=\"font-family:標楷體;\">偶有噁心、嘔吐</span></td></tr><tr><td style=\"border-bottom-style:solid;border-color:black;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:194.5pt;\"><span style=\"font-family:標楷體;\">其他</span></td><td style=\"border-bottom:1.0pt solid black;border-left-style:none;border-right:1.0pt solid black;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:209.05pt;\"><span style=\"font-family:標楷體;\">偶有過敏</span></td></tr></tbody></table></figure>",
+          "search_text": "5.1\n服用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生\n身體部位副作用 胃腸道偶有噁心、嘔吐 其他偶有過敏",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.2",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.2",
+          "title": "服用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治",
+          "title_html": "服用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治",
+          "path": [
+            "警語",
+            "服用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "5.2\n服用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.2.1",
+          "parent_id": "5.2",
+          "level": 3,
+          "number": "5.2.1",
+          "title": "若有任何不適情況產生。",
+          "title_html": "若有任何不適情況產生。",
+          "path": [
+            "警語",
+            "服用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治",
+            "若有任何不適情況產生。"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "5.2.1\n若有任何不適情況產生。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.2.2",
+          "parent_id": "5.2",
+          "level": 3,
+          "number": "5.2.2",
+          "title": "連續使用本藥數日後，若症狀沒有改善。",
+          "title_html": "連續使用本藥數日後，若症狀沒有改善。",
+          "path": [
+            "警語",
+            "服用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治",
+            "連續使用本藥數日後，若症狀沒有改善。"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "5.2.2\n連續使用本藥數日後，若症狀沒有改善。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6",
+          "parent_id": null,
+          "level": 1,
+          "number": "6",
+          "title": "包裝",
+          "title_html": "包裝",
+          "path": [
+            "包裝"
+          ],
+          "content_text": "18～1000錠玻璃瓶裝。",
+          "content_html": "<p><span style=\"font-family:標楷體;\">18～1000錠玻璃瓶裝。</span></p>",
+          "search_text": "6\n包裝\n18～1000錠玻璃瓶裝。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "7",
+          "parent_id": null,
+          "level": 1,
+          "number": "7",
+          "title": "類別",
+          "title_html": "類別",
+          "path": [
+            "類別"
+          ],
+          "content_text": "醫師藥師藥劑生指示藥品。",
+          "content_html": "<p><span style=\"font-family:標楷體;\">醫師藥師藥劑生指示藥品。</span></p>",
+          "search_text": "7\n類別\n醫師藥師藥劑生指示藥品。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "8",
+          "parent_id": null,
+          "level": 1,
+          "number": "8",
+          "title": "儲存",
+          "title_html": "儲存",
+          "path": [
+            "儲存"
+          ],
+          "content_text": "25℃以下貯存。",
+          "content_html": "<p><span style=\"font-family:標楷體;\">25℃以下貯存。</span></p>",
+          "search_text": "8\n儲存\n25℃以下貯存。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        }
+      ],
+      "full_text": "【作用】： 本藥含三種消化酵素： 1.Biodiastase 1000可消化食物中之澱粉及醣類。 2.Lipase AP6 主要消化脂肪性物質。 3.Newlase 負責消化食物中之蛋白質。 三者合一的結果能使食物成為易吸收之營養素，幫助食物消化。\n1\n成分\n1.1\n有效成分及含量\n有效成分及含量（每錠中含有）： Biodiastase 1000........................................... 30mg Lipase AP6.................................................. 5mg Newlase.................................................... 10mg\n1.2\n其他成分(賦形劑)\nMilk Oil, Cyclamate Sodium, Aerosil 200#, Menthol, Dicalcium phosphate dihydrate, Magnesium Stearate, Dried Starch, Primojel。\n2\n用途(適應症)\n幫助消化。\n3\n使用上注意事項\n3.1\n有下列情形者，請勿使用\n曾因本藥成分引起過敏的人。\n3.2\n有下列情形者，使用前請洽醫師診治\n3歲以下。\n3.3\n有下列情形者，使用前請先諮詢醫師藥師藥劑生\n孕婦、可能懷孕婦女及哺乳婦。\n3.4\n其他使用上注意事項\n3.4.1\n為防止兒童誤食請妥善保管。\n3.4.2\n避免陽光直射，宜保存於陰涼之處。\n3.4.3\n勿超過建議劑量，若有不適情況產生，應立即停藥就醫。\n3.4.4\n對於牛奶或乳製品耐受度低的人，每日服用藥品中之乳糖含量不得超過5g。\n4\n用法用量\n年 齡用法用量 成人及12歲以上每次3錠 一天3次，或需要時服用。 6歲以上未滿12歲每次1又1/2錠 3歲以上未滿6歲每次3/4錠 3歲以下之嬰幼兒請洽醫師診治，不宜自行使用。\n5\n警語\n5.1\n服用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生\n身體部位副作用 胃腸道偶有噁心、嘔吐 其他偶有過敏\n5.2\n服用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治\n5.2.1\n若有任何不適情況產生。\n5.2.2\n連續使用本藥數日後，若症狀沒有改善。\n6\n包裝\n18～1000錠玻璃瓶裝。\n7\n類別\n醫師藥師藥劑生指示藥品。\n8\n儲存\n25℃以下貯存。",
+      "main_factories": [
+        {
+          "number": "1",
+          "name": "大豐製藥股份有限公司",
+          "address": "彰化縣彰化市延平里岸頭巷11號"
+        }
+      ],
+      "sub_factories": [],
+      "companies": [
+        {
+          "number": "1",
+          "name": "大豐製藥股份有限公司",
+          "address": "彰化縣彰化市延平里岸頭巷11號"
+        }
+      ]
+    }
+  ]
+}
