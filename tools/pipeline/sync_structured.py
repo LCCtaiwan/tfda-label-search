@@ -80,7 +80,7 @@ def sync_structured(
         limiter = RateLimiter(request_delay)
         report = {"schema_version": 1, "phase": "incremental", "incremental": fetch_updates(
             license_source, output_dir, start_date=None, through_date=through_date,
-            max_windows=3 if scheduled else max_update_windows,
+            max_windows=8 if scheduled else max_update_windows,
             request_delay=request_delay, fetch=fetch_incremental, limiter=limiter,
         )}
         current = json.loads(state_path.read_text())

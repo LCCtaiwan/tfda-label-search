@@ -202,7 +202,7 @@ def fetch_updates(
 ) -> dict:
     if retry_failed_days and (not backfill or skip_to_date):
         raise ValueError("重查失敗日只允許手動回補記錄，不可跳日")
-    maximum = 600 if backfill else 3
+    maximum = 600 if backfill else 8  # 每週排程追補一週＋1 天緩衝
     if not 1 <= max_windows <= maximum:
         raise ValueError(f"每批日期查詢天數必須是 1 到 {maximum}")
     if backfill and max_windows not in (1, 30, 100, 300, 600):

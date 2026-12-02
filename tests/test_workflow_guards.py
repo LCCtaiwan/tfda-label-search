@@ -110,7 +110,7 @@ class WorkflowGuardTests(unittest.TestCase):
 
     def test_schedule_limits_and_authorization_truth_table(self):
         workflow = (ROOT / ".github/workflows/refresh-data.yml").read_text()
-        self.assertIn('cron: "23 2 * * *"', workflow)
+        self.assertIn('cron: "23 2 * * 1"', workflow)
         for choice in ("5", "25", "50", "100", "500"):
             self.assertIn(f'          - "{choice}"', workflow)
         self.assertIn('--request-delay 2', workflow)
@@ -141,7 +141,7 @@ class WorkflowGuardTests(unittest.TestCase):
                             self.assertEqual(evaluate(guard, values), not (api and (authorized if scheduled else ack)))
                             self.assertEqual(evaluate(incremental, values), 'authorized' if (authorized if scheduled else incremental_ack) else 'not_authorized')
                             self.assertEqual(evaluate(max_items, values), '500' if scheduled else '5')
-                            self.assertEqual(evaluate(max_windows, values), '3' if scheduled else '2')
+                            self.assertEqual(evaluate(max_windows, values), '8' if scheduled else '2')
 
     def test_date_backfill_is_manual_bounded_authorized_and_atomically_committed(self):
         workflow = (ROOT / ".github/workflows/refresh-data.yml").read_text()

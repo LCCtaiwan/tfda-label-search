@@ -29,19 +29,19 @@
 
 九來源 raw、SHA、網址、筆數、downloaded 分片與藥證對應、涵蓋率及 14 天新鮮度檢查保留。安全事件與健保詳細資料仍經資料流程驗證，但本版公開查詢只呈現規格要求的基本欄位。舊的人工同義詞審查檔仍保留稽核，不參與查詢。
 
-## 日期回補與每日更新
+## 日期回補與每週更新
 
 手動 refresh 新增 `fetch_mode=per_license | date_backfill`。`date_backfill` 首次指定 `backfill_start_date=YYYY-MM-DD`，每次只查一天（startdate=enddate），每輪最多 **1、30、100、300 或 600** 天，請求間隔 2 秒。依使用者提供的 GetDrugDoc 實測改為逐日；本輪未重查官方 API，最早可用起始日仍待確認。
 
-回補用 `structured/backfill-state.json` 記錄起始日、首次執行時的上一個臺灣完整日、下一個日期與完成狀態。終點固定，避免續跑時目標不斷後移；續跑起始日留白或沿用原日。每窗記錄回傳文件數、bytes 與秒數；日期 read timeout 240 秒（逐張 45 秒），逾時／5xx／HTML 錯誤頁或 aspxerrorpath 轉址最多再試兩次，退避 2／4 秒；仍失敗就停在當日，不拆窗。所有請求含重試維持 2 秒間隔。依既有 `newest_document` 留下最新版本；未完成前不把沒看到的有效藥證提早標為無文件。完成後，沒有已知下載文件的有效藥證設為 `no_document`，建立／銜接 `updates-state.json`，後續從該日期做逐日增量（排程每輪最多追補 3 天）。已知較新仿單不會被舊窗覆蓋。
+回補用 `structured/backfill-state.json` 記錄起始日、首次執行時的上一個臺灣完整日、下一個日期與完成狀態。終點固定，避免續跑時目標不斷後移；續跑起始日留白或沿用原日。每窗記錄回傳文件數、bytes 與秒數；日期 read timeout 240 秒（逐張 45 秒），逾時／5xx／HTML 錯誤頁或 aspxerrorpath 轉址最多再試兩次，退避 2／4 秒；仍失敗就停在當日，不拆窗。所有請求含重試維持 2 秒間隔。依既有 `newest_document` 留下最新版本；未完成前不把沒看到的有效藥證提早標為無文件。完成後，沒有已知下載文件的有效藥證設為 `no_document`，建立／銜接 `updates-state.json`，後續從該日期做逐日增量（排程每週一輪，最多追補 8 天）。已知較新仿單不會被舊窗覆蓋。
 
 排程遇到回補已完成時只跑增量；尚未完成時維持原逐張／增量行為。手動 `per_license` 保留作備案。日期回補不讀取院內清單、不做院內優先排序。單窗仍受 64 MiB 回應限制，超限明確失敗、不跳窗。後續日期窗失敗時，前面完整成功的窗經進度證據及原有完整性檢查後仍原子保存到 data-state；游標停在失敗子窗起日，整輪 exit 1，未解決錯誤仍阻止發布。可選 backfill_skip_to_date 只接受手動未完成回補向前跳日，狀態與 log 留下略過紀錄，留白不跳過。
 
 授權鎖不變：`TFDA_API_CALLS_AUTHORIZED=true`；手動必須勾 `authorization_ack`，日期回補與增量還要勾 `incremental_authorization_ack`；排程另需 `TFDA_SCHEDULE_AUTHORIZED=true`。完整操作見 [部署手冊](docs/deployment.md)。
 
-## 主管如何確認每日更新
+## 主管如何確認每週更新
 
-每日更新沿用既有排程與授權鎖。九來源快照驗證後，直接下載 `tools/nhi/rules_source.json` 設定的固定官方 `rulesDocx`／`rulesPdf`：Word 是條文及版本主來源，PDF 檔案完整性、頁首與檔案日期交叉核對。解析章節並核對品項檔所列章節，不再下載另一份健保品項或 TFDA 清單，不產生 39 MB HTML。runner 需 Poppler（workflow 已安裝）。
+每週更新沿用既有排程與授權鎖。九來源快照驗證後，直接下載 `tools/nhi/rules_source.json` 設定的固定官方 `rulesDocx`／`rulesPdf`：Word 是條文及版本主來源，PDF 檔案完整性、頁首與檔案日期交叉核對。解析章節並核對品項檔所列章節，不再下載另一份健保品項或 TFDA 清單，不產生 39 MB HTML。runner 需 Poppler（workflow 已安裝）。
 
 `data-state` 的 `nhi/rules.json` 只在下載、版本、文字量與章節驗證全部成功後原子替換。健保下載或驗證失敗時，保留最後成功的原檔，另外把本輪失敗寫入 `nhi/status.json`；仿單同步、完整性檢查及發布照常執行，仿單自己的失敗規則不變。初次尚無舊版時，不產生空條文檔，仍可發布仿單，健保區顯示「健保條文尚未取得」。保留的舊規定若缺少新章節，會明示缺章，不用空文字補上。
 
@@ -75,7 +75,7 @@ node node_modules/@playwright/test/cli.js test
 
 ## 發布與隱私
 
-每日臺灣 10:23（cron `23 2 * * *`）排程授權與同版自動發布政策保留。`SUPERVISOR_APPROVAL_CONFIGURED=true` 與 `PUBLICATION_AUTHORIZED=true` 才能發布；首次、手動及程式 SHA 改變走 `github-pages` 人工 reviewer，同一最後核准 app SHA 的成功排程更新才可走 `github-pages-auto`。部署 smoke 現在實際驗證 `q` 與 `license` 兩種入口、完整 SHA、涵蓋數量及手機寬度。
+每週一臺灣 10:23（cron `23 2 * * 1`，每輪最多追補 8 天仿單增量）排程授權與同版自動發布政策保留。`SUPERVISOR_APPROVAL_CONFIGURED=true` 與 `PUBLICATION_AUTHORIZED=true` 才能發布；首次、手動及程式 SHA 改變走 `github-pages` 人工 reviewer，同一最後核准 app SHA 的成功排程更新才可走 `github-pages-auto`。部署 smoke 現在實際驗證 `q` 與 `license` 兩種入口、完整 SHA、涵蓋數量及手機寬度。
 
 可選 Secret `FORMULARY_CSV_URL` 只供逐張模式在記憶體排順序；網址、CSV、院內明細不得寫入資料、附件、release 或 log，只記合計。日期回補不使用它。不收集病人資料。更新失敗保留上一個已驗證版本；本機修改不代表已授權推送、部署或 API 實測。
 

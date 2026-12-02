@@ -57,7 +57,7 @@ class DateBackfillTests(unittest.TestCase):
                 validate_downloaded_documents(output, state, active)
                 third = self.run_sync(output, fetch_mode="per_license", scheduled=True, through_date=date(2026, 9, 20), fetch_incremental=fetch)
             self.assertEqual(third["phase"], "incremental")
-            self.assertEqual(calls, [(f"2026-09-{day:02}", f"2026-09-{day:02}") for day in range(1, 19)])
+            self.assertEqual(calls, [(f"2026-09-{day:02}", f"2026-09-{day:02}") for day in range(1, 21)])  # 每週排程最多 8 天，追到 through_date
             self.assertEqual(first["backfill"]["window_results"][0]["response_bytes"], len(XML))
 
 
@@ -113,11 +113,11 @@ class DateBackfillTests(unittest.TestCase):
                                       max_initial_items=1, max_update_windows=1,
                                       through_date=date(2026, 9, 10), fetch_incremental=daily,
                                       fetch_initial=targeted)
-                self.assertEqual(result["incremental"]["windows"], 3)
+                self.assertEqual(result["incremental"]["windows"], 8)  # 每週排程上限 8 天
                 self.assertEqual(result["per_license"]["attempted"], 2)  # Scheduled limit is 500, not manual 1.
-                self.assertEqual(limiter.return_value.wait.call_count, 5)  # Shared across phase boundary.
-            self.assertEqual([kind for kind, _ in calls], ["date"] * 3 + ["license"] * 2)
-            self.assertEqual(calls[:3], [("date", f"2026-09-{day:02}") for day in (2, 3, 4)])
+                self.assertEqual(limiter.return_value.wait.call_count, 10)  # Shared across phase boundary.
+            self.assertEqual([kind for kind, _ in calls], ["date"] * 8 + ["license"] * 2)
+            self.assertEqual(calls[:8], [("date", f"2026-09-{day:02}") for day in range(2, 10)])
             result = self.run_sync(output, scheduled=True, fetch_mode="per_license",
                                   through_date=date(2026, 9, 10), fetch_incremental=daily,
                                   fetch_initial=lambda _: self.fail("No pending licenses remain"))

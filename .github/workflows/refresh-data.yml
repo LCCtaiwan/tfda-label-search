@@ -2,7 +2,7 @@ name: Refresh TFDA data state
 
 on:
   schedule:
-    - cron: "23 2 * * *" # 10:23 Asia/Taipei
+    - cron: "23 2 * * 1" # 每週一 10:23 Asia/Taipei
   workflow_dispatch:
     inputs:
       fetch_mode:
@@ -92,7 +92,7 @@ jobs:
       BACKFILL_SKIP_TO_DATE: ${{ github.event_name == 'workflow_dispatch' && inputs.backfill_skip_to_date || '' }}
       MAX_BACKFILL_WINDOWS: ${{ github.event_name == 'schedule' && '1' || inputs.max_backfill_windows }}
       MAX_ITEMS: ${{ github.event_name == 'schedule' && '500' || inputs.max_items }}
-      MAX_UPDATE_WINDOWS: ${{ github.event_name == 'schedule' && '3' || inputs.max_update_windows }}
+      MAX_UPDATE_WINDOWS: ${{ github.event_name == 'schedule' && '8' || inputs.max_update_windows }}
       INCREMENTAL_AUTHORIZATION: ${{ ((github.event_name == 'schedule' && vars.TFDA_SCHEDULE_AUTHORIZED == 'true') || (github.event_name == 'workflow_dispatch' && inputs.incremental_authorization_ack == true)) && 'authorized' || 'not_authorized' }}
     steps:
       - name: Initialize runner paths and snapshot ID
