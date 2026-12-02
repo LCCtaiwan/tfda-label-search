@@ -1,0 +1,999 @@
+{
+  "schema_version": 1,
+  "retrieved_at": "2026-12-02T13:39:13.525596+00:00",
+  "source": {
+    "provider": "衛生福利部食品藥物管理署",
+    "endpoint": "https://mcp.fda.gov.tw/Serv/Query.asmx/GetDrugDoc",
+    "query": {
+      "license": "01043735",
+      "s_code": "",
+      "startdate": "",
+      "enddate": ""
+    }
+  },
+  "document_count": 1,
+  "invalid_xml_chars_removed": 0,
+  "documents": [
+    {
+      "id": "衛署藥製字第043735號:2",
+      "source_kind": "tfda_structured_insert",
+      "license_no": "衛署藥製字第043735號",
+      "matched_license_code": "01043735",
+      "matched_nhi_code": "",
+      "drug_name_zh": "\"信東\"必坦寧吸入液2.5毫克/毫升",
+      "drug_name_en": "BUTANYL INHALATION SOLUTION 2.5MG/ML (TERBUTALINE SULFATE)",
+      "drug_category": "須由醫師處方使用",
+      "display_category": "",
+      "version": "2",
+      "approved_at": "2026-05-13",
+      "characteristics": {
+        "html": "",
+        "text": ""
+      },
+      "warning": {
+        "html": "",
+        "text": ""
+      },
+      "sections": [
+        {
+          "id": "1",
+          "parent_id": null,
+          "level": 1,
+          "number": "1",
+          "title": "性狀",
+          "title_html": "性狀",
+          "path": [
+            "性狀"
+          ],
+          "content_text": "化學名：α-〔(tert-Butylamino)methyl〕-3,5-dihydroxybenzyl alcohol Sulfate 分子式：(C12H19NO3)2‧H2SO4 分子量：548.65 化學構造式：",
+          "content_html": "<p style=\"text-align:justify;\">化學名：α-〔(tert-Butylamino)methyl〕-3,5-dihydroxybenzyl alcohol Sulfate</p><p style=\"text-align:justify;\">分子式：(C<sub>12</sub>H<sub>19</sub>NO<sub>3</sub>)<sub>2</sub>‧H<sub>2</sub>SO<sub>4</sub></p><p style=\"text-align:justify;\">分子量：548.65</p><p style=\"text-align:justify;\">化學構造式：</p>",
+          "search_text": "1\n性狀\n化學名：α-〔(tert-Butylamino)methyl〕-3,5-dihydroxybenzyl alcohol Sulfate 分子式：(C12H19NO3)2‧H2SO4 分子量：548.65 化學構造式：",
+          "images": [
+            {
+              "filename": "",
+              "encoding": "base64",
+              "encoded_characters": 32528
+            }
+          ],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.1",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.1",
+          "title": "有效成分及含量",
+          "title_html": "有效成分及含量",
+          "path": [
+            "性狀",
+            "有效成分及含量"
+          ],
+          "content_text": "Each mL contains： Terbutaline Sulfate…………………………2.5mg",
+          "content_html": "<p style=\"text-align:justify;\">Each mL contains：</p><p style=\"text-align:justify;\">Terbutaline Sulfate…………………………2.5mg</p>",
+          "search_text": "1.1\n有效成分及含量\nEach mL contains： Terbutaline Sulfate…………………………2.5mg",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.2",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.2",
+          "title": "賦形劑",
+          "title_html": "賦形劑",
+          "path": [
+            "性狀",
+            "賦形劑"
+          ],
+          "content_text": "Sodium Chloride、Edetate Disodium、Hydrochloric Acid、Purified Water。",
+          "content_html": "<p style=\"text-align:justify;\">Sodium Chloride、Edetate Disodium、Hydrochloric Acid、Purified Water。</p>",
+          "search_text": "1.2\n賦形劑\nSodium Chloride、Edetate Disodium、Hydrochloric Acid、Purified Water。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.3",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.3",
+          "title": "劑型",
+          "title_html": "劑型",
+          "path": [
+            "性狀",
+            "劑型"
+          ],
+          "content_text": "吸入用液劑。",
+          "content_html": "<p style=\"text-align:justify;\">吸入用液劑。</p>",
+          "search_text": "1.3\n劑型\n吸入用液劑。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.4",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.4",
+          "title": "藥品外觀",
+          "title_html": "藥品外觀",
+          "path": [
+            "性狀",
+            "藥品外觀"
+          ],
+          "content_text": "無色或近乎無色的透明溶液。",
+          "content_html": "<p style=\"text-align:justify;\">無色或近乎無色的透明溶液。</p>",
+          "search_text": "1.4\n藥品外觀\n無色或近乎無色的透明溶液。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "2",
+          "parent_id": null,
+          "level": 1,
+          "number": "2",
+          "title": "適應症",
+          "title_html": "適應症",
+          "path": [
+            "適應症"
+          ],
+          "content_text": "支氣管氣喘、支氣管炎及肺氣腫所伴隨之支氣管痙攣之緩解。",
+          "content_html": "<p style=\"text-align:justify;\">支氣管氣喘、支氣管炎及肺氣腫所伴隨之支氣管痙攣之緩解。</p>",
+          "search_text": "2\n適應症\n支氣管氣喘、支氣管炎及肺氣腫所伴隨之支氣管痙攣之緩解。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3",
+          "parent_id": null,
+          "level": 1,
+          "number": "3",
+          "title": "用法及用量",
+          "title_html": "用法及用量",
+          "path": [
+            "用法及用量"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3\n用法及用量",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.1",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.1",
+          "title": "用法用量",
+          "title_html": "用法用量",
+          "path": [
+            "用法及用量",
+            "用法用量"
+          ],
+          "content_text": "取一單一劑量，旋轉上端瓶口，即可開封。然後將該製劑擠入噴霧器的貯存槽，可維持24小時穩定備用。 單一劑量開封後逾三個月，不得繼續使用。 每一單一劑量5mg/2mL，一日使用四次，若一次單劑量未用畢，可存於噴霧器之貯存槽，24小時內仍安定可使用。",
+          "content_html": "<p style=\"text-align:justify;\">取一單一劑量，旋轉上端瓶口，即可開封。然後將該製劑擠入噴霧器的貯存槽，可維持24小時穩定備用。</p><p style=\"text-align:justify;\">單一劑量開封後逾三個月，不得繼續使用。</p><p style=\"text-align:justify;\">每一單一劑量5mg/2mL，一日使用四次，若一次單劑量未用畢，可存於噴霧器之貯存槽，24小時內仍安定可使用。</p>",
+          "search_text": "3.1\n用法用量\n取一單一劑量，旋轉上端瓶口，即可開封。然後將該製劑擠入噴霧器的貯存槽，可維持24小時穩定備用。 單一劑量開封後逾三個月，不得繼續使用。 每一單一劑量5mg/2mL，一日使用四次，若一次單劑量未用畢，可存於噴霧器之貯存槽，24小時內仍安定可使用。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.2",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.2",
+          "title": "調製方式",
+          "title_html": "調製方式",
+          "path": [
+            "用法及用量",
+            "調製方式"
+          ],
+          "content_text": "目前尚無資訊。",
+          "content_html": "<p style=\"text-align:justify;\">目前尚無資訊。</p>",
+          "search_text": "3.2\n調製方式\n目前尚無資訊。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.3",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.3",
+          "title": "特殊族群用法用量",
+          "title_html": "特殊族群用法用量",
+          "path": [
+            "用法及用量",
+            "特殊族群用法用量"
+          ],
+          "content_text": "目前尚無資訊。",
+          "content_html": "<p style=\"text-align:justify;\">目前尚無資訊。</p>",
+          "search_text": "3.3\n特殊族群用法用量\n目前尚無資訊。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "4",
+          "parent_id": null,
+          "level": 1,
+          "number": "4",
+          "title": "禁忌",
+          "title_html": "禁忌",
+          "path": [
+            "禁忌"
+          ],
+          "content_text": "(依文獻記載) Terbutaline sulfate忌用於對擬交感神經胺類或本藥品任何成分過敏之病人。",
+          "content_html": "<p><strong>(依文獻記載)</strong></p><p style=\"text-align:justify;\">Terbutaline sulfate忌用於對擬交感神經胺類或本藥品任何成分過敏之病人。</p>",
+          "search_text": "4\n禁忌\n(依文獻記載) Terbutaline sulfate忌用於對擬交感神經胺類或本藥品任何成分過敏之病人。",
+          "images": [],
+          "style": {
+            "border": true,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5",
+          "parent_id": null,
+          "level": 1,
+          "number": "5",
+          "title": "警語及注意事項",
+          "title_html": "警語及注意事項",
+          "path": [
+            "警語及注意事項"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "5\n警語及注意事項",
+          "images": [],
+          "style": {
+            "border": true,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.1",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.1",
+          "title": "警語/注意事項",
+          "title_html": "警語/注意事項",
+          "path": [
+            "警語及注意事項",
+            "警語/注意事項"
+          ],
+          "content_text": "對於接受常規抗發炎藥品（如吸入型類固醇）治療的病人，即使症狀減輕且不需使用本品，建議仍應持續使用抗發炎藥品。 若需增加短效支氣管擴張劑（特別是β2受體促效劑）的使用劑量或次數才能緩解症狀，表示氣喘控制惡化，病人應儘快尋求醫療協助，並重新評估治療計畫。 過度使用短效β2受體促效劑可能遮蔽潛在疾病的進展並導致氣喘控制惡化，從而增加嚴重氣喘發作和死亡的風險。 對於每週需要使用本品緩解急性氣喘症狀超過兩次（不包含運動前的預防性使用）的病人，應重新評估其病況（如日間症狀、夜間醒來情形和氣喘所造成的活動限制）以適當調整治療，因為這些病人有過度使用本品的風險。 對擬交感神經胺類敏感的病患，須小心使用。 例如：患甲狀腺機能亢進缺乏適當的控制者。 由於血中葡萄糖會增進β2刺激劑的效用，所以糖尿病患者，於開始使用Terbutaline時，須注意血糖的控制。 β2刺激劑已成功地用於治療缺血性心衰竭，但此類藥物亦可能引起不整脈，因此，治療肺疾病患時，須依病情作個別考慮。 使用β2刺激劑來治療時，可能會造成嚴重的低血鉀症。建議急性氣喘的病患特別注意，因為缺氧會提高相關的危險性。在同時使用Xanthine類衍生物、類固醇，及利尿劑的情況下，會使低血鉀效應發生的可能性提高，因此建議要同時監測血鉀的濃度。 如同所有β2刺激劑，本品應慎用於甲狀腺毒症患者。 使用擬交感神經藥物(包括Terbutaline)可能會引起心血管效應。從上市後的數據和出版文獻得到一些證據表明，鮮少心肌缺血的發生與β刺激劑相關。應警告有潛在嚴重心臟疾病(如缺血性心臟病，心律不整或嚴重心衰竭)的患者，在接受Terbutaline治療時，若有胸痛或心臟疾病惡化等症狀便要就醫。 應注意評估症狀，例如呼吸困難和胸痛，是呼吸系統還是心血管問題引起。",
+          "content_html": "<ul><li style=\"text-align:justify;\">對於接受常規抗發炎藥品（如吸入型類固醇）治療的病人，即使症狀減輕且不需使用本品，建議仍應持續使用抗發炎藥品。</li><li style=\"text-align:justify;\">若需增加短效支氣管擴張劑（特別是β<sub>2</sub>受體促效劑）的使用劑量或次數才能緩解症狀，表示氣喘控制惡化，病人應儘快尋求醫療協助，並重新評估治療計畫。</li><li style=\"text-align:justify;\">過度使用短效β<sub>2</sub>受體促效劑可能遮蔽潛在疾病的進展並導致氣喘控制惡化，從而增加嚴重氣喘發作和死亡的風險。</li><li style=\"text-align:justify;\">對於每週需要使用本品緩解急性氣喘症狀超過兩次（不包含運動前的預防性使用）的病人，應重新評估其病況（如日間症狀、夜間醒來情形和氣喘所造成的活動限制）以適當調整治療，因為這些病人有過度使用本品的風險。</li></ul><p style=\"text-align:justify;\">對擬交感神經胺類敏感的病患，須小心使用。</p><p style=\"text-align:justify;\">例如：患甲狀腺機能亢進缺乏適當的控制者。</p><p style=\"text-align:justify;\">由於血中葡萄糖會增進β<sub>2</sub>刺激劑的效用，所以糖尿病患者，於開始使用Terbutaline時，須注意血糖的控制。</p><p style=\"text-align:justify;\">β<sub>2</sub>刺激劑已成功地用於治療缺血性心衰竭，但此類藥物亦可能引起不整脈，因此，治療肺疾病患時，須依病情作個別考慮。</p><p style=\"text-align:justify;\">使用β<sub>2</sub>刺激劑來治療時，可能會造成嚴重的低血鉀症。建議急性氣喘的病患特別注意，因為缺氧會提高相關的危險性。在同時使用Xanthine類衍生物、類固醇，及利尿劑的情況下，會使低血鉀效應發生的可能性提高，因此建議要同時監測血鉀的濃度。</p><p style=\"text-align:justify;\">如同所有β<sub>2</sub>刺激劑，本品應慎用於甲狀腺毒症患者。</p><p style=\"text-align:justify;\">使用擬交感神經藥物(包括Terbutaline)可能會引起心血管效應。從上市後的數據和出版文獻得到一些證據表明，鮮少心肌缺血的發生與β刺激劑相關。應警告有潛在嚴重心臟疾病(如缺血性心臟病，心律不整或嚴重心衰竭)的患者，在接受Terbutaline治療時，若有胸痛或心臟疾病惡化等症狀便要就醫。</p><p style=\"text-align:justify;\">應注意評估症狀，例如呼吸困難和胸痛，是呼吸系統還是心血管問題引起。</p>",
+          "search_text": "5.1\n警語/注意事項\n對於接受常規抗發炎藥品（如吸入型類固醇）治療的病人，即使症狀減輕且不需使用本品，建議仍應持續使用抗發炎藥品。 若需增加短效支氣管擴張劑（特別是β2受體促效劑）的使用劑量或次數才能緩解症狀，表示氣喘控制惡化，病人應儘快尋求醫療協助，並重新評估治療計畫。 過度使用短效β2受體促效劑可能遮蔽潛在疾病的進展並導致氣喘控制惡化，從而增加嚴重氣喘發作和死亡的風險。 對於每週需要使用本品緩解急性氣喘症狀超過兩次（不包含運動前的預防性使用）的病人，應重新評估其病況（如日間症狀、夜間醒來情形和氣喘所造成的活動限制）以適當調整治療，因為這些病人有過度使用本品的風險。 對擬交感神經胺類敏感的病患，須小心使用。 例如：患甲狀腺機能亢進缺乏適當的控制者。 由於血中葡萄糖會增進β2刺激劑的效用，所以糖尿病患者，於開始使用Terbutaline時，須注意血糖的控制。 β2刺激劑已成功地用於治療缺血性心衰竭，但此類藥物亦可能引起不整脈，因此，治療肺疾病患時，須依病情作個別考慮。 使用β2刺激劑來治療時，可能會造成嚴重的低血鉀症。建議急性氣喘的病患特別注意，因為缺氧會提高相關的危險性。在同時使用Xanthine類衍生物、類固醇，及利尿劑的情況下，會使低血鉀效應發生的可能性提高，因此建議要同時監測血鉀的濃度。 如同所有β2刺激劑，本品應慎用於甲狀腺毒症患者。 使用擬交感神經藥物(包括Terbutaline)可能會引起心血管效應。從上市後的數據和出版文獻得到一些證據表明，鮮少心肌缺血的發生與β刺激劑相關。應警告有潛在嚴重心臟疾病(如缺血性心臟病，心律不整或嚴重心衰竭)的患者，在接受Terbutaline治療時，若有胸痛或心臟疾病惡化等症狀便要就醫。 應注意評估症狀，例如呼吸困難和胸痛，是呼吸系統還是心血管問題引起。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.2",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.2",
+          "title": "藥物濫用及依賴性",
+          "title_html": "藥物濫用及依賴性",
+          "path": [
+            "警語及注意事項",
+            "藥物濫用及依賴性"
+          ],
+          "content_text": "目前尚無資訊。",
+          "content_html": "<p style=\"text-align:justify;\">目前尚無資訊。</p>",
+          "search_text": "5.2\n藥物濫用及依賴性\n目前尚無資訊。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.3",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.3",
+          "title": "操作機械能力",
+          "title_html": "操作機械能力",
+          "path": [
+            "警語及注意事項",
+            "操作機械能力"
+          ],
+          "content_text": "目前尚無資訊。",
+          "content_html": "<p style=\"text-align:justify;\">目前尚無資訊。</p>",
+          "search_text": "5.3\n操作機械能力\n目前尚無資訊。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.4",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.4",
+          "title": "實驗室檢測",
+          "title_html": "實驗室檢測",
+          "path": [
+            "警語及注意事項",
+            "實驗室檢測"
+          ],
+          "content_text": "目前尚無資訊。",
+          "content_html": "<p style=\"text-align:justify;\">目前尚無資訊。</p>",
+          "search_text": "5.4\n實驗室檢測\n目前尚無資訊。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.5",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.5",
+          "title": "其他注意事項",
+          "title_html": "其他注意事項",
+          "path": [
+            "警語及注意事項",
+            "其他注意事項"
+          ],
+          "content_text": "使用上注意 須巡視病人的吸入技巧，每個噴霧器亦應調配以最佳劑量，一旦療效減退，病患須自動與醫師諮詢。 非選擇性的β阻斷劑可能部份甚至完全抑制β-刺激劑的作用。 本製劑非注射用，只適用於呼吸器或噴霧器。",
+          "content_html": "<p style=\"text-align:justify;\"><strong><u>使用上注意</u></strong></p><p style=\"text-align:justify;\">須巡視病人的吸入技巧，每個噴霧器亦應調配以最佳劑量，一旦療效減退，病患須自動與醫師諮詢。</p><p style=\"text-align:justify;\">非選擇性的β阻斷劑可能部份甚至完全抑制β-刺激劑的作用。</p><p style=\"text-align:justify;\">&nbsp;</p><p style=\"text-align:justify;\">本製劑非注射用，只適用於呼吸器或噴霧器。</p>",
+          "search_text": "5.5\n其他注意事項\n使用上注意 須巡視病人的吸入技巧，每個噴霧器亦應調配以最佳劑量，一旦療效減退，病患須自動與醫師諮詢。 非選擇性的β阻斷劑可能部份甚至完全抑制β-刺激劑的作用。 本製劑非注射用，只適用於呼吸器或噴霧器。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6",
+          "parent_id": null,
+          "level": 1,
+          "number": "6",
+          "title": "特殊族群注意事項",
+          "title_html": "特殊族群注意事項",
+          "path": [
+            "特殊族群注意事項"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "6\n特殊族群注意事項",
+          "images": [],
+          "style": {
+            "border": true,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.1",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.1",
+          "title": "懷孕",
+          "title_html": "懷孕",
+          "path": [
+            "特殊族群注意事項",
+            "懷孕"
+          ],
+          "content_text": "畸胎尚未見於動物及病患，但妊娠三個月以內的婦女，仍須小心投與。 Terbutaline經使用多年，適用於孕婦及產婦，無不良影響之報告，亦不干擾生殖過程。",
+          "content_html": "<p style=\"text-align:justify;\">畸胎尚未見於動物及病患，但妊娠三個月以內的婦女，仍須小心投與。</p><p style=\"text-align:justify;\">Terbutaline經使用多年，適用於孕婦及產婦，無不良影響之報告，亦不干擾生殖過程。</p>",
+          "search_text": "6.1\n懷孕\n畸胎尚未見於動物及病患，但妊娠三個月以內的婦女，仍須小心投與。 Terbutaline經使用多年，適用於孕婦及產婦，無不良影響之報告，亦不干擾生殖過程。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.2",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.2",
+          "title": "哺乳",
+          "title_html": "哺乳",
+          "path": [
+            "特殊族群注意事項",
+            "哺乳"
+          ],
+          "content_text": "Terbutaline雖流注母乳，但醫療劑量對嬰兒無不良影響。",
+          "content_html": "<p style=\"text-align:justify;\">Terbutaline雖流注母乳，但醫療劑量對嬰兒無不良影響。</p>",
+          "search_text": "6.2\n哺乳\nTerbutaline雖流注母乳，但醫療劑量對嬰兒無不良影響。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.3",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.3",
+          "title": "有生育能力的女性與男性",
+          "title_html": "有生育能力的女性與男性",
+          "path": [
+            "特殊族群注意事項",
+            "有生育能力的女性與男性"
+          ],
+          "content_text": "目前尚無資訊。",
+          "content_html": "<p style=\"text-align:justify;\">目前尚無資訊。</p>",
+          "search_text": "6.3\n有生育能力的女性與男性\n目前尚無資訊。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.4",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.4",
+          "title": "小兒",
+          "title_html": "小兒",
+          "path": [
+            "特殊族群注意事項",
+            "小兒"
+          ],
+          "content_text": "在早產的新生兒中(其母親有使用β2刺激劑來治療)，有報告指出會有短暫性低血糖的情形。",
+          "content_html": "<p style=\"text-align:justify;\">在早產的新生兒中(其母親有使用β<sub>2</sub>刺激劑來治療)，有報告指出會有短暫性低血糖的情形。</p>",
+          "search_text": "6.4\n小兒\n在早產的新生兒中(其母親有使用β2刺激劑來治療)，有報告指出會有短暫性低血糖的情形。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.5",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.5",
+          "title": "老年人",
+          "title_html": "老年人",
+          "path": [
+            "特殊族群注意事項",
+            "老年人"
+          ],
+          "content_text": "目前尚無資訊。",
+          "content_html": "<p style=\"text-align:justify;\">目前尚無資訊。</p>",
+          "search_text": "6.5\n老年人\n目前尚無資訊。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.6",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.6",
+          "title": "肝功能不全",
+          "title_html": "肝功能不全",
+          "path": [
+            "特殊族群注意事項",
+            "肝功能不全"
+          ],
+          "content_text": "目前尚無資訊。",
+          "content_html": "<p style=\"text-align:justify;\">目前尚無資訊。</p>",
+          "search_text": "6.6\n肝功能不全\n目前尚無資訊。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.7",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.7",
+          "title": "腎功能不全",
+          "title_html": "腎功能不全",
+          "path": [
+            "特殊族群注意事項",
+            "腎功能不全"
+          ],
+          "content_text": "目前尚無資訊。",
+          "content_html": "<p style=\"text-align:justify;\">目前尚無資訊。</p>",
+          "search_text": "6.7\n腎功能不全\n目前尚無資訊。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.8",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.8",
+          "title": "其他族群",
+          "title_html": "其他族群",
+          "path": [
+            "特殊族群注意事項",
+            "其他族群"
+          ],
+          "content_text": "目前尚無資訊。",
+          "content_html": "<p style=\"text-align:justify;\">目前尚無資訊。</p>",
+          "search_text": "6.8\n其他族群\n目前尚無資訊。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "7",
+          "parent_id": null,
+          "level": 1,
+          "number": "7",
+          "title": "交互作用",
+          "title_html": "交互作用",
+          "path": [
+            "交互作用"
+          ],
+          "content_text": "目前尚無資訊。",
+          "content_html": "<p style=\"text-align:justify;\">目前尚無資訊。</p>",
+          "search_text": "7\n交互作用\n目前尚無資訊。",
+          "images": [],
+          "style": {
+            "border": true,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "8",
+          "parent_id": null,
+          "level": 1,
+          "number": "8",
+          "title": "副作用/不良反應",
+          "title_html": "副作用/不良反應",
+          "path": [
+            "副作用/不良反應"
+          ],
+          "content_text": "(依文獻記載)",
+          "content_html": "<p><strong>(依文獻記載)</strong></p>",
+          "search_text": "8\n副作用/不良反應\n(依文獻記載)",
+          "images": [],
+          "style": {
+            "border": true,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "8.1",
+          "parent_id": "8",
+          "level": 2,
+          "number": "8.1",
+          "title": "臨床重要副作用/不良反應",
+          "title_html": "臨床重要副作用/不良反應",
+          "path": [
+            "副作用/不良反應",
+            "臨床重要副作用/不良反應"
+          ],
+          "content_text": "依推薦藥量使用，罕有不良反應出現，Terbutaline採吸入治療不致發生嚴重的全身副作用，多為擬交感神經興奮性胺類藥物典型的不良反應。大多數不良反應在治療的頭1～2週內會自然恢復。\n＊上市後自發性通報的數據，因此頻率被認為是未知。 ＊＊透過不明機制，吸入性藥品可能會造成支氣管痙攣。",
+          "content_html": "<p style=\"text-align:justify;\">依推薦藥量使用，罕有不良反應出現，Terbutaline採吸入治療不致發生嚴重的全身副作用，多為擬交感神經興奮性胺類藥物典型的不良反應。大多數不良反應在治療的頭1～2週內會自然恢復。</p><p>&nbsp;</p>\n<p style=\"text-align:justify;\"><sup>＊</sup>上市後自發性通報的數據，因此頻率被認為是未知。</p><p style=\"text-align:justify;\"><sup>＊＊</sup>透過不明機制，吸入性藥品可能會造成支氣管痙攣。</p>",
+          "search_text": "8.1\n臨床重要副作用/不良反應\n依推薦藥量使用，罕有不良反應出現，Terbutaline採吸入治療不致發生嚴重的全身副作用，多為擬交感神經興奮性胺類藥物典型的不良反應。大多數不良反應在治療的頭1～2週內會自然恢復。\n＊上市後自發性通報的數據，因此頻率被認為是未知。 ＊＊透過不明機制，吸入性藥品可能會造成支氣管痙攣。",
+          "images": [
+            {
+              "filename": "",
+              "encoding": "base64",
+              "encoded_characters": 214068
+            }
+          ],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "8.2",
+          "parent_id": "8",
+          "level": 2,
+          "number": "8.2",
+          "title": "臨床試驗經驗",
+          "title_html": "臨床試驗經驗",
+          "path": [
+            "副作用/不良反應",
+            "臨床試驗經驗"
+          ],
+          "content_text": "目前尚無資訊。",
+          "content_html": "<p style=\"text-align:justify;\">目前尚無資訊。</p>",
+          "search_text": "8.2\n臨床試驗經驗\n目前尚無資訊。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "8.3",
+          "parent_id": "8",
+          "level": 2,
+          "number": "8.3",
+          "title": "上市後經驗",
+          "title_html": "上市後經驗",
+          "path": [
+            "副作用/不良反應",
+            "上市後經驗"
+          ],
+          "content_text": "目前尚無資訊。",
+          "content_html": "<p style=\"text-align:justify;\">目前尚無資訊。</p>",
+          "search_text": "8.3\n上市後經驗\n目前尚無資訊。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "9",
+          "parent_id": null,
+          "level": 1,
+          "number": "9",
+          "title": "過量",
+          "title_html": "過量",
+          "path": [
+            "過量"
+          ],
+          "content_text": "目前尚無資訊。",
+          "content_html": "<p>目前尚無資訊。</p>",
+          "search_text": "9\n過量\n目前尚無資訊。",
+          "images": [],
+          "style": {
+            "border": true,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "10",
+          "parent_id": null,
+          "level": 1,
+          "number": "10",
+          "title": "藥理特性",
+          "title_html": "藥理特性",
+          "path": [
+            "藥理特性"
+          ],
+          "content_text": "(依文獻記載)",
+          "content_html": "<p><strong>(依文獻記載)</strong></p>",
+          "search_text": "10\n藥理特性\n(依文獻記載)",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "10.1",
+          "parent_id": "10",
+          "level": 2,
+          "number": "10.1",
+          "title": "作用機轉",
+          "title_html": "作用機轉",
+          "path": [
+            "藥理特性",
+            "作用機轉"
+          ],
+          "content_text": "Terbutaline是一種選擇性腎上腺β2感受體刺激劑，作用時針對支氣管肌肉，β2刺激劑能舒緩支氣管平滑肌，改進膿性粘液之運送，同時亦可改進粘膜纖毛的異物清除及同系肌肉的緩解。",
+          "content_html": "<p style=\"text-align:justify;\">Terbutaline是一種選擇性腎上腺β<sub>2</sub>感受體刺激劑，作用時針對支氣管肌肉，β<sub>2</sub>刺激劑能舒緩支氣管平滑肌，改進膿性粘液之運送，同時亦可改進粘膜纖毛的異物清除及同系肌肉的緩解。</p>",
+          "search_text": "10.1\n作用機轉\nTerbutaline是一種選擇性腎上腺β2感受體刺激劑，作用時針對支氣管肌肉，β2刺激劑能舒緩支氣管平滑肌，改進膿性粘液之運送，同時亦可改進粘膜纖毛的異物清除及同系肌肉的緩解。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "10.2",
+          "parent_id": "10",
+          "level": 2,
+          "number": "10.2",
+          "title": "藥效藥理特性",
+          "title_html": "藥效藥理特性",
+          "path": [
+            "藥理特性",
+            "藥效藥理特性"
+          ],
+          "content_text": "用Terbutaline治療後，Terbutaline可經由血液深入身體週邊組織，其由體內排除之半衰期約為15小時，惟其投與間隔仍應斟酌縮短，以維持Terbutaline代謝末期之血中濃度在治療範圍內。 Terbutaline可用於有或無輔助呼吸的噴霧器，對於急性或亞急性發作的病患，可彌補傳統式吸入器不理想之處，且適用於嚴重氣管阻塞的維護醫療。 Terbutaline使用方便，無須稀釋具等張性，不含防腐劑。",
+          "content_html": "<p style=\"text-align:justify;\">用Terbutaline治療後，Terbutaline可經由血液深入身體週邊組織，其由體內排除之半衰期約為15小時，惟其投與間隔仍應斟酌縮短，以維持Terbutaline代謝末期之血中濃度在治療範圍內。</p><p style=\"text-align:justify;\">Terbutaline可用於有或無輔助呼吸的噴霧器，對於急性或亞急性發作的病患，可彌補傳統式吸入器不理想之處，且適用於嚴重氣管阻塞的維護醫療。</p><p style=\"text-align:justify;\">Terbutaline使用方便，無須稀釋具等張性，不含防腐劑。</p>",
+          "search_text": "10.2\n藥效藥理特性\n用Terbutaline治療後，Terbutaline可經由血液深入身體週邊組織，其由體內排除之半衰期約為15小時，惟其投與間隔仍應斟酌縮短，以維持Terbutaline代謝末期之血中濃度在治療範圍內。 Terbutaline可用於有或無輔助呼吸的噴霧器，對於急性或亞急性發作的病患，可彌補傳統式吸入器不理想之處，且適用於嚴重氣管阻塞的維護醫療。 Terbutaline使用方便，無須稀釋具等張性，不含防腐劑。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "10.3",
+          "parent_id": "10",
+          "level": 2,
+          "number": "10.3",
+          "title": "臨床前安全性資料",
+          "title_html": "臨床前安全性資料",
+          "path": [
+            "藥理特性",
+            "臨床前安全性資料"
+          ],
+          "content_text": "目前尚無資訊。",
+          "content_html": "<p style=\"text-align:justify;\">目前尚無資訊。</p><p>&nbsp;</p>",
+          "search_text": "10.3\n臨床前安全性資料\n目前尚無資訊。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "11",
+          "parent_id": null,
+          "level": 1,
+          "number": "11",
+          "title": "藥物動力學特性",
+          "title_html": "藥物動力學特性",
+          "path": [
+            "藥物動力學特性"
+          ],
+          "content_text": "目前尚無資訊。",
+          "content_html": "<p style=\"text-align:justify;\">目前尚無資訊。</p>",
+          "search_text": "11\n藥物動力學特性\n目前尚無資訊。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "12",
+          "parent_id": null,
+          "level": 1,
+          "number": "12",
+          "title": "臨床試驗資料",
+          "title_html": "臨床試驗資料",
+          "path": [
+            "臨床試驗資料"
+          ],
+          "content_text": "目前尚無資訊。",
+          "content_html": "<p style=\"text-align:justify;\">目前尚無資訊。</p>",
+          "search_text": "12\n臨床試驗資料\n目前尚無資訊。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "13",
+          "parent_id": null,
+          "level": 1,
+          "number": "13",
+          "title": "包裝及儲存",
+          "title_html": "包裝及儲存",
+          "path": [
+            "包裝及儲存"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "13\n包裝及儲存",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "13.1",
+          "parent_id": "13",
+          "level": 2,
+          "number": "13.1",
+          "title": "包裝",
+          "title_html": "包裝",
+          "path": [
+            "包裝及儲存",
+            "包裝"
+          ],
+          "content_text": "2mL單一劑量塑膠瓶裝，100支以下盒裝。",
+          "content_html": "<p style=\"text-align:justify;\">2mL單一劑量塑膠瓶裝，100支以下盒裝。</p>",
+          "search_text": "13.1\n包裝\n2mL單一劑量塑膠瓶裝，100支以下盒裝。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "13.2",
+          "parent_id": "13",
+          "level": 2,
+          "number": "13.2",
+          "title": "效期",
+          "title_html": "效期",
+          "path": [
+            "包裝及儲存",
+            "效期"
+          ],
+          "content_text": "如外包裝所示。",
+          "content_html": "<p style=\"text-align:justify;\">如外包裝所示。</p>",
+          "search_text": "13.2\n效期\n如外包裝所示。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "13.3",
+          "parent_id": "13",
+          "level": 2,
+          "number": "13.3",
+          "title": "儲存條件",
+          "title_html": "儲存條件",
+          "path": [
+            "包裝及儲存",
+            "儲存條件"
+          ],
+          "content_text": "貯存於25℃以下處所，避光、避免冰凍。",
+          "content_html": "<p style=\"text-align:justify;\">貯存於25℃以下處所，避光、避免冰凍。</p>",
+          "search_text": "13.3\n儲存條件\n貯存於25℃以下處所，避光、避免冰凍。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "13.4",
+          "parent_id": "13",
+          "level": 2,
+          "number": "13.4",
+          "title": "儲存注意事項",
+          "title_html": "儲存注意事項",
+          "path": [
+            "包裝及儲存",
+            "儲存注意事項"
+          ],
+          "content_text": "目前尚無資訊。",
+          "content_html": "<p style=\"text-align:justify;\">目前尚無資訊。</p>",
+          "search_text": "13.4\n儲存注意事項\n目前尚無資訊。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "14",
+          "parent_id": null,
+          "level": 1,
+          "number": "14",
+          "title": "病人使用須知",
+          "title_html": "病人使用須知",
+          "path": [
+            "病人使用須知"
+          ],
+          "content_text": "目前尚無資訊。",
+          "content_html": "<p style=\"text-align:justify;\">目前尚無資訊。</p>",
+          "search_text": "14\n病人使用須知\n目前尚無資訊。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "15",
+          "parent_id": null,
+          "level": 1,
+          "number": "15",
+          "title": "其他",
+          "title_html": "其他",
+          "path": [
+            "其他"
+          ],
+          "content_text": "藥理治療分類：選擇性第二型乙型交感神經致效劑。",
+          "content_html": "<p style=\"text-align:justify;\">藥理治療分類：選擇性第二型乙型交感神經致效劑。</p>",
+          "search_text": "15\n其他\n藥理治療分類：選擇性第二型乙型交感神經致效劑。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        }
+      ],
+      "full_text": "1\n性狀\n化學名：α-〔(tert-Butylamino)methyl〕-3,5-dihydroxybenzyl alcohol Sulfate 分子式：(C12H19NO3)2‧H2SO4 分子量：548.65 化學構造式：\n1.1\n有效成分及含量\nEach mL contains： Terbutaline Sulfate…………………………2.5mg\n1.2\n賦形劑\nSodium Chloride、Edetate Disodium、Hydrochloric Acid、Purified Water。\n1.3\n劑型\n吸入用液劑。\n1.4\n藥品外觀\n無色或近乎無色的透明溶液。\n2\n適應症\n支氣管氣喘、支氣管炎及肺氣腫所伴隨之支氣管痙攣之緩解。\n3\n用法及用量\n3.1\n用法用量\n取一單一劑量，旋轉上端瓶口，即可開封。然後將該製劑擠入噴霧器的貯存槽，可維持24小時穩定備用。 單一劑量開封後逾三個月，不得繼續使用。 每一單一劑量5mg/2mL，一日使用四次，若一次單劑量未用畢，可存於噴霧器之貯存槽，24小時內仍安定可使用。\n3.2\n調製方式\n目前尚無資訊。\n3.3\n特殊族群用法用量\n目前尚無資訊。\n4\n禁忌\n(依文獻記載) Terbutaline sulfate忌用於對擬交感神經胺類或本藥品任何成分過敏之病人。\n5\n警語及注意事項\n5.1\n警語/注意事項\n對於接受常規抗發炎藥品（如吸入型類固醇）治療的病人，即使症狀減輕且不需使用本品，建議仍應持續使用抗發炎藥品。 若需增加短效支氣管擴張劑（特別是β2受體促效劑）的使用劑量或次數才能緩解症狀，表示氣喘控制惡化，病人應儘快尋求醫療協助，並重新評估治療計畫。 過度使用短效β2受體促效劑可能遮蔽潛在疾病的進展並導致氣喘控制惡化，從而增加嚴重氣喘發作和死亡的風險。 對於每週需要使用本品緩解急性氣喘症狀超過兩次（不包含運動前的預防性使用）的病人，應重新評估其病況（如日間症狀、夜間醒來情形和氣喘所造成的活動限制）以適當調整治療，因為這些病人有過度使用本品的風險。 對擬交感神經胺類敏感的病患，須小心使用。 例如：患甲狀腺機能亢進缺乏適當的控制者。 由於血中葡萄糖會增進β2刺激劑的效用，所以糖尿病患者，於開始使用Terbutaline時，須注意血糖的控制。 β2刺激劑已成功地用於治療缺血性心衰竭，但此類藥物亦可能引起不整脈，因此，治療肺疾病患時，須依病情作個別考慮。 使用β2刺激劑來治療時，可能會造成嚴重的低血鉀症。建議急性氣喘的病患特別注意，因為缺氧會提高相關的危險性。在同時使用Xanthine類衍生物、類固醇，及利尿劑的情況下，會使低血鉀效應發生的可能性提高，因此建議要同時監測血鉀的濃度。 如同所有β2刺激劑，本品應慎用於甲狀腺毒症患者。 使用擬交感神經藥物(包括Terbutaline)可能會引起心血管效應。從上市後的數據和出版文獻得到一些證據表明，鮮少心肌缺血的發生與β刺激劑相關。應警告有潛在嚴重心臟疾病(如缺血性心臟病，心律不整或嚴重心衰竭)的患者，在接受Terbutaline治療時，若有胸痛或心臟疾病惡化等症狀便要就醫。 應注意評估症狀，例如呼吸困難和胸痛，是呼吸系統還是心血管問題引起。\n5.2\n藥物濫用及依賴性\n目前尚無資訊。\n5.3\n操作機械能力\n目前尚無資訊。\n5.4\n實驗室檢測\n目前尚無資訊。\n5.5\n其他注意事項\n使用上注意 須巡視病人的吸入技巧，每個噴霧器亦應調配以最佳劑量，一旦療效減退，病患須自動與醫師諮詢。 非選擇性的β阻斷劑可能部份甚至完全抑制β-刺激劑的作用。 本製劑非注射用，只適用於呼吸器或噴霧器。\n6\n特殊族群注意事項\n6.1\n懷孕\n畸胎尚未見於動物及病患，但妊娠三個月以內的婦女，仍須小心投與。 Terbutaline經使用多年，適用於孕婦及產婦，無不良影響之報告，亦不干擾生殖過程。\n6.2\n哺乳\nTerbutaline雖流注母乳，但醫療劑量對嬰兒無不良影響。\n6.3\n有生育能力的女性與男性\n目前尚無資訊。\n6.4\n小兒\n在早產的新生兒中(其母親有使用β2刺激劑來治療)，有報告指出會有短暫性低血糖的情形。\n6.5\n老年人\n目前尚無資訊。\n6.6\n肝功能不全\n目前尚無資訊。\n6.7\n腎功能不全\n目前尚無資訊。\n6.8\n其他族群\n目前尚無資訊。\n7\n交互作用\n目前尚無資訊。\n8\n副作用/不良反應\n(依文獻記載)\n8.1\n臨床重要副作用/不良反應\n依推薦藥量使用，罕有不良反應出現，Terbutaline採吸入治療不致發生嚴重的全身副作用，多為擬交感神經興奮性胺類藥物典型的不良反應。大多數不良反應在治療的頭1～2週內會自然恢復。\n＊上市後自發性通報的數據，因此頻率被認為是未知。 ＊＊透過不明機制，吸入性藥品可能會造成支氣管痙攣。\n8.2\n臨床試驗經驗\n目前尚無資訊。\n8.3\n上市後經驗\n目前尚無資訊。\n9\n過量\n目前尚無資訊。\n10\n藥理特性\n(依文獻記載)\n10.1\n作用機轉\nTerbutaline是一種選擇性腎上腺β2感受體刺激劑，作用時針對支氣管肌肉，β2刺激劑能舒緩支氣管平滑肌，改進膿性粘液之運送，同時亦可改進粘膜纖毛的異物清除及同系肌肉的緩解。\n10.2\n藥效藥理特性\n用Terbutaline治療後，Terbutaline可經由血液深入身體週邊組織，其由體內排除之半衰期約為15小時，惟其投與間隔仍應斟酌縮短，以維持Terbutaline代謝末期之血中濃度在治療範圍內。 Terbutaline可用於有或無輔助呼吸的噴霧器，對於急性或亞急性發作的病患，可彌補傳統式吸入器不理想之處，且適用於嚴重氣管阻塞的維護醫療。 Terbutaline使用方便，無須稀釋具等張性，不含防腐劑。\n10.3\n臨床前安全性資料\n目前尚無資訊。\n11\n藥物動力學特性\n目前尚無資訊。\n12\n臨床試驗資料\n目前尚無資訊。\n13\n包裝及儲存\n13.1\n包裝\n2mL單一劑量塑膠瓶裝，100支以下盒裝。\n13.2\n效期\n如外包裝所示。\n13.3\n儲存條件\n貯存於25℃以下處所，避光、避免冰凍。\n13.4\n儲存注意事項\n目前尚無資訊。\n14\n病人使用須知\n目前尚無資訊。\n15\n其他\n藥理治療分類：選擇性第二型乙型交感神經致效劑。",
+      "main_factories": [
+        {
+          "number": "1",
+          "name": "麥迪森醫藥股份有限公司桃園廠",
+          "address": "桃園市桃園區桃鶯路445之2號"
+        }
+      ],
+      "sub_factories": [],
+      "companies": [
+        {
+          "number": "1",
+          "name": "信東生技股份有限公司",
+          "address": "桃園市桃園區介壽路22號"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,993 @@
+{
+  "schema_version": 1,
+  "retrieved_at": "2026-12-02T13:39:48.372920+00:00",
+  "source": {
+    "provider": "衛生福利部食品藥物管理署",
+    "endpoint": "https://mcp.fda.gov.tw/Serv/Query.asmx/GetDrugDoc",
+    "query": {
+      "license": "01043929",
+      "s_code": "",
+      "startdate": "",
+      "enddate": ""
+    }
+  },
+  "document_count": 1,
+  "invalid_xml_chars_removed": 0,
+  "documents": [
+    {
+      "id": "衛署藥製字第043929號:2",
+      "source_kind": "tfda_structured_insert",
+      "license_no": "衛署藥製字第043929號",
+      "matched_license_code": "01043929",
+      "matched_nhi_code": "",
+      "drug_name_zh": "\"信東\" 撒樂腸溶錠５００公絲",
+      "drug_name_en": "SALAZINE ENTERIC COATED TABLETS 500MG (SULFASALAZINE) \"S.T.\"",
+      "drug_category": "須由醫師處方使用",
+      "display_category": "",
+      "version": "2",
+      "approved_at": "2026-11-27",
+      "characteristics": {
+        "html": "",
+        "text": ""
+      },
+      "warning": {
+        "html": "",
+        "text": ""
+      },
+      "sections": [
+        {
+          "id": "1",
+          "parent_id": null,
+          "level": 1,
+          "number": "1",
+          "title": "性狀",
+          "title_html": "性狀",
+          "path": [
+            "性狀"
+          ],
+          "content_text": "化學名：5-[[p-(2-Pyridylsulfamoyl)phenyl]azo]salicylic acid 分子式：C18H14N4O5S 分子量：398.39 化學構造式：",
+          "content_html": "<p style=\"text-align:justify;\">化學名：5-[[p-(2-Pyridylsulfamoyl)phenyl]azo]salicylic acid</p><p style=\"text-align:justify;\">分子式：C<sub>18</sub>H<sub>14</sub>N<sub>4</sub>O<sub>5</sub>S</p><p style=\"text-align:justify;\">分子量：398.39</p><p>化學構造式：</p>",
+          "search_text": "1\n性狀\n化學名：5-[[p-(2-Pyridylsulfamoyl)phenyl]azo]salicylic acid 分子式：C18H14N4O5S 分子量：398.39 化學構造式：",
+          "images": [
+            {
+              "filename": "",
+              "encoding": "base64",
+              "encoded_characters": 131376
+            }
+          ],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.1",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.1",
+          "title": "有效成分及含量",
+          "title_html": "有效成分及含量",
+          "path": [
+            "性狀",
+            "有效成分及含量"
+          ],
+          "content_text": "每顆腸溶錠含： Sulfasalazine………………………500mg",
+          "content_html": "<p style=\"text-align:justify;\">每顆腸溶錠含：</p><p style=\"text-align:justify;\">Sulfasalazine………………………500mg</p>",
+          "search_text": "1.1\n有效成分及含量\n每顆腸溶錠含： Sulfasalazine………………………500mg",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.2",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.2",
+          "title": "賦形劑",
+          "title_html": "賦形劑",
+          "path": [
+            "性狀",
+            "賦形劑"
+          ],
+          "content_text": "Cellulose Microcrystalline、Povidone、Aerosil、Sodium Starch Glycolate、Magnesium Stearate、Hypromellose Phthalate、Propylene Glycol、Titanium Dioxide、Sunset Yellow FCF、Talc、Tartrazine Aluminum Lake。",
+          "content_html": "<p style=\"text-align:justify;\">Cellulose Microcrystalline、Povidone、Aerosil、Sodium Starch Glycolate、Magnesium Stearate、Hypromellose Phthalate、Propylene Glycol、Titanium Dioxide、Sunset Yellow FCF、Talc、Tartrazine Aluminum Lake。</p>",
+          "search_text": "1.2\n賦形劑\nCellulose Microcrystalline、Povidone、Aerosil、Sodium Starch Glycolate、Magnesium Stearate、Hypromellose Phthalate、Propylene Glycol、Titanium Dioxide、Sunset Yellow FCF、Talc、Tartrazine Aluminum Lake。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.3",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.3",
+          "title": "劑型",
+          "title_html": "劑型",
+          "path": [
+            "性狀",
+            "劑型"
+          ],
+          "content_text": "錠劑。",
+          "content_html": "<p style=\"text-align:justify;\">錠劑。</p>",
+          "search_text": "1.3\n劑型\n錠劑。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.4",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.4",
+          "title": "藥品外觀",
+          "title_html": "藥品外觀",
+          "path": [
+            "性狀",
+            "藥品外觀"
+          ],
+          "content_text": "雙凸形的橘色腸溶錠；一面刻有“ST”，另一面刻有“344”的字樣。",
+          "content_html": "<p style=\"text-align:justify;\">雙凸形的橘色腸溶錠；一面刻有“ST”，另一面刻有“344”的字樣。</p>",
+          "search_text": "1.4\n藥品外觀\n雙凸形的橘色腸溶錠；一面刻有“ST”，另一面刻有“344”的字樣。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "2",
+          "parent_id": null,
+          "level": 1,
+          "number": "2",
+          "title": "適應症",
+          "title_html": "適應症",
+          "path": [
+            "適應症"
+          ],
+          "content_text": "潰瘍性結腸炎（Ulcerative Colitis）、Crohn’s disease、類風濕性關節炎（Rheumatoid Arthritis）。",
+          "content_html": "<p style=\"text-align:justify;\">潰瘍性結腸炎（Ulcerative Colitis）、Crohn’s disease、類風濕性關節炎（Rheumatoid Arthritis）。</p>",
+          "search_text": "2\n適應症\n潰瘍性結腸炎（Ulcerative Colitis）、Crohn’s disease、類風濕性關節炎（Rheumatoid Arthritis）。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3",
+          "parent_id": null,
+          "level": 1,
+          "number": "3",
+          "title": "用法及用量",
+          "title_html": "用法及用量",
+          "path": [
+            "用法及用量"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3\n用法及用量",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.1",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.1",
+          "title": "用法用量",
+          "title_html": "用法用量",
+          "path": [
+            "用法及用量",
+            "用法用量"
+          ],
+          "content_text": "劑量應依病人之反應及適應情形而調整，對於未曾使用過本藥之病患建議先以低劑量開始，然後慢慢增加劑量，腸溶錠切勿咬碎。 發炎性腸道疾病（Inflammatory Bowl Diseases）： 發作期： 成人：嚴重發作－每次2～4錠，每天3～4次，可與類固醇併用。 中度發作－每次2錠，每天3～4次。 小孩：每天每公斤體重40～60mg，分成3～6次服用。 預防復發： 成人：平常維持每天2錠，每天2～3次，若惡化則增加每天3～4次。 小孩：每天每公斤體重20～30mg，分成3～6次服用。 類風濕性關節炎（Rheumatoid Arthritis）： 經驗顯示臨床效果可於使用一至二個月出現，使用時建議併用非類固醇類止痛劑直至藥效出現。Sulfasalazine長期使用有效且忍受性良好。 成人：每天2錠，每天2次，即一天2g，開始使用本藥時請依下表建議： 第 一 週 第 二週 第 三 週 第 四 週 及 以 後 早 上 一 錠 一 錠 二 錠 晚 上 一 錠 一 錠 二 錠 二 錠 假如使用本藥治療二個月後無反應的話則可增加劑量至每天3g。 小孩：目前無足夠之資料可建議幼年型慢性關節炎（Juvenile chronic arthritis）之劑量。",
+          "content_html": "<p style=\"text-align:justify;\">劑量應依病人之反應及適應情形而調整，對於未曾使用過本藥之病患建議先以低劑量開始，然後慢慢增加劑量，腸溶錠切勿咬碎。</p><p style=\"text-align:justify;\"><strong>發炎性腸道疾病（Inflammatory Bowl Diseases）：</strong></p><ul><li>發作期：</li></ul><p style=\"text-align:justify;\">&nbsp; &nbsp; &nbsp; 成人：嚴重發作－每次2～4錠，每天3～4次，可與類固醇併用。</p><p style=\"text-align:justify;\">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;中度發作－每次2錠，每天3～4次。</p><p style=\"text-align:justify;\">&nbsp; &nbsp; &nbsp; 小孩：每天每公斤體重40～60mg，分成3～6次服用。</p><ul><li> 預防復發：</li></ul><p style=\"text-align:justify;\">&nbsp; &nbsp; &nbsp; 成人：平常維持每天2錠，每天2～3次，若惡化則增加每天3～4次。</p><p style=\"text-align:justify;\">&nbsp; &nbsp; &nbsp; 小孩：每天每公斤體重20～30mg，分成3～6次服用。</p><p style=\"text-align:justify;\"><strong>類風濕性關節炎（Rheumatoid Arthritis）：</strong></p><p style=\"text-align:justify;\">經驗顯示臨床效果可於使用一至二個月出現，使用時建議併用非類固醇類止痛劑直至藥效出現。Sulfasalazine長期使用有效且忍受性良好。</p><p style=\"text-align:justify;\">&nbsp; &nbsp; &nbsp; 成人：每天2錠，每天2次，即一天2g，開始使用本藥時請依下表建議：</p><table style=\"border-collapse: collapse; max-width: 100%; width: 647px; height: 157px; table-layout: auto; border: 1px solid rgb(51, 51, 51);\" cellspacing=\"0\" border=\"1\"><tbody>\n<tr>\n\t<th style=\"width: 20%; text-align: left; border: 1px solid rgb(51, 51, 51); padding: 6px; white-space: normal; overflow-wrap: break-word; word-break: normal; box-sizing: border-box; font-weight: normal;\" scope=\"col\"><br></th>\n\t<th style=\"width: 20%; text-align: center; border: 1px solid rgb(51, 51, 51); padding: 6px; white-space: normal; overflow-wrap: break-word; word-break: normal; box-sizing: border-box; font-weight: normal;\" scope=\"col\"><span style=\"font-size:12.0pt;font-family:&quot;文鼎圓體M&quot;,sans-serif;\nmso-ascii-font-family:Arial;mso-hansi-font-family:Arial;mso-bidi-font-family:\nArial;mso-ansi-language:EN-US;mso-fareast-language:ZH-TW;mso-bidi-language:\nAR-SA\">第</span><span style=\"font-size:12.0pt;font-family:&quot;Arial&quot;,sans-serif;\nmso-fareast-font-family:文鼎圓體M;mso-ansi-language:EN-US;mso-fareast-language:\nZH-TW;mso-bidi-language:AR-SA\"> </span><span style=\"font-size:12.0pt;\nfont-family:&quot;文鼎圓體M&quot;,sans-serif;mso-ascii-font-family:Arial;mso-hansi-font-family:\nArial;mso-bidi-font-family:Arial;mso-ansi-language:EN-US;mso-fareast-language:\nZH-TW;mso-bidi-language:AR-SA\">一</span><span style=\"font-size:12.0pt;\nfont-family:&quot;Arial&quot;,sans-serif;mso-fareast-font-family:文鼎圓體M;mso-ansi-language:\nEN-US;mso-fareast-language:ZH-TW;mso-bidi-language:AR-SA\"> </span><span style=\"font-size:12.0pt;font-family:&quot;文鼎圓體M&quot;,sans-serif;mso-ascii-font-family:\nArial;mso-hansi-font-family:Arial;mso-bidi-font-family:Arial;mso-ansi-language:\nEN-US;mso-fareast-language:ZH-TW;mso-bidi-language:AR-SA\">週</span><br></th>\n\t<th style=\"width: 20%; text-align: center; border: 1px solid rgb(51, 51, 51); padding: 6px; white-space: normal; overflow-wrap: break-word; word-break: normal; box-sizing: border-box; font-weight: normal;\" scope=\"col\"><span style=\"font-size:12.0pt;font-family:&quot;文鼎圓體M&quot;,sans-serif;\nmso-ascii-font-family:Arial;mso-hansi-font-family:Arial;mso-bidi-font-family:\nArial;mso-ansi-language:EN-US;mso-fareast-language:ZH-TW;mso-bidi-language:\nAR-SA\">第</span><span style=\"font-size:12.0pt;font-family:&quot;Arial&quot;,sans-serif;\nmso-fareast-font-family:文鼎圓體M;mso-ansi-language:EN-US;mso-fareast-language:\nZH-TW;mso-bidi-language:AR-SA\"> </span><span style=\"font-size:12.0pt;\nfont-family:&quot;文鼎圓體M&quot;,sans-serif;mso-ascii-font-family:Arial;mso-hansi-font-family:\nArial;mso-bidi-font-family:Arial;mso-ansi-language:EN-US;mso-fareast-language:\nZH-TW;mso-bidi-language:AR-SA\">二</span><span style=\"font-size:12.0pt;font-family:&quot;文鼎圓體M&quot;,sans-serif;mso-ascii-font-family:\nArial;mso-hansi-font-family:Arial;mso-bidi-font-family:Arial;mso-ansi-language:\nEN-US;mso-fareast-language:ZH-TW;mso-bidi-language:AR-SA\">週</span><br></th>\n\t<th style=\"width: 20%; text-align: center; border: 1px solid rgb(51, 51, 51); padding: 6px; white-space: normal; overflow-wrap: break-word; word-break: normal; box-sizing: border-box; font-weight: normal;\" scope=\"col\"><span style=\"font-size:12.0pt;font-family:&quot;文鼎圓體M&quot;,sans-serif;\nmso-ascii-font-family:Arial;mso-hansi-font-family:Arial;mso-bidi-font-family:\nArial;mso-ansi-language:EN-US;mso-fareast-language:ZH-TW;mso-bidi-language:\nAR-SA\">第</span><span style=\"font-size:12.0pt;font-family:&quot;Arial&quot;,sans-serif;\nmso-fareast-font-family:文鼎圓體M;mso-ansi-language:EN-US;mso-fareast-language:\nZH-TW;mso-bidi-language:AR-SA\"> </span><span style=\"font-size:12.0pt;\nfont-family:&quot;文鼎圓體M&quot;,sans-serif;mso-ascii-font-family:Arial;mso-hansi-font-family:\nArial;mso-bidi-font-family:Arial;mso-ansi-language:EN-US;mso-fareast-language:\nZH-TW;mso-bidi-language:AR-SA\">三</span><span style=\"font-size:12.0pt;\nfont-family:&quot;Arial&quot;,sans-serif;mso-fareast-font-family:文鼎圓體M;mso-ansi-language:\nEN-US;mso-fareast-language:ZH-TW;mso-bidi-language:AR-SA\"> </span><span style=\"font-size:12.0pt;font-family:&quot;文鼎圓體M&quot;,sans-serif;mso-ascii-font-family:\nArial;mso-hansi-font-family:Arial;mso-bidi-font-family:Arial;mso-ansi-language:\nEN-US;mso-fareast-language:ZH-TW;mso-bidi-language:AR-SA\">週</span><br></th>\n\t<th style=\"width: 20%; text-align: center; border: 1px solid rgb(51, 51, 51); padding: 6px; white-space: normal; overflow-wrap: break-word; word-break: normal; box-sizing: border-box; font-weight: normal;\" scope=\"col\"><span style=\"font-size:12.0pt;font-family:&quot;文鼎圓體M&quot;,sans-serif;\nmso-ascii-font-family:Arial;mso-hansi-font-family:Arial;mso-bidi-font-family:\nArial;mso-ansi-language:EN-US;mso-fareast-language:ZH-TW;mso-bidi-language:\nAR-SA\">第</span><span style=\"font-size:12.0pt;font-family:&quot;Arial&quot;,sans-serif;\nmso-fareast-font-family:文鼎圓體M;mso-ansi-language:EN-US;mso-fareast-language:\nZH-TW;mso-bidi-language:AR-SA\"> </span><span style=\"font-size:12.0pt;\nfont-family:&quot;文鼎圓體M&quot;,sans-serif;mso-ascii-font-family:Arial;mso-hansi-font-family:\nArial;mso-bidi-font-family:Arial;mso-ansi-language:EN-US;mso-fareast-language:\nZH-TW;mso-bidi-language:AR-SA\">四</span><span style=\"font-size:12.0pt;\nfont-family:&quot;Arial&quot;,sans-serif;mso-fareast-font-family:文鼎圓體M;mso-ansi-language:\nEN-US;mso-fareast-language:ZH-TW;mso-bidi-language:AR-SA\"> </span><span style=\"font-size:12.0pt;font-family:&quot;文鼎圓體M&quot;,sans-serif;mso-ascii-font-family:\nArial;mso-hansi-font-family:Arial;mso-bidi-font-family:Arial;mso-ansi-language:\nEN-US;mso-fareast-language:ZH-TW;mso-bidi-language:AR-SA\">週<br>及 以 後</span><br></th></tr>\n<tr>\n\t<td style=\"width: 20%; text-align: center; border: 1px solid rgb(51, 51, 51); padding: 6px; white-space: normal; overflow-wrap: break-word; word-break: normal; box-sizing: border-box;\"><span style=\"font-size:7.0pt;font-family:&quot;文鼎圓體M&quot;,sans-serif;\nmso-ascii-font-family:Arial;mso-hansi-font-family:Arial;mso-bidi-font-family:\nArial;mso-ansi-language:EN-US;mso-fareast-language:ZH-TW;mso-bidi-language:\nAR-SA\"><span style=\"font-size:12.0pt;font-family:&quot;文鼎圓體M&quot;,sans-serif;\nmso-ascii-font-family:Arial;mso-hansi-font-family:Arial;mso-bidi-font-family:\nArial;mso-ansi-language:EN-US;mso-fareast-language:ZH-TW;mso-bidi-language:\nAR-SA\">早</span><span lang=\"EN-US\" style=\"font-size:12.0pt;font-family:&quot;Arial&quot;,sans-serif;\nmso-fareast-font-family:文鼎圓體M;mso-ansi-language:EN-US;mso-fareast-language:\nZH-TW;mso-bidi-language:AR-SA\"><span style=\"mso-spacerun:yes\">&nbsp; </span></span><span style=\"font-size:12.0pt;font-family:&quot;文鼎圓體M&quot;,sans-serif;mso-ascii-font-family:\nArial;mso-hansi-font-family:Arial;mso-bidi-font-family:Arial;mso-ansi-language:\nEN-US;mso-fareast-language:ZH-TW;mso-bidi-language:AR-SA\">上</span></span><br></td>\n\t<td style=\"width: 20%; text-align: center; border: 1px solid rgb(51, 51, 51); padding: 6px; white-space: normal; overflow-wrap: break-word; word-break: normal; box-sizing: border-box;\"><br></td>\n\t<td style=\"width: 20%; text-align: center; border: 1px solid rgb(51, 51, 51); padding: 6px; white-space: normal; overflow-wrap: break-word; word-break: normal; box-sizing: border-box;\"><span style=\"font-size:12.0pt;font-family:&quot;文鼎圓體M&quot;,sans-serif;\nmso-ascii-font-family:Arial;mso-hansi-font-family:Arial;mso-bidi-font-family:\nArial;mso-ansi-language:EN-US;mso-fareast-language:ZH-TW;mso-bidi-language:\nAR-SA\">一</span><span style=\"font-size:12.0pt;font-family:&quot;Arial&quot;,sans-serif;\nmso-fareast-font-family:文鼎圓體M;mso-ansi-language:EN-US;mso-fareast-language:\nZH-TW;mso-bidi-language:AR-SA\"> </span><span style=\"font-size:12.0pt;\nfont-family:&quot;文鼎圓體M&quot;,sans-serif;mso-ascii-font-family:Arial;mso-hansi-font-family:\nArial;mso-bidi-font-family:Arial;mso-ansi-language:EN-US;mso-fareast-language:\nZH-TW;mso-bidi-language:AR-SA\">錠</span><br></td>\n\t<td style=\"width: 20%; text-align: center; border: 1px solid rgb(51, 51, 51); padding: 6px; white-space: normal; overflow-wrap: break-word; word-break: normal; box-sizing: border-box;\"><span style=\"font-size:12.0pt;font-family:&quot;文鼎圓體M&quot;,sans-serif;\nmso-ascii-font-family:Arial;mso-hansi-font-family:Arial;mso-bidi-font-family:\nArial;mso-ansi-language:EN-US;mso-fareast-language:ZH-TW;mso-bidi-language:\nAR-SA\">一</span><span style=\"font-size:12.0pt;font-family:&quot;Arial&quot;,sans-serif;\nmso-fareast-font-family:文鼎圓體M;mso-ansi-language:EN-US;mso-fareast-language:\nZH-TW;mso-bidi-language:AR-SA\"> </span><span style=\"font-size:12.0pt;\nfont-family:&quot;文鼎圓體M&quot;,sans-serif;mso-ascii-font-family:Arial;mso-hansi-font-family:\nArial;mso-bidi-font-family:Arial;mso-ansi-language:EN-US;mso-fareast-language:\nZH-TW;mso-bidi-language:AR-SA\">錠</span><br></td>\n\t<td style=\"width: 20%; text-align: center; border: 1px solid rgb(51, 51, 51); padding: 6px; white-space: normal; overflow-wrap: break-word; word-break: normal; box-sizing: border-box;\"><span style=\"font-size:12.0pt;font-family:&quot;文鼎圓體M&quot;,sans-serif;\nmso-ascii-font-family:Arial;mso-hansi-font-family:Arial;mso-bidi-font-family:\nArial;mso-ansi-language:EN-US;mso-fareast-language:ZH-TW;mso-bidi-language:\nAR-SA\">二</span><span style=\"font-size:12.0pt;font-family:&quot;Arial&quot;,sans-serif;\nmso-fareast-font-family:文鼎圓體M;mso-ansi-language:EN-US;mso-fareast-language:\nZH-TW;mso-bidi-language:AR-SA\"> </span><span style=\"font-size:12.0pt;\nfont-family:&quot;文鼎圓體M&quot;,sans-serif;mso-ascii-font-family:Arial;mso-hansi-font-family:\nArial;mso-bidi-font-family:Arial;mso-ansi-language:EN-US;mso-fareast-language:\nZH-TW;mso-bidi-language:AR-SA\">錠</span><br></td></tr>\n<tr>\n\t<td style=\"width: 20%; text-align: center; border: 1px solid rgb(51, 51, 51); padding: 6px; white-space: normal; overflow-wrap: break-word; word-break: normal; box-sizing: border-box;\"><span style=\"font-size:12.0pt;font-family:&quot;文鼎圓體M&quot;,sans-serif;\nmso-ascii-font-family:Arial;mso-hansi-font-family:Arial;mso-bidi-font-family:\nArial;mso-ansi-language:EN-US;mso-fareast-language:ZH-TW;mso-bidi-language:\nAR-SA\">晚</span><span lang=\"EN-US\" style=\"font-size:12.0pt;font-family:&quot;Arial&quot;,sans-serif;\nmso-fareast-font-family:文鼎圓體M;mso-ansi-language:EN-US;mso-fareast-language:\nZH-TW;mso-bidi-language:AR-SA\"><span style=\"mso-spacerun:yes\">&nbsp;&nbsp;</span></span><span style=\"font-size:12.0pt;font-family:&quot;文鼎圓體M&quot;,sans-serif;mso-ascii-font-family:\nArial;mso-hansi-font-family:Arial;mso-bidi-font-family:Arial;mso-ansi-language:\nEN-US;mso-fareast-language:ZH-TW;mso-bidi-language:AR-SA\">上</span><br></td>\n\t<td style=\"width: 20%; text-align: center; border: 1px solid rgb(51, 51, 51); padding: 6px; white-space: normal; overflow-wrap: break-word; word-break: normal; box-sizing: border-box;\"><span style=\"font-size:12.0pt;font-family:&quot;文鼎圓體M&quot;,sans-serif;\nmso-ascii-font-family:Arial;mso-hansi-font-family:Arial;mso-bidi-font-family:\nArial;mso-ansi-language:EN-US;mso-fareast-language:ZH-TW;mso-bidi-language:\nAR-SA\">一</span><span style=\"font-size:12.0pt;font-family:&quot;Arial&quot;,sans-serif;\nmso-fareast-font-family:文鼎圓體M;mso-ansi-language:EN-US;mso-fareast-language:\nZH-TW;mso-bidi-language:AR-SA\"> </span><span style=\"font-size:12.0pt;\nfont-family:&quot;文鼎圓體M&quot;,sans-serif;mso-ascii-font-family:Arial;mso-hansi-font-family:\nArial;mso-bidi-font-family:Arial;mso-ansi-language:EN-US;mso-fareast-language:\nZH-TW;mso-bidi-language:AR-SA\">錠</span><br></td>\n\t<td style=\"width: 20%; text-align: center; border: 1px solid rgb(51, 51, 51); padding: 6px; white-space: normal; overflow-wrap: break-word; word-break: normal; box-sizing: border-box;\"><span style=\"font-size:12.0pt;font-family:&quot;文鼎圓體M&quot;,sans-serif;\nmso-ascii-font-family:Arial;mso-hansi-font-family:Arial;mso-bidi-font-family:\nArial;mso-ansi-language:EN-US;mso-fareast-language:ZH-TW;mso-bidi-language:\nAR-SA\">一</span><span style=\"font-size:12.0pt;font-family:&quot;Arial&quot;,sans-serif;\nmso-fareast-font-family:文鼎圓體M;mso-ansi-language:EN-US;mso-fareast-language:\nZH-TW;mso-bidi-language:AR-SA\"> </span><span style=\"font-size:12.0pt;\nfont-family:&quot;文鼎圓體M&quot;,sans-serif;mso-ascii-font-family:Arial;mso-hansi-font-family:\nArial;mso-bidi-font-family:Arial;mso-ansi-language:EN-US;mso-fareast-language:\nZH-TW;mso-bidi-language:AR-SA\">錠</span><br></td>\n\t<td style=\"width: 20%; text-align: center; border: 1px solid rgb(51, 51, 51); padding: 6px; white-space: normal; overflow-wrap: break-word; word-break: normal; box-sizing: border-box;\"><span style=\"font-size:12.0pt;font-family:&quot;文鼎圓體M&quot;,sans-serif;\nmso-ascii-font-family:Arial;mso-hansi-font-family:Arial;mso-bidi-font-family:\nArial;mso-ansi-language:EN-US;mso-fareast-language:ZH-TW;mso-bidi-language:\nAR-SA\">二</span><span style=\"font-size:12.0pt;font-family:&quot;Arial&quot;,sans-serif;\nmso-fareast-font-family:文鼎圓體M;mso-ansi-language:EN-US;mso-fareast-language:\nZH-TW;mso-bidi-language:AR-SA\"> </span><span style=\"font-size:12.0pt;\nfont-family:&quot;文鼎圓體M&quot;,sans-serif;mso-ascii-font-family:Arial;mso-hansi-font-family:\nArial;mso-bidi-font-family:Arial;mso-ansi-language:EN-US;mso-fareast-language:\nZH-TW;mso-bidi-language:AR-SA\">錠</span><br></td>\n\t<td style=\"width: 20%; text-align: center; border: 1px solid rgb(51, 51, 51); padding: 6px; white-space: normal; overflow-wrap: break-word; word-break: normal; box-sizing: border-box;\"><span style=\"font-size:12.0pt;font-family:&quot;文鼎圓體M&quot;,sans-serif;\nmso-ascii-font-family:Arial;mso-hansi-font-family:Arial;mso-bidi-font-family:\nArial;mso-ansi-language:EN-US;mso-fareast-language:ZH-TW;mso-bidi-language:\nAR-SA\">二</span><span style=\"font-size:12.0pt;font-family:&quot;Arial&quot;,sans-serif;\nmso-fareast-font-family:文鼎圓體M;mso-ansi-language:EN-US;mso-fareast-language:\nZH-TW;mso-bidi-language:AR-SA\"> </span><span style=\"font-size:12.0pt;\nfont-family:&quot;文鼎圓體M&quot;,sans-serif;mso-ascii-font-family:Arial;mso-hansi-font-family:\nArial;mso-bidi-font-family:Arial;mso-ansi-language:EN-US;mso-fareast-language:\nZH-TW;mso-bidi-language:AR-SA\">錠</span><br></td></tr></tbody></table><p style=\"text-align:justify;\">&nbsp; &nbsp; &nbsp; 假如使用本藥治療二個月後無反應的話則可增加劑量至每天3g。</p><p style=\"text-align:justify;\">&nbsp; &nbsp; &nbsp; 小孩：目前無足夠之資料可建議幼年型慢性關節炎（Juvenile chronic arthritis）之劑量。</p>",
+          "search_text": "3.1\n用法用量\n劑量應依病人之反應及適應情形而調整，對於未曾使用過本藥之病患建議先以低劑量開始，然後慢慢增加劑量，腸溶錠切勿咬碎。 發炎性腸道疾病（Inflammatory Bowl Diseases）： 發作期： 成人：嚴重發作－每次2～4錠，每天3～4次，可與類固醇併用。 中度發作－每次2錠，每天3～4次。 小孩：每天每公斤體重40～60mg，分成3～6次服用。 預防復發： 成人：平常維持每天2錠，每天2～3次，若惡化則增加每天3～4次。 小孩：每天每公斤體重20～30mg，分成3～6次服用。 類風濕性關節炎（Rheumatoid Arthritis）： 經驗顯示臨床效果可於使用一至二個月出現，使用時建議併用非類固醇類止痛劑直至藥效出現。Sulfasalazine長期使用有效且忍受性良好。 成人：每天2錠，每天2次，即一天2g，開始使用本藥時請依下表建議： 第 一 週 第 二週 第 三 週 第 四 週 及 以 後 早 上 一 錠 一 錠 二 錠 晚 上 一 錠 一 錠 二 錠 二 錠 假如使用本藥治療二個月後無反應的話則可增加劑量至每天3g。 小孩：目前無足夠之資料可建議幼年型慢性關節炎（Juvenile chronic arthritis）之劑量。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.2",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.2",
+          "title": "調製方式",
+          "title_html": "調製方式",
+          "path": [
+            "用法及用量",
+            "調製方式"
+          ],
+          "content_text": "目前尚無資訊。",
+          "content_html": "<p style=\"text-align:justify;\">目前尚無資訊。</p>",
+          "search_text": "3.2\n調製方式\n目前尚無資訊。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.3",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.3",
+          "title": "特殊族群用法用量",
+          "title_html": "特殊族群用法用量",
+          "path": [
+            "用法及用量",
+            "特殊族群用法用量"
+          ],
+          "content_text": "目前尚無資訊。",
+          "content_html": "<p style=\"text-align:justify;\">目前尚無資訊。</p>",
+          "search_text": "3.3\n特殊族群用法用量\n目前尚無資訊。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "4",
+          "parent_id": null,
+          "level": 1,
+          "number": "4",
+          "title": "禁忌",
+          "title_html": "禁忌",
+          "path": [
+            "禁忌"
+          ],
+          "content_text": "(依文獻記載) 對磺胺類或乙醯水楊酸類藥物過敏者。 急性間歇性吡咯紫質沉著症（Acute intermittent porphyria）。",
+          "content_html": "<p style=\"text-align:justify;\"><strong>(依文獻記載)</strong></p><ul><li>對磺胺類或乙醯水楊酸類藥物過敏者。</li><li>急性間歇性吡咯紫質沉著症（Acute intermittent porphyria）。</li></ul>",
+          "search_text": "4\n禁忌\n(依文獻記載) 對磺胺類或乙醯水楊酸類藥物過敏者。 急性間歇性吡咯紫質沉著症（Acute intermittent porphyria）。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": true
+          }
+        },
+        {
+          "id": "5",
+          "parent_id": null,
+          "level": 1,
+          "number": "5",
+          "title": "警語及注意事項",
+          "title_html": "警語及注意事項",
+          "path": [
+            "警語及注意事項"
+          ],
+          "content_text": "(依文獻記載)",
+          "content_html": "<p><strong>(依文獻記載)</strong></p>",
+          "search_text": "5\n警語及注意事項\n(依文獻記載)",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": true
+          }
+        },
+        {
+          "id": "5.1",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.1",
+          "title": "警語/注意事項",
+          "title_html": "警語/注意事項",
+          "path": [
+            "警語及注意事項",
+            "警語/注意事項"
+          ],
+          "content_text": "曾有骨髓抑制（bone marrow depression）或白血球減少（leukocytopenia）之副作用報告發生，通常可於開始使用藥物後三個月內出現且停藥後副作用會消失。 開始治療前應先檢查其血球數，尤其是白血球。病人應監視三個月，如此病人在臨床上若有輕微徵候即可發覺。白血球數目減少是很好之指標。 紅血球及血小板計數應於使用前及定期檢查。 腎及肝功能不良之病患應小心使用，且應定期檢查尿液及肝功能。 若有嚴重之毒性或過敏反應時，應立即停藥。 葡萄糖六磷去氫酵素（Glucose-6-phosphate dehydrogenase）缺乏之患者應密切注意有無溶血性貧血（Hemolytic anemia）發生。",
+          "content_html": "<ul><li>曾有骨髓抑制（bone marrow depression）或白血球減少（leukocytopenia）之副作用報告發生，通常可於開始使用藥物後三個月內出現且停藥後副作用會消失。</li><li>開始治療前應先檢查其血球數，尤其是白血球。病人應監視三個月，如此病人在臨床上若有輕微徵候即可發覺。白血球數目減少是很好之指標。</li><li>紅血球及血小板計數應於使用前及定期檢查。</li><li>腎及肝功能不良之病患應小心使用，且應定期檢查尿液及肝功能。</li><li>若有嚴重之毒性或過敏反應時，應立即停藥。</li><li>葡萄糖六磷去氫酵素（Glucose-6-phosphate dehydrogenase）缺乏之患者應密切注意有無溶血性貧血（Hemolytic anemia）發生。</li></ul>",
+          "search_text": "5.1\n警語/注意事項\n曾有骨髓抑制（bone marrow depression）或白血球減少（leukocytopenia）之副作用報告發生，通常可於開始使用藥物後三個月內出現且停藥後副作用會消失。 開始治療前應先檢查其血球數，尤其是白血球。病人應監視三個月，如此病人在臨床上若有輕微徵候即可發覺。白血球數目減少是很好之指標。 紅血球及血小板計數應於使用前及定期檢查。 腎及肝功能不良之病患應小心使用，且應定期檢查尿液及肝功能。 若有嚴重之毒性或過敏反應時，應立即停藥。 葡萄糖六磷去氫酵素（Glucose-6-phosphate dehydrogenase）缺乏之患者應密切注意有無溶血性貧血（Hemolytic anemia）發生。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.2",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.2",
+          "title": "藥物濫用及依賴性",
+          "title_html": "藥物濫用及依賴性",
+          "path": [
+            "警語及注意事項",
+            "藥物濫用及依賴性"
+          ],
+          "content_text": "目前尚無資訊。",
+          "content_html": "<p style=\"text-align:justify;\"><strong>目前尚無資訊。</strong></p>",
+          "search_text": "5.2\n藥物濫用及依賴性\n目前尚無資訊。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.3",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.3",
+          "title": "操作機械能力",
+          "title_html": "操作機械能力",
+          "path": [
+            "警語及注意事項",
+            "操作機械能力"
+          ],
+          "content_text": "目前尚無資訊。",
+          "content_html": "<p style=\"text-align:justify;\"><strong>目前尚無資訊。</strong></p>",
+          "search_text": "5.3\n操作機械能力\n目前尚無資訊。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.4",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.4",
+          "title": "實驗室檢測",
+          "title_html": "實驗室檢測",
+          "path": [
+            "警語及注意事項",
+            "實驗室檢測"
+          ],
+          "content_text": "目前尚無資訊。",
+          "content_html": "<p style=\"text-align:justify;\"><strong>目前尚無資訊。</strong></p>",
+          "search_text": "5.4\n實驗室檢測\n目前尚無資訊。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.5",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.5",
+          "title": "其他注意事項",
+          "title_html": "其他注意事項",
+          "path": [
+            "警語及注意事項",
+            "其他注意事項"
+          ],
+          "content_text": "目前尚無資訊。",
+          "content_html": "<p style=\"text-align:justify;\"><strong>目前尚無資訊。</strong></p>",
+          "search_text": "5.5\n其他注意事項\n目前尚無資訊。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6",
+          "parent_id": null,
+          "level": 1,
+          "number": "6",
+          "title": "特殊族群注意事項",
+          "title_html": "特殊族群注意事項",
+          "path": [
+            "特殊族群注意事項"
+          ],
+          "content_text": "(依文獻記載)",
+          "content_html": "<p><strong>(依文獻記載)</strong></p>",
+          "search_text": "6\n特殊族群注意事項\n(依文獻記載)",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": true
+          }
+        },
+        {
+          "id": "6.1",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.1",
+          "title": "懷孕",
+          "title_html": "懷孕",
+          "path": [
+            "特殊族群注意事項",
+            "懷孕"
+          ],
+          "content_text": "長期之臨床研究及使用顯示無任何致畸胎性（Teratogenecity）與Sulfasalazine有關聯。",
+          "content_html": "<p style=\"text-align:justify;\">長期之臨床研究及使用顯示無任何致畸胎性（Teratogenecity）與Sulfasalazine有關聯。</p>",
+          "search_text": "6.1\n懷孕\n長期之臨床研究及使用顯示無任何致畸胎性（Teratogenecity）與Sulfasalazine有關聯。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.2",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.2",
+          "title": "哺乳",
+          "title_html": "哺乳",
+          "path": [
+            "特殊族群注意事項",
+            "哺乳"
+          ],
+          "content_text": "Sulfasalazine進入乳汁之量極少，而其代謝物Sulfapyridine分泌至乳汁的濃度約為血中濃度之40%。然於治療劑量下哺乳幼兒產生核質性黃疸（Kernicterus）之危險性很低。",
+          "content_html": "<p style=\"text-align:justify;\">Sulfasalazine進入乳汁之量極少，而其代謝物Sulfapyridine分泌至乳汁的濃度約為血中濃度之40%。然於治療劑量下哺乳幼兒產生核質性黃疸（Kernicterus）之危險性很低。</p>",
+          "search_text": "6.2\n哺乳\nSulfasalazine進入乳汁之量極少，而其代謝物Sulfapyridine分泌至乳汁的濃度約為血中濃度之40%。然於治療劑量下哺乳幼兒產生核質性黃疸（Kernicterus）之危險性很低。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.3",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.3",
+          "title": "有生育能力的女性與男性",
+          "title_html": "有生育能力的女性與男性",
+          "path": [
+            "特殊族群注意事項",
+            "有生育能力的女性與男性"
+          ],
+          "content_text": "目前尚無資訊。",
+          "content_html": "<p style=\"text-align:justify;\"><strong>目前尚無資訊。</strong></p>",
+          "search_text": "6.3\n有生育能力的女性與男性\n目前尚無資訊。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.4",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.4",
+          "title": "小兒",
+          "title_html": "小兒",
+          "path": [
+            "特殊族群注意事項",
+            "小兒"
+          ],
+          "content_text": "目前尚無資訊。",
+          "content_html": "<p style=\"text-align:justify;\"><strong>目前尚無資訊。</strong></p>",
+          "search_text": "6.4\n小兒\n目前尚無資訊。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.5",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.5",
+          "title": "老年人",
+          "title_html": "老年人",
+          "path": [
+            "特殊族群注意事項",
+            "老年人"
+          ],
+          "content_text": "目前尚無資訊。",
+          "content_html": "<p style=\"text-align:justify;\"><strong>目前尚無資訊。</strong></p>",
+          "search_text": "6.5\n老年人\n目前尚無資訊。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.6",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.6",
+          "title": "肝功能不全",
+          "title_html": "肝功能不全",
+          "path": [
+            "特殊族群注意事項",
+            "肝功能不全"
+          ],
+          "content_text": "目前尚無資訊。",
+          "content_html": "<p style=\"text-align:justify;\"><strong>目前尚無資訊。</strong></p>",
+          "search_text": "6.6\n肝功能不全\n目前尚無資訊。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.7",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.7",
+          "title": "腎功能不全",
+          "title_html": "腎功能不全",
+          "path": [
+            "特殊族群注意事項",
+            "腎功能不全"
+          ],
+          "content_text": "目前尚無資訊。",
+          "content_html": "<p style=\"text-align:justify;\"><strong>目前尚無資訊。</strong></p>",
+          "search_text": "6.7\n腎功能不全\n目前尚無資訊。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.8",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.8",
+          "title": "其他族群",
+          "title_html": "其他族群",
+          "path": [
+            "特殊族群注意事項",
+            "其他族群"
+          ],
+          "content_text": "目前尚無資訊。",
+          "content_html": "<p style=\"text-align:justify;\"><strong>目前尚無資訊。</strong></p>",
+          "search_text": "6.8\n其他族群\n目前尚無資訊。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "7",
+          "parent_id": null,
+          "level": 1,
+          "number": "7",
+          "title": "交互作用",
+          "title_html": "交互作用",
+          "path": [
+            "交互作用"
+          ],
+          "content_text": "(依文獻記載) 曾有降低Digoxin吸收之報告。 會抑制葉酸鹽類（Folate）之吸收。",
+          "content_html": "<p><strong>(依文獻記載)</strong></p><ul><li>曾有降低Digoxin吸收之報告。</li><li>會抑制葉酸鹽類（Folate）之吸收。</li></ul>",
+          "search_text": "7\n交互作用\n(依文獻記載) 曾有降低Digoxin吸收之報告。 會抑制葉酸鹽類（Folate）之吸收。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": true
+          }
+        },
+        {
+          "id": "8",
+          "parent_id": null,
+          "level": 1,
+          "number": "8",
+          "title": "副作用/不良反應",
+          "title_html": "副作用/不良反應",
+          "path": [
+            "副作用/不良反應"
+          ],
+          "content_text": "(依文獻記載)",
+          "content_html": "<p><strong>(依文獻記載)</strong></p>",
+          "search_text": "8\n副作用/不良反應\n(依文獻記載)",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": true
+          }
+        },
+        {
+          "id": "8.1",
+          "parent_id": "8",
+          "level": 2,
+          "number": "8.1",
+          "title": "臨床重要副作用/不良反應",
+          "title_html": "臨床重要副作用/不良反應",
+          "path": [
+            "副作用/不良反應",
+            "臨床重要副作用/不良反應"
+          ],
+          "content_text": "由於疾病本身會有一些症狀與藥物之副作用相同，因此不易評估是否藥物引起，此外有些副作用有藥量依存性（Dose dependent），減低劑量可減輕副作用。 最常見之副作用有： 噁心、食慾不振、體溫上昇、紅斑、癢、頭痛。 其它少見之副作用通常與劑量有關，如下： 血液 紅血球異常（溶血性貧血症，巨細胞血球），發疳 腸胃 胃壓迫、腹痛 中樞神經 暈眩、耳鳴 腎臟 蛋白尿、血尿 皮膚 皮膚變黃 下列少見之副作用通常與劑量無關： 血液 骨髓抑制，如：Leucocytopenia, Agranulocytosis, Thrombocytopenia 腸胃 肝炎、胰炎 中樞神經 Peripheral neuropathy 皮膚 蕁麻疹、紅斑，Stevens-Johnson syndrome ，剝落性皮膚炎，表皮潰爛（Lyell’s syndrome），光過敏 肺 肺併發症如咳嗽、發燒、纖維性肺囊，Dyspnoea，Eosinophilia 生殖力（男性） 精蟲稀少之不孕症，停藥可恢復 其他過敏性反應 眼球周邊水腫、血清病、LE症候群，腎病症候群。",
+          "content_html": "<p style=\"text-align:justify;\">由於疾病本身會有一些症狀與藥物之副作用相同，因此不易評估是否藥物引起，此外有些副作用有藥量依存性（Dose dependent），減低劑量可減輕副作用。<br>最常見之副作用有：</p><p style=\"text-align:justify;\">噁心、食慾不振、體溫上昇、紅斑、癢、頭痛。</p><p style=\"text-align:justify;\">&nbsp;<br></p><p style=\"text-align:justify;\">其它少見之副作用通常與劑量有關，如下：</p><figure class=\"table\"><table><tbody><tr><th style=\"border-style: none solid none none; border-right-width: 1.5pt; border-right-color: windowtext; height: 5.9pt; padding: 0cm 5.4pt; vertical-align: top; width: 84.5pt; font-weight: normal; text-align: left;\" scope=\"col\"><p style=\"text-align:justify;\">血液</p></th><th style=\"height: 5.9pt; padding: 0cm 5.4pt; vertical-align: top; width: 309.25pt; font-weight: normal; text-align: left;\" scope=\"col\"><p style=\"text-align:justify;\">紅血球異常（溶血性貧血症，巨細胞血球），發疳</p></th></tr><tr><td style=\"border-bottom-style:none;border-left-style:none;border-right:1.5pt solid windowtext;border-top-style:none;height:5.9pt;padding:0cm 5.4pt;vertical-align:top;width:84.5pt;\"><p style=\"text-align:justify;\">腸胃</p></td><td style=\"height:5.9pt;padding:0cm 5.4pt;vertical-align:top;width:309.25pt;\"><p style=\"text-align:justify;\">胃壓迫、腹痛</p></td></tr><tr><td style=\"border-bottom-style:none;border-left-style:none;border-right:1.5pt solid windowtext;border-top-style:none;height:5.55pt;padding:0cm 5.4pt;vertical-align:top;width:84.5pt;\"><p style=\"text-align:justify;\">中樞神經</p></td><td style=\"height:5.55pt;padding:0cm 5.4pt;vertical-align:top;width:309.25pt;\"><p style=\"text-align:justify;\">暈眩、耳鳴</p></td></tr><tr><td style=\"border-bottom-style:none;border-left-style:none;border-right:1.5pt solid windowtext;border-top-style:none;height:5.9pt;padding:0cm 5.4pt;vertical-align:top;width:84.5pt;\"><p style=\"text-align:justify;\">腎臟</p></td><td style=\"height:5.9pt;padding:0cm 5.4pt;vertical-align:top;width:309.25pt;\"><p style=\"text-align:justify;\">蛋白尿、血尿</p></td></tr><tr><td style=\"border-bottom-style:none;border-left-style:none;border-right:1.5pt solid windowtext;border-top-style:none;height:5.9pt;padding:0cm 5.4pt;vertical-align:top;width:84.5pt;\"><p style=\"text-align:justify;\">皮膚</p></td><td style=\"height:5.9pt;padding:0cm 5.4pt;vertical-align:top;width:309.25pt;\"><p style=\"text-align:justify;\">皮膚變黃</p></td></tr></tbody></table></figure><p style=\"text-align:justify;\">&nbsp;<br></p><p style=\"text-align:justify;\">下列少見之副作用通常與劑量無關：</p><figure class=\"table\"><table><tbody><tr><th style=\"border-style: none solid none none; border-right-width: 1.5pt; border-right-color: windowtext; height: 5.9pt; padding: 0cm 5.4pt; vertical-align: top; width: 84.5pt; font-weight: normal; text-align: left;\" scope=\"col\"><p style=\"text-align:justify;\">血液</p></th><th style=\"height: 5.9pt; padding: 0cm 5.4pt; vertical-align: top; width: 309.25pt; font-weight: normal; text-align: left;\" scope=\"col\"><p style=\"text-align:justify;\">骨髓抑制，如：Leucocytopenia, Agranulocytosis, Thrombocytopenia</p></th></tr><tr><td style=\"border-bottom-style:none;border-left-style:none;border-right:1.5pt solid windowtext;border-top-style:none;height:5.9pt;padding:0cm 5.4pt;vertical-align:top;width:84.5pt;\"><p style=\"text-align:justify;\">腸胃</p></td><td style=\"height:5.9pt;padding:0cm 5.4pt;vertical-align:top;width:309.25pt;\"><p style=\"text-align:justify;\">肝炎、胰炎</p></td></tr><tr><td style=\"border-bottom-style:none;border-left-style:none;border-right:1.5pt solid windowtext;border-top-style:none;height:5.55pt;padding:0cm 5.4pt;vertical-align:top;width:84.5pt;\"><p style=\"text-align:justify;\">中樞神經</p></td><td style=\"height:5.55pt;padding:0cm 5.4pt;vertical-align:top;width:309.25pt;\"><p style=\"text-align:justify;\">Peripheral neuropathy</p></td></tr><tr><td style=\"border-bottom-style:none;border-left-style:none;border-right:1.5pt solid windowtext;border-top-style:none;height:5.9pt;padding:0cm 5.4pt;vertical-align:top;width:84.5pt;\"><p style=\"text-align:justify;\">皮膚</p></td><td style=\"height:5.9pt;padding:0cm 5.4pt;vertical-align:top;width:309.25pt;\"><p style=\"text-align:justify;\">蕁麻疹、紅斑，Stevens-Johnson syndrome&nbsp;，剝落性皮膚炎，表皮潰爛（Lyell’s syndrome），光過敏</p></td></tr><tr><td style=\"border-bottom-style:none;border-left-style:none;border-right:1.5pt solid windowtext;border-top-style:none;height:5.9pt;padding:0cm 5.4pt;vertical-align:top;width:84.5pt;\"><p style=\"text-align:justify;\">肺</p></td><td style=\"height:5.9pt;padding:0cm 5.4pt;vertical-align:top;width:309.25pt;\"><p style=\"text-align:justify;\">肺併發症如咳嗽、發燒、纖維性肺囊，Dyspnoea，Eosinophilia</p></td></tr><tr><td style=\"border-bottom-style:none;border-left-style:none;border-right:1.5pt solid windowtext;border-top-style:none;height:5.9pt;padding:0cm 5.4pt;vertical-align:top;width:84.5pt;\"><p style=\"text-align:justify;\">生殖力（男性）</p></td><td style=\"height:5.9pt;padding:0cm 5.4pt;vertical-align:top;width:309.25pt;\"><p style=\"text-align:justify;\">精蟲稀少之不孕症，停藥可恢復</p></td></tr><tr><td style=\"border-bottom-style:none;border-left-style:none;border-right:1.5pt solid windowtext;border-top-style:none;height:5.9pt;padding:0cm 5.4pt;vertical-align:top;width:84.5pt;\"><p style=\"text-align:justify;\">其他過敏性反應</p></td><td style=\"height:5.9pt;padding:0cm 5.4pt;vertical-align:top;width:309.25pt;\"><p style=\"text-align:justify;\">眼球周邊水腫、血清病、LE症候群，腎病症候群。</p></td></tr></tbody></table></figure><p style=\"text-align:justify;\">&nbsp; &nbsp;<br></p>",
+          "search_text": "8.1\n臨床重要副作用/不良反應\n由於疾病本身會有一些症狀與藥物之副作用相同，因此不易評估是否藥物引起，此外有些副作用有藥量依存性（Dose dependent），減低劑量可減輕副作用。 最常見之副作用有： 噁心、食慾不振、體溫上昇、紅斑、癢、頭痛。 其它少見之副作用通常與劑量有關，如下： 血液 紅血球異常（溶血性貧血症，巨細胞血球），發疳 腸胃 胃壓迫、腹痛 中樞神經 暈眩、耳鳴 腎臟 蛋白尿、血尿 皮膚 皮膚變黃 下列少見之副作用通常與劑量無關： 血液 骨髓抑制，如：Leucocytopenia, Agranulocytosis, Thrombocytopenia 腸胃 肝炎、胰炎 中樞神經 Peripheral neuropathy 皮膚 蕁麻疹、紅斑，Stevens-Johnson syndrome ，剝落性皮膚炎，表皮潰爛（Lyell’s syndrome），光過敏 肺 肺併發症如咳嗽、發燒、纖維性肺囊，Dyspnoea，Eosinophilia 生殖力（男性） 精蟲稀少之不孕症，停藥可恢復 其他過敏性反應 眼球周邊水腫、血清病、LE症候群，腎病症候群。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "8.2",
+          "parent_id": "8",
+          "level": 2,
+          "number": "8.2",
+          "title": "臨床試驗經驗",
+          "title_html": "臨床試驗經驗",
+          "path": [
+            "副作用/不良反應",
+            "臨床試驗經驗"
+          ],
+          "content_text": "目前尚無資訊。",
+          "content_html": "<p style=\"text-align:justify;\"><strong>目前尚無資訊。</strong></p>",
+          "search_text": "8.2\n臨床試驗經驗\n目前尚無資訊。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "8.3",
+          "parent_id": "8",
+          "level": 2,
+          "number": "8.3",
+          "title": "上市後經驗",
+          "title_html": "上市後經驗",
+          "path": [
+            "副作用/不良反應",
+            "上市後經驗"
+          ],
+          "content_text": "目前尚無資訊。",
+          "content_html": "<p style=\"text-align:justify;\"><strong>目前尚無資訊。</strong></p>",
+          "search_text": "8.3\n上市後經驗\n目前尚無資訊。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "9",
+          "parent_id": null,
+          "level": 1,
+          "number": "9",
+          "title": "過量",
+          "title_html": "過量",
+          "path": [
+            "過量"
+          ],
+          "content_text": "(依文獻記載) 過量之症狀為噁心、嘔吐。",
+          "content_html": "<p><strong>(依文獻記載)</strong></p><p style=\"text-align:justify;\">過量之症狀為噁心、嘔吐。</p>",
+          "search_text": "9\n過量\n(依文獻記載) 過量之症狀為噁心、嘔吐。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": true
+          }
+        },
+        {
+          "id": "10",
+          "parent_id": null,
+          "level": 1,
+          "number": "10",
+          "title": "藥理特性",
+          "title_html": "藥理特性",
+          "path": [
+            "藥理特性"
+          ],
+          "content_text": "(依文獻記載)",
+          "content_html": "<p><strong>(依文獻記載)</strong></p>",
+          "search_text": "10\n藥理特性\n(依文獻記載)",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "10.1",
+          "parent_id": "10",
+          "level": 2,
+          "number": "10.1",
+          "title": "作用機轉",
+          "title_html": "作用機轉",
+          "path": [
+            "藥理特性",
+            "作用機轉"
+          ],
+          "content_text": "Sulfasalazine係使用於發炎性腸道疾病（Inflammatory Bowl Diseases）及類風濕性關節炎（Rheumatoid Arthritis），使用腸溶錠可減少腸胃道發生副作用之比例。類風濕性關節炎僅可使用腸衣錠。Sulfasalazine於結腸被腸道細胞分解成Sulfapyridine及5-aminosalicylic acid。Sulfasalazine及其代謝物具有抗發炎，免疫抑制及抗菌作用。",
+          "content_html": "<p style=\"text-align:justify;\">Sulfasalazine係使用於發炎性腸道疾病（Inflammatory Bowl Diseases）及類風濕性關節炎（Rheumatoid Arthritis），使用腸溶錠可減少腸胃道發生副作用之比例。類風濕性關節炎僅可使用腸衣錠。Sulfasalazine於結腸被腸道細胞分解成Sulfapyridine及5-aminosalicylic acid。Sulfasalazine及其代謝物具有抗發炎，免疫抑制及抗菌作用。</p>",
+          "search_text": "10.1\n作用機轉\nSulfasalazine係使用於發炎性腸道疾病（Inflammatory Bowl Diseases）及類風濕性關節炎（Rheumatoid Arthritis），使用腸溶錠可減少腸胃道發生副作用之比例。類風濕性關節炎僅可使用腸衣錠。Sulfasalazine於結腸被腸道細胞分解成Sulfapyridine及5-aminosalicylic acid。Sulfasalazine及其代謝物具有抗發炎，免疫抑制及抗菌作用。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "10.2",
+          "parent_id": "10",
+          "level": 2,
+          "number": "10.2",
+          "title": "藥效藥理特性",
+          "title_html": "藥效藥理特性",
+          "path": [
+            "藥理特性",
+            "藥效藥理特性"
+          ],
+          "content_text": "目前尚無資訊。",
+          "content_html": "<p style=\"text-align:justify;\">目前尚無資訊。</p>",
+          "search_text": "10.2\n藥效藥理特性\n目前尚無資訊。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "10.3",
+          "parent_id": "10",
+          "level": 2,
+          "number": "10.3",
+          "title": "臨床前安全性資料",
+          "title_html": "臨床前安全性資料",
+          "path": [
+            "藥理特性",
+            "臨床前安全性資料"
+          ],
+          "content_text": "目前尚無資訊。",
+          "content_html": "<p style=\"text-align:justify;\">目前尚無資訊。</p>",
+          "search_text": "10.3\n臨床前安全性資料\n目前尚無資訊。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "11",
+          "parent_id": null,
+          "level": 1,
+          "number": "11",
+          "title": "藥物動力學特性",
+          "title_html": "藥物動力學特性",
+          "path": [
+            "藥物動力學特性"
+          ],
+          "content_text": "目前尚無資訊。",
+          "content_html": "<p>目前尚無資訊。</p>",
+          "search_text": "11\n藥物動力學特性\n目前尚無資訊。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "12",
+          "parent_id": null,
+          "level": 1,
+          "number": "12",
+          "title": "臨床試驗資料",
+          "title_html": "臨床試驗資料",
+          "path": [
+            "臨床試驗資料"
+          ],
+          "content_text": "目前尚無資訊。",
+          "content_html": "<p style=\"text-align:justify;\">目前尚無資訊。</p>",
+          "search_text": "12\n臨床試驗資料\n目前尚無資訊。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "13",
+          "parent_id": null,
+          "level": 1,
+          "number": "13",
+          "title": "包裝及儲存",
+          "title_html": "包裝及儲存",
+          "path": [
+            "包裝及儲存"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "13\n包裝及儲存",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "13.1",
+          "parent_id": "13",
+          "level": 2,
+          "number": "13.1",
+          "title": "包裝",
+          "title_html": "包裝",
+          "path": [
+            "包裝及儲存",
+            "包裝"
+          ],
+          "content_text": "12～1000錠塑膠瓶裝。",
+          "content_html": "<p style=\"text-align:justify;\">12～1000錠塑膠瓶裝。</p>",
+          "search_text": "13.1\n包裝\n12～1000錠塑膠瓶裝。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "13.2",
+          "parent_id": "13",
+          "level": 2,
+          "number": "13.2",
+          "title": "效期",
+          "title_html": "效期",
+          "path": [
+            "包裝及儲存",
+            "效期"
+          ],
+          "content_text": "如外包裝所示。",
+          "content_html": "<p style=\"text-align:justify;\">如外包裝所示。</p>",
+          "search_text": "13.2\n效期\n如外包裝所示。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "13.3",
+          "parent_id": "13",
+          "level": 2,
+          "number": "13.3",
+          "title": "儲存條件",
+          "title_html": "儲存條件",
+          "path": [
+            "包裝及儲存",
+            "儲存條件"
+          ],
+          "content_text": "貯存於15～30℃，密蓋容器。",
+          "content_html": "<p style=\"text-align:justify;\">貯存於15～30℃，密蓋容器。</p>",
+          "search_text": "13.3\n儲存條件\n貯存於15～30℃，密蓋容器。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "13.4",
+          "parent_id": "13",
+          "level": 2,
+          "number": "13.4",
+          "title": "儲存注意事項",
+          "title_html": "儲存注意事項",
+          "path": [
+            "包裝及儲存",
+            "儲存注意事項"
+          ],
+          "content_text": "目前尚無資訊。",
+          "content_html": "<p>目前尚無資訊。</p>",
+          "search_text": "13.4\n儲存注意事項\n目前尚無資訊。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "14",
+          "parent_id": null,
+          "level": 1,
+          "number": "14",
+          "title": "病人使用須知",
+          "title_html": "病人使用須知",
+          "path": [
+            "病人使用須知"
+          ],
+          "content_text": "目前尚無資訊。",
+          "content_html": "<p>目前尚無資訊。</p>",
+          "search_text": "14\n病人使用須知\n目前尚無資訊。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "15",
+          "parent_id": null,
+          "level": 1,
+          "number": "15",
+          "title": "其他",
+          "title_html": "其他",
+          "path": [
+            "其他"
+          ],
+          "content_text": "目前尚無資訊。",
+          "content_html": "<p>目前尚無資訊。</p>",
+          "search_text": "15\n其他\n目前尚無資訊。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        }
+      ],
+      "full_text": "1\n性狀\n化學名：5-[[p-(2-Pyridylsulfamoyl)phenyl]azo]salicylic acid 分子式：C18H14N4O5S 分子量：398.39 化學構造式：\n1.1\n有效成分及含量\n每顆腸溶錠含： Sulfasalazine………………………500mg\n1.2\n賦形劑\nCellulose Microcrystalline、Povidone、Aerosil、Sodium Starch Glycolate、Magnesium Stearate、Hypromellose Phthalate、Propylene Glycol、Titanium Dioxide、Sunset Yellow FCF、Talc、Tartrazine Aluminum Lake。\n1.3\n劑型\n錠劑。\n1.4\n藥品外觀\n雙凸形的橘色腸溶錠；一面刻有“ST”，另一面刻有“344”的字樣。\n2\n適應症\n潰瘍性結腸炎（Ulcerative Colitis）、Crohn’s disease、類風濕性關節炎（Rheumatoid Arthritis）。\n3\n用法及用量\n3.1\n用法用量\n劑量應依病人之反應及適應情形而調整，對於未曾使用過本藥之病患建議先以低劑量開始，然後慢慢增加劑量，腸溶錠切勿咬碎。 發炎性腸道疾病（Inflammatory Bowl Diseases）： 發作期： 成人：嚴重發作－每次2～4錠，每天3～4次，可與類固醇併用。 中度發作－每次2錠，每天3～4次。 小孩：每天每公斤體重40～60mg，分成3～6次服用。 預防復發： 成人：平常維持每天2錠，每天2～3次，若惡化則增加每天3～4次。 小孩：每天每公斤體重20～30mg，分成3～6次服用。 類風濕性關節炎（Rheumatoid Arthritis）： 經驗顯示臨床效果可於使用一至二個月出現，使用時建議併用非類固醇類止痛劑直至藥效出現。Sulfasalazine長期使用有效且忍受性良好。 成人：每天2錠，每天2次，即一天2g，開始使用本藥時請依下表建議： 第 一 週 第 二週 第 三 週 第 四 週 及 以 後 早 上 一 錠 一 錠 二 錠 晚 上 一 錠 一 錠 二 錠 二 錠 假如使用本藥治療二個月後無反應的話則可增加劑量至每天3g。 小孩：目前無足夠之資料可建議幼年型慢性關節炎（Juvenile chronic arthritis）之劑量。\n3.2\n調製方式\n目前尚無資訊。\n3.3\n特殊族群用法用量\n目前尚無資訊。\n4\n禁忌\n(依文獻記載) 對磺胺類或乙醯水楊酸類藥物過敏者。 急性間歇性吡咯紫質沉著症（Acute intermittent porphyria）。\n5\n警語及注意事項\n(依文獻記載)\n5.1\n警語/注意事項\n曾有骨髓抑制（bone marrow depression）或白血球減少（leukocytopenia）之副作用報告發生，通常可於開始使用藥物後三個月內出現且停藥後副作用會消失。 開始治療前應先檢查其血球數，尤其是白血球。病人應監視三個月，如此病人在臨床上若有輕微徵候即可發覺。白血球數目減少是很好之指標。 紅血球及血小板計數應於使用前及定期檢查。 腎及肝功能不良之病患應小心使用，且應定期檢查尿液及肝功能。 若有嚴重之毒性或過敏反應時，應立即停藥。 葡萄糖六磷去氫酵素（Glucose-6-phosphate dehydrogenase）缺乏之患者應密切注意有無溶血性貧血（Hemolytic anemia）發生。\n5.2\n藥物濫用及依賴性\n目前尚無資訊。\n5.3\n操作機械能力\n目前尚無資訊。\n5.4\n實驗室檢測\n目前尚無資訊。\n5.5\n其他注意事項\n目前尚無資訊。\n6\n特殊族群注意事項\n(依文獻記載)\n6.1\n懷孕\n長期之臨床研究及使用顯示無任何致畸胎性（Teratogenecity）與Sulfasalazine有關聯。\n6.2\n哺乳\nSulfasalazine進入乳汁之量極少，而其代謝物Sulfapyridine分泌至乳汁的濃度約為血中濃度之40%。然於治療劑量下哺乳幼兒產生核質性黃疸（Kernicterus）之危險性很低。\n6.3\n有生育能力的女性與男性\n目前尚無資訊。\n6.4\n小兒\n目前尚無資訊。\n6.5\n老年人\n目前尚無資訊。\n6.6\n肝功能不全\n目前尚無資訊。\n6.7\n腎功能不全\n目前尚無資訊。\n6.8\n其他族群\n目前尚無資訊。\n7\n交互作用\n(依文獻記載) 曾有降低Digoxin吸收之報告。 會抑制葉酸鹽類（Folate）之吸收。\n8\n副作用/不良反應\n(依文獻記載)\n8.1\n臨床重要副作用/不良反應\n由於疾病本身會有一些症狀與藥物之副作用相同，因此不易評估是否藥物引起，此外有些副作用有藥量依存性（Dose dependent），減低劑量可減輕副作用。 最常見之副作用有： 噁心、食慾不振、體溫上昇、紅斑、癢、頭痛。 其它少見之副作用通常與劑量有關，如下： 血液 紅血球異常（溶血性貧血症，巨細胞血球），發疳 腸胃 胃壓迫、腹痛 中樞神經 暈眩、耳鳴 腎臟 蛋白尿、血尿 皮膚 皮膚變黃 下列少見之副作用通常與劑量無關： 血液 骨髓抑制，如：Leucocytopenia, Agranulocytosis, Thrombocytopenia 腸胃 肝炎、胰炎 中樞神經 Peripheral neuropathy 皮膚 蕁麻疹、紅斑，Stevens-Johnson syndrome ，剝落性皮膚炎，表皮潰爛（Lyell’s syndrome），光過敏 肺 肺併發症如咳嗽、發燒、纖維性肺囊，Dyspnoea，Eosinophilia 生殖力（男性） 精蟲稀少之不孕症，停藥可恢復 其他過敏性反應 眼球周邊水腫、血清病、LE症候群，腎病症候群。\n8.2\n臨床試驗經驗\n目前尚無資訊。\n8.3\n上市後經驗\n目前尚無資訊。\n9\n過量\n(依文獻記載) 過量之症狀為噁心、嘔吐。\n10\n藥理特性\n(依文獻記載)\n10.1\n作用機轉\nSulfasalazine係使用於發炎性腸道疾病（Inflammatory Bowl Diseases）及類風濕性關節炎（Rheumatoid Arthritis），使用腸溶錠可減少腸胃道發生副作用之比例。類風濕性關節炎僅可使用腸衣錠。Sulfasalazine於結腸被腸道細胞分解成Sulfapyridine及5-aminosalicylic acid。Sulfasalazine及其代謝物具有抗發炎，免疫抑制及抗菌作用。\n10.2\n藥效藥理特性\n目前尚無資訊。\n10.3\n臨床前安全性資料\n目前尚無資訊。\n11\n藥物動力學特性\n目前尚無資訊。\n12\n臨床試驗資料\n目前尚無資訊。\n13\n包裝及儲存\n13.1\n包裝\n12～1000錠塑膠瓶裝。\n13.2\n效期\n如外包裝所示。\n13.3\n儲存條件\n貯存於15～30℃，密蓋容器。\n13.4\n儲存注意事項\n目前尚無資訊。\n14\n病人使用須知\n目前尚無資訊。\n15\n其他\n目前尚無資訊。",
+      "main_factories": [
+        {
+          "number": "1",
+          "name": "榮民製藥股份有限公司",
+          "address": "桃園市中壢區中山東路３段４４７號"
+        }
+      ],
+      "sub_factories": [],
+      "companies": [
+        {
+          "number": "1",
+          "name": "信東生技股份有限公司",
+          "address": "桃園市桃園區介壽路22號"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,987 @@
+{
+  "schema_version": 1,
+  "retrieved_at": "2026-12-02T13:40:47.764491+00:00",
+  "source": {
+    "provider": "衛生福利部食品藥物管理署",
+    "endpoint": "https://mcp.fda.gov.tw/Serv/Query.asmx/GetDrugDoc",
+    "query": {
+      "license": "01044123",
+      "s_code": "",
+      "startdate": "",
+      "enddate": ""
+    }
+  },
+  "document_count": 1,
+  "invalid_xml_chars_removed": 0,
+  "documents": [
+    {
+      "id": "衛署藥製字第044123號:4",
+      "source_kind": "tfda_structured_insert",
+      "license_no": "衛署藥製字第044123號",
+      "matched_license_code": "01044123",
+      "matched_nhi_code": "",
+      "drug_name_zh": "雙合黴素糖漿用粉劑　３１．２５公絲/公撮",
+      "drug_name_en": "SOONMELT POWDER FOR SYRUP 31.25MG/ML",
+      "drug_category": "須由醫師處方使用",
+      "display_category": "",
+      "version": "4",
+      "approved_at": "2026-11-02",
+      "characteristics": {
+        "html": "",
+        "text": ""
+      },
+      "warning": {
+        "html": "",
+        "text": ""
+      },
+      "sections": [
+        {
+          "id": "1",
+          "parent_id": null,
+          "level": 1,
+          "number": "1",
+          "title": "性狀",
+          "title_html": "性狀",
+          "path": [
+            "性狀"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "1\n性狀",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.1",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.1",
+          "title": "有效成分及含量",
+          "title_html": "有效成分及含量",
+          "path": [
+            "性狀",
+            "有效成分及含量"
+          ],
+          "content_text": "每mL中含： Amoxicillin (as Trihydrate) ................................................................... 25mg(Potency) Clavulanic Acid (as Potassium Salt) ................................................... 6.25mg(Potency)",
+          "content_html": "<p><span style=\"color:Black;\">每mL中含：</span></p><p><span style=\"color:Black;\">Amoxicillin (as Trihydrate) ................................................................... 25mg(Potency)</span></p><p><span style=\"color:Black;\">Clavulanic Acid (as Potassium Salt) ................................................... 6.25mg(Potency)</span></p>",
+          "search_text": "1.1\n有效成分及含量\n每mL中含： Amoxicillin (as Trihydrate) ................................................................... 25mg(Potency) Clavulanic Acid (as Potassium Salt) ................................................... 6.25mg(Potency)",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.2",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.2",
+          "title": "賦形劑",
+          "title_html": "賦形劑",
+          "path": [
+            "性狀",
+            "賦形劑"
+          ],
+          "content_text": "Colloidal silicon dioxide、Xanthan Gum、Aspartame、Mannitol、Orange Powder。",
+          "content_html": "<p><span style=\"color:Black;\">Colloidal silicon dioxide、Xanthan Gum、Aspartame、Mannitol、Orange Powder。</span></p>",
+          "search_text": "1.2\n賦形劑\nColloidal silicon dioxide、Xanthan Gum、Aspartame、Mannitol、Orange Powder。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.3",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.3",
+          "title": "劑型",
+          "title_html": "劑型",
+          "path": [
+            "性狀",
+            "劑型"
+          ],
+          "content_text": "糖漿用粉劑",
+          "content_html": "<p><span style=\"color:Black;\">糖漿用粉劑</span></p>",
+          "search_text": "1.3\n劑型\n糖漿用粉劑",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.4",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.4",
+          "title": "藥品外觀",
+          "title_html": "藥品外觀",
+          "path": [
+            "性狀",
+            "藥品外觀"
+          ],
+          "content_text": "白色至類白色粉末",
+          "content_html": "<p><span style=\"color:Black;\">白色至類白色粉末</span></p>",
+          "search_text": "1.4\n藥品外觀\n白色至類白色粉末",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "2",
+          "parent_id": null,
+          "level": 1,
+          "number": "2",
+          "title": "適應症",
+          "title_html": "適應症",
+          "path": [
+            "適應症"
+          ],
+          "content_text": "葡萄球菌、鏈球菌、肺炎雙球菌、腦膜炎球菌及其他具有感受性細菌引起之感染症。\n說明： Amoxicillin/Clavulanic Acid適用於短期治療發生於下列部位的細菌感染症： –上呼吸道感染（包括耳鼻喉部感染）：如再發的扁桃腺炎、鼻竇炎、中耳炎。 –下呼吸道感染：如慢性阻塞性肺病急性惡化(AECOPD)／慢性支氣管炎急性惡化(AECB)、肺葉肺炎及支氣管肺炎。 –生殖泌尿道感染：如膀胱炎、尿道炎、腎盂腎炎。 –皮膚與軟組織感染：如癤瘡、膿瘍、蜂窩組織炎、傷口感染。 –骨骼與關節感染：如骨髓炎。 –牙科感染：如齒槽膿腫。 –其他感染症：如腹內敗血症。 對本品具感受性之病原菌群列於“10. 藥理特性”中。",
+          "content_html": "<p><span style=\"color:Black;\">葡萄球菌、鏈球菌、肺炎雙球菌、腦膜炎球菌及其他具有感受性細菌引起之感染症。</span></p>\n<p>說明：<br>Amoxicillin/Clavulanic Acid適用於短期治療發生於下列部位的細菌感染症：<br>–上呼吸道感染（包括耳鼻喉部感染）：如再發的扁桃腺炎、鼻竇炎、中耳炎。<br>–下呼吸道感染：如慢性阻塞性肺病急性惡化(AECOPD)／慢性支氣管炎急性惡化(AECB)、肺葉肺炎及支氣管肺炎。<br>–生殖泌尿道感染：如膀胱炎、尿道炎、腎盂腎炎。<br>–皮膚與軟組織感染：如癤瘡、膿瘍、蜂窩組織炎、傷口感染。<br>–骨骼與關節感染：如骨髓炎。<br>–牙科感染：如齒槽膿腫。<br>–其他感染症：如腹內敗血症。<br>對本品具感受性之病原菌群列於“10. 藥理特性”中。</p>",
+          "search_text": "2\n適應症\n葡萄球菌、鏈球菌、肺炎雙球菌、腦膜炎球菌及其他具有感受性細菌引起之感染症。\n說明： Amoxicillin/Clavulanic Acid適用於短期治療發生於下列部位的細菌感染症： –上呼吸道感染（包括耳鼻喉部感染）：如再發的扁桃腺炎、鼻竇炎、中耳炎。 –下呼吸道感染：如慢性阻塞性肺病急性惡化(AECOPD)／慢性支氣管炎急性惡化(AECB)、肺葉肺炎及支氣管肺炎。 –生殖泌尿道感染：如膀胱炎、尿道炎、腎盂腎炎。 –皮膚與軟組織感染：如癤瘡、膿瘍、蜂窩組織炎、傷口感染。 –骨骼與關節感染：如骨髓炎。 –牙科感染：如齒槽膿腫。 –其他感染症：如腹內敗血症。 對本品具感受性之病原菌群列於“10. 藥理特性”中。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3",
+          "parent_id": null,
+          "level": 1,
+          "number": "3",
+          "title": "用法及用量",
+          "title_html": "用法及用量",
+          "path": [
+            "用法及用量"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3\n用法及用量",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.1",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.1",
+          "title": "用法用量",
+          "title_html": "用法用量",
+          "path": [
+            "用法及用量",
+            "用法用量"
+          ],
+          "content_text": "使用劑量須依據病人的年齡、腎功能狀況及感染嚴重程度下服用。 劑量以Amoxicillin/Clavulanate的含量表示，除非當劑量以各別組成呈現。 為了將此藥物對腸胃所造成的不適降至最低，應於用餐開始時服用。此藥在用餐開始時服用可得到最佳吸收效果。 如未重作評估，此藥之使用不可持續超過14天。 治療的方式可先以注射的方式開始給藥，再改以口服的方式繼續給藥。 Amoxicillin/Clavulanic Acid糖漿配備劑量裝置。有關糖漿的準備，請參閱〝3.2. 調製方式〞。 Amoxicillin/Clavulanic Acid 375毫克錠劑 (2:1配方) 不建議用於符合下列任一條件之兒童: (1) 年齡低於6歲。 (2) 體重小於40公斤。 成人及體重40公斤以上的兒童 Amoxicillin/Clavulanic Acid 375毫克錠劑 (2:1配方) 一般每日建議劑量為: 輕至中度感染 每8小時一顆Amoxicillin/Clavulanic Acid 375毫克錠劑。 嚴重感染 每8小時投予兩顆Amoxicillin/Clavulanic Acid 375毫克錠劑。 兒童 Amoxicillin/Clavulanic Acid 156毫克/5毫升糖漿 (4:1配方) 一般每日建議劑量為: •較低劑量：20/5至40/10 mg / kg /day，分三次治療輕度至中度感染（上呼吸道感染症，如復發性扁桃腺炎；下呼吸道感染症；及皮膚與軟組織感染症）。 •較高劑量：40/10至60/15 mg / kg /day，分三次治療較嚴重的感染（上呼吸道感染症，如中耳炎及鼻竇炎；下呼吸道感染症，如支氣管肺炎；及泌尿道感染症）。 對於2歲以下兒童，沒有超過40/10 mg / kg /day劑量的臨床數據。 下表為兒童給藥指南 2歲及2歲以上兒童 Amoxicillin/Clavulanic Acid 156毫克／5毫升糖漿（4:1配方） 體重(kg) 10 to 14 15 to 18 較低劑量範圍（mL每8小時） 5 7.5 較高劑量範圍（mL每8小時） 7.5 10 2歲以下兒童 Amoxicillin/Clavulanic Acid 156毫克／5毫升糖漿（4:1配方） 體重(kg) 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 於20/5 mg/kg/day較低劑量範圍 （mL每8小時） 0.3 0.5 0.8 1.1 1.3 1.6 1.9 2.1 2.4 2.7 2.9 3.2 3.5 3.7 4.0 於40/10 mg/kg/day較高劑量 （mL每8小時） 0.5 1.1 1.6 2.1 2.7 3.2 3.7 4.3 4.8 5.3 5.9 6.4 6.9 7.5 8.0 ﻿",
+          "content_html": "<p>\n\n</p><p class=\"MsoNormal\"><span style=\"font-family:細明體;mso-ascii-font-family:&quot;Times New Roman&quot;;\nmso-hansi-font-family:&quot;Times New Roman&quot;;mso-bidi-font-family:&quot;Times New Roman&quot;;\ncolor:black;mso-themecolor:text1\">使用劑量須依據病人的年齡、腎功能狀況及感染嚴重程度下服用。</span><span lang=\"EN-US\" style=\"font-family:&quot;Times New Roman&quot;,serif;mso-fareast-font-family:\n細明體;color:black;mso-themecolor:text1\"><o:p></o:p></span></p>\n\n<p class=\"MsoNormal\"><span style=\"font-family:細明體;mso-ascii-font-family:&quot;Times New Roman&quot;;\nmso-hansi-font-family:&quot;Times New Roman&quot;;mso-bidi-font-family:&quot;Times New Roman&quot;;\ncolor:black;mso-themecolor:text1\">劑量以</span><span lang=\"EN-US\" style=\"font-family:\n&quot;Times New Roman&quot;,serif;mso-fareast-font-family:細明體;color:black;mso-themecolor:\ntext1\">Amoxicillin/Clavulanate</span><span style=\"font-family:細明體;mso-ascii-font-family:\n&quot;Times New Roman&quot;;mso-hansi-font-family:&quot;Times New Roman&quot;;mso-bidi-font-family:\n&quot;Times New Roman&quot;;color:black;mso-themecolor:text1\">的含量表示，除非當劑量以各別組成呈現。</span><span lang=\"EN-US\" style=\"font-family:&quot;Times New Roman&quot;,serif;mso-fareast-font-family:\n細明體;color:black;mso-themecolor:text1\"><o:p></o:p></span></p>\n\n<p class=\"MsoNormal\"><span style=\"font-family:細明體;mso-ascii-font-family:&quot;Times New Roman&quot;;\nmso-hansi-font-family:&quot;Times New Roman&quot;;mso-bidi-font-family:&quot;Times New Roman&quot;;\ncolor:black;mso-themecolor:text1\">為了將此藥物對腸胃所造成的不適降至最低，應於用餐開始時服用。此藥在用餐開始時服用可得到最佳吸收效果。</span><span lang=\"EN-US\" style=\"font-family:&quot;Times New Roman&quot;,serif;mso-fareast-font-family:\n細明體;color:black;mso-themecolor:text1\"><o:p></o:p></span></p>\n\n<p class=\"MsoNormal\"><span style=\"font-family:細明體;mso-ascii-font-family:&quot;Times New Roman&quot;;\nmso-hansi-font-family:&quot;Times New Roman&quot;;mso-bidi-font-family:&quot;Times New Roman&quot;;\ncolor:black;mso-themecolor:text1\">如未重作評估，此藥之使用不可持續超過</span><span lang=\"EN-US\" style=\"font-family:&quot;Times New Roman&quot;,serif;mso-fareast-font-family:細明體;\ncolor:black;mso-themecolor:text1\">14</span><span style=\"font-family:細明體;\nmso-ascii-font-family:&quot;Times New Roman&quot;;mso-hansi-font-family:&quot;Times New Roman&quot;;\nmso-bidi-font-family:&quot;Times New Roman&quot;;color:black;mso-themecolor:text1\">天。</span><span lang=\"EN-US\" style=\"font-family:&quot;Times New Roman&quot;,serif;mso-fareast-font-family:\n細明體;color:black;mso-themecolor:text1\"><o:p></o:p></span></p>\n\n<p class=\"MsoNormal\"><span style=\"font-family:細明體;mso-ascii-font-family:&quot;Times New Roman&quot;;\nmso-hansi-font-family:&quot;Times New Roman&quot;;mso-bidi-font-family:&quot;Times New Roman&quot;;\ncolor:black;mso-themecolor:text1\">治療的方式可先以注射的方式開始給藥，再改以口服的方式繼續給藥。</span><span lang=\"EN-US\" style=\"font-family:&quot;Times New Roman&quot;,serif;mso-fareast-font-family:\n細明體;color:black;mso-themecolor:text1\"><o:p></o:p></span></p>\n\n<p class=\"MsoNormal\"><span lang=\"EN-US\" style=\"font-family:&quot;Times New Roman&quot;,serif;\nmso-fareast-font-family:細明體;color:black;mso-themecolor:text1\">Amoxicillin/Clavulanic\nAcid</span><span style=\"font-family:細明體;mso-ascii-font-family:&quot;Times New Roman&quot;;\nmso-hansi-font-family:&quot;Times New Roman&quot;;mso-bidi-font-family:&quot;Times New Roman&quot;;\ncolor:black;mso-themecolor:text1\">糖漿配備劑量裝置。有關糖漿的準備，請參閱〝</span><span lang=\"EN-US\" style=\"font-family:&quot;Times New Roman&quot;,serif;mso-fareast-font-family:細明體;\ncolor:black;mso-themecolor:text1\">3.2. </span><span style=\"font-family:細明體;\nmso-ascii-font-family:&quot;Times New Roman&quot;;mso-hansi-font-family:&quot;Times New Roman&quot;;\nmso-bidi-font-family:&quot;Times New Roman&quot;;color:black;mso-themecolor:text1\">調製方式〞。</span><span lang=\"EN-US\" style=\"font-family:&quot;Times New Roman&quot;,serif;mso-fareast-font-family:\n細明體;color:black;mso-themecolor:text1\"><o:p></o:p></span></p>\n\n<p class=\"MsoNormal\"><span lang=\"EN-US\" style=\"font-family:&quot;Times New Roman&quot;,serif;\nmso-fareast-font-family:細明體;color:black;mso-themecolor:text1\">Amoxicillin/Clavulanic\nAcid 375</span><span style=\"font-family:細明體;mso-ascii-font-family:&quot;Times New Roman&quot;;\nmso-hansi-font-family:&quot;Times New Roman&quot;;mso-bidi-font-family:&quot;Times New Roman&quot;;\ncolor:black;mso-themecolor:text1\">毫克錠劑</span><span lang=\"EN-US\" style=\"font-family:\n&quot;Times New Roman&quot;,serif;mso-fareast-font-family:細明體;color:black;mso-themecolor:\ntext1\"> (2:1</span><span style=\"font-family:細明體;mso-ascii-font-family:&quot;Times New Roman&quot;;\nmso-hansi-font-family:&quot;Times New Roman&quot;;mso-bidi-font-family:&quot;Times New Roman&quot;;\ncolor:black;mso-themecolor:text1\">配方</span><span lang=\"EN-US\" style=\"font-family:\n&quot;Times New Roman&quot;,serif;mso-fareast-font-family:細明體;color:black;mso-themecolor:\ntext1\">) </span><span style=\"font-family:細明體;mso-ascii-font-family:&quot;Times New Roman&quot;;\nmso-hansi-font-family:&quot;Times New Roman&quot;;mso-bidi-font-family:&quot;Times New Roman&quot;;\ncolor:black;mso-themecolor:text1\">不建議用於符合下列任一條件之兒童</span><span lang=\"EN-US\" style=\"font-family:&quot;Times New Roman&quot;,serif;mso-fareast-font-family:細明體;\ncolor:black;mso-themecolor:text1\">:<o:p></o:p></span></p>\n\n<p class=\"MsoNormal\"><span lang=\"EN-US\" style=\"font-family:&quot;Times New Roman&quot;,serif;\nmso-fareast-font-family:細明體;color:black;mso-themecolor:text1\">(1) </span><span style=\"font-family:細明體;mso-ascii-font-family:&quot;Times New Roman&quot;;mso-hansi-font-family:\n&quot;Times New Roman&quot;;mso-bidi-font-family:&quot;Times New Roman&quot;;color:black;\nmso-themecolor:text1\">年齡低於</span><span lang=\"EN-US\" style=\"font-family:&quot;Times New Roman&quot;,serif;\nmso-fareast-font-family:細明體;color:black;mso-themecolor:text1\">6</span><span style=\"font-family:細明體;mso-ascii-font-family:&quot;Times New Roman&quot;;mso-hansi-font-family:\n&quot;Times New Roman&quot;;mso-bidi-font-family:&quot;Times New Roman&quot;;color:black;\nmso-themecolor:text1\">歲。</span><span lang=\"EN-US\" style=\"font-family:&quot;Times New Roman&quot;,serif;\nmso-fareast-font-family:細明體;color:black;mso-themecolor:text1\"><o:p></o:p></span></p>\n\n<p class=\"MsoNormal\"><span lang=\"EN-US\" style=\"font-family:&quot;Times New Roman&quot;,serif;\nmso-fareast-font-family:細明體;color:black;mso-themecolor:text1\">(2) </span><span style=\"font-family:細明體;mso-ascii-font-family:&quot;Times New Roman&quot;;mso-hansi-font-family:\n&quot;Times New Roman&quot;;mso-bidi-font-family:&quot;Times New Roman&quot;;color:black;\nmso-themecolor:text1\">體重小於</span><span lang=\"EN-US\" style=\"font-family:&quot;Times New Roman&quot;,serif;\nmso-fareast-font-family:細明體;color:black;mso-themecolor:text1\">40</span><span style=\"font-family:細明體;mso-ascii-font-family:&quot;Times New Roman&quot;;mso-hansi-font-family:\n&quot;Times New Roman&quot;;mso-bidi-font-family:&quot;Times New Roman&quot;;color:black;\nmso-themecolor:text1\">公斤。</span><span lang=\"EN-US\" style=\"font-family:&quot;Times New Roman&quot;,serif;\nmso-fareast-font-family:細明體;color:black;mso-themecolor:text1\"><o:p></o:p></span></p>\n\n<p class=\"MsoNormal\"><span style=\"font-family:細明體;mso-ascii-font-family:&quot;Times New Roman&quot;;\nmso-hansi-font-family:&quot;Times New Roman&quot;;mso-bidi-font-family:&quot;Times New Roman&quot;;\ncolor:black;mso-themecolor:text1\">成人及體重</span><span lang=\"EN-US\" style=\"font-family:&quot;Times New Roman&quot;,serif;mso-fareast-font-family:細明體;\ncolor:black;mso-themecolor:text1\">40</span><span style=\"font-family:細明體;\nmso-ascii-font-family:&quot;Times New Roman&quot;;mso-hansi-font-family:&quot;Times New Roman&quot;;\nmso-bidi-font-family:&quot;Times New Roman&quot;;color:black;mso-themecolor:text1\">公斤以上的兒童</span><span lang=\"EN-US\" style=\"font-family:&quot;Times New Roman&quot;,serif;mso-fareast-font-family:\n細明體;color:black;mso-themecolor:text1\"><o:p></o:p></span></p>\n\n<p class=\"MsoNormal\"><span lang=\"EN-US\" style=\"font-family:&quot;Times New Roman&quot;,serif;\nmso-fareast-font-family:細明體;color:black;mso-themecolor:text1\">Amoxicillin/Clavulanic\nAcid 375</span><span style=\"font-family:細明體;mso-ascii-font-family:&quot;Times New Roman&quot;;\nmso-hansi-font-family:&quot;Times New Roman&quot;;mso-bidi-font-family:&quot;Times New Roman&quot;;\ncolor:black;mso-themecolor:text1\">毫克錠劑</span><span lang=\"EN-US\" style=\"font-family:\n&quot;Times New Roman&quot;,serif;mso-fareast-font-family:細明體;color:black;mso-themecolor:\ntext1\"> (2:1</span><span style=\"font-family:細明體;mso-ascii-font-family:&quot;Times New Roman&quot;;\nmso-hansi-font-family:&quot;Times New Roman&quot;;mso-bidi-font-family:&quot;Times New Roman&quot;;\ncolor:black;mso-themecolor:text1\">配方</span><span lang=\"EN-US\" style=\"font-family:\n&quot;Times New Roman&quot;,serif;mso-fareast-font-family:細明體;color:black;mso-themecolor:\ntext1\">) </span><span style=\"font-family:細明體;mso-ascii-font-family:&quot;Times New Roman&quot;;\nmso-hansi-font-family:&quot;Times New Roman&quot;;mso-bidi-font-family:&quot;Times New Roman&quot;;\ncolor:black;mso-themecolor:text1\">一般每日建議劑量為</span><span lang=\"EN-US\" style=\"font-family:&quot;Times New Roman&quot;,serif;mso-fareast-font-family:細明體;\ncolor:black;mso-themecolor:text1\">:<o:p></o:p></span></p>\n\n<p class=\"MsoNormal\"><span style=\"font-family:細明體;mso-ascii-font-family:&quot;Times New Roman&quot;;\nmso-hansi-font-family:&quot;Times New Roman&quot;;mso-bidi-font-family:&quot;Times New Roman&quot;;\ncolor:black;mso-themecolor:text1\">輕至中度感染</span><span lang=\"EN-US\" style=\"font-family:&quot;Times New Roman&quot;,serif;mso-fareast-font-family:細明體;\ncolor:black;mso-themecolor:text1\"><o:p></o:p></span></p>\n\n<p class=\"MsoNormal\"><span style=\"font-family:細明體;mso-ascii-font-family:&quot;Times New Roman&quot;;\nmso-hansi-font-family:&quot;Times New Roman&quot;;mso-bidi-font-family:&quot;Times New Roman&quot;;\ncolor:black;mso-themecolor:text1\">每</span><span lang=\"EN-US\" style=\"font-family:\n&quot;Times New Roman&quot;,serif;mso-fareast-font-family:細明體;color:black;mso-themecolor:\ntext1\">8</span><span style=\"font-family:細明體;mso-ascii-font-family:&quot;Times New Roman&quot;;\nmso-hansi-font-family:&quot;Times New Roman&quot;;mso-bidi-font-family:&quot;Times New Roman&quot;;\ncolor:black;mso-themecolor:text1\">小時一顆</span><span lang=\"EN-US\" style=\"font-family:\n&quot;Times New Roman&quot;,serif;mso-fareast-font-family:細明體;color:black;mso-themecolor:\ntext1\">Amoxicillin/Clavulanic Acid 375</span><span style=\"font-family:細明體;\nmso-ascii-font-family:&quot;Times New Roman&quot;;mso-hansi-font-family:&quot;Times New Roman&quot;;\nmso-bidi-font-family:&quot;Times New Roman&quot;;color:black;mso-themecolor:text1\">毫克錠劑。</span><span lang=\"EN-US\" style=\"font-family:&quot;Times New Roman&quot;,serif;mso-fareast-font-family:\n細明體;color:black;mso-themecolor:text1\"><o:p></o:p></span></p>\n\n<p class=\"MsoNormal\"><span style=\"font-family:細明體;mso-ascii-font-family:&quot;Times New Roman&quot;;\nmso-hansi-font-family:&quot;Times New Roman&quot;;mso-bidi-font-family:&quot;Times New Roman&quot;;\ncolor:black;mso-themecolor:text1\">嚴重感染</span><span lang=\"EN-US\" style=\"font-family:\n&quot;Times New Roman&quot;,serif;mso-fareast-font-family:細明體;color:black;mso-themecolor:\ntext1\"><o:p></o:p></span></p>\n\n<p class=\"MsoNormal\"><span style=\"font-family:細明體;mso-ascii-font-family:&quot;Times New Roman&quot;;\nmso-hansi-font-family:&quot;Times New Roman&quot;;mso-bidi-font-family:&quot;Times New Roman&quot;;\ncolor:black;mso-themecolor:text1\">每</span><span lang=\"EN-US\" style=\"font-family:\n&quot;Times New Roman&quot;,serif;mso-fareast-font-family:細明體;color:black;mso-themecolor:\ntext1\">8</span><span style=\"font-family:細明體;mso-ascii-font-family:&quot;Times New Roman&quot;;\nmso-hansi-font-family:&quot;Times New Roman&quot;;mso-bidi-font-family:&quot;Times New Roman&quot;;\ncolor:black;mso-themecolor:text1\">小時投予兩顆</span><span lang=\"EN-US\" style=\"font-family:&quot;Times New Roman&quot;,serif;mso-fareast-font-family:細明體;\ncolor:black;mso-themecolor:text1\">Amoxicillin/Clavulanic Acid 375</span><span style=\"font-family:細明體;mso-ascii-font-family:&quot;Times New Roman&quot;;mso-hansi-font-family:\n&quot;Times New Roman&quot;;mso-bidi-font-family:&quot;Times New Roman&quot;;color:black;\nmso-themecolor:text1\">毫克錠劑。</span><span lang=\"EN-US\" style=\"font-family:&quot;Times New Roman&quot;,serif;\nmso-fareast-font-family:細明體;color:black;mso-themecolor:text1\"><o:p></o:p></span></p>\n\n<p class=\"MsoNormal\"><span style=\"font-family:細明體;mso-ascii-font-family:&quot;Times New Roman&quot;;\nmso-hansi-font-family:&quot;Times New Roman&quot;;mso-bidi-font-family:&quot;Times New Roman&quot;;\ncolor:black;mso-themecolor:text1\">兒童</span><span lang=\"EN-US\" style=\"font-family:\n&quot;Times New Roman&quot;,serif;mso-fareast-font-family:細明體;color:black;mso-themecolor:\ntext1\"><o:p></o:p></span></p>\n\n<p class=\"MsoNormal\"><span lang=\"EN-US\" style=\"font-family:&quot;Times New Roman&quot;,serif;\nmso-fareast-font-family:細明體;color:black;mso-themecolor:text1\">Amoxicillin/Clavulanic\nAcid 156</span><span style=\"font-family:細明體;mso-ascii-font-family:&quot;Times New Roman&quot;;\nmso-hansi-font-family:&quot;Times New Roman&quot;;mso-bidi-font-family:&quot;Times New Roman&quot;;\ncolor:black;mso-themecolor:text1\">毫克</span><span lang=\"EN-US\" style=\"font-family:\n&quot;Times New Roman&quot;,serif;mso-fareast-font-family:細明體;color:black;mso-themecolor:\ntext1\">/5</span><span style=\"font-family:細明體;mso-ascii-font-family:&quot;Times New Roman&quot;;\nmso-hansi-font-family:&quot;Times New Roman&quot;;mso-bidi-font-family:&quot;Times New Roman&quot;;\ncolor:black;mso-themecolor:text1\">毫升糖漿</span><span lang=\"EN-US\" style=\"font-family:\n&quot;Times New Roman&quot;,serif;mso-fareast-font-family:細明體;color:black;mso-themecolor:\ntext1\"> (4:1</span><span style=\"font-family:細明體;mso-ascii-font-family:&quot;Times New Roman&quot;;\nmso-hansi-font-family:&quot;Times New Roman&quot;;mso-bidi-font-family:&quot;Times New Roman&quot;;\ncolor:black;mso-themecolor:text1\">配方</span><span lang=\"EN-US\" style=\"font-family:\n&quot;Times New Roman&quot;,serif;mso-fareast-font-family:細明體;color:black;mso-themecolor:\ntext1\">) </span><span style=\"font-family:細明體;mso-ascii-font-family:&quot;Times New Roman&quot;;\nmso-hansi-font-family:&quot;Times New Roman&quot;;mso-bidi-font-family:&quot;Times New Roman&quot;;\ncolor:black;mso-themecolor:text1\">一般每日建議劑量為</span><span lang=\"EN-US\" style=\"font-family:&quot;Times New Roman&quot;,serif;mso-fareast-font-family:細明體;\ncolor:black;mso-themecolor:text1\">:<o:p></o:p></span></p>\n\n<p class=\"MsoNormal\"><span lang=\"EN-US\" style=\"font-family:&quot;Times New Roman&quot;,serif;\nmso-fareast-font-family:細明體;color:black;mso-themecolor:text1\">•</span><span style=\"font-family:細明體;mso-ascii-font-family:&quot;Times New Roman&quot;;mso-hansi-font-family:\n&quot;Times New Roman&quot;;mso-bidi-font-family:&quot;Times New Roman&quot;;color:black;\nmso-themecolor:text1\">較低劑量：</span><span lang=\"EN-US\" style=\"font-family:&quot;Times New Roman&quot;,serif;\nmso-fareast-font-family:細明體;color:black;mso-themecolor:text1\">20/5</span><span style=\"font-family:細明體;mso-ascii-font-family:&quot;Times New Roman&quot;;mso-hansi-font-family:\n&quot;Times New Roman&quot;;mso-bidi-font-family:&quot;Times New Roman&quot;;color:black;\nmso-themecolor:text1\">至</span><span lang=\"EN-US\" style=\"font-family:&quot;Times New Roman&quot;,serif;\nmso-fareast-font-family:細明體;color:black;mso-themecolor:text1\">40/10 mg / kg\n/day</span><span style=\"font-family:細明體;mso-ascii-font-family:&quot;Times New Roman&quot;;\nmso-hansi-font-family:&quot;Times New Roman&quot;;mso-bidi-font-family:&quot;Times New Roman&quot;;\ncolor:black;mso-themecolor:text1\">，分三次治療輕度至中度感染（上呼吸道感染症，如復發性扁桃腺炎；下呼吸道感染症；及皮膚與軟組織感染症）。</span><span lang=\"EN-US\" style=\"font-family:&quot;Times New Roman&quot;,serif;mso-fareast-font-family:\n細明體;color:black;mso-themecolor:text1\"><o:p></o:p></span></p>\n\n<p class=\"MsoNormal\"><span lang=\"EN-US\" style=\"font-family:&quot;Times New Roman&quot;,serif;\nmso-fareast-font-family:細明體;color:black;mso-themecolor:text1\">•</span><span style=\"font-family:細明體;mso-ascii-font-family:&quot;Times New Roman&quot;;mso-hansi-font-family:\n&quot;Times New Roman&quot;;mso-bidi-font-family:&quot;Times New Roman&quot;;color:black;\nmso-themecolor:text1\">較高劑量：</span><span lang=\"EN-US\" style=\"font-family:&quot;Times New Roman&quot;,serif;\nmso-fareast-font-family:細明體;color:black;mso-themecolor:text1\">40/10</span><span style=\"font-family:細明體;mso-ascii-font-family:&quot;Times New Roman&quot;;mso-hansi-font-family:\n&quot;Times New Roman&quot;;mso-bidi-font-family:&quot;Times New Roman&quot;;color:black;\nmso-themecolor:text1\">至</span><span lang=\"EN-US\" style=\"font-family:&quot;Times New Roman&quot;,serif;\nmso-fareast-font-family:細明體;color:black;mso-themecolor:text1\">60/15 mg / kg\n/day</span><span style=\"font-family:細明體;mso-ascii-font-family:&quot;Times New Roman&quot;;\nmso-hansi-font-family:&quot;Times New Roman&quot;;mso-bidi-font-family:&quot;Times New Roman&quot;;\ncolor:black;mso-themecolor:text1\">，分三次治療較嚴重的感染（上呼吸道感染症，如中耳炎及鼻竇炎；下呼吸道感染症，如支氣管肺炎；及泌尿道感染症）。</span><span lang=\"EN-US\" style=\"font-family:&quot;Times New Roman&quot;,serif;mso-fareast-font-family:\n細明體;color:black;mso-themecolor:text1\"><o:p></o:p></span></p>\n\n<p class=\"MsoNormal\"><span style=\"font-family:細明體;mso-ascii-font-family:&quot;Times New Roman&quot;;\nmso-hansi-font-family:&quot;Times New Roman&quot;;mso-bidi-font-family:&quot;Times New Roman&quot;;\ncolor:black;mso-themecolor:text1\">對於</span><span lang=\"EN-US\" style=\"font-family:\n&quot;Times New Roman&quot;,serif;mso-fareast-font-family:細明體;color:black;mso-themecolor:\ntext1\">2</span><span style=\"font-family:細明體;mso-ascii-font-family:&quot;Times New Roman&quot;;\nmso-hansi-font-family:&quot;Times New Roman&quot;;mso-bidi-font-family:&quot;Times New Roman&quot;;\ncolor:black;mso-themecolor:text1\">歲以下兒童，沒有超過</span><span lang=\"EN-US\" style=\"font-family:&quot;Times New Roman&quot;,serif;mso-fareast-font-family:細明體;\ncolor:black;mso-themecolor:text1\">40/10 mg / kg /day</span><span style=\"font-family:細明體;mso-ascii-font-family:&quot;Times New Roman&quot;;mso-hansi-font-family:\n&quot;Times New Roman&quot;;mso-bidi-font-family:&quot;Times New Roman&quot;;color:black;\nmso-themecolor:text1\">劑量的臨床數據。</span><span lang=\"EN-US\" style=\"font-family:&quot;Times New Roman&quot;,serif;\nmso-fareast-font-family:細明體;color:black;mso-themecolor:text1\"><o:p></o:p></span></p>\n\n<p class=\"MsoNormal\"><span style=\"font-family:細明體;mso-ascii-font-family:&quot;Times New Roman&quot;;\nmso-hansi-font-family:&quot;Times New Roman&quot;;mso-bidi-font-family:&quot;Times New Roman&quot;;\ncolor:black;mso-themecolor:text1\">下表為兒童給藥指南</span><span lang=\"EN-US\" style=\"font-family:&quot;Times New Roman&quot;,serif;mso-fareast-font-family:細明體;\ncolor:black;mso-themecolor:text1\"><o:p></o:p></span></p>\n\n<p class=\"MsoNormal\"><span lang=\"EN-US\" style=\"font-family:&quot;Times New Roman&quot;,serif;\nmso-fareast-font-family:細明體;color:black;mso-themecolor:text1\">2</span><span style=\"font-family:細明體;mso-ascii-font-family:&quot;Times New Roman&quot;;mso-hansi-font-family:\n&quot;Times New Roman&quot;;mso-bidi-font-family:&quot;Times New Roman&quot;;color:black;\nmso-themecolor:text1\">歲及</span><span lang=\"EN-US\" style=\"font-family:&quot;Times New Roman&quot;,serif;\nmso-fareast-font-family:細明體;color:black;mso-themecolor:text1\">2</span><span style=\"font-family:細明體;mso-ascii-font-family:&quot;Times New Roman&quot;;mso-hansi-font-family:\n&quot;Times New Roman&quot;;mso-bidi-font-family:&quot;Times New Roman&quot;;color:black;\nmso-themecolor:text1\">歲以上兒童</span><span lang=\"EN-US\" style=\"font-family:&quot;Times New Roman&quot;,serif;\nmso-fareast-font-family:細明體;color:black;mso-themecolor:text1\"><o:p></o:p></span></p>\n\n<p class=\"MsoNormal\" align=\"center\" style=\"text-align:center\"><span lang=\"EN-US\" style=\"font-family:&quot;Times New Roman&quot;,serif;mso-fareast-font-family:細明體;\ncolor:black;mso-themecolor:text1\">Amoxicillin/Clavulanic Acid 156</span><span style=\"font-family:細明體;mso-ascii-font-family:&quot;Times New Roman&quot;;mso-hansi-font-family:\n&quot;Times New Roman&quot;;mso-bidi-font-family:&quot;Times New Roman&quot;;color:black;\nmso-themecolor:text1\">毫克／</span><span lang=\"EN-US\" style=\"font-family:&quot;Times New Roman&quot;,serif;\nmso-fareast-font-family:細明體;color:black;mso-themecolor:text1\">5</span><span style=\"font-family:細明體;mso-ascii-font-family:&quot;Times New Roman&quot;;mso-hansi-font-family:\n&quot;Times New Roman&quot;;mso-bidi-font-family:&quot;Times New Roman&quot;;color:black;\nmso-themecolor:text1\">毫升糖漿（</span><span lang=\"EN-US\" style=\"font-family:&quot;Times New Roman&quot;,serif;\nmso-fareast-font-family:細明體;color:black;mso-themecolor:text1\">4:1</span><span style=\"font-family:細明體;mso-ascii-font-family:&quot;Times New Roman&quot;;mso-hansi-font-family:\n&quot;Times New Roman&quot;;mso-bidi-font-family:&quot;Times New Roman&quot;;color:black;\nmso-themecolor:text1\">配方）</span><span lang=\"EN-US\" style=\"font-family:&quot;Times New Roman&quot;,serif;\nmso-fareast-font-family:細明體;color:black;mso-themecolor:text1\"><o:p></o:p></span></p>\n\n<table class=\"MsoNormalTable\" border=\"1\" cellspacing=\"0\" cellpadding=\"0\" width=\"108%\" style=\"width:108.44%;border-collapse:collapse;border:none;mso-border-top-alt:\n solid #5B9BD5 1.0pt;mso-border-bottom-alt:solid #5B9BD5 1.0pt;mso-yfti-tbllook:\n 1632;mso-padding-alt:0cm 5.4pt 0cm 5.4pt\">\n <tbody><tr style=\"mso-yfti-irow:0;mso-yfti-firstrow:yes;mso-yfti-lastrow:yes;\n  height:53.55pt\">\n  <td width=\"19%\" nowrap=\"\" valign=\"top\" style=\"width:19.58%;border:none;padding:\n  0cm 5.4pt 0cm 5.4pt;height:53.55pt\">\n  <p class=\"MsoNormal\"><span style=\"font-family:細明體;mso-ascii-font-family:&quot;Times New Roman&quot;;\n  mso-hansi-font-family:&quot;Times New Roman&quot;;mso-bidi-font-family:&quot;Times New Roman&quot;;\n  color:black;mso-themecolor:text1;mso-ansi-language:ZH-TW\">體重</span><span style=\"font-family:&quot;Times New Roman&quot;,serif;mso-fareast-font-family:細明體;\n  color:black;mso-themecolor:text1;mso-ansi-language:ZH-TW\">(kg)</span><span style=\"font-family:&quot;Times New Roman&quot;,serif;mso-fareast-font-family:細明體;\n  color:black;mso-themecolor:text1\"> <span lang=\"EN-US\"><o:p></o:p></span></span></p>\n  <p class=\"MsoNormal\"><span style=\"font-family:&quot;Times New Roman&quot;,serif;\n  mso-fareast-font-family:細明體;color:black;mso-themecolor:text1;mso-ansi-language:\n  ZH-TW\">10 to 14</span><span lang=\"EN-US\" style=\"font-family:&quot;Times New Roman&quot;,serif;\n  mso-fareast-font-family:細明體;color:black;mso-themecolor:text1\"><o:p></o:p></span></p>\n  <p class=\"MsoNormal\"><span style=\"font-family:&quot;Times New Roman&quot;,serif;\n  mso-fareast-font-family:細明體;color:black;mso-themecolor:text1;mso-ansi-language:\n  ZH-TW\">15 to 18</span><span lang=\"EN-US\" style=\"font-family:&quot;Times New Roman&quot;,serif;\n  mso-fareast-font-family:細明體;color:black;mso-themecolor:text1\"><o:p></o:p></span></p>\n  </td>\n  <td width=\"34%\" valign=\"top\" style=\"width:34.32%;border:none;padding:0cm 5.4pt 0cm 5.4pt;\n  height:53.55pt\">\n  <p class=\"MsoNormal\" align=\"center\" style=\"margin-top:0cm;margin-right:-16.8pt;\n  margin-bottom:8.0pt;margin-left:-21.7pt;mso-para-margin-top:0cm;mso-para-margin-right:\n  -1.4gd;mso-para-margin-bottom:8.0pt;mso-para-margin-left:-1.81gd;text-align:\n  center;tab-stops:-27.4pt\"><span style=\"font-family:細明體;mso-ascii-font-family:\n  &quot;Times New Roman&quot;;mso-hansi-font-family:&quot;Times New Roman&quot;;mso-bidi-font-family:\n  &quot;Times New Roman&quot;;color:black;mso-themecolor:text1;mso-ansi-language:ZH-TW\">較低劑量範圍（</span><span style=\"font-family:&quot;Times New Roman&quot;,serif;mso-fareast-font-family:細明體;\n  color:black;mso-themecolor:text1;mso-ansi-language:ZH-TW\">mL</span><span style=\"font-family:細明體;mso-ascii-font-family:&quot;Times New Roman&quot;;mso-hansi-font-family:\n  &quot;Times New Roman&quot;;mso-bidi-font-family:&quot;Times New Roman&quot;;color:black;\n  mso-themecolor:text1;mso-ansi-language:ZH-TW\">每</span><span style=\"font-family:\n  &quot;Times New Roman&quot;,serif;mso-fareast-font-family:細明體;color:black;mso-themecolor:\n  text1;mso-ansi-language:ZH-TW\">8</span><span style=\"font-family:細明體;\n  mso-ascii-font-family:&quot;Times New Roman&quot;;mso-hansi-font-family:&quot;Times New Roman&quot;;\n  mso-bidi-font-family:&quot;Times New Roman&quot;;color:black;mso-themecolor:text1;\n  mso-ansi-language:ZH-TW\">小時）</span><span lang=\"EN-US\" style=\"font-family:&quot;Times New Roman&quot;,serif;\n  mso-fareast-font-family:細明體;color:black;mso-themecolor:text1\"><o:p></o:p></span></p>\n  <p class=\"MsoNormal\" align=\"center\" style=\"margin-left:-21.7pt;mso-para-margin-left:\n  -1.81gd;text-align:center;tab-stops:-27.4pt\"><span style=\"font-family:&quot;Times New Roman&quot;,serif;\n  mso-fareast-font-family:細明體;color:black;mso-themecolor:text1;mso-ansi-language:\n  ZH-TW\">5</span><span lang=\"EN-US\" style=\"font-family:&quot;Times New Roman&quot;,serif;\n  mso-fareast-font-family:細明體;color:black;mso-themecolor:text1\"><o:p></o:p></span></p>\n  <p class=\"MsoNormal\" align=\"center\" style=\"margin-left:-21.7pt;mso-para-margin-left:\n  -1.81gd;text-align:center;tab-stops:-27.4pt\"><span style=\"font-family:&quot;Times New Roman&quot;,serif;\n  mso-fareast-font-family:細明體;color:black;mso-themecolor:text1;mso-ansi-language:\n  ZH-TW\">7.5</span><span lang=\"EN-US\" style=\"font-family:&quot;Times New Roman&quot;,serif;\n  mso-fareast-font-family:細明體;color:black;mso-themecolor:text1\"><o:p></o:p></span></p>\n  </td>\n  <td width=\"7%\" valign=\"top\" style=\"width:7.78%;border:none;padding:0cm 5.4pt 0cm 5.4pt;\n  height:53.55pt\">\n  <p class=\"MsoNormal\"><span lang=\"EN-US\" style=\"font-family:&quot;Times New Roman&quot;,serif;\n  mso-fareast-font-family:細明體;color:black;mso-themecolor:text1\"><o:p>&nbsp;</o:p></span><br></p>\n  <br></td>\n  <td width=\"38%\" valign=\"top\" style=\"width:38.32%;border:none;padding:0cm 5.4pt 0cm 5.4pt;\n  height:53.55pt\">\n  <p class=\"MsoNormal\" align=\"center\" style=\"margin-top:0cm;margin-right:-16.8pt;\n  margin-bottom:8.0pt;margin-left:-21.7pt;mso-para-margin-top:0cm;mso-para-margin-right:\n  -1.4gd;mso-para-margin-bottom:8.0pt;mso-para-margin-left:-1.81gd;text-align:\n  center;tab-stops:-27.4pt\"><span style=\"font-family:細明體;mso-ascii-font-family:\n  &quot;Times New Roman&quot;;mso-hansi-font-family:&quot;Times New Roman&quot;;mso-bidi-font-family:\n  &quot;Times New Roman&quot;;color:black;mso-themecolor:text1;mso-ansi-language:ZH-TW\">較高劑量範圍（</span><span style=\"font-family:&quot;Times New Roman&quot;,serif;mso-fareast-font-family:細明體;\n  color:black;mso-themecolor:text1;mso-ansi-language:ZH-TW\">mL</span><span style=\"font-family:細明體;mso-ascii-font-family:&quot;Times New Roman&quot;;mso-hansi-font-family:\n  &quot;Times New Roman&quot;;mso-bidi-font-family:&quot;Times New Roman&quot;;color:black;\n  mso-themecolor:text1;mso-ansi-language:ZH-TW\">每</span><span style=\"font-family:\n  &quot;Times New Roman&quot;,serif;mso-fareast-font-family:細明體;color:black;mso-themecolor:\n  text1;mso-ansi-language:ZH-TW\">8</span><span style=\"font-family:細明體;\n  mso-ascii-font-family:&quot;Times New Roman&quot;;mso-hansi-font-family:&quot;Times New Roman&quot;;\n  mso-bidi-font-family:&quot;Times New Roman&quot;;color:black;mso-themecolor:text1;\n  mso-ansi-language:ZH-TW\">小時）</span><span lang=\"EN-US\" style=\"font-family:&quot;Times New Roman&quot;,serif;\n  mso-fareast-font-family:細明體;color:black;mso-themecolor:text1\"><o:p></o:p></span></p>\n  <p class=\"MsoNormal\" align=\"center\" style=\"margin-left:-21.7pt;mso-para-margin-left:\n  -1.81gd;text-align:center;tab-stops:-27.4pt\"><span lang=\"EN-US\" style=\"font-family:&quot;Times New Roman&quot;,serif;mso-fareast-font-family:細明體;\n  color:black;mso-themecolor:text1\">7.</span><span style=\"font-family:&quot;Times New Roman&quot;,serif;\n  mso-fareast-font-family:細明體;color:black;mso-themecolor:text1;mso-ansi-language:\n  ZH-TW\">5</span><span lang=\"EN-US\" style=\"font-family:&quot;Times New Roman&quot;,serif;\n  mso-fareast-font-family:細明體;color:black;mso-themecolor:text1\"><o:p></o:p></span></p>\n  <p class=\"MsoNormal\" align=\"center\" style=\"margin-left:-21.7pt;mso-para-margin-left:\n  -1.81gd;text-align:center;tab-stops:-27.4pt\"><span style=\"font-family:&quot;Times New Roman&quot;,serif;\n  mso-fareast-font-family:細明體;color:black;mso-themecolor:text1;mso-ansi-language:\n  ZH-TW\">10</span><span lang=\"EN-US\" style=\"font-family:&quot;Times New Roman&quot;,serif;\n  mso-fareast-font-family:細明體;color:black;mso-themecolor:text1\"><o:p></o:p></span></p>\n  </td>\n </tr>\n</tbody></table>\n\n<p class=\"MsoNormal\"><span lang=\"EN-US\" style=\"font-family:&quot;Times New Roman&quot;,serif;\nmso-fareast-font-family:細明體;color:black;mso-themecolor:text1\">2</span><span style=\"font-family:細明體;mso-ascii-font-family:&quot;Times New Roman&quot;;mso-hansi-font-family:\n&quot;Times New Roman&quot;;mso-bidi-font-family:&quot;Times New Roman&quot;;color:black;\nmso-themecolor:text1\">歲以下兒童</span><span lang=\"EN-US\" style=\"font-family:&quot;Times New Roman&quot;,serif;\nmso-fareast-font-family:細明體;color:black;mso-themecolor:text1\"><o:p></o:p></span></p>\n\n<p class=\"MsoNormal\" align=\"center\" style=\"text-align:center\"><span lang=\"EN-US\" style=\"font-family:&quot;Times New Roman&quot;,serif;mso-fareast-font-family:細明體;\ncolor:black;mso-themecolor:text1\">Amoxicillin/Clavulanic Acid 156</span><span style=\"font-family:細明體;mso-ascii-font-family:&quot;Times New Roman&quot;;mso-hansi-font-family:\n&quot;Times New Roman&quot;;mso-bidi-font-family:&quot;Times New Roman&quot;;color:black;\nmso-themecolor:text1\">毫克／</span><span lang=\"EN-US\" style=\"font-family:&quot;Times New Roman&quot;,serif;\nmso-fareast-font-family:細明體;color:black;mso-themecolor:text1\">5</span><span style=\"font-family:細明體;mso-ascii-font-family:&quot;Times New Roman&quot;;mso-hansi-font-family:\n&quot;Times New Roman&quot;;mso-bidi-font-family:&quot;Times New Roman&quot;;color:black;\nmso-themecolor:text1\">毫升糖漿（</span><span lang=\"EN-US\" style=\"font-family:&quot;Times New Roman&quot;,serif;\nmso-fareast-font-family:細明體;color:black;mso-themecolor:text1\">4:1</span><span style=\"font-family:細明體;mso-ascii-font-family:&quot;Times New Roman&quot;;mso-hansi-font-family:\n&quot;Times New Roman&quot;;mso-bidi-font-family:&quot;Times New Roman&quot;;color:black;\nmso-themecolor:text1\">配方）</span><span lang=\"EN-US\" style=\"font-family:&quot;Times New Roman&quot;,serif;\nmso-fareast-font-family:細明體;color:black;mso-themecolor:text1\"><o:p></o:p></span></p>\n\n<table class=\"MsoNormalTable\" border=\"1\" cellspacing=\"0\" cellpadding=\"0\" width=\"108%\" style=\"width:108.44%;border-collapse:collapse;border:none;mso-border-top-alt:\n solid #5B9BD5 1.0pt;mso-border-bottom-alt:solid #5B9BD5 1.0pt;mso-yfti-tbllook:\n 1632;mso-padding-alt:0cm 5.4pt 0cm 5.4pt\">\n <tbody><tr style=\"mso-yfti-irow:0;mso-yfti-firstrow:yes;mso-yfti-lastrow:yes;\n  height:247.55pt\">\n  <td width=\"19%\" nowrap=\"\" valign=\"top\" style=\"width:19.58%;border:none;padding:\n  0cm 5.4pt 0cm 5.4pt;height:247.55pt\">\n  <p class=\"MsoNormal\"><span style=\"font-family:細明體;mso-ascii-font-family:&quot;Times New Roman&quot;;\n  mso-hansi-font-family:&quot;Times New Roman&quot;;mso-bidi-font-family:&quot;Times New Roman&quot;;\n  color:black;mso-themecolor:text1;mso-ansi-language:ZH-TW\">體重</span><span style=\"font-family:&quot;Times New Roman&quot;,serif;mso-fareast-font-family:細明體;\n  color:black;mso-themecolor:text1;mso-ansi-language:ZH-TW\">(kg)</span><span style=\"font-family:&quot;Times New Roman&quot;,serif;mso-fareast-font-family:細明體;\n  color:black;mso-themecolor:text1\"> <span lang=\"EN-US\"><o:p></o:p></span></span></p>\n  <p class=\"MsoNormal\"><span style=\"font-family:&quot;Times New Roman&quot;,serif;\n  mso-fareast-font-family:細明體;color:black;mso-themecolor:text1;mso-ansi-language:\n  ZH-TW\"><o:p>&nbsp;</o:p></span><br></p>\n  <p class=\"MsoNormal\"><span style=\"font-family:&quot;Times New Roman&quot;,serif;\n  mso-fareast-font-family:細明體;color:black;mso-themecolor:text1;mso-ansi-language:\n  ZH-TW\">1<o:p></o:p></span></p>\n  <p class=\"MsoNormal\"><span style=\"font-family:&quot;Times New Roman&quot;,serif;\n  mso-fareast-font-family:細明體;color:black;mso-themecolor:text1;mso-ansi-language:\n  ZH-TW\">2<o:p></o:p></span></p>\n  <p class=\"MsoNormal\"><span style=\"font-family:&quot;Times New Roman&quot;,serif;\n  mso-fareast-font-family:細明體;color:black;mso-themecolor:text1;mso-ansi-language:\n  ZH-TW\">3<o:p></o:p></span></p>\n  <p class=\"MsoNormal\"><span style=\"font-family:&quot;Times New Roman&quot;,serif;\n  mso-fareast-font-family:細明體;color:black;mso-themecolor:text1;mso-ansi-language:\n  ZH-TW\">4<o:p></o:p></span></p>\n  <p class=\"MsoNormal\"><span style=\"font-family:&quot;Times New Roman&quot;,serif;\n  mso-fareast-font-family:細明體;color:black;mso-themecolor:text1;mso-ansi-language:\n  ZH-TW\">5<o:p></o:p></span></p>\n  <p class=\"MsoNormal\"><span style=\"font-family:&quot;Times New Roman&quot;,serif;\n  mso-fareast-font-family:細明體;color:black;mso-themecolor:text1;mso-ansi-language:\n  ZH-TW\">6<o:p></o:p></span></p>\n  <p class=\"MsoNormal\"><span style=\"font-family:&quot;Times New Roman&quot;,serif;\n  mso-fareast-font-family:細明體;color:black;mso-themecolor:text1;mso-ansi-language:\n  ZH-TW\">7<o:p></o:p></span></p>\n  <p class=\"MsoNormal\"><span style=\"font-family:&quot;Times New Roman&quot;,serif;\n  mso-fareast-font-family:細明體;color:black;mso-themecolor:text1;mso-ansi-language:\n  ZH-TW\">8<o:p></o:p></span></p>\n  <p class=\"MsoNormal\"><span style=\"font-family:&quot;Times New Roman&quot;,serif;\n  mso-fareast-font-family:細明體;color:black;mso-themecolor:text1;mso-ansi-language:\n  ZH-TW\">9<o:p></o:p></span></p>\n  <p class=\"MsoNormal\"><span style=\"font-family:&quot;Times New Roman&quot;,serif;\n  mso-fareast-font-family:細明體;color:black;mso-themecolor:text1;mso-ansi-language:\n  ZH-TW\">10<o:p></o:p></span></p>\n  <p class=\"MsoNormal\"><span style=\"font-family:&quot;Times New Roman&quot;,serif;\n  mso-fareast-font-family:細明體;color:black;mso-themecolor:text1;mso-ansi-language:\n  ZH-TW\">11<o:p></o:p></span></p>\n  <p class=\"MsoNormal\"><span style=\"font-family:&quot;Times New Roman&quot;,serif;\n  mso-fareast-font-family:細明體;color:black;mso-themecolor:text1;mso-ansi-language:\n  ZH-TW\">12<o:p></o:p></span></p>\n  <p class=\"MsoNormal\"><span style=\"font-family:&quot;Times New Roman&quot;,serif;\n  mso-fareast-font-family:細明體;color:black;mso-themecolor:text1;mso-ansi-language:\n  ZH-TW\">13<o:p></o:p></span></p>\n  <p class=\"MsoNormal\"><span style=\"font-family:&quot;Times New Roman&quot;,serif;\n  mso-fareast-font-family:細明體;color:black;mso-themecolor:text1;mso-ansi-language:\n  ZH-TW\">14<o:p></o:p></span></p>\n  <p class=\"MsoNormal\"><span style=\"font-family:&quot;Times New Roman&quot;,serif;\n  mso-fareast-font-family:細明體;color:black;mso-themecolor:text1;mso-ansi-language:\n  ZH-TW\">15<o:p></o:p></span></p>\n  </td>\n  <td width=\"34%\" valign=\"top\" style=\"width:34.32%;border:none;padding:0cm 5.4pt 0cm 5.4pt;\n  height:247.55pt\">\n  <p class=\"MsoNormal\" align=\"center\" style=\"margin-top:0cm;margin-right:-16.8pt;\n  margin-bottom:8.0pt;margin-left:-21.7pt;mso-para-margin-top:0cm;mso-para-margin-right:\n  -1.4gd;mso-para-margin-bottom:8.0pt;mso-para-margin-left:-1.81gd;text-align:\n  center;tab-stops:-27.4pt\"><span style=\"font-family:細明體;mso-ascii-font-family:\n  &quot;Times New Roman&quot;;mso-hansi-font-family:&quot;Times New Roman&quot;;mso-bidi-font-family:\n  &quot;Times New Roman&quot;;color:black;mso-themecolor:text1;mso-ansi-language:ZH-TW\">於</span><span style=\"font-family:&quot;Times New Roman&quot;,serif;mso-fareast-font-family:細明體;\n  color:black;mso-themecolor:text1;mso-ansi-language:ZH-TW\">20/5 mg/kg/day</span><span style=\"font-family:細明體;mso-ascii-font-family:&quot;Times New Roman&quot;;mso-hansi-font-family:\n  &quot;Times New Roman&quot;;mso-bidi-font-family:&quot;Times New Roman&quot;;color:black;\n  mso-themecolor:text1;mso-ansi-language:ZH-TW\">較低劑量範圍</span><span style=\"font-family:&quot;Times New Roman&quot;,serif;mso-fareast-font-family:細明體;\n  color:black;mso-themecolor:text1;mso-ansi-language:ZH-TW\"><o:p></o:p></span></p>\n  <p class=\"MsoNormal\" align=\"center\" style=\"margin-top:0cm;margin-right:-16.8pt;\n  margin-bottom:8.0pt;margin-left:-21.7pt;mso-para-margin-top:0cm;mso-para-margin-right:\n  -1.4gd;mso-para-margin-bottom:8.0pt;mso-para-margin-left:-1.81gd;text-align:\n  center;tab-stops:-27.4pt\"><span style=\"font-family:細明體;mso-ascii-font-family:\n  &quot;Times New Roman&quot;;mso-hansi-font-family:&quot;Times New Roman&quot;;mso-bidi-font-family:\n  &quot;Times New Roman&quot;;color:black;mso-themecolor:text1;mso-ansi-language:ZH-TW\">（</span><span style=\"font-family:&quot;Times New Roman&quot;,serif;mso-fareast-font-family:細明體;\n  color:black;mso-themecolor:text1;mso-ansi-language:ZH-TW\">mL</span><span style=\"font-family:細明體;mso-ascii-font-family:&quot;Times New Roman&quot;;mso-hansi-font-family:\n  &quot;Times New Roman&quot;;mso-bidi-font-family:&quot;Times New Roman&quot;;color:black;\n  mso-themecolor:text1;mso-ansi-language:ZH-TW\">每</span><span style=\"font-family:\n  &quot;Times New Roman&quot;,serif;mso-fareast-font-family:細明體;color:black;mso-themecolor:\n  text1;mso-ansi-language:ZH-TW\">8</span><span style=\"font-family:細明體;\n  mso-ascii-font-family:&quot;Times New Roman&quot;;mso-hansi-font-family:&quot;Times New Roman&quot;;\n  mso-bidi-font-family:&quot;Times New Roman&quot;;color:black;mso-themecolor:text1;\n  mso-ansi-language:ZH-TW\">小時）</span><span lang=\"EN-US\" style=\"font-family:&quot;Times New Roman&quot;,serif;\n  mso-fareast-font-family:細明體;color:black;mso-themecolor:text1\"><o:p></o:p></span></p>\n  <p class=\"MsoNormal\" align=\"center\" style=\"margin-left:-21.7pt;mso-para-margin-left:\n  -1.81gd;text-align:center;tab-stops:-27.4pt\"><span style=\"font-family:&quot;Times New Roman&quot;,serif;\n  mso-fareast-font-family:細明體;color:black;mso-themecolor:text1;mso-ansi-language:\n  ZH-TW\">0.3<o:p></o:p></span></p>\n  <p class=\"MsoNormal\" align=\"center\" style=\"margin-left:-21.7pt;mso-para-margin-left:\n  -1.81gd;text-align:center;tab-stops:-27.4pt\"><span style=\"font-family:&quot;Times New Roman&quot;,serif;\n  mso-fareast-font-family:細明體;color:black;mso-themecolor:text1;mso-ansi-language:\n  ZH-TW\">0.5<o:p></o:p></span></p>\n  <p class=\"MsoNormal\" align=\"center\" style=\"margin-left:-21.7pt;mso-para-margin-left:\n  -1.81gd;text-align:center;tab-stops:-27.4pt\"><span style=\"font-family:&quot;Times New Roman&quot;,serif;\n  mso-fareast-font-family:細明體;color:black;mso-themecolor:text1;mso-ansi-language:\n  ZH-TW\">0.8<o:p></o:p></span></p>\n  <p class=\"MsoNormal\" align=\"center\" style=\"margin-left:-21.7pt;mso-para-margin-left:\n  -1.81gd;text-align:center;tab-stops:-27.4pt\"><span style=\"font-family:&quot;Times New Roman&quot;,serif;\n  mso-fareast-font-family:細明體;color:black;mso-themecolor:text1;mso-ansi-language:\n  ZH-TW\">1.1<o:p></o:p></span></p>\n  <p class=\"MsoNormal\" align=\"center\" style=\"margin-left:-21.7pt;mso-para-margin-left:\n  -1.81gd;text-align:center;tab-stops:-27.4pt\"><span style=\"font-family:&quot;Times New Roman&quot;,serif;\n  mso-fareast-font-family:細明體;color:black;mso-themecolor:text1;mso-ansi-language:\n  ZH-TW\">1.3<o:p></o:p></span></p>\n  <p class=\"MsoNormal\" align=\"center\" style=\"margin-left:-21.7pt;mso-para-margin-left:\n  -1.81gd;text-align:center;tab-stops:-27.4pt\"><span style=\"font-family:&quot;Times New Roman&quot;,serif;\n  mso-fareast-font-family:細明體;color:black;mso-themecolor:text1;mso-ansi-language:\n  ZH-TW\">1.6<o:p></o:p></span></p>\n  <p class=\"MsoNormal\" align=\"center\" style=\"margin-left:-21.7pt;mso-para-margin-left:\n  -1.81gd;text-align:center;tab-stops:-27.4pt\"><span style=\"font-family:&quot;Times New Roman&quot;,serif;\n  mso-fareast-font-family:細明體;color:black;mso-themecolor:text1;mso-ansi-language:\n  ZH-TW\">1.9<o:p></o:p></span></p>\n  <p class=\"MsoNormal\" align=\"center\" style=\"margin-left:-21.7pt;mso-para-margin-left:\n  -1.81gd;text-align:center;tab-stops:-27.4pt\"><span style=\"font-family:&quot;Times New Roman&quot;,serif;\n  mso-fareast-font-family:細明體;color:black;mso-themecolor:text1;mso-ansi-language:\n  ZH-TW\">2.1<o:p></o:p></span></p>\n  <p class=\"MsoNormal\" align=\"center\" style=\"margin-left:-21.7pt;mso-para-margin-left:\n  -1.81gd;text-align:center;tab-stops:-27.4pt\"><span style=\"font-family:&quot;Times New Roman&quot;,serif;\n  mso-fareast-font-family:細明體;color:black;mso-themecolor:text1;mso-ansi-language:\n  ZH-TW\">2.4<o:p></o:p></span></p>\n  <p class=\"MsoNormal\" align=\"center\" style=\"margin-left:-21.7pt;mso-para-margin-left:\n  -1.81gd;text-align:center;tab-stops:-27.4pt\"><span style=\"font-family:&quot;Times New Roman&quot;,serif;\n  mso-fareast-font-family:細明體;color:black;mso-themecolor:text1;mso-ansi-language:\n  ZH-TW\">2.7<o:p></o:p></span></p>\n  <p class=\"MsoNormal\" align=\"center\" style=\"margin-left:-21.7pt;mso-para-margin-left:\n  -1.81gd;text-align:center;tab-stops:-27.4pt\"><span style=\"font-family:&quot;Times New Roman&quot;,serif;\n  mso-fareast-font-family:細明體;color:black;mso-themecolor:text1;mso-ansi-language:\n  ZH-TW\">2.9<o:p></o:p></span></p>\n  <p class=\"MsoNormal\" align=\"center\" style=\"margin-left:-21.7pt;mso-para-margin-left:\n  -1.81gd;text-align:center;tab-stops:-27.4pt\"><span style=\"font-family:&quot;Times New Roman&quot;,serif;\n  mso-fareast-font-family:細明體;color:black;mso-themecolor:text1;mso-ansi-language:\n  ZH-TW\">3.2<o:p></o:p></span></p>\n  <p class=\"MsoNormal\" align=\"center\" style=\"margin-left:-21.7pt;mso-para-margin-left:\n  -1.81gd;text-align:center;tab-stops:-27.4pt\"><span style=\"font-family:&quot;Times New Roman&quot;,serif;\n  mso-fareast-font-family:細明體;color:black;mso-themecolor:text1;mso-ansi-language:\n  ZH-TW\">3.5<o:p></o:p></span></p>\n  <p class=\"MsoNormal\" align=\"center\" style=\"margin-left:-21.7pt;mso-para-margin-left:\n  -1.81gd;text-align:center;tab-stops:-27.4pt\"><span style=\"font-family:&quot;Times New Roman&quot;,serif;\n  mso-fareast-font-family:細明體;color:black;mso-themecolor:text1;mso-ansi-language:\n  ZH-TW\">3.7<o:p></o:p></span></p>\n  <p class=\"MsoNormal\" align=\"center\" style=\"margin-left:-21.7pt;mso-para-margin-left:\n  -1.81gd;text-align:center;tab-stops:-27.4pt\"><span style=\"font-family:&quot;Times New Roman&quot;,serif;\n  mso-fareast-font-family:細明體;color:black;mso-themecolor:text1;mso-ansi-language:\n  ZH-TW\">4.0</span><span lang=\"EN-US\" style=\"font-family:&quot;Times New Roman&quot;,serif;\n  mso-fareast-font-family:細明體;color:black;mso-themecolor:text1\"><o:p></o:p></span></p>\n  </td>\n  <td width=\"7%\" valign=\"top\" style=\"width:7.78%;border:none;padding:0cm 5.4pt 0cm 5.4pt;\n  height:247.55pt\">\n  <p class=\"MsoNormal\"><span lang=\"EN-US\" style=\"font-family:&quot;Times New Roman&quot;,serif;\n  mso-fareast-font-family:細明體;color:black;mso-themecolor:text1\"><o:p>&nbsp;</o:p></span><br></p>\n  <br></td>\n  <td width=\"38%\" valign=\"top\" style=\"width:38.32%;border:none;padding:0cm 5.4pt 0cm 5.4pt;\n  height:247.55pt\">\n  <p class=\"MsoNormal\" align=\"center\" style=\"margin-top:0cm;margin-right:-16.8pt;\n  margin-bottom:8.0pt;margin-left:-21.7pt;mso-para-margin-top:0cm;mso-para-margin-right:\n  -1.4gd;mso-para-margin-bottom:8.0pt;mso-para-margin-left:-1.81gd;text-align:\n  center;tab-stops:-27.4pt\"><span style=\"font-family:細明體;mso-ascii-font-family:\n  &quot;Times New Roman&quot;;mso-hansi-font-family:&quot;Times New Roman&quot;;mso-bidi-font-family:\n  &quot;Times New Roman&quot;;color:black;mso-themecolor:text1;mso-ansi-language:ZH-TW\">於</span><span style=\"font-family:&quot;Times New Roman&quot;,serif;mso-fareast-font-family:細明體;\n  color:black;mso-themecolor:text1;mso-ansi-language:ZH-TW\">40/10 mg/kg/day</span><span style=\"font-family:細明體;mso-ascii-font-family:&quot;Times New Roman&quot;;mso-hansi-font-family:\n  &quot;Times New Roman&quot;;mso-bidi-font-family:&quot;Times New Roman&quot;;color:black;\n  mso-themecolor:text1;mso-ansi-language:ZH-TW\">較高劑量</span><span style=\"font-family:&quot;Times New Roman&quot;,serif;mso-fareast-font-family:細明體;\n  color:black;mso-themecolor:text1;mso-ansi-language:ZH-TW\"><o:p></o:p></span></p>\n  <p class=\"MsoNormal\" align=\"center\" style=\"margin-top:0cm;margin-right:-16.8pt;\n  margin-bottom:8.0pt;margin-left:-21.7pt;mso-para-margin-top:0cm;mso-para-margin-right:\n  -1.4gd;mso-para-margin-bottom:8.0pt;mso-para-margin-left:-1.81gd;text-align:\n  center;tab-stops:-27.4pt\"><span style=\"font-family:細明體;mso-ascii-font-family:\n  &quot;Times New Roman&quot;;mso-hansi-font-family:&quot;Times New Roman&quot;;mso-bidi-font-family:\n  &quot;Times New Roman&quot;;color:black;mso-themecolor:text1;mso-ansi-language:ZH-TW\">（</span><span style=\"font-family:&quot;Times New Roman&quot;,serif;mso-fareast-font-family:細明體;\n  color:black;mso-themecolor:text1;mso-ansi-language:ZH-TW\">mL</span><span style=\"font-family:細明體;mso-ascii-font-family:&quot;Times New Roman&quot;;mso-hansi-font-family:\n  &quot;Times New Roman&quot;;mso-bidi-font-family:&quot;Times New Roman&quot;;color:black;\n  mso-themecolor:text1;mso-ansi-language:ZH-TW\">每</span><span style=\"font-family:\n  &quot;Times New Roman&quot;,serif;mso-fareast-font-family:細明體;color:black;mso-themecolor:\n  text1;mso-ansi-language:ZH-TW\">8</span><span style=\"font-family:細明體;\n  mso-ascii-font-family:&quot;Times New Roman&quot;;mso-hansi-font-family:&quot;Times New Roman&quot;;\n  mso-bidi-font-family:&quot;Times New Roman&quot;;color:black;mso-themecolor:text1;\n  mso-ansi-language:ZH-TW\">小時）</span><span lang=\"EN-US\" style=\"font-family:&quot;Times New Roman&quot;,serif;\n  mso-fareast-font-family:細明體;color:black;mso-themecolor:text1\"><o:p></o:p></span></p>\n  <p class=\"MsoNormal\" align=\"center\" style=\"margin-left:-21.7pt;mso-para-margin-left:\n  -1.81gd;text-align:center;tab-stops:-27.4pt\"><span lang=\"EN-US\" style=\"font-family:&quot;Times New Roman&quot;,serif;mso-fareast-font-family:細明體;\n  color:black;mso-themecolor:text1\">0.5<o:p></o:p></span></p>\n  <p class=\"MsoNormal\" align=\"center\" style=\"margin-left:-21.7pt;mso-para-margin-left:\n  -1.81gd;text-align:center;tab-stops:-27.4pt\"><span lang=\"EN-US\" style=\"font-family:&quot;Times New Roman&quot;,serif;mso-fareast-font-family:細明體;\n  color:black;mso-themecolor:text1\">1.1<o:p></o:p></span></p>\n  <p class=\"MsoNormal\" align=\"center\" style=\"margin-left:-21.7pt;mso-para-margin-left:\n  -1.81gd;text-align:center;tab-stops:-27.4pt\"><span lang=\"EN-US\" style=\"font-family:&quot;Times New Roman&quot;,serif;mso-fareast-font-family:細明體;\n  color:black;mso-themecolor:text1\">1.6<o:p></o:p></span></p>\n  <p class=\"MsoNormal\" align=\"center\" style=\"margin-left:-21.7pt;mso-para-margin-left:\n  -1.81gd;text-align:center;tab-stops:-27.4pt\"><span lang=\"EN-US\" style=\"font-family:&quot;Times New Roman&quot;,serif;mso-fareast-font-family:細明體;\n  color:black;mso-themecolor:text1\">2.1<o:p></o:p></span></p>\n  <p class=\"MsoNormal\" align=\"center\" style=\"margin-left:-21.7pt;mso-para-margin-left:\n  -1.81gd;text-align:center;tab-stops:-27.4pt\"><span lang=\"EN-US\" style=\"font-family:&quot;Times New Roman&quot;,serif;mso-fareast-font-family:細明體;\n  color:black;mso-themecolor:text1\">2.7<o:p></o:p></span></p>\n  <p class=\"MsoNormal\" align=\"center\" style=\"margin-left:-21.7pt;mso-para-margin-left:\n  -1.81gd;text-align:center;tab-stops:-27.4pt\"><span lang=\"EN-US\" style=\"font-family:&quot;Times New Roman&quot;,serif;mso-fareast-font-family:細明體;\n  color:black;mso-themecolor:text1\">3.2<o:p></o:p></span></p>\n  <p class=\"MsoNormal\" align=\"center\" style=\"margin-left:-21.7pt;mso-para-margin-left:\n  -1.81gd;text-align:center;tab-stops:-27.4pt\"><span lang=\"EN-US\" style=\"font-family:&quot;Times New Roman&quot;,serif;mso-fareast-font-family:細明體;\n  color:black;mso-themecolor:text1\">3.7<o:p></o:p></span></p>\n  <p class=\"MsoNormal\" align=\"center\" style=\"margin-left:-21.7pt;mso-para-margin-left:\n  -1.81gd;text-align:center;tab-stops:-27.4pt\"><span lang=\"EN-US\" style=\"font-family:&quot;Times New Roman&quot;,serif;mso-fareast-font-family:細明體;\n  color:black;mso-themecolor:text1\">4.3<o:p></o:p></span></p>\n  <p class=\"MsoNormal\" align=\"center\" style=\"margin-left:-21.7pt;mso-para-margin-left:\n  -1.81gd;text-align:center;tab-stops:-27.4pt\"><span lang=\"EN-US\" style=\"font-family:&quot;Times New Roman&quot;,serif;mso-fareast-font-family:細明體;\n  color:black;mso-themecolor:text1\">4.8<o:p></o:p></span></p>\n  <p class=\"MsoNormal\" align=\"center\" style=\"margin-left:-21.7pt;mso-para-margin-left:\n  -1.81gd;text-align:center;tab-stops:-27.4pt\"><span lang=\"EN-US\" style=\"font-family:&quot;Times New Roman&quot;,serif;mso-fareast-font-family:細明體;\n  color:black;mso-themecolor:text1\">5.3<o:p></o:p></span></p>\n  <p class=\"MsoNormal\" align=\"center\" style=\"margin-left:-21.7pt;mso-para-margin-left:\n  -1.81gd;text-align:center;tab-stops:-27.4pt\"><span lang=\"EN-US\" style=\"font-family:&quot;Times New Roman&quot;,serif;mso-fareast-font-family:細明體;\n  color:black;mso-themecolor:text1\">5.9<o:p></o:p></span></p>\n  <p class=\"MsoNormal\" align=\"center\" style=\"margin-left:-21.7pt;mso-para-margin-left:\n  -1.81gd;text-align:center;tab-stops:-27.4pt\"><span lang=\"EN-US\" style=\"font-family:&quot;Times New Roman&quot;,serif;mso-fareast-font-family:細明體;\n  color:black;mso-themecolor:text1\">6.4<o:p></o:p></span></p>\n  <p class=\"MsoNormal\" align=\"center\" style=\"margin-left:-21.7pt;mso-para-margin-left:\n  -1.81gd;text-align:center;tab-stops:-27.4pt\"><span lang=\"EN-US\" style=\"font-family:&quot;Times New Roman&quot;,serif;mso-fareast-font-family:細明體;\n  color:black;mso-themecolor:text1\">6.9<o:p></o:p></span></p>\n  <p class=\"MsoNormal\" align=\"center\" style=\"margin-left:-21.7pt;mso-para-margin-left:\n  -1.81gd;text-align:center;tab-stops:-27.4pt\"><span lang=\"EN-US\" style=\"font-family:&quot;Times New Roman&quot;,serif;mso-fareast-font-family:細明體;\n  color:black;mso-themecolor:text1\">7.5<o:p></o:p></span></p>\n  <p class=\"MsoNormal\" align=\"center\" style=\"margin-left:-21.7pt;mso-para-margin-left:\n  -1.81gd;text-align:center;tab-stops:-27.4pt\"><span lang=\"EN-US\" style=\"font-family:&quot;Times New Roman&quot;,serif;mso-fareast-font-family:細明體;\n  color:black;mso-themecolor:text1\">8.0<o:p></o:p></span></p>\n  </td>\n </tr>\n</tbody></table>\n\n\n\n<p></p><p>﻿<br></p>",
+          "search_text": "3.1\n用法用量\n使用劑量須依據病人的年齡、腎功能狀況及感染嚴重程度下服用。 劑量以Amoxicillin/Clavulanate的含量表示，除非當劑量以各別組成呈現。 為了將此藥物對腸胃所造成的不適降至最低，應於用餐開始時服用。此藥在用餐開始時服用可得到最佳吸收效果。 如未重作評估，此藥之使用不可持續超過14天。 治療的方式可先以注射的方式開始給藥，再改以口服的方式繼續給藥。 Amoxicillin/Clavulanic Acid糖漿配備劑量裝置。有關糖漿的準備，請參閱〝3.2. 調製方式〞。 Amoxicillin/Clavulanic Acid 375毫克錠劑 (2:1配方) 不建議用於符合下列任一條件之兒童: (1) 年齡低於6歲。 (2) 體重小於40公斤。 成人及體重40公斤以上的兒童 Amoxicillin/Clavulanic Acid 375毫克錠劑 (2:1配方) 一般每日建議劑量為: 輕至中度感染 每8小時一顆Amoxicillin/Clavulanic Acid 375毫克錠劑。 嚴重感染 每8小時投予兩顆Amoxicillin/Clavulanic Acid 375毫克錠劑。 兒童 Amoxicillin/Clavulanic Acid 156毫克/5毫升糖漿 (4:1配方) 一般每日建議劑量為: •較低劑量：20/5至40/10 mg / kg /day，分三次治療輕度至中度感染（上呼吸道感染症，如復發性扁桃腺炎；下呼吸道感染症；及皮膚與軟組織感染症）。 •較高劑量：40/10至60/15 mg / kg /day，分三次治療較嚴重的感染（上呼吸道感染症，如中耳炎及鼻竇炎；下呼吸道感染症，如支氣管肺炎；及泌尿道感染症）。 對於2歲以下兒童，沒有超過40/10 mg / kg /day劑量的臨床數據。 下表為兒童給藥指南 2歲及2歲以上兒童 Amoxicillin/Clavulanic Acid 156毫克／5毫升糖漿（4:1配方） 體重(kg) 10 to 14 15 to 18 較低劑量範圍（mL每8小時） 5 7.5 較高劑量範圍（mL每8小時） 7.5 10 2歲以下兒童 Amoxicillin/Clavulanic Acid 156毫克／5毫升糖漿（4:1配方） 體重(kg) 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 於20/5 mg/kg/day較低劑量範圍 （mL每8小時） 0.3 0.5 0.8 1.1 1.3 1.6 1.9 2.1 2.4 2.7 2.9 3.2 3.5 3.7 4.0 於40/10 mg/kg/day較高劑量 （mL每8小時） 0.5 1.1 1.6 2.1 2.7 3.2 3.7 4.3 4.8 5.3 5.9 6.4 6.9 7.5 8.0 ﻿",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.2",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.2",
+          "title": "調製方式",
+          "title_html": "調製方式",
+          "path": [
+            "用法及用量",
+            "調製方式"
+          ],
+          "content_text": "Amoxicillin/Clavulanic Acid糖漿劑：調製糖漿劑時首先振搖弄鬆粉末。然後加水至瓶上記號處100mL後徹底振搖，建議水先加至半量（約50mL）。調製妥，放置5分鐘，確保藥粉完全勻散。調製妥，Amoxicillin/Clavulanic Acid糖漿儲存於冰箱，於七日內使用。每次取用前均需徹底搖勻。",
+          "content_html": "<p><span style=\"color:Black;\">Amoxicillin/Clavulanic Acid糖漿劑：調製糖漿劑時首先振搖弄鬆粉末。然後加水至瓶上記號處100mL後徹底振搖，建議水先加至半量（約50mL）。調製妥，放置5分鐘，確保藥粉完全勻散。調製妥，Amoxicillin/Clavulanic Acid糖漿儲存於冰箱，於七日內使用。每次取用前均需徹底搖勻。</span></p>",
+          "search_text": "3.2\n調製方式\nAmoxicillin/Clavulanic Acid糖漿劑：調製糖漿劑時首先振搖弄鬆粉末。然後加水至瓶上記號處100mL後徹底振搖，建議水先加至半量（約50mL）。調製妥，放置5分鐘，確保藥粉完全勻散。調製妥，Amoxicillin/Clavulanic Acid糖漿儲存於冰箱，於七日內使用。每次取用前均需徹底搖勻。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.3",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.3",
+          "title": "特殊族群用法用量",
+          "title_html": "特殊族群用法用量",
+          "path": [
+            "用法及用量",
+            "特殊族群用法用量"
+          ],
+          "content_text": "–腎功能不全 成人： 劑量調整基於Amoxicillin的最大建議量。 肌酸酐清除率(CrCl)大於30 mL/min的病人無需調整劑量。 CrCl 10-30 mL/min 一般建議劑量為每12小時一顆Amoxicillin/Clavulanic Acid 375毫克錠劑（2:1配方） CrCl < 10 mL/min 一般建議劑量為每24小時一顆Amoxicillin/Clavulanic Acid 375毫克錠劑（2:1配方） 血液透析 一般建議劑量為每24小時一顆Amoxicillin/Clavulanic Acid 375毫克錠劑（2:1配方），在透析過程 中再加一顆，在透析結束時重複（因Amoxicillin和Clavulanic Acid在血清濃度均降低）。 兒童： 建議使用Amoxicillin/Clavulanic Acid 375毫克錠劑（2:1配方）及Amoxicillin/Clavulanic Acid 156毫克／5毫升糖漿（4:1配方）也應採取與成人相同的劑量降低方式。 –肝功能不全 小心投藥；定期監測肝功能。 每顆375毫克的Amoxicillin/Clavulanic Acid錠劑中含有0.63毫莫耳（25毫克）的鉀。",
+          "content_html": "<p>–腎功能不全<br>成人：<br>劑量調整基於Amoxicillin的最大建議量。<br>肌酸酐清除率(CrCl)大於30 mL/min的病人無需調整劑量。<br>CrCl 10-30 mL/min 一般建議劑量為每12小時一顆Amoxicillin/Clavulanic Acid 375毫克錠劑（2:1配方）<br>CrCl &lt; 10 mL/min &nbsp; 一般建議劑量為每24小時一顆Amoxicillin/Clavulanic Acid 375毫克錠劑（2:1配方）<br>血液透析 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;一般建議劑量為每24小時一顆Amoxicillin/Clavulanic Acid 375毫克錠劑（2:1配方），在透析過程<br>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;中再加一顆，在透析結束時重複（因Amoxicillin和Clavulanic Acid在血清濃度均降低）。<br>兒童：<br>建議使用Amoxicillin/Clavulanic Acid 375毫克錠劑（2:1配方）及Amoxicillin/Clavulanic Acid 156毫克／5毫升糖漿（4:1配方）也應採取與成人相同的劑量降低方式。<br>–肝功能不全<br>小心投藥；定期監測肝功能。<br>每顆375毫克的Amoxicillin/Clavulanic Acid錠劑中含有0.63毫莫耳（25毫克）的鉀。</p>",
+          "search_text": "3.3\n特殊族群用法用量\n–腎功能不全 成人： 劑量調整基於Amoxicillin的最大建議量。 肌酸酐清除率(CrCl)大於30 mL/min的病人無需調整劑量。 CrCl 10-30 mL/min 一般建議劑量為每12小時一顆Amoxicillin/Clavulanic Acid 375毫克錠劑（2:1配方） CrCl < 10 mL/min 一般建議劑量為每24小時一顆Amoxicillin/Clavulanic Acid 375毫克錠劑（2:1配方） 血液透析 一般建議劑量為每24小時一顆Amoxicillin/Clavulanic Acid 375毫克錠劑（2:1配方），在透析過程 中再加一顆，在透析結束時重複（因Amoxicillin和Clavulanic Acid在血清濃度均降低）。 兒童： 建議使用Amoxicillin/Clavulanic Acid 375毫克錠劑（2:1配方）及Amoxicillin/Clavulanic Acid 156毫克／5毫升糖漿（4:1配方）也應採取與成人相同的劑量降低方式。 –肝功能不全 小心投藥；定期監測肝功能。 每顆375毫克的Amoxicillin/Clavulanic Acid錠劑中含有0.63毫莫耳（25毫克）的鉀。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "4",
+          "parent_id": null,
+          "level": 1,
+          "number": "4",
+          "title": "禁忌",
+          "title_html": "禁忌",
+          "path": [
+            "禁忌"
+          ],
+          "content_text": "（依文獻記載） 對β內醯胺類抗生素（如penicillin、cephalosporin）有過敏病史之病人。 曾發生與Amoxicillin/Clavulanic Acid相關之黃疸／肝功能障礙者。",
+          "content_html": "<p><span style=\"color:Black;\">（依文獻記載）</span></p><p>對β內醯胺類抗生素（如penicillin、cephalosporin）有過敏病史之病人。<br>曾發生與Amoxicillin/Clavulanic Acid相關之黃疸／肝功能障礙者。</p>",
+          "search_text": "4\n禁忌\n（依文獻記載） 對β內醯胺類抗生素（如penicillin、cephalosporin）有過敏病史之病人。 曾發生與Amoxicillin/Clavulanic Acid相關之黃疸／肝功能障礙者。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": true
+          }
+        },
+        {
+          "id": "5",
+          "parent_id": null,
+          "level": 1,
+          "number": "5",
+          "title": "警語及注意事項",
+          "title_html": "警語及注意事項",
+          "path": [
+            "警語及注意事項"
+          ],
+          "content_text": "（依文獻記載）",
+          "content_html": "<p>（依文獻記載）</p>",
+          "search_text": "5\n警語及注意事項\n（依文獻記載）",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": true
+          }
+        },
+        {
+          "id": "5.1",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.1",
+          "title": "警語/注意事項",
+          "title_html": "警語/注意事項",
+          "path": [
+            "警語及注意事項",
+            "警語/注意事項"
+          ],
+          "content_text": "在開始Amoxicillin/Clavulanic Acid治療之前，應仔細詢問是否曾發生penicillin、cephalosporins以及其他過敏原相關之過敏反應。 以penicillin治療的病人曾有嚴重且偶爾會致死之過敏性反應（包含類過敏性及嚴重的不良反應）的報告。這些反應較易發生於有penicillin過敏病史的病人（見4. 禁忌）。過敏反應也可能會進展成Kounis症候群，這是一種會導致心肌梗塞的嚴重過敏反應。此類反應的表現症狀可能包括對Amoxicillin/Clavulanic Acid產生過敏反應所引發的胸痛（見8.1.臨床重要副作用／不良反應）。藥物誘發的腸炎症候群主要見於接受Amoxicillin/Clavulanic Acid的兒童病人（見8.1.臨床重要副作用／不良反應）。藥物誘發的腸炎症候群是一種過敏反應，其主要症狀為在藥物給藥後1-4小時內出現持續嘔吐，且無皮膚或呼吸道過敏症狀。其他症狀可能包括腹痛、嗜睡、腹瀉、低血壓或嗜中性白血球增多症。在嚴重情況下，藥物誘發的腸炎症候群可能會進展為休克。如果出現過敏反應時，應停止使用Amoxicillin/Clavulanic Acid治療，並選擇適當的替代性療法。 嚴重的類過敏性反應需要立即使用腎上腺素進行緊急治療。於治療時可能也會需要氧氣、靜脈注射類固醇及呼吸道處置（包含插管）。 若病人出現疑似感染引起的單核白血球增多症，應避免使用Amoxicillin/Clavulanic Acid，否則可能出現與使用Amoxicillin相關之麻疹狀的皮疹。 延長使用偶而可能會造成非感受性微生物的過度生長。 已有報告使用抗生素與偽膜性結腸炎相關，且嚴重程度範圍可能由輕度至危及生命。因此，對於在抗生素使用期間或之後發生腹瀉的病人，需要考慮偽膜性腸炎的可能性。若發生長期或嚴重的腹瀉或病人出現腹部絞痛，治療應立即停止，並對病人進一步探討。 曾有罕見的報告顯示病人在接受Amoxicillin/Clavulanic Acid及口服抗凝血治療後會出現異常的凝血時間(prothrombin time)延長（INR上升）。對於同時正在接受抗凝血療法的病人，應小心監測。必要時應調整口服抗凝血製劑以維持適當的抗凝血功能。 有些接受Amoxicillin/Clavulanic Acid治療的病人，其肝功能檢驗值可能會產生變化。這些變化的臨床意義尚不明確，但對明顯肝功能不良之病人投予Amoxicillin/Clavulanic Acid時仍應小心。 曾有極少數發生膽汁鬱滯性黃疸的報告，可能很嚴重，但通常是可逆轉的。停止治療最多六週後，其癥候與症狀即會變得不明顯。 對腎功能不全的病人，應遵循3.3. 特殊族群用法用量中的建議調整Amoxicillin/Clavulanic Acid的劑量。 在排尿量減少的病人，曾經發生結晶尿，但非常罕見，大多數發生在接受注射治療的病人。高劑量Amoxicillin給藥期間，建議維持適當的水份攝取和排尿，以減少發生結晶尿的可能性（見9. 過量）。 每1毫升的Amoxicillin/Clavulanic Acid懸浮液中含有2.5毫克的aspartame（其中含phenylalanine）甘味劑，因此，使用於苯酮尿症(phenylketonuria)病人時應小心。",
+          "content_html": "<p>在開始Amoxicillin/Clavulanic Acid治療之前，應仔細詢問是否曾發生penicillin、cephalosporins以及其他過敏原相關之過敏反應。<br>以penicillin治療的病人曾有嚴重且偶爾會致死之過敏性反應（包含類過敏性及嚴重的不良反應）的報告。這些反應較易發生於有penicillin過敏病史的病人（見4. 禁忌）。過敏反應也可能會進展成Kounis症候群，這是一種會導致心肌梗塞的嚴重過敏反應。此類反應的表現症狀可能包括對Amoxicillin/Clavulanic Acid產生過敏反應所引發的胸痛（見8.1.臨床重要副作用／不良反應）。藥物誘發的腸炎症候群主要見於接受Amoxicillin/Clavulanic Acid的兒童病人（見8.1.臨床重要副作用／不良反應）。藥物誘發的腸炎症候群是一種過敏反應，其主要症狀為在藥物給藥後1-4小時內出現持續嘔吐，且無皮膚或呼吸道過敏症狀。其他症狀可能包括腹痛、嗜睡、腹瀉、低血壓或嗜中性白血球增多症。在嚴重情況下，藥物誘發的腸炎症候群可能會進展為休克。如果出現過敏反應時，應停止使用Amoxicillin/Clavulanic Acid治療，並選擇適當的替代性療法。<br>嚴重的類過敏性反應需要立即使用腎上腺素進行緊急治療。於治療時可能也會需要氧氣、靜脈注射類固醇及呼吸道處置（包含插管）。<br>若病人出現疑似感染引起的單核白血球增多症，應避免使用Amoxicillin/Clavulanic Acid，否則可能出現與使用Amoxicillin相關之麻疹狀的皮疹。<br>延長使用偶而可能會造成非感受性微生物的過度生長。<br>已有報告使用抗生素與偽膜性結腸炎相關，且嚴重程度範圍可能由輕度至危及生命。因此，對於在抗生素使用期間或之後發生腹瀉的病人，需要考慮偽膜性腸炎的可能性。若發生長期或嚴重的腹瀉或病人出現腹部絞痛，治療應立即停止，並對病人進一步探討。<br>曾有罕見的報告顯示病人在接受Amoxicillin/Clavulanic Acid及口服抗凝血治療後會出現異常的凝血時間(prothrombin time)延長（INR上升）。對於同時正在接受抗凝血療法的病人，應小心監測。必要時應調整口服抗凝血製劑以維持適當的抗凝血功能。<br>有些接受Amoxicillin/Clavulanic Acid治療的病人，其肝功能檢驗值可能會產生變化。這些變化的臨床意義尚不明確，但對明顯肝功能不良之病人投予Amoxicillin/Clavulanic Acid時仍應小心。<br>曾有極少數發生膽汁鬱滯性黃疸的報告，可能很嚴重，但通常是可逆轉的。停止治療最多六週後，其癥候與症狀即會變得不明顯。<br>對腎功能不全的病人，應遵循3.3. 特殊族群用法用量中的建議調整Amoxicillin/Clavulanic Acid的劑量。<br>在排尿量減少的病人，曾經發生結晶尿，但非常罕見，大多數發生在接受注射治療的病人。高劑量Amoxicillin給藥期間，建議維持適當的水份攝取和排尿，以減少發生結晶尿的可能性（見9. 過量）。<br>每1毫升的Amoxicillin/Clavulanic Acid懸浮液中含有2.5毫克的aspartame（其中含phenylalanine）甘味劑，因此，使用於苯酮尿症(phenylketonuria)病人時應小心。</p>",
+          "search_text": "5.1\n警語/注意事項\n在開始Amoxicillin/Clavulanic Acid治療之前，應仔細詢問是否曾發生penicillin、cephalosporins以及其他過敏原相關之過敏反應。 以penicillin治療的病人曾有嚴重且偶爾會致死之過敏性反應（包含類過敏性及嚴重的不良反應）的報告。這些反應較易發生於有penicillin過敏病史的病人（見4. 禁忌）。過敏反應也可能會進展成Kounis症候群，這是一種會導致心肌梗塞的嚴重過敏反應。此類反應的表現症狀可能包括對Amoxicillin/Clavulanic Acid產生過敏反應所引發的胸痛（見8.1.臨床重要副作用／不良反應）。藥物誘發的腸炎症候群主要見於接受Amoxicillin/Clavulanic Acid的兒童病人（見8.1.臨床重要副作用／不良反應）。藥物誘發的腸炎症候群是一種過敏反應，其主要症狀為在藥物給藥後1-4小時內出現持續嘔吐，且無皮膚或呼吸道過敏症狀。其他症狀可能包括腹痛、嗜睡、腹瀉、低血壓或嗜中性白血球增多症。在嚴重情況下，藥物誘發的腸炎症候群可能會進展為休克。如果出現過敏反應時，應停止使用Amoxicillin/Clavulanic Acid治療，並選擇適當的替代性療法。 嚴重的類過敏性反應需要立即使用腎上腺素進行緊急治療。於治療時可能也會需要氧氣、靜脈注射類固醇及呼吸道處置（包含插管）。 若病人出現疑似感染引起的單核白血球增多症，應避免使用Amoxicillin/Clavulanic Acid，否則可能出現與使用Amoxicillin相關之麻疹狀的皮疹。 延長使用偶而可能會造成非感受性微生物的過度生長。 已有報告使用抗生素與偽膜性結腸炎相關，且嚴重程度範圍可能由輕度至危及生命。因此，對於在抗生素使用期間或之後發生腹瀉的病人，需要考慮偽膜性腸炎的可能性。若發生長期或嚴重的腹瀉或病人出現腹部絞痛，治療應立即停止，並對病人進一步探討。 曾有罕見的報告顯示病人在接受Amoxicillin/Clavulanic Acid及口服抗凝血治療後會出現異常的凝血時間(prothrombin time)延長（INR上升）。對於同時正在接受抗凝血療法的病人，應小心監測。必要時應調整口服抗凝血製劑以維持適當的抗凝血功能。 有些接受Amoxicillin/Clavulanic Acid治療的病人，其肝功能檢驗值可能會產生變化。這些變化的臨床意義尚不明確，但對明顯肝功能不良之病人投予Amoxicillin/Clavulanic Acid時仍應小心。 曾有極少數發生膽汁鬱滯性黃疸的報告，可能很嚴重，但通常是可逆轉的。停止治療最多六週後，其癥候與症狀即會變得不明顯。 對腎功能不全的病人，應遵循3.3. 特殊族群用法用量中的建議調整Amoxicillin/Clavulanic Acid的劑量。 在排尿量減少的病人，曾經發生結晶尿，但非常罕見，大多數發生在接受注射治療的病人。高劑量Amoxicillin給藥期間，建議維持適當的水份攝取和排尿，以減少發生結晶尿的可能性（見9. 過量）。 每1毫升的Amoxicillin/Clavulanic Acid懸浮液中含有2.5毫克的aspartame（其中含phenylalanine）甘味劑，因此，使用於苯酮尿症(phenylketonuria)病人時應小心。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.2",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.2",
+          "title": "藥物濫用及依賴性",
+          "title_html": "藥物濫用及依賴性",
+          "path": [
+            "警語及注意事項",
+            "藥物濫用及依賴性"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "5.2\n藥物濫用及依賴性",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.3",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.3",
+          "title": "操作機械能力",
+          "title_html": "操作機械能力",
+          "path": [
+            "警語及注意事項",
+            "操作機械能力"
+          ],
+          "content_text": "並未發現有駕車及機械操作能力方面的不良反應。",
+          "content_html": "<p>並未發現有駕車及機械操作能力方面的不良反應。</p>",
+          "search_text": "5.3\n操作機械能力\n並未發現有駕車及機械操作能力方面的不良反應。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.4",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.4",
+          "title": "實驗室檢測",
+          "title_html": "實驗室檢測",
+          "path": [
+            "警語及注意事項",
+            "實驗室檢測"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "5.4\n實驗室檢測",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.5",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.5",
+          "title": "其他注意事項",
+          "title_html": "其他注意事項",
+          "path": [
+            "警語及注意事項",
+            "其他注意事項"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "5.5\n其他注意事項",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6",
+          "parent_id": null,
+          "level": 1,
+          "number": "6",
+          "title": "特殊族群注意事項",
+          "title_html": "特殊族群注意事項",
+          "path": [
+            "特殊族群注意事項"
+          ],
+          "content_text": "（依文獻記載）",
+          "content_html": "<p>（依文獻記載）</p>",
+          "search_text": "6\n特殊族群注意事項\n（依文獻記載）",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": true
+          }
+        },
+        {
+          "id": "6.1",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.1",
+          "title": "懷孕",
+          "title_html": "懷孕",
+          "path": [
+            "特殊族群注意事項",
+            "懷孕"
+          ],
+          "content_text": "以口服及注射途徑投予Amoxicillin/Clavulanic Acid（劑量最高達人類劑量的10倍）的動物（小白鼠與大白鼠）生殖研究顯示並無致畸作用。一針對孕婦早產和胚胎膜早熟破裂(premature rupture of the foetal membrane, pPROM)進行之單盲試驗指出，Amoxicillin/Clavulanic Acid之預防療法可能與新生兒壞死性腸炎的危險性增加有關。和所有藥物一樣，除非醫師認為有必要，否則應避免於懷孕期間使用，特別是在懷孕的最初三個月期間。",
+          "content_html": "<p>以口服及注射途徑投予Amoxicillin/Clavulanic Acid（劑量最高達人類劑量的10倍）的動物（小白鼠與大白鼠）生殖研究顯示並無致畸作用。一針對孕婦早產和胚胎膜早熟破裂(premature rupture of the foetal membrane, pPROM)進行之單盲試驗指出，Amoxicillin/Clavulanic Acid之預防療法可能與新生兒壞死性腸炎的危險性增加有關。和所有藥物一樣，除非醫師認為有必要，否則應避免於懷孕期間使用，特別是在懷孕的最初三個月期間。</p>",
+          "search_text": "6.1\n懷孕\n以口服及注射途徑投予Amoxicillin/Clavulanic Acid（劑量最高達人類劑量的10倍）的動物（小白鼠與大白鼠）生殖研究顯示並無致畸作用。一針對孕婦早產和胚胎膜早熟破裂(premature rupture of the foetal membrane, pPROM)進行之單盲試驗指出，Amoxicillin/Clavulanic Acid之預防療法可能與新生兒壞死性腸炎的危險性增加有關。和所有藥物一樣，除非醫師認為有必要，否則應避免於懷孕期間使用，特別是在懷孕的最初三個月期間。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.2",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.2",
+          "title": "哺乳",
+          "title_html": "哺乳",
+          "path": [
+            "特殊族群注意事項",
+            "哺乳"
+          ],
+          "content_text": "Amoxicillin/Clavulanic Acid或可在授乳期間使用。除了因微量分泌於乳汁所致過敏危險之外，對以母乳餵哺的嬰兒並無任何已知的不良影響。",
+          "content_html": "<p><span style=\"color:Black;\">Amoxicillin/Clavulanic Acid或可在授乳期間使用。除了因微量分泌於乳汁所致過敏危險之外，對以母乳餵哺的嬰兒並無任何已知的不良影響。</span></p>",
+          "search_text": "6.2\n哺乳\nAmoxicillin/Clavulanic Acid或可在授乳期間使用。除了因微量分泌於乳汁所致過敏危險之外，對以母乳餵哺的嬰兒並無任何已知的不良影響。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.3",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.3",
+          "title": "有生育能力的女性與男性",
+          "title_html": "有生育能力的女性與男性",
+          "path": [
+            "特殊族群注意事項",
+            "有生育能力的女性與男性"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "6.3\n有生育能力的女性與男性",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.4",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.4",
+          "title": "小兒",
+          "title_html": "小兒",
+          "path": [
+            "特殊族群注意事項",
+            "小兒"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "6.4\n小兒",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.5",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.5",
+          "title": "老年人",
+          "title_html": "老年人",
+          "path": [
+            "特殊族群注意事項",
+            "老年人"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "6.5\n老年人",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.6",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.6",
+          "title": "肝功能不全",
+          "title_html": "肝功能不全",
+          "path": [
+            "特殊族群注意事項",
+            "肝功能不全"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "6.6\n肝功能不全",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.7",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.7",
+          "title": "腎功能不全",
+          "title_html": "腎功能不全",
+          "path": [
+            "特殊族群注意事項",
+            "腎功能不全"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "6.7\n腎功能不全",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.8",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.8",
+          "title": "其他族群",
+          "title_html": "其他族群",
+          "path": [
+            "特殊族群注意事項",
+            "其他族群"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "6.8\n其他族群",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "7",
+          "parent_id": null,
+          "level": 1,
+          "number": "7",
+          "title": "交互作用",
+          "title_html": "交互作用",
+          "path": [
+            "交互作用"
+          ],
+          "content_text": "（依文獻記載） 不建議和probenecid併用。Probenecid會降低腎小管對Amoxicillin的分泌作用，和Amoxicillin/Clavulanic Acid併用可能會提高並延長Amoxicillin的血中濃度，但不影響Clavulanic Acid。 若於Amoxicillin治療期間合併使用allopurinol，會增加發生過敏性皮膚反應的可能性。目前並無Amoxicillin/Clavulanic Acid與allopurinol併用的資料可供參考。 和其他抗生素相同，Amoxicillin/Clavulanic Acid可能會影響腸內菌株，造成雌激素再吸收降低並使得口服避孕藥效果下降。 曾有罕見的案例見於文獻報告中，關於持續使用acenocoumarol或warfarin且併用Amoxicillin的病人出現INR(International normalized ratio)上升的情形。如需併用此類藥物，應小心監測凝血時間或International normalized ratio且適時增加或停用Amoxicillin/Clavulanic Acid。 有文獻指出接受mycophenolate mofetil的病人，在開始口服Amoxicillin加Clavulanic Acid後降低大約50%活性代謝物mycophenolic acid的給藥前濃度，但給藥前濃度的改變可能無法準確地代表整體mycophenolic acid暴露量的變化。 Penicillins可能會減少methotrexate的排除，進而可能導致毒性增加。",
+          "content_html": "<p><span style=\"color:Black;\">（依文獻記載）</span></p><p>不建議和probenecid併用。Probenecid會降低腎小管對Amoxicillin的分泌作用，和Amoxicillin/Clavulanic Acid併用可能會提高並延長Amoxicillin的血中濃度，但不影響Clavulanic Acid。</p><p>若於Amoxicillin治療期間合併使用allopurinol，會增加發生過敏性皮膚反應的可能性。目前並無Amoxicillin/Clavulanic Acid與allopurinol併用的資料可供參考。<br>和其他抗生素相同，Amoxicillin/Clavulanic Acid可能會影響腸內菌株，造成雌激素再吸收降低並使得口服避孕藥效果下降。<br>曾有罕見的案例見於文獻報告中，關於持續使用acenocoumarol或warfarin且併用Amoxicillin的病人出現INR(International normalized ratio)上升的情形。如需併用此類藥物，應小心監測凝血時間或International normalized ratio且適時增加或停用Amoxicillin/Clavulanic Acid。<br>有文獻指出接受mycophenolate mofetil的病人，在開始口服Amoxicillin加Clavulanic Acid後降低大約50%活性代謝物mycophenolic acid的給藥前濃度，但給藥前濃度的改變可能無法準確地代表整體mycophenolic acid暴露量的變化。<br>Penicillins可能會減少methotrexate的排除，進而可能導致毒性增加。</p>",
+          "search_text": "7\n交互作用\n（依文獻記載） 不建議和probenecid併用。Probenecid會降低腎小管對Amoxicillin的分泌作用，和Amoxicillin/Clavulanic Acid併用可能會提高並延長Amoxicillin的血中濃度，但不影響Clavulanic Acid。 若於Amoxicillin治療期間合併使用allopurinol，會增加發生過敏性皮膚反應的可能性。目前並無Amoxicillin/Clavulanic Acid與allopurinol併用的資料可供參考。 和其他抗生素相同，Amoxicillin/Clavulanic Acid可能會影響腸內菌株，造成雌激素再吸收降低並使得口服避孕藥效果下降。 曾有罕見的案例見於文獻報告中，關於持續使用acenocoumarol或warfarin且併用Amoxicillin的病人出現INR(International normalized ratio)上升的情形。如需併用此類藥物，應小心監測凝血時間或International normalized ratio且適時增加或停用Amoxicillin/Clavulanic Acid。 有文獻指出接受mycophenolate mofetil的病人，在開始口服Amoxicillin加Clavulanic Acid後降低大約50%活性代謝物mycophenolic acid的給藥前濃度，但給藥前濃度的改變可能無法準確地代表整體mycophenolic acid暴露量的變化。 Penicillins可能會減少methotrexate的排除，進而可能導致毒性增加。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": true
+          }
+        },
+        {
+          "id": "8",
+          "parent_id": null,
+          "level": 1,
+          "number": "8",
+          "title": "副作用/不良反應",
+          "title_html": "副作用/不良反應",
+          "path": [
+            "副作用/不良反應"
+          ],
+          "content_text": "（依文獻記載）",
+          "content_html": "<p>（依文獻記載）</p>",
+          "search_text": "8\n副作用/不良反應\n（依文獻記載）",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": true
+          }
+        },
+        {
+          "id": "8.1",
+          "parent_id": "8",
+          "level": 2,
+          "number": "8.1",
+          "title": "臨床重要副作用/不良反應",
+          "title_html": "臨床重要副作用/不良反應",
+          "path": [
+            "副作用/不良反應",
+            "臨床重要副作用/不良反應"
+          ],
+          "content_text": "根據大型臨床試驗的數據，將副作用的發生率歸類為極常見(very common)、常見(common)、不常見(uncommon)或罕見(rare)。至於歸類為極罕見(very rare)的副作用，則是使用上市後的數據，因此其較接近通報率而非實際的發生率。 極常見(very common)：≥1/10 常見(common)：≥1/100，＜1/10 不常見(uncommon)：≥1/1000，＜1/100 罕見(rare)：≥1/10000，＜1/1000 極罕見(very rare)：＜1/10000 感染 常見：皮膚黏膜念珠菌症。 血液及淋巴系統 罕見：可逆性白血球減少症（含中性球減少）及血小板減少。 極罕見：可逆性顆粒性白血球減少、溶血性貧血。流血時間及凝血時間延長。 免疫系統 極罕見：血管神經性水腫、過敏反應（見5. 警語及注意事項）、血清病變樣症候群、過敏性血管炎（見皮膚及皮下組織）。 神經系統 不常見：頭昏、頭痛。 極罕見：可逆性亢奮、無菌性腦膜炎、痙攣。痙攣可能發生在腎功能不全或使用高劑量的病人。 心臟 極罕見：Kounis症候群（見5. 警語及注意事項）。 腸胃道 成人： 極常見：腹瀉。 常見：噁心、嘔吐。 兒童： 常見：腹瀉、噁心、嘔吐。 所有族群： 噁心常與較高的口服劑量相關。倘若腸胃之反應明顯，可於開始進食時服用以減輕腸胃不適。 不常見：消化不良。 極罕見：與抗生素相關之結腸炎（包括偽膜性結腸炎及出血性結腸炎）、藥物誘發的腸炎症候群（見5. 警語及注意事項）、黑色毛樣舌(Black hairytongue)。 曾有罕見之牙齒表面變色發生於孩童身上，良好的口腔衛生可預防此現象的發生，如刷牙即可除去。 肝膽 不常見：曾在使用β-lactams類抗生素的病人，發現中度AST及（或）ALT上升的現象，然目前其重要性不明。 極罕見：肝炎及膽汁鬱滯性黃膽。其他penicillins、cephalosporins亦有相同之報告。 肝臟反應主要發生於男性及高齡病人，並可能與治療時間延長有關。在孩童則極罕見。 徵候及症候通常在治療期間或治療後不久即出現，但也有些病例是在治療結束數週後才發生。這些反應通常是可逆轉的。至於肝臟方面的反應可能會很嚴重，也曾報告有極罕見的死亡病例。這些大部分發生在帶有嚴重疾病的病人或同時服用已知會造成肝損害的藥物。 皮膚及皮下組織 不常見：皮疹、搔癢、蕁麻疹。 罕見：多形性紅斑。 極罕見：Stevens-Johnson症候群、毒性表皮壞死、剝離性皮膚炎、急性全身性膿疹、藥物敏感症候群(DRESS)及對稱性對磨及屈側部位藥物疹(symmetricaldrug-related intertriginous and flexural exanthema, SDRIFE)（狒狒症候群，baboon syndrome）（見免疫系統）。 若發生其中任何一種過敏性皮膚炎反應，均應停止治療。線狀IgA皮膚病。 腎及泌尿道 極罕見：間質性腎炎、結晶尿（見9. 過量）。",
+          "content_html": "<p>根據大型臨床試驗的數據，將副作用的發生率歸類為極常見(very common)、常見(common)、不常見(uncommon)或罕見(rare)。至於歸類為極罕見(very rare)的副作用，則是使用上市後的數據，因此其較接近通報率而非實際的發生率。<br>極常見(very common)：≥1/10</p><p>常見(common)：≥1/100，＜1/10<br>不常見(uncommon)：≥1/1000，＜1/100<br>罕見(rare)：≥1/10000，＜1/1000<br>極罕見(very rare)：＜1/10000<br>感染<br>常見：皮膚黏膜念珠菌症。<br>血液及淋巴系統<br>罕見：可逆性白血球減少症（含中性球減少）及血小板減少。<br>極罕見：可逆性顆粒性白血球減少、溶血性貧血。流血時間及凝血時間延長。<br>免疫系統<br>極罕見：血管神經性水腫、過敏反應（見5. 警語及注意事項）、血清病變樣症候群、過敏性血管炎（見皮膚及皮下組織）。<br>神經系統<br>不常見：頭昏、頭痛。<br>極罕見：可逆性亢奮、無菌性腦膜炎、痙攣。痙攣可能發生在腎功能不全或使用高劑量的病人。<br>心臟<br>極罕見：Kounis症候群（見5. 警語及注意事項）。<br>腸胃道<br>成人：<br>極常見：腹瀉。<br>常見：噁心、嘔吐。<br>兒童：<br>常見：腹瀉、噁心、嘔吐。<br>所有族群：<br>噁心常與較高的口服劑量相關。倘若腸胃之反應明顯，可於開始進食時服用以減輕腸胃不適。<br>不常見：消化不良。<br>極罕見：與抗生素相關之結腸炎（包括偽膜性結腸炎及出血性結腸炎）、藥物誘發的腸炎症候群（見5. 警語及注意事項）、黑色毛樣舌(Black hairytongue)。<br>曾有罕見之牙齒表面變色發生於孩童身上，良好的口腔衛生可預防此現象的發生，如刷牙即可除去。<br>肝膽<br>不常見：曾在使用β-lactams類抗生素的病人，發現中度AST及（或）ALT上升的現象，然目前其重要性不明。<br>極罕見：肝炎及膽汁鬱滯性黃膽。其他penicillins、cephalosporins亦有相同之報告。<br>肝臟反應主要發生於男性及高齡病人，並可能與治療時間延長有關。在孩童則極罕見。</p><p>徵候及症候通常在治療期間或治療後不久即出現，但也有些病例是在治療結束數週後才發生。這些反應通常是可逆轉的。至於肝臟方面的反應可能會很嚴重，也曾報告有極罕見的死亡病例。這些大部分發生在帶有嚴重疾病的病人或同時服用已知會造成肝損害的藥物。<br>皮膚及皮下組織<br>不常見：皮疹、搔癢、蕁麻疹。<br>罕見：多形性紅斑。<br>極罕見：Stevens-Johnson症候群、毒性表皮壞死、剝離性皮膚炎、急性全身性膿疹、藥物敏感症候群(DRESS)及對稱性對磨及屈側部位藥物疹(symmetricaldrug-related intertriginous and flexural exanthema, SDRIFE)（狒狒症候群，baboon syndrome）（見免疫系統）。<br>若發生其中任何一種過敏性皮膚炎反應，均應停止治療。線狀IgA皮膚病。<br>腎及泌尿道<br>極罕見：間質性腎炎、結晶尿（見9. 過量）。</p>",
+          "search_text": "8.1\n臨床重要副作用/不良反應\n根據大型臨床試驗的數據，將副作用的發生率歸類為極常見(very common)、常見(common)、不常見(uncommon)或罕見(rare)。至於歸類為極罕見(very rare)的副作用，則是使用上市後的數據，因此其較接近通報率而非實際的發生率。 極常見(very common)：≥1/10 常見(common)：≥1/100，＜1/10 不常見(uncommon)：≥1/1000，＜1/100 罕見(rare)：≥1/10000，＜1/1000 極罕見(very rare)：＜1/10000 感染 常見：皮膚黏膜念珠菌症。 血液及淋巴系統 罕見：可逆性白血球減少症（含中性球減少）及血小板減少。 極罕見：可逆性顆粒性白血球減少、溶血性貧血。流血時間及凝血時間延長。 免疫系統 極罕見：血管神經性水腫、過敏反應（見5. 警語及注意事項）、血清病變樣症候群、過敏性血管炎（見皮膚及皮下組織）。 神經系統 不常見：頭昏、頭痛。 極罕見：可逆性亢奮、無菌性腦膜炎、痙攣。痙攣可能發生在腎功能不全或使用高劑量的病人。 心臟 極罕見：Kounis症候群（見5. 警語及注意事項）。 腸胃道 成人： 極常見：腹瀉。 常見：噁心、嘔吐。 兒童： 常見：腹瀉、噁心、嘔吐。 所有族群： 噁心常與較高的口服劑量相關。倘若腸胃之反應明顯，可於開始進食時服用以減輕腸胃不適。 不常見：消化不良。 極罕見：與抗生素相關之結腸炎（包括偽膜性結腸炎及出血性結腸炎）、藥物誘發的腸炎症候群（見5. 警語及注意事項）、黑色毛樣舌(Black hairytongue)。 曾有罕見之牙齒表面變色發生於孩童身上，良好的口腔衛生可預防此現象的發生，如刷牙即可除去。 肝膽 不常見：曾在使用β-lactams類抗生素的病人，發現中度AST及（或）ALT上升的現象，然目前其重要性不明。 極罕見：肝炎及膽汁鬱滯性黃膽。其他penicillins、cephalosporins亦有相同之報告。 肝臟反應主要發生於男性及高齡病人，並可能與治療時間延長有關。在孩童則極罕見。 徵候及症候通常在治療期間或治療後不久即出現，但也有些病例是在治療結束數週後才發生。這些反應通常是可逆轉的。至於肝臟方面的反應可能會很嚴重，也曾報告有極罕見的死亡病例。這些大部分發生在帶有嚴重疾病的病人或同時服用已知會造成肝損害的藥物。 皮膚及皮下組織 不常見：皮疹、搔癢、蕁麻疹。 罕見：多形性紅斑。 極罕見：Stevens-Johnson症候群、毒性表皮壞死、剝離性皮膚炎、急性全身性膿疹、藥物敏感症候群(DRESS)及對稱性對磨及屈側部位藥物疹(symmetricaldrug-related intertriginous and flexural exanthema, SDRIFE)（狒狒症候群，baboon syndrome）（見免疫系統）。 若發生其中任何一種過敏性皮膚炎反應，均應停止治療。線狀IgA皮膚病。 腎及泌尿道 極罕見：間質性腎炎、結晶尿（見9. 過量）。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "8.2",
+          "parent_id": "8",
+          "level": 2,
+          "number": "8.2",
+          "title": "臨床試驗經驗",
+          "title_html": "臨床試驗經驗",
+          "path": [
+            "副作用/不良反應",
+            "臨床試驗經驗"
+          ],
+          "content_text": "目前尚無資訊。",
+          "content_html": "<p><span style=\"color:Black;\">目前尚無資訊。</span></p>",
+          "search_text": "8.2\n臨床試驗經驗\n目前尚無資訊。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "8.3",
+          "parent_id": "8",
+          "level": 2,
+          "number": "8.3",
+          "title": "上市後經驗",
+          "title_html": "上市後經驗",
+          "path": [
+            "副作用/不良反應",
+            "上市後經驗"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "8.3\n上市後經驗",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "9",
+          "parent_id": null,
+          "level": 1,
+          "number": "9",
+          "title": "過量",
+          "title_html": "過量",
+          "path": [
+            "過量"
+          ],
+          "content_text": "（依文獻記載） 可能會出現明顯的胃腸道症狀，以及體液與電解質平衡障礙的現象。採取症狀療法，並注意水及電解質的平衡，可緩解這些現象。 曾經發現有Amoxicillin結晶尿，某些案例中並導致腎衰竭（見5. 警語及注意事項）。Amoxicillin/Clavulanic Acid可經由血液透析而自循環中排除。",
+          "content_html": "<p><span style=\"color:Black;\">（依文獻記載）</span></p><p>可能會出現明顯的胃腸道症狀，以及體液與電解質平衡障礙的現象。採取症狀療法，並注意水及電解質的平衡，可緩解這些現象。<br>曾經發現有Amoxicillin結晶尿，某些案例中並導致腎衰竭（見5. 警語及注意事項）。Amoxicillin/Clavulanic Acid可經由血液透析而自循環中排除。</p>",
+          "search_text": "9\n過量\n（依文獻記載） 可能會出現明顯的胃腸道症狀，以及體液與電解質平衡障礙的現象。採取症狀療法，並注意水及電解質的平衡，可緩解這些現象。 曾經發現有Amoxicillin結晶尿，某些案例中並導致腎衰竭（見5. 警語及注意事項）。Amoxicillin/Clavulanic Acid可經由血液透析而自循環中排除。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": true
+          }
+        },
+        {
+          "id": "10",
+          "parent_id": null,
+          "level": 1,
+          "number": "10",
+          "title": "藥理特性",
+          "title_html": "藥理特性",
+          "path": [
+            "藥理特性"
+          ],
+          "content_text": "（依文獻記載）",
+          "content_html": "<p>（依文獻記載）</p>",
+          "search_text": "10\n藥理特性\n（依文獻記載）",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "10.1",
+          "parent_id": "10",
+          "level": 2,
+          "number": "10.1",
+          "title": "作用機轉",
+          "title_html": "作用機轉",
+          "path": [
+            "藥理特性",
+            "作用機轉"
+          ],
+          "content_text": "許多抗生素的抗藥性是因為病菌的酵素在抗生素對病菌發揮作用之前就將抗生素破壞而引起的。Amoxicillin/Clavulanic Acid中的clavulanate在此防禦機制中的作用就是阻斷β內醯胺酵素(β-lactamase enzymes)，因此使得病原菌對Amoxicillin在體內易達到之濃度下所能發揮的快速殺菌作用產生感受性。 Clavulanate本身僅具極少量的抗菌活性：但在與Amoxicillin合併成Amoxicillin/Clavulanic Acid之後，即成為一個抗菌範圍極廣的抗生素，可廣泛應用於醫院及診所。",
+          "content_html": "<p>許多抗生素的抗藥性是因為病菌的酵素在抗生素對病菌發揮作用之前就將抗生素破壞而引起的。Amoxicillin/Clavulanic Acid中的clavulanate在此防禦機制中的作用就是阻斷β內醯胺酵素(β-lactamase enzymes)，因此使得病原菌對Amoxicillin在體內易達到之濃度下所能發揮的快速殺菌作用產生感受性。<br>Clavulanate本身僅具極少量的抗菌活性：但在與Amoxicillin合併成Amoxicillin/Clavulanic Acid之後，即成為一個抗菌範圍極廣的抗生素，可廣泛應用於醫院及診所。</p>",
+          "search_text": "10.1\n作用機轉\n許多抗生素的抗藥性是因為病菌的酵素在抗生素對病菌發揮作用之前就將抗生素破壞而引起的。Amoxicillin/Clavulanic Acid中的clavulanate在此防禦機制中的作用就是阻斷β內醯胺酵素(β-lactamase enzymes)，因此使得病原菌對Amoxicillin在體內易達到之濃度下所能發揮的快速殺菌作用產生感受性。 Clavulanate本身僅具極少量的抗菌活性：但在與Amoxicillin合併成Amoxicillin/Clavulanic Acid之後，即成為一個抗菌範圍極廣的抗生素，可廣泛應用於醫院及診所。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "10.2",
+          "parent_id": "10",
+          "level": 2,
+          "number": "10.2",
+          "title": "藥效藥理特性",
+          "title_html": "藥效藥理特性",
+          "path": [
+            "藥理特性",
+            "藥效藥理特性"
+          ],
+          "content_text": "ATC代碼：J01CR02。 藥物治療分類：複方penicillins製劑，內含β-內醯胺酶抑制劑。 下表中，依據微生物對Amoxicillin/Clavulanic acid之體外感受性分類。 微生物對Amoxicillin/Clavulanic acid之體外感受性已於臨床試驗中證實Amoxicillin/Clavulanic acid之臨床療效者以(*)顯示。 不產生β-lactamase之微生物以(†)鑑別。若一分離物對Amoxicillin有感受性，可被視為具Amoxicillin/Clavulanic acid感受性。 常見之感受性菌種 格蘭氏陽性需氧菌: Bacillius anthracis Enterococcus faecalis Listeria monocytogenes Streptococcus pyogenes † Streptococcus agalactiae † Streptococcus spp. (other beta-hemolytic) * † Staphylococcus aureus (methicillin susceptible)* Staphylococcus saprophyticus (methicillin susceptible) Coagulase negative staphylococcus (methicillin susceptible) 格蘭氏陰性需氧菌: Bordetella pertussis Haemophilus influenzae* Haemophilus parainfluenzae Moraxella catarrhalis* Neisseria gonorrhoeae Pasteurella multocida Vibrio cholerae 格蘭氏陽性厭氧菌: Clostridium spp. Peptococcus niger Peptostreptococcus magnus Peptostreptococcus micros Peptostreptococcus spp. 格蘭氏陰性厭氧菌: Bacteroides fragilis Bacteroides spp. Capnocytophaga spp. Eikenella corrodens Fusobacterium nucleatum Fusobacterium spp. Porphyromonas spp. Prevotella spp. 具抗藥性可能是問題之菌種 格蘭氏陰性需氧菌: Escherichia coli* Klebsiella oxytoca Klebsiella pneumoniae* Klebsiella spp. Proteus mirabilis Proteus vulgaris Proteus spp. Salmonella spp. Shigella spp. 格蘭氏陽性需氧菌: Corynebacterium spp. Enterococcus faecium Streptococcus pneumoniae* † Viridans group streptococcus 固有抗藥性之微生物 格蘭氏陰性需氧菌: Acinetobacter spp. Citrobacter freundii Enterobacter spp. Hafnia alvei Legionella pneumophila Morganella morganii Providencia spp. Pseudomonas spp. Serratia spp. Stenotrophomas maltophilia Yersinia enterolitica 其他: Chlamydia pneumoniae Chlamydia psittaci Chlamydia spp. Coxiella burnetti Mycoplasma spp.",
+          "content_html": "<p>ATC代碼：J01CR02。<br>藥物治療分類：複方penicillins製劑，內含β-內醯胺酶抑制劑。<br>下表中，依據微生物對Amoxicillin/Clavulanic acid之體外感受性分類。<br>微生物對Amoxicillin/Clavulanic acid之體外感受性已於臨床試驗中證實Amoxicillin/Clavulanic acid之臨床療效者以(*)顯示。</p><p>不產生β-lactamase之微生物以(†)鑑別。若一分離物對Amoxicillin有感受性，可被視為具Amoxicillin/Clavulanic acid感受性。<br>常見之感受性菌種<br>格蘭氏陽性需氧菌:<br>Bacillius anthracis<br>Enterococcus faecalis<br>Listeria monocytogenes<br>Streptococcus pyogenes †<br>Streptococcus agalactiae †<br>Streptococcus spp. (other beta-hemolytic) * †<br>Staphylococcus aureus (methicillin susceptible)*<br>Staphylococcus saprophyticus (methicillin susceptible)<br>Coagulase negative staphylococcus (methicillin susceptible)<br>格蘭氏陰性需氧菌:<br>Bordetella pertussis<br>Haemophilus influenzae*<br>Haemophilus parainfluenzae<br>Moraxella catarrhalis*<br>Neisseria gonorrhoeae<br>Pasteurella multocida<br>Vibrio cholerae<br>格蘭氏陽性厭氧菌:<br>Clostridium spp.<br>Peptococcus niger<br>Peptostreptococcus magnus<br>Peptostreptococcus micros<br>Peptostreptococcus spp.<br>格蘭氏陰性厭氧菌:<br>Bacteroides fragilis<br>Bacteroides spp.<br>Capnocytophaga spp.<br>Eikenella corrodens<br>Fusobacterium nucleatum<br>Fusobacterium spp.<br>Porphyromonas spp.<br>Prevotella spp.<br>具抗藥性可能是問題之菌種<br>格蘭氏陰性需氧菌:<br>Escherichia coli*<br>Klebsiella oxytoca<br>Klebsiella pneumoniae*<br>Klebsiella spp.<br>Proteus mirabilis</p><p>Proteus vulgaris<br>Proteus spp.<br>Salmonella spp.<br>Shigella spp.<br>格蘭氏陽性需氧菌:<br>Corynebacterium spp.<br>Enterococcus faecium<br>Streptococcus pneumoniae* †<br>Viridans group streptococcus<br>固有抗藥性之微生物<br>格蘭氏陰性需氧菌:<br>Acinetobacter spp.<br>Citrobacter freundii<br>Enterobacter spp.<br>Hafnia alvei<br>Legionella pneumophila<br>Morganella morganii<br>Providencia spp.<br>Pseudomonas spp.<br>Serratia spp.<br>Stenotrophomas maltophilia<br>Yersinia enterolitica<br>其他:<br>Chlamydia pneumoniae<br>Chlamydia psittaci<br>Chlamydia spp.<br>Coxiella burnetti<br>Mycoplasma spp.</p>",
+          "search_text": "10.2\n藥效藥理特性\nATC代碼：J01CR02。 藥物治療分類：複方penicillins製劑，內含β-內醯胺酶抑制劑。 下表中，依據微生物對Amoxicillin/Clavulanic acid之體外感受性分類。 微生物對Amoxicillin/Clavulanic acid之體外感受性已於臨床試驗中證實Amoxicillin/Clavulanic acid之臨床療效者以(*)顯示。 不產生β-lactamase之微生物以(†)鑑別。若一分離物對Amoxicillin有感受性，可被視為具Amoxicillin/Clavulanic acid感受性。 常見之感受性菌種 格蘭氏陽性需氧菌: Bacillius anthracis Enterococcus faecalis Listeria monocytogenes Streptococcus pyogenes † Streptococcus agalactiae † Streptococcus spp. (other beta-hemolytic) * † Staphylococcus aureus (methicillin susceptible)* Staphylococcus saprophyticus (methicillin susceptible) Coagulase negative staphylococcus (methicillin susceptible) 格蘭氏陰性需氧菌: Bordetella pertussis Haemophilus influenzae* Haemophilus parainfluenzae Moraxella catarrhalis* Neisseria gonorrhoeae Pasteurella multocida Vibrio cholerae 格蘭氏陽性厭氧菌: Clostridium spp. Peptococcus niger Peptostreptococcus magnus Peptostreptococcus micros Peptostreptococcus spp. 格蘭氏陰性厭氧菌: Bacteroides fragilis Bacteroides spp. Capnocytophaga spp. Eikenella corrodens Fusobacterium nucleatum Fusobacterium spp. Porphyromonas spp. Prevotella spp. 具抗藥性可能是問題之菌種 格蘭氏陰性需氧菌: Escherichia coli* Klebsiella oxytoca Klebsiella pneumoniae* Klebsiella spp. Proteus mirabilis Proteus vulgaris Proteus spp. Salmonella spp. Shigella spp. 格蘭氏陽性需氧菌: Corynebacterium spp. Enterococcus faecium Streptococcus pneumoniae* † Viridans group streptococcus 固有抗藥性之微生物 格蘭氏陰性需氧菌: Acinetobacter spp. Citrobacter freundii Enterobacter spp. Hafnia alvei Legionella pneumophila Morganella morganii Providencia spp. Pseudomonas spp. Serratia spp. Stenotrophomas maltophilia Yersinia enterolitica 其他: Chlamydia pneumoniae Chlamydia psittaci Chlamydia spp. Coxiella burnetti Mycoplasma spp.",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "10.3",
+          "parent_id": "10",
+          "level": 2,
+          "number": "10.3",
+          "title": "臨床前安全性資料",
+          "title_html": "臨床前安全性資料",
+          "path": [
+            "藥理特性",
+            "臨床前安全性資料"
+          ],
+          "content_text": "無進一步的相關資料。",
+          "content_html": "<p><span style=\"color:Black;\">無進一步的相關資料。</span></p>",
+          "search_text": "10.3\n臨床前安全性資料\n無進一步的相關資料。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "11",
+          "parent_id": null,
+          "level": 1,
+          "number": "11",
+          "title": "藥物動力學特性",
+          "title_html": "藥物動力學特性",
+          "path": [
+            "藥物動力學特性"
+          ],
+          "content_text": "（依文獻記載） Amoxicillin/Clavulanic Acid中之兩種成分的藥物動力學極為相符。兩者的最高血中濃度都大約在口服後一小時左右。 Amoxicillin/Clavulanic Acid的口服吸收在用餐開始時達最佳狀態。Amoxicillin/Clavulanic Acid的劑量加倍後，其所達到的血中濃度也約增為兩倍。Clavulanate與Amoxicillin兩者的血漿蛋白結合率都很低﹔在血漿中約維持70%的游離態。",
+          "content_html": "<p><span style=\"color:Black;\">（依文獻記載）</span></p><p>Amoxicillin/Clavulanic Acid中之兩種成分的藥物動力學極為相符。兩者的最高血中濃度都大約在口服後一小時左右。<br>Amoxicillin/Clavulanic Acid的口服吸收在用餐開始時達最佳狀態。Amoxicillin/Clavulanic Acid的劑量加倍後，其所達到的血中濃度也約增為兩倍。Clavulanate與Amoxicillin兩者的血漿蛋白結合率都很低﹔在血漿中約維持70%的游離態。</p>",
+          "search_text": "11\n藥物動力學特性\n（依文獻記載） Amoxicillin/Clavulanic Acid中之兩種成分的藥物動力學極為相符。兩者的最高血中濃度都大約在口服後一小時左右。 Amoxicillin/Clavulanic Acid的口服吸收在用餐開始時達最佳狀態。Amoxicillin/Clavulanic Acid的劑量加倍後，其所達到的血中濃度也約增為兩倍。Clavulanate與Amoxicillin兩者的血漿蛋白結合率都很低﹔在血漿中約維持70%的游離態。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "12",
+          "parent_id": null,
+          "level": 1,
+          "number": "12",
+          "title": "臨床試驗資料",
+          "title_html": "臨床試驗資料",
+          "path": [
+            "臨床試驗資料"
+          ],
+          "content_text": "（依文獻記載） 目前尚無資訊。",
+          "content_html": "<p><span style=\"color:Black;\">（依文獻記載）</span></p><p><span style=\"color:Black;\">目前尚無資訊。</span></p>",
+          "search_text": "12\n臨床試驗資料\n（依文獻記載） 目前尚無資訊。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "13",
+          "parent_id": null,
+          "level": 1,
+          "number": "13",
+          "title": "包裝及儲存",
+          "title_html": "包裝及儲存",
+          "path": [
+            "包裝及儲存"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "13\n包裝及儲存",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "13.1",
+          "parent_id": "13",
+          "level": 2,
+          "number": "13.1",
+          "title": "包裝",
+          "title_html": "包裝",
+          "path": [
+            "包裝及儲存",
+            "包裝"
+          ],
+          "content_text": "30∼1000公撮玻璃瓶裝。",
+          "content_html": "<p><span style=\"color:Black;\">30∼1000公撮玻璃瓶裝。</span></p>",
+          "search_text": "13.1\n包裝\n30∼1000公撮玻璃瓶裝。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "13.2",
+          "parent_id": "13",
+          "level": 2,
+          "number": "13.2",
+          "title": "效期",
+          "title_html": "效期",
+          "path": [
+            "包裝及儲存",
+            "效期"
+          ],
+          "content_text": "如外包裝標示。",
+          "content_html": "<p><span style=\"color:Black;\">如外包裝標示。</span></p>",
+          "search_text": "13.2\n效期\n如外包裝標示。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "13.3",
+          "parent_id": "13",
+          "level": 2,
+          "number": "13.3",
+          "title": "儲存條件",
+          "title_html": "儲存條件",
+          "path": [
+            "包裝及儲存",
+            "儲存條件"
+          ],
+          "content_text": "乾燥環境、陰涼處儲存，需低於25℃。",
+          "content_html": "<p><span style=\"color:Black;\">乾燥環境、陰涼處儲存，需低於25℃。</span></p>",
+          "search_text": "13.3\n儲存條件\n乾燥環境、陰涼處儲存，需低於25℃。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "13.4",
+          "parent_id": "13",
+          "level": 2,
+          "number": "13.4",
+          "title": "儲存注意事項",
+          "title_html": "儲存注意事項",
+          "path": [
+            "包裝及儲存",
+            "儲存注意事項"
+          ],
+          "content_text": "本藥應置於小兒伸手不及處，以免誤食，造成危險。 請在有效期限內使用。",
+          "content_html": "<p><span style=\"color:Black;\">本藥應置於小兒伸手不及處，以免誤食，造成危險。</span></p><p><span style=\"color:Black;\">請在有效期限內使用。</span></p>",
+          "search_text": "13.4\n儲存注意事項\n本藥應置於小兒伸手不及處，以免誤食，造成危險。 請在有效期限內使用。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "14",
+          "parent_id": null,
+          "level": 1,
+          "number": "14",
+          "title": "病人使用須知",
+          "title_html": "病人使用須知",
+          "path": [
+            "病人使用須知"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "14\n病人使用須知",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "15",
+          "parent_id": null,
+          "level": 1,
+          "number": "15",
+          "title": "其他",
+          "title_html": "其他",
+          "path": [
+            "其他"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "15\n其他",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        }
+      ],
+      "full_text": "1\n性狀\n1.1\n有效成分及含量\n每mL中含： Amoxicillin (as Trihydrate) ................................................................... 25mg(Potency) Clavulanic Acid (as Potassium Salt) ................................................... 6.25mg(Potency)\n1.2\n賦形劑\nColloidal silicon dioxide、Xanthan Gum、Aspartame、Mannitol、Orange Powder。\n1.3\n劑型\n糖漿用粉劑\n1.4\n藥品外觀\n白色至類白色粉末\n2\n適應症\n葡萄球菌、鏈球菌、肺炎雙球菌、腦膜炎球菌及其他具有感受性細菌引起之感染症。\n說明： Amoxicillin/Clavulanic Acid適用於短期治療發生於下列部位的細菌感染症： –上呼吸道感染（包括耳鼻喉部感染）：如再發的扁桃腺炎、鼻竇炎、中耳炎。 –下呼吸道感染：如慢性阻塞性肺病急性惡化(AECOPD)／慢性支氣管炎急性惡化(AECB)、肺葉肺炎及支氣管肺炎。 –生殖泌尿道感染：如膀胱炎、尿道炎、腎盂腎炎。 –皮膚與軟組織感染：如癤瘡、膿瘍、蜂窩組織炎、傷口感染。 –骨骼與關節感染：如骨髓炎。 –牙科感染：如齒槽膿腫。 –其他感染症：如腹內敗血症。 對本品具感受性之病原菌群列於“10. 藥理特性”中。\n3\n用法及用量\n3.1\n用法用量\n使用劑量須依據病人的年齡、腎功能狀況及感染嚴重程度下服用。 劑量以Amoxicillin/Clavulanate的含量表示，除非當劑量以各別組成呈現。 為了將此藥物對腸胃所造成的不適降至最低，應於用餐開始時服用。此藥在用餐開始時服用可得到最佳吸收效果。 如未重作評估，此藥之使用不可持續超過14天。 治療的方式可先以注射的方式開始給藥，再改以口服的方式繼續給藥。 Amoxicillin/Clavulanic Acid糖漿配備劑量裝置。有關糖漿的準備，請參閱〝3.2. 調製方式〞。 Amoxicillin/Clavulanic Acid 375毫克錠劑 (2:1配方) 不建議用於符合下列任一條件之兒童: (1) 年齡低於6歲。 (2) 體重小於40公斤。 成人及體重40公斤以上的兒童 Amoxicillin/Clavulanic Acid 375毫克錠劑 (2:1配方) 一般每日建議劑量為: 輕至中度感染 每8小時一顆Amoxicillin/Clavulanic Acid 375毫克錠劑。 嚴重感染 每8小時投予兩顆Amoxicillin/Clavulanic Acid 375毫克錠劑。 兒童 Amoxicillin/Clavulanic Acid 156毫克/5毫升糖漿 (4:1配方) 一般每日建議劑量為: •較低劑量：20/5至40/10 mg / kg /day，分三次治療輕度至中度感染（上呼吸道感染症，如復發性扁桃腺炎；下呼吸道感染症；及皮膚與軟組織感染症）。 •較高劑量：40/10至60/15 mg / kg /day，分三次治療較嚴重的感染（上呼吸道感染症，如中耳炎及鼻竇炎；下呼吸道感染症，如支氣管肺炎；及泌尿道感染症）。 對於2歲以下兒童，沒有超過40/10 mg / kg /day劑量的臨床數據。 下表為兒童給藥指南 2歲及2歲以上兒童 Amoxicillin/Clavulanic Acid 156毫克／5毫升糖漿（4:1配方） 體重(kg) 10 to 14 15 to 18 較低劑量範圍（mL每8小時） 5 7.5 較高劑量範圍（mL每8小時） 7.5 10 2歲以下兒童 Amoxicillin/Clavulanic Acid 156毫克／5毫升糖漿（4:1配方） 體重(kg) 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 於20/5 mg/kg/day較低劑量範圍 （mL每8小時） 0.3 0.5 0.8 1.1 1.3 1.6 1.9 2.1 2.4 2.7 2.9 3.2 3.5 3.7 4.0 於40/10 mg/kg/day較高劑量 （mL每8小時） 0.5 1.1 1.6 2.1 2.7 3.2 3.7 4.3 4.8 5.3 5.9 6.4 6.9 7.5 8.0 ﻿\n3.2\n調製方式\nAmoxicillin/Clavulanic Acid糖漿劑：調製糖漿劑時首先振搖弄鬆粉末。然後加水至瓶上記號處100mL後徹底振搖，建議水先加至半量（約50mL）。調製妥，放置5分鐘，確保藥粉完全勻散。調製妥，Amoxicillin/Clavulanic Acid糖漿儲存於冰箱，於七日內使用。每次取用前均需徹底搖勻。\n3.3\n特殊族群用法用量\n–腎功能不全 成人： 劑量調整基於Amoxicillin的最大建議量。 肌酸酐清除率(CrCl)大於30 mL/min的病人無需調整劑量。 CrCl 10-30 mL/min 一般建議劑量為每12小時一顆Amoxicillin/Clavulanic Acid 375毫克錠劑（2:1配方） CrCl < 10 mL/min 一般建議劑量為每24小時一顆Amoxicillin/Clavulanic Acid 375毫克錠劑（2:1配方） 血液透析 一般建議劑量為每24小時一顆Amoxicillin/Clavulanic Acid 375毫克錠劑（2:1配方），在透析過程 中再加一顆，在透析結束時重複（因Amoxicillin和Clavulanic Acid在血清濃度均降低）。 兒童： 建議使用Amoxicillin/Clavulanic Acid 375毫克錠劑（2:1配方）及Amoxicillin/Clavulanic Acid 156毫克／5毫升糖漿（4:1配方）也應採取與成人相同的劑量降低方式。 –肝功能不全 小心投藥；定期監測肝功能。 每顆375毫克的Amoxicillin/Clavulanic Acid錠劑中含有0.63毫莫耳（25毫克）的鉀。\n4\n禁忌\n（依文獻記載） 對β內醯胺類抗生素（如penicillin、cephalosporin）有過敏病史之病人。 曾發生與Amoxicillin/Clavulanic Acid相關之黃疸／肝功能障礙者。\n5\n警語及注意事項\n（依文獻記載）\n5.1\n警語/注意事項\n在開始Amoxicillin/Clavulanic Acid治療之前，應仔細詢問是否曾發生penicillin、cephalosporins以及其他過敏原相關之過敏反應。 以penicillin治療的病人曾有嚴重且偶爾會致死之過敏性反應（包含類過敏性及嚴重的不良反應）的報告。這些反應較易發生於有penicillin過敏病史的病人（見4. 禁忌）。過敏反應也可能會進展成Kounis症候群，這是一種會導致心肌梗塞的嚴重過敏反應。此類反應的表現症狀可能包括對Amoxicillin/Clavulanic Acid產生過敏反應所引發的胸痛（見8.1.臨床重要副作用／不良反應）。藥物誘發的腸炎症候群主要見於接受Amoxicillin/Clavulanic Acid的兒童病人（見8.1.臨床重要副作用／不良反應）。藥物誘發的腸炎症候群是一種過敏反應，其主要症狀為在藥物給藥後1-4小時內出現持續嘔吐，且無皮膚或呼吸道過敏症狀。其他症狀可能包括腹痛、嗜睡、腹瀉、低血壓或嗜中性白血球增多症。在嚴重情況下，藥物誘發的腸炎症候群可能會進展為休克。如果出現過敏反應時，應停止使用Amoxicillin/Clavulanic Acid治療，並選擇適當的替代性療法。 嚴重的類過敏性反應需要立即使用腎上腺素進行緊急治療。於治療時可能也會需要氧氣、靜脈注射類固醇及呼吸道處置（包含插管）。 若病人出現疑似感染引起的單核白血球增多症，應避免使用Amoxicillin/Clavulanic Acid，否則可能出現與使用Amoxicillin相關之麻疹狀的皮疹。 延長使用偶而可能會造成非感受性微生物的過度生長。 已有報告使用抗生素與偽膜性結腸炎相關，且嚴重程度範圍可能由輕度至危及生命。因此，對於在抗生素使用期間或之後發生腹瀉的病人，需要考慮偽膜性腸炎的可能性。若發生長期或嚴重的腹瀉或病人出現腹部絞痛，治療應立即停止，並對病人進一步探討。 曾有罕見的報告顯示病人在接受Amoxicillin/Clavulanic Acid及口服抗凝血治療後會出現異常的凝血時間(prothrombin time)延長（INR上升）。對於同時正在接受抗凝血療法的病人，應小心監測。必要時應調整口服抗凝血製劑以維持適當的抗凝血功能。 有些接受Amoxicillin/Clavulanic Acid治療的病人，其肝功能檢驗值可能會產生變化。這些變化的臨床意義尚不明確，但對明顯肝功能不良之病人投予Amoxicillin/Clavulanic Acid時仍應小心。 曾有極少數發生膽汁鬱滯性黃疸的報告，可能很嚴重，但通常是可逆轉的。停止治療最多六週後，其癥候與症狀即會變得不明顯。 對腎功能不全的病人，應遵循3.3. 特殊族群用法用量中的建議調整Amoxicillin/Clavulanic Acid的劑量。 在排尿量減少的病人，曾經發生結晶尿，但非常罕見，大多數發生在接受注射治療的病人。高劑量Amoxicillin給藥期間，建議維持適當的水份攝取和排尿，以減少發生結晶尿的可能性（見9. 過量）。 每1毫升的Amoxicillin/Clavulanic Acid懸浮液中含有2.5毫克的aspartame（其中含phenylalanine）甘味劑，因此，使用於苯酮尿症(phenylketonuria)病人時應小心。\n5.2\n藥物濫用及依賴性\n5.3\n操作機械能力\n並未發現有駕車及機械操作能力方面的不良反應。\n5.4\n實驗室檢測\n5.5\n其他注意事項\n6\n特殊族群注意事項\n（依文獻記載）\n6.1\n懷孕\n以口服及注射途徑投予Amoxicillin/Clavulanic Acid（劑量最高達人類劑量的10倍）的動物（小白鼠與大白鼠）生殖研究顯示並無致畸作用。一針對孕婦早產和胚胎膜早熟破裂(premature rupture of the foetal membrane, pPROM)進行之單盲試驗指出，Amoxicillin/Clavulanic Acid之預防療法可能與新生兒壞死性腸炎的危險性增加有關。和所有藥物一樣，除非醫師認為有必要，否則應避免於懷孕期間使用，特別是在懷孕的最初三個月期間。\n6.2\n哺乳\nAmoxicillin/Clavulanic Acid或可在授乳期間使用。除了因微量分泌於乳汁所致過敏危險之外，對以母乳餵哺的嬰兒並無任何已知的不良影響。\n6.3\n有生育能力的女性與男性\n6.4\n小兒\n6.5\n老年人\n6.6\n肝功能不全\n6.7\n腎功能不全\n6.8\n其他族群\n7\n交互作用\n（依文獻記載） 不建議和probenecid併用。Probenecid會降低腎小管對Amoxicillin的分泌作用，和Amoxicillin/Clavulanic Acid併用可能會提高並延長Amoxicillin的血中濃度，但不影響Clavulanic Acid。 若於Amoxicillin治療期間合併使用allopurinol，會增加發生過敏性皮膚反應的可能性。目前並無Amoxicillin/Clavulanic Acid與allopurinol併用的資料可供參考。 和其他抗生素相同，Amoxicillin/Clavulanic Acid可能會影響腸內菌株，造成雌激素再吸收降低並使得口服避孕藥效果下降。 曾有罕見的案例見於文獻報告中，關於持續使用acenocoumarol或warfarin且併用Amoxicillin的病人出現INR(International normalized ratio)上升的情形。如需併用此類藥物，應小心監測凝血時間或International normalized ratio且適時增加或停用Amoxicillin/Clavulanic Acid。 有文獻指出接受mycophenolate mofetil的病人，在開始口服Amoxicillin加Clavulanic Acid後降低大約50%活性代謝物mycophenolic acid的給藥前濃度，但給藥前濃度的改變可能無法準確地代表整體mycophenolic acid暴露量的變化。 Penicillins可能會減少methotrexate的排除，進而可能導致毒性增加。\n8\n副作用/不良反應\n（依文獻記載）\n8.1\n臨床重要副作用/不良反應\n根據大型臨床試驗的數據，將副作用的發生率歸類為極常見(very common)、常見(common)、不常見(uncommon)或罕見(rare)。至於歸類為極罕見(very rare)的副作用，則是使用上市後的數據，因此其較接近通報率而非實際的發生率。 極常見(very common)：≥1/10 常見(common)：≥1/100，＜1/10 不常見(uncommon)：≥1/1000，＜1/100 罕見(rare)：≥1/10000，＜1/1000 極罕見(very rare)：＜1/10000 感染 常見：皮膚黏膜念珠菌症。 血液及淋巴系統 罕見：可逆性白血球減少症（含中性球減少）及血小板減少。 極罕見：可逆性顆粒性白血球減少、溶血性貧血。流血時間及凝血時間延長。 免疫系統 極罕見：血管神經性水腫、過敏反應（見5. 警語及注意事項）、血清病變樣症候群、過敏性血管炎（見皮膚及皮下組織）。 神經系統 不常見：頭昏、頭痛。 極罕見：可逆性亢奮、無菌性腦膜炎、痙攣。痙攣可能發生在腎功能不全或使用高劑量的病人。 心臟 極罕見：Kounis症候群（見5. 警語及注意事項）。 腸胃道 成人： 極常見：腹瀉。 常見：噁心、嘔吐。 兒童： 常見：腹瀉、噁心、嘔吐。 所有族群： 噁心常與較高的口服劑量相關。倘若腸胃之反應明顯，可於開始進食時服用以減輕腸胃不適。 不常見：消化不良。 極罕見：與抗生素相關之結腸炎（包括偽膜性結腸炎及出血性結腸炎）、藥物誘發的腸炎症候群（見5. 警語及注意事項）、黑色毛樣舌(Black hairytongue)。 曾有罕見之牙齒表面變色發生於孩童身上，良好的口腔衛生可預防此現象的發生，如刷牙即可除去。 肝膽 不常見：曾在使用β-lactams類抗生素的病人，發現中度AST及（或）ALT上升的現象，然目前其重要性不明。 極罕見：肝炎及膽汁鬱滯性黃膽。其他penicillins、cephalosporins亦有相同之報告。 肝臟反應主要發生於男性及高齡病人，並可能與治療時間延長有關。在孩童則極罕見。 徵候及症候通常在治療期間或治療後不久即出現，但也有些病例是在治療結束數週後才發生。這些反應通常是可逆轉的。至於肝臟方面的反應可能會很嚴重，也曾報告有極罕見的死亡病例。這些大部分發生在帶有嚴重疾病的病人或同時服用已知會造成肝損害的藥物。 皮膚及皮下組織 不常見：皮疹、搔癢、蕁麻疹。 罕見：多形性紅斑。 極罕見：Stevens-Johnson症候群、毒性表皮壞死、剝離性皮膚炎、急性全身性膿疹、藥物敏感症候群(DRESS)及對稱性對磨及屈側部位藥物疹(symmetricaldrug-related intertriginous and flexural exanthema, SDRIFE)（狒狒症候群，baboon syndrome）（見免疫系統）。 若發生其中任何一種過敏性皮膚炎反應，均應停止治療。線狀IgA皮膚病。 腎及泌尿道 極罕見：間質性腎炎、結晶尿（見9. 過量）。\n8.2\n臨床試驗經驗\n目前尚無資訊。\n8.3\n上市後經驗\n9\n過量\n（依文獻記載） 可能會出現明顯的胃腸道症狀，以及體液與電解質平衡障礙的現象。採取症狀療法，並注意水及電解質的平衡，可緩解這些現象。 曾經發現有Amoxicillin結晶尿，某些案例中並導致腎衰竭（見5. 警語及注意事項）。Amoxicillin/Clavulanic Acid可經由血液透析而自循環中排除。\n10\n藥理特性\n（依文獻記載）\n10.1\n作用機轉\n許多抗生素的抗藥性是因為病菌的酵素在抗生素對病菌發揮作用之前就將抗生素破壞而引起的。Amoxicillin/Clavulanic Acid中的clavulanate在此防禦機制中的作用就是阻斷β內醯胺酵素(β-lactamase enzymes)，因此使得病原菌對Amoxicillin在體內易達到之濃度下所能發揮的快速殺菌作用產生感受性。 Clavulanate本身僅具極少量的抗菌活性：但在與Amoxicillin合併成Amoxicillin/Clavulanic Acid之後，即成為一個抗菌範圍極廣的抗生素，可廣泛應用於醫院及診所。\n10.2\n藥效藥理特性\nATC代碼：J01CR02。 藥物治療分類：複方penicillins製劑，內含β-內醯胺酶抑制劑。 下表中，依據微生物對Amoxicillin/Clavulanic acid之體外感受性分類。 微生物對Amoxicillin/Clavulanic acid之體外感受性已於臨床試驗中證實Amoxicillin/Clavulanic acid之臨床療效者以(*)顯示。 不產生β-lactamase之微生物以(†)鑑別。若一分離物對Amoxicillin有感受性，可被視為具Amoxicillin/Clavulanic acid感受性。 常見之感受性菌種 格蘭氏陽性需氧菌: Bacillius anthracis Enterococcus faecalis Listeria monocytogenes Streptococcus pyogenes † Streptococcus agalactiae † Streptococcus spp. (other beta-hemolytic) * † Staphylococcus aureus (methicillin susceptible)* Staphylococcus saprophyticus (methicillin susceptible) Coagulase negative staphylococcus (methicillin susceptible) 格蘭氏陰性需氧菌: Bordetella pertussis Haemophilus influenzae* Haemophilus parainfluenzae Moraxella catarrhalis* Neisseria gonorrhoeae Pasteurella multocida Vibrio cholerae 格蘭氏陽性厭氧菌: Clostridium spp. Peptococcus niger Peptostreptococcus magnus Peptostreptococcus micros Peptostreptococcus spp. 格蘭氏陰性厭氧菌: Bacteroides fragilis Bacteroides spp. Capnocytophaga spp. Eikenella corrodens Fusobacterium nucleatum Fusobacterium spp. Porphyromonas spp. Prevotella spp. 具抗藥性可能是問題之菌種 格蘭氏陰性需氧菌: Escherichia coli* Klebsiella oxytoca Klebsiella pneumoniae* Klebsiella spp. Proteus mirabilis Proteus vulgaris Proteus spp. Salmonella spp. Shigella spp. 格蘭氏陽性需氧菌: Corynebacterium spp. Enterococcus faecium Streptococcus pneumoniae* † Viridans group streptococcus 固有抗藥性之微生物 格蘭氏陰性需氧菌: Acinetobacter spp. Citrobacter freundii Enterobacter spp. Hafnia alvei Legionella pneumophila Morganella morganii Providencia spp. Pseudomonas spp. Serratia spp. Stenotrophomas maltophilia Yersinia enterolitica 其他: Chlamydia pneumoniae Chlamydia psittaci Chlamydia spp. Coxiella burnetti Mycoplasma spp.\n10.3\n臨床前安全性資料\n無進一步的相關資料。\n11\n藥物動力學特性\n（依文獻記載） Amoxicillin/Clavulanic Acid中之兩種成分的藥物動力學極為相符。兩者的最高血中濃度都大約在口服後一小時左右。 Amoxicillin/Clavulanic Acid的口服吸收在用餐開始時達最佳狀態。Amoxicillin/Clavulanic Acid的劑量加倍後，其所達到的血中濃度也約增為兩倍。Clavulanate與Amoxicillin兩者的血漿蛋白結合率都很低﹔在血漿中約維持70%的游離態。\n12\n臨床試驗資料\n（依文獻記載） 目前尚無資訊。\n13\n包裝及儲存\n13.1\n包裝\n30∼1000公撮玻璃瓶裝。\n13.2\n效期\n如外包裝標示。\n13.3\n儲存條件\n乾燥環境、陰涼處儲存，需低於25℃。\n13.4\n儲存注意事項\n本藥應置於小兒伸手不及處，以免誤食，造成危險。 請在有效期限內使用。\n14\n病人使用須知\n15\n其他",
+      "main_factories": [
+        {
+          "number": "1",
+          "name": "永信藥品工業股份有限公司台中幼獅三廠",
+          "address": "台中市大甲區工六路２６號，工十路１２之１號"
+        }
+      ],
+      "sub_factories": [],
+      "companies": [
+        {
+          "number": "1",
+          "name": "永信藥品工業股份有限公司",
+          "address": "台中市大甲區頂店里中山路一段1191號"
+        }
+      ]
+    }
+  ]
+}
