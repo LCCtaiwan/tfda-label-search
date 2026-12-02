@@ -1,0 +1,993 @@
+{
+  "schema_version": 1,
+  "retrieved_at": "2026-12-02T13:02:54.251528+00:00",
+  "source": {
+    "provider": "衛生福利部食品藥物管理署",
+    "endpoint": "https://mcp.fda.gov.tw/Serv/Query.asmx/GetDrugDoc",
+    "query": {
+      "license": "01033429",
+      "s_code": "",
+      "startdate": "",
+      "enddate": ""
+    }
+  },
+  "document_count": 1,
+  "invalid_xml_chars_removed": 0,
+  "documents": [
+    {
+      "id": "衛署藥製字第033429號:2",
+      "source_kind": "tfda_structured_insert",
+      "license_no": "衛署藥製字第033429號",
+      "matched_license_code": "01033429",
+      "matched_nhi_code": "",
+      "drug_name_zh": "必壓生注射液２０單位/毫升（氨胍戊酸血管加壓素）",
+      "drug_name_en": "PITRESSIN INJECTION 20 UNITS/ML (ARGININE VASOPRESSIN)",
+      "drug_category": "限由醫師使用",
+      "display_category": "",
+      "version": "2",
+      "approved_at": "2026-05-05",
+      "characteristics": {
+        "html": "",
+        "text": ""
+      },
+      "warning": {
+        "html": "",
+        "text": ""
+      },
+      "sections": [
+        {
+          "id": "1",
+          "parent_id": null,
+          "level": 1,
+          "number": "1",
+          "title": "性狀",
+          "title_html": "性狀",
+          "path": [
+            "性狀"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "1\n性狀",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.1",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.1",
+          "title": "有效成分及含量",
+          "title_html": "有效成分及含量",
+          "path": [
+            "性狀",
+            "有效成分及含量"
+          ],
+          "content_text": "Vasopressin 注射劑是合成的vasopressin (8-arginine vasopressin) 的無菌水溶液，而 vasopressin 是一種腦垂體後葉的胜肽。本品基本上不含催產成分，而且是含有 20 增壓單位/毫升 (pressor units/ml) 標準規格的產品。 Arginine vasopressin 的結構如下：",
+          "content_html": "<p style=\"text-align:justify;\">Vasopressin&nbsp;注射劑是合成的vasopressin (8-arginine vasopressin)&nbsp;的無菌水溶液，而 vasopressin&nbsp;是一種腦垂體後葉的胜肽。本品基本上不含催產成分，而且是含有 20&nbsp;增壓單位/毫升 (pressor units/ml)&nbsp;標準規格的產品。</p><p style=\"text-align:justify;\">&nbsp;</p><p style=\"text-align:justify;\">Arginine vasopressin&nbsp;的結構如下：</p>",
+          "search_text": "1.1\n有效成分及含量\nVasopressin 注射劑是合成的vasopressin (8-arginine vasopressin) 的無菌水溶液，而 vasopressin 是一種腦垂體後葉的胜肽。本品基本上不含催產成分，而且是含有 20 增壓單位/毫升 (pressor units/ml) 標準規格的產品。 Arginine vasopressin 的結構如下：",
+          "images": [
+            {
+              "filename": "",
+              "encoding": "base64",
+              "encoded_characters": 10868
+            }
+          ],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.2",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.2",
+          "title": "賦形劑",
+          "title_html": "賦形劑",
+          "path": [
+            "性狀",
+            "賦形劑"
+          ],
+          "content_text": "溶液中含有 0.5% chlorobutanol 做為防腐劑，溶液的酸度是以醋酸調整的。",
+          "content_html": "<p style=\"text-align:justify;\">溶液中含有 0.5% chlorobutanol&nbsp;做為防腐劑，溶液的酸度是以醋酸調整的。</p>",
+          "search_text": "1.2\n賦形劑\n溶液中含有 0.5% chlorobutanol 做為防腐劑，溶液的酸度是以醋酸調整的。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.3",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.3",
+          "title": "劑型",
+          "title_html": "劑型",
+          "path": [
+            "性狀",
+            "劑型"
+          ],
+          "content_text": "注射劑。",
+          "content_html": "<p>注射劑。</p>",
+          "search_text": "1.3\n劑型\n注射劑。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.4",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.4",
+          "title": "藥品外觀",
+          "title_html": "藥品外觀",
+          "path": [
+            "性狀",
+            "藥品外觀"
+          ],
+          "content_text": "澄清無色或幾乎無色溶液，有一種微弱的特有氣味。",
+          "content_html": "<p>澄清無色或幾乎無色溶液，有一種微弱的特有氣味。</p>",
+          "search_text": "1.4\n藥品外觀\n澄清無色或幾乎無色溶液，有一種微弱的特有氣味。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "2",
+          "parent_id": null,
+          "level": 1,
+          "number": "2",
+          "title": "適應症",
+          "title_html": "適應症",
+          "path": [
+            "適應症"
+          ],
+          "content_text": "食道靜脈曲張出血、尿崩症、手術後腹部膨脹、排除腹部氣影。 Vasopressin可用於預防與治療手術後腹部膨脹；用於腹部 X 射線攝影及腎盂攝影，驅散干擾的氣體陰影；診斷與治療尿崩症；以及控制食道靜脈曲張出血。",
+          "content_html": "<p>食道靜脈曲張出血、尿崩症、手術後腹部膨脹、排除腹部氣影。</p><p>&nbsp;</p><p>Vasopressin可用於預防與治療手術後腹部膨脹；用於腹部 X 射線攝影及腎盂攝影，驅散干擾的氣體陰影；診斷與治療尿崩症；以及控制食道靜脈曲張出血。<br>&nbsp;</p>",
+          "search_text": "2\n適應症\n食道靜脈曲張出血、尿崩症、手術後腹部膨脹、排除腹部氣影。 Vasopressin可用於預防與治療手術後腹部膨脹；用於腹部 X 射線攝影及腎盂攝影，驅散干擾的氣體陰影；診斷與治療尿崩症；以及控制食道靜脈曲張出血。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3",
+          "parent_id": null,
+          "level": 1,
+          "number": "3",
+          "title": "用法及用量",
+          "title_html": "用法及用量",
+          "path": [
+            "用法及用量"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3\n用法及用量",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.1",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.1",
+          "title": "用法用量",
+          "title_html": "用法用量",
+          "path": [
+            "用法及用量",
+            "用法用量"
+          ],
+          "content_text": "通常10 單位 vasopressin (0.5 ml) 可使成年病人產生完全的生理反應，大多數病人使用 5 單位就足夠。兒童病人應按照比例減低劑量。 醫師為病人決定 vasopressin 的劑量時，必須謹記下列幾點。使用的劑量最好不要比足以引起期望的生理反應的劑量高太多。劑量過高可能會引起不良的副作用：皮膚變蒼白、腹部痙攣、噁心，這些反應雖然不嚴重， 卻會使病人感到驚恐。這些副作用在幾分鐘之內便會自動消失。給予 vasopressin 時喝一或二杯水可以減少這些症狀。 腹部膨脹 (手術後腸道弛緩與結腸積氣)：一般的手術後成年病人，起初注射 5 單位 (0.25 ml)，以後視需要把注射劑量增至 10 單位 (0.5 ml)。建議以肌肉注射或皮下注射的方式給予 vasopressin，視需要每隔 3 或 4 小時重複給藥。兒童病人應按照比例減低劑量。這些建議也適用於肺炎或其他急性毒血症併發的腹部膨脹。 如果已經排除腸阻塞，可於手術前 4 小時預防性注射 vasopressin 20 單位 (1.0 ml)。需要時，可給予第二次肌肉或皮下注射。兒童病人應按照比例減低劑量。 腹部 X 射線攝影：一般建議給予兩次肌肉注射，分別在攝影前 2 小時及半小時注射 10 單位 (0.5 ml)。許多 X 射線專家建議在給予第一劑 vasopressin 之前灌腸。 施行腎盂攝影之前，可在注射造影劑前 15-20 分鐘皮下注射 vasopressin 10 單位 (0.5 ml)的劑量。 尿崩症：Vasopressin 可用於鑒別伴隨各種疾病狀態的多尿症。如果尿崩症是屬於對 vasopressin 有反應的腦垂體類型，則皮下注射或肌肉注射 5-10 單位 (0.25-0.5 ml)，或靜脈注射 0.1 單位會顯著減少尿量，增加尿液比重，使其大於 1.010。 Vasopressin 可由肌肉注射或皮下注射給藥，也可以用脫脂棉浸潤，或用噴霧器或滴管由鼻腔給藥。注射劑量為 5-20 單位 (0.25-1.0 ml)，視需要每隔 4-12 小時重複給藥。使用脫脂棉浸潤或噴霧器由鼻腔給藥時，劑量與給藥間隔必須視病人的個別情形而定。 食道靜脈曲張出血：為了初步控制食道靜脈曲張出血，vasopressin 應由靜脈注射給藥。靜脈注射的 vasopressin 必須稀釋：將 20 單位的 vasopressin 加入 100-200 ml 的 5% 葡萄糖鹽水裡，輸注 10-20 分鐘。視需要每隔 1 或 2 小時重複給藥，最多給予 4 次劑量。",
+          "content_html": "<p style=\"text-align:justify;\">通常10 單位 vasopressin (0.5 ml)&nbsp;可使成年病人產生完全的生理反應，大多數病人使用 5 單位就足夠。兒童病人應按照比例減低劑量。</p><p style=\"text-align:justify;\"><br>醫師為病人決定 vasopressin&nbsp;的劑量時，必須謹記下列幾點。使用的劑量最好不要比足以引起期望的生理反應的劑量高太多。劑量過高可能會引起不良的副作用：皮膚變蒼白、腹部痙攣、噁心，這些反應雖然不嚴重，&nbsp;卻會使病人感到驚恐。這些副作用在幾分鐘之內便會自動消失。給予 vasopressin&nbsp;時喝一或二杯水可以減少這些症狀。</p><p style=\"text-align:justify;\">&nbsp;</p><p style=\"text-align:justify;\"><strong>腹部膨脹</strong> (手術後腸道弛緩與結腸積氣)：一般的手術後成年病人，起初注射 5&nbsp;單位 (0.25 ml)，以後視需要把注射劑量增至 10&nbsp;單位 (0.5 ml)。建議以肌肉注射或皮下注射的方式給予 vasopressin，視需要每隔 3 或 4&nbsp;小時重複給藥。兒童病人應按照比例減低劑量。這些建議也適用於肺炎或其他急性毒血症併發的腹部膨脹。</p><p style=\"text-align:justify;\">&nbsp;</p><p style=\"text-align:justify;\">如果已經排除腸阻塞，可於手術前 4&nbsp;小時預防性注射 vasopressin 20&nbsp;單位 (1.0 ml)。需要時，可給予第二次肌肉或皮下注射。兒童病人應按照比例減低劑量。</p><p style=\"text-align:justify;\">&nbsp;</p><p style=\"text-align:justify;\"><strong>腹部 X&nbsp;射線攝影：</strong>一般建議給予兩次肌肉注射，分別在攝影前 2&nbsp;小時及半小時注射 10&nbsp;單位 (0.5 ml)。許多 X&nbsp;射線專家建議在給予第一劑 vasopressin&nbsp;之前灌腸。</p><p style=\"text-align:justify;\">&nbsp;</p><p style=\"text-align:justify;\">施行腎盂攝影之前，可在注射造影劑前 15-20&nbsp;分鐘皮下注射 vasopressin&nbsp;10 單位 (0.5 ml)的劑量。</p><p style=\"text-align:justify;\">&nbsp;</p><p style=\"text-align:justify;\"><strong>尿崩症：</strong>Vasopressin 可用於鑒別伴隨各種疾病狀態的多尿症。如果尿崩症是屬於對 vasopressin&nbsp;有反應的腦垂體類型，則皮下注射或肌肉注射 5-10&nbsp;單位 (0.25-0.5 ml)，或靜脈注射 0.1&nbsp;單位會顯著減少尿量，增加尿液比重，使其大於 1.010。</p><p style=\"text-align:justify;\">&nbsp;</p><p style=\"text-align:justify;\">Vasopressin&nbsp;可由肌肉注射或皮下注射給藥，也可以用脫脂棉浸潤，或用噴霧器或滴管由鼻腔給藥。注射劑量為 5-20&nbsp;單位 (0.25-1.0 ml)，視需要每隔 4-12&nbsp;小時重複給藥。使用脫脂棉浸潤或噴霧器由鼻腔給藥時，劑量與給藥間隔必須視病人的個別情形而定。</p><p style=\"text-align:justify;\">&nbsp;</p><p><strong>食道靜脈曲張出血：</strong>為了初步控制食道靜脈曲張出血，vasopressin&nbsp;應由靜脈注射給藥。靜脈注射的 vasopressin&nbsp;<strong>必須稀釋</strong>：將 20&nbsp;單位的 vasopressin&nbsp;加入 100-200 ml&nbsp;的 5%&nbsp;葡萄糖鹽水裡，輸注 10-20&nbsp;分鐘。視需要每隔 1&nbsp;或 2&nbsp;小時重複給藥，最多給予 4&nbsp;次劑量。</p>",
+          "search_text": "3.1\n用法用量\n通常10 單位 vasopressin (0.5 ml) 可使成年病人產生完全的生理反應，大多數病人使用 5 單位就足夠。兒童病人應按照比例減低劑量。 醫師為病人決定 vasopressin 的劑量時，必須謹記下列幾點。使用的劑量最好不要比足以引起期望的生理反應的劑量高太多。劑量過高可能會引起不良的副作用：皮膚變蒼白、腹部痙攣、噁心，這些反應雖然不嚴重， 卻會使病人感到驚恐。這些副作用在幾分鐘之內便會自動消失。給予 vasopressin 時喝一或二杯水可以減少這些症狀。 腹部膨脹 (手術後腸道弛緩與結腸積氣)：一般的手術後成年病人，起初注射 5 單位 (0.25 ml)，以後視需要把注射劑量增至 10 單位 (0.5 ml)。建議以肌肉注射或皮下注射的方式給予 vasopressin，視需要每隔 3 或 4 小時重複給藥。兒童病人應按照比例減低劑量。這些建議也適用於肺炎或其他急性毒血症併發的腹部膨脹。 如果已經排除腸阻塞，可於手術前 4 小時預防性注射 vasopressin 20 單位 (1.0 ml)。需要時，可給予第二次肌肉或皮下注射。兒童病人應按照比例減低劑量。 腹部 X 射線攝影：一般建議給予兩次肌肉注射，分別在攝影前 2 小時及半小時注射 10 單位 (0.5 ml)。許多 X 射線專家建議在給予第一劑 vasopressin 之前灌腸。 施行腎盂攝影之前，可在注射造影劑前 15-20 分鐘皮下注射 vasopressin 10 單位 (0.5 ml)的劑量。 尿崩症：Vasopressin 可用於鑒別伴隨各種疾病狀態的多尿症。如果尿崩症是屬於對 vasopressin 有反應的腦垂體類型，則皮下注射或肌肉注射 5-10 單位 (0.25-0.5 ml)，或靜脈注射 0.1 單位會顯著減少尿量，增加尿液比重，使其大於 1.010。 Vasopressin 可由肌肉注射或皮下注射給藥，也可以用脫脂棉浸潤，或用噴霧器或滴管由鼻腔給藥。注射劑量為 5-20 單位 (0.25-1.0 ml)，視需要每隔 4-12 小時重複給藥。使用脫脂棉浸潤或噴霧器由鼻腔給藥時，劑量與給藥間隔必須視病人的個別情形而定。 食道靜脈曲張出血：為了初步控制食道靜脈曲張出血，vasopressin 應由靜脈注射給藥。靜脈注射的 vasopressin 必須稀釋：將 20 單位的 vasopressin 加入 100-200 ml 的 5% 葡萄糖鹽水裡，輸注 10-20 分鐘。視需要每隔 1 或 2 小時重複給藥，最多給予 4 次劑量。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.2",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.2",
+          "title": "調製方式",
+          "title_html": "調製方式",
+          "path": [
+            "用法及用量",
+            "調製方式"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.2\n調製方式",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.3",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.3",
+          "title": "特殊族群用法用量",
+          "title_html": "特殊族群用法用量",
+          "path": [
+            "用法及用量",
+            "特殊族群用法用量"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.3\n特殊族群用法用量",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "4",
+          "parent_id": null,
+          "level": 1,
+          "number": "4",
+          "title": "禁忌",
+          "title_html": "禁忌",
+          "path": [
+            "禁忌"
+          ],
+          "content_text": "對本品或其成分過敏者。 有氮滯留之慢性腎炎病人，在血氮達到恰當的濃度之前，禁用 vasopressin [見警語/注意事項]。",
+          "content_html": "<p>對本品或其成分過敏者。</p><p>&nbsp;</p><p>有氮滯留之慢性腎炎病人，在血氮達到恰當的濃度之前，禁用 vasopressin [見警語/注意事項]。<br>&nbsp;</p>",
+          "search_text": "4\n禁忌\n對本品或其成分過敏者。 有氮滯留之慢性腎炎病人，在血氮達到恰當的濃度之前，禁用 vasopressin [見警語/注意事項]。",
+          "images": [],
+          "style": {
+            "border": true,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5",
+          "parent_id": null,
+          "level": 1,
+          "number": "5",
+          "title": "警語及注意事項",
+          "title_html": "警語及注意事項",
+          "path": [
+            "警語及注意事項"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "5\n警語及注意事項",
+          "images": [],
+          "style": {
+            "border": true,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.1",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.1",
+          "title": "警語/注意事項",
+          "title_html": "警語/注意事項",
+          "path": [
+            "警語及注意事項",
+            "警語/注意事項"
+          ],
+          "content_text": "警語 本品禁用於有血管疾病，尤其是有冠狀動脈疾病的病人，除非極為小心使用。此類病人甚至低劑量下也可能會發生心絞痛，使用較高劑量時，必須考量發生心肌梗塞的可能性。 Vasopressin 可能會引起水中毒，應當注意水中毒的早期病徵，如嗜睡、沒有精神及頭痛，以防發生末期的昏迷與痙攣。 病人若在接受 vasopressin 治療期間發生心絞痛，可給予舌下硝酸鹽錠[見過量]。 可逆性尿崩症 停止 vasopressin 治療之後曾報告發生可逆性尿崩症的案例，最常發生於 vasopressin 作為正性肌力劑 (inotropic agent) 使用和/或用於患有神經性疾病或接受神經外科手術程序的病人。尿崩症的表現可能包括多尿、低滲尿、以及高鈉血症。停用 vasopressin 之後應監測血清電解質、液體狀態及排尿量。有些病人可能需要再次施用 vasopressin，或施用 desmopressin 以矯正液體和電解質的改變。 注意事項 一般事項 有以下症狀的病人必須小心使用 vasopressin：癲癇、偏頭痛、氣喘、心衰竭、或任何一種細胞外水分快速增加會對已負荷過重的系統造成危險的狀態。 有氮滯留的慢性腎炎病人，在血氮達到恰當的濃度之前，禁用 vasopressin。",
+          "content_html": "<p><strong>警語</strong><br>本品禁用於有血管疾病，尤其是有冠狀動脈疾病的病人，除非極為小心使用。此類病人甚至低劑量下也可能會發生心絞痛，使用較高劑量時，必須考量發生心肌梗塞的可能性。</p><p>&nbsp;</p><p>Vasopressin 可能會引起水中毒，應當注意水中毒的早期病徵，如嗜睡、沒有精神及頭痛，以防發生末期的昏迷與痙攣。</p><p>&nbsp;</p><p>病人若在接受 vasopressin 治療期間發生心絞痛，可給予舌下硝酸鹽錠[見過量]。</p><p>&nbsp;</p><p><u>可逆性尿崩症</u></p><p>停止 vasopressin 治療之後曾報告發生可逆性尿崩症的案例，最常發生於 vasopressin 作為正性肌力劑 (inotropic agent) 使用和/或用於患有神經性疾病或接受神經外科手術程序的病人。尿崩症的表現可能包括多尿、低滲尿、以及高鈉血症。停用 vasopressin 之後應監測血清電解質、液體狀態及排尿量。有些病人可能需要再次施用 vasopressin，或施用 desmopressin 以矯正液體和電解質的改變。</p><p>&nbsp;</p><p><strong>注意事項</strong><br><u>一般事項</u></p><p>有以下症狀的病人必須小心使用 vasopressin：癲癇、偏頭痛、氣喘、心衰竭、或任何一種細胞外水分快速增加會對已負荷過重的系統造成危險的狀態。</p><p>有氮滯留的慢性腎炎病人，在血氮達到恰當的濃度之前，禁用 vasopressin。<br>&nbsp;</p>",
+          "search_text": "5.1\n警語/注意事項\n警語 本品禁用於有血管疾病，尤其是有冠狀動脈疾病的病人，除非極為小心使用。此類病人甚至低劑量下也可能會發生心絞痛，使用較高劑量時，必須考量發生心肌梗塞的可能性。 Vasopressin 可能會引起水中毒，應當注意水中毒的早期病徵，如嗜睡、沒有精神及頭痛，以防發生末期的昏迷與痙攣。 病人若在接受 vasopressin 治療期間發生心絞痛，可給予舌下硝酸鹽錠[見過量]。 可逆性尿崩症 停止 vasopressin 治療之後曾報告發生可逆性尿崩症的案例，最常發生於 vasopressin 作為正性肌力劑 (inotropic agent) 使用和/或用於患有神經性疾病或接受神經外科手術程序的病人。尿崩症的表現可能包括多尿、低滲尿、以及高鈉血症。停用 vasopressin 之後應監測血清電解質、液體狀態及排尿量。有些病人可能需要再次施用 vasopressin，或施用 desmopressin 以矯正液體和電解質的改變。 注意事項 一般事項 有以下症狀的病人必須小心使用 vasopressin：癲癇、偏頭痛、氣喘、心衰竭、或任何一種細胞外水分快速增加會對已負荷過重的系統造成危險的狀態。 有氮滯留的慢性腎炎病人，在血氮達到恰當的濃度之前，禁用 vasopressin。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.2",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.2",
+          "title": "藥物濫用及依賴性",
+          "title_html": "藥物濫用及依賴性",
+          "path": [
+            "警語及注意事項",
+            "藥物濫用及依賴性"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "5.2\n藥物濫用及依賴性",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.3",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.3",
+          "title": "操作機械能力",
+          "title_html": "操作機械能力",
+          "path": [
+            "警語及注意事項",
+            "操作機械能力"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "5.3\n操作機械能力",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.4",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.4",
+          "title": "實驗室檢測",
+          "title_html": "實驗室檢測",
+          "path": [
+            "警語及注意事項",
+            "實驗室檢測"
+          ],
+          "content_text": "治療期間建議定期做心電圖 (ECG) 檢查，並監測液體及電解質的狀態。",
+          "content_html": "<p>治療期間建議定期做心電圖 (ECG) 檢查，並監測液體及電解質的狀態。</p>",
+          "search_text": "5.4\n實驗室檢測\n治療期間建議定期做心電圖 (ECG) 檢查，並監測液體及電解質的狀態。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.5",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.5",
+          "title": "其他注意事項",
+          "title_html": "其他注意事項",
+          "path": [
+            "警語及注意事項",
+            "其他注意事項"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "5.5\n其他注意事項",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6",
+          "parent_id": null,
+          "level": 1,
+          "number": "6",
+          "title": "特殊族群注意事項",
+          "title_html": "特殊族群注意事項",
+          "path": [
+            "特殊族群注意事項"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "6\n特殊族群注意事項",
+          "images": [],
+          "style": {
+            "border": true,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.1",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.1",
+          "title": "懷孕",
+          "title_html": "懷孕",
+          "path": [
+            "特殊族群注意事項",
+            "懷孕"
+          ],
+          "content_text": "尚未對 vasopressin 進行動物的生殖研究，同時也不知道孕婦使用 vasopressin 是否會造成胎兒的損傷，抑或會不會影響生殖能力。目前針對孕婦無足夠完整且控制良好的研究，所以懷孕期間，只有在治療效益明顯大於危險性時，才能使用 vasopressin。 雖然在分娩期間，足以產生抗利尿作用的 vasopressin 劑量不大可能引起強直性子宮收縮，進而對胎兒有害或威脅妊娠的繼續，但醫師處方 vasopressin 給孕婦時仍須謹慎。",
+          "content_html": "<p>尚未對 vasopressin 進行動物的生殖研究，同時也不知道孕婦使用 vasopressin 是否會造成胎兒的損傷，抑或會不會影響生殖能力。目前針對孕婦無足夠完整且控制良好的研究，所以懷孕期間，只有在治療效益明顯大於危險性時，才能使用 vasopressin。</p><p><br>雖然在分娩期間，足以產生抗利尿作用的 vasopressin 劑量不大可能引起強直性子宮收縮，進而對胎兒有害或威脅妊娠的繼續，但醫師處方 vasopressin 給孕婦時仍須謹慎。</p>",
+          "search_text": "6.1\n懷孕\n尚未對 vasopressin 進行動物的生殖研究，同時也不知道孕婦使用 vasopressin 是否會造成胎兒的損傷，抑或會不會影響生殖能力。目前針對孕婦無足夠完整且控制良好的研究，所以懷孕期間，只有在治療效益明顯大於危險性時，才能使用 vasopressin。 雖然在分娩期間，足以產生抗利尿作用的 vasopressin 劑量不大可能引起強直性子宮收縮，進而對胎兒有害或威脅妊娠的繼續，但醫師處方 vasopressin 給孕婦時仍須謹慎。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.2",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.2",
+          "title": "哺乳",
+          "title_html": "哺乳",
+          "path": [
+            "特殊族群注意事項",
+            "哺乳"
+          ],
+          "content_text": "Vasopressin 用於授乳的母親須謹慎。",
+          "content_html": "<p>Vasopressin 用於授乳的母親須謹慎。</p>",
+          "search_text": "6.2\n哺乳\nVasopressin 用於授乳的母親須謹慎。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.3",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.3",
+          "title": "有生育能力的女性與男性",
+          "title_html": "有生育能力的女性與男性",
+          "path": [
+            "特殊族群注意事項",
+            "有生育能力的女性與男性"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "6.3\n有生育能力的女性與男性",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.4",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.4",
+          "title": "小兒",
+          "title_html": "小兒",
+          "path": [
+            "特殊族群注意事項",
+            "小兒"
+          ],
+          "content_text": "目前針對兒童病人無足夠完整且控制良好的研究。所以兒童病人只有在治療效益明顯大於危險性時，才能使用 vasopressin。",
+          "content_html": "<p>目前針對兒童病人無足夠完整且控制良好的研究。所以兒童病人只有在治療效益明顯大於危險性時，才能使用 vasopressin。</p>",
+          "search_text": "6.4\n小兒\n目前針對兒童病人無足夠完整且控制良好的研究。所以兒童病人只有在治療效益明顯大於危險性時，才能使用 vasopressin。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.5",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.5",
+          "title": "老年人",
+          "title_html": "老年人",
+          "path": [
+            "特殊族群注意事項",
+            "老年人"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "6.5\n老年人",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.6",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.6",
+          "title": "肝功能不全",
+          "title_html": "肝功能不全",
+          "path": [
+            "特殊族群注意事項",
+            "肝功能不全"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "6.6\n肝功能不全",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.7",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.7",
+          "title": "腎功能不全",
+          "title_html": "腎功能不全",
+          "path": [
+            "特殊族群注意事項",
+            "腎功能不全"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "6.7\n腎功能不全",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.8",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.8",
+          "title": "其他族群",
+          "title_html": "其他族群",
+          "path": [
+            "特殊族群注意事項",
+            "其他族群"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "6.8\n其他族群",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "7",
+          "parent_id": null,
+          "level": 1,
+          "number": "7",
+          "title": "交互作用",
+          "title_html": "交互作用",
+          "path": [
+            "交互作用"
+          ],
+          "content_text": "下列藥物若與 vasopressin 同時使用，可能會加強 vasopressin 的抗利尿作用： Carbamazepine、chlorpropamide、clofibrate、urea、fludrocortisone、三環抗鬱劑。 下列藥物若與 vasopressin 同時使用，可能會減弱 vasopressin 的抗利尿作用： Demeclocycline、norepinephrine、鋰、heparin、酒精。 神經節阻斷劑會顯著增加病人對 vasopressin 增壓作用的敏感性。 併用vasopressin 及 H2 拮抗劑的病人，曾有幾例發生重度心搏徐緩及心臟傳導阻斷的案例報告。",
+          "content_html": "<p>下列藥物若與 vasopressin 同時使用，可能會加強 vasopressin 的抗利尿作用：<br>Carbamazepine、chlorpropamide、clofibrate、urea、fludrocortisone、三環抗鬱劑。</p><p>&nbsp;</p><p>下列藥物若與 vasopressin 同時使用，可能會減弱 vasopressin 的抗利尿作用：<br>Demeclocycline、norepinephrine、鋰、heparin、酒精。</p><p>&nbsp;</p><p>神經節阻斷劑會顯著增加病人對 vasopressin 增壓作用的敏感性。</p><p>&nbsp;</p><p>併用vasopressin 及 H<sub>2</sub> 拮抗劑的病人，曾有幾例發生重度心搏徐緩及心臟傳導阻斷的案例報告。<br>&nbsp;</p>",
+          "search_text": "7\n交互作用\n下列藥物若與 vasopressin 同時使用，可能會加強 vasopressin 的抗利尿作用： Carbamazepine、chlorpropamide、clofibrate、urea、fludrocortisone、三環抗鬱劑。 下列藥物若與 vasopressin 同時使用，可能會減弱 vasopressin 的抗利尿作用： Demeclocycline、norepinephrine、鋰、heparin、酒精。 神經節阻斷劑會顯著增加病人對 vasopressin 增壓作用的敏感性。 併用vasopressin 及 H2 拮抗劑的病人，曾有幾例發生重度心搏徐緩及心臟傳導阻斷的案例報告。",
+          "images": [],
+          "style": {
+            "border": true,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "8",
+          "parent_id": null,
+          "level": 1,
+          "number": "8",
+          "title": "副作用/不良反應",
+          "title_html": "副作用/不良反應",
+          "path": [
+            "副作用/不良反應"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "8\n副作用/不良反應",
+          "images": [],
+          "style": {
+            "border": true,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "8.1",
+          "parent_id": "8",
+          "level": 2,
+          "number": "8.1",
+          "title": "臨床重要副作用/不良反應",
+          "title_html": "臨床重要副作用/不良反應",
+          "path": [
+            "副作用/不良反應",
+            "臨床重要副作用/不良反應"
+          ],
+          "content_text": "過敏的人可能會出現局部或全身性過敏反應。使用 vasopressin 之後，曾有發生下列副作用之報告： 胃腸：腹部痙攣、噁心、嘔吐、噯氣。 心臟血管系統：口周圍蒼白、心律不整、心輸出量減少、心絞痛、心肌缺血、周邊血管收縮、及壞疽。 肌肉骨骼系統：橫紋肌溶解。 神經系統：震顫、眩暈、頭部「重擊」感。 呼吸系統：支氣管收縮。 皮膚與附屬系統：發汗、蕁麻疹、皮膚壞疽。 一般：曾經在注射 vasopressin 之後不久觀察到過敏反應 (心搏停止及/或休克)。 內分泌疾病：可逆性尿崩症[見警語/注意事項]。",
+          "content_html": "<p>過敏的人可能會出現局部或全身性過敏反應。使用 vasopressin 之後，曾有發生下列副作用之報告：</p><p>&nbsp;</p><p><u>胃腸</u>：腹部痙攣、噁心、嘔吐、噯氣。<br><u>心臟血管系統</u>：口周圍蒼白、心律不整、心輸出量減少、心絞痛、心肌缺血、周邊血管收縮、及壞疽。<br><u>肌肉骨骼系統</u>：橫紋肌溶解。<br><u>神經系統</u>：震顫、眩暈、頭部「重擊」感。<br><u>呼吸系統</u>：支氣管收縮。<br><u>皮膚與附屬系統</u>：發汗、蕁麻疹、皮膚壞疽。<br><u>一般</u>：曾經在注射 vasopressin 之後不久觀察到過敏反應 (心搏停止及/或休克)。<br><u>內分泌疾病</u>：可逆性尿崩症[見警語/注意事項]。<br>&nbsp;</p>",
+          "search_text": "8.1\n臨床重要副作用/不良反應\n過敏的人可能會出現局部或全身性過敏反應。使用 vasopressin 之後，曾有發生下列副作用之報告： 胃腸：腹部痙攣、噁心、嘔吐、噯氣。 心臟血管系統：口周圍蒼白、心律不整、心輸出量減少、心絞痛、心肌缺血、周邊血管收縮、及壞疽。 肌肉骨骼系統：橫紋肌溶解。 神經系統：震顫、眩暈、頭部「重擊」感。 呼吸系統：支氣管收縮。 皮膚與附屬系統：發汗、蕁麻疹、皮膚壞疽。 一般：曾經在注射 vasopressin 之後不久觀察到過敏反應 (心搏停止及/或休克)。 內分泌疾病：可逆性尿崩症[見警語/注意事項]。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "8.2",
+          "parent_id": "8",
+          "level": 2,
+          "number": "8.2",
+          "title": "臨床試驗經驗",
+          "title_html": "臨床試驗經驗",
+          "path": [
+            "副作用/不良反應",
+            "臨床試驗經驗"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "8.2\n臨床試驗經驗",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "8.3",
+          "parent_id": "8",
+          "level": 2,
+          "number": "8.3",
+          "title": "上市後經驗",
+          "title_html": "上市後經驗",
+          "path": [
+            "副作用/不良反應",
+            "上市後經驗"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "8.3\n上市後經驗",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "9",
+          "parent_id": null,
+          "level": 1,
+          "number": "9",
+          "title": "過量",
+          "title_html": "過量",
+          "path": [
+            "過量"
+          ],
+          "content_text": "水中毒的症狀包括嗜睡、沒有精神、頭痛及昏迷等，可以藉由限制水分攝取，以及暫時停用 vasopressin 直到出現多尿的現象來治療水中毒。嚴重的水中毒，特別是伴有腦水腫時，可能需要單獨使用 mannitol、高張葡萄糖或鹽水、或尿素以進行滲透壓性利尿，或上述藥物併用 furosemide。 病人若在接受 vasopressin 治療期間發生心絞痛，可給予舌下硝酸鹽錠。",
+          "content_html": "<p>水中毒的症狀包括嗜睡、沒有精神、頭痛及昏迷等，可以藉由限制水分攝取，以及暫時停用 vasopressin 直到出現多尿的現象來治療水中毒。嚴重的水中毒，特別是伴有腦水腫時，可能需要單獨使用 mannitol、高張葡萄糖或鹽水、或尿素以進行滲透壓性利尿，或上述藥物併用 furosemide。</p><p>&nbsp;</p><p>病人若在接受 vasopressin 治療期間發生心絞痛，可給予舌下硝酸鹽錠。<br>&nbsp;</p>",
+          "search_text": "9\n過量\n水中毒的症狀包括嗜睡、沒有精神、頭痛及昏迷等，可以藉由限制水分攝取，以及暫時停用 vasopressin 直到出現多尿的現象來治療水中毒。嚴重的水中毒，特別是伴有腦水腫時，可能需要單獨使用 mannitol、高張葡萄糖或鹽水、或尿素以進行滲透壓性利尿，或上述藥物併用 furosemide。 病人若在接受 vasopressin 治療期間發生心絞痛，可給予舌下硝酸鹽錠。",
+          "images": [],
+          "style": {
+            "border": true,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "10",
+          "parent_id": null,
+          "level": 1,
+          "number": "10",
+          "title": "藥理特性",
+          "title_html": "藥理特性",
+          "path": [
+            "藥理特性"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "10\n藥理特性",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "10.1",
+          "parent_id": "10",
+          "level": 2,
+          "number": "10.1",
+          "title": "作用機轉",
+          "title_html": "作用機轉",
+          "path": [
+            "藥理特性",
+            "作用機轉"
+          ],
+          "content_text": "Vasopressin 的抗利尿作用被認為是增加腎小管的水分再吸收所致。",
+          "content_html": "<p style=\"text-align:justify;\">Vasopressin&nbsp;的抗利尿作用被認為是增加腎小管的水分再吸收所致。</p>",
+          "search_text": "10.1\n作用機轉\nVasopressin 的抗利尿作用被認為是增加腎小管的水分再吸收所致。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "10.2",
+          "parent_id": "10",
+          "level": 2,
+          "number": "10.2",
+          "title": "藥效藥理特性",
+          "title_html": "藥效藥理特性",
+          "path": [
+            "藥理特性",
+            "藥效藥理特性"
+          ],
+          "content_text": "Vasopressin 會引起胃腸道、膽囊、膀胱，以及血管床各部分的平滑肌收縮，特別是微血管、小動脈及小靜脈，對大靜脈的平滑肌的影響比較小。它對收縮成分的直接作用不會被腎上腺素受體阻斷劑所拮抗，也不會被血管神經切除術所阻止。",
+          "content_html": "<p>Vasopressin 會引起胃腸道、膽囊、膀胱，以及血管床各部分的平滑肌收縮，特別是微血管、小動脈及小靜脈，對大靜脈的平滑肌的影響比較小。它對收縮成分的直接作用不會被腎上腺素受體阻斷劑所拮抗，也不會被血管神經切除術所阻止。</p>",
+          "search_text": "10.2\n藥效藥理特性\nVasopressin 會引起胃腸道、膽囊、膀胱，以及血管床各部分的平滑肌收縮，特別是微血管、小動脈及小靜脈，對大靜脈的平滑肌的影響比較小。它對收縮成分的直接作用不會被腎上腺素受體阻斷劑所拮抗，也不會被血管神經切除術所阻止。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "10.3",
+          "parent_id": "10",
+          "level": 2,
+          "number": "10.3",
+          "title": "臨床前安全性資料",
+          "title_html": "臨床前安全性資料",
+          "path": [
+            "藥理特性",
+            "臨床前安全性資料"
+          ],
+          "content_text": "致癌性、致突變性及損害生育力 8-arginine vasopressin 是天然胜肽荷爾蒙的合成類似物，故未進行致癌性與致突變性的研究。",
+          "content_html": "<p><strong><u>致癌性、致突變性及損害生育力</u></strong></p><p style=\"text-align:justify;\">8-arginine vasopressin&nbsp;是天然胜肽荷爾蒙的合成類似物，故未進行致癌性與致突變性的研究。</p>",
+          "search_text": "10.3\n臨床前安全性資料\n致癌性、致突變性及損害生育力 8-arginine vasopressin 是天然胜肽荷爾蒙的合成類似物，故未進行致癌性與致突變性的研究。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "11",
+          "parent_id": null,
+          "level": 1,
+          "number": "11",
+          "title": "藥物動力學特性",
+          "title_html": "藥物動力學特性",
+          "path": [
+            "藥物動力學特性"
+          ],
+          "content_text": "藥動學及代謝 由皮下或肌肉給予 vasopressin 注射劑之後，抗利尿作用持續的時間不完全一致，不過通常會持續 2-8 小時。Vasopressin 的劑量大部分在肝臟與腎臟內被代謝並且迅速被破壞。Vasopressin 的血漿半衰期約為 10-20 分鐘。皮下注射 vasopressin 4 小時後，約有 5% 劑量以原型由尿液排出。",
+          "content_html": "<p><strong><u>藥動學及代謝</u></strong><br>由皮下或肌肉給予 vasopressin 注射劑之後，抗利尿作用持續的時間不完全一致，不過通常會持續 2-8 小時。Vasopressin 的劑量大部分在肝臟與腎臟內被代謝並且迅速被破壞。Vasopressin 的血漿半衰期約為 10-20 分鐘。皮下注射 vasopressin 4 小時後，約有 5% 劑量以原型由尿液排出。<br>&nbsp;</p>",
+          "search_text": "11\n藥物動力學特性\n藥動學及代謝 由皮下或肌肉給予 vasopressin 注射劑之後，抗利尿作用持續的時間不完全一致，不過通常會持續 2-8 小時。Vasopressin 的劑量大部分在肝臟與腎臟內被代謝並且迅速被破壞。Vasopressin 的血漿半衰期約為 10-20 分鐘。皮下注射 vasopressin 4 小時後，約有 5% 劑量以原型由尿液排出。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "12",
+          "parent_id": null,
+          "level": 1,
+          "number": "12",
+          "title": "臨床試驗資料",
+          "title_html": "臨床試驗資料",
+          "path": [
+            "臨床試驗資料"
+          ],
+          "content_text": "目前尚無資訊。",
+          "content_html": "<p>目前尚無資訊。</p>",
+          "search_text": "12\n臨床試驗資料\n目前尚無資訊。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "13",
+          "parent_id": null,
+          "level": 1,
+          "number": "13",
+          "title": "包裝及儲存",
+          "title_html": "包裝及儲存",
+          "path": [
+            "包裝及儲存"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "13\n包裝及儲存",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "13.1",
+          "parent_id": "13",
+          "level": 2,
+          "number": "13.1",
+          "title": "包裝",
+          "title_html": "包裝",
+          "path": [
+            "包裝及儲存",
+            "包裝"
+          ],
+          "content_text": "Vasopressin 注射液以安瓿及小瓶供應如下： 1毫升/安瓿、5毫升/小瓶; 100支以下盒裝",
+          "content_html": "<p>Vasopressin 注射液以安瓿及小瓶供應如下：<br>1毫升/安瓿、5毫升/小瓶; 100支以下盒裝<br>&nbsp;</p>",
+          "search_text": "13.1\n包裝\nVasopressin 注射液以安瓿及小瓶供應如下： 1毫升/安瓿、5毫升/小瓶; 100支以下盒裝",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "13.2",
+          "parent_id": "13",
+          "level": 2,
+          "number": "13.2",
+          "title": "效期",
+          "title_html": "效期",
+          "path": [
+            "包裝及儲存",
+            "效期"
+          ],
+          "content_text": "如外包裝所示。",
+          "content_html": "<p>如外包裝所示。</p>",
+          "search_text": "13.2\n效期\n如外包裝所示。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "13.3",
+          "parent_id": "13",
+          "level": 2,
+          "number": "13.3",
+          "title": "儲存條件",
+          "title_html": "儲存條件",
+          "path": [
+            "包裝及儲存",
+            "儲存條件"
+          ],
+          "content_text": "儲存於 25℃以下。不可冷凍。",
+          "content_html": "<p>儲存於 25℃以下。不可冷凍。</p>",
+          "search_text": "13.3\n儲存條件\n儲存於 25℃以下。不可冷凍。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "13.4",
+          "parent_id": "13",
+          "level": 2,
+          "number": "13.4",
+          "title": "儲存注意事項",
+          "title_html": "儲存注意事項",
+          "path": [
+            "包裝及儲存",
+            "儲存注意事項"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "13.4\n儲存注意事項",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "14",
+          "parent_id": null,
+          "level": 1,
+          "number": "14",
+          "title": "病人使用須知",
+          "title_html": "病人使用須知",
+          "path": [
+            "病人使用須知"
+          ],
+          "content_text": "應指導病人，給予 vasopressin 時服用一或二杯水可以減少副作用之產生，如皮膚變蒼白、腹部痙攣及噁心。這些副作用通常不嚴重，且可能於幾分鐘之內就會消失。",
+          "content_html": "<p>應指導病人，給予 vasopressin 時服用一或二杯水可以減少副作用之產生，如皮膚變蒼白、腹部痙攣及噁心。這些副作用通常不嚴重，且可能於幾分鐘之內就會消失。</p>",
+          "search_text": "14\n病人使用須知\n應指導病人，給予 vasopressin 時服用一或二杯水可以減少副作用之產生，如皮膚變蒼白、腹部痙攣及噁心。這些副作用通常不嚴重，且可能於幾分鐘之內就會消失。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "15",
+          "parent_id": null,
+          "level": 1,
+          "number": "15",
+          "title": "其他",
+          "title_html": "其他",
+          "path": [
+            "其他"
+          ],
+          "content_text": "版本：CDS 20200828-3",
+          "content_html": "<p>版本：CDS 20200828-3</p><p>&nbsp;</p>",
+          "search_text": "15\n其他\n版本：CDS 20200828-3",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        }
+      ],
+      "full_text": "1\n性狀\n1.1\n有效成分及含量\nVasopressin 注射劑是合成的vasopressin (8-arginine vasopressin) 的無菌水溶液，而 vasopressin 是一種腦垂體後葉的胜肽。本品基本上不含催產成分，而且是含有 20 增壓單位/毫升 (pressor units/ml) 標準規格的產品。 Arginine vasopressin 的結構如下：\n1.2\n賦形劑\n溶液中含有 0.5% chlorobutanol 做為防腐劑，溶液的酸度是以醋酸調整的。\n1.3\n劑型\n注射劑。\n1.4\n藥品外觀\n澄清無色或幾乎無色溶液，有一種微弱的特有氣味。\n2\n適應症\n食道靜脈曲張出血、尿崩症、手術後腹部膨脹、排除腹部氣影。 Vasopressin可用於預防與治療手術後腹部膨脹；用於腹部 X 射線攝影及腎盂攝影，驅散干擾的氣體陰影；診斷與治療尿崩症；以及控制食道靜脈曲張出血。\n3\n用法及用量\n3.1\n用法用量\n通常10 單位 vasopressin (0.5 ml) 可使成年病人產生完全的生理反應，大多數病人使用 5 單位就足夠。兒童病人應按照比例減低劑量。 醫師為病人決定 vasopressin 的劑量時，必須謹記下列幾點。使用的劑量最好不要比足以引起期望的生理反應的劑量高太多。劑量過高可能會引起不良的副作用：皮膚變蒼白、腹部痙攣、噁心，這些反應雖然不嚴重， 卻會使病人感到驚恐。這些副作用在幾分鐘之內便會自動消失。給予 vasopressin 時喝一或二杯水可以減少這些症狀。 腹部膨脹 (手術後腸道弛緩與結腸積氣)：一般的手術後成年病人，起初注射 5 單位 (0.25 ml)，以後視需要把注射劑量增至 10 單位 (0.5 ml)。建議以肌肉注射或皮下注射的方式給予 vasopressin，視需要每隔 3 或 4 小時重複給藥。兒童病人應按照比例減低劑量。這些建議也適用於肺炎或其他急性毒血症併發的腹部膨脹。 如果已經排除腸阻塞，可於手術前 4 小時預防性注射 vasopressin 20 單位 (1.0 ml)。需要時，可給予第二次肌肉或皮下注射。兒童病人應按照比例減低劑量。 腹部 X 射線攝影：一般建議給予兩次肌肉注射，分別在攝影前 2 小時及半小時注射 10 單位 (0.5 ml)。許多 X 射線專家建議在給予第一劑 vasopressin 之前灌腸。 施行腎盂攝影之前，可在注射造影劑前 15-20 分鐘皮下注射 vasopressin 10 單位 (0.5 ml)的劑量。 尿崩症：Vasopressin 可用於鑒別伴隨各種疾病狀態的多尿症。如果尿崩症是屬於對 vasopressin 有反應的腦垂體類型，則皮下注射或肌肉注射 5-10 單位 (0.25-0.5 ml)，或靜脈注射 0.1 單位會顯著減少尿量，增加尿液比重，使其大於 1.010。 Vasopressin 可由肌肉注射或皮下注射給藥，也可以用脫脂棉浸潤，或用噴霧器或滴管由鼻腔給藥。注射劑量為 5-20 單位 (0.25-1.0 ml)，視需要每隔 4-12 小時重複給藥。使用脫脂棉浸潤或噴霧器由鼻腔給藥時，劑量與給藥間隔必須視病人的個別情形而定。 食道靜脈曲張出血：為了初步控制食道靜脈曲張出血，vasopressin 應由靜脈注射給藥。靜脈注射的 vasopressin 必須稀釋：將 20 單位的 vasopressin 加入 100-200 ml 的 5% 葡萄糖鹽水裡，輸注 10-20 分鐘。視需要每隔 1 或 2 小時重複給藥，最多給予 4 次劑量。\n3.2\n調製方式\n3.3\n特殊族群用法用量\n4\n禁忌\n對本品或其成分過敏者。 有氮滯留之慢性腎炎病人，在血氮達到恰當的濃度之前，禁用 vasopressin [見警語/注意事項]。\n5\n警語及注意事項\n5.1\n警語/注意事項\n警語 本品禁用於有血管疾病，尤其是有冠狀動脈疾病的病人，除非極為小心使用。此類病人甚至低劑量下也可能會發生心絞痛，使用較高劑量時，必須考量發生心肌梗塞的可能性。 Vasopressin 可能會引起水中毒，應當注意水中毒的早期病徵，如嗜睡、沒有精神及頭痛，以防發生末期的昏迷與痙攣。 病人若在接受 vasopressin 治療期間發生心絞痛，可給予舌下硝酸鹽錠[見過量]。 可逆性尿崩症 停止 vasopressin 治療之後曾報告發生可逆性尿崩症的案例，最常發生於 vasopressin 作為正性肌力劑 (inotropic agent) 使用和/或用於患有神經性疾病或接受神經外科手術程序的病人。尿崩症的表現可能包括多尿、低滲尿、以及高鈉血症。停用 vasopressin 之後應監測血清電解質、液體狀態及排尿量。有些病人可能需要再次施用 vasopressin，或施用 desmopressin 以矯正液體和電解質的改變。 注意事項 一般事項 有以下症狀的病人必須小心使用 vasopressin：癲癇、偏頭痛、氣喘、心衰竭、或任何一種細胞外水分快速增加會對已負荷過重的系統造成危險的狀態。 有氮滯留的慢性腎炎病人，在血氮達到恰當的濃度之前，禁用 vasopressin。\n5.2\n藥物濫用及依賴性\n5.3\n操作機械能力\n5.4\n實驗室檢測\n治療期間建議定期做心電圖 (ECG) 檢查，並監測液體及電解質的狀態。\n5.5\n其他注意事項\n6\n特殊族群注意事項\n6.1\n懷孕\n尚未對 vasopressin 進行動物的生殖研究，同時也不知道孕婦使用 vasopressin 是否會造成胎兒的損傷，抑或會不會影響生殖能力。目前針對孕婦無足夠完整且控制良好的研究，所以懷孕期間，只有在治療效益明顯大於危險性時，才能使用 vasopressin。 雖然在分娩期間，足以產生抗利尿作用的 vasopressin 劑量不大可能引起強直性子宮收縮，進而對胎兒有害或威脅妊娠的繼續，但醫師處方 vasopressin 給孕婦時仍須謹慎。\n6.2\n哺乳\nVasopressin 用於授乳的母親須謹慎。\n6.3\n有生育能力的女性與男性\n6.4\n小兒\n目前針對兒童病人無足夠完整且控制良好的研究。所以兒童病人只有在治療效益明顯大於危險性時，才能使用 vasopressin。\n6.5\n老年人\n6.6\n肝功能不全\n6.7\n腎功能不全\n6.8\n其他族群\n7\n交互作用\n下列藥物若與 vasopressin 同時使用，可能會加強 vasopressin 的抗利尿作用： Carbamazepine、chlorpropamide、clofibrate、urea、fludrocortisone、三環抗鬱劑。 下列藥物若與 vasopressin 同時使用，可能會減弱 vasopressin 的抗利尿作用： Demeclocycline、norepinephrine、鋰、heparin、酒精。 神經節阻斷劑會顯著增加病人對 vasopressin 增壓作用的敏感性。 併用vasopressin 及 H2 拮抗劑的病人，曾有幾例發生重度心搏徐緩及心臟傳導阻斷的案例報告。\n8\n副作用/不良反應\n8.1\n臨床重要副作用/不良反應\n過敏的人可能會出現局部或全身性過敏反應。使用 vasopressin 之後，曾有發生下列副作用之報告： 胃腸：腹部痙攣、噁心、嘔吐、噯氣。 心臟血管系統：口周圍蒼白、心律不整、心輸出量減少、心絞痛、心肌缺血、周邊血管收縮、及壞疽。 肌肉骨骼系統：橫紋肌溶解。 神經系統：震顫、眩暈、頭部「重擊」感。 呼吸系統：支氣管收縮。 皮膚與附屬系統：發汗、蕁麻疹、皮膚壞疽。 一般：曾經在注射 vasopressin 之後不久觀察到過敏反應 (心搏停止及/或休克)。 內分泌疾病：可逆性尿崩症[見警語/注意事項]。\n8.2\n臨床試驗經驗\n8.3\n上市後經驗\n9\n過量\n水中毒的症狀包括嗜睡、沒有精神、頭痛及昏迷等，可以藉由限制水分攝取，以及暫時停用 vasopressin 直到出現多尿的現象來治療水中毒。嚴重的水中毒，特別是伴有腦水腫時，可能需要單獨使用 mannitol、高張葡萄糖或鹽水、或尿素以進行滲透壓性利尿，或上述藥物併用 furosemide。 病人若在接受 vasopressin 治療期間發生心絞痛，可給予舌下硝酸鹽錠。\n10\n藥理特性\n10.1\n作用機轉\nVasopressin 的抗利尿作用被認為是增加腎小管的水分再吸收所致。\n10.2\n藥效藥理特性\nVasopressin 會引起胃腸道、膽囊、膀胱，以及血管床各部分的平滑肌收縮，特別是微血管、小動脈及小靜脈，對大靜脈的平滑肌的影響比較小。它對收縮成分的直接作用不會被腎上腺素受體阻斷劑所拮抗，也不會被血管神經切除術所阻止。\n10.3\n臨床前安全性資料\n致癌性、致突變性及損害生育力 8-arginine vasopressin 是天然胜肽荷爾蒙的合成類似物，故未進行致癌性與致突變性的研究。\n11\n藥物動力學特性\n藥動學及代謝 由皮下或肌肉給予 vasopressin 注射劑之後，抗利尿作用持續的時間不完全一致，不過通常會持續 2-8 小時。Vasopressin 的劑量大部分在肝臟與腎臟內被代謝並且迅速被破壞。Vasopressin 的血漿半衰期約為 10-20 分鐘。皮下注射 vasopressin 4 小時後，約有 5% 劑量以原型由尿液排出。\n12\n臨床試驗資料\n目前尚無資訊。\n13\n包裝及儲存\n13.1\n包裝\nVasopressin 注射液以安瓿及小瓶供應如下： 1毫升/安瓿、5毫升/小瓶; 100支以下盒裝\n13.2\n效期\n如外包裝所示。\n13.3\n儲存條件\n儲存於 25℃以下。不可冷凍。\n13.4\n儲存注意事項\n14\n病人使用須知\n應指導病人，給予 vasopressin 時服用一或二杯水可以減少副作用之產生，如皮膚變蒼白、腹部痙攣及噁心。這些副作用通常不嚴重，且可能於幾分鐘之內就會消失。\n15\n其他\n版本：CDS 20200828-3",
+      "main_factories": [
+        {
+          "number": "1",
+          "name": "聯亞藥業股份有限公司新竹廠",
+          "address": "新竹縣湖口鄉中興村光復北路45號"
+        }
+      ],
+      "sub_factories": [],
+      "companies": [
+        {
+          "number": "1",
+          "name": "輝瑞大藥廠股份有限公司",
+          "address": "台北市信義區松仁路100號42、43樓"
+        }
+      ]
+    }
+  ]
+}
