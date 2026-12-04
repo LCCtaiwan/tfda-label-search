@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "retrieved_at": "2026-12-02T12:22:25.089997+00:00",
+  "retrieved_at": "2026-12-04T04:56:19.818506+00:00",
   "source": {
     "provider": "衛生福利部食品藥物管理署",
     "endpoint": "https://mcp.fda.gov.tw/Serv/Query.asmx/GetDrugDoc",
     "query": {
-      "license": "01016055",
+      "license": "",
       "s_code": "",
-      "startdate": "",
-      "enddate": ""
+      "startdate": "2026/05/18",
+      "enddate": "2026/05/18"
     }
   },
   "document_count": 1,
@@ -18,7 +18,7 @@
       "id": "衛署藥製字第016055號:2",
       "source_kind": "tfda_structured_insert",
       "license_no": "衛署藥製字第016055號",
-      "matched_license_code": "01016055",
+      "matched_license_code": "",
       "matched_nhi_code": "",
       "drug_name_zh": "\"信隆\"每鞭達挫錠",
       "drug_name_en": "MEBENDAZOLE TABLETS \"SHINLON\"",

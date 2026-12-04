@@ -1,23 +1,24 @@
 {
   "schema_version": 1,
-  "retrieved_at": "2026-11-25T18:49:49.690267+00:00",
+  "retrieved_at": "2026-12-04T04:59:25.490021+00:00",
   "source": {
     "provider": "衛生福利部食品藥物管理署",
     "endpoint": "https://mcp.fda.gov.tw/Serv/Query.asmx/GetDrugDoc",
     "query": {
-      "license": "12004582",
+      "license": "",
       "s_code": "",
-      "startdate": "",
-      "enddate": ""
+      "startdate": "2026/05/22",
+      "enddate": "2026/05/22"
     }
   },
   "document_count": 1,
+  "invalid_xml_chars_removed": 0,
   "documents": [
     {
       "id": "內衛藥製字第004582號:2",
       "source_kind": "tfda_structured_insert",
       "license_no": "內衛藥製字第004582號",
-      "matched_license_code": "12004582",
+      "matched_license_code": "",
       "matched_nhi_code": "",
       "drug_name_zh": "重曹注射液",
       "drug_name_en": "SODIUM BICARBONATE INJECTION \"CHI SHENG\"",

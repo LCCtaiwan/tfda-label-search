@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "retrieved_at": "2026-12-02T12:53:45.086283+00:00",
+  "retrieved_at": "2026-12-04T04:43:36.772712+00:00",
   "source": {
     "provider": "衛生福利部食品藥物管理署",
     "endpoint": "https://mcp.fda.gov.tw/Serv/Query.asmx/GetDrugDoc",
     "query": {
-      "license": "01029835",
+      "license": "",
       "s_code": "",
-      "startdate": "",
-      "enddate": ""
+      "startdate": "2026/04/13",
+      "enddate": "2026/04/13"
     }
   },
   "document_count": 1,
@@ -18,7 +18,7 @@
       "id": "衛署藥製字第029835號:2",
       "source_kind": "tfda_structured_insert",
       "license_no": "衛署藥製字第029835號",
-      "matched_license_code": "01029835",
+      "matched_license_code": "",
       "matched_nhi_code": "",
       "drug_name_zh": "\"南光\" 吉多士注射液５％",
       "drug_name_en": "GITOSE INJECTION 5% \"N.K.\"",

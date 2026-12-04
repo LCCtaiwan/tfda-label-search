@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "retrieved_at": "2026-12-02T12:58:24.230977+00:00",
+  "retrieved_at": "2026-12-04T08:36:14.806631+00:00",
   "source": {
     "provider": "衛生福利部食品藥物管理署",
     "endpoint": "https://mcp.fda.gov.tw/Serv/Query.asmx/GetDrugDoc",
     "query": {
-      "license": "01031303",
+      "license": "",
       "s_code": "",
-      "startdate": "",
-      "enddate": ""
+      "startdate": "2026/10/16",
+      "enddate": "2026/10/16"
     }
   },
   "document_count": 1,
@@ -18,7 +18,7 @@
       "id": "衛署藥製字第031303號:3",
       "source_kind": "tfda_structured_insert",
       "license_no": "衛署藥製字第031303號",
-      "matched_license_code": "01031303",
+      "matched_license_code": "",
       "matched_nhi_code": "",
       "drug_name_zh": "\"溫士頓\" 滿汝意軟膏0.5毫克/公克",
       "drug_name_en": "MULTIGIVE OINTMENT 0.5MG/G \"WINSTON\"",

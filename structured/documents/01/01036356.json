@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "retrieved_at": "2026-12-02T13:14:14.302842+00:00",
+  "retrieved_at": "2026-12-04T05:35:40.665296+00:00",
   "source": {
     "provider": "衛生福利部食品藥物管理署",
     "endpoint": "https://mcp.fda.gov.tw/Serv/Query.asmx/GetDrugDoc",
     "query": {
-      "license": "01036356",
+      "license": "",
       "s_code": "",
-      "startdate": "",
-      "enddate": ""
+      "startdate": "2026/07/15",
+      "enddate": "2026/07/15"
     }
   },
   "document_count": 1,
@@ -18,7 +18,7 @@
       "id": "衛署藥製字第036356號:2",
       "source_kind": "tfda_structured_insert",
       "license_no": "衛署藥製字第036356號",
-      "matched_license_code": "01036356",
+      "matched_license_code": "",
       "matched_nhi_code": "",
       "drug_name_zh": "帝達黴素膠囊３００公絲（克林達黴素）",
       "drug_name_en": "TIDACT CAPSULES 300MG (CLINDAMYCIN)",

@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "retrieved_at": "2026-12-02T13:06:34.579464+00:00",
+  "retrieved_at": "2026-12-04T07:57:26.888314+00:00",
   "source": {
     "provider": "衛生福利部食品藥物管理署",
     "endpoint": "https://mcp.fda.gov.tw/Serv/Query.asmx/GetDrugDoc",
     "query": {
-      "license": "01034621",
+      "license": "",
       "s_code": "",
-      "startdate": "",
-      "enddate": ""
+      "startdate": "2026/09/30",
+      "enddate": "2026/09/30"
     }
   },
   "document_count": 1,
@@ -18,7 +18,7 @@
       "id": "衛署藥製字第034621號:3",
       "source_kind": "tfda_structured_insert",
       "license_no": "衛署藥製字第034621號",
-      "matched_license_code": "01034621",
+      "matched_license_code": "",
       "matched_nhi_code": "",
       "drug_name_zh": "\"瑞安\" 利糖妥錠５毫克（格力匹來）",
       "drug_name_en": "GLUTROL TABLET 5MG (GLIPIZIDE) \"PURZER\"",

@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "retrieved_at": "2026-12-02T13:02:23.636172+00:00",
+  "retrieved_at": "2026-12-04T06:38:13.315988+00:00",
   "source": {
     "provider": "衛生福利部食品藥物管理署",
     "endpoint": "https://mcp.fda.gov.tw/Serv/Query.asmx/GetDrugDoc",
     "query": {
-      "license": "01033185",
+      "license": "",
       "s_code": "",
-      "startdate": "",
-      "enddate": ""
+      "startdate": "2026/08/24",
+      "enddate": "2026/08/24"
     }
   },
   "document_count": 1,
@@ -18,7 +18,7 @@
       "id": "衛署藥製字第033185號:2",
       "source_kind": "tfda_structured_insert",
       "license_no": "衛署藥製字第033185號",
-      "matched_license_code": "01033185",
+      "matched_license_code": "",
       "matched_nhi_code": "",
       "drug_name_zh": "\"元宙\"特力克益舒錠250毫克(硝基甲嘧唑乙醇)",
       "drug_name_en": "Terico-S. Tablets 250mg\"Y.C.\"(Metronidazole)",

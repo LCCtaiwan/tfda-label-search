@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "retrieved_at": "2026-12-02T12:23:46.973043+00:00",
+  "retrieved_at": "2026-12-04T09:12:15.756759+00:00",
   "source": {
     "provider": "衛生福利部食品藥物管理署",
     "endpoint": "https://mcp.fda.gov.tw/Serv/Query.asmx/GetDrugDoc",
     "query": {
-      "license": "01016908",
+      "license": "",
       "s_code": "",
-      "startdate": "",
-      "enddate": ""
+      "startdate": "2026/10/30",
+      "enddate": "2026/10/30"
     }
   },
   "document_count": 1,
@@ -18,7 +18,7 @@
       "id": "衛署藥製字第016908號:3",
       "source_kind": "tfda_structured_insert",
       "license_no": "衛署藥製字第016908號",
-      "matched_license_code": "01016908",
+      "matched_license_code": "",
       "matched_nhi_code": "",
       "drug_name_zh": "５％葡萄糖０．２２５％食鹽水注射液",
       "drug_name_en": "5% DEXTROSE IN 0.225% SALINE INJECTION \"S.T.\"",

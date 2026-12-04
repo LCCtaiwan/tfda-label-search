@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "retrieved_at": "2026-12-02T12:25:19.086516+00:00",
+  "retrieved_at": "2026-12-04T05:04:16.987514+00:00",
   "source": {
     "provider": "衛生福利部食品藥物管理署",
     "endpoint": "https://mcp.fda.gov.tw/Serv/Query.asmx/GetDrugDoc",
     "query": {
-      "license": "01018620",
+      "license": "",
       "s_code": "",
-      "startdate": "",
-      "enddate": ""
+      "startdate": "2026/06/05",
+      "enddate": "2026/06/05"
     }
   },
   "document_count": 1,
@@ -18,7 +18,7 @@
       "id": "衛署藥製字第018620號:2",
       "source_kind": "tfda_structured_insert",
       "license_no": "衛署藥製字第018620號",
-      "matched_license_code": "01018620",
+      "matched_license_code": "",
       "matched_nhi_code": "",
       "drug_name_zh": "\"永信\"安痢膠囊（樂必寧）",
       "drug_name_en": "UNDIARRHEA CAPSULES (LOPERAMIDE) \"YUNG SHIN\"",

@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "retrieved_at": "2026-12-02T17:21:56.602595+00:00",
+  "retrieved_at": "2026-12-04T09:42:33.599989+00:00",
   "source": {
     "provider": "衛生福利部食品藥物管理署",
     "endpoint": "https://mcp.fda.gov.tw/Serv/Query.asmx/GetDrugDoc",
     "query": {
-      "license": "52028801",
+      "license": "",
       "s_code": "",
-      "startdate": "",
-      "enddate": ""
+      "startdate": "2026/11/13",
+      "enddate": "2026/11/13"
     }
   },
   "document_count": 1,
@@ -18,7 +18,7 @@
       "id": "衛部藥輸字第028801號:9",
       "source_kind": "tfda_structured_insert",
       "license_no": "衛部藥輸字第028801號",
-      "matched_license_code": "52028801",
+      "matched_license_code": "",
       "matched_nhi_code": "",
       "drug_name_zh": "猛健樂筆5毫克/0.6毫升",
       "drug_name_en": "MOUNJARO KwikPen 5 mg/0.6 mL",

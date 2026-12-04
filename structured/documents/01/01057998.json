@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "retrieved_at": "2026-12-02T14:28:03.858425+00:00",
+  "retrieved_at": "2026-12-04T05:16:10.672094+00:00",
   "source": {
     "provider": "衛生福利部食品藥物管理署",
     "endpoint": "https://mcp.fda.gov.tw/Serv/Query.asmx/GetDrugDoc",
     "query": {
-      "license": "01057998",
+      "license": "",
       "s_code": "",
-      "startdate": "",
-      "enddate": ""
+      "startdate": "2026/06/23",
+      "enddate": "2026/06/23"
     }
   },
   "document_count": 1,
@@ -18,7 +18,7 @@
       "id": "衛署藥製字第057998號:6",
       "source_kind": "tfda_structured_insert",
       "license_no": "衛署藥製字第057998號",
-      "matched_license_code": "01057998",
+      "matched_license_code": "",
       "matched_nhi_code": "",
       "drug_name_zh": "\"晟德\"安立舒內服液劑",
       "drug_name_en": "ApraZ oral Solution \"CENTER\"",

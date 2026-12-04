@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "retrieved_at": "2026-12-02T13:45:13.145508+00:00",
+  "retrieved_at": "2026-12-04T05:52:24.335528+00:00",
   "source": {
     "provider": "衛生福利部食品藥物管理署",
     "endpoint": "https://mcp.fda.gov.tw/Serv/Query.asmx/GetDrugDoc",
     "query": {
-      "license": "01045385",
+      "license": "",
       "s_code": "",
-      "startdate": "",
-      "enddate": ""
+      "startdate": "2026/07/24",
+      "enddate": "2026/07/24"
     }
   },
   "document_count": 1,
@@ -18,7 +18,7 @@
       "id": "衛署藥製字第045385號:5",
       "source_kind": "tfda_structured_insert",
       "license_no": "衛署藥製字第045385號",
-      "matched_license_code": "01045385",
+      "matched_license_code": "",
       "matched_nhi_code": "",
       "drug_name_zh": "\"南光\" 莫比克錠7.5毫克",
       "drug_name_en": "MOPIK TABLETS 7.5MG \"N.K.\"",

@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "retrieved_at": "2026-12-02T17:24:57.811204+00:00",
+  "retrieved_at": "2026-12-04T06:24:27.664121+00:00",
   "source": {
     "provider": "衛生福利部食品藥物管理署",
     "endpoint": "https://mcp.fda.gov.tw/Serv/Query.asmx/GetDrugDoc",
     "query": {
-      "license": "03016219",
+      "license": "",
       "s_code": "",
-      "startdate": "",
-      "enddate": ""
+      "startdate": "2026/08/13",
+      "enddate": "2026/08/13"
     }
   },
   "document_count": 1,
@@ -18,7 +18,7 @@
       "id": "衛署成製字第016219號:2",
       "source_kind": "tfda_structured_insert",
       "license_no": "衛署成製字第016219號",
-      "matched_license_code": "03016219",
+      "matched_license_code": "",
       "matched_nhi_code": "",
       "drug_name_zh": "\"中菱\" 暢通浣腸液",
       "drug_name_en": "Chang Tong Enema \"C.R.\"",

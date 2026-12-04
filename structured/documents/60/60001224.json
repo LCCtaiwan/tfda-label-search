@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "retrieved_at": "2026-12-02T17:17:20.674132+00:00",
+  "retrieved_at": "2026-12-04T09:43:25.926137+00:00",
   "source": {
     "provider": "衛生福利部食品藥物管理署",
     "endpoint": "https://mcp.fda.gov.tw/Serv/Query.asmx/GetDrugDoc",
     "query": {
-      "license": "60001224",
+      "license": "",
       "s_code": "",
-      "startdate": "",
-      "enddate": ""
+      "startdate": "2026/11/16",
+      "enddate": "2026/11/16"
     }
   },
   "document_count": 1,
@@ -18,7 +18,7 @@
       "id": "衛部菌疫輸字第001224號:16",
       "source_kind": "tfda_structured_insert",
       "license_no": "衛部菌疫輸字第001224號",
-      "matched_license_code": "60001224",
+      "matched_license_code": "",
       "matched_nhi_code": "",
       "drug_name_zh": "週纖達諾特筆2.4毫克",
       "drug_name_en": "Wegovy 2.4 mg solution for injection in pre-filled pen (FlexTouch)",

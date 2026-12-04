@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "retrieved_at": "2026-12-02T18:00:51.400389+00:00",
+  "retrieved_at": "2026-12-04T06:21:55.656411+00:00",
   "source": {
     "provider": "衛生福利部食品藥物管理署",
     "endpoint": "https://mcp.fda.gov.tw/Serv/Query.asmx/GetDrugDoc",
     "query": {
-      "license": "01036600",
+      "license": "",
       "s_code": "",
-      "startdate": "",
-      "enddate": ""
+      "startdate": "2026/08/11",
+      "enddate": "2026/08/11"
     }
   },
   "document_count": 1,
@@ -18,7 +18,7 @@
       "id": "衛署藥製字第036600號:2",
       "source_kind": "tfda_structured_insert",
       "license_no": "衛署藥製字第036600號",
-      "matched_license_code": "01036600",
+      "matched_license_code": "",
       "matched_nhi_code": "",
       "drug_name_zh": "\"永勝\" 滋胃錠",
       "drug_name_en": "TOWELL TABLETS \"EVEREST\"",

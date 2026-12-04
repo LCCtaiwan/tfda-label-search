@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "retrieved_at": "2026-12-02T15:20:21.066881+00:00",
+  "retrieved_at": "2026-12-04T04:57:13.003092+00:00",
   "source": {
     "provider": "衛生福利部食品藥物管理署",
     "endpoint": "https://mcp.fda.gov.tw/Serv/Query.asmx/GetDrugDoc",
     "query": {
-      "license": "52027660",
+      "license": "",
       "s_code": "",
-      "startdate": "",
-      "enddate": ""
+      "startdate": "2026/05/20",
+      "enddate": "2026/05/20"
     }
   },
   "document_count": 1,
@@ -18,7 +18,7 @@
       "id": "衛部藥輸字第027660號:5",
       "source_kind": "tfda_structured_insert",
       "license_no": "衛部藥輸字第027660號",
-      "matched_license_code": "52027660",
+      "matched_license_code": "",
       "matched_nhi_code": "",
       "drug_name_zh": "歐必德穿皮貼片劑 100微公克/小時",
       "drug_name_en": "Opiodur Transdermal Patch 100μg/h",

@@ -1,23 +1,24 @@
 {
   "schema_version": 1,
-  "retrieved_at": "2026-11-25T18:46:24.120549+00:00",
+  "retrieved_at": "2026-12-04T04:55:32.628564+00:00",
   "source": {
     "provider": "衛生福利部食品藥物管理署",
     "endpoint": "https://mcp.fda.gov.tw/Serv/Query.asmx/GetDrugDoc",
     "query": {
-      "license": "12000847",
+      "license": "",
       "s_code": "",
-      "startdate": "",
-      "enddate": ""
+      "startdate": "2026/05/15",
+      "enddate": "2026/05/15"
     }
   },
   "document_count": 1,
+  "invalid_xml_chars_removed": 0,
   "documents": [
     {
       "id": "內衛藥製字第000847號:4",
       "source_kind": "tfda_structured_insert",
       "license_no": "內衛藥製字第000847號",
-      "matched_license_code": "12000847",
+      "matched_license_code": "",
       "matched_nhi_code": "",
       "drug_name_zh": "服樂淨栓劑",
       "drug_name_en": "FROTIN SUPPOSITORIES",

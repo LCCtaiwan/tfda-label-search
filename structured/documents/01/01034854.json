@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "retrieved_at": "2026-12-02T13:07:03.444785+00:00",
+  "retrieved_at": "2026-12-04T05:51:33.528320+00:00",
   "source": {
     "provider": "衛生福利部食品藥物管理署",
     "endpoint": "https://mcp.fda.gov.tw/Serv/Query.asmx/GetDrugDoc",
     "query": {
-      "license": "01034854",
+      "license": "",
       "s_code": "",
-      "startdate": "",
-      "enddate": ""
+      "startdate": "2026/07/23",
+      "enddate": "2026/07/23"
     }
   },
   "document_count": 1,
@@ -18,7 +18,7 @@
       "id": "衛署藥製字第034854號:2",
       "source_kind": "tfda_structured_insert",
       "license_no": "衛署藥製字第034854號",
-      "matched_license_code": "01034854",
+      "matched_license_code": "",
       "matched_nhi_code": "",
       "drug_name_zh": "\"漁人\" 骨活醇軟膠囊０．２５微克",
       "drug_name_en": "MACALOL SOFT CAPSULES 0.25UG \"F.M.\"",

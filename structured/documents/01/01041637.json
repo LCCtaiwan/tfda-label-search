@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "retrieved_at": "2026-12-02T18:04:12.484180+00:00",
+  "retrieved_at": "2026-12-04T04:53:55.803690+00:00",
   "source": {
     "provider": "衛生福利部食品藥物管理署",
     "endpoint": "https://mcp.fda.gov.tw/Serv/Query.asmx/GetDrugDoc",
     "query": {
-      "license": "01041637",
+      "license": "",
       "s_code": "",
-      "startdate": "",
-      "enddate": ""
+      "startdate": "2026/05/12",
+      "enddate": "2026/05/12"
     }
   },
   "document_count": 1,
@@ -18,7 +18,7 @@
       "id": "衛署藥製字第041637號:2",
       "source_kind": "tfda_structured_insert",
       "license_no": "衛署藥製字第041637號",
-      "matched_license_code": "01041637",
+      "matched_license_code": "",
       "matched_nhi_code": "",
       "drug_name_zh": "\"濟生\" 血液透析濃縮液Ａ－３０及血液透析濃縮液ＢＳ－２２",
       "drug_name_en": "HEMODIALYSIS CONCENTRATE A-30 & HEMODIALYSIS CONCENTRATE BS-22 \"Chi Sheng\"",

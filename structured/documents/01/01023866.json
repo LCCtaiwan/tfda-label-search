@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "retrieved_at": "2026-12-02T17:49:35.788869+00:00",
+  "retrieved_at": "2026-12-04T05:03:46.227545+00:00",
   "source": {
     "provider": "衛生福利部食品藥物管理署",
     "endpoint": "https://mcp.fda.gov.tw/Serv/Query.asmx/GetDrugDoc",
     "query": {
-      "license": "01023866",
+      "license": "",
       "s_code": "",
-      "startdate": "",
-      "enddate": ""
+      "startdate": "2026/06/04",
+      "enddate": "2026/06/04"
     }
   },
   "document_count": 1,
@@ -18,7 +18,7 @@
       "id": "衛署藥製字第023866號:2",
       "source_kind": "tfda_structured_insert",
       "license_no": "衛署藥製字第023866號",
-      "matched_license_code": "01023866",
+      "matched_license_code": "",
       "matched_nhi_code": "",
       "drug_name_zh": "\"福元\"健力命糖衣錠",
       "drug_name_en": "Genlimin S.C. Tablets \"F.Y.\"",

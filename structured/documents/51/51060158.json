@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "retrieved_at": "2026-12-02T15:04:35.489507+00:00",
+  "retrieved_at": "2026-12-04T04:44:05.796610+00:00",
   "source": {
     "provider": "衛生福利部食品藥物管理署",
     "endpoint": "https://mcp.fda.gov.tw/Serv/Query.asmx/GetDrugDoc",
     "query": {
-      "license": "51060158",
+      "license": "",
       "s_code": "",
-      "startdate": "",
-      "enddate": ""
+      "startdate": "2026/04/15",
+      "enddate": "2026/04/15"
     }
   },
   "document_count": 1,
@@ -18,7 +18,7 @@
       "id": "衛部藥製字第060158號:2",
       "source_kind": "tfda_structured_insert",
       "license_no": "衛部藥製字第060158號",
-      "matched_license_code": "51060158",
+      "matched_license_code": "",
       "matched_nhi_code": "",
       "drug_name_zh": "\"國嘉\"袪敏內服液1毫克/毫升",
       "drug_name_en": "Cetirizine Oral Solution 1mg/mL \"Kojar\"",

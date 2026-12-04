@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "retrieved_at": "2026-12-02T13:47:07.710900+00:00",
+  "retrieved_at": "2026-12-04T08:36:14.806631+00:00",
   "source": {
     "provider": "衛生福利部食品藥物管理署",
     "endpoint": "https://mcp.fda.gov.tw/Serv/Query.asmx/GetDrugDoc",
     "query": {
-      "license": "01046013",
+      "license": "",
       "s_code": "",
-      "startdate": "",
-      "enddate": ""
+      "startdate": "2026/10/16",
+      "enddate": "2026/10/16"
     }
   },
   "document_count": 1,
@@ -18,7 +18,7 @@
       "id": "衛署藥製字第046013號:4",
       "source_kind": "tfda_structured_insert",
       "license_no": "衛署藥製字第046013號",
-      "matched_license_code": "01046013",
+      "matched_license_code": "",
       "matched_nhi_code": "",
       "drug_name_zh": "\"信東\" 樂比克膜衣錠7.5毫克",
       "drug_name_en": "ZOLON FILM COATED TABLETS 7.5MG (ZOPICLONE)",

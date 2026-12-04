@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "retrieved_at": "2026-12-02T17:16:59.558285+00:00",
+  "retrieved_at": "2026-12-04T10:00:25.720923+00:00",
   "source": {
     "provider": "衛生福利部食品藥物管理署",
     "endpoint": "https://mcp.fda.gov.tw/Serv/Query.asmx/GetDrugDoc",
     "query": {
-      "license": "60001219",
+      "license": "",
       "s_code": "",
-      "startdate": "",
-      "enddate": ""
+      "startdate": "2026/11/26",
+      "enddate": "2026/11/26"
     }
   },
   "document_count": 1,
@@ -18,7 +18,7 @@
       "id": "衛部菌疫輸字第001219號:16",
       "source_kind": "tfda_structured_insert",
       "license_no": "衛部菌疫輸字第001219號",
-      "matched_license_code": "60001219",
+      "matched_license_code": "",
       "matched_nhi_code": "",
       "drug_name_zh": "週纖達單劑量預充填注射筆0.25毫克",
       "drug_name_en": "Wegovy solution for injection in pre-filled pen 0.25mg",

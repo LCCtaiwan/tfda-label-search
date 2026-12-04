@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "retrieved_at": "2026-12-02T13:57:27.509335+00:00",
+  "retrieved_at": "2026-12-04T05:16:10.672094+00:00",
   "source": {
     "provider": "衛生福利部食品藥物管理署",
     "endpoint": "https://mcp.fda.gov.tw/Serv/Query.asmx/GetDrugDoc",
     "query": {
-      "license": "01048087",
+      "license": "",
       "s_code": "",
-      "startdate": "",
-      "enddate": ""
+      "startdate": "2026/06/23",
+      "enddate": "2026/06/23"
     }
   },
   "document_count": 1,
@@ -18,7 +18,7 @@
       "id": "衛署藥製字第048087號:5",
       "source_kind": "tfda_structured_insert",
       "license_no": "衛署藥製字第048087號",
-      "matched_license_code": "01048087",
+      "matched_license_code": "",
       "matched_nhi_code": "",
       "drug_name_zh": "靜安膜衣錠10毫克",
       "drug_name_en": "TONE F.C. Tablets 10mg",

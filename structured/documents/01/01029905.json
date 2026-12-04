@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "retrieved_at": "2026-12-02T12:53:57.408079+00:00",
+  "retrieved_at": "2026-12-04T05:04:16.987514+00:00",
   "source": {
     "provider": "衛生福利部食品藥物管理署",
     "endpoint": "https://mcp.fda.gov.tw/Serv/Query.asmx/GetDrugDoc",
     "query": {
-      "license": "01029905",
+      "license": "",
       "s_code": "",
-      "startdate": "",
-      "enddate": ""
+      "startdate": "2026/06/05",
+      "enddate": "2026/06/05"
     }
   },
   "document_count": 1,
@@ -18,7 +18,7 @@
       "id": "衛署藥製字第029905號:2",
       "source_kind": "tfda_structured_insert",
       "license_no": "衛署藥製字第029905號",
-      "matched_license_code": "01029905",
+      "matched_license_code": "",
       "matched_nhi_code": "",
       "drug_name_zh": "樂咳坦錠３０公絲（美蘇仿）（Ｒ）",
       "drug_name_en": "NOSPAN (R) TABLETS 30MG (DEXTROMETHORPHAN)",

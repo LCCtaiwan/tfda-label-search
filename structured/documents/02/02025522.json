@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "retrieved_at": "2026-12-02T14:46:27.674662+00:00",
+  "retrieved_at": "2026-12-04T05:40:42.786133+00:00",
   "source": {
     "provider": "衛生福利部食品藥物管理署",
     "endpoint": "https://mcp.fda.gov.tw/Serv/Query.asmx/GetDrugDoc",
     "query": {
-      "license": "02025522",
+      "license": "",
       "s_code": "",
-      "startdate": "",
-      "enddate": ""
+      "startdate": "2026/07/16",
+      "enddate": "2026/07/16"
     }
   },
   "document_count": 1,
@@ -18,7 +18,7 @@
       "id": "衛署藥輸字第025522號:2",
       "source_kind": "tfda_structured_insert",
       "license_no": "衛署藥輸字第025522號",
-      "matched_license_code": "02025522",
+      "matched_license_code": "",
       "matched_nhi_code": "",
       "drug_name_zh": "止敏吐 靜脈注射劑150毫克",
       "drug_name_en": "EMEND IV 150mg Powder for Injection",

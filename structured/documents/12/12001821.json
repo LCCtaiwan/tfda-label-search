@@ -1,23 +1,24 @@
 {
   "schema_version": 1,
-  "retrieved_at": "2026-11-25T18:47:24.567632+00:00",
+  "retrieved_at": "2026-12-04T05:14:16.974713+00:00",
   "source": {
     "provider": "衛生福利部食品藥物管理署",
     "endpoint": "https://mcp.fda.gov.tw/Serv/Query.asmx/GetDrugDoc",
     "query": {
-      "license": "12001821",
+      "license": "",
       "s_code": "",
-      "startdate": "",
-      "enddate": ""
+      "startdate": "2026/06/22",
+      "enddate": "2026/06/22"
     }
   },
   "document_count": 1,
+  "invalid_xml_chars_removed": 0,
   "documents": [
     {
       "id": "內衛藥製字第001821號:2",
       "source_kind": "tfda_structured_insert",
       "license_no": "內衛藥製字第001821號",
-      "matched_license_code": "12001821",
+      "matched_license_code": "",
       "matched_nhi_code": "",
       "drug_name_zh": "“強生”鹽酸口比多辛錠５０毫克",
       "drug_name_en": "PYRIDOXINE HCL TABLETS 50MG \"JOHNSON\"",

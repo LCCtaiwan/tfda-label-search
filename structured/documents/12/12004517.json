@@ -1,23 +1,24 @@
 {
   "schema_version": 1,
-  "retrieved_at": "2026-11-25T18:49:46.608720+00:00",
+  "retrieved_at": "2026-12-04T05:01:05.218184+00:00",
   "source": {
     "provider": "衛生福利部食品藥物管理署",
     "endpoint": "https://mcp.fda.gov.tw/Serv/Query.asmx/GetDrugDoc",
     "query": {
-      "license": "12004517",
+      "license": "",
       "s_code": "",
-      "startdate": "",
-      "enddate": ""
+      "startdate": "2026/05/29",
+      "enddate": "2026/05/29"
     }
   },
   "document_count": 1,
+  "invalid_xml_chars_removed": 0,
   "documents": [
     {
       "id": "內衛藥製字第004517號:2",
       "source_kind": "tfda_structured_insert",
       "license_no": "內衛藥製字第004517號",
-      "matched_license_code": "12004517",
+      "matched_license_code": "",
       "matched_nhi_code": "",
       "drug_name_zh": "\"福元\" 可靜錠2毫克",
       "drug_name_en": "COLSIN TABLETS 2MG \"F.Y.\"",

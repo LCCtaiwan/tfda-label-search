@@ -1,23 +1,24 @@
 {
   "schema_version": 1,
-  "retrieved_at": "2026-11-25T19:00:31.406146+00:00",
+  "retrieved_at": "2026-12-04T09:22:15.609931+00:00",
   "source": {
     "provider": "衛生福利部食品藥物管理署",
     "endpoint": "https://mcp.fda.gov.tw/Serv/Query.asmx/GetDrugDoc",
     "query": {
-      "license": "10000896",
+      "license": "",
       "s_code": "",
-      "startdate": "",
-      "enddate": ""
+      "startdate": "2026/11/03",
+      "enddate": "2026/11/03"
     }
   },
   "document_count": 1,
+  "invalid_xml_chars_removed": 0,
   "documents": [
     {
       "id": "衛署菌疫輸字第000896號:6",
       "source_kind": "tfda_structured_insert",
       "license_no": "衛署菌疫輸字第000896號",
-      "matched_license_code": "10000896",
+      "matched_license_code": "",
       "matched_nhi_code": "",
       "drug_name_zh": "歐密拓“山德士”注射液10毫克/1.5毫升",
       "drug_name_en": "Omnitrope 10mg/1.5mL Solution for Injection",

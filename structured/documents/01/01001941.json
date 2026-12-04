@@ -1,23 +1,24 @@
 {
   "schema_version": 1,
-  "retrieved_at": "2026-11-25T19:04:43.865458+00:00",
+  "retrieved_at": "2026-12-04T09:34:24.079201+00:00",
   "source": {
     "provider": "衛生福利部食品藥物管理署",
     "endpoint": "https://mcp.fda.gov.tw/Serv/Query.asmx/GetDrugDoc",
     "query": {
-      "license": "01001941",
+      "license": "",
       "s_code": "",
-      "startdate": "",
-      "enddate": ""
+      "startdate": "2026/11/10",
+      "enddate": "2026/11/10"
     }
   },
   "document_count": 1,
+  "invalid_xml_chars_removed": 0,
   "documents": [
     {
       "id": "衛署藥製字第001941號:2",
       "source_kind": "tfda_structured_insert",
       "license_no": "衛署藥製字第001941號",
-      "matched_license_code": "01001941",
+      "matched_license_code": "",
       "matched_nhi_code": "",
       "drug_name_zh": "\"優生\"滋心膜衣錠",
       "drug_name_en": "Perzin F.C. Tablets \"Yu Sheng\"",

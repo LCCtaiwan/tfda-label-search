@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "retrieved_at": "2026-12-02T14:40:50.473535+00:00",
+  "retrieved_at": "2026-12-04T05:00:01.866599+00:00",
   "source": {
     "provider": "衛生福利部食品藥物管理署",
     "endpoint": "https://mcp.fda.gov.tw/Serv/Query.asmx/GetDrugDoc",
     "query": {
-      "license": "02023880",
+      "license": "",
       "s_code": "",
-      "startdate": "",
-      "enddate": ""
+      "startdate": "2026/05/25",
+      "enddate": "2026/05/25"
     }
   },
   "document_count": 1,
@@ -18,7 +18,7 @@
       "id": "衛署藥輸字第023880號:4",
       "source_kind": "tfda_structured_insert",
       "license_no": "衛署藥輸字第023880號",
-      "matched_license_code": "02023880",
+      "matched_license_code": "",
       "matched_nhi_code": "",
       "drug_name_zh": "專思達長效錠36毫克",
       "drug_name_en": "CONCERTA EXTENDED RELEASE TABLETS 36MG",

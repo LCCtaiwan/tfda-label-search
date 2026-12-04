@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "retrieved_at": "2026-12-02T13:05:56.272946+00:00",
+  "retrieved_at": "2026-12-04T06:38:13.315988+00:00",
   "source": {
     "provider": "衛生福利部食品藥物管理署",
     "endpoint": "https://mcp.fda.gov.tw/Serv/Query.asmx/GetDrugDoc",
     "query": {
-      "license": "01034358",
+      "license": "",
       "s_code": "",
-      "startdate": "",
-      "enddate": ""
+      "startdate": "2026/08/24",
+      "enddate": "2026/08/24"
     }
   },
   "document_count": 1,
@@ -18,7 +18,7 @@
       "id": "衛署藥製字第034358號:2",
       "source_kind": "tfda_structured_insert",
       "license_no": "衛署藥製字第034358號",
-      "matched_license_code": "01034358",
+      "matched_license_code": "",
       "matched_nhi_code": "",
       "drug_name_zh": "\"瑞安\"袪喘膠囊１毫克（可多替芬）",
       "drug_name_en": "DEFEN CAPSULE 1MG (KETOTIFEN) \"PURZER\"",

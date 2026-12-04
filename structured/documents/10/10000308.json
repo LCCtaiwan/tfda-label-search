@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "retrieved_at": "2026-12-02T17:37:35.838256+00:00",
+  "retrieved_at": "2026-12-04T05:00:01.866599+00:00",
   "source": {
     "provider": "衛生福利部食品藥物管理署",
     "endpoint": "https://mcp.fda.gov.tw/Serv/Query.asmx/GetDrugDoc",
     "query": {
-      "license": "10000308",
+      "license": "",
       "s_code": "",
-      "startdate": "",
-      "enddate": ""
+      "startdate": "2026/05/25",
+      "enddate": "2026/05/25"
     }
   },
   "document_count": 1,
@@ -18,7 +18,7 @@
       "id": "衛署菌疫輸字第000308號:5",
       "source_kind": "tfda_structured_insert",
       "license_no": "衛署菌疫輸字第000308號",
-      "matched_license_code": "10000308",
+      "matched_license_code": "",
       "matched_nhi_code": "",
       "drug_name_zh": "兔抗胸腺細胞免疫球蛋白",
       "drug_name_en": "THYMOGLOBULINE (ANTITHYMOCYTE IMMUNOGLOBULIN OF RABBIT ORIGIN)",

@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "retrieved_at": "2026-12-02T17:59:40.754449+00:00",
+  "retrieved_at": "2026-12-04T05:06:30.187559+00:00",
   "source": {
     "provider": "衛生福利部食品藥物管理署",
     "endpoint": "https://mcp.fda.gov.tw/Serv/Query.asmx/GetDrugDoc",
     "query": {
-      "license": "01035295",
+      "license": "",
       "s_code": "",
-      "startdate": "",
-      "enddate": ""
+      "startdate": "2026/06/08",
+      "enddate": "2026/06/08"
     }
   },
   "document_count": 1,
@@ -18,7 +18,7 @@
       "id": "衛署藥製字第035295號:2",
       "source_kind": "tfda_structured_insert",
       "license_no": "衛署藥製字第035295號",
-      "matched_license_code": "01035295",
+      "matched_license_code": "",
       "matched_nhi_code": "",
       "drug_name_zh": "\"濟生\"血液透析濃縮液３６０",
       "drug_name_en": "HEMODIALYSIS CONCENTRATE 360 \"Chi Sheng\"",

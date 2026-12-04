@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "retrieved_at": "2026-12-02T14:43:48.347446+00:00",
+  "retrieved_at": "2026-12-04T06:01:31.190115+00:00",
   "source": {
     "provider": "衛生福利部食品藥物管理署",
     "endpoint": "https://mcp.fda.gov.tw/Serv/Query.asmx/GetDrugDoc",
     "query": {
-      "license": "02024876",
+      "license": "",
       "s_code": "",
-      "startdate": "",
-      "enddate": ""
+      "startdate": "2026/07/28",
+      "enddate": "2026/07/28"
     }
   },
   "document_count": 1,
@@ -18,7 +18,7 @@
       "id": "衛署藥輸字第024876號:5",
       "source_kind": "tfda_structured_insert",
       "license_no": "衛署藥輸字第024876號",
-      "matched_license_code": "02024876",
+      "matched_license_code": "",
       "matched_nhi_code": "",
       "drug_name_zh": "美爾胰膜衣錠 2/500 毫克",
       "drug_name_en": "Amaryl M Film-coated Tablets 2/500mg",

@@ -1,0 +1,993 @@
+{
+  "schema_version": 1,
+  "retrieved_at": "2026-12-04T05:24:29.116737+00:00",
+  "source": {
+    "provider": "衛生福利部食品藥物管理署",
+    "endpoint": "https://mcp.fda.gov.tw/Serv/Query.asmx/GetDrugDoc",
+    "query": {
+      "license": "",
+      "s_code": "",
+      "startdate": "2026/07/06",
+      "enddate": "2026/07/06"
+    }
+  },
+  "document_count": 1,
+  "invalid_xml_chars_removed": 0,
+  "documents": [
+    {
+      "id": "衛部藥製字第R00043號:4",
+      "source_kind": "tfda_structured_insert",
+      "license_no": "衛部藥製字第R00043號",
+      "matched_license_code": "",
+      "matched_nhi_code": "",
+      "drug_name_zh": "吉刻顯影[氟-18]葡萄糖注射劑",
+      "drug_name_en": "Achelous [F-18]FDG Injection",
+      "drug_category": "限由醫師使用",
+      "display_category": "",
+      "version": "4",
+      "approved_at": "2026-07-06",
+      "characteristics": {
+        "html": "",
+        "text": ""
+      },
+      "warning": {
+        "html": "",
+        "text": ""
+      },
+      "sections": [
+        {
+          "id": "1",
+          "parent_id": null,
+          "level": 1,
+          "number": "1",
+          "title": "性狀",
+          "title_html": "性狀",
+          "path": [
+            "性狀"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "1\n性狀",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.1",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.1",
+          "title": "有效成分及含量",
+          "title_html": "有效成分及含量",
+          "path": [
+            "性狀",
+            "有效成分及含量"
+          ],
+          "content_text": "氟去氧葡萄糖(fludeoxyglucose(F-18)，FDG)或稱2-去氧-2-[氟-18]氟-D-葡萄糖(2-deoxy-2-[18F]fluoro-D-glucose)，分子式為C6H1118FO5，分子量181.26 g·mol⁻¹，標幟放射性同位素[氟-18]之無菌溶液。放射性活度為每毫升溶液至少111±10%百萬貝克 (3±10%毫居禮)。於醫師處方之指定校正時間時，成品放射性活度每劑至少3毫居禮(±10%)，每劑成品之體積為2~5毫升。",
+          "content_html": "<p>氟去氧葡萄糖(fludeoxyglucose(F-18)，FDG)或稱2-去氧-2-[氟-18]氟-D-葡萄糖(2-deoxy-2-[<sup>18</sup>F]fluoro-D-glucose)，分子式為C<sub>6</sub>H<sub>11</sub><sup>18</sup>FO<sub>5</sub>，分子量181.26 g·mol⁻¹，標幟放射性同位素[氟-18]之無菌溶液。放射性活度為每毫升溶液至少111±10%百萬貝克 (3±10%毫居禮)。於醫師處方之指定校正時間時，成品放射性活度每劑至少3毫居禮(±10%)，每劑成品之體積為2~5毫升。</p>",
+          "search_text": "1.1\n有效成分及含量\n氟去氧葡萄糖(fludeoxyglucose(F-18)，FDG)或稱2-去氧-2-[氟-18]氟-D-葡萄糖(2-deoxy-2-[18F]fluoro-D-glucose)，分子式為C6H1118FO5，分子量181.26 g·mol⁻¹，標幟放射性同位素[氟-18]之無菌溶液。放射性活度為每毫升溶液至少111±10%百萬貝克 (3±10%毫居禮)。於醫師處方之指定校正時間時，成品放射性活度每劑至少3毫居禮(±10%)，每劑成品之體積為2~5毫升。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.2",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.2",
+          "title": "賦形劑",
+          "title_html": "賦形劑",
+          "path": [
+            "性狀",
+            "賦形劑"
+          ],
+          "content_text": "Sodium Chloride 0.9% solution (作為調整體積之賦形劑，最多2毫升)、water for injection。",
+          "content_html": "<p>Sodium Chloride 0.9% solution (作為調整體積之賦形劑，最多2毫升)、water for injection。</p>",
+          "search_text": "1.2\n賦形劑\nSodium Chloride 0.9% solution (作為調整體積之賦形劑，最多2毫升)、water for injection。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.3",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.3",
+          "title": "劑型",
+          "title_html": "劑型",
+          "path": [
+            "性狀",
+            "劑型"
+          ],
+          "content_text": "注射劑。",
+          "content_html": "<p>注射劑。</p>",
+          "search_text": "1.3\n劑型\n注射劑。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.4",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.4",
+          "title": "藥品外觀",
+          "title_html": "藥品外觀",
+          "path": [
+            "性狀",
+            "藥品外觀"
+          ],
+          "content_text": "為一無色、澄明、不得有肉眼可見顆粒、放射性、無菌、無熱原水溶液。",
+          "content_html": "<p>為一無色、澄明、不得有肉眼可見顆粒、放射性、無菌、無熱原水溶液。</p>",
+          "search_text": "1.4\n藥品外觀\n為一無色、澄明、不得有肉眼可見顆粒、放射性、無菌、無熱原水溶液。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "2",
+          "parent_id": null,
+          "level": 1,
+          "number": "2",
+          "title": "適應症",
+          "title_html": "適應症",
+          "path": [
+            "適應症"
+          ],
+          "content_text": "肺癌、大腸癌、淋巴瘤、黑色素瘤、冠心病、癲癇之偵測。",
+          "content_html": "<p style=\"text-align:justify;\">肺癌、大腸癌、淋巴瘤、黑色素瘤、冠心病、癲癇之偵測。</p>",
+          "search_text": "2\n適應症\n肺癌、大腸癌、淋巴瘤、黑色素瘤、冠心病、癲癇之偵測。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3",
+          "parent_id": null,
+          "level": 1,
+          "number": "3",
+          "title": "用法及用量",
+          "title_html": "用法及用量",
+          "path": [
+            "用法及用量"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3\n用法及用量",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.1",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.1",
+          "title": "用法用量",
+          "title_html": "用法用量",
+          "path": [
+            "用法及用量",
+            "用法用量"
+          ],
+          "content_text": "本品的吸收會受到體內血糖變化影響。非糖尿病的病人應以禁食的方式來等到體內葡萄糖含量穩定方可用藥，糖尿病的病人則須要在當天用藥前體內的葡萄糖含量穩定後再進行造影掃描。成人(70公斤)建議劑量為靜脈注射185-370百萬貝克 (5-10毫居里)，建議於給藥後35到45分鐘開始進行核醫造影。",
+          "content_html": "<p>本品的吸收會受到體內血糖變化影響。非糖尿病的病人應以禁食的方式來等到體內葡萄糖含量穩定方可用藥，糖尿病的病人則須要在當天用藥前體內的葡萄糖含量穩定後再進行造影掃描。成人(70公斤)建議劑量為靜脈注射185-370百萬貝克 (5-10毫居里)，建議於給藥後35到45分鐘開始進行核醫造影。</p>",
+          "search_text": "3.1\n用法用量\n本品的吸收會受到體內血糖變化影響。非糖尿病的病人應以禁食的方式來等到體內葡萄糖含量穩定方可用藥，糖尿病的病人則須要在當天用藥前體內的葡萄糖含量穩定後再進行造影掃描。成人(70公斤)建議劑量為靜脈注射185-370百萬貝克 (5-10毫居里)，建議於給藥後35到45分鐘開始進行核醫造影。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.2",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.2",
+          "title": "調製方式",
+          "title_html": "調製方式",
+          "path": [
+            "用法及用量",
+            "調製方式"
+          ],
+          "content_text": "本品為醫師指定之無菌製劑，不得加以調製。",
+          "content_html": "<p>本品為醫師指定之無菌製劑，不得加以調製。</p>",
+          "search_text": "3.2\n調製方式\n本品為醫師指定之無菌製劑，不得加以調製。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.3",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.3",
+          "title": "特殊族群用法用量",
+          "title_html": "特殊族群用法用量",
+          "path": [
+            "用法及用量",
+            "特殊族群用法用量"
+          ],
+          "content_text": "目前尚無資訊。",
+          "content_html": "<p>目前尚無資訊。</p>",
+          "search_text": "3.3\n特殊族群用法用量\n目前尚無資訊。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "4",
+          "parent_id": null,
+          "level": 1,
+          "number": "4",
+          "title": "禁忌",
+          "title_html": "禁忌",
+          "path": [
+            "禁忌"
+          ],
+          "content_text": "若無特殊狀況，由醫師評估是否禁止使用。",
+          "content_html": "<p>若無特殊狀況，由醫師評估是否禁止使用。</p>",
+          "search_text": "4\n禁忌\n若無特殊狀況，由醫師評估是否禁止使用。",
+          "images": [],
+          "style": {
+            "border": true,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5",
+          "parent_id": null,
+          "level": 1,
+          "number": "5",
+          "title": "警語及注意事項",
+          "title_html": "警語及注意事項",
+          "path": [
+            "警語及注意事項"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "5\n警語及注意事項",
+          "images": [],
+          "style": {
+            "border": true,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.1",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.1",
+          "title": "警語/注意事項",
+          "title_html": "警語/注意事項",
+          "path": [
+            "警語及注意事項",
+            "警語/注意事項"
+          ],
+          "content_text": "本藥劑必須由受過放射線操作專業訓練之醫師使用。本藥劑給予病人使用前，應先以適當之輻射偵檢器量測放射活度，並記錄之。",
+          "content_html": "<ul><li>本藥劑必須由受過放射線操作專業訓練之醫師使用。本藥劑給予病人使用前，應先以適當之輻射偵檢器量測放射活度，並記錄之。</li></ul>",
+          "search_text": "5.1\n警語/注意事項\n本藥劑必須由受過放射線操作專業訓練之醫師使用。本藥劑給予病人使用前，應先以適當之輻射偵檢器量測放射活度，並記錄之。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.2",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.2",
+          "title": "藥物濫用及依賴性",
+          "title_html": "藥物濫用及依賴性",
+          "path": [
+            "警語及注意事項",
+            "藥物濫用及依賴性"
+          ],
+          "content_text": "目前尚無資訊。",
+          "content_html": "<p>目前尚無資訊。</p>",
+          "search_text": "5.2\n藥物濫用及依賴性\n目前尚無資訊。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.3",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.3",
+          "title": "操作機械能力",
+          "title_html": "操作機械能力",
+          "path": [
+            "警語及注意事項",
+            "操作機械能力"
+          ],
+          "content_text": "目前尚無資訊。",
+          "content_html": "<p>目前尚無資訊。</p>",
+          "search_text": "5.3\n操作機械能力\n目前尚無資訊。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.4",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.4",
+          "title": "實驗室檢測",
+          "title_html": "實驗室檢測",
+          "path": [
+            "警語及注意事項",
+            "實驗室檢測"
+          ],
+          "content_text": "目前尚無資訊。",
+          "content_html": "<p>目前尚無資訊。</p>",
+          "search_text": "5.4\n實驗室檢測\n目前尚無資訊。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.5",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.5",
+          "title": "其他注意事項",
+          "title_html": "其他注意事項",
+          "path": [
+            "警語及注意事項",
+            "其他注意事項"
+          ],
+          "content_text": "目前尚無資訊。",
+          "content_html": "<p>目前尚無資訊。</p>",
+          "search_text": "5.5\n其他注意事項\n目前尚無資訊。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6",
+          "parent_id": null,
+          "level": 1,
+          "number": "6",
+          "title": "特殊族群注意事項",
+          "title_html": "特殊族群注意事項",
+          "path": [
+            "特殊族群注意事項"
+          ],
+          "content_text": "以下須經由醫師評估。",
+          "content_html": "<p>以下須經由醫師評估。</p>",
+          "search_text": "6\n特殊族群注意事項\n以下須經由醫師評估。",
+          "images": [],
+          "style": {
+            "border": true,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.1",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.1",
+          "title": "懷孕",
+          "title_html": "懷孕",
+          "path": [
+            "特殊族群注意事項",
+            "懷孕"
+          ],
+          "content_text": "目前尚無資訊。",
+          "content_html": "<p>目前尚無資訊。</p>",
+          "search_text": "6.1\n懷孕\n目前尚無資訊。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.2",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.2",
+          "title": "哺乳",
+          "title_html": "哺乳",
+          "path": [
+            "特殊族群注意事項",
+            "哺乳"
+          ],
+          "content_text": "氟去氧葡萄糖是否會隨母乳排出的情況並不清楚，但是授乳期的婦女在進行此項檢查時則需要加以警示。",
+          "content_html": "<p>氟去氧葡萄糖是否會隨母乳排出的情況並不清楚，但是授乳期的婦女在進行此項檢查時則需要加以警示。</p>",
+          "search_text": "6.2\n哺乳\n氟去氧葡萄糖是否會隨母乳排出的情況並不清楚，但是授乳期的婦女在進行此項檢查時則需要加以警示。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.3",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.3",
+          "title": "有生育能力的女性與男性",
+          "title_html": "有生育能力的女性與男性",
+          "path": [
+            "特殊族群注意事項",
+            "有生育能力的女性與男性"
+          ],
+          "content_text": "屆生育年齡女性，除非病情診斷需要性超過核醫檢查導致之游離輻射暴露顧慮，不宜使用。理想上，對有生育能力的女性而言，核醫藥物的檢查，可以在月經來潮的前幾天(大約10天)檢查。",
+          "content_html": "<p>屆生育年齡女性，除非病情診斷需要性超過核醫檢查導致之游離輻射暴露顧慮，不宜使用。理想上，對有生育能力的女性而言，核醫藥物的檢查，可以在月經來潮的前幾天(大約10天)檢查。</p>",
+          "search_text": "6.3\n有生育能力的女性與男性\n屆生育年齡女性，除非病情診斷需要性超過核醫檢查導致之游離輻射暴露顧慮，不宜使用。理想上，對有生育能力的女性而言，核醫藥物的檢查，可以在月經來潮的前幾天(大約10天)檢查。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.4",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.4",
+          "title": "小兒",
+          "title_html": "小兒",
+          "path": [
+            "特殊族群注意事項",
+            "小兒"
+          ],
+          "content_text": "18歲以下病人之安全性及有效性尚未評估。",
+          "content_html": "<p>18歲以下病<strong>人</strong>之安全性及有效性尚未評估。</p>",
+          "search_text": "6.4\n小兒\n18歲以下病人之安全性及有效性尚未評估。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.5",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.5",
+          "title": "老年人",
+          "title_html": "老年人",
+          "path": [
+            "特殊族群注意事項",
+            "老年人"
+          ],
+          "content_text": "目前尚無資訊。",
+          "content_html": "<p>目前尚無資訊。</p>",
+          "search_text": "6.5\n老年人\n目前尚無資訊。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.6",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.6",
+          "title": "肝功能不全",
+          "title_html": "肝功能不全",
+          "path": [
+            "特殊族群注意事項",
+            "肝功能不全"
+          ],
+          "content_text": "目前尚無資訊。",
+          "content_html": "<p>目前尚無資訊。</p>",
+          "search_text": "6.6\n肝功能不全\n目前尚無資訊。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.7",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.7",
+          "title": "腎功能不全",
+          "title_html": "腎功能不全",
+          "path": [
+            "特殊族群注意事項",
+            "腎功能不全"
+          ],
+          "content_text": "目前尚無資訊。",
+          "content_html": "<p>目前尚無資訊。</p>",
+          "search_text": "6.7\n腎功能不全\n目前尚無資訊。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.8",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.8",
+          "title": "其他族群",
+          "title_html": "其他族群",
+          "path": [
+            "特殊族群注意事項",
+            "其他族群"
+          ],
+          "content_text": "目前尚無資訊。",
+          "content_html": "<p>目前尚無資訊。</p>",
+          "search_text": "6.8\n其他族群\n目前尚無資訊。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "7",
+          "parent_id": null,
+          "level": 1,
+          "number": "7",
+          "title": "交互作用",
+          "title_html": "交互作用",
+          "path": [
+            "交互作用"
+          ],
+          "content_text": "目前尚無資訊。",
+          "content_html": "<p>目前尚無資訊。</p>",
+          "search_text": "7\n交互作用\n目前尚無資訊。",
+          "images": [],
+          "style": {
+            "border": true,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "8",
+          "parent_id": null,
+          "level": 1,
+          "number": "8",
+          "title": "副作用/不良反應",
+          "title_html": "副作用/不良反應",
+          "path": [
+            "副作用/不良反應"
+          ],
+          "content_text": "偶有暫時性血壓過低、暫時性的低血糖、高血糖、暫時性的鹼性磷酸酶增加症狀。",
+          "content_html": "<p style=\"text-align:justify;\">偶有暫時性血壓過低、暫時性的低血糖、高血糖、暫時性的鹼性磷酸酶增加症狀。</p>",
+          "search_text": "8\n副作用/不良反應\n偶有暫時性血壓過低、暫時性的低血糖、高血糖、暫時性的鹼性磷酸酶增加症狀。",
+          "images": [],
+          "style": {
+            "border": true,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "8.1",
+          "parent_id": "8",
+          "level": 2,
+          "number": "8.1",
+          "title": "臨床重要副作用/不良反應",
+          "title_html": "臨床重要副作用/不良反應",
+          "path": [
+            "副作用/不良反應",
+            "臨床重要副作用/不良反應"
+          ],
+          "content_text": "目前尚無資訊。",
+          "content_html": "<p>目前尚無資訊。</p>",
+          "search_text": "8.1\n臨床重要副作用/不良反應\n目前尚無資訊。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "8.2",
+          "parent_id": "8",
+          "level": 2,
+          "number": "8.2",
+          "title": "臨床試驗經驗",
+          "title_html": "臨床試驗經驗",
+          "path": [
+            "副作用/不良反應",
+            "臨床試驗經驗"
+          ],
+          "content_text": "目前尚無資訊。",
+          "content_html": "<p>目前尚無資訊。</p>",
+          "search_text": "8.2\n臨床試驗經驗\n目前尚無資訊。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "8.3",
+          "parent_id": "8",
+          "level": 2,
+          "number": "8.3",
+          "title": "上市後經驗",
+          "title_html": "上市後經驗",
+          "path": [
+            "副作用/不良反應",
+            "上市後經驗"
+          ],
+          "content_text": "目前尚無資訊。",
+          "content_html": "<p>目前尚無資訊。</p>",
+          "search_text": "8.3\n上市後經驗\n目前尚無資訊。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "9",
+          "parent_id": null,
+          "level": 1,
+          "number": "9",
+          "title": "過量",
+          "title_html": "過量",
+          "path": [
+            "過量"
+          ],
+          "content_text": "目前尚無資訊。",
+          "content_html": "<p>目前尚無資訊。</p>",
+          "search_text": "9\n過量\n目前尚無資訊。",
+          "images": [],
+          "style": {
+            "border": true,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "10",
+          "parent_id": null,
+          "level": 1,
+          "number": "10",
+          "title": "藥理特性",
+          "title_html": "藥理特性",
+          "path": [
+            "藥理特性"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "10\n藥理特性",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "10.1",
+          "parent_id": "10",
+          "level": 2,
+          "number": "10.1",
+          "title": "作用機轉",
+          "title_html": "作用機轉",
+          "path": [
+            "藥理特性",
+            "作用機轉"
+          ],
+          "content_text": "FDG為葡萄糖結構上標幟[氟-18]之化合物，經靜脈注射給藥後，迅速被各組織吸收，同時會快速分佈到所有器官上，留在血液中的FDG會經由腎臟、膀胱清除。將背景清除後約在注射後30-40分鐘可開始造影檢查，給藥33分鐘後平均有3.9%由尿液排出，2個小時後膀胱仍會測到約20.6%的活度。FDG與葡萄糖一樣係經由組織末梢血管壁，通過細胞膜進入細胞內，並被細胞中之六碳糖激酶(hexokinase)催化進行磷酸化反應，形成氟去氧葡萄糖-6-磷酸 ([F-18]Fluorodeoxyglucose-6-phosphate,FDG-6-P)，此磷酸化反應速率與葡萄糖被利用之速率相同，除了可再被六碳糖激酶催化進行去磷酸化反應重回氟去氧葡萄糖外，氟去氧葡萄糖-6-磷酸不會進一步進入糖酵解(glycolysis)代謝或肝醣(glycogen)生成反應途徑，此與葡萄糖-6-磷酸(glucose-6-P)迥然不同。",
+          "content_html": "<p>FDG為葡萄糖結構上標幟[氟-18]之化合物，經靜脈注射給藥後，迅速被各組織吸收，同時會快速分佈到所有器官上，留在血液中的FDG會經由腎臟、膀胱清除。將背景清除後約在注射後30-40分鐘可開始造影檢查，給藥33分鐘後平均有3.9%由尿液排出，2個小時後膀胱仍會測到約20.6%的活度。FDG與葡萄糖一樣係經由組織末梢血管壁，通過細胞膜進入細胞內，並被細胞中之六碳糖激酶(hexokinase)催化進行磷酸化反應，形成氟去氧葡萄糖-6-磷酸 ([F-18]Fluorodeoxyglucose-6-phosphate,FDG-6-P)，此磷酸化反應速率與葡萄糖被利用之速率相同，除了可再被六碳糖激酶催化進行去磷酸化反應重回氟去氧葡萄糖外，氟去氧葡萄糖-6-磷酸不會進一步進入糖酵解(glycolysis)代謝或肝醣(glycogen)生成反應途徑，此與葡萄糖-6-磷酸(glucose-6-P)迥然不同。</p>",
+          "search_text": "10.1\n作用機轉\nFDG為葡萄糖結構上標幟[氟-18]之化合物，經靜脈注射給藥後，迅速被各組織吸收，同時會快速分佈到所有器官上，留在血液中的FDG會經由腎臟、膀胱清除。將背景清除後約在注射後30-40分鐘可開始造影檢查，給藥33分鐘後平均有3.9%由尿液排出，2個小時後膀胱仍會測到約20.6%的活度。FDG與葡萄糖一樣係經由組織末梢血管壁，通過細胞膜進入細胞內，並被細胞中之六碳糖激酶(hexokinase)催化進行磷酸化反應，形成氟去氧葡萄糖-6-磷酸 ([F-18]Fluorodeoxyglucose-6-phosphate,FDG-6-P)，此磷酸化反應速率與葡萄糖被利用之速率相同，除了可再被六碳糖激酶催化進行去磷酸化反應重回氟去氧葡萄糖外，氟去氧葡萄糖-6-磷酸不會進一步進入糖酵解(glycolysis)代謝或肝醣(glycogen)生成反應途徑，此與葡萄糖-6-磷酸(glucose-6-P)迥然不同。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "10.2",
+          "parent_id": "10",
+          "level": 2,
+          "number": "10.2",
+          "title": "藥效藥理特性",
+          "title_html": "藥效藥理特性",
+          "path": [
+            "藥理特性",
+            "藥效藥理特性"
+          ],
+          "content_text": "目前尚無資訊。",
+          "content_html": "<p>目前尚無資訊。</p>",
+          "search_text": "10.2\n藥效藥理特性\n目前尚無資訊。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "10.3",
+          "parent_id": "10",
+          "level": 2,
+          "number": "10.3",
+          "title": "臨床前安全性資料",
+          "title_html": "臨床前安全性資料",
+          "path": [
+            "藥理特性",
+            "臨床前安全性資料"
+          ],
+          "content_text": "目前尚無資訊。",
+          "content_html": "<p>目前尚無資訊。</p>",
+          "search_text": "10.3\n臨床前安全性資料\n目前尚無資訊。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "11",
+          "parent_id": null,
+          "level": 1,
+          "number": "11",
+          "title": "藥物動力學特性",
+          "title_html": "藥物動力學特性",
+          "path": [
+            "藥物動力學特性"
+          ],
+          "content_text": "輻射劑量分佈<依文獻記載> [氟-18]去氧葡萄糖185百萬貝克(5毫居里)與370百萬貝克(10毫居里)經靜脈注射於平均70公斤重成人的輻射劑量分佈如下表一： 表一[氟-18]氟去氧葡萄糖於各器官之輻射劑量分佈 器官 Organ 毫戈雷/ 185百萬貝克 (mGy/185MBq) 雷得/ 5毫居里 (rads/5mCi) 毫戈雷/ 370百萬貝克 (mGy/370Mbq) 雷得/ 10毫居里 (rads/10mCi) 膀胱壁 31.45 3.15 62.90 6.29 膀胱** 11.00 1.10 22.00 2.20 膀胱*** 22.00 2.20 44.00 4.40 心臟 12.03 1.20 24.05 2.41 腦 4.81 0.48 9.62 0.96 腎臟 3.88 0.39 7.77 0.78 子宮 3.70 0.37 7.40 0.74 卵巢 2.78 0.28 5.55 0.56 睪丸 2.78 0.28 5.55 0.56 腎上腺 2.59 0.26 5.18 0.52 小腸 2.40 0.24 4.81 0.48 大腸前段壁 2.40 0.24 4.81 0.48 大腸後段壁 2.96 0.30 5.92 0.59 胃壁 2.22 0.22 4.44 0.44 肝臟 2.22 0.22 4.44 0.44 胰腺 2.22 0.22 4.44 0.44 脾臟 2.22 0.22 4.44 0.44 乳房 2.04 0.20 4.07 0.41 肺臟 2.04 0.20 4.07 0.41 紅骨髓 2.04 0.20 4.07 0.41 其他組織 2.04 0.20 4.07 0.41 骨表面 1.85 0.18 3.70 0.37 甲狀腺 1.79 0.18 3.59 0.36 **給藥後1個小時 ***給藥後2個小時 [氟-18]氟去氧葡萄糖之等效劑量(成人)為 0.027 毫西弗/百萬貝克。",
+          "content_html": "<p style=\"text-align:justify;\">輻射劑量分佈&lt;依文獻記載&gt;</p><p style=\"margin-left:21.25pt;text-align:justify;\"><span style=\"font-family:標楷體;\">&nbsp;[氟-18]去氧葡萄糖185百萬貝克(5毫居里)與370百萬貝克(10毫居里)經靜脈注射於平均70公斤重成人的輻射劑量分佈如下表一：</span></p><p style=\"margin-left:21.25pt;text-align:center;\"><span style=\"font-family:標楷體;\">表一[氟-18]氟去氧葡萄糖於各器官之輻射劑量分佈</span></p><figure class=\"table\"><table><thead><tr><th style=\"border:1.0pt solid windowtext;padding:0cm 1.4pt;width:2.0cm;\"><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">器官</span></p><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">Organ</span></p></th><th style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:none;border-right-style:solid;border-top-style:solid;border-width:1.0pt;padding:0cm 1.4pt;width:2.0cm;\"><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">毫戈雷/</span></p><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">185百萬貝克</span></p><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">(mGy/185MBq)</span></p></th><th style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:none;border-right-style:solid;border-top-style:solid;border-width:1.0pt;padding:0cm 1.4pt;width:49.65pt;\"><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">雷得/</span></p><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">5毫居里</span></p><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">(rads/5mCi)</span></p></th><th style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:none;border-right-style:solid;border-top-style:solid;border-width:1.0pt;padding:0cm 1.4pt;width:2.0cm;\"><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">毫戈雷/</span></p><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">370百萬貝克</span></p><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">(mGy/370Mbq)</span></p></th><th style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:none;border-right-style:solid;border-top-style:solid;border-width:1.0pt;padding:0cm 1.4pt;width:2.0cm;\"><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">雷得/</span></p><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">10毫居里</span></p><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">(rads/10mCi)</span></p></th></tr></thead><tbody><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 1.4pt;vertical-align:top;width:2.0cm;\"><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">膀胱壁</span></p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 1.4pt;vertical-align:top;width:2.0cm;\"><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">31.45</span></p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 1.4pt;vertical-align:top;width:49.65pt;\"><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">3.15</span></p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 1.4pt;vertical-align:top;width:2.0cm;\"><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">62.90</span></p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 1.4pt;vertical-align:top;width:2.0cm;\"><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">6.29</span></p></td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 1.4pt;vertical-align:top;width:2.0cm;\"><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">膀胱<sup>**</sup></span></p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 1.4pt;vertical-align:top;width:2.0cm;\"><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">11.00</span></p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 1.4pt;vertical-align:top;width:49.65pt;\"><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">1.10</span></p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 1.4pt;vertical-align:top;width:2.0cm;\"><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">22.00</span></p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 1.4pt;vertical-align:top;width:2.0cm;\"><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">2.20</span></p></td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 1.4pt;vertical-align:top;width:2.0cm;\"><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">膀胱<sup>***</sup></span></p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 1.4pt;vertical-align:top;width:2.0cm;\"><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">22.00</span></p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 1.4pt;vertical-align:top;width:49.65pt;\"><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">2.20</span></p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 1.4pt;vertical-align:top;width:2.0cm;\"><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">44.00</span></p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 1.4pt;vertical-align:top;width:2.0cm;\"><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">4.40</span></p></td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 1.4pt;vertical-align:top;width:2.0cm;\"><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">心臟</span></p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 1.4pt;vertical-align:top;width:2.0cm;\"><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">12.03</span></p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 1.4pt;vertical-align:top;width:49.65pt;\"><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">1.20</span></p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 1.4pt;vertical-align:top;width:2.0cm;\"><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">24.05</span></p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 1.4pt;vertical-align:top;width:2.0cm;\"><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">2.41</span></p></td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 1.4pt;vertical-align:top;width:2.0cm;\"><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">腦</span></p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 1.4pt;vertical-align:top;width:2.0cm;\"><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">4.81</span></p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 1.4pt;vertical-align:top;width:49.65pt;\"><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">0.48</span></p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 1.4pt;vertical-align:top;width:2.0cm;\"><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">9.62</span></p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 1.4pt;vertical-align:top;width:2.0cm;\"><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">0.96</span></p></td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 1.4pt;vertical-align:top;width:2.0cm;\"><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">腎臟</span></p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 1.4pt;vertical-align:top;width:2.0cm;\"><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">3.88</span></p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 1.4pt;vertical-align:top;width:49.65pt;\"><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">0.39</span></p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 1.4pt;vertical-align:top;width:2.0cm;\"><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">7.77</span></p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 1.4pt;vertical-align:top;width:2.0cm;\"><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">0.78</span></p></td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 1.4pt;vertical-align:top;width:2.0cm;\"><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">子宮</span></p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 1.4pt;vertical-align:top;width:2.0cm;\"><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">3.70</span></p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 1.4pt;vertical-align:top;width:49.65pt;\"><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">0.37</span></p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 1.4pt;vertical-align:top;width:2.0cm;\"><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">7.40</span></p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 1.4pt;vertical-align:top;width:2.0cm;\"><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">0.74</span></p></td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 1.4pt;vertical-align:top;width:2.0cm;\"><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">卵巢</span></p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 1.4pt;vertical-align:top;width:2.0cm;\"><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">2.78</span></p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 1.4pt;vertical-align:top;width:49.65pt;\"><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">0.28</span></p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 1.4pt;vertical-align:top;width:2.0cm;\"><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">5.55</span></p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 1.4pt;vertical-align:top;width:2.0cm;\"><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">0.56</span></p></td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 1.4pt;vertical-align:top;width:2.0cm;\"><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">睪丸</span></p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 1.4pt;vertical-align:top;width:2.0cm;\"><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">2.78</span></p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 1.4pt;vertical-align:top;width:49.65pt;\"><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">0.28</span></p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 1.4pt;vertical-align:top;width:2.0cm;\"><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">5.55</span></p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 1.4pt;vertical-align:top;width:2.0cm;\"><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">0.56</span></p></td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 1.4pt;vertical-align:top;width:2.0cm;\"><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">腎上腺</span></p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 1.4pt;vertical-align:top;width:2.0cm;\"><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">2.59</span></p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 1.4pt;vertical-align:top;width:49.65pt;\"><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">0.26</span></p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 1.4pt;vertical-align:top;width:2.0cm;\"><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">5.18</span></p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 1.4pt;vertical-align:top;width:2.0cm;\"><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">0.52</span></p></td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 1.4pt;vertical-align:top;width:2.0cm;\"><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">小腸</span></p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 1.4pt;vertical-align:top;width:2.0cm;\"><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">2.40</span></p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 1.4pt;vertical-align:top;width:49.65pt;\"><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">0.24</span></p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 1.4pt;vertical-align:top;width:2.0cm;\"><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">4.81</span></p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 1.4pt;vertical-align:top;width:2.0cm;\"><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">0.48</span></p></td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 1.4pt;vertical-align:top;width:2.0cm;\"><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">大腸前段壁</span></p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 1.4pt;vertical-align:top;width:2.0cm;\"><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">2.40</span></p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 1.4pt;vertical-align:top;width:49.65pt;\"><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">0.24</span></p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 1.4pt;vertical-align:top;width:2.0cm;\"><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">4.81</span></p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 1.4pt;vertical-align:top;width:2.0cm;\"><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">0.48</span></p></td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 1.4pt;vertical-align:top;width:2.0cm;\"><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">大腸後段壁</span></p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 1.4pt;vertical-align:top;width:2.0cm;\"><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">2.96</span></p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 1.4pt;vertical-align:top;width:49.65pt;\"><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">0.30</span></p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 1.4pt;vertical-align:top;width:2.0cm;\"><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">5.92</span></p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 1.4pt;vertical-align:top;width:2.0cm;\"><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">0.59</span></p></td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 1.4pt;vertical-align:top;width:2.0cm;\"><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">胃壁</span></p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 1.4pt;vertical-align:top;width:2.0cm;\"><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">2.22</span></p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 1.4pt;vertical-align:top;width:49.65pt;\"><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">0.22</span></p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 1.4pt;vertical-align:top;width:2.0cm;\"><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">4.44</span></p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 1.4pt;vertical-align:top;width:2.0cm;\"><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">0.44</span></p></td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 1.4pt;vertical-align:top;width:2.0cm;\"><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">肝臟</span></p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 1.4pt;vertical-align:top;width:2.0cm;\"><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">2.22</span></p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 1.4pt;vertical-align:top;width:49.65pt;\"><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">0.22</span></p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 1.4pt;vertical-align:top;width:2.0cm;\"><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">4.44</span></p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 1.4pt;vertical-align:top;width:2.0cm;\"><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">0.44</span></p></td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 1.4pt;vertical-align:top;width:2.0cm;\"><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">胰腺</span></p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 1.4pt;vertical-align:top;width:2.0cm;\"><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">2.22</span></p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 1.4pt;vertical-align:top;width:49.65pt;\"><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">0.22</span></p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 1.4pt;vertical-align:top;width:2.0cm;\"><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">4.44</span></p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 1.4pt;vertical-align:top;width:2.0cm;\"><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">0.44</span></p></td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 1.4pt;vertical-align:top;width:2.0cm;\"><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">脾臟</span></p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 1.4pt;vertical-align:top;width:2.0cm;\"><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">2.22</span></p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 1.4pt;vertical-align:top;width:49.65pt;\"><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">0.22</span></p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 1.4pt;vertical-align:top;width:2.0cm;\"><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">4.44</span></p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 1.4pt;vertical-align:top;width:2.0cm;\"><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">0.44</span></p></td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 1.4pt;vertical-align:top;width:2.0cm;\"><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">乳房</span></p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 1.4pt;vertical-align:top;width:2.0cm;\"><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">2.04</span></p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 1.4pt;vertical-align:top;width:49.65pt;\"><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">0.20</span></p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 1.4pt;vertical-align:top;width:2.0cm;\"><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">4.07</span></p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 1.4pt;vertical-align:top;width:2.0cm;\"><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">0.41</span></p></td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 1.4pt;vertical-align:top;width:2.0cm;\"><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">肺臟</span></p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 1.4pt;vertical-align:top;width:2.0cm;\"><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">2.04</span></p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 1.4pt;vertical-align:top;width:49.65pt;\"><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">0.20</span></p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 1.4pt;vertical-align:top;width:2.0cm;\"><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">4.07</span></p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 1.4pt;vertical-align:top;width:2.0cm;\"><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">0.41</span></p></td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 1.4pt;vertical-align:top;width:2.0cm;\"><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">紅骨髓</span></p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 1.4pt;vertical-align:top;width:2.0cm;\"><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">2.04</span></p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 1.4pt;vertical-align:top;width:49.65pt;\"><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">0.20</span></p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 1.4pt;vertical-align:top;width:2.0cm;\"><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">4.07</span></p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 1.4pt;vertical-align:top;width:2.0cm;\"><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">0.41</span></p></td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 1.4pt;vertical-align:top;width:2.0cm;\"><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">其他組織</span></p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 1.4pt;vertical-align:top;width:2.0cm;\"><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">2.04</span></p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 1.4pt;vertical-align:top;width:49.65pt;\"><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">0.20</span></p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 1.4pt;vertical-align:top;width:2.0cm;\"><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">4.07</span></p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 1.4pt;vertical-align:top;width:2.0cm;\"><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">0.41</span></p></td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 1.4pt;vertical-align:top;width:2.0cm;\"><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">骨表面</span></p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 1.4pt;vertical-align:top;width:2.0cm;\"><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">1.85</span></p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 1.4pt;vertical-align:top;width:49.65pt;\"><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">0.18</span></p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 1.4pt;vertical-align:top;width:2.0cm;\"><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">3.70</span></p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 1.4pt;vertical-align:top;width:2.0cm;\"><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">0.37</span></p></td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 1.4pt;vertical-align:top;width:2.0cm;\"><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">甲狀腺</span></p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 1.4pt;vertical-align:top;width:2.0cm;\"><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">1.79</span></p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 1.4pt;vertical-align:top;width:49.65pt;\"><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">0.18</span></p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 1.4pt;vertical-align:top;width:2.0cm;\"><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">3.59</span></p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 1.4pt;vertical-align:top;width:2.0cm;\"><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">0.36</span></p></td></tr></tbody></table></figure><p style=\"margin-left:21.25pt;text-align:center;\"><span style=\"font-family:標楷體;\"><sup>**</sup>給藥後1個小時 ***給藥後2個小時</span></p><p style=\"margin-left:21.25pt;text-align:center;\"><span style=\"font-family:標楷體;\">[氟-18]氟去氧葡萄糖之等效劑量(成人)為 0.027&nbsp;毫西弗/百萬貝克。</span></p><p>&nbsp;</p>",
+          "search_text": "11\n藥物動力學特性\n輻射劑量分佈<依文獻記載> [氟-18]去氧葡萄糖185百萬貝克(5毫居里)與370百萬貝克(10毫居里)經靜脈注射於平均70公斤重成人的輻射劑量分佈如下表一： 表一[氟-18]氟去氧葡萄糖於各器官之輻射劑量分佈 器官 Organ 毫戈雷/ 185百萬貝克 (mGy/185MBq) 雷得/ 5毫居里 (rads/5mCi) 毫戈雷/ 370百萬貝克 (mGy/370Mbq) 雷得/ 10毫居里 (rads/10mCi) 膀胱壁 31.45 3.15 62.90 6.29 膀胱** 11.00 1.10 22.00 2.20 膀胱*** 22.00 2.20 44.00 4.40 心臟 12.03 1.20 24.05 2.41 腦 4.81 0.48 9.62 0.96 腎臟 3.88 0.39 7.77 0.78 子宮 3.70 0.37 7.40 0.74 卵巢 2.78 0.28 5.55 0.56 睪丸 2.78 0.28 5.55 0.56 腎上腺 2.59 0.26 5.18 0.52 小腸 2.40 0.24 4.81 0.48 大腸前段壁 2.40 0.24 4.81 0.48 大腸後段壁 2.96 0.30 5.92 0.59 胃壁 2.22 0.22 4.44 0.44 肝臟 2.22 0.22 4.44 0.44 胰腺 2.22 0.22 4.44 0.44 脾臟 2.22 0.22 4.44 0.44 乳房 2.04 0.20 4.07 0.41 肺臟 2.04 0.20 4.07 0.41 紅骨髓 2.04 0.20 4.07 0.41 其他組織 2.04 0.20 4.07 0.41 骨表面 1.85 0.18 3.70 0.37 甲狀腺 1.79 0.18 3.59 0.36 **給藥後1個小時 ***給藥後2個小時 [氟-18]氟去氧葡萄糖之等效劑量(成人)為 0.027 毫西弗/百萬貝克。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "12",
+          "parent_id": null,
+          "level": 1,
+          "number": "12",
+          "title": "臨床試驗資料",
+          "title_html": "臨床試驗資料",
+          "path": [
+            "臨床試驗資料"
+          ],
+          "content_text": "目前尚無資訊。",
+          "content_html": "<p>目前尚無資訊。</p>",
+          "search_text": "12\n臨床試驗資料\n目前尚無資訊。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "13",
+          "parent_id": null,
+          "level": 1,
+          "number": "13",
+          "title": "包裝及儲存",
+          "title_html": "包裝及儲存",
+          "path": [
+            "包裝及儲存"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "13\n包裝及儲存",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "13.1",
+          "parent_id": "13",
+          "level": 2,
+          "number": "13.1",
+          "title": "包裝",
+          "title_html": "包裝",
+          "path": [
+            "包裝及儲存",
+            "包裝"
+          ],
+          "content_text": "直接包材：3mL或5mL塑膠注射針筒裝或玻璃小瓶裝。 間接包材：本品使用傳送用鎢罐包裝，全套包含上、中、下段鎢罐，附運送提把。",
+          "content_html": "<p style=\"text-align:justify;\">直接包材：3mL或5mL塑膠注射針筒裝或玻璃小瓶裝<span style=\"background-color:white;color:black;\">。</span></p><p style=\"text-align:justify;\"><span style=\"background-color:white;color:black;\">間接包材：</span><span style=\"color:Black;\">本品使用傳送用鎢罐包裝，全套包含上、中、下段鎢罐，附運送提把。</span></p>",
+          "search_text": "13.1\n包裝\n直接包材：3mL或5mL塑膠注射針筒裝或玻璃小瓶裝。 間接包材：本品使用傳送用鎢罐包裝，全套包含上、中、下段鎢罐，附運送提把。",
+          "images": [
+            {
+              "filename": "",
+              "encoding": "base64",
+              "encoded_characters": 40632
+            }
+          ],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "13.2",
+          "parent_id": "13",
+          "level": 2,
+          "number": "13.2",
+          "title": "效期",
+          "title_html": "效期",
+          "path": [
+            "包裝及儲存",
+            "效期"
+          ],
+          "content_text": "製造該批藥品後八小時內。(依據產品檢驗書)",
+          "content_html": "<p>製造該批藥品後八小時內。(依據產品檢驗書)</p>",
+          "search_text": "13.2\n效期\n製造該批藥品後八小時內。(依據產品檢驗書)",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "13.3",
+          "parent_id": "13",
+          "level": 2,
+          "number": "13.3",
+          "title": "儲存條件",
+          "title_html": "儲存條件",
+          "path": [
+            "包裝及儲存",
+            "儲存條件"
+          ],
+          "content_text": "儲存於上述包材內，在25℃下可保存八小時。",
+          "content_html": "<p>儲存於上述包材內，在25℃下可保存八小時。</p>",
+          "search_text": "13.3\n儲存條件\n儲存於上述包材內，在25℃下可保存八小時。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "13.4",
+          "parent_id": "13",
+          "level": 2,
+          "number": "13.4",
+          "title": "儲存注意事項",
+          "title_html": "儲存注意事項",
+          "path": [
+            "包裝及儲存",
+            "儲存注意事項"
+          ],
+          "content_text": "輻射物理性質 [氟-18]物理半衰期為109.7分鐘，衰變時以正子放射(Positron β+ Emission)蛻變成穩定之[氧-18]，正子攝影為利用正子同位素放出之正子與電子產生互毀反應，所射出的加馬輻射線(511 keV)來作為成像的原理，釋出輻射如表二。 表二 [氟-18]衰變主要釋出輻射 輻射 蛻變釋出率(%) % per Disintegration 能量Mean Energy 正子，Positron(β+) 96.73 249.8 keV 加馬，Gamma(±) 193.46 511.0 keV 輻射曝露與屏蔽 [氟-18]之曝露率常數在一公分處為0.3戈雷/小時/千貝克( 6.0侖琴/小時/毫居里)。對鉛而言，其對511 keV能量之正子所需之半值厚度為0.41公分。表三為不同厚度之鉛屏蔽對[氟-18]輻射之衰減係數。例如使用1.32公分鉛將會使體外輻射曝露降低為1/10。 表三 鉛屏蔽對[氟-18]衰變輻射之衰減係數 鉛厚度(公分) 輻射衰減係數 鉛厚度(公分) 輻射衰減係數 0 0.00 1.32 0.10 0.41 0.50 2.64 0.01 0.83 0.25 5.28 0.001 放射活度 [氟-18]於合成完成期(@ EOS)後之特定時間殘留放射活度比例參考如表四: 表四 [氟-18]放射活度殘留比例參考表 分鐘 殘留比例 分鐘 殘留比例 0@EOS 1.00 110 0.500 15 0.909 220 0.250 30 0.826 440 0.060 60 0.683",
+          "content_html": "<p style=\"text-align:justify;\">輻射物理性質</p><p style=\"text-align:center;\"><span style=\"font-family:標楷體;\">[氟-18]物理半衰期為109.7分鐘，衰變時以正子放射(Positron&nbsp;β<sup>+</sup> Emission)蛻變成穩定之[氧-18]，正子攝影為利用正子同位素放出之正子與電子產生互毀反應，所射出的加馬輻射線(511 keV)來作為成像的原理，釋出輻射如表二。</span></p><p style=\"text-align:center;\"><span style=\"font-family:標楷體;\">表二&nbsp; [氟-18]衰變主要釋出輻射</span></p><figure class=\"table\"><table><thead><tr><th style=\"border-bottom-style:double;border-bottom-width:2.25pt;border-color:windowtext;border-left-style:solid;border-left-width:1.0pt;border-right-style:solid;border-right-width:1.0pt;border-top-style:solid;border-top-width:1.0pt;height:19.85pt;padding:0cm 1.4pt;width:79.2pt;\"><p style=\"text-align:center;\"><span style=\"font-family:標楷體;\">輻射</span></p></th><th style=\"border-bottom:2.25pt double windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top:1.0pt solid windowtext;height:19.85pt;padding:0cm 1.4pt;vertical-align:top;width:3.0cm;\"><p style=\"text-align:center;\"><span style=\"font-family:標楷體;\">蛻變釋出率(%)</span></p><p style=\"text-align:center;\"><span style=\"font-family:標楷體;\">% per Disintegration</span></p></th><th style=\"border-bottom:2.25pt double windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top:1.0pt solid windowtext;height:19.85pt;padding:0cm 1.4pt;width:70.9pt;\"><p style=\"text-align:center;\"><span style=\"font-family:標楷體;\">能量Mean Energy</span></p></th></tr></thead><tbody><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;height:10.15pt;padding:0cm 1.4pt;vertical-align:top;width:79.2pt;\"><p style=\"text-align:center;\"><span style=\"font-family:標楷體;\">正子，Positron(β<sup>+</sup>)</span></p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;height:10.15pt;padding:0cm 1.4pt;vertical-align:top;width:3.0cm;\"><p style=\"text-align:center;\"><span style=\"font-family:標楷體;\">96.73</span></p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;height:10.15pt;padding:0cm 1.4pt;vertical-align:top;width:70.9pt;\"><p style=\"text-align:center;\"><span style=\"font-family:標楷體;\">249.8 keV</span></p></td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;height:10.6pt;padding:0cm 1.4pt;vertical-align:top;width:79.2pt;\"><p style=\"text-align:center;\"><span style=\"font-family:標楷體;\">加馬，Gamma(±)</span></p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;height:10.6pt;padding:0cm 1.4pt;vertical-align:top;width:3.0cm;\"><p style=\"text-align:center;\"><span style=\"font-family:標楷體;\">193.46</span></p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;height:10.6pt;padding:0cm 1.4pt;vertical-align:top;width:70.9pt;\"><p style=\"text-align:center;\"><span style=\"font-family:標楷體;\">511.0 keV</span></p></td></tr></tbody></table></figure><p style=\"text-align:justify;\">輻射曝露與屏蔽</p><p style=\"text-align:center;\"><span style=\"font-family:標楷體;\">[氟-18]之曝露率常數在一公分處為0.3戈雷/小時/千貝克( 6.0侖琴/小時/毫居里)。對鉛而言，其對511 keV能量之正子所需之半值厚度為0.41公分。表三為不同厚度之鉛屏蔽對[氟-18]輻射之衰減係數。例如使用1.32公分鉛將會使體外輻射曝露降低為1/10。</span></p><p style=\"text-align:center;\"><span style=\"font-family:標楷體;\">表三&nbsp; 鉛屏蔽對[氟-18]衰變輻射之衰減係數</span></p><figure class=\"table\"><table><tbody><tr><td style=\"border-bottom-style:double;border-bottom-width:2.25pt;border-color:windowtext;border-left-style:solid;border-left-width:1.0pt;border-right-style:solid;border-right-width:1.0pt;border-top-style:solid;border-top-width:1.0pt;height:11.6pt;padding:0cm 1.4pt;vertical-align:top;width:63.75pt;\"><p style=\"text-align:center;\"><span style=\"font-family:標楷體;\">鉛厚度(公分)</span></p></td><td style=\"border-bottom-style:none;border-left-style:none;border-right:2.25pt double windowtext;border-top:1.0pt solid windowtext;height:11.6pt;padding:0cm 1.4pt;vertical-align:top;width:70.9pt;\"><p style=\"text-align:center;\"><span style=\"font-family:標楷體;\">輻射衰減係數</span></p></td><td style=\"border-bottom-style:none;border-left-style:none;border-right:1.0pt solid windowtext;border-top:1.0pt solid windowtext;height:11.6pt;padding:0cm 1.4pt;vertical-align:top;width:2.0cm;\"><p style=\"text-align:center;\"><span style=\"font-family:標楷體;\">鉛厚度(公分)</span></p></td><td style=\"border-bottom:2.25pt double windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top:1.0pt solid windowtext;height:11.6pt;padding:0cm 1.4pt;vertical-align:top;width:63.8pt;\"><p style=\"text-align:center;\"><span style=\"font-family:標楷體;\">輻射衰減係數</span></p></td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;height:11.1pt;padding:0cm 1.4pt;vertical-align:top;width:63.75pt;\"><p style=\"text-align:center;\"><span style=\"font-family:標楷體;\">0</span></p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:2.25pt double windowtext;border-top:2.25pt double windowtext;height:11.1pt;padding:0cm 1.4pt;vertical-align:top;width:70.9pt;\"><p style=\"text-align:center;\"><span style=\"font-family:標楷體;\">0.00</span></p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top:2.25pt double windowtext;height:11.1pt;padding:0cm 1.4pt;vertical-align:top;width:2.0cm;\"><p style=\"text-align:center;\"><span style=\"font-family:標楷體;\">1.32</span></p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;height:11.1pt;padding:0cm 1.4pt;vertical-align:top;width:63.8pt;\"><p style=\"text-align:center;\"><span style=\"font-family:標楷體;\">0.10</span></p></td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;height:11.6pt;padding:0cm 1.4pt;vertical-align:top;width:63.75pt;\"><p style=\"text-align:center;\"><span style=\"font-family:標楷體;\">0.41</span></p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:2.25pt double windowtext;border-top-style:none;height:11.6pt;padding:0cm 1.4pt;vertical-align:top;width:70.9pt;\"><p style=\"text-align:center;\"><span style=\"font-family:標楷體;\">0.50</span></p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;height:11.6pt;padding:0cm 1.4pt;vertical-align:top;width:2.0cm;\"><p style=\"text-align:center;\"><span style=\"font-family:標楷體;\">2.64</span></p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;height:11.6pt;padding:0cm 1.4pt;vertical-align:top;width:63.8pt;\"><p style=\"text-align:center;\"><span style=\"font-family:標楷體;\">0.01</span></p></td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;height:11.6pt;padding:0cm 1.4pt;vertical-align:top;width:63.75pt;\"><p style=\"text-align:center;\"><span style=\"font-family:標楷體;\">0.83</span></p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:2.25pt double windowtext;border-top-style:none;height:11.6pt;padding:0cm 1.4pt;vertical-align:top;width:70.9pt;\"><p style=\"text-align:center;\"><span style=\"font-family:標楷體;\">0.25</span></p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;height:11.6pt;padding:0cm 1.4pt;vertical-align:top;width:2.0cm;\"><p style=\"text-align:center;\"><span style=\"font-family:標楷體;\">5.28</span></p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;height:11.6pt;padding:0cm 1.4pt;vertical-align:top;width:63.8pt;\"><p style=\"text-align:center;\"><span style=\"font-family:標楷體;\">0.001</span></p></td></tr></tbody></table></figure><p style=\"text-align:justify;\">放射活度</p><p style=\"margin-left:21.25pt;text-align:justify;\"><span style=\"font-family:標楷體;\">[氟-18]於合成完成期(@ EOS)後之特定時間殘留放射活度比例參考如表四:</span></p><p style=\"text-align:center;\"><span style=\"font-family:標楷體;\">表四 [氟-18]放射活度殘留比例參考表</span></p><figure class=\"table\"><table><tbody><tr><td style=\"border:1.5pt solid windowtext;height:11.65pt;padding:0cm 1.4pt;vertical-align:top;width:42.55pt;\"><p style=\"text-align:center;\"><span style=\"font-family:標楷體;\">分鐘</span></p></td><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:none;border-right-style:solid;border-top-style:solid;border-width:1.5pt;height:11.65pt;padding:0cm 1.4pt;vertical-align:top;width:2.0cm;\"><p style=\"text-align:center;\"><span style=\"font-family:標楷體;\">殘留比例</span></p></td><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:none;border-right-style:solid;border-top-style:solid;border-width:1.5pt;height:11.65pt;padding:0cm 1.4pt;vertical-align:top;width:2.0cm;\"><p style=\"text-align:center;\"><span style=\"font-family:標楷體;\">分鐘</span></p></td><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:none;border-right-style:solid;border-top-style:solid;border-width:1.5pt;height:11.65pt;padding:0cm 1.4pt;vertical-align:top;width:2.0cm;\"><p style=\"text-align:center;\"><span style=\"font-family:標楷體;\">殘留比例</span></p></td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.5pt;height:11.65pt;padding:0cm 1.4pt;vertical-align:top;width:42.55pt;\"><p style=\"text-align:center;\"><span style=\"font-family:標楷體;\">0<sup>@EOS</sup></span></p></td><td style=\"border-bottom:1.5pt solid windowtext;border-left-style:none;border-right:1.5pt solid windowtext;border-top-style:none;height:11.65pt;padding:0cm 1.4pt;vertical-align:top;width:2.0cm;\"><p style=\"text-align:center;\"><span style=\"font-family:標楷體;\">1.00</span></p></td><td style=\"border-bottom:1.5pt solid windowtext;border-left-style:none;border-right:1.5pt solid windowtext;border-top-style:none;height:11.65pt;padding:0cm 1.4pt;vertical-align:top;width:2.0cm;\"><p style=\"text-align:center;\"><span style=\"font-family:標楷體;\">110</span></p></td><td style=\"border-bottom:1.5pt solid windowtext;border-left-style:none;border-right:1.5pt solid windowtext;border-top-style:none;height:11.65pt;padding:0cm 1.4pt;vertical-align:top;width:2.0cm;\"><p style=\"text-align:center;\"><span style=\"font-family:標楷體;\">0.500</span></p></td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.5pt;height:11.15pt;padding:0cm 1.4pt;vertical-align:top;width:42.55pt;\"><p style=\"text-align:center;\"><span style=\"font-family:標楷體;\">15</span></p></td><td style=\"border-bottom:1.5pt solid windowtext;border-left-style:none;border-right:1.5pt solid windowtext;border-top-style:none;height:11.15pt;padding:0cm 1.4pt;vertical-align:top;width:2.0cm;\"><p style=\"text-align:center;\"><span style=\"font-family:標楷體;\">0.909</span></p></td><td style=\"border-bottom:1.5pt solid windowtext;border-left-style:none;border-right:1.5pt solid windowtext;border-top-style:none;height:11.15pt;padding:0cm 1.4pt;vertical-align:top;width:2.0cm;\"><p style=\"text-align:center;\"><span style=\"font-family:標楷體;\">220</span></p></td><td style=\"border-bottom:1.5pt solid windowtext;border-left-style:none;border-right:1.5pt solid windowtext;border-top-style:none;height:11.15pt;padding:0cm 1.4pt;vertical-align:top;width:2.0cm;\"><p style=\"text-align:center;\"><span style=\"font-family:標楷體;\">0.250</span></p></td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.5pt;height:11.65pt;padding:0cm 1.4pt;vertical-align:top;width:42.55pt;\"><p style=\"text-align:center;\"><span style=\"font-family:標楷體;\">30</span></p></td><td style=\"border-bottom:1.5pt solid windowtext;border-left-style:none;border-right:1.5pt solid windowtext;border-top-style:none;height:11.65pt;padding:0cm 1.4pt;vertical-align:top;width:2.0cm;\"><p style=\"text-align:center;\"><span style=\"font-family:標楷體;\">0.826</span></p></td><td style=\"border-bottom:1.5pt solid windowtext;border-left-style:none;border-right:1.5pt solid windowtext;border-top-style:none;height:11.65pt;padding:0cm 1.4pt;vertical-align:top;width:2.0cm;\"><p style=\"text-align:center;\"><span style=\"font-family:標楷體;\">440</span></p></td><td style=\"border-bottom:1.5pt solid windowtext;border-left-style:none;border-right:1.5pt solid windowtext;border-top-style:none;height:11.65pt;padding:0cm 1.4pt;vertical-align:top;width:2.0cm;\"><p style=\"text-align:center;\"><span style=\"font-family:標楷體;\">0.060</span></p></td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.5pt;height:11.65pt;padding:0cm 1.4pt;vertical-align:top;width:42.55pt;\"><p style=\"text-align:center;\"><span style=\"font-family:標楷體;\">60</span></p></td><td style=\"border-bottom:1.5pt solid windowtext;border-left-style:none;border-right:1.5pt solid windowtext;border-top-style:none;height:11.65pt;padding:0cm 1.4pt;vertical-align:top;width:2.0cm;\"><p style=\"text-align:center;\"><span style=\"font-family:標楷體;\">0.683</span></p></td><td style=\"border-bottom:1.5pt solid windowtext;border-left-style:none;border-right:1.5pt solid windowtext;border-top-style:none;height:11.65pt;padding:0cm 1.4pt;vertical-align:top;width:2.0cm;\"><p style=\"text-align:center;\">&nbsp;</p></td><td style=\"border-bottom:1.5pt solid windowtext;border-left-style:none;border-right:1.5pt solid windowtext;border-top-style:none;height:11.65pt;padding:0cm 1.4pt;vertical-align:top;width:2.0cm;\"><p style=\"text-align:center;\">&nbsp;</p></td></tr></tbody></table></figure>",
+          "search_text": "13.4\n儲存注意事項\n輻射物理性質 [氟-18]物理半衰期為109.7分鐘，衰變時以正子放射(Positron β+ Emission)蛻變成穩定之[氧-18]，正子攝影為利用正子同位素放出之正子與電子產生互毀反應，所射出的加馬輻射線(511 keV)來作為成像的原理，釋出輻射如表二。 表二 [氟-18]衰變主要釋出輻射 輻射 蛻變釋出率(%) % per Disintegration 能量Mean Energy 正子，Positron(β+) 96.73 249.8 keV 加馬，Gamma(±) 193.46 511.0 keV 輻射曝露與屏蔽 [氟-18]之曝露率常數在一公分處為0.3戈雷/小時/千貝克( 6.0侖琴/小時/毫居里)。對鉛而言，其對511 keV能量之正子所需之半值厚度為0.41公分。表三為不同厚度之鉛屏蔽對[氟-18]輻射之衰減係數。例如使用1.32公分鉛將會使體外輻射曝露降低為1/10。 表三 鉛屏蔽對[氟-18]衰變輻射之衰減係數 鉛厚度(公分) 輻射衰減係數 鉛厚度(公分) 輻射衰減係數 0 0.00 1.32 0.10 0.41 0.50 2.64 0.01 0.83 0.25 5.28 0.001 放射活度 [氟-18]於合成完成期(@ EOS)後之特定時間殘留放射活度比例參考如表四: 表四 [氟-18]放射活度殘留比例參考表 分鐘 殘留比例 分鐘 殘留比例 0@EOS 1.00 110 0.500 15 0.909 220 0.250 30 0.826 440 0.060 60 0.683",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "14",
+          "parent_id": null,
+          "level": 1,
+          "number": "14",
+          "title": "病人使用須知",
+          "title_html": "病人使用須知",
+          "path": [
+            "病人使用須知"
+          ],
+          "content_text": "非經主管機關核准不得自行使用。",
+          "content_html": "<p>非經主管機關核准不得自行使用。</p>",
+          "search_text": "14\n病人使用須知\n非經主管機關核准不得自行使用。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "15",
+          "parent_id": null,
+          "level": 1,
+          "number": "15",
+          "title": "其他",
+          "title_html": "其他",
+          "path": [
+            "其他"
+          ],
+          "content_text": "丟棄須待輻射衰退至環境背景值依照廢棄物清理法清除。",
+          "content_html": "<p>丟棄須待輻射衰退至環境背景值依照廢棄物清理法清除。</p>",
+          "search_text": "15\n其他\n丟棄須待輻射衰退至環境背景值依照廢棄物清理法清除。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        }
+      ],
+      "full_text": "1\n性狀\n1.1\n有效成分及含量\n氟去氧葡萄糖(fludeoxyglucose(F-18)，FDG)或稱2-去氧-2-[氟-18]氟-D-葡萄糖(2-deoxy-2-[18F]fluoro-D-glucose)，分子式為C6H1118FO5，分子量181.26 g·mol⁻¹，標幟放射性同位素[氟-18]之無菌溶液。放射性活度為每毫升溶液至少111±10%百萬貝克 (3±10%毫居禮)。於醫師處方之指定校正時間時，成品放射性活度每劑至少3毫居禮(±10%)，每劑成品之體積為2~5毫升。\n1.2\n賦形劑\nSodium Chloride 0.9% solution (作為調整體積之賦形劑，最多2毫升)、water for injection。\n1.3\n劑型\n注射劑。\n1.4\n藥品外觀\n為一無色、澄明、不得有肉眼可見顆粒、放射性、無菌、無熱原水溶液。\n2\n適應症\n肺癌、大腸癌、淋巴瘤、黑色素瘤、冠心病、癲癇之偵測。\n3\n用法及用量\n3.1\n用法用量\n本品的吸收會受到體內血糖變化影響。非糖尿病的病人應以禁食的方式來等到體內葡萄糖含量穩定方可用藥，糖尿病的病人則須要在當天用藥前體內的葡萄糖含量穩定後再進行造影掃描。成人(70公斤)建議劑量為靜脈注射185-370百萬貝克 (5-10毫居里)，建議於給藥後35到45分鐘開始進行核醫造影。\n3.2\n調製方式\n本品為醫師指定之無菌製劑，不得加以調製。\n3.3\n特殊族群用法用量\n目前尚無資訊。\n4\n禁忌\n若無特殊狀況，由醫師評估是否禁止使用。\n5\n警語及注意事項\n5.1\n警語/注意事項\n本藥劑必須由受過放射線操作專業訓練之醫師使用。本藥劑給予病人使用前，應先以適當之輻射偵檢器量測放射活度，並記錄之。\n5.2\n藥物濫用及依賴性\n目前尚無資訊。\n5.3\n操作機械能力\n目前尚無資訊。\n5.4\n實驗室檢測\n目前尚無資訊。\n5.5\n其他注意事項\n目前尚無資訊。\n6\n特殊族群注意事項\n以下須經由醫師評估。\n6.1\n懷孕\n目前尚無資訊。\n6.2\n哺乳\n氟去氧葡萄糖是否會隨母乳排出的情況並不清楚，但是授乳期的婦女在進行此項檢查時則需要加以警示。\n6.3\n有生育能力的女性與男性\n屆生育年齡女性，除非病情診斷需要性超過核醫檢查導致之游離輻射暴露顧慮，不宜使用。理想上，對有生育能力的女性而言，核醫藥物的檢查，可以在月經來潮的前幾天(大約10天)檢查。\n6.4\n小兒\n18歲以下病人之安全性及有效性尚未評估。\n6.5\n老年人\n目前尚無資訊。\n6.6\n肝功能不全\n目前尚無資訊。\n6.7\n腎功能不全\n目前尚無資訊。\n6.8\n其他族群\n目前尚無資訊。\n7\n交互作用\n目前尚無資訊。\n8\n副作用/不良反應\n偶有暫時性血壓過低、暫時性的低血糖、高血糖、暫時性的鹼性磷酸酶增加症狀。\n8.1\n臨床重要副作用/不良反應\n目前尚無資訊。\n8.2\n臨床試驗經驗\n目前尚無資訊。\n8.3\n上市後經驗\n目前尚無資訊。\n9\n過量\n目前尚無資訊。\n10\n藥理特性\n10.1\n作用機轉\nFDG為葡萄糖結構上標幟[氟-18]之化合物，經靜脈注射給藥後，迅速被各組織吸收，同時會快速分佈到所有器官上，留在血液中的FDG會經由腎臟、膀胱清除。將背景清除後約在注射後30-40分鐘可開始造影檢查，給藥33分鐘後平均有3.9%由尿液排出，2個小時後膀胱仍會測到約20.6%的活度。FDG與葡萄糖一樣係經由組織末梢血管壁，通過細胞膜進入細胞內，並被細胞中之六碳糖激酶(hexokinase)催化進行磷酸化反應，形成氟去氧葡萄糖-6-磷酸 ([F-18]Fluorodeoxyglucose-6-phosphate,FDG-6-P)，此磷酸化反應速率與葡萄糖被利用之速率相同，除了可再被六碳糖激酶催化進行去磷酸化反應重回氟去氧葡萄糖外，氟去氧葡萄糖-6-磷酸不會進一步進入糖酵解(glycolysis)代謝或肝醣(glycogen)生成反應途徑，此與葡萄糖-6-磷酸(glucose-6-P)迥然不同。\n10.2\n藥效藥理特性\n目前尚無資訊。\n10.3\n臨床前安全性資料\n目前尚無資訊。\n11\n藥物動力學特性\n輻射劑量分佈<依文獻記載> [氟-18]去氧葡萄糖185百萬貝克(5毫居里)與370百萬貝克(10毫居里)經靜脈注射於平均70公斤重成人的輻射劑量分佈如下表一： 表一[氟-18]氟去氧葡萄糖於各器官之輻射劑量分佈 器官 Organ 毫戈雷/ 185百萬貝克 (mGy/185MBq) 雷得/ 5毫居里 (rads/5mCi) 毫戈雷/ 370百萬貝克 (mGy/370Mbq) 雷得/ 10毫居里 (rads/10mCi) 膀胱壁 31.45 3.15 62.90 6.29 膀胱** 11.00 1.10 22.00 2.20 膀胱*** 22.00 2.20 44.00 4.40 心臟 12.03 1.20 24.05 2.41 腦 4.81 0.48 9.62 0.96 腎臟 3.88 0.39 7.77 0.78 子宮 3.70 0.37 7.40 0.74 卵巢 2.78 0.28 5.55 0.56 睪丸 2.78 0.28 5.55 0.56 腎上腺 2.59 0.26 5.18 0.52 小腸 2.40 0.24 4.81 0.48 大腸前段壁 2.40 0.24 4.81 0.48 大腸後段壁 2.96 0.30 5.92 0.59 胃壁 2.22 0.22 4.44 0.44 肝臟 2.22 0.22 4.44 0.44 胰腺 2.22 0.22 4.44 0.44 脾臟 2.22 0.22 4.44 0.44 乳房 2.04 0.20 4.07 0.41 肺臟 2.04 0.20 4.07 0.41 紅骨髓 2.04 0.20 4.07 0.41 其他組織 2.04 0.20 4.07 0.41 骨表面 1.85 0.18 3.70 0.37 甲狀腺 1.79 0.18 3.59 0.36 **給藥後1個小時 ***給藥後2個小時 [氟-18]氟去氧葡萄糖之等效劑量(成人)為 0.027 毫西弗/百萬貝克。\n12\n臨床試驗資料\n目前尚無資訊。\n13\n包裝及儲存\n13.1\n包裝\n直接包材：3mL或5mL塑膠注射針筒裝或玻璃小瓶裝。 間接包材：本品使用傳送用鎢罐包裝，全套包含上、中、下段鎢罐，附運送提把。\n13.2\n效期\n製造該批藥品後八小時內。(依據產品檢驗書)\n13.3\n儲存條件\n儲存於上述包材內，在25℃下可保存八小時。\n13.4\n儲存注意事項\n輻射物理性質 [氟-18]物理半衰期為109.7分鐘，衰變時以正子放射(Positron β+ Emission)蛻變成穩定之[氧-18]，正子攝影為利用正子同位素放出之正子與電子產生互毀反應，所射出的加馬輻射線(511 keV)來作為成像的原理，釋出輻射如表二。 表二 [氟-18]衰變主要釋出輻射 輻射 蛻變釋出率(%) % per Disintegration 能量Mean Energy 正子，Positron(β+) 96.73 249.8 keV 加馬，Gamma(±) 193.46 511.0 keV 輻射曝露與屏蔽 [氟-18]之曝露率常數在一公分處為0.3戈雷/小時/千貝克( 6.0侖琴/小時/毫居里)。對鉛而言，其對511 keV能量之正子所需之半值厚度為0.41公分。表三為不同厚度之鉛屏蔽對[氟-18]輻射之衰減係數。例如使用1.32公分鉛將會使體外輻射曝露降低為1/10。 表三 鉛屏蔽對[氟-18]衰變輻射之衰減係數 鉛厚度(公分) 輻射衰減係數 鉛厚度(公分) 輻射衰減係數 0 0.00 1.32 0.10 0.41 0.50 2.64 0.01 0.83 0.25 5.28 0.001 放射活度 [氟-18]於合成完成期(@ EOS)後之特定時間殘留放射活度比例參考如表四: 表四 [氟-18]放射活度殘留比例參考表 分鐘 殘留比例 分鐘 殘留比例 0@EOS 1.00 110 0.500 15 0.909 220 0.250 30 0.826 440 0.060 60 0.683\n14\n病人使用須知\n非經主管機關核准不得自行使用。\n15\n其他\n丟棄須待輻射衰退至環境背景值依照廢棄物清理法清除。",
+      "main_factories": [
+        {
+          "number": "1",
+          "name": "吉晟生技股份有限公司",
+          "address": "新北市新莊區後港一路141號1、2樓及143號1、2樓"
+        }
+      ],
+      "sub_factories": [],
+      "companies": [
+        {
+          "number": "1",
+          "name": "吉晟生技股份有限公司",
+          "address": "新北市新莊區後港一路141號1、2樓及143號1、2樓"
+        }
+      ]
+    }
+  ]
+}

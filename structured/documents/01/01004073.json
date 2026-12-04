@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "retrieved_at": "2026-12-02T12:09:38.365033+00:00",
+  "retrieved_at": "2026-12-04T06:18:21.925745+00:00",
   "source": {
     "provider": "衛生福利部食品藥物管理署",
     "endpoint": "https://mcp.fda.gov.tw/Serv/Query.asmx/GetDrugDoc",
     "query": {
-      "license": "01004073",
+      "license": "",
       "s_code": "",
-      "startdate": "",
-      "enddate": ""
+      "startdate": "2026/08/10",
+      "enddate": "2026/08/10"
     }
   },
   "document_count": 1,
@@ -18,7 +18,7 @@
       "id": "衛署藥製字第004073號:2",
       "source_kind": "tfda_structured_insert",
       "license_no": "衛署藥製字第004073號",
-      "matched_license_code": "01004073",
+      "matched_license_code": "",
       "matched_nhi_code": "",
       "drug_name_zh": "\"生達\" 善達克注射液10毫克",
       "drug_name_en": "STACORT-A INJECTION 10MG \"STANDARD\"",

@@ -1,0 +1,717 @@
+{
+  "schema_version": 1,
+  "retrieved_at": "2026-12-04T09:49:39.641241+00:00",
+  "source": {
+    "provider": "衛生福利部食品藥物管理署",
+    "endpoint": "https://mcp.fda.gov.tw/Serv/Query.asmx/GetDrugDoc",
+    "query": {
+      "license": "",
+      "s_code": "",
+      "startdate": "2026/11/19",
+      "enddate": "2026/11/19"
+    }
+  },
+  "document_count": 1,
+  "invalid_xml_chars_removed": 0,
+  "documents": [
+    {
+      "id": "衛部藥製字第061563號:3",
+      "source_kind": "tfda_structured_insert",
+      "license_no": "衛部藥製字第061563號",
+      "matched_license_code": "",
+      "matched_nhi_code": "",
+      "drug_name_zh": "胃佳好錠",
+      "drug_name_en": "Weijiahao Tablets 200mg",
+      "drug_category": "醫師藥師藥劑生指示藥品",
+      "display_category": "",
+      "version": "3",
+      "approved_at": "2026-11-19",
+      "characteristics": {
+        "html": "<p>【藥理作用】<br>Cimetidine 可有效抑制由組織胺，胰島素，食物，咖啡鹼，胃泌素(gastrin)，迷走神經等引起的胃酸分泌。<br>【特 &nbsp; &nbsp;點】<br>有效抑制胃酸分泌，解除疼痛。</p>",
+        "text": "【藥理作用】 Cimetidine 可有效抑制由組織胺，胰島素，食物，咖啡鹼，胃泌素(gastrin)，迷走神經等引起的胃酸分泌。 【特 點】 有效抑制胃酸分泌，解除疼痛。"
+      },
+      "warning": {
+        "html": "",
+        "text": ""
+      },
+      "sections": [
+        {
+          "id": "1",
+          "parent_id": null,
+          "level": 1,
+          "number": "1",
+          "title": "成分",
+          "title_html": "成分",
+          "path": [
+            "成分"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "1\n成分",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.1",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.1",
+          "title": "有效成分及含量",
+          "title_html": "有效成分及含量",
+          "path": [
+            "成分",
+            "有效成分及含量"
+          ],
+          "content_text": "每錠含Cimetidine .................200mg",
+          "content_html": "<p><strong>每錠含Cimetidine .................200mg</strong></p>",
+          "search_text": "1.1\n有效成分及含量\n每錠含Cimetidine .................200mg",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.2",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.2",
+          "title": "其他成分(賦形劑)",
+          "title_html": "其他成分(賦形劑)",
+          "path": [
+            "成分",
+            "其他成分(賦形劑)"
+          ],
+          "content_text": "Calcium Carboxymethylcellulose、Lactose、Magnesium Stearate、Povidone K-30、Sodium Lauryl Sulfate、Potato Starch、Talc。",
+          "content_html": "<p style=\"margin-left:36.0pt;\">Calcium Carboxymethylcellulose、Lactose、Magnesium Stearate、Povidone</p><p style=\"margin-left:36.0pt;\">&nbsp;K-30、Sodium Lauryl Sulfate、Potato Starch、Talc。</p>",
+          "search_text": "1.2\n其他成分(賦形劑)\nCalcium Carboxymethylcellulose、Lactose、Magnesium Stearate、Povidone K-30、Sodium Lauryl Sulfate、Potato Starch、Talc。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "2",
+          "parent_id": null,
+          "level": 1,
+          "number": "2",
+          "title": "用途(適應症)",
+          "title_html": "用途(適應症)",
+          "path": [
+            "用途(適應症)"
+          ],
+          "content_text": "緩解下列的症狀:胃灼熱、消化不良(酸引起) 、胃酸過多。",
+          "content_html": "<p style=\"margin-left:18.0pt;\">緩解下列的症狀:胃灼熱、消化不良(酸引起)&nbsp;、胃酸過多。</p>",
+          "search_text": "2\n用途(適應症)\n緩解下列的症狀:胃灼熱、消化不良(酸引起) 、胃酸過多。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3",
+          "parent_id": null,
+          "level": 1,
+          "number": "3",
+          "title": "使用上注意事項",
+          "title_html": "使用上注意事項",
+          "path": [
+            "使用上注意事項"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3\n使用上注意事項",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": true
+          }
+        },
+        {
+          "id": "3.1",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.1",
+          "title": "有下列情形者，請勿使用",
+          "title_html": "有下列情形者，請勿使用",
+          "path": [
+            "使用上注意事項",
+            "有下列情形者，請勿使用"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.1\n有下列情形者，請勿使用",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.1.1",
+          "parent_id": "3.1",
+          "level": 3,
+          "number": "3.1.1",
+          "title": "曾因本藥成分引起過敏的人。",
+          "title_html": "曾因本藥成分引起過敏的人。",
+          "path": [
+            "使用上注意事項",
+            "有下列情形者，請勿使用",
+            "曾因本藥成分引起過敏的人。"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.1.1\n曾因本藥成分引起過敏的人。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.2",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.2",
+          "title": "有下列情形者，使用前請洽醫師診治",
+          "title_html": "有下列情形者，使用前請洽醫師診治",
+          "path": [
+            "使用上注意事項",
+            "有下列情形者，使用前請洽醫師診治"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.2\n有下列情形者，使用前請洽醫師診治",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.2.1",
+          "parent_id": "3.2",
+          "level": 3,
+          "number": "3.2.1",
+          "title": "12歲以下。",
+          "title_html": "12歲以下。",
+          "path": [
+            "使用上注意事項",
+            "有下列情形者，使用前請洽醫師診治",
+            "12歲以下。"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.2.1\n12歲以下。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.2.2",
+          "parent_id": "3.2",
+          "level": 3,
+          "number": "3.2.2",
+          "title": "消化道潰瘍的人。",
+          "title_html": "消化道潰瘍的人。",
+          "path": [
+            "使用上注意事項",
+            "有下列情形者，使用前請洽醫師診治",
+            "消化道潰瘍的人。"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.2.2\n消化道潰瘍的人。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.2.3",
+          "parent_id": "3.2",
+          "level": 3,
+          "number": "3.2.3",
+          "title": "胃灼熱持續3個月以上，這可能是其他嚴重疾病的徵兆。",
+          "title_html": "胃灼熱持續3個月以上，這可能是其他嚴重疾病的徵兆。",
+          "path": [
+            "使用上注意事項",
+            "有下列情形者，使用前請洽醫師診治",
+            "胃灼熱持續3個月以上，這可能是其他嚴重疾病的徵兆。"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.2.3\n胃灼熱持續3個月以上，這可能是其他嚴重疾病的徵兆。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.2.4",
+          "parent_id": "3.2",
+          "level": 3,
+          "number": "3.2.4",
+          "title": "有肝臟疾病，或有腎臟疾病的人。",
+          "title_html": "有肝臟疾病，或有腎臟疾病的人。",
+          "path": [
+            "使用上注意事項",
+            "有下列情形者，使用前請洽醫師診治",
+            "有肝臟疾病，或有腎臟疾病的人。"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.2.4\n有肝臟疾病，或有腎臟疾病的人。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.2.5",
+          "parent_id": "3.2",
+          "level": 3,
+          "number": "3.2.5",
+          "title": "不明原因體重減輕的人。",
+          "title_html": "不明原因體重減輕的人。",
+          "path": [
+            "使用上注意事項",
+            "有下列情形者，使用前請洽醫師診治",
+            "不明原因體重減輕的人。"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.2.5\n不明原因體重減輕的人。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.2.6",
+          "parent_id": "3.2",
+          "level": 3,
+          "number": "3.2.6",
+          "title": "持續腹痛的人。",
+          "title_html": "持續腹痛的人。",
+          "path": [
+            "使用上注意事項",
+            "有下列情形者，使用前請洽醫師診治",
+            "持續腹痛的人。"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.2.6\n持續腹痛的人。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.2.7",
+          "parent_id": "3.2",
+          "level": 3,
+          "number": "3.2.7",
+          "title": "合併其他症狀時，例如胸痛、哮喘(尤其與胃灼熱同時發生) 、噁心或嘔吐 、胃痛、頭暈或冒汗等。",
+          "title_html": "合併其他症狀時，例如胸痛、哮喘(尤其與胃灼熱同時發生) 、噁心或嘔吐 、胃痛、頭暈或冒汗等。",
+          "path": [
+            "使用上注意事項",
+            "有下列情形者，使用前請洽醫師診治",
+            "合併其他症狀時，例如胸痛、哮喘(尤其與胃灼熱同時發生) 、噁心或嘔吐 、胃痛、頭暈或冒汗等。"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.2.7\n合併其他症狀時，例如胸痛、哮喘(尤其與胃灼熱同時發生) 、噁心或嘔吐 、胃痛、頭暈或冒汗等。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.3",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.3",
+          "title": "有下列情形者，使用前請先諮詢醫師藥師藥劑生",
+          "title_html": "有下列情形者，使用前請先諮詢醫師藥師藥劑生",
+          "path": [
+            "使用上注意事項",
+            "有下列情形者，使用前請先諮詢醫師藥師藥劑生"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.3\n有下列情形者，使用前請先諮詢醫師藥師藥劑生",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.3.1",
+          "parent_id": "3.3",
+          "level": 3,
+          "number": "3.3.1",
+          "title": "孕婦、可能懷孕婦女及哺乳婦。",
+          "title_html": "孕婦、可能懷孕婦女及哺乳婦。",
+          "path": [
+            "使用上注意事項",
+            "有下列情形者，使用前請先諮詢醫師藥師藥劑生",
+            "孕婦、可能懷孕婦女及哺乳婦。"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.3.1\n孕婦、可能懷孕婦女及哺乳婦。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.3.2",
+          "parent_id": "3.3",
+          "level": 3,
+          "number": "3.3.2",
+          "title": "與其他藥品併用時。",
+          "title_html": "與其他藥品併用時。",
+          "path": [
+            "使用上注意事項",
+            "有下列情形者，使用前請先諮詢醫師藥師藥劑生",
+            "與其他藥品併用時。"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.3.2\n與其他藥品併用時。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.4",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.4",
+          "title": "其他使用上注意事項",
+          "title_html": "其他使用上注意事項",
+          "path": [
+            "使用上注意事項",
+            "其他使用上注意事項"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.4\n其他使用上注意事項",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.4.1",
+          "parent_id": "3.4",
+          "level": 3,
+          "number": "3.4.1",
+          "title": "為防止兒童誤食請妥善保管。",
+          "title_html": "為防止兒童誤食請妥善保管。",
+          "path": [
+            "使用上注意事項",
+            "其他使用上注意事項",
+            "為防止兒童誤食請妥善保管。"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.4.1\n為防止兒童誤食請妥善保管。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.4.2",
+          "parent_id": "3.4",
+          "level": 3,
+          "number": "3.4.2",
+          "title": "避免陽光直射。",
+          "title_html": "避免陽光直射。",
+          "path": [
+            "使用上注意事項",
+            "其他使用上注意事項",
+            "避免陽光直射。"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.4.2\n避免陽光直射。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.4.3",
+          "parent_id": "3.4",
+          "level": 3,
+          "number": "3.4.3",
+          "title": "勿超過建議使用量。",
+          "title_html": "勿超過建議使用量。",
+          "path": [
+            "使用上注意事項",
+            "其他使用上注意事項",
+            "勿超過建議使用量。"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.4.3\n勿超過建議使用量。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.4.4",
+          "parent_id": "3.4",
+          "level": 3,
+          "number": "3.4.4",
+          "title": "一天內不可以服用超過一日最大使用量，也不可以連續服用一日最大使用量兩週以上。",
+          "title_html": "一天內不可以服用超過一日最大使用量，也不可以連續服用一日最大使用量兩週以上。",
+          "path": [
+            "使用上注意事項",
+            "其他使用上注意事項",
+            "一天內不可以服用超過一日最大使用量，也不可以連續服用一日最大使用量兩週以上。"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.4.4\n一天內不可以服用超過一日最大使用量，也不可以連續服用一日最大使用量兩週以上。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "4",
+          "parent_id": null,
+          "level": 1,
+          "number": "4",
+          "title": "用法用量",
+          "title_html": "用法用量",
+          "path": [
+            "用法用量"
+          ],
+          "content_text": "年齡 使用量 成人及12歲以上 每天1錠，一天不超過2錠。 12歲以下 請洽醫師診治。",
+          "content_html": "<p>&nbsp;<br></p><figure class=\"table\"><table><tbody><tr><td style=\"border:1.0pt solid windowtext;padding:0cm 5.4pt;vertical-align:top;width:99.25pt;\"><p style=\"text-align:center;\">年齡</p></td><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:none;border-right-style:solid;border-top-style:solid;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:11.0cm;\"><p style=\"text-align:center;\">使用量</p></td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;width:99.25pt;\"><p style=\"text-align:justify;\">成人及12歲以上</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;width:11.0cm;\"><p style=\"text-align:justify;\">每天1錠，一天不超過2錠。</p></td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;width:99.25pt;\"><p style=\"text-align:justify;\">12歲以下</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;width:11.0cm;\"><p style=\"text-align:justify;\">請洽醫師診治。</p></td></tr></tbody></table></figure>",
+          "search_text": "4\n用法用量\n年齡 使用量 成人及12歲以上 每天1錠，一天不超過2錠。 12歲以下 請洽醫師診治。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5",
+          "parent_id": null,
+          "level": 1,
+          "number": "5",
+          "title": "警語",
+          "title_html": "警語",
+          "path": [
+            "警語"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "5\n警語",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": true
+          }
+        },
+        {
+          "id": "5.1",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.1",
+          "title": "服用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生",
+          "title_html": "服用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生",
+          "path": [
+            "警語",
+            "服用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生"
+          ],
+          "content_text": "身體部位 副作用 皮 膚發疹、發紅、癢、腫脹 胃腸道 腹瀉 其 他倦怠感、頭暈、暈眩、男性乳房增殖",
+          "content_html": "<p>&nbsp;<br></p><figure class=\"table\"><table><tbody><tr><td style=\"border:1.0pt solid windowtext;height:16.75pt;padding:0cm 5.4pt;vertical-align:top;width:60.5pt;\"><p style=\"text-align:center;\">身體部位</p></td><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:none;border-right-style:solid;border-top-style:solid;border-width:1.0pt;height:16.75pt;padding:0cm 5.4pt;vertical-align:top;width:334.5pt;\"><p style=\"text-align:center;\">副作用</p></td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;height:16.75pt;padding:0cm 5.4pt;vertical-align:top;width:60.5pt;\">&nbsp; 皮&nbsp; 膚</td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;height:16.75pt;padding:0cm 5.4pt;vertical-align:top;width:334.5pt;\">發疹、發紅、癢、腫脹</td></tr><tr><td style=\"border-style: none solid solid; border-color: windowtext; border-width: 1pt; height: 16.75pt; padding: 0cm 5.4pt; vertical-align: top; width: 60.5pt; text-align: center;\"><p>胃腸道</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;height:16.75pt;padding:0cm 5.4pt;vertical-align:top;width:334.5pt;\">腹瀉</td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;height:16.75pt;padding:0cm 5.4pt;vertical-align:top;width:60.5pt;\">&nbsp; 其&nbsp; 他</td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;height:16.75pt;padding:0cm 5.4pt;vertical-align:top;width:334.5pt;\">倦怠感、頭暈、暈眩、男性乳房增殖</td></tr></tbody></table></figure>",
+          "search_text": "5.1\n服用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生\n身體部位 副作用 皮 膚發疹、發紅、癢、腫脹 胃腸道 腹瀉 其 他倦怠感、頭暈、暈眩、男性乳房增殖",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.2",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.2",
+          "title": "服用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治",
+          "title_html": "服用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治",
+          "path": [
+            "警語",
+            "服用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "5.2\n服用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.2.1",
+          "parent_id": "5.2",
+          "level": 3,
+          "number": "5.2.1",
+          "title": "若有任何不適情況產生。",
+          "title_html": "若有任何不適情況產生。",
+          "path": [
+            "警語",
+            "服用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治",
+            "若有任何不適情況產生。"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "5.2.1\n若有任何不適情況產生。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.2.2",
+          "parent_id": "5.2",
+          "level": 3,
+          "number": "5.2.2",
+          "title": "連續使用本藥三日後，若症狀沒有改善。",
+          "title_html": "連續使用本藥三日後，若症狀沒有改善。",
+          "path": [
+            "警語",
+            "服用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治",
+            "連續使用本藥三日後，若症狀沒有改善。"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "5.2.2\n連續使用本藥三日後，若症狀沒有改善。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6",
+          "parent_id": null,
+          "level": 1,
+          "number": "6",
+          "title": "包裝",
+          "title_html": "包裝",
+          "path": [
+            "包裝"
+          ],
+          "content_text": "2~1000錠塑膠瓶裝、鋁箔盒裝。",
+          "content_html": "<p>2~1000錠塑膠瓶裝、鋁箔盒裝。</p>",
+          "search_text": "6\n包裝\n2~1000錠塑膠瓶裝、鋁箔盒裝。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "7",
+          "parent_id": null,
+          "level": 1,
+          "number": "7",
+          "title": "儲存方式",
+          "title_html": "儲存方式",
+          "path": [
+            "儲存方式"
+          ],
+          "content_text": "25°C以下。",
+          "content_html": "<p>25°C以下。</p>",
+          "search_text": "7\n儲存方式\n25°C以下。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        }
+      ],
+      "full_text": "【藥理作用】 Cimetidine 可有效抑制由組織胺，胰島素，食物，咖啡鹼，胃泌素(gastrin)，迷走神經等引起的胃酸分泌。 【特 點】 有效抑制胃酸分泌，解除疼痛。\n1\n成分\n1.1\n有效成分及含量\n每錠含Cimetidine .................200mg\n1.2\n其他成分(賦形劑)\nCalcium Carboxymethylcellulose、Lactose、Magnesium Stearate、Povidone K-30、Sodium Lauryl Sulfate、Potato Starch、Talc。\n2\n用途(適應症)\n緩解下列的症狀:胃灼熱、消化不良(酸引起) 、胃酸過多。\n3\n使用上注意事項\n3.1\n有下列情形者，請勿使用\n3.1.1\n曾因本藥成分引起過敏的人。\n3.2\n有下列情形者，使用前請洽醫師診治\n3.2.1\n12歲以下。\n3.2.2\n消化道潰瘍的人。\n3.2.3\n胃灼熱持續3個月以上，這可能是其他嚴重疾病的徵兆。\n3.2.4\n有肝臟疾病，或有腎臟疾病的人。\n3.2.5\n不明原因體重減輕的人。\n3.2.6\n持續腹痛的人。\n3.2.7\n合併其他症狀時，例如胸痛、哮喘(尤其與胃灼熱同時發生) 、噁心或嘔吐 、胃痛、頭暈或冒汗等。\n3.3\n有下列情形者，使用前請先諮詢醫師藥師藥劑生\n3.3.1\n孕婦、可能懷孕婦女及哺乳婦。\n3.3.2\n與其他藥品併用時。\n3.4\n其他使用上注意事項\n3.4.1\n為防止兒童誤食請妥善保管。\n3.4.2\n避免陽光直射。\n3.4.3\n勿超過建議使用量。\n3.4.4\n一天內不可以服用超過一日最大使用量，也不可以連續服用一日最大使用量兩週以上。\n4\n用法用量\n年齡 使用量 成人及12歲以上 每天1錠，一天不超過2錠。 12歲以下 請洽醫師診治。\n5\n警語\n5.1\n服用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生\n身體部位 副作用 皮 膚發疹、發紅、癢、腫脹 胃腸道 腹瀉 其 他倦怠感、頭暈、暈眩、男性乳房增殖\n5.2\n服用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治\n5.2.1\n若有任何不適情況產生。\n5.2.2\n連續使用本藥三日後，若症狀沒有改善。\n6\n包裝\n2~1000錠塑膠瓶裝、鋁箔盒裝。\n7\n儲存方式\n25°C以下。",
+      "main_factories": [
+        {
+          "number": "1",
+          "name": "明德製藥股份有限公司",
+          "address": "桃園市楊梅區瑞原里7鄰民富路二段３６０號"
+        }
+      ],
+      "sub_factories": [],
+      "companies": [
+        {
+          "number": "1",
+          "name": "賜利優醫藥生技有限公司",
+          "address": "彰化市茄苳路二段251巷臨115-1號1樓"
+        }
+      ]
+    }
+  ]
+}

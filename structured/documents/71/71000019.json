@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "retrieved_at": "2026-12-02T14:47:41.151473+00:00",
+  "retrieved_at": "2026-12-04T06:38:13.315988+00:00",
   "source": {
     "provider": "衛生福利部食品藥物管理署",
     "endpoint": "https://mcp.fda.gov.tw/Serv/Query.asmx/GetDrugDoc",
     "query": {
-      "license": "71000019",
+      "license": "",
       "s_code": "",
-      "startdate": "",
-      "enddate": ""
+      "startdate": "2026/08/24",
+      "enddate": "2026/08/24"
     }
   },
   "document_count": 1,
@@ -18,7 +18,7 @@
       "id": "衛部罕藥製字第000019號:9",
       "source_kind": "tfda_structured_insert",
       "license_no": "衛部罕藥製字第000019號",
-      "matched_license_code": "71000019",
+      "matched_license_code": "",
       "matched_nhi_code": "",
       "drug_name_zh": "解銅 膠囊300毫克",
       "drug_name_en": "MetaCu Capsules 300mg",

@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "retrieved_at": "2026-12-02T14:49:22.986206+00:00",
+  "retrieved_at": "2026-12-04T08:21:42.824640+00:00",
   "source": {
     "provider": "衛生福利部食品藥物管理署",
     "endpoint": "https://mcp.fda.gov.tw/Serv/Query.asmx/GetDrugDoc",
     "query": {
-      "license": "60001025",
+      "license": "",
       "s_code": "",
-      "startdate": "",
-      "enddate": ""
+      "startdate": "2026/10/12",
+      "enddate": "2026/10/12"
     }
   },
   "document_count": 1,
@@ -18,7 +18,7 @@
       "id": "衛部菌疫輸字第001025號:51",
       "source_kind": "tfda_structured_insert",
       "license_no": "衛部菌疫輸字第001025號",
-      "matched_license_code": "60001025",
+      "matched_license_code": "",
       "matched_nhi_code": "",
       "drug_name_zh": "吉舒達注射劑",
       "drug_name_en": "Keytruda Injection",

@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "retrieved_at": "2026-12-02T13:28:06.361835+00:00",
+  "retrieved_at": "2026-12-04T08:58:29.936997+00:00",
   "source": {
     "provider": "衛生福利部食品藥物管理署",
     "endpoint": "https://mcp.fda.gov.tw/Serv/Query.asmx/GetDrugDoc",
     "query": {
-      "license": "01041021",
+      "license": "",
       "s_code": "",
-      "startdate": "",
-      "enddate": ""
+      "startdate": "2026/10/22",
+      "enddate": "2026/10/22"
     }
   },
   "document_count": 1,
@@ -18,7 +18,7 @@
       "id": "衛署藥製字第041021號:2",
       "source_kind": "tfda_structured_insert",
       "license_no": "衛署藥製字第041021號",
-      "matched_license_code": "01041021",
+      "matched_license_code": "",
       "matched_nhi_code": "",
       "drug_name_zh": "\"威勝\" 伏爾痙錠２毫克",
       "drug_name_en": "FLOGIN TABLETS 2MG \"W.S.\"",

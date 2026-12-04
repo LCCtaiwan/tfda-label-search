@@ -1,0 +1,516 @@
+{
+  "schema_version": 1,
+  "retrieved_at": "2026-12-04T07:29:44.811855+00:00",
+  "source": {
+    "provider": "衛生福利部食品藥物管理署",
+    "endpoint": "https://mcp.fda.gov.tw/Serv/Query.asmx/GetDrugDoc",
+    "query": {
+      "license": "",
+      "s_code": "",
+      "startdate": "2026/09/23",
+      "enddate": "2026/09/23"
+    }
+  },
+  "document_count": 1,
+  "invalid_xml_chars_removed": 0,
+  "documents": [
+    {
+      "id": "衛署藥輸字第022322號:3",
+      "source_kind": "tfda_structured_insert",
+      "license_no": "衛署藥輸字第022322號",
+      "matched_license_code": "",
+      "matched_nhi_code": "",
+      "drug_name_zh": "滴露消毒藥水",
+      "drug_name_en": "DETTOL LIQUID",
+      "drug_category": "醫師藥師藥劑生指示藥品",
+      "display_category": "",
+      "version": "3",
+      "approved_at": "2026-09-23",
+      "characteristics": {
+        "html": "",
+        "text": ""
+      },
+      "warning": {
+        "html": "",
+        "text": ""
+      },
+      "sections": [
+        {
+          "id": "1",
+          "parent_id": null,
+          "level": 1,
+          "number": "1",
+          "title": "成分",
+          "title_html": "成分",
+          "path": [
+            "成分"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "1\n成分",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.1",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.1",
+          "title": "有效成分及含量",
+          "title_html": "有效成分及含量",
+          "path": [
+            "成分",
+            "有效成分及含量"
+          ],
+          "content_text": "有效成分及含量： Chloroxylenol 4.8 % w/v",
+          "content_html": "<p>有效成分及含量：</p><p>Chloroxylenol 4.8 % w/v</p>",
+          "search_text": "1.1\n有效成分及含量\n有效成分及含量： Chloroxylenol 4.8 % w/v",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.2",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.2",
+          "title": "其他成分(賦形劑)",
+          "title_html": "其他成分(賦形劑)",
+          "path": [
+            "成分",
+            "其他成分(賦形劑)"
+          ],
+          "content_text": "Water Softened, Isopropyl Alcohol, Pine Oil, Castor Oil, Caustic Soda Solution, Caramel",
+          "content_html": "<p>Water Softened, Isopropyl Alcohol, Pine Oil, Castor Oil, Caustic Soda Solution, Caramel</p>",
+          "search_text": "1.2\n其他成分(賦形劑)\nWater Softened, Isopropyl Alcohol, Pine Oil, Castor Oil, Caustic Soda Solution, Caramel",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "2",
+          "parent_id": null,
+          "level": 1,
+          "number": "2",
+          "title": "用途(適應症)",
+          "title_html": "用途(適應症)",
+          "path": [
+            "用途(適應症)"
+          ],
+          "content_text": "殺菌、消毒。",
+          "content_html": "<p>殺菌、消毒。</p>",
+          "search_text": "2\n用途(適應症)\n殺菌、消毒。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3",
+          "parent_id": null,
+          "level": 1,
+          "number": "3",
+          "title": "使用上注意事項",
+          "title_html": "使用上注意事項",
+          "path": [
+            "使用上注意事項"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3\n使用上注意事項",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": true
+          }
+        },
+        {
+          "id": "3.1",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.1",
+          "title": "有下列情形者，請勿使用",
+          "title_html": "有下列情形者，請勿使用",
+          "path": [
+            "使用上注意事項",
+            "有下列情形者，請勿使用"
+          ],
+          "content_text": "曾因本藥成分引起過敏的人。",
+          "content_html": "<p>曾因本藥成分引起過敏的人。</p>",
+          "search_text": "3.1\n有下列情形者，請勿使用\n曾因本藥成分引起過敏的人。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.2",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.2",
+          "title": "有下列情形者，使用前請洽醫師診治",
+          "title_html": "有下列情形者，使用前請洽醫師診治",
+          "path": [
+            "使用上注意事項",
+            "有下列情形者，使用前請洽醫師診治"
+          ],
+          "content_text": "9個月以下",
+          "content_html": "<p>9個月以下</p>",
+          "search_text": "3.2\n有下列情形者，使用前請洽醫師診治\n9個月以下",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.3",
+          "parent_id": "3",
+          "level": 2,
+          "number": "",
+          "title": "有下列情形者，使用前請先諮詢醫師藥師藥劑生",
+          "title_html": "有下列情形者，使用前請先諮詢醫師藥師藥劑生",
+          "path": [
+            "使用上注意事項",
+            "有下列情形者，使用前請先諮詢醫師藥師藥劑生"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "有下列情形者，使用前請先諮詢醫師藥師藥劑生",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.4",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.3",
+          "title": "其他使用上注意事項",
+          "title_html": "其他使用上注意事項",
+          "path": [
+            "使用上注意事項",
+            "其他使用上注意事項"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.3\n其他使用上注意事項",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.3.1",
+          "parent_id": "3.4",
+          "level": 3,
+          "number": "3.3.1",
+          "title": "為防止兒童誤食 ,請妥善保管。",
+          "title_html": "為防止兒童誤食 ,請妥善保管。",
+          "path": [
+            "使用上注意事項",
+            "其他使用上注意事項",
+            "為防止兒童誤食 ,請妥善保管。"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.3.1\n為防止兒童誤食 ,請妥善保管。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.3.2",
+          "parent_id": "3.4",
+          "level": 3,
+          "number": "3.3.2",
+          "title": "避免陽光直射。",
+          "title_html": "避免陽光直射。",
+          "path": [
+            "使用上注意事項",
+            "其他使用上注意事項",
+            "避免陽光直射。"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.3.2\n避免陽光直射。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.3.3",
+          "parent_id": "3.4",
+          "level": 3,
+          "number": "3.3.3",
+          "title": "本藥僅供外用,不可口服,如不小心喝入,可能會產生短暫嘔吐以及腹瀉,建議喝下減輕刺激的飲料(如：牛奶),若不適病狀仍持續,應立即就醫。",
+          "title_html": "本藥僅供外用,不可口服,如不小心喝入,可能會產生短暫嘔吐以及腹瀉,建議喝下減輕刺激的飲料(如：牛奶),若不適病狀仍持續,應立即就醫。",
+          "path": [
+            "使用上注意事項",
+            "其他使用上注意事項",
+            "本藥僅供外用,不可口服,如不小心喝入,可能會產生短暫嘔吐以及腹瀉,建議喝下減輕刺激的飲料(如：牛奶),若不適病狀仍持續,應立即就醫。"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.3.3\n本藥僅供外用,不可口服,如不小心喝入,可能會產生短暫嘔吐以及腹瀉,建議喝下減輕刺激的飲料(如：牛奶),若不適病狀仍持續,應立即就醫。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.3.4",
+          "parent_id": "3.4",
+          "level": 3,
+          "number": "3.3.4",
+          "title": "本藥應稀釋後使用,否則有可能刺激眼睛、皮膚和黏膜,如不小心濺到眼睛,應以大量冷水沖洗。",
+          "title_html": "本藥應稀釋後使用,否則有可能刺激眼睛、皮膚和黏膜,如不小心濺到眼睛,應以大量冷水沖洗。",
+          "path": [
+            "使用上注意事項",
+            "其他使用上注意事項",
+            "本藥應稀釋後使用,否則有可能刺激眼睛、皮膚和黏膜,如不小心濺到眼睛,應以大量冷水沖洗。"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.3.4\n本藥應稀釋後使用,否則有可能刺激眼睛、皮膚和黏膜,如不小心濺到眼睛,應以大量冷水沖洗。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "4",
+          "parent_id": null,
+          "level": 1,
+          "number": "4",
+          "title": "用法用量",
+          "title_html": "用法用量",
+          "path": [
+            "用法用量"
+          ],
+          "content_text": "醫師藥師藥劑師指示藥品（稀釋後使用）具體使用方式,請參照右邊表格。 4000毫升下塑膠瓶裝 個人衛生不適用於治療濕疹 ,未經稀釋不宜使用。 洗澡：如用浴缸沐浴,可在水中加入0.5-1瓶蓋。除經醫師指示外,9個月以下嬰兒不宜使用。 暗瘡、粉刺：0.5瓶蓋與400毫升水混合,每日輕敷患處。 防止頭皮屑：0.5瓶蓋與800毫升溫水混合,先浸濕頭髮,再用乾毛巾包裹頭髮10分鐘,然後如常洗髮。 家居清潔衣服消毒：將1.5瓶蓋與2.5公升水混合,用以浸泡衣物、抹布、餐巾、手帕等。 洗抹地板、家居表面：將1.5瓶蓋與2.5公升水混合。 消毒廁所、水盆、排水口、廢物箱：不須稀釋。 醫療未經稀釋不宜使用。 產婦用途：0.5瓶蓋與800毫升溫水混合,清洗陰部,消毒防菌。 輕度割傷、擦傷、蚊蟲咬傷：0.5瓶蓋與400毫升水混合,清洗傷口,然後用乾紗布或繃帶包紮。 750毫升下塑膠瓶裝 個人衛生不適用於治療濕疹 ,未經稀釋不宜使用。 洗澡：如用浴缸沐浴,可在水中加入1-2瓶蓋。除經醫師指示外,9個月以下嬰兒不宜使用。 暗瘡、粉刺：1瓶蓋與400毫升水混合,每日輕敷患處。 防止頭皮屑：1瓶蓋與800毫升溫水混合,先浸濕頭髮,再用乾毛巾包裹頭髮10分鐘,然後如常洗髮。 家居清潔衣服消毒：將3瓶蓋與2.5公升水混合,用以浸泡衣物、抹布、餐巾、手帕等。 洗抹地板、家居表面：將3瓶蓋與2.5公升水混合。 消毒廁所、水盆、排水口、廢物箱：不須稀釋。 醫療未經稀釋不宜使用。 產婦用途：1瓶蓋與800毫升溫水混合,清洗陰部,消毒防菌。 輕度割傷、擦傷、蚊蟲咬傷：1瓶蓋與400毫升水混合,清洗傷口,然後用乾紗布或繃帶包紮。 125毫升下塑膠瓶裝 個人衛生不適用於治療濕疹 ,未經稀釋不宜使用。 洗澡：如用浴缸沐浴,可在水中加入2-4瓶蓋。除經醫師指示外,9個月以下嬰兒不宜使用。 暗瘡、粉刺：2瓶蓋與400毫升水混合,每日輕敷患處。 防止頭皮屑：2瓶蓋與800毫升溫水混合,先浸濕頭髮,再用乾毛巾包裹頭髮10分鐘,然後如常洗髮。 家居清潔衣服消毒：將6瓶蓋與2.5公升水混合,用以浸泡衣物、抹布、餐巾、手帕等。 洗抹地板、家居表面：將6瓶蓋與2.5公升水混合。 消毒廁所、水盆、排水口、廢物箱：不須稀釋。 醫療未經稀釋不宜使用。 產婦用途：2瓶蓋與800毫升溫水混合,清洗陰部,消毒防菌。 輕度割傷、擦傷、蚊蟲咬傷：2瓶蓋與400毫升水混合,清洗傷口,然後用乾紗布或繃帶包紮。",
+          "content_html": "<p>醫師藥師藥劑師指示藥品（稀釋後使用）具體使用方式,請參照右邊表格。</p><p>4000毫升下塑膠瓶裝</p><figure class=\"table\"><table><tbody><tr><td style=\"border:1.0pt solid black;padding:0cm 5.4pt;vertical-align:top;width:209.05pt;\" rowspan=\"4\"><span style=\"font-family:標楷體;\">個人衛生</span></td><td style=\"border-bottom-style:solid;border-color:black;border-left-style:none;border-right-style:solid;border-top-style:solid;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:209.05pt;\"><span style=\"font-family:標楷體;\">不適用於治療濕疹 ,未經稀釋不宜使用。</span></td></tr><tr><td style=\"border-bottom:1.0pt solid black;border-left-style:none;border-right:1.0pt solid black;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:209.05pt;\"><span style=\"font-family:標楷體;\">洗澡：如用浴缸沐浴,可在水中加入0.5-1瓶蓋。除經醫師指示外,9個月以下嬰兒不宜使用。</span></td></tr><tr><td style=\"border-bottom:1.0pt solid black;border-left-style:none;border-right:1.0pt solid black;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:209.05pt;\"><span style=\"font-family:標楷體;\">暗瘡、粉刺：0.5瓶蓋與400毫升水混合,每日輕敷患處。</span></td></tr><tr><td style=\"border-bottom:1.0pt solid black;border-left-style:none;border-right:1.0pt solid black;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:209.05pt;\"><span style=\"font-family:標楷體;\">防止頭皮屑：0.5瓶蓋與800毫升溫水混合,先浸濕頭髮,再用乾毛巾包裹頭髮10分鐘,然後如常洗髮。</span></td></tr><tr><td style=\"border-bottom-style:solid;border-color:black;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:209.05pt;\" rowspan=\"3\"><span style=\"font-family:標楷體;\">家居清潔</span></td><td style=\"border-bottom:1.0pt solid black;border-left-style:none;border-right:1.0pt solid black;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:209.05pt;\"><span style=\"font-family:標楷體;\">衣服消毒：將1.5瓶蓋與2.5公升水混合,用以浸泡衣物、抹布、餐巾、手帕等。</span></td></tr><tr><td style=\"border-bottom:1.0pt solid black;border-left-style:none;border-right:1.0pt solid black;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:209.05pt;\"><span style=\"font-family:標楷體;\">洗抹地板、家居表面：將1.5瓶蓋與2.5公升水混合。</span></td></tr><tr><td style=\"border-bottom:1.0pt solid black;border-left-style:none;border-right:1.0pt solid black;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:209.05pt;\"><span style=\"font-family:標楷體;\">消毒廁所、水盆、排水口、廢物箱：不須稀釋。</span></td></tr><tr><td style=\"border-bottom-style:solid;border-color:black;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:209.05pt;\" rowspan=\"3\"><span style=\"font-family:標楷體;\">醫療</span></td><td style=\"border-bottom:1.0pt solid black;border-left-style:none;border-right:1.0pt solid black;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:209.05pt;\"><span style=\"font-family:標楷體;\">未經稀釋不宜使用。</span></td></tr><tr><td style=\"border-bottom:1.0pt solid black;border-left-style:none;border-right:1.0pt solid black;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:209.05pt;\"><span style=\"font-family:標楷體;\">產婦用途：0.5瓶蓋與800毫升溫水混合,清洗陰部,消毒防菌。</span></td></tr><tr><td style=\"border-bottom:1.0pt solid black;border-left-style:none;border-right:1.0pt solid black;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:209.05pt;\"><span style=\"font-family:標楷體;\">輕度割傷、擦傷、蚊蟲咬傷：0.5瓶蓋與400毫升水混合,清洗傷口,然後用乾紗布或繃帶包紮。</span></td></tr></tbody></table></figure><p>750毫升下塑膠瓶裝</p><figure class=\"table\"><table><tbody><tr><td style=\"border:1.0pt solid black;padding:0cm 5.4pt;vertical-align:top;width:209.05pt;\" rowspan=\"4\"><span style=\"font-family:標楷體;\">個人衛生</span></td><td style=\"border-bottom-style:solid;border-color:black;border-left-style:none;border-right-style:solid;border-top-style:solid;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:209.05pt;\"><span style=\"font-family:標楷體;\">不適用於治療濕疹 ,未經稀釋不宜使用。</span></td></tr><tr><td style=\"border-bottom:1.0pt solid black;border-left-style:none;border-right:1.0pt solid black;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:209.05pt;\"><span style=\"font-family:標楷體;\">洗澡：如用浴缸沐浴,可在水中加入1-2瓶蓋。除經醫師指示外,9個月以下嬰兒不宜使用。</span></td></tr><tr><td style=\"border-bottom:1.0pt solid black;border-left-style:none;border-right:1.0pt solid black;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:209.05pt;\"><span style=\"font-family:標楷體;\">暗瘡、粉刺：1瓶蓋與400毫升水混合,每日輕敷患處。</span></td></tr><tr><td style=\"border-bottom:1.0pt solid black;border-left-style:none;border-right:1.0pt solid black;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:209.05pt;\"><span style=\"font-family:標楷體;\">防止頭皮屑：1瓶蓋與800毫升溫水混合,先浸濕頭髮,再用乾毛巾包裹頭髮10分鐘,然後如常洗髮。</span></td></tr><tr><td style=\"border-bottom-style:solid;border-color:black;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:209.05pt;\" rowspan=\"3\"><span style=\"font-family:標楷體;\">家居清潔</span></td><td style=\"border-bottom:1.0pt solid black;border-left-style:none;border-right:1.0pt solid black;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:209.05pt;\"><span style=\"font-family:標楷體;\">衣服消毒：將3瓶蓋與2.5公升水混合,用以浸泡衣物、抹布、餐巾、手帕等。</span></td></tr><tr><td style=\"border-bottom:1.0pt solid black;border-left-style:none;border-right:1.0pt solid black;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:209.05pt;\"><span style=\"font-family:標楷體;\">洗抹地板、家居表面：將3瓶蓋與2.5公升水混合。</span></td></tr><tr><td style=\"border-bottom:1.0pt solid black;border-left-style:none;border-right:1.0pt solid black;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:209.05pt;\"><span style=\"font-family:標楷體;\">消毒廁所、水盆、排水口、廢物箱：不須稀釋。</span></td></tr><tr><td style=\"border-bottom-style:solid;border-color:black;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:209.05pt;\" rowspan=\"3\"><span style=\"font-family:標楷體;\">醫療</span></td><td style=\"border-bottom:1.0pt solid black;border-left-style:none;border-right:1.0pt solid black;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:209.05pt;\"><span style=\"font-family:標楷體;\">未經稀釋不宜使用。</span></td></tr><tr><td style=\"border-bottom:1.0pt solid black;border-left-style:none;border-right:1.0pt solid black;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:209.05pt;\"><span style=\"font-family:標楷體;\">產婦用途：1瓶蓋與800毫升溫水混合,清洗陰部,消毒防菌。</span></td></tr><tr><td style=\"border-bottom:1.0pt solid black;border-left-style:none;border-right:1.0pt solid black;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:209.05pt;\"><span style=\"font-family:標楷體;\">輕度割傷、擦傷、蚊蟲咬傷：1瓶蓋與400毫升水混合,清洗傷口,然後用乾紗布或繃帶包紮。</span></td></tr></tbody></table></figure><p>125毫升下塑膠瓶裝</p><figure class=\"table\"><table><tbody><tr><td style=\"border:1.0pt solid black;padding:0cm 5.4pt;vertical-align:top;width:209.05pt;\" rowspan=\"4\"><span style=\"font-family:標楷體;\">個人衛生</span></td><td style=\"border-bottom-style:solid;border-color:black;border-left-style:none;border-right-style:solid;border-top-style:solid;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:209.05pt;\"><span style=\"font-family:標楷體;\">不適用於治療濕疹 ,未經稀釋不宜使用。</span></td></tr><tr><td style=\"border-bottom:1.0pt solid black;border-left-style:none;border-right:1.0pt solid black;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:209.05pt;\"><span style=\"font-family:標楷體;\">洗澡：如用浴缸沐浴,可在水中加入2-4瓶蓋。除經醫師指示外,9個月以下嬰兒不宜使用。</span></td></tr><tr><td style=\"border-bottom:1.0pt solid black;border-left-style:none;border-right:1.0pt solid black;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:209.05pt;\"><span style=\"font-family:標楷體;\">暗瘡、粉刺：2瓶蓋與400毫升水混合,每日輕敷患處。</span></td></tr><tr><td style=\"border-bottom:1.0pt solid black;border-left-style:none;border-right:1.0pt solid black;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:209.05pt;\"><span style=\"font-family:標楷體;\">防止頭皮屑：2瓶蓋與800毫升溫水混合,先浸濕頭髮,再用乾毛巾包裹頭髮10分鐘,然後如常洗髮。</span></td></tr><tr><td style=\"border-bottom-style:solid;border-color:black;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:209.05pt;\" rowspan=\"3\"><span style=\"font-family:標楷體;\">家居清潔</span></td><td style=\"border-bottom:1.0pt solid black;border-left-style:none;border-right:1.0pt solid black;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:209.05pt;\"><span style=\"font-family:標楷體;\">衣服消毒：將6瓶蓋與2.5公升水混合,用以浸泡衣物、抹布、餐巾、手帕等。</span></td></tr><tr><td style=\"border-bottom:1.0pt solid black;border-left-style:none;border-right:1.0pt solid black;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:209.05pt;\"><span style=\"font-family:標楷體;\">洗抹地板、家居表面：將6瓶蓋與2.5公升水混合。</span></td></tr><tr><td style=\"border-bottom:1.0pt solid black;border-left-style:none;border-right:1.0pt solid black;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:209.05pt;\"><span style=\"font-family:標楷體;\">消毒廁所、水盆、排水口、廢物箱：不須稀釋。</span></td></tr><tr><td style=\"border-bottom-style:solid;border-color:black;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:209.05pt;\" rowspan=\"3\"><span style=\"font-family:標楷體;\">醫療</span></td><td style=\"border-bottom:1.0pt solid black;border-left-style:none;border-right:1.0pt solid black;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:209.05pt;\"><span style=\"font-family:標楷體;\">未經稀釋不宜使用。</span></td></tr><tr><td style=\"border-bottom:1.0pt solid black;border-left-style:none;border-right:1.0pt solid black;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:209.05pt;\"><span style=\"font-family:標楷體;\">產婦用途：2瓶蓋與800毫升溫水混合,清洗陰部,消毒防菌。</span></td></tr><tr><td style=\"border-bottom:1.0pt solid black;border-left-style:none;border-right:1.0pt solid black;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:209.05pt;\"><span style=\"font-family:標楷體;\">輕度割傷、擦傷、蚊蟲咬傷：2瓶蓋與400毫升水混合,清洗傷口,然後用乾紗布或繃帶包紮。</span></td></tr></tbody></table></figure>",
+          "search_text": "4\n用法用量\n醫師藥師藥劑師指示藥品（稀釋後使用）具體使用方式,請參照右邊表格。 4000毫升下塑膠瓶裝 個人衛生不適用於治療濕疹 ,未經稀釋不宜使用。 洗澡：如用浴缸沐浴,可在水中加入0.5-1瓶蓋。除經醫師指示外,9個月以下嬰兒不宜使用。 暗瘡、粉刺：0.5瓶蓋與400毫升水混合,每日輕敷患處。 防止頭皮屑：0.5瓶蓋與800毫升溫水混合,先浸濕頭髮,再用乾毛巾包裹頭髮10分鐘,然後如常洗髮。 家居清潔衣服消毒：將1.5瓶蓋與2.5公升水混合,用以浸泡衣物、抹布、餐巾、手帕等。 洗抹地板、家居表面：將1.5瓶蓋與2.5公升水混合。 消毒廁所、水盆、排水口、廢物箱：不須稀釋。 醫療未經稀釋不宜使用。 產婦用途：0.5瓶蓋與800毫升溫水混合,清洗陰部,消毒防菌。 輕度割傷、擦傷、蚊蟲咬傷：0.5瓶蓋與400毫升水混合,清洗傷口,然後用乾紗布或繃帶包紮。 750毫升下塑膠瓶裝 個人衛生不適用於治療濕疹 ,未經稀釋不宜使用。 洗澡：如用浴缸沐浴,可在水中加入1-2瓶蓋。除經醫師指示外,9個月以下嬰兒不宜使用。 暗瘡、粉刺：1瓶蓋與400毫升水混合,每日輕敷患處。 防止頭皮屑：1瓶蓋與800毫升溫水混合,先浸濕頭髮,再用乾毛巾包裹頭髮10分鐘,然後如常洗髮。 家居清潔衣服消毒：將3瓶蓋與2.5公升水混合,用以浸泡衣物、抹布、餐巾、手帕等。 洗抹地板、家居表面：將3瓶蓋與2.5公升水混合。 消毒廁所、水盆、排水口、廢物箱：不須稀釋。 醫療未經稀釋不宜使用。 產婦用途：1瓶蓋與800毫升溫水混合,清洗陰部,消毒防菌。 輕度割傷、擦傷、蚊蟲咬傷：1瓶蓋與400毫升水混合,清洗傷口,然後用乾紗布或繃帶包紮。 125毫升下塑膠瓶裝 個人衛生不適用於治療濕疹 ,未經稀釋不宜使用。 洗澡：如用浴缸沐浴,可在水中加入2-4瓶蓋。除經醫師指示外,9個月以下嬰兒不宜使用。 暗瘡、粉刺：2瓶蓋與400毫升水混合,每日輕敷患處。 防止頭皮屑：2瓶蓋與800毫升溫水混合,先浸濕頭髮,再用乾毛巾包裹頭髮10分鐘,然後如常洗髮。 家居清潔衣服消毒：將6瓶蓋與2.5公升水混合,用以浸泡衣物、抹布、餐巾、手帕等。 洗抹地板、家居表面：將6瓶蓋與2.5公升水混合。 消毒廁所、水盆、排水口、廢物箱：不須稀釋。 醫療未經稀釋不宜使用。 產婦用途：2瓶蓋與800毫升溫水混合,清洗陰部,消毒防菌。 輕度割傷、擦傷、蚊蟲咬傷：2瓶蓋與400毫升水混合,清洗傷口,然後用乾紗布或繃帶包紮。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5",
+          "parent_id": null,
+          "level": 1,
+          "number": "5",
+          "title": "警語",
+          "title_html": "警語",
+          "path": [
+            "警語"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "5\n警語",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": true
+          }
+        },
+        {
+          "id": "5.1",
+          "parent_id": "5",
+          "level": 2,
+          "number": "",
+          "title": "使用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生",
+          "title_html": "使用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生",
+          "path": [
+            "警語",
+            "使用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "使用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.2",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.1",
+          "title": "使用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治",
+          "title_html": "使用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治",
+          "path": [
+            "警語",
+            "使用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治"
+          ],
+          "content_text": "有任何不適情況發生。",
+          "content_html": "<p>有任何不適情況發生。</p>",
+          "search_text": "5.1\n使用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治\n有任何不適情況發生。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6",
+          "parent_id": null,
+          "level": 1,
+          "number": "6",
+          "title": "包裝",
+          "title_html": "包裝",
+          "path": [
+            "包裝"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "6\n包裝",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.1",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.1",
+          "title": "4000毫升下塑膠瓶裝",
+          "title_html": "4000毫升下塑膠瓶裝",
+          "path": [
+            "包裝",
+            "4000毫升下塑膠瓶裝"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "6.1\n4000毫升下塑膠瓶裝",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.2",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.2",
+          "title": "750毫升下塑膠瓶裝",
+          "title_html": "750毫升下塑膠瓶裝",
+          "path": [
+            "包裝",
+            "750毫升下塑膠瓶裝"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "6.2\n750毫升下塑膠瓶裝",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.3",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.3",
+          "title": "125毫升下塑膠瓶裝",
+          "title_html": "125毫升下塑膠瓶裝",
+          "path": [
+            "包裝",
+            "125毫升下塑膠瓶裝"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "6.3\n125毫升下塑膠瓶裝",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "7",
+          "parent_id": null,
+          "level": 1,
+          "number": "7",
+          "title": "儲存方式",
+          "title_html": "儲存方式",
+          "path": [
+            "儲存方式"
+          ],
+          "content_text": "保存於30℃以下",
+          "content_html": "<p>保存於30℃以下</p>",
+          "search_text": "7\n儲存方式\n保存於30℃以下",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        }
+      ],
+      "full_text": "1\n成分\n1.1\n有效成分及含量\n有效成分及含量： Chloroxylenol 4.8 % w/v\n1.2\n其他成分(賦形劑)\nWater Softened, Isopropyl Alcohol, Pine Oil, Castor Oil, Caustic Soda Solution, Caramel\n2\n用途(適應症)\n殺菌、消毒。\n3\n使用上注意事項\n3.1\n有下列情形者，請勿使用\n曾因本藥成分引起過敏的人。\n3.2\n有下列情形者，使用前請洽醫師診治\n9個月以下\n有下列情形者，使用前請先諮詢醫師藥師藥劑生\n3.3\n其他使用上注意事項\n3.3.1\n為防止兒童誤食 ,請妥善保管。\n3.3.2\n避免陽光直射。\n3.3.3\n本藥僅供外用,不可口服,如不小心喝入,可能會產生短暫嘔吐以及腹瀉,建議喝下減輕刺激的飲料(如：牛奶),若不適病狀仍持續,應立即就醫。\n3.3.4\n本藥應稀釋後使用,否則有可能刺激眼睛、皮膚和黏膜,如不小心濺到眼睛,應以大量冷水沖洗。\n4\n用法用量\n醫師藥師藥劑師指示藥品（稀釋後使用）具體使用方式,請參照右邊表格。 4000毫升下塑膠瓶裝 個人衛生不適用於治療濕疹 ,未經稀釋不宜使用。 洗澡：如用浴缸沐浴,可在水中加入0.5-1瓶蓋。除經醫師指示外,9個月以下嬰兒不宜使用。 暗瘡、粉刺：0.5瓶蓋與400毫升水混合,每日輕敷患處。 防止頭皮屑：0.5瓶蓋與800毫升溫水混合,先浸濕頭髮,再用乾毛巾包裹頭髮10分鐘,然後如常洗髮。 家居清潔衣服消毒：將1.5瓶蓋與2.5公升水混合,用以浸泡衣物、抹布、餐巾、手帕等。 洗抹地板、家居表面：將1.5瓶蓋與2.5公升水混合。 消毒廁所、水盆、排水口、廢物箱：不須稀釋。 醫療未經稀釋不宜使用。 產婦用途：0.5瓶蓋與800毫升溫水混合,清洗陰部,消毒防菌。 輕度割傷、擦傷、蚊蟲咬傷：0.5瓶蓋與400毫升水混合,清洗傷口,然後用乾紗布或繃帶包紮。 750毫升下塑膠瓶裝 個人衛生不適用於治療濕疹 ,未經稀釋不宜使用。 洗澡：如用浴缸沐浴,可在水中加入1-2瓶蓋。除經醫師指示外,9個月以下嬰兒不宜使用。 暗瘡、粉刺：1瓶蓋與400毫升水混合,每日輕敷患處。 防止頭皮屑：1瓶蓋與800毫升溫水混合,先浸濕頭髮,再用乾毛巾包裹頭髮10分鐘,然後如常洗髮。 家居清潔衣服消毒：將3瓶蓋與2.5公升水混合,用以浸泡衣物、抹布、餐巾、手帕等。 洗抹地板、家居表面：將3瓶蓋與2.5公升水混合。 消毒廁所、水盆、排水口、廢物箱：不須稀釋。 醫療未經稀釋不宜使用。 產婦用途：1瓶蓋與800毫升溫水混合,清洗陰部,消毒防菌。 輕度割傷、擦傷、蚊蟲咬傷：1瓶蓋與400毫升水混合,清洗傷口,然後用乾紗布或繃帶包紮。 125毫升下塑膠瓶裝 個人衛生不適用於治療濕疹 ,未經稀釋不宜使用。 洗澡：如用浴缸沐浴,可在水中加入2-4瓶蓋。除經醫師指示外,9個月以下嬰兒不宜使用。 暗瘡、粉刺：2瓶蓋與400毫升水混合,每日輕敷患處。 防止頭皮屑：2瓶蓋與800毫升溫水混合,先浸濕頭髮,再用乾毛巾包裹頭髮10分鐘,然後如常洗髮。 家居清潔衣服消毒：將6瓶蓋與2.5公升水混合,用以浸泡衣物、抹布、餐巾、手帕等。 洗抹地板、家居表面：將6瓶蓋與2.5公升水混合。 消毒廁所、水盆、排水口、廢物箱：不須稀釋。 醫療未經稀釋不宜使用。 產婦用途：2瓶蓋與800毫升溫水混合,清洗陰部,消毒防菌。 輕度割傷、擦傷、蚊蟲咬傷：2瓶蓋與400毫升水混合,清洗傷口,然後用乾紗布或繃帶包紮。\n5\n警語\n使用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生\n5.1\n使用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治\n有任何不適情況發生。\n6\n包裝\n6.1\n4000毫升下塑膠瓶裝\n6.2\n750毫升下塑膠瓶裝\n6.3\n125毫升下塑膠瓶裝\n7\n儲存方式\n保存於30℃以下",
+      "main_factories": [
+        {
+          "number": "1",
+          "name": "RECKITT BENCKISER HEALTHCARE (UK) LIMITED",
+          "address": "DANSOM LANE, HULL, EAST YORKSHIRE UNITED KINGDOM, HU8 7DS."
+        }
+      ],
+      "sub_factories": [],
+      "companies": [
+        {
+          "number": "1",
+          "name": "香港商香港利潔時有限公司臺灣分公司",
+          "address": "臺北市中山區民生東路3段2號4樓"
+        }
+      ]
+    }
+  ]
+}

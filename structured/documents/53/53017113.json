@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "retrieved_at": "2026-12-02T17:27:38.417377+00:00",
+  "retrieved_at": "2026-12-04T05:00:31.897973+00:00",
   "source": {
     "provider": "衛生福利部食品藥物管理署",
     "endpoint": "https://mcp.fda.gov.tw/Serv/Query.asmx/GetDrugDoc",
     "query": {
-      "license": "53017113",
+      "license": "",
       "s_code": "",
-      "startdate": "",
-      "enddate": ""
+      "startdate": "2026/05/27",
+      "enddate": "2026/05/27"
     }
   },
   "document_count": 1,
@@ -18,7 +18,7 @@
       "id": "衛部成製字第017113號:2",
       "source_kind": "tfda_structured_insert",
       "license_no": "衛部成製字第017113號",
-      "matched_license_code": "53017113",
+      "matched_license_code": "",
       "matched_nhi_code": "",
       "drug_name_zh": "快通50%甘油浣腸液",
       "drug_name_en": "Kwaiton 50% Glycerine Enema",

@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "retrieved_at": "2026-12-02T13:17:13.675683+00:00",
+  "retrieved_at": "2026-12-04T06:18:21.925745+00:00",
   "source": {
     "provider": "衛生福利部食品藥物管理署",
     "endpoint": "https://mcp.fda.gov.tw/Serv/Query.asmx/GetDrugDoc",
     "query": {
-      "license": "01037224",
+      "license": "",
       "s_code": "",
-      "startdate": "",
-      "enddate": ""
+      "startdate": "2026/08/10",
+      "enddate": "2026/08/10"
     }
   },
   "document_count": 1,
@@ -18,7 +18,7 @@
       "id": "衛署藥製字第037224號:2",
       "source_kind": "tfda_structured_insert",
       "license_no": "衛署藥製字第037224號",
-      "matched_license_code": "01037224",
+      "matched_license_code": "",
       "matched_nhi_code": "",
       "drug_name_zh": "安喜每寧錠２．５公絲（菲諾特洛）",
       "drug_name_en": "ASMALIN TABLETS 2.5MG (FENOTEROL)",

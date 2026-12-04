@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "retrieved_at": "2026-12-02T12:11:21.282698+00:00",
+  "retrieved_at": "2026-12-04T05:01:17.260102+00:00",
   "source": {
     "provider": "衛生福利部食品藥物管理署",
     "endpoint": "https://mcp.fda.gov.tw/Serv/Query.asmx/GetDrugDoc",
     "query": {
-      "license": "01005896",
+      "license": "",
       "s_code": "",
-      "startdate": "",
-      "enddate": ""
+      "startdate": "2026/06/01",
+      "enddate": "2026/06/01"
     }
   },
   "document_count": 1,
@@ -18,7 +18,7 @@
       "id": "衛署藥製字第005896號:3",
       "source_kind": "tfda_structured_insert",
       "license_no": "衛署藥製字第005896號",
-      "matched_license_code": "01005896",
+      "matched_license_code": "",
       "matched_nhi_code": "",
       "drug_name_zh": "\"南光\"英百朗注射液",
       "drug_name_en": "IMPERAN INJECTION \"N.K.\"",

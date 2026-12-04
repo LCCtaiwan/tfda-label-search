@@ -1,0 +1,993 @@
+{
+  "schema_version": 1,
+  "retrieved_at": "2026-12-04T08:06:15.571985+00:00",
+  "source": {
+    "provider": "衛生福利部食品藥物管理署",
+    "endpoint": "https://mcp.fda.gov.tw/Serv/Query.asmx/GetDrugDoc",
+    "query": {
+      "license": "",
+      "s_code": "",
+      "startdate": "2026/10/05",
+      "enddate": "2026/10/05"
+    }
+  },
+  "document_count": 1,
+  "invalid_xml_chars_removed": 0,
+  "documents": [
+    {
+      "id": "衛部藥輸字第026487號:5",
+      "source_kind": "tfda_structured_insert",
+      "license_no": "衛部藥輸字第026487號",
+      "matched_license_code": "",
+      "matched_nhi_code": "",
+      "drug_name_zh": "克痛停錠25毫克",
+      "drug_name_en": "Ketesse 25mg",
+      "drug_category": "須由醫師處方使用",
+      "display_category": "",
+      "version": "5",
+      "approved_at": "2026-10-05",
+      "characteristics": {
+        "html": "",
+        "text": ""
+      },
+      "warning": {
+        "html": "<p><span style=\"color:black;font-family:標楷體;\">心血管栓塞事件：</span></p><p style=\"margin-left:14.2pt;\"><span style=\"color:black;\">NSAIDs&nbsp;</span><span style=\"color:black;font-family:標楷體;\">藥品會增加發生嚴重心血管栓塞事件之風險，包括心肌梗塞和中風，且可能為致命的。此風險可能發生在使用該類藥品的初期，且使用藥品的時間越長，風險越大。</span></p><p style=\"margin-left:14.2pt;\"><span style=\"color:black;font-family:標楷體;\">進行冠狀動脈繞道手術（</span><span style=\"color:black;\">Coronary artery bypass graft, CABG</span><span style=\"color:black;font-family:標楷體;\">）之後</span><span style=\"color:black;\">14</span><span style=\"color:black;font-family:標楷體;\">天內禁用本藥。</span></p>",
+        "text": "心血管栓塞事件： NSAIDs 藥品會增加發生嚴重心血管栓塞事件之風險，包括心肌梗塞和中風，且可能為致命的。此風險可能發生在使用該類藥品的初期，且使用藥品的時間越長，風險越大。 進行冠狀動脈繞道手術（Coronary artery bypass graft, CABG）之後14天內禁用本藥。"
+      },
+      "sections": [
+        {
+          "id": "1",
+          "parent_id": null,
+          "level": 1,
+          "number": "1",
+          "title": "性狀",
+          "title_html": "性狀",
+          "path": [
+            "性狀"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "1\n性狀",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.1",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.1",
+          "title": "有效成分及含量",
+          "title_html": "有效成分及含量",
+          "path": [
+            "性狀",
+            "有效成分及含量"
+          ],
+          "content_text": "每錠含dexketoprofen 25毫克（dexketoprofen trometamol）。 完整的賦形劑清單，見1.2節。",
+          "content_html": "<p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">每錠含</span><span style=\"color:black;\">dexketoprofen&nbsp;</span>25<span style=\"font-family:標楷體;\">毫克（</span><span style=\"color:black;\">dexketoprofen</span>&nbsp;<span style=\"color:black;\">trometamol</span><span style=\"font-family:標楷體;\">）。</span></p><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">完整的賦形劑清單，見</span>1.2<span style=\"font-family:標楷體;\">節。</span></p>",
+          "search_text": "1.1\n有效成分及含量\n每錠含dexketoprofen 25毫克（dexketoprofen trometamol）。 完整的賦形劑清單，見1.2節。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.2",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.2",
+          "title": "賦形劑",
+          "title_html": "賦形劑",
+          "path": [
+            "性狀",
+            "賦形劑"
+          ],
+          "content_text": "玉米澱粉、微晶纖維素、澱粉乙醇酸鈉、甘油硬脂酸、羥丙基甲基纖維素、鈦白粉、丙二醇、聚乙二醇6000。",
+          "content_html": "<p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">玉米澱粉、微晶纖維素、澱粉乙醇酸鈉、甘油硬脂酸、羥丙基甲基纖維素、鈦白粉、丙二醇、聚乙二醇</span>6000<span style=\"font-family:標楷體;\">。</span></p>",
+          "search_text": "1.2\n賦形劑\n玉米澱粉、微晶纖維素、澱粉乙醇酸鈉、甘油硬脂酸、羥丙基甲基纖維素、鈦白粉、丙二醇、聚乙二醇6000。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.3",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.3",
+          "title": "劑型",
+          "title_html": "劑型",
+          "path": [
+            "性狀",
+            "劑型"
+          ],
+          "content_text": "膜衣錠。",
+          "content_html": "<p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">膜衣錠。</span></p>",
+          "search_text": "1.3\n劑型\n膜衣錠。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.4",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.4",
+          "title": "藥品外觀",
+          "title_html": "藥品外觀",
+          "path": [
+            "性狀",
+            "藥品外觀"
+          ],
+          "content_text": "白色的圓形膜衣錠；錠劑具刻痕，一錠可均分為兩半。",
+          "content_html": "<p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">白色的圓形膜衣錠；錠劑具刻痕，一錠可均分為兩半。</span></p>",
+          "search_text": "1.4\n藥品外觀\n白色的圓形膜衣錠；錠劑具刻痕，一錠可均分為兩半。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "2",
+          "parent_id": null,
+          "level": 1,
+          "number": "2",
+          "title": "適應症",
+          "title_html": "適應症",
+          "path": [
+            "適應症"
+          ],
+          "content_text": "治療輕度至中等強度疼痛症狀，如肌肉骨骼疼痛、經痛、牙痛。",
+          "content_html": "<p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">治療輕度至中等強度疼痛症狀，如肌肉骨骼疼痛、經痛、牙痛。</span></p>",
+          "search_text": "2\n適應症\n治療輕度至中等強度疼痛症狀，如肌肉骨骼疼痛、經痛、牙痛。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3",
+          "parent_id": null,
+          "level": 1,
+          "number": "3",
+          "title": "用法及用量",
+          "title_html": "用法及用量",
+          "path": [
+            "用法及用量"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3\n用法及用量",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.1",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.1",
+          "title": "用法用量",
+          "title_html": "用法用量",
+          "path": [
+            "用法及用量",
+            "用法用量"
+          ],
+          "content_text": "成人： 根據疼痛的性質和嚴重性，建議用量一般為每8小時25毫克。每日總劑量不應超過75毫克。 在最短的時間使用控制症狀的最低有效劑量（參見5節），可減少副作用。 克痛停錠不適於長期使用，僅限用於症狀治療期間。 使用方法 搭配足量液體（如一杯開水）吞服藥錠。同時進食將延緩藥物的吸收率（見藥動學性質），因此在急性疼痛的情況下，建議至少在飯前30分鐘服用。",
+          "content_html": "<p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\"><i class=\"active\">成人：</i></span></p><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">根據疼痛的性質和嚴重性，建議用量一般為每</span>8<span style=\"font-family:標楷體;\">小時</span>25<span style=\"font-family:標楷體;\">毫克。每日總劑量不應超過</span>75<span style=\"font-family:標楷體;\">毫克。</span></p><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">在最短的時間使用控制症狀的最低有效劑量（參見</span>5<span style=\"font-family:標楷體;\">節），可減少副作用。</span></p><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">克痛停錠不適於長期使用，僅限用於症狀治療期間。</span></p><p style=\"text-align:justify;\">&nbsp;</p><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\"><u>使用方法</u></span></p><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">搭配足量液體（如一杯開水）吞服藥錠。同時進食將延緩藥物的吸收率（見藥動學性質），因此在急性疼痛的情況下，建議至少在飯前</span>30<span style=\"font-family:標楷體;\">分鐘服用。</span></p>",
+          "search_text": "3.1\n用法用量\n成人： 根據疼痛的性質和嚴重性，建議用量一般為每8小時25毫克。每日總劑量不應超過75毫克。 在最短的時間使用控制症狀的最低有效劑量（參見5節），可減少副作用。 克痛停錠不適於長期使用，僅限用於症狀治療期間。 使用方法 搭配足量液體（如一杯開水）吞服藥錠。同時進食將延緩藥物的吸收率（見藥動學性質），因此在急性疼痛的情況下，建議至少在飯前30分鐘服用。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.2",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.2",
+          "title": "調製方式",
+          "title_html": "調製方式",
+          "path": [
+            "用法及用量",
+            "調製方式"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.2\n調製方式",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.3",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.3",
+          "title": "特殊族群用法用量",
+          "title_html": "特殊族群用法用量",
+          "path": [
+            "用法及用量",
+            "特殊族群用法用量"
+          ],
+          "content_text": "老年人: 老年病人，建議以劑量範圍的最低值開始治療（每日最高總劑量50毫克）。必須先確認病人整體耐受良好，才可增加為一般建議劑量。 肝功能不全: 輕度至中度肝功能不全的病人開始時應以低劑量（每日總劑量50毫克）治療，並進行密切監測。克痛停錠不應使用於重度肝功能不全病人。 腎功能不全： 輕度腎功能不全（肌酐清除率60 - 89毫升/分鐘）的病人初始劑量應減少至50毫克的每日總劑量（見5節）。克痛停錠不應該用於中度至重度腎功能不全病人（肌酐清除率 ≤59毫升/分鐘）（見4節）。 兒童和青少年： 克痛停錠研究尚未針對兒童和青少年。因此，安全性和有效性尚未確立，此產品不應使用於兒童和青少年。",
+          "content_html": "<p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\"><i class=\"active\">老年人</i></span><i class=\"active\">:</i></p><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">老年病人，建議以劑量範圍的最低值開始治療（每日最高總劑量</span>50<span style=\"font-family:標楷體;\">毫克）。必須先確認病人整體耐受良好，才可增加為一般建議劑量。</span></p><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\"><i class=\"active\">肝功能不全</i></span><i class=\"active\">:&nbsp;</i></p><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">輕度至中度肝功能不全的病人開始時應以低劑量（每日總劑量</span>50<span style=\"font-family:標楷體;\">毫克）治療，並進行密切監測。克痛停錠不應使用於重度肝功能不全病人。</span></p><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\"><i class=\"active\">腎功能不全：</i></span></p><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">輕度腎功能不全（肌酐清除率</span>60 - 89<span style=\"font-family:標楷體;\">毫升</span>/<span style=\"font-family:標楷體;\">分鐘）的病人初始劑量應減少至</span>50<span style=\"font-family:標楷體;\">毫克的每日總劑量（見</span>5<span style=\"font-family:標楷體;\">節）。克痛停錠不應該用於中度至重度腎功能不全病人（肌酐清除率</span> ≤59<span style=\"font-family:標楷體;\">毫升</span>/<span style=\"font-family:標楷體;\">分鐘）（見</span>4<span style=\"font-family:標楷體;\">節）。</span></p><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\"><i class=\"active\">兒童和青少年：</i></span></p><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">克痛停錠研究尚未針對兒童和青少年。因此，安全性和有效性尚未確立，此產品不應使用於兒童和青少年。</span></p>",
+          "search_text": "3.3\n特殊族群用法用量\n老年人: 老年病人，建議以劑量範圍的最低值開始治療（每日最高總劑量50毫克）。必須先確認病人整體耐受良好，才可增加為一般建議劑量。 肝功能不全: 輕度至中度肝功能不全的病人開始時應以低劑量（每日總劑量50毫克）治療，並進行密切監測。克痛停錠不應使用於重度肝功能不全病人。 腎功能不全： 輕度腎功能不全（肌酐清除率60 - 89毫升/分鐘）的病人初始劑量應減少至50毫克的每日總劑量（見5節）。克痛停錠不應該用於中度至重度腎功能不全病人（肌酐清除率 ≤59毫升/分鐘）（見4節）。 兒童和青少年： 克痛停錠研究尚未針對兒童和青少年。因此，安全性和有效性尚未確立，此產品不應使用於兒童和青少年。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "4",
+          "parent_id": null,
+          "level": 1,
+          "number": "4",
+          "title": "禁忌",
+          "title_html": "禁忌",
+          "path": [
+            "禁忌"
+          ],
+          "content_text": "不得在下列情況下使用克痛停錠： - 病人對活性成分或任何其他非類固醇類消炎藥，或者任何列於1.2節之賦形劑過敏。 - 病人對相似作用藥物（如乙醯水楊酸或其他非類固醇類消炎藥）產生以下症狀：氣喘、支氣管痙攣、急性鼻炎，或導致鼻息肉、蕁麻疹、血管神經性水腫。 - ketoprofen或fibrates治療期間發生光過敏或光毒性反應。 - 病人具與過去非類固醇類消炎藥治療有關之胃腸道出血或穿孔病史。 - 具活動性消化性潰瘍/胃腸道出血或復發性消化性潰瘍/出血（兩次或兩次以上的潰瘍或出血事件）病史。 - 慢性消化不良病人。 - 其他活動性出血或出血性疾病病人。 - Crohn’s疾病或潰瘍性結腸炎病人。 - 嚴重心臟衰竭的病人。 - 進行冠狀動脈繞道手術（Coronary artery bypass graft, CABG）之後14天內禁用本藥。 - 中度到重度腎功能不全病人（肌酐清除率 ≤59毫升/分鐘）。 - 重度肝功能不全的病人（Child-Pugh肝硬化評分10 - 15）。 - 出血傾向和其他凝血功能障礙的病人。 - 嚴重脫水（因嘔吐、腹瀉或水分攝取不足引起）。 - 懷孕第三孕期和哺乳期間的病人（見6節）。",
+          "content_html": "<p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">不得在下列情況下使用克痛停錠：</span></p><p style=\"margin-left:7.1pt;text-align:justify;\">-&nbsp;<span style=\"font-family:標楷體;\">病人對活性成分或任何其他非類固醇類消炎藥，或者任何列於</span>1.2<span style=\"font-family:標楷體;\">節之賦形劑過敏。</span></p><p style=\"margin-left:7.1pt;text-align:justify;\">-&nbsp;<span style=\"font-family:標楷體;\">病人對相似作用藥物（如乙醯水楊酸或其他非類固醇類消炎藥）產生以下症狀：氣喘、支氣管痙攣、急性鼻炎，或導致鼻息肉、蕁麻疹、血管神經性水腫。</span></p><p style=\"text-align:justify;\">- ketoprofen<span style=\"font-family:標楷體;\">或</span>fibrates<span style=\"font-family:標楷體;\">治療期間發生光過敏或光毒性反應。</span></p><p style=\"text-align:justify;\">-&nbsp;<span style=\"font-family:標楷體;\">病人具與過去非類固醇類消炎藥治療有關之胃腸道出血或穿孔病史。</span></p><p style=\"margin-left:7.1pt;text-align:justify;\">-&nbsp;<span style=\"font-family:標楷體;\">具活動性消化性潰瘍</span>/<span style=\"font-family:標楷體;\">胃腸道出血或復發性消化性潰瘍</span>/<span style=\"font-family:標楷體;\">出血（兩次或兩次以上的潰瘍或出血事件）病史。</span></p><p style=\"text-align:justify;\">-&nbsp;<span style=\"font-family:標楷體;\">慢性消化不良病人。</span></p><p style=\"text-align:justify;\">-&nbsp;<span style=\"font-family:標楷體;\">其他活動性出血或出血性疾病病人。</span></p><p style=\"text-align:justify;\">- &nbsp;<span style=\"color:black;\">Crohn’s</span><span style=\"font-family:標楷體;\">疾病或潰瘍性結腸炎病人。</span></p><p style=\"text-align:justify;\">-&nbsp;<span style=\"font-family:標楷體;\">嚴重心臟衰竭的病人。</span></p><p style=\"margin-left:7.1pt;text-align:justify;\">-&nbsp;<span style=\"font-family:標楷體;\">進行冠狀動脈繞道手術（</span>Coronary artery bypass graft, CABG<span style=\"font-family:標楷體;\">）之後</span>14<span style=\"font-family:標楷體;\">天內禁用本藥。</span></p><p style=\"text-align:justify;\">-&nbsp;<span style=\"font-family:標楷體;\">中度到重度腎功能不全病人（肌酐清除率</span> ≤59<span style=\"font-family:標楷體;\">毫升</span>/<span style=\"font-family:標楷體;\">分鐘）。</span></p><p style=\"text-align:justify;\">-&nbsp;<span style=\"font-family:標楷體;\">重度肝功能不全的病人（</span>Child-Pugh<span style=\"font-family:標楷體;\">肝硬化評分</span>10 - 15<span style=\"font-family:標楷體;\">）。</span></p><p style=\"text-align:justify;\">-&nbsp;<span style=\"font-family:標楷體;\">出血傾向和其他凝血功能障礙的病人。</span></p><p style=\"text-align:justify;\">-&nbsp;<span style=\"font-family:標楷體;\">嚴重脫水（因嘔吐、腹瀉或水分攝取不足引起）。</span></p><p style=\"text-align:justify;\">-&nbsp;<span style=\"font-family:標楷體;\">懷孕第三孕期和哺乳期間的病人（見</span>6<span style=\"font-family:標楷體;\">節）。</span></p>",
+          "search_text": "4\n禁忌\n不得在下列情況下使用克痛停錠： - 病人對活性成分或任何其他非類固醇類消炎藥，或者任何列於1.2節之賦形劑過敏。 - 病人對相似作用藥物（如乙醯水楊酸或其他非類固醇類消炎藥）產生以下症狀：氣喘、支氣管痙攣、急性鼻炎，或導致鼻息肉、蕁麻疹、血管神經性水腫。 - ketoprofen或fibrates治療期間發生光過敏或光毒性反應。 - 病人具與過去非類固醇類消炎藥治療有關之胃腸道出血或穿孔病史。 - 具活動性消化性潰瘍/胃腸道出血或復發性消化性潰瘍/出血（兩次或兩次以上的潰瘍或出血事件）病史。 - 慢性消化不良病人。 - 其他活動性出血或出血性疾病病人。 - Crohn’s疾病或潰瘍性結腸炎病人。 - 嚴重心臟衰竭的病人。 - 進行冠狀動脈繞道手術（Coronary artery bypass graft, CABG）之後14天內禁用本藥。 - 中度到重度腎功能不全病人（肌酐清除率 ≤59毫升/分鐘）。 - 重度肝功能不全的病人（Child-Pugh肝硬化評分10 - 15）。 - 出血傾向和其他凝血功能障礙的病人。 - 嚴重脫水（因嘔吐、腹瀉或水分攝取不足引起）。 - 懷孕第三孕期和哺乳期間的病人（見6節）。",
+          "images": [],
+          "style": {
+            "border": true,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5",
+          "parent_id": null,
+          "level": 1,
+          "number": "5",
+          "title": "警語及注意事項",
+          "title_html": "警語及注意事項",
+          "path": [
+            "警語及注意事項"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "5\n警語及注意事項",
+          "images": [],
+          "style": {
+            "border": true,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.1",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.1",
+          "title": "警語/注意事項",
+          "title_html": "警語/注意事項",
+          "path": [
+            "警語及注意事項",
+            "警語/注意事項"
+          ],
+          "content_text": "有過敏疾病病史的病人應謹慎使用。 克痛停應避免與其他非類固醇類消炎藥，包括選擇性cyclooxygenase-2抑制劑合併使用。 在最短的時間使用控制症狀的最低有效劑量（見3節，及以下關於胃腸道和心血管疾病的風險），可減少副作用。 懷孕30 週以上之孕婦使用非類固醇抗發炎藥 (NSAIDs)可能導致胎兒心臟導管過早閉合和肺動脈高壓，應避免使用。懷孕20週或以上之孕婦使用非類固醇抗發炎藥 (NSAIDs)可能導致胎兒腎臟功能不全(fetal renal dysfunction)、羊水過少(oligohydramnios)，甚至新生兒腎臟損傷 (renal impairment)。若醫療專業人員認為病人有必要於孕期20 至30 週時使用非類固醇抗發炎藥，則應限制以最低有效劑量及最短期間治療。若治療時間超過48 小時，醫療專業人員應考慮使用超音波監測羊水狀態。 胃腸道安全性 無論有無警示症狀或嚴重胃腸道事件的病史，使用非類固醇類消炎藥在治療期間的任何時間曾報告發生胃腸道出血、潰瘍或穿孔，可能致命。當接受克痛停 的病人發生胃腸道出血或潰瘍，應停止該藥物治療。 隨著非類固醇類消炎藥的劑量增高有潰瘍病史的病人，尤其併發出血或穿孔（見4節），及老年人，胃腸道出血、潰瘍或穿孔的風險升高。 老年人對非類固醇類消炎藥不良反應發生率較高，尤其是胃腸道出血和穿孔，可能致命（見3節）。這些病人應以最低劑量開始治療。 如同所有非類固醇類消炎藥，有食道炎，胃炎和/或消化性潰瘍病史的病人，應確保在開始服用dexketoprofen trometamol治療之前已完全治癒。有胃腸道症狀或胃腸道疾病史的病人應監測消化道疾病，尤其是胃腸道出血。 對有胃腸道疾病病史（潰瘍性結腸炎、Crohn’s疾病）的病人，非類固醇類消炎藥應謹慎使用，以免病況加劇（參見8節）。 對這些病人，以及需要併用低劑量acetylsalicylic acid或其他可能會增加胃腸道風險藥物的病人，應考慮合併使用保護劑（如misoprostol或質子幫浦抑制劑）治療（見下文第7節）。 具胃腸道不良反應病史的病人，尤其是老年人，應回報任何不尋常的腹部症狀（尤其是胃腸道出血），特別是在治療的初始階段。 應告知病人同時接受以下藥物治療可能增加潰瘍或出血的風險，如口服皮質類固醇、抗凝血劑（如Warfarin）、selective serotonin reuptake inhibitors（SSRIs）或抗血小板藥物（如acetylsalicylic acid）（見7節）。 腎臟安全性 腎功能不全病人應特別注意。這些病人使用非類固醇類消炎藥可能導致腎功能惡化，液體滯留及水腫。接受利尿劑治療或可能發生低血容量症病人也須特別注意，因為腎毒性的風險增加。治療期間應確保攝取足量水分，以避免脫水及連帶增加腎毒性。 如同所有非類固醇類消炎藥，會增加血漿尿素氮和肌酐。如同其他前列腺素合成抑制劑，會對腎臟系統造成不利影響，可能導致腎小球腎炎、間質性腎炎、腎乳頭壞死、腎病症候群和急性腎衰竭。 年長病人較可能腎功能受損（見3節）。 肝臟安全性 肝功能不全病人應特別注意。如同其他非類固醇類消炎藥，可能會導致肝臟指數短暫的小幅增加，以及SGOT與SGPT的顯著增加。若指數增加與藥物相關，則必須停止治療。 年長病人較可能肝功能受損（見3節）。 心血管和腦血管安全性 心血管栓塞事件： 依據多項COX-2選擇性抑制劑及非選擇性NSAIDs之臨床試驗研究，發現使用該類藥品達三年，會增加嚴重心血管栓塞事件之風險，包括心肌梗塞和中風，且可能為致命的。惟依目前現有研究數據，無法證實各種NSAIDs藥品是否具有相似之心血管栓塞事件風險。且無論病人有無心血管疾病或相關危險因子，發生嚴重心血管栓塞事件之相對風險，具有相似程度的增加。但是，有心血管疾病或具相關危險因子者，因本身出現心臟病發作或中風的風險即較高，故使用該類藥品後發生嚴重心血管栓塞事件之絕對風險更高。另一些觀察性研究發現，剛開始使用該類藥品的幾周內，即可能出現嚴重心血管栓塞事件，而且隨著使用劑量增加，其心血管栓塞事件之風險亦隨之增加。 為減少該類藥品之心血管不良事件潛在風險，建議儘可能使用最短治療時間及最小有效劑量。且在用藥期間，醫療人員及病人應注意心血管不良事件之發生，即使在先前未曾出現心血管相關不良症狀。病人需要被告知嚴重心血管不良事件之症狀以及發生時之處理方式。 冠狀動脈繞道手術（CABG）後： 兩項大型臨床試驗研究顯示，於冠狀動脈繞道手術後10-14天內使用COX-2選擇性抑制劑藥品，其發生心肌梗塞及中風的情形增加。因此，進行冠狀動脈繞道手術之後14天內禁用本藥。 最近發生心肌梗塞的病人： 觀察性研究顯示，在心肌梗塞後使用NSAIDs藥品，在用藥第一周時，出現再梗塞、心血管相關死亡及整體死亡率等情形皆增加。研究亦顯示，心肌梗塞後使用NSAIDs者，其第一年死亡率為20/100人/年，而未使用NSAIDs者之死亡率則為12/100人/年。雖然使用NSAIDs者第一年後之死亡率逐年下降，但其後 4年內之死亡率仍相對較高。 因此，應避免使用本藥品於最近曾發生心肌梗塞的病人，除非經評估使用藥品之效益大於再發生心血管栓塞事件之風險。若本藥品使用於近期發生心肌梗塞的病人，應嚴密監視是否出現心肌缺血之症狀。 心臟衰竭與水腫： 隨機分派研究結果顯示，使用COX-2選擇性抑制劑及非選擇性NSAIDs藥品治療的病人發生心臟衰竭住院的比例為安慰劑組的兩倍。且在觀察性研究亦發現，有心臟衰竭的病人使用該類藥品，其心肌梗塞、因為心臟衰竭住院及死亡等情形皆增加。 有些使用NSAIDs藥品的病人被觀察到有水分滯留及水腫等情形。因此使用本藥品可能會使一些藥品之心血管作用變得不明顯，例如diuretics、ACE inhibitors或angiotensin receptor blockers （ARBs）。 因此，應避免使用本藥品於嚴重心臟衰竭的病人，除非經評估使用之效益大於心臟衰竭惡化之風險。若本藥品使用於嚴重心臟衰竭的病人，應嚴密監視是否出現心臟衰竭惡化之症狀。 有高血壓和/或輕至中度心衰竭病史的病人需適當監控與建議。有心臟疾病病史，尤其是曾經有過心臟衰竭的病人應特別注意，曾有使用NSAIDs藥品的病人被觀察到有體液滯留及水腫等情形，這可能使心臟衰竭的風險增加。 臨床試驗及藥物流行病學的資料指向服用NSAIDs藥品（長期使用或服用高劑量藥品時）與動脈栓塞風險的些微增加有關（例如心肌梗塞或中風）。目前尚無法排除dexketoprofen與此情況的關聯性。 因此，對於患有頑固性高血壓、充血性心衰竭、缺血性心臟病、周邊動脈疾病和/或腦血管疾病的病人，應謹慎評估後再使用dexketoprofen。同樣的，對有心血管疾病的病人進行長期治療之前（例如高血壓、高血脂症、糖尿病、吸煙），也應謹慎評估後再使用。 已經有報告指出，接受dexketoprofen治療的病人曾有出現了 Kounis 綜合症。Kounis 綜合症被定義為由過敏或超敏反應引起的心血管症狀，伴隨冠狀動脈收縮，並有可能導致心肌梗塞。 所有非選擇性非類固醇類消炎藥能抑制血小板凝集，並通過抑制前列腺素的合成，造成出血時間延長。因此，接受會干擾止血藥物（如Warfarin或其他coumarin或heparin）治療的病人不建議接受dexketoprofen trometamol治療（參見7節）。 年長病人較可能心血管功能受損（見3節）。 皮膚反應 使用非類固醇類消炎藥曾報告極少數嚴重的皮膚不良反應，其中有些是致命的，包括剝脫性皮膚炎、Stevens-Johnson症候群、毒性表皮壞死溶解症。病人在治療過程的早期出現這些反應的風險最高，大多數反應發生於治療過程的第一個月內。應在首次出現皮疹、粘膜病變、或任何其他過敏徵象時停止克痛停。 遮蔽受感染時症狀的顯現 dexketoprofen會遮蔽受感染時症狀的顯現，這可能延遲適當治療的時機而惡化感染的結果，這些現象曾見於細菌性社區型肺炎和細菌性水痘併發症。服用dexketoprofen以緩解感染造成的發燒及疼痛時，建議應監控受感染時的症狀。居家治療時，若病徵持續或惡化，應立即諮詢醫師。 特殊情況下，水痘可能導致嚴重皮膚和軟組織感染併發症，迄今仍不能排除非類固醇類消炎藥惡化此類感染；因此，建議感染水痘避免使用dexketoprofen。 其他資訊 須特別注意下列病人： - 先天性紫質類代謝疾病（如：急性間斷性紫質症） - 脫水 - 剛接受大手術 若醫師評估需長期使用dexketoprofen治療，應定期檢查肝腎功能及血球數。 嚴重急性過敏反應（如過敏性休克）非常罕見。服用後，一旦出現嚴重急性過敏反應症狀，應立即停用克痛停。視不同症狀，任何醫療行為須由專業醫療人員執行。 氣喘病人合併患有慢性鼻炎、慢性鼻竇炎及/或鼻息肉者，相較於他人有較高機率會對乙醯水楊酸及/或非類固醇類消炎藥過敏，已有氣喘的病人應謹慎使用dexketoprofen。投予本品可能引起氣喘或支氣管痙攣，特別是過對乙醯水楊酸及/或非類固醇類消炎藥過敏的病人（見4節）。 對於造血功能疾病、全身性紅斑狼瘡或混合性結締組織疾病的病人，克痛停錠應謹慎使用。 本品每錠鈉含量低於1 mmol（23 mg），可視為不含鈉。 兒少族群 兒童和青少年的安全使用尚未確立。",
+          "content_html": "<p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">有過敏疾病病史的病人應謹慎使用。</span></p><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">克痛停應避免與其他非類固醇類消炎藥，包括選擇性</span><span style=\"color:black;\">cyclooxygenase-2</span><span style=\"font-family:標楷體;\">抑制劑合併使用。</span></p><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">在最短的時間使用控制症狀的最低有效劑量（見</span>3<span style=\"font-family:標楷體;\">節，及以下關於胃腸道和心血管疾病的風險），可減少副作用。</span></p><p style=\"text-align:justify;\">&nbsp;</p><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">懷孕30 週以上之孕婦使用非類固醇抗發炎藥 (NSAIDs)可能導致胎兒心臟導管過早閉合和肺動脈高壓，應避免使用。懷孕20週或以上之孕婦使用非類固醇抗發炎藥 (NSAIDs)可能導致胎兒腎臟功能不全(fetal renal dysfunction)、羊水過少(oligohydramnios)，甚至新生兒腎臟損傷 (renal impairment)。若醫療專業人員認為病人有必要於孕期20 至30 週時使用非類固醇抗發炎藥，則應限制以最低有效劑量及最短期間治療。若治療時間超過48 小時，醫療專業人員應考慮使用超音波監測羊水狀態。</span></p><p style=\"text-align:justify;\">&nbsp;</p><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\"><strong><u>胃腸道安全性</u></strong></span></p><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">無論有無警示症狀或嚴重胃腸道事件的病史，使用非類固醇類消炎藥在治療期間的任何時間曾報告發生胃腸道出血、潰瘍或穿孔，可能致命。當接受克痛停</span>&nbsp;<span style=\"font-family:標楷體;\">的病人發生胃腸道出血或潰瘍，應停止該藥物治療。</span></p><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">隨著非類固醇類消炎藥的劑量增高有潰瘍病史的病人，尤其併發出血或穿孔（見</span>4<span style=\"font-family:標楷體;\">節），及老年人，胃腸道出血、潰瘍或穿孔的風險升高。</span></p><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">老年人對非類固醇類消炎藥不良反應發生率較高，尤其是胃腸道出血和穿孔，可能致命（見</span>3<span style=\"font-family:標楷體;\">節）。這些病人應以最低劑量開始治療。</span></p><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">如同所有非類固醇類消炎藥，有食道炎，胃炎和</span>/<span style=\"font-family:標楷體;\">或消化性潰瘍病史的病人，應確保在開始服用</span><span style=\"color:black;\">dexketoprofen trometamol</span><span style=\"font-family:標楷體;\">治療之前已完全治癒。有胃腸道症狀或胃腸道疾病史的病人應監測消化道疾病，尤其是胃腸道出血。</span></p><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">對有胃腸道疾病病史（潰瘍性結腸炎、</span><span style=\"color:black;\">Crohn’s</span><span style=\"font-family:標楷體;\">疾病）的病人，非類固醇類消炎藥應謹慎使用，以免病況加劇（參見</span>8<span style=\"font-family:標楷體;\">節）。</span></p><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">對這些病人，以及需要併用低劑量</span>acetylsalicylic acid<span style=\"font-family:標楷體;\">或其他可能會增加胃腸道風險藥物的病人，應考慮合併使用保護劑（如</span>misoprostol<span style=\"font-family:標楷體;\">或質子幫浦抑制劑）治療（見下文第</span>7<span style=\"font-family:標楷體;\">節）。</span></p><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">具胃腸道不良反應病史的病人，尤其是老年人，應回報任何不尋常的腹部症狀（尤其是胃腸道出血），特別是在治療的初始階段。</span></p><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">應告知病人同時接受以下藥物治療可能增加潰瘍或出血的風險，如口服皮質類固醇、抗凝血劑（如</span>Warfarin<span style=\"font-family:標楷體;\">）、</span><span style=\"color:black;\">selective serotonin reuptake inhibitors</span><span style=\"font-family:標楷體;\">（</span>SSRIs<span style=\"font-family:標楷體;\">）或抗血小板藥物（如</span>acetylsalicylic acid<span style=\"font-family:標楷體;\">）（見</span>7<span style=\"font-family:標楷體;\">節）。</span></p><p style=\"text-align:justify;\">&nbsp;</p><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\"><strong><u>腎臟安全性</u></strong></span></p><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">腎功能不全病人應特別注意。這些病人使用非類固醇類消炎藥可能導致腎功能惡化，液體滯留及水腫。接受利尿劑治療或可能發生低血容量症病人也須特別注意，因為腎毒性的風險增加。治療期間應確保攝取足量水分，以避免脫水及連帶增加腎毒性。</span></p><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">如同所有非類固醇類消炎藥，會增加血漿尿素氮和肌酐。如同其他前列腺素合成抑制劑，會對腎臟系統造成不利影響，可能導致腎小球腎炎、間質性腎炎、腎乳頭壞死、腎病症候群和急性腎衰竭。</span></p><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">年長病人較可能腎功能受損（見</span>3<span style=\"font-family:標楷體;\">節）。</span></p><p style=\"text-align:justify;\">&nbsp;</p><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\"><strong><u>肝臟安全性</u></strong></span></p><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">肝功能不全病人應特別注意。如同其他非類固醇類消炎藥，可能會導致肝臟指數短暫的小幅增加，以及</span>SGOT<span style=\"font-family:標楷體;\">與</span>SGPT<span style=\"font-family:標楷體;\">的顯著增加。若指數增加與藥物相關，則必須停止治療。</span></p><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">年長病人較可能肝功能受損（見</span>3<span style=\"font-family:標楷體;\">節）。</span></p><p style=\"text-align:justify;\">&nbsp;</p><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\"><strong><u>心血管和腦血管安全性</u></strong></span></p><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\"><i class=\"active\">心血管栓塞事件：</i></span></p><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">依據多項</span>COX-2<span style=\"font-family:標楷體;\">選擇性抑制劑及非選擇性</span>NSAIDs<span style=\"font-family:標楷體;\">之臨床試驗研究，發現使用該類藥品達三年，會增加嚴重心血管栓塞事件之風險，包括心肌梗塞和中風，且可能為致命的。惟依目前現有研究數據，無法證實各種</span>NSAIDs<span style=\"font-family:標楷體;\">藥品是否具有相似之心血管栓塞事件風險。且無論病人有無心血管疾病或相關危險因子，發生嚴重心血管栓塞事件之相對風險，具有相似程度的增加。但是，有心血管疾病或具相關危險因子者，因本身出現心臟病發作或中風的風險即較高，故使用該類藥品後發生嚴重心血管栓塞事件之絕對風險更高。另一些觀察性研究發現，剛開始使用該類藥品的幾周內，即可能出現嚴重心血管栓塞事件，而且隨著使用劑量增加，其心血管栓塞事件之風險亦隨之增加。</span></p><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">為減少該類藥品之心血管不良事件潛在風險，建議儘可能使用最短治療時間及最小有效劑量。且在用藥期間，醫療人員及病人應注意心血管不良事件之發生，即使在先前未曾出現心血管相關不良症狀。病人需要被告知嚴重心血管不良事件之症狀以及發生時之處理方式。</span></p><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\"><i class=\"active\">冠狀動脈繞道手術（</i></span><i class=\"active\">CABG</i><span style=\"font-family:標楷體;\"><i class=\"active\">）後：</i></span></p><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">兩項大型臨床試驗研究顯示，於冠狀動脈繞道手術後</span>10-14<span style=\"font-family:標楷體;\">天內使用</span>COX-2<span style=\"font-family:標楷體;\">選擇性抑制劑藥品，其發生心肌梗塞及中風的情形增加。因此，進行冠狀動脈繞道手術之後</span>14<span style=\"font-family:標楷體;\">天內禁用本藥。</span></p><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">最近發生心肌梗塞的病人：</span></p><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">觀察性研究顯示，在心肌梗塞後使用</span>NSAIDs<span style=\"font-family:標楷體;\">藥品，在用藥第一周時，出現再梗塞、心血管相關死亡及整體死亡率等情形皆增加。研究亦顯示，心肌梗塞後使用</span>NSAIDs<span style=\"font-family:標楷體;\">者，其第一年死亡率為</span>20/100<span style=\"font-family:標楷體;\">人</span>/<span style=\"font-family:標楷體;\">年，而未使用</span>NSAIDs<span style=\"font-family:標楷體;\">者之死亡率則為</span>12/100<span style=\"font-family:標楷體;\">人</span>/<span style=\"font-family:標楷體;\">年。雖然使用</span>NSAIDs<span style=\"font-family:標楷體;\">者第一年後之死亡率逐年下降，但其後</span> 4<span style=\"font-family:標楷體;\">年內之死亡率仍相對較高。</span></p><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">因此，應避免使用本藥品於最近曾發生心肌梗塞的病人，除非經評估使用藥品之效益大於再發生心血管栓塞事件之風險。若本藥品使用於近期發生心肌梗塞的病人，應嚴密監視是否出現心肌缺血之症狀。</span></p><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\"><i class=\"active\">心臟衰竭與水腫：</i></span></p><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">隨機分派研究結果顯示，使用</span>COX-2<span style=\"font-family:標楷體;\">選擇性抑制劑及非選擇性</span>NSAIDs<span style=\"font-family:標楷體;\">藥品治療的病人發生心臟衰竭住院的比例為安慰劑組的兩倍。且在觀察性研究亦發現，有心臟衰竭的病人使用該類藥品，其心肌梗塞、因為心臟衰竭住院及死亡等情形皆增加。</span></p><p><span style=\"font-family:標楷體;\">有些使用</span>NSAIDs<span style=\"font-family:標楷體;\">藥品的病人被觀察到有水分滯留及水腫等情形。因此使用本藥品可能會使一些藥品之心血管作用變得不明顯，例如</span>diuretics<span style=\"font-family:標楷體;\">、</span>ACE inhibitors<span style=\"font-family:標楷體;\">或</span>angiotensin receptor blockers <span style=\"font-family:標楷體;\">（</span>ARBs<span style=\"font-family:標楷體;\">）。</span></p><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">因此，應避免使用本藥品於嚴重心臟衰竭的病人，除非經評估使用之效益大於心臟衰竭惡化之風險。若本藥品使用於嚴重心臟衰竭的病人，應嚴密監視是否出現心臟衰竭惡化之症狀。</span></p><p style=\"text-align:justify;\">&nbsp;</p><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">有高血壓和</span>/<span style=\"font-family:標楷體;\">或輕至中度心衰竭病史的病人需適當監控與建議。有心臟疾病病史，尤其是曾經有過心臟衰竭的病人應特別注意，曾有使用</span>NSAIDs<span style=\"font-family:標楷體;\">藥品的病人被觀察到有體液滯留及水腫等情形，這可能使心臟衰竭的風險增加。</span></p><p style=\"text-align:justify;\">&nbsp;</p><p style=\"text-align:justify;\"><span style=\"color:black;font-family:標楷體;\">臨床試驗及藥物流行病學的資料指向服用</span><span style=\"color:black;\">NSAIDs</span><span style=\"color:black;font-family:標楷體;\">藥品（長期使用或服用高劑量藥品時）與動脈栓塞風險的些微增加有關（例如心肌梗塞或中風）。目前尚無法排除</span><span style=\"color:black;\">dexketoprofen</span><span style=\"color:black;font-family:標楷體;\">與此情況的關聯性。</span></p><p style=\"text-align:justify;\">&nbsp;</p><p style=\"text-align:justify;\"><span style=\"color:black;font-family:標楷體;\">因此，對於患有頑固性高血壓、充血性心衰竭、缺血性心臟病、</span><span style=\"background-color:white;color:black;font-family:標楷體;\">周邊動脈疾病和</span><span style=\"background-color:white;color:black;\">/</span><span style=\"background-color:white;color:black;font-family:標楷體;\">或腦血管疾病的病人，應謹慎評估後再使用</span><span style=\"color:black;\">dexketoprofen</span><span style=\"color:black;font-family:標楷體;\">。同樣的，對有心血管疾病的病人進行長期治療之前（例如高血壓、高血脂症、糖尿病、吸煙），也應謹慎評估後再使用。</span></p><p style=\"text-align:justify;\">&nbsp;</p><p style=\"text-align:justify;\"><span style=\"color:Black;font-family:標楷體;\">已經有報告指出，接受</span><span style=\"color:Black;\">dexketoprofen</span><span style=\"color:Black;font-family:標楷體;\">治療的病人曾有出現了</span><span style=\"color:Black;\"> Kounis&nbsp;</span><span style=\"color:Black;font-family:標楷體;\">綜合症。</span><span style=\"color:Black;\">Kounis&nbsp;</span><span style=\"color:Black;font-family:標楷體;\">綜合症被定義為由過敏或超敏反應引起的心血管症狀，伴隨冠狀動脈收縮，並有可能導致心肌梗塞。</span></p><p style=\"text-align:justify;\">&nbsp;</p><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">所有非選擇性非類固醇類消炎藥能抑制血小板凝集，並通過抑制前列腺素的合成，造成出血時間延長。因此，接受會干擾止血藥物（如</span>Warfarin<span style=\"font-family:標楷體;\">或其他</span><span style=\"color:black;\">coumarin</span><span style=\"font-family:標楷體;\">或</span>heparin<span style=\"font-family:標楷體;\">）治療的病人不建議接受</span><span style=\"color:black;\">dexketoprofen trometamol</span><span style=\"font-family:標楷體;\">治療（參見</span>7<span style=\"font-family:標楷體;\">節）。</span></p><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">年長病人較可能心血管功能受損（見</span>3<span style=\"font-family:標楷體;\">節）。</span></p><p style=\"text-align:justify;\">&nbsp;</p><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\"><strong><u>皮膚反應</u></strong></span></p><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">使用非類固醇類消炎藥曾報告極少數嚴重的皮膚不良反應，其中有些是致命的，包括剝脫性皮膚炎、</span><span style=\"color:black;\">Stevens-Johnson</span><span style=\"color:black;font-family:標楷體;\">症候群</span><span style=\"font-family:標楷體;\">、毒性表皮壞死溶解症。病人在治療過程的早期出現這些反應的風險最高，大多數反應發生於治療過程的第一個月內。應在首次出現皮疹、粘膜病變、或任何其他過敏徵象時停止克痛停。</span></p><p style=\"text-align:justify;\">&nbsp;</p><p><span style=\"font-family:標楷體;\"><strong><u>遮蔽受感染時症狀的顯現</u></strong></span></p><p style=\"text-align:justify;\">dexketoprofen<span style=\"font-family:標楷體;\">會遮蔽受感染時症狀的顯現，這可能延遲適當治療的時機而惡化感染的結果，這些現象曾見於細菌性社區型肺炎和細菌性水痘併發症。服用</span>dexketoprofen<span style=\"font-family:標楷體;\">以緩解感染造成的發燒及疼痛時，建議應監控受感染時的症狀。居家治療時，若病徵持續或惡化，應立即諮詢醫師。</span></p><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">特殊情況下，水痘可能導致嚴重皮膚和軟組織感染併發症，迄今仍不能排除非類固醇類消炎藥惡化此類感染；因此，建議感染水痘避免使用</span>dexketoprofen<span style=\"font-family:標楷體;\">。</span></p><p style=\"text-align:justify;\">&nbsp;</p><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\"><strong><u>其他資訊</u></strong></span></p><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">須特別注意下列病人：</span></p><p style=\"text-align:justify;\">-&nbsp;<span style=\"font-family:標楷體;\">先天性紫質類代謝疾病（如：急性間斷性紫質症）</span></p><p style=\"text-align:justify;\">-&nbsp;<span style=\"font-family:標楷體;\">脫水</span></p><p style=\"text-align:justify;\">-&nbsp;<span style=\"font-family:標楷體;\">剛接受大手術</span></p><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">若醫師評估需長期使用</span>dexketoprofen<span style=\"font-family:標楷體;\">治療，應定期檢查肝腎功能及血球數。</span></p><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">嚴重急性過敏反應（如過敏性休克）非常罕見。服用後，一旦出現嚴重急性過敏反應症狀，應立即停用克痛停。視不同症狀，任何醫療行為須由專業醫療人員執行。</span></p><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">氣喘病人合併患有慢性鼻炎、慢性鼻竇炎及</span>/<span style=\"font-family:標楷體;\">或鼻息肉者，相較於他人有較高機率會對乙醯水楊酸及</span>/<span style=\"font-family:標楷體;\">或非類固醇類消炎藥過敏，已有氣喘的病人應謹慎使用</span>dexketoprofen<span style=\"font-family:標楷體;\">。投予本品可能引起氣喘或支氣管痙攣，特別是過對乙醯水楊酸及</span>/<span style=\"font-family:標楷體;\">或非類固醇類消炎藥過敏的病人（見</span>4<span style=\"font-family:標楷體;\">節）。</span></p><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">對於造血功能疾病、全身性紅斑狼瘡或混合性結締組織疾病的病人，克痛停錠應謹慎使用。</span></p><p style=\"text-align:justify;\">&nbsp;</p><p style=\"margin-left:0cm;\"><span style=\"font-family:標楷體;\">本品每錠鈉含量低於</span>1 mmol<span style=\"font-family:標楷體;\">（</span>23 mg<span style=\"font-family:標楷體;\">），可視為不含鈉。</span></p><p style=\"text-align:justify;\">&nbsp;</p><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\"><strong><u>兒少族群</u></strong></span></p><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">兒童和青少年的安全使用尚未確立。</span></p>",
+          "search_text": "5.1\n警語/注意事項\n有過敏疾病病史的病人應謹慎使用。 克痛停應避免與其他非類固醇類消炎藥，包括選擇性cyclooxygenase-2抑制劑合併使用。 在最短的時間使用控制症狀的最低有效劑量（見3節，及以下關於胃腸道和心血管疾病的風險），可減少副作用。 懷孕30 週以上之孕婦使用非類固醇抗發炎藥 (NSAIDs)可能導致胎兒心臟導管過早閉合和肺動脈高壓，應避免使用。懷孕20週或以上之孕婦使用非類固醇抗發炎藥 (NSAIDs)可能導致胎兒腎臟功能不全(fetal renal dysfunction)、羊水過少(oligohydramnios)，甚至新生兒腎臟損傷 (renal impairment)。若醫療專業人員認為病人有必要於孕期20 至30 週時使用非類固醇抗發炎藥，則應限制以最低有效劑量及最短期間治療。若治療時間超過48 小時，醫療專業人員應考慮使用超音波監測羊水狀態。 胃腸道安全性 無論有無警示症狀或嚴重胃腸道事件的病史，使用非類固醇類消炎藥在治療期間的任何時間曾報告發生胃腸道出血、潰瘍或穿孔，可能致命。當接受克痛停 的病人發生胃腸道出血或潰瘍，應停止該藥物治療。 隨著非類固醇類消炎藥的劑量增高有潰瘍病史的病人，尤其併發出血或穿孔（見4節），及老年人，胃腸道出血、潰瘍或穿孔的風險升高。 老年人對非類固醇類消炎藥不良反應發生率較高，尤其是胃腸道出血和穿孔，可能致命（見3節）。這些病人應以最低劑量開始治療。 如同所有非類固醇類消炎藥，有食道炎，胃炎和/或消化性潰瘍病史的病人，應確保在開始服用dexketoprofen trometamol治療之前已完全治癒。有胃腸道症狀或胃腸道疾病史的病人應監測消化道疾病，尤其是胃腸道出血。 對有胃腸道疾病病史（潰瘍性結腸炎、Crohn’s疾病）的病人，非類固醇類消炎藥應謹慎使用，以免病況加劇（參見8節）。 對這些病人，以及需要併用低劑量acetylsalicylic acid或其他可能會增加胃腸道風險藥物的病人，應考慮合併使用保護劑（如misoprostol或質子幫浦抑制劑）治療（見下文第7節）。 具胃腸道不良反應病史的病人，尤其是老年人，應回報任何不尋常的腹部症狀（尤其是胃腸道出血），特別是在治療的初始階段。 應告知病人同時接受以下藥物治療可能增加潰瘍或出血的風險，如口服皮質類固醇、抗凝血劑（如Warfarin）、selective serotonin reuptake inhibitors（SSRIs）或抗血小板藥物（如acetylsalicylic acid）（見7節）。 腎臟安全性 腎功能不全病人應特別注意。這些病人使用非類固醇類消炎藥可能導致腎功能惡化，液體滯留及水腫。接受利尿劑治療或可能發生低血容量症病人也須特別注意，因為腎毒性的風險增加。治療期間應確保攝取足量水分，以避免脫水及連帶增加腎毒性。 如同所有非類固醇類消炎藥，會增加血漿尿素氮和肌酐。如同其他前列腺素合成抑制劑，會對腎臟系統造成不利影響，可能導致腎小球腎炎、間質性腎炎、腎乳頭壞死、腎病症候群和急性腎衰竭。 年長病人較可能腎功能受損（見3節）。 肝臟安全性 肝功能不全病人應特別注意。如同其他非類固醇類消炎藥，可能會導致肝臟指數短暫的小幅增加，以及SGOT與SGPT的顯著增加。若指數增加與藥物相關，則必須停止治療。 年長病人較可能肝功能受損（見3節）。 心血管和腦血管安全性 心血管栓塞事件： 依據多項COX-2選擇性抑制劑及非選擇性NSAIDs之臨床試驗研究，發現使用該類藥品達三年，會增加嚴重心血管栓塞事件之風險，包括心肌梗塞和中風，且可能為致命的。惟依目前現有研究數據，無法證實各種NSAIDs藥品是否具有相似之心血管栓塞事件風險。且無論病人有無心血管疾病或相關危險因子，發生嚴重心血管栓塞事件之相對風險，具有相似程度的增加。但是，有心血管疾病或具相關危險因子者，因本身出現心臟病發作或中風的風險即較高，故使用該類藥品後發生嚴重心血管栓塞事件之絕對風險更高。另一些觀察性研究發現，剛開始使用該類藥品的幾周內，即可能出現嚴重心血管栓塞事件，而且隨著使用劑量增加，其心血管栓塞事件之風險亦隨之增加。 為減少該類藥品之心血管不良事件潛在風險，建議儘可能使用最短治療時間及最小有效劑量。且在用藥期間，醫療人員及病人應注意心血管不良事件之發生，即使在先前未曾出現心血管相關不良症狀。病人需要被告知嚴重心血管不良事件之症狀以及發生時之處理方式。 冠狀動脈繞道手術（CABG）後： 兩項大型臨床試驗研究顯示，於冠狀動脈繞道手術後10-14天內使用COX-2選擇性抑制劑藥品，其發生心肌梗塞及中風的情形增加。因此，進行冠狀動脈繞道手術之後14天內禁用本藥。 最近發生心肌梗塞的病人： 觀察性研究顯示，在心肌梗塞後使用NSAIDs藥品，在用藥第一周時，出現再梗塞、心血管相關死亡及整體死亡率等情形皆增加。研究亦顯示，心肌梗塞後使用NSAIDs者，其第一年死亡率為20/100人/年，而未使用NSAIDs者之死亡率則為12/100人/年。雖然使用NSAIDs者第一年後之死亡率逐年下降，但其後 4年內之死亡率仍相對較高。 因此，應避免使用本藥品於最近曾發生心肌梗塞的病人，除非經評估使用藥品之效益大於再發生心血管栓塞事件之風險。若本藥品使用於近期發生心肌梗塞的病人，應嚴密監視是否出現心肌缺血之症狀。 心臟衰竭與水腫： 隨機分派研究結果顯示，使用COX-2選擇性抑制劑及非選擇性NSAIDs藥品治療的病人發生心臟衰竭住院的比例為安慰劑組的兩倍。且在觀察性研究亦發現，有心臟衰竭的病人使用該類藥品，其心肌梗塞、因為心臟衰竭住院及死亡等情形皆增加。 有些使用NSAIDs藥品的病人被觀察到有水分滯留及水腫等情形。因此使用本藥品可能會使一些藥品之心血管作用變得不明顯，例如diuretics、ACE inhibitors或angiotensin receptor blockers （ARBs）。 因此，應避免使用本藥品於嚴重心臟衰竭的病人，除非經評估使用之效益大於心臟衰竭惡化之風險。若本藥品使用於嚴重心臟衰竭的病人，應嚴密監視是否出現心臟衰竭惡化之症狀。 有高血壓和/或輕至中度心衰竭病史的病人需適當監控與建議。有心臟疾病病史，尤其是曾經有過心臟衰竭的病人應特別注意，曾有使用NSAIDs藥品的病人被觀察到有體液滯留及水腫等情形，這可能使心臟衰竭的風險增加。 臨床試驗及藥物流行病學的資料指向服用NSAIDs藥品（長期使用或服用高劑量藥品時）與動脈栓塞風險的些微增加有關（例如心肌梗塞或中風）。目前尚無法排除dexketoprofen與此情況的關聯性。 因此，對於患有頑固性高血壓、充血性心衰竭、缺血性心臟病、周邊動脈疾病和/或腦血管疾病的病人，應謹慎評估後再使用dexketoprofen。同樣的，對有心血管疾病的病人進行長期治療之前（例如高血壓、高血脂症、糖尿病、吸煙），也應謹慎評估後再使用。 已經有報告指出，接受dexketoprofen治療的病人曾有出現了 Kounis 綜合症。Kounis 綜合症被定義為由過敏或超敏反應引起的心血管症狀，伴隨冠狀動脈收縮，並有可能導致心肌梗塞。 所有非選擇性非類固醇類消炎藥能抑制血小板凝集，並通過抑制前列腺素的合成，造成出血時間延長。因此，接受會干擾止血藥物（如Warfarin或其他coumarin或heparin）治療的病人不建議接受dexketoprofen trometamol治療（參見7節）。 年長病人較可能心血管功能受損（見3節）。 皮膚反應 使用非類固醇類消炎藥曾報告極少數嚴重的皮膚不良反應，其中有些是致命的，包括剝脫性皮膚炎、Stevens-Johnson症候群、毒性表皮壞死溶解症。病人在治療過程的早期出現這些反應的風險最高，大多數反應發生於治療過程的第一個月內。應在首次出現皮疹、粘膜病變、或任何其他過敏徵象時停止克痛停。 遮蔽受感染時症狀的顯現 dexketoprofen會遮蔽受感染時症狀的顯現，這可能延遲適當治療的時機而惡化感染的結果，這些現象曾見於細菌性社區型肺炎和細菌性水痘併發症。服用dexketoprofen以緩解感染造成的發燒及疼痛時，建議應監控受感染時的症狀。居家治療時，若病徵持續或惡化，應立即諮詢醫師。 特殊情況下，水痘可能導致嚴重皮膚和軟組織感染併發症，迄今仍不能排除非類固醇類消炎藥惡化此類感染；因此，建議感染水痘避免使用dexketoprofen。 其他資訊 須特別注意下列病人： - 先天性紫質類代謝疾病（如：急性間斷性紫質症） - 脫水 - 剛接受大手術 若醫師評估需長期使用dexketoprofen治療，應定期檢查肝腎功能及血球數。 嚴重急性過敏反應（如過敏性休克）非常罕見。服用後，一旦出現嚴重急性過敏反應症狀，應立即停用克痛停。視不同症狀，任何醫療行為須由專業醫療人員執行。 氣喘病人合併患有慢性鼻炎、慢性鼻竇炎及/或鼻息肉者，相較於他人有較高機率會對乙醯水楊酸及/或非類固醇類消炎藥過敏，已有氣喘的病人應謹慎使用dexketoprofen。投予本品可能引起氣喘或支氣管痙攣，特別是過對乙醯水楊酸及/或非類固醇類消炎藥過敏的病人（見4節）。 對於造血功能疾病、全身性紅斑狼瘡或混合性結締組織疾病的病人，克痛停錠應謹慎使用。 本品每錠鈉含量低於1 mmol（23 mg），可視為不含鈉。 兒少族群 兒童和青少年的安全使用尚未確立。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.2",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.2",
+          "title": "藥物濫用及依賴性",
+          "title_html": "藥物濫用及依賴性",
+          "path": [
+            "警語及注意事項",
+            "藥物濫用及依賴性"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "5.2\n藥物濫用及依賴性",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.3",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.3",
+          "title": "操作機械能力",
+          "title_html": "操作機械能力",
+          "path": [
+            "警語及注意事項",
+            "操作機械能力"
+          ],
+          "content_text": "克痛停錠可能會導致非預期的症狀，包含頭暈、視覺模糊或嗜睡，駕駛及操作機械的能力可能會受此影響。",
+          "content_html": "<p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">克痛停錠可能會導致非預期的症狀，包含頭暈、視覺模糊或嗜睡，駕駛及操作機械的能力可能會受此影響。</span></p>",
+          "search_text": "5.3\n操作機械能力\n克痛停錠可能會導致非預期的症狀，包含頭暈、視覺模糊或嗜睡，駕駛及操作機械的能力可能會受此影響。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.4",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.4",
+          "title": "實驗室檢測",
+          "title_html": "實驗室檢測",
+          "path": [
+            "警語及注意事項",
+            "實驗室檢測"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "5.4\n實驗室檢測",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.5",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.5",
+          "title": "其他注意事項",
+          "title_html": "其他注意事項",
+          "path": [
+            "警語及注意事項",
+            "其他注意事項"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "5.5\n其他注意事項",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6",
+          "parent_id": null,
+          "level": 1,
+          "number": "6",
+          "title": "特殊族群注意事項",
+          "title_html": "特殊族群注意事項",
+          "path": [
+            "特殊族群注意事項"
+          ],
+          "content_text": "生育力、懷孕和哺乳 克痛停錠禁止於第三孕期和哺乳期間服用（見4節）。",
+          "content_html": "<p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\"><strong>生育力、懷孕和哺乳</strong></span></p><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">克痛停錠禁止於第三孕期和哺乳期間服用（見</span>4<span style=\"font-family:標楷體;\">節）。</span></p>",
+          "search_text": "6\n特殊族群注意事項\n生育力、懷孕和哺乳 克痛停錠禁止於第三孕期和哺乳期間服用（見4節）。",
+          "images": [],
+          "style": {
+            "border": true,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.1",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.1",
+          "title": "懷孕",
+          "title_html": "懷孕",
+          "path": [
+            "特殊族群注意事項",
+            "懷孕"
+          ],
+          "content_text": "抑制前列腺素合成可能會影響懷孕和/或胚胎/胎兒發育。部分流行病學研究數據顯示，在懷孕早期使用前列腺素合成酶抑制劑會提高流產、心臟畸形之風險。動物實驗已證實使用前列腺素合成酶抑制劑會導致著床前/後胚胎損失率及胚胎/胎兒致死率增加；此外，曾有動物實驗報告指出，於器官形成期使用前列腺素合成酶抑制劑之動物，其胚胎畸形 (包括心血管畸形)之發生率增加。然而，dexketoprofen trometamol的動物研究並未發現生殖毒性（見 10.3）。除非必要，在懷孕的第一和第二孕期，不應使用dexketoprofen trometamol。如果在嘗試受孕的女性，或第一和第二孕期的孕婦使用dexketoprofen trometamol，應盡可能降低劑量並縮短治療時間。 第三孕期，所有的前列腺素合成酶抑制劑可能對胎兒造成的風險： - 心肺毒性（過早閉合的動脈導管和肺動脈高壓）; - 腎功能不全，可能因羊水過少而腎功能衰竭； 在姙娠末期，對母親和新生兒可能的風險： - 即使劑量非常低，仍有可能發生抑制血小板凝集的作用，而導致出血時間延長； - 抑制子宮收縮，進而導致延遲生產或延長生產時間。",
+          "content_html": "<p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">抑制前列腺素合成可能會影響懷孕和/或胚胎/胎兒發育。部分流行病學研究數據顯示，在懷孕早期使用前列腺素合成酶抑制劑會提高流產、心臟畸形之風險。動物實驗已證實使用前列腺素合成酶抑制劑會導致著床前/後胚胎損失率及胚胎/胎兒致死率增加；此外，曾有動物實驗報告指出，於器官形成期使用前列腺素合成酶抑制劑之動物，其胚胎畸形 (包括心血管畸形)之發生率增加。然而，</span><span style=\"color:black;\">dexketoprofen trometamol</span><span style=\"font-family:標楷體;\">的動物研究並未發現生殖毒性（見 </span>10.3<span style=\"font-family:標楷體;\">）。除非必要，在懷孕的第一和第二孕期，不應使用</span><span style=\"color:black;\">dexketoprofen trometamol</span><span style=\"font-family:標楷體;\">。如果在嘗試受孕的女性，或第一和第二孕期的孕婦使用</span><span style=\"color:black;\">dexketoprofen trometamol</span><span style=\"font-family:標楷體;\">，應盡可能降低劑量並縮短治療時間。</span></p><p style=\"text-align:justify;\">&nbsp;</p><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">第三孕期，所有的前列腺素合成酶抑制劑可能對胎兒造成的風險：</span></p><p style=\"text-align:justify;\">-&nbsp;<span style=\"font-family:標楷體;\">心肺毒性（過早閉合的動脈導管和肺動脈高壓）</span>;</p><p style=\"text-align:justify;\">-&nbsp;<span style=\"font-family:標楷體;\">腎功能不全，可能因羊水過少而腎功能衰竭；</span></p><p style=\"margin-left:28.0pt;text-align:justify;\">&nbsp;</p><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">在姙娠末期，對母親和新生兒可能的風險：</span></p><p style=\"text-align:justify;\">-&nbsp;<span style=\"font-family:標楷體;\">即使劑量非常低，仍有可能發生抑制血小板凝集的作用，而導致出血時間延長；</span></p><p style=\"text-align:justify;\">-&nbsp;<span style=\"font-family:標楷體;\">抑制子宮收縮，進而導致延遲生產或延長生產時間。</span></p>",
+          "search_text": "6.1\n懷孕\n抑制前列腺素合成可能會影響懷孕和/或胚胎/胎兒發育。部分流行病學研究數據顯示，在懷孕早期使用前列腺素合成酶抑制劑會提高流產、心臟畸形之風險。動物實驗已證實使用前列腺素合成酶抑制劑會導致著床前/後胚胎損失率及胚胎/胎兒致死率增加；此外，曾有動物實驗報告指出，於器官形成期使用前列腺素合成酶抑制劑之動物，其胚胎畸形 (包括心血管畸形)之發生率增加。然而，dexketoprofen trometamol的動物研究並未發現生殖毒性（見 10.3）。除非必要，在懷孕的第一和第二孕期，不應使用dexketoprofen trometamol。如果在嘗試受孕的女性，或第一和第二孕期的孕婦使用dexketoprofen trometamol，應盡可能降低劑量並縮短治療時間。 第三孕期，所有的前列腺素合成酶抑制劑可能對胎兒造成的風險： - 心肺毒性（過早閉合的動脈導管和肺動脈高壓）; - 腎功能不全，可能因羊水過少而腎功能衰竭； 在姙娠末期，對母親和新生兒可能的風險： - 即使劑量非常低，仍有可能發生抑制血小板凝集的作用，而導致出血時間延長； - 抑制子宮收縮，進而導致延遲生產或延長生產時間。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.2",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.2",
+          "title": "哺乳",
+          "title_html": "哺乳",
+          "path": [
+            "特殊族群注意事項",
+            "哺乳"
+          ],
+          "content_text": "尚未證明dexketoprofen是否會從母乳中排出。哺乳時不建議使用此藥品（詳閱4節）。",
+          "content_html": "<p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">尚未證明</span><span style=\"color:black;\">dexketoprofen</span><span style=\"font-family:標楷體;\">是否會從母乳中排出。哺乳時不建議使用此藥品（詳閱</span>4<span style=\"font-family:標楷體;\">節）。</span></p>",
+          "search_text": "6.2\n哺乳\n尚未證明dexketoprofen是否會從母乳中排出。哺乳時不建議使用此藥品（詳閱4節）。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.3",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.3",
+          "title": "有生育能力的女性與男性",
+          "title_html": "有生育能力的女性與男性",
+          "path": [
+            "特殊族群注意事項",
+            "有生育能力的女性與男性"
+          ],
+          "content_text": "與其他非類固醇類消炎藥一樣，使用dexketoprofen trometamol可能會損害女性的生育，不建議使用於想要懷孕的婦女。在那些有懷孕困難或正在接受不孕檢測的婦女，應考慮停用dexketoprofen trometamol。",
+          "content_html": "<p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">與其他非類固醇類消炎藥一樣，使用</span><span style=\"color:black;\">dexketoprofen trometamol</span><span style=\"font-family:標楷體;\">可能會損害女性的生育，不建議使用於想要懷孕的婦女。在那些有懷孕困難或正在接受不孕檢測的婦女，應考慮停用</span><span style=\"color:black;\">dexketoprofen trometamol</span><span style=\"font-family:標楷體;\">。</span></p>",
+          "search_text": "6.3\n有生育能力的女性與男性\n與其他非類固醇類消炎藥一樣，使用dexketoprofen trometamol可能會損害女性的生育，不建議使用於想要懷孕的婦女。在那些有懷孕困難或正在接受不孕檢測的婦女，應考慮停用dexketoprofen trometamol。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.4",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.4",
+          "title": "小兒",
+          "title_html": "小兒",
+          "path": [
+            "特殊族群注意事項",
+            "小兒"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "6.4\n小兒",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.5",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.5",
+          "title": "老年人",
+          "title_html": "老年人",
+          "path": [
+            "特殊族群注意事項",
+            "老年人"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "6.5\n老年人",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.6",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.6",
+          "title": "肝功能不全",
+          "title_html": "肝功能不全",
+          "path": [
+            "特殊族群注意事項",
+            "肝功能不全"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "6.6\n肝功能不全",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.7",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.7",
+          "title": "腎功能不全",
+          "title_html": "腎功能不全",
+          "path": [
+            "特殊族群注意事項",
+            "腎功能不全"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "6.7\n腎功能不全",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.8",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.8",
+          "title": "其他族群",
+          "title_html": "其他族群",
+          "path": [
+            "特殊族群注意事項",
+            "其他族群"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "6.8\n其他族群",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "7",
+          "parent_id": null,
+          "level": 1,
+          "number": "7",
+          "title": "交互作用",
+          "title_html": "交互作用",
+          "path": [
+            "交互作用"
+          ],
+          "content_text": "非類固醇類消炎藥一般具有以下的交互作用： 不建議一同使用的藥品： 與其他非類固醇類消炎藥，包括（COX-2選擇性抑制劑及高劑量的水楊酸（大於或等於3克/天）：同時服用幾種非固醇類消炎藥，協同作用可能會增加胃腸道潰瘍和出血的風險。 抗凝血藥：非類固醇類消炎藥可能會增強抗凝血劑（如warfarin）的效果（見5節），起因為Dexketoprofen的高血漿蛋白結合作用、抑制血小板功能以及對胃十二指腸黏膜的損害。如果無法避免一同使用，應密切的進行臨床觀察和監測抗凝血數值。 Heparin：增加出血的危險（起因於抑制血小板功能和對胃十二指腸黏膜的損害）。如果無法避免一同使用，應密切的進行臨床觀察和監測抗凝血數值。 固醇類藥：增加胃腸道潰瘍或出血的危險性（見5節）。 鋰鹽製劑（於部分非類固醇類消炎藥）：非類固醇類消炎藥增加血中鋰鹽濃度，而達到鋰鹽中毒數值（因減少腎的鋰鹽排泄）。因此在Dexketoprofen使用初期、調整、和停止治療期間均應予以監控鋰鹽血中濃度。 高劑量Methotrexate（15毫克/週或更多），一般而言，抗發炎藥物會減少Methotrexate腎排除而增加其血液毒性。 Hydantoines和sulphonamides：這些藥的毒副作用可能會增加。 藥品一同使用需注意事項： 利尿劑、ACE抑制劑、aminoglycosides抗生素和angiotensin II受體抑制劑：Dexketoprofen會減低利尿劑和降壓藥的效果。在一些腎功能不全的病人（如脫水病人或腎功能不全的老年病人），與cyclooxygenase抑制劑、ACE抑制劑、angiotensin II受體抑制劑、aminoglycosides抗生素合用可能會導致更嚴重的腎功能不全，通常為可逆的。在Dexketoprofen和利尿劑聯合處方的情況下，必須確保病人充分補充水份，並在治療開始時便監測腎功能（見5節特別警告和使用時的特殊注意）。 低劑量使用Methotrexate（低於15毫克/週）：一般而言會由於抗發炎藥物致使Methotrexate腎排除減少而增加其血液毒性。一同用藥開始幾週應每週監測血球數量。加強監視是否有輕度腎功能不全情況，老年人亦然。 Pentoxyfilline：增加出血風險。應增加臨床監測和檢查出血時間的次數。 Zidovudine：使用非類固醇類消炎藥一周後，對網織紅血球的作用導致紅血球毒性及嚴重貧血的風險增加。開始使用非類固醇類消炎藥治療一到兩週後，檢查全血數目和網織紅血球數目。 Sulfonylureas類藥物：非類固醇類消炎藥藉由轉移血漿蛋白結合位點，使Sulfonylureas類藥物的降血糖效果增加。 藥物組合需要考慮到： Beta-blockers：與非類固醇類消炎藥治療，其降壓效果可能由於抑制前列腺素合成而減少。 Cyclosporin和tacrolimus：腎毒性可能由於非類固醇類消炎藥加強腎前列腺素介導作用影響而增加。一同使用治療期間，必須檢測腎功能。 Thrombolytics：增加出血的風險。 抗血小板藥物和SSRIs：增加胃腸道出血的風險（見5節）。 Probenecid：dexketoprofen的血藥濃度可能會增加，這種交互作用可能是由於抑制腎小管分泌葡糖苷酸共軛的機制，此時需要調整Dexketoprofen的劑量。 Cardiac glycosides：非類固醇類消炎藥可能會增加血漿glycoside的濃度。 Mifepristone：理論上，前列腺素合成酶抑制劑具改變Mifepristone的療效的風險。然而，有限的資料顯示，服用前列腺素當日併用非類固醇抗發炎藥並不會使mifepristone或前列腺素對子宮頸擴張或子宮收縮造成不利的影響，且不會降低藥物終止妊娠的效果。 Quinolone抗生素：動物實驗數據表明，高劑量Quinolone類藥物與非類固醇類消炎藥相結合，可能會提高抽搐發生的風險。 Tenofovir：併用非類固醇類消炎藥物，可能增加血漿尿素氮及肌氯酸肝，應監測腎功能，以控制對腎功能可能造成的協同影響。 Deferasirox：併用非類固醇類消炎藥，可能增加胃腸道毒性的風險。合併使用deferasirox時，須密切監測。 Pemetrexed：併用非類固醇類消炎藥，可能降低pemetrexed排除率，因此須審慎使用較高劑量的非類固醇類消炎藥。輕度至中度腎功能不全病人（肌酸酐清除率45至79ml/min），在使用pemetrexed的前後2天，應避免使用非類固醇類消炎藥。",
+          "content_html": "<p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">非類固醇類消炎藥一般具有以下的交互作用：</span></p><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">不建議一同使用的藥品：</span></p><ul><li style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">與其他非類固醇類消炎藥，包括（</span>COX-2<span style=\"font-family:標楷體;\">選擇性抑制劑及高劑量的水楊酸（大於或等於</span>3<span style=\"font-family:標楷體;\">克</span>/<span style=\"font-family:標楷體;\">天）：同時服用幾種非固醇類消炎藥，協同作用可能會增加胃腸道潰瘍和出血的風險。</span></li><li style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">抗凝血藥：非類固醇類消炎藥可能會增強抗凝血劑（如</span><span style=\"color:black;\">warfarin</span><span style=\"font-family:標楷體;\">）的效果（見</span>5<span style=\"font-family:標楷體;\">節），起因為</span><span style=\"color:black;\">Dexketoprofen</span><span style=\"font-family:標楷體;\">的高血漿蛋白結合作用、抑制血小板功能以及對胃十二指腸黏膜的損害。如果無法避免一同使用，應密切的進行臨床觀察和監測抗凝血數值。</span></li><li style=\"text-align:justify;\">Heparin<span style=\"font-family:標楷體;\">：增加出血的危險（起因於抑制血小板功能和對胃十二指腸黏膜的損害）。如果無法避免一同使用，應密切的進行臨床觀察和監測抗凝血數值。</span></li><li style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">固醇類藥：增加胃腸道潰瘍或出血的危險性（見</span>5<span style=\"font-family:標楷體;\">節）。</span></li><li style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">鋰鹽製劑（於部分非類固醇類消炎藥）：非類固醇類消炎藥增加血中鋰鹽濃度，而達到鋰鹽中毒數值（因減少腎的鋰鹽排泄）。因此在</span>Dexketoprofen<span style=\"font-family:標楷體;\">使用初期、調整、和停止治療期間均應予以監控鋰鹽血中濃度。</span></li><li style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">高劑量</span><span style=\"color:black;\">Methotrexate</span><span style=\"font-family:標楷體;\">（</span>15<span style=\"font-family:標楷體;\">毫克</span>/<span style=\"font-family:標楷體;\">週或更多），一般而言，抗發炎藥物會減少</span><span style=\"color:black;\">Methotrexate</span><span style=\"font-family:標楷體;\">腎排除而增加</span><span style=\"color:black;font-family:標楷體;\">其</span><span style=\"font-family:標楷體;\">血液毒性。</span></li><li style=\"text-align:justify;\"><span style=\"color:black;\">Hydantoines</span><span style=\"color:black;font-family:標楷體;\">和</span><span style=\"color:black;\">sulphonamides</span><span style=\"font-family:標楷體;\">：這些藥的毒副作用可能會增加。</span></li></ul><p style=\"text-align:justify;\">&nbsp;</p><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">藥品一同使用需注意事項：</span></p><ul><li style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">利尿劑、</span>ACE<span style=\"font-family:標楷體;\">抑制劑、</span><span style=\"color:black;\">aminoglycosides</span><span style=\"font-family:標楷體;\">抗生素和</span><span style=\"color:black;\">angiotensin II</span><span style=\"color:black;font-family:標楷體;\">受體</span><span style=\"font-family:標楷體;\">抑制劑：</span><span style=\"color:black;\">Dexketoprofen</span><span style=\"font-family:標楷體;\">會減低利尿劑和降壓藥的效果。在一些腎功能不全的病人（如脫水病人或腎功能不全的老年病人），與</span><span style=\"color:black;\">cyclooxygenase</span><span style=\"font-family:標楷體;\">抑制劑、</span>ACE<span style=\"font-family:標楷體;\">抑制劑、</span><span style=\"color:black;\">angiotensin II</span><span style=\"color:black;font-family:標楷體;\">受體</span><span style=\"font-family:標楷體;\">抑制劑、</span><span style=\"color:black;\">aminoglycosides</span><span style=\"font-family:標楷體;\">抗生素合用可能會導致更嚴重的腎功能不全，通常為可逆的。在</span><span style=\"color:black;\">Dexketoprofen</span><span style=\"font-family:標楷體;\">和利尿劑聯合處方的情況下，必須確保病人充分補充水份，並在治療開始時便監測腎功能（見</span>5<span style=\"font-family:標楷體;\">節特別警告和使用時的特殊注意）。</span></li><li style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">低劑量使用</span><span style=\"color:black;\">Methotrexate</span><span style=\"font-family:標楷體;\">（低於</span>15<span style=\"font-family:標楷體;\">毫克</span>/<span style=\"font-family:標楷體;\">週）：一般而言會由於抗發炎藥物致使</span><span style=\"color:black;\">Methotrexate</span><span style=\"font-family:標楷體;\">腎排除減少而增加</span><span style=\"color:black;font-family:標楷體;\">其</span><span style=\"font-family:標楷體;\">血液毒性。一同用藥開始幾週應每週監測血球數量。加強監視是否有輕度腎功能不全情況，老年人亦然。</span></li><li style=\"text-align:justify;\"><span style=\"color:black;\">Pentoxyfilline</span><span style=\"font-family:標楷體;\">：增加出血風險。應增加臨床監測和檢查出血時間的次數。</span></li><li style=\"text-align:justify;\"><span style=\"color:black;\">Zidovudine</span><span style=\"font-family:標楷體;\">：使用非類固醇類消炎藥一周後，對網織紅血球的作用導致紅血球毒性及嚴重貧血的風險增加。開始使用非類固醇類消炎藥治療一到兩週後，檢查全血數目和網織紅血球數目。</span></li><li style=\"text-align:justify;\"><span style=\"color:black;\">Sulfonylureas</span><span style=\"font-family:標楷體;\">類藥物：非類固醇類消炎藥藉由轉移血漿蛋白結合位點，使</span><span style=\"color:black;\">Sulfonylureas</span><span style=\"font-family:標楷體;\">類藥物的降血糖效果增加。</span></li></ul><p style=\"text-align:justify;\">&nbsp;</p><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">藥物組合需要考慮到：</span></p><ul><li style=\"text-align:justify;\"><span style=\"color:black;\">Beta-blockers</span><span style=\"font-family:標楷體;\">：與非類固醇類消炎藥治療，其降壓效果可能由於抑制前列腺素合成而減少。</span></li><li style=\"text-align:justify;\"><span style=\"color:black;\">Cyclosporin</span><span style=\"color:black;font-family:標楷體;\">和</span><span style=\"color:black;\">tacrolimus</span><span style=\"font-family:標楷體;\">：腎毒性可能由於非類固醇類消炎藥加強腎前列腺素介導作用影響而增加。一同使用治療期間，必須檢測腎功能。</span></li><li style=\"text-align:justify;\"><span style=\"color:black;\">Thrombolytics</span><span style=\"font-family:標楷體;\">：增加出血的風險。</span></li><li style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">抗血小板藥物和</span>SSRIs<span style=\"font-family:標楷體;\">：增加胃腸道出血的風險（見</span>5<span style=\"font-family:標楷體;\">節）。</span></li><li style=\"text-align:justify;\"><span style=\"color:black;\">Probenecid</span><span style=\"font-family:標楷體;\">：</span><span style=\"color:black;\">dexketoprofen</span><span style=\"font-family:標楷體;\">的血藥濃度可能會增加，這種交互作用可能是由於抑制腎小管分泌葡糖苷酸共軛的機制，此時需要調整</span>Dexketoprofen<span style=\"font-family:標楷體;\">的劑量。</span></li><li style=\"text-align:justify;\"><span style=\"color:black;\">Cardiac glycosides</span><span style=\"font-family:標楷體;\">：非類固醇類消炎藥可能會增加血漿</span><span style=\"color:black;\">glycoside</span><span style=\"font-family:標楷體;\">的濃度。</span></li><li style=\"text-align:justify;\"><span style=\"color:black;\">Mifepristone</span><span style=\"font-family:標楷體;\">：理論上，前列腺素合成酶抑制劑具改變</span><span style=\"color:black;\">Mifepristone</span><span style=\"font-family:標楷體;\">的療效的風險。然而，有限的資料顯示，服用前列腺素當日併用非類固醇抗發炎藥並不會使</span>mifepristone<span style=\"font-family:標楷體;\">或前列腺素對子宮頸擴張或子宮收縮造成不利的影響，且不會降低藥物終止妊娠的效果。</span></li><li style=\"text-align:justify;\"><span style=\"color:black;\">Quinolone</span><span style=\"font-family:標楷體;\">抗生素：動物實驗數據表明，高劑量</span><span style=\"color:black;\">Quinolone</span><span style=\"font-family:標楷體;\">類藥物與非類固醇類消炎藥相結合，可能會提高抽搐發生的風險。</span></li><li style=\"text-align:justify;\"><span style=\"color:black;\">Tenofovir</span><span style=\"color:#0A0A0A;font-family:標楷體;\">：併用非類固醇類消炎藥物，可能增加血漿尿素氮及肌氯酸肝，應監測腎功</span><span style=\"color:#202020;font-family:標楷體;\">能，以控制對腎功能可能造成的協同影響。</span></li><li style=\"text-align:justify;\"><span style=\"color:black;\">Deferasirox</span><span style=\"color:#0A0A0A;font-family:標楷體;\">：併用非類固醇類消炎藥，可能增加胃腸道毒性的風險。合併使用</span><span style=\"color:black;\">deferasirox</span><span style=\"color:#0A0A0A;font-family:標楷體;\">時，須密切監測。</span></li><li style=\"text-align:justify;\"><span style=\"color:black;\">Pemetrexed</span><span style=\"color:#0A0A0A;font-family:標楷體;\">：併用非類固醇類消炎藥，可能降低</span><span style=\"color:black;\">pemetrexed</span><span style=\"color:#0A0A0A;font-family:標楷體;\">排除率，因此須審</span><span style=\"color:#202020;font-family:標楷體;\">慎使用較高劑量的非類固醇類消炎藥。輕度至中度腎功能不全病人（肌酸酐清除率</span><span style=\"color:#0A0A0A;\">45</span><span style=\"color:#0A0A0A;font-family:標楷體;\">至</span><span style=\"color:#0A0A0A;\">79ml/min</span><span style=\"color:#0A0A0A;font-family:標楷體;\">），在使用</span><span style=\"color:black;\">pemetrexed</span><span style=\"color:#0A0A0A;font-family:標楷體;\">的前後</span><span style=\"color:#0A0A0A;\">2</span><span style=\"color:#0A0A0A;font-family:標楷體;\">天，應避免使用非類固醇類消</span><span style=\"color:#202020;font-family:標楷體;\">炎藥。</span></li></ul>",
+          "search_text": "7\n交互作用\n非類固醇類消炎藥一般具有以下的交互作用： 不建議一同使用的藥品： 與其他非類固醇類消炎藥，包括（COX-2選擇性抑制劑及高劑量的水楊酸（大於或等於3克/天）：同時服用幾種非固醇類消炎藥，協同作用可能會增加胃腸道潰瘍和出血的風險。 抗凝血藥：非類固醇類消炎藥可能會增強抗凝血劑（如warfarin）的效果（見5節），起因為Dexketoprofen的高血漿蛋白結合作用、抑制血小板功能以及對胃十二指腸黏膜的損害。如果無法避免一同使用，應密切的進行臨床觀察和監測抗凝血數值。 Heparin：增加出血的危險（起因於抑制血小板功能和對胃十二指腸黏膜的損害）。如果無法避免一同使用，應密切的進行臨床觀察和監測抗凝血數值。 固醇類藥：增加胃腸道潰瘍或出血的危險性（見5節）。 鋰鹽製劑（於部分非類固醇類消炎藥）：非類固醇類消炎藥增加血中鋰鹽濃度，而達到鋰鹽中毒數值（因減少腎的鋰鹽排泄）。因此在Dexketoprofen使用初期、調整、和停止治療期間均應予以監控鋰鹽血中濃度。 高劑量Methotrexate（15毫克/週或更多），一般而言，抗發炎藥物會減少Methotrexate腎排除而增加其血液毒性。 Hydantoines和sulphonamides：這些藥的毒副作用可能會增加。 藥品一同使用需注意事項： 利尿劑、ACE抑制劑、aminoglycosides抗生素和angiotensin II受體抑制劑：Dexketoprofen會減低利尿劑和降壓藥的效果。在一些腎功能不全的病人（如脫水病人或腎功能不全的老年病人），與cyclooxygenase抑制劑、ACE抑制劑、angiotensin II受體抑制劑、aminoglycosides抗生素合用可能會導致更嚴重的腎功能不全，通常為可逆的。在Dexketoprofen和利尿劑聯合處方的情況下，必須確保病人充分補充水份，並在治療開始時便監測腎功能（見5節特別警告和使用時的特殊注意）。 低劑量使用Methotrexate（低於15毫克/週）：一般而言會由於抗發炎藥物致使Methotrexate腎排除減少而增加其血液毒性。一同用藥開始幾週應每週監測血球數量。加強監視是否有輕度腎功能不全情況，老年人亦然。 Pentoxyfilline：增加出血風險。應增加臨床監測和檢查出血時間的次數。 Zidovudine：使用非類固醇類消炎藥一周後，對網織紅血球的作用導致紅血球毒性及嚴重貧血的風險增加。開始使用非類固醇類消炎藥治療一到兩週後，檢查全血數目和網織紅血球數目。 Sulfonylureas類藥物：非類固醇類消炎藥藉由轉移血漿蛋白結合位點，使Sulfonylureas類藥物的降血糖效果增加。 藥物組合需要考慮到： Beta-blockers：與非類固醇類消炎藥治療，其降壓效果可能由於抑制前列腺素合成而減少。 Cyclosporin和tacrolimus：腎毒性可能由於非類固醇類消炎藥加強腎前列腺素介導作用影響而增加。一同使用治療期間，必須檢測腎功能。 Thrombolytics：增加出血的風險。 抗血小板藥物和SSRIs：增加胃腸道出血的風險（見5節）。 Probenecid：dexketoprofen的血藥濃度可能會增加，這種交互作用可能是由於抑制腎小管分泌葡糖苷酸共軛的機制，此時需要調整Dexketoprofen的劑量。 Cardiac glycosides：非類固醇類消炎藥可能會增加血漿glycoside的濃度。 Mifepristone：理論上，前列腺素合成酶抑制劑具改變Mifepristone的療效的風險。然而，有限的資料顯示，服用前列腺素當日併用非類固醇抗發炎藥並不會使mifepristone或前列腺素對子宮頸擴張或子宮收縮造成不利的影響，且不會降低藥物終止妊娠的效果。 Quinolone抗生素：動物實驗數據表明，高劑量Quinolone類藥物與非類固醇類消炎藥相結合，可能會提高抽搐發生的風險。 Tenofovir：併用非類固醇類消炎藥物，可能增加血漿尿素氮及肌氯酸肝，應監測腎功能，以控制對腎功能可能造成的協同影響。 Deferasirox：併用非類固醇類消炎藥，可能增加胃腸道毒性的風險。合併使用deferasirox時，須密切監測。 Pemetrexed：併用非類固醇類消炎藥，可能降低pemetrexed排除率，因此須審慎使用較高劑量的非類固醇類消炎藥。輕度至中度腎功能不全病人（肌酸酐清除率45至79ml/min），在使用pemetrexed的前後2天，應避免使用非類固醇類消炎藥。",
+          "images": [],
+          "style": {
+            "border": true,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "8",
+          "parent_id": null,
+          "level": 1,
+          "number": "8",
+          "title": "副作用/不良反應",
+          "title_html": "副作用/不良反應",
+          "path": [
+            "副作用/不良反應"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "8\n副作用/不良反應",
+          "images": [],
+          "style": {
+            "border": true,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "8.1",
+          "parent_id": "8",
+          "level": 2,
+          "number": "8.1",
+          "title": "臨床重要副作用/不良反應",
+          "title_html": "臨床重要副作用/不良反應",
+          "path": [
+            "副作用/不良反應",
+            "臨床重要副作用/不良反應"
+          ],
+          "content_text": "針對在臨​​床試驗中，報告可能與dexketoprofen相關的不良反應，以及克痛停錠上市後報導的不良反應表列如下，按系統器官分類及發生頻率排列： 系統器官分類 常見 （≥1/100至<1/10） 不常見 （≥1/1,000至<1/100） 罕見 （≥1/10,000至<1/1,000） 非常罕見 （<1/10,000） 未知（無法根據現有數據估算） 血液和淋巴系統疾患 嗜中性白血球減少症、血小板減少 --- 免疫系統疾患 喉頭水腫 過敏性反應，包括過敏性休克 --- 代謝和營養疾患 厭食 --- 精神疾患 失眠、焦慮 --- 神經系統疾患 頭痛、頭暈、嗜睡 感覺異常、暈厥 --- 眼科疾患 視力模糊 --- 耳朵和內耳疾患 眩暈 耳鳴 --- 心臟疾患 心悸 心跳過速 Kounis 綜合症 血管疾患 發紅 高血壓 低血壓 --- 呼吸、胸腔和縱隔疾病 呼吸徐緩 支氣管痙攣、呼吸困難 --- 胃腸疾患 噁心和/或嘔吐、腹痛、腹瀉、消化不良 胃炎、便秘、口乾、胃腸脹氣 消化性潰瘍、消化性潰瘍出血或消化性潰瘍穿孔（見5節） 胰臟炎 --- 肝膽疾患 肝炎、肝細胞損傷 --- 皮膚和皮下組織 皮疹 蕁麻疹、痤瘡、出汗增多 Stevens Johnson症候群、毒性表皮壞死溶解症（Lyell's症候群）、血管水腫、臉部水腫、光敏感反應、瘙癢 固定型藥物疹 肌肉骨骼和結締組織疾患 背部疼痛 --- 腎臟和泌尿系統疾患 急性腎衰竭、多尿症 腎炎或腎病綜合病徵 --- 生殖系統和乳腺疾患 月經異常、前列腺疾病 --- 一般疾病和投藥部位 疲勞、疼痛、乏力、寒顫、全身乏力 周邊水腫 --- 檢驗 肝功能測試異常 --- 胃腸道反應：最常觀察到的不良反應發生於胃腸道。如消化性潰瘍、穿孔或胃腸道出血，有時甚至致命，尤其是老年人（參見5節）。使用後曾報告噁心、嘔吐、腹瀉、脹氣、便秘、消化不良、腹痛、黑便、吐血、口腔潰瘍、結腸炎和Crohn’s疾病的惡化（見5節特別警告和使用時的注意事項）較不常觀察到胃炎。 使用非類固醇類消炎藥治療曾報告水腫、高血壓和心衰竭。 與其他非類固醇類消炎藥一樣，可能出現以下不良反應，如無菌性腦膜炎，這主要可能發生於全身性紅斑狼瘡或混合性結締組織疾病的病人；血液學反應（紫斑、再生不良性和溶血性貧血以及罕見的顆粒性白血球缺乏症和髓質發育不良）。 大皰性反應，包括Stevens Johnson症候群和毒性表皮壞死溶解症（非常罕見）。 臨床試驗和流行病學數據表明，一些非類固醇類消炎藥的使用（尤其是在高劑量和長期治療），與動脈血栓（如心肌梗死或中風）的風險小幅增加相關（見5節）。 疑似不良反應通報 上市後不良反應通報很重要，此舉能持續監控藥物的療效與風險平衡，專業醫療人員應向不良反應通報中心通報任何疑似不良反應。",
+          "content_html": "<p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">針對在臨</span>​​<span style=\"font-family:標楷體;\">床試驗中，報告可能與</span><span style=\"color:black;\">dexketoprofen</span><span style=\"font-family:標楷體;\">相關的不良反應，以及克痛停錠上市後報導的不良反應表列如下，按系統器官分類及發生頻率排列：</span></p><figure class=\"table\" style=\"width:97.86%;\"><table style=\"border-color:Black;border-style:solid;\"><tbody><tr><td style=\"border-color:Black;border-style:solid;padding:0cm 3.5pt;\"><p style=\"margin-left:3.6pt;text-align:justify;\"><span style=\"font-family:標楷體;\">系統器官分類</span></p></td><td style=\"border-color:Black;border-style:solid;padding:0cm 3.5pt;\"><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">常見</span></p><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">（≥</span><span style=\"color:black;\"><strong>1/100</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>至</strong></span><span style=\"color:black;\"><strong>&lt;1/10</strong></span><span style=\"font-family:標楷體;\">）</span></p></td><td style=\"border-color:Black;border-style:solid;padding:0cm 3.5pt;\"><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">不常見</span></p><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">（≥</span><span style=\"color:black;\"><strong>1/1,000</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>至</strong></span><span style=\"color:black;\"><strong>&lt;1/100</strong></span><span style=\"font-family:標楷體;\">）</span></p></td><td style=\"border-color:Black;border-style:solid;padding:0cm 3.5pt;\"><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">罕見</span></p><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">（≥</span><span style=\"color:black;\"><strong>1/10,000</strong></span><span style=\"color:black;font-family:標楷體;\"><strong>至</strong></span><span style=\"color:black;\"><strong>&lt;1/1,000</strong></span><span style=\"font-family:標楷體;\">）</span></p></td><td style=\"border-color:Black;border-style:solid;padding:0cm 3.5pt;\"><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">非常罕見</span></p><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">（</span><span style=\"color:black;\"><strong>&lt;1/10,000</strong></span><span style=\"font-family:標楷體;\">）</span></p></td><td style=\"border-color:Black;border-style:solid;\">未知（無法根據現有數據估算）</td></tr><tr><td style=\"border-color:Black;border-style:solid;padding:0cm 3.5pt;vertical-align:top;width:18.64%;\"><p style=\"margin-left:3.6pt;text-align:justify;\"><span style=\"font-family:標楷體;\">血液和淋巴系統疾患</span></p></td><td style=\"border-bottom-width:1.0pt;border-color:Black;border-right-width:1.0pt;border-style:solid;padding:0cm 3.5pt;vertical-align:top;width:17.72%;\"><p style=\"text-align:justify;\">&nbsp;</p></td><td style=\"border-bottom-width:1.0pt;border-color:Black;border-right-width:1.0pt;border-style:solid;padding:0cm 3.5pt;vertical-align:top;width:17.72%;\"><p style=\"text-align:justify;\">&nbsp;</p></td><td style=\"border-bottom-width:1.0pt;border-color:Black;border-right-width:1.0pt;border-style:solid;padding:0cm 3.5pt;vertical-align:top;width:17.72%;\"><p style=\"text-align:justify;\">&nbsp;</p></td><td style=\"border-bottom-width:1.0pt;border-color:Black;border-right-width:1.0pt;border-style:solid;padding:0cm 3.5pt;vertical-align:top;width:28.2%;\"><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">嗜中性白血球減少症、血小板減少</span></p></td><td style=\"border-color:Black;border-style:solid;width:17.72%;\">---</td></tr><tr><td style=\"border-color:Black;border-style:solid;padding:0cm 3.5pt;vertical-align:top;width:18.64%;\"><p style=\"margin-left:3.6pt;text-align:justify;\"><span style=\"font-family:標楷體;\">免疫系統疾患</span></p></td><td style=\"border-bottom-width:1.0pt;border-color:Black;border-right-width:1.0pt;border-style:solid;padding:0cm 3.5pt;vertical-align:top;width:17.72%;\"><p style=\"text-align:justify;\">&nbsp;</p></td><td style=\"border-bottom-width:1.0pt;border-color:Black;border-right-width:1.0pt;border-style:solid;padding:0cm 3.5pt;vertical-align:top;width:17.72%;\"><p style=\"text-align:justify;\">&nbsp;</p></td><td style=\"border-bottom-width:1.0pt;border-color:Black;border-right-width:1.0pt;border-style:solid;padding:0cm 3.5pt;vertical-align:top;width:17.72%;\"><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">喉頭水腫</span></p></td><td style=\"border-bottom-width:1.0pt;border-color:Black;border-right-width:1.0pt;border-style:solid;padding:0cm 3.5pt;vertical-align:top;width:28.2%;\"><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">過敏性反應，包括過敏性休克</span></p></td><td style=\"border-color:Black;border-style:solid;width:17.72%;\">---</td></tr><tr><td style=\"border-color:Black;border-style:solid;padding:0cm 3.5pt;vertical-align:top;width:18.64%;\"><p style=\"margin-left:3.6pt;text-align:justify;\"><span style=\"font-family:標楷體;\">代謝和營養疾患</span></p></td><td style=\"border-bottom-width:1.0pt;border-color:Black;border-right-width:1.0pt;border-style:solid;padding:0cm 3.5pt;vertical-align:top;width:17.72%;\"><p style=\"text-align:justify;\">&nbsp;</p></td><td style=\"border-bottom-width:1.0pt;border-color:Black;border-right-width:1.0pt;border-style:solid;padding:0cm 3.5pt;vertical-align:top;width:17.72%;\"><p style=\"text-align:justify;\">&nbsp;</p></td><td style=\"border-bottom-width:1.0pt;border-color:Black;border-right-width:1.0pt;border-style:solid;padding:0cm 3.5pt;vertical-align:top;width:17.72%;\"><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">厭食</span></p></td><td style=\"border-bottom-width:1.0pt;border-color:Black;border-right-width:1.0pt;border-style:solid;padding:0cm 3.5pt;vertical-align:top;width:28.2%;\"><p style=\"text-align:justify;\">&nbsp;</p></td><td style=\"border-color:Black;border-style:solid;width:17.72%;\">---</td></tr><tr><td style=\"border-color:Black;border-style:solid;padding:0cm 3.5pt;vertical-align:top;width:18.64%;\"><p style=\"margin-left:3.6pt;text-align:justify;\"><span style=\"font-family:標楷體;\">精神疾患</span></p></td><td style=\"border-bottom-width:1.0pt;border-color:Black;border-right-width:1.0pt;border-style:solid;padding:0cm 3.5pt;vertical-align:top;width:17.72%;\"><p style=\"text-align:justify;\">&nbsp;</p></td><td style=\"border-bottom-width:1.0pt;border-color:Black;border-right-width:1.0pt;border-style:solid;padding:0cm 3.5pt;vertical-align:top;width:17.72%;\"><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">失眠、焦慮</span></p></td><td style=\"border-bottom-width:1.0pt;border-color:Black;border-right-width:1.0pt;border-style:solid;padding:0cm 3.5pt;vertical-align:top;width:17.72%;\"><p style=\"text-align:justify;\">&nbsp;</p></td><td style=\"border-bottom-width:1.0pt;border-color:Black;border-right-width:1.0pt;border-style:solid;padding:0cm 3.5pt;vertical-align:top;width:28.2%;\"><p style=\"text-align:justify;\">&nbsp;</p></td><td style=\"border-color:Black;border-style:solid;width:17.72%;\">---</td></tr><tr><td style=\"border-color:Black;border-style:solid;padding:0cm 3.5pt;vertical-align:top;width:18.64%;\"><p style=\"margin-left:3.6pt;text-align:justify;\"><span style=\"font-family:標楷體;\">神經系統疾患</span></p></td><td style=\"border-bottom-width:1.0pt;border-color:Black;border-right-width:1.0pt;border-style:solid;padding:0cm 3.5pt;vertical-align:top;width:17.72%;\"><p style=\"text-align:justify;\">&nbsp;</p></td><td style=\"border-bottom-width:1.0pt;border-color:Black;border-right-width:1.0pt;border-style:solid;padding:0cm 3.5pt;vertical-align:top;width:17.72%;\"><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">頭痛、頭暈、嗜睡</span></p></td><td style=\"border-bottom-width:1.0pt;border-color:Black;border-right-width:1.0pt;border-style:solid;padding:0cm 3.5pt;vertical-align:top;width:17.72%;\"><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">感覺異常<i class=\"active\">、</i>暈厥</span></p></td><td style=\"border-bottom-width:1.0pt;border-color:Black;border-right-width:1.0pt;border-style:solid;padding:0cm 3.5pt;vertical-align:top;width:28.2%;\"><p style=\"text-align:justify;\">&nbsp;</p></td><td style=\"border-color:Black;border-style:solid;width:17.72%;\">---</td></tr><tr><td style=\"border-color:Black;border-style:solid;padding:0cm 3.5pt;vertical-align:top;width:18.64%;\"><p style=\"margin-left:3.6pt;text-align:justify;\"><span style=\"font-family:標楷體;\">眼科疾患</span></p></td><td style=\"border-bottom-width:1.0pt;border-color:Black;border-right-width:1.0pt;border-style:solid;padding:0cm 3.5pt;vertical-align:top;width:17.72%;\"><p style=\"text-align:justify;\">&nbsp;</p></td><td style=\"border-bottom-width:1.0pt;border-color:Black;border-right-width:1.0pt;border-style:solid;padding:0cm 3.5pt;vertical-align:top;width:17.72%;\"><p style=\"text-align:justify;\">&nbsp;</p></td><td style=\"border-bottom-width:1.0pt;border-color:Black;border-right-width:1.0pt;border-style:solid;padding:0cm 3.5pt;vertical-align:top;width:17.72%;\"><p style=\"text-align:justify;\">&nbsp;</p></td><td style=\"border-bottom-width:1.0pt;border-color:Black;border-right-width:1.0pt;border-style:solid;padding:0cm 3.5pt;vertical-align:top;width:28.2%;\"><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">視力模糊</span></p></td><td style=\"border-color:Black;border-style:solid;width:17.72%;\">---</td></tr><tr><td style=\"border-color:Black;border-style:solid;padding:0cm 3.5pt;vertical-align:top;width:18.64%;\"><p style=\"margin-left:3.6pt;text-align:justify;\"><span style=\"font-family:標楷體;\">耳朵和內耳疾患</span></p></td><td style=\"border-bottom-width:1.0pt;border-color:Black;border-right-width:1.0pt;border-style:solid;padding:0cm 3.5pt;vertical-align:top;width:17.72%;\"><p style=\"text-align:justify;\">&nbsp;</p></td><td style=\"border-bottom-width:1.0pt;border-color:Black;border-right-width:1.0pt;border-style:solid;padding:0cm 3.5pt;vertical-align:top;width:17.72%;\"><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">眩暈</span></p></td><td style=\"border-bottom-width:1.0pt;border-color:Black;border-right-width:1.0pt;border-style:solid;padding:0cm 3.5pt;vertical-align:top;width:17.72%;\"><p style=\"text-align:justify;\">&nbsp;</p></td><td style=\"border-bottom-width:1.0pt;border-color:Black;border-right-width:1.0pt;border-style:solid;padding:0cm 3.5pt;vertical-align:top;width:28.2%;\"><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">耳鳴</span></p></td><td style=\"border-color:Black;border-style:solid;width:17.72%;\">---</td></tr><tr><td style=\"border-color:Black;border-style:solid;padding:0cm 3.5pt;vertical-align:top;width:18.64%;\"><p style=\"margin-left:3.6pt;text-align:justify;\"><span style=\"font-family:標楷體;\">心臟疾患</span></p></td><td style=\"border-bottom-width:1.0pt;border-color:Black;border-right-width:1.0pt;border-style:solid;padding:0cm 3.5pt;vertical-align:top;width:17.72%;\"><p style=\"text-align:justify;\">&nbsp;</p></td><td style=\"border-bottom-width:1.0pt;border-color:Black;border-right-width:1.0pt;border-style:solid;padding:0cm 3.5pt;vertical-align:top;width:17.72%;\"><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">心悸</span></p></td><td style=\"border-bottom-width:1.0pt;border-color:Black;border-right-width:1.0pt;border-style:solid;padding:0cm 3.5pt;vertical-align:top;width:17.72%;\"><p style=\"text-align:justify;\">&nbsp;</p></td><td style=\"border-bottom-width:1.0pt;border-color:Black;border-right-width:1.0pt;border-style:solid;padding:0cm 3.5pt;vertical-align:top;width:28.2%;\"><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">心跳過速</span></p></td><td style=\"border-color:Black;border-style:solid;width:17.72%;\">Kounis 綜合症</td></tr><tr><td style=\"border-color:Black;border-style:solid;padding:0cm 3.5pt;vertical-align:top;width:18.64%;\"><p style=\"margin-left:3.6pt;text-align:justify;\"><span style=\"font-family:標楷體;\">血管疾患</span></p></td><td style=\"border-bottom-width:1.0pt;border-color:Black;border-right-width:1.0pt;border-style:solid;padding:0cm 3.5pt;vertical-align:top;width:17.72%;\"><p style=\"text-align:justify;\">&nbsp;</p></td><td style=\"border-bottom-width:1.0pt;border-color:Black;border-right-width:1.0pt;border-style:solid;padding:0cm 3.5pt;vertical-align:top;width:17.72%;\"><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">發紅</span></p></td><td style=\"border-bottom-width:1.0pt;border-color:Black;border-right-width:1.0pt;border-style:solid;padding:0cm 3.5pt;vertical-align:top;width:17.72%;\"><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">高血壓</span></p></td><td style=\"border-bottom-width:1.0pt;border-color:Black;border-right-width:1.0pt;border-style:solid;padding:0cm 3.5pt;vertical-align:top;width:28.2%;\"><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">低血壓</span></p></td><td style=\"border-color:Black;border-style:solid;width:17.72%;\">---</td></tr><tr><td style=\"border-color:Black;border-style:solid;padding:0cm 3.5pt;vertical-align:top;width:18.64%;\"><p style=\"margin-left:3.6pt;text-align:justify;\"><span style=\"font-family:標楷體;\">呼吸、胸腔和縱隔疾病</span></p></td><td style=\"border-bottom-width:1.0pt;border-color:Black;border-right-width:1.0pt;border-style:solid;padding:0cm 3.5pt;vertical-align:top;width:17.72%;\"><p style=\"text-align:justify;\">&nbsp;</p></td><td style=\"border-bottom-width:1.0pt;border-color:Black;border-right-width:1.0pt;border-style:solid;padding:0cm 3.5pt;vertical-align:top;width:17.72%;\"><p style=\"text-align:justify;\">&nbsp;</p></td><td style=\"border-bottom-width:1.0pt;border-color:Black;border-right-width:1.0pt;border-style:solid;padding:0cm 3.5pt;vertical-align:top;width:17.72%;\"><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">呼吸徐緩</span></p></td><td style=\"border-bottom-width:1.0pt;border-color:Black;border-right-width:1.0pt;border-style:solid;padding:0cm 3.5pt;vertical-align:top;width:28.2%;\"><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">支氣管痙攣、呼吸困難</span></p></td><td style=\"border-color:Black;border-style:solid;width:17.72%;\">---</td></tr><tr><td style=\"border-color:Black;border-style:solid;padding:0cm 3.5pt;vertical-align:top;width:18.64%;\"><p style=\"margin-left:3.6pt;text-align:justify;\"><span style=\"font-family:標楷體;\">胃腸疾患</span></p></td><td style=\"border-bottom-width:1.0pt;border-color:Black;border-right-width:1.0pt;border-style:solid;padding:0cm 3.5pt;vertical-align:top;width:17.72%;\"><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">噁心和</span>/<span style=\"font-family:標楷體;\">或嘔吐、腹痛、腹瀉、消化不良</span></p></td><td style=\"border-bottom-width:1.0pt;border-color:Black;border-right-width:1.0pt;border-style:solid;padding:0cm 3.5pt;vertical-align:top;width:17.72%;\"><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">胃炎、便秘、口乾、胃腸脹氣</span></p></td><td style=\"border-bottom-width:1.0pt;border-color:Black;border-right-width:1.0pt;border-style:solid;padding:0cm 3.5pt;vertical-align:top;width:17.72%;\"><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">消化性潰瘍、消化性潰瘍出血或消化性潰瘍穿孔（見</span>5<span style=\"font-family:標楷體;\">節）</span></p></td><td style=\"border-bottom-width:1.0pt;border-color:Black;border-right-width:1.0pt;border-style:solid;padding:0cm 3.5pt;vertical-align:top;width:28.2%;\"><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">胰臟炎</span></p></td><td style=\"border-color:Black;border-style:solid;width:17.72%;\">---</td></tr><tr><td style=\"border-color:Black;border-style:solid;padding:0cm 3.5pt;vertical-align:top;width:18.64%;\"><p style=\"margin-left:3.6pt;text-align:justify;\"><span style=\"font-family:標楷體;\">肝膽疾患</span></p></td><td style=\"border-bottom-width:1.0pt;border-color:Black;border-right-width:1.0pt;border-style:solid;padding:0cm 3.5pt;vertical-align:top;width:17.72%;\"><p style=\"text-align:justify;\">&nbsp;</p></td><td style=\"border-bottom-width:1.0pt;border-color:Black;border-right-width:1.0pt;border-style:solid;padding:0cm 3.5pt;vertical-align:top;width:17.72%;\"><p style=\"text-align:justify;\">&nbsp;</p></td><td style=\"border-bottom-width:1.0pt;border-color:Black;border-right-width:1.0pt;border-style:solid;padding:0cm 3.5pt;vertical-align:top;width:17.72%;\"><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">肝炎、肝細胞損傷</span></p></td><td style=\"border-bottom-width:1.0pt;border-color:Black;border-right-width:1.0pt;border-style:solid;padding:0cm 3.5pt;vertical-align:top;width:28.2%;\"><p style=\"text-align:justify;\">&nbsp;</p></td><td style=\"border-color:Black;border-style:solid;width:17.72%;\">---</td></tr><tr><td style=\"border-color:Black;border-style:solid;padding:0cm 3.5pt;vertical-align:top;width:18.64%;\"><p style=\"margin-left:3.6pt;text-align:justify;\"><span style=\"font-family:標楷體;\">皮膚和皮下組織</span></p></td><td style=\"border-bottom-width:1.0pt;border-color:Black;border-right-width:1.0pt;border-style:solid;padding:0cm 3.5pt;vertical-align:top;width:17.72%;\"><p style=\"text-align:justify;\">&nbsp;</p></td><td style=\"border-bottom-width:1.0pt;border-color:Black;border-right-width:1.0pt;border-style:solid;padding:0cm 3.5pt;vertical-align:top;width:17.72%;\"><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">皮疹</span></p></td><td style=\"border-bottom-width:1.0pt;border-color:Black;border-right-width:1.0pt;border-style:solid;padding:0cm 3.5pt;vertical-align:top;width:17.72%;\"><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">蕁麻疹、痤瘡、出汗增多</span></p></td><td style=\"border-bottom-width:1.0pt;border-color:Black;border-right-width:1.0pt;border-style:solid;padding:0cm 3.5pt;vertical-align:top;width:28.2%;\"><p style=\"text-align:justify;\"><span style=\"color:black;\">Stevens Johnson</span><span style=\"color:black;font-family:標楷體;\">症候群</span><span style=\"font-family:標楷體;\">、毒性表皮壞死溶解症（</span><span style=\"color:black;\">Lyell's</span><span style=\"color:black;font-family:標楷體;\">症候群</span><span style=\"font-family:標楷體;\">）、血管水腫、臉部水腫、光敏感反應、瘙癢</span></p></td><td style=\"border-color:Black;border-style:solid;width:17.72%;\"><span style=\"color:Black;font-family:標楷體;\">固定型藥物疹</span></td></tr><tr><td style=\"border-color:Black;border-style:solid;padding:0cm 3.5pt;vertical-align:top;width:18.64%;\"><p style=\"margin-left:3.6pt;text-align:justify;\"><span style=\"font-family:標楷體;\">肌肉骨骼和結締組織疾患</span></p></td><td style=\"border-bottom-width:1.0pt;border-color:Black;border-right-width:1.0pt;border-style:solid;padding:0cm 3.5pt;vertical-align:top;width:17.72%;\"><p style=\"text-align:justify;\">&nbsp;</p></td><td style=\"border-bottom-width:1.0pt;border-color:Black;border-right-width:1.0pt;border-style:solid;padding:0cm 3.5pt;vertical-align:top;width:17.72%;\"><p style=\"text-align:justify;\">&nbsp;</p></td><td style=\"border-bottom-width:1.0pt;border-color:Black;border-right-width:1.0pt;border-style:solid;padding:0cm 3.5pt;vertical-align:top;width:17.72%;\"><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">背部疼痛</span></p></td><td style=\"border-bottom-width:1.0pt;border-color:Black;border-right-width:1.0pt;border-style:solid;padding:0cm 3.5pt;vertical-align:top;width:28.2%;\"><p style=\"text-align:justify;\">&nbsp;</p></td><td style=\"border-color:Black;border-style:solid;width:17.72%;\">---</td></tr><tr><td style=\"border-color:Black;border-style:solid;padding:0cm 3.5pt;vertical-align:top;width:18.64%;\"><p style=\"margin-left:3.6pt;text-align:justify;\"><span style=\"font-family:標楷體;\">腎臟和泌尿系統疾患</span></p></td><td style=\"border-bottom-width:1.0pt;border-color:Black;border-right-width:1.0pt;border-style:solid;padding:0cm 3.5pt;vertical-align:top;width:17.72%;\"><p style=\"text-align:justify;\">&nbsp;</p></td><td style=\"border-bottom-width:1.0pt;border-color:Black;border-right-width:1.0pt;border-style:solid;padding:0cm 3.5pt;vertical-align:top;width:17.72%;\"><p style=\"text-align:justify;\">&nbsp;</p></td><td style=\"border-bottom-width:1.0pt;border-color:Black;border-right-width:1.0pt;border-style:solid;padding:0cm 3.5pt;vertical-align:top;width:17.72%;\"><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">急性腎衰竭、多尿症</span></p></td><td style=\"border-bottom-width:1.0pt;border-color:Black;border-right-width:1.0pt;border-style:solid;padding:0cm 3.5pt;vertical-align:top;width:28.2%;\"><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">腎炎或腎病綜合病徵</span></p></td><td style=\"border-color:Black;border-style:solid;width:17.72%;\">---</td></tr><tr><td style=\"border-color:Black;border-style:solid;padding:0cm 3.5pt;vertical-align:top;width:18.64%;\"><p style=\"margin-left:3.6pt;text-align:justify;\"><span style=\"font-family:標楷體;\">生殖系統和乳腺疾患</span></p></td><td style=\"border-bottom-width:1.0pt;border-color:Black;border-right-width:1.0pt;border-style:solid;padding:0cm 3.5pt;vertical-align:top;width:17.72%;\"><p style=\"text-align:justify;\">&nbsp;</p></td><td style=\"border-bottom-width:1.0pt;border-color:Black;border-right-width:1.0pt;border-style:solid;padding:0cm 3.5pt;vertical-align:top;width:17.72%;\"><p style=\"text-align:justify;\">&nbsp;</p></td><td style=\"border-bottom-width:1.0pt;border-color:Black;border-right-width:1.0pt;border-style:solid;padding:0cm 3.5pt;vertical-align:top;width:17.72%;\"><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">月經異常、前列腺疾病</span></p></td><td style=\"border-bottom-width:1.0pt;border-color:Black;border-right-width:1.0pt;border-style:solid;padding:0cm 3.5pt;vertical-align:top;width:28.2%;\"><p style=\"text-align:justify;\">&nbsp;</p></td><td style=\"border-color:Black;border-style:solid;width:17.72%;\">---</td></tr><tr><td style=\"border-color:Black;border-style:solid;padding:0cm 3.5pt;vertical-align:top;width:18.64%;\"><p style=\"margin-left:3.6pt;text-align:justify;\"><span style=\"font-family:標楷體;\">一般疾病和投藥部位</span></p></td><td style=\"border-bottom-width:1.0pt;border-color:Black;border-right-width:1.0pt;border-style:solid;padding:0cm 3.5pt;vertical-align:top;width:17.72%;\"><p style=\"text-align:justify;\">&nbsp;</p></td><td style=\"border-bottom-width:1.0pt;border-color:Black;border-right-width:1.0pt;border-style:solid;padding:0cm 3.5pt;vertical-align:top;width:17.72%;\"><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">疲勞、疼痛、乏力、寒顫、全身乏力</span></p></td><td style=\"border-bottom-width:1.0pt;border-color:Black;border-right-width:1.0pt;border-style:solid;padding:0cm 3.5pt;vertical-align:top;width:17.72%;\"><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">周邊水腫</span></p></td><td style=\"border-bottom-width:1.0pt;border-color:Black;border-right-width:1.0pt;border-style:solid;padding:0cm 3.5pt;vertical-align:top;width:28.2%;\"><p style=\"text-align:justify;\">&nbsp;</p></td><td style=\"border-color:Black;border-style:solid;width:17.72%;\">---</td></tr><tr><td style=\"border-color:Black;border-style:solid;padding:0cm 3.5pt;vertical-align:top;width:18.64%;\"><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">檢驗</span></p></td><td style=\"border-bottom-width:1.0pt;border-color:Black;border-right-width:1.0pt;border-style:solid;padding:0cm 3.5pt;vertical-align:top;width:17.72%;\"><p style=\"text-align:justify;\">&nbsp;</p></td><td style=\"border-bottom-width:1.0pt;border-color:Black;border-right-width:1.0pt;border-style:solid;padding:0cm 3.5pt;vertical-align:top;width:17.72%;\"><p style=\"text-align:justify;\">&nbsp;</p></td><td style=\"border-bottom-width:1.0pt;border-color:Black;border-right-width:1.0pt;border-style:solid;padding:0cm 3.5pt;vertical-align:top;width:17.72%;\"><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">肝功能測試異常</span></p></td><td style=\"border-bottom-width:1.0pt;border-color:Black;border-right-width:1.0pt;border-style:solid;padding:0cm 3.5pt;vertical-align:top;width:28.2%;\"><p style=\"text-align:justify;\">&nbsp;</p></td><td style=\"border-color:Black;border-style:solid;width:17.72%;\">---</td></tr></tbody></table></figure><p style=\"text-align:justify;\">&nbsp;</p><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">胃腸道反應：最常觀察到的不良反應發生於胃腸道。如消化性潰瘍、穿孔或胃腸道出血，有時甚至致命，尤其是老年人（參見</span>5<span style=\"font-family:標楷體;\">節）。使用後曾報告噁心、嘔吐、腹瀉、脹氣、便秘、消化不良、腹痛、黑便、吐血、口腔潰瘍、結腸炎和</span><span style=\"color:black;\">Crohn’s</span><span style=\"font-family:標楷體;\">疾病的惡化（見</span>5<span style=\"font-family:標楷體;\">節特別警告和使用時的注意事項）較不常觀察到胃炎。</span></p><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">使用非類固醇類消炎藥治療曾報告水腫、高血壓和心衰竭。</span></p><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">與其他非類固醇類消炎藥一樣，可能出現以下不良反應，如無菌性腦膜炎，這主要可能發生於全身性紅斑狼瘡或混合性結締組織疾病的病人；血液學反應（紫斑、再生不良性和溶血性貧血以及罕見的顆粒性白血球缺乏症和髓質發育不良）。</span></p><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">大皰性反應，包括</span><span style=\"color:black;\">Stevens Johnson</span><span style=\"color:black;font-family:標楷體;\">症候群</span><span style=\"font-family:標楷體;\">和毒性表皮壞死溶解症（非常罕見）。</span></p><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">臨床試驗和流行病學數據表明，一些非類固醇類消炎藥的使用（尤其是在高劑量和長期治療），與動脈血栓（如心肌梗死或中風）的風險小幅增加相關（見</span>5<span style=\"font-family:標楷體;\">節）。</span></p><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\"><u>疑似不良反應通報</u></span></p><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">上市後不良反應通報很重要，此舉能持續監控藥物的療效與風險平衡，專業醫療人員應向不良反應通報中心通報任何疑似不良反應。</span></p>",
+          "search_text": "8.1\n臨床重要副作用/不良反應\n針對在臨​​床試驗中，報告可能與dexketoprofen相關的不良反應，以及克痛停錠上市後報導的不良反應表列如下，按系統器官分類及發生頻率排列： 系統器官分類 常見 （≥1/100至<1/10） 不常見 （≥1/1,000至<1/100） 罕見 （≥1/10,000至<1/1,000） 非常罕見 （<1/10,000） 未知（無法根據現有數據估算） 血液和淋巴系統疾患 嗜中性白血球減少症、血小板減少 --- 免疫系統疾患 喉頭水腫 過敏性反應，包括過敏性休克 --- 代謝和營養疾患 厭食 --- 精神疾患 失眠、焦慮 --- 神經系統疾患 頭痛、頭暈、嗜睡 感覺異常、暈厥 --- 眼科疾患 視力模糊 --- 耳朵和內耳疾患 眩暈 耳鳴 --- 心臟疾患 心悸 心跳過速 Kounis 綜合症 血管疾患 發紅 高血壓 低血壓 --- 呼吸、胸腔和縱隔疾病 呼吸徐緩 支氣管痙攣、呼吸困難 --- 胃腸疾患 噁心和/或嘔吐、腹痛、腹瀉、消化不良 胃炎、便秘、口乾、胃腸脹氣 消化性潰瘍、消化性潰瘍出血或消化性潰瘍穿孔（見5節） 胰臟炎 --- 肝膽疾患 肝炎、肝細胞損傷 --- 皮膚和皮下組織 皮疹 蕁麻疹、痤瘡、出汗增多 Stevens Johnson症候群、毒性表皮壞死溶解症（Lyell's症候群）、血管水腫、臉部水腫、光敏感反應、瘙癢 固定型藥物疹 肌肉骨骼和結締組織疾患 背部疼痛 --- 腎臟和泌尿系統疾患 急性腎衰竭、多尿症 腎炎或腎病綜合病徵 --- 生殖系統和乳腺疾患 月經異常、前列腺疾病 --- 一般疾病和投藥部位 疲勞、疼痛、乏力、寒顫、全身乏力 周邊水腫 --- 檢驗 肝功能測試異常 --- 胃腸道反應：最常觀察到的不良反應發生於胃腸道。如消化性潰瘍、穿孔或胃腸道出血，有時甚至致命，尤其是老年人（參見5節）。使用後曾報告噁心、嘔吐、腹瀉、脹氣、便秘、消化不良、腹痛、黑便、吐血、口腔潰瘍、結腸炎和Crohn’s疾病的惡化（見5節特別警告和使用時的注意事項）較不常觀察到胃炎。 使用非類固醇類消炎藥治療曾報告水腫、高血壓和心衰竭。 與其他非類固醇類消炎藥一樣，可能出現以下不良反應，如無菌性腦膜炎，這主要可能發生於全身性紅斑狼瘡或混合性結締組織疾病的病人；血液學反應（紫斑、再生不良性和溶血性貧血以及罕見的顆粒性白血球缺乏症和髓質發育不良）。 大皰性反應，包括Stevens Johnson症候群和毒性表皮壞死溶解症（非常罕見）。 臨床試驗和流行病學數據表明，一些非類固醇類消炎藥的使用（尤其是在高劑量和長期治療），與動脈血栓（如心肌梗死或中風）的風險小幅增加相關（見5節）。 疑似不良反應通報 上市後不良反應通報很重要，此舉能持續監控藥物的療效與風險平衡，專業醫療人員應向不良反應通報中心通報任何疑似不良反應。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "8.2",
+          "parent_id": "8",
+          "level": 2,
+          "number": "8.2",
+          "title": "臨床試驗經驗",
+          "title_html": "臨床試驗經驗",
+          "path": [
+            "副作用/不良反應",
+            "臨床試驗經驗"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "8.2\n臨床試驗經驗",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "8.3",
+          "parent_id": "8",
+          "level": 2,
+          "number": "8.3",
+          "title": "上市後經驗",
+          "title_html": "上市後經驗",
+          "path": [
+            "副作用/不良反應",
+            "上市後經驗"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "8.3\n上市後經驗",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "9",
+          "parent_id": null,
+          "level": 1,
+          "number": "9",
+          "title": "過量",
+          "title_html": "過量",
+          "path": [
+            "過量"
+          ],
+          "content_text": "服用過量的症狀未知。類似的醫藥產品會產生胃腸道（嘔吐、厭食、腹痛）和神經（嗜睡、眩暈、神智不清、頭痛）障礙。 在意外服用或過量攝入的情況下，根據病人的臨床狀況，立即給予症狀治療。若一個小時之內，成人或兒童攝入超過5毫克/公斤，應投予活性炭。 dexketoprofen trometamol可經由透析排出。",
+          "content_html": "<p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">服用過量的症狀未知。類似的醫藥產品會產生胃腸道（嘔吐、厭食、腹痛）和神經（嗜睡、眩暈、神智不清、頭痛）障礙。</span></p><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">在意外服用或過量攝入的情況下，根據病人的臨床狀況，立即給予症狀治療。若一個小時之內，成人或兒童攝入超過</span>5<span style=\"font-family:標楷體;\">毫克</span>/<span style=\"font-family:標楷體;\">公斤，應投予活性炭。</span></p><p style=\"text-align:justify;\">dexketoprofen trometamol<span style=\"font-family:標楷體;\">可經由透析排出。</span></p>",
+          "search_text": "9\n過量\n服用過量的症狀未知。類似的醫藥產品會產生胃腸道（嘔吐、厭食、腹痛）和神經（嗜睡、眩暈、神智不清、頭痛）障礙。 在意外服用或過量攝入的情況下，根據病人的臨床狀況，立即給予症狀治療。若一個小時之內，成人或兒童攝入超過5毫克/公斤，應投予活性炭。 dexketoprofen trometamol可經由透析排出。",
+          "images": [],
+          "style": {
+            "border": true,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "10",
+          "parent_id": null,
+          "level": 1,
+          "number": "10",
+          "title": "藥理特性",
+          "title_html": "藥理特性",
+          "path": [
+            "藥理特性"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "10\n藥理特性",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "10.1",
+          "parent_id": "10",
+          "level": 2,
+          "number": "10.1",
+          "title": "作用機轉",
+          "title_html": "作用機轉",
+          "path": [
+            "藥理特性",
+            "作用機轉"
+          ],
+          "content_text": "非類固醇消炎藥物的作用機制與抑制cyclooxygenase途徑、減少前列腺素合成有關。具體來說，非類固醇消炎藥物會抑制花生四烯酸轉化為cyclic endoperoxides（PGG2和PGH2），進而減少前列腺素PGE1,、PGE2、PGF2a和PGD2與前列環素PGI2和thromboxanes（TXA2和TXB2）。此外，抑制前列腺素的合成，可影響其他炎症介質（如kinins），造成直接作用之外的額外反應。",
+          "content_html": "<p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">非類固醇消炎藥物的作用機制與抑制</span><span style=\"color:black;\">cyclooxygenase</span><span style=\"font-family:標楷體;\">途徑、減少前列腺素合成有關。具體來說，非類固醇消炎藥物會抑制花生四烯酸轉化為</span><span style=\"color:black;\">cyclic endoperoxides</span><span style=\"font-family:標楷體;\">（</span>PGG<sub>2</sub><span style=\"font-family:標楷體;\">和</span>PGH<sub>2</sub><span style=\"font-family:標楷體;\">），進而減少前列腺素</span><span style=\"color:black;\">PGE<sub>1</sub>,</span><span style=\"color:black;font-family:標楷體;\">、</span><span style=\"color:black;\">PGE</span><sub>2</sub><span style=\"color:black;font-family:標楷體;\">、</span><span style=\"color:black;\">PGF<sub>2a</sub></span><span style=\"font-family:標楷體;\">和</span><span style=\"color:black;\">PGD</span><sub>2</sub><span style=\"font-family:標楷體;\">與前列環素</span>PGI<sub>2</sub><span style=\"font-family:標楷體;\">和</span><span style=\"color:black;\">thromboxanes</span><span style=\"font-family:標楷體;\">（</span>TXA<sub>2</sub><span style=\"font-family:標楷體;\">和</span>TXB<sub>2</sub><span style=\"font-family:標楷體;\">）。此外，抑制前列腺素的合成，可影響其他炎症介質（如</span><span style=\"color:black;\">kinins</span><span style=\"font-family:標楷體;\">），造成直接作用之外的額外反應。</span></p>",
+          "search_text": "10.1\n作用機轉\n非類固醇消炎藥物的作用機制與抑制cyclooxygenase途徑、減少前列腺素合成有關。具體來說，非類固醇消炎藥物會抑制花生四烯酸轉化為cyclic endoperoxides（PGG2和PGH2），進而減少前列腺素PGE1,、PGE2、PGF2a和PGD2與前列環素PGI2和thromboxanes（TXA2和TXB2）。此外，抑制前列腺素的合成，可影響其他炎症介質（如kinins），造成直接作用之外的額外反應。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "10.2",
+          "parent_id": "10",
+          "level": 2,
+          "number": "10.2",
+          "title": "藥效藥理特性",
+          "title_html": "藥效藥理特性",
+          "path": [
+            "藥理特性",
+            "藥效藥理特性"
+          ],
+          "content_text": "藥物治療組：propionic acid衍生物 ATC代碼：M01AE17。 Dexketoprofen trometamol為S-（+）-2-（3-benzoylphenyl）propionic acid的tromethamine鹽類，是一種鎮痛、抗發炎和解熱藥，屬於非類固醇消炎藥物（M01AE）。 藥效學 在動物和人體實驗上已證明Dexketoprofen係COX-1和COX-2的抑制劑。",
+          "content_html": "<p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\"><strong>藥物治療組：</strong></span><span style=\"color:black;\"><strong>propionic acid</strong></span><span style=\"font-family:標楷體;\"><strong>衍生物</strong></span></p><p style=\"text-align:justify;\"><strong>ATC</strong><span style=\"font-family:標楷體;\"><strong>代碼：</strong></span><strong>M01AE17</strong><span style=\"font-family:標楷體;\"><strong>。</strong></span></p><p style=\"text-align:justify;\"><span style=\"color:black;\">Dexketoprofen trometamol</span><span style=\"font-family:標楷體;\">為</span><span style=\"color:black;\">S-</span><span style=\"color:black;font-family:標楷體;\">（</span><span style=\"color:black;\">+</span><span style=\"color:black;font-family:標楷體;\">）</span><span style=\"color:black;\">-2-</span><span style=\"color:black;font-family:標楷體;\">（</span><span style=\"color:black;\">3-benzoylphenyl</span><span style=\"color:black;font-family:標楷體;\">）</span><span style=\"color:black;\">propionic acid</span><span style=\"color:black;font-family:標楷體;\">的</span><span style=\"color:black;\">tromethamine</span><span style=\"font-family:標楷體;\">鹽類，是一種鎮痛、抗發炎和解熱藥，屬於非類固醇消炎藥物（</span>M01AE<span style=\"font-family:標楷體;\">）。</span></p><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\"><u>藥效學</u></span></p><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">在動物和人體實驗上已證明</span><span style=\"color:black;\">Dexketoprofen</span><span style=\"font-family:標楷體;\">係</span>COX-1<span style=\"font-family:標楷體;\">和</span>COX-2<span style=\"font-family:標楷體;\">的抑制劑。</span></p>",
+          "search_text": "10.2\n藥效藥理特性\n藥物治療組：propionic acid衍生物 ATC代碼：M01AE17。 Dexketoprofen trometamol為S-（+）-2-（3-benzoylphenyl）propionic acid的tromethamine鹽類，是一種鎮痛、抗發炎和解熱藥，屬於非類固醇消炎藥物（M01AE）。 藥效學 在動物和人體實驗上已證明Dexketoprofen係COX-1和COX-2的抑制劑。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "10.3",
+          "parent_id": "10",
+          "level": 2,
+          "number": "10.3",
+          "title": "臨床前安全性資料",
+          "title_html": "臨床前安全性資料",
+          "path": [
+            "藥理特性",
+            "臨床前安全性資料"
+          ],
+          "content_text": "基於安全藥理學、重覆劑量毒性、基因毒性、生殖和免疫藥理的非臨床試驗結果，dexketoprofen不會對人體造成特殊危害。在鼷鼠和猴子進行的慢性毒性研究中所得到的未發現造成不良反應劑量（NOAEL）為人體最高建議劑量的兩倍。 服用較高劑量藥品的猴子中，觀察到的不良反應包含糞便含血、體重減少，最高劑量時會有糜爛性胃腸道病變，這些情形發生於暴露在人體最高建議劑量的14-18倍。 本藥品未執行動物致癌性試驗。 Dexketoprofen trometamol為NSAIDs類的藥品，因此，可能會藉由對懷孕母親的胃腸道毒性，間接地影響動物胚胎存活率，或是直接地影響胚胎的發育。",
+          "content_html": "<p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">基於安全藥理學、重覆劑量毒性、基因毒性、生殖和免疫藥理的非臨床試驗結果，</span>dexketoprofen<span style=\"font-family:標楷體;\">不會對人體造成特殊危害。在鼷鼠和猴子進行的慢性毒性研究中所得到的未發現造成不良反應劑量（</span>NOAEL<span style=\"font-family:標楷體;\">）為人體最高建議劑量的兩倍。</span></p><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">服用較高劑量藥品的猴子中，觀察到的不良反應包含糞便含血、體重減少，最高劑量時會有糜爛性胃腸道病變，這些情形發生於暴露在人體最高建議劑量的</span>14-18<span style=\"font-family:標楷體;\">倍。</span></p><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">本藥品未執行動物致癌性試驗。</span></p><p style=\"text-align:justify;\">Dexketoprofen trometamol<span style=\"font-family:標楷體;\">為</span>NSAIDs<span style=\"font-family:標楷體;\">類的藥品，因此，可能會藉由對懷孕母親的胃腸道毒性，間接地影響動物胚胎存活率，或是直接地影響胚胎的發育。</span></p>",
+          "search_text": "10.3\n臨床前安全性資料\n基於安全藥理學、重覆劑量毒性、基因毒性、生殖和免疫藥理的非臨床試驗結果，dexketoprofen不會對人體造成特殊危害。在鼷鼠和猴子進行的慢性毒性研究中所得到的未發現造成不良反應劑量（NOAEL）為人體最高建議劑量的兩倍。 服用較高劑量藥品的猴子中，觀察到的不良反應包含糞便含血、體重減少，最高劑量時會有糜爛性胃腸道病變，這些情形發生於暴露在人體最高建議劑量的14-18倍。 本藥品未執行動物致癌性試驗。 Dexketoprofen trometamol為NSAIDs類的藥品，因此，可能會藉由對懷孕母親的胃腸道毒性，間接地影響動物胚胎存活率，或是直接地影響胚胎的發育。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "11",
+          "parent_id": null,
+          "level": 1,
+          "number": "11",
+          "title": "藥物動力學特性",
+          "title_html": "藥物動力學特性",
+          "path": [
+            "藥物動力學特性"
+          ],
+          "content_text": "吸收 人體口服dexketoprofen trometamol後，30分鐘後達到Cmax（範圍為15至60分鐘）。 服用時同時進食，AUC不會改變，但是dexketoprofen trometamol的Cmax降低，吸收率也延遲（Tmax增加）。 分布 dexketoprofen trometamol的分佈半衰期和排除半衰期值分別為0.35和1.65小時。與其他藥物與高血漿蛋白結合（99%），其分佈量平均值低於0.25升/公斤。在多劑量藥動學研究中得到，AUC在末次給藥後與單一劑量後所得並無不同，顯示無藥物蓄積。 代謝與排除 攝入dexketoprofen trometamol後，尿液中只驗得S-（+）鏡像異構物，表明在人體並無R-（−）鏡像異構物的轉換。dexketoprofen的主要排出途徑是透過腎臟排出的葡萄糖醛酸共軛。",
+          "content_html": "<p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\"><u>吸收</u></span></p><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">人體口服</span><span style=\"color:black;\">dexketoprofen trometamol</span><span style=\"font-family:標楷體;\">後，</span>30<span style=\"font-family:標楷體;\">分鐘後達到</span>C<sub>max</sub><span style=\"font-family:標楷體;\">（範圍為</span>15<span style=\"font-family:標楷體;\">至</span>60<span style=\"font-family:標楷體;\">分鐘）。</span></p><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">服用時同時進食，</span>AUC<span style=\"font-family:標楷體;\">不會改變，但是</span><span style=\"color:black;\">dexketoprofen trometamol</span><span style=\"font-family:標楷體;\">的</span>C<sub>max</sub><span style=\"font-family:標楷體;\">降低，吸收率也延遲（</span>T<sub>max</sub><span style=\"font-family:標楷體;\">增加）。</span></p><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\"><u>分布</u></span></p><p style=\"text-align:justify;\"><span style=\"color:black;\">dexketoprofen trometamol</span><span style=\"font-family:標楷體;\">的分佈半衰期和排除半衰期值分別為</span>0.35<span style=\"font-family:標楷體;\">和</span>1.65<span style=\"font-family:標楷體;\">小時。與其他藥物與高血漿蛋白結合（</span>99%<span style=\"font-family:標楷體;\">），其分佈量平均值低於</span>0.25<span style=\"font-family:標楷體;\">升</span>/<span style=\"font-family:標楷體;\">公斤。在多劑量藥動學研究中得到，</span>AUC<span style=\"font-family:標楷體;\">在末次給藥後與單一劑量後所得並無不同，顯示無藥物蓄積。</span></p><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\"><u>代謝與排除</u></span></p><p><span style=\"font-family:標楷體;\">攝入</span><span style=\"color:black;\">dexketoprofen trometamol</span><span style=\"font-family:標楷體;\">後，尿液中只驗得</span>S-<span style=\"font-family:標楷體;\">（</span>+<span style=\"font-family:標楷體;\">）鏡像異構物，表明在人體並無</span>R-<span style=\"font-family:標楷體;\">（−）鏡像異構物的轉換。</span><span style=\"color:black;\">dexketoprofen</span><span style=\"font-family:標楷體;\">的主要排出途徑是透過腎臟排出的葡萄糖醛酸共軛。</span></p>",
+          "search_text": "11\n藥物動力學特性\n吸收 人體口服dexketoprofen trometamol後，30分鐘後達到Cmax（範圍為15至60分鐘）。 服用時同時進食，AUC不會改變，但是dexketoprofen trometamol的Cmax降低，吸收率也延遲（Tmax增加）。 分布 dexketoprofen trometamol的分佈半衰期和排除半衰期值分別為0.35和1.65小時。與其他藥物與高血漿蛋白結合（99%），其分佈量平均值低於0.25升/公斤。在多劑量藥動學研究中得到，AUC在末次給藥後與單一劑量後所得並無不同，顯示無藥物蓄積。 代謝與排除 攝入dexketoprofen trometamol後，尿液中只驗得S-（+）鏡像異構物，表明在人體並無R-（−）鏡像異構物的轉換。dexketoprofen的主要排出途徑是透過腎臟排出的葡萄糖醛酸共軛。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "12",
+          "parent_id": null,
+          "level": 1,
+          "number": "12",
+          "title": "臨床試驗資料",
+          "title_html": "臨床試驗資料",
+          "path": [
+            "臨床試驗資料"
+          ],
+          "content_text": "Dexketoprofen trometamol的鎮痛作用已在幾個疼痛模式的臨床研究中獲得證實。在一些研究中發現，使用Dexketoprofen 30分鐘後，會開始產生鎮痛效果，鎮痛效果可持續4至6小時。",
+          "content_html": "<p style=\"text-align:justify;\"><span style=\"color:black;\">Dexketoprofen trometamol</span><span style=\"color:black;font-family:標楷體;\">的鎮痛作用已</span><span style=\"font-family:標楷體;\">在幾個疼痛模式的臨床研究中獲得證實。在一些研究中發現，使用</span><span style=\"color:black;\">Dexketoprofen&nbsp;</span>30<span style=\"font-family:標楷體;\">分鐘後，會開始產生鎮痛效果，鎮痛效果可持續</span>4<span style=\"font-family:標楷體;\">至</span>6<span style=\"font-family:標楷體;\">小時。</span></p>",
+          "search_text": "12\n臨床試驗資料\nDexketoprofen trometamol的鎮痛作用已在幾個疼痛模式的臨床研究中獲得證實。在一些研究中發現，使用Dexketoprofen 30分鐘後，會開始產生鎮痛效果，鎮痛效果可持續4至6小時。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "13",
+          "parent_id": null,
+          "level": 1,
+          "number": "13",
+          "title": "包裝及儲存",
+          "title_html": "包裝及儲存",
+          "path": [
+            "包裝及儲存"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "13\n包裝及儲存",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "13.1",
+          "parent_id": "13",
+          "level": 2,
+          "number": "13.1",
+          "title": "包裝",
+          "title_html": "包裝",
+          "path": [
+            "包裝及儲存",
+            "包裝"
+          ],
+          "content_text": "PVC/PVDC/鋁箔片盒裝。",
+          "content_html": "<p style=\"text-align:justify;\">PVC/PVDC/<span style=\"font-family:標楷體;\">鋁箔片盒裝。</span></p>",
+          "search_text": "13.1\n包裝\nPVC/PVDC/鋁箔片盒裝。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "13.2",
+          "parent_id": "13",
+          "level": 2,
+          "number": "13.2",
+          "title": "效期",
+          "title_html": "效期",
+          "path": [
+            "包裝及儲存",
+            "效期"
+          ],
+          "content_text": "參見外盒。",
+          "content_html": "<p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">參見外盒。</span></p>",
+          "search_text": "13.2\n效期\n參見外盒。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "13.3",
+          "parent_id": "13",
+          "level": 2,
+          "number": "13.3",
+          "title": "儲存條件",
+          "title_html": "儲存條件",
+          "path": [
+            "包裝及儲存",
+            "儲存條件"
+          ],
+          "content_text": "儲存於30℃以下；鋁箔片應置於外盒中以避光。",
+          "content_html": "<p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">儲存於</span>30℃<span style=\"font-family:標楷體;\">以下；鋁箔片應置於外盒中以避光。</span></p>",
+          "search_text": "13.3\n儲存條件\n儲存於30℃以下；鋁箔片應置於外盒中以避光。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "13.4",
+          "parent_id": "13",
+          "level": 2,
+          "number": "13.4",
+          "title": "儲存注意事項",
+          "title_html": "儲存注意事項",
+          "path": [
+            "包裝及儲存",
+            "儲存注意事項"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "13.4\n儲存注意事項",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "14",
+          "parent_id": null,
+          "level": 1,
+          "number": "14",
+          "title": "病人使用須知",
+          "title_html": "病人使用須知",
+          "path": [
+            "病人使用須知"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "14\n病人使用須知",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "15",
+          "parent_id": null,
+          "level": 1,
+          "number": "15",
+          "title": "其他",
+          "title_html": "其他",
+          "path": [
+            "其他"
+          ],
+          "content_text": "不相容性 不適用。 棄置與其他注意事項 未使用的藥品及廢棄物應依當地相關規定棄置。 修訂本文日期 Nov. 2025 製造廠：Laboratorios Menarini, S.A. 廠址：Alfonso XII, 587, 08918 Badalona（Barcelona）, Spain 藥商：裕利股份有限公司 地址：臺北市松山區南京東路4段126號10樓、10樓之1至之3 電話：02-2570-0064",
+          "content_html": "<p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\"><strong>不相容性</strong></span></p><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">不適用。</span></p><p style=\"text-align:justify;\">&nbsp;<br></p><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\"><strong>棄置與其他注意事項</strong></span></p><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">未使用的藥品及廢棄物應依當地相關規定棄置。</span></p><p style=\"text-align:justify;\">&nbsp;<br></p><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\"><strong>修訂本文日期</strong></span></p><p style=\"text-align:justify;\"><strong>Nov. 2025</strong></p><p style=\"text-align:justify;\">&nbsp;<br></p><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">製造廠：</span>Laboratorios Menarini, S.A.</p><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">廠址：</span>Alfonso XII, 587, 08918 Badalona<span style=\"font-family:標楷體;\">（</span>Barcelona<span style=\"font-family:標楷體;\">）</span>, Spain&nbsp;</p><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">藥商：裕利股份有限公司</span>&nbsp;</p><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">地址：臺北市松山區南京東路4段126號10樓、10樓之1至之3</span></p><p style=\"text-align:justify;\"><span style=\"font-family:標楷體;\">電話：</span>02-2570-0064</p>",
+          "search_text": "15\n其他\n不相容性 不適用。 棄置與其他注意事項 未使用的藥品及廢棄物應依當地相關規定棄置。 修訂本文日期 Nov. 2025 製造廠：Laboratorios Menarini, S.A. 廠址：Alfonso XII, 587, 08918 Badalona（Barcelona）, Spain 藥商：裕利股份有限公司 地址：臺北市松山區南京東路4段126號10樓、10樓之1至之3 電話：02-2570-0064",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        }
+      ],
+      "full_text": "心血管栓塞事件： NSAIDs 藥品會增加發生嚴重心血管栓塞事件之風險，包括心肌梗塞和中風，且可能為致命的。此風險可能發生在使用該類藥品的初期，且使用藥品的時間越長，風險越大。 進行冠狀動脈繞道手術（Coronary artery bypass graft, CABG）之後14天內禁用本藥。\n1\n性狀\n1.1\n有效成分及含量\n每錠含dexketoprofen 25毫克（dexketoprofen trometamol）。 完整的賦形劑清單，見1.2節。\n1.2\n賦形劑\n玉米澱粉、微晶纖維素、澱粉乙醇酸鈉、甘油硬脂酸、羥丙基甲基纖維素、鈦白粉、丙二醇、聚乙二醇6000。\n1.3\n劑型\n膜衣錠。\n1.4\n藥品外觀\n白色的圓形膜衣錠；錠劑具刻痕，一錠可均分為兩半。\n2\n適應症\n治療輕度至中等強度疼痛症狀，如肌肉骨骼疼痛、經痛、牙痛。\n3\n用法及用量\n3.1\n用法用量\n成人： 根據疼痛的性質和嚴重性，建議用量一般為每8小時25毫克。每日總劑量不應超過75毫克。 在最短的時間使用控制症狀的最低有效劑量（參見5節），可減少副作用。 克痛停錠不適於長期使用，僅限用於症狀治療期間。 使用方法 搭配足量液體（如一杯開水）吞服藥錠。同時進食將延緩藥物的吸收率（見藥動學性質），因此在急性疼痛的情況下，建議至少在飯前30分鐘服用。\n3.2\n調製方式\n3.3\n特殊族群用法用量\n老年人: 老年病人，建議以劑量範圍的最低值開始治療（每日最高總劑量50毫克）。必須先確認病人整體耐受良好，才可增加為一般建議劑量。 肝功能不全: 輕度至中度肝功能不全的病人開始時應以低劑量（每日總劑量50毫克）治療，並進行密切監測。克痛停錠不應使用於重度肝功能不全病人。 腎功能不全： 輕度腎功能不全（肌酐清除率60 - 89毫升/分鐘）的病人初始劑量應減少至50毫克的每日總劑量（見5節）。克痛停錠不應該用於中度至重度腎功能不全病人（肌酐清除率 ≤59毫升/分鐘）（見4節）。 兒童和青少年： 克痛停錠研究尚未針對兒童和青少年。因此，安全性和有效性尚未確立，此產品不應使用於兒童和青少年。\n4\n禁忌\n不得在下列情況下使用克痛停錠： - 病人對活性成分或任何其他非類固醇類消炎藥，或者任何列於1.2節之賦形劑過敏。 - 病人對相似作用藥物（如乙醯水楊酸或其他非類固醇類消炎藥）產生以下症狀：氣喘、支氣管痙攣、急性鼻炎，或導致鼻息肉、蕁麻疹、血管神經性水腫。 - ketoprofen或fibrates治療期間發生光過敏或光毒性反應。 - 病人具與過去非類固醇類消炎藥治療有關之胃腸道出血或穿孔病史。 - 具活動性消化性潰瘍/胃腸道出血或復發性消化性潰瘍/出血（兩次或兩次以上的潰瘍或出血事件）病史。 - 慢性消化不良病人。 - 其他活動性出血或出血性疾病病人。 - Crohn’s疾病或潰瘍性結腸炎病人。 - 嚴重心臟衰竭的病人。 - 進行冠狀動脈繞道手術（Coronary artery bypass graft, CABG）之後14天內禁用本藥。 - 中度到重度腎功能不全病人（肌酐清除率 ≤59毫升/分鐘）。 - 重度肝功能不全的病人（Child-Pugh肝硬化評分10 - 15）。 - 出血傾向和其他凝血功能障礙的病人。 - 嚴重脫水（因嘔吐、腹瀉或水分攝取不足引起）。 - 懷孕第三孕期和哺乳期間的病人（見6節）。\n5\n警語及注意事項\n5.1\n警語/注意事項\n有過敏疾病病史的病人應謹慎使用。 克痛停應避免與其他非類固醇類消炎藥，包括選擇性cyclooxygenase-2抑制劑合併使用。 在最短的時間使用控制症狀的最低有效劑量（見3節，及以下關於胃腸道和心血管疾病的風險），可減少副作用。 懷孕30 週以上之孕婦使用非類固醇抗發炎藥 (NSAIDs)可能導致胎兒心臟導管過早閉合和肺動脈高壓，應避免使用。懷孕20週或以上之孕婦使用非類固醇抗發炎藥 (NSAIDs)可能導致胎兒腎臟功能不全(fetal renal dysfunction)、羊水過少(oligohydramnios)，甚至新生兒腎臟損傷 (renal impairment)。若醫療專業人員認為病人有必要於孕期20 至30 週時使用非類固醇抗發炎藥，則應限制以最低有效劑量及最短期間治療。若治療時間超過48 小時，醫療專業人員應考慮使用超音波監測羊水狀態。 胃腸道安全性 無論有無警示症狀或嚴重胃腸道事件的病史，使用非類固醇類消炎藥在治療期間的任何時間曾報告發生胃腸道出血、潰瘍或穿孔，可能致命。當接受克痛停 的病人發生胃腸道出血或潰瘍，應停止該藥物治療。 隨著非類固醇類消炎藥的劑量增高有潰瘍病史的病人，尤其併發出血或穿孔（見4節），及老年人，胃腸道出血、潰瘍或穿孔的風險升高。 老年人對非類固醇類消炎藥不良反應發生率較高，尤其是胃腸道出血和穿孔，可能致命（見3節）。這些病人應以最低劑量開始治療。 如同所有非類固醇類消炎藥，有食道炎，胃炎和/或消化性潰瘍病史的病人，應確保在開始服用dexketoprofen trometamol治療之前已完全治癒。有胃腸道症狀或胃腸道疾病史的病人應監測消化道疾病，尤其是胃腸道出血。 對有胃腸道疾病病史（潰瘍性結腸炎、Crohn’s疾病）的病人，非類固醇類消炎藥應謹慎使用，以免病況加劇（參見8節）。 對這些病人，以及需要併用低劑量acetylsalicylic acid或其他可能會增加胃腸道風險藥物的病人，應考慮合併使用保護劑（如misoprostol或質子幫浦抑制劑）治療（見下文第7節）。 具胃腸道不良反應病史的病人，尤其是老年人，應回報任何不尋常的腹部症狀（尤其是胃腸道出血），特別是在治療的初始階段。 應告知病人同時接受以下藥物治療可能增加潰瘍或出血的風險，如口服皮質類固醇、抗凝血劑（如Warfarin）、selective serotonin reuptake inhibitors（SSRIs）或抗血小板藥物（如acetylsalicylic acid）（見7節）。 腎臟安全性 腎功能不全病人應特別注意。這些病人使用非類固醇類消炎藥可能導致腎功能惡化，液體滯留及水腫。接受利尿劑治療或可能發生低血容量症病人也須特別注意，因為腎毒性的風險增加。治療期間應確保攝取足量水分，以避免脫水及連帶增加腎毒性。 如同所有非類固醇類消炎藥，會增加血漿尿素氮和肌酐。如同其他前列腺素合成抑制劑，會對腎臟系統造成不利影響，可能導致腎小球腎炎、間質性腎炎、腎乳頭壞死、腎病症候群和急性腎衰竭。 年長病人較可能腎功能受損（見3節）。 肝臟安全性 肝功能不全病人應特別注意。如同其他非類固醇類消炎藥，可能會導致肝臟指數短暫的小幅增加，以及SGOT與SGPT的顯著增加。若指數增加與藥物相關，則必須停止治療。 年長病人較可能肝功能受損（見3節）。 心血管和腦血管安全性 心血管栓塞事件： 依據多項COX-2選擇性抑制劑及非選擇性NSAIDs之臨床試驗研究，發現使用該類藥品達三年，會增加嚴重心血管栓塞事件之風險，包括心肌梗塞和中風，且可能為致命的。惟依目前現有研究數據，無法證實各種NSAIDs藥品是否具有相似之心血管栓塞事件風險。且無論病人有無心血管疾病或相關危險因子，發生嚴重心血管栓塞事件之相對風險，具有相似程度的增加。但是，有心血管疾病或具相關危險因子者，因本身出現心臟病發作或中風的風險即較高，故使用該類藥品後發生嚴重心血管栓塞事件之絕對風險更高。另一些觀察性研究發現，剛開始使用該類藥品的幾周內，即可能出現嚴重心血管栓塞事件，而且隨著使用劑量增加，其心血管栓塞事件之風險亦隨之增加。 為減少該類藥品之心血管不良事件潛在風險，建議儘可能使用最短治療時間及最小有效劑量。且在用藥期間，醫療人員及病人應注意心血管不良事件之發生，即使在先前未曾出現心血管相關不良症狀。病人需要被告知嚴重心血管不良事件之症狀以及發生時之處理方式。 冠狀動脈繞道手術（CABG）後： 兩項大型臨床試驗研究顯示，於冠狀動脈繞道手術後10-14天內使用COX-2選擇性抑制劑藥品，其發生心肌梗塞及中風的情形增加。因此，進行冠狀動脈繞道手術之後14天內禁用本藥。 最近發生心肌梗塞的病人： 觀察性研究顯示，在心肌梗塞後使用NSAIDs藥品，在用藥第一周時，出現再梗塞、心血管相關死亡及整體死亡率等情形皆增加。研究亦顯示，心肌梗塞後使用NSAIDs者，其第一年死亡率為20/100人/年，而未使用NSAIDs者之死亡率則為12/100人/年。雖然使用NSAIDs者第一年後之死亡率逐年下降，但其後 4年內之死亡率仍相對較高。 因此，應避免使用本藥品於最近曾發生心肌梗塞的病人，除非經評估使用藥品之效益大於再發生心血管栓塞事件之風險。若本藥品使用於近期發生心肌梗塞的病人，應嚴密監視是否出現心肌缺血之症狀。 心臟衰竭與水腫： 隨機分派研究結果顯示，使用COX-2選擇性抑制劑及非選擇性NSAIDs藥品治療的病人發生心臟衰竭住院的比例為安慰劑組的兩倍。且在觀察性研究亦發現，有心臟衰竭的病人使用該類藥品，其心肌梗塞、因為心臟衰竭住院及死亡等情形皆增加。 有些使用NSAIDs藥品的病人被觀察到有水分滯留及水腫等情形。因此使用本藥品可能會使一些藥品之心血管作用變得不明顯，例如diuretics、ACE inhibitors或angiotensin receptor blockers （ARBs）。 因此，應避免使用本藥品於嚴重心臟衰竭的病人，除非經評估使用之效益大於心臟衰竭惡化之風險。若本藥品使用於嚴重心臟衰竭的病人，應嚴密監視是否出現心臟衰竭惡化之症狀。 有高血壓和/或輕至中度心衰竭病史的病人需適當監控與建議。有心臟疾病病史，尤其是曾經有過心臟衰竭的病人應特別注意，曾有使用NSAIDs藥品的病人被觀察到有體液滯留及水腫等情形，這可能使心臟衰竭的風險增加。 臨床試驗及藥物流行病學的資料指向服用NSAIDs藥品（長期使用或服用高劑量藥品時）與動脈栓塞風險的些微增加有關（例如心肌梗塞或中風）。目前尚無法排除dexketoprofen與此情況的關聯性。 因此，對於患有頑固性高血壓、充血性心衰竭、缺血性心臟病、周邊動脈疾病和/或腦血管疾病的病人，應謹慎評估後再使用dexketoprofen。同樣的，對有心血管疾病的病人進行長期治療之前（例如高血壓、高血脂症、糖尿病、吸煙），也應謹慎評估後再使用。 已經有報告指出，接受dexketoprofen治療的病人曾有出現了 Kounis 綜合症。Kounis 綜合症被定義為由過敏或超敏反應引起的心血管症狀，伴隨冠狀動脈收縮，並有可能導致心肌梗塞。 所有非選擇性非類固醇類消炎藥能抑制血小板凝集，並通過抑制前列腺素的合成，造成出血時間延長。因此，接受會干擾止血藥物（如Warfarin或其他coumarin或heparin）治療的病人不建議接受dexketoprofen trometamol治療（參見7節）。 年長病人較可能心血管功能受損（見3節）。 皮膚反應 使用非類固醇類消炎藥曾報告極少數嚴重的皮膚不良反應，其中有些是致命的，包括剝脫性皮膚炎、Stevens-Johnson症候群、毒性表皮壞死溶解症。病人在治療過程的早期出現這些反應的風險最高，大多數反應發生於治療過程的第一個月內。應在首次出現皮疹、粘膜病變、或任何其他過敏徵象時停止克痛停。 遮蔽受感染時症狀的顯現 dexketoprofen會遮蔽受感染時症狀的顯現，這可能延遲適當治療的時機而惡化感染的結果，這些現象曾見於細菌性社區型肺炎和細菌性水痘併發症。服用dexketoprofen以緩解感染造成的發燒及疼痛時，建議應監控受感染時的症狀。居家治療時，若病徵持續或惡化，應立即諮詢醫師。 特殊情況下，水痘可能導致嚴重皮膚和軟組織感染併發症，迄今仍不能排除非類固醇類消炎藥惡化此類感染；因此，建議感染水痘避免使用dexketoprofen。 其他資訊 須特別注意下列病人： - 先天性紫質類代謝疾病（如：急性間斷性紫質症） - 脫水 - 剛接受大手術 若醫師評估需長期使用dexketoprofen治療，應定期檢查肝腎功能及血球數。 嚴重急性過敏反應（如過敏性休克）非常罕見。服用後，一旦出現嚴重急性過敏反應症狀，應立即停用克痛停。視不同症狀，任何醫療行為須由專業醫療人員執行。 氣喘病人合併患有慢性鼻炎、慢性鼻竇炎及/或鼻息肉者，相較於他人有較高機率會對乙醯水楊酸及/或非類固醇類消炎藥過敏，已有氣喘的病人應謹慎使用dexketoprofen。投予本品可能引起氣喘或支氣管痙攣，特別是過對乙醯水楊酸及/或非類固醇類消炎藥過敏的病人（見4節）。 對於造血功能疾病、全身性紅斑狼瘡或混合性結締組織疾病的病人，克痛停錠應謹慎使用。 本品每錠鈉含量低於1 mmol（23 mg），可視為不含鈉。 兒少族群 兒童和青少年的安全使用尚未確立。\n5.2\n藥物濫用及依賴性\n5.3\n操作機械能力\n克痛停錠可能會導致非預期的症狀，包含頭暈、視覺模糊或嗜睡，駕駛及操作機械的能力可能會受此影響。\n5.4\n實驗室檢測\n5.5\n其他注意事項\n6\n特殊族群注意事項\n生育力、懷孕和哺乳 克痛停錠禁止於第三孕期和哺乳期間服用（見4節）。\n6.1\n懷孕\n抑制前列腺素合成可能會影響懷孕和/或胚胎/胎兒發育。部分流行病學研究數據顯示，在懷孕早期使用前列腺素合成酶抑制劑會提高流產、心臟畸形之風險。動物實驗已證實使用前列腺素合成酶抑制劑會導致著床前/後胚胎損失率及胚胎/胎兒致死率增加；此外，曾有動物實驗報告指出，於器官形成期使用前列腺素合成酶抑制劑之動物，其胚胎畸形 (包括心血管畸形)之發生率增加。然而，dexketoprofen trometamol的動物研究並未發現生殖毒性（見 10.3）。除非必要，在懷孕的第一和第二孕期，不應使用dexketoprofen trometamol。如果在嘗試受孕的女性，或第一和第二孕期的孕婦使用dexketoprofen trometamol，應盡可能降低劑量並縮短治療時間。 第三孕期，所有的前列腺素合成酶抑制劑可能對胎兒造成的風險： - 心肺毒性（過早閉合的動脈導管和肺動脈高壓）; - 腎功能不全，可能因羊水過少而腎功能衰竭； 在姙娠末期，對母親和新生兒可能的風險： - 即使劑量非常低，仍有可能發生抑制血小板凝集的作用，而導致出血時間延長； - 抑制子宮收縮，進而導致延遲生產或延長生產時間。\n6.2\n哺乳\n尚未證明dexketoprofen是否會從母乳中排出。哺乳時不建議使用此藥品（詳閱4節）。\n6.3\n有生育能力的女性與男性\n與其他非類固醇類消炎藥一樣，使用dexketoprofen trometamol可能會損害女性的生育，不建議使用於想要懷孕的婦女。在那些有懷孕困難或正在接受不孕檢測的婦女，應考慮停用dexketoprofen trometamol。\n6.4\n小兒\n6.5\n老年人\n6.6\n肝功能不全\n6.7\n腎功能不全\n6.8\n其他族群\n7\n交互作用\n非類固醇類消炎藥一般具有以下的交互作用： 不建議一同使用的藥品： 與其他非類固醇類消炎藥，包括（COX-2選擇性抑制劑及高劑量的水楊酸（大於或等於3克/天）：同時服用幾種非固醇類消炎藥，協同作用可能會增加胃腸道潰瘍和出血的風險。 抗凝血藥：非類固醇類消炎藥可能會增強抗凝血劑（如warfarin）的效果（見5節），起因為Dexketoprofen的高血漿蛋白結合作用、抑制血小板功能以及對胃十二指腸黏膜的損害。如果無法避免一同使用，應密切的進行臨床觀察和監測抗凝血數值。 Heparin：增加出血的危險（起因於抑制血小板功能和對胃十二指腸黏膜的損害）。如果無法避免一同使用，應密切的進行臨床觀察和監測抗凝血數值。 固醇類藥：增加胃腸道潰瘍或出血的危險性（見5節）。 鋰鹽製劑（於部分非類固醇類消炎藥）：非類固醇類消炎藥增加血中鋰鹽濃度，而達到鋰鹽中毒數值（因減少腎的鋰鹽排泄）。因此在Dexketoprofen使用初期、調整、和停止治療期間均應予以監控鋰鹽血中濃度。 高劑量Methotrexate（15毫克/週或更多），一般而言，抗發炎藥物會減少Methotrexate腎排除而增加其血液毒性。 Hydantoines和sulphonamides：這些藥的毒副作用可能會增加。 藥品一同使用需注意事項： 利尿劑、ACE抑制劑、aminoglycosides抗生素和angiotensin II受體抑制劑：Dexketoprofen會減低利尿劑和降壓藥的效果。在一些腎功能不全的病人（如脫水病人或腎功能不全的老年病人），與cyclooxygenase抑制劑、ACE抑制劑、angiotensin II受體抑制劑、aminoglycosides抗生素合用可能會導致更嚴重的腎功能不全，通常為可逆的。在Dexketoprofen和利尿劑聯合處方的情況下，必須確保病人充分補充水份，並在治療開始時便監測腎功能（見5節特別警告和使用時的特殊注意）。 低劑量使用Methotrexate（低於15毫克/週）：一般而言會由於抗發炎藥物致使Methotrexate腎排除減少而增加其血液毒性。一同用藥開始幾週應每週監測血球數量。加強監視是否有輕度腎功能不全情況，老年人亦然。 Pentoxyfilline：增加出血風險。應增加臨床監測和檢查出血時間的次數。 Zidovudine：使用非類固醇類消炎藥一周後，對網織紅血球的作用導致紅血球毒性及嚴重貧血的風險增加。開始使用非類固醇類消炎藥治療一到兩週後，檢查全血數目和網織紅血球數目。 Sulfonylureas類藥物：非類固醇類消炎藥藉由轉移血漿蛋白結合位點，使Sulfonylureas類藥物的降血糖效果增加。 藥物組合需要考慮到： Beta-blockers：與非類固醇類消炎藥治療，其降壓效果可能由於抑制前列腺素合成而減少。 Cyclosporin和tacrolimus：腎毒性可能由於非類固醇類消炎藥加強腎前列腺素介導作用影響而增加。一同使用治療期間，必須檢測腎功能。 Thrombolytics：增加出血的風險。 抗血小板藥物和SSRIs：增加胃腸道出血的風險（見5節）。 Probenecid：dexketoprofen的血藥濃度可能會增加，這種交互作用可能是由於抑制腎小管分泌葡糖苷酸共軛的機制，此時需要調整Dexketoprofen的劑量。 Cardiac glycosides：非類固醇類消炎藥可能會增加血漿glycoside的濃度。 Mifepristone：理論上，前列腺素合成酶抑制劑具改變Mifepristone的療效的風險。然而，有限的資料顯示，服用前列腺素當日併用非類固醇抗發炎藥並不會使mifepristone或前列腺素對子宮頸擴張或子宮收縮造成不利的影響，且不會降低藥物終止妊娠的效果。 Quinolone抗生素：動物實驗數據表明，高劑量Quinolone類藥物與非類固醇類消炎藥相結合，可能會提高抽搐發生的風險。 Tenofovir：併用非類固醇類消炎藥物，可能增加血漿尿素氮及肌氯酸肝，應監測腎功能，以控制對腎功能可能造成的協同影響。 Deferasirox：併用非類固醇類消炎藥，可能增加胃腸道毒性的風險。合併使用deferasirox時，須密切監測。 Pemetrexed：併用非類固醇類消炎藥，可能降低pemetrexed排除率，因此須審慎使用較高劑量的非類固醇類消炎藥。輕度至中度腎功能不全病人（肌酸酐清除率45至79ml/min），在使用pemetrexed的前後2天，應避免使用非類固醇類消炎藥。\n8\n副作用/不良反應\n8.1\n臨床重要副作用/不良反應\n針對在臨​​床試驗中，報告可能與dexketoprofen相關的不良反應，以及克痛停錠上市後報導的不良反應表列如下，按系統器官分類及發生頻率排列： 系統器官分類 常見 （≥1/100至<1/10） 不常見 （≥1/1,000至<1/100） 罕見 （≥1/10,000至<1/1,000） 非常罕見 （<1/10,000） 未知（無法根據現有數據估算） 血液和淋巴系統疾患 嗜中性白血球減少症、血小板減少 --- 免疫系統疾患 喉頭水腫 過敏性反應，包括過敏性休克 --- 代謝和營養疾患 厭食 --- 精神疾患 失眠、焦慮 --- 神經系統疾患 頭痛、頭暈、嗜睡 感覺異常、暈厥 --- 眼科疾患 視力模糊 --- 耳朵和內耳疾患 眩暈 耳鳴 --- 心臟疾患 心悸 心跳過速 Kounis 綜合症 血管疾患 發紅 高血壓 低血壓 --- 呼吸、胸腔和縱隔疾病 呼吸徐緩 支氣管痙攣、呼吸困難 --- 胃腸疾患 噁心和/或嘔吐、腹痛、腹瀉、消化不良 胃炎、便秘、口乾、胃腸脹氣 消化性潰瘍、消化性潰瘍出血或消化性潰瘍穿孔（見5節） 胰臟炎 --- 肝膽疾患 肝炎、肝細胞損傷 --- 皮膚和皮下組織 皮疹 蕁麻疹、痤瘡、出汗增多 Stevens Johnson症候群、毒性表皮壞死溶解症（Lyell's症候群）、血管水腫、臉部水腫、光敏感反應、瘙癢 固定型藥物疹 肌肉骨骼和結締組織疾患 背部疼痛 --- 腎臟和泌尿系統疾患 急性腎衰竭、多尿症 腎炎或腎病綜合病徵 --- 生殖系統和乳腺疾患 月經異常、前列腺疾病 --- 一般疾病和投藥部位 疲勞、疼痛、乏力、寒顫、全身乏力 周邊水腫 --- 檢驗 肝功能測試異常 --- 胃腸道反應：最常觀察到的不良反應發生於胃腸道。如消化性潰瘍、穿孔或胃腸道出血，有時甚至致命，尤其是老年人（參見5節）。使用後曾報告噁心、嘔吐、腹瀉、脹氣、便秘、消化不良、腹痛、黑便、吐血、口腔潰瘍、結腸炎和Crohn’s疾病的惡化（見5節特別警告和使用時的注意事項）較不常觀察到胃炎。 使用非類固醇類消炎藥治療曾報告水腫、高血壓和心衰竭。 與其他非類固醇類消炎藥一樣，可能出現以下不良反應，如無菌性腦膜炎，這主要可能發生於全身性紅斑狼瘡或混合性結締組織疾病的病人；血液學反應（紫斑、再生不良性和溶血性貧血以及罕見的顆粒性白血球缺乏症和髓質發育不良）。 大皰性反應，包括Stevens Johnson症候群和毒性表皮壞死溶解症（非常罕見）。 臨床試驗和流行病學數據表明，一些非類固醇類消炎藥的使用（尤其是在高劑量和長期治療），與動脈血栓（如心肌梗死或中風）的風險小幅增加相關（見5節）。 疑似不良反應通報 上市後不良反應通報很重要，此舉能持續監控藥物的療效與風險平衡，專業醫療人員應向不良反應通報中心通報任何疑似不良反應。\n8.2\n臨床試驗經驗\n8.3\n上市後經驗\n9\n過量\n服用過量的症狀未知。類似的醫藥產品會產生胃腸道（嘔吐、厭食、腹痛）和神經（嗜睡、眩暈、神智不清、頭痛）障礙。 在意外服用或過量攝入的情況下，根據病人的臨床狀況，立即給予症狀治療。若一個小時之內，成人或兒童攝入超過5毫克/公斤，應投予活性炭。 dexketoprofen trometamol可經由透析排出。\n10\n藥理特性\n10.1\n作用機轉\n非類固醇消炎藥物的作用機制與抑制cyclooxygenase途徑、減少前列腺素合成有關。具體來說，非類固醇消炎藥物會抑制花生四烯酸轉化為cyclic endoperoxides（PGG2和PGH2），進而減少前列腺素PGE1,、PGE2、PGF2a和PGD2與前列環素PGI2和thromboxanes（TXA2和TXB2）。此外，抑制前列腺素的合成，可影響其他炎症介質（如kinins），造成直接作用之外的額外反應。\n10.2\n藥效藥理特性\n藥物治療組：propionic acid衍生物 ATC代碼：M01AE17。 Dexketoprofen trometamol為S-（+）-2-（3-benzoylphenyl）propionic acid的tromethamine鹽類，是一種鎮痛、抗發炎和解熱藥，屬於非類固醇消炎藥物（M01AE）。 藥效學 在動物和人體實驗上已證明Dexketoprofen係COX-1和COX-2的抑制劑。\n10.3\n臨床前安全性資料\n基於安全藥理學、重覆劑量毒性、基因毒性、生殖和免疫藥理的非臨床試驗結果，dexketoprofen不會對人體造成特殊危害。在鼷鼠和猴子進行的慢性毒性研究中所得到的未發現造成不良反應劑量（NOAEL）為人體最高建議劑量的兩倍。 服用較高劑量藥品的猴子中，觀察到的不良反應包含糞便含血、體重減少，最高劑量時會有糜爛性胃腸道病變，這些情形發生於暴露在人體最高建議劑量的14-18倍。 本藥品未執行動物致癌性試驗。 Dexketoprofen trometamol為NSAIDs類的藥品，因此，可能會藉由對懷孕母親的胃腸道毒性，間接地影響動物胚胎存活率，或是直接地影響胚胎的發育。\n11\n藥物動力學特性\n吸收 人體口服dexketoprofen trometamol後，30分鐘後達到Cmax（範圍為15至60分鐘）。 服用時同時進食，AUC不會改變，但是dexketoprofen trometamol的Cmax降低，吸收率也延遲（Tmax增加）。 分布 dexketoprofen trometamol的分佈半衰期和排除半衰期值分別為0.35和1.65小時。與其他藥物與高血漿蛋白結合（99%），其分佈量平均值低於0.25升/公斤。在多劑量藥動學研究中得到，AUC在末次給藥後與單一劑量後所得並無不同，顯示無藥物蓄積。 代謝與排除 攝入dexketoprofen trometamol後，尿液中只驗得S-（+）鏡像異構物，表明在人體並無R-（−）鏡像異構物的轉換。dexketoprofen的主要排出途徑是透過腎臟排出的葡萄糖醛酸共軛。\n12\n臨床試驗資料\nDexketoprofen trometamol的鎮痛作用已在幾個疼痛模式的臨床研究中獲得證實。在一些研究中發現，使用Dexketoprofen 30分鐘後，會開始產生鎮痛效果，鎮痛效果可持續4至6小時。\n13\n包裝及儲存\n13.1\n包裝\nPVC/PVDC/鋁箔片盒裝。\n13.2\n效期\n參見外盒。\n13.3\n儲存條件\n儲存於30℃以下；鋁箔片應置於外盒中以避光。\n13.4\n儲存注意事項\n14\n病人使用須知\n15\n其他\n不相容性 不適用。 棄置與其他注意事項 未使用的藥品及廢棄物應依當地相關規定棄置。 修訂本文日期 Nov. 2025 製造廠：Laboratorios Menarini, S.A. 廠址：Alfonso XII, 587, 08918 Badalona（Barcelona）, Spain 藥商：裕利股份有限公司 地址：臺北市松山區南京東路4段126號10樓、10樓之1至之3 電話：02-2570-0064",
+      "main_factories": [
+        {
+          "number": "1",
+          "name": "LABORATORIOS MENARINI S.A.",
+          "address": "ALFONS XII, 587, 08918 BADALONA, BARCELONA, SPAIN"
+        }
+      ],
+      "sub_factories": [
+        {
+          "number": "1",
+          "name": "LUSOCHIMICA S.P.A.  PISA PLANT",
+          "address": "VIA LIVORNESE, 897, 56122 – LA VETTOLA (PISA) ITALY"
+        }
+      ],
+      "companies": [
+        {
+          "number": "1",
+          "name": "裕利股份有限公司",
+          "address": "臺北市松山區南京東路4段126號10樓、10樓之1至之3"
+        }
+      ]
+    }
+  ]
+}

@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "retrieved_at": "2026-12-02T14:53:09.547605+00:00",
+  "retrieved_at": "2026-12-04T09:40:02.515215+00:00",
   "source": {
     "provider": "衛生福利部食品藥物管理署",
     "endpoint": "https://mcp.fda.gov.tw/Serv/Query.asmx/GetDrugDoc",
     "query": {
-      "license": "51058156",
+      "license": "",
       "s_code": "",
-      "startdate": "",
-      "enddate": ""
+      "startdate": "2026/11/11",
+      "enddate": "2026/11/11"
     }
   },
   "document_count": 1,
@@ -18,7 +18,7 @@
       "id": "衛部藥製字第058156號:5",
       "source_kind": "tfda_structured_insert",
       "license_no": "衛部藥製字第058156號",
-      "matched_license_code": "51058156",
+      "matched_license_code": "",
       "matched_nhi_code": "",
       "drug_name_zh": "博益欣注射劑",
       "drug_name_en": "Brosym for Injection",

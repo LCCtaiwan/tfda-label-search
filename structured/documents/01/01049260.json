@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "retrieved_at": "2026-12-02T14:05:48.710144+00:00",
+  "retrieved_at": "2026-12-04T04:55:32.628564+00:00",
   "source": {
     "provider": "衛生福利部食品藥物管理署",
     "endpoint": "https://mcp.fda.gov.tw/Serv/Query.asmx/GetDrugDoc",
     "query": {
-      "license": "01049260",
+      "license": "",
       "s_code": "",
-      "startdate": "",
-      "enddate": ""
+      "startdate": "2026/05/15",
+      "enddate": "2026/05/15"
     }
   },
   "document_count": 1,
@@ -18,7 +18,7 @@
       "id": "衛署藥製字第049260號:2",
       "source_kind": "tfda_structured_insert",
       "license_no": "衛署藥製字第049260號",
-      "matched_license_code": "01049260",
+      "matched_license_code": "",
       "matched_nhi_code": "",
       "drug_name_zh": "艾舒心注射液 0.1%",
       "drug_name_en": "Isocin Injection 0.1%",

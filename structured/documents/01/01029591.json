@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "retrieved_at": "2026-12-02T17:10:55.347108+00:00",
+  "retrieved_at": "2026-12-04T04:43:03.786701+00:00",
   "source": {
     "provider": "衛生福利部食品藥物管理署",
     "endpoint": "https://mcp.fda.gov.tw/Serv/Query.asmx/GetDrugDoc",
     "query": {
-      "license": "01029591",
+      "license": "",
       "s_code": "",
-      "startdate": "",
-      "enddate": ""
+      "startdate": "2026/04/09",
+      "enddate": "2026/04/09"
     }
   },
   "document_count": 1,
@@ -18,7 +18,7 @@
       "id": "衛署藥製字第029591號:3",
       "source_kind": "tfda_structured_insert",
       "license_no": "衛署藥製字第029591號",
-      "matched_license_code": "01029591",
+      "matched_license_code": "",
       "matched_nhi_code": "",
       "drug_name_zh": "服樂淨注射液５公絲/公撮（咪唑尼達）Ｒ",
       "drug_name_en": "FROTIN INJECTION 5MG/ML(Metronidazole)",

@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "retrieved_at": "2026-12-02T14:20:52.507461+00:00",
+  "retrieved_at": "2026-12-04T06:40:06.621602+00:00",
   "source": {
     "provider": "衛生福利部食品藥物管理署",
     "endpoint": "https://mcp.fda.gov.tw/Serv/Query.asmx/GetDrugDoc",
     "query": {
-      "license": "01056706",
+      "license": "",
       "s_code": "",
-      "startdate": "",
-      "enddate": ""
+      "startdate": "2026/08/25",
+      "enddate": "2026/08/25"
     }
   },
   "document_count": 1,
@@ -18,7 +18,7 @@
       "id": "衛署藥製字第056706號:4",
       "source_kind": "tfda_structured_insert",
       "license_no": "衛署藥製字第056706號",
-      "matched_license_code": "01056706",
+      "matched_license_code": "",
       "matched_nhi_code": "",
       "drug_name_zh": "服安痛膜衣錠",
       "drug_name_en": "Traceton Film Coated Tablets",

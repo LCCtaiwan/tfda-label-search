@@ -1,23 +1,24 @@
 {
   "schema_version": 1,
-  "retrieved_at": "2026-11-25T19:02:35.528539+00:00",
+  "retrieved_at": "2026-12-04T05:03:46.227545+00:00",
   "source": {
     "provider": "衛生福利部食品藥物管理署",
     "endpoint": "https://mcp.fda.gov.tw/Serv/Query.asmx/GetDrugDoc",
     "query": {
-      "license": "01000118",
+      "license": "",
       "s_code": "",
-      "startdate": "",
-      "enddate": ""
+      "startdate": "2026/06/04",
+      "enddate": "2026/06/04"
     }
   },
   "document_count": 1,
+  "invalid_xml_chars_removed": 0,
   "documents": [
     {
       "id": "衛署藥製字第000118號:2",
       "source_kind": "tfda_structured_insert",
       "license_no": "衛署藥製字第000118號",
-      "matched_license_code": "01000118",
+      "matched_license_code": "",
       "matched_nhi_code": "",
       "drug_name_zh": "\"福元\"鹽酸麻黃鹼錠２５毫克",
       "drug_name_en": "EPHEDRINE HCL TABLETS 25 MG \"F.Y.\"",

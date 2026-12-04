@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "retrieved_at": "2026-12-02T14:06:21.110855+00:00",
+  "retrieved_at": "2026-12-04T05:30:59.749727+00:00",
   "source": {
     "provider": "衛生福利部食品藥物管理署",
     "endpoint": "https://mcp.fda.gov.tw/Serv/Query.asmx/GetDrugDoc",
     "query": {
-      "license": "01049322",
+      "license": "",
       "s_code": "",
-      "startdate": "",
-      "enddate": ""
+      "startdate": "2026/07/13",
+      "enddate": "2026/07/13"
     }
   },
   "document_count": 1,
@@ -18,7 +18,7 @@
       "id": "衛署藥製字第049322號:2",
       "source_kind": "tfda_structured_insert",
       "license_no": "衛署藥製字第049322號",
-      "matched_license_code": "01049322",
+      "matched_license_code": "",
       "matched_nhi_code": "",
       "drug_name_zh": "〝皇佳〞慮舒妥 持續性藥效膜衣錠150毫克",
       "drug_name_en": "Buprotrin sustained release F.C. Tablets 150mg 〝Royal〞",

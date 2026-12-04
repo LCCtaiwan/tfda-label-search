@@ -1,23 +1,24 @@
 {
   "schema_version": 1,
-  "retrieved_at": "2026-11-25T18:51:01.663897+00:00",
+  "retrieved_at": "2026-12-04T04:46:38.051861+00:00",
   "source": {
     "provider": "衛生福利部食品藥物管理署",
     "endpoint": "https://mcp.fda.gov.tw/Serv/Query.asmx/GetDrugDoc",
     "query": {
-      "license": "12005342",
+      "license": "",
       "s_code": "",
-      "startdate": "",
-      "enddate": ""
+      "startdate": "2026/04/23",
+      "enddate": "2026/04/23"
     }
   },
   "document_count": 1,
+  "invalid_xml_chars_removed": 0,
   "documents": [
     {
       "id": "內衛藥製字第005342號:2",
       "source_kind": "tfda_structured_insert",
       "license_no": "內衛藥製字第005342號",
-      "matched_license_code": "12005342",
+      "matched_license_code": "",
       "matched_nhi_code": "",
       "drug_name_zh": "\"濟生\"克力糖注射液５％",
       "drug_name_en": "5% GLUCOS INJECTION \"CHI SHENG\"",

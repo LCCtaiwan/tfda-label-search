@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "retrieved_at": "2026-12-02T17:16:38.030343+00:00",
+  "retrieved_at": "2026-12-04T06:23:34.481433+00:00",
   "source": {
     "provider": "衛生福利部食品藥物管理署",
     "endpoint": "https://mcp.fda.gov.tw/Serv/Query.asmx/GetDrugDoc",
     "query": {
-      "license": "60000998",
+      "license": "",
       "s_code": "",
-      "startdate": "",
-      "enddate": ""
+      "startdate": "2026/08/12",
+      "enddate": "2026/08/12"
     }
   },
   "document_count": 1,
@@ -18,7 +18,7 @@
       "id": "衛部菌疫輸字第000998號:7",
       "source_kind": "tfda_structured_insert",
       "license_no": "衛部菌疫輸字第000998號",
-      "matched_license_code": "60000998",
+      "matched_license_code": "",
       "matched_nhi_code": "",
       "drug_name_zh": "泰多星四合一疫苗",
       "drug_name_en": "Tetraxim suspension for injection",

@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "retrieved_at": "2026-12-02T14:10:30.234297+00:00",
+  "retrieved_at": "2026-12-04T05:01:05.218184+00:00",
   "source": {
     "provider": "衛生福利部食品藥物管理署",
     "endpoint": "https://mcp.fda.gov.tw/Serv/Query.asmx/GetDrugDoc",
     "query": {
-      "license": "01050089",
+      "license": "",
       "s_code": "",
-      "startdate": "",
-      "enddate": ""
+      "startdate": "2026/05/29",
+      "enddate": "2026/05/29"
     }
   },
   "document_count": 1,
@@ -18,7 +18,7 @@
       "id": "衛署藥製字第050089號:2",
       "source_kind": "tfda_structured_insert",
       "license_no": "衛署藥製字第050089號",
-      "matched_license_code": "01050089",
+      "matched_license_code": "",
       "matched_nhi_code": "",
       "drug_name_zh": "欣宜倩 錠",
       "drug_name_en": "Synseq Tablets",

@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "retrieved_at": "2026-12-02T15:08:39.358005+00:00",
+  "retrieved_at": "2026-12-04T04:52:54.288646+00:00",
   "source": {
     "provider": "衛生福利部食品藥物管理署",
     "endpoint": "https://mcp.fda.gov.tw/Serv/Query.asmx/GetDrugDoc",
     "query": {
-      "license": "51060993",
+      "license": "",
       "s_code": "",
-      "startdate": "",
-      "enddate": ""
+      "startdate": "2026/05/06",
+      "enddate": "2026/05/06"
     }
   },
   "document_count": 1,
@@ -18,7 +18,7 @@
       "id": "衛部藥製字第060993號:2",
       "source_kind": "tfda_structured_insert",
       "license_no": "衛部藥製字第060993號",
-      "matched_license_code": "51060993",
+      "matched_license_code": "",
       "matched_nhi_code": "",
       "drug_name_zh": "\"優生\"舒樂拿膜衣錠5毫克",
       "drug_name_en": "Sofena F.C. Tablets 5mg \"Yu Sheng\"",

@@ -1,23 +1,24 @@
 {
   "schema_version": 1,
-  "retrieved_at": "2026-11-25T18:57:49.537433+00:00",
+  "retrieved_at": "2026-12-04T07:05:37.430055+00:00",
   "source": {
     "provider": "衛生福利部食品藥物管理署",
     "endpoint": "https://mcp.fda.gov.tw/Serv/Query.asmx/GetDrugDoc",
     "query": {
-      "license": "20000012",
+      "license": "",
       "s_code": "",
-      "startdate": "",
-      "enddate": ""
+      "startdate": "2026/09/10",
+      "enddate": "2026/09/10"
     }
   },
   "document_count": 1,
+  "invalid_xml_chars_removed": 0,
   "documents": [
     {
       "id": "衛署罕藥輸字第000012號:4",
       "source_kind": "tfda_structured_insert",
       "license_no": "衛署罕藥輸字第000012號",
-      "matched_license_code": "20000012",
+      "matched_license_code": "",
       "matched_nhi_code": "",
       "drug_name_zh": "\"全可利\"膜衣錠62.5毫克",
       "drug_name_en": "TRACLEER FILM COATED TABLETS 62.5MG",

@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "retrieved_at": "2026-12-02T14:54:14.775235+00:00",
+  "retrieved_at": "2026-12-04T04:50:49.152195+00:00",
   "source": {
     "provider": "衛生福利部食品藥物管理署",
     "endpoint": "https://mcp.fda.gov.tw/Serv/Query.asmx/GetDrugDoc",
     "query": {
-      "license": "51058273",
+      "license": "",
       "s_code": "",
-      "startdate": "",
-      "enddate": ""
+      "startdate": "2026/05/04",
+      "enddate": "2026/05/04"
     }
   },
   "document_count": 1,
@@ -18,7 +18,7 @@
       "id": "衛部藥製字第058273號:2",
       "source_kind": "tfda_structured_insert",
       "license_no": "衛部藥製字第058273號",
-      "matched_license_code": "51058273",
+      "matched_license_code": "",
       "matched_nhi_code": "",
       "drug_name_zh": "\"正和\"樂壓寧膜衣錠80毫克",
       "drug_name_en": "Lasovan F.C. Tablets 80mg \"C.H.\"",

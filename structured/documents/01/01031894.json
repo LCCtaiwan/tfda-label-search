@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "retrieved_at": "2026-12-02T12:59:22.079180+00:00",
+  "retrieved_at": "2026-12-04T06:42:05.993912+00:00",
   "source": {
     "provider": "衛生福利部食品藥物管理署",
     "endpoint": "https://mcp.fda.gov.tw/Serv/Query.asmx/GetDrugDoc",
     "query": {
-      "license": "01031894",
+      "license": "",
       "s_code": "",
-      "startdate": "",
-      "enddate": ""
+      "startdate": "2026/08/26",
+      "enddate": "2026/08/26"
     }
   },
   "document_count": 1,
@@ -18,7 +18,7 @@
       "id": "衛署藥製字第031894號:2",
       "source_kind": "tfda_structured_insert",
       "license_no": "衛署藥製字第031894號",
-      "matched_license_code": "01031894",
+      "matched_license_code": "",
       "matched_nhi_code": "",
       "drug_name_zh": "\"培力\"喘安錠１公絲（可多替芬）",
       "drug_name_en": "ASTHAN TABLETS 1MG \"P.L\" (KETOTIFEN)",

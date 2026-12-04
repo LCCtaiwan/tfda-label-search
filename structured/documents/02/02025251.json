@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "retrieved_at": "2026-12-02T14:45:33.818797+00:00",
+  "retrieved_at": "2026-12-04T10:00:25.720923+00:00",
   "source": {
     "provider": "衛生福利部食品藥物管理署",
     "endpoint": "https://mcp.fda.gov.tw/Serv/Query.asmx/GetDrugDoc",
     "query": {
-      "license": "02025251",
+      "license": "",
       "s_code": "",
-      "startdate": "",
-      "enddate": ""
+      "startdate": "2026/11/26",
+      "enddate": "2026/11/26"
     }
   },
   "document_count": 1,
@@ -18,7 +18,7 @@
       "id": "衛署藥輸字第025251號:3",
       "source_kind": "tfda_structured_insert",
       "license_no": "衛署藥輸字第025251號",
-      "matched_license_code": "02025251",
+      "matched_license_code": "",
       "matched_nhi_code": "",
       "drug_name_zh": "安滅癌膜衣錠 1 毫克",
       "drug_name_en": "Aremed 1 FC Tablets",

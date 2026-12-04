@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "retrieved_at": "2026-12-02T17:18:08.270268+00:00",
+  "retrieved_at": "2026-12-04T05:10:08.144401+00:00",
   "source": {
     "provider": "衛生福利部食品藥物管理署",
     "endpoint": "https://mcp.fda.gov.tw/Serv/Query.asmx/GetDrugDoc",
     "query": {
-      "license": "60001325",
+      "license": "",
       "s_code": "",
-      "startdate": "",
-      "enddate": ""
+      "startdate": "2026/06/12",
+      "enddate": "2026/06/12"
     }
   },
   "document_count": 1,
@@ -18,7 +18,7 @@
       "id": "衛部菌疫輸字第001325號:1",
       "source_kind": "tfda_structured_insert",
       "license_no": "衛部菌疫輸字第001325號",
-      "matched_license_code": "60001325",
+      "matched_license_code": "",
       "matched_nhi_code": "",
       "drug_name_zh": "瑞倍適錠4毫克",
       "drug_name_en": "Rybelsus Tablets 4 mg",

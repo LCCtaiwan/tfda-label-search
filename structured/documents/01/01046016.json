@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "retrieved_at": "2026-12-02T13:47:09.671829+00:00",
+  "retrieved_at": "2026-12-04T04:51:52.888850+00:00",
   "source": {
     "provider": "衛生福利部食品藥物管理署",
     "endpoint": "https://mcp.fda.gov.tw/Serv/Query.asmx/GetDrugDoc",
     "query": {
-      "license": "01046016",
+      "license": "",
       "s_code": "",
-      "startdate": "",
-      "enddate": ""
+      "startdate": "2026/05/05",
+      "enddate": "2026/05/05"
     }
   },
   "document_count": 1,
@@ -18,7 +18,7 @@
       "id": "衛署藥製字第046016號:2",
       "source_kind": "tfda_structured_insert",
       "license_no": "衛署藥製字第046016號",
-      "matched_license_code": "01046016",
+      "matched_license_code": "",
       "matched_nhi_code": "",
       "drug_name_zh": "\"生達\"  暢利淨持續釋放膠囊0.2公絲",
       "drug_name_en": "TAMLOSIN S.R. CAPSULES 0.2MG \"STANDARD\"",

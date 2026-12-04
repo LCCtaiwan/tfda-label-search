@@ -1,23 +1,24 @@
 {
   "schema_version": 1,
-  "retrieved_at": "2026-11-25T18:59:54.573133+00:00",
+  "retrieved_at": "2026-12-04T04:50:25.636943+00:00",
   "source": {
     "provider": "衛生福利部食品藥物管理署",
     "endpoint": "https://mcp.fda.gov.tw/Serv/Query.asmx/GetDrugDoc",
     "query": {
-      "license": "10000842",
+      "license": "",
       "s_code": "",
-      "startdate": "",
-      "enddate": ""
+      "startdate": "2026/04/29",
+      "enddate": "2026/04/29"
     }
   },
   "document_count": 1,
+  "invalid_xml_chars_removed": 0,
   "documents": [
     {
       "id": "衛署菌疫輸字第000842號:2",
       "source_kind": "tfda_structured_insert",
       "license_no": "衛署菌疫輸字第000842號",
-      "matched_license_code": "10000842",
+      "matched_license_code": "",
       "matched_nhi_code": "",
       "drug_name_zh": "“國血製劑益康”(20%)人血清白蛋白注射劑",
       "drug_name_en": "\"TBSF\" (20%) Human Albumin Solution",

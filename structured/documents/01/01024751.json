@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "retrieved_at": "2026-12-02T12:39:33.653658+00:00",
+  "retrieved_at": "2026-12-04T05:01:34.770943+00:00",
   "source": {
     "provider": "衛生福利部食品藥物管理署",
     "endpoint": "https://mcp.fda.gov.tw/Serv/Query.asmx/GetDrugDoc",
     "query": {
-      "license": "01024751",
+      "license": "",
       "s_code": "",
-      "startdate": "",
-      "enddate": ""
+      "startdate": "2026/06/03",
+      "enddate": "2026/06/03"
     }
   },
   "document_count": 1,
@@ -18,7 +18,7 @@
       "id": "衛署藥製字第024751號:2",
       "source_kind": "tfda_structured_insert",
       "license_no": "衛署藥製字第024751號",
-      "matched_license_code": "01024751",
+      "matched_license_code": "",
       "matched_nhi_code": "",
       "drug_name_zh": "\"健喬\" 氯化鉀注射液15%",
       "drug_name_en": "POTASSIUM CHLORIDE INJECTION 15% \"SYNMOSA\"",

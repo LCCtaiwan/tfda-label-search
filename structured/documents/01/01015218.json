@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "retrieved_at": "2026-12-02T12:21:07.488463+00:00",
+  "retrieved_at": "2026-12-04T08:02:37.575646+00:00",
   "source": {
     "provider": "衛生福利部食品藥物管理署",
     "endpoint": "https://mcp.fda.gov.tw/Serv/Query.asmx/GetDrugDoc",
     "query": {
-      "license": "01015218",
+      "license": "",
       "s_code": "",
-      "startdate": "",
-      "enddate": ""
+      "startdate": "2026/10/01",
+      "enddate": "2026/10/01"
     }
   },
   "document_count": 1,
@@ -18,7 +18,7 @@
       "id": "衛署藥製字第015218號:2",
       "source_kind": "tfda_structured_insert",
       "license_no": "衛署藥製字第015218號",
-      "matched_license_code": "01015218",
+      "matched_license_code": "",
       "matched_nhi_code": "",
       "drug_name_zh": "右旋糖注射液５％",
       "drug_name_en": "DEXTROSE INJECTION 5% \"TAI YU\"",

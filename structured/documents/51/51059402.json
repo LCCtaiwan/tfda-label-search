@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "retrieved_at": "2026-12-02T14:58:54.348090+00:00",
+  "retrieved_at": "2026-12-04T08:02:37.575646+00:00",
   "source": {
     "provider": "衛生福利部食品藥物管理署",
     "endpoint": "https://mcp.fda.gov.tw/Serv/Query.asmx/GetDrugDoc",
     "query": {
-      "license": "51059402",
+      "license": "",
       "s_code": "",
-      "startdate": "",
-      "enddate": ""
+      "startdate": "2026/10/01",
+      "enddate": "2026/10/01"
     }
   },
   "document_count": 1,
@@ -18,7 +18,7 @@
       "id": "衛部藥製字第059402號:2",
       "source_kind": "tfda_structured_insert",
       "license_no": "衛部藥製字第059402號",
-      "matched_license_code": "51059402",
+      "matched_license_code": "",
       "matched_nhi_code": "",
       "drug_name_zh": "\"泰裕\"肝素鈉注射液5000單位/毫升",
       "drug_name_en": "Heparin Sodium Injection 5000 IU/ml \"Tai Yu\"",

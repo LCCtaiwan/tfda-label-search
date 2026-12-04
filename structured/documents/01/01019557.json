@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "retrieved_at": "2026-12-02T12:29:12.747167+00:00",
+  "retrieved_at": "2026-12-04T05:27:59.129737+00:00",
   "source": {
     "provider": "衛生福利部食品藥物管理署",
     "endpoint": "https://mcp.fda.gov.tw/Serv/Query.asmx/GetDrugDoc",
     "query": {
-      "license": "01019557",
+      "license": "",
       "s_code": "",
-      "startdate": "",
-      "enddate": ""
+      "startdate": "2026/07/10",
+      "enddate": "2026/07/10"
     }
   },
   "document_count": 1,
@@ -18,7 +18,7 @@
       "id": "衛署藥製字第019557號:2",
       "source_kind": "tfda_structured_insert",
       "license_no": "衛署藥製字第019557號",
-      "matched_license_code": "01019557",
+      "matched_license_code": "",
       "matched_nhi_code": "",
       "drug_name_zh": "普利酸錠（安樂普利諾）",
       "drug_name_en": "PURINOL TABLETS (ALLOPURINOL) \"ROYAL\"",

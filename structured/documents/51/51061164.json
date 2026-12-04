@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "retrieved_at": "2026-12-02T15:09:19.217393+00:00",
+  "retrieved_at": "2026-12-04T06:51:17.992026+00:00",
   "source": {
     "provider": "衛生福利部食品藥物管理署",
     "endpoint": "https://mcp.fda.gov.tw/Serv/Query.asmx/GetDrugDoc",
     "query": {
-      "license": "51061164",
+      "license": "",
       "s_code": "",
-      "startdate": "",
-      "enddate": ""
+      "startdate": "2026/09/01",
+      "enddate": "2026/09/01"
     }
   },
   "document_count": 1,
@@ -18,7 +18,7 @@
       "id": "衛部藥製字第061164號:3",
       "source_kind": "tfda_structured_insert",
       "license_no": "衛部藥製字第061164號",
-      "matched_license_code": "51061164",
+      "matched_license_code": "",
       "matched_nhi_code": "",
       "drug_name_zh": "欣必復氣化噴霧劑160/4.5微克/劑量",
       "drug_name_en": "Synbufo Inhaler 160/4.5 μg/dose",

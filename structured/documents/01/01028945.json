@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "retrieved_at": "2026-12-02T12:50:43.635839+00:00",
+  "retrieved_at": "2026-12-04T06:57:38.035737+00:00",
   "source": {
     "provider": "衛生福利部食品藥物管理署",
     "endpoint": "https://mcp.fda.gov.tw/Serv/Query.asmx/GetDrugDoc",
     "query": {
-      "license": "01028945",
+      "license": "",
       "s_code": "",
-      "startdate": "",
-      "enddate": ""
+      "startdate": "2026/09/04",
+      "enddate": "2026/09/04"
     }
   },
   "document_count": 1,
@@ -18,7 +18,7 @@
       "id": "衛署藥製字第028945號:2",
       "source_kind": "tfda_structured_insert",
       "license_no": "衛署藥製字第028945號",
-      "matched_license_code": "01028945",
+      "matched_license_code": "",
       "matched_nhi_code": "",
       "drug_name_zh": "\"優良\"胺非林錠100毫克",
       "drug_name_en": "AMINOPHYLLINE TABLETS 100MG \"U.L.\"",

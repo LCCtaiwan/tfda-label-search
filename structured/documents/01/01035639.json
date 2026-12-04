@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "retrieved_at": "2026-12-02T13:11:57.750122+00:00",
+  "retrieved_at": "2026-12-04T07:16:27.883930+00:00",
   "source": {
     "provider": "衛生福利部食品藥物管理署",
     "endpoint": "https://mcp.fda.gov.tw/Serv/Query.asmx/GetDrugDoc",
     "query": {
-      "license": "01035639",
+      "license": "",
       "s_code": "",
-      "startdate": "",
-      "enddate": ""
+      "startdate": "2026/09/17",
+      "enddate": "2026/09/17"
     }
   },
   "document_count": 1,
@@ -18,7 +18,7 @@
       "id": "衛署藥製字第035639號:2",
       "source_kind": "tfda_structured_insert",
       "license_no": "衛署藥製字第035639號",
-      "matched_license_code": "01035639",
+      "matched_license_code": "",
       "matched_nhi_code": "",
       "drug_name_zh": "\"永豐\"生理食鹽水沖洗液",
       "drug_name_en": "N.S. IRRIGATION \"Y.F.\"",

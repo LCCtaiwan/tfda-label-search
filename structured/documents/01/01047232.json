@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "retrieved_at": "2026-12-02T13:53:30.017859+00:00",
+  "retrieved_at": "2026-12-04T07:12:54.431002+00:00",
   "source": {
     "provider": "衛生福利部食品藥物管理署",
     "endpoint": "https://mcp.fda.gov.tw/Serv/Query.asmx/GetDrugDoc",
     "query": {
-      "license": "01047232",
+      "license": "",
       "s_code": "",
-      "startdate": "",
-      "enddate": ""
+      "startdate": "2026/09/15",
+      "enddate": "2026/09/15"
     }
   },
   "document_count": 1,
@@ -18,7 +18,7 @@
       "id": "衛署藥製字第047232號:2",
       "source_kind": "tfda_structured_insert",
       "license_no": "衛署藥製字第047232號",
-      "matched_license_code": "01047232",
+      "matched_license_code": "",
       "matched_nhi_code": "",
       "drug_name_zh": "寧耳眩錠 24 公絲",
       "drug_name_en": "NILASEN TABLETS 24MG",

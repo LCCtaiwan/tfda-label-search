@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "retrieved_at": "2026-12-02T18:05:36.954882+00:00",
+  "retrieved_at": "2026-12-04T04:53:55.803690+00:00",
   "source": {
     "provider": "衛生福利部食品藥物管理署",
     "endpoint": "https://mcp.fda.gov.tw/Serv/Query.asmx/GetDrugDoc",
     "query": {
-      "license": "01043260",
+      "license": "",
       "s_code": "",
-      "startdate": "",
-      "enddate": ""
+      "startdate": "2026/05/12",
+      "enddate": "2026/05/12"
     }
   },
   "document_count": 1,
@@ -18,7 +18,7 @@
       "id": "衛署藥製字第043260號:2",
       "source_kind": "tfda_structured_insert",
       "license_no": "衛署藥製字第043260號",
-      "matched_license_code": "01043260",
+      "matched_license_code": "",
       "matched_nhi_code": "",
       "drug_name_zh": "\"濟生\" 血液透析濃縮液３１９",
       "drug_name_en": "HEMODIALYSIS CONCENTRATE 319 \"CHI SHENG\"",

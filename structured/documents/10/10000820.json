@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "retrieved_at": "2026-12-02T17:30:45.817989+00:00",
+  "retrieved_at": "2026-12-04T09:40:02.515215+00:00",
   "source": {
     "provider": "衛生福利部食品藥物管理署",
     "endpoint": "https://mcp.fda.gov.tw/Serv/Query.asmx/GetDrugDoc",
     "query": {
-      "license": "10000820",
+      "license": "",
       "s_code": "",
-      "startdate": "",
-      "enddate": ""
+      "startdate": "2026/11/11",
+      "enddate": "2026/11/11"
     }
   },
   "document_count": 1,
@@ -18,7 +18,7 @@
       "id": "衛署菌疫輸字第000820號:2",
       "source_kind": "tfda_structured_insert",
       "license_no": "衛署菌疫輸字第000820號",
-      "matched_license_code": "10000820",
+      "matched_license_code": "",
       "matched_nhi_code": "",
       "drug_name_zh": "諾和密斯 30諾易筆 注射劑",
       "drug_name_en": "NovoMix 30 FlexPen",

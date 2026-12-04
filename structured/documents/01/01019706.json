@@ -1,0 +1,993 @@
+{
+  "schema_version": 1,
+  "retrieved_at": "2026-12-04T05:14:16.974713+00:00",
+  "source": {
+    "provider": "衛生福利部食品藥物管理署",
+    "endpoint": "https://mcp.fda.gov.tw/Serv/Query.asmx/GetDrugDoc",
+    "query": {
+      "license": "",
+      "s_code": "",
+      "startdate": "2026/06/22",
+      "enddate": "2026/06/22"
+    }
+  },
+  "document_count": 1,
+  "invalid_xml_chars_removed": 0,
+  "documents": [
+    {
+      "id": "衛署藥製字第019706號:2",
+      "source_kind": "tfda_structured_insert",
+      "license_no": "衛署藥製字第019706號",
+      "matched_license_code": "",
+      "matched_nhi_code": "",
+      "drug_name_zh": "\"強生\"利暈鎮糖衣錠",
+      "drug_name_en": "DIFENDOL S.C. TABLETS (DIPHENIDOL) \"JOHNSON\"",
+      "drug_category": "須由醫師處方使用",
+      "display_category": "",
+      "version": "2",
+      "approved_at": "2026-06-22",
+      "characteristics": {
+        "html": "",
+        "text": ""
+      },
+      "warning": {
+        "html": "",
+        "text": ""
+      },
+      "sections": [
+        {
+          "id": "1",
+          "parent_id": null,
+          "level": 1,
+          "number": "1",
+          "title": "性狀",
+          "title_html": "性狀",
+          "path": [
+            "性狀"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "1\n性狀",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.1",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.1",
+          "title": "有效成分及含量",
+          "title_html": "有效成分及含量",
+          "path": [
+            "性狀",
+            "有效成分及含量"
+          ],
+          "content_text": "每錠含Diphenidol HCl.............................................25mg。\n本劑之主要成分Diphenidol HCl係白色無臭苦味之結晶或結晶性粉末，易溶於甲醇，難溶於水及氯仿，不溶於乙醚及苯，mp約215℃(分解)，其構造式如圖所示",
+          "content_html": "<p>每錠含Diphenidol HCl.............................................25mg。</p>\n<p>本劑之主要成分Diphenidol HCl係白色無臭苦味之結晶或結晶性粉末，易溶於甲醇，難溶於水及氯仿，不溶於乙醚及苯，mp約215℃(分解)，其構造式如圖所示</p>",
+          "search_text": "1.1\n有效成分及含量\n每錠含Diphenidol HCl.............................................25mg。\n本劑之主要成分Diphenidol HCl係白色無臭苦味之結晶或結晶性粉末，易溶於甲醇，難溶於水及氯仿，不溶於乙醚及苯，mp約215℃(分解)，其構造式如圖所示",
+          "images": [
+            {
+              "filename": "",
+              "encoding": "base64",
+              "encoded_characters": 75980
+            }
+          ],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.2",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.2",
+          "title": "賦形劑",
+          "title_html": "賦形劑",
+          "path": [
+            "性狀",
+            "賦形劑"
+          ],
+          "content_text": "Lactose、Starch、Microcrystalline Cellulose 101、Starch Pregelatinized、Povidone、Sucrose、Magnesium Stearate、Hydroxypropyl Methylcellulose、Hydroxypropyl Methylcellulose Phthalate、Gelatine、Talc、Propyleneoxide Ethyleneoxide Co-Polymer、Calcium Phosphate Dibasic、Titanium Dioxide、Carnauba Wax、Tartrazine Aluminum Lake",
+          "content_html": "<p>Lactose、Starch、Microcrystalline Cellulose 101、Starch Pregelatinized、Povidone、Sucrose、Magnesium Stearate、Hydroxypropyl Methylcellulose、Hydroxypropyl Methylcellulose Phthalate、Gelatine、Talc、Propyleneoxide Ethyleneoxide Co-Polymer、Calcium Phosphate Dibasic、Titanium Dioxide、Carnauba Wax、Tartrazine Aluminum Lake</p>",
+          "search_text": "1.2\n賦形劑\nLactose、Starch、Microcrystalline Cellulose 101、Starch Pregelatinized、Povidone、Sucrose、Magnesium Stearate、Hydroxypropyl Methylcellulose、Hydroxypropyl Methylcellulose Phthalate、Gelatine、Talc、Propyleneoxide Ethyleneoxide Co-Polymer、Calcium Phosphate Dibasic、Titanium Dioxide、Carnauba Wax、Tartrazine Aluminum Lake",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.3",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.3",
+          "title": "劑型",
+          "title_html": "劑型",
+          "path": [
+            "性狀",
+            "劑型"
+          ],
+          "content_text": "糖衣錠。",
+          "content_html": "<p>糖衣錠。</p>",
+          "search_text": "1.3\n劑型\n糖衣錠。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.4",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.4",
+          "title": "藥品外觀",
+          "title_html": "藥品外觀",
+          "path": [
+            "性狀",
+            "藥品外觀"
+          ],
+          "content_text": "白色圓形錠劑。",
+          "content_html": "<p>白色圓形錠劑。</p>",
+          "search_text": "1.4\n藥品外觀\n白色圓形錠劑。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "2",
+          "parent_id": null,
+          "level": 1,
+          "number": "2",
+          "title": "適應症",
+          "title_html": "適應症",
+          "path": [
+            "適應症"
+          ],
+          "content_text": "因內耳障礙所引起之眩暈(包括腦血管障礙及頭頸部外傷後遺症之眩暈)，眼振，美尼攸氏症候群。",
+          "content_html": "<p>因內耳障礙所引起之眩暈(包括腦血管障礙及頭頸部外傷後遺症之眩暈)，眼振，美尼攸氏症候群。</p>",
+          "search_text": "2\n適應症\n因內耳障礙所引起之眩暈(包括腦血管障礙及頭頸部外傷後遺症之眩暈)，眼振，美尼攸氏症候群。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3",
+          "parent_id": null,
+          "level": 1,
+          "number": "3",
+          "title": "用法及用量",
+          "title_html": "用法及用量",
+          "path": [
+            "用法及用量"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3\n用法及用量",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.1",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.1",
+          "title": "用法用量",
+          "title_html": "用法用量",
+          "path": [
+            "用法及用量",
+            "用法用量"
+          ],
+          "content_text": "通常成人一次1~2錠，每日服用3次，飯後服用之，可視年齡症狀而適宜增減劑量。 本劑須由醫師處方使用。",
+          "content_html": "<p>通常成人一次1~2錠，每日服用3次，飯後服用之，可視年齡症狀而適宜增減劑量。<br>本劑須由醫師處方使用。</p>",
+          "search_text": "3.1\n用法用量\n通常成人一次1~2錠，每日服用3次，飯後服用之，可視年齡症狀而適宜增減劑量。 本劑須由醫師處方使用。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.2",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.2",
+          "title": "調製方式",
+          "title_html": "調製方式",
+          "path": [
+            "用法及用量",
+            "調製方式"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.2\n調製方式",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.3",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.3",
+          "title": "特殊族群用法用量",
+          "title_html": "特殊族群用法用量",
+          "path": [
+            "用法及用量",
+            "特殊族群用法用量"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.3\n特殊族群用法用量",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "4",
+          "parent_id": null,
+          "level": 1,
+          "number": "4",
+          "title": "禁忌",
+          "title_html": "禁忌",
+          "path": [
+            "禁忌"
+          ],
+          "content_text": "對藥物有過敏性之患者以及有嚴重腎臟機能障礙之患者不宜使用。",
+          "content_html": "<p>對藥物有過敏性之患者以及有嚴重腎臟機能障礙之患者不宜使用。</p>",
+          "search_text": "4\n禁忌\n對藥物有過敏性之患者以及有嚴重腎臟機能障礙之患者不宜使用。",
+          "images": [],
+          "style": {
+            "border": true,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5",
+          "parent_id": null,
+          "level": 1,
+          "number": "5",
+          "title": "警語及注意事項",
+          "title_html": "警語及注意事項",
+          "path": [
+            "警語及注意事項"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "5\n警語及注意事項",
+          "images": [],
+          "style": {
+            "border": true,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.1",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.1",
+          "title": "警語/注意事項",
+          "title_html": "警語/注意事項",
+          "path": [
+            "警語及注意事項",
+            "警語/注意事項"
+          ],
+          "content_text": "服用本劑時若有口渴、胸部灼熱感、散瞳、動悸等現象出現宜減量或停藥即可消失。",
+          "content_html": "<p>服用本劑時若有口渴、胸部灼熱感、散瞳、動悸等現象出現宜減量或停藥即可消失。</p>",
+          "search_text": "5.1\n警語/注意事項\n服用本劑時若有口渴、胸部灼熱感、散瞳、動悸等現象出現宜減量或停藥即可消失。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.2",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.2",
+          "title": "藥物濫用及依賴性",
+          "title_html": "藥物濫用及依賴性",
+          "path": [
+            "警語及注意事項",
+            "藥物濫用及依賴性"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "5.2\n藥物濫用及依賴性",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.3",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.3",
+          "title": "操作機械能力",
+          "title_html": "操作機械能力",
+          "path": [
+            "警語及注意事項",
+            "操作機械能力"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "5.3\n操作機械能力",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.4",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.4",
+          "title": "實驗室檢測",
+          "title_html": "實驗室檢測",
+          "path": [
+            "警語及注意事項",
+            "實驗室檢測"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "5.4\n實驗室檢測",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.5",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.5",
+          "title": "其他注意事項",
+          "title_html": "其他注意事項",
+          "path": [
+            "警語及注意事項",
+            "其他注意事項"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "5.5\n其他注意事項",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6",
+          "parent_id": null,
+          "level": 1,
+          "number": "6",
+          "title": "特殊族群注意事項",
+          "title_html": "特殊族群注意事項",
+          "path": [
+            "特殊族群注意事項"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "6\n特殊族群注意事項",
+          "images": [],
+          "style": {
+            "border": true,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.1",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.1",
+          "title": "懷孕",
+          "title_html": "懷孕",
+          "path": [
+            "特殊族群注意事項",
+            "懷孕"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "6.1\n懷孕",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.2",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.2",
+          "title": "哺乳",
+          "title_html": "哺乳",
+          "path": [
+            "特殊族群注意事項",
+            "哺乳"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "6.2\n哺乳",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.3",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.3",
+          "title": "有生育能力的女性與男性",
+          "title_html": "有生育能力的女性與男性",
+          "path": [
+            "特殊族群注意事項",
+            "有生育能力的女性與男性"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "6.3\n有生育能力的女性與男性",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.4",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.4",
+          "title": "小兒",
+          "title_html": "小兒",
+          "path": [
+            "特殊族群注意事項",
+            "小兒"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "6.4\n小兒",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.5",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.5",
+          "title": "老年人",
+          "title_html": "老年人",
+          "path": [
+            "特殊族群注意事項",
+            "老年人"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "6.5\n老年人",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.6",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.6",
+          "title": "肝功能不全",
+          "title_html": "肝功能不全",
+          "path": [
+            "特殊族群注意事項",
+            "肝功能不全"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "6.6\n肝功能不全",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.7",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.7",
+          "title": "腎功能不全",
+          "title_html": "腎功能不全",
+          "path": [
+            "特殊族群注意事項",
+            "腎功能不全"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "6.7\n腎功能不全",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.8",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.8",
+          "title": "其他族群",
+          "title_html": "其他族群",
+          "path": [
+            "特殊族群注意事項",
+            "其他族群"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "6.8\n其他族群",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "7",
+          "parent_id": null,
+          "level": 1,
+          "number": "7",
+          "title": "交互作用",
+          "title_html": "交互作用",
+          "path": [
+            "交互作用"
+          ],
+          "content_text": "目前尚無資訊。",
+          "content_html": "<p>目前尚無資訊。</p>",
+          "search_text": "7\n交互作用\n目前尚無資訊。",
+          "images": [],
+          "style": {
+            "border": true,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "8",
+          "parent_id": null,
+          "level": 1,
+          "number": "8",
+          "title": "副作用/不良反應",
+          "title_html": "副作用/不良反應",
+          "path": [
+            "副作用/不良反應"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "8\n副作用/不良反應",
+          "images": [],
+          "style": {
+            "border": true,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "8.1",
+          "parent_id": "8",
+          "level": 2,
+          "number": "8.1",
+          "title": "臨床重要副作用/不良反應",
+          "title_html": "臨床重要副作用/不良反應",
+          "path": [
+            "副作用/不良反應",
+            "臨床重要副作用/不良反應"
+          ],
+          "content_text": "目前尚無資訊。",
+          "content_html": "<p>目前尚無資訊。</p>",
+          "search_text": "8.1\n臨床重要副作用/不良反應\n目前尚無資訊。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "8.2",
+          "parent_id": "8",
+          "level": 2,
+          "number": "8.2",
+          "title": "臨床試驗經驗",
+          "title_html": "臨床試驗經驗",
+          "path": [
+            "副作用/不良反應",
+            "臨床試驗經驗"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "8.2\n臨床試驗經驗",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "8.3",
+          "parent_id": "8",
+          "level": 2,
+          "number": "8.3",
+          "title": "上市後經驗",
+          "title_html": "上市後經驗",
+          "path": [
+            "副作用/不良反應",
+            "上市後經驗"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "8.3\n上市後經驗",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "9",
+          "parent_id": null,
+          "level": 1,
+          "number": "9",
+          "title": "過量",
+          "title_html": "過量",
+          "path": [
+            "過量"
+          ],
+          "content_text": "目前尚無資訊。",
+          "content_html": "<p>目前尚無資訊。</p>",
+          "search_text": "9\n過量\n目前尚無資訊。",
+          "images": [],
+          "style": {
+            "border": true,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "10",
+          "parent_id": null,
+          "level": 1,
+          "number": "10",
+          "title": "藥理特性",
+          "title_html": "藥理特性",
+          "path": [
+            "藥理特性"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "10\n藥理特性",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "10.1",
+          "parent_id": "10",
+          "level": 2,
+          "number": "10.1",
+          "title": "作用機轉",
+          "title_html": "作用機轉",
+          "path": [
+            "藥理特性",
+            "作用機轉"
+          ],
+          "content_text": "目前尚無資訊。",
+          "content_html": "<p>目前尚無資訊。</p>",
+          "search_text": "10.1\n作用機轉\n目前尚無資訊。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "10.2",
+          "parent_id": "10",
+          "level": 2,
+          "number": "10.2",
+          "title": "藥效藥理特性",
+          "title_html": "藥效藥理特性",
+          "path": [
+            "藥理特性",
+            "藥效藥理特性"
+          ],
+          "content_text": "1. 椎骨腦底動脈之循環改善作用：在不影響內頸、外頸動脈以及全身血壓之情況之下可緩解因眩暈所致之椎骨腦底動脈之攣縮而改善血流，本劑可促進椎骨動脈血流之均衡化，在投與前患側之血流量比健側低下，但在投與20分鐘後，患側之血流量即行增加而達到左右椎骨動脈血流之平衡。 2. 抗攣縮血管作用：本劑之血管攣縮緩解作用，以Rat動脈片做實驗，其攣縮緩解效果如表所示，本劑對攣縮血管具有選擇之緩解效果，其作用乃是血管弛緩作用並非血管擴張作用。 攣縮劑 濃度 緩解率(%) Barium Chloride Adrenaline 10-4g/ml 10-4g/ml 79 47 (正常時) 10-3g/ml 3. 前庭神經路之調整作用：本劑主要在前庭神經核Level具有強力抑制眩暈之異常刺激作用而調整前庭神經路之機能而保持中樞左右前庭神經Level之均衡。 4. 對眼振之抑制效果：本劑對外傷性頭位眩暈症之頭位眼振具有顯著之抑制效果，能延長眼振出現之潛伏時間並減少眼振之發生頻度。",
+          "content_html": "<p>1. 椎骨腦底動脈之循環改善作用：在不影響內頸、外頸動脈以及全身血壓之情況之下可緩解因眩暈所致之椎骨腦底動脈之攣縮而改善血流，本劑可促進椎骨動脈血流之均衡化，在投與前患側之血流量比健側低下，但在投與20分鐘後，患側之血流量即行增加而達到左右椎骨動脈血流之平衡。<br>2. 抗攣縮血管作用：本劑之血管攣縮緩解作用，以Rat動脈片做實驗，其攣縮緩解效果如表所示，本劑對攣縮血管具有選擇之緩解效果，其作用乃是血管弛緩作用並非血管擴張作用。</p><figure class=\"table\"><table><tbody><tr><td style=\"border-style:solid;border-width:0.2px;\"><p style=\"text-align:center;\">攣縮劑</p></td><td style=\"border-style:solid;border-width:0.2px;\"><p style=\"text-align:center;\">濃度</p></td><td style=\"border-style:solid;border-width:0.2px;\"><p style=\"text-align:center;\">緩解率(%)</p></td></tr><tr><td style=\"border-style:solid;border-width:0.2px;\"><p style=\"text-align:center;\">Barium Chloride</p><p style=\"text-align:center;\">Adrenaline</p></td><td style=\"border-style:solid;border-width:0.2px;\"><p style=\"text-align:center;\">10<sup>-4</sup>g/ml</p><p style=\"text-align:center;\">10<sup>-4</sup>g/ml</p></td><td style=\"border-style:solid;border-width:0.2px;\"><p style=\"text-align:center;\">79</p><p style=\"text-align:center;\">47</p></td></tr><tr><td style=\"border-style:solid;border-width:0.2px;\"><p style=\"text-align:center;\">(正常時)</p></td><td style=\"border-style:solid;border-width:0.2px;\"><p style=\"text-align:center;\">10<sup>-3</sup>g/ml</p></td><td style=\"border-style:solid;border-width:0.2px;\"><p style=\"text-align:center;\">&nbsp;</p></td></tr></tbody></table></figure><p><br>3. 前庭神經路之調整作用：本劑主要在前庭神經核Level具有強力抑制眩暈之異常刺激作用而調整前庭神經路之機能而保持中樞左右前庭神經Level之均衡。<br>4. 對眼振之抑制效果：本劑對外傷性頭位眩暈症之頭位眼振具有顯著之抑制效果，能延長眼振出現之潛伏時間並減少眼振之發生頻度。</p>",
+          "search_text": "10.2\n藥效藥理特性\n1. 椎骨腦底動脈之循環改善作用：在不影響內頸、外頸動脈以及全身血壓之情況之下可緩解因眩暈所致之椎骨腦底動脈之攣縮而改善血流，本劑可促進椎骨動脈血流之均衡化，在投與前患側之血流量比健側低下，但在投與20分鐘後，患側之血流量即行增加而達到左右椎骨動脈血流之平衡。 2. 抗攣縮血管作用：本劑之血管攣縮緩解作用，以Rat動脈片做實驗，其攣縮緩解效果如表所示，本劑對攣縮血管具有選擇之緩解效果，其作用乃是血管弛緩作用並非血管擴張作用。 攣縮劑 濃度 緩解率(%) Barium Chloride Adrenaline 10-4g/ml 10-4g/ml 79 47 (正常時) 10-3g/ml 3. 前庭神經路之調整作用：本劑主要在前庭神經核Level具有強力抑制眩暈之異常刺激作用而調整前庭神經路之機能而保持中樞左右前庭神經Level之均衡。 4. 對眼振之抑制效果：本劑對外傷性頭位眩暈症之頭位眼振具有顯著之抑制效果，能延長眼振出現之潛伏時間並減少眼振之發生頻度。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "10.3",
+          "parent_id": "10",
+          "level": 2,
+          "number": "10.3",
+          "title": "臨床前安全性資料",
+          "title_html": "臨床前安全性資料",
+          "path": [
+            "藥理特性",
+            "臨床前安全性資料"
+          ],
+          "content_text": "急性毒性：LD50 (mg/kg) 投與法Mouse(♂)Rat(♂) i.v.37(32~42)29(27~30) i.p.105(94~117)82(67~101) i.m.-760(596~969) s.c.163(116~230)670(601~734) p.o.430(371~499)515(419~634) 慢性毒性： 以Rat作慢性毒性試驗，對舉動、體重之增加，攝餌量等項目則與對照群完全無任何差異，在血液像所見及病理學上所見也未觀察到任何之異常。",
+          "content_html": "<p>急性毒性：LD<sub>50</sub> (mg/kg)</p><figure class=\"table\"><table><tbody><tr><td style=\"border-style:solid;border-width:0.2px;\">投與法</td><td style=\"border-style:solid;border-width:0.2px;\">Mouse(♂)</td><td style=\"border-style:solid;border-width:0.2px;\">Rat(♂)</td></tr><tr><td style=\"border-style:solid;border-width:0.2px;\">i.v.</td><td style=\"border-style:solid;border-width:0.2px;\">37(32~42)</td><td style=\"border-style:solid;border-width:0.2px;\">29(27~30)</td></tr><tr><td style=\"border-style:solid;border-width:0.2px;\">i.p.</td><td style=\"border-style:solid;border-width:0.2px;\">105(94~117)</td><td style=\"border-style:solid;border-width:0.2px;\">82(67~101)</td></tr><tr><td style=\"border-style:solid;border-width:0.2px;\">i.m.</td><td style=\"border-style:solid;border-width:0.2px;\">-</td><td style=\"border-style:solid;border-width:0.2px;\">760(596~969)</td></tr><tr><td style=\"border-style:solid;border-width:0.2px;\">s.c.</td><td style=\"border-style:solid;border-width:0.2px;\">163(116~230)</td><td style=\"border-style:solid;border-width:0.2px;\">670(601~734)</td></tr><tr><td style=\"border-style:solid;border-width:0.2px;\">p.o.</td><td style=\"border-style:solid;border-width:0.2px;\">430(371~499)</td><td style=\"border-style:solid;border-width:0.2px;\">515(419~634)</td></tr></tbody></table></figure><p>&nbsp;</p><p>慢性毒性：<br>以Rat作慢性毒性試驗，對舉動、體重之增加，攝餌量等項目則與對照群完全無任何差異，在血液像所見及病理學上所見也未觀察到任何之異常。</p>",
+          "search_text": "10.3\n臨床前安全性資料\n急性毒性：LD50 (mg/kg) 投與法Mouse(♂)Rat(♂) i.v.37(32~42)29(27~30) i.p.105(94~117)82(67~101) i.m.-760(596~969) s.c.163(116~230)670(601~734) p.o.430(371~499)515(419~634) 慢性毒性： 以Rat作慢性毒性試驗，對舉動、體重之增加，攝餌量等項目則與對照群完全無任何差異，在血液像所見及病理學上所見也未觀察到任何之異常。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "11",
+          "parent_id": null,
+          "level": 1,
+          "number": "11",
+          "title": "藥物動力學特性",
+          "title_html": "藥物動力學特性",
+          "path": [
+            "藥物動力學特性"
+          ],
+          "content_text": "目前尚無資訊。",
+          "content_html": "<p>目前尚無資訊。</p>",
+          "search_text": "11\n藥物動力學特性\n目前尚無資訊。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "12",
+          "parent_id": null,
+          "level": 1,
+          "number": "12",
+          "title": "臨床試驗資料",
+          "title_html": "臨床試驗資料",
+          "path": [
+            "臨床試驗資料"
+          ],
+          "content_text": "1. 自覺症狀(同時作對照試驗) 綜合效果 有效(%)無效(%) Diphenidol羣 (症例數)67.5% (29)32.5% (14) Placebo羣 (症例數)40.0% (18)60.0% (27) 眩暈感之改善 有效(%)無效(%) Diphenidol羣 (症例數)66.6% (26)33.4% (13) Placebo羣 (症例數)38.0% (16)62.0% (26) 眩暈發作之改善 有效(%)無效(%) Diphenidol羣 (症例數)86.9% (33)13.1% (5) Placebo羣 (症例數)60.0% (24)40.0% (16) 由以上臨床試驗結果確認本劑對眩暈症候群具有優異之改善。 2. 另外本劑對眩暈症之他覺所見改善效果，在358個症例中，改善例佔有270例(改善率為75.4%)",
+          "content_html": "<p>1. 自覺症狀(同時作對照試驗)</p><p><strong>綜合效果</strong></p><figure class=\"table\"><table><tbody><tr><td style=\"border-style:solid;border-width:0.2px;\">&nbsp;</td><td style=\"border-style:solid;border-width:0.2px;\">有效(%)</td><td style=\"border-style:solid;border-width:0.2px;\">無效(%)</td></tr><tr><td style=\"border-style:solid;border-width:0.2px;\">Diphenidol羣<br>(症例數)</td><td style=\"border-style:solid;border-width:0.2px;\">67.5%<br>(29)</td><td style=\"border-style:solid;border-width:0.2px;\">32.5%<br>(14)</td></tr><tr><td style=\"border-style:solid;border-width:0.2px;\">Placebo羣<br>(症例數)</td><td style=\"border-style:solid;border-width:0.2px;\">40.0%<br>(18)</td><td style=\"border-style:solid;border-width:0.2px;\">60.0%<br>(27)</td></tr></tbody></table></figure><p>&nbsp;</p><p><strong>眩暈感之改善</strong></p><figure class=\"table\"><table><tbody><tr><td style=\"border-style:solid;border-width:0.2px;\">&nbsp;</td><td style=\"border-style:solid;border-width:0.2px;\">有效(%)</td><td style=\"border-style:solid;border-width:0.2px;\">無效(%)</td></tr><tr><td style=\"border-style:solid;border-width:0.2px;\">Diphenidol羣<br>(症例數)</td><td style=\"border-style:solid;border-width:0.2px;\">66.6%<br>(26)</td><td style=\"border-style:solid;border-width:0.2px;\">33.4%<br>(13)</td></tr><tr><td style=\"border-style:solid;border-width:0.2px;\">Placebo羣<br>(症例數)</td><td style=\"border-style:solid;border-width:0.2px;\">38.0%<br>(16)</td><td style=\"border-style:solid;border-width:0.2px;\">62.0%<br>(26)</td></tr></tbody></table></figure><p>&nbsp;</p><p><strong>眩暈發作之改善</strong></p><figure class=\"table\"><table><tbody><tr><td style=\"border-style:solid;border-width:0.2px;\">&nbsp;</td><td style=\"border-style:solid;border-width:0.2px;\">有效(%)</td><td style=\"border-style:solid;border-width:0.2px;\">無效(%)</td></tr><tr><td style=\"border-style:solid;border-width:0.2px;\">Diphenidol羣<br>(症例數)</td><td style=\"border-style:solid;border-width:0.2px;\">86.9%<br>(33)</td><td style=\"border-style:solid;border-width:0.2px;\">13.1%<br>(5)</td></tr><tr><td style=\"border-style:solid;border-width:0.2px;\">Placebo羣<br>(症例數)</td><td style=\"border-style:solid;border-width:0.2px;\">60.0%<br>(24)</td><td style=\"border-style:solid;border-width:0.2px;\">40.0%<br>(16)</td></tr></tbody></table></figure><p>由以上臨床試驗結果確認本劑對眩暈症候群具有優異之改善。</p><p>2. 另外本劑對眩暈症之他覺所見改善效果，在358個症例中，改善例佔有270例(改善率為75.4%)</p>",
+          "search_text": "12\n臨床試驗資料\n1. 自覺症狀(同時作對照試驗) 綜合效果 有效(%)無效(%) Diphenidol羣 (症例數)67.5% (29)32.5% (14) Placebo羣 (症例數)40.0% (18)60.0% (27) 眩暈感之改善 有效(%)無效(%) Diphenidol羣 (症例數)66.6% (26)33.4% (13) Placebo羣 (症例數)38.0% (16)62.0% (26) 眩暈發作之改善 有效(%)無效(%) Diphenidol羣 (症例數)86.9% (33)13.1% (5) Placebo羣 (症例數)60.0% (24)40.0% (16) 由以上臨床試驗結果確認本劑對眩暈症候群具有優異之改善。 2. 另外本劑對眩暈症之他覺所見改善效果，在358個症例中，改善例佔有270例(改善率為75.4%)",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "13",
+          "parent_id": null,
+          "level": 1,
+          "number": "13",
+          "title": "包裝及儲存",
+          "title_html": "包裝及儲存",
+          "path": [
+            "包裝及儲存"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "13\n包裝及儲存",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "13.1",
+          "parent_id": "13",
+          "level": 2,
+          "number": "13.1",
+          "title": "包裝",
+          "title_html": "包裝",
+          "path": [
+            "包裝及儲存",
+            "包裝"
+          ],
+          "content_text": "6~1,000錠 塑膠瓶裝及PTP鋁箔盒裝。",
+          "content_html": "<p>6~1,000錠 塑膠瓶裝及PTP鋁箔盒裝。</p>",
+          "search_text": "13.1\n包裝\n6~1,000錠 塑膠瓶裝及PTP鋁箔盒裝。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "13.2",
+          "parent_id": "13",
+          "level": 2,
+          "number": "13.2",
+          "title": "效期",
+          "title_html": "效期",
+          "path": [
+            "包裝及儲存",
+            "效期"
+          ],
+          "content_text": "如外包裝所示。",
+          "content_html": "<p>如外包裝所示。</p>",
+          "search_text": "13.2\n效期\n如外包裝所示。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "13.3",
+          "parent_id": "13",
+          "level": 2,
+          "number": "13.3",
+          "title": "儲存條件",
+          "title_html": "儲存條件",
+          "path": [
+            "包裝及儲存",
+            "儲存條件"
+          ],
+          "content_text": "本藥應儲存於25℃以下之乾燥緊密容器，避光貯存。",
+          "content_html": "<p>本藥應儲存於25℃以下之乾燥緊密容器，避光貯存。</p>",
+          "search_text": "13.3\n儲存條件\n本藥應儲存於25℃以下之乾燥緊密容器，避光貯存。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "13.4",
+          "parent_id": "13",
+          "level": 2,
+          "number": "13.4",
+          "title": "儲存注意事項",
+          "title_html": "儲存注意事項",
+          "path": [
+            "包裝及儲存",
+            "儲存注意事項"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "13.4\n儲存注意事項",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "14",
+          "parent_id": null,
+          "level": 1,
+          "number": "14",
+          "title": "病人使用須知",
+          "title_html": "病人使用須知",
+          "path": [
+            "病人使用須知"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "14\n病人使用須知",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "15",
+          "parent_id": null,
+          "level": 1,
+          "number": "15",
+          "title": "其他",
+          "title_html": "其他",
+          "path": [
+            "其他"
+          ],
+          "content_text": "以往對於眩暈之藥物治療法通常均給予血管擴張劑、鎮靜劑、抗組織胺劑以及代謝改善劑而治療之，近年來由於生活環境之越趨複雜化以及因交通事故所遭遇之頭部外傷及其後遺症患者之急增，訴苦眩暈之患者有一直增加之趨勢，本劑也就是針對此點，致力於藥理及臨床兩方面之研究，特別把握從與過去不同之\"眩暈\"觀點，並以調整前庭神經機能及改善椎骨動脈之循環為藥理作用之基礎，且在臨床上也採用最新手法接近平衡機能障礙而開發推出之新抗眩暈劑。",
+          "content_html": "<p>以往對於眩暈之藥物治療法通常均給予血管擴張劑、鎮靜劑、抗組織胺劑以及代謝改善劑而治療之，近年來由於生活環境之越趨複雜化以及因交通事故所遭遇之頭部外傷及其後遺症患者之急增，訴苦眩暈之患者有一直增加之趨勢，本劑也就是針對此點，致力於藥理及臨床兩方面之研究，特別把握從與過去不同之\"眩暈\"觀點，並以調整前庭神經機能及改善椎骨動脈之循環為藥理作用之基礎，且在臨床上也採用最新手法接近平衡機能障礙而開發推出之新抗眩暈劑。</p>",
+          "search_text": "15\n其他\n以往對於眩暈之藥物治療法通常均給予血管擴張劑、鎮靜劑、抗組織胺劑以及代謝改善劑而治療之，近年來由於生活環境之越趨複雜化以及因交通事故所遭遇之頭部外傷及其後遺症患者之急增，訴苦眩暈之患者有一直增加之趨勢，本劑也就是針對此點，致力於藥理及臨床兩方面之研究，特別把握從與過去不同之\"眩暈\"觀點，並以調整前庭神經機能及改善椎骨動脈之循環為藥理作用之基礎，且在臨床上也採用最新手法接近平衡機能障礙而開發推出之新抗眩暈劑。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        }
+      ],
+      "full_text": "1\n性狀\n1.1\n有效成分及含量\n每錠含Diphenidol HCl.............................................25mg。\n本劑之主要成分Diphenidol HCl係白色無臭苦味之結晶或結晶性粉末，易溶於甲醇，難溶於水及氯仿，不溶於乙醚及苯，mp約215℃(分解)，其構造式如圖所示\n1.2\n賦形劑\nLactose、Starch、Microcrystalline Cellulose 101、Starch Pregelatinized、Povidone、Sucrose、Magnesium Stearate、Hydroxypropyl Methylcellulose、Hydroxypropyl Methylcellulose Phthalate、Gelatine、Talc、Propyleneoxide Ethyleneoxide Co-Polymer、Calcium Phosphate Dibasic、Titanium Dioxide、Carnauba Wax、Tartrazine Aluminum Lake\n1.3\n劑型\n糖衣錠。\n1.4\n藥品外觀\n白色圓形錠劑。\n2\n適應症\n因內耳障礙所引起之眩暈(包括腦血管障礙及頭頸部外傷後遺症之眩暈)，眼振，美尼攸氏症候群。\n3\n用法及用量\n3.1\n用法用量\n通常成人一次1~2錠，每日服用3次，飯後服用之，可視年齡症狀而適宜增減劑量。 本劑須由醫師處方使用。\n3.2\n調製方式\n3.3\n特殊族群用法用量\n4\n禁忌\n對藥物有過敏性之患者以及有嚴重腎臟機能障礙之患者不宜使用。\n5\n警語及注意事項\n5.1\n警語/注意事項\n服用本劑時若有口渴、胸部灼熱感、散瞳、動悸等現象出現宜減量或停藥即可消失。\n5.2\n藥物濫用及依賴性\n5.3\n操作機械能力\n5.4\n實驗室檢測\n5.5\n其他注意事項\n6\n特殊族群注意事項\n6.1\n懷孕\n6.2\n哺乳\n6.3\n有生育能力的女性與男性\n6.4\n小兒\n6.5\n老年人\n6.6\n肝功能不全\n6.7\n腎功能不全\n6.8\n其他族群\n7\n交互作用\n目前尚無資訊。\n8\n副作用/不良反應\n8.1\n臨床重要副作用/不良反應\n目前尚無資訊。\n8.2\n臨床試驗經驗\n8.3\n上市後經驗\n9\n過量\n目前尚無資訊。\n10\n藥理特性\n10.1\n作用機轉\n目前尚無資訊。\n10.2\n藥效藥理特性\n1. 椎骨腦底動脈之循環改善作用：在不影響內頸、外頸動脈以及全身血壓之情況之下可緩解因眩暈所致之椎骨腦底動脈之攣縮而改善血流，本劑可促進椎骨動脈血流之均衡化，在投與前患側之血流量比健側低下，但在投與20分鐘後，患側之血流量即行增加而達到左右椎骨動脈血流之平衡。 2. 抗攣縮血管作用：本劑之血管攣縮緩解作用，以Rat動脈片做實驗，其攣縮緩解效果如表所示，本劑對攣縮血管具有選擇之緩解效果，其作用乃是血管弛緩作用並非血管擴張作用。 攣縮劑 濃度 緩解率(%) Barium Chloride Adrenaline 10-4g/ml 10-4g/ml 79 47 (正常時) 10-3g/ml 3. 前庭神經路之調整作用：本劑主要在前庭神經核Level具有強力抑制眩暈之異常刺激作用而調整前庭神經路之機能而保持中樞左右前庭神經Level之均衡。 4. 對眼振之抑制效果：本劑對外傷性頭位眩暈症之頭位眼振具有顯著之抑制效果，能延長眼振出現之潛伏時間並減少眼振之發生頻度。\n10.3\n臨床前安全性資料\n急性毒性：LD50 (mg/kg) 投與法Mouse(♂)Rat(♂) i.v.37(32~42)29(27~30) i.p.105(94~117)82(67~101) i.m.-760(596~969) s.c.163(116~230)670(601~734) p.o.430(371~499)515(419~634) 慢性毒性： 以Rat作慢性毒性試驗，對舉動、體重之增加，攝餌量等項目則與對照群完全無任何差異，在血液像所見及病理學上所見也未觀察到任何之異常。\n11\n藥物動力學特性\n目前尚無資訊。\n12\n臨床試驗資料\n1. 自覺症狀(同時作對照試驗) 綜合效果 有效(%)無效(%) Diphenidol羣 (症例數)67.5% (29)32.5% (14) Placebo羣 (症例數)40.0% (18)60.0% (27) 眩暈感之改善 有效(%)無效(%) Diphenidol羣 (症例數)66.6% (26)33.4% (13) Placebo羣 (症例數)38.0% (16)62.0% (26) 眩暈發作之改善 有效(%)無效(%) Diphenidol羣 (症例數)86.9% (33)13.1% (5) Placebo羣 (症例數)60.0% (24)40.0% (16) 由以上臨床試驗結果確認本劑對眩暈症候群具有優異之改善。 2. 另外本劑對眩暈症之他覺所見改善效果，在358個症例中，改善例佔有270例(改善率為75.4%)\n13\n包裝及儲存\n13.1\n包裝\n6~1,000錠 塑膠瓶裝及PTP鋁箔盒裝。\n13.2\n效期\n如外包裝所示。\n13.3\n儲存條件\n本藥應儲存於25℃以下之乾燥緊密容器，避光貯存。\n13.4\n儲存注意事項\n14\n病人使用須知\n15\n其他\n以往對於眩暈之藥物治療法通常均給予血管擴張劑、鎮靜劑、抗組織胺劑以及代謝改善劑而治療之，近年來由於生活環境之越趨複雜化以及因交通事故所遭遇之頭部外傷及其後遺症患者之急增，訴苦眩暈之患者有一直增加之趨勢，本劑也就是針對此點，致力於藥理及臨床兩方面之研究，特別把握從與過去不同之\"眩暈\"觀點，並以調整前庭神經機能及改善椎骨動脈之循環為藥理作用之基礎，且在臨床上也採用最新手法接近平衡機能障礙而開發推出之新抗眩暈劑。",
+      "main_factories": [
+        {
+          "number": "1",
+          "name": "強生化學製藥廠股份有限公司",
+          "address": "新北市三重區三和路四段７７號2、3樓、79號1至6樓"
+        }
+      ],
+      "sub_factories": [],
+      "companies": [
+        {
+          "number": "1",
+          "name": "強生化學製藥廠股份有限公司",
+          "address": "新北市三重區三和路四段77號2、3樓、79號1至6樓"
+        }
+      ]
+    }
+  ]
+}

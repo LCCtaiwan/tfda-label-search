@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "retrieved_at": "2026-12-02T14:01:49.692869+00:00",
+  "retrieved_at": "2026-12-04T07:57:26.888314+00:00",
   "source": {
     "provider": "衛生福利部食品藥物管理署",
     "endpoint": "https://mcp.fda.gov.tw/Serv/Query.asmx/GetDrugDoc",
     "query": {
-      "license": "01048727",
+      "license": "",
       "s_code": "",
-      "startdate": "",
-      "enddate": ""
+      "startdate": "2026/09/30",
+      "enddate": "2026/09/30"
     }
   },
   "document_count": 1,
@@ -18,7 +18,7 @@
       "id": "衛署藥製字第048727號:2",
       "source_kind": "tfda_structured_insert",
       "license_no": "衛署藥製字第048727號",
-      "matched_license_code": "01048727",
+      "matched_license_code": "",
       "matched_nhi_code": "",
       "drug_name_zh": "郝智 內服溶液用顆粒劑 2400毫克",
       "drug_name_en": "Syntam Granules for Oral Solution 2400 mg",

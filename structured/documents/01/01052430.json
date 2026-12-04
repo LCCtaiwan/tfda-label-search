@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "retrieved_at": "2026-12-02T14:15:29.120002+00:00",
+  "retrieved_at": "2026-12-04T06:45:10.088296+00:00",
   "source": {
     "provider": "衛生福利部食品藥物管理署",
     "endpoint": "https://mcp.fda.gov.tw/Serv/Query.asmx/GetDrugDoc",
     "query": {
-      "license": "01052430",
+      "license": "",
       "s_code": "",
-      "startdate": "",
-      "enddate": ""
+      "startdate": "2026/08/28",
+      "enddate": "2026/08/28"
     }
   },
   "document_count": 1,
@@ -18,7 +18,7 @@
       "id": "衛署藥製字第052430號:2",
       "source_kind": "tfda_structured_insert",
       "license_no": "衛署藥製字第052430號",
-      "matched_license_code": "01052430",
+      "matched_license_code": "",
       "matched_nhi_code": "",
       "drug_name_zh": "美得樂錠500毫克",
       "drug_name_en": "Meterone Tablets 500 mg",

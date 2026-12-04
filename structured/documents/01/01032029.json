@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "retrieved_at": "2026-12-02T12:59:33.341168+00:00",
+  "retrieved_at": "2026-12-04T05:51:33.528320+00:00",
   "source": {
     "provider": "衛生福利部食品藥物管理署",
     "endpoint": "https://mcp.fda.gov.tw/Serv/Query.asmx/GetDrugDoc",
     "query": {
-      "license": "01032029",
+      "license": "",
       "s_code": "",
-      "startdate": "",
-      "enddate": ""
+      "startdate": "2026/07/23",
+      "enddate": "2026/07/23"
     }
   },
   "document_count": 1,
@@ -18,7 +18,7 @@
       "id": "衛署藥製字第032029號:2",
       "source_kind": "tfda_structured_insert",
       "license_no": "衛署藥製字第032029號",
-      "matched_license_code": "01032029",
+      "matched_license_code": "",
       "matched_nhi_code": "",
       "drug_name_zh": "“強生”富祿靜膜衣錠５毫克（三氟苯口塞口井）",
       "drug_name_en": "FLURAZIN F.C. TALBETS 5MG (TRIFLUOPERAZINE) \"JOHNSON\"",

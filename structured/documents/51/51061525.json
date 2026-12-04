@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "retrieved_at": "2026-12-02T15:09:38.621771+00:00",
+  "retrieved_at": "2026-12-04T04:55:32.628564+00:00",
   "source": {
     "provider": "衛生福利部食品藥物管理署",
     "endpoint": "https://mcp.fda.gov.tw/Serv/Query.asmx/GetDrugDoc",
     "query": {
-      "license": "51061525",
+      "license": "",
       "s_code": "",
-      "startdate": "",
-      "enddate": ""
+      "startdate": "2026/05/15",
+      "enddate": "2026/05/15"
     }
   },
   "document_count": 1,
@@ -18,7 +18,7 @@
       "id": "衛部藥製字第061525號:2",
       "source_kind": "tfda_structured_insert",
       "license_no": "衛部藥製字第061525號",
-      "matched_license_code": "51061525",
+      "matched_license_code": "",
       "matched_nhi_code": "",
       "drug_name_zh": "輔停敏鼻用噴液懸浮劑 27.5微公克/劑量",
       "drug_name_en": "Flutimy Nasal Spray 27.5 mcg/spray",

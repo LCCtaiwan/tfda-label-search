@@ -1,0 +1,998 @@
+{
+  "schema_version": 1,
+  "retrieved_at": "2026-12-04T06:23:34.481433+00:00",
+  "source": {
+    "provider": "衛生福利部食品藥物管理署",
+    "endpoint": "https://mcp.fda.gov.tw/Serv/Query.asmx/GetDrugDoc",
+    "query": {
+      "license": "",
+      "s_code": "",
+      "startdate": "2026/08/12",
+      "enddate": "2026/08/12"
+    }
+  },
+  "document_count": 1,
+  "invalid_xml_chars_removed": 0,
+  "documents": [
+    {
+      "id": "衛署藥輸字第009313號:3",
+      "source_kind": "tfda_structured_insert",
+      "license_no": "衛署藥輸字第009313號",
+      "matched_license_code": "",
+      "matched_nhi_code": "",
+      "drug_name_zh": "胃加芬液",
+      "drug_name_en": "GASTROGRAFIN",
+      "drug_category": "須由醫師處方使用",
+      "display_category": "",
+      "version": "3",
+      "approved_at": "2026-08-12",
+      "characteristics": {
+        "html": "",
+        "text": ""
+      },
+      "warning": {
+        "html": "",
+        "text": ""
+      },
+      "sections": [
+        {
+          "id": "1",
+          "parent_id": null,
+          "level": 1,
+          "number": "1",
+          "title": "性狀",
+          "title_html": "性狀",
+          "path": [
+            "性狀"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "1\n性狀",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.1",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.1",
+          "title": "有效成分及含量",
+          "title_html": "有效成分及含量",
+          "path": [
+            "性狀",
+            "有效成分及含量"
+          ],
+          "content_text": "每100毫升的胃加芬液含10克的sodium amidotrizoate及66克的meglumine amidotrizoate (sodium diatrizoate及meglumine diatrizoate)。",
+          "content_html": "<p>每100毫升的胃加芬液含10克的sodium amidotrizoate及66克的meglumine amidotrizoate (sodium diatrizoate及meglumine diatrizoate)。</p>",
+          "search_text": "1.1\n有效成分及含量\n每100毫升的胃加芬液含10克的sodium amidotrizoate及66克的meglumine amidotrizoate (sodium diatrizoate及meglumine diatrizoate)。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.2",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.2",
+          "title": "賦形劑",
+          "title_html": "賦形劑",
+          "path": [
+            "性狀",
+            "賦形劑"
+          ],
+          "content_text": "Meglumine Disodium edetate Sodium hydroxide Saccharin sodium Polysorbate 80 Star Anise oil Water, purified",
+          "content_html": "<p>Meglumine</p><p>Disodium edetate</p><p>Sodium hydroxide</p><p>Saccharin sodium</p><p>Polysorbate 80</p><p>Star Anise oil</p><p>Water, purified</p>",
+          "search_text": "1.2\n賦形劑\nMeglumine Disodium edetate Sodium hydroxide Saccharin sodium Polysorbate 80 Star Anise oil Water, purified",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.3",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.3",
+          "title": "劑型",
+          "title_html": "劑型",
+          "path": [
+            "性狀",
+            "劑型"
+          ],
+          "content_text": "液劑",
+          "content_html": "<p><span style=\"background-color:rgb(255,255,255);color:rgb(67,67,75);\">液劑</span></p>",
+          "search_text": "1.3\n劑型\n液劑",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.4",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.4",
+          "title": "藥品外觀",
+          "title_html": "藥品外觀",
+          "path": [
+            "性狀",
+            "藥品外觀"
+          ],
+          "content_text": "幾乎無色至淡黃色溶液",
+          "content_html": "<p>幾乎無色至淡黃色溶液</p>",
+          "search_text": "1.4\n藥品外觀\n幾乎無色至淡黃色溶液",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "2",
+          "parent_id": null,
+          "level": 1,
+          "number": "2",
+          "title": "適應症",
+          "title_html": "適應症",
+          "path": [
+            "適應症"
+          ],
+          "content_text": "胃腸道放射檢驗用造影劑。 說明： 本品可以口服給藥也可當灌腸劑使用，主要用於硫酸鋇造影結果不佳、不想用或與硫酸鋇有配伍禁忌的案例。 其包括： 疑似部分或全部狹窄； 急性出血； 危急性穿孔（胃潰瘍、憩室）； 其他可能須要開刀的急性症狀； 胃或腸管切除術（有穿孔或漏洩之危險）； 巨結腸症； 在內視鏡檢查前已目測到異物或腫瘤； 目測到胃腸道廔管； 除了這些情況以外，胃加芬液通常可用於和硫酸鋇相同的用途上。 與硫酸鋇併用時，本品不但從診斷的觀點上可明顯的改善胃腸道的例行檢查且整體上也可加速檢查的進行。它只不適用於腸炎的診斷。 其他： a) 初步診斷食道或胃腸道上放射學無法偵測出之穿孔或接合手術上的缺陷。 b) 胎糞性腸塞的治療 c) 腹部電腦斷層。以本品用於腸部造影可明顯減少誤診的危險，尤其是小骨盆腔內部的分辨診斷。本品使小腸與相臨器官的界限易於區分並能偵測到胰臟形狀的改變。",
+          "content_html": "<p>胃腸道放射檢驗用造影劑。</p><p>說明：</p><p>本品可以口服給藥也可當灌腸劑使用，主要用於硫酸鋇造影結果不佳、不想用或與硫酸鋇有配伍禁忌的案例。</p><p>其包括：</p><p>疑似部分或全部狹窄；</p><p>急性出血；</p><p>危急性穿孔（胃潰瘍、憩室）；</p><p>其他可能須要開刀的急性症狀；</p><p>胃或腸管切除術（有穿孔或漏洩之危險）；</p><p>巨結腸症；</p><p>在內視鏡檢查前已目測到異物或腫瘤；</p><p>目測到胃腸道廔管；</p><p>除了這些情況以外，胃加芬液通常可用於和硫酸鋇相同的用途上。</p><p>&nbsp;</p><p>與硫酸鋇併用時，本品不但從診斷的觀點上可明顯的改善胃腸道的例行檢查且整體上也可加速檢查的進行。它只不適用於腸炎的診斷。</p><p>&nbsp;</p><p>其他：</p><p>a)&nbsp;初步診斷食道或胃腸道上放射學無法偵測出之穿孔或接合手術上的缺陷。</p><p>b)&nbsp;胎糞性腸塞的治療</p><p>c)&nbsp;腹部電腦斷層。以本品用於腸部造影可明顯減少誤診的危險，尤其是小骨盆腔內部的分辨診斷。本品使小腸與相臨器官的界限易於區分並能偵測到胰臟形狀的改變。</p>",
+          "search_text": "2\n適應症\n胃腸道放射檢驗用造影劑。 說明： 本品可以口服給藥也可當灌腸劑使用，主要用於硫酸鋇造影結果不佳、不想用或與硫酸鋇有配伍禁忌的案例。 其包括： 疑似部分或全部狹窄； 急性出血； 危急性穿孔（胃潰瘍、憩室）； 其他可能須要開刀的急性症狀； 胃或腸管切除術（有穿孔或漏洩之危險）； 巨結腸症； 在內視鏡檢查前已目測到異物或腫瘤； 目測到胃腸道廔管； 除了這些情況以外，胃加芬液通常可用於和硫酸鋇相同的用途上。 與硫酸鋇併用時，本品不但從診斷的觀點上可明顯的改善胃腸道的例行檢查且整體上也可加速檢查的進行。它只不適用於腸炎的診斷。 其他： a) 初步診斷食道或胃腸道上放射學無法偵測出之穿孔或接合手術上的缺陷。 b) 胎糞性腸塞的治療 c) 腹部電腦斷層。以本品用於腸部造影可明顯減少誤診的危險，尤其是小骨盆腔內部的分辨診斷。本品使小腸與相臨器官的界限易於區分並能偵測到胰臟形狀的改變。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3",
+          "parent_id": null,
+          "level": 1,
+          "number": "3",
+          "title": "用法及用量",
+          "title_html": "用法及用量",
+          "path": [
+            "用法及用量"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3\n用法及用量",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.1",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.1",
+          "title": "用法用量",
+          "title_html": "用法用量",
+          "path": [
+            "用法及用量",
+            "用法用量"
+          ],
+          "content_text": "使用前應目視檢查產品是否有顆粒。僅可使用無顆粒的澄清溶液。 除了以下提及的藥品之外，本藥品不可與其他藥品混合使用。 口服劑量 劑量根據檢驗的種類及病人的年紀而定。 成人與10歲以上的兒童，60ml就足夠用於胃部顯像；整個胃腸道的完整檢查可能需要到100ml的極大量；年老及惡病質的病人建議以等體積的水稀釋後再使用。 10歲以下的小孩通常15–30ml本品就已足夠。此劑量可以兩倍體積的水稀釋。 對嬰兒及幼童建議以三倍的水稀釋使用。 初步診斷食道或胃腸道之穿孔或接合手術情形的病人應口服100ml本品。如果所懷疑的損傷在X光片上不能明顯的判讀，可用化學反應來進一步澄清，即30–60分鐘後（如果損傷位於腸管遠端，可能更晚），取尿液檢品，將5ml尿液加5滴濃鹽酸，經由腎臟排除的造影劑在二個小時內可以典型的結晶型於沉澱中析出。 電腦斷層（CT） 在給予1.0–1.5 L約0.3%的本品溶液（30ml本品 / 1L水）後便可進行。 直腸使用的劑量 成人使用時應以3–4倍體積的水稀釋。不像硫酸鋇灌腸劑，胃加芬稀釋液的需要量通常不超過500ml。 對於5歲以上的小孩應以4–5倍體積的水稀釋造影劑，5歲以下的小孩建議以5倍體積的水稀釋。 胎糞性腸塞的治療 由直腸給予本品可用來治療非複雜性胎糞性腸塞。 本造影劑的高滲透壓具備下列優點：鄰近的器官被強迫釋出相當量的液體，這些液體隨後流入腸道將硬化的胎糞溶解。 胃加芬液與硫酸鋇 對於成人病人與10歲以上的兒童可將30ml本品加到平常劑量的硫酸鋇中，此方式已被證明是最恰當、結果最令人滿意的。 對5–10歲的小孩可將10ml本品加入需要量的硫酸鋇中，而5歲以下的小孩將2–5ml的本品加入100ml的硫酸鋇懸浮液中已被證實有其使用價值。 若情況需要（幽門痙攣或幽門狹窄的病例）可進一步增加本品在懸浮液的比例。 照攝 不論本品是單獨使用或與硫酸鋇併用，胃部照攝方式與平常相同。本品胃出空的時間與硫酸鋇相同，但充滿腸部的時間會比硫酸鋇短。單獨使用本品時此造影劑通常在2小時後到達直腸，而本品與硫酸鋇的混合液則要3小時才會到達，有些個案可能更久。 結腸照攝最佳時段通常是感到便急時，所有病人都會經歷這種感覺。",
+          "content_html": "<p>使用前應目視檢查產品是否有顆粒。僅可使用無顆粒的澄清溶液。<br>除了以下提及的藥品之外，本藥品不可與其他藥品混合使用。</p><ul><li><u>口服劑量</u></li></ul><p style=\"margin-left:40px;\">劑量根據檢驗的種類及病人的年紀而定。</p><p style=\"margin-left:40px;\">成人與10歲以上的兒童，60ml就足夠用於胃部顯像；整個胃腸道的完整檢查可能需要到100ml的極大量；年老及惡病質的病人建議以等體積的水稀釋後再使用。</p><p style=\"margin-left:40px;\">10歲以下的小孩通常15–30ml本品就已足夠。此劑量可以兩倍體積的水稀釋。</p><p style=\"margin-left:40px;\">對嬰兒及幼童建議以三倍的水稀釋使用。</p><p style=\"margin-left:40px;\">初步診斷食道或胃腸道之穿孔或接合手術情形的病人應口服100ml本品。如果所懷疑的損傷在X光片上不能明顯的判讀，可用化學反應來進一步澄清，即30–60分鐘後（如果損傷位於腸管遠端，可能更晚），取尿液檢品，將5ml尿液加5滴濃鹽酸，經由腎臟排除的造影劑在二個小時內可以典型的結晶型於沉澱中析出。</p><ul><li><u>電腦斷層（CT）</u></li></ul><p style=\"margin-left:40px;\">在給予1.0–1.5 L約0.3%的本品溶液（30ml本品&nbsp;/ 1L水）後便可進行。</p><ul><li><u>直腸使用的劑量</u></li></ul><p style=\"margin-left:40px;\">成人使用時應以3–4倍體積的水稀釋。不像硫酸鋇灌腸劑，胃加芬稀釋液的需要量通常不超過500ml。</p><p style=\"margin-left:40px;\">對於5歲以上的小孩應以4–5倍體積的水稀釋造影劑，5歲以下的小孩建議以5倍體積的水稀釋。</p><ul><li><u>胎糞性腸塞的治療</u></li></ul><p style=\"margin-left:40px;\">由直腸給予本品可用來治療非複雜性胎糞性腸塞。</p><p style=\"margin-left:40px;\">本造影劑的高滲透壓具備下列優點：鄰近的器官被強迫釋出相當量的液體，這些液體隨後流入腸道將硬化的胎糞溶解。</p><ul><li><u>胃加芬液與硫酸鋇</u></li></ul><p style=\"margin-left:40px;\">對於成人病人與10歲以上的兒童可將30ml本品加到平常劑量的硫酸鋇中，此方式已被證明是最恰當、結果最令人滿意的。</p><p style=\"margin-left:40px;\">對5–10歲的小孩可將10ml本品加入需要量的硫酸鋇中，而5歲以下的小孩將2–5ml的本品加入100ml的硫酸鋇懸浮液中已被證實有其使用價值。</p><p style=\"margin-left:40px;\">若情況需要（幽門痙攣或幽門狹窄的病例）可進一步增加本品在懸浮液的比例。</p><p style=\"margin-left:40px;\"><u>照攝</u></p><p style=\"margin-left:40px;\">不論本品是單獨使用或與硫酸鋇併用，胃部照攝方式與平常相同。本品胃出空的時間與硫酸鋇相同，但充滿腸部的時間會比硫酸鋇短。單獨使用本品時此造影劑通常在2小時後到達直腸，而本品與硫酸鋇的混合液則要3小時才會到達，有些個案可能更久。</p><p style=\"margin-left:40px;\">結腸照攝最佳時段通常是感到便急時，所有病人都會經歷這種感覺。</p>",
+          "search_text": "3.1\n用法用量\n使用前應目視檢查產品是否有顆粒。僅可使用無顆粒的澄清溶液。 除了以下提及的藥品之外，本藥品不可與其他藥品混合使用。 口服劑量 劑量根據檢驗的種類及病人的年紀而定。 成人與10歲以上的兒童，60ml就足夠用於胃部顯像；整個胃腸道的完整檢查可能需要到100ml的極大量；年老及惡病質的病人建議以等體積的水稀釋後再使用。 10歲以下的小孩通常15–30ml本品就已足夠。此劑量可以兩倍體積的水稀釋。 對嬰兒及幼童建議以三倍的水稀釋使用。 初步診斷食道或胃腸道之穿孔或接合手術情形的病人應口服100ml本品。如果所懷疑的損傷在X光片上不能明顯的判讀，可用化學反應來進一步澄清，即30–60分鐘後（如果損傷位於腸管遠端，可能更晚），取尿液檢品，將5ml尿液加5滴濃鹽酸，經由腎臟排除的造影劑在二個小時內可以典型的結晶型於沉澱中析出。 電腦斷層（CT） 在給予1.0–1.5 L約0.3%的本品溶液（30ml本品 / 1L水）後便可進行。 直腸使用的劑量 成人使用時應以3–4倍體積的水稀釋。不像硫酸鋇灌腸劑，胃加芬稀釋液的需要量通常不超過500ml。 對於5歲以上的小孩應以4–5倍體積的水稀釋造影劑，5歲以下的小孩建議以5倍體積的水稀釋。 胎糞性腸塞的治療 由直腸給予本品可用來治療非複雜性胎糞性腸塞。 本造影劑的高滲透壓具備下列優點：鄰近的器官被強迫釋出相當量的液體，這些液體隨後流入腸道將硬化的胎糞溶解。 胃加芬液與硫酸鋇 對於成人病人與10歲以上的兒童可將30ml本品加到平常劑量的硫酸鋇中，此方式已被證明是最恰當、結果最令人滿意的。 對5–10歲的小孩可將10ml本品加入需要量的硫酸鋇中，而5歲以下的小孩將2–5ml的本品加入100ml的硫酸鋇懸浮液中已被證實有其使用價值。 若情況需要（幽門痙攣或幽門狹窄的病例）可進一步增加本品在懸浮液的比例。 照攝 不論本品是單獨使用或與硫酸鋇併用，胃部照攝方式與平常相同。本品胃出空的時間與硫酸鋇相同，但充滿腸部的時間會比硫酸鋇短。單獨使用本品時此造影劑通常在2小時後到達直腸，而本品與硫酸鋇的混合液則要3小時才會到達，有些個案可能更久。 結腸照攝最佳時段通常是感到便急時，所有病人都會經歷這種感覺。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.2",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.2",
+          "title": "調製方式",
+          "title_html": "調製方式",
+          "path": [
+            "用法及用量",
+            "調製方式"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.2\n調製方式",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.3",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.3",
+          "title": "特殊族群用法用量",
+          "title_html": "特殊族群用法用量",
+          "path": [
+            "用法及用量",
+            "特殊族群用法用量"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.3\n特殊族群用法用量",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "4",
+          "parent_id": null,
+          "level": 1,
+          "number": "4",
+          "title": "禁忌",
+          "title_html": "禁忌",
+          "path": [
+            "禁忌"
+          ],
+          "content_text": "低血漿容積病人不可使用未經稀釋的本品，例如新生兒、嬰兒、孩童和脫水病人，因為這些病人可能會發生特別嚴重的低血容積性併發症。 疑似容易嗆到或有氣管食道廔管的病人不可使用未經稀釋的本品，因為藥物的高滲透壓特性可能會引起急性肺水腫、化學性肺炎、呼吸道塌陷和死亡。",
+          "content_html": "<p style=\"margin-left:0in;\">低血漿容積病人不可使用未經稀釋的本品，例如新生兒、嬰兒、孩童和脫水病人，因為這些病人可能會發生特別嚴重的低血容積性併發症。</p><p>疑似容易嗆到或有氣管食道廔管的病人不可使用未經稀釋的本品，因為藥物的高滲透壓特性可能會引起急性肺水腫、化學性肺炎、呼吸道塌陷和死亡。</p>",
+          "search_text": "4\n禁忌\n低血漿容積病人不可使用未經稀釋的本品，例如新生兒、嬰兒、孩童和脫水病人，因為這些病人可能會發生特別嚴重的低血容積性併發症。 疑似容易嗆到或有氣管食道廔管的病人不可使用未經稀釋的本品，因為藥物的高滲透壓特性可能會引起急性肺水腫、化學性肺炎、呼吸道塌陷和死亡。",
+          "images": [],
+          "style": {
+            "border": true,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5",
+          "parent_id": null,
+          "level": 1,
+          "number": "5",
+          "title": "警語及注意事項",
+          "title_html": "警語及注意事項",
+          "path": [
+            "警語及注意事項"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "5\n警語及注意事項",
+          "images": [],
+          "style": {
+            "border": true,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.1",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.1",
+          "title": "警語/注意事項",
+          "title_html": "警語/注意事項",
+          "path": [
+            "警語及注意事項",
+            "警語/注意事項"
+          ],
+          "content_text": "本品僅可用於口服給藥或者用於直腸。 本品因有香料及濕潤劑的添加，不可用於血管內注射。 由於本品的高滲透壓與腸道的吸收性，本品用於新生兒、嬰兒及孩童時不可超過建議劑量。在新生兒及嬰兒上使用低滲透性之造影劑通常比使用高滲透性之本品有較高的安全性。 血管注射含碘顯影劑會增加下列症狀的風險，但同樣與本品的腸內使用有關。 過敏 已知會對本品或其任何成分過敏的病人，必須先進行詳盡的風險效益評估，以免增加過敏性反應／過敏症之風險。 本品與過敏性反應／過敏症或其他特異體質反應有關，主要會出現心血管、呼吸道或皮膚表徵甚至更嚴重的反應，包括休克。 可能發生延遲性反應（數小時或長達數天之後發生）（參見「8.副作用/不良反應」）。 應備妥過敏反應所需的治療用藥，並建立完善的緊急措施。 若有下列情況將會提高過敏性反應／過敏症的風險： 任何過敏症病史 支氣管哮喘病史 對含碘顯影劑曾有過敏性反應／過敏症 對任何其他含碘顯影劑曾有過敏性反應／過敏症之病人，必須進行詳盡的風險效益評估，由於這類病人的過敏性反應／過敏症風險增加。 心血管疾病病人較易產生嚴重的過敏性反應／過敏症，甚至會因此而致命。 甲狀腺機能失調 已知或疑似甲狀腺機能亢進或甲狀腺腫的病人，必須進行詳盡的風險效益評估，因為含碘顯影劑可能會干擾、加劇甲狀腺機能，或引起甲狀腺機能亢進和甲狀腺毒性危機。 已知或疑似患有甲狀腺機能亢進的病人，在投予本品和／或預防性抗甲狀腺藥物之前，應考慮先進行甲狀腺功能檢查。 新生兒，特別是早產兒，若在懷孕期間或在新生兒期間曾透過母親接觸過Gastrografin者，建議監測甲狀腺功能，因為接觸過量碘可能導致甲狀腺機能低下，可能需要治療。 硫酸鋇（Barium sulfate） 若併用本品和硫酸鋇製劑時，務必注意與製劑有關的禁忌症、警告和可能的副作用。 胃腸道 若是本品停留在胃腸道的時間變長（例如阻塞、鬱滯），可能會使組織受傷、出血、腸壞死和腸穿孔。 補充水分 本品的高滲透性可能會造成脫水和電解質不平衡，因此病人應補充足夠的水分，以建立並且維持電解質的平衡。",
+          "content_html": "<p>本品僅可用於口服給藥或者用於直腸。</p><p>本品因有香料及濕潤劑的添加，不可用於血管內注射。</p><p>由於本品的高滲透壓與腸道的吸收性，本品用於新生兒、嬰兒及孩童時不可超過建議劑量。在新生兒及嬰兒上使用低滲透性之造影劑通常比使用高滲透性之本品有較高的安全性。</p><p>&nbsp;</p><p>血管注射含碘顯影劑會增加下列症狀的風險，但同樣與本品的腸內使用有關。</p><ul><li>過敏</li></ul><p style=\"margin-left:40px;\">已知會對本品或其任何成分過敏的病人，必須先進行詳盡的風險效益評估，以免增加過敏性反應／過敏症之風險。</p><p style=\"margin-left:40px;\">本品與過敏性反應／過敏症或其他特異體質反應有關，主要會出現心血管、呼吸道或皮膚表徵甚至更嚴重的反應，包括休克。</p><p style=\"margin-left:40px;\">可能發生延遲性反應（數小時或長達數天之後發生）（參見「8.副作用/不良反應」）。</p><p style=\"margin-left:40px;\">應備妥過敏反應所需的治療用藥，並建立完善的緊急措施。</p><p style=\"margin-left:40px;\">若有下列情況將會提高過敏性反應／過敏症的風險：</p><ul style=\"list-style-type:circle;\"><li>任何過敏症病史</li><li>支氣管哮喘病史</li><li>對含碘顯影劑曾有過敏性反應／過敏症</li></ul><p style=\"margin-left:.25in;\">&nbsp;</p><p>對任何其他含碘顯影劑曾有過敏性反應／過敏症之病人，必須進行詳盡的風險效益評估，由於這類病人的過敏性反應／過敏症風險增加。</p><p>心血管疾病病人較易產生嚴重的過敏性反應／過敏症，甚至會因此而致命。</p><ul><li>甲狀腺機能失調</li></ul><p style=\"margin-left:40px;\">已知或疑似甲狀腺機能亢進或甲狀腺腫的病人，必須進行詳盡的風險效益評估，因為含碘顯影劑可能會干擾、加劇甲狀腺機能，或引起甲狀腺機能亢進和甲狀腺毒性危機。</p><p style=\"margin-left:40px;\">已知或疑似患有甲狀腺機能亢進的病人，在投予本品和／或預防性抗甲狀腺藥物之前，應考慮先進行甲狀腺功能檢查。</p><p style=\"margin-left:40px;text-align:justify;\">新生兒，特別是早產兒，若在懷孕期間或在新生兒期間曾透過母親接觸過Gastrografin者，建議監測甲狀腺功能，因為接觸過量碘可能導致甲狀腺機能低下，可能需要治療。</p><ul><li>硫酸鋇（Barium sulfate）</li></ul><p style=\"margin-left:40px;\">若併用本品和硫酸鋇製劑時，務必注意與製劑有關的禁忌症、警告和可能的副作用。</p><ul><li>胃腸道</li></ul><p style=\"margin-left:40px;\">若是本品停留在胃腸道的時間變長（例如阻塞、鬱滯），可能會使組織受傷、出血、腸壞死和腸穿孔。</p><ul><li>補充水分</li></ul><p style=\"margin-left:40px;\">本品的高滲透性可能會造成脫水和電解質不平衡，因此病人應補充足夠的水分，以建立並且維持電解質的平衡。</p>",
+          "search_text": "5.1\n警語/注意事項\n本品僅可用於口服給藥或者用於直腸。 本品因有香料及濕潤劑的添加，不可用於血管內注射。 由於本品的高滲透壓與腸道的吸收性，本品用於新生兒、嬰兒及孩童時不可超過建議劑量。在新生兒及嬰兒上使用低滲透性之造影劑通常比使用高滲透性之本品有較高的安全性。 血管注射含碘顯影劑會增加下列症狀的風險，但同樣與本品的腸內使用有關。 過敏 已知會對本品或其任何成分過敏的病人，必須先進行詳盡的風險效益評估，以免增加過敏性反應／過敏症之風險。 本品與過敏性反應／過敏症或其他特異體質反應有關，主要會出現心血管、呼吸道或皮膚表徵甚至更嚴重的反應，包括休克。 可能發生延遲性反應（數小時或長達數天之後發生）（參見「8.副作用/不良反應」）。 應備妥過敏反應所需的治療用藥，並建立完善的緊急措施。 若有下列情況將會提高過敏性反應／過敏症的風險： 任何過敏症病史 支氣管哮喘病史 對含碘顯影劑曾有過敏性反應／過敏症 對任何其他含碘顯影劑曾有過敏性反應／過敏症之病人，必須進行詳盡的風險效益評估，由於這類病人的過敏性反應／過敏症風險增加。 心血管疾病病人較易產生嚴重的過敏性反應／過敏症，甚至會因此而致命。 甲狀腺機能失調 已知或疑似甲狀腺機能亢進或甲狀腺腫的病人，必須進行詳盡的風險效益評估，因為含碘顯影劑可能會干擾、加劇甲狀腺機能，或引起甲狀腺機能亢進和甲狀腺毒性危機。 已知或疑似患有甲狀腺機能亢進的病人，在投予本品和／或預防性抗甲狀腺藥物之前，應考慮先進行甲狀腺功能檢查。 新生兒，特別是早產兒，若在懷孕期間或在新生兒期間曾透過母親接觸過Gastrografin者，建議監測甲狀腺功能，因為接觸過量碘可能導致甲狀腺機能低下，可能需要治療。 硫酸鋇（Barium sulfate） 若併用本品和硫酸鋇製劑時，務必注意與製劑有關的禁忌症、警告和可能的副作用。 胃腸道 若是本品停留在胃腸道的時間變長（例如阻塞、鬱滯），可能會使組織受傷、出血、腸壞死和腸穿孔。 補充水分 本品的高滲透性可能會造成脫水和電解質不平衡，因此病人應補充足夠的水分，以建立並且維持電解質的平衡。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.2",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.2",
+          "title": "藥物濫用及依賴性",
+          "title_html": "藥物濫用及依賴性",
+          "path": [
+            "警語及注意事項",
+            "藥物濫用及依賴性"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "5.2\n藥物濫用及依賴性",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.3",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.3",
+          "title": "操作機械能力",
+          "title_html": "操作機械能力",
+          "path": [
+            "警語及注意事項",
+            "操作機械能力"
+          ],
+          "content_text": "未明。",
+          "content_html": "<p>未明。</p>",
+          "search_text": "5.3\n操作機械能力\n未明。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.4",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.4",
+          "title": "實驗室檢測",
+          "title_html": "實驗室檢測",
+          "path": [
+            "警語及注意事項",
+            "實驗室檢測"
+          ],
+          "content_text": "• 干擾診斷檢測 放射性同位素︰含碘顯影劑會減少放射性同位素的吸收，使用後會妨礙以促甲狀腺放射性同位素進行的甲狀腺病診斷和治療長達數週。",
+          "content_html": "<p>• 干擾診斷檢測<br>放射性同位素︰含碘顯影劑會減少放射性同位素的吸收，使用後會妨礙以促甲狀腺放射性同位素進行的甲狀腺病診斷和治療長達數週。<br>&nbsp;</p>",
+          "search_text": "5.4\n實驗室檢測\n• 干擾診斷檢測 放射性同位素︰含碘顯影劑會減少放射性同位素的吸收，使用後會妨礙以促甲狀腺放射性同位素進行的甲狀腺病診斷和治療長達數週。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.5",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.5",
+          "title": "其他注意事項",
+          "title_html": "其他注意事項",
+          "path": [
+            "警語及注意事項",
+            "其他注意事項"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "5.5\n其他注意事項",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6",
+          "parent_id": null,
+          "level": 1,
+          "number": "6",
+          "title": "特殊族群注意事項",
+          "title_html": "特殊族群注意事項",
+          "path": [
+            "特殊族群注意事項"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "6\n特殊族群注意事項",
+          "images": [],
+          "style": {
+            "border": true,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.1",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.1",
+          "title": "懷孕",
+          "title_html": "懷孕",
+          "path": [
+            "特殊族群注意事項",
+            "懷孕"
+          ],
+          "content_text": "未針對孕婦進行適合且對照良好的研究。 在動物研究中，並未發現與胚胎／胎兒發育有關的直接或間接的有害影響（參見「10.3 臨床前安全性資料」）。 孕婦應謹慎使用本品。",
+          "content_html": "<p>未針對孕婦進行適合且對照良好的研究。</p><p>在動物研究中，並未發現與胚胎／胎兒發育有關的直接或間接的有害影響（參見「10.3 臨床前安全性資料」）。</p><p>孕婦應謹慎使用本品。</p>",
+          "search_text": "6.1\n懷孕\n未針對孕婦進行適合且對照良好的研究。 在動物研究中，並未發現與胚胎／胎兒發育有關的直接或間接的有害影響（參見「10.3 臨床前安全性資料」）。 孕婦應謹慎使用本品。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.2",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.2",
+          "title": "哺乳",
+          "title_html": "哺乳",
+          "path": [
+            "特殊族群注意事項",
+            "哺乳"
+          ],
+          "content_text": "在血管給藥後，泛影酸鹽會分泌至母乳中，不過，本品的建議劑量對哺餵母乳的孩童沒有影響，故預期餵哺母乳應該很安全，尤其由本品腸內吸收率極低觀點而言更是如此。",
+          "content_html": "<p>在血管給藥後，泛影酸鹽會分泌至母乳中，不過，本品的建議劑量對哺餵母乳的孩童沒有影響，故預期餵哺母乳應該很安全，尤其由本品腸內吸收率極低觀點而言更是如此。</p>",
+          "search_text": "6.2\n哺乳\n在血管給藥後，泛影酸鹽會分泌至母乳中，不過，本品的建議劑量對哺餵母乳的孩童沒有影響，故預期餵哺母乳應該很安全，尤其由本品腸內吸收率極低觀點而言更是如此。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.3",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.3",
+          "title": "有生育能力的女性與男性",
+          "title_html": "有生育能力的女性與男性",
+          "path": [
+            "特殊族群注意事項",
+            "有生育能力的女性與男性"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "6.3\n有生育能力的女性與男性",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.4",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.4",
+          "title": "小兒",
+          "title_html": "小兒",
+          "path": [
+            "特殊族群注意事項",
+            "小兒"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "6.4\n小兒",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.5",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.5",
+          "title": "老年人",
+          "title_html": "老年人",
+          "path": [
+            "特殊族群注意事項",
+            "老年人"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "6.5\n老年人",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.6",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.6",
+          "title": "肝功能不全",
+          "title_html": "肝功能不全",
+          "path": [
+            "特殊族群注意事項",
+            "肝功能不全"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "6.6\n肝功能不全",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.7",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.7",
+          "title": "腎功能不全",
+          "title_html": "腎功能不全",
+          "path": [
+            "特殊族群注意事項",
+            "腎功能不全"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "6.7\n腎功能不全",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.8",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.8",
+          "title": "其他族群",
+          "title_html": "其他族群",
+          "path": [
+            "特殊族群注意事項",
+            "其他族群"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "6.8\n其他族群",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "7",
+          "parent_id": null,
+          "level": 1,
+          "number": "7",
+          "title": "交互作用",
+          "title_html": "交互作用",
+          "path": [
+            "交互作用"
+          ],
+          "content_text": "介白素-2︰先前曾接受介白素-2治療（可長達數週），可能會增加發生本品延遲性反應的風險。",
+          "content_html": "<p>介白素-2︰先前曾接受介白素-2治療（可長達數週），可能會增加發生本品延遲性反應的風險。</p>",
+          "search_text": "7\n交互作用\n介白素-2︰先前曾接受介白素-2治療（可長達數週），可能會增加發生本品延遲性反應的風險。",
+          "images": [],
+          "style": {
+            "border": true,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "8",
+          "parent_id": null,
+          "level": 1,
+          "number": "8",
+          "title": "副作用/不良反應",
+          "title_html": "副作用/不良反應",
+          "path": [
+            "副作用/不良反應"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "8\n副作用/不良反應",
+          "images": [],
+          "style": {
+            "border": true,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "8.1",
+          "parent_id": "8",
+          "level": 2,
+          "number": "8.1",
+          "title": "臨床重要副作用/不良反應",
+          "title_html": "臨床重要副作用/不良反應",
+          "path": [
+            "副作用/不良反應",
+            "臨床重要副作用/不良反應"
+          ],
+          "content_text": "主動通報和文獻中的不良反應發生次數︰ 與使用含碘顯影劑有關的不良反應之性質通常為輕至中度，而且反應的時間短暫，不過，目前已出現嚴重且威脅生命的反應及死亡的報告。 最常通報的反應為嘔吐、噁心和腹瀉。",
+          "content_html": "<p>主動通報和文獻中的不良反應發生次數︰</p><p>與使用含碘顯影劑有關的不良反應之性質通常為輕至中度，而且反應的時間短暫，不過，目前已出現嚴重且威脅生命的反應及死亡的報告。</p><p>最常通報的反應為嘔吐、噁心和腹瀉。</p><p>&nbsp;</p><p style=\"margin-left:0in;\">&nbsp;</p>",
+          "search_text": "8.1\n臨床重要副作用/不良反應\n主動通報和文獻中的不良反應發生次數︰ 與使用含碘顯影劑有關的不良反應之性質通常為輕至中度，而且反應的時間短暫，不過，目前已出現嚴重且威脅生命的反應及死亡的報告。 最常通報的反應為嘔吐、噁心和腹瀉。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "8.2",
+          "parent_id": "8",
+          "level": 2,
+          "number": "8.2",
+          "title": "臨床試驗經驗",
+          "title_html": "臨床試驗經驗",
+          "path": [
+            "副作用/不良反應",
+            "臨床試驗經驗"
+          ],
+          "content_text": "通報之不良反應，依MedDRA系統器官分類（MedDRA SOCs）排列如下。 系統器官分類 常見 （≥1/100） 罕見 （<1/1,000） 未知 免疫系統疾患 過敏性休克、過敏性反應／過敏症 內分泌疾患 甲狀腺機能亢進症 甲狀腺機能低下症 代謝及營養疾患 體液和電解質不平衡 神經系統疾患 意識障礙、頭痛、頭暈 心臟疾患 心臟麻痺、心搏過速 血管疾患 休克、低血壓 呼吸道、胸腔及縱膈腔疾患 支氣管痙攣、呼吸困難、藥物吸入、吸入後肺水腫、吸入性肺炎 胃腸疾患 嘔吐、噁心、腹瀉 腸穿孔、腹痛、口腔黏膜水泡 皮膚及皮下組織疾患 毒性表皮壞死分解症、蕁麻疹、皮疹、搔癢、紅斑、臉部水腫 全身性症狀與投藥部位症狀 發燒、出汗 某些反應及其同義詞和相關的症狀，係以最適用的MedDRA術語描述。 免疫系統疾患、過敏性反應／過敏症︰ 發生全身性過敏的情形極少，大多數均為輕微反應，而且通常為皮膚方面的反應，但是，也不能完全排除發生嚴重過敏反應的可能性（參見「5.1 警語/注意事項」）。 胃腸疾患︰ 高張性本品溶液會引起腹瀉，但是，當腸道清空之後即會停止，可是有可能會暫時造成現有的腸炎或結腸炎症狀加劇，若是因阻塞而延長了腸黏膜和藥物的接觸時間，甚至可能會造成糜爛甚至腸壞死。",
+          "content_html": "<p>通報之不良反應，依MedDRA系統器官分類（MedDRA SOCs）排列如下。</p><figure class=\"table\"><table><thead><tr><th style=\"border:1.0pt solid windowtext;height:32.15pt;padding:0in 3.5pt;width:114.2pt;\"><p style=\"text-align:justify;\"><strong>系統器官分類&nbsp;</strong></p></th><th style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:none;border-right-style:solid;border-top-style:solid;border-width:1.0pt;height:32.15pt;padding:0in 3.5pt;width:78.35pt;\"><p style=\"text-align:center;\"><strong>常見</strong><br><strong>（≥1/100）</strong></p></th><th style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:none;border-right-style:solid;border-top-style:solid;border-width:1.0pt;height:32.15pt;padding:0in 3.5pt;width:172.45pt;\"><p style=\"text-align:center;\"><strong>罕見</strong><br><strong>（&lt;1/1,000）</strong></p></th><th style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:none;border-right-style:solid;border-top-style:solid;border-width:1.0pt;height:32.15pt;padding:0in 3.5pt;vertical-align:top;width:99.2pt;\"><p style=\"text-align:center;\"><strong>未知</strong></p></th></tr></thead><tbody><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;height:31.15pt;padding:0in 3.5pt;vertical-align:top;width:114.2pt;\"><strong>免疫系統疾患&nbsp;</strong></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;height:31.15pt;padding:0in 3.5pt;vertical-align:top;width:78.35pt;\">&nbsp;</td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;height:31.15pt;padding:0in 3.5pt;vertical-align:top;width:172.45pt;\">過敏性休克、過敏性反應／過敏症</td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;height:31.15pt;padding:0in 3.5pt;vertical-align:top;width:99.2pt;\">&nbsp;</td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;height:15.55pt;padding:0in 3.5pt;vertical-align:top;width:114.2pt;\"><strong>內分泌疾患&nbsp;</strong></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;height:15.55pt;padding:0in 3.5pt;vertical-align:top;width:78.35pt;\">&nbsp;</td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;height:15.55pt;padding:0in 3.5pt;vertical-align:top;width:172.45pt;\">甲狀腺機能亢進症&nbsp;</td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;height:15.55pt;padding:0in 3.5pt;vertical-align:top;width:99.2pt;\">甲狀腺機能低下症</td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;height:15.55pt;padding:0in 3.5pt;vertical-align:top;width:114.2pt;\"><strong>代謝及營養疾患&nbsp;</strong></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;height:15.55pt;padding:0in 3.5pt;vertical-align:top;width:78.35pt;\">&nbsp;</td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;height:15.55pt;padding:0in 3.5pt;vertical-align:top;width:172.45pt;\">體液和電解質不平衡&nbsp;</td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;height:15.55pt;padding:0in 3.5pt;vertical-align:top;width:99.2pt;\">&nbsp;</td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;height:16.05pt;padding:0in 3.5pt;vertical-align:top;width:114.2pt;\"><strong>神經系統疾患&nbsp;</strong></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;height:16.05pt;padding:0in 3.5pt;vertical-align:top;width:78.35pt;\">&nbsp;</td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;height:16.05pt;padding:0in 3.5pt;vertical-align:top;width:172.45pt;\">意識障礙、頭痛、頭暈&nbsp;</td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;height:16.05pt;padding:0in 3.5pt;vertical-align:top;width:99.2pt;\">&nbsp;</td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;height:15.55pt;padding:0in 3.5pt;vertical-align:top;width:114.2pt;\"><strong>心臟疾患&nbsp;</strong></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;height:15.55pt;padding:0in 3.5pt;vertical-align:top;width:78.35pt;\">&nbsp;</td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;height:15.55pt;padding:0in 3.5pt;vertical-align:top;width:172.45pt;\">心臟麻痺、心搏過速&nbsp;</td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;height:15.55pt;padding:0in 3.5pt;vertical-align:top;width:99.2pt;\">&nbsp;</td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;height:15.55pt;padding:0in 3.5pt;vertical-align:top;width:114.2pt;\"><strong>血管疾患&nbsp;</strong></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;height:15.55pt;padding:0in 3.5pt;vertical-align:top;width:78.35pt;\">&nbsp;</td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;height:15.55pt;padding:0in 3.5pt;vertical-align:top;width:172.45pt;\">休克、低血壓</td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;height:15.55pt;padding:0in 3.5pt;vertical-align:top;width:99.2pt;\">&nbsp;</td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;height:47.2pt;padding:0in 3.5pt;vertical-align:top;width:114.2pt;\"><strong>呼吸道、胸腔及縱膈腔疾患&nbsp;</strong></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;height:47.2pt;padding:0in 3.5pt;vertical-align:top;width:78.35pt;\">&nbsp;</td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;height:47.2pt;padding:0in 3.5pt;vertical-align:top;width:172.45pt;\">支氣管痙攣、呼吸困難、藥物吸入、吸入後肺水腫、吸入性肺炎</td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;height:47.2pt;padding:0in 3.5pt;vertical-align:top;width:99.2pt;\">&nbsp;</td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;height:31.15pt;padding:0in 3.5pt;vertical-align:top;width:114.2pt;\"><strong>胃腸疾患&nbsp;</strong></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;height:31.15pt;padding:0in 3.5pt;vertical-align:top;width:78.35pt;\">嘔吐、噁心、腹瀉&nbsp;</td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;height:31.15pt;padding:0in 3.5pt;vertical-align:top;width:172.45pt;\">腸穿孔、腹痛、口腔黏膜水泡</td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;height:31.15pt;padding:0in 3.5pt;vertical-align:top;width:99.2pt;\">&nbsp;</td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;height:47.2pt;padding:0in 3.5pt;vertical-align:top;width:114.2pt;\"><strong>皮膚及皮下組織疾患&nbsp;</strong></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;height:47.2pt;padding:0in 3.5pt;vertical-align:top;width:78.35pt;\">&nbsp;</td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;height:47.2pt;padding:0in 3.5pt;vertical-align:top;width:172.45pt;\">毒性表皮壞死分解症、蕁麻疹、皮疹、搔癢、紅斑、臉部水腫</td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;height:47.2pt;padding:0in 3.5pt;vertical-align:top;width:99.2pt;\">&nbsp;</td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;height:31.15pt;padding:0in 3.5pt;vertical-align:top;width:114.2pt;\"><strong>全身性症狀與投藥部位症狀&nbsp;</strong></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;height:31.15pt;padding:0in 3.5pt;vertical-align:top;width:78.35pt;\">&nbsp;</td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;height:31.15pt;padding:0in 3.5pt;vertical-align:top;width:172.45pt;\">發燒、出汗&nbsp;</td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;height:31.15pt;padding:0in 3.5pt;vertical-align:top;width:99.2pt;\">&nbsp;</td></tr></tbody></table></figure><p>&nbsp;</p><p>某些反應及其同義詞和相關的症狀，係以最適用的MedDRA術語描述。</p><p>免疫系統疾患、過敏性反應／過敏症︰</p><p>發生全身性過敏的情形極少，大多數均為輕微反應，而且通常為皮膚方面的反應，但是，也不能完全排除發生嚴重過敏反應的可能性（參見「5.1 警語/注意事項」）。</p><p style=\"margin-left:0in;\">胃腸疾患︰</p><p>高張性本品溶液會引起腹瀉，但是，當腸道清空之後即會停止，可是有可能會暫時造成現有的腸炎或結腸炎症狀加劇，若是因阻塞而延長了腸黏膜和藥物的接觸時間，甚至可能會造成糜爛甚至腸壞死。</p>",
+          "search_text": "8.2\n臨床試驗經驗\n通報之不良反應，依MedDRA系統器官分類（MedDRA SOCs）排列如下。 系統器官分類 常見 （≥1/100） 罕見 （<1/1,000） 未知 免疫系統疾患 過敏性休克、過敏性反應／過敏症 內分泌疾患 甲狀腺機能亢進症 甲狀腺機能低下症 代謝及營養疾患 體液和電解質不平衡 神經系統疾患 意識障礙、頭痛、頭暈 心臟疾患 心臟麻痺、心搏過速 血管疾患 休克、低血壓 呼吸道、胸腔及縱膈腔疾患 支氣管痙攣、呼吸困難、藥物吸入、吸入後肺水腫、吸入性肺炎 胃腸疾患 嘔吐、噁心、腹瀉 腸穿孔、腹痛、口腔黏膜水泡 皮膚及皮下組織疾患 毒性表皮壞死分解症、蕁麻疹、皮疹、搔癢、紅斑、臉部水腫 全身性症狀與投藥部位症狀 發燒、出汗 某些反應及其同義詞和相關的症狀，係以最適用的MedDRA術語描述。 免疫系統疾患、過敏性反應／過敏症︰ 發生全身性過敏的情形極少，大多數均為輕微反應，而且通常為皮膚方面的反應，但是，也不能完全排除發生嚴重過敏反應的可能性（參見「5.1 警語/注意事項」）。 胃腸疾患︰ 高張性本品溶液會引起腹瀉，但是，當腸道清空之後即會停止，可是有可能會暫時造成現有的腸炎或結腸炎症狀加劇，若是因阻塞而延長了腸黏膜和藥物的接觸時間，甚至可能會造成糜爛甚至腸壞死。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "8.3",
+          "parent_id": "8",
+          "level": 2,
+          "number": "8.3",
+          "title": "上市後經驗",
+          "title_html": "上市後經驗",
+          "path": [
+            "副作用/不良反應",
+            "上市後經驗"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "8.3\n上市後經驗",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "9",
+          "parent_id": null,
+          "level": 1,
+          "number": "9",
+          "title": "過量",
+          "title_html": "過量",
+          "path": [
+            "過量"
+          ],
+          "content_text": "藥物過量會造成水和電解質平衡方面的疾患，故應隨時加以修正。",
+          "content_html": "<p>藥物過量會造成水和電解質平衡方面的疾患，故應隨時加以修正。</p>",
+          "search_text": "9\n過量\n藥物過量會造成水和電解質平衡方面的疾患，故應隨時加以修正。",
+          "images": [],
+          "style": {
+            "border": true,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "10",
+          "parent_id": null,
+          "level": 1,
+          "number": "10",
+          "title": "藥理特性",
+          "title_html": "藥理特性",
+          "path": [
+            "藥理特性"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "10\n藥理特性",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "10.1",
+          "parent_id": "10",
+          "level": 2,
+          "number": "10.1",
+          "title": "作用機轉",
+          "title_html": "作用機轉",
+          "path": [
+            "藥理特性",
+            "作用機轉"
+          ],
+          "content_text": "目前尚無資訊。",
+          "content_html": "<p>目前尚無資訊。</p>",
+          "search_text": "10.1\n作用機轉\n目前尚無資訊。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "10.2",
+          "parent_id": "10",
+          "level": 2,
+          "number": "10.2",
+          "title": "藥效藥理特性",
+          "title_html": "藥效藥理特性",
+          "path": [
+            "藥理特性",
+            "藥效藥理特性"
+          ],
+          "content_text": "目前尚無資訊。",
+          "content_html": "<p>目前尚無資訊。</p>",
+          "search_text": "10.2\n藥效藥理特性\n目前尚無資訊。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "10.3",
+          "parent_id": "10",
+          "level": 2,
+          "number": "10.3",
+          "title": "臨床前安全性資料",
+          "title_html": "臨床前安全性資料",
+          "path": [
+            "藥理特性",
+            "臨床前安全性資料"
+          ],
+          "content_text": "在傳統的全身性毒性、基因毒性、生殖毒性、局部耐受性和接觸性過敏可能性研究的臨床數據中，並未發現對人體的特殊危險。",
+          "content_html": "<p>在傳統的全身性毒性、基因毒性、生殖毒性、局部耐受性和接觸性過敏可能性研究的臨床數據中，並未發現對人體的特殊危險。</p>",
+          "search_text": "10.3\n臨床前安全性資料\n在傳統的全身性毒性、基因毒性、生殖毒性、局部耐受性和接觸性過敏可能性研究的臨床數據中，並未發現對人體的特殊危險。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "11",
+          "parent_id": null,
+          "level": 1,
+          "number": "11",
+          "title": "藥物動力學特性",
+          "title_html": "藥物動力學特性",
+          "path": [
+            "藥物動力學特性"
+          ],
+          "content_text": "目前尚無資訊。",
+          "content_html": "<p>目前尚無資訊。</p>",
+          "search_text": "11\n藥物動力學特性\n目前尚無資訊。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "12",
+          "parent_id": null,
+          "level": 1,
+          "number": "12",
+          "title": "臨床試驗資料",
+          "title_html": "臨床試驗資料",
+          "path": [
+            "臨床試驗資料"
+          ],
+          "content_text": "目前尚無資訊。",
+          "content_html": "<p>目前尚無資訊。</p>",
+          "search_text": "12\n臨床試驗資料\n目前尚無資訊。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "13",
+          "parent_id": null,
+          "level": 1,
+          "number": "13",
+          "title": "包裝及儲存",
+          "title_html": "包裝及儲存",
+          "path": [
+            "包裝及儲存"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "13\n包裝及儲存",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "13.1",
+          "parent_id": "13",
+          "level": 2,
+          "number": "13.1",
+          "title": "包裝",
+          "title_html": "包裝",
+          "path": [
+            "包裝及儲存",
+            "包裝"
+          ],
+          "content_text": "100毫升棕色玻璃瓶裝",
+          "content_html": "<p><span style=\"background-color:rgb(255,255,255);color:rgb(67,67,75);\">100毫升棕色玻璃瓶裝</span></p>",
+          "search_text": "13.1\n包裝\n100毫升棕色玻璃瓶裝",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "13.2",
+          "parent_id": "13",
+          "level": 2,
+          "number": "13.2",
+          "title": "效期",
+          "title_html": "效期",
+          "path": [
+            "包裝及儲存",
+            "效期"
+          ],
+          "content_text": "藥瓶開封後，請於72小時內丟棄開封容器內未使用過的本品。 任何未使用的藥品或廢棄物應依當地規定處置。",
+          "content_html": "<p>藥瓶開封後，請於72小時內丟棄開封容器內未使用過的本品。<br>任何未使用的藥品或廢棄物應依當地規定處置。<br>&nbsp;</p>",
+          "search_text": "13.2\n效期\n藥瓶開封後，請於72小時內丟棄開封容器內未使用過的本品。 任何未使用的藥品或廢棄物應依當地規定處置。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "13.3",
+          "parent_id": "13",
+          "level": 2,
+          "number": "13.3",
+          "title": "儲存條件",
+          "title_html": "儲存條件",
+          "path": [
+            "包裝及儲存",
+            "儲存條件"
+          ],
+          "content_text": "藥品妥為儲存於25°C以下乾燥處。防止兒童觸及。",
+          "content_html": "<p>藥品妥為儲存於25°C以下乾燥處。防止兒童觸及。</p>",
+          "search_text": "13.3\n儲存條件\n藥品妥為儲存於25°C以下乾燥處。防止兒童觸及。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "13.4",
+          "parent_id": "13",
+          "level": 2,
+          "number": "13.4",
+          "title": "儲存注意事項",
+          "title_html": "儲存注意事項",
+          "path": [
+            "包裝及儲存",
+            "儲存注意事項"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "13.4\n儲存注意事項",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "14",
+          "parent_id": null,
+          "level": 1,
+          "number": "14",
+          "title": "病人使用須知",
+          "title_html": "病人使用須知",
+          "path": [
+            "病人使用須知"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "14\n病人使用須知",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "15",
+          "parent_id": null,
+          "level": 1,
+          "number": "15",
+          "title": "其他",
+          "title_html": "其他",
+          "path": [
+            "其他"
+          ],
+          "content_text": "版本：Gastrografin / CCDS 8 / TW06 / Jan 2026",
+          "content_html": "<p>版本：Gastrografin / CCDS 8 / TW06 / Jan 2026</p>",
+          "search_text": "15\n其他\n版本：Gastrografin / CCDS 8 / TW06 / Jan 2026",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        }
+      ],
+      "full_text": "1\n性狀\n1.1\n有效成分及含量\n每100毫升的胃加芬液含10克的sodium amidotrizoate及66克的meglumine amidotrizoate (sodium diatrizoate及meglumine diatrizoate)。\n1.2\n賦形劑\nMeglumine Disodium edetate Sodium hydroxide Saccharin sodium Polysorbate 80 Star Anise oil Water, purified\n1.3\n劑型\n液劑\n1.4\n藥品外觀\n幾乎無色至淡黃色溶液\n2\n適應症\n胃腸道放射檢驗用造影劑。 說明： 本品可以口服給藥也可當灌腸劑使用，主要用於硫酸鋇造影結果不佳、不想用或與硫酸鋇有配伍禁忌的案例。 其包括： 疑似部分或全部狹窄； 急性出血； 危急性穿孔（胃潰瘍、憩室）； 其他可能須要開刀的急性症狀； 胃或腸管切除術（有穿孔或漏洩之危險）； 巨結腸症； 在內視鏡檢查前已目測到異物或腫瘤； 目測到胃腸道廔管； 除了這些情況以外，胃加芬液通常可用於和硫酸鋇相同的用途上。 與硫酸鋇併用時，本品不但從診斷的觀點上可明顯的改善胃腸道的例行檢查且整體上也可加速檢查的進行。它只不適用於腸炎的診斷。 其他： a) 初步診斷食道或胃腸道上放射學無法偵測出之穿孔或接合手術上的缺陷。 b) 胎糞性腸塞的治療 c) 腹部電腦斷層。以本品用於腸部造影可明顯減少誤診的危險，尤其是小骨盆腔內部的分辨診斷。本品使小腸與相臨器官的界限易於區分並能偵測到胰臟形狀的改變。\n3\n用法及用量\n3.1\n用法用量\n使用前應目視檢查產品是否有顆粒。僅可使用無顆粒的澄清溶液。 除了以下提及的藥品之外，本藥品不可與其他藥品混合使用。 口服劑量 劑量根據檢驗的種類及病人的年紀而定。 成人與10歲以上的兒童，60ml就足夠用於胃部顯像；整個胃腸道的完整檢查可能需要到100ml的極大量；年老及惡病質的病人建議以等體積的水稀釋後再使用。 10歲以下的小孩通常15–30ml本品就已足夠。此劑量可以兩倍體積的水稀釋。 對嬰兒及幼童建議以三倍的水稀釋使用。 初步診斷食道或胃腸道之穿孔或接合手術情形的病人應口服100ml本品。如果所懷疑的損傷在X光片上不能明顯的判讀，可用化學反應來進一步澄清，即30–60分鐘後（如果損傷位於腸管遠端，可能更晚），取尿液檢品，將5ml尿液加5滴濃鹽酸，經由腎臟排除的造影劑在二個小時內可以典型的結晶型於沉澱中析出。 電腦斷層（CT） 在給予1.0–1.5 L約0.3%的本品溶液（30ml本品 / 1L水）後便可進行。 直腸使用的劑量 成人使用時應以3–4倍體積的水稀釋。不像硫酸鋇灌腸劑，胃加芬稀釋液的需要量通常不超過500ml。 對於5歲以上的小孩應以4–5倍體積的水稀釋造影劑，5歲以下的小孩建議以5倍體積的水稀釋。 胎糞性腸塞的治療 由直腸給予本品可用來治療非複雜性胎糞性腸塞。 本造影劑的高滲透壓具備下列優點：鄰近的器官被強迫釋出相當量的液體，這些液體隨後流入腸道將硬化的胎糞溶解。 胃加芬液與硫酸鋇 對於成人病人與10歲以上的兒童可將30ml本品加到平常劑量的硫酸鋇中，此方式已被證明是最恰當、結果最令人滿意的。 對5–10歲的小孩可將10ml本品加入需要量的硫酸鋇中，而5歲以下的小孩將2–5ml的本品加入100ml的硫酸鋇懸浮液中已被證實有其使用價值。 若情況需要（幽門痙攣或幽門狹窄的病例）可進一步增加本品在懸浮液的比例。 照攝 不論本品是單獨使用或與硫酸鋇併用，胃部照攝方式與平常相同。本品胃出空的時間與硫酸鋇相同，但充滿腸部的時間會比硫酸鋇短。單獨使用本品時此造影劑通常在2小時後到達直腸，而本品與硫酸鋇的混合液則要3小時才會到達，有些個案可能更久。 結腸照攝最佳時段通常是感到便急時，所有病人都會經歷這種感覺。\n3.2\n調製方式\n3.3\n特殊族群用法用量\n4\n禁忌\n低血漿容積病人不可使用未經稀釋的本品，例如新生兒、嬰兒、孩童和脫水病人，因為這些病人可能會發生特別嚴重的低血容積性併發症。 疑似容易嗆到或有氣管食道廔管的病人不可使用未經稀釋的本品，因為藥物的高滲透壓特性可能會引起急性肺水腫、化學性肺炎、呼吸道塌陷和死亡。\n5\n警語及注意事項\n5.1\n警語/注意事項\n本品僅可用於口服給藥或者用於直腸。 本品因有香料及濕潤劑的添加，不可用於血管內注射。 由於本品的高滲透壓與腸道的吸收性，本品用於新生兒、嬰兒及孩童時不可超過建議劑量。在新生兒及嬰兒上使用低滲透性之造影劑通常比使用高滲透性之本品有較高的安全性。 血管注射含碘顯影劑會增加下列症狀的風險，但同樣與本品的腸內使用有關。 過敏 已知會對本品或其任何成分過敏的病人，必須先進行詳盡的風險效益評估，以免增加過敏性反應／過敏症之風險。 本品與過敏性反應／過敏症或其他特異體質反應有關，主要會出現心血管、呼吸道或皮膚表徵甚至更嚴重的反應，包括休克。 可能發生延遲性反應（數小時或長達數天之後發生）（參見「8.副作用/不良反應」）。 應備妥過敏反應所需的治療用藥，並建立完善的緊急措施。 若有下列情況將會提高過敏性反應／過敏症的風險： 任何過敏症病史 支氣管哮喘病史 對含碘顯影劑曾有過敏性反應／過敏症 對任何其他含碘顯影劑曾有過敏性反應／過敏症之病人，必須進行詳盡的風險效益評估，由於這類病人的過敏性反應／過敏症風險增加。 心血管疾病病人較易產生嚴重的過敏性反應／過敏症，甚至會因此而致命。 甲狀腺機能失調 已知或疑似甲狀腺機能亢進或甲狀腺腫的病人，必須進行詳盡的風險效益評估，因為含碘顯影劑可能會干擾、加劇甲狀腺機能，或引起甲狀腺機能亢進和甲狀腺毒性危機。 已知或疑似患有甲狀腺機能亢進的病人，在投予本品和／或預防性抗甲狀腺藥物之前，應考慮先進行甲狀腺功能檢查。 新生兒，特別是早產兒，若在懷孕期間或在新生兒期間曾透過母親接觸過Gastrografin者，建議監測甲狀腺功能，因為接觸過量碘可能導致甲狀腺機能低下，可能需要治療。 硫酸鋇（Barium sulfate） 若併用本品和硫酸鋇製劑時，務必注意與製劑有關的禁忌症、警告和可能的副作用。 胃腸道 若是本品停留在胃腸道的時間變長（例如阻塞、鬱滯），可能會使組織受傷、出血、腸壞死和腸穿孔。 補充水分 本品的高滲透性可能會造成脫水和電解質不平衡，因此病人應補充足夠的水分，以建立並且維持電解質的平衡。\n5.2\n藥物濫用及依賴性\n5.3\n操作機械能力\n未明。\n5.4\n實驗室檢測\n• 干擾診斷檢測 放射性同位素︰含碘顯影劑會減少放射性同位素的吸收，使用後會妨礙以促甲狀腺放射性同位素進行的甲狀腺病診斷和治療長達數週。\n5.5\n其他注意事項\n6\n特殊族群注意事項\n6.1\n懷孕\n未針對孕婦進行適合且對照良好的研究。 在動物研究中，並未發現與胚胎／胎兒發育有關的直接或間接的有害影響（參見「10.3 臨床前安全性資料」）。 孕婦應謹慎使用本品。\n6.2\n哺乳\n在血管給藥後，泛影酸鹽會分泌至母乳中，不過，本品的建議劑量對哺餵母乳的孩童沒有影響，故預期餵哺母乳應該很安全，尤其由本品腸內吸收率極低觀點而言更是如此。\n6.3\n有生育能力的女性與男性\n6.4\n小兒\n6.5\n老年人\n6.6\n肝功能不全\n6.7\n腎功能不全\n6.8\n其他族群\n7\n交互作用\n介白素-2︰先前曾接受介白素-2治療（可長達數週），可能會增加發生本品延遲性反應的風險。\n8\n副作用/不良反應\n8.1\n臨床重要副作用/不良反應\n主動通報和文獻中的不良反應發生次數︰ 與使用含碘顯影劑有關的不良反應之性質通常為輕至中度，而且反應的時間短暫，不過，目前已出現嚴重且威脅生命的反應及死亡的報告。 最常通報的反應為嘔吐、噁心和腹瀉。\n8.2\n臨床試驗經驗\n通報之不良反應，依MedDRA系統器官分類（MedDRA SOCs）排列如下。 系統器官分類 常見 （≥1/100） 罕見 （<1/1,000） 未知 免疫系統疾患 過敏性休克、過敏性反應／過敏症 內分泌疾患 甲狀腺機能亢進症 甲狀腺機能低下症 代謝及營養疾患 體液和電解質不平衡 神經系統疾患 意識障礙、頭痛、頭暈 心臟疾患 心臟麻痺、心搏過速 血管疾患 休克、低血壓 呼吸道、胸腔及縱膈腔疾患 支氣管痙攣、呼吸困難、藥物吸入、吸入後肺水腫、吸入性肺炎 胃腸疾患 嘔吐、噁心、腹瀉 腸穿孔、腹痛、口腔黏膜水泡 皮膚及皮下組織疾患 毒性表皮壞死分解症、蕁麻疹、皮疹、搔癢、紅斑、臉部水腫 全身性症狀與投藥部位症狀 發燒、出汗 某些反應及其同義詞和相關的症狀，係以最適用的MedDRA術語描述。 免疫系統疾患、過敏性反應／過敏症︰ 發生全身性過敏的情形極少，大多數均為輕微反應，而且通常為皮膚方面的反應，但是，也不能完全排除發生嚴重過敏反應的可能性（參見「5.1 警語/注意事項」）。 胃腸疾患︰ 高張性本品溶液會引起腹瀉，但是，當腸道清空之後即會停止，可是有可能會暫時造成現有的腸炎或結腸炎症狀加劇，若是因阻塞而延長了腸黏膜和藥物的接觸時間，甚至可能會造成糜爛甚至腸壞死。\n8.3\n上市後經驗\n9\n過量\n藥物過量會造成水和電解質平衡方面的疾患，故應隨時加以修正。\n10\n藥理特性\n10.1\n作用機轉\n目前尚無資訊。\n10.2\n藥效藥理特性\n目前尚無資訊。\n10.3\n臨床前安全性資料\n在傳統的全身性毒性、基因毒性、生殖毒性、局部耐受性和接觸性過敏可能性研究的臨床數據中，並未發現對人體的特殊危險。\n11\n藥物動力學特性\n目前尚無資訊。\n12\n臨床試驗資料\n目前尚無資訊。\n13\n包裝及儲存\n13.1\n包裝\n100毫升棕色玻璃瓶裝\n13.2\n效期\n藥瓶開封後，請於72小時內丟棄開封容器內未使用過的本品。 任何未使用的藥品或廢棄物應依當地規定處置。\n13.3\n儲存條件\n藥品妥為儲存於25°C以下乾燥處。防止兒童觸及。\n13.4\n儲存注意事項\n14\n病人使用須知\n15\n其他\n版本：Gastrografin / CCDS 8 / TW06 / Jan 2026",
+      "main_factories": [
+        {
+          "number": "1",
+          "name": "BERLIMED S.A.",
+          "address": "C/FRANCISCO ALONSO, 7 POLIGONO INDUSTRIAL SANTA ROSA 28806 ALCALA DE HENARES (MADRID), SPAIN"
+        }
+      ],
+      "sub_factories": [
+        {
+          "number": "1",
+          "name": "ZUELLIG PHARMA SPECIALTY SOLUTIONS GROUP PTE. LTD.",
+          "address": "15 CHANGI NORTH WAY #01-02, #02-02, #02-10, SINGAPORE 498770"
+        }
+      ],
+      "companies": [
+        {
+          "number": "1",
+          "name": "台灣拜耳股份有限公司",
+          "address": "地址：臺北市信義區信義路5段7號53樓"
+        },
+        {
+          "number": "2",
+          "name": "",
+          "address": "電話：(02) 8101-1000"
+        }
+      ]
+    }
+  ]
+}

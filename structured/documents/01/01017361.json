@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "retrieved_at": "2026-12-02T17:45:29.911006+00:00",
+  "retrieved_at": "2026-12-04T04:53:55.803690+00:00",
   "source": {
     "provider": "衛生福利部食品藥物管理署",
     "endpoint": "https://mcp.fda.gov.tw/Serv/Query.asmx/GetDrugDoc",
     "query": {
-      "license": "01017361",
+      "license": "",
       "s_code": "",
-      "startdate": "",
-      "enddate": ""
+      "startdate": "2026/05/12",
+      "enddate": "2026/05/12"
     }
   },
   "document_count": 1,
@@ -18,7 +18,7 @@
       "id": "衛署藥製字第017361號:4",
       "source_kind": "tfda_structured_insert",
       "license_no": "衛署藥製字第017361號",
-      "matched_license_code": "01017361",
+      "matched_license_code": "",
       "matched_nhi_code": "",
       "drug_name_zh": "\"大豐\"達胃明錠",
       "drug_name_en": "Teweimin Tablets \"T.F.\"",

@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "retrieved_at": "2026-12-02T12:43:21.319583+00:00",
+  "retrieved_at": "2026-12-04T05:14:16.974713+00:00",
   "source": {
     "provider": "衛生福利部食品藥物管理署",
     "endpoint": "https://mcp.fda.gov.tw/Serv/Query.asmx/GetDrugDoc",
     "query": {
-      "license": "01026330",
+      "license": "",
       "s_code": "",
-      "startdate": "",
-      "enddate": ""
+      "startdate": "2026/06/22",
+      "enddate": "2026/06/22"
     }
   },
   "document_count": 1,
@@ -18,7 +18,7 @@
       "id": "衛署藥製字第026330號:2",
       "source_kind": "tfda_structured_insert",
       "license_no": "衛署藥製字第026330號",
-      "matched_license_code": "01026330",
+      "matched_license_code": "",
       "matched_nhi_code": "",
       "drug_name_zh": "\"強生\"得抑血錠２５０毫克（妥內散敏）",
       "drug_name_en": "TRANEXAM TABLETS 250MG (TRANEXAMIC ACID)",

@@ -1,0 +1,987 @@
+{
+  "schema_version": 1,
+  "retrieved_at": "2026-12-04T06:11:57.568276+00:00",
+  "source": {
+    "provider": "衛生福利部食品藥物管理署",
+    "endpoint": "https://mcp.fda.gov.tw/Serv/Query.asmx/GetDrugDoc",
+    "query": {
+      "license": "",
+      "s_code": "",
+      "startdate": "2026/08/06",
+      "enddate": "2026/08/06"
+    }
+  },
+  "document_count": 1,
+  "invalid_xml_chars_removed": 0,
+  "documents": [
+    {
+      "id": "衛署罕藥製字第000011號:2",
+      "source_kind": "tfda_structured_insert",
+      "license_no": "衛署罕藥製字第000011號",
+      "matched_license_code": "",
+      "matched_nhi_code": "",
+      "drug_name_zh": "帶金速膠囊 200 毫克",
+      "drug_name_en": "Dimersu Capsules 200 mg",
+      "drug_category": "須由醫師處方使用",
+      "display_category": "",
+      "version": "2",
+      "approved_at": "2026-08-06",
+      "characteristics": {
+        "html": "",
+        "text": ""
+      },
+      "warning": {
+        "html": "",
+        "text": ""
+      },
+      "sections": [
+        {
+          "id": "1",
+          "parent_id": null,
+          "level": 1,
+          "number": "1",
+          "title": "性狀",
+          "title_html": "性狀",
+          "path": [
+            "性狀"
+          ],
+          "content_text": "Dimersu為口服活性重金屬之螯合劑。化學名為Meso-2, 3-dimercaptosuccinic acid (DMSA)。它的化學式為C4H6O4S2，分子量為182.2。結構式為下： SH SH | | HOOC—CH—CH—COOH Dimersu為白色結晶粉末含有硫化物特有之令人不悅的臭味和味道。",
+          "content_html": "<p>Dimersu為口服活性重金屬之螯合劑。化學名為Meso-2, 3-dimercaptosuccinic acid (DMSA)。它的化學式為C<sub>4</sub>H<sub>6</sub>O<sub>4</sub>S<sub>2</sub>，分子量為182.2。結構式為下：</p><p style=\"text-align:center;\">SH&nbsp;&nbsp; SH</p><p style=\"text-align:center;\">|&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; |</p><p style=\"text-align:center;\">HOOC—CH—CH—COOH</p><p>Dimersu為白色結晶粉末含有硫化物特有之令人不悅的臭味和味道。</p>",
+          "search_text": "1\n性狀\nDimersu為口服活性重金屬之螯合劑。化學名為Meso-2, 3-dimercaptosuccinic acid (DMSA)。它的化學式為C4H6O4S2，分子量為182.2。結構式為下： SH SH | | HOOC—CH—CH—COOH Dimersu為白色結晶粉末含有硫化物特有之令人不悅的臭味和味道。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.1",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.1",
+          "title": "有效成分及含量",
+          "title_html": "有效成分及含量",
+          "path": [
+            "性狀",
+            "有效成分及含量"
+          ],
+          "content_text": "每一顆白色不透明膠囊含200 mg Dimercaptosuccinic acid。",
+          "content_html": "<p>每一顆白色不透明膠囊含200 mg Dimercaptosuccinic acid。</p>",
+          "search_text": "1.1\n有效成分及含量\n每一顆白色不透明膠囊含200 mg Dimercaptosuccinic acid。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.2",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.2",
+          "title": "賦形劑",
+          "title_html": "賦形劑",
+          "path": [
+            "性狀",
+            "賦形劑"
+          ],
+          "content_text": "賦形劑包括Microcrystalline cellulose、Magnesium Stearate、Gelatin、Titanium dioxide。",
+          "content_html": "<p>賦形劑包括Microcrystalline cellulose、Magnesium Stearate、Gelatin、Titanium dioxide。</p>",
+          "search_text": "1.2\n賦形劑\n賦形劑包括Microcrystalline cellulose、Magnesium Stearate、Gelatin、Titanium dioxide。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.3",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.3",
+          "title": "劑型",
+          "title_html": "劑型",
+          "path": [
+            "性狀",
+            "劑型"
+          ],
+          "content_text": "膠囊劑",
+          "content_html": "<p>膠囊劑</p>",
+          "search_text": "1.3\n劑型\n膠囊劑",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.4",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.4",
+          "title": "藥品外觀",
+          "title_html": "藥品外觀",
+          "path": [
+            "性狀",
+            "藥品外觀"
+          ],
+          "content_text": "膠囊殼體和殼蓋為不透明白色至乳白色，表面拋光。內容物為白色至乳白色粉末。",
+          "content_html": "<p>膠囊殼體和殼蓋為不透明白色至乳白色，表面拋光。內容物為白色至乳白色粉末。&nbsp;</p>",
+          "search_text": "1.4\n藥品外觀\n膠囊殼體和殼蓋為不透明白色至乳白色，表面拋光。內容物為白色至乳白色粉末。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "2",
+          "parent_id": null,
+          "level": 1,
+          "number": "2",
+          "title": "適應症",
+          "title_html": "適應症",
+          "path": [
+            "適應症"
+          ],
+          "content_text": "鉛、砷、汞中毒之解毒，本品不得作為預防之用。",
+          "content_html": "<p>鉛、砷、汞中毒之解毒，本品不得作為預防之用。</p>",
+          "search_text": "2\n適應症\n鉛、砷、汞中毒之解毒，本品不得作為預防之用。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3",
+          "parent_id": null,
+          "level": 1,
+          "number": "3",
+          "title": "用法及用量",
+          "title_html": "用法及用量",
+          "path": [
+            "用法及用量"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3\n用法及用量",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.1",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.1",
+          "title": "用法用量",
+          "title_html": "用法用量",
+          "path": [
+            "用法及用量",
+            "用法用量"
+          ],
+          "content_text": "起始劑量每8小時給10 mg/kg或350 mg/m2，持續5天，不建議以高劑量作為起始治療劑量。(請見圖表I劑量表及膠囊數)。另外，減少為每12小時經常給藥10 mg/kg或350 mg/m2 (開始每天劑量2/3)；持續治療2週，一個療程需要19天。藉由每週測定血鉛值來監視是否要進行重覆療程。但建議療程間至少需要間隔二週，除非由血鉛值顯示需更快進行下次療程。 表I DMSA小兒治療劑量表 英鎊 公斤 劑量(mg)* 膠囊數* 18-35 8-15 100 0.5 36-55 16-23 200 1 56-75 24-34 300 1.5 76-100 35-44 400 2 >100 >45 500 2.5 ＊表示每8小時給藥，持續5天；接著每12小時給藥，持續14天。 若小孩無法吞服膠囊時，打開DMSA膠囊和少量軟質食物放在湯匙再配合果汁服用。確認小孩生活環境中之鉛來源並加以排除是治療鉛中毒之主要原則，利用螯合劑來治療，並不能取代避免鉛中毒之主要原則，故應儘量避免曝露於高鉛的環境中。 病人已接受CaNa2EDTA治療，不管是否併用BAL，再間隔四週後即可使用DMSA來做後續治療。至於併用DMSA和CaNa2EDTA或有無併用BAL來治療則不建議使用。",
+          "content_html": "<p>起始劑量每8小時給10 mg/kg或350 mg/m<sup>2</sup>，持續5天，不建議以高劑量作為起始治療劑量。(請見圖表I劑量表及膠囊數)。另外，減少為每12小時經常給藥10 mg/kg或350 mg/m<sup>2</sup> (開始每天劑量2/3)；持續治療2週，一個療程需要19天。藉由每週測定血鉛值來監視是否要進行重覆療程。但建議療程間至少需要間隔二週，除非由血鉛值顯示需更快進行下次療程。</p><p style=\"text-align:center;\">表I DMSA小兒治療劑量表</p><figure class=\"table\"><table><tbody><tr><td style=\"border:1.0pt solid windowtext;padding:0cm 5.4pt;width:118.3pt;\"><p style=\"margin-left:0cm;text-align:center;\">英鎊</p></td><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:none;border-right-style:solid;border-top-style:solid;border-width:1.0pt;padding:0cm 5.4pt;width:118.3pt;\"><p style=\"margin-left:0cm;text-align:center;\">公斤</p></td><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:none;border-right-style:solid;border-top-style:solid;border-width:1.0pt;padding:0cm 5.4pt;width:118.3pt;\"><p style=\"margin-left:0cm;text-align:center;\">劑量(mg)*</p></td><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:none;border-right-style:solid;border-top-style:solid;border-width:1.0pt;padding:0cm 5.4pt;width:118.3pt;\"><p style=\"margin-left:0cm;text-align:center;\">膠囊數*</p></td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;width:118.3pt;\"><p style=\"margin-left:0cm;text-align:center;\">18-35</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;width:118.3pt;\"><p style=\"margin-left:0cm;text-align:center;\">8-15</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;width:118.3pt;\"><p style=\"margin-left:0cm;text-align:center;\">100</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;width:118.3pt;\"><p style=\"margin-left:0cm;text-align:center;\">0.5</p></td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;width:118.3pt;\"><p style=\"margin-left:0cm;text-align:center;\">36-55</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;width:118.3pt;\"><p style=\"margin-left:0cm;text-align:center;\">16-23</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;width:118.3pt;\"><p style=\"margin-left:0cm;text-align:center;\">200</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;width:118.3pt;\"><p style=\"margin-left:0cm;text-align:center;\">1</p></td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;width:118.3pt;\"><p style=\"margin-left:0cm;text-align:center;\">56-75</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;width:118.3pt;\"><p style=\"margin-left:0cm;text-align:center;\">24-34</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;width:118.3pt;\"><p style=\"margin-left:0cm;text-align:center;\">300</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;width:118.3pt;\"><p style=\"margin-left:0cm;text-align:center;\">1.5</p></td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;width:118.3pt;\"><p style=\"margin-left:0cm;text-align:center;\">76-100</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;width:118.3pt;\"><p style=\"margin-left:0cm;text-align:center;\">35-44</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;width:118.3pt;\"><p style=\"margin-left:0cm;text-align:center;\">400</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;width:118.3pt;\"><p style=\"margin-left:0cm;text-align:center;\">2</p></td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;width:118.3pt;\"><p style=\"margin-left:0cm;text-align:center;\">&gt;100</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;width:118.3pt;\"><p style=\"margin-left:0cm;text-align:center;\">&gt;45</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;width:118.3pt;\"><p style=\"margin-left:0cm;text-align:center;\">500</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;width:118.3pt;\"><p style=\"margin-left:0cm;text-align:center;\">2.5</p></td></tr></tbody></table></figure><p>＊表示每8小時給藥，持續5天；接著每12小時給藥，持續14天。</p><p>若小孩無法吞服膠囊時，打開DMSA膠囊和少量軟質食物放在湯匙再配合果汁服用。確認小孩生活環境中之鉛來源並加以排除是治療鉛中毒之主要原則，利用螯合劑來治療，並不能取代避免鉛中毒之主要原則，故應儘量避免曝露於高鉛的環境中。<br>病人已接受CaNa<sub>2</sub>EDTA治療，不管是否併用BAL，再間隔四週後即可使用DMSA來做後續治療。至於併用DMSA和CaNa<sub>2</sub>EDTA或有無併用BAL來治療則不建議使用。</p>",
+          "search_text": "3.1\n用法用量\n起始劑量每8小時給10 mg/kg或350 mg/m2，持續5天，不建議以高劑量作為起始治療劑量。(請見圖表I劑量表及膠囊數)。另外，減少為每12小時經常給藥10 mg/kg或350 mg/m2 (開始每天劑量2/3)；持續治療2週，一個療程需要19天。藉由每週測定血鉛值來監視是否要進行重覆療程。但建議療程間至少需要間隔二週，除非由血鉛值顯示需更快進行下次療程。 表I DMSA小兒治療劑量表 英鎊 公斤 劑量(mg)* 膠囊數* 18-35 8-15 100 0.5 36-55 16-23 200 1 56-75 24-34 300 1.5 76-100 35-44 400 2 >100 >45 500 2.5 ＊表示每8小時給藥，持續5天；接著每12小時給藥，持續14天。 若小孩無法吞服膠囊時，打開DMSA膠囊和少量軟質食物放在湯匙再配合果汁服用。確認小孩生活環境中之鉛來源並加以排除是治療鉛中毒之主要原則，利用螯合劑來治療，並不能取代避免鉛中毒之主要原則，故應儘量避免曝露於高鉛的環境中。 病人已接受CaNa2EDTA治療，不管是否併用BAL，再間隔四週後即可使用DMSA來做後續治療。至於併用DMSA和CaNa2EDTA或有無併用BAL來治療則不建議使用。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.2",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.2",
+          "title": "調製方式",
+          "title_html": "調製方式",
+          "path": [
+            "用法及用量",
+            "調製方式"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.2\n調製方式",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.3",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.3",
+          "title": "特殊族群用法用量",
+          "title_html": "特殊族群用法用量",
+          "path": [
+            "用法及用量",
+            "特殊族群用法用量"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.3\n特殊族群用法用量",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "4",
+          "parent_id": null,
+          "level": 1,
+          "number": "4",
+          "title": "禁忌",
+          "title_html": "禁忌",
+          "path": [
+            "禁忌"
+          ],
+          "content_text": "DMSA不應給予對此藥有過敏病史的患者。",
+          "content_html": "<p>DMSA不應給予對此藥有過敏病史的患者。</p>",
+          "search_text": "4\n禁忌\nDMSA不應給予對此藥有過敏病史的患者。",
+          "images": [],
+          "style": {
+            "border": true,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5",
+          "parent_id": null,
+          "level": 1,
+          "number": "5",
+          "title": "警語及注意事項",
+          "title_html": "警語及注意事項",
+          "path": [
+            "警語及注意事項"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "5\n警語及注意事項",
+          "images": [],
+          "style": {
+            "border": true,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.1",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.1",
+          "title": "警語/注意事項",
+          "title_html": "警語/注意事項",
+          "path": [
+            "警語及注意事項",
+            "警語/注意事項"
+          ],
+          "content_text": "警語 將藥品置於小孩無法拿到的地方，DMSA不是減輕鉛暴露之取代物。有些病人服用 DMSA曾發生輕度及中度的嗜中性白血球減少症(Neutropenia)，真正的原因還不瞭解。與DMSA同等級的其他藥品，也有發生嗜中性白血球減少症的報導。治療前及DMSA治療期間，每週須做全血包括白血球細胞差異(White blood cell differential)及直接血小板數(direct platelet counts)的測試，若絕對嗜中性白血球數目(absolute neutrophil count ANC)低於1200 μL，必須放棄或不再持續治療，並嚴密觀察病況直到ANC回復至1500 μL以上或回到基礎值。因此，須衡量使用的利益大於潛在的危險性時，才服用DMSA，然後小心監測病人的情況。 使用DMSA時，如有任何感染症狀，須馬上通報，如有任何疑似感染報告，應迅速作上述的檢驗。 注意事項 DMSA之臨床使用經驗有限，因此，治療期間，應小心觀察病人之反應。 一般：當停止使用DMSA時，血鉛濃度會回升而且症狀很快再度出現，這是因鉛從骨骼蓄積再分佈到軟組織及血液，治療結束後，病人必須每週至少一次檢查血鉛濃度以便監測血鉛回升情形，直到穩定為止。不過，血鉛濃度監測頻率應以鉛中毒的嚴重程度作為指標(由最初血鉛濃度的測量及血鉛反彈速度及程度)。所有以DMSA治療的病人，應給予足夠的水分。對有腎衰竭的病人應小心使用。少數的報告指出DMSA可經血液透析出，但鉛螯合物則無法透析排除。 DMSA治療期間，觀察約有6-10%患者有血清氨基轉移酵素(serum transaminases)短暫輕微升高現象，治療前和治療期間，血清氨基轉移酵素需每週至少監測一次，曾有肝病史的患者應緊密監測，對肝病的患者，目前尚無DMSA的代謝研究。 重覆使用DMSA的臨床經驗也是極為有限。連續三週以上使用DMSA的安全性尚未建立，也不推薦。 第一次給藥和再繼續給藥時應注意病人過敏的可能性或其它黏膜與皮膚(mucocutaneous)反應。需要重覆使用DMSA的病人，每一療程都需要監測。曾有一位病人經歷復發性的黏膜及皮膚水泡破裂，導致嚴重的口腔黏膜傷害，另外在尿道口(urethral meatus)及肛門周圍(periantal area)區域的傷害也曾在第三、四及五次的治療中出現。這些反應在治療中或停藥後就解除。",
+          "content_html": "<p><strong>警語</strong><br>將藥品置於小孩無法拿到的地方，DMSA不是減輕鉛暴露之取代物。有些病人服用 DMSA曾發生輕度及中度的嗜中性白血球減少症(Neutropenia)，真正的原因還不瞭解。與DMSA同等級的其他藥品，也有發生嗜中性白血球減少症的報導。治療前及DMSA治療期間，每週須做全血包括白血球細胞差異(White blood cell differential)及直接血小板數(direct platelet counts)的測試，若絕對嗜中性白血球數目(absolute neutrophil count ANC)低於1200 μL，必須放棄或不再持續治療，並嚴密觀察病況直到ANC回復至1500 μL以上或回到基礎值。因此，須衡量使用的利益大於潛在的危險性時，才服用DMSA，然後小心監測病人的情況。<br>使用DMSA時，如有任何感染症狀，須馬上通報，如有任何疑似感染報告，應迅速作上述的檢驗。</p><p><strong>注意事項</strong><br>DMSA之臨床使用經驗有限，因此，治療期間，應小心觀察病人之反應。</p><p><strong>一般：</strong>當停止使用DMSA時，血鉛濃度會回升而且症狀很快再度出現，這是因鉛從骨骼蓄積再分佈到軟組織及血液，治療結束後，病人必須每週至少一次檢查血鉛濃度以便監測血鉛回升情形，直到穩定為止。不過，血鉛濃度監測頻率應以鉛中毒的嚴重程度作為指標(由最初血鉛濃度的測量及血鉛反彈速度及程度)。所有以DMSA治療的病人，應給予足夠的水分。對有腎衰竭的病人應小心使用。少數的報告指出DMSA可經血液透析出，但鉛螯合物則無法透析排除。<br>DMSA治療期間，觀察約有6-10%患者有血清氨基轉移酵素(serum transaminases)短暫輕微升高現象，治療前和治療期間，血清氨基轉移酵素需每週至少監測一次，曾有肝病史的患者應緊密監測，對肝病的患者，目前尚無DMSA的代謝研究。<br>重覆使用DMSA的臨床經驗也是極為有限。連續三週以上使用DMSA的安全性尚未建立，也不推薦。<br>第一次給藥和再繼續給藥時應注意病人過敏的可能性或其它黏膜與皮膚(mucocutaneous)反應。需要重覆使用DMSA的病人，每一療程都需要監測。曾有一位病人經歷復發性的黏膜及皮膚水泡破裂，導致嚴重的口腔黏膜傷害，另外在尿道口(urethral meatus)及肛門周圍(periantal&nbsp;area)區域的傷害也曾在第三、四及五次的治療中出現。這些反應在治療中或停藥後就解除。</p>",
+          "search_text": "5.1\n警語/注意事項\n警語 將藥品置於小孩無法拿到的地方，DMSA不是減輕鉛暴露之取代物。有些病人服用 DMSA曾發生輕度及中度的嗜中性白血球減少症(Neutropenia)，真正的原因還不瞭解。與DMSA同等級的其他藥品，也有發生嗜中性白血球減少症的報導。治療前及DMSA治療期間，每週須做全血包括白血球細胞差異(White blood cell differential)及直接血小板數(direct platelet counts)的測試，若絕對嗜中性白血球數目(absolute neutrophil count ANC)低於1200 μL，必須放棄或不再持續治療，並嚴密觀察病況直到ANC回復至1500 μL以上或回到基礎值。因此，須衡量使用的利益大於潛在的危險性時，才服用DMSA，然後小心監測病人的情況。 使用DMSA時，如有任何感染症狀，須馬上通報，如有任何疑似感染報告，應迅速作上述的檢驗。 注意事項 DMSA之臨床使用經驗有限，因此，治療期間，應小心觀察病人之反應。 一般：當停止使用DMSA時，血鉛濃度會回升而且症狀很快再度出現，這是因鉛從骨骼蓄積再分佈到軟組織及血液，治療結束後，病人必須每週至少一次檢查血鉛濃度以便監測血鉛回升情形，直到穩定為止。不過，血鉛濃度監測頻率應以鉛中毒的嚴重程度作為指標(由最初血鉛濃度的測量及血鉛反彈速度及程度)。所有以DMSA治療的病人，應給予足夠的水分。對有腎衰竭的病人應小心使用。少數的報告指出DMSA可經血液透析出，但鉛螯合物則無法透析排除。 DMSA治療期間，觀察約有6-10%患者有血清氨基轉移酵素(serum transaminases)短暫輕微升高現象，治療前和治療期間，血清氨基轉移酵素需每週至少監測一次，曾有肝病史的患者應緊密監測，對肝病的患者，目前尚無DMSA的代謝研究。 重覆使用DMSA的臨床經驗也是極為有限。連續三週以上使用DMSA的安全性尚未建立，也不推薦。 第一次給藥和再繼續給藥時應注意病人過敏的可能性或其它黏膜與皮膚(mucocutaneous)反應。需要重覆使用DMSA的病人，每一療程都需要監測。曾有一位病人經歷復發性的黏膜及皮膚水泡破裂，導致嚴重的口腔黏膜傷害，另外在尿道口(urethral meatus)及肛門周圍(periantal area)區域的傷害也曾在第三、四及五次的治療中出現。這些反應在治療中或停藥後就解除。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.2",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.2",
+          "title": "藥物濫用及依賴性",
+          "title_html": "藥物濫用及依賴性",
+          "path": [
+            "警語及注意事項",
+            "藥物濫用及依賴性"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "5.2\n藥物濫用及依賴性",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.3",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.3",
+          "title": "操作機械能力",
+          "title_html": "操作機械能力",
+          "path": [
+            "警語及注意事項",
+            "操作機械能力"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "5.3\n操作機械能力",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.4",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.4",
+          "title": "實驗室檢測",
+          "title_html": "實驗室檢測",
+          "path": [
+            "警語及注意事項",
+            "實驗室檢測"
+          ],
+          "content_text": "DMSA可能干擾血液與尿液檢查結果；體外試驗(in vitro)顯示，利用nitroprusside試劑如Ketostix®做檢查時，DMSA會造成偽陽性尿酮(Ketone)的結果，以及偽性的血清尿酸與CPK偵測值減低。",
+          "content_html": "<p>DMSA可能干擾血液與尿液檢查結果；體外試驗(in vitro)顯示，利用nitroprusside試劑如Ketostix<sup>®</sup>做檢查時，DMSA會造成偽陽性尿酮(Ketone)的結果，以及偽性的血清尿酸與CPK偵測值減低。</p>",
+          "search_text": "5.4\n實驗室檢測\nDMSA可能干擾血液與尿液檢查結果；體外試驗(in vitro)顯示，利用nitroprusside試劑如Ketostix®做檢查時，DMSA會造成偽陽性尿酮(Ketone)的結果，以及偽性的血清尿酸與CPK偵測值減低。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.5",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.5",
+          "title": "其他注意事項",
+          "title_html": "其他注意事項",
+          "path": [
+            "警語及注意事項",
+            "其他注意事項"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "5.5\n其他注意事項",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6",
+          "parent_id": null,
+          "level": 1,
+          "number": "6",
+          "title": "特殊族群注意事項",
+          "title_html": "特殊族群注意事項",
+          "path": [
+            "特殊族群注意事項"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "6\n特殊族群注意事項",
+          "images": [],
+          "style": {
+            "border": true,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.1",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.1",
+          "title": "懷孕",
+          "title_html": "懷孕",
+          "path": [
+            "特殊族群注意事項",
+            "懷孕"
+          ],
+          "content_text": "畸型胎反應：懷孕分類屬C級。 對懷孕的老鼠，在器官發育(Organogenesis)期間給予皮下注射410-1640 mg/kg/day DMSA，發現有畸型胎和胚胎毒性。對懷孕的婦女，尚無足夠及妥善控制之研究報告，DMSA使用前，須衡量使用的利益大於潛在對胎兒的危險性。",
+          "content_html": "<p>畸型胎反應：懷孕分類屬C級。<br>對懷孕的老鼠，在器官發育(Organogenesis)期間給予皮下注射410-1640 mg/kg/day DMSA，發現有畸型胎和胚胎毒性。對懷孕的婦女，尚無足夠及妥善控制之研究報告，DMSA使用前，須衡量使用的利益大於潛在對胎兒的危險性。</p>",
+          "search_text": "6.1\n懷孕\n畸型胎反應：懷孕分類屬C級。 對懷孕的老鼠，在器官發育(Organogenesis)期間給予皮下注射410-1640 mg/kg/day DMSA，發現有畸型胎和胚胎毒性。對懷孕的婦女，尚無足夠及妥善控制之研究報告，DMSA使用前，須衡量使用的利益大於潛在對胎兒的危險性。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.2",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.2",
+          "title": "哺乳",
+          "title_html": "哺乳",
+          "path": [
+            "特殊族群注意事項",
+            "哺乳"
+          ],
+          "content_text": "本藥是否會被排至乳汁並未知。由於很多藥物與重金屬都會排至人體乳汁。授乳母親若需接受DMSA治療，不可給嬰兒哺乳。",
+          "content_html": "<p>本藥是否會被排至乳汁並未知。由於很多藥物與重金屬都會排至人體乳汁。授乳母親若需接受DMSA治療，不可給嬰兒哺乳。</p>",
+          "search_text": "6.2\n哺乳\n本藥是否會被排至乳汁並未知。由於很多藥物與重金屬都會排至人體乳汁。授乳母親若需接受DMSA治療，不可給嬰兒哺乳。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.3",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.3",
+          "title": "有生育能力的女性與男性",
+          "title_html": "有生育能力的女性與男性",
+          "path": [
+            "特殊族群注意事項",
+            "有生育能力的女性與男性"
+          ],
+          "content_text": "DMSA並未進行長期動物毒性試驗以觀察致癌性的可能，DMSA尚未對兩性動物作生育力/生殖力方面的試驗；DMSA在細菌及哺乳類細胞試驗中，沒有發現基因突變。",
+          "content_html": "<p>DMSA並未進行長期動物毒性試驗以觀察致癌性的可能，DMSA尚未對兩性動物作生育力/生殖力方面的試驗；DMSA在細菌及哺乳類細胞試驗中，沒有發現基因突變。</p>",
+          "search_text": "6.3\n有生育能力的女性與男性\nDMSA並未進行長期動物毒性試驗以觀察致癌性的可能，DMSA尚未對兩性動物作生育力/生殖力方面的試驗；DMSA在細菌及哺乳類細胞試驗中，沒有發現基因突變。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.4",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.4",
+          "title": "小兒",
+          "title_html": "小兒",
+          "path": [
+            "特殊族群注意事項",
+            "小兒"
+          ],
+          "content_text": "請見適應症及用法用量，對1歲以下孩童之安全性與有效性尚未建立。",
+          "content_html": "<p>請見適應症及用法用量，對1歲以下孩童之安全性與有效性尚未建立。</p>",
+          "search_text": "6.4\n小兒\n請見適應症及用法用量，對1歲以下孩童之安全性與有效性尚未建立。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.5",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.5",
+          "title": "老年人",
+          "title_html": "老年人",
+          "path": [
+            "特殊族群注意事項",
+            "老年人"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "6.5\n老年人",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.6",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.6",
+          "title": "肝功能不全",
+          "title_html": "肝功能不全",
+          "path": [
+            "特殊族群注意事項",
+            "肝功能不全"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "6.6\n肝功能不全",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.7",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.7",
+          "title": "腎功能不全",
+          "title_html": "腎功能不全",
+          "path": [
+            "特殊族群注意事項",
+            "腎功能不全"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "6.7\n腎功能不全",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.8",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.8",
+          "title": "其他族群",
+          "title_html": "其他族群",
+          "path": [
+            "特殊族群注意事項",
+            "其他族群"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "6.8\n其他族群",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "7",
+          "parent_id": null,
+          "level": 1,
+          "number": "7",
+          "title": "交互作用",
+          "title_html": "交互作用",
+          "path": [
+            "交互作用"
+          ],
+          "content_text": "與其他藥物間交互作用，目前仍未知，包括鐵的補充劑，交互作用未曾有系統地研究過，DMSA和其他螯合治療劑如CaNa2EDTA之合併使用，也不被推薦。",
+          "content_html": "<p>與其他藥物間交互作用，目前仍未知，包括鐵的補充劑，交互作用未曾有系統地研究過，DMSA和其他螯合治療劑如CaNa<sub>2</sub>EDTA之合併使用，也不被推薦。</p>",
+          "search_text": "7\n交互作用\n與其他藥物間交互作用，目前仍未知，包括鐵的補充劑，交互作用未曾有系統地研究過，DMSA和其他螯合治療劑如CaNa2EDTA之合併使用，也不被推薦。",
+          "images": [],
+          "style": {
+            "border": true,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "8",
+          "parent_id": null,
+          "level": 1,
+          "number": "8",
+          "title": "副作用/不良反應",
+          "title_html": "副作用/不良反應",
+          "path": [
+            "副作用/不良反應"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "8\n副作用/不良反應",
+          "images": [],
+          "style": {
+            "border": true,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "8.1",
+          "parent_id": "8",
+          "level": 2,
+          "number": "8.1",
+          "title": "臨床重要副作用/不良反應",
+          "title_html": "臨床重要副作用/不良反應",
+          "path": [
+            "副作用/不良反應",
+            "臨床重要副作用/不良反應"
+          ],
+          "content_text": "不良反應 使用DMSA 臨床經驗有限，因此，副作用之所有範圍及發生率，包括可能的過敏反應或特異體質反應，尚未被確定。DMSA最常發生之副作用：約有10%患者，胃腸的症狀或血清氨基轉移酵素(Serum transaminase)增加(請見注意事項)。出現紅疹報告約4%，有些因此而停止治療，如果紅疹出現時，歸因於DMSA之不良反應之前，應考慮也可能其他原因引起，如痲疹。 若鉛量過高需再使用DMSA時，也曾有過敏性之黏膜與皮膚(mucocutaneous)反應報告出現(請見注意事項)，觀察到有些使用DMSA的患者，有輕微到中度嗜中性白血球減少症(Neutropenia) (請見警語)。圖表II顯示DMSA給藥治療鉛及其他重金屬中毒的不良反應： 表II：美國對使用DMSA不良反應事件發生率之研究： 小孩 (191人) 成人 (134人) % (n) % (n) 消化性方面 12.0 23 20.9 28 噁心、嘔吐、下痢、食慾衰退、類痔瘡症狀、便稀、嘴巴嚐食物有金屬味 全身 5.2 10 15.7 21 背痛、腹痙攣、胃痛、頭痛、肋骨痛、腰痛、發燒、感冒症狀、頭重、疲倦、頭冷、頭痛、串珠菌病 代謝方面 4.2 8 10.4 14 SGPT、SGOT值升高、alkaline phosphate值升高、血清膽固醇升高 神經方面 1.0 2 12.7 17 昏睡、暈眩、感覺及運動神經病變、嗜睡、感覺異樣 皮膚方面 2.6 5 11.2 15 丘疹、皰疹、皮疹、粘膜破裂、搔癢 特殊感覺 1.0 2 3.7 5 眼中霧膜、耳塞、耳炎、眼中有水狀 呼吸方面 3.7 7 0.7 1 喉痛、鼻溢、鼻塞、咳嗽 泌尿方面 0.0 ---- 3.7 5 排尿減少、排泄困難、蛋白尿增加 心血管及腎方面 0.0 ---- 1.8 2 心律不整 血液/淋巴方面 0.5* 1 1.5* 2 輕度到中度的嗜中性白血球減少症、血小板量增加、間歇熱嗜伊紅血球過多 肌肉骨骼方面 0.0 ---- 3.0 4 膝蓋骨痛、腿痛 ＊不包括嗜中性白血球減少(請見警語)",
+          "content_html": "<p><strong>不良反應</strong><br>使用DMSA 臨床經驗有限，因此，副作用之所有範圍及發生率，包括可能的過敏反應或特異體質反應，尚未被確定。DMSA最常發生之副作用：約有10%患者，胃腸的症狀或血清氨基轉移酵素(Serum transaminase)增加(請見注意事項)。出現紅疹報告約4%，有些因此而停止治療，如果紅疹出現時，歸因於DMSA之不良反應之前，應考慮也可能其他原因引起，如痲疹。<br>若鉛量過高需再使用DMSA時，也曾有過敏性之黏膜與皮膚(mucocutaneous)反應報告出現(請見注意事項)，觀察到有些使用DMSA的患者，有輕微到中度嗜中性白血球減少症(Neutropenia) (請見警語)。圖表II顯示DMSA給藥治療鉛及其他重金屬中毒的不良反應：</p><p>表II：美國對使用DMSA不良反應事件發生率之研究：</p><figure class=\"table\"><table><tbody><tr><td style=\"padding:0cm 5.4pt;vertical-align:top;width:106.95pt;\" rowspan=\"2\"><p style=\"margin-left:0cm;\">&nbsp;</p></td><td style=\"padding:0cm 5.4pt;vertical-align:top;width:178.35pt;\" colspan=\"2\"><p style=\"margin-left:0cm;\"><u>小孩 (191人)</u></p></td><td style=\"padding:0cm 5.4pt;vertical-align:top;width:190.2pt;\" colspan=\"2\"><p style=\"margin-left:0cm;\"><u>成人 (134人)</u></p></td></tr><tr><td style=\"padding:0cm 5.4pt;vertical-align:top;width:83.25pt;\"><p style=\"margin-left:0cm;\">%</p></td><td style=\"padding:0cm 5.4pt;vertical-align:top;width:95.1pt;\"><p style=\"margin-left:0cm;\">(n)</p></td><td style=\"padding:0cm 5.4pt;vertical-align:top;width:95.1pt;\"><p style=\"margin-left:0cm;\">%</p></td><td style=\"padding:0cm 5.4pt;vertical-align:top;width:95.1pt;\"><p style=\"margin-left:0cm;\">(n)</p></td></tr><tr><td style=\"padding:0cm 5.4pt;vertical-align:top;width:106.95pt;\"><p style=\"margin-left:0cm;\"><strong><u>消化性方面</u></strong></p></td><td style=\"padding:0cm 5.4pt;vertical-align:top;width:83.25pt;\"><p style=\"margin-left:0cm;\">12.0</p></td><td style=\"padding:0cm 5.4pt;vertical-align:top;width:95.1pt;\"><p style=\"margin-left:0cm;\">23</p></td><td style=\"padding:0cm 5.4pt;vertical-align:top;width:95.1pt;\"><p style=\"margin-left:0cm;\">20.9</p></td><td style=\"padding:0cm 5.4pt;vertical-align:top;width:95.1pt;\"><p style=\"margin-left:0cm;\">28</p></td></tr><tr><td style=\"padding:0cm 5.4pt;vertical-align:top;width:475.5pt;\" colspan=\"5\"><p style=\"margin-left:0cm;\">噁心、嘔吐、下痢、食慾衰退、類痔瘡症狀、便稀、嘴巴嚐食物有金屬味</p></td></tr><tr><td style=\"padding:0cm 5.4pt;vertical-align:top;width:106.95pt;\"><p style=\"margin-left:0cm;\"><strong><u>全身</u></strong></p></td><td style=\"padding:0cm 5.4pt;vertical-align:top;width:83.25pt;\"><p style=\"margin-left:0cm;\">5.2</p></td><td style=\"padding:0cm 5.4pt;vertical-align:top;width:95.1pt;\"><p style=\"margin-left:0cm;\">10</p></td><td style=\"padding:0cm 5.4pt;vertical-align:top;width:95.1pt;\"><p style=\"margin-left:0cm;\">15.7</p></td><td style=\"padding:0cm 5.4pt;vertical-align:top;width:95.1pt;\"><p style=\"margin-left:0cm;\">21</p></td></tr><tr><td style=\"padding:0cm 5.4pt;vertical-align:top;width:475.5pt;\" colspan=\"5\"><p style=\"margin-left:0cm;\">背痛、腹痙攣、胃痛、頭痛、肋骨痛、腰痛、發燒、感冒症狀、頭重、疲倦、頭冷、頭痛、串珠菌病</p></td></tr><tr><td style=\"padding:0cm 5.4pt;vertical-align:top;width:106.95pt;\"><p style=\"margin-left:0cm;\"><strong><u>代謝方面</u></strong></p></td><td style=\"padding:0cm 5.4pt;vertical-align:top;width:83.25pt;\"><p style=\"margin-left:0cm;\">4.2</p></td><td style=\"padding:0cm 5.4pt;vertical-align:top;width:95.1pt;\"><p style=\"margin-left:0cm;\">8</p></td><td style=\"padding:0cm 5.4pt;vertical-align:top;width:95.1pt;\"><p style=\"margin-left:0cm;\">10.4</p></td><td style=\"padding:0cm 5.4pt;vertical-align:top;width:95.1pt;\"><p style=\"margin-left:0cm;\">14</p></td></tr><tr><td style=\"padding:0cm 5.4pt;vertical-align:top;width:475.5pt;\" colspan=\"5\"><p style=\"margin-left:0cm;\">SGPT、SGOT值升高、alkaline phosphate值升高、血清膽固醇升高</p></td></tr><tr><td style=\"padding:0cm 5.4pt;vertical-align:top;width:106.95pt;\"><p style=\"margin-left:0cm;\"><strong><u>神經方面</u></strong></p></td><td style=\"padding:0cm 5.4pt;vertical-align:top;width:83.25pt;\"><p style=\"margin-left:0cm;\">1.0</p></td><td style=\"padding:0cm 5.4pt;vertical-align:top;width:95.1pt;\"><p style=\"margin-left:0cm;\">2</p></td><td style=\"padding:0cm 5.4pt;vertical-align:top;width:95.1pt;\"><p style=\"margin-left:0cm;\">12.7</p></td><td style=\"padding:0cm 5.4pt;vertical-align:top;width:95.1pt;\"><p style=\"margin-left:0cm;\">17</p></td></tr><tr><td style=\"padding:0cm 5.4pt;vertical-align:top;width:475.5pt;\" colspan=\"5\"><p style=\"margin-left:0cm;\">昏睡、暈眩、感覺及運動神經病變、嗜睡、感覺異樣</p></td></tr><tr><td style=\"padding:0cm 5.4pt;vertical-align:top;width:106.95pt;\"><p style=\"margin-left:0cm;\"><strong><u>皮膚方面</u></strong></p></td><td style=\"padding:0cm 5.4pt;vertical-align:top;width:83.25pt;\"><p style=\"margin-left:0cm;\">2.6</p></td><td style=\"padding:0cm 5.4pt;vertical-align:top;width:95.1pt;\"><p style=\"margin-left:0cm;\">5</p></td><td style=\"padding:0cm 5.4pt;vertical-align:top;width:95.1pt;\"><p style=\"margin-left:0cm;\">11.2</p></td><td style=\"padding:0cm 5.4pt;vertical-align:top;width:95.1pt;\"><p style=\"margin-left:0cm;\">15</p></td></tr><tr><td style=\"padding:0cm 5.4pt;vertical-align:top;width:475.5pt;\" colspan=\"5\"><p style=\"margin-left:0cm;\">丘疹、皰疹、皮疹、粘膜破裂、搔癢</p></td></tr><tr><td style=\"padding:0cm 5.4pt;vertical-align:top;width:106.95pt;\"><p style=\"margin-left:0cm;\"><strong><u>特殊感覺</u></strong></p></td><td style=\"padding:0cm 5.4pt;vertical-align:top;width:83.25pt;\"><p style=\"margin-left:0cm;\">1.0</p></td><td style=\"padding:0cm 5.4pt;vertical-align:top;width:95.1pt;\"><p style=\"margin-left:0cm;\">2</p></td><td style=\"padding:0cm 5.4pt;vertical-align:top;width:95.1pt;\"><p style=\"margin-left:0cm;\">3.7</p></td><td style=\"padding:0cm 5.4pt;vertical-align:top;width:95.1pt;\"><p style=\"margin-left:0cm;\">5</p></td></tr><tr><td style=\"padding:0cm 5.4pt;vertical-align:top;width:475.5pt;\" colspan=\"5\"><p style=\"margin-left:0cm;\">眼中霧膜、耳塞、耳炎、眼中有水狀</p></td></tr><tr><td style=\"padding:0cm 5.4pt;vertical-align:top;width:106.95pt;\"><p style=\"margin-left:0cm;\"><strong><u>呼吸方面</u></strong></p></td><td style=\"padding:0cm 5.4pt;vertical-align:top;width:83.25pt;\"><p style=\"margin-left:0cm;\">3.7</p></td><td style=\"padding:0cm 5.4pt;vertical-align:top;width:95.1pt;\"><p style=\"margin-left:0cm;\">7</p></td><td style=\"padding:0cm 5.4pt;vertical-align:top;width:95.1pt;\"><p style=\"margin-left:0cm;\">0.7</p></td><td style=\"padding:0cm 5.4pt;vertical-align:top;width:95.1pt;\"><p style=\"margin-left:0cm;\">1</p></td></tr><tr><td style=\"padding:0cm 5.4pt;vertical-align:top;width:475.5pt;\" colspan=\"5\"><p style=\"margin-left:0cm;\">喉痛、鼻溢、鼻塞、咳嗽</p></td></tr><tr><td style=\"padding:0cm 5.4pt;vertical-align:top;width:106.95pt;\"><p style=\"margin-left:0cm;\"><strong><u>泌尿方面</u></strong></p></td><td style=\"padding:0cm 5.4pt;vertical-align:top;width:83.25pt;\"><p style=\"margin-left:0cm;\">0.0</p></td><td style=\"padding:0cm 5.4pt;vertical-align:top;width:95.1pt;\"><p style=\"margin-left:0cm;\">----</p></td><td style=\"padding:0cm 5.4pt;vertical-align:top;width:95.1pt;\"><p style=\"margin-left:0cm;\">3.7</p></td><td style=\"padding:0cm 5.4pt;vertical-align:top;width:95.1pt;\"><p style=\"margin-left:0cm;\">5</p></td></tr><tr><td style=\"padding:0cm 5.4pt;vertical-align:top;width:475.5pt;\" colspan=\"5\"><p style=\"margin-left:0cm;\">排尿減少、排泄困難、蛋白尿增加</p></td></tr><tr><td style=\"padding:0cm 5.4pt;vertical-align:top;width:106.95pt;\"><p style=\"margin-left:0cm;\"><strong><u>心血管及腎方面</u></strong></p></td><td style=\"padding:0cm 5.4pt;vertical-align:top;width:83.25pt;\"><p style=\"margin-left:0cm;\">0.0</p></td><td style=\"padding:0cm 5.4pt;vertical-align:top;width:95.1pt;\"><p style=\"margin-left:0cm;\">----</p></td><td style=\"padding:0cm 5.4pt;vertical-align:top;width:95.1pt;\"><p style=\"margin-left:0cm;\">1.8</p></td><td style=\"padding:0cm 5.4pt;vertical-align:top;width:95.1pt;\"><p style=\"margin-left:0cm;\">2</p></td></tr><tr><td style=\"padding:0cm 5.4pt;vertical-align:top;width:475.5pt;\" colspan=\"5\"><p style=\"margin-left:0cm;\">心律不整</p></td></tr><tr><td style=\"padding:0cm 5.4pt;vertical-align:top;width:106.95pt;\"><p style=\"margin-left:0cm;\"><strong><u>血液/淋巴方面</u></strong></p></td><td style=\"padding:0cm 5.4pt;vertical-align:top;width:83.25pt;\"><p style=\"margin-left:0cm;\">0.5*</p></td><td style=\"padding:0cm 5.4pt;vertical-align:top;width:95.1pt;\"><p style=\"margin-left:0cm;\">1</p></td><td style=\"padding:0cm 5.4pt;vertical-align:top;width:95.1pt;\"><p style=\"margin-left:0cm;\">1.5*</p></td><td style=\"padding:0cm 5.4pt;vertical-align:top;width:95.1pt;\"><p style=\"margin-left:0cm;\">2</p></td></tr><tr><td style=\"padding:0cm 5.4pt;vertical-align:top;width:475.5pt;\" colspan=\"5\"><p style=\"margin-left:0cm;\">輕度到中度的嗜中性白血球減少症、血小板量增加、間歇熱嗜伊紅血球過多</p></td></tr><tr><td style=\"padding:0cm 5.4pt;vertical-align:top;width:106.95pt;\"><p style=\"margin-left:0cm;\"><strong><u>肌肉骨骼方面</u></strong></p></td><td style=\"padding:0cm 5.4pt;vertical-align:top;width:83.25pt;\"><p style=\"margin-left:0cm;\">0.0</p></td><td style=\"padding:0cm 5.4pt;vertical-align:top;width:95.1pt;\"><p style=\"margin-left:0cm;\">----</p></td><td style=\"padding:0cm 5.4pt;vertical-align:top;width:95.1pt;\"><p style=\"margin-left:0cm;\">3.0</p></td><td style=\"padding:0cm 5.4pt;vertical-align:top;width:95.1pt;\"><p style=\"margin-left:0cm;\">4</p></td></tr><tr><td style=\"padding:0cm 5.4pt;vertical-align:top;width:475.5pt;\" colspan=\"5\"><p style=\"margin-left:0cm;\">膝蓋骨痛、腿痛</p></td></tr></tbody></table></figure><p>＊<u>不包括嗜中性白血球減少(請見警語)</u></p>",
+          "search_text": "8.1\n臨床重要副作用/不良反應\n不良反應 使用DMSA 臨床經驗有限，因此，副作用之所有範圍及發生率，包括可能的過敏反應或特異體質反應，尚未被確定。DMSA最常發生之副作用：約有10%患者，胃腸的症狀或血清氨基轉移酵素(Serum transaminase)增加(請見注意事項)。出現紅疹報告約4%，有些因此而停止治療，如果紅疹出現時，歸因於DMSA之不良反應之前，應考慮也可能其他原因引起，如痲疹。 若鉛量過高需再使用DMSA時，也曾有過敏性之黏膜與皮膚(mucocutaneous)反應報告出現(請見注意事項)，觀察到有些使用DMSA的患者，有輕微到中度嗜中性白血球減少症(Neutropenia) (請見警語)。圖表II顯示DMSA給藥治療鉛及其他重金屬中毒的不良反應： 表II：美國對使用DMSA不良反應事件發生率之研究： 小孩 (191人) 成人 (134人) % (n) % (n) 消化性方面 12.0 23 20.9 28 噁心、嘔吐、下痢、食慾衰退、類痔瘡症狀、便稀、嘴巴嚐食物有金屬味 全身 5.2 10 15.7 21 背痛、腹痙攣、胃痛、頭痛、肋骨痛、腰痛、發燒、感冒症狀、頭重、疲倦、頭冷、頭痛、串珠菌病 代謝方面 4.2 8 10.4 14 SGPT、SGOT值升高、alkaline phosphate值升高、血清膽固醇升高 神經方面 1.0 2 12.7 17 昏睡、暈眩、感覺及運動神經病變、嗜睡、感覺異樣 皮膚方面 2.6 5 11.2 15 丘疹、皰疹、皮疹、粘膜破裂、搔癢 特殊感覺 1.0 2 3.7 5 眼中霧膜、耳塞、耳炎、眼中有水狀 呼吸方面 3.7 7 0.7 1 喉痛、鼻溢、鼻塞、咳嗽 泌尿方面 0.0 ---- 3.7 5 排尿減少、排泄困難、蛋白尿增加 心血管及腎方面 0.0 ---- 1.8 2 心律不整 血液/淋巴方面 0.5* 1 1.5* 2 輕度到中度的嗜中性白血球減少症、血小板量增加、間歇熱嗜伊紅血球過多 肌肉骨骼方面 0.0 ---- 3.0 4 膝蓋骨痛、腿痛 ＊不包括嗜中性白血球減少(請見警語)",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "8.2",
+          "parent_id": "8",
+          "level": 2,
+          "number": "8.2",
+          "title": "臨床試驗經驗",
+          "title_html": "臨床試驗經驗",
+          "path": [
+            "副作用/不良反應",
+            "臨床試驗經驗"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "8.2\n臨床試驗經驗",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "8.3",
+          "parent_id": "8",
+          "level": 2,
+          "number": "8.3",
+          "title": "上市後經驗",
+          "title_html": "上市後經驗",
+          "path": [
+            "副作用/不良反應",
+            "上市後經驗"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "8.3\n上市後經驗",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "9",
+          "parent_id": null,
+          "level": 1,
+          "number": "9",
+          "title": "過量",
+          "title_html": "過量",
+          "path": [
+            "過量"
+          ],
+          "content_text": "當大老鼠(rat)口服2300 mg/kg及小老鼠(mouse)口服2400 mg/kg量後發生運動失調，痙攣、呼吸困難及死亡，在人體中尚未發現過量的報告，在有限數據中顯示DMSA是可透析的，當急性過量中毒時，可誘導嘔吐或洗胃方式將藥物排出，再建議服用活性碳泥及適當支持性的治療。",
+          "content_html": "<p>當大老鼠(rat)口服2300 mg/kg及小老鼠(mouse)口服2400 mg/kg量後發生運動失調，痙攣、呼吸困難及死亡，在人體中尚未發現過量的報告，在有限數據中顯示DMSA是可透析的，當急性過量中毒時，可誘導嘔吐或洗胃方式將藥物排出，再建議服用活性碳泥及適當支持性的治療。</p>",
+          "search_text": "9\n過量\n當大老鼠(rat)口服2300 mg/kg及小老鼠(mouse)口服2400 mg/kg量後發生運動失調，痙攣、呼吸困難及死亡，在人體中尚未發現過量的報告，在有限數據中顯示DMSA是可透析的，當急性過量中毒時，可誘導嘔吐或洗胃方式將藥物排出，再建議服用活性碳泥及適當支持性的治療。",
+          "images": [],
+          "style": {
+            "border": true,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "10",
+          "parent_id": null,
+          "level": 1,
+          "number": "10",
+          "title": "藥理特性",
+          "title_html": "藥理特性",
+          "path": [
+            "藥理特性"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "10\n藥理特性",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "10.1",
+          "parent_id": "10",
+          "level": 2,
+          "number": "10.1",
+          "title": "作用機轉",
+          "title_html": "作用機轉",
+          "path": [
+            "藥理特性",
+            "作用機轉"
+          ],
+          "content_text": "DMSA為鉛螯合劑，會形成水溶性之螯合劑，而使鉛加速由尿液中排出。",
+          "content_html": "<p>DMSA為鉛螯合劑，會形成水溶性之螯合劑，而使鉛加速由尿液中排出。</p>",
+          "search_text": "10.1\n作用機轉\nDMSA為鉛螯合劑，會形成水溶性之螯合劑，而使鉛加速由尿液中排出。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "10.2",
+          "parent_id": "10",
+          "level": 2,
+          "number": "10.2",
+          "title": "藥效藥理特性",
+          "title_html": "藥效藥理特性",
+          "path": [
+            "藥理特性",
+            "藥效藥理特性"
+          ],
+          "content_text": "對18位血鉛含量48-96 μg/dL之男性進行劑量的研究，我們將他們分成為三組，每一組6個病人，分別接受每8小時口服10.0、6.7或3.3 mg/kg量之DMSA 5天；經過5天後，這三組平均血鉛量分別減少了72.5%、58.3%及35.5%，最初24小時治療後，平均尿液中鉛排泄量分別為尚未治療前24小時的28.6、18.6及12.3倍。隨後由於體內積存量下降，尿液中鉛量會降低；每天口服30 mg/kg之DMSA ，5天之平均尿鉛之排泄量為19 mg。臨床的症狀如頭痛、腹痛及鉛毒之生化反應均可改善。尿液中d-aminolevulinic acid (ALA)及coproporphyrin之降低，和erythrocyte d-aminolevulinic acid dehydratase (ALA-D)之改善相當。3位相同鉛毒害之病患，接受5天50 mg/kg/day之CaNa2EDTA之靜脈注射治療，其平均血鉛量降低了47.4%，而平均尿鉛之排出量為 21 mg。 對必需礦物質的作用 從以上DMSA的研究，對從尿中排除鐵、鈣、鎂沒有明顯效果。治療期間，對鋅的排除為二倍。DMSA對必需礦物質的排除效果低於CaNa2EDTA (CaNa2EDTA能使鋅從泌尿道的排除量超過10倍以上，而對銅和鐵則增加二倍以上。) 效果 對15位年齡2到7歲兒童作劑量範圍的研究，血鉛濃度30到49 ug/dL，且對CaNa2EDTA之鉛移動試驗是陽性反應。每5個兒童為一組，每8小時分別接受DMSA劑量350，233或116 mg/m2，持續5天，這些劑量相當於10，6.7，3.3 mg/kg。有6個對照組的病人則以靜脈注射CaNa2EDTA 1000 mg/m2/day連續5天，結果，接受DMSA治療的三組中，平均血鉛濃度分別減少78%，63%，42%。其中，每8小時350 mg/m2( 即每8小時10 mg/kg)組的反應明顯比另外兩組好，也比對照組反應好(對照組血鉛濃度降低48%)。在DMSA治療組中，無副作用反應或改變必需礦物質排除量；在CaNa2EDTA治療組中，尿鉛排除的總量微幅，但顯著多於DMSA組。在CaNa2EDTA治療之後，尿中排泄銅、鋅、鐵、鈣有明顯增加。與其他螯合劑相同，停止使用DMSA之後，成人及小孩都有血鉛濃度反彈的現象。在這些研究中，每8小時350 mg/m2(即每8小時10 mg/kg)給藥，連續5天的治療組，其平均鉛濃度回升，至治療前兩週的60-85%。這回升的比率比用低劑量的DMSA和靜脈給藥的CaNa2EDTA還高。 在一項嘗試控制血鉛濃度反彈的試驗中，19位年齡1-7歲兒童，其血鉛濃度42-67 ug/dL。每8小時給予350 mg/m2的DMSA，連續5天，之後將他們分為三組。第一組是不再給藥追蹤2週，第二組是每天連續給350 mg/m22週，第三組是每12小時給350 mg/m2。在開始的5天治療後，每一組的血鉛濃度平均降低61%，之後第一組及第二組在2週後看到有回升的現象，治療期間第三組無回升的現象，且停藥後也回升很少量。 在另一研究，10位小朋友年齡21-72個月大，其血鉛濃度30-57 ug/dL。每8小時給予350 mg/m2的DMSA連續5天，之後再每12小時給350 mg/m2持續19-22天，在此延長給藥期間，平均血鉛濃度下降且維持穩定在15 ug/dL以下。 除了對照組之研究外，在美國及國外研究中大約有250位鉛中毒的患者以DMSA口服或靜脈注射給藥，報告顯示結果相同。DMSA曾用於治療一位患有鐮刀狀細胞性貧血(Sickle-cell anemia)及五位患有Glucose-6-phosphodehydrogenase (G6PD)缺乏之鉛中毒的患者身上，而無副作用反應發生。 鉛腦病變 有文獻報告三位鉛腦病變(Lead encephalopathy)成人使用DMSA治療後有改善。然而，在小孩，仍無使用DMSA治療這些罕見病症的報告。 其他重金屬中毒 尚無DMSA用於其他重金屬中毒的對照性試驗報告。少數病人曾因汞及砷中毒而服用DMSA治療，這些病人尿中排除重金屬的量增加且有不同程度的症狀改善。",
+          "content_html": "<p>對18位血鉛含量48-96 μg/dL之男性進行劑量的研究，我們將他們分成為三組，每一組6個病人，分別接受每8小時口服10.0、6.7或3.3 mg/kg量之DMSA 5天；經過5天後，這三組平均血鉛量分別減少了72.5%、58.3%及35.5%，最初24小時治療後，平均尿液中鉛排泄量分別為尚未治療前24小時的28.6、18.6及12.3倍。隨後由於體內積存量下降，尿液中鉛量會降低；每天口服30 mg/kg之DMSA&nbsp;，5天之平均尿鉛之排泄量為19 mg。臨床的症狀如頭痛、腹痛及鉛毒之生化反應均可改善。尿液中d-aminolevulinic acid (ALA)及coproporphyrin之降低，和erythrocyte d-aminolevulinic acid dehydratase (ALA-D)之改善相當。3位相同鉛毒害之病患，接受5天50 mg/kg/day之CaNa<sub>2</sub>EDTA之靜脈注射治療，其平均血鉛量降低了47.4%，而平均尿鉛之排出量為 21 mg。</p><p><u>對必需礦物質的作用</u><br>從以上DMSA的研究，對從尿中排除鐵、鈣、鎂沒有明顯效果。治療期間，對鋅的排除為二倍。DMSA對必需礦物質的排除效果低於CaNa<sub>2</sub>EDTA (CaNa<sub>2</sub>EDTA能使鋅從泌尿道的排除量超過10倍以上，而對銅和鐵則增加二倍以上。)</p><p><u>效果</u><br>對15位年齡2到7歲兒童作劑量範圍的研究，血鉛濃度30到49 ug/dL，且對CaNa<sub>2</sub>EDTA之鉛移動試驗是陽性反應。每5個兒童為一組，每8小時分別接受DMSA劑量350，233或116 mg/m<sup>2</sup>，持續5天，這些劑量相當於10，6.7，3.3 mg/kg。有6個對照組的病人則以靜脈注射CaNa<sub>2</sub>EDTA 1000 mg/m<sup>2</sup>/day連續5天，結果，接受DMSA治療的三組中，平均血鉛濃度分別減少78%，63%，42%。其中，每8小時350 mg/m<sup>2</sup>(&nbsp;即每8小時10 mg/kg)組的反應明顯比另外兩組好，也比對照組反應好(對照組血鉛濃度降低48%)。在DMSA治療組中，無副作用反應或改變必需礦物質排除量；在CaNa<sub>2</sub>EDTA治療組中，尿鉛排除的總量微幅，但顯著多於DMSA組。在CaNa<sub>2</sub>EDTA治療之後，尿中排泄銅、鋅、鐵、鈣有明顯增加。與其他螯合劑相同，停止使用DMSA之後，成人及小孩都有血鉛濃度反彈的現象。在這些研究中，每8小時350 mg/m<sup>2</sup>(即每8小時10 mg/kg)給藥，連續5天的治療組，其平均鉛濃度回升，至治療前兩週的60-85%。這回升的比率比用低劑量的DMSA和靜脈給藥的CaNa<sub>2</sub>EDTA還高。<br>在一項嘗試控制血鉛濃度反彈的試驗中，19位年齡1-7歲兒童，其血鉛濃度42-67 ug/dL。每8小時給予350 mg/m<sup>2</sup>的DMSA，連續5天，之後將他們分為三組。第一組是不再給藥追蹤2週，第二組是每天連續給350 mg/m<sup>2</sup>2週，第三組是每12小時給350 mg/m<sup>2</sup>。在開始的5天治療後，每一組的血鉛濃度平均降低61%，之後第一組及第二組在2週後看到有回升的現象，治療期間第三組無回升的現象，且停藥後也回升很少量。<br>在另一研究，10位小朋友年齡21-72個月大，其血鉛濃度30-57 ug/dL。每8小時給予350 mg/m<sup>2</sup>的DMSA連續5天，之後再每12小時給350 mg/m<sup>2</sup>持續19-22天，在此延長給藥期間，平均血鉛濃度下降且維持穩定在15 ug/dL以下。<br>除了對照組之研究外，在美國及國外研究中大約有250位鉛中毒的患者以DMSA口服或靜脈注射給藥，報告顯示結果相同。DMSA曾用於治療一位患有鐮刀狀細胞性貧血(Sickle-cell anemia)及五位患有Glucose-6-phosphodehydrogenase (G6PD)缺乏之鉛中毒的患者身上，而無副作用反應發生。</p><p><u>鉛腦病變</u><br>有文獻報告三位鉛腦病變(Lead encephalopathy)成人使用DMSA治療後有改善。然而，在小孩，仍無使用DMSA治療這些罕見病症的報告。</p><p><u>其他重金屬中毒</u><br>尚無DMSA用於其他重金屬中毒的對照性試驗報告。少數病人曾因汞及砷中毒而服用DMSA治療，這些病人尿中排除重金屬的量增加且有不同程度的症狀改善。</p>",
+          "search_text": "10.2\n藥效藥理特性\n對18位血鉛含量48-96 μg/dL之男性進行劑量的研究，我們將他們分成為三組，每一組6個病人，分別接受每8小時口服10.0、6.7或3.3 mg/kg量之DMSA 5天；經過5天後，這三組平均血鉛量分別減少了72.5%、58.3%及35.5%，最初24小時治療後，平均尿液中鉛排泄量分別為尚未治療前24小時的28.6、18.6及12.3倍。隨後由於體內積存量下降，尿液中鉛量會降低；每天口服30 mg/kg之DMSA ，5天之平均尿鉛之排泄量為19 mg。臨床的症狀如頭痛、腹痛及鉛毒之生化反應均可改善。尿液中d-aminolevulinic acid (ALA)及coproporphyrin之降低，和erythrocyte d-aminolevulinic acid dehydratase (ALA-D)之改善相當。3位相同鉛毒害之病患，接受5天50 mg/kg/day之CaNa2EDTA之靜脈注射治療，其平均血鉛量降低了47.4%，而平均尿鉛之排出量為 21 mg。 對必需礦物質的作用 從以上DMSA的研究，對從尿中排除鐵、鈣、鎂沒有明顯效果。治療期間，對鋅的排除為二倍。DMSA對必需礦物質的排除效果低於CaNa2EDTA (CaNa2EDTA能使鋅從泌尿道的排除量超過10倍以上，而對銅和鐵則增加二倍以上。) 效果 對15位年齡2到7歲兒童作劑量範圍的研究，血鉛濃度30到49 ug/dL，且對CaNa2EDTA之鉛移動試驗是陽性反應。每5個兒童為一組，每8小時分別接受DMSA劑量350，233或116 mg/m2，持續5天，這些劑量相當於10，6.7，3.3 mg/kg。有6個對照組的病人則以靜脈注射CaNa2EDTA 1000 mg/m2/day連續5天，結果，接受DMSA治療的三組中，平均血鉛濃度分別減少78%，63%，42%。其中，每8小時350 mg/m2( 即每8小時10 mg/kg)組的反應明顯比另外兩組好，也比對照組反應好(對照組血鉛濃度降低48%)。在DMSA治療組中，無副作用反應或改變必需礦物質排除量；在CaNa2EDTA治療組中，尿鉛排除的總量微幅，但顯著多於DMSA組。在CaNa2EDTA治療之後，尿中排泄銅、鋅、鐵、鈣有明顯增加。與其他螯合劑相同，停止使用DMSA之後，成人及小孩都有血鉛濃度反彈的現象。在這些研究中，每8小時350 mg/m2(即每8小時10 mg/kg)給藥，連續5天的治療組，其平均鉛濃度回升，至治療前兩週的60-85%。這回升的比率比用低劑量的DMSA和靜脈給藥的CaNa2EDTA還高。 在一項嘗試控制血鉛濃度反彈的試驗中，19位年齡1-7歲兒童，其血鉛濃度42-67 ug/dL。每8小時給予350 mg/m2的DMSA，連續5天，之後將他們分為三組。第一組是不再給藥追蹤2週，第二組是每天連續給350 mg/m22週，第三組是每12小時給350 mg/m2。在開始的5天治療後，每一組的血鉛濃度平均降低61%，之後第一組及第二組在2週後看到有回升的現象，治療期間第三組無回升的現象，且停藥後也回升很少量。 在另一研究，10位小朋友年齡21-72個月大，其血鉛濃度30-57 ug/dL。每8小時給予350 mg/m2的DMSA連續5天，之後再每12小時給350 mg/m2持續19-22天，在此延長給藥期間，平均血鉛濃度下降且維持穩定在15 ug/dL以下。 除了對照組之研究外，在美國及國外研究中大約有250位鉛中毒的患者以DMSA口服或靜脈注射給藥，報告顯示結果相同。DMSA曾用於治療一位患有鐮刀狀細胞性貧血(Sickle-cell anemia)及五位患有Glucose-6-phosphodehydrogenase (G6PD)缺乏之鉛中毒的患者身上，而無副作用反應發生。 鉛腦病變 有文獻報告三位鉛腦病變(Lead encephalopathy)成人使用DMSA治療後有改善。然而，在小孩，仍無使用DMSA治療這些罕見病症的報告。 其他重金屬中毒 尚無DMSA用於其他重金屬中毒的對照性試驗報告。少數病人曾因汞及砷中毒而服用DMSA治療，這些病人尿中排除重金屬的量增加且有不同程度的症狀改善。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "10.3",
+          "parent_id": "10",
+          "level": 2,
+          "number": "10.3",
+          "title": "臨床前安全性資料",
+          "title_html": "臨床前安全性資料",
+          "path": [
+            "藥理特性",
+            "臨床前安全性資料"
+          ],
+          "content_text": "在一項對狗，進行六個月之慢性毒性研究，經過三個月之每日連續服用80-140 mg/kg之劑量下，發現血小板減少(thrombocytopenia)。初步病理上發現，在受影響狗群的一些器官中可找到瘀血(ecchymoses)，但在接受DMSA每日10 mg/kg連續三個月的狗，卻未發現有血小板減少(depressed platelet counts)。在前述口服毒理初期28日實驗中，並未發現血小板異常，每日口服DMSA劑量高到200 mg/kg 並未在鼠及狗造成明顯之毒性，然而，每日口服劑量高到300 mg/kg以上，在6到28天後，卻在狗中發現毒性並有些狗死亡。腎臟、胃腸道為DMSA毒性的主要標的器官。顯示的毒性症狀主要為食慾喪失、嘔吐、帶黏液或帶血之腹瀉、 血尿氮增加，SGPT、SGOT及鹼性磷酸酶值(Alkaline phosphatase levels)增加、腎小管壞死，化膿性腎炎，嚴重胃腸道出血及潰瘍，死亡原因是腎衰竭。",
+          "content_html": "<p>在一項對狗，進行六個月之慢性毒性研究，經過三個月之每日連續服用80-140 mg/kg之劑量下，發現血小板減少(thrombocytopenia)。初步病理上發現，在受影響狗群的一些器官中可找到瘀血(ecchymoses)，但在接受DMSA每日10 mg/kg連續三個月的狗，卻未發現有血小板減少(depressed platelet counts)。在前述口服毒理初期28日實驗中，並未發現血小板異常，每日口服DMSA劑量高到200 mg/kg&nbsp;並未在鼠及狗造成明顯之毒性，然而，每日口服劑量高到300 mg/kg以上，在6到28天後，卻在狗中發現毒性並有些狗死亡。腎臟、胃腸道為DMSA毒性的主要標的器官。顯示的毒性症狀主要為食慾喪失、嘔吐、帶黏液或帶血之腹瀉、 血尿氮增加，SGPT、SGOT及鹼性磷酸酶值(Alkaline phosphatase levels)增加、腎小管壞死，化膿性腎炎，嚴重胃腸道出血及潰瘍，死亡原因是腎衰竭。</p>",
+          "search_text": "10.3\n臨床前安全性資料\n在一項對狗，進行六個月之慢性毒性研究，經過三個月之每日連續服用80-140 mg/kg之劑量下，發現血小板減少(thrombocytopenia)。初步病理上發現，在受影響狗群的一些器官中可找到瘀血(ecchymoses)，但在接受DMSA每日10 mg/kg連續三個月的狗，卻未發現有血小板減少(depressed platelet counts)。在前述口服毒理初期28日實驗中，並未發現血小板異常，每日口服DMSA劑量高到200 mg/kg 並未在鼠及狗造成明顯之毒性，然而，每日口服劑量高到300 mg/kg以上，在6到28天後，卻在狗中發現毒性並有些狗死亡。腎臟、胃腸道為DMSA毒性的主要標的器官。顯示的毒性症狀主要為食慾喪失、嘔吐、帶黏液或帶血之腹瀉、 血尿氮增加，SGPT、SGOT及鹼性磷酸酶值(Alkaline phosphatase levels)增加、腎小管壞死，化膿性腎炎，嚴重胃腸道出血及潰瘍，死亡原因是腎衰竭。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "11",
+          "parent_id": null,
+          "level": 1,
+          "number": "11",
+          "title": "藥物動力學特性",
+          "title_html": "藥物動力學特性",
+          "path": [
+            "藥物動力學特性"
+          ],
+          "content_text": "健康成人自願者，單次服用16、32或48 mg/kg 14C DMSA後，在1到2小時內，達不同的血中最高放射量(Peak blood radioactivity level)顯示其吸收很快，平均有49%放射性標示劑量排出，其中39%在糞便中， 9%在尿液中及1%以二氧化碳由肺排出。在糞便中排泄者可能是未被吸收的藥劑，大部份被吸收的藥劑則經腎臟排出。放射標示物質在血液中的半衰期約為二天。在另一群口服單一劑量10 mg/kg的健康成人自願者中，化學分析在尿液中之DMSA及其代謝物，結果發現DMSA很快並大量的被代謝；約25%投予劑量在2至4小時內排泄在尿液中，約有90%的藥物以DMSA-cysteine disulfide混合形式在尿液中排泄，剩下10%則以原形排出。大部分混合的disulfide是由二個分子的L-Cysteine及DMSA以雙硫鍵結合，其他的disulfides則為每一個DMSA分子中含一個L-Cysteine分子。",
+          "content_html": "<p>健康成人自願者，單次服用16、32或48 mg/kg <sup>14</sup>C DMSA後，在1到2小時內，達不同的血中最高放射量(Peak blood radioactivity level)顯示其吸收很快，平均有49%放射性標示劑量排出，其中39%在糞便中， 9%在尿液中及1%以二氧化碳由肺排出。在糞便中排泄者可能是未被吸收的藥劑，大部份被吸收的藥劑則經腎臟排出。放射標示物質在血液中的半衰期約為二天。在另一群口服單一劑量10 mg/kg的健康成人自願者中，化學分析在尿液中之DMSA及其代謝物，結果發現DMSA很快並大量的被代謝；約25%投予劑量在2至4小時內排泄在尿液中，約有90%的藥物以DMSA-cysteine disulfide混合形式在尿液中排泄，剩下10%則以原形排出。大部分混合的disulfide是由二個分子的L-Cysteine及DMSA以雙硫鍵結合，其他的disulfides則為每一個DMSA分子中含一個L-Cysteine分子。</p>",
+          "search_text": "11\n藥物動力學特性\n健康成人自願者，單次服用16、32或48 mg/kg 14C DMSA後，在1到2小時內，達不同的血中最高放射量(Peak blood radioactivity level)顯示其吸收很快，平均有49%放射性標示劑量排出，其中39%在糞便中， 9%在尿液中及1%以二氧化碳由肺排出。在糞便中排泄者可能是未被吸收的藥劑，大部份被吸收的藥劑則經腎臟排出。放射標示物質在血液中的半衰期約為二天。在另一群口服單一劑量10 mg/kg的健康成人自願者中，化學分析在尿液中之DMSA及其代謝物，結果發現DMSA很快並大量的被代謝；約25%投予劑量在2至4小時內排泄在尿液中，約有90%的藥物以DMSA-cysteine disulfide混合形式在尿液中排泄，剩下10%則以原形排出。大部分混合的disulfide是由二個分子的L-Cysteine及DMSA以雙硫鍵結合，其他的disulfides則為每一個DMSA分子中含一個L-Cysteine分子。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "12",
+          "parent_id": null,
+          "level": 1,
+          "number": "12",
+          "title": "臨床試驗資料",
+          "title_html": "臨床試驗資料",
+          "path": [
+            "臨床試驗資料"
+          ],
+          "content_text": "目前尚無資訊。",
+          "content_html": "<p>目前尚無資訊。</p>",
+          "search_text": "12\n臨床試驗資料\n目前尚無資訊。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "13",
+          "parent_id": null,
+          "level": 1,
+          "number": "13",
+          "title": "包裝及儲存",
+          "title_html": "包裝及儲存",
+          "path": [
+            "包裝及儲存"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "13\n包裝及儲存",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "13.1",
+          "parent_id": "13",
+          "level": 2,
+          "number": "13.1",
+          "title": "包裝",
+          "title_html": "包裝",
+          "path": [
+            "包裝及儲存",
+            "包裝"
+          ],
+          "content_text": "18 - 1000錠，鋁箔裝或塑膠瓶裝。",
+          "content_html": "<p>18 - 1000錠，鋁箔裝或塑膠瓶裝。</p>",
+          "search_text": "13.1\n包裝\n18 - 1000錠，鋁箔裝或塑膠瓶裝。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "13.2",
+          "parent_id": "13",
+          "level": 2,
+          "number": "13.2",
+          "title": "效期",
+          "title_html": "效期",
+          "path": [
+            "包裝及儲存",
+            "效期"
+          ],
+          "content_text": "如外包裝所示。",
+          "content_html": "<p>如外包裝所示。</p>",
+          "search_text": "13.2\n效期\n如外包裝所示。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "13.3",
+          "parent_id": "13",
+          "level": 2,
+          "number": "13.3",
+          "title": "儲存條件",
+          "title_html": "儲存條件",
+          "path": [
+            "包裝及儲存",
+            "儲存條件"
+          ],
+          "content_text": "本品應存放於密閉容器中，儲存在室溫25°C以下陰涼乾燥處，避免陽光直接照射。",
+          "content_html": "<p>本品應存放於密閉容器中，儲存在室溫25°C以下陰涼乾燥處，避免陽光直接照射。</p>",
+          "search_text": "13.3\n儲存條件\n本品應存放於密閉容器中，儲存在室溫25°C以下陰涼乾燥處，避免陽光直接照射。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "13.4",
+          "parent_id": "13",
+          "level": 2,
+          "number": "13.4",
+          "title": "儲存注意事項",
+          "title_html": "儲存注意事項",
+          "path": [
+            "包裝及儲存",
+            "儲存注意事項"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "13.4\n儲存注意事項",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "14",
+          "parent_id": null,
+          "level": 1,
+          "number": "14",
+          "title": "病人使用須知",
+          "title_html": "病人使用須知",
+          "path": [
+            "病人使用須知"
+          ],
+          "content_text": "病人應喝足夠的水，假如出現紅疹，應告知醫師。病人有任何可能因嗜中性白血球減少而發生感染現象時，須馬上通報(請見警語及不良反應)。 小孩無法吞服膠囊時，可將膠囊的內容物與少量食物一起服用(請見用法用量)。",
+          "content_html": "<p>病人應喝足夠的水，假如出現紅疹，應告知醫師。病人有任何可能因嗜中性白血球減少而發生感染現象時，須馬上通報(請見警語及不良反應)。<br>小孩無法吞服膠囊時，可將膠囊的內容物與少量食物一起服用(請見用法用量)。</p>",
+          "search_text": "14\n病人使用須知\n病人應喝足夠的水，假如出現紅疹，應告知醫師。病人有任何可能因嗜中性白血球減少而發生感染現象時，須馬上通報(請見警語及不良反應)。 小孩無法吞服膠囊時，可將膠囊的內容物與少量食物一起服用(請見用法用量)。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "15",
+          "parent_id": null,
+          "level": 1,
+          "number": "15",
+          "title": "其他",
+          "title_html": "其他",
+          "path": [
+            "其他"
+          ],
+          "content_text": "經銷藥商：科懋生物科技股份有限公司 電話：(02)2655-7568",
+          "content_html": "<p>經銷藥商：科懋生物科技股份有限公司<br>電話：(02)2655-7568</p>",
+          "search_text": "15\n其他\n經銷藥商：科懋生物科技股份有限公司 電話：(02)2655-7568",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        }
+      ],
+      "full_text": "1\n性狀\nDimersu為口服活性重金屬之螯合劑。化學名為Meso-2, 3-dimercaptosuccinic acid (DMSA)。它的化學式為C4H6O4S2，分子量為182.2。結構式為下： SH SH | | HOOC—CH—CH—COOH Dimersu為白色結晶粉末含有硫化物特有之令人不悅的臭味和味道。\n1.1\n有效成分及含量\n每一顆白色不透明膠囊含200 mg Dimercaptosuccinic acid。\n1.2\n賦形劑\n賦形劑包括Microcrystalline cellulose、Magnesium Stearate、Gelatin、Titanium dioxide。\n1.3\n劑型\n膠囊劑\n1.4\n藥品外觀\n膠囊殼體和殼蓋為不透明白色至乳白色，表面拋光。內容物為白色至乳白色粉末。\n2\n適應症\n鉛、砷、汞中毒之解毒，本品不得作為預防之用。\n3\n用法及用量\n3.1\n用法用量\n起始劑量每8小時給10 mg/kg或350 mg/m2，持續5天，不建議以高劑量作為起始治療劑量。(請見圖表I劑量表及膠囊數)。另外，減少為每12小時經常給藥10 mg/kg或350 mg/m2 (開始每天劑量2/3)；持續治療2週，一個療程需要19天。藉由每週測定血鉛值來監視是否要進行重覆療程。但建議療程間至少需要間隔二週，除非由血鉛值顯示需更快進行下次療程。 表I DMSA小兒治療劑量表 英鎊 公斤 劑量(mg)* 膠囊數* 18-35 8-15 100 0.5 36-55 16-23 200 1 56-75 24-34 300 1.5 76-100 35-44 400 2 >100 >45 500 2.5 ＊表示每8小時給藥，持續5天；接著每12小時給藥，持續14天。 若小孩無法吞服膠囊時，打開DMSA膠囊和少量軟質食物放在湯匙再配合果汁服用。確認小孩生活環境中之鉛來源並加以排除是治療鉛中毒之主要原則，利用螯合劑來治療，並不能取代避免鉛中毒之主要原則，故應儘量避免曝露於高鉛的環境中。 病人已接受CaNa2EDTA治療，不管是否併用BAL，再間隔四週後即可使用DMSA來做後續治療。至於併用DMSA和CaNa2EDTA或有無併用BAL來治療則不建議使用。\n3.2\n調製方式\n3.3\n特殊族群用法用量\n4\n禁忌\nDMSA不應給予對此藥有過敏病史的患者。\n5\n警語及注意事項\n5.1\n警語/注意事項\n警語 將藥品置於小孩無法拿到的地方，DMSA不是減輕鉛暴露之取代物。有些病人服用 DMSA曾發生輕度及中度的嗜中性白血球減少症(Neutropenia)，真正的原因還不瞭解。與DMSA同等級的其他藥品，也有發生嗜中性白血球減少症的報導。治療前及DMSA治療期間，每週須做全血包括白血球細胞差異(White blood cell differential)及直接血小板數(direct platelet counts)的測試，若絕對嗜中性白血球數目(absolute neutrophil count ANC)低於1200 μL，必須放棄或不再持續治療，並嚴密觀察病況直到ANC回復至1500 μL以上或回到基礎值。因此，須衡量使用的利益大於潛在的危險性時，才服用DMSA，然後小心監測病人的情況。 使用DMSA時，如有任何感染症狀，須馬上通報，如有任何疑似感染報告，應迅速作上述的檢驗。 注意事項 DMSA之臨床使用經驗有限，因此，治療期間，應小心觀察病人之反應。 一般：當停止使用DMSA時，血鉛濃度會回升而且症狀很快再度出現，這是因鉛從骨骼蓄積再分佈到軟組織及血液，治療結束後，病人必須每週至少一次檢查血鉛濃度以便監測血鉛回升情形，直到穩定為止。不過，血鉛濃度監測頻率應以鉛中毒的嚴重程度作為指標(由最初血鉛濃度的測量及血鉛反彈速度及程度)。所有以DMSA治療的病人，應給予足夠的水分。對有腎衰竭的病人應小心使用。少數的報告指出DMSA可經血液透析出，但鉛螯合物則無法透析排除。 DMSA治療期間，觀察約有6-10%患者有血清氨基轉移酵素(serum transaminases)短暫輕微升高現象，治療前和治療期間，血清氨基轉移酵素需每週至少監測一次，曾有肝病史的患者應緊密監測，對肝病的患者，目前尚無DMSA的代謝研究。 重覆使用DMSA的臨床經驗也是極為有限。連續三週以上使用DMSA的安全性尚未建立，也不推薦。 第一次給藥和再繼續給藥時應注意病人過敏的可能性或其它黏膜與皮膚(mucocutaneous)反應。需要重覆使用DMSA的病人，每一療程都需要監測。曾有一位病人經歷復發性的黏膜及皮膚水泡破裂，導致嚴重的口腔黏膜傷害，另外在尿道口(urethral meatus)及肛門周圍(periantal area)區域的傷害也曾在第三、四及五次的治療中出現。這些反應在治療中或停藥後就解除。\n5.2\n藥物濫用及依賴性\n5.3\n操作機械能力\n5.4\n實驗室檢測\nDMSA可能干擾血液與尿液檢查結果；體外試驗(in vitro)顯示，利用nitroprusside試劑如Ketostix®做檢查時，DMSA會造成偽陽性尿酮(Ketone)的結果，以及偽性的血清尿酸與CPK偵測值減低。\n5.5\n其他注意事項\n6\n特殊族群注意事項\n6.1\n懷孕\n畸型胎反應：懷孕分類屬C級。 對懷孕的老鼠，在器官發育(Organogenesis)期間給予皮下注射410-1640 mg/kg/day DMSA，發現有畸型胎和胚胎毒性。對懷孕的婦女，尚無足夠及妥善控制之研究報告，DMSA使用前，須衡量使用的利益大於潛在對胎兒的危險性。\n6.2\n哺乳\n本藥是否會被排至乳汁並未知。由於很多藥物與重金屬都會排至人體乳汁。授乳母親若需接受DMSA治療，不可給嬰兒哺乳。\n6.3\n有生育能力的女性與男性\nDMSA並未進行長期動物毒性試驗以觀察致癌性的可能，DMSA尚未對兩性動物作生育力/生殖力方面的試驗；DMSA在細菌及哺乳類細胞試驗中，沒有發現基因突變。\n6.4\n小兒\n請見適應症及用法用量，對1歲以下孩童之安全性與有效性尚未建立。\n6.5\n老年人\n6.6\n肝功能不全\n6.7\n腎功能不全\n6.8\n其他族群\n7\n交互作用\n與其他藥物間交互作用，目前仍未知，包括鐵的補充劑，交互作用未曾有系統地研究過，DMSA和其他螯合治療劑如CaNa2EDTA之合併使用，也不被推薦。\n8\n副作用/不良反應\n8.1\n臨床重要副作用/不良反應\n不良反應 使用DMSA 臨床經驗有限，因此，副作用之所有範圍及發生率，包括可能的過敏反應或特異體質反應，尚未被確定。DMSA最常發生之副作用：約有10%患者，胃腸的症狀或血清氨基轉移酵素(Serum transaminase)增加(請見注意事項)。出現紅疹報告約4%，有些因此而停止治療，如果紅疹出現時，歸因於DMSA之不良反應之前，應考慮也可能其他原因引起，如痲疹。 若鉛量過高需再使用DMSA時，也曾有過敏性之黏膜與皮膚(mucocutaneous)反應報告出現(請見注意事項)，觀察到有些使用DMSA的患者，有輕微到中度嗜中性白血球減少症(Neutropenia) (請見警語)。圖表II顯示DMSA給藥治療鉛及其他重金屬中毒的不良反應： 表II：美國對使用DMSA不良反應事件發生率之研究： 小孩 (191人) 成人 (134人) % (n) % (n) 消化性方面 12.0 23 20.9 28 噁心、嘔吐、下痢、食慾衰退、類痔瘡症狀、便稀、嘴巴嚐食物有金屬味 全身 5.2 10 15.7 21 背痛、腹痙攣、胃痛、頭痛、肋骨痛、腰痛、發燒、感冒症狀、頭重、疲倦、頭冷、頭痛、串珠菌病 代謝方面 4.2 8 10.4 14 SGPT、SGOT值升高、alkaline phosphate值升高、血清膽固醇升高 神經方面 1.0 2 12.7 17 昏睡、暈眩、感覺及運動神經病變、嗜睡、感覺異樣 皮膚方面 2.6 5 11.2 15 丘疹、皰疹、皮疹、粘膜破裂、搔癢 特殊感覺 1.0 2 3.7 5 眼中霧膜、耳塞、耳炎、眼中有水狀 呼吸方面 3.7 7 0.7 1 喉痛、鼻溢、鼻塞、咳嗽 泌尿方面 0.0 ---- 3.7 5 排尿減少、排泄困難、蛋白尿增加 心血管及腎方面 0.0 ---- 1.8 2 心律不整 血液/淋巴方面 0.5* 1 1.5* 2 輕度到中度的嗜中性白血球減少症、血小板量增加、間歇熱嗜伊紅血球過多 肌肉骨骼方面 0.0 ---- 3.0 4 膝蓋骨痛、腿痛 ＊不包括嗜中性白血球減少(請見警語)\n8.2\n臨床試驗經驗\n8.3\n上市後經驗\n9\n過量\n當大老鼠(rat)口服2300 mg/kg及小老鼠(mouse)口服2400 mg/kg量後發生運動失調，痙攣、呼吸困難及死亡，在人體中尚未發現過量的報告，在有限數據中顯示DMSA是可透析的，當急性過量中毒時，可誘導嘔吐或洗胃方式將藥物排出，再建議服用活性碳泥及適當支持性的治療。\n10\n藥理特性\n10.1\n作用機轉\nDMSA為鉛螯合劑，會形成水溶性之螯合劑，而使鉛加速由尿液中排出。\n10.2\n藥效藥理特性\n對18位血鉛含量48-96 μg/dL之男性進行劑量的研究，我們將他們分成為三組，每一組6個病人，分別接受每8小時口服10.0、6.7或3.3 mg/kg量之DMSA 5天；經過5天後，這三組平均血鉛量分別減少了72.5%、58.3%及35.5%，最初24小時治療後，平均尿液中鉛排泄量分別為尚未治療前24小時的28.6、18.6及12.3倍。隨後由於體內積存量下降，尿液中鉛量會降低；每天口服30 mg/kg之DMSA ，5天之平均尿鉛之排泄量為19 mg。臨床的症狀如頭痛、腹痛及鉛毒之生化反應均可改善。尿液中d-aminolevulinic acid (ALA)及coproporphyrin之降低，和erythrocyte d-aminolevulinic acid dehydratase (ALA-D)之改善相當。3位相同鉛毒害之病患，接受5天50 mg/kg/day之CaNa2EDTA之靜脈注射治療，其平均血鉛量降低了47.4%，而平均尿鉛之排出量為 21 mg。 對必需礦物質的作用 從以上DMSA的研究，對從尿中排除鐵、鈣、鎂沒有明顯效果。治療期間，對鋅的排除為二倍。DMSA對必需礦物質的排除效果低於CaNa2EDTA (CaNa2EDTA能使鋅從泌尿道的排除量超過10倍以上，而對銅和鐵則增加二倍以上。) 效果 對15位年齡2到7歲兒童作劑量範圍的研究，血鉛濃度30到49 ug/dL，且對CaNa2EDTA之鉛移動試驗是陽性反應。每5個兒童為一組，每8小時分別接受DMSA劑量350，233或116 mg/m2，持續5天，這些劑量相當於10，6.7，3.3 mg/kg。有6個對照組的病人則以靜脈注射CaNa2EDTA 1000 mg/m2/day連續5天，結果，接受DMSA治療的三組中，平均血鉛濃度分別減少78%，63%，42%。其中，每8小時350 mg/m2( 即每8小時10 mg/kg)組的反應明顯比另外兩組好，也比對照組反應好(對照組血鉛濃度降低48%)。在DMSA治療組中，無副作用反應或改變必需礦物質排除量；在CaNa2EDTA治療組中，尿鉛排除的總量微幅，但顯著多於DMSA組。在CaNa2EDTA治療之後，尿中排泄銅、鋅、鐵、鈣有明顯增加。與其他螯合劑相同，停止使用DMSA之後，成人及小孩都有血鉛濃度反彈的現象。在這些研究中，每8小時350 mg/m2(即每8小時10 mg/kg)給藥，連續5天的治療組，其平均鉛濃度回升，至治療前兩週的60-85%。這回升的比率比用低劑量的DMSA和靜脈給藥的CaNa2EDTA還高。 在一項嘗試控制血鉛濃度反彈的試驗中，19位年齡1-7歲兒童，其血鉛濃度42-67 ug/dL。每8小時給予350 mg/m2的DMSA，連續5天，之後將他們分為三組。第一組是不再給藥追蹤2週，第二組是每天連續給350 mg/m22週，第三組是每12小時給350 mg/m2。在開始的5天治療後，每一組的血鉛濃度平均降低61%，之後第一組及第二組在2週後看到有回升的現象，治療期間第三組無回升的現象，且停藥後也回升很少量。 在另一研究，10位小朋友年齡21-72個月大，其血鉛濃度30-57 ug/dL。每8小時給予350 mg/m2的DMSA連續5天，之後再每12小時給350 mg/m2持續19-22天，在此延長給藥期間，平均血鉛濃度下降且維持穩定在15 ug/dL以下。 除了對照組之研究外，在美國及國外研究中大約有250位鉛中毒的患者以DMSA口服或靜脈注射給藥，報告顯示結果相同。DMSA曾用於治療一位患有鐮刀狀細胞性貧血(Sickle-cell anemia)及五位患有Glucose-6-phosphodehydrogenase (G6PD)缺乏之鉛中毒的患者身上，而無副作用反應發生。 鉛腦病變 有文獻報告三位鉛腦病變(Lead encephalopathy)成人使用DMSA治療後有改善。然而，在小孩，仍無使用DMSA治療這些罕見病症的報告。 其他重金屬中毒 尚無DMSA用於其他重金屬中毒的對照性試驗報告。少數病人曾因汞及砷中毒而服用DMSA治療，這些病人尿中排除重金屬的量增加且有不同程度的症狀改善。\n10.3\n臨床前安全性資料\n在一項對狗，進行六個月之慢性毒性研究，經過三個月之每日連續服用80-140 mg/kg之劑量下，發現血小板減少(thrombocytopenia)。初步病理上發現，在受影響狗群的一些器官中可找到瘀血(ecchymoses)，但在接受DMSA每日10 mg/kg連續三個月的狗，卻未發現有血小板減少(depressed platelet counts)。在前述口服毒理初期28日實驗中，並未發現血小板異常，每日口服DMSA劑量高到200 mg/kg 並未在鼠及狗造成明顯之毒性，然而，每日口服劑量高到300 mg/kg以上，在6到28天後，卻在狗中發現毒性並有些狗死亡。腎臟、胃腸道為DMSA毒性的主要標的器官。顯示的毒性症狀主要為食慾喪失、嘔吐、帶黏液或帶血之腹瀉、 血尿氮增加，SGPT、SGOT及鹼性磷酸酶值(Alkaline phosphatase levels)增加、腎小管壞死，化膿性腎炎，嚴重胃腸道出血及潰瘍，死亡原因是腎衰竭。\n11\n藥物動力學特性\n健康成人自願者，單次服用16、32或48 mg/kg 14C DMSA後，在1到2小時內，達不同的血中最高放射量(Peak blood radioactivity level)顯示其吸收很快，平均有49%放射性標示劑量排出，其中39%在糞便中， 9%在尿液中及1%以二氧化碳由肺排出。在糞便中排泄者可能是未被吸收的藥劑，大部份被吸收的藥劑則經腎臟排出。放射標示物質在血液中的半衰期約為二天。在另一群口服單一劑量10 mg/kg的健康成人自願者中，化學分析在尿液中之DMSA及其代謝物，結果發現DMSA很快並大量的被代謝；約25%投予劑量在2至4小時內排泄在尿液中，約有90%的藥物以DMSA-cysteine disulfide混合形式在尿液中排泄，剩下10%則以原形排出。大部分混合的disulfide是由二個分子的L-Cysteine及DMSA以雙硫鍵結合，其他的disulfides則為每一個DMSA分子中含一個L-Cysteine分子。\n12\n臨床試驗資料\n目前尚無資訊。\n13\n包裝及儲存\n13.1\n包裝\n18 - 1000錠，鋁箔裝或塑膠瓶裝。\n13.2\n效期\n如外包裝所示。\n13.3\n儲存條件\n本品應存放於密閉容器中，儲存在室溫25°C以下陰涼乾燥處，避免陽光直接照射。\n13.4\n儲存注意事項\n14\n病人使用須知\n病人應喝足夠的水，假如出現紅疹，應告知醫師。病人有任何可能因嗜中性白血球減少而發生感染現象時，須馬上通報(請見警語及不良反應)。 小孩無法吞服膠囊時，可將膠囊的內容物與少量食物一起服用(請見用法用量)。\n15\n其他\n經銷藥商：科懋生物科技股份有限公司 電話：(02)2655-7568",
+      "main_factories": [
+        {
+          "number": "1",
+          "name": "科進製藥科技股份有限公司新竹廠",
+          "address": "新竹縣竹北市東海里生醫路2段22、26號4樓"
+        }
+      ],
+      "sub_factories": [],
+      "companies": [
+        {
+          "number": "1",
+          "name": "科進製藥科技股份有限公司",
+          "address": "臺北市南港區忠孝東路7段508號5樓之1"
+        }
+      ]
+    }
+  ]
+}

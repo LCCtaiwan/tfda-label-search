@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "retrieved_at": "2026-12-02T12:42:17.927272+00:00",
+  "retrieved_at": "2026-12-04T09:40:26.524624+00:00",
   "source": {
     "provider": "衛生福利部食品藥物管理署",
     "endpoint": "https://mcp.fda.gov.tw/Serv/Query.asmx/GetDrugDoc",
     "query": {
-      "license": "01026021",
+      "license": "",
       "s_code": "",
-      "startdate": "",
-      "enddate": ""
+      "startdate": "2026/11/12",
+      "enddate": "2026/11/12"
     }
   },
   "document_count": 1,
@@ -18,7 +18,7 @@
       "id": "衛署藥製字第026021號:2",
       "source_kind": "tfda_structured_insert",
       "license_no": "衛署藥製字第026021號",
-      "matched_license_code": "01026021",
+      "matched_license_code": "",
       "matched_nhi_code": "",
       "drug_name_zh": "抗血炎注射液100毫克/毫升",
       "drug_name_en": "Antisamin Injection 100mg/ml",

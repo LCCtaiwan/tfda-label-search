@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "retrieved_at": "2026-12-02T12:33:51.232230+00:00",
+  "retrieved_at": "2026-12-04T10:04:36.276372+00:00",
   "source": {
     "provider": "衛生福利部食品藥物管理署",
     "endpoint": "https://mcp.fda.gov.tw/Serv/Query.asmx/GetDrugDoc",
     "query": {
-      "license": "01022105",
+      "license": "",
       "s_code": "",
-      "startdate": "",
-      "enddate": ""
+      "startdate": "2026/11/30",
+      "enddate": "2026/11/30"
     }
   },
   "document_count": 1,
@@ -18,7 +18,7 @@
       "id": "衛署藥製字第022105號:2",
       "source_kind": "tfda_structured_insert",
       "license_no": "衛署藥製字第022105號",
-      "matched_license_code": "01022105",
+      "matched_license_code": "",
       "matched_nhi_code": "",
       "drug_name_zh": "\"優良\"優力黴素膠囊５００毫克（賜福力欣）",
       "drug_name_en": "ULEXIN CAPSULES 500MG (CEPHALEXIN)",

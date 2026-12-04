@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "retrieved_at": "2026-12-02T13:12:30.902985+00:00",
+  "retrieved_at": "2026-12-04T04:43:36.772712+00:00",
   "source": {
     "provider": "衛生福利部食品藥物管理署",
     "endpoint": "https://mcp.fda.gov.tw/Serv/Query.asmx/GetDrugDoc",
     "query": {
-      "license": "01035836",
+      "license": "",
       "s_code": "",
-      "startdate": "",
-      "enddate": ""
+      "startdate": "2026/04/13",
+      "enddate": "2026/04/13"
     }
   },
   "document_count": 1,
@@ -18,7 +18,7 @@
       "id": "衛署藥製字第035836號:2",
       "source_kind": "tfda_structured_insert",
       "license_no": "衛署藥製字第035836號",
-      "matched_license_code": "01035836",
+      "matched_license_code": "",
       "matched_nhi_code": "",
       "drug_name_zh": "佳血平錠５０毫克（卡特普）\"皇佳\"",
       "drug_name_en": "CAPROINE TABLETS 50MG \"ROYAL\" (CAPTOPRIL)",

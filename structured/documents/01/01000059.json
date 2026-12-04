@@ -1,23 +1,24 @@
 {
   "schema_version": 1,
-  "retrieved_at": "2026-11-25T19:02:12.731017+00:00",
+  "retrieved_at": "2026-12-04T09:56:45.695995+00:00",
   "source": {
     "provider": "衛生福利部食品藥物管理署",
     "endpoint": "https://mcp.fda.gov.tw/Serv/Query.asmx/GetDrugDoc",
     "query": {
-      "license": "01000059",
+      "license": "",
       "s_code": "",
-      "startdate": "",
-      "enddate": ""
+      "startdate": "2026/11/23",
+      "enddate": "2026/11/23"
     }
   },
   "document_count": 1,
+  "invalid_xml_chars_removed": 0,
   "documents": [
     {
       "id": "衛署藥製字第000059號:4",
       "source_kind": "tfda_structured_insert",
       "license_no": "衛署藥製字第000059號",
-      "matched_license_code": "01000059",
+      "matched_license_code": "",
       "matched_nhi_code": "",
       "drug_name_zh": "\"柏理\" 當立平錠２毫克（二氮平）",
       "drug_name_en": "Diapin Tablets 2mg (Diazepam) “Pine Lawer”",

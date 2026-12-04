@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "retrieved_at": "2026-12-02T14:08:51.970888+00:00",
+  "retrieved_at": "2026-12-04T08:02:37.575646+00:00",
   "source": {
     "provider": "衛生福利部食品藥物管理署",
     "endpoint": "https://mcp.fda.gov.tw/Serv/Query.asmx/GetDrugDoc",
     "query": {
-      "license": "01049770",
+      "license": "",
       "s_code": "",
-      "startdate": "",
-      "enddate": ""
+      "startdate": "2026/10/01",
+      "enddate": "2026/10/01"
     }
   },
   "document_count": 1,
@@ -18,7 +18,7 @@
       "id": "衛署藥製字第049770號:2",
       "source_kind": "tfda_structured_insert",
       "license_no": "衛署藥製字第049770號",
-      "matched_license_code": "01049770",
+      "matched_license_code": "",
       "matched_nhi_code": "",
       "drug_name_zh": "“台裕”腦益新注射液 (比拉西達)",
       "drug_name_en": "Noesin Injection“Tai Yu”(Piracetam)",

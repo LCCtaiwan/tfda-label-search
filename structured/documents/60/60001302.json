@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "retrieved_at": "2026-12-02T17:17:47.978166+00:00",
+  "retrieved_at": "2026-12-04T09:23:47.337481+00:00",
   "source": {
     "provider": "衛生福利部食品藥物管理署",
     "endpoint": "https://mcp.fda.gov.tw/Serv/Query.asmx/GetDrugDoc",
     "query": {
-      "license": "60001302",
+      "license": "",
       "s_code": "",
-      "startdate": "",
-      "enddate": ""
+      "startdate": "2026/11/04",
+      "enddate": "2026/11/04"
     }
   },
   "document_count": 1,
@@ -18,7 +18,7 @@
       "id": "衛部菌疫輸字第001302號:4",
       "source_kind": "tfda_structured_insert",
       "license_no": "衛部菌疫輸字第001302號",
-      "matched_license_code": "60001302",
+      "matched_license_code": "",
       "matched_nhi_code": "",
       "drug_name_zh": "達卓優凍晶注射劑100毫克",
       "drug_name_en": "DATROWAY 100 mg powder for concentrate for solution for infusion",

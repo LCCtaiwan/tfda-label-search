@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "retrieved_at": "2026-12-02T14:48:57.963040+00:00",
+  "retrieved_at": "2026-12-04T06:24:27.664121+00:00",
   "source": {
     "provider": "衛生福利部食品藥物管理署",
     "endpoint": "https://mcp.fda.gov.tw/Serv/Query.asmx/GetDrugDoc",
     "query": {
-      "license": "60000965",
+      "license": "",
       "s_code": "",
-      "startdate": "",
-      "enddate": ""
+      "startdate": "2026/08/13",
+      "enddate": "2026/08/13"
     }
   },
   "document_count": 1,
@@ -18,7 +18,7 @@
       "id": "衛部菌疫輸字第000965號:4",
       "source_kind": "tfda_structured_insert",
       "license_no": "衛部菌疫輸字第000965號",
-      "matched_license_code": "60000965",
+      "matched_license_code": "",
       "matched_nhi_code": "",
       "drug_name_zh": "\"貝靈\"瑞利勁人體免疫球蛋白靜脈注射液10%",
       "drug_name_en": "Privigen",

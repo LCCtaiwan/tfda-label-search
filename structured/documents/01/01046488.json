@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "retrieved_at": "2026-12-02T13:48:34.124806+00:00",
+  "retrieved_at": "2026-12-04T04:45:31.065608+00:00",
   "source": {
     "provider": "衛生福利部食品藥物管理署",
     "endpoint": "https://mcp.fda.gov.tw/Serv/Query.asmx/GetDrugDoc",
     "query": {
-      "license": "01046488",
+      "license": "",
       "s_code": "",
-      "startdate": "",
-      "enddate": ""
+      "startdate": "2026/04/17",
+      "enddate": "2026/04/17"
     }
   },
   "document_count": 1,
@@ -18,7 +18,7 @@
       "id": "衛署藥製字第046488號:2",
       "source_kind": "tfda_structured_insert",
       "license_no": "衛署藥製字第046488號",
-      "matched_license_code": "01046488",
+      "matched_license_code": "",
       "matched_nhi_code": "",
       "drug_name_zh": "\"元宙\" 克斯醣膜衣錠",
       "drug_name_en": "KARBOSE F.C. TABLETS \"Y.C.\"",

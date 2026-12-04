@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "retrieved_at": "2026-12-02T14:40:27.836734+00:00",
+  "retrieved_at": "2026-12-04T08:02:37.575646+00:00",
   "source": {
     "provider": "衛生福利部食品藥物管理署",
     "endpoint": "https://mcp.fda.gov.tw/Serv/Query.asmx/GetDrugDoc",
     "query": {
-      "license": "02023648",
+      "license": "",
       "s_code": "",
-      "startdate": "",
-      "enddate": ""
+      "startdate": "2026/10/01",
+      "enddate": "2026/10/01"
     }
   },
   "document_count": 1,
@@ -18,7 +18,7 @@
       "id": "衛署藥輸字第023648號:9",
       "source_kind": "tfda_structured_insert",
       "license_no": "衛署藥輸字第023648號",
-      "matched_license_code": "02023648",
+      "matched_license_code": "",
       "matched_nhi_code": "",
       "drug_name_zh": "黴飛凍晶注射液200毫克",
       "drug_name_en": "VFEND 200MG FOR SOLUTION FOR INFUSION",

@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "retrieved_at": "2026-12-02T13:21:25.018884+00:00",
+  "retrieved_at": "2026-12-04T09:49:06.112327+00:00",
   "source": {
     "provider": "衛生福利部食品藥物管理署",
     "endpoint": "https://mcp.fda.gov.tw/Serv/Query.asmx/GetDrugDoc",
     "query": {
-      "license": "01038777",
+      "license": "",
       "s_code": "",
-      "startdate": "",
-      "enddate": ""
+      "startdate": "2026/11/18",
+      "enddate": "2026/11/18"
     }
   },
   "document_count": 1,
@@ -18,7 +18,7 @@
       "id": "衛署藥製字第038777號:2",
       "source_kind": "tfda_structured_insert",
       "license_no": "衛署藥製字第038777號",
-      "matched_license_code": "01038777",
+      "matched_license_code": "",
       "matched_nhi_code": "",
       "drug_name_zh": "吉必安乾粉注射劑（希福辛）",
       "drug_name_en": "GIBICEF POWDER FOR INJECTION (CEFUROXIME)",

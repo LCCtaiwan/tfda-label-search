@@ -1,0 +1,411 @@
+{
+  "schema_version": 1,
+  "retrieved_at": "2026-12-04T04:58:04.179593+00:00",
+  "source": {
+    "provider": "衛生福利部食品藥物管理署",
+    "endpoint": "https://mcp.fda.gov.tw/Serv/Query.asmx/GetDrugDoc",
+    "query": {
+      "license": "",
+      "s_code": "",
+      "startdate": "2026/05/21",
+      "enddate": "2026/05/21"
+    }
+  },
+  "document_count": 1,
+  "invalid_xml_chars_removed": 0,
+  "documents": [
+    {
+      "id": "衛部藥製字第061922號:4",
+      "source_kind": "tfda_structured_insert",
+      "license_no": "衛部藥製字第061922號",
+      "matched_license_code": "",
+      "matched_nhi_code": "",
+      "drug_name_zh": "\"利達\"優利碘喉嚨殺菌噴液劑4.5毫克/毫升",
+      "drug_name_en": "Brightadine Spray for Throat   Solution 4.5 mg/mL \"Lita\"",
+      "drug_category": "醫師藥師藥劑生指示藥品",
+      "display_category": "",
+      "version": "4",
+      "approved_at": "2026-05-21",
+      "characteristics": {
+        "html": "",
+        "text": ""
+      },
+      "warning": {
+        "html": "",
+        "text": ""
+      },
+      "sections": [
+        {
+          "id": "1",
+          "parent_id": null,
+          "level": 1,
+          "number": "1",
+          "title": "成分",
+          "title_html": "成分",
+          "path": [
+            "成分"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "1\n成分",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.1",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.1",
+          "title": "有效成分及含量",
+          "title_html": "有效成分及含量",
+          "path": [
+            "成分",
+            "有效成分及含量"
+          ],
+          "content_text": "每毫升含Povidone-Iodine………………………………………………………4.5mg",
+          "content_html": "<p><span style=\"color:black;font-family:標楷體;\"><strong>&nbsp;每毫升含</strong></span><strong>Povidone-Iodine</strong><span style=\"font-family:標楷體;\">………………………………………………………</span>4.<span style=\"color:black;\"><strong>5mg</strong></span></p>",
+          "search_text": "1.1\n有效成分及含量\n每毫升含Povidone-Iodine………………………………………………………4.5mg",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.2",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.2",
+          "title": "其他成分(賦形劑)",
+          "title_html": "其他成分(賦形劑)",
+          "path": [
+            "成分",
+            "其他成分(賦形劑)"
+          ],
+          "content_text": "Glycerin、Propylene Glycol、Ethanol、Potassium Iodide、L-Menthol、Purified Water",
+          "content_html": "<p>Glycerin<span style=\"font-family:標楷體;\">、</span>Propylene Glycol<span style=\"font-family:標楷體;\">、</span>Ethanol<span style=\"font-family:標楷體;\">、</span>Potassium Iodide<span style=\"font-family:標楷體;\">、L-</span>Menthol<span style=\"font-family:標楷體;\">、</span>Purified Water</p>",
+          "search_text": "1.2\n其他成分(賦形劑)\nGlycerin、Propylene Glycol、Ethanol、Potassium Iodide、L-Menthol、Purified Water",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "2",
+          "parent_id": null,
+          "level": 1,
+          "number": "2",
+          "title": "用途(適應症)",
+          "title_html": "用途(適應症)",
+          "path": [
+            "用途(適應症)"
+          ],
+          "content_text": "口腔消毒殺菌。",
+          "content_html": "<p><span style=\"font-family:標楷體;\">口腔消毒殺菌</span><span style=\"color:black;font-family:標楷體;\">。</span></p>",
+          "search_text": "2\n用途(適應症)\n口腔消毒殺菌。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3",
+          "parent_id": null,
+          "level": 1,
+          "number": "3",
+          "title": "使用上注意事項",
+          "title_html": "使用上注意事項",
+          "path": [
+            "使用上注意事項"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3\n使用上注意事項",
+          "images": [],
+          "style": {
+            "border": true,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.1",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.1",
+          "title": "有下列情形者，請勿使用",
+          "title_html": "有下列情形者，請勿使用",
+          "path": [
+            "使用上注意事項",
+            "有下列情形者，請勿使用"
+          ],
+          "content_text": "3.1.1對碘或本藥成分過敏的人。 3.1.2甲狀腺功能異常的人。 3.1.3接受放射碘治療之前後4週內。 3.1.4進行診斷性甲狀腺檢查前後1~2週內。 3.1.5進行放射碘核醫影像檢查前後4週內。 3.1.6正在服用鋰劑的人。 3.1.7未滿6歲之兒童。 3.1.8同時使用含汞產品。",
+          "content_html": "<p><i>3.1.1</i><span style=\"font-family:標楷體;\"><i>對碘或本藥成分過敏的人。</i></span></p><p><i>3.1.2</i><span style=\"font-family:標楷體;\"><i>甲狀腺功能異常的人。</i></span></p><p><i>3.1.3</i><span style=\"font-family:標楷體;\"><i>接受放射碘治療之前後</i></span><i>4</i><span style=\"font-family:標楷體;\"><i>週內。</i></span></p><p><i>3.1.4</i><span style=\"font-family:標楷體;\"><i>進行診斷性甲狀腺檢查前後</i></span><i>1~2</i><span style=\"font-family:標楷體;\"><i>週內。</i></span></p><p><i>3.1.5</i><span style=\"font-family:標楷體;\"><i>進行放射碘核醫影像檢查前後</i></span><i>4</i><span style=\"font-family:標楷體;\"><i>週內。</i></span></p><p><i>3.1.6</i><span style=\"font-family:標楷體;\"><i>正在服用鋰劑的人。</i></span></p><p><i>3.1.7</i><span style=\"font-family:標楷體;\"><i>未滿</i></span><i>6</i><span style=\"font-family:標楷體;\"><i>歲之兒童。</i></span></p><p><i>3.1.8</i><span style=\"font-family:標楷體;\"><i>同時使用含汞產品。</i></span></p>",
+          "search_text": "3.1\n有下列情形者，請勿使用\n3.1.1對碘或本藥成分過敏的人。 3.1.2甲狀腺功能異常的人。 3.1.3接受放射碘治療之前後4週內。 3.1.4進行診斷性甲狀腺檢查前後1~2週內。 3.1.5進行放射碘核醫影像檢查前後4週內。 3.1.6正在服用鋰劑的人。 3.1.7未滿6歲之兒童。 3.1.8同時使用含汞產品。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.2",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.2",
+          "title": "有下列情形者，使用前請洽醫師診治",
+          "title_html": "有下列情形者，使用前請洽醫師診治",
+          "path": [
+            "使用上注意事項",
+            "有下列情形者，使用前請洽醫師診治"
+          ],
+          "content_text": "3.2.1兒童、孕婦、可能懷孕婦女及哺乳婦。 3.2.2腎功能不全的人。 3.2.3症狀超過5天未改善或變更糟。",
+          "content_html": "<p><i>3.2.1</i><span style=\"font-family:標楷體;\"><i>兒童、孕婦、可能懷孕婦女及哺乳婦。</i></span></p><p><i>3.2.2</i><span style=\"font-family:標楷體;\"><i>腎功能不全的人。</i></span></p><p><i>3.2.3</i><span style=\"font-family:標楷體;\"><i>症狀超過</i></span><i>5</i><span style=\"font-family:標楷體;\"><i>天未改善或變更糟。</i></span></p>",
+          "search_text": "3.2\n有下列情形者，使用前請洽醫師診治\n3.2.1兒童、孕婦、可能懷孕婦女及哺乳婦。 3.2.2腎功能不全的人。 3.2.3症狀超過5天未改善或變更糟。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.3",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.3",
+          "title": "有下列情形者，使用前請先諮詢醫師藥師藥劑生",
+          "title_html": "有下列情形者，使用前請先諮詢醫師藥師藥劑生",
+          "path": [
+            "使用上注意事項",
+            "有下列情形者，使用前請先諮詢醫師藥師藥劑生"
+          ],
+          "content_text": "3.3.1同時使用含有酵素成分、過氧化氫(雙氧水)、消毒劑、牛磺羅定或含銀的產品。 3.3.2正在使用或服用其他藥品。",
+          "content_html": "<p><i>3.3.1</i><span style=\"font-family:標楷體;\"><i>同時使用含有酵素成分</i>、<i>過氧化氫</i></span><i>(</i><span style=\"font-family:標楷體;\"><i>雙氧水</i></span><i>)</i><span style=\"font-family:標楷體;\"><i>、消毒劑、牛磺羅定或含銀的產品。</i></span></p><p><i>3.3.2</i><span style=\"font-family:標楷體;\"><i>正在使用或服用其他藥品。</i></span></p>",
+          "search_text": "3.3\n有下列情形者，使用前請先諮詢醫師藥師藥劑生\n3.3.1同時使用含有酵素成分、過氧化氫(雙氧水)、消毒劑、牛磺羅定或含銀的產品。 3.3.2正在使用或服用其他藥品。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.4",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.4",
+          "title": "其他使用上注意事項",
+          "title_html": "其他使用上注意事項",
+          "path": [
+            "使用上注意事項",
+            "其他使用上注意事項"
+          ],
+          "content_text": "3.4.1 本品僅可用於口腔及喉嚨。 3.4.2 為防止兒童誤食請妥善保管。 3.4.3 避免陽光直射。 3.4.4 勿超過建議使用量。 3.4.5 使用本藥可能會影響糞便潛血或血尿檢驗之結果。 3.4.6 本藥不會影響您開車或操作器械的能力。 3.4.7 若不小心誤食或觸碰到眼睛，請尋求醫療人員建議。 3.4.8 使用前請勿加熱。 3.4.9 本藥反覆使用可能造成孕婦及其胎兒及哺乳婦甲狀腺腫及甲狀腺功能低下。 3.4.10 使用時避免吸入呼吸道，會導致肺炎等併發症。",
+          "content_html": "<p><i>3.4.1 </i><span style=\"font-family:標楷體;\"><i>本品僅可用於口腔及喉嚨。</i></span></p><p><i>3.4.2&nbsp;</i><span style=\"font-family:標楷體;\"><i>為防止兒童誤食請妥善保管。</i></span></p><p><i>3.4.3&nbsp;</i><span style=\"font-family:標楷體;\"><i>避免陽光直射。</i></span></p><p><i>3.4.4&nbsp;</i><span style=\"font-family:標楷體;\"><i>勿超過建議使用量。</i></span></p><p><i>3.4.5&nbsp;</i><span style=\"font-family:標楷體;\"><i>使用本藥可能會影響糞便潛血或血尿檢驗之結果。</i></span></p><p><i>3.4.6&nbsp;</i><span style=\"font-family:標楷體;\"><i>本藥不會影響您開車或操作器械的能力。</i></span></p><p><i>3.4.7&nbsp;</i><span style=\"font-family:標楷體;\"><i>若不小心誤食或觸碰到眼睛，請尋求醫療人員建議。</i></span></p><p><i>3.4.8&nbsp;</i><span style=\"font-family:標楷體;\"><i>使用前請勿加熱。</i></span></p><p><i>3.4.9&nbsp;</i><span style=\"font-family:標楷體;\"><i>本藥反覆使用可能造成孕婦及其胎兒及哺乳婦甲狀腺腫及甲狀腺功能低下。</i></span></p><p><i>3.4.10&nbsp;</i><span style=\"font-family:標楷體;\"><i>使用時避免吸入呼吸道，會導致肺炎等併發症。</i></span></p>",
+          "search_text": "3.4\n其他使用上注意事項\n3.4.1 本品僅可用於口腔及喉嚨。 3.4.2 為防止兒童誤食請妥善保管。 3.4.3 避免陽光直射。 3.4.4 勿超過建議使用量。 3.4.5 使用本藥可能會影響糞便潛血或血尿檢驗之結果。 3.4.6 本藥不會影響您開車或操作器械的能力。 3.4.7 若不小心誤食或觸碰到眼睛，請尋求醫療人員建議。 3.4.8 使用前請勿加熱。 3.4.9 本藥反覆使用可能造成孕婦及其胎兒及哺乳婦甲狀腺腫及甲狀腺功能低下。 3.4.10 使用時避免吸入呼吸道，會導致肺炎等併發症。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "4",
+          "parent_id": null,
+          "level": 1,
+          "number": "4",
+          "title": "用法用量",
+          "title_html": "用法用量",
+          "path": [
+            "用法用量"
+          ],
+          "content_text": "六歲以上 局部(口腔與喉嚨)使用 •直接噴液2~3下於疼痛及發炎的部位，每3-4 小時 重複一次，每天可使用數次，或依照醫師或牙醫指示。 未滿六歲請勿使用 •若您忘記使用藥物，請儘快使用，再依照原先使用時間使用。但若已經 接近下次使用的時間， 則跳過不用，下次恢復正常時間使用。 • 治療時間應由您的醫師依據您的情況決定。",
+          "content_html": "<figure class=\"table\"><table><tbody><tr><td style=\"border:1.0pt solid windowtext;padding:0cm 5.4pt;width:51.15pt;\"><span style=\"font-family:標楷體;\">六歲以上</span></td><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:none;border-right-style:solid;border-top-style:solid;border-width:1.0pt;padding:0cm 5.4pt;width:212.95pt;\"><p><span style=\"font-family:標楷體;\">局部</span>(<span style=\"font-family:標楷體;\">口腔與喉嚨)使用</span></p><p>•<span style=\"font-family:標楷體;\">直接噴液</span>2~3<span style=\"font-family:標楷體;\">下於疼痛及發炎的部位，每</span>3-4<span style=\"font-family:標楷體;\">&nbsp;小時</span></p><p>&nbsp;<span style=\"font-family:標楷體;\">重複一次，每天可使用數次，或依照醫師或牙醫指示。</span></p></td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:51.15pt;\"><span style=\"font-family:標楷體;\">未滿六歲</span></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:212.95pt;\"><span style=\"font-family:標楷體;\">請勿使用</span></td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;height:24.2pt;padding:0cm 5.4pt;width:264.1pt;\" colspan=\"2\"><p>•<span style=\"font-family:標楷體;\">若您忘記使用藥物，請儘快使用，再依照原先使用時間使用。但若已經</span></p><p>&nbsp;<span style=\"font-family:標楷體;\">接近下次使用的時間，</span>&nbsp;<span style=\"font-family:標楷體;\">則跳過不用，下次恢復正常時間使用。</span></p><p>•&nbsp;<span style=\"font-family:標楷體;\">治療時間應由您的醫師依據您的情況決定。</span></p></td></tr></tbody></table></figure>",
+          "search_text": "4\n用法用量\n六歲以上 局部(口腔與喉嚨)使用 •直接噴液2~3下於疼痛及發炎的部位，每3-4 小時 重複一次，每天可使用數次，或依照醫師或牙醫指示。 未滿六歲請勿使用 •若您忘記使用藥物，請儘快使用，再依照原先使用時間使用。但若已經 接近下次使用的時間， 則跳過不用，下次恢復正常時間使用。 • 治療時間應由您的醫師依據您的情況決定。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5",
+          "parent_id": null,
+          "level": 1,
+          "number": "5",
+          "title": "警語",
+          "title_html": "警語",
+          "path": [
+            "警語"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "5\n警語",
+          "images": [],
+          "style": {
+            "border": true,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.1",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.1",
+          "title": "服用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生",
+          "title_html": "服用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生",
+          "path": [
+            "警語",
+            "服用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生"
+          ],
+          "content_text": "身體部位 副作用 內分泌系統甲狀腺機能亢進 (脈搏加快或躁動、不安感)。甲狀腺機能過低 呼吸系統肺炎、快且淺的呼吸 皮膚皮膚過敏 (有發癢、發紅、水泡、灼熱感或類似症狀) 、血管性水腫 口腔黏膜刺激、過敏反應 其他虛弱、困惑、少尿或無尿、浮腫",
+          "content_html": "<figure class=\"table\" style=\"float:left;\"><table><tbody><tr><td style=\"border:1.0pt solid windowtext;height:5.65pt;padding:0cm 5.4pt;width:85.6pt;\"><p style=\"margin-left:0cm;\"><span style=\"font-family:標楷體;\"><i>身體部位</i></span></p></td><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:none;border-right-style:solid;border-top-style:solid;border-width:1.0pt;height:5.65pt;padding:0cm 5.4pt;width:247.3pt;\"><p style=\"margin-left:0cm;\"><span style=\"font-family:標楷體;\"><i>副作用</i></span></p></td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;height:5.65pt;padding:0cm 5.4pt;width:85.6pt;\"><span style=\"font-family:標楷體;\"><i>內分泌系統</i></span></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;height:5.65pt;padding:0cm 5.4pt;width:247.3pt;\"><span style=\"font-family:標楷體;\"><i>甲狀腺機能亢進</i></span><i> (</i><span style=\"font-family:標楷體;\"><i>脈搏加快或躁動、不安感</i></span><i>)</i><span style=\"font-family:標楷體;\"><i>。甲狀腺機能過低</i></span></td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;height:2.7pt;padding:0cm 5.4pt;width:85.6pt;\"><span style=\"font-family:標楷體;\"><i>呼吸系統</i></span></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;height:2.7pt;padding:0cm 5.4pt;width:247.3pt;\"><span style=\"font-family:標楷體;\"><i>肺炎、快且淺的呼吸</i></span></td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;height:2.7pt;padding:0cm 5.4pt;width:85.6pt;\"><span style=\"font-family:標楷體;\"><i>皮膚</i></span></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;height:2.7pt;padding:0cm 5.4pt;width:247.3pt;\"><span style=\"font-family:標楷體;\"><i>皮膚過敏</i></span><i> (</i><span style=\"font-family:標楷體;\"><i>有發癢、發紅、水泡、灼熱感或類似症狀</i></span><i>)&nbsp;</i><span style=\"font-family:標楷體;\"><i>、血管性水腫</i></span></td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;height:2.7pt;padding:0cm 5.4pt;width:85.6pt;\"><span style=\"font-family:標楷體;\"><i>口腔</i></span></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;height:2.7pt;padding:0cm 5.4pt;width:247.3pt;\"><span style=\"font-family:標楷體;\"><i>黏膜刺激、過敏反應</i></span><i>&nbsp;</i></td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;height:2.7pt;padding:0cm 5.4pt;width:85.6pt;\"><span style=\"font-family:標楷體;\"><i>其他</i></span></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;height:2.7pt;padding:0cm 5.4pt;width:247.3pt;\"><span style=\"font-family:標楷體;\"><i>虛弱、困惑、少尿或無尿、浮腫</i></span></td></tr></tbody></table></figure>",
+          "search_text": "5.1\n服用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生\n身體部位 副作用 內分泌系統甲狀腺機能亢進 (脈搏加快或躁動、不安感)。甲狀腺機能過低 呼吸系統肺炎、快且淺的呼吸 皮膚皮膚過敏 (有發癢、發紅、水泡、灼熱感或類似症狀) 、血管性水腫 口腔黏膜刺激、過敏反應 其他虛弱、困惑、少尿或無尿、浮腫",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.2",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.2",
+          "title": "服用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治",
+          "title_html": "服用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治",
+          "path": [
+            "警語",
+            "服用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治"
+          ],
+          "content_text": "5.2.1 急性全身過敏反應，如：血壓下降及/或呼吸急促等現象，急性皮膚或黏膜腫脹、蕁麻疹、 身體疹子、感覺快昏倒。 5.2.2 碘使用過量可能引發口中金屬味、唾液增加、口腔或喉嚨灼燒或疼痛、眼部刺激與腫 脹、 因肺水腫導致呼吸困難、皮膚反應、腸胃不適與腹瀉、代謝性酸中毒、高血鈉症 ，並可能 導致腎功能障礙。 5.2.3 甲狀腺問題的症狀，包括感到緊張、喜怒無常、睡眠不佳、手顫抖、快速或不規則心 跳、 呼吸困難、感到燥熱或多汗、體重減輕或增加、疲倦。",
+          "content_html": "<p><i>5.2.1&nbsp;</i><span style=\"font-family:標楷體;\"><i>急性全身過敏反應，如：血壓下降及</i></span><i>/</i><span style=\"font-family:標楷體;\"><i>或呼吸急促等現象，急性皮膚或黏膜腫脹、蕁麻疹、</i></span></p><p><span style=\"font-family:標楷體;\"><i>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp;身體疹子、感覺快昏倒。</i></span></p><p><i>5.2.2&nbsp;</i><span style=\"font-family:標楷體;\"><i>碘使用過量可能引發口中金屬味、唾液增加、口腔或喉嚨灼燒或疼痛、眼部刺激與腫</i></span><i>&nbsp;</i><span style=\"font-family:標楷體;\"><i>脹、</i></span></p><p><span style=\"font-family:標楷體;\"><i>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp;因肺水腫導致呼吸困難、皮膚反應、腸胃不適與腹瀉、代謝性酸中毒、高血鈉症</i></span><i>&nbsp;</i><span style=\"font-family:標楷體;\"><i>，並可能</i></span></p><p><span style=\"font-family:標楷體;\"><i>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp;導致腎功能障礙。</i></span></p><p><i>5.2.3 </i><span style=\"font-family:標楷體;\"><i>甲狀腺問題的症狀，包括感到緊張、喜怒無常、睡眠不佳、手顫抖、快速或不規則心</i></span><i>&nbsp;</i><span style=\"font-family:標楷體;\"><i>跳、</i></span></p><p><span style=\"font-family:標楷體;\"><i>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp;呼吸困難、感到燥熱或多汗、體重減輕或增加、疲倦。&nbsp; &nbsp;&nbsp;</i></span></p>",
+          "search_text": "5.2\n服用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治\n5.2.1 急性全身過敏反應，如：血壓下降及/或呼吸急促等現象，急性皮膚或黏膜腫脹、蕁麻疹、 身體疹子、感覺快昏倒。 5.2.2 碘使用過量可能引發口中金屬味、唾液增加、口腔或喉嚨灼燒或疼痛、眼部刺激與腫 脹、 因肺水腫導致呼吸困難、皮膚反應、腸胃不適與腹瀉、代謝性酸中毒、高血鈉症 ，並可能 導致腎功能障礙。 5.2.3 甲狀腺問題的症狀，包括感到緊張、喜怒無常、睡眠不佳、手顫抖、快速或不規則心 跳、 呼吸困難、感到燥熱或多汗、體重減輕或增加、疲倦。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6",
+          "parent_id": null,
+          "level": 1,
+          "number": "6",
+          "title": "包裝",
+          "title_html": "包裝",
+          "path": [
+            "包裝"
+          ],
+          "content_text": "4000毫升以下 HDPE塑膠瓶裝。",
+          "content_html": "<p><span style=\"background-color:rgb(255,255,255);color:rgba(0,0,0,0.87);\">4000毫升以下 HDPE塑膠瓶裝</span><span style=\"font-family:標楷體;\">。</span></p>",
+          "search_text": "6\n包裝\n4000毫升以下 HDPE塑膠瓶裝。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "7",
+          "parent_id": null,
+          "level": 1,
+          "number": "7",
+          "title": "儲存方式",
+          "title_html": "儲存方式",
+          "path": [
+            "儲存方式"
+          ],
+          "content_text": "25℃以下避光儲存。",
+          "content_html": "<p>25<span style=\"font-family:標楷體;\">℃以下避光儲存。</span></p>",
+          "search_text": "7\n儲存方式\n25℃以下避光儲存。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "8",
+          "parent_id": null,
+          "level": 1,
+          "number": "8",
+          "title": "類別",
+          "title_html": "類別",
+          "path": [
+            "類別"
+          ],
+          "content_text": "醫師藥師藥劑生指示藥品。",
+          "content_html": "<p><span style=\"font-family:標楷體;\">醫師藥師藥劑生指示藥品。</span></p>",
+          "search_text": "8\n類別\n醫師藥師藥劑生指示藥品。",
+          "images": [
+            {
+              "filename": "",
+              "encoding": "base64",
+              "encoded_characters": 776
+            }
+          ],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "9",
+          "parent_id": null,
+          "level": 1,
+          "number": "9",
+          "title": "諮詢電話",
+          "title_html": "諮詢電話",
+          "path": [
+            "諮詢電話"
+          ],
+          "content_text": "04-26872345",
+          "content_html": "<p>04-26872345</p>",
+          "search_text": "9\n諮詢電話\n04-26872345",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        }
+      ],
+      "full_text": "1\n成分\n1.1\n有效成分及含量\n每毫升含Povidone-Iodine………………………………………………………4.5mg\n1.2\n其他成分(賦形劑)\nGlycerin、Propylene Glycol、Ethanol、Potassium Iodide、L-Menthol、Purified Water\n2\n用途(適應症)\n口腔消毒殺菌。\n3\n使用上注意事項\n3.1\n有下列情形者，請勿使用\n3.1.1對碘或本藥成分過敏的人。 3.1.2甲狀腺功能異常的人。 3.1.3接受放射碘治療之前後4週內。 3.1.4進行診斷性甲狀腺檢查前後1~2週內。 3.1.5進行放射碘核醫影像檢查前後4週內。 3.1.6正在服用鋰劑的人。 3.1.7未滿6歲之兒童。 3.1.8同時使用含汞產品。\n3.2\n有下列情形者，使用前請洽醫師診治\n3.2.1兒童、孕婦、可能懷孕婦女及哺乳婦。 3.2.2腎功能不全的人。 3.2.3症狀超過5天未改善或變更糟。\n3.3\n有下列情形者，使用前請先諮詢醫師藥師藥劑生\n3.3.1同時使用含有酵素成分、過氧化氫(雙氧水)、消毒劑、牛磺羅定或含銀的產品。 3.3.2正在使用或服用其他藥品。\n3.4\n其他使用上注意事項\n3.4.1 本品僅可用於口腔及喉嚨。 3.4.2 為防止兒童誤食請妥善保管。 3.4.3 避免陽光直射。 3.4.4 勿超過建議使用量。 3.4.5 使用本藥可能會影響糞便潛血或血尿檢驗之結果。 3.4.6 本藥不會影響您開車或操作器械的能力。 3.4.7 若不小心誤食或觸碰到眼睛，請尋求醫療人員建議。 3.4.8 使用前請勿加熱。 3.4.9 本藥反覆使用可能造成孕婦及其胎兒及哺乳婦甲狀腺腫及甲狀腺功能低下。 3.4.10 使用時避免吸入呼吸道，會導致肺炎等併發症。\n4\n用法用量\n六歲以上 局部(口腔與喉嚨)使用 •直接噴液2~3下於疼痛及發炎的部位，每3-4 小時 重複一次，每天可使用數次，或依照醫師或牙醫指示。 未滿六歲請勿使用 •若您忘記使用藥物，請儘快使用，再依照原先使用時間使用。但若已經 接近下次使用的時間， 則跳過不用，下次恢復正常時間使用。 • 治療時間應由您的醫師依據您的情況決定。\n5\n警語\n5.1\n服用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生\n身體部位 副作用 內分泌系統甲狀腺機能亢進 (脈搏加快或躁動、不安感)。甲狀腺機能過低 呼吸系統肺炎、快且淺的呼吸 皮膚皮膚過敏 (有發癢、發紅、水泡、灼熱感或類似症狀) 、血管性水腫 口腔黏膜刺激、過敏反應 其他虛弱、困惑、少尿或無尿、浮腫\n5.2\n服用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治\n5.2.1 急性全身過敏反應，如：血壓下降及/或呼吸急促等現象，急性皮膚或黏膜腫脹、蕁麻疹、 身體疹子、感覺快昏倒。 5.2.2 碘使用過量可能引發口中金屬味、唾液增加、口腔或喉嚨灼燒或疼痛、眼部刺激與腫 脹、 因肺水腫導致呼吸困難、皮膚反應、腸胃不適與腹瀉、代謝性酸中毒、高血鈉症 ，並可能 導致腎功能障礙。 5.2.3 甲狀腺問題的症狀，包括感到緊張、喜怒無常、睡眠不佳、手顫抖、快速或不規則心 跳、 呼吸困難、感到燥熱或多汗、體重減輕或增加、疲倦。\n6\n包裝\n4000毫升以下 HDPE塑膠瓶裝。\n7\n儲存方式\n25℃以下避光儲存。\n8\n類別\n醫師藥師藥劑生指示藥品。\n9\n諮詢電話\n04-26872345",
+      "main_factories": [
+        {
+          "number": "1",
+          "name": "利達製藥股份有限公司",
+          "address": "臺中市大甲區岷山里中山路一段906號"
+        }
+      ],
+      "sub_factories": [],
+      "companies": [
+        {
+          "number": "1",
+          "name": "利達製藥股份有限公司",
+          "address": "台中市大甲區中山路一段906號"
+        }
+      ]
+    }
+  ]
+}

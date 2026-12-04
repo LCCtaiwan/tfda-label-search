@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "retrieved_at": "2026-12-02T12:59:55.928504+00:00",
+  "retrieved_at": "2026-12-04T10:00:47.664238+00:00",
   "source": {
     "provider": "衛生福利部食品藥物管理署",
     "endpoint": "https://mcp.fda.gov.tw/Serv/Query.asmx/GetDrugDoc",
     "query": {
-      "license": "01032172",
+      "license": "",
       "s_code": "",
-      "startdate": "",
-      "enddate": ""
+      "startdate": "2026/11/27",
+      "enddate": "2026/11/27"
     }
   },
   "document_count": 1,
@@ -18,7 +18,7 @@
       "id": "衛署藥製字第032172號:2",
       "source_kind": "tfda_structured_insert",
       "license_no": "衛署藥製字第032172號",
-      "matched_license_code": "01032172",
+      "matched_license_code": "",
       "matched_nhi_code": "",
       "drug_name_zh": "亞魯特注射液５０００單位/毫升",
       "drug_name_en": "AGGLUTEX INJECTION 5000U./ML (HEPARIN SODIUM)",

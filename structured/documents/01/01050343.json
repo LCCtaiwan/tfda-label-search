@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "retrieved_at": "2026-12-02T14:14:00.899465+00:00",
+  "retrieved_at": "2026-12-04T06:03:02.554757+00:00",
   "source": {
     "provider": "衛生福利部食品藥物管理署",
     "endpoint": "https://mcp.fda.gov.tw/Serv/Query.asmx/GetDrugDoc",
     "query": {
-      "license": "01050343",
+      "license": "",
       "s_code": "",
-      "startdate": "",
-      "enddate": ""
+      "startdate": "2026/07/29",
+      "enddate": "2026/07/29"
     }
   },
   "document_count": 1,
@@ -18,7 +18,7 @@
       "id": "衛署藥製字第050343號:2",
       "source_kind": "tfda_structured_insert",
       "license_no": "衛署藥製字第050343號",
-      "matched_license_code": "01050343",
+      "matched_license_code": "",
       "matched_nhi_code": "",
       "drug_name_zh": "美保平乾粉注射劑 0.25公克、0.5公克、1公克",
       "drug_name_en": "Melopen Powder for Injection 0.25g、0.5g、1g",

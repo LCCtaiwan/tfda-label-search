@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "retrieved_at": "2026-12-02T14:23:13.342914+00:00",
+  "retrieved_at": "2026-12-04T06:56:30.633080+00:00",
   "source": {
     "provider": "衛生福利部食品藥物管理署",
     "endpoint": "https://mcp.fda.gov.tw/Serv/Query.asmx/GetDrugDoc",
     "query": {
-      "license": "01057275",
+      "license": "",
       "s_code": "",
-      "startdate": "",
-      "enddate": ""
+      "startdate": "2026/09/03",
+      "enddate": "2026/09/03"
     }
   },
   "document_count": 1,
@@ -18,7 +18,7 @@
       "id": "衛署藥製字第057275號:2",
       "source_kind": "tfda_structured_insert",
       "license_no": "衛署藥製字第057275號",
-      "matched_license_code": "01057275",
+      "matched_license_code": "",
       "matched_nhi_code": "",
       "drug_name_zh": "瑞波膜衣錠2毫克",
       "drug_name_en": "Risperidone F.C. Tablets 2mg \"CYH\"",

@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "retrieved_at": "2026-12-02T18:03:30.938372+00:00",
+  "retrieved_at": "2026-12-04T07:19:49.993813+00:00",
   "source": {
     "provider": "衛生福利部食品藥物管理署",
     "endpoint": "https://mcp.fda.gov.tw/Serv/Query.asmx/GetDrugDoc",
     "query": {
-      "license": "01041052",
+      "license": "",
       "s_code": "",
-      "startdate": "",
-      "enddate": ""
+      "startdate": "2026/09/18",
+      "enddate": "2026/09/18"
     }
   },
   "document_count": 1,
@@ -18,7 +18,7 @@
       "id": "衛署藥製字第041052號:2",
       "source_kind": "tfda_structured_insert",
       "license_no": "衛署藥製字第041052號",
-      "matched_license_code": "01041052",
+      "matched_license_code": "",
       "matched_nhi_code": "",
       "drug_name_zh": "血液透析液７５號",
       "drug_name_en": "HEMODIALYSIS CONCENTRATE HD-75",

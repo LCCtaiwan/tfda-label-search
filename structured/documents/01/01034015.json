@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "retrieved_at": "2026-12-02T13:05:06.240138+00:00",
+  "retrieved_at": "2026-12-04T04:53:07.498182+00:00",
   "source": {
     "provider": "衛生福利部食品藥物管理署",
     "endpoint": "https://mcp.fda.gov.tw/Serv/Query.asmx/GetDrugDoc",
     "query": {
-      "license": "01034015",
+      "license": "",
       "s_code": "",
-      "startdate": "",
-      "enddate": ""
+      "startdate": "2026/05/08",
+      "enddate": "2026/05/08"
     }
   },
   "document_count": 1,
@@ -18,7 +18,7 @@
       "id": "衛署藥製字第034015號:3",
       "source_kind": "tfda_structured_insert",
       "license_no": "衛署藥製字第034015號",
-      "matched_license_code": "01034015",
+      "matched_license_code": "",
       "matched_nhi_code": "",
       "drug_name_zh": "\"羅得\"安克疹乳膏50毫克/公克(艾賽可威)",
       "drug_name_en": "ANCLOZIN CREAM 50MG/GM \"ROOT\" (ACYCLOVIR)",

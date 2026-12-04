@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "retrieved_at": "2026-12-02T13:21:23.251549+00:00",
+  "retrieved_at": "2026-12-04T05:43:39.814626+00:00",
   "source": {
     "provider": "衛生福利部食品藥物管理署",
     "endpoint": "https://mcp.fda.gov.tw/Serv/Query.asmx/GetDrugDoc",
     "query": {
-      "license": "01038776",
+      "license": "",
       "s_code": "",
-      "startdate": "",
-      "enddate": ""
+      "startdate": "2026/07/20",
+      "enddate": "2026/07/20"
     }
   },
   "document_count": 1,
@@ -18,7 +18,7 @@
       "id": "衛署藥製字第038776號:2",
       "source_kind": "tfda_structured_insert",
       "license_no": "衛署藥製字第038776號",
-      "matched_license_code": "01038776",
+      "matched_license_code": "",
       "matched_nhi_code": "",
       "drug_name_zh": "\"嘉林\"嘉胃樂膜衣錠４０毫克（發模梯定）",
       "drug_name_en": "Jiawiller F.C. Tablets 40mg (Famotidine) \"C.L.\"",

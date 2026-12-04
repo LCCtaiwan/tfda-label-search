@@ -1,0 +1,365 @@
+{
+  "schema_version": 1,
+  "retrieved_at": "2026-12-04T05:55:20.200955+00:00",
+  "source": {
+    "provider": "衛生福利部食品藥物管理署",
+    "endpoint": "https://mcp.fda.gov.tw/Serv/Query.asmx/GetDrugDoc",
+    "query": {
+      "license": "",
+      "s_code": "",
+      "startdate": "2026/07/27",
+      "enddate": "2026/07/27"
+    }
+  },
+  "document_count": 1,
+  "invalid_xml_chars_removed": 0,
+  "documents": [
+    {
+      "id": "衛署藥製字第014230號:2",
+      "source_kind": "tfda_structured_insert",
+      "license_no": "衛署藥製字第014230號",
+      "matched_license_code": "",
+      "matched_nhi_code": "",
+      "drug_name_zh": "\"強生\"奧世士林錠",
+      "drug_name_en": "OXESILIN TABLETS \"JOHNSON\"",
+      "drug_category": "醫師藥師藥劑生指示藥品",
+      "display_category": "",
+      "version": "2",
+      "approved_at": "2026-07-27",
+      "characteristics": {
+        "html": "<p>[作用]&nbsp;<br>本藥的主要成分Oxethazaine是一種作用於胃黏膜的局部麻醉劑，可以用於抑制分泌過多的胃酸、緩和胃部的過度緊張、並對於胃部平滑肌有抗痙攣作用，可以用來緩解胃痛。</p>",
+        "text": "[作用] 本藥的主要成分Oxethazaine是一種作用於胃黏膜的局部麻醉劑，可以用於抑制分泌過多的胃酸、緩和胃部的過度緊張、並對於胃部平滑肌有抗痙攣作用，可以用來緩解胃痛。"
+      },
+      "warning": {
+        "html": "",
+        "text": ""
+      },
+      "sections": [
+        {
+          "id": "1",
+          "parent_id": null,
+          "level": 1,
+          "number": "1",
+          "title": "成分",
+          "title_html": "成分",
+          "path": [
+            "成分"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "1\n成分",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.1",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.1",
+          "title": "有效成分及含量",
+          "title_html": "有效成分及含量",
+          "path": [
+            "成分",
+            "有效成分及含量"
+          ],
+          "content_text": "每錠含Oxethazaine.............................................5mg。",
+          "content_html": "<p>每錠含Oxethazaine.............................................5mg。</p>",
+          "search_text": "1.1\n有效成分及含量\n每錠含Oxethazaine.............................................5mg。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.2",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.2",
+          "title": "其他成分(賦形劑)",
+          "title_html": "其他成分(賦形劑)",
+          "path": [
+            "成分",
+            "其他成分(賦形劑)"
+          ],
+          "content_text": "Colloidal Silicon Dioxide、Magnesium Stearate、Microcrystalline Cellulose 200、Sodium Starch Glycolate、Starch 1500、Talc",
+          "content_html": "<p>Colloidal Silicon Dioxide、Magnesium Stearate、Microcrystalline Cellulose 200、Sodium Starch Glycolate、Starch 1500、Talc</p>",
+          "search_text": "1.2\n其他成分(賦形劑)\nColloidal Silicon Dioxide、Magnesium Stearate、Microcrystalline Cellulose 200、Sodium Starch Glycolate、Starch 1500、Talc",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "2",
+          "parent_id": null,
+          "level": 1,
+          "number": "2",
+          "title": "用途(適應症)",
+          "title_html": "用途(適應症)",
+          "path": [
+            "用途(適應症)"
+          ],
+          "content_text": "胃炎、腸炎、食道炎所伴隨之胃痛、胃酸過多、胃部不適或灼熱感。",
+          "content_html": "<p>胃炎、腸炎、食道炎所伴隨之胃痛、胃酸過多、胃部不適或灼熱感。</p>",
+          "search_text": "2\n用途(適應症)\n胃炎、腸炎、食道炎所伴隨之胃痛、胃酸過多、胃部不適或灼熱感。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3",
+          "parent_id": null,
+          "level": 1,
+          "number": "3",
+          "title": "使用上注意事項",
+          "title_html": "使用上注意事項",
+          "path": [
+            "使用上注意事項"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3\n使用上注意事項",
+          "images": [],
+          "style": {
+            "border": true,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.1",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.1",
+          "title": "有下列情形者，請勿使用",
+          "title_html": "有下列情形者，請勿使用",
+          "path": [
+            "使用上注意事項",
+            "有下列情形者，請勿使用"
+          ],
+          "content_text": "曾因本藥成分引起過敏的人。",
+          "content_html": "<p>曾因本藥成分引起過敏的人。</p>",
+          "search_text": "3.1\n有下列情形者，請勿使用\n曾因本藥成分引起過敏的人。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.2",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.2",
+          "title": "有下列情形者，使用前請洽醫師診治",
+          "title_html": "有下列情形者，使用前請洽醫師診治",
+          "path": [
+            "使用上注意事項",
+            "有下列情形者，使用前請洽醫師診治"
+          ],
+          "content_text": "1. 12歲以下。 2. 孕婦、可能懷孕婦女及哺乳婦。",
+          "content_html": "<p>1. 12歲以下。<br>2. 孕婦、可能懷孕婦女及哺乳婦。</p>",
+          "search_text": "3.2\n有下列情形者，使用前請洽醫師診治\n1. 12歲以下。 2. 孕婦、可能懷孕婦女及哺乳婦。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.3",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.3",
+          "title": "有下列情形者，使用前請先諮詢醫師藥師藥劑生",
+          "title_html": "有下列情形者，使用前請先諮詢醫師藥師藥劑生",
+          "path": [
+            "使用上注意事項",
+            "有下列情形者，使用前請先諮詢醫師藥師藥劑生"
+          ],
+          "content_text": "65歲以上。",
+          "content_html": "<p>65歲以上。</p>",
+          "search_text": "3.3\n有下列情形者，使用前請先諮詢醫師藥師藥劑生\n65歲以上。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.4",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.4",
+          "title": "其他使用上注意事項",
+          "title_html": "其他使用上注意事項",
+          "path": [
+            "使用上注意事項",
+            "其他使用上注意事項"
+          ],
+          "content_text": "1. 為防止兒童誤食請妥善保管。 2. 避免陽光直射。 3. 勿超過建議使用量。 4. 服用過量，有些病人可能會有眩暈昏厥，嗜睡的情形。 5. 應避免長期使用。 6. 服用本藥時要迅速吞服，應注意不要咬碎以免留在口內會有麻木感。",
+          "content_html": "<p>1. 為防止兒童誤食請妥善保管。<br>2. 避免陽光直射。<br>3. 勿超過建議使用量。<br>4. 服用過量，有些病人可能會有眩暈昏厥，嗜睡的情形。<br>5. 應避免長期使用。<br>6. 服用本藥時要迅速吞服，應注意不要咬碎以免留在口內會有麻木感。</p>",
+          "search_text": "3.4\n其他使用上注意事項\n1. 為防止兒童誤食請妥善保管。 2. 避免陽光直射。 3. 勿超過建議使用量。 4. 服用過量，有些病人可能會有眩暈昏厥，嗜睡的情形。 5. 應避免長期使用。 6. 服用本藥時要迅速吞服，應注意不要咬碎以免留在口內會有麻木感。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "4",
+          "parent_id": null,
+          "level": 1,
+          "number": "4",
+          "title": "用法用量",
+          "title_html": "用法用量",
+          "path": [
+            "用法用量"
+          ],
+          "content_text": "年齡 劑量 成人(12歲以上) 1次2錠，1天服用3~4次，或需要時服用，於每飯前15分鐘及就寢時服用之。 未滿12歲小孩 不建議使用。",
+          "content_html": "<figure class=\"table\"><table><tbody><tr><td style=\"border-style:solid;border-width:0.2px;\"><p style=\"text-align:center;\">年齡</p></td><td style=\"border-style:solid;border-width:0.2px;\"><p style=\"text-align:center;\">劑量</p></td></tr><tr><td style=\"border-style:solid;border-width:0.2px;\"><p style=\"text-align:center;\">成人(12歲以上)</p></td><td style=\"border-style:solid;border-width:0.2px;\">1次2錠，1天服用3~4次，或需要時服用，於每飯前15分鐘及就寢時服用之。</td></tr><tr><td style=\"border-style:solid;border-width:0.2px;\"><p style=\"text-align:center;\">未滿12歲小孩</p></td><td style=\"border-style:solid;border-width:0.2px;\">不建議使用。</td></tr></tbody></table></figure>",
+          "search_text": "4\n用法用量\n年齡 劑量 成人(12歲以上) 1次2錠，1天服用3~4次，或需要時服用，於每飯前15分鐘及就寢時服用之。 未滿12歲小孩 不建議使用。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5",
+          "parent_id": null,
+          "level": 1,
+          "number": "5",
+          "title": "警語",
+          "title_html": "警語",
+          "path": [
+            "警語"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "5\n警語",
+          "images": [],
+          "style": {
+            "border": true,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.1",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.1",
+          "title": "服用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生",
+          "title_html": "服用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生",
+          "path": [
+            "警語",
+            "服用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生"
+          ],
+          "content_text": "身體部位 副作用 消化系統 食慾不振、噁心、口渴、便秘、腹瀉。 精神神經系統 偶有頭痛、思睡、眩暈、無力感。",
+          "content_html": "<figure class=\"table\"><table><tbody><tr><td style=\"border-style:solid;border-width:0.2px;\"><p style=\"text-align:center;\">身體部位</p></td><td style=\"border-style:solid;border-width:0.2px;\"><p style=\"text-align:center;\">副作用</p></td></tr><tr><td style=\"border-style:solid;border-width:0.2px;\"><p style=\"text-align:center;\">消化系統</p></td><td style=\"border-style:solid;border-width:0.2px;\">食慾不振、噁心、口渴、便秘、腹瀉。</td></tr><tr><td style=\"border-style:solid;border-width:0.2px;\"><p style=\"text-align:center;\">精神神經系統</p></td><td style=\"border-style:solid;border-width:0.2px;\">偶有頭痛、思睡、眩暈、無力感。</td></tr></tbody></table></figure>",
+          "search_text": "5.1\n服用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生\n身體部位 副作用 消化系統 食慾不振、噁心、口渴、便秘、腹瀉。 精神神經系統 偶有頭痛、思睡、眩暈、無力感。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.2",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.2",
+          "title": "服用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治",
+          "title_html": "服用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治",
+          "path": [
+            "警語",
+            "服用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治"
+          ],
+          "content_text": "身體部位 副作用 其他過敏反應 偶有過敏(皮膚發疹、搔癢症、舌炎、血管水腫) 1. 若有任何不適情況產生。 2. 連續服用本藥數日後，若症狀沒有改善。",
+          "content_html": "<figure class=\"table\"><table><tbody><tr><td style=\"border-style:solid;border-width:0.2px;\"><p style=\"text-align:center;\">身體部位</p></td><td style=\"border-style:solid;border-width:0.2px;\"><p style=\"text-align:center;\">副作用</p></td></tr><tr><td style=\"border-style:solid;border-width:0.2px;\"><p style=\"text-align:center;\">其他過敏反應</p></td><td style=\"border-style:solid;border-width:0.2px;\">偶有過敏(皮膚發疹、搔癢症、舌炎、血管水腫)</td></tr></tbody></table></figure><p>1. 若有任何不適情況產生。<br>2. 連續服用本藥數日後，若症狀沒有改善。</p>",
+          "search_text": "5.2\n服用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治\n身體部位 副作用 其他過敏反應 偶有過敏(皮膚發疹、搔癢症、舌炎、血管水腫) 1. 若有任何不適情況產生。 2. 連續服用本藥數日後，若症狀沒有改善。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6",
+          "parent_id": null,
+          "level": 1,
+          "number": "6",
+          "title": "包裝",
+          "title_html": "包裝",
+          "path": [
+            "包裝"
+          ],
+          "content_text": "12~1,000錠 塑膠瓶裝及鋁箔盒裝。",
+          "content_html": "<p>12~1,000錠 塑膠瓶裝及鋁箔盒裝。</p>",
+          "search_text": "6\n包裝\n12~1,000錠 塑膠瓶裝及鋁箔盒裝。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "7",
+          "parent_id": null,
+          "level": 1,
+          "number": "7",
+          "title": "儲存方式",
+          "title_html": "儲存方式",
+          "path": [
+            "儲存方式"
+          ],
+          "content_text": "本藥應儲存於25℃以下之乾燥緊密容器，避光貯存。",
+          "content_html": "<p>本藥應儲存於25℃以下之乾燥緊密容器，避光貯存。</p>",
+          "search_text": "7\n儲存方式\n本藥應儲存於25℃以下之乾燥緊密容器，避光貯存。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        }
+      ],
+      "full_text": "[作用] 本藥的主要成分Oxethazaine是一種作用於胃黏膜的局部麻醉劑，可以用於抑制分泌過多的胃酸、緩和胃部的過度緊張、並對於胃部平滑肌有抗痙攣作用，可以用來緩解胃痛。\n1\n成分\n1.1\n有效成分及含量\n每錠含Oxethazaine.............................................5mg。\n1.2\n其他成分(賦形劑)\nColloidal Silicon Dioxide、Magnesium Stearate、Microcrystalline Cellulose 200、Sodium Starch Glycolate、Starch 1500、Talc\n2\n用途(適應症)\n胃炎、腸炎、食道炎所伴隨之胃痛、胃酸過多、胃部不適或灼熱感。\n3\n使用上注意事項\n3.1\n有下列情形者，請勿使用\n曾因本藥成分引起過敏的人。\n3.2\n有下列情形者，使用前請洽醫師診治\n1. 12歲以下。 2. 孕婦、可能懷孕婦女及哺乳婦。\n3.3\n有下列情形者，使用前請先諮詢醫師藥師藥劑生\n65歲以上。\n3.4\n其他使用上注意事項\n1. 為防止兒童誤食請妥善保管。 2. 避免陽光直射。 3. 勿超過建議使用量。 4. 服用過量，有些病人可能會有眩暈昏厥，嗜睡的情形。 5. 應避免長期使用。 6. 服用本藥時要迅速吞服，應注意不要咬碎以免留在口內會有麻木感。\n4\n用法用量\n年齡 劑量 成人(12歲以上) 1次2錠，1天服用3~4次，或需要時服用，於每飯前15分鐘及就寢時服用之。 未滿12歲小孩 不建議使用。\n5\n警語\n5.1\n服用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生\n身體部位 副作用 消化系統 食慾不振、噁心、口渴、便秘、腹瀉。 精神神經系統 偶有頭痛、思睡、眩暈、無力感。\n5.2\n服用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治\n身體部位 副作用 其他過敏反應 偶有過敏(皮膚發疹、搔癢症、舌炎、血管水腫) 1. 若有任何不適情況產生。 2. 連續服用本藥數日後，若症狀沒有改善。\n6\n包裝\n12~1,000錠 塑膠瓶裝及鋁箔盒裝。\n7\n儲存方式\n本藥應儲存於25℃以下之乾燥緊密容器，避光貯存。",
+      "main_factories": [
+        {
+          "number": "1",
+          "name": "強生化學製藥廠股份有限公司",
+          "address": "新北市三重區三和路四段７７號2、3樓、79號1至6樓"
+        }
+      ],
+      "sub_factories": [],
+      "companies": [
+        {
+          "number": "1",
+          "name": "強生化學製藥廠股份有限公司",
+          "address": "新北市三重區三和路四段77號2、3樓、79號1至6樓"
+        }
+      ]
+    }
+  ]
+}

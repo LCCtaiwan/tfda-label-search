@@ -1,23 +1,24 @@
 {
   "schema_version": 1,
-  "retrieved_at": "2026-11-25T18:57:29.968531+00:00",
+  "retrieved_at": "2026-12-04T07:14:49.805618+00:00",
   "source": {
     "provider": "衛生福利部食品藥物管理署",
     "endpoint": "https://mcp.fda.gov.tw/Serv/Query.asmx/GetDrugDoc",
     "query": {
-      "license": "21000007",
+      "license": "",
       "s_code": "",
-      "startdate": "",
-      "enddate": ""
+      "startdate": "2026/09/16",
+      "enddate": "2026/09/16"
     }
   },
   "document_count": 1,
+  "invalid_xml_chars_removed": 0,
   "documents": [
     {
       "id": "衛署罕藥製字第000007號:2",
       "source_kind": "tfda_structured_insert",
       "license_no": "衛署罕藥製字第000007號",
-      "matched_license_code": "21000007",
+      "matched_license_code": "",
       "matched_nhi_code": "",
       "drug_name_zh": "鋅卡膠囊50毫克",
       "drug_name_en": "ZINCA CAPSULES 50MG",

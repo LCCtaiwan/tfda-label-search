@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "retrieved_at": "2026-12-02T14:40:18.914809+00:00",
+  "retrieved_at": "2026-12-04T05:00:09.291232+00:00",
   "source": {
     "provider": "衛生福利部食品藥物管理署",
     "endpoint": "https://mcp.fda.gov.tw/Serv/Query.asmx/GetDrugDoc",
     "query": {
-      "license": "02023645",
+      "license": "",
       "s_code": "",
-      "startdate": "",
-      "enddate": ""
+      "startdate": "2026/05/26",
+      "enddate": "2026/05/26"
     }
   },
   "document_count": 1,
@@ -18,7 +18,7 @@
       "id": "衛署藥輸字第023645號:2",
       "source_kind": "tfda_structured_insert",
       "license_no": "衛署藥輸字第023645號",
-      "matched_license_code": "02023645",
+      "matched_license_code": "",
       "matched_nhi_code": "",
       "drug_name_zh": "醫立妥乳膏１%",
       "drug_name_en": "ELIDEL 1% CREAM",

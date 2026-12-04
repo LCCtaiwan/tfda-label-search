@@ -1,23 +1,24 @@
 {
   "schema_version": 1,
-  "retrieved_at": "2026-11-25T18:58:37.730079+00:00",
+  "retrieved_at": "2026-12-04T06:01:31.190115+00:00",
   "source": {
     "provider": "衛生福利部食品藥物管理署",
     "endpoint": "https://mcp.fda.gov.tw/Serv/Query.asmx/GetDrugDoc",
     "query": {
-      "license": "10000491",
+      "license": "",
       "s_code": "",
-      "startdate": "",
-      "enddate": ""
+      "startdate": "2026/07/28",
+      "enddate": "2026/07/28"
     }
   },
   "document_count": 1,
+  "invalid_xml_chars_removed": 0,
   "documents": [
     {
       "id": "衛署菌疫輸字第000491號:2",
       "source_kind": "tfda_structured_insert",
       "license_no": "衛署菌疫輸字第000491號",
-      "matched_license_code": "10000491",
+      "matched_license_code": "",
       "matched_nhi_code": "",
       "drug_name_zh": "\"貝靈\" 血清蛋白注射液２０％",
       "drug_name_en": "HUMAN ALBUMIN 20%  \"BEHRING\"",

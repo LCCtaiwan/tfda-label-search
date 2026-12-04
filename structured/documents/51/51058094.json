@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "retrieved_at": "2026-12-02T14:52:42.631942+00:00",
+  "retrieved_at": "2026-12-04T05:14:16.974713+00:00",
   "source": {
     "provider": "衛生福利部食品藥物管理署",
     "endpoint": "https://mcp.fda.gov.tw/Serv/Query.asmx/GetDrugDoc",
     "query": {
-      "license": "51058094",
+      "license": "",
       "s_code": "",
-      "startdate": "",
-      "enddate": ""
+      "startdate": "2026/06/22",
+      "enddate": "2026/06/22"
     }
   },
   "document_count": 1,
@@ -18,7 +18,7 @@
       "id": "衛部藥製字第058094號:5",
       "source_kind": "tfda_structured_insert",
       "license_no": "衛部藥製字第058094號",
-      "matched_license_code": "51058094",
+      "matched_license_code": "",
       "matched_nhi_code": "",
       "drug_name_zh": "\"永信\"鉑瑞停注射液5毫克/毫升",
       "drug_name_en": "Folep Injection 5mg/ml \"Yung Shin\"",

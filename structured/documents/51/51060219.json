@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "retrieved_at": "2026-12-02T15:05:08.106051+00:00",
+  "retrieved_at": "2026-12-04T07:16:27.883930+00:00",
   "source": {
     "provider": "衛生福利部食品藥物管理署",
     "endpoint": "https://mcp.fda.gov.tw/Serv/Query.asmx/GetDrugDoc",
     "query": {
-      "license": "51060219",
+      "license": "",
       "s_code": "",
-      "startdate": "",
-      "enddate": ""
+      "startdate": "2026/09/17",
+      "enddate": "2026/09/17"
     }
   },
   "document_count": 1,
@@ -18,7 +18,7 @@
       "id": "衛部藥製字第060219號:2",
       "source_kind": "tfda_structured_insert",
       "license_no": "衛部藥製字第060219號",
-      "matched_license_code": "51060219",
+      "matched_license_code": "",
       "matched_nhi_code": "",
       "drug_name_zh": "惠必識膜衣錠300毫克",
       "drug_name_en": "VIPROOF Film Coated Tablets 300mg",

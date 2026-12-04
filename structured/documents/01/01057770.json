@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "retrieved_at": "2026-12-02T17:13:38.347275+00:00",
+  "retrieved_at": "2026-12-04T06:23:34.481433+00:00",
   "source": {
     "provider": "衛生福利部食品藥物管理署",
     "endpoint": "https://mcp.fda.gov.tw/Serv/Query.asmx/GetDrugDoc",
     "query": {
-      "license": "01057770",
+      "license": "",
       "s_code": "",
-      "startdate": "",
-      "enddate": ""
+      "startdate": "2026/08/12",
+      "enddate": "2026/08/12"
     }
   },
   "document_count": 1,
@@ -18,7 +18,7 @@
       "id": "衛署藥製字第057770號:2",
       "source_kind": "tfda_structured_insert",
       "license_no": "衛署藥製字第057770號",
-      "matched_license_code": "01057770",
+      "matched_license_code": "",
       "matched_nhi_code": "",
       "drug_name_zh": "帝舒滿定量噴霧劑",
       "drug_name_en": "Duasma HFA 200 (Budesonide 200mcg) Inhaler",

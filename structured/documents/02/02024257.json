@@ -1,0 +1,613 @@
+{
+  "schema_version": 1,
+  "retrieved_at": "2026-12-04T09:56:45.695995+00:00",
+  "source": {
+    "provider": "衛生福利部食品藥物管理署",
+    "endpoint": "https://mcp.fda.gov.tw/Serv/Query.asmx/GetDrugDoc",
+    "query": {
+      "license": "",
+      "s_code": "",
+      "startdate": "2026/11/23",
+      "enddate": "2026/11/23"
+    }
+  },
+  "document_count": 1,
+  "invalid_xml_chars_removed": 0,
+  "documents": [
+    {
+      "id": "衛署藥輸字第024257號:2",
+      "source_kind": "tfda_structured_insert",
+      "license_no": "衛署藥輸字第024257號",
+      "matched_license_code": "",
+      "matched_nhi_code": "",
+      "drug_name_zh": "益腹寧膠囊",
+      "drug_name_en": "INFLORAN CAPSULES",
+      "drug_category": "醫師藥師藥劑生指示藥品",
+      "display_category": "",
+      "version": "2",
+      "approved_at": "2026-11-23",
+      "characteristics": {
+        "html": "<p><span style=\"color:#231F20;font-family:標楷體;\">益腹寧含有兩種活性冷凍乾燥整腸活菌成份</span></p>",
+        "text": "益腹寧含有兩種活性冷凍乾燥整腸活菌成份"
+      },
+      "warning": {
+        "html": "",
+        "text": ""
+      },
+      "sections": [
+        {
+          "id": "1",
+          "parent_id": null,
+          "level": 1,
+          "number": "1",
+          "title": "成分",
+          "title_html": "成分",
+          "path": [
+            "成分"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "1\n成分",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.1",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.1",
+          "title": "有效成分及含量",
+          "title_html": "有效成分及含量",
+          "path": [
+            "成分",
+            "有效成分及含量"
+          ],
+          "content_text": "每粒250 毫克膠囊含凍晶活性成分 Bifidobacterium bifidum (150Xl0⁹cfu/g）---24 毫克（最少10億個以上cfu） Lactobacillus acidophilus (150Xl09 cfu/g)--24 毫克（最少10億個以上cfu）",
+          "content_html": "<p><span style=\"color:#231F20;font-family:標楷體;\">每粒250&nbsp;毫克膠囊含凍晶活性成分</span></p><p><span style=\"color:#050100;\">Bifidobacterium&nbsp;bifidum&nbsp;(150Xl0⁹cfu/g</span><span style=\"color:#050100;font-family:標楷體;\">）</span><span style=\"color:#050100;\">---24&nbsp;</span><span style=\"color:#050100;font-family:標楷體;\">毫克（最少10億個以上cfu）</span></p><p><span style=\"color:#050100;\">Lactobacillus&nbsp;acidophilus&nbsp;(150Xl09&nbsp;cfu/g)--24&nbsp;</span><span style=\"color:#050100;font-family:標楷體;\">毫克（最少10億個以上cfu）</span></p>",
+          "search_text": "1.1\n有效成分及含量\n每粒250 毫克膠囊含凍晶活性成分 Bifidobacterium bifidum (150Xl0⁹cfu/g）---24 毫克（最少10億個以上cfu） Lactobacillus acidophilus (150Xl09 cfu/g)--24 毫克（最少10億個以上cfu）",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.2",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.2",
+          "title": "其他成分(賦形劑)",
+          "title_html": "其他成分(賦形劑)",
+          "path": [
+            "成分",
+            "其他成分(賦形劑)"
+          ],
+          "content_text": "蔗糖、檸檬酸鈉、硬脂酸鎂、磷酸氫二鉀、單水乳糖、明膠 二氧化鈦（E171)、erythrosine(E127)、indigotine(E132)、quinolin yellow(E104)",
+          "content_html": "<p><span style=\"color:#231F20;font-family:標楷體;\">蔗糖、檸檬酸鈉、硬脂酸鎂、磷酸氫二鉀、單水乳糖、明膠 二氧化鈦（E171)、erythrosine(E127)、indigotine(E132)、quinolin&nbsp;yellow(E104)</span></p>",
+          "search_text": "1.2\n其他成分(賦形劑)\n蔗糖、檸檬酸鈉、硬脂酸鎂、磷酸氫二鉀、單水乳糖、明膠 二氧化鈦（E171)、erythrosine(E127)、indigotine(E132)、quinolin yellow(E104)",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "2",
+          "parent_id": null,
+          "level": 1,
+          "number": "2",
+          "title": "用途(適應症)",
+          "title_html": "用途(適應症)",
+          "path": [
+            "用途(適應症)"
+          ],
+          "content_text": "緩解輕度腹瀉、腹痛及便秘、整腸（調整排便）、軟便",
+          "content_html": "<p><span style=\"color:#231F20;font-family:標楷體;\">緩解輕度腹瀉、腹痛及便秘、整腸（調整排便）、軟便</span></p>",
+          "search_text": "2\n用途(適應症)\n緩解輕度腹瀉、腹痛及便秘、整腸（調整排便）、軟便",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3",
+          "parent_id": null,
+          "level": 1,
+          "number": "3",
+          "title": "使用上注意事項",
+          "title_html": "使用上注意事項",
+          "path": [
+            "使用上注意事項"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3\n使用上注意事項",
+          "images": [],
+          "style": {
+            "border": true,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.1",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.1",
+          "title": "有下列情形者，請勿使用",
+          "title_html": "有下列情形者，請勿使用",
+          "path": [
+            "使用上注意事項",
+            "有下列情形者，請勿使用"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.1\n有下列情形者，請勿使用",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.1.1",
+          "parent_id": "3.1",
+          "level": 3,
+          "number": "3.1.1",
+          "title": "曾因本藥成分引起過敏的人",
+          "title_html": "曾因本藥成分引起過敏的人",
+          "path": [
+            "使用上注意事項",
+            "有下列情形者，請勿使用",
+            "曾因本藥成分引起過敏的人"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.1.1\n曾因本藥成分引起過敏的人",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.1.2",
+          "parent_id": "3.1",
+          "level": 3,
+          "number": "3.1.2",
+          "title": "對牛乳或乳製品耐受度低的人",
+          "title_html": "對牛乳或乳製品耐受度低的人",
+          "path": [
+            "使用上注意事項",
+            "有下列情形者，請勿使用",
+            "對牛乳或乳製品耐受度低的人"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.1.2\n對牛乳或乳製品耐受度低的人",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.2",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.2",
+          "title": "有下列情形者，使用前請洽醫師診治",
+          "title_html": "有下列情形者，使用前請洽醫師診治",
+          "path": [
+            "使用上注意事項",
+            "有下列情形者，使用前請洽醫師診治"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.2\n有下列情形者，使用前請洽醫師診治",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.2.1",
+          "parent_id": "3.2",
+          "level": 3,
+          "number": "3.2.1",
+          "title": "3歲以下",
+          "title_html": "3歲以下",
+          "path": [
+            "使用上注意事項",
+            "有下列情形者，使用前請洽醫師診治",
+            "3歲以下"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.2.1\n3歲以下",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.3",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.3",
+          "title": "有下列情形者，使用前請先諮詢醫師藥師藥劑生",
+          "title_html": "有下列情形者，使用前請先諮詢醫師藥師藥劑生",
+          "path": [
+            "使用上注意事項",
+            "有下列情形者，使用前請先諮詢醫師藥師藥劑生"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.3\n有下列情形者，使用前請先諮詢醫師藥師藥劑生",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.3.1",
+          "parent_id": "3.3",
+          "level": 3,
+          "number": "3.3.1",
+          "title": "孕婦、可能懷孕婦女及哺乳婦。",
+          "title_html": "孕婦、可能懷孕婦女及哺乳婦。",
+          "path": [
+            "使用上注意事項",
+            "有下列情形者，使用前請先諮詢醫師藥師藥劑生",
+            "孕婦、可能懷孕婦女及哺乳婦。"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.3.1\n孕婦、可能懷孕婦女及哺乳婦。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.4",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.4",
+          "title": "其他使用上注意事項",
+          "title_html": "其他使用上注意事項",
+          "path": [
+            "使用上注意事項",
+            "其他使用上注意事項"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.4\n其他使用上注意事項",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.4.1",
+          "parent_id": "3.4",
+          "level": 3,
+          "number": "3.4.1",
+          "title": "需冷藏於2-8度，以保持一定活性，在室溫25度下可維持至少一個月活性",
+          "title_html": "需冷藏於2-8度，以保持一定活性，在室溫25度下可維持至少一個月活性",
+          "path": [
+            "使用上注意事項",
+            "其他使用上注意事項",
+            "需冷藏於2-8度，以保持一定活性，在室溫25度下可維持至少一個月活性"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.4.1\n需冷藏於2-8度，以保持一定活性，在室溫25度下可維持至少一個月活性",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.4.2",
+          "parent_id": "3.4",
+          "level": 3,
+          "number": "3.4.2",
+          "title": "為防止兒童誤食請妥善保管",
+          "title_html": "為防止兒童誤食請妥善保管",
+          "path": [
+            "使用上注意事項",
+            "其他使用上注意事項",
+            "為防止兒童誤食請妥善保管"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.4.2\n為防止兒童誤食請妥善保管",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.4.3",
+          "parent_id": "3.4",
+          "level": 3,
+          "number": "3.4.3",
+          "title": "避免陽光直射",
+          "title_html": "避免陽光直射",
+          "path": [
+            "使用上注意事項",
+            "其他使用上注意事項",
+            "避免陽光直射"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.4.3\n避免陽光直射",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.4.4",
+          "parent_id": "3.4",
+          "level": 3,
+          "number": "3.4.4",
+          "title": "勿超過建議使用量",
+          "title_html": "勿超過建議使用量",
+          "path": [
+            "使用上注意事項",
+            "其他使用上注意事項",
+            "勿超過建議使用量"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.4.4\n勿超過建議使用量",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.4.5",
+          "parent_id": "3.4",
+          "level": 3,
+          "number": "3.4.5",
+          "title": "有發燒症狀時，使用不得超過48小時",
+          "title_html": "有發燒症狀時，使用不得超過48小時",
+          "path": [
+            "使用上注意事項",
+            "其他使用上注意事項",
+            "有發燒症狀時，使用不得超過48小時"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.4.5\n有發燒症狀時，使用不得超過48小時",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "4",
+          "parent_id": null,
+          "level": 1,
+          "number": "4",
+          "title": "用法用量",
+          "title_html": "用法用量",
+          "path": [
+            "用法用量"
+          ],
+          "content_text": "成人一次一顆，一天3至4次;或需要時服用;或依醫師建議使用 年齡 劑量 成人及12歲以上 一天3~4次，或需要時服用 6 歲以上未滿 12 歲 適用成人劑量之1/2 3 歲以上未滿6 歲 適用成人劑量之1/4 3 歲以下 請洽醫師診治",
+          "content_html": "<p><span style=\"color:#231F20;font-family:標楷體;\">成人一次一顆，一天3至4次;或需要時服用;或依醫師建議使用</span></p><figure class=\"table\"><table><tbody><tr><th style=\"border: 1pt solid rgb(35, 31, 32); height: 9.1pt; padding: 0cm; vertical-align: top; width: 93.4pt; font-weight: normal; text-align: left;\" scope=\"col\"><p style=\"margin-left:.8pt;\"><span style=\"color:#050100;font-family:標楷體;\">年齡</span></p></th><th style=\"border-style: solid solid solid none; border-color: rgb(35, 31, 32); border-width: 1pt; height: 9.1pt; padding: 0cm; vertical-align: top; width: 155.95pt; font-weight: normal; text-align: left;\" scope=\"col\"><p style=\"margin-left:1.0pt;\"><span style=\"color:#050100;font-family:標楷體;\">劑量</span></p></th></tr><tr><td style=\"border-bottom-style:solid;border-color:#231F20;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;height:9.1pt;padding:0cm;vertical-align:top;width:93.4pt;\"><p style=\"margin-left:.8pt;\"><span style=\"color:#050100;font-family:標楷體;\">成人及12歲以上</span></p></td><td style=\"border-bottom:1.0pt solid #231F20;border-left-style:none;border-right:1.0pt solid #231F20;border-top-style:none;height:9.1pt;padding:0cm;vertical-align:top;width:155.95pt;\"><p style=\"margin-left:1.0pt;\"><span style=\"color:#050100;font-family:標楷體;\">一天3~4次，或需要時服用</span></p></td></tr><tr><td style=\"border-bottom-style:solid;border-color:#231F20;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;height:9.35pt;padding:0cm;vertical-align:top;width:93.4pt;\"><p style=\"margin-left:.8pt;\"><span style=\"color:#050100;font-family:標楷體;\">6&nbsp;歲以上未滿&nbsp;12&nbsp;歲</span></p></td><td style=\"border-bottom:1.0pt solid #231F20;border-left-style:none;border-right:1.0pt solid #231F20;border-top-style:none;height:9.35pt;padding:0cm;vertical-align:top;width:155.95pt;\"><p style=\"margin-left:1.0pt;\"><span style=\"color:#050100;font-family:標楷體;\">適用成人劑量之1/2</span></p></td></tr><tr><td style=\"border-bottom-style:solid;border-color:#231F20;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;height:9.1pt;padding:0cm;vertical-align:top;width:93.4pt;\"><p style=\"margin-left:.8pt;\"><span style=\"color:#050100;font-family:標楷體;\">3&nbsp;歲以上未滿6&nbsp;歲</span></p></td><td style=\"border-bottom:1.0pt solid #231F20;border-left-style:none;border-right:1.0pt solid #231F20;border-top-style:none;height:9.1pt;padding:0cm;vertical-align:top;width:155.95pt;\"><p style=\"margin-left:1.0pt;\"><span style=\"color:#050100;font-family:標楷體;\">適用成人劑量之1/4</span></p></td></tr><tr><td style=\"border-bottom-style:solid;border-color:#231F20;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;height:9.35pt;padding:0cm;vertical-align:top;width:93.4pt;\"><p style=\"margin-left:.8pt;\"><span style=\"color:#050100;font-family:標楷體;\">3&nbsp;歲以下</span></p></td><td style=\"border-bottom:1.0pt solid #231F20;border-left-style:none;border-right:1.0pt solid #231F20;border-top-style:none;height:9.35pt;padding:0cm;vertical-align:top;width:155.95pt;\"><p style=\"margin-left:1.0pt;\"><span style=\"color:#050100;font-family:標楷體;\">請洽醫師診治</span></p></td></tr></tbody></table></figure>",
+          "search_text": "4\n用法用量\n成人一次一顆，一天3至4次;或需要時服用;或依醫師建議使用 年齡 劑量 成人及12歲以上 一天3~4次，或需要時服用 6 歲以上未滿 12 歲 適用成人劑量之1/2 3 歲以上未滿6 歲 適用成人劑量之1/4 3 歲以下 請洽醫師診治",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5",
+          "parent_id": null,
+          "level": 1,
+          "number": "5",
+          "title": "警語",
+          "title_html": "警語",
+          "path": [
+            "警語"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "5\n警語",
+          "images": [],
+          "style": {
+            "border": true,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.1",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.1",
+          "title": "服用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生",
+          "title_html": "服用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生",
+          "path": [
+            "警語",
+            "服用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生"
+          ],
+          "content_text": "身體部位 副作用 胃腸道 偶有脹氣",
+          "content_html": "<figure class=\"table\"><table><tbody><tr><th style=\"border: 1pt solid rgb(35, 31, 32); height: 9.05pt; padding: 0cm; vertical-align: top; width: 94.4pt; font-weight: normal; text-align: left;\" scope=\"col\"><p style=\"margin-left:.8pt;\"><span style=\"color:#050100;font-family:標楷體;\">身體部位</span></p></th><th style=\"border-style: solid solid solid none; border-color: rgb(35, 31, 32); border-width: 1pt; height: 9.05pt; padding: 0cm; vertical-align: top; width: 98.75pt; font-weight: normal; text-align: left;\" scope=\"col\"><p style=\"margin-left:2.5pt;\"><span style=\"color:#050100;font-family:標楷體;\">副作用</span></p></th></tr><tr><td style=\"border-bottom-style:solid;border-color:#231F20;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;height:9.95pt;padding:0cm;vertical-align:top;width:94.4pt;\"><p style=\"margin-left:.8pt;\"><span style=\"color:#050100;font-family:標楷體;\">胃腸道</span></p></td><td style=\"border-bottom:1.0pt solid #231F20;border-left-style:none;border-right:1.0pt solid #231F20;border-top-style:none;height:9.95pt;padding:0cm;vertical-align:top;width:98.75pt;\"><p style=\"margin-left:2.25pt;\"><span style=\"color:#050100;font-family:標楷體;\">偶有脹氣</span></p></td></tr></tbody></table></figure>",
+          "search_text": "5.1\n服用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生\n身體部位 副作用 胃腸道 偶有脹氣",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.2",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.2",
+          "title": "服用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治",
+          "title_html": "服用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治",
+          "path": [
+            "警語",
+            "服用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "5.2\n服用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.2.1",
+          "parent_id": "5.2",
+          "level": 3,
+          "number": "5.2.1",
+          "title": "若有任何不適情況產生",
+          "title_html": "若有任何不適情況產生",
+          "path": [
+            "警語",
+            "服用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治",
+            "若有任何不適情況產生"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "5.2.1\n若有任何不適情況產生",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.2.2",
+          "parent_id": "5.2",
+          "level": 3,
+          "number": "5.2.2",
+          "title": "連續服用本藥數日後，若症狀沒有改善",
+          "title_html": "連續服用本藥數日後，若症狀沒有改善",
+          "path": [
+            "警語",
+            "服用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治",
+            "連續服用本藥數日後，若症狀沒有改善"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "5.2.2\n連續服用本藥數日後，若症狀沒有改善",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6",
+          "parent_id": null,
+          "level": 1,
+          "number": "6",
+          "title": "包裝",
+          "title_html": "包裝",
+          "path": [
+            "包裝"
+          ],
+          "content_text": "一盒20顆 ;內有兩片PTP鋁箔 ，每片10顆",
+          "content_html": "<p><span style=\"color:#231F20;font-family:標楷體;\">一盒20顆&nbsp;;內有兩片PTP鋁箔&nbsp;，每片10顆</span></p>",
+          "search_text": "6\n包裝\n一盒20顆 ;內有兩片PTP鋁箔 ，每片10顆",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "7",
+          "parent_id": null,
+          "level": 1,
+          "number": "7",
+          "title": "儲存方式",
+          "title_html": "儲存方式",
+          "path": [
+            "儲存方式"
+          ],
+          "content_text": "﻿需冷藏於2-8度，以保持一定活性，在室溫25度下可維持至少一個月活性",
+          "content_html": "<p><span style=\"color:#231F20;font-family:標楷體;\">﻿需冷藏於2-8度，以保持一定活性，在室溫25度下可維持至少一個月活性</span></p>",
+          "search_text": "7\n儲存方式\n﻿需冷藏於2-8度，以保持一定活性，在室溫25度下可維持至少一個月活性",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        }
+      ],
+      "full_text": "益腹寧含有兩種活性冷凍乾燥整腸活菌成份\n1\n成分\n1.1\n有效成分及含量\n每粒250 毫克膠囊含凍晶活性成分 Bifidobacterium bifidum (150Xl0⁹cfu/g）---24 毫克（最少10億個以上cfu） Lactobacillus acidophilus (150Xl09 cfu/g)--24 毫克（最少10億個以上cfu）\n1.2\n其他成分(賦形劑)\n蔗糖、檸檬酸鈉、硬脂酸鎂、磷酸氫二鉀、單水乳糖、明膠 二氧化鈦（E171)、erythrosine(E127)、indigotine(E132)、quinolin yellow(E104)\n2\n用途(適應症)\n緩解輕度腹瀉、腹痛及便秘、整腸（調整排便）、軟便\n3\n使用上注意事項\n3.1\n有下列情形者，請勿使用\n3.1.1\n曾因本藥成分引起過敏的人\n3.1.2\n對牛乳或乳製品耐受度低的人\n3.2\n有下列情形者，使用前請洽醫師診治\n3.2.1\n3歲以下\n3.3\n有下列情形者，使用前請先諮詢醫師藥師藥劑生\n3.3.1\n孕婦、可能懷孕婦女及哺乳婦。\n3.4\n其他使用上注意事項\n3.4.1\n需冷藏於2-8度，以保持一定活性，在室溫25度下可維持至少一個月活性\n3.4.2\n為防止兒童誤食請妥善保管\n3.4.3\n避免陽光直射\n3.4.4\n勿超過建議使用量\n3.4.5\n有發燒症狀時，使用不得超過48小時\n4\n用法用量\n成人一次一顆，一天3至4次;或需要時服用;或依醫師建議使用 年齡 劑量 成人及12歲以上 一天3~4次，或需要時服用 6 歲以上未滿 12 歲 適用成人劑量之1/2 3 歲以上未滿6 歲 適用成人劑量之1/4 3 歲以下 請洽醫師診治\n5\n警語\n5.1\n服用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生\n身體部位 副作用 胃腸道 偶有脹氣\n5.2\n服用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治\n5.2.1\n若有任何不適情況產生\n5.2.2\n連續服用本藥數日後，若症狀沒有改善\n6\n包裝\n一盒20顆 ;內有兩片PTP鋁箔 ，每片10顆\n7\n儲存方式\n﻿需冷藏於2-8度，以保持一定活性，在室溫25度下可維持至少一個月活性",
+      "main_factories": [
+        {
+          "number": "1",
+          "name": "LABORATORIO FARMACEUTICO S.I.T  S.R.L",
+          "address": "VIA CAVOUR 70, 27035 MEDE (PV), ITALY"
+        }
+      ],
+      "sub_factories": [
+        {
+          "number": "1",
+          "name": "瑪里士實業有限公司",
+          "address": "臺北市內湖區舊宗路二段121巷30號2樓、32號2樓及2樓之1"
+        }
+      ],
+      "companies": [
+        {
+          "number": "1",
+          "name": "瑪里士實業有限公司",
+          "address": "臺北市松山區八德路三段219號8樓、11樓"
+        }
+      ]
+    }
+  ]
+}

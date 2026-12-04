@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "retrieved_at": "2026-12-02T12:36:39.098831+00:00",
+  "retrieved_at": "2026-12-04T05:19:56.701452+00:00",
   "source": {
     "provider": "衛生福利部食品藥物管理署",
     "endpoint": "https://mcp.fda.gov.tw/Serv/Query.asmx/GetDrugDoc",
     "query": {
-      "license": "01023492",
+      "license": "",
       "s_code": "",
-      "startdate": "",
-      "enddate": ""
+      "startdate": "2026/06/30",
+      "enddate": "2026/06/30"
     }
   },
   "document_count": 1,
@@ -18,7 +18,7 @@
       "id": "衛署藥製字第023492號:5",
       "source_kind": "tfda_structured_insert",
       "license_no": "衛署藥製字第023492號",
-      "matched_license_code": "01023492",
+      "matched_license_code": "",
       "matched_nhi_code": "",
       "drug_name_zh": "\"東洲\" 力維命Ｂ１２注射液（羥鈷胺）",
       "drug_name_en": "DEPO-B12 INJECTION  \"ORIENTAL\" (HYDROXOCOBALAMIN)",

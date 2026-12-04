@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "retrieved_at": "2026-12-02T13:16:54.131747+00:00",
+  "retrieved_at": "2026-12-04T04:53:00.987887+00:00",
   "source": {
     "provider": "衛生福利部食品藥物管理署",
     "endpoint": "https://mcp.fda.gov.tw/Serv/Query.asmx/GetDrugDoc",
     "query": {
-      "license": "01037093",
+      "license": "",
       "s_code": "",
-      "startdate": "",
-      "enddate": ""
+      "startdate": "2026/05/07",
+      "enddate": "2026/05/07"
     }
   },
   "document_count": 1,
@@ -18,7 +18,7 @@
       "id": "衛署藥製字第037093號:2",
       "source_kind": "tfda_structured_insert",
       "license_no": "衛署藥製字第037093號",
-      "matched_license_code": "01037093",
+      "matched_license_code": "",
       "matched_nhi_code": "",
       "drug_name_zh": "樂無痘除痘水10毫克/毫升（克林達黴素）",
       "drug_name_en": "Easy Acne Solution 10mg/mL (Clindamycin)",

@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "retrieved_at": "2026-12-02T17:24:12.417662+00:00",
+  "retrieved_at": "2026-12-04T05:00:31.897973+00:00",
   "source": {
     "provider": "衛生福利部食品藥物管理署",
     "endpoint": "https://mcp.fda.gov.tw/Serv/Query.asmx/GetDrugDoc",
     "query": {
-      "license": "03012783",
+      "license": "",
       "s_code": "",
-      "startdate": "",
-      "enddate": ""
+      "startdate": "2026/05/27",
+      "enddate": "2026/05/27"
     }
   },
   "document_count": 1,
@@ -18,7 +18,7 @@
       "id": "衛署成製字第012783號:2",
       "source_kind": "tfda_structured_insert",
       "license_no": "衛署成製字第012783號",
-      "matched_license_code": "03012783",
+      "matched_license_code": "",
       "matched_nhi_code": "",
       "drug_name_zh": "\"健康\" 消毒酒精溶液",
       "drug_name_en": "Anti-Bacterial Alcohol Solution \"Health\"",

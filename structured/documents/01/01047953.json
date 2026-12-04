@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "retrieved_at": "2026-12-02T13:56:31.943612+00:00",
+  "retrieved_at": "2026-12-04T06:56:30.633080+00:00",
   "source": {
     "provider": "衛生福利部食品藥物管理署",
     "endpoint": "https://mcp.fda.gov.tw/Serv/Query.asmx/GetDrugDoc",
     "query": {
-      "license": "01047953",
+      "license": "",
       "s_code": "",
-      "startdate": "",
-      "enddate": ""
+      "startdate": "2026/09/03",
+      "enddate": "2026/09/03"
     }
   },
   "document_count": 1,
@@ -18,7 +18,7 @@
       "id": "衛署藥製字第047953號:3",
       "source_kind": "tfda_structured_insert",
       "license_no": "衛署藥製字第047953號",
-      "matched_license_code": "01047953",
+      "matched_license_code": "",
       "matched_nhi_code": "",
       "drug_name_zh": "\"永勝\" 喜洛緩釋微粒膠囊",
       "drug_name_en": "Hiros S.R.M. Capsules \"EVEREST\"",

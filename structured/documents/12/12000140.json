@@ -1,30 +1,31 @@
 {
   "schema_version": 1,
-  "retrieved_at": "2026-11-25T18:45:15.863782+00:00",
+  "retrieved_at": "2026-12-04T10:00:25.720923+00:00",
   "source": {
     "provider": "衛生福利部食品藥物管理署",
     "endpoint": "https://mcp.fda.gov.tw/Serv/Query.asmx/GetDrugDoc",
     "query": {
-      "license": "12000140",
+      "license": "",
       "s_code": "",
-      "startdate": "",
-      "enddate": ""
+      "startdate": "2026/11/26",
+      "enddate": "2026/11/26"
     }
   },
   "document_count": 1,
+  "invalid_xml_chars_removed": 0,
   "documents": [
     {
-      "id": "內衛藥製字第000140號:2",
+      "id": "內衛藥製字第000140號:3",
       "source_kind": "tfda_structured_insert",
       "license_no": "內衛藥製字第000140號",
-      "matched_license_code": "12000140",
+      "matched_license_code": "",
       "matched_nhi_code": "",
       "drug_name_zh": "\"強生\" 易克痛膜衣錠",
       "drug_name_en": "ERGOTON FILM COATED TABLETS \"JOHNSON\"",
       "drug_category": "須由醫師處方使用",
       "display_category": "",
-      "version": "2",
-      "approved_at": "2024-08-28",
+      "version": "3",
+      "approved_at": "2026-11-26",
       "characteristics": {
         "html": "",
         "text": ""
@@ -86,9 +87,9 @@
             "性狀",
             "賦形劑"
           ],
-          "content_text": "Corn Starch、Hydroxypropyl Cellulosel、Hydroxypropyl Methylcellulose、Magnesium Stearate、Silicon Dioxide、Sodium Starch Glycolate、Sunset Yellow FCF Aluminum Lake、Talc、Tartrazine Aluminum Lake、Titanium Dioxide、Alcohol 95%、Water Purified",
-          "content_html": "<p>Corn Starch、Hydroxypropyl Cellulosel、Hydroxypropyl Methylcellulose、Magnesium Stearate、Silicon Dioxide、Sodium Starch Glycolate、Sunset Yellow FCF Aluminum Lake、Talc、Tartrazine Aluminum Lake、Titanium Dioxide、Alcohol 95%、Water Purified</p>",
-          "search_text": "1.2\n賦形劑\nCorn Starch、Hydroxypropyl Cellulosel、Hydroxypropyl Methylcellulose、Magnesium Stearate、Silicon Dioxide、Sodium Starch Glycolate、Sunset Yellow FCF Aluminum Lake、Talc、Tartrazine Aluminum Lake、Titanium Dioxide、Alcohol 95%、Water Purified",
+          "content_text": "Corn Starch、Hydroxypropyl Cellulose L、Hydroxypropyl Methylcellulose、Magnesium Stearate、Silicon Dioxide、Sodium Starch Glycolate、Sunset Yellow FCF Aluminum Lake、Talc、Tartrazine Aluminum Lake、Titanium Dioxide、Alcohol 95%、Water Purified",
+          "content_html": "<p>Corn Starch、Hydroxypropyl Cellulose L、Hydroxypropyl Methylcellulose、Magnesium Stearate、Silicon Dioxide、Sodium Starch Glycolate、Sunset Yellow FCF Aluminum Lake、Talc、Tartrazine Aluminum Lake、Titanium Dioxide、Alcohol 95%、Water Purified</p>",
+          "search_text": "1.2\n賦形劑\nCorn Starch、Hydroxypropyl Cellulose L、Hydroxypropyl Methylcellulose、Magnesium Stearate、Silicon Dioxide、Sodium Starch Glycolate、Sunset Yellow FCF Aluminum Lake、Talc、Tartrazine Aluminum Lake、Titanium Dioxide、Alcohol 95%、Water Purified",
           "images": [],
           "style": {
             "border": false,
@@ -1112,7 +1113,7 @@
           }
         }
       ],
-      "full_text": "合併使用Ergotamine Tartrate及強效CYP3A4抑制劑，如ceritinib、cobicistat、protease inhibitor（如ritonavir）、azole類抗黴菌藥（如itraconazole、posaconazole、voriconazole）、巨環類抗生素（如erythromycin、clarithromycin）可能會引起罕見但嚴重，甚至危及生命之顱部及/或周邊缺血，故不應合併Ergotamine Tartrate及強效CYP3A4抑制劑使用。\n1\n性狀\n1.1\n有效成分及含量\nErgotamine Tartrate…………………………1 mg Caffeine………….……………………….100 mg\n1.2\n賦形劑\nCorn Starch、Hydroxypropyl Cellulosel、Hydroxypropyl Methylcellulose、Magnesium Stearate、Silicon Dioxide、Sodium Starch Glycolate、Sunset Yellow FCF Aluminum Lake、Talc、Tartrazine Aluminum Lake、Titanium Dioxide、Alcohol 95%、Water Purified\n1.3\n劑型\n膜衣錠。\n1.4\n藥品外觀\n黃色圓形膜衣劑，一面有m形刻痕。\n2\n適應症\n血管性頭痛，如偏頭痛、組織胺性頭痛。\n3\n用法及用量\n3.1\n用法用量\n通常成人1次2錠，以後每隔半小時服用1錠，但服用總量一日最多不可超過6錠。 本藥須由醫師處方使用。\n3.2\n調製方式\n3.3\n特殊族群用法用量\n4\n禁忌\n4.1\n末梢血管障礙、閉塞性血管障礙、狹心症、冠動脈硬化症及嚴重高血壓患者。\n4.2\n肝臟及腎機能障礙患者。\n4.3\n敗血症患者。\n4.4\n綠內障患者。\n4.5\n孕婦及可能懷孕之婦女。\n4.6\n授乳婦。\n4.7\n對本劑或麥角Alkaloid（Ergotamine等）有過敏性之既往病歷患者。\n5\n警語及注意事項\n5.1\n警語/注意事項\n5.1.1 適用上之注意：原則上成人1日之最大服用量為6錠，1星期之最大服用量不可超過10錠。 5.1.2 強效CYP3A4抑制劑 5.1.2.1 合併使Ergotamine Tartrate及強效CYP3A4抑制劑可能會引起罕見但嚴重，甚至危及生命之顱部及/或周邊缺血，強效CYP3A4抑制劑包含如ceritinib、cobicistat、protease inhibitor（如ritonavir）、azole類抗黴菌藥（如itraconazole、posaconazole、voriconazole）、巨環類抗生素（如erythromycin、clarithromycin）。 5.1.2.2 CYP3A4抑制劑將增加Ergotamine Tartrate之血中濃度，提升血管攣縮以致顱部及/或周邊缺血之風險。\n5.2\n藥物濫用及依賴性\n5.3\n操作機械能力\n5.4\n實驗室檢測\n5.5\n其他注意事項\n6\n特殊族群注意事項\n6.1\n懷孕\n6.1.1 因Ergotamine Tartrate具有子宮收縮作用，故孕婦或可能懷孕之婦女切勿使用。\n6.2\n哺乳\n6.2.1 因Ergotamine Tartrate會在人體母乳中移行，故授乳中之婦女切勿使用。\n6.3\n有生育能力的女性與男性\n6.4\n小兒\n6.5\n老年人\n6.6\n肝功能不全\n6.7\n腎功能不全\n6.8\n其他族群\n6.8.1 心臟機能障礙患者應慎重投與。\n7\n交互作用\n7.1 與Propranolol或Triacetyloleandomycin併用時會增強末梢血管收縮作用，此種藥劑使用中之患者應慎重投與。 7.2 CYP3A4抑制劑 強效CYP3A4抑制劑將增加Ergotamine Tartrate之血中濃度，提升血管攣縮以致顱部及/或周邊缺血之風險。本品與中效CYP3A4抑制劑合併使用亦具有導致血管攣縮之潛在風險，當處方Ergotamine Tartrate時，處方者應考量合併用藥對於CYPSA4酵素之影響。\n8\n副作用/不良反應\n8.1\n臨床重要副作用/不良反應\n8.1.1 過敏症：局部性浮腫、搔癢感，偶有發疹現象發生，如有發生應即停止使用。 8.1.2 循環器：心悸亢進、徐脈、Cyanosis、胸部不快感等。 8.1.3 精神神經系：不眠、不安、振顫、偶有眩暈等症狀發生。 8.1.4 運動器：知覺異常（四肢麻木）、四肢肌痛、四肢脫力感等症狀，若有四肢末端刺痛感時，應即停用。 8.1.5 消化器：噁心、嘔吐、下痢等症狀。 8.1.6 長期投與：長期投與會引起血管過度收縮及動脈內膜炎，應小心觀察，慎重投與，又長期投與後立即停藥時偶有頭痛禁斷症狀發生。 8.1.7 其他：瞳孔縮小或放大。\n8.2\n臨床試驗經驗\n8.3\n上市後經驗\n9\n過量\n目前尚無資訊。\n10\n藥理特性\n10.1\n作用機轉\n10.1.1 Ergotamine Tartrate對於偏頭痛發作時頭蓋血管之擴張及緊張之喪失具有血管緊張作用而解除頭痛，Caffeine可促進Ergotamine Tartrate在腸管之吸收，同時可加強Ergotamine之頭痛緩解作用。 10.1.2 發現發作之前驅症狀時即刻服用本劑可獲優良的治療效果。\n10.2\n藥效藥理特性\nErgotamine Tartrate之主要作用係具有末梢血管收縮作用使血壓上昇，並直接作用於子宮平滑肌使其收縮而增強緊張度，Caffeine單劑係作用於中樞神經而具有精神賦活作用以及機能促進及利尿等作用，但在本劑中則幾乎不顯現出此等作用。\n10.3\n臨床前安全性資料\n目前尚無資訊。\n11\n藥物動力學特性\n目前尚無資訊。\n12\n臨床試驗資料\n目前尚無資訊。\n13\n包裝及儲存\n13.1\n包裝\n12 ~ 1,000錠 塑膠瓶裝。\n13.2\n效期\n如外包裝所示。\n13.3\n儲存條件\n本藥應儲存於25℃以下之乾燥緊密容器，避光貯存。\n13.4\n儲存注意事項\n14\n病人使用須知\n15\n其他",
+      "full_text": "合併使用Ergotamine Tartrate及強效CYP3A4抑制劑，如ceritinib、cobicistat、protease inhibitor（如ritonavir）、azole類抗黴菌藥（如itraconazole、posaconazole、voriconazole）、巨環類抗生素（如erythromycin、clarithromycin）可能會引起罕見但嚴重，甚至危及生命之顱部及/或周邊缺血，故不應合併Ergotamine Tartrate及強效CYP3A4抑制劑使用。\n1\n性狀\n1.1\n有效成分及含量\nErgotamine Tartrate…………………………1 mg Caffeine………….……………………….100 mg\n1.2\n賦形劑\nCorn Starch、Hydroxypropyl Cellulose L、Hydroxypropyl Methylcellulose、Magnesium Stearate、Silicon Dioxide、Sodium Starch Glycolate、Sunset Yellow FCF Aluminum Lake、Talc、Tartrazine Aluminum Lake、Titanium Dioxide、Alcohol 95%、Water Purified\n1.3\n劑型\n膜衣錠。\n1.4\n藥品外觀\n黃色圓形膜衣劑，一面有m形刻痕。\n2\n適應症\n血管性頭痛，如偏頭痛、組織胺性頭痛。\n3\n用法及用量\n3.1\n用法用量\n通常成人1次2錠，以後每隔半小時服用1錠，但服用總量一日最多不可超過6錠。 本藥須由醫師處方使用。\n3.2\n調製方式\n3.3\n特殊族群用法用量\n4\n禁忌\n4.1\n末梢血管障礙、閉塞性血管障礙、狹心症、冠動脈硬化症及嚴重高血壓患者。\n4.2\n肝臟及腎機能障礙患者。\n4.3\n敗血症患者。\n4.4\n綠內障患者。\n4.5\n孕婦及可能懷孕之婦女。\n4.6\n授乳婦。\n4.7\n對本劑或麥角Alkaloid（Ergotamine等）有過敏性之既往病歷患者。\n5\n警語及注意事項\n5.1\n警語/注意事項\n5.1.1 適用上之注意：原則上成人1日之最大服用量為6錠，1星期之最大服用量不可超過10錠。 5.1.2 強效CYP3A4抑制劑 5.1.2.1 合併使Ergotamine Tartrate及強效CYP3A4抑制劑可能會引起罕見但嚴重，甚至危及生命之顱部及/或周邊缺血，強效CYP3A4抑制劑包含如ceritinib、cobicistat、protease inhibitor（如ritonavir）、azole類抗黴菌藥（如itraconazole、posaconazole、voriconazole）、巨環類抗生素（如erythromycin、clarithromycin）。 5.1.2.2 CYP3A4抑制劑將增加Ergotamine Tartrate之血中濃度，提升血管攣縮以致顱部及/或周邊缺血之風險。\n5.2\n藥物濫用及依賴性\n5.3\n操作機械能力\n5.4\n實驗室檢測\n5.5\n其他注意事項\n6\n特殊族群注意事項\n6.1\n懷孕\n6.1.1 因Ergotamine Tartrate具有子宮收縮作用，故孕婦或可能懷孕之婦女切勿使用。\n6.2\n哺乳\n6.2.1 因Ergotamine Tartrate會在人體母乳中移行，故授乳中之婦女切勿使用。\n6.3\n有生育能力的女性與男性\n6.4\n小兒\n6.5\n老年人\n6.6\n肝功能不全\n6.7\n腎功能不全\n6.8\n其他族群\n6.8.1 心臟機能障礙患者應慎重投與。\n7\n交互作用\n7.1 與Propranolol或Triacetyloleandomycin併用時會增強末梢血管收縮作用，此種藥劑使用中之患者應慎重投與。 7.2 CYP3A4抑制劑 強效CYP3A4抑制劑將增加Ergotamine Tartrate之血中濃度，提升血管攣縮以致顱部及/或周邊缺血之風險。本品與中效CYP3A4抑制劑合併使用亦具有導致血管攣縮之潛在風險，當處方Ergotamine Tartrate時，處方者應考量合併用藥對於CYPSA4酵素之影響。\n8\n副作用/不良反應\n8.1\n臨床重要副作用/不良反應\n8.1.1 過敏症：局部性浮腫、搔癢感，偶有發疹現象發生，如有發生應即停止使用。 8.1.2 循環器：心悸亢進、徐脈、Cyanosis、胸部不快感等。 8.1.3 精神神經系：不眠、不安、振顫、偶有眩暈等症狀發生。 8.1.4 運動器：知覺異常（四肢麻木）、四肢肌痛、四肢脫力感等症狀，若有四肢末端刺痛感時，應即停用。 8.1.5 消化器：噁心、嘔吐、下痢等症狀。 8.1.6 長期投與：長期投與會引起血管過度收縮及動脈內膜炎，應小心觀察，慎重投與，又長期投與後立即停藥時偶有頭痛禁斷症狀發生。 8.1.7 其他：瞳孔縮小或放大。\n8.2\n臨床試驗經驗\n8.3\n上市後經驗\n9\n過量\n目前尚無資訊。\n10\n藥理特性\n10.1\n作用機轉\n10.1.1 Ergotamine Tartrate對於偏頭痛發作時頭蓋血管之擴張及緊張之喪失具有血管緊張作用而解除頭痛，Caffeine可促進Ergotamine Tartrate在腸管之吸收，同時可加強Ergotamine之頭痛緩解作用。 10.1.2 發現發作之前驅症狀時即刻服用本劑可獲優良的治療效果。\n10.2\n藥效藥理特性\nErgotamine Tartrate之主要作用係具有末梢血管收縮作用使血壓上昇，並直接作用於子宮平滑肌使其收縮而增強緊張度，Caffeine單劑係作用於中樞神經而具有精神賦活作用以及機能促進及利尿等作用，但在本劑中則幾乎不顯現出此等作用。\n10.3\n臨床前安全性資料\n目前尚無資訊。\n11\n藥物動力學特性\n目前尚無資訊。\n12\n臨床試驗資料\n目前尚無資訊。\n13\n包裝及儲存\n13.1\n包裝\n12 ~ 1,000錠 塑膠瓶裝。\n13.2\n效期\n如外包裝所示。\n13.3\n儲存條件\n本藥應儲存於25℃以下之乾燥緊密容器，避光貯存。\n13.4\n儲存注意事項\n14\n病人使用須知\n15\n其他",
       "main_factories": [
         {
           "number": "1",

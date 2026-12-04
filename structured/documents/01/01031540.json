@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "retrieved_at": "2026-12-02T12:58:42.444266+00:00",
+  "retrieved_at": "2026-12-04T09:52:38.919128+00:00",
   "source": {
     "provider": "衛生福利部食品藥物管理署",
     "endpoint": "https://mcp.fda.gov.tw/Serv/Query.asmx/GetDrugDoc",
     "query": {
-      "license": "01031540",
+      "license": "",
       "s_code": "",
-      "startdate": "",
-      "enddate": ""
+      "startdate": "2026/11/20",
+      "enddate": "2026/11/20"
     }
   },
   "document_count": 1,
@@ -18,7 +18,7 @@
       "id": "衛署藥製字第031540號:3",
       "source_kind": "tfda_structured_insert",
       "license_no": "衛署藥製字第031540號",
-      "matched_license_code": "01031540",
+      "matched_license_code": "",
       "matched_nhi_code": "",
       "drug_name_zh": "\"榮民\" 血得平錠１０毫克（亥爪拉壬）",
       "drug_name_en": "STABLE (HYDRALAZINE) TABLETS 10MG",

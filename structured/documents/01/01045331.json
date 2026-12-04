@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "retrieved_at": "2026-12-02T13:45:01.650139+00:00",
+  "retrieved_at": "2026-12-04T07:07:44.589913+00:00",
   "source": {
     "provider": "衛生福利部食品藥物管理署",
     "endpoint": "https://mcp.fda.gov.tw/Serv/Query.asmx/GetDrugDoc",
     "query": {
-      "license": "01045331",
+      "license": "",
       "s_code": "",
-      "startdate": "",
-      "enddate": ""
+      "startdate": "2026/09/11",
+      "enddate": "2026/09/11"
     }
   },
   "document_count": 1,
@@ -18,7 +18,7 @@
       "id": "衛署藥製字第045331號:2",
       "source_kind": "tfda_structured_insert",
       "license_no": "衛署藥製字第045331號",
-      "matched_license_code": "01045331",
+      "matched_license_code": "",
       "matched_nhi_code": "",
       "drug_name_zh": "欣沛方注射液 6 毫克/毫升",
       "drug_name_en": "GENETAXYL CREM LESS INJECTION 6MG/ML (PACLITAXEL)",
