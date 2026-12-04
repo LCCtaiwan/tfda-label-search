@@ -137,7 +137,7 @@ def prioritize(pending: list[str], active: dict, source_dir: Path, payload: byte
     # 每筆院內藥名找「最像」的藥證；若最像的都還沒查過，這幾張提到成分層最前面，
     # 讓每個院內品項至少先查到一張，而不是被同成分的大量學名藥排擠。
     waiting = set(pending)
-    best_first, seen = [], set()
+    best_first, seen, groups = [], set(), []
     for index, words in enumerate(row_tokens):
         scores = defaultdict(float)
         for word in words:
@@ -148,10 +148,13 @@ def prioritize(pending: list[str], active: dict, source_dir: Path, payload: byte
         top = max(scores.values())
         best = [number for number, score in scores.items() if score >= top - 1e-9]
         if all(number in waiting for number in best):
-            for number in sorted(best):
-                if number not in seen:
-                    seen.add(number)
-                    best_first.append(number)
+            groups.append(sorted(best))
+    # 候選越少（越專一）的院內品項先排，避免常見成分的大量同分藥證排在前面。
+    for best in sorted(groups, key=len):
+        for number in best:
+            if number not in seen:
+                seen.add(number)
+                best_first.append(number)
     ingredient_tier = set(tiers[2])
     front = [number for number in best_first if number in ingredient_tier]
     front_set = set(front)
