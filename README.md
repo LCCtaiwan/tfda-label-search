@@ -78,6 +78,8 @@ node node_modules/@playwright/test/cli.js test
 
 每週一臺灣 10:23（cron `23 2 * * 1`，每輪最多追補 8 天仿單增量）排程授權與同版自動發布政策保留。`SUPERVISOR_APPROVAL_CONFIGURED=true` 與 `PUBLICATION_AUTHORIZED=true` 才能發布；首次、手動及程式 SHA 改變走 `github-pages` 人工 reviewer，同一最後核准 app SHA 的成功排程更新才可走 `github-pages-auto`。部署 smoke 現在實際驗證 `q` 與 `license` 兩種入口、完整 SHA、涵蓋數量及手機寬度。
 
-可選 Secret `FORMULARY_CSV_URL` 只供逐張模式在記憶體排順序；網址、CSV、院內明細不得寫入資料、附件、release 或 log，只記合計。日期回補不使用它。不收集病人資料。更新失敗保留上一個已驗證版本；本機修改不代表已授權推送、部署或 API 實測。
+可選 Secret `FORMULARY_CSV_URL` 保留逐張模式的記憶體藥名排序。另設 `FORMULARY_MAP_DEPLOY_KEY` 時，refresh 會在 runner 暫存區讀取私人 repo `LCCtaiwan/tfda-formulary-map` 的對照表，只為新啟用品項新增對應；既有列（含人工確認）不覆蓋。尚未完成查詢的對照藥證，優先於原有排序；日期查詢本身不套用這份優先清單。資料提交完成後，覆蓋報告與對照表只提交到私人 repo；私人推送失敗仍使整輪失敗，已提交的 data-state 保留。Secret 未設定時略過這段流程。
+
+院內 CSV、對照與缺口明細不得進入公開工作目錄、資料分支、附件、release、log 或 run summary；log 只記合計，暫存金鑰與院內檔案於流程結束清除。私人 repo 的 issue 通知由該 repo 自行處理。不收集病人資料。更新失敗保留上一個已驗證版本；本機修改不代表已授權推送、部署或 API 實測。
 
 目前停點與限制見 [PROGRESS.md](PROGRESS.md)，決策及實際驗證見 [開發紀錄](docs/develog.md)。官方來源、公開授權及資料分支規則見 [official-sources](docs/official-sources.md)、[publication-rights](docs/publication-rights.md)、[data-state-branch](docs/data-state-branch.md)。

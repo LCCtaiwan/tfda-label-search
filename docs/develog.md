@@ -38,6 +38,34 @@ npm run serve
 
 ## Completed Work
 
+### 2026-12-04：C-051 院內品項仿單覆蓋
+
+- Checkpoint：機器 air，`air/formulary-coverage`／HEAD `6a2105f`，開工乾淨。先讀指定 design／plan、AGENTS、README、現行 SPEC、PROGRESS 與相關紀錄；未接觸真實院內表或私人對照資料。變更序號接 CHANGELOG 的 C-050，較舊 PROGRESS 的 C-047 保留為歷史。
+- 對照與覆蓋：`tools.pipeline.formulary_map` 以 UTF-8 CSV、批價碼穩定排序及原子替換讀寫；只新增目前啟用的新碼，不修改既有列或人工判定。健保資料沿用 `official.build_bundle`，藥證代碼沿用 `static_release.license_code`／`LICENSE_PREFIX_CODES`，不複製代碼表。
+- 比對：健保同價與英文字詞交集先比較交集數、劑量數字、ATC 前五碼、有效日期，再嘗試括號商品名對健保英文名及有效藥證英文名。排除通用字與成分詞；同一藥證的歷史列去重，同分不任選、候選最多四張，已註銷／清單缺少者保留待確認。指定非藥品規則標不適用，無候選不擅自標無藥證。
+- 查詢接線：明確藥證優先清單最後套在既有藥名與 pending 狀態排序之上，其餘維持原順序；未提供或檔案不存在時完全維持原排序。對照或缺口明細不進 structured state。日期回補、增量、官方來源下載、data-state 格式與 Pages 發布未修改。
+- workflow：Secret guard 缺少時只印「院內對照未設定，略過」。啟用時私人 repo、院內 CSV、優先清單與 SSH 金鑰只位於 `$RUNNER_TEMP`；單次院內 CSV 供 update／coverage 共用。data-state 成功提交後才算覆蓋、commit／push 私人 mapping.csv、coverage.json、coverage.md；私人 push 失敗沿用 shell 非零退出，不偽裝成功、不回退已完成的 data-state。沒有公開明細 summary／artifact，也沒有呼叫 issue API；通知留給私人 repo 自行處理。
+- 驗收修正：`formulary_update` 是唯一允許 `continue-on-error: true` 的步驟，失敗不會寫入 `FORMULARY_PRIORITY_FILE`，公開仿單同步與 data-state 提交繼續；coverage／私人 push 仍要求 update outcome=success。提交後另以 `!cancelled()` 及 update outcome=failure 判定，只印「院內對照更新失敗，已略過覆蓋檢查」並 exit 1；always 清除暫存與既有公開摘要保留。新增合成資料測試，實跑 update shell／CLI，僅替換下載；成功、下載失敗與 mapping 格式錯三種情境均接續執行仿單 stub 及本機暫存 data-state repo 提交，失敗者驗證無優先清單、舊 mapping 保留、最後才報錯且不洩漏合成私密字串或 URL。此為本機測試，不是正式 Actions 驗收。
+- 測試調整：`tests/test_workflow_guards.py` 對 continue-on-error 僅開放上述單一步驟；全套初輪另發現 `tests/test_nhi_rules.py` 的舊檢查禁止整份 workflow 出現此設定，同步限縮為排除 update 步驟，其餘原檢查保留。本輪依使用者要求未對專案執行 fetch、add、commit 或 push。
+- 唯一實作偏離：私人 repo 改用部署金鑰直接 `git clone`，未用任務書指定的 actions/checkout。固定 SHA 的 [checkout input-helper](https://github.com/actions/checkout/blob/3d3c42e5aac5ba805825da76410c181273ba90b1/src/input-helper.ts) 拒絕 workspace 外路徑；[runner 的 Node action handler](https://github.com/actions/runner/blob/main/src/Runner.Worker/Handlers/NodeScriptActionHandler.cs) 又會覆寫 action 的 GITHUB_WORKSPACE，不能靠 step env 解決。為守住院內明細不得出現在公開工作目錄的硬限制，使用原生 Git／SSH，不新增依賴。部署金鑰 0600、SSH 僅指定該身分並嚴格核對 [GitHub 公開 host key](https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/githubs-ssh-key-fingerprints)，憑證只留私人 clone 的本機 config；always 清除本輪建立的暫存金鑰與私人檔案。
+- 測試全部新增資料為合成：對照欄位與原文 roundtrip、新碼／停用／人工保留、三步各別命中、四種計分依據、歷史價、重複健保列、同價歧義、註銷與缺少藥證、非適用規則、終態優先排除、全部覆蓋分類／零與非零缺口、Markdown 跳脫、損壞輸入保留舊檔、CLI 只輸出總數與失敗不洩漏列／路徑。workflow shell 以本機合成 bare repo 驗證私人三檔推送、重複空提交及 push 失敗；不連線 GitHub，未把替代測試當正式 Actions 成功。
+
+工具檢查：
+
+```sh
+python3 -m unittest discover -s tests -q
+# 驗收修正後 181 tests，OK，28.783s（含更新失敗後的公開提交與延後報錯測試）。
+node --test tests/*.test.mjs
+# 27 pass；1 fail：deployed-smoke 無法載入 @playwright/test（ERR_MODULE_NOT_FOUND）。
+# 依任務書允許排除 deployed-smoke，未安裝依賴：
+# selected_files 為 tests/*.test.mjs 排除 tests/deployed-smoke.test.mjs 的 Bash 陣列。
+node --test "${selected_files[@]}"
+# 27 pass，0 fail，58.560s。
+```
+
+- 驗收修正後以 PyYAML 解析 refresh workflow、逐一 `bash -n` 檢查 22 段 run script，全部成功；`git diff --check` 通過。本輪未重跑 Node，上列為前輪結果。自己檢查確認公開 state 的 git add 白名單不變，私人資料不進公開 summary／artifact，新程式無第三方依賴。使用者再次驗收、真實 SSH／Secret、Actions 平台及私人 issue 通知尚未驗證。
+- Git 限制：前輪 `git fetch origin` 因無法寫入 worktree 外共用 `.git/worktrees/tfda-formulary-coverage/FETCH_HEAD` 而得 Operation not permitted，未取得最新遠端。前輪實際執行 `git add --` 指定當時十個檔案，同樣因無法建立該目錄的 index.lock 而 exit 128，未完成暫存，故沒有建立 commit；未繞過沙箱、未對外 push 或部署。本輪依使用者要求不 commit，由使用者接續審查及提交本功能相關變更。
+
 ### 2026-12-02：C-047 結果分頁與官方核准適應症
 
 - Checkpoint：接續 C-046；依使用者指定仍在 air/classic-layout，不操作 `.git`、main 或遠端。機器 `~/.machine-role` 為 air。使用 `/tmp/tfda-c047-before/baseline.json` 和開工副本比對來源，不使用 Git。

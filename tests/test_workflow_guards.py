@@ -2,6 +2,7 @@ from pathlib import Path
 import os
 import re
 import subprocess
+import sys
 import tempfile
 import textwrap
 import unittest
@@ -11,6 +12,251 @@ ROOT = Path(__file__).resolve().parents[1]
 
 
 class WorkflowGuardTests(unittest.TestCase):
+    def test_private_formulary_is_secret_guarded_outside_workspace_and_after_state_commit(self):
+        workflow = (ROOT / ".github/workflows/refresh-data.yml").read_text()
+
+        def block(name):
+            return workflow.split(f"      - name: {name}\n", 1)[1].split("\n      - ", 1)[0]
+
+        config = block("Check private formulary configuration")
+        checkout = block("Checkout private formulary outside the public workspace")
+        update = block("Update private mapping and license priority")
+        push = block("Record coverage and push private mapping")
+        failure = block("Report private mapping update failure after saving public data")
+        cleanup = block("Remove temporary private formulary credentials and data")
+        self.assertIn("secrets.FORMULARY_MAP_DEPLOY_KEY", config)
+        self.assertIn('if [ -n "$FORMULARY_MAP_DEPLOY_KEY" ]', config)
+        self.assertIn("院內對照未設定，略過", config)
+        for step in (checkout, update, push, cleanup):
+            self.assertIn("steps.formulary_config.outputs.enabled == 'true'", step)
+        self.assertIn("secrets.FORMULARY_MAP_DEPLOY_KEY", checkout)
+        self.assertIn('git@github.com:LCCtaiwan/tfda-formulary-map.git "$RUNNER_TEMP/formulary-map"', checkout)
+        self.assertIn("StrictHostKeyChecking=yes", checkout)
+        self.assertIn("umask 077", checkout)
+        self.assertNotIn("GITHUB_WORKSPACE:", checkout)
+        self.assertIn("FORMULARY_PRIORITY_FILE=", update)
+        self.assertIn("continue-on-error: true", update)
+        self.assertLess(workflow.index("- name: Update private mapping"), workflow.index("- name: Build initial labels"))
+        self.assertLess(workflow.index("git push origin HEAD:data-state"), workflow.index("- name: Record coverage"))
+        self.assertIn("steps.commit_state.outcome == 'success'", push)
+        self.assertIn("steps.formulary_update.outcome == 'success'", push)
+        self.assertIn("git add mapping.csv coverage.json coverage.md", push)
+        self.assertIn("git push --quiet origin HEAD:main", push)
+        self.assertIn('cd "$RUNNER_TEMP/formulary-map"', push)
+        self.assertIn("always()", cleanup)
+        self.assertLess(workflow.index("git push origin HEAD:data-state"), workflow.index("- name: Report private mapping update failure"))
+        self.assertIn("!cancelled() && steps.formulary_update.outcome == 'failure'", failure)
+        self.assertIn("院內對照更新失敗，已略過覆蓋檢查", failure)
+        self.assertEqual(workflow.count("continue-on-error:"), 1)
+        for step in (config, checkout, update, push, failure, cleanup):
+            self.assertNotIn("GITHUB_STEP_SUMMARY", step)
+            self.assertNotIn("upload-artifact", step)
+            if step != update:
+                self.assertNotIn("continue-on-error", step)
+            self.assertNotRegex(step, r"(?m)^\s*(?:cat|head|tail|echo).*?(?:mapping\.csv|coverage\.(?:json|md)|formulary\.csv)")
+        state_commit = block("Commit the complete batch atomically")
+        self.assertEqual(re.search(r"git add (.+)", state_commit)[1],
+                         "README.md official structured nhi data-state-manifest.json")
+
+    def test_private_update_failure_preserves_public_sync_and_commit_then_fails_without_leaks(self):
+        import json
+        from tests.test_formulary_map import HOSPITAL_FIELDS, csv_bytes, hospital, sources
+        from tools.pipeline.formulary_map import write_mapping
+
+        workflow = (ROOT / ".github/workflows/refresh-data.yml").read_text()
+        def script(name):
+            block = workflow.split(f"      - name: {name}\n", 1)[1].split("\n      - ", 1)[0]
+            style, body = block.split("        run: ", 1)[1].split("\n", 1)
+            body = textwrap.dedent(body).replace("${{ runner.temp }}", "$RUNNER_TEMP")
+            return " ".join(body.splitlines()) if style == ">-" else body
+
+        payload = csv_bytes(HOSPITAL_FIELDS, [hospital()])
+        for outcome in ("success", "download_error", "mapping_error"):
+            with self.subTest(outcome=outcome), tempfile.TemporaryDirectory(prefix="formulary update ") as directory:
+                root = Path(directory)
+                public, runner, app, binaries = (root / name for name in ("public", "runner", "app", "bin"))
+                for path in (public, runner / "formulary-map", app / "tools/pipeline", app / "docs", binaries):
+                    path.mkdir(parents=True)
+                sources(public / "official/current/raw")
+                (public / "structured").mkdir()
+                (public / "nhi").mkdir()
+                (public / "nhi/status.json").write_text('{}\n')
+                (public / "data-state-manifest.json").write_text('{}\n')
+                (app / "docs/data-state-branch.md").write_text("Synthetic public data state\n")
+                (app / "tools/pipeline/sync_structured.py").write_text(
+                    "import json,os\nfrom pathlib import Path\n"
+                    "Path('structured/label-ran.json').write_text(json.dumps({'priority':bool(os.environ.get('FORMULARY_PRIORITY_FILE'))}))\n")
+                mapping = runner / "formulary-map/mapping.csv"
+                write_mapping(mapping, [])
+                if outcome == "mapping_error":
+                    mapping.write_text("synthetic-private-name,SYNTH-PRIVATE-CODE\n")
+                previous_mapping = mapping.read_bytes()
+                # Run the actual update shell and CLI; only the CSV network download is replaced.
+                fake_python = binaries / "python3"
+                fake_python.write_text(
+                    f"#!{sys.executable}\nimport os,sys\nfrom unittest.mock import patch\n"
+                    "if sys.argv[1:] == ['-']:\n"
+                    f"    options = {{'return_value': {payload!r}}}\n"
+                    "    if os.environ['SYNTHETIC_OUTCOME'] == 'download_error':\n"
+                    "        options = {'side_effect': ValueError('synthetic-private-name SYNTH-PRIVATE-CODE https://private.invalid/secret')}\n"
+                    "    with patch('tools.pipeline.formulary_priority.download_csv', **options):\n"
+                    "        exec(compile(sys.stdin.read(), '<workflow>', 'exec'))\n"
+                    "else:\n"
+                    "    os.execv(sys.executable, [sys.executable, *sys.argv[1:]])\n")
+                fake_python.chmod(0o755)
+                github_env = runner / "github-env"
+                github_env.touch()
+                env = {**os.environ, "RUNNER_TEMP": str(runner), "APP_COPY": str(app), "PYTHONPATH": str(ROOT),
+                       "GITHUB_ENV": str(github_env), "GITHUB_RUN_ID": "synthetic-run", "SYNTHETIC_OUTCOME": outcome,
+                       "FORMULARY_CSV_URL": "https://private.invalid/secret", "PATH": str(binaries) + os.pathsep + os.environ["PATH"]}
+                env.pop("FORMULARY_PRIORITY_FILE", None)
+                result = subprocess.run(["bash", "-e", "-o", "pipefail", "-c", script("Update private mapping and license priority")],
+                                        cwd=public, env=env, capture_output=True, text=True)
+                self.assertEqual(result.returncode == 0, outcome == "success", result.stderr)
+                for private in ("synthetic-private-name", "SYNTH-PRIVATE-CODE", "https://private.invalid/secret"):
+                    self.assertNotIn(private, result.stdout + result.stderr)
+                if outcome == "success":
+                    env.update(line.split("=", 1) for line in github_env.read_text().splitlines())
+                    self.assertTrue(Path(env["FORMULARY_PRIORITY_FILE"]).is_file())
+                else:
+                    self.assertEqual(github_env.read_text(), "")
+                    self.assertFalse((runner / "formulary-priority.txt").exists())
+                    self.assertEqual(mapping.read_bytes(), previous_mapping)
+
+                result = subprocess.run(["bash", "-e", "-c", script("Build initial labels or fetch bounded incremental windows")],
+                                        cwd=public, env=env, capture_output=True, text=True)
+                self.assertEqual(result.returncode, 0, result.stderr)
+                self.assertEqual(json.loads((public / "structured/label-ran.json").read_text()), {"priority": outcome == "success"})
+
+                def git(*args):
+                    result = subprocess.run(["git", *args], cwd=public, capture_output=True, text=True)
+                    self.assertEqual(result.returncode, 0, result.stderr)
+                    return result.stdout
+                remote = root / "public-state.git"
+                git("init", "--initial-branch=data-state")
+                git("init", "--bare", str(remote))
+                git("remote", "add", "origin", str(remote))
+                result = subprocess.run(["bash", "-e", "-c", script("Commit the complete batch atomically")],
+                                        cwd=public, env=env, capture_output=True, text=True)
+                self.assertEqual(result.returncode, 0, result.stderr)
+                committed = git("rev-parse", "HEAD")
+                self.assertEqual(committed, git("--git-dir", str(remote), "rev-parse", "refs/heads/data-state"))
+                if outcome != "success":
+                    # The workflow outcome condition runs this only for a failed update,
+                    # after the successful public commit; coverage/push requires update success.
+                    result = subprocess.run(["bash", "-e", "-c", script("Report private mapping update failure after saving public data")],
+                                            cwd=public, env=env, capture_output=True, text=True)
+                    self.assertEqual(result.returncode, 1)
+                    self.assertEqual(result.stdout, "::error::院內對照更新失敗，已略過覆蓋檢查\n")
+                    self.assertEqual(result.stderr, "")
+                    self.assertEqual(git("rev-parse", "HEAD"), committed)
+
+    def test_private_formulary_secret_gate_executes_without_leaking_key(self):
+        workflow = (ROOT / ".github/workflows/refresh-data.yml").read_text()
+        block = workflow.split("      - name: Check private formulary configuration\n", 1)[1].split("\n      - ", 1)[0]
+        script = textwrap.dedent(block.split("        run: |\n", 1)[1])
+        for secret in ("", "synthetic-secret-never-log"):
+            with self.subTest(configured=bool(secret)), tempfile.TemporaryDirectory() as directory:
+                output = Path(directory) / "output"
+                result = subprocess.run(["bash", "-e", "-c", script], capture_output=True, text=True,
+                                        env={**os.environ, "FORMULARY_MAP_DEPLOY_KEY": secret, "GITHUB_OUTPUT": str(output)})
+                self.assertEqual(result.returncode, 0, result.stderr)
+                self.assertEqual(output.read_text().strip(), "enabled=" + str(bool(secret)).lower())
+                self.assertEqual(result.stdout.strip(), "" if secret else "院內對照未設定，略過")
+                self.assertNotIn("synthetic-secret-never-log", result.stdout + result.stderr)
+
+    def test_private_checkout_and_cleanup_shell_keep_key_and_data_outside_workspace(self):
+        workflow = (ROOT / ".github/workflows/refresh-data.yml").read_text()
+        def script(name):
+            block = workflow.split(f"      - name: {name}\n", 1)[1].split("\n      - ", 1)[0]
+            return textwrap.dedent(block.split("        run: |\n", 1)[1])
+        for clone_exit in (0, 23):
+            with self.subTest(clone_exit=clone_exit), tempfile.TemporaryDirectory(prefix="formulary checkout ") as directory:
+                root = Path(directory)
+                public, runner, binaries = root / "public", root / "runner", root / "bin"
+                for path in (public, runner, binaries):
+                    path.mkdir()
+                # Git/SSH network work is replaced; key creation and cleanup are real workflow shell.
+                fake_git = binaries / "git"
+                fake_git.write_text(
+                    "#!/usr/bin/env python3\nimport os,sys\nfrom pathlib import Path\n"
+                    "if sys.argv[1] == 'clone':\n"
+                    "    root=Path(sys.argv[-1]); root.mkdir()\n"
+                    "    (root/'mapping.csv').write_text('synthetic private content')\n"
+                    "    raise SystemExit(int(os.environ['CLONE_EXIT']))\n"
+                    "assert sys.argv[1:5] == ['-C',str(Path(os.environ['RUNNER_TEMP'],'formulary-map')),'config','core.sshCommand']\n"
+                    "assert 'StrictHostKeyChecking=yes' in sys.argv[5]\n")
+                fake_git.chmod(0o755)
+                env = {**os.environ, "RUNNER_TEMP": str(runner), "FORMULARY_MAP_DEPLOY_KEY": "synthetic-secret-never-log",
+                       "CLONE_EXIT": str(clone_exit), "PATH": str(binaries) + os.pathsep + os.environ["PATH"]}
+                result = subprocess.run(["bash", "-e", "-c", script("Checkout private formulary outside the public workspace")],
+                                        cwd=public, env=env, capture_output=True, text=True)
+                self.assertEqual(result.returncode, clone_exit, result.stderr)
+                self.assertNotIn("synthetic-secret-never-log", result.stdout + result.stderr)
+                key = runner / "formulary-map.key"
+                self.assertEqual(key.stat().st_mode & 0o777, 0o600)
+                self.assertEqual(key.read_text(), "synthetic-secret-never-log\n")
+                self.assertEqual(list(public.iterdir()), [])
+                result = subprocess.run(["bash", "-e", "-c", script("Remove temporary private formulary credentials and data")],
+                                        cwd=public, env=env, capture_output=True, text=True)
+                self.assertEqual(result.returncode, 0, result.stderr)
+                self.assertEqual(list(runner.iterdir()), [])
+                self.assertEqual(list(public.iterdir()), [])
+
+    def test_private_coverage_shell_pushes_only_private_files_and_propagates_failure(self):
+        import json
+        from tests.test_formulary_map import HOSPITAL_FIELDS, csv_bytes, hospital, mapping, sources
+        from tools.pipeline.formulary_map import write_mapping
+
+        workflow = (ROOT / ".github/workflows/refresh-data.yml").read_text()
+        block = workflow.split("      - name: Record coverage and push private mapping\n", 1)[1].split("\n      - ", 1)[0]
+        script = textwrap.dedent(block.split("        run: |\n", 1)[1])
+        for remote_available in (True, False):
+            with self.subTest(remote=remote_available), tempfile.TemporaryDirectory(prefix="formulary workflow ") as directory:
+                root = Path(directory)
+                private = root / "formulary-map"
+                private.mkdir()
+                def git(*args, cwd=private):
+                    result = subprocess.run(["git", *args], cwd=cwd, capture_output=True, text=True)
+                    self.assertEqual(result.returncode, 0, result.stderr)
+                    return result.stdout
+                git("init", "--initial-branch=main")
+                git("config", "user.name", "Synthetic test")
+                git("config", "user.email", "synthetic@example.invalid")
+                write_mapping(private / "mapping.csv", [mapping()])
+                (private / "unrelated.txt").write_text("synthetic untracked content")
+                source = root / "public/official/current/raw"
+                sources(source)
+                structured = root / "public/structured"
+                structured.mkdir()
+                (structured / "state.json").write_text(json.dumps({"items": {}}))
+                (root / "formulary.csv").write_bytes(csv_bytes(HOSPITAL_FIELDS, [hospital()]))
+                remote = root / ("remote.git" if remote_available else "missing.git")
+                if remote_available:
+                    git("init", "--bare", str(remote))
+                git("remote", "add", "origin", str(remote))
+                env = {**os.environ, "RUNNER_TEMP": str(root), "GITHUB_RUN_ID": "synthetic-run", "PYTHONPATH": str(ROOT)}
+                result = subprocess.run(["bash", "-e", "-o", "pipefail", "-c", script], cwd=root / "public", env=env,
+                                        capture_output=True, text=True)
+                self.assertEqual(result.returncode == 0, remote_available, result.stderr)
+                self.assertEqual(json.loads(result.stdout)["gap_total"], 1)
+                self.assertNotIn("SYNTH-001", result.stdout + result.stderr)
+                self.assertEqual(git("ls-tree", "--name-only", "HEAD").splitlines(), ["coverage.json", "coverage.md", "mapping.csv"])
+                self.assertFalse(any(path.name in {"mapping.csv", "coverage.json", "coverage.md"} for path in (root / "public").rglob("*")))
+                if remote_available:
+                    self.assertEqual(git("rev-parse", "HEAD"), git("--git-dir", str(remote), "rev-parse", "refs/heads/main"))
+                    # A second run with unchanged generated output must not fail on an empty commit.
+                    before = git("rev-parse", "HEAD")
+                    with (root / "frozen-python").open("w") as handle:
+                        handle.write("#!/bin/sh\nprintf '%s\\n' '{\"gap_total\":1}'\n")
+                    (root / "frozen-python").chmod(0o755)
+                    repeated = script.replace("python3 -m tools.pipeline.formulary_map coverage", '"$RUNNER_TEMP/frozen-python"')
+                    result = subprocess.run(["bash", "-e", "-c", repeated], cwd=root / "public", env=env, capture_output=True, text=True)
+                    self.assertEqual(result.returncode, 0, result.stderr)
+                    self.assertEqual(git("rev-parse", "HEAD"), before)
+                else:
+                    self.assertTrue(result.stderr.strip())
+
     def test_refresh_initializes_runner_environment_before_later_steps(self):
         workflow = (ROOT / ".github/workflows/refresh-data.yml").read_text()
         first_step = workflow.split("    steps:\n", 1)[1].split("\n      - ", 1)[0]
@@ -159,7 +405,8 @@ class WorkflowGuardTests(unittest.TestCase):
         self.assertIn('--backfill-skip-to-date "$BACKFILL_SKIP_TO_DATE"', workflow)
         self.assertIn('--max-backfill-windows "$MAX_BACKFILL_WINDOWS"', workflow)
         self.assertLess(workflow.index('sync_structured.py'), workflow.index('git add README.md official structured'))
-        self.assertNotIn('continue-on-error', workflow)
+        update = workflow.split('      - name: Update private mapping and license priority\n', 1)[1].split('\n      - ', 1)[0]
+        self.assertNotIn('continue-on-error', workflow.replace(update, ''))
 
     def test_partial_progress_requires_manifest_validation_and_keeps_job_failed(self):
         workflow = (ROOT / ".github/workflows/refresh-data.yml").read_text()
@@ -170,7 +417,8 @@ class WorkflowGuardTests(unittest.TestCase):
         self.assertIn('checkpoint_args=(--checkpoint-report "$RUNNER_TEMP/structured-sync.json")', validate)
         self.assertIn('--output data-state-manifest.json "${checkpoint_args[@]}"', validate)
         self.assertIn("!cancelled() && steps.validate_state.outcome == 'success'", commit)
-        self.assertNotIn('continue-on-error', workflow)
+        update = workflow.split('      - name: Update private mapping and license priority\n', 1)[1].split('\n      - ', 1)[0]
+        self.assertNotIn('continue-on-error', workflow.replace(update, ''))
         self.assertNotIn('|| true', workflow)
         # Provenance still requires overall success; a failed scheduled checkpoint
         # cannot supply a successful workflow_run to the deployment workflow.

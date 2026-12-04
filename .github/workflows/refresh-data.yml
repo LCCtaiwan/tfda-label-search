@@ -194,6 +194,64 @@ jobs:
           --exit-code "$NHI_EXIT_CODE"
           --output nhi/status.json
 
+      - name: Check private formulary configuration
+        id: formulary_config
+        env:
+          FORMULARY_MAP_DEPLOY_KEY: ${{ secrets.FORMULARY_MAP_DEPLOY_KEY }}
+        run: |
+          if [ -n "$FORMULARY_MAP_DEPLOY_KEY" ]; then
+            echo 'enabled=true' >> "$GITHUB_OUTPUT"
+          else
+            echo 'enabled=false' >> "$GITHUB_OUTPUT"
+            echo '院內對照未設定，略過'
+          fi
+
+      - name: Checkout private formulary outside the public workspace
+        if: steps.formulary_config.outputs.enabled == 'true'
+        env:
+          FORMULARY_MAP_DEPLOY_KEY: ${{ secrets.FORMULARY_MAP_DEPLOY_KEY }}
+        run: |
+          # actions/checkout rejects paths outside GITHUB_WORKSPACE. Never stage private files there.
+          umask 077
+          python3 - <<'PY'
+          import os
+          from pathlib import Path
+          Path(os.environ['RUNNER_TEMP'], 'formulary-map.key').write_text(
+              os.environ['FORMULARY_MAP_DEPLOY_KEY'].strip() + '\n', encoding='utf-8')
+          PY
+          # Published GitHub host key: https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/githubs-ssh-key-fingerprints
+          printf '%s\n' 'github.com ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIOMqqnkVzrm0SdG6UOoqKLsabgH5C9okWi0dh2l9GKJl' > "$RUNNER_TEMP/formulary-map.known_hosts"
+          export GIT_SSH_COMMAND="ssh -i '$RUNNER_TEMP/formulary-map.key' -o IdentitiesOnly=yes -o StrictHostKeyChecking=yes -o UserKnownHostsFile='$RUNNER_TEMP/formulary-map.known_hosts'"
+          git clone --quiet --depth 1 --single-branch --branch main \
+            git@github.com:LCCtaiwan/tfda-formulary-map.git "$RUNNER_TEMP/formulary-map"
+          git -C "$RUNNER_TEMP/formulary-map" config core.sshCommand "$GIT_SSH_COMMAND"
+
+      - name: Update private mapping and license priority
+        id: formulary_update
+        if: steps.formulary_config.outputs.enabled == 'true'
+        continue-on-error: true
+        env:
+          FORMULARY_CSV_URL: ${{ secrets.FORMULARY_CSV_URL }}
+          PYTHONPATH: ${{ env.APP_COPY }}
+        run: |
+          python3 - <<'PY'
+          import os
+          from pathlib import Path
+          from tools.pipeline.formulary_priority import download_csv
+          try:
+              payload = download_csv(os.environ['FORMULARY_CSV_URL'])
+              Path(os.environ['RUNNER_TEMP'], 'formulary.csv').write_bytes(payload)
+          except Exception as error:
+              # Never expose the URL, response body, or a private CSV row.
+              raise SystemExit(f'院內表下載失敗（{type(error).__name__}）') from None
+          PY
+          python3 -m tools.pipeline.formulary_map update \
+            --formulary "$RUNNER_TEMP/formulary.csv" \
+            --mapping "$RUNNER_TEMP/formulary-map/mapping.csv" \
+            --source-dir official/current/raw --state structured/state.json \
+            --priority-file "$RUNNER_TEMP/formulary-priority.txt"
+          echo "FORMULARY_PRIORITY_FILE=$RUNNER_TEMP/formulary-priority.txt" >> "$GITHUB_ENV"
+
       - name: Build initial labels or fetch bounded incremental windows
         id: structured_sync
         env:
@@ -240,6 +298,39 @@ jobs:
           git add README.md official structured nhi data-state-manifest.json
           git commit -m "data: refresh TFDA state run $GITHUB_RUN_ID"
           git push origin HEAD:data-state
+
+      - name: Record coverage and push private mapping
+        if: ${{ !cancelled() && steps.formulary_config.outputs.enabled == 'true' && steps.formulary_update.outcome == 'success' && steps.commit_state.outcome == 'success' }}
+        env:
+          PYTHONPATH: ${{ env.APP_COPY }}
+        run: |
+          python3 -m tools.pipeline.formulary_map coverage \
+            --formulary "$RUNNER_TEMP/formulary.csv" \
+            --mapping "$RUNNER_TEMP/formulary-map/mapping.csv" \
+            --source-dir official/current/raw --state structured/state.json \
+            --output-json "$RUNNER_TEMP/formulary-map/coverage.json" \
+            --output-markdown "$RUNNER_TEMP/formulary-map/coverage.md"
+          cd "$RUNNER_TEMP/formulary-map"
+          git config user.name github-actions[bot]
+          git config user.email 41898282+github-actions[bot]@users.noreply.github.com
+          git add mapping.csv coverage.json coverage.md
+          if ! git diff --cached --quiet; then
+            git commit --quiet -m "data: refresh formulary coverage run $GITHUB_RUN_ID"
+          fi
+          git push --quiet origin HEAD:main
+
+      - name: Report private mapping update failure after saving public data
+        if: ${{ !cancelled() && steps.formulary_update.outcome == 'failure' }}
+        run: |
+          echo '::error::院內對照更新失敗，已略過覆蓋檢查'
+          exit 1
+
+      - name: Remove temporary private formulary credentials and data
+        if: ${{ always() && steps.formulary_config.outputs.enabled == 'true' }}
+        run: |
+          rm -f "$RUNNER_TEMP/formulary-map.key" "$RUNNER_TEMP/formulary-map.known_hosts" \
+            "$RUNNER_TEMP/formulary.csv" "$RUNNER_TEMP/formulary-priority.txt"
+          rm -rf "$RUNNER_TEMP/formulary-map"
 
       - name: Add the auditable result to the run summary
         if: ${{ !cancelled() && steps.commit_state.outcome == 'success' }}

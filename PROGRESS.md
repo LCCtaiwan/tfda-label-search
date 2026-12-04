@@ -1,5 +1,17 @@
 # 進度
 
+## 目前停點：C-051（2026-12-04，院內品項仿單覆蓋）
+
+- 機器 air；分支 `air/formulary-coverage`，開工 HEAD `6a2105f`，工作目錄乾淨。接續指定的 2026-12-04 規格與任務書；變更編號接 CHANGELOG 的 C-050。
+- 已完成對照 CSV、三步自動比對、覆蓋分類與 Markdown／JSON CLI、逐張藥證優先清單及 refresh 接線。既有列保留、停用品項不計覆蓋，所有新增測試僅使用合成資料。
+- 私人資料僅存 runner 暫存區；私人提交在 data-state 成功提交後執行，失敗使 job 失敗，金鑰與資料在結束時清除。因 actions/checkout 的路徑限制，私人 clone 改用 Git／SSH，原因與驗證見 docs/develog.md。
+- 驗收修正：只有對照更新步驟使用 `continue-on-error: true`；失敗時不設定優先清單、不執行 coverage／私人 push，仿單與公開 data-state 仍照常更新，提交之後才以指定通用訊息報錯。本輪依要求不 commit、fetch 或對外 push。
+- 工具檢查 pass：驗收修正後 Python 全套 181／181（28.783s），含更新失敗仍完成公開提交的合成案例；本輪 YAML 解析、22 段 bash 語法及差異空白檢查通過。前輪 Node 排除缺少 Playwright 的 deployed-smoke 後 27／27，本輪未重跑 Node。
+- 未連接院內 Sheet／私人 repo、未觸發正式 Actions 或 issue 通知；未對外 push、部署或呼叫 TFDA API。本機 Git 共用目錄位於可寫範圍外，fetch 與 `git add` 均被沙箱拒絕（FETCH_HEAD／index.lock：Operation not permitted），因此尚未建立 commit。
+- 下一步：在可寫共用 Git 目錄的環境完成本機 commit；正式 Secret、私人 repo 與通知流程仍需由維護者於另行授權的 Actions 執行中驗證。
+
+## 以下為 C-047 以前的歷史停點
+
 ## 目前停點：C-047（2026-12-02，結果分頁與核准適應症）
 
 - 機器 air；接續使用者指定 `air/classic-layout`，未操作 `.git`、main、網路、提交、推送或部署。開工檔案雜湊與副本在 `/tmp/tfda-c047-before`，保留 C-046 既有變更。

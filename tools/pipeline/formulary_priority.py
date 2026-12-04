@@ -178,3 +178,15 @@ def optional_priority(pending: list[str], active: dict, source_dir: Path, *, dow
     for tier, count in counts.items():
         print(f"priority {tier}: {count}")
     return ordered
+
+
+def file_priority(pending: list[str]) -> list[str]:
+    """Apply explicit license priority last, preserving every other queue position."""
+    filename = os.environ.get("FORMULARY_PRIORITY_FILE", "").strip()
+    if not filename or not Path(filename).exists():
+        return pending
+    try:
+        numbers = set(Path(filename).read_text(encoding="utf-8-sig").splitlines())
+    except (OSError, UnicodeError):
+        raise ValueError("院內許可證優先清單無法讀取") from None
+    return sorted(pending, key=lambda number: number not in numbers)

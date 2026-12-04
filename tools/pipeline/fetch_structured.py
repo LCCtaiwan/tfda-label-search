@@ -25,7 +25,7 @@ from tools.inserts.tfda_structured import (
 )
 from tools.pipeline.static_release import active_catalog, atomic_json, license_code
 from tools.sources import official
-from tools.pipeline.formulary_priority import optional_priority
+from tools.pipeline.formulary_priority import file_priority, optional_priority
 
 
 class StructuredBatchError(RuntimeError):
@@ -111,6 +111,7 @@ def fetch_batch(
         pending = optional_priority(pending, active, license_source.parent)
         # Stable grouping keeps formulary priority within each status group.
         pending.sort(key=lambda number: state["items"].get(number, {}).get("status") != "pending_per_license")
+        pending = file_priority(pending)
     for number in pending[:max_items]:
         report["attempted"] += 1
         code = active[number].get("license_code") or license_code(number)
