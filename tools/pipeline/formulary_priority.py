@@ -3,6 +3,7 @@
 from collections import defaultdict
 import csv
 import io
+import math
 import os
 from pathlib import Path
 import re
@@ -104,19 +105,57 @@ def prioritize(pending: list[str], active: dict, source_dir: Path, payload: byte
             tier = 4
         tiers[tier].append(number)
     # 成分層很大（含外院學名藥）：越像某一筆院內藥名（命中該筆字詞比例越高）越先抓。
+    # 相似度以字詞稀有度加權：tarlatamab 這類少見成分名重、vial／AMG 這類常見或雜字輕；
+    # 官方資料沒出現過的字（院內雜字）不計。
+    document_frequency = defaultdict(int)
+    for words in tokens.values():
+        for word in words:
+            document_frequency[word] += 1
+    total = max(len(tokens), 1)
+    weight = {word: math.log(total / count) + 1e-6 for word, count in document_frequency.items()}
+    row_tokens = [words & weight.keys() for words in row_tokens]
+    licenses_by_token = defaultdict(list)
+    for number, words in tokens.items():
+        if number in active:
+            for word in words:
+                licenses_by_token[word].append(number)
     rows_by_token = defaultdict(list)
     for index, words in enumerate(row_tokens):
         for word in words:
             rows_by_token[word].append(index)
+    row_weight = [sum(weight[word] for word in words) for words in row_tokens]
 
     def closeness(number: str) -> float:
-        hits = defaultdict(int)
+        hits = defaultdict(float)
         for word in tokens[number]:
             for index in rows_by_token.get(word, ()):
-                hits[index] += 1
-        return max((count / len(row_tokens[index]) for index, count in hits.items()), default=0.0)
+                hits[index] += weight[word]
+        return max((score / row_weight[index] for index, score in hits.items()), default=0.0)
 
     tiers[2].sort(key=closeness, reverse=True)
+
+    # 每筆院內藥名找「最像」的藥證；若最像的都還沒查過，這幾張提到成分層最前面，
+    # 讓每個院內品項至少先查到一張，而不是被同成分的大量學名藥排擠。
+    waiting = set(pending)
+    best_first, seen = [], set()
+    for index, words in enumerate(row_tokens):
+        scores = defaultdict(float)
+        for word in words:
+            for number in licenses_by_token.get(word, ()):
+                scores[number] += weight[word]
+        if not scores:
+            continue
+        top = max(scores.values())
+        best = [number for number, score in scores.items() if score >= top - 1e-9]
+        if all(number in waiting for number in best):
+            for number in sorted(best):
+                if number not in seen:
+                    seen.add(number)
+                    best_first.append(number)
+    ingredient_tier = set(tiers[2])
+    front = [number for number in best_first if number in ingredient_tier]
+    front_set = set(front)
+    tiers[2] = front + [number for number in tiers[2] if number not in front_set]
     return [number for tier in tiers.values() for number in tier], {
         f"tier{tier}": len(numbers) for tier, numbers in tiers.items()
     }
