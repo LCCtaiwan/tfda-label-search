@@ -232,6 +232,7 @@ jobs:
         continue-on-error: true
         env:
           FORMULARY_CSV_URL: ${{ secrets.FORMULARY_CSV_URL }}
+          FORMULARY_LOOKUP_URL: ${{ secrets.FORMULARY_LOOKUP_URL }}
           PYTHONPATH: ${{ env.APP_COPY }}
         run: |
           python3 - <<'PY'

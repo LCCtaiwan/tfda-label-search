@@ -3,12 +3,14 @@
 from __future__ import annotations
 
 import argparse
+from collections.abc import Callable
 from collections import defaultdict
 import csv
 from datetime import date, datetime
 from decimal import Decimal, InvalidOperation
 import io
 import json
+import os
 from pathlib import Path
 import re
 import sys
@@ -16,6 +18,7 @@ import tempfile
 import unicodedata
 from zoneinfo import ZoneInfo
 
+from tools.pipeline import hospital_lookup
 from tools.pipeline.formulary_priority import BRACKETED, english_tokens
 from tools.pipeline.static_release import LICENSE_PREFIX_CODES, active_catalog, atomic_json, license_code
 from tools.sources import official
@@ -128,23 +131,33 @@ def _number_from_code(code: str) -> str:
     return ""
 
 
-def update_mapping(formulary_csv: bytes, mapping_rows, source_dir: Path, today) -> tuple[list[dict], dict]:
+def update_mapping(formulary_csv: bytes, mapping_rows, source_dir: Path, today,
+                   lookup: Callable[[], dict] | None = None) -> tuple[list[dict], dict]:
     hospital = _formulary(formulary_csv)
     rows = _mapping_rows(mapping_rows)
     known = {row["批價碼"] for row in rows}
     new = [row for row in hospital if row["狀態"].strip() != "停用" and row["批價碼"] not in known]
-    report = {"total": len(rows), "added": 0, "disabled": sum(row["狀態"].strip() == "停用" for row in hospital)}
+    report = {"total": len(rows), "added": 0, "disabled": sum(row["狀態"].strip() == "停用" for row in hospital),
+              "lookup": "unused"}
     if not new:
         return rows, report
     today = date.fromisoformat(str(today))
     licenses = official.build_bundle("licenses", (source_dir / "licenses.raw").read_bytes(), allow_small=True)
     nhi = official.build_bundle("nhi_items", (source_dir / "nhi_items.raw").read_bytes(), allow_small=True)["records"]
     active = active_catalog(licenses)
+    active_codes = {license_code(number): number for number in active if license_code(number)}
     by_code = {license_code(row["許可證字號"]): row["許可證字號"] for row in licenses["records"]}
     ingredients = set().union(*(_tokens(item["ingredient_text"]) for item in nhi))
+    ingredient_words = defaultdict(set)
+    ingredient_path = source_dir / "ingredients.raw"
+    if ingredient_path.exists():
+        bundle = official.build_bundle("ingredients", ingredient_path.read_bytes(), allow_small=True)
+        for item in bundle["records"]:
+            ingredient_words[license_code(item["license_no"])].update(_tokens(item["ingredient_name"]))
     prices, nhi_words, license_words = defaultdict(list), defaultdict(list), defaultdict(set)
     for item in nhi:
         code = item["official_license_id"]
+        ingredient_words[code].update(_tokens(item["ingredient_text"]))
         item["number"] = by_code.get(code) or _number_from_code(code)
         item["words"] = _tokens(item["drug_name_en"])
         if not item["number"]:
@@ -158,10 +171,35 @@ def update_mapping(formulary_csv: bytes, mapping_rows, source_dir: Path, today) 
         for word in _tokens(item["drug_name_en"]):
             license_words[word].add(number)
 
-    def match(row):
+    lookup_rows = {}
+    if lookup is not None:
+        try:
+            lookup_rows = lookup()
+            if not isinstance(lookup_rows, dict) or any(
+                not isinstance(key, str) or not isinstance(value, dict)
+                or not all(isinstance(value.get(field), str) for field in ("license", "status"))
+                for key, value in lookup_rows.items()
+            ):
+                raise ValueError("查詢頁資料格式錯誤")
+        except Exception:
+            lookup_rows = {}
+            report["lookup"] = "failed"
+        else:
+            report.update(lookup="ok", lookup_used=0)
+
+    def name_matches(name, number):
+        words = _tokens(name)
+        item = active[number]
+        if words:
+            return bool(words & (_tokens(item["drug_name_en"]) | ingredient_words[license_code(number)]))
+        if re.search(r"[a-z]", unicodedata.normalize("NFKC", name), re.I):
+            return False
+        # Match contiguous Chinese pairs; punctuation must not join unrelated words.
+        pairs = {run[i:i + 2] for run in re.findall(r"[\u3400-\u9fff]+", name) for i in range(len(run) - 1)}
+        return any(pair in item["drug_name_zh"] for pair in pairs)
+
+    def auto_match(row):
         name = row["藥名"]
-        if NOT_APPLICABLE.search(name):
-            return "不適用", "", "不適用", ""
         words = _tokens(name)
         brands = _tokens(" ".join(BRACKETED.findall(name))) - ingredients - _tokens(BRACKETED.sub(" ", name))
         doses = _doses(name)
@@ -203,6 +241,26 @@ def update_mapping(formulary_csv: bytes, mapping_rows, source_dir: Path, today) 
                 return "待確認", "", "無法判斷", number
         ordered = sorted(candidates, key=lambda number: (tuple(-v for v in candidates[number]), number))[:4]
         return "待確認", "", "無法判斷", "；".join(ordered)
+
+    def match(row):
+        if NOT_APPLICABLE.search(row["藥名"]):
+            return "不適用", "", "不適用", ""
+        registered = re.sub(r"\s+", "", lookup_rows.get(row["批價碼"], {}).get("license", ""))
+        number = active_codes.get(license_code(registered))
+        if number and name_matches(row["藥名"], number):
+            report["lookup_used"] += 1
+            return "藥證", number, "院內查詢", ""
+        kind, matched, reason, candidates = auto_match(row)
+        if registered:
+            project_import = "專案進口" in registered
+            note = "院內登載 " + ("專案進口" if project_import else registered)
+            if number:
+                note += "，與品名不符"
+            candidates = "；".join(filter(None, (note, candidates)))
+            if project_import and kind == "待確認":
+                kind, matched, reason = "無藥證", "", "院內查詢"
+                report["lookup_used"] += 1
+        return kind, matched, reason, candidates
 
     for row in new:
         kind, number, reason, candidates = match(row)
@@ -290,7 +348,9 @@ def main() -> None:
         payload = args.formulary.read_bytes()
         rows, state = read_mapping(args.mapping), _state(args.state)
         if args.command == "update":
-            rows, counts = update_mapping(payload, rows, args.source_dir, now.date())
+            url = os.environ.get("FORMULARY_LOOKUP_URL")
+            options = {"lookup": lambda: hospital_lookup.fetch(url)} if url else {}
+            rows, counts = update_mapping(payload, rows, args.source_dir, now.date(), **options)
             priority = priority_licenses(rows, state)
             write_mapping(args.mapping, rows)
             _atomic_text(args.priority_file, "".join(number + "\n" for number in priority))

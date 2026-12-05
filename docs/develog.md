@@ -38,6 +38,17 @@ npm run serve
 
 ## Completed Work
 
+### 2026-12-05：C-052 新批價碼先查院內查詢頁
+
+- Checkpoint：接續 C-051；已讀 AGENTS、指定任務書／spec、README、PROGRESS、相關開發與交接清理紀錄。機器 air，分支 `air/hospital-lookup`，HEAD `df314eb`；開工僅任務書未追蹤，原檔保留未改。`git fetch origin` 無法寫入 worktree 外共用 Git 目錄的 FETCH_HEAD（Operation not permitted），未取得遠端更新；未繞過限制。
+- 新增 `hospital_lookup.py`：標準函式庫 HTMLParser、CookieJar 與 urllib；GET 收集 hidden 與按鈕值，POST 至原網址、帶繁中語系與瀏覽器 User-Agent。GET／POST 各限 32 MiB、300 秒，初始網址／轉址／最終回應皆限 HTTPS。解析至少十欄的資料列，略過表頭、保留使用中優先及空白／專案進口字號；表單缺漏、空結果與傳輸錯誤以不含私密內容的錯誤失敗。
+- `update_mapping` 只對新啟用品項呼叫一次可選 lookup；既有列與不適用規則優先保留。院內字號經共用 `license_code` 轉碼，須在有效藥證且英文品名／同證官方成分有交集；純中文須與中文品名有連續兩字交集。TFDA `ingredients.raw` 存在時沿用官方 parser 取得成分，另使用同證健保成分，未加依賴或網路請求。
+- 無效、註銷或品名不符則在候選前加院內登載註記，回原本三步；專案進口只在自動結果待確認時標無藥證。成功記 `lookup=ok`，`lookup_used` 計最終採院內查詢的新增列（含專案進口）；失敗記 failed 並退回原比對，未設定或無新碼為 unused。CLI 從環境讀網址、只輸出合計與狀態；workflow 僅新增指定步驟的一行 Secret env。
+- 合成測試：表頭／重複碼／巢狀標籤與表格、空白／專案進口；完整 WebForms 欄位、原網址 POST、共用 cookie opener／語系／timeout；HTTPS 與降級轉址拒絕、GET／POST 大小邊界、壞表單／空回應／私密錯誤隱藏。涵蓋英文／括號商品名／中文／成分命中、無健保品項的 TFDA 成分、通用詞及單字中文拒絕、不符／不存在／註銷回退與候選保留、專案進口、單次查詢、無新碼不查、既有列不變、CLI 三種狀態。guard 以 `git ls-files` 檢查追蹤檔無私密主機關鍵字，新增未追蹤程式／測試另作同項檢查；workflow 網址只能從 Secret 注入。
+- 工具檢查 pass：`python3 -m unittest discover -s tests -q` 全套 197 項通過（輸出留 `/tmp/tfda-hospital-lookup-tests.log`）；PyYAML 解析 refresh workflow，22 段 run script 替換 Actions 表達式後逐一 `bash -n` 全部通過；`git diff --check` 通過。初輪新增 CLI 測試插入位置錯誤造成 NameError，已修正，保留原測試內容並全套驗證。
+- 自己檢查：workflow 差異只有指定的一行 env；所有本輪 fixture／URL／名稱皆為合成，未輸出查詢內容或原始例外，無新套件、外部寫入、commit、push 或部署。使用者驗收、真實院內頁、正式 Secret 與 Actions 未驗證。
+- 偏離／補充：功能依任務書完成；額外更新 PROGRESS 以遵守專案規則，增加空表單／空結果、格式錯誤與 HTTPS 降級防護及相應測試。TFDA 成分檔沿用既有來源，可讓無健保品項仍依成分核對。原有未追蹤任務書不屬本輪新增交付。
+
 ### 2026-12-04：C-051 院內品項仿單覆蓋
 
 - Checkpoint：機器 air，`air/formulary-coverage`／HEAD `6a2105f`，開工乾淨。先讀指定 design／plan、AGENTS、README、現行 SPEC、PROGRESS 與相關紀錄；未接觸真實院內表或私人對照資料。變更序號接 CHANGELOG 的 C-050，較舊 PROGRESS 的 C-047 保留為歷史。

@@ -1,5 +1,15 @@
 # 進度
 
+## 目前停點：C-052（2026-12-05，新批價碼先查院內查詢頁）
+
+- 機器 air；使用者指定的 `air/hospital-lookup`，開工 HEAD `df314eb`。保留原有未追蹤任務書；依要求不 commit、不 push、不部署。
+- 新批價碼才以 Secret 指定的 WebForms 查詢一次；有效藥證還須核對品名，失敗／不符回原三步比對並保留登載註記；專案進口且仍待確認者標無藥證。既有列不變。
+- 工具檢查 pass：Python 全套 197 項；refresh YAML 解析及 22 段 `bash -n` 通過，workflow 僅增加一行 Secret env。完整證據見 `docs/develog.md` C-052。
+- 未驗證：真實院內查詢、正式 Secret 與 GitHub Actions；本輪只用合成資料。`git fetch origin` 因 worktree 外共用 Git 目錄不可寫而失敗，未確認最新遠端。
+- 下一步：由 Claude 審閱本輪未提交差異；在另行授權的正式環境驗證 Secret／查詢接線，再依使用者安排提交。
+
+## 以下為 C-051 以前的歷史停點
+
 ## 目前停點：C-051（2026-12-04，院內品項仿單覆蓋）
 
 - 機器 air；分支 `air/formulary-coverage`，開工 HEAD `6a2105f`，工作目錄乾淨。接續指定的 2026-12-04 規格與任務書；變更編號接 CHANGELOG 的 C-050。

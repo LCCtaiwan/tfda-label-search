@@ -1,6 +1,6 @@
 """All formulary, NHIA and TFDA records in this module are synthetic."""
 
-from contextlib import redirect_stdout
+from contextlib import redirect_stderr, redirect_stdout
 import csv
 from datetime import date
 import io
@@ -11,12 +11,12 @@ import subprocess
 import sys
 import tempfile
 import unittest
-from unittest.mock import patch
+from unittest.mock import Mock, patch
 
 from tools.inserts.tfda_structured import NoDocumentError
 from tools.pipeline.fetch_structured import fetch_batch
 from tools.pipeline.formulary_map import (
-    FIELDS, coverage, priority_licenses, read_mapping, render_markdown, update_mapping, write_mapping,
+    FIELDS, coverage, main, priority_licenses, read_mapping, render_markdown, update_mapping, write_mapping,
 )
 from tools.pipeline.formulary_priority import file_priority
 from tools.pipeline.static_release import license_code
@@ -70,8 +70,8 @@ class FormularyMapTests(unittest.TestCase):
         self.source = self.root / "source"
         sources(self.source)
 
-    def update(self, rows, existing=()):
-        return update_mapping(csv_bytes(HOSPITAL_FIELDS, rows), existing, self.source, TODAY)
+    def update(self, rows, existing=(), lookup=None):
+        return update_mapping(csv_bytes(HOSPITAL_FIELDS, rows), existing, self.source, TODAY, lookup=lookup)
 
     def test_csv_roundtrip_utf8_stable_sort_and_existing_rows_unchanged(self):
         existing = [mapping("SYNTH-Z", name="合成,品名\n保留原文"), mapping("SYNTH-A", "待確認", "", "Claude 判讀")]
@@ -86,7 +86,7 @@ class FormularyMapTests(unittest.TestCase):
         for row in existing:
             self.assertEqual(by_code[row["批價碼"]], row)
         self.assertEqual(len(rows), 3)
-        self.assertEqual(report, {"total": 3, "added": 1, "disabled": 1})
+        self.assertEqual(report, {"total": 3, "added": 1, "disabled": 1, "lookup": "unused"})
         again, report = self.update([hospital("SYNTH-N")], rows)
         self.assertEqual(again, rows)
         self.assertEqual(report["added"], 0)
@@ -147,6 +147,81 @@ class FormularyMapTests(unittest.TestCase):
             with self.subTest(name=name):
                 row = self.update([hospital(name=name)])[0][0]
                 self.assertEqual((row["對應"], row["判定依據"], row["許可證字號"]), ("不適用", "不適用", ""))
+
+    def test_lookup_valid_license_name_and_ingredient_matches(self):
+        for name in ("Fictbrand 5mg", "Unlisted (Fictbrand)", "Fictactive 5mg", "合成品名"):
+            with self.subTest(name=name):
+                lookup = Mock(return_value={"SYNTH-001": {"license": A, "status": "使用中"}})
+                rows, report = self.update([hospital(name=name, price="99")], lookup=lookup)
+                self.assertEqual((rows[0]["對應"], rows[0]["許可證字號"], rows[0]["判定依據"]), ("藥證", A, "院內查詢"))
+                self.assertEqual((report["lookup"], report["lookup_used"]), ("ok", 1))
+                lookup.assert_called_once_with()
+
+    def test_lookup_mismatch_invalid_and_revoked_fall_back_with_note(self):
+        for registered, suffix in ((B, "，與品名不符"), (E, ""), ("衛署藥製字第000000號", "")):
+            with self.subTest(registered=registered):
+                rows, report = self.update([hospital()], lookup=lambda: {"SYNTH-001": {"license": registered, "status": "使用中"}})
+                self.assertEqual((rows[0]["對應"], rows[0]["許可證字號"], rows[0]["判定依據"]), ("藥證", A, "自動比對"))
+                self.assertEqual(rows[0]["候選"], "院內登載 " + registered + suffix)
+                self.assertEqual(report["lookup_used"], 0)
+        sources(self.source, revoked={B})
+        rows, _ = self.update([hospital()], lookup=lambda: {"SYNTH-001": {"license": B, "status": "使用中"}})
+        self.assertEqual(rows[0]["候選"], "院內登載 " + B)
+
+    def test_lookup_uses_official_ingredients_for_license_without_nhi_item(self):
+        (self.source / "ingredients.raw").write_text(json.dumps([
+            {"許可證字號": B, "成分名稱": "Fictspecial", "成分代碼": "SYNTH", "含量描述": "5 MG"}
+        ]), encoding="utf-8")
+        rows, report = self.update([hospital(name="Fictspecial 5mg", price="99")],
+                                   lookup=lambda: {"SYNTH-001": {"license": B, "status": "使用中"}})
+        self.assertEqual((rows[0]["許可證字號"], rows[0]["判定依據"], report["lookup_used"]), (B, "院內查詢", 1))
+
+    def test_lookup_generic_english_and_single_chinese_character_do_not_match(self):
+        for name in ("Unrelated Tablet Injection", "合", "合，成", "Unrelated 合成品名", "Tablet 合成品名", "vial 合成品名"):
+            with self.subTest(name=name):
+                rows, _ = self.update([hospital(name=name, price="99")], lookup=lambda: {"SYNTH-001": {"license": A, "status": "使用中"}})
+                self.assertEqual(rows[0]["對應"], "待確認")
+                self.assertIn("與品名不符", rows[0]["候選"])
+
+    def test_lookup_project_import_only_overrides_pending_and_preserves_candidates(self):
+        for registered in ("專案進口", "無/專案進口"):
+            with self.subTest(registered=registered):
+                lookup = lambda: {"SYNTH-001": {"license": registered, "status": "使用中"}}
+                rows, report = self.update([hospital(name="Unknownbrand", price="99")], lookup=lookup)
+                self.assertEqual((rows[0]["對應"], rows[0]["許可證字號"], rows[0]["判定依據"], rows[0]["候選"]),
+                                 ("無藥證", "", "院內查詢", "院內登載 專案進口"))
+                self.assertEqual(report["lookup_used"], 1)
+                rows, report = self.update([hospital()], lookup=lookup)
+                self.assertEqual((rows[0]["對應"], rows[0]["判定依據"]), ("藥證", "自動比對"))
+                self.assertEqual(report["lookup_used"], 0)
+        sources(self.source, revoked={A})
+        rows, _ = self.update([hospital()], lookup=lambda: {"SYNTH-001": {"license": "無效合成字號", "status": "使用中"}})
+        self.assertEqual(rows[0]["候選"], "院內登載 無效合成字號；" + A)
+
+    def test_lookup_failure_missing_and_blank_leave_original_matching(self):
+        items = [hospital(), hospital("SYNTH-002", name="Unknownbrand", price="99")]
+        expected, _ = self.update(items)
+        for lookup, status in ((Mock(side_effect=RuntimeError("synthetic private error")), "failed"),
+                               (Mock(return_value=None), "failed"), (Mock(return_value={}), "ok"),
+                               (Mock(return_value={"SYNTH-001": {"license": "", "status": "使用中"}}), "ok")):
+            with self.subTest(status=status):
+                rows, report = self.update(items, lookup=lookup)
+                self.assertEqual(rows, expected)
+                self.assertEqual(report["lookup"], status)
+                lookup.assert_called_once_with()
+
+    def test_lookup_not_called_without_new_codes_and_never_changes_existing_rows(self):
+        existing = [mapping()]
+        lookup = Mock(side_effect=AssertionError("must not fetch"))
+        rows, report = self.update([hospital(), hospital("SYNTH-OFF", status="停用")], existing, lookup)
+        lookup.assert_not_called()
+        self.assertEqual((rows, report["lookup"]), (existing, "unused"))
+        lookup = Mock(return_value={code: {"license": B, "status": "使用中"} for code in ("SYNTH-001", "SYNTH-002", "SYNTH-003")})
+        rows, report = self.update([hospital(), hospital("SYNTH-002", name="Otherbrand"), hospital("SYNTH-003", name="合成透析液")], existing, lookup)
+        lookup.assert_called_once_with()
+        self.assertEqual(rows[0], existing[0])
+        self.assertEqual((rows[2]["對應"], rows[2]["判定依據"], rows[2]["候選"]), ("不適用", "不適用", ""))
+        self.assertEqual(report["lookup_used"], 1)
 
     def test_priority_excludes_terminal_statuses_and_deduplicates(self):
         rows = [mapping("SYNTH-A", number=A), mapping("SYNTH-B", number=B), mapping("SYNTH-C", number=C),
@@ -209,7 +284,7 @@ class FormularyMapTests(unittest.TestCase):
                                   cwd=ROOT, capture_output=True, text=True)
         result = cli("update", ["--priority-file", str(priority_path)])
         self.assertEqual(result.returncode, 0, result.stderr)
-        self.assertEqual(json.loads(result.stdout), {"total": 1, "added": 1, "disabled": 0, "priority": 1})
+        self.assertEqual(json.loads(result.stdout), {"total": 1, "added": 1, "disabled": 0, "priority": 1, "lookup": "unused"})
         self.assertEqual(priority_path.read_text(), A + "\n")
         output, markdown = self.root / "coverage.json", self.root / "coverage.md"
         result = cli("coverage", ["--output-json", str(output), "--output-markdown", str(markdown)])
@@ -235,6 +310,34 @@ class FormularyMapTests(unittest.TestCase):
             self.assertEqual(file_priority(original), [A, C, B])
         with patch.dict(os.environ, {"FORMULARY_PRIORITY_FILE": ""}):
             self.assertEqual(file_priority(original), original)
+
+    def test_cli_lookup_environment_status_and_private_error_redaction(self):
+        mapping_path, formulary = self.root / "mapping.csv", self.root / "formulary.csv"
+        formulary.write_bytes(csv_bytes(HOSPITAL_FIELDS, [hospital()]))
+        argv = ["formulary_map", "update", "--formulary", str(formulary), "--mapping", str(mapping_path),
+                "--source-dir", str(self.source), "--state", str(self.root / "state.json"),
+                "--priority-file", str(self.root / "priority.txt")]
+        secret_url = "https://lookup.invalid/synthetic-secret"
+        cases = [("", None, "unused"), (secret_url, {"SYNTH-001": {"license": A, "status": "使用中"}}, "ok"),
+                 (secret_url, OSError(secret_url + " SYNTH-001 Fictbrand"), "failed")]
+        for url, value, status in cases:
+            with self.subTest(status=status):
+                write_mapping(mapping_path, [])
+                stdout, stderr = io.StringIO(), io.StringIO()
+                options = {"side_effect": value} if isinstance(value, Exception) else {"return_value": value}
+                with patch.dict(os.environ, {"FORMULARY_LOOKUP_URL": url}), patch.object(sys, "argv", argv), \
+                        patch("tools.pipeline.formulary_map.hospital_lookup.fetch", **options) as fetch, \
+                        redirect_stdout(stdout), redirect_stderr(stderr):
+                    main()
+                self.assertEqual(json.loads(stdout.getvalue())["lookup"], status)
+                self.assertEqual(stderr.getvalue(), "")
+                if url:
+                    fetch.assert_called_once_with(url)
+                else:
+                    fetch.assert_not_called()
+                for private in (secret_url, "SYNTH-001", "Fictbrand", str(self.root)):
+                    self.assertNotIn(private, stdout.getvalue() + stderr.getvalue())
+                self.assertEqual(read_mapping(mapping_path)[0]["許可證字號"], A)
 
     def test_file_priority_runs_after_status_and_name_priority_without_persisting_rows(self):
         path = self.root / "priority.txt"
