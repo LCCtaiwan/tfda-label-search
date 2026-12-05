@@ -1,0 +1,43 @@
+<!doctype html><html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>方案 A：院內優先・清單→詳情</title><link rel="stylesheet" href="base.css">
+<style>
+.wrap{display:grid;grid-template-columns:1fr}
+.list{padding:8px 12px 16px}
+.grp{font-size:12px;color:var(--mute);margin:12px 2px 6px}
+.item{display:block;width:100%;text-align:left;background:#fff;border:1px solid var(--line);border-radius:12px;padding:10px 12px;margin-bottom:8px}
+.item[aria-current=true]{border-color:var(--acc);box-shadow:inset 3px 0 0 var(--acc)}
+.item b{display:block;font-weight:500}.item small{display:block;color:var(--mute);font-size:12px;overflow-wrap:anywhere}
+.meta{display:flex;gap:6px;flex-wrap:wrap;margin-top:6px}
+.more{width:100%;border:1px dashed var(--line);background:none;border-radius:12px;padding:8px;color:var(--mute)}
+.detail{background:#fff;min-height:60vh}
+.dh{padding:12px;border-bottom:1px solid var(--line);position:sticky;top:53px;background:#fff;z-index:2}
+.back{border:0;background:none;color:var(--acc);padding:0;margin-bottom:4px}
+.toc{display:flex;gap:6px;overflow-x:auto;padding:8px 0 2px;scrollbar-width:none}.toc a{flex:none;font-size:13px;color:var(--acc);text-decoration:none;border:1px solid var(--line);border-radius:999px;padding:2px 10px}
+.sec{padding:12px;border-bottom:1px solid var(--line);scroll-margin-top:150px}.sec h3{margin:0 0 4px;font-size:15px;font-weight:500}
+.empty{padding:16px 12px}
+.nhi .sec h3 small{color:var(--mute);font-weight:400}
+.hidden{display:none}
+@media(min-width:900px){.wrap{grid-template-columns:360px 1fr;max-width:1200px;margin:0 auto}.list{border-right:1px solid var(--line);height:calc(100vh - 100px);overflow:auto}.back{display:none}.wrap .detail.hidden{display:block}.dh{top:0}}
+</style></head><body>
+<div class="qbar"><input id="q" value="amoxicillin" aria-label="藥品查詢"><div class="seg" role="tablist" style="flex:0 0 150px"><button role="tab" aria-selected="true" data-v="label">仿單</button><button role="tab" aria-selected="false" data-v="nhi">健保給付</button></div></div>
+<details class="disc"><summary>非官方整理，臨床使用前請查官方公告</summary>僅整理健保給付原文與仿單；請勿輸入病人資料。</details>
+<div class="wrap" id="labelView">
+ <div class="list" id="list"></div>
+ <div class="detail hidden" id="detail"></div>
+</div>
+<div class="nhi hidden" id="nhiView" style="background:#fff"></div>
+<script src="data.js"></script><script>
+const D=DEMO,$=s=>document.querySelector(s),wide=()=>innerWidth>=900;
+function card(p){return `<button class="item" data-id="${p.id}"><b>${p.zh}</b><small>${p.en}</small><div class="meta">${p.inHouse?'<span class="chip in">院內品項</span>':''}${p.structured?'<span class="chip st">有章節整理</span>':'<span class="chip no">只有官方 PDF</span>'}<span class="chip" style="background:#eef1f3">${p.form}</span></div></button>`}
+function renderList(){const inh=D.products.filter(p=>p.inHouse),oth=D.products.filter(p=>!p.inHouse);
+ $('#list').innerHTML=`<div class="grp">院內品項（${inh.length}）</div>${inh.map(card).join('')}<div class="grp">其他藥證（${oth.length+D.moreCount}）</div>${oth.map(card).join('')}<button class="more">再顯示 ${D.moreCount} 張</button>`;
+ document.querySelectorAll('.item').forEach(b=>b.onclick=()=>show(b.dataset.id));}
+function show(id){const p=D.products.find(x=>x.id===id);document.querySelectorAll('.item').forEach(b=>b.setAttribute('aria-current',b.dataset.id===id));
+ const d=$('#detail');d.classList.remove('hidden');if(!wide())$('#list').classList.add('hidden');
+ d.innerHTML=`<div class="dh"><button class="back">‹ 回清單</button><div style="font-weight:500">${p.zh}</div><div class="note">${p.lic}・健保碼 ${p.nhi}</div><div class="meta" style="display:flex;gap:6px;margin-top:4px">${p.inHouse?'<span class="chip in">院內品項</span>':''}</div>${p.structured?`<nav class="toc">${D.sections.map((s,i)=>`<a href="#s${i}">${s[0]}</a>`).join('')}</nav>`:''}</div>`+
+ (p.structured?D.sections.map((s,i)=>`<section class="sec" id="s${i}"><h3>${s[0]}</h3><div>${s[1]}</div></section>`).join(''):`<div class="empty"><p>食藥署尚未提供這張藥證的電子仿單章節。</p><button class="more" style="border-style:solid;color:var(--acc)">開啟官方仿單 PDF</button></div>`);
+ d.querySelector('.back').onclick=()=>{$('#list').classList.remove('hidden');if(!wide())d.classList.add('hidden')};d.scrollIntoView({block:'start'});}
+function renderNhi(){$('#nhiView').innerHTML=D.nhi.map(n=>`<section class="sec"><h3>${n[0]} ${n[1]}</h3><div>${n[2]}</div><a class="note" href="#">開啟健保署章節 PDF</a></section>`).join('')}
+document.querySelectorAll('[role=tab]').forEach(t=>t.onclick=()=>{document.querySelectorAll('[role=tab]').forEach(x=>x.setAttribute('aria-selected',x===t));const n=t.dataset.v==='nhi';$('#labelView').classList.toggle('hidden',n);$('#nhiView').classList.toggle('hidden',!n)});
+renderList();renderNhi();if(wide())show('p1');
+</script></body></html>

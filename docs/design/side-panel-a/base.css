@@ -1,0 +1,12 @@
+@import url("https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&display=swap");
+:root{--bg:#f4f6f7;--card:#fff;--ink:#1b2a33;--mute:#5d6b74;--line:#dde3e6;--acc:#1c5d73;--accbg:#e3f0f4;--in:#2f6b3a;--inbg:#e4f2e6;--warn:#8a5a00;--warnbg:#fbf1dc}
+*{box-sizing:border-box}html,body{margin:0}body{background:var(--bg);color:var(--ink);font:15px/1.6 "Noto Sans TC",-apple-system,sans-serif}
+button{font:inherit;cursor:pointer}
+.chip{display:inline-flex;align-items:center;gap:4px;font-size:12px;border-radius:999px;padding:1px 8px;white-space:nowrap}
+.in{background:var(--inbg);color:var(--in)}.st{background:var(--accbg);color:var(--acc)}.no{background:var(--warnbg);color:var(--warn)}
+.note{font-size:12px;color:var(--mute)}
+.seg{display:flex;background:#e8ecee;border-radius:10px;padding:3px;gap:3px}.seg button{flex:1;border:0;background:none;border-radius:8px;padding:6px 0;color:var(--mute)}.seg button[aria-selected=true]{background:#fff;color:var(--ink);font-weight:500}
+.qbar{display:flex;gap:6px;align-items:center;padding:10px 12px;background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:3}
+.qbar input{flex:1;min-width:0;font:inherit;border:1px solid var(--line);border-radius:8px;padding:6px 10px}
+.disc{font-size:12px;color:var(--mute);padding:6px 12px}
+details.disc summary{cursor:pointer}
