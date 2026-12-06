@@ -563,6 +563,14 @@ node node_modules/@playwright/test/cli.js test --list
 - 這個候選版以 `--min-structured-coverage 0 --allow-small-fixtures` 建立，沒有 data Git SHA 與增量游標，只供本機驗證，不能部署。
 - 完整驗收通過：64 個 Python、12 個 Node、10 個 Chromium、Python compileall、三份 workflow YAML 及 `git diff --check`。
 
+
+### C-053（2026-12-06）側邊欄精簡模式
+
+- Codex 實作 `web/app.js`、`web/styles.css` 的 `?embed=1` 模式與 2 個 Playwright 測試；Claude 審閱並修正測試中 `locator.evaluate` 參數誤用（DataCloneError）。
+- 驗證：Node／Python 197 項 pass；Playwright 單 worker 24/24 pass。預設平行跑在 main 基準同樣有 6 項因「查詢介面載入中」逾時而不穩，屬既有問題。
+- 內建瀏覽器 390px（清單、詳情、返回，scrollWidth=390）與 1280px（左 360px 清單＋右詳情）對照樣稿 A 一致，console 0。
+- 未做：GAS 院內清單 API、擴充功能改單一 iframe（見 SDD `docs/superpowers/specs/2026-12-05-side-panel-embed-design.md`）。
+
 ## Verification Status
 
 - 規格：使用者已確認。

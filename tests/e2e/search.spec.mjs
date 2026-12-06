@@ -531,3 +531,96 @@ test("容量超限時的適應症只在展開才讀分檔，失敗明示並可�
   await toggle.click();
   expect(requests).toBe(2);
 });
+
+test("embed=1 於 400px 隱藏頁首頁尾、無橫捲，沒收到清單時不顯示院內組，清單→詳情→返回正常", async ({ page }) => {
+  await page.setViewportSize({ width: 400, height: 760 });
+  await page.goto("/?embed=1&q=TEST%20INGREDIENT");
+  await expect(page.locator("body")).toHaveClass(/\bembed\b/u);
+  await expect(page.locator("body > header")).toBeHidden();
+  await expect(page.locator("footer")).toBeHidden();
+  await expect(page.locator("#nhi-version-stat")).toBeHidden();
+  await expect(page.locator(".embed-disclaimer")).toBeVisible();
+  await expect(page.locator(".embed-disclaimer")).not.toHaveAttribute("open", "");
+  await expect(page.locator("#tab-label")).toHaveAttribute("aria-selected", "true");
+  await expect(page.locator(".embed-grp")).toHaveCount(0);
+  await expect(page.locator(".embed-item")).toHaveCount(2);
+  await expect(page.locator(".embed-detail")).toBeHidden();
+
+  const overflowList = await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth);
+  expect(overflowList).toBe(true);
+
+  await page.locator(`.embed-item[data-license="${license}"]`).click();
+  await expect(page.locator(".embed-list")).toBeHidden();
+  await expect(page.locator(".embed-detail")).toBeVisible();
+  await expect(page.locator(".embed-toc-pills a").first()).toBeVisible();
+  const overflowDetail = await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth);
+  expect(overflowDetail).toBe(true);
+
+  await page.locator(".embed-back").click();
+  await expect(page.locator(".embed-list")).toBeVisible();
+  await expect(page.locator(".embed-detail")).toBeHidden();
+
+  await page.goto(`/?embed=1&license=${encodeURIComponent(noLabel)}`);
+  await expect(page.locator(".embed-detail")).toBeVisible();
+  await expect(page.locator(".embed-no-doc")).toContainText("開啟官方仿單入口");
+});
+
+test("embed=1 僅接受 parent postMessage 的院內清單，並在 1280px 顯示左右兩欄與預開院內品項", async ({ page }) => {
+  await page.setViewportSize({ width: 1280, height: 800 });
+  await page.route("**/__embed_host__", async route => {
+    await route.fulfill({
+      contentType: "text/html; charset=utf-8",
+      body: `<!doctype html><html lang="zh-Hant"><body>
+        <script>
+          window.__readyEvents = [];
+          window.addEventListener("message", function (ev) {
+            if (ev.data && ev.data.type === "tfda-embed-ready") window.__readyEvents.push(ev.data.type);
+          });
+        </script>
+        <iframe id="embed-frame" src="/?embed=1&q=TEST%20INGREDIENT" style="width:1280px;height:780px;border:0"></iframe>
+        <iframe id="stranger-frame" src="about:blank" style="display:none"></iframe>
+      </body></html>`,
+    });
+  });
+
+  await page.goto("/__embed_host__");
+  const frame = page.frameLocator("#embed-frame");
+  await expect(frame.locator(".embed-item")).toHaveCount(2);
+  await expect(frame.locator(".embed-grp")).toHaveCount(0);
+  await expect.poll(() => page.evaluate(() => window.__readyEvents.length)).toBeGreaterThan(0);
+
+  // 非 parent（自身視窗與兄弟 iframe）傳送的訊息皆應被忽略
+  await frame.locator("body").evaluate((_body, targetLic) => {
+    window.postMessage({ type: "tfda-inhouse-licenses", licenses: [targetLic] }, "*");
+  }, secondLicense);
+  await page.frameLocator("#stranger-frame").locator("body").evaluate((_body, targetLic) => {
+    window.parent.document.querySelector("#embed-frame").contentWindow.postMessage(
+      { type: "tfda-inhouse-licenses", licenses: [targetLic] },
+      "*",
+    );
+  }, secondLicense);
+  await expect(frame.locator(".embed-grp")).toHaveCount(0);
+
+  // 由真正 parent 傳入院內清單：第二張藥證應排到最前並顯示「院內品項（1）」與「其他藥證（1）」
+  await page.evaluate(targetLic => {
+    const embedWin = document.querySelector("#embed-frame").contentWindow;
+    embedWin.postMessage({ type: "tfda-inhouse-licenses", licenses: [targetLic] }, location.origin);
+  }, secondLicense);
+
+  await expect(frame.locator(".embed-grp").nth(0)).toHaveText("院內品項（1）");
+  await expect(frame.locator(".embed-grp").nth(1)).toHaveText("其他藥證（1）");
+  await expect(frame.locator(".embed-item").first()).toHaveAttribute("data-license", secondLicense);
+  await expect(frame.locator(".embed-item").first().locator(".embed-chip--in")).toHaveText("院內品項");
+
+  // 1280px 下清單與詳情左右並排同時顯示，返回鈕隱藏，且自動預選第一個院內品項
+  await expect(frame.locator(".embed-list")).toBeVisible();
+  await expect(frame.locator(".embed-detail")).toBeVisible();
+  await expect(frame.locator(".embed-back")).toBeHidden();
+  await expect(frame.locator(".embed-detail-sub")).toContainText(secondLicense);
+  const columns = await frame.locator(".embed-wrap").evaluate(node => {
+    const [listRect, detailRect] = [...node.children].map(el => el.getBoundingClientRect());
+    return { listWidth: Math.round(listRect.width), sideBySide: detailRect.left >= listRect.right - 2 };
+  });
+  expect(columns.listWidth).toBe(360);
+  expect(columns.sideBySide).toBe(true);
+});

@@ -1,5 +1,12 @@
 # 進度
 
+## 目前停點：C-053（2026-12-06，側邊欄精簡模式）
+
+- 機器 air；分支 `air/compact-mode`。網站 `?embed=1` 完成並通過測試與 390／1280 截圖；尚未合併 main、未部署。
+- 下一步：oe-extension 新分支實作 GAS `inhouseLicenses` 與側欄單一嵌入＋postMessage；使用者需建唯讀 GitHub token。
+
+## 以下為 C-052 以前的歷史停點
+
 ## 目前停點：C-052（2026-12-05，新批價碼先查院內查詢頁）
 
 - 機器 air；使用者指定的 `air/hospital-lookup`，開工 HEAD `df314eb`。保留原有未追蹤任務書；依要求不 commit、不 push、不部署。

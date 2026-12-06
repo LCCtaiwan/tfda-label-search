@@ -20,6 +20,17 @@ let generation = 0;
 let routeSearch = queryKey();
 let resultTabs;
 let indicationSequence = 0;
+let inhouseLicenses = null;
+let currentEmbedUpdate = null;
+let embedChromeReady = false;
+let embedSegSlot = null;
+const docCache = new Map();
+const wideEmbedMedia = window.matchMedia("(min-width: 900px)");
+const defaultPlaceholder = input.placeholder;
+
+function isEmbedMode() {
+  return new URLSearchParams(location.search).get("embed") === "1";
+}
 
 function queryKey() {
   const params = new URLSearchParams(location.search);
@@ -27,7 +38,31 @@ function queryKey() {
   return params.toString();
 }
 function selectedTab() {
-  return new URLSearchParams(location.search).get("tab") === "label" ? "label" : "nhi";
+  const tab = new URLSearchParams(location.search).get("tab");
+  if (isEmbedMode()) return tab === "nhi" ? "nhi" : "label";
+  return tab === "label" ? "label" : "nhi";
+}
+
+function syncEmbedChrome() {
+  const embed = isEmbedMode();
+  document.body.classList.toggle("embed", embed);
+  if (!embed) {
+    input.placeholder = defaultPlaceholder;
+    return;
+  }
+  input.placeholder = "輸入藥名、成分或代碼";
+  if (embedChromeReady) return;
+  embedChromeReady = true;
+  const panel = document.querySelector(".panel");
+  const qbar = element("div", undefined, "embed-qbar");
+  embedSegSlot = element("div", undefined, "embed-seg-slot");
+  const disclaimer = element("details", undefined, "embed-disclaimer");
+  disclaimer.append(
+    element("summary", "非官方整理，臨床使用前請查官方公告"),
+    element("p", "本網站不是食藥署官方網站，也不是健保署官方網站。僅整理健保給付原文與仿單；搜尋命中不代表因果、適用、禁用、藥品可互換或符合健保給付。申報或臨床使用前，仍須查閱最新官方公告；請勿輸入病人資料。"),
+  );
+  panel.prepend(qbar, disclaimer);
+  qbar.append(form, embedSegSlot);
 }
 
 function element(tag, text, className) {
@@ -80,13 +115,18 @@ function navigate(url) {
   renderRoute();
 }
 
-function licenseLink(text, number) {
+function licenseLink(text, number, onSelectEmbed) {
   const a = element("a", text);
   a.dataset.licenseLink = number;
-  a.href = `?${new URLSearchParams({ license: number, tab: selectedTab() })}`;
+  const params = new URLSearchParams();
+  if (isEmbedMode()) params.set("embed", "1");
+  params.set("license", number);
+  params.set("tab", isEmbedMode() ? "label" : selectedTab());
+  a.href = `?${params}`;
   a.addEventListener("click", event => {
     if (event.button || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
     event.preventDefault();
+    if (isEmbedMode() && onSelectEmbed?.(number)) return;
     navigate(new URL(a.href));
   });
   return a;
@@ -154,7 +194,7 @@ function chapterUrl(items, chapter) {
   }) || urls[0])?.href;
 }
 
-function renderGroup(chapter, items, rule, error) {
+function renderGroup(chapter, items, rule, error, onSelectEmbed) {
   const card = element("article", undefined, "group");
   card.dataset.chapter = chapter;
   const head = element("div", undefined, "group-head");
@@ -199,7 +239,7 @@ function renderGroup(chapter, items, rule, error) {
       const row = element("div", undefined, "item-row");
       row.append(element("b", item.code, "code"));
       const licenses = element("div", undefined, "item-licenses");
-      for (const license of item.licenses.values()) licenses.append(licenseLink(`${license.drug_name_zh || license.drug_name_en}｜${license.license_no}`, license.license_no));
+      for (const license of item.licenses.values()) licenses.append(licenseLink(`${license.drug_name_zh || license.drug_name_en}｜${license.license_no}`, license.license_no, onSelectEmbed));
       row.append(licenses);
       list.append(row);
     }
@@ -211,13 +251,15 @@ function renderGroup(chapter, items, rule, error) {
 }
 
 function createResultTabs(nhi, labels, licenseCount) {
-  const tablist = element("div", undefined, "result-tabs");
+  const embed = isEmbedMode();
+  const order = embed ? ["label", "nhi"] : ["nhi", "label"];
+  const tablist = element("div", undefined, embed ? "embed-seg" : "result-tabs");
   tablist.setAttribute("role", "tablist");
   tablist.setAttribute("aria-label", "查詢結果類型");
   tablist.setAttribute("aria-orientation", "horizontal");
   const panels = { nhi, label: labels };
   const buttons = {};
-  for (const name of ["nhi", "label"]) {
+  for (const name of order) {
     const tab = element("button");
     tab.type = "button";
     tab.id = `tab-${name}`;
@@ -229,12 +271,11 @@ function createResultTabs(nhi, labels, licenseCount) {
     panels[name].tabIndex = 0;
     tab.addEventListener("click", () => activate(name, true));
     tab.addEventListener("keydown", event => {
-      const order = ["nhi", "label"];
       let next;
       if (event.key === "ArrowRight") next = order[(order.indexOf(name) + 1) % order.length];
       else if (event.key === "ArrowLeft") next = order[(order.indexOf(name) + order.length - 1) % order.length];
-      else if (event.key === "Home") next = "nhi";
-      else if (event.key === "End") next = "label";
+      else if (event.key === "Home") next = order[0];
+      else if (event.key === "End") next = order[order.length - 1];
       if (!next) return;
       event.preventDefault();
       activate(next, true);
@@ -244,7 +285,7 @@ function createResultTabs(nhi, labels, licenseCount) {
     tablist.append(tab);
   }
   function activate(name, writeUrl) {
-    for (const key of ["nhi", "label"]) {
+    for (const key of order) {
       const active = key === name;
       buttons[key].setAttribute("aria-selected", String(active));
       buttons[key].tabIndex = active ? 0 : -1;
@@ -258,15 +299,29 @@ function createResultTabs(nhi, labels, licenseCount) {
     }
     // Native open-in-new-tab also keeps the selected panel for license links.
     for (const link of results.querySelectorAll("a[data-license-link]")) {
-      link.href = `?${new URLSearchParams({ license: link.dataset.licenseLink, tab: name })}`;
+      const params = new URLSearchParams();
+      if (embed) params.set("embed", "1");
+      params.set("license", link.dataset.licenseLink);
+      params.set("tab", embed ? "label" : name);
+      link.href = `?${params}`;
     }
   }
   function counts(chapters) {
-    buttons.nhi.textContent = `健保給付（${chapters}章）`;
-    buttons.label.textContent = `仿單（${licenseCount}張）`;
+    if (embed) {
+      buttons.label.textContent = "仿單";
+      buttons.nhi.textContent = "健保給付";
+    } else {
+      buttons.nhi.textContent = `健保給付（${chapters}章）`;
+      buttons.label.textContent = `仿單（${licenseCount}張）`;
+    }
   }
   counts(0);
-  results.append(tablist, nhi, labels);
+  if (embed && embedSegSlot) {
+    embedSegSlot.replaceChildren(tablist);
+    results.append(labels, nhi);
+  } else {
+    results.append(tablist, nhi, labels);
+  }
   activate(selectedTab(), false);
   return { activate, counts };
 }
@@ -469,6 +524,265 @@ function labelCard(item, token) {
   return card;
 }
 
+async function loadValidatedDocument(item) {
+  if (docCache.has(item.document_path)) return docCache.get(item.document_path);
+  const doc = await loadJson(`./${item.document_path}`, "仿單內容讀取失敗，請重試，或至食藥署確認。");
+  if (doc.schema_version !== 1 || doc.license_no !== item.license_no || !Array.isArray(doc.sections)
+    || !doc.sections.some(section => typeof section.content_text === "string" && section.content_text.trim())) {
+    throw new Error("仿單內容與藥證不一致或沒有原文，請至食藥署確認。");
+  }
+  docCache.set(item.document_path, doc);
+  return doc;
+}
+
+function embedLicenseSection(matches, token) {
+  const wrap = element("section", undefined, "embed-wrap");
+  const listEl = element("div", undefined, "embed-list");
+  const detailEl = element("div", undefined, "embed-detail");
+  detailEl.hidden = true;
+  wrap.append(listEl, detailEl);
+
+  const COLLAPSED_LIMIT = 4;
+  let otherShown = COLLAPSED_LIMIT;
+  let selectedLicense = "";
+  let userPickedLicense = false;
+  let detailOpenMobile = false;
+  let detailSeq = 0;
+
+  function isInhouse(item) {
+    return inhouseLicenses !== null && inhouseLicenses.has(normalized(item.license_no));
+  }
+
+  function orderedGroups() {
+    if (inhouseLicenses === null) {
+      return { hasInhouseList: false, inhouse: [], others: matches, ordered: matches };
+    }
+    const inhouse = matches.filter(isInhouse);
+    const others = matches.filter(item => !isInhouse(item));
+    return { hasInhouseList: true, inhouse, others, ordered: [...inhouse, ...others] };
+  }
+
+  function renderCard(item) {
+    const btn = element("button", undefined, "embed-item");
+    btn.type = "button";
+    btn.dataset.license = item.license_no;
+    btn.setAttribute("aria-current", String(item.license_no === selectedLicense));
+    btn.append(
+      element("b", item.drug_name_zh || item.drug_name_en || "藥名未提供"),
+      element("small", item.drug_name_en || "英文品名未提供"),
+    );
+    const meta = element("div", undefined, "embed-item-meta");
+    if (isInhouse(item)) meta.append(element("span", "院內品項", "embed-chip embed-chip--in"));
+    meta.append(
+      element(
+        "span",
+        item.document_path ? "有章節整理" : "只有官方仿單入口",
+        item.document_path ? "embed-chip embed-chip--st" : "embed-chip embed-chip--no",
+      ),
+      element("span", item.license_no, "embed-chip embed-chip--neutral"),
+    );
+    btn.append(meta);
+    btn.addEventListener("click", () => {
+      userPickedLicense = true;
+      openDetail(item, true);
+    });
+    return btn;
+  }
+
+  function syncCurrentAttr() {
+    for (const btn of listEl.querySelectorAll(".embed-item")) {
+      btn.setAttribute("aria-current", String(btn.dataset.license === selectedLicense));
+    }
+  }
+
+  function syncViewportVisibility() {
+    if (wideEmbedMedia.matches) {
+      listEl.hidden = false;
+      detailEl.hidden = false;
+      if (!selectedLicense) {
+        const { ordered } = orderedGroups();
+        if (ordered[0]) openDetail(ordered[0], false);
+      }
+    } else {
+      listEl.hidden = detailOpenMobile;
+      detailEl.hidden = !detailOpenMobile;
+    }
+  }
+
+  async function openDetail(item, fromMobileAction) {
+    const seq = ++detailSeq;
+    selectedLicense = item.license_no;
+    if (fromMobileAction) detailOpenMobile = true;
+    syncCurrentAttr();
+    if (!wideEmbedMedia.matches && detailOpenMobile) {
+      listEl.hidden = true;
+      detailEl.hidden = false;
+    } else if (wideEmbedMedia.matches) {
+      listEl.hidden = false;
+      detailEl.hidden = false;
+    }
+
+    detailEl.replaceChildren();
+    const head = element("div", undefined, "embed-detail-head");
+    const back = element("button", "‹ 回清單", "embed-back");
+    back.type = "button";
+    back.addEventListener("click", () => {
+      detailOpenMobile = false;
+      listEl.hidden = false;
+      if (!wideEmbedMedia.matches) detailEl.hidden = true;
+      const currentBtn = listEl.querySelector(`.embed-item[data-license="${CSS.escape(selectedLicense)}"]`);
+      currentBtn?.focus();
+    });
+    const title = element("div", item.drug_name_zh || item.drug_name_en || "藥名未提供", "embed-detail-title");
+    const sub = element("div", `${item.license_no}・健保碼 ${item.nhi_codes.join("、") || "未提供"}`, "embed-detail-sub");
+    const badges = element("div", undefined, "embed-detail-badges");
+    if (isInhouse(item)) badges.append(element("span", "院內品項", "embed-chip embed-chip--in"));
+    badges.append(externalLink("官方仿單入口", officialUrl(item.license_no), "embed-official-link"));
+    const tocPills = element("nav", undefined, "embed-toc-pills");
+    tocPills.setAttribute("aria-label", "章節跳轉");
+    tocPills.hidden = true;
+    head.append(back, title, sub, badges, tocPills);
+
+    const body = element("div", undefined, "embed-detail-body");
+    body.append(indicationCard(item, token));
+    detailEl.append(head, body);
+    if (fromMobileAction) detailEl.scrollIntoView({ block: "start" });
+
+    if (!item.document_path) {
+      const noDoc = element("div", undefined, "embed-no-doc");
+      noDoc.append(
+        element("p", "食藥署尚未提供這張藥證的電子仿單章節。"),
+        externalLink("開啟官方仿單入口", officialUrl(item.license_no), "embed-official-btn"),
+      );
+      body.append(noDoc);
+      return;
+    }
+
+    const prefix = `embed-doc-${item.document_path.match(/[a-f0-9]{20}/u)[0]}`;
+    const docHolder = element("div", undefined, "embed-doc-holder");
+    const loadStatus = element("p", "仿單讀取中…", "label-status");
+    docHolder.append(loadStatus);
+    body.append(docHolder);
+
+    async function renderDoc() {
+      loadStatus.textContent = "仿單讀取中…";
+      loadStatus.classList.remove("label-error");
+      try {
+        const doc = await loadValidatedDocument(item);
+        if (token !== generation || seq !== detailSeq) return;
+        docHolder.replaceChildren();
+        appendLabel(docHolder, doc, prefix);
+        tocPills.replaceChildren();
+        for (const sectionEl of docHolder.querySelectorAll(":scope > details.label-section")) {
+          const headingText = sectionEl.querySelector(":scope > summary")?.textContent?.trim();
+          if (!headingText) continue;
+          const pill = element("a", headingText);
+          pill.href = `#${sectionEl.id}`;
+          pill.addEventListener("click", event => {
+            if (event.button || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+            event.preventDefault();
+            sectionEl.open = true;
+            sectionEl.scrollIntoView({ block: "start" });
+          });
+          tocPills.append(pill);
+        }
+        tocPills.hidden = !tocPills.childElementCount;
+      } catch (error) {
+        if (token !== generation || seq !== detailSeq) return;
+        docHolder.replaceChildren();
+        const errP = element("p", error instanceof Error ? error.message : "仿單讀取失敗。", "label-status label-error");
+        const retry = element("button", "重試載入仿單", "embed-more");
+        retry.type = "button";
+        retry.addEventListener("click", renderDoc);
+        docHolder.append(errP, retry);
+      }
+    }
+
+    await renderDoc();
+  }
+
+  function renderList() {
+    const { hasInhouseList, inhouse, others, ordered } = orderedGroups();
+    listEl.replaceChildren();
+    if (hasInhouseList) {
+      if (inhouse.length > 0 || inhouseLicenses.size > 0) {
+        listEl.append(element("div", `院內品項（${inhouse.length}）`, "embed-grp"));
+        if (inhouse.length === 0) {
+          listEl.append(element("p", "此查詢無對應院內品項", "embed-empty-grp"));
+        } else {
+          for (const item of inhouse) listEl.append(renderCard(item));
+        }
+      }
+      if (others.length > 0) {
+        if (inhouse.length > 0 || inhouseLicenses.size > 0) {
+          listEl.append(element("div", `其他藥證（${others.length}）`, "embed-grp"));
+        }
+        const visible = others.slice(0, otherShown);
+        for (const item of visible) listEl.append(renderCard(item));
+        if (others.length > otherShown) {
+          const remaining = others.length - otherShown;
+          const moreBtn = element("button", `再顯示 ${remaining} 張`, "embed-more");
+          moreBtn.type = "button";
+          moreBtn.addEventListener("click", () => {
+            otherShown = Math.min(others.length, otherShown + Math.max(50, remaining));
+            renderList();
+          });
+          listEl.append(moreBtn);
+        }
+      }
+    } else {
+      const visible = matches.slice(0, otherShown);
+      for (const item of visible) listEl.append(renderCard(item));
+      if (matches.length > otherShown) {
+        const remaining = matches.length - otherShown;
+        const moreBtn = element("button", `再顯示 ${remaining} 張`, "embed-more");
+        moreBtn.type = "button";
+        moreBtn.addEventListener("click", () => {
+          otherShown = Math.min(matches.length, otherShown + Math.max(50, remaining));
+          renderList();
+        });
+        listEl.append(moreBtn);
+      }
+    }
+
+    if (wideEmbedMedia.matches) {
+      const target = (!userPickedLicense && inhouse[0])
+        ? inhouse[0]
+        : (ordered.find(item => item.license_no === selectedLicense) || ordered[0]);
+      if (target && (target.license_no !== selectedLicense || !detailEl.childElementCount)) {
+        openDetail(target, false);
+      } else {
+        const current = ordered.find(item => item.license_no === selectedLicense);
+        if (current) openDetail(current, false);
+      }
+    } else if (detailOpenMobile && selectedLicense) {
+      const current = ordered.find(item => item.license_no === selectedLicense);
+      if (current) openDetail(current, false);
+    }
+    syncViewportVisibility();
+  }
+
+  function selectByLicense(licenseNo) {
+    const found = matches.find(item => normalized(item.license_no) === normalized(licenseNo));
+    if (!found) return false;
+    userPickedLicense = true;
+    resultTabs?.activate("label", true);
+    openDetail(found, true);
+    return true;
+  }
+
+  currentEmbedUpdate = () => {
+    if (token !== generation) return;
+    renderList();
+  };
+
+  renderList();
+  if (matches.length === 1 && new URLSearchParams(location.search).has("license")) {
+    openDetail(matches[0], true);
+  }
+  return { element: wrap, selectByLicense };
+}
+
 function licenseSection(matches, token) {
   const section = element("section", undefined, "labels");
   const head = element("div", undefined, "labels-head");
@@ -498,8 +812,13 @@ function licenseSection(matches, token) {
 
 async function renderRoute() {
   const token = ++generation;
+  const embed = isEmbedMode();
+  syncEmbedChrome();
   routeSearch = queryKey();
   resultTabs = undefined;
+  currentEmbedUpdate = null;
+  status.classList.remove("embed-summary-ready");
+  if (embed && embedSegSlot) embedSegSlot.replaceChildren();
   input.value = new URLSearchParams(location.search).get("q") ?? new URLSearchParams(location.search).get("license") ?? "";
   results.replaceChildren();
   if (!input.value.trim() && !new URLSearchParams(location.search).has("license")) {
@@ -525,7 +844,8 @@ async function renderRoute() {
     }
     const nhi = element("section", undefined, "nhi-results");
     nhi.setAttribute("aria-label", "健保給付章節");
-    resultTabs = createResultTabs(nhi, licenseSection(matches, token), matches.length);
+    const embedLabels = embed ? embedLicenseSection(matches, token) : null;
+    resultTabs = createResultTabs(nhi, embed ? embedLabels.element : licenseSection(matches, token), matches.length);
     let grouped;
     try {
       const index = await nhiIndex();
@@ -546,7 +866,7 @@ async function renderRoute() {
       if (token !== generation) return;
       for (const [chapter, items] of [...grouped.groups].sort(([a], [b]) => a.localeCompare(b, "en", { numeric: true }))) {
         const missing = chapter && (index.missing_chapters?.includes(chapter) || (index.available && !rules?.chapters[chapter]));
-        nhi.append(renderGroup(chapter, items, rules?.chapters[chapter], ruleError || (missing ? `保留的健保規定未含章節 ${chapter}，請至健保署確認。` : "")));
+        nhi.append(renderGroup(chapter, items, rules?.chapters[chapter], ruleError || (missing ? `保留的健保規定未含章節 ${chapter}，請至健保署確認。` : ""), embedLabels?.selectByLicense));
       }
       if (grouped.problems.size) nhi.prepend(element("p", `健保對照資料缺少或無法解析代碼 ${[...grouped.problems].join("、")}，請至健保署確認。`, "rule-missing"));
       if (!grouped.groups.size && !grouped.problems.size) nhi.append(element("div", "此查詢未連結健保章節；健保品項檔未列給付規定章節，仍須核對官方通則。", "panel empty"));
@@ -561,6 +881,7 @@ async function renderRoute() {
     const chapterCount = grouped && !grouped.problems.size ? `${[...grouped.groups.keys()].filter(Boolean).length} 個` : "無法確認";
     resultTabs.counts(grouped ? [...grouped.groups.keys()].filter(Boolean).length : 0);
     status.textContent = `本次對應健保碼 ${codeCount} 筆、給付章節 ${chapterCount}；TFDA 藥證／仿單入口品項 ${matches.length} 張。`;
+    if (embed) status.classList.add("embed-summary-ready");
     revealHash();
   } catch (error) {
     if (token === generation) status.textContent = error instanceof Error ? error.message : "查詢失敗，請稍後重試。";
@@ -570,7 +891,11 @@ async function renderRoute() {
 form.addEventListener("submit", event => {
   event.preventDefault();
   const url = new URL(location.href);
-  url.search = new URLSearchParams({ q: input.value.trim(), tab: selectedTab() }).toString();
+  const params = new URLSearchParams();
+  if (isEmbedMode()) params.set("embed", "1");
+  params.set("q", input.value.trim());
+  params.set("tab", selectedTab());
+  url.search = params.toString();
   url.hash = "";
   navigate(url);
 });
@@ -578,6 +903,18 @@ window.addEventListener("popstate", () => {
   if (routeSearch !== queryKey()) renderRoute();
   else { resultTabs?.activate(selectedTab(), false); revealHash(); }
 });
+wideEmbedMedia.addEventListener("change", () => currentEmbedUpdate?.());
+window.addEventListener("message", event => {
+  if (window.parent === window || event.source !== window.parent) return;
+  const data = event.data;
+  if (!data || typeof data !== "object" || data.type !== "tfda-inhouse-licenses") return;
+  if (!Array.isArray(data.licenses) || data.licenses.some(item => typeof item !== "string")) return;
+  inhouseLicenses = new Set(data.licenses.map(normalized).filter(Boolean));
+  currentEmbedUpdate?.();
+});
+if (isEmbedMode() && window.parent && window.parent !== window) {
+  window.parent.postMessage({ type: "tfda-embed-ready" }, "*");
+}
 
 function validCalendarDate(value) {
   if (!/^\d{4}-\d{2}-\d{2}$/u.test(value)) return false;
