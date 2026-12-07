@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "retrieved_at": "2026-12-02T13:28:52.918041+00:00",
+  "retrieved_at": "2026-12-07T11:51:09.446659+00:00",
   "source": {
     "provider": "衛生福利部食品藥物管理署",
     "endpoint": "https://mcp.fda.gov.tw/Serv/Query.asmx/GetDrugDoc",
     "query": {
-      "license": "01041316",
+      "license": "",
       "s_code": "",
-      "startdate": "",
-      "enddate": ""
+      "startdate": "2026/12/01",
+      "enddate": "2026/12/01"
     }
   },
   "document_count": 1,
@@ -18,7 +18,7 @@
       "id": "衛署藥製字第041316號:2",
       "source_kind": "tfda_structured_insert",
       "license_no": "衛署藥製字第041316號",
-      "matched_license_code": "01041316",
+      "matched_license_code": "",
       "matched_nhi_code": "",
       "drug_name_zh": "驅風錠0.5毫克（秋水仙生僉）",
       "drug_name_en": "COLCHICINE TABLETS 0.5MG \"T.B.C.\"",

@@ -1,21 +1,21 @@
 {
   "schema_version": 1,
-  "retrieved_at": "2026-11-30T19:28:36.856094+00:00",
+  "retrieved_at": "2026-12-07T11:54:50.703707+00:00",
   "source": {
     "provider": "衛生福利部食品藥物管理署",
     "endpoint": "https://mcp.fda.gov.tw/Serv/Query.asmx/GetDrugDoc",
     "query": {
       "license": "",
       "s_code": "",
-      "startdate": "2024/07/03",
-      "enddate": "2024/07/03"
+      "startdate": "2026/12/04",
+      "enddate": "2026/12/04"
     }
   },
   "document_count": 1,
   "invalid_xml_chars_removed": 0,
   "documents": [
     {
-      "id": "衛署藥製字第033027號:2",
+      "id": "衛署藥製字第033027號:5",
       "source_kind": "tfda_structured_insert",
       "license_no": "衛署藥製字第033027號",
       "matched_license_code": "",
@@ -24,8 +24,8 @@
       "drug_name_en": "TRICOLINE TABLETS 3MG \"CHEN TA\" (TRIMETOQUINO)",
       "drug_category": "須由醫師處方使用",
       "display_category": "",
-      "version": "2",
-      "approved_at": "2024-07-03",
+      "version": "5",
+      "approved_at": "2026-12-04",
       "characteristics": {
         "html": "",
         "text": ""
@@ -67,7 +67,7 @@
             "有效成分及含量"
           ],
           "content_text": "Trimetoquinol Hydrochloride…………………………………3mg",
-          "content_html": "<p>Trimetoquinol Hydrochloride<span style=\"font-family:標楷體;\">…………………………………</span>3mg</p>",
+          "content_html": "<p><strong>Trimetoquinol Hydrochloride<span style=\"font-family:標楷體;\">…………………………………</span>3mg</strong></p>",
           "search_text": "1.1\n有效成分及含量\nTrimetoquinol Hydrochloride…………………………………3mg",
           "images": [],
           "style": {
@@ -87,9 +87,9 @@
             "性狀",
             "賦形劑"
           ],
-          "content_text": "Lactose、Corn Starch、Hydroxypropyl cellulose、Brilliant Blue F.C.F、Tartrazine、Citric Acid、Aspartame、Magnesium Stearate、Sodium Starch Glycolate、Orange Powder。",
-          "content_html": "<p>&nbsp;Lactose<span style=\"font-family:標楷體;\">、</span>Corn Starch<span style=\"font-family:標楷體;\">、</span>Hydroxypropyl cellulose<span style=\"font-family:標楷體;\">、</span>Brilliant Blue F.C.F<span style=\"font-family:標楷體;\">、</span>Tartrazine<span style=\"font-family:標楷體;\">、</span>Citric Acid<span style=\"font-family:標楷體;\">、</span>Aspartame<span style=\"font-family:標楷體;\">、</span>Magnesium Stearate<span style=\"font-family:標楷體;\">、</span>Sodium Starch Glycolate<span style=\"font-family:標楷體;\">、</span>Orange Powder<span style=\"font-family:標楷體;\">。</span></p>",
-          "search_text": "1.2\n賦形劑\nLactose、Corn Starch、Hydroxypropyl cellulose、Brilliant Blue F.C.F、Tartrazine、Citric Acid、Aspartame、Magnesium Stearate、Sodium Starch Glycolate、Orange Powder。",
+          "content_text": "Lactose、Corn Starch、Hydroxypropyl cellulose、Brilliant Blue F.C.F、Tartrazine、Citric Acid、Aspartame、Magnesium Stearate、Sodium Starch Glycolate、Orange Powder。﻿",
+          "content_html": "<p><span style=\"color: rgb(0, 0, 0);\"><span lang=\"EN-US\" style=\"font-family: Arial, sans-serif; font-size: 12pt;\">Lactose</span><span style=\"font-family: 標楷體; font-size: 12pt;\">、</span><span lang=\"EN-US\" style=\"font-family: Arial, sans-serif; font-size: 12pt;\">Corn Starch</span><span style=\"font-family: 標楷體; font-size: 12pt;\">、</span><span lang=\"EN-US\" style=\"font-family: Arial, sans-serif; font-size: 12pt;\">Hydroxypropyl\ncellulose</span><span style=\"font-family: 標楷體; font-size: 12pt;\">、</span><span lang=\"EN-US\" style=\"font-family: Arial, sans-serif; font-size: 12pt;\">Brilliant\nBlue F.C.F</span><span style=\"font-family: 標楷體; font-size: 12pt;\">、</span><span lang=\"EN-US\" style=\"font-family: Arial, sans-serif; font-size: 12pt;\">Tartrazine</span><span style=\"font-family: 標楷體; font-size: 12pt;\">、</span><span lang=\"EN-US\" style=\"font-family: Arial, sans-serif; font-size: 12pt;\">Citric Acid</span><span style=\"font-family: 標楷體; font-size: 12pt;\">、</span><span lang=\"EN-US\" style=\"font-family: Arial, sans-serif; font-size: 12pt;\">Aspartame</span><span style=\"font-family: 標楷體; font-size: 12pt;\">、</span><span lang=\"EN-US\" style=\"font-family: Arial, sans-serif; font-size: 12pt;\">Magnesium Stearate</span><span style=\"font-family: 標楷體; font-size: 12pt;\">、</span><span lang=\"EN-US\" style=\"font-family: Arial, sans-serif; font-size: 12pt;\">Sodium Starch\nGlycolate</span><span style=\"font-family: 標楷體; font-size: 12pt;\">、</span><span lang=\"EN-US\" style=\"font-family: Arial, sans-serif; font-size: 12pt;\">Orange\nPowder</span><span style=\"font-family: 標楷體; font-size: 12pt;\">。</span></span>﻿</p>",
+          "search_text": "1.2\n賦形劑\nLactose、Corn Starch、Hydroxypropyl cellulose、Brilliant Blue F.C.F、Tartrazine、Citric Acid、Aspartame、Magnesium Stearate、Sodium Starch Glycolate、Orange Powder。﻿",
           "images": [],
           "style": {
             "border": false,
@@ -109,7 +109,7 @@
             "劑型"
           ],
           "content_text": "錠劑。",
-          "content_html": "<p><span style=\"font-family:標楷體;\">錠劑。</span></p>",
+          "content_html": "<p><span style=\"font-family: 標楷體; color: rgb(0, 0, 0);\">錠劑。</span></p>",
           "search_text": "1.3\n劑型\n錠劑。",
           "images": [],
           "style": {
@@ -130,7 +130,7 @@
             "藥品外觀"
           ],
           "content_text": "淡綠色微凸圓形錠，外觀標示為一面刻痕加SD，一面T67。",
-          "content_html": "<p><span style=\"font-family:標楷體;\">淡綠色微凸圓形錠，外觀標示為一面刻痕加</span>SD<span style=\"font-family:標楷體;\">，一面</span>T67<span style=\"font-family:標楷體;\">。</span></p>",
+          "content_html": "<p><span style=\"color: rgb(0, 0, 0);\"><span style=\"font-family:標楷體;\">淡綠色微凸圓形錠，外觀標示為一面刻痕加</span>SD<span style=\"font-family:標楷體;\">，一面</span>T67<span style=\"font-family:標楷體;\">。</span></span></p>",
           "search_text": "1.4\n藥品外觀\n淡綠色微凸圓形錠，外觀標示為一面刻痕加SD，一面T67。",
           "images": [],
           "style": {
@@ -150,7 +150,7 @@
             "適應症"
           ],
           "content_text": "慢性支氣管炎、支氣管氣喘、塵肺症引起之呼吸道阻塞性症狀。",
-          "content_html": "<p><span style=\"font-family:標楷體;\">慢性支氣管炎、支氣管氣喘、塵肺症引起之呼吸道阻塞性症狀。</span></p>",
+          "content_html": "<p><span style=\"font-family: 標楷體; color: rgb(0, 0, 0);\">慢性支氣管炎、支氣管氣喘、塵肺症引起之呼吸道阻塞性症狀。</span></p>",
           "search_text": "2\n適應症\n慢性支氣管炎、支氣管氣喘、塵肺症引起之呼吸道阻塞性症狀。",
           "images": [],
           "style": {
@@ -191,7 +191,7 @@
             "用法用量"
           ],
           "content_text": "成人一次一錠，一天二~三次，並依年齡症狀斟酌增減。",
-          "content_html": "<p><span style=\"font-family:標楷體;\">成人一次一錠，一天二</span>~<span style=\"font-family:標楷體;\">三次，並依年齡症狀斟酌增減。</span></p>",
+          "content_html": "<p><span style=\"color: rgb(0, 0, 0);\"><span style=\"font-family:標楷體;\">成人一次一錠，一天二</span>~<span style=\"font-family:標楷體;\">三次，並依年齡症狀斟酌增減。</span></span></p>",
           "search_text": "3.1\n用法用量\n成人一次一錠，一天二~三次，並依年齡症狀斟酌增減。",
           "images": [],
           "style": {
@@ -463,7 +463,7 @@
             "懷孕"
           ],
           "content_text": "安全性未確立，應評估治療的有益性與危險性始謹慎投與。",
-          "content_html": "<p><span style=\"color:red;font-family:標楷體;\">安全性未確立，應評估治療的有益性與危險性始謹慎投與。</span></p>",
+          "content_html": "<p><span style=\"color: rgb(255, 0, 0); font-family: 標楷體;\">安全性未確立，應評估治療的有益性與危險性始謹慎投與。</span></p>",
           "search_text": "6.1\n懷孕\n安全性未確立，應評估治療的有益性與危險性始謹慎投與。",
           "images": [],
           "style": {
@@ -884,7 +884,7 @@
             "作用機轉"
           ],
           "content_text": "本劑乃選擇性地作用於交感神經β2受容體的支氣管擴張劑，能快速而持久的緩和呼吸道支氣管之過敏性剌激與攣縮，而對心血管與骨骼肌無不良影響。又本品能抑制\"致攣縮物質\" (組織胺等) 之游離作用，對預防支氣管氣喘及支氣管攣縮性過敏咳嗽具有用性。",
-          "content_html": "<p><span style=\"font-family:標楷體;\">本劑乃選擇性地作用於交感神經β</span>2<span style=\"font-family:標楷體;\">受容體的支氣管擴張劑，能快速而持久的緩和呼吸道支氣管之過敏性剌激與攣縮，而對心血管與骨骼肌無不良影響。又本品能抑制</span>\"<span style=\"font-family:標楷體;\">致攣縮物質</span>\" (<span style=\"font-family:標楷體;\">組織胺等</span>)&nbsp;<span style=\"font-family:標楷體;\">之游離作用，對預防支氣管氣喘及支氣管攣縮性過敏咳嗽具有用性。</span></p>",
+          "content_html": "<p><span style=\"color: rgb(0, 0, 0);\"><span style=\"font-family:標楷體;\">本劑乃選擇性地作用於交感神經β</span>2<span style=\"font-family:標楷體;\">受容體的支氣管擴張劑，能快速而持久的緩和呼吸道支氣管之過敏性剌激與攣縮，而對心血管與骨骼肌無不良影響。又本品能抑制</span>\"<span style=\"font-family:標楷體;\">致攣縮物質</span>\" (<span style=\"font-family:標楷體;\">組織胺等</span>)&nbsp;<span style=\"font-family:標楷體;\">之游離作用，對預防支氣管氣喘及支氣管攣縮性過敏咳嗽具有用性。</span></span></p>",
           "search_text": "10.1\n作用機轉\n本劑乃選擇性地作用於交感神經β2受容體的支氣管擴張劑，能快速而持久的緩和呼吸道支氣管之過敏性剌激與攣縮，而對心血管與骨骼肌無不良影響。又本品能抑制\"致攣縮物質\" (組織胺等) 之游離作用，對預防支氣管氣喘及支氣管攣縮性過敏咳嗽具有用性。",
           "images": [],
           "style": {
@@ -991,9 +991,9 @@
             "藥理特性",
             "臨床前安全性資料"
           ],
-          "content_text": "LD50=2250mg/kg(小白鼠，經口)。",
-          "content_html": "<p>LD50=2250mg/kg(<span style=\"font-family:標楷體;\">小白鼠，經口</span>)<span style=\"font-family:標楷體;\">。</span></p>",
-          "search_text": "10.3\n臨床前安全性資料\nLD50=2250mg/kg(小白鼠，經口)。",
+          "content_text": "LD﻿50﻿=2250mg/kg(小白鼠，經口)。",
+          "content_html": "<p><span style=\"color: rgb(0, 0, 0);\">LD﻿50﻿=2250mg/kg(<span style=\"font-family:標楷體;\">小白鼠，經口</span>)<span style=\"font-family:標楷體;\">。</span></span></p>",
+          "search_text": "10.3\n臨床前安全性資料\nLD﻿50﻿=2250mg/kg(小白鼠，經口)。",
           "images": [],
           "style": {
             "border": false,
@@ -1012,7 +1012,7 @@
             "藥物動力學特性"
           ],
           "content_text": "健康成人口服6 mg本劑，血中濃度30分可達最高點，24小時內以甲基化一葡萄糖酸抱合物，由尿及糞排泄之。",
-          "content_html": "<p><span style=\"font-family:標楷體;\">健康成人口服</span>6 mg<span style=\"font-family:標楷體;\">本劑，血中濃度</span>30<span style=\"font-family:標楷體;\">分可達最高點，</span>24<span style=\"font-family:標楷體;\">小時內以甲基化一葡萄糖酸抱合物，由尿及糞排泄之。</span></p>",
+          "content_html": "<p><span style=\"color: rgb(0, 0, 0);\"><span style=\"font-family:標楷體;\">健康成人口服</span>6 mg<span style=\"font-family:標楷體;\">本劑，血中濃度</span>30<span style=\"font-family:標楷體;\">分可達最高點，</span>24<span style=\"font-family:標楷體;\">小時內以甲基化一葡萄糖酸抱合物，由尿及糞排泄之。</span></span></p>",
           "search_text": "11\n藥物動力學特性\n健康成人口服6 mg本劑，血中濃度30分可達最高點，24小時內以甲基化一葡萄糖酸抱合物，由尿及糞排泄之。",
           "images": [],
           "style": {
@@ -1032,7 +1032,7 @@
             "臨床試驗資料"
           ],
           "content_text": "目前尚無資訊。",
-          "content_html": "<p><span style=\"font-family:標楷體;\">目前尚無資訊。</span></p>",
+          "content_html": "<p><span style=\"font-family: 標楷體; color: rgb(0, 0, 0);\">目前尚無資訊。</span></p>",
           "search_text": "12\n臨床試驗資料\n目前尚無資訊。",
           "images": [],
           "style": {
@@ -1072,9 +1072,9 @@
             "包裝及儲存",
             "包裝"
           ],
-          "content_text": "4 ~1000粒塑膠瓶裝。",
-          "content_html": "<p>4 ~1000<span style=\"font-family:標楷體;\">粒塑膠瓶裝。</span></p>",
-          "search_text": "13.1\n包裝\n4 ~1000粒塑膠瓶裝。",
+          "content_text": "4~1000粒PTP鋁箔盒裝、HDPE塑膠瓶裝。",
+          "content_html": "<p>4~1000粒PTP鋁箔盒裝、HDPE塑膠瓶裝。</p>",
+          "search_text": "13.1\n包裝\n4~1000粒PTP鋁箔盒裝、HDPE塑膠瓶裝。",
           "images": [],
           "style": {
             "border": false,
@@ -1094,7 +1094,7 @@
             "效期"
           ],
           "content_text": "如外包裝所示。",
-          "content_html": "<p><span style=\"font-family:標楷體;\">如外包裝所示。</span></p>",
+          "content_html": "<p><span style=\"font-family: 標楷體; color: rgb(0, 0, 0);\">如外包裝所示。</span></p>",
           "search_text": "13.2\n效期\n如外包裝所示。",
           "images": [],
           "style": {
@@ -1115,7 +1115,7 @@
             "儲存條件"
           ],
           "content_text": "25℃以下貯存。",
-          "content_html": "<p>25<span style=\"font-family:標楷體;\">℃以下貯存。</span></p>",
+          "content_html": "<p><span style=\"color: rgb(0, 0, 0);\">25<span style=\"font-family:標楷體;\">℃以下貯存。</span></span></p>",
           "search_text": "13.3\n儲存條件\n25℃以下貯存。",
           "images": [],
           "style": {
@@ -1186,7 +1186,7 @@
           }
         }
       ],
-      "full_text": "1\n性狀\n1.1\n有效成分及含量\nTrimetoquinol Hydrochloride…………………………………3mg\n1.2\n賦形劑\nLactose、Corn Starch、Hydroxypropyl cellulose、Brilliant Blue F.C.F、Tartrazine、Citric Acid、Aspartame、Magnesium Stearate、Sodium Starch Glycolate、Orange Powder。\n1.3\n劑型\n錠劑。\n1.4\n藥品外觀\n淡綠色微凸圓形錠，外觀標示為一面刻痕加SD，一面T67。\n2\n適應症\n慢性支氣管炎、支氣管氣喘、塵肺症引起之呼吸道阻塞性症狀。\n3\n用法及用量\n3.1\n用法用量\n成人一次一錠，一天二~三次，並依年齡症狀斟酌增減。\n3.2\n調製方式\n3.3\n特殊族群用法用量\n4\n禁忌\n目前尚無資訊。\n5\n警語及注意事項\n5.1\n警語/注意事項\n5.1.1\n依用法及用量的規定使用，亦未出現效果時，可能是本劑的使用為不適應，宜停用。又小兒投與應正確指導使用法，並要仔細觀察其經過。\n5.1.2\n用量的持續使用可能會發生心律不整時宜減量使用或停用。\n5.2\n藥物濫用及依賴性\n5.3\n操作機械能力\n5.4\n實驗室檢測\n5.5\n其他注意事項\n6\n特殊族群注意事項\n6.1\n懷孕\n安全性未確立，應評估治療的有益性與危險性始謹慎投與。\n6.2\n哺乳\n6.3\n有生育能力的女性與男性\n6.4\n小兒\n6.5\n老年人\n6.6\n肝功能不全\n6.7\n腎功能不全\n6.8\n其他族群\n本品含阿斯巴甜(Aspartame)賦形劑，苯酮尿症患者(phenylketonurics)不宜使用。甲狀腺機能亢進症、高血壓、心疾患、糖尿病應慎重投與。\n7\n交互作用\n併用Epinephrine及Isoproterenol及Catecholamine，可能會引起心律不整，應慎重並減量併服。\n8\n副作用/不良反應\n8.1\n臨床重要副作用/不良反應\n8.1.1\n循環器系：有時出現心悸亢進或罕見血壓變動、胸部壓迫感。\n8.1.2\n精神神經系：有時出現頭痛或罕有震顫、頭暈、熱感。\n8.1.3\n胃腸道：有時出現噁心、食慾不振。\n8.1.4\n過敏症：若出現發疹等過敏症時要停用。\n8.1.5\n其他：有時出現口渴。\n8.2\n臨床試驗經驗\n8.3\n上市後經驗\n9\n過量\n目前尚無資訊。\n10\n藥理特性\n10.1\n作用機轉\n本劑乃選擇性地作用於交感神經β2受容體的支氣管擴張劑，能快速而持久的緩和呼吸道支氣管之過敏性剌激與攣縮，而對心血管與骨骼肌無不良影響。又本品能抑制\"致攣縮物質\" (組織胺等) 之游離作用，對預防支氣管氣喘及支氣管攣縮性過敏咳嗽具有用性。\n10.2\n藥效藥理特性\n10.2.1\n支氣管擴張作用：Histamine，Serotonin，Acetylcholine等靜注及迷走神經刺激所誘發之支氣管收縮，本劑與Isoproterenol具同程度之鬆弛效果，但作用時間較長。\n10.2.2\n選擇性作用於支氣管β2受容體，對心跳、橫紋肌、血管等作用微。\n10.2.3\n抗過敏作用：能抑制Histamine之游離及PCA反應。\n10.3\n臨床前安全性資料\nLD50=2250mg/kg(小白鼠，經口)。\n11\n藥物動力學特性\n健康成人口服6 mg本劑，血中濃度30分可達最高點，24小時內以甲基化一葡萄糖酸抱合物，由尿及糞排泄之。\n12\n臨床試驗資料\n目前尚無資訊。\n13\n包裝及儲存\n13.1\n包裝\n4 ~1000粒塑膠瓶裝。\n13.2\n效期\n如外包裝所示。\n13.3\n儲存條件\n25℃以下貯存。\n13.4\n儲存注意事項\n14\n病人使用須知\n15\n其他",
+      "full_text": "1\n性狀\n1.1\n有效成分及含量\nTrimetoquinol Hydrochloride…………………………………3mg\n1.2\n賦形劑\nLactose、Corn Starch、Hydroxypropyl cellulose、Brilliant Blue F.C.F、Tartrazine、Citric Acid、Aspartame、Magnesium Stearate、Sodium Starch Glycolate、Orange Powder。﻿\n1.3\n劑型\n錠劑。\n1.4\n藥品外觀\n淡綠色微凸圓形錠，外觀標示為一面刻痕加SD，一面T67。\n2\n適應症\n慢性支氣管炎、支氣管氣喘、塵肺症引起之呼吸道阻塞性症狀。\n3\n用法及用量\n3.1\n用法用量\n成人一次一錠，一天二~三次，並依年齡症狀斟酌增減。\n3.2\n調製方式\n3.3\n特殊族群用法用量\n4\n禁忌\n目前尚無資訊。\n5\n警語及注意事項\n5.1\n警語/注意事項\n5.1.1\n依用法及用量的規定使用，亦未出現效果時，可能是本劑的使用為不適應，宜停用。又小兒投與應正確指導使用法，並要仔細觀察其經過。\n5.1.2\n用量的持續使用可能會發生心律不整時宜減量使用或停用。\n5.2\n藥物濫用及依賴性\n5.3\n操作機械能力\n5.4\n實驗室檢測\n5.5\n其他注意事項\n6\n特殊族群注意事項\n6.1\n懷孕\n安全性未確立，應評估治療的有益性與危險性始謹慎投與。\n6.2\n哺乳\n6.3\n有生育能力的女性與男性\n6.4\n小兒\n6.5\n老年人\n6.6\n肝功能不全\n6.7\n腎功能不全\n6.8\n其他族群\n本品含阿斯巴甜(Aspartame)賦形劑，苯酮尿症患者(phenylketonurics)不宜使用。甲狀腺機能亢進症、高血壓、心疾患、糖尿病應慎重投與。\n7\n交互作用\n併用Epinephrine及Isoproterenol及Catecholamine，可能會引起心律不整，應慎重並減量併服。\n8\n副作用/不良反應\n8.1\n臨床重要副作用/不良反應\n8.1.1\n循環器系：有時出現心悸亢進或罕見血壓變動、胸部壓迫感。\n8.1.2\n精神神經系：有時出現頭痛或罕有震顫、頭暈、熱感。\n8.1.3\n胃腸道：有時出現噁心、食慾不振。\n8.1.4\n過敏症：若出現發疹等過敏症時要停用。\n8.1.5\n其他：有時出現口渴。\n8.2\n臨床試驗經驗\n8.3\n上市後經驗\n9\n過量\n目前尚無資訊。\n10\n藥理特性\n10.1\n作用機轉\n本劑乃選擇性地作用於交感神經β2受容體的支氣管擴張劑，能快速而持久的緩和呼吸道支氣管之過敏性剌激與攣縮，而對心血管與骨骼肌無不良影響。又本品能抑制\"致攣縮物質\" (組織胺等) 之游離作用，對預防支氣管氣喘及支氣管攣縮性過敏咳嗽具有用性。\n10.2\n藥效藥理特性\n10.2.1\n支氣管擴張作用：Histamine，Serotonin，Acetylcholine等靜注及迷走神經刺激所誘發之支氣管收縮，本劑與Isoproterenol具同程度之鬆弛效果，但作用時間較長。\n10.2.2\n選擇性作用於支氣管β2受容體，對心跳、橫紋肌、血管等作用微。\n10.2.3\n抗過敏作用：能抑制Histamine之游離及PCA反應。\n10.3\n臨床前安全性資料\nLD﻿50﻿=2250mg/kg(小白鼠，經口)。\n11\n藥物動力學特性\n健康成人口服6 mg本劑，血中濃度30分可達最高點，24小時內以甲基化一葡萄糖酸抱合物，由尿及糞排泄之。\n12\n臨床試驗資料\n目前尚無資訊。\n13\n包裝及儲存\n13.1\n包裝\n4~1000粒PTP鋁箔盒裝、HDPE塑膠瓶裝。\n13.2\n效期\n如外包裝所示。\n13.3\n儲存條件\n25℃以下貯存。\n13.4\n儲存注意事項\n14\n病人使用須知\n15\n其他",
       "main_factories": [
         {
           "number": "1",
@@ -1199,7 +1199,7 @@
         {
           "number": "1",
           "name": "成大藥品股份有限公司",
-          "address": "台南市麻豆區南勢里關帝廟８０號"
+          "address": "台南市麻豆區南勢里關帝廟80號"
         }
       ]
     }

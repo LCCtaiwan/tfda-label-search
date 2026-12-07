@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "retrieved_at": "2026-12-02T13:58:35.693835+00:00",
+  "retrieved_at": "2026-12-07T11:51:39.760408+00:00",
   "source": {
     "provider": "衛生福利部食品藥物管理署",
     "endpoint": "https://mcp.fda.gov.tw/Serv/Query.asmx/GetDrugDoc",
     "query": {
-      "license": "01048268",
+      "license": "",
       "s_code": "",
-      "startdate": "",
-      "enddate": ""
+      "startdate": "2026/12/02",
+      "enddate": "2026/12/02"
     }
   },
   "document_count": 1,
@@ -18,7 +18,7 @@
       "id": "衛署藥製字第048268號:2",
       "source_kind": "tfda_structured_insert",
       "license_no": "衛署藥製字第048268號",
-      "matched_license_code": "01048268",
+      "matched_license_code": "",
       "matched_nhi_code": "",
       "drug_name_zh": "\"應元\" 安妥眼藥水0.125%",
       "drug_name_en": "Antol Eye Drops 0.125% \"Y.Y.\"",

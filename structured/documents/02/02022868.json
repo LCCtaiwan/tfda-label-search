@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "retrieved_at": "2026-12-04T10:20:24.183183+00:00",
+  "retrieved_at": "2026-12-07T11:52:31.766685+00:00",
   "source": {
     "provider": "衛生福利部食品藥物管理署",
     "endpoint": "https://mcp.fda.gov.tw/Serv/Query.asmx/GetDrugDoc",
     "query": {
-      "license": "02022868",
+      "license": "",
       "s_code": "",
-      "startdate": "",
-      "enddate": ""
+      "startdate": "2026/12/03",
+      "enddate": "2026/12/03"
     }
   },
   "document_count": 1,
@@ -18,7 +18,7 @@
       "id": "衛署藥輸字第022868號:2",
       "source_kind": "tfda_structured_insert",
       "license_no": "衛署藥輸字第022868號",
-      "matched_license_code": "02022868",
+      "matched_license_code": "",
       "matched_nhi_code": "",
       "drug_name_zh": "飛可復1%注射液",
       "drug_name_en": "FRESOFOL 1% MCT/LCT",

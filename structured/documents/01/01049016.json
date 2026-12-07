@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "retrieved_at": "2026-12-02T14:03:54.530617+00:00",
+  "retrieved_at": "2026-12-07T11:51:39.760408+00:00",
   "source": {
     "provider": "衛生福利部食品藥物管理署",
     "endpoint": "https://mcp.fda.gov.tw/Serv/Query.asmx/GetDrugDoc",
     "query": {
-      "license": "01049016",
+      "license": "",
       "s_code": "",
-      "startdate": "",
-      "enddate": ""
+      "startdate": "2026/12/02",
+      "enddate": "2026/12/02"
     }
   },
   "document_count": 1,
@@ -18,7 +18,7 @@
       "id": "衛署藥製字第049016號:2",
       "source_kind": "tfda_structured_insert",
       "license_no": "衛署藥製字第049016號",
-      "matched_license_code": "01049016",
+      "matched_license_code": "",
       "matched_nhi_code": "",
       "drug_name_zh": "舒視平點眼液 0.125%",
       "drug_name_en": "Kintropine Eye Drops 0.125%",
