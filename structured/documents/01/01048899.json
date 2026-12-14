@@ -1,21 +1,21 @@
 {
   "schema_version": 1,
-  "retrieved_at": "2026-11-30T18:30:38.849523+00:00",
+  "retrieved_at": "2026-12-14T17:49:07.777450+00:00",
   "source": {
     "provider": "衛生福利部食品藥物管理署",
     "endpoint": "https://mcp.fda.gov.tw/Serv/Query.asmx/GetDrugDoc",
     "query": {
       "license": "",
       "s_code": "",
-      "startdate": "2022/08/05",
-      "enddate": "2022/08/05"
+      "startdate": "2026/12/07",
+      "enddate": "2026/12/07"
     }
   },
   "document_count": 1,
   "invalid_xml_chars_removed": 0,
   "documents": [
     {
-      "id": "衛署藥製字第048899號:2",
+      "id": "衛署藥製字第048899號:3",
       "source_kind": "tfda_structured_insert",
       "license_no": "衛署藥製字第048899號",
       "matched_license_code": "",
@@ -24,8 +24,8 @@
       "drug_name_en": "Terneat Cream",
       "drug_category": "醫師藥師藥劑生指示藥品",
       "display_category": "",
-      "version": "2",
-      "approved_at": "2022-08-05",
+      "version": "3",
+      "approved_at": "2026-12-07",
       "characteristics": {
         "html": "<p>【作用】</p><p>本藥含有效成分Terbinafine具廣效抗黴菌作用。<br>Terbinafine不會影響荷爾蒙或其他藥物代謝，交互作用少。<br>根據文獻，本藥外用只有低於5%的劑量被吸收，全身性的副作用發生率低。</p>",
         "text": "【作用】 本藥含有效成分Terbinafine具廣效抗黴菌作用。 Terbinafine不會影響荷爾蒙或其他藥物代謝，交互作用少。 根據文獻，本藥外用只有低於5%的劑量被吸收，全身性的副作用發生率低。"
@@ -636,7 +636,7 @@
           }
         },
         {
-          "id": "5.2",
+          "id": "5.1",
           "parent_id": "5",
           "level": 2,
           "number": "5.1",
@@ -657,7 +657,7 @@
           }
         },
         {
-          "id": "5.4",
+          "id": "5.2",
           "parent_id": "5",
           "level": 2,
           "number": "5.2",
@@ -679,7 +679,7 @@
         },
         {
           "id": "5.2.1",
-          "parent_id": "5.4",
+          "parent_id": "5.2",
           "level": 3,
           "number": "5.2.1",
           "title": "1. 若有上述外之其他不適情況產生。",
@@ -701,7 +701,7 @@
         },
         {
           "id": "5.2.2",
-          "parent_id": "5.4",
+          "parent_id": "5.2",
           "level": 3,
           "number": "5.2.2",
           "title": "2. 自覺狀況沒有改善或更惡化。",
@@ -723,7 +723,7 @@
         },
         {
           "id": "5.2.3",
-          "parent_id": "5.4",
+          "parent_id": "5.2",
           "level": 3,
           "number": "5.2.3",
           "title": "3. 一般黴菌治療7天症狀會改善，股癬和體癬為2週，足癬為4週，如經過前述治療時間，症狀若沒有改善，則應停藥立即就醫。如即使若症狀改善停藥後，病情復發亦應立即就醫。",
