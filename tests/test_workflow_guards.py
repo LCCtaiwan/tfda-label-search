@@ -113,7 +113,7 @@ class WorkflowGuardTests(unittest.TestCase):
                                         cwd=root, env=env, capture_output=True, text=True)
                 self.assertEqual(result.returncode, label_exit, result.stderr)
                 self.assertTrue((root / "label-ran").exists())
-        self.assertNotIn("        if:", block(label_name))
+        self.assertEqual(re.findall(r"^        if: (.*)$", block(label_name), re.M), ["env.NHI_ONLY != 'true'"])
         self.assertNotIn("continue-on-error", block(label_name))
         deploy = (ROOT / ".github/workflows/deploy-pages.yml").read_text()
         self.assertEqual(deploy.count("--nhi-status state/nhi/status.json"), 2)
@@ -126,6 +126,17 @@ class WorkflowGuardTests(unittest.TestCase):
                 self.assertNotRegex(block, r"\b(?:runner|steps|env|job)\s*\.", path.name)
             for condition in re.findall(r"^    if: (.+)$", workflow, re.MULTILINE):
                 self.assertNotRegex(condition, r"\b(?:runner|steps|env|secrets|job|matrix|strategy)\s*\.", path.name)
+
+    def test_rules_only_schedule_reuses_complete_data(self):
+        workflow = (ROOT / ".github/workflows/refresh-data.yml").read_text()
+        self.assertEqual(re.findall(r'cron: "(.+?)"', workflow), ["23 2 * * 1", "23 2 * * 0,2-6"])
+        self.assertIn("github.event.schedule == '23 2 * * 0,2-6'", workflow)
+        self.assertIn("SCHEDULED: ${{ github.event_name == 'schedule' && env.NHI_ONLY != 'true'", workflow)
+        self.assertIn("get('partial_progress') is not False", workflow)
+        self.assertIn("--require-incremental --max-incremental-lag-days 14 --max-official-snapshot-age-days 14", workflow)
+        self.assertIn("if: env.NHI_ONLY != 'true'", workflow.split("id: structured_sync")[1].split("run:")[0])
+        summary = workflow.split("      - name: Add the auditable result")[1].split("      - name:")[0]
+        self.assertLess(summary.index("exit 0"), summary.index("structured-sync.json"))
 
     def test_schedule_limits_and_authorization_truth_table(self):
         workflow = (ROOT / ".github/workflows/refresh-data.yml").read_text()

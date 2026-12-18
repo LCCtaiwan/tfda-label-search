@@ -94,7 +94,7 @@
 ## 2026-11-25 上線政策（C-029）
 
 - 初次逐藥證建庫未完成且尚無增量游標可先發布；已有游標須持續驗證格式、來源、錯誤與最多 14 天落後，完成初次建庫後缺游標仍拒絕。九來源 snapshot 一律不超過 14 天，其他完整性、署名、來源／SHA／筆數、無 PDF 與指定官方備援頁關卡保留。涵蓋率預設不設發布下限，保留 `coverage.json`，頁面顯示「逐步補齊中：已有結構化仿單 X／有效藥證 Y（Z%）」及官方最後更新日。
-- 手動初次上限選項 5／25／50／100／500；手動仍需 `authorization_ack`，日期增量另需 `incremental_authorization_ack`。每日 cron `23 2 * * *`（臺灣 10:23）固定 500 張、`reuse_existing`、一個增量窗；snapshot 缺少或超過 14 天自動改 `refresh_all_nine`。兩個 repository variables `TFDA_API_CALLS_AUTHORIZED`、`TFDA_SCHEDULE_AUTHORIZED` 必須同為 `true`；排程授權取代手動勾選，包含增量授權。初次與增量維持兩階段，2 秒間隔、Retry-After 與續傳不變。
+- 手動初次上限選項 5／25／50／100／500；手動仍需 `authorization_ack`，日期增量另需 `incremental_authorization_ack`。臺灣每日 10:23 更新健保完整條文。週一另執行仿單排程，最多 500 張、增量最多 8 窗。週一快照缺少或加上 7 天後會超過 14 天才更新九來源。其餘六天沿用完整快照，過期或有未完成進度即停止。兩個 repository variables `TFDA_API_CALLS_AUTHORIZED`、`TFDA_SCHEDULE_AUTHORIZED` 必須同為 `true`；排程授權取代手動勾選，包含增量授權。初次與增量維持兩階段，2 秒間隔、Retry-After 與續傳不變。
 - 公開排程只讀官方批次資料。完整健保碼以資料日有效品項與唯一藥證分開查給付和仿單，無藥證時保留品項與條文。
 - Pages 需要 `SUPERVISOR_APPROVAL_CONFIGURED=true`、`PUBLICATION_AUTHORIZED=true`。首次、程式 SHA 改變及手動發布走 `github-pages` required reviewer（本案使用者 `LCCtaiwan`，Prevent self-review 不勾）；純資料排程且相同已核准 SHA 走無 reviewer 的 `github-pages-auto`。核准部署及 smoke 成功後才在 `data-state/approved-app.json` 記完整 SHA 與 run ID；自動發布不寫核准紀錄。成功排程 artifact 固定 app/data SHA，跨 repository、非預設分支或證據不符拒絕。所有部署保留 post-deploy smoke。
 - 精確首次五張、500 張、環境／變數／Secret 設定、本人核准與停機步驟見 `docs/deployment.md`、`docs/supervisor-guide.md`；本輪只改程式與離線驗證，不啟動外部操作。

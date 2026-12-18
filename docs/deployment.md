@@ -72,9 +72,9 @@ Required reviewer 的可用性取決於 repository 可見度與 GitHub 方案；
 
 ## 每日補齊與自動發布
 
-明確授權日更後，同時設 `TFDA_API_CALLS_AUTHORIZED=true`、`TFDA_SCHEDULE_AUTHORIZED=true`。每天 UTC `23 2 * * *`，即臺灣 **10:23** 執行（GitHub 排程可能延後）。排程取代手動勾選；缺任一授權都會在官方下載前停止。
+明確授權日更後，同時設 `TFDA_API_CALLS_AUTHORIZED=true`、`TFDA_SCHEDULE_AUTHORIZED=true`。週一 `23 2 * * 1` 執行仿單與健保，其他六天 `23 2 * * 0,2-6` 只更新健保完整條文。均為臺灣 **10:23**，GitHub 排程可能延後。健保單獨更新時不查仿單 API，不抓九來源，不接受未完成的資料。仍驗證快照及仿單進度的 14 天上限，並留下每日檢查狀態。排程取代手動勾選；缺任一授權都會在官方下載前停止。
 
-排程固定初次建庫上限 500 張、間隔 2 秒、日期增量最多追補 3 天，每天獨立一窗。沿用九來源 snapshot，只有缺少或年齡超過既有 14 天限制時自動重抓全部九來源；重抓失敗不提交半套資料。其他損壞或格式錯誤照樣停止。未使用日期回補時，初次逐張與日期增量仍分兩階段：初次完成的那輪先存 checkpoint，下一輪才開始增量。日期回補完成後的排程則每輪先做增量、再逐張補 pending_per_license（最多 500 張），兩階段共用限速器，交界仍至少間隔 2 秒；一天回傳的文件份數由 TFDA 決定，不受 500 張限制。保留 Retry-After、限速及續傳狀態。
+週一排程初次建庫上限 500 張、間隔 2 秒、日期增量最多追補 8 天，每天獨立一窗。沿用九來源 snapshot，缺少或到下週一會超過 14 天時重抓全部九來源；重抓失敗不提交半套資料。其他損壞或格式錯誤照樣停止。未使用日期回補時，初次逐張與日期增量仍分兩階段：初次完成的那輪先存 checkpoint，下一輪才開始增量。日期回補完成後的排程則每輪先做增量、再逐張補 pending_per_license（最多 500 張），兩階段共用限速器，交界仍至少間隔 2 秒；一天回傳的文件份數由 TFDA 決定，不受 500 張限制。保留 Retry-After、限速及續傳狀態。
 
 只有成功的 **scheduled** refresh 會觸發發布。refresh 保存小型 `scheduled-refresh-revisions` artifact（只有 run ID、event、app/data SHA），部署核對同 repository、預設分支、成功 schedule run、不可變 SHA，並讀取當前 `data-state` 的最後人工核准紀錄。**同一個已核准 app SHA** 且所有檢查通過，才走無 reviewer 的 **`github-pages-auto`**。首次、SHA 改變或核准紀錄缺少／損壞，改走 reviewer；來源證據不符則直接停止。手動 refresh 不會觸發自動發布；自動部署不改寫核准紀錄。
 

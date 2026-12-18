@@ -18,9 +18,9 @@ def source_mode(official_dir: Path, requested: str, scheduled: bool) -> str:
     manifest = official_dir / "manifest.json"
     if not manifest.is_file() or any(not (official_dir / "raw" / f"{name}.raw").is_file() for name in SOURCE_ORDER):
         return "refresh_all_nine"
-    # Malformed or future timestamps fail closed; only missing/stale data auto-refresh.
+    # Only the weekly label job may renew all sources. Cover the next seven daily checks.
     snapshot = json.loads(manifest.read_text(encoding="utf-8"))
-    return "refresh_all_nine" if official_snapshot_age_days(snapshot.get("created_at")) > 14 else "reuse_existing"
+    return "refresh_all_nine" if official_snapshot_age_days(snapshot.get("created_at")) + 7 > 14 else "reuse_existing"
 
 
 if __name__ == "__main__":

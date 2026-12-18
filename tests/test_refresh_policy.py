@@ -16,7 +16,7 @@ class RefreshPolicyTests(unittest.TestCase):
             (root / "raw").mkdir()
             for name in SOURCE_ORDER:
                 (root / "raw" / f"{name}.raw").touch()
-            for days, expected in [(0, "reuse_existing"), (14, "reuse_existing"), (15, "refresh_all_nine")]:
+            for days, expected in [(0, "reuse_existing"), (7, "reuse_existing"), (8, "refresh_all_nine"), (14, "refresh_all_nine"), (15, "refresh_all_nine")]:
                 (root / "manifest.json").write_text(json.dumps({"created_at": (datetime.now(timezone.utc) - timedelta(days=days)).isoformat()}))
                 self.assertEqual(source_mode(root, "reuse_existing", True), expected)
             (root / "manifest.json").write_text(json.dumps({"created_at": "2099-01-01T00:00:00Z"}))

@@ -78,7 +78,7 @@ node node_modules/@playwright/test/cli.js test
 
 ## 發布與隱私
 
-每週一臺灣 10:23（cron `23 2 * * 1`，每輪最多追補 8 天仿單增量）排程授權與同版自動發布政策保留。`SUPERVISOR_APPROVAL_CONFIGURED=true` 與 `PUBLICATION_AUTHORIZED=true` 才能發布；首次、手動及程式 SHA 改變走 `github-pages` 人工 reviewer，同一最後核准 app SHA 的成功排程更新才可走 `github-pages-auto`。部署 smoke 現在實際驗證 `q` 與 `license` 兩種入口、完整 SHA、涵蓋數量及手機寬度。
+每天臺灣 10:23 檢查健保署完整 Word 及 PDF。週一同時更新 TFDA 仿單，每輪最多追補 8 天。其餘六天沿用完整且未過期的資料，不查詢仿單 API。排程可能延後。檔案版本日期不代表個別條文生效日。`SUPERVISOR_APPROVAL_CONFIGURED=true` 與 `PUBLICATION_AUTHORIZED=true` 才能發布；首次、手動及程式 SHA 改變走 `github-pages` 人工 reviewer，同一最後核准 app SHA 的成功排程更新才可走 `github-pages-auto`。部署 smoke 現在實際驗證 `q` 與 `license` 兩種入口、完整 SHA、涵蓋數量及手機寬度。
 
 公開排程限官方資料。完整健保碼優先查資料日有效品項、條文及唯一藥證，未對應藥證時保留健保品項資訊。院內來源與對照表由私人流程管理，公開排程不讀取院內清單、金鑰或對照，也不回寫私人資料。查詢連結僅帶公開健保碼，例如 `?q=健保碼`。
 
