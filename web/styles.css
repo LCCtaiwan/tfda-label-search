@@ -103,6 +103,7 @@ footer { margin-top: 20px; }
 .label-table { overflow-x: auto; margin-block: .7em 1.4em; border: 1px solid var(--line); border-radius: 6px; }
 .label-table:focus-visible { outline: 3px solid var(--teal); outline-offset: 2px; }
 .label-table table { border-collapse: collapse; width: 100%; min-width: 0; font-size: .94em; line-height: 1.65; }
+.label-table table table { font-size: inherit; margin-block: .4em; }
 .label-table :is(td, th) { white-space: normal; text-align: left; vertical-align: top; min-width: 7em; padding: .55em .7em; border: 1px solid var(--line); }
 .label-table tr:first-child:has(.original-subheading):not(:has(p)), .label-table th { background: var(--pale); color: var(--ink); font-weight: 700; }
 .label-table :is(td, th) > :last-child { margin-bottom: 0; }

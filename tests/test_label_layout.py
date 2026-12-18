@@ -29,3 +29,27 @@ class LabelLayoutTest(unittest.TestCase):
         for html in ["", "<p>甲</p><p>丙</p>", "<table><tr><td>甲乙", "<table>甲乙</table>",
                      '<table><tr><td colspan="x">甲乙</td></tr></table>']:
             self.assertEqual(label_layout({"content_text": "甲乙", "content_html": html}), [])
+
+    def test_nested_tables_and_direct_cell_list_items_keep_the_parent(self):
+        nested = "<table><tr><td>乙</td></tr></table>"
+        for parent in ("td", "th"):
+            html = f"<table><tr><{parent}>甲{nested}丙</{parent}></tr></table>"
+            layout = label_layout({"content_text": "甲 乙 丙", "content_html": html})
+            self.assertEqual([e[1] for e in layout], [
+                "table", "tr", parent, "p", "table", "tr", "td", "p",
+                "end", "end", "end", "p", "end", "end", "end",
+            ])
+            self.assertEqual([e[0] for e in layout if e[1] == "p"], [0, 2, 4])
+        for html in (
+            f"<ol><li>甲{nested}</li></ol>",
+            "<table><tr><td>甲<li>乙</li></td></tr></table>",
+        ):
+            layout = label_layout({"content_text": "甲 乙", "content_html": html})
+            self.assertIn("li", [e[1] for e in layout])
+            self.assertEqual([e[0] for e in layout if e[1] == "p"], [0, 2])
+        for html in (
+            f"<table><tr>{nested}</tr></table>",
+            "<table><tr><li>乙</li></tr></table>",
+            "<table><tr><td><table><tr><td>乙</td></tr></td></tr></table>",
+        ):
+            self.assertEqual(label_layout({"content_text": "乙", "content_html": html}), [])

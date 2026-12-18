@@ -7,8 +7,9 @@ import re
 _EMPHASIS = {"strong", "b", "u", "h1", "h2", "h3", "h4", "h5", "h6"}
 _BLOCKS = {"br", "div", "p", "h1", "h2", "h3", "h4", "h5", "h6"}
 _PARENTS = {
-    "table": {None}, "tr": {"table"}, "td": {"tr"}, "th": {"tr"},
-    "ul": {None, "li", "td", "th"}, "ol": {None, "li", "td", "th"}, "li": {"ul", "ol"},
+    # Tables may be part of a list item or nested inside another cell.
+    "table": {None, "td", "th", "li"}, "tr": {"table"}, "td": {"tr"}, "th": {"tr"},
+    "ul": {None, "li", "td", "th"}, "ol": {None, "li", "td", "th"}, "li": {"ul", "ol", "td"},
 }
 
 

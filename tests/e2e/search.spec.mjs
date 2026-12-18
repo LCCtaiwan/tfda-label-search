@@ -559,3 +559,30 @@ test("仿單段落、巢狀清單、表格與格式回退均保留原文", async
   await expect(card(page).locator(".original-text").nth(1)).toHaveText("可能發生噁心（Nausea）。");
   expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
 });
+
+test("表格可嵌在清單和儲存格內，子表共用捲動區，項目符號留在原欄", async ({ page }) => {
+  await page.route("**/data/documents/*.json", async route => {
+    const response = await route.fetch();
+    const doc = await response.json();
+    doc.sections[0].content_text = "甲乙丙丁";
+    doc.sections[0].layout = [
+      [0, "ol"], [0, "li"], [0, "p"], [1, "table"], [1, "tr"],
+      [1, "th"], [1, "table"], [1, "tr"], [1, "td"], [1, "p"],
+      [2, "end"], [2, "end"], [2, "end"], [2, "end"],
+      [2, "td"], [2, "li"], [2, "p"], [3, "end"], [3, "end"],
+      [3, "end"], [3, "end"], [3, "p"], [4, "end"], [4, "end"],
+    ];
+    await route.fulfill({ response, json: doc });
+  });
+  await page.setViewportSize({ width: 320, height: 760 });
+  await search(page, "TEST INGREDIENT");
+  await openLabel(page);
+  await card(page).getByText("全部展開", { exact: true }).click();
+  const body = card(page).locator(".original-text").first();
+  expect(await body.textContent()).toBe("甲乙丙丁");
+  await expect(body.locator(".label-table")).toHaveCount(1);
+  await expect(body.locator("ol > li > .label-table > table th table td")).toHaveText("乙");
+  await expect(body.locator("td > ul > li")).toHaveText("丙");
+  await expect(card(page).locator(".layout-warning")).toHaveCount(0);
+  expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
+});

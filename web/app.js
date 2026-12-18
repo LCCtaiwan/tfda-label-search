@@ -350,6 +350,12 @@ function appendLayout(container, text, layout, title) {
     if (!["table", "tr", "td", "th", "ul", "ol", "li"].includes(kind)) return false;
     const node = element(kind);
     if (kind === "table") {
+      // A nested table belongs to the same scroll region as its outer table.
+      if (parent.closest?.(".label-table")) {
+        parent.append(node);
+        stack.push(node);
+        continue;
+      }
       const region = element("div", undefined, "label-table");
       region.tabIndex = 0;
       region.setAttribute("role", "region");
@@ -364,7 +370,12 @@ function appendLayout(container, text, layout, title) {
       }
       if (kind === "ol" && Number.isInteger(arg)) node.start = arg;
       if (kind === "li" && Number.isInteger(arg)) node.value = arg;
-      parent.append(node);
+      // Some TFDA cells contain a bare li. Keep the bullet inside its own cell.
+      if (kind === "li" && parent.tagName === "TD") {
+        const list = element("ul");
+        list.append(node);
+        parent.append(list);
+      } else parent.append(node);
     }
     stack.push(node);
   }
