@@ -682,3 +682,35 @@ test("公告來源不符時禁止連出，保留重試及原給付內容", async
   await selectTab(page, "nhi");
   await expect(page.locator("#panel-nhi .group")).toBeVisible();
 });
+
+test("Word 比對保留雙版原文，沒有公告日期時分欄待核對，查詢可切回全部", async ({ page }) => {
+  const changes = [{ chapter: "1.1", kind: "修改" }, { chapter: "9.2", kind: "新增" }];
+  const entries = ["2026-07-01", "2026-07-23"].map((version, i) => ({
+    version, changes: i ? changes : [], docx_sha256: "a".repeat(64), text_sha256: "b".repeat(64),
+  }));
+  await page.route("**/data/nhi/word-history.json", route => route.fulfill({ json: entries }));
+  await page.route("**/data/nhi/versions/2026-07-23.json", route => route.fulfill({ json: {
+    previous: entries[0].version, version: entries[1].version,
+    pairs: changes.map((c, i) => ({ ...c, before: i ? "" : "舊條文", after: "新條文", highlights: [[], [[0, 3]]] })),
+  }}));
+  await page.goto("/?q=alpha&tab=changes");
+  const history = page.locator(".word-history");
+  await expect(history.locator(".word-dates span")).toHaveText(["公告日　待核對", "生效日　待核對"]);
+  await expect(history.locator("details")).toHaveCount(1);
+  await history.locator("summary").click();
+  await expect(history.locator(".revision-columns p")).toHaveText(["舊條文", "新條文"]);
+  await expect(history.locator("mark")).toHaveText("新條文");
+  await history.getByText("查看該版全部差異").click();
+  await expect(history.locator("details")).toHaveCount(2);
+  await history.locator("select").selectOption("2026-07-01");
+  await expect(history).toContainText("首次留存");
+  await expect(history.locator("details")).toHaveCount(0);
+  await expect(history.locator("a[download]")).toHaveAttribute("href", "./data/nhi/versions/2026-07-01.txt");
+});
+
+test("Word 歷史檔錯誤不影響官方公告", async ({ page }) => {
+  await page.route("**/data/nhi/word-history.json", route => route.fulfill({ json: [{ version: "bad" }] }));
+  await page.goto("/?tab=changes");
+  await expect(page.locator(".word-history")).toContainText("無法確認異動");
+  await expect(page.locator("#panel-changes article").first()).toBeVisible();
+});

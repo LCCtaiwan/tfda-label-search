@@ -286,7 +286,7 @@ def write_status(path: Path | None, status: str, message: str, **details: object
     )
 
 
-def update_rules(output: Path, source: dict, *, fetch=download, expected_chapters: set[str] | None = None) -> dict:
+def update_rules(output: Path, source: dict, *, fetch=download, archive=False, expected_chapters: set[str] | None = None) -> dict:
     from tools.nhi.build_nhi_lookup import extract_docx_text, extract_chapters, read_rules, validate_rules
     # Validate prior state before downloading; corruption must never reset history.
     previous = read_rules(output) if output.exists() else None
@@ -336,7 +336,7 @@ def update_rules(output: Path, source: dict, *, fetch=download, expected_chapter
         }
         payload = validate_rules({"schema_version": 1, "meta": meta, "chapters": chapters})
         output.parent.mkdir(parents=True, exist_ok=True)
-        # A single file is the data-state transaction. Failed writes leave the old file intact.
+        # The data-state commit publishes the rule and history together after manifest validation.
         with tempfile.NamedTemporaryFile(mode="w", encoding="utf-8", dir=output.parent, suffix=".tmp", delete=False) as handle:
             pending = Path(handle.name)
             try:
@@ -346,6 +346,9 @@ def update_rules(output: Path, source: dict, *, fetch=download, expected_chapter
                 pending.unlink(missing_ok=True)
                 raise
         try:
+            if archive:
+                from tools.nhi.word_history import record
+                record(output.parent, text, meta, previous)
             pending.replace(output)
         finally:
             pending.unlink(missing_ok=True)
@@ -364,7 +367,7 @@ def main() -> None:
         from tools.nhi.build_nhi_lookup import chapter_tokens
         items = build_bundle("nhi_items", args.items.read_bytes())["records"]
         expected = {number for item in items for number in chapter_tokens(item.get("benefit_chapter", ""))}
-        meta = update_rules(args.output, json.loads(args.source.read_text(encoding="utf-8")), expected_chapters=expected)
+        meta = update_rules(args.output, json.loads(args.source.read_text(encoding="utf-8")), expected_chapters=expected, archive=True)
         write_status(args.status_file, "ready", "健保規定驗證完成", **meta)
     except Exception as error:
         write_status(args.status_file, "failed", str(error))

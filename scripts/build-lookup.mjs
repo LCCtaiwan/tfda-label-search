@@ -339,6 +339,7 @@ async function build({ inputs, output, synonyms, nhiRules, nhiStatus }) {
     await mkdir(path.join(tempPath, "data/nhi"), { recursive: true });
     nhiIndex.missing_chapters = [...missingChapters];
     await writeFile(path.join(tempPath, "data/nhi/index.json"), JSON.stringify(nhiIndex));
+    await writeFile(path.join(tempPath, "data/nhi/word-history.json"), "[]");
     if (Object.keys(usedChapters).length) {
       await writeFile(path.join(tempPath, "data/nhi/rules.json"), JSON.stringify({
         schema_version: 1, meta: rules.meta, chapters: usedChapters,

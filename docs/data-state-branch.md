@@ -6,6 +6,7 @@
 - 不要把病人資料、密碼或 token 放進來。
 - `official/current/raw/` 是九組同一次驗證通過的官方原始 ZIP／JSON／CSV；不保存可由原始檔重建的 normalized 複本。
 - `nhi/rules.json` 是本專案已驗證的健保給付規定，含 Word 章節原文、版本、來源網址及 Word／PDF 雜湊；每日先下載驗證，再和整批資料一起保存。健保更新失敗保留前一版，仿單仍獨立更新。`data-state-manifest.json` 也涵蓋它的雜湊、容量與版本日期。首次失敗沒有此檔時，仍可發布仿單，健保區明示尚未取得，不產生空條文。
+- `nhi/versions/YYYY-MM-DD.txt` 永久保存各版 Word 文字，不含原檔二進位。對應的 `nhi/word-history.json` 保存 Word 指紋、文字指紋與相鄰版本差異索引，首版異動清單為空。隨整批資料提交，重算一致才發布。
 - `nhi/status.json` 記錄健保最近嘗試的 `nhi_rules_status`、`nhi_rules_last_error`、`nhi_rules_last_checked_at`；成功／失敗都和整批仿單資料一起保存，另納入 manifest 雜湊及容量。健保失敗會 warning，但不改變仿單失敗、部分進度保存或自動發布的原有判定。
 - `structured/` 是依藥證分片保存的結構化仿單與續傳狀態。
 - `data-state-manifest.json` 記錄分母、完成數、涵蓋率與資料雜湊；產生前會重驗九個 raw，也會逐張核對 downloaded 狀態、分片路徑與內容藥證。

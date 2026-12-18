@@ -147,3 +147,12 @@ footer { margin-top: 20px; }
   .revision-dates, .revision-detail summary, .revision-columns p { padding: 12px; }
   .result-tabs button { padding: 9px 2px; text-wrap: balance; }
 }
+
+.word-heading, .word-dates { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 20px; }
+.word-heading { justify-content: space-between; }
+.word-heading select { max-width: 100%; border: 1px solid #9cbfc4; border-radius: 6px; color: var(--teal2); background: #fff; padding: 7px; font: inherit; }
+.word-dates { margin: 8px 0; color: var(--ink); font-weight: 650; }
+.word-history .revision-detail, .word-history .links { margin-top: 12px; }
+.word-history .revision-columns p { color: var(--ink); font-size: 15px; margin: 0; }
+.word-history .links { font-size: 14px; gap: 6px 18px; }
+.word-history .revision-detail summary { padding-inline: 3px; }

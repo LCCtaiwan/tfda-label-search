@@ -104,7 +104,7 @@ function noticeCard(n, chapters, today) {
 }
 
 let pending;
-export async function renderRevisions(panel, scope) {
+async function renderBulletins(panel, scope) {
   panel.replaceChildren(node("p", "讀取給付異動公告中…"));
   try {
     pending ??= fetch("./nhi-revisions.json", { cache: "no-cache" }).then(response => {
@@ -149,8 +149,159 @@ export async function renderRevisions(panel, scope) {
     pending = undefined;
     const retry = node("button", "重新讀取", "revision-toggle");
     retry.type = "button";
-    retry.addEventListener("click", () => renderRevisions(panel, scope));
+    retry.addEventListener("click", () => renderBulletins(panel, scope));
     panel.replaceChildren(node("p", "公告資料讀取或驗證失敗，無法判斷異動。", "rule-missing"),
       source("健保署法規公告", NOTICES), retry);
   }
+}
+function inScope(key, scope) {
+  if (!scope || key === "通則" || key === "附表") return true;
+  return scope.chapters.some(ch => ch === key || ch.startsWith(key + ".")
+    || key.startsWith(ch + ".") || key === "第" + ch.split(".")[0] + "節");
+}
+
+export function validateHistory(versions) {
+  if (!Array.isArray(versions)) throw new Error("歷史版本格式異常");
+  let last = "";
+  for (const v of versions) {
+    if (!validDate(v.version) || v.version <= last || ![v.docx_sha256, v.text_sha256].every(
+      hash => /^[a-f0-9]{64}$/u.test(hash)) || !Array.isArray(v.changes) || (!last && v.changes.length)) {
+      throw new Error("版本順序或資料異常");
+    }
+    for (const c of v.changes) {
+      if (!/^(?:\d{1,2}(?:\.\d{1,3}){1,5}|通則|附表|第\d{1,2}節)$/u.test(c.chapter)
+          || !["新增", "移除", "修改"].includes(c.kind)) throw new Error("版本異動格式異常");
+    }
+    last = v.version;
+  }
+  return versions;
+}
+
+async function wordData(path) {
+  const response = await fetch("./data/nhi/" + path, { cache: "no-cache" });
+  if (!response.ok) throw new Error("讀取失敗");
+  return response.json();
+}
+
+function wordComparison(pair) {
+  const detail = node("details", "", "revision-detail");
+  const summary = node("summary", pair.kind + "　" + pair.chapter + "　" +
+    (pair.after || pair.before).split("\n")[0].replace(/^\s*\d+(\.\d+)+\.\s*/u, "").slice(0, 60));
+  const grid = node("div", "", "revision-columns");
+  detail.addEventListener("toggle", () => {
+    if (!detail.open || grid.childElementCount) return;
+    grid.append(column("前版", pair.before || "前版未列此段", pair.highlights[0]),
+      column("新版", pair.after || "新版未列此段", pair.highlights[1]));
+  });
+  detail.append(summary, grid);
+  return detail;
+}
+
+async function renderHistory(area, scope) {
+  area.setAttribute("aria-label", "Word 版本比對");
+  area.replaceChildren(node("p", "正在讀取健保署 Word 歷史版本…"));
+  try {
+    const versions = validateHistory(await wordData("word-history.json"));
+    if (!versions.length) {
+      area.replaceChildren(node("p", "尚未建立 Word 比對基準，請查閱下方官方公告。"));
+      return;
+    }
+    const top = node("div", "", "word-heading");
+    const title = node("h2", "健保署 Word 版本比對");
+    const picker = node("select");
+    picker.setAttribute("aria-label", "選擇 Word 版本");
+    for (const v of [...versions].reverse()) {
+      const option = node("option", v.version + (v === versions[0] ? "（基準）" : " 版"));
+      option.value = v.version;
+      picker.append(option);
+    }
+    top.append(title, picker);
+    const output = node("div");
+    area.replaceChildren(top, output);
+    let request = 0;
+    async function show() {
+      const token = ++request;
+      const index = versions.findIndex(v => v.version === picker.value);
+      const v = versions[index], old = versions[index - 1];
+      const links = node("div", "", "links");
+      for (const entry of [old, v].filter(Boolean)) {
+        const a = source(entry.version + " 條文文字檔", "./data/nhi/versions/" + entry.version + ".txt");
+        a.download = "健保給付規定-" + entry.version + ".txt";
+        links.append(a);
+      }
+      links.append(source("健保署完整給付規定", "https://www.nhi.gov.tw/ch/np-2508-1.html"));
+      const body = node("div");
+      output.replaceChildren(body, links);
+      if (!old) {
+        body.append(node("p", "此版為首次留存的比對基準。下次取得新版後，這裡會列出文字差異。"));
+        return;
+      }
+      const relevant = v.changes.filter(c => inScope(c.chapter, scope));
+      body.append(node("p", "版本日期 " + old.version + " → " + v.version + "　共 " +
+        v.changes.length + " 段變動。公告日與生效日請另查官方公告。"));
+      const dates = node("div", "", "word-dates");
+      dates.append(node("span", "公告日　待核對"), node("span", "生效日　待核對"));
+      body.append(dates);
+      if (!v.changes.length) {
+        body.append(node("p", "兩版擷取文字在合併連續空白後相同。"));
+        return;
+      }
+      const list = node("div");
+      body.append(list);
+      async function load(all) {
+        list.replaceChildren(node("p", "載入對照中…"));
+        try {
+          const data = await wordData("versions/" + v.version + ".json");
+          if (request !== token) return;
+          if (data.version !== v.version || data.previous !== old.version || data.pairs.length !== v.changes.length
+            || data.pairs.some((c, i) => c.chapter !== v.changes[i].chapter || c.kind !== v.changes[i].kind
+              || typeof c.before !== "string" || typeof c.after !== "string"
+              || !Array.isArray(c.highlights) || c.highlights.length !== 2
+              || [c.before, c.after].some((text, j) => {
+                const length = [...text].length;
+                let last = 0;
+                return c.highlights[j].some(([a, b]) => {
+                  const invalid = !Number.isInteger(a) || !Number.isInteger(b) || a < last || b <= a || b > length;
+                  last = b;
+                  return invalid;
+                });
+              }))) throw new Error("章節版本不一致");
+          const pairs = data.pairs.filter(c => all || inScope(c.chapter, scope));
+          list.replaceChildren(node("p", pairs.length
+            ? "顯示 " + pairs.length + " 段。底色標示異動行，章號移動或排版也可能造成差異。"
+            : "未比對到相關章節，仍須核對完整規定。"));
+          if (scope && relevant.length < v.changes.length) {
+            const toggle = node("button", all ? "返回查詢範圍" : "查看該版全部差異", "revision-toggle");
+            toggle.type = "button";
+            toggle.addEventListener("click", () => load(!all));
+            list.append(toggle);
+          }
+          list.append(...pairs.map(wordComparison));
+        } catch {
+          list.replaceChildren(node("p", "版本對照讀取失敗，請核對原文。", "rule-missing"));
+          const retry = node("button", "重試版本對照", "revision-toggle");
+          retry.type = "button";
+          retry.addEventListener("click", () => load(all));
+          list.append(retry);
+        }
+      }
+      await load(false);
+    }
+    picker.addEventListener("change", show);
+    await show();
+  } catch {
+    const retry = node("button", "重試歷史版本", "revision-toggle");
+    retry.type = "button";
+    retry.addEventListener("click", () => renderHistory(area, scope));
+    area.replaceChildren(node("p", "Word 版本資料讀取失敗，無法確認異動。", "rule-missing"), retry);
+  }
+}
+
+export function renderRevisions(panel, scope) {
+  const archive = node("section", "", "word-history revision-intro panel");
+  const bulletins = node("section");
+  bulletins.setAttribute("aria-label", "已核對的官方公告");
+  panel.replaceChildren(archive, bulletins);
+  renderHistory(archive, scope);
+  renderBulletins(bulletins, scope);
 }

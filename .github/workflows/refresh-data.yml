@@ -7,7 +7,7 @@ on:
   workflow_dispatch:
     inputs:
       fetch_mode:
-        description: "逐張、日期回補或重查失敗日；排程完成回補後先增量再逐張補齊"
+        description: "逐張、日期回補、重查失敗日或只更新健保 Word（rules_only）"
         required: true
         default: "per_license"
         type: choice
@@ -15,6 +15,7 @@ on:
           - "per_license"
           - "date_backfill"
           - "retry_failed_days"
+          - "rules_only"
       backfill_start_date:
         description: "首次日期回補的起始日 YYYY-MM-DD；續跑留白或沿用原日"
         required: false
@@ -65,7 +66,7 @@ on:
           - "2"
           - "3"
       authorization_ack:
-        description: "我確認本輪已獲准下載九來源及執行選定模式與數量的仿單查詢"
+        description: "我確認本輪已獲准執行所選下載。rules_only 僅下載健保 Word 和 PDF"
         required: true
         default: false
         type: boolean
@@ -87,7 +88,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 330
     env:
-      NHI_ONLY: ${{ github.event_name == 'schedule' && github.event.schedule == '23 2 * * 0,2-6' && 'true' || 'false' }}
+      NHI_ONLY: ${{ (github.event_name == 'schedule' && github.event.schedule == '23 2 * * 0,2-6' || github.event_name == 'workflow_dispatch' && inputs.fetch_mode == 'rules_only') && 'true' || 'false' }}
       SCHEDULED_RUN: ${{ github.event_name == 'schedule' && 'true' || 'false' }}
       FETCH_MODE: ${{ github.event_name == 'schedule' && 'per_license' || inputs.fetch_mode }}
       BACKFILL_START_DATE: ${{ github.event_name == 'schedule' && '' || inputs.backfill_start_date }}
@@ -145,7 +146,7 @@ jobs:
       - name: Select snapshot reuse or authorized scheduled refresh
         id: source_mode
         env:
-          REQUESTED_MODE: ${{ github.event_name == 'schedule' && 'reuse_existing' || inputs.official_source_mode }}
+          REQUESTED_MODE: ${{ (github.event_name == 'schedule' || env.NHI_ONLY == 'true') && 'reuse_existing' || inputs.official_source_mode }}
           SCHEDULED: ${{ github.event_name == 'schedule' && env.NHI_ONLY != 'true' && 'true' || 'false' }}
         run: >-
           python3 "$APP_COPY/tools/pipeline/refresh_policy.py"

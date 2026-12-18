@@ -585,6 +585,8 @@ def build_release(args: argparse.Namespace) -> dict:
 
         add_exact_nhi(temporary / "site", bundles["nhi_items"]["records"], rules,
                       datetime.fromisoformat(data_retrieved_at.replace("Z", "+00:00")).astimezone(ZoneInfo("Asia/Taipei")).date().isoformat(), active)
+        from tools.nhi.word_history import publish_history
+        history_count = publish_history(Path(nhi_rules_path).parent, rules, temporary / "site/data/nhi") if nhi_rules_path else 0
         public_coverage_path = temporary / "site/data/coverage.json"
         public_coverage = json.loads(public_coverage_path.read_text(encoding="utf-8"))
         atomic_json(public_coverage_path, {**public_coverage, **gaps})
@@ -612,6 +614,7 @@ def build_release(args: argparse.Namespace) -> dict:
             **nhi_result,
             "nhi_rules_version_date": nhi_meta["version_date"] if nhi_meta else "",
             "nhi_rules": nhi_meta,
+            "nhi_word_versions": history_count,
             "coverage": coverage,
             "source_hashes": {name: bundle["content_hash"] for name, bundle in bundles.items()},
         }

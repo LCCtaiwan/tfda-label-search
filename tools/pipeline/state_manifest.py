@@ -320,6 +320,13 @@ def build_manifest(
     from tools.nhi.status import read_state
     rules, nhi_result = read_state(nhi_rules, nhi_status)
     nhi_meta = rules["meta"] if rules else None
+    if nhi_rules:
+        from tools.nhi.word_history import read_history
+        root = Path(nhi_rules).parent
+        versions, _ = read_history(root, rules)
+        if versions:
+            files.append((root / "word-history.json").resolve())
+            files.extend(path.resolve() for path in (root / "versions").iterdir())
     for path in (nhi_rules, nhi_status):
         if path and path.exists():
             files.append(path.resolve())
