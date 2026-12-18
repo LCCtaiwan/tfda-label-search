@@ -19,10 +19,10 @@
       <p id="freshness-warning" class="freshness-warning" role="alert" hidden></p>
       <form id="search-form" class="search" novalidate>
         <label class="sr-only" for="query">藥品查詢</label>
-        <input id="query" type="search" name="q" autocomplete="off" spellcheck="false" maxlength="100" placeholder="輸入成分、中文／英文品名、健保碼、許可證或 ATC 碼">
+        <input id="query" type="search" enterkeyhint="search" name="q" autocomplete="off" spellcheck="false" maxlength="100" placeholder="輸入成分、中文／英文品名、健保碼、許可證或 ATC 碼">
         <button type="submit">查詢</button>
       </form>
-      <p class="help">至少 2、最多 100 個字元，不分英文大小寫與全半形；網址中的 ?q= 可自動帶入。完整健保碼優先顯示資料日的給付章節。其他查詢可能包含歷史品項，仍需核對給付效期。</p>
+      <p class="help">輸入 2 到 100 個字元，按 Enter 查詢。藥名、成分可輸入片段，忽略大小寫、全半形、空格與連字號。找不到時可試試建議拼法。完整健保碼優先顯示資料日的給付章節。其他查詢可能包含歷史品項，仍需核對給付效期。</p>
       <div class="meta" aria-label="資料統計">
         <span class="pill" id="nhi-version-stat">規定版本：讀取中</span>
         <span class="pill" id="snapshot-date">資料日期：讀取中</span>

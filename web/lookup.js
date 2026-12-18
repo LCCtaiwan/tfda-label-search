@@ -6,7 +6,7 @@ export const CATALOG_COLUMNS = Object.freeze([
 ]);
 
 export function normalized(value) {
-  return String(value ?? "").normalize("NFKC").toLocaleLowerCase("en-US").trim();
+  return String(value ?? "").normalize("NFKC").toLowerCase().trim();
 }
 
 export function decodeCatalog(payload) {
@@ -32,20 +32,67 @@ export function decodeCatalog(payload) {
   });
 }
 
+function compact(value) {
+  // Keep numeric ranges distinct from a single strength.
+  return value.replace(/[\s\u2010\u2011-]+/gu,
+    (gap, i, text) => /\d/u.test(text[i - 1]) && /\d/u.test(text[i + gap.length]) ? gap : "");
+}
+
 export function lookup(documents, rawQuery) {
   const query = normalized(rawQuery);
   if ([...query].length < 2 || [...query].length > 100) throw new Error("請輸入 2 到 100 個字元。");
+  const term = compact(query);
+  const loose = term.length >= 2 && /[a-z\p{Script=Han}]/u.test(term);
   return documents.map((document, position) => {
     const names = [document.drug_name_zh, document.drug_name_en].map(normalized);
     const codes = [document.license_no, ...document.nhi_codes].map(normalized);
-    const all = [...names, ...codes, ...document.ingredients.map(normalized), ...document.atc_codes.map(normalized)];
+    const words = [...names, ...document.ingredients.map(normalized)];
+    const all = [...words, ...codes, ...document.atc_codes.map(normalized)];
     const rank = codes.includes(query) ? 0 : names.some(name => name.startsWith(query)) ? 1
-      : all.some(value => value.includes(query)) ? 2 : 3;
+      : all.some(value => value.includes(query)) ? 2
+      : loose && words.some(word => compact(word).includes(term)) ? 3 : 4;
     return { document, rank, position };
-  }).filter(item => item.rank < 3)
+  }).filter(item => item.rank < 4)
     .sort((a, b) => a.rank - b.rank || a.position - b.position).map(item => item.document);
 }
 
 export function officialUrl(number) {
   return `https://mcp.fda.gov.tw/im_detail_1/${encodeURIComponent(number)}`;
+}
+
+// Allow one insertion, deletion, substitution or adjacent transposition.
+function near(a, b) {
+  if (Math.abs(a.length - b.length) > 1 || a === b) return false;
+  if (a.length > b.length) [a, b] = [b, a];
+  let i = 0;
+  while (i < a.length && a[i] === b[i]) i++;
+  if (a.length < b.length) return a.slice(i) === b.slice(i + 1);
+  return a.slice(i + 1) === b.slice(i + 1)
+    || (a[i] === b[i + 1] && a[i + 1] === b[i] && a.slice(i + 2) === b.slice(i + 2));
+}
+
+// Suggestions never enter the license or reimbursement results automatically.
+export function suggestions(documents, rawQuery) {
+  const query = normalized(rawQuery);
+  const chinese = /^\p{Script=Han}{3,12}$/u.test(query);
+  if (!chinese && !/^[a-z]{5,40}$/u.test(query)) return [];
+  const counts = new Map();
+  const record = word => counts.set(word, (counts.get(word) ?? 0) + 1);
+  for (const item of documents) {
+    const fields = chinese ? [item.drug_name_zh, ...item.ingredients] : [item.drug_name_en, ...item.ingredients];
+    for (const field of fields) {
+      const words = normalized(field).match(chinese ? /\p{Script=Han}+/gu : /[a-z]+/gu) ?? [];
+      for (const word of words) {
+        if (chinese) {
+          for (let i = 0; i <= word.length - query.length; i++) {
+            const part = word.slice(i, i + query.length);
+            if (near(query, part)) record(part);
+          }
+        } else if (near(query, word)) record(word);
+      }
+    }
+  }
+  // Prefer a shared beginning, then repeated spellings across the catalog.
+  const prefix = word => Number(word.startsWith(query.slice(0, 2)));
+  return [...counts.keys()].sort((a, b) => prefix(b) - prefix(a) || counts.get(b) - counts.get(a)).slice(0, 5);
 }

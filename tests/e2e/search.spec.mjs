@@ -586,3 +586,43 @@ test("表格可嵌在清單和儲存格內，子表共用捲動區，項目符�
   await expect(card(page).locator(".layout-warning")).toHaveCount(0);
   expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
 });
+
+test("Enter 連查、中文組字與拼字提示不重載，也不自動展示近似藥品", async ({ page }) => {
+  await page.goto("/?q=alpha&tab=label");
+  await complete(page);
+  const input = page.locator("#query");
+  const loads = [];
+  page.on("request", request => { if (request.isNavigationRequest()) loads.push(request.url()); });
+  await input.fill("乙測試");
+  await input.dispatchEvent("keydown", { key: "Enter", isComposing: true });
+  await expect(page).toHaveURL(/q=alpha/u);
+  await input.press("Enter");
+  await expect(card(page, secondLicense)).toBeVisible();
+  await input.fill("alpah");
+  await input.press("Enter");
+  await expect(page.locator(".suggestions button")).toHaveText("alpha");
+  await expect(page.locator(".label-row,.group")).toHaveCount(0);
+  await page.locator(".suggestions button").click();
+  await expect(card(page)).toBeVisible();
+  await input.fill("del-ta test");
+  await input.press("Enter");
+  await expect(card(page, noLabel)).toBeVisible();
+  await expect(page.locator(".label-full")).toHaveCount(0);
+  await expect(page.locator(".insert-link")).toHaveAttribute("href", 'https://mcp.fda.gov.tw/im_detail_1/' + encodeURIComponent(noLabel));
+  await page.goBack();
+  await expect(card(page)).toBeVisible();
+  expect(loads).toEqual([]);
+});
+
+test("限制原生表單的嵌入頁也能用 Enter 和按鈕連續查詢", async ({ page }) => {
+  await page.setContent('<iframe sandbox="allow-scripts allow-same-origin" src="/?q=alpha&tab=label"></iframe>');
+  const frame = page.frameLocator("iframe");
+  const input = frame.locator("#query");
+  await expect(frame.locator(".english-name")).toContainText("ALPHA");
+  await input.fill("beta");
+  await input.press("Enter");
+  await expect(frame.locator(".english-name")).toContainText("BETA");
+  await input.fill("gamma");
+  await frame.locator(".search button").click();
+  await expect(frame.locator(".english-name")).toContainText("GAMMA");
+});

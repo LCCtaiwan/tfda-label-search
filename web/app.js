@@ -1,4 +1,4 @@
-import { decodeCatalog, lookup, normalized, officialUrl } from "./lookup.js";
+import { decodeCatalog, lookup, normalized, officialUrl, suggestions } from "./lookup.js";
 import { validateRules } from "./nhi-data.js";
 import { QUICK_CHAPTERS, sectionTitle, splitLabelText } from "./label-text.js";
 import { ruleBlocks } from "./rule-text.js";
@@ -616,7 +616,19 @@ async function renderRoute() {
       return;
     }
     if (!matches.length && !exact) {
+      const alternatives = suggestions(documents, params.get("q"));
       status.textContent = "查無符合的藥證。此處只比對藥品基本資料，不查仿單內文。";
+      if (alternatives.length) {
+        status.textContent = "查無符合的藥證。點選相近拼法重新查詢，請核對藥名與規格。";
+        const choices = element("div", undefined, "panel suggestions");
+        for (const word of alternatives) {
+          const button = element("button", word);
+          button.type = "button";
+          button.addEventListener("click", () => search(word));
+          choices.append(button);
+        }
+        results.append(choices);
+      }
       return;
     }
     const nhi = element("section", undefined, "nhi-results");
@@ -666,13 +678,25 @@ async function renderRoute() {
   }
 }
 
-form.addEventListener("submit", event => {
-  event.preventDefault();
+function search(value) {
   const url = new URL(location.href);
-  url.search = new URLSearchParams({ q: input.value.trim(), tab: selectedTab() }).toString();
+  url.search = new URLSearchParams({ q: value.trim(), tab: selectedTab() }).toString();
   url.hash = "";
   navigate(url);
+}
+
+// Sandboxed embeds may block native form submission before "submit" fires.
+function runSearch(event) {
+  event.preventDefault();
+  search(input.value);
+}
+input.addEventListener("keydown", event => {
+  if (event.key !== "Enter" || event.isComposing || event.keyCode === 229) return;
+  if (event.repeat) { event.preventDefault(); return; }
+  runSearch(event);
 });
+form.querySelector('button[type="submit"]').addEventListener("click", runSearch);
+form.addEventListener("submit", runSearch);
 window.addEventListener("popstate", () => {
   if (routeSearch !== queryKey()) renderRoute();
   else { resultTabs?.activate(selectedTab(), false); revealHash(); }
