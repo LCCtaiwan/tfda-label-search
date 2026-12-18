@@ -57,6 +57,15 @@ class ReleasePreflightTests(unittest.TestCase):
         with self.assertRaises(StaticReleaseError):
             validate_policy(policy, ROOT)
 
+    def test_missing_footer_or_privacy_notice_stops_release(self):
+        source = (ROOT / "web" / "index.html").read_text(encoding="utf-8")
+        for notice in ("非官方查詢工具", "請勿輸入病人資料"):
+            with self.subTest(notice=notice), tempfile.TemporaryDirectory() as directory:
+                site_root = Path(directory)
+                (site_root / "index.html").write_text(source.replace(notice, ""), encoding="utf-8")
+                with self.assertRaises(StaticReleaseError):
+                    run_preflight(ROOT / "config" / "publication-policy.json", site_root, ROOT)
+
     def test_missing_visible_license_notice_stops_release(self):
         with tempfile.TemporaryDirectory() as directory:
             site_root = Path(directory)

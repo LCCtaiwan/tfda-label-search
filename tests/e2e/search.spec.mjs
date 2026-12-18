@@ -52,8 +52,8 @@ test("深色頁首、黃色提醒與統計標籤沿用舊頁風格，首頁沒�
   await expect(page.locator("body > header h1")).toHaveText("健保給付與電子仿單查詢");
   await expect(page.locator("body > header")).toHaveCSS("background-color", "rgb(21, 49, 58)");
   await expect(page.locator(".notice")).toHaveCSS("background-color", "rgb(255, 245, 216)");
-  await expect(page.locator(".notice")).toContainText("本網站不是食藥署官方網站，也不是健保署官方網站");
-  await expect(page.locator(".notice")).toContainText("不代表因果、適用、禁用、藥品可互換或符合健保給付");
+  await expect(page.locator(".notice span")).toHaveText("申報或臨床使用前，仍須查閱最新官方公告。請勿輸入病人資料。");
+  await expect(page.locator("footer")).toContainText("非官方查詢工具");
   await expect(page.locator("input")).toHaveCount(1);
   await expect(page.locator("#nhi-version-stat")).toContainText("115.7.23");
   await expect(page.locator("#chapter-count")).toHaveText("已解析 5 章");
