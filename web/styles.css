@@ -116,3 +116,34 @@ footer { margin-top: 20px; }
   .label-table :is(td, th) { min-width: 8em; padding: .45em; }
   :is(.original-text, .indication-text) .sub-item { margin-left: .7em; }
 }
+
+/* Reviewed NHIA changes use the same search tabs and chapter-card palette. */
+.revision-intro h2, .revision h3, .revision h4 { color: var(--ink); font-size: 17px; margin: 0; }
+.revision-intro p { margin: 5px 0 0; color: var(--muted); font-size: 14px; }
+#panel-changes a, .revision-toggle { color: var(--teal2); font-weight: 650; }
+.revision-toggle { margin: 10px 0 0; background: white; border: 1px solid var(--teal); border-radius: 6px; padding: 8px 14px; font-size: 14px; cursor: pointer; }
+.revision-toggle:hover, .revision-detail summary:hover { background: var(--pale); }
+.revision .group-head, .revision-dates { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
+.revision-state { color: var(--teal2); background: white; border: 1px solid #9cbfc4; padding: 3px 9px; border-radius: 5px; font-size: 13px; white-space: nowrap; }
+.revision-dates { justify-content: start; flex-wrap: wrap; padding: 12px 17px; gap: 10px 32px; }
+.revision-dates > span { font-size: 13px; color: var(--muted); }
+.revision-dates time { display: block; font: 700 17px/1.5 system-ui; color: var(--ink); font-variant-numeric: tabular-nums; }
+.revision-dates .links { margin: 0 0 0 auto; gap: 16px; font-size: 14px; }
+.revision-detail { border-top: 1px solid var(--line); }
+.revision-detail summary { padding: 13px 17px; font-weight: 700; color: var(--teal2); cursor: pointer; }
+.revision-detail .pill { display: inline-block; margin-left: 8px; }
+.revision-note { margin: 0; padding: 0 17px 12px; color: var(--muted); font-size: 13px; }
+.revision-columns { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 1px; background: var(--line); border-top: 1px solid var(--line); }
+.revision-columns section { background: white; }
+.revision-columns h4 { background: #f1f4f5; padding: 8px 17px; font-size: 15px; }
+.revision-columns section + section h4 { background: var(--pale); }
+.revision-columns p { margin: 0; padding: 12px 17px; line-height: 1.9; white-space: pre-wrap; }
+.revision-columns mark { color: inherit; background: #ffe2d9; }
+.revision-columns section + section mark { background: #c4f0df; }
+@media(max-width:680px) {
+  .revision-columns { grid-template-columns: minmax(0,1fr); }
+  .revision-dates .links { margin-left: 0; width: 100%; }
+  .revision .group-head { align-items: start; }
+  .revision-dates, .revision-detail summary, .revision-columns p { padding: 12px; }
+  .result-tabs button { padding: 9px 2px; text-wrap: balance; }
+}

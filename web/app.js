@@ -2,6 +2,7 @@ import { decodeCatalog, lookup, normalized, officialUrl, suggestions } from "./l
 import { validateRules } from "./nhi-data.js";
 import { QUICK_CHAPTERS, sectionTitle, splitLabelText } from "./label-text.js";
 import { ruleBlocks } from "./rule-text.js";
+import { renderRevisions, taipeiTime } from "./revisions.js";
 
 const form = document.querySelector("#search-form");
 const input = document.querySelector("#query");
@@ -27,7 +28,8 @@ function queryKey() {
   return params.toString();
 }
 function selectedTab() {
-  return new URLSearchParams(location.search).get("tab") === "label" ? "label" : "nhi";
+  const tab = new URLSearchParams(location.search).get("tab");
+  return ["label", "changes"].includes(tab) ? tab : "nhi";
 }
 
 function element(tag, text, className) {
@@ -106,7 +108,7 @@ function showNhiNotice(index, error) {
 }
 
 function updateNhiMeta(index) {
-  document.querySelector("#nhi-version-stat").textContent = `規定版本 ${index.meta?.version || "尚未取得"}`;
+  document.querySelector("#nhi-version-stat").textContent = `健保規定版本 ${index.meta?.version_date ? index.meta.version_date + "（民國 " + index.meta.version + "）" : "尚未取得"}`;
   document.querySelector("#chapter-count").textContent = `已解析 ${index.meta?.chapter_count ?? 0} 章`;
   showNhiNotice(index);
 }
@@ -217,9 +219,24 @@ function createResultTabs(nhi, labels, licenseCount) {
   tablist.setAttribute("role", "tablist");
   tablist.setAttribute("aria-label", "查詢結果類型");
   tablist.setAttribute("aria-orientation", "horizontal");
-  const panels = { nhi, label: labels };
+  const changes = element("section", undefined, "revision-results");
+  const panels = { nhi, label: labels, changes };
+  const order = Object.keys(panels);
+  let scope;
+  let ready = false;
+  function loadChanges() {
+    if (ready && !changes.hidden && !changes.childElementCount) renderRevisions(changes, scope);
+  }
+  function setScope(grouped) {
+    scope = licenseCount === undefined ? null : {
+      chapters: grouped ? [...grouped.groups.keys()].filter(Boolean) : [],
+      incomplete: !grouped || grouped.problems.size > 0 || grouped.groups.has(""),
+    };
+    ready = true;
+    loadChanges();
+  }
   const buttons = {};
-  for (const name of ["nhi", "label"]) {
+  for (const name of order) {
     const tab = element("button");
     tab.type = "button";
     tab.id = `tab-${name}`;
@@ -231,12 +248,11 @@ function createResultTabs(nhi, labels, licenseCount) {
     panels[name].tabIndex = 0;
     tab.addEventListener("click", () => activate(name, true));
     tab.addEventListener("keydown", event => {
-      const order = ["nhi", "label"];
       let next;
       if (event.key === "ArrowRight") next = order[(order.indexOf(name) + 1) % order.length];
       else if (event.key === "ArrowLeft") next = order[(order.indexOf(name) + order.length - 1) % order.length];
       else if (event.key === "Home") next = "nhi";
-      else if (event.key === "End") next = "label";
+      else if (event.key === "End") next = order.at(-1);
       if (!next) return;
       event.preventDefault();
       activate(next, true);
@@ -246,12 +262,13 @@ function createResultTabs(nhi, labels, licenseCount) {
     tablist.append(tab);
   }
   function activate(name, writeUrl) {
-    for (const key of ["nhi", "label"]) {
+    for (const key of order) {
       const active = key === name;
       buttons[key].setAttribute("aria-selected", String(active));
       buttons[key].tabIndex = active ? 0 : -1;
       panels[key].hidden = !active;
     }
+    loadChanges();
     if (writeUrl) {
       const url = new URL(location.href);
       url.searchParams.set("tab", name);
@@ -268,9 +285,14 @@ function createResultTabs(nhi, labels, licenseCount) {
     buttons.label.textContent = `仿單（${licenseCount}張）`;
   }
   counts(0);
-  results.append(tablist, nhi, labels);
+  if (licenseCount === undefined) {
+    buttons.nhi.textContent = "健保給付";
+    buttons.label.textContent = "仿單";
+  }
+  buttons.changes.textContent = "健保給付異動";
+  results.append(tablist, nhi, labels, changes);
   activate(selectedTab(), false);
-  return { activate, counts };
+  return { activate, counts, setScope };
 }
 
 function revealHash() {
@@ -593,7 +615,8 @@ async function renderRoute() {
     status.textContent = "請輸入至少 2 個字元的藥名、成分或代碼。";
     const empty = element("div", undefined, "panel empty");
     empty.append(element("h2", "請輸入查詢條件"), element("p", "一次搜尋，分別查看健保給付原文與藥證／仿單入口。"));
-    results.append(empty);
+    resultTabs = createResultTabs(empty, empty.cloneNode(true));
+    resultTabs.setScope();
     return;
   }
   status.textContent = "查詢中…";
@@ -668,6 +691,7 @@ async function renderRoute() {
       showNhiNotice(null, message);
     }
     if (token !== generation) return;
+    resultTabs.setScope(grouped);
     const codeCount = exact ? 1 : new Set(matches.flatMap(item => item.nhi_codes)).size;
     const chapterCount = grouped && !grouped.problems.size ? `${[...grouped.groups.keys()].filter(Boolean).length} 個` : "無法確認";
     resultTabs.counts(grouped ? [...grouped.groups.keys()].filter(Boolean).length : 0);
@@ -709,10 +733,8 @@ function validCalendarDate(value) {
 }
 
 function showFreshnessWarning(value) {
-  const date = String(value ?? "").slice(0, 10);
-  const parts = new Intl.DateTimeFormat("en", { timeZone: "Asia/Taipei", year: "numeric", month: "2-digit", day: "2-digit" }).formatToParts(new Date());
-  const values = Object.fromEntries(parts.map(part => [part.type, part.value]));
-  const today = `${values.year}-${values.month}-${values.day}`;
+  const date = taipeiTime(value).slice(0, 10);
+  const today = taipeiTime(new Date().toISOString()).slice(0, 10);
   let warning = "";
   if (!validCalendarDate(date)) warning = "注意：無法確認官方資料更新日期。請先到官方來源核對，再用於工作。";
   else {
@@ -734,10 +756,10 @@ Promise.all([
     || [coverage.searchable_text_documents, coverage.metadata_only_documents].some(value => !Number.isInteger(value) || value < 0)
     || coverage.searchable_text_documents + coverage.metadata_only_documents !== coverage.document_count) throw new Error("版本與涵蓋資料不一致");
   const date = showFreshnessWarning(manifest.data_retrieved_at);
-  document.querySelector("#snapshot-date").textContent = `資料日期 ${date}`;
+  document.querySelector("#snapshot-date").textContent = `藥品資料擷取（台灣時間） ${taipeiTime(manifest.data_retrieved_at) || date}`;
   coverageSummary.textContent = `結構化仿單 ${coverage.searchable_text_documents}／有效藥證 ${coverage.document_count}（${(coverage.document_count ? coverage.searchable_text_documents / coverage.document_count * 100 : 0).toFixed(2)}%）`;
   const fingerprint = /^[a-f0-9]{64}$/u.test(manifest.dataset_sha256 ?? "") ? manifest.dataset_sha256.slice(0, 12) : "未提供";
-  dataVersion.textContent = `資料版本：${date}｜${manifest.document_count.toLocaleString("zh-TW")} 份｜指紋 ${fingerprint}`;
+  dataVersion.textContent = `藥品資料擷取日（台灣）：${date}｜${manifest.document_count.toLocaleString("zh-TW")} 份｜指紋 ${fingerprint}`;
 }).catch(() => {
   showFreshnessWarning("");
   coverageSummary.textContent = "資料涵蓋：無法讀取，請勿假設資料完整。";

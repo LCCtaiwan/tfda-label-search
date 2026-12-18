@@ -9,6 +9,11 @@ from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 
 
+class TestServer(ThreadingHTTPServer):
+    # Parallel Chromium tabs open multiple connections for ES modules.
+    request_queue_size = 128
+
+
 class QuietHandler(SimpleHTTPRequestHandler):
     def log_message(self, format: str, *args: object) -> None:
         pass
@@ -20,7 +25,7 @@ def main() -> None:
     parser.add_argument("--port", type=int, required=True)
     args = parser.parse_args()
     handler = partial(QuietHandler, directory=str(args.directory.resolve()))
-    server = ThreadingHTTPServer(("127.0.0.1", args.port), handler)
+    server = TestServer(("127.0.0.1", args.port), handler)
     server.serve_forever()
 
 

@@ -88,7 +88,7 @@ test("搜尋後預設去重章節分頁，品項折疊列出代碼與全部對�
   await expect(page.locator(".group .group-head p").first()).toHaveText("3 個符合品項");
   await expect(page.getByRole("heading", { name: "TFDA 藥證／仿單入口", exact: true })).toBeHidden();
   const position = await page.locator("#results").evaluate(node => [...node.children].map(child => child.className));
-  expect(position).toEqual(["result-tabs", "nhi-results", "labels"]);
+  expect(position).toEqual(["result-tabs", "nhi-results", "labels", "revision-results"]);
   const items = page.locator(".group .items > details");
   await expect(items).not.toHaveAttribute("open", "");
   await items.locator("summary").click();
@@ -414,10 +414,10 @@ test("正式 smoke 仍驗證 q 與 license、實際展開仿單及手機寬度",
   expect(report.console_errors).toBe(0);
 });
 
-test("兩分頁原地切換、正確計數、URL 可重載並保留 license 範圍", async ({ page }) => {
+test("三分頁原地切換、正確計數、URL 可重載並保留 license 範圍", async ({ page }) => {
   await search(page, "TEST INGREDIENT");
   const tabs = page.getByRole("tablist", { name: "查詢結果類型" });
-  await expect(tabs.getByRole("tab")).toHaveCount(2);
+  await expect(tabs.getByRole("tab")).toHaveCount(3);
   await expect(page.locator("#tab-nhi")).toHaveText("健保給付（1章）");
   await expect(page.locator("#tab-label")).toHaveText("仿單（2張）");
   await expect(page.locator("#tab-nhi")).toHaveAttribute("aria-selected", "true");
@@ -450,10 +450,11 @@ test("分頁可用方向鍵與 Home End 操作，只有目前分頁進入 Tab �
   await complete(page);
   const nhi = page.locator("#tab-nhi");
   const label = page.locator("#tab-label");
+  const changes = page.locator("#tab-changes");
   await nhi.focus();
   for (const [key, target, other, value] of [
-    ["ArrowRight", label, nhi, "label"], ["ArrowRight", nhi, label, "nhi"],
-    ["ArrowLeft", label, nhi, "label"], ["Home", nhi, label, "nhi"], ["End", label, nhi, "label"],
+    ["ArrowRight", label, nhi, "label"], ["ArrowRight", changes, label, "changes"], ["ArrowRight", nhi, changes, "nhi"],
+    ["ArrowLeft", changes, nhi, "changes"], ["Home", nhi, changes, "nhi"], ["End", changes, nhi, "changes"],
   ]) {
     await page.keyboard.press(key);
     await expect(target).toBeFocused();
@@ -625,4 +626,59 @@ test("限制原生表單的嵌入頁也能用 Enter 和按鈕連續查詢", asyn
   await input.fill("gamma");
   await frame.locator(".search button").click();
   await expect(frame.locator(".english-name")).toContainText("GAMMA");
+});
+
+test("給付異動分頁可單獨瀏覽、按章號比對，兩個日期及前後原文各自呈現", async ({ page }) => {
+  await page.goto("/?tab=changes");
+  const panel = page.locator("#panel-changes");
+  await expect(panel.getByRole("heading", { name: "全部已收錄公告" })).toBeVisible();
+  const first = panel.locator(".revision").first();
+  const data = await page.request.get("/nhi-revisions.json").then(r => r.json());
+  const n = data.notices[0];
+  await expect(first.locator("time")).toHaveText([n.posted, n.effective]);
+  await expect(first.getByText("官方公告")).toHaveAttribute("href", n.url);
+  await expect(first.getByText("修訂對照表 PDF")).toHaveAttribute("href", n.pdf);
+  await first.locator("summary").first().click();
+  const columns = first.locator(".revision-columns").first();
+  await expect(columns.locator("h4")).toHaveText(["修訂前", "修訂後"]);
+  expect(await columns.locator("p").allTextContents()).toEqual([n.changes[0].before, n.changes[0].after]);
+  await page.route("**/data/nhi/index.json", async route => {
+    const response = await route.fetch();
+    const index = await response.json();
+    for (const rows of Object.values(index.items)) for (const row of rows) row.chapters = [n.changes[0].chapter];
+    await route.fulfill({ response, json: index });
+  });
+  await page.goto("/?q=alpha&tab=changes");
+  await expect(panel.locator(".revision-detail .pill").first()).toHaveText("本次查詢章節");
+  await selectTab(page, "nhi");
+  await page.goBack();
+  await expect(panel).toBeVisible();
+});
+
+test("已收錄範圍以外的章節可查看全部公告，手機不橫向捲動", async ({ page }) => {
+  await page.setViewportSize({ width: 320, height: 800 });
+  await page.goto("/?q=alpha&tab=changes");
+  const panel = page.locator("#panel-changes");
+  await expect(panel).toContainText("已收錄公告中未找到相符章節");
+  await panel.getByText("查看全部已收錄公告").click();
+  await panel.locator("summary").first().click();
+  expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBeLessThanOrEqual(320);
+  await panel.getByText("返回本次查詢").click();
+  await expect(panel.locator(".revision")).toHaveCount(0);
+});
+
+test("公告來源不符時禁止連出，保留重試及原給付內容", async ({ page }) => {
+  await page.route("**/nhi-revisions.json", async route => {
+    const response = await route.fetch();
+    const json = await response.json();
+    json.notices[0].url = "https://www.nhi.gov.tw.evil.invalid/ch/cp-000.html";
+    await route.fulfill({ response, json });
+  }, { times: 1 });
+  await page.goto("/?q=alpha&tab=changes");
+  await expect(page.locator("#panel-changes")).toContainText("無法判斷異動");
+  await expect(page.locator('a[href*="evil.invalid"]')).toHaveCount(0);
+  await page.getByText("重新讀取").click();
+  await expect(page.locator("#panel-changes")).toContainText("查看全部已收錄公告");
+  await selectTab(page, "nhi");
+  await expect(page.locator("#panel-nhi .group")).toBeVisible();
 });
