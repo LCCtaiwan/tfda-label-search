@@ -23,6 +23,7 @@ if str(PROJECT_ROOT) not in sys.path:
     sys.path.insert(0, str(PROJECT_ROOT))
 
 from tools.sources import official
+from tools.pipeline.label_layout import label_layout
 
 
 SOURCE_ORDER = (
@@ -277,6 +278,14 @@ def make_release_documents(
             )
         ):
             document = deepcopy(structured[number])
+            for section in document["sections"]:
+                section.pop("layout", None)
+                section.pop("table_unformatted", None)
+                layout = label_layout(section)
+                if layout:
+                    section["layout"] = layout
+                elif "<table" in (section.get("content_html") or "").lower():
+                    section["table_unformatted"] = True
             structured_count += 1
         else:
             document = {

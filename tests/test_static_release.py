@@ -113,6 +113,9 @@ class StaticReleaseTests(unittest.TestCase):
             )
             self.assertFalse((release / "site" / "pagefind").exists())
             self.assertEqual(len(list((release / "site/data/documents").glob("*.json"))), 1)
+            published_doc = json.loads(next((release / "site/data/documents").glob("*.json")).read_text())
+            self.assertTrue(any(s.get("layout") for s in published_doc["sections"]))
+            self.assertTrue(all("content_html" not in s for s in published_doc["sections"]))
             self.assertLess(manifest["site_size"]["site_total_bytes"], 900_000_000)
             self.assertEqual(manifest["site_size"]["site_total_bytes"], sum(p.stat().st_size for p in (release / "site").rglob("*") if p.is_file()))
             identity = json.loads(

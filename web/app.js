@@ -304,6 +304,75 @@ function jumpLink(text, target) {
   return a;
 }
 
+function appendParagraphs(container, source) {
+  for (const part of splitLabelText(source)) {
+    if (!part.text.trim()) {
+      container.append(document.createTextNode(part.text));
+      continue;
+    }
+    const major = part.marker.endsWith("、");
+    const heading = part.heading || (major && part.text.trim().length <= 65 && !/[。；：]/u.test(part.text));
+    const style = heading ? "original-subheading" : major ? "major-item"
+      : /^[（(]/u.test(part.marker) ? "numbered-item sub-item" : part.marker ? "numbered-item" : "";
+    const paragraph = element(heading ? "h4" : "p", undefined, style);
+    if (part.marker && !heading) {
+      const lead = major ? part.text.match(/^[^：。\n]{1,60}：/u)?.[0] || part.marker : part.marker;
+      paragraph.append(element("strong", lead), document.createTextNode(part.text.slice(lead.length)));
+    } else paragraph.textContent = part.text;
+    container.append(paragraph);
+  }
+}
+
+// Layout carries positions only. Never parse or insert source HTML in the browser.
+function appendLayout(container, text, layout, title) {
+  if (!Array.isArray(layout) || layout[0]?.[0] !== 0) return false;
+  const fragment = document.createDocumentFragment();
+  const stack = [fragment];
+  for (let i = 0; i < layout.length; i++) {
+    if (!Array.isArray(layout[i])) return false;
+    const [start, kind, arg, cols] = layout[i];
+    const end = i + 1 < layout.length ? layout[i + 1]?.[0] : text.length;
+    if (!Number.isInteger(end) || end < start || end > text.length) return false;
+    const parent = stack.at(-1);
+    if (kind === "p" || kind === "h") {
+      const value = text.slice(start, end);
+      if (kind === "h") parent.append(element(parent === fragment ? "h4" : "strong", value, "original-subheading"));
+      else if (parent !== fragment) parent.append(element("p", value));
+      else appendParagraphs(parent, value);
+      continue;
+    }
+    if (start !== end) return false;
+    if (kind === "end") {
+      if (stack.length === 1) return false;
+      stack.pop();
+      continue;
+    }
+    if (!["table", "tr", "td", "th", "ul", "ol", "li"].includes(kind)) return false;
+    const node = element(kind);
+    if (kind === "table") {
+      const region = element("div", undefined, "label-table");
+      region.tabIndex = 0;
+      region.setAttribute("role", "region");
+      region.setAttribute("aria-label", title + "表格，可左右捲動");
+      region.append(node);
+      parent.append(region);
+    } else {
+      if ((kind === "td" || kind === "th") && arg !== undefined) {
+        if (![arg, cols].every(n => Number.isInteger(n) && n > 0 && n < 1000)) return false;
+        node.rowSpan = arg;
+        node.colSpan = cols;
+      }
+      if (kind === "ol" && Number.isInteger(arg)) node.start = arg;
+      if (kind === "li" && Number.isInteger(arg)) node.value = arg;
+      parent.append(node);
+    }
+    stack.push(node);
+  }
+  if (stack.length !== 1 || fragment.textContent !== text) return false;
+  container.append(fragment);
+  return true;
+}
+
 function appendLabel(container, doc, prefix) {
   container.append(element("p", `仿單版本：${doc.version || "未提供"}｜仿單日期：${doc.approved_at || "未提供"}`, "label-version"));
   const toc = element("details", undefined, "label-toc");
@@ -336,13 +405,14 @@ function appendLabel(container, doc, prefix) {
     const summary = element("summary");
     summary.append(element(nested ? "h4" : "h3", title));
     const original = element("div", undefined, "original-text");
-    for (const part of splitLabelText(text)) {
-      const paragraph = element(part.heading ? "h4" : "p", undefined, part.heading ? "original-subheading" : part.marker ? "numbered-item" : "");
-      if (part.marker && !part.heading) paragraph.append(element("strong", part.marker), document.createTextNode(part.text.slice(part.marker.length)));
-      else paragraph.textContent = part.text;
-      original.append(paragraph);
+    block.append(summary);
+    if (!appendLayout(original, text, section.layout, title)) {
+      if (section.table_unformatted || section.layout) {
+        block.append(element("p", "本節部分格式無法還原，請開啟官方仿單核對原始排版與表格欄位。", "layout-warning"));
+      }
+      appendParagraphs(original, text);
     }
-    block.append(summary, original);
+    block.append(original);
     const li = element("li");
     li.append(jumpLink(title, block));
     if (nested) {
@@ -376,7 +446,7 @@ function indicationCard(item, token) {
   const section = element("section", undefined, "approved-indication");
   section.append(element("h3", "TFDA 核准適應症"));
   const source = item.approved_indication || item.indication_preview || "";
-  const text = element("p", (source.trim() || item.indication_path) ? source : "來源未提供", "indication-text indication-collapsed");
+  const text = element("div", (source.trim() || item.indication_path) ? source : "來源未提供", "indication-text indication-collapsed");
   text.id = `indication-${token}-${++indicationSequence}`;
   section.append(text);
   if (!source.trim() && !item.indication_path) return section;
@@ -411,6 +481,10 @@ function indicationCard(item, token) {
         return;
       } finally { pending = false; }
     }
+    const original = text.textContent;
+    text.replaceChildren();
+    if (expanded) text.textContent = original;
+    else appendParagraphs(text, original);
     text.classList.toggle("indication-collapsed", expanded);
     toggle.setAttribute("aria-expanded", String(!expanded));
     toggle.textContent = expanded ? "…展開" : "收合";

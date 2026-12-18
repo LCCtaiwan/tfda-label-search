@@ -55,13 +55,8 @@ a:focus-visible, button:focus-visible, input:focus-visible, summary:focus-visibl
 .label-section { margin: 0; border-top: 1px solid var(--line); scroll-margin-top: 12px; }
 .label-section > summary { padding: 14px 0; color: var(--ink); cursor: pointer; font-weight: 700; }
 .label-section > summary h3 { display: inline; font-size: 15px; }
-.label-subsection { margin-left: 14px; }
 .label-subsection > summary { padding: 10px 0; font-weight: 600; }
 .label-subsection > summary h4 { display: inline; font-size: 14px; margin: 0; }
-.original-text { max-width: 38em; margin: 0 auto 20px; white-space: pre-wrap; overflow-wrap: anywhere; font-size: 16px; line-height: 1.8; }
-.original-text p { margin: 0 0 1em; }
-.original-text h4 { margin: 1em 0 0.5em; font-size: 1em; color: var(--ink); }
-.numbered-item { padding-left: 10px; border-left: 2px solid var(--line); }
 footer { margin-top: 20px; }
 @media(max-width:680px) {
   .label-row .insert-link { justify-self: start; white-space: normal; }
@@ -82,3 +77,38 @@ footer { margin-top: 20px; }
 .indication-toggle { margin-top: 5px; border: 0; padding: 3px 0; background: transparent; color: var(--teal2); font: inherit; font-weight: 700; cursor: pointer; }
 .indication-status { margin: 4px 0 0; color: var(--bad); font-size: 13px; }
 @media(max-width:680px) { .result-tabs { gap: 5px; } .result-tabs button { padding: 10px 6px; font-size: 14px; } }
+
+/* Shared reading layout for the expanded indication and full TFDA sections. */
+.original-text, .indication-text:not(.indication-collapsed) {
+  margin: 0 auto 1em; font-size: 16px; line-height: 1.85;
+  white-space: normal; overflow-wrap: anywhere; line-break: strict;
+}
+.original-text > :is(p, h4, ul, ol), .label-subsection > summary, .layout-warning { max-width: 43rem; margin-inline: auto; }
+.original-text > .label-table { max-width: 57rem; margin-inline: auto; }
+.layout-warning { background: var(--warnbg); padding: .65em 1em; color: var(--warn); }
+.approved-indication:has(.indication-text:not(.indication-collapsed)) { max-width: 43em; font-size: 16px; width: 100%; margin-inline: auto; }
+:is(.original-text, .indication-text) :is(p, li, .original-subheading) { white-space: pre-line; }
+:is(.original-text, .indication-text) p { margin-block: 0 .8em; }
+:is(.original-text, .indication-text) .original-subheading,
+.indication-text .major-item { margin-block: 1.35em .45em; font-size: 1.04em; color: var(--teal2); }
+:is(.original-text, .indication-text) > .original-subheading { border-left: 3px solid var(--teal); padding-left: .65em; }
+:is(.original-text, .indication-text) > :first-child { margin-top: 0; }
+:is(.original-text, .indication-text) .numbered-item { border: 0; padding-left: 1.6em; text-indent: -1.6em; }
+:is(.original-text, .indication-text) .sub-item { margin-left: 1.6em; padding-left: 2em; text-indent: -2em; }
+.numbered-item strong { color: var(--teal2); }
+.original-text :is(ul, ol) { padding-left: 1.4em; margin-block: .4em .9em; }
+.original-text li { padding-left: .25em; margin-bottom: .6em; }
+.original-text li > p { margin-block: 0 .35em; }
+.original-text li::marker { color: var(--teal); }
+.label-table { overflow-x: auto; margin-block: .7em 1.4em; border: 1px solid var(--line); border-radius: 6px; }
+.label-table:focus-visible { outline: 3px solid var(--teal); outline-offset: 2px; }
+.label-table table { border-collapse: collapse; width: 100%; min-width: 0; font-size: .94em; line-height: 1.65; }
+.label-table :is(td, th) { white-space: normal; text-align: left; vertical-align: top; min-width: 7em; padding: .55em .7em; border: 1px solid var(--line); }
+.label-table tr:first-child:has(.original-subheading):not(:has(p)), .label-table th { background: var(--pale); color: var(--ink); font-weight: 700; }
+.label-table :is(td, th) > :last-child { margin-bottom: 0; }
+.label-table .original-subheading { display: block; margin: 0 0 .3em; font-size: inherit; }
+@media(max-width:680px) {
+  .label-table:has(tr > :nth-child(3))::before { content: "欄位超出畫面時，可左右滑動"; display: block; padding: 4px 8px; font-size: 12px; color: var(--muted); }
+  .label-table :is(td, th) { min-width: 8em; padding: .45em; }
+  :is(.original-text, .indication-text) .sub-item { margin-left: .7em; }
+}

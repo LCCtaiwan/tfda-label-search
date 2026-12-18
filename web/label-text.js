@@ -19,7 +19,22 @@ export function splitLabelText(source) {
     markers.set(match.index, match[0]);
   }
   for (const match of source.matchAll(/\r?\n+/gu)) starts.add(match.index + match[0].length);
-  const offsets = [...starts].sort((a, b) => a - b);
+  // Long plain paragraphs may lack any markup. Break only after complete sentences.
+  const boundaries = [...starts].sort((a, b) => a - b);
+  const offsets = [];
+  for (const [i, start] of boundaries.entries()) {
+    offsets.push(start);
+    const end = boundaries[i + 1] ?? source.length;
+    let last = start;
+    if (end - start <= 180) continue;
+    for (const match of source.slice(start, end).matchAll(/[。！？][」』）】”]*/gu)) {
+      const next = start + match.index + match[0].length;
+      if (next - last >= 85 && end - next >= 35) {
+        offsets.push(next);
+        last = next;
+      }
+    }
+  }
   return offsets.map((start, i) => {
     const text = source.slice(start, offsets[i + 1] ?? source.length);
     const marker = markers.get(start) || "";

@@ -6,7 +6,7 @@
 | --- | --- |
 | `data/catalog.json` | schema 2，`columns` 是欄名，`rows` 是依該順序排列的值陣列；欄位為 `license_no`、`drug_name_zh`、`drug_name_en`、`ingredients`（名稱陣列）、`nhi_codes`（代碼陣列）、`atc_codes`、`document_path`、`approved_indication`、`indication_preview`、`indication_path`。`document_count` 是藥證數。沒有條文全文。 |
 | `data/indications/<id>.json` | 僅索引將超過 10 MB 時才產生所需的長文分檔。schema 1，`license_no`、`approved_indication`（完整原文）、`source_field:"適應症"`、`source_url`、`retrieved_at`。使用 catalog 的 `indication_path`，不要自行算檔名。僅展開時載入。 |
-| `data/documents/<id>.json` | 請使用 catalog 的 `document_path`，不要自行算檔名。schema 1，`license_no`、`version`、`approved_at`、`source_kind`、`official_url`、`sections`；每章含 `number`、`title`、`path`、`content_text` 原文。無結構化原文時路徑為空，不會產生文件。 |
+| `data/documents/<id>.json` | 請使用 catalog 的 `document_path`，不要自行算檔名。schema 1，`license_no`、`version`、`approved_at`、`source_kind`、`official_url`、`sections`；每章含 `number`、`title`、`path`、`content_text` 原文。選填的 `layout` 只記錄排版位置。表格格式無法還原時標記 `table_unformatted: true`。無結構化原文時路徑為空，不會產生文件。 |
 | `data/nhi/index.json` | schema 1，`available`、`meta`、`items`、三個 `nhi_rules_*` 更新狀態欄位與 `missing_chapters`（保留版本缺少的新章號）。`items[健保碼]` 是去重對照陣列，每項含 `benefit_chapter`（品項檔原始章節欄）、`chapters`（章號陣列）、`rule_url`（原始官方連結）。空章號表示「健保品項檔未列給付規定章節」。多個歷史列可能對應同一代碼，不代表現行給付。 |
 | `data/nhi/rules.json` | schema 1，`meta`、`chapters`；`chapters[章號]` 含 `title`、`text`（Word 擷取原文）與 `matchedChapter`。後者空字串表示精確章號，非空為回退的實際父章號；舊版 JSON 可能沒有此欄。只發布目錄內藥證用到的章節，一章只存一次；父章含其子章原文。未取得規定或無任何可發布章節時，不產生此檔；先看 index，不直接以 404 推論無限制。 |
 | `data/manifest.json` | schema 1，`data_retrieved_at`（九來源快照日期）、`dataset_sha256`（藥品輸入指紋）、`document_count`、`section_count`、`source_inputs`、容量、`nhi_rules_version_date`、`indication_file_count`、`indication_file_bytes`、`indication_source_field`。健保獨立版本及雜湊請讀 `meta`，不以目錄指紋代替。 |
@@ -24,3 +24,8 @@ data-state 另存 `nhi/status.json`（schema 1 加上述三欄），與 `nhi/rul
 
 
 C-047 起從已驗證官方 `licenses.raw` 的 `適應症` 欄逐字發布 `approved_indication`。通常完整文字位於 catalog；若 `indication_path` 非空，`approved_indication` 為空、`indication_preview` 為原文前 80 個 Unicode 字元，完整原文在該分檔。三欄皆空才表示來源未提供。schema 2 的 `columns` 現為 10 欄，讀取端應以欄名對照；前端仍接受舊 7 欄。藥證劑型仍未另外發布。NHI index 也未發布有效起迄日期，不可由目前對照數量宣稱「符合健保日期條件」。
+
+
+## 仿單段落與表格（C-055）
+
+每筆排版資料依序為原文 UTF-16 起點、類型及選填數字。文字類型 `p`、`h` 取到下一筆起點或文末。容器 `ul`、`ol`、`li`、`table`、`tr`、`th`、`td` 以 `end` 結束。儲存格可帶行跨距、列跨距（rowspan、colspan），有序清單可帶起始值，項目可帶序號。相同起點能保留空儲存格。建站時由現有結構化來源比對文字後產生，不發布來源 HTML 或其樣式。舊檔無此欄位仍能顯示。

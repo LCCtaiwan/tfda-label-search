@@ -531,3 +531,31 @@ test("容量超限時的適應症只在展開才讀分檔，失敗明示並可�
   await toggle.click();
   expect(requests).toBe(2);
 });
+
+test("仿單段落、巢狀清單、表格與格式回退均保留原文", async ({ page }) => {
+  const source = "標題 甲 乙 丙 5.4 mg";
+  await page.route("**/data/documents/*.json", async route => {
+    const response = await route.fetch();
+    const doc = await response.json();
+    doc.sections[0].content_text = source;
+    doc.sections[0].layout = [[0,"h"], [3,"ul"], [3,"li"], [3,"p"], [5,"ul"], [5,"li"], [5,"p"],
+      [7,"end"], [7,"end"], [7,"end"], [7,"end"], [7,"table"], [7,"tr"], [7,"th"], [7,"p"],
+      [9,"end"], [9,"td",1,3], [9,"p"], [15,"end"], [15,"end"], [15,"end"]];
+    doc.sections[1].layout = [[0, "script"], [999, "end"]];
+    doc.sections[2].table_unformatted = true;
+    await route.fulfill({ response, json: doc });
+  });
+  await page.setViewportSize({ width: 320, height: 760 });
+  await search(page, "TEST INGREDIENT");
+  await openLabel(page);
+  await card(page).getByText("全部展開", { exact: true }).click();
+  const first = card(page).locator(".original-text").first();
+  expect(await first.textContent()).toBe(source);
+  await expect(first.locator("ul ul li")).toHaveText("乙");
+  await expect(first.locator("td")).toHaveAttribute("colspan", "3");
+  await expect(first.locator("td")).toHaveText("5.4 mg");
+  await expect(card(page).locator("script")).toHaveCount(0);
+  await expect(card(page).locator(".layout-warning")).toHaveCount(2);
+  await expect(card(page).locator(".original-text").nth(1)).toHaveText("可能發生噁心（Nausea）。");
+  expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
+});

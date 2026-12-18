@@ -269,6 +269,8 @@ async function build({ inputs, output, synonyms, nhiRules, nhiStatus }) {
             number: plain(section.number), title: plain(section.title),
             path: Array.isArray(section.path) ? section.path.map(plain).filter(Boolean) : [],
             content_text: typeof section.content_text === "string" ? section.content_text : "",
+            ...(section.table_unformatted === true ? { table_unformatted: true } : {}),
+            ...(Array.isArray(section.layout) ? { layout: section.layout } : {}),
           })),
         };
         const serialized = `${JSON.stringify(safe)}\n`;

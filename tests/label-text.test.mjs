@@ -85,3 +85,11 @@ test("quick chapters match original titles/paths including renal and hepatic gro
   assert.equal(get("警語").test("特殊族群注意事項 › 懷孕"), false);
   assert.equal(sectionTitle({ number: "2", title: "用法用量" }, 0), "2 用法用量");
 });
+
+test("long unstructured paragraphs break only at complete Chinese sentences", () => {
+  const source = "原文含 5.4 mg/kg 與 0.9%，請參閱第 3.1 節。".repeat(12);
+  const parts = splitLabelText(source);
+  assert.ok(parts.length > 1);
+  assert.ok(parts.every(part => part.text.endsWith("。") && !part.marker));
+  assert.equal(parts.map(part => part.text).join(""), source);
+});
