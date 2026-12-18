@@ -359,6 +359,57 @@ def make_release_documents(
     return result, counts
 
 
+def add_exact_nhi(site: Path, records: list[dict], rules, day: str, active: dict) -> None:
+    """Include the NHIA code even when there is no TFDA license to attach it to."""
+    from tools.nhi.build_nhi_lookup import chapter_tokens
+    index_path = site / "data/nhi/index.json"
+    index = json.loads(index_path.read_text(encoding="utf-8"))
+    exact = {}
+    by_id = defaultdict(list)
+    for number, info in active.items():
+        if info["license_code"]:
+            by_id[info["license_code"]].append(number)
+    for item in records:
+        code = item["nhi_code"].strip().upper()
+        if not re.fullmatch(r"[A-Z0-9]{10}", code):
+            continue
+        raw = item["source_record"]
+        def bound(field, parsed):
+            value = str(raw.get(field) or "").strip()
+            if not value or parsed:
+                return parsed
+            if value.isdigit() and len(value) in (6, 7):
+                return datetime(int(value[:-4]) + 1911, int(value[-4:-2]), int(value[-2:])).date().isoformat()
+            raise StaticReleaseError("健保品項起迄日格式錯誤")
+        start = bound("有效起日", item["effective_from"])
+        end = bound("有效迄日", item["effective_until"])
+        if (start and start > day) or (end and end < day):
+            continue
+        licenses = by_id.get(item["official_license_id"], [])
+        entry = {"chapters": chapter_tokens(item["benefit_chapter"]), "rule_url": item["rule_url"],
+                 "license": licenses[0] if len(licenses) == 1 else ""}
+        if not entry["license"]:
+            entry["name"] = item["drug_name_zh"] or item["drug_name_en"]
+        if code in exact and exact[code] != entry:
+            raise StaticReleaseError("同一健保碼有多組有效品項或給付章節")
+        exact[code] = entry
+    index["exact"] = exact
+    index["exact_as_of"] = day
+    missing = {ch for item in exact.values() for ch in item["chapters"]
+               if not rules or not rules["chapters"].get(ch, {}).get("text")}
+    if missing and index.get("nhi_rules_status") == "ready":
+        raise StaticReleaseError("健保碼缺少給付原文")
+    index["missing_chapters"] = sorted(set(index.get("missing_chapters", [])) | missing)
+    atomic_json(index_path, index)
+    if rules:
+        needed = {ch for item in exact.values() for ch in item["chapters"]}
+        file = site / "data/nhi/rules.json"
+        kept = json.loads(file.read_text(encoding="utf-8"))["chapters"] if file.is_file() else {}
+        kept.update({ch: rules["chapters"][ch] for ch in sorted(needed) if ch not in missing})
+        if kept:
+            atomic_json(file, {**rules, "chapters": kept})
+
+
 def tree_hash(root: Path) -> str:
     digest = hashlib.sha256()
     for path in sorted(item for item in root.rglob("*") if item.is_file()):
@@ -523,6 +574,8 @@ def build_release(args: argparse.Namespace) -> dict:
         if completed.returncode:
             raise StaticReleaseError(f"查詢網站建置失敗：{completed.stderr.strip()}")
 
+        add_exact_nhi(temporary / "site", bundles["nhi_items"]["records"], rules,
+                      datetime.fromisoformat(data_retrieved_at.replace("Z", "+00:00")).astimezone(ZoneInfo("Asia/Taipei")).date().isoformat(), active)
         public_coverage_path = temporary / "site/data/coverage.json"
         public_coverage = json.loads(public_coverage_path.read_text(encoding="utf-8"))
         atomic_json(public_coverage_path, {**public_coverage, **gaps})

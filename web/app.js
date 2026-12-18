@@ -129,7 +129,8 @@ function groupItems(matches, index) {
         const items = groups.get(chapter);
         if (!items.has(code)) items.set(code, { code, licenses: new Map(), urls: new Set() });
         const linked = items.get(code);
-        linked.licenses.set(item.license_no, item);
+        if (item.license_no) linked.licenses.set(item.license_no, item);
+        if (entry.name) linked.name = entry.name;
         if (typeof entry.rule_url === "string") linked.urls.add(entry.rule_url);
       }
     }
@@ -199,6 +200,7 @@ function renderGroup(chapter, items, rule, error) {
       const row = element("div", undefined, "item-row");
       row.append(element("b", item.code, "code"));
       const licenses = element("div", undefined, "item-licenses");
+      if (!item.licenses.size && item.name) licenses.append(element("span", item.name));
       for (const license of item.licenses.values()) licenses.append(licenseLink(`${license.drug_name_zh || license.drug_name_en}｜${license.license_no}`, license.license_no));
       row.append(licenses);
       list.append(row);
@@ -519,19 +521,31 @@ async function renderRoute() {
       matches = documents.filter(item => normalized(item.license_no) === normalized(params.get("license")));
       if (!matches.length) throw new Error("查無此有效藥證，請核對許可證字號。");
     } else matches = lookup(documents, params.get("q"));
-    if (!matches.length) {
+    const candidate = params.has("license") ? "" : normalized(params.get("q")).toUpperCase();
+    const byCode = /^[A-Z0-9]{10}$/u.test(candidate) ? await nhiIndex() : null;
+    if (token !== generation) return;
+    const exact = byCode?.exact?.[candidate];
+    if (exact) matches = documents.filter(doc => doc.license_no === exact.license);
+    else if (byCode?.exact && byCode.items[candidate]) {
+      status.textContent = "資料日無此健保碼的有效品項，請至健保署確認給付效期。";
+      return;
+    }
+    if (!matches.length && !exact) {
       status.textContent = "查無符合的藥證。此處只比對藥品基本資料，不查仿單內文。";
       return;
     }
     const nhi = element("section", undefined, "nhi-results");
     nhi.setAttribute("aria-label", "健保給付章節");
-    resultTabs = createResultTabs(nhi, licenseSection(matches, token), matches.length);
+    const panel = matches.length ? licenseSection(matches, token)
+      : element("p", [exact.name || candidate, "未對應到唯一有效藥證，請核對健保條文及品項。"].join("｜"), "panel empty");
+    resultTabs = createResultTabs(nhi, panel, matches.length);
     let grouped;
     try {
       const index = await nhiIndex();
       if (token !== generation) return;
       updateNhiMeta(index);
-      grouped = groupItems(matches, index);
+      grouped = exact ? groupItems((matches.length ? matches : [{}]).map(item => ({ ...item, nhi_codes: [candidate] })),
+        { items: { [candidate]: [exact] } }) : groupItems(matches, index);
       let rules;
       let ruleError;
       const needed = [...grouped.groups.keys()].filter(number => number && !index.missing_chapters?.includes(number));
@@ -557,7 +571,7 @@ async function renderRoute() {
       showNhiNotice(null, message);
     }
     if (token !== generation) return;
-    const codeCount = new Set(matches.flatMap(item => item.nhi_codes)).size;
+    const codeCount = exact ? 1 : new Set(matches.flatMap(item => item.nhi_codes)).size;
     const chapterCount = grouped && !grouped.problems.size ? `${[...grouped.groups.keys()].filter(Boolean).length} 個` : "無法確認";
     resultTabs.counts(grouped ? [...grouped.groups.keys()].filter(Boolean).length : 0);
     status.textContent = `本次對應健保碼 ${codeCount} 筆、給付章節 ${chapterCount}；TFDA 藥證／仿單入口品項 ${matches.length} 張。`;

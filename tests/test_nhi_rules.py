@@ -191,8 +191,7 @@ class NhiRulesTests(unittest.TestCase):
         self.assertIn('--items official/current/raw/nhi_items.raw', refresh)
         self.assertIn('git add README.md official structured nhi data-state-manifest.json', refresh)
         self.assertEqual(deploy.count('--nhi-rules state/nhi/rules.json'), 2)
-        update = refresh.split('      - name: Update private mapping and license priority\n', 1)[1].split('\n      - ', 1)[0]
-        self.assertNotIn('continue-on-error', refresh.replace(update, ''))
+        self.assertNotIn('continue-on-error', refresh)
         self.assertFalse((root / 'tools/nhi/template.html').exists())
         self.assertFalse((root / 'tests/nhi_port').exists())
 

@@ -285,3 +285,27 @@ class StaticReleaseTests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class ExactCodeTests(unittest.TestCase):
+    def test_current_item_and_rule_survive_without_a_license(self):
+        from tools.pipeline.static_release import add_exact_nhi
+        with tempfile.TemporaryDirectory() as temp:
+            site=Path(temp)
+            root=site / "data/nhi"
+            root.mkdir(parents=True)
+            (root / "index.json").write_text('{"items":{},"nhi_rules_status":"ready"}')
+            item=dict(nhi_code="AB12345678",official_license_id="",drug_name_zh="示例",drug_name_en="",
+                      benefit_chapter="1.2.", rule_url="",source_record={"有效起日":"1150101"},
+                      effective_from="",effective_until="")
+            rules={"chapters":{"1.2":{"text":"1.2. 測試"}}}
+            active={"test":{"license_code":"01000001"}}
+            rows=[item,dict(item,effective_until="2025-12-31",benefit_chapter="2.2"),
+                  dict(item,nhi_code="AB98765432",official_license_id="01000001")]
+            add_exact_nhi(site,rows,rules,"2026-12-14",active)
+            result=json.loads((root / "index.json").read_text())["exact"]
+            self.assertEqual(result["AB12345678"]["chapters"],["1.2"])
+            self.assertEqual(result["AB12345678"]["license"],"")
+            self.assertEqual(result["AB98765432"]["license"],"test")
+            with self.assertRaises(StaticReleaseError):
+                add_exact_nhi(site,[item,dict(item,official_license_id="01000001")],rules,"2026-12-14",active)

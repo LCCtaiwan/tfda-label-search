@@ -120,13 +120,10 @@ class HospitalLookupTests(unittest.TestCase):
         with patch.object(lookup, "build_opener", return_value=opener), self.assertRaisesRegex(ValueError, "^院內查詢失敗$"):
             lookup.fetch(URL)
 
-    def test_workflow_url_is_only_a_secret_reference(self):
+    def test_public_workflow_has_no_lookup_secret(self):
         workflow = (ROOT / ".github/workflows/refresh-data.yml").read_text()
-        step = workflow.split("      - name: Update private mapping and license priority\n", 1)[1].split("\n      - ", 1)[0]
-        expected = "          FORMULARY_LOOKUP_URL: ${{ secrets.FORMULARY_LOOKUP_URL }}"
-        self.assertIn(expected, step.split("        run:", 1)[0])
-        self.assertEqual(workflow.count("FORMULARY_LOOKUP_URL"), 2)
-        self.assertNotIn("FORMULARY_LOOKUP_URL", workflow.replace(expected, ""))
+        self.assertNotIn("FORMULARY_LOOKUP_URL", workflow)
+        self.assertNotIn("hospital_lookup", workflow)
 
     def test_tracked_files_do_not_contain_private_hostname_keyword(self):
         result = subprocess.run(["git", "ls-files", "-z"], cwd=ROOT, check=True, capture_output=True)
