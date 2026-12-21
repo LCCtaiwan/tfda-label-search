@@ -1,0 +1,365 @@
+{
+  "schema_version": 1,
+  "retrieved_at": "2026-12-21T09:29:17.331893+00:00",
+  "source": {
+    "provider": "衛生福利部食品藥物管理署",
+    "endpoint": "https://mcp.fda.gov.tw/Serv/Query.asmx/GetDrugDoc",
+    "query": {
+      "license": "",
+      "s_code": "",
+      "startdate": "2026/12/18",
+      "enddate": "2026/12/18"
+    }
+  },
+  "document_count": 1,
+  "invalid_xml_chars_removed": 0,
+  "documents": [
+    {
+      "id": "衛部藥輸字第028258號:2",
+      "source_kind": "tfda_structured_insert",
+      "license_no": "衛部藥輸字第028258號",
+      "matched_license_code": "",
+      "matched_nhi_code": "",
+      "drug_name_zh": "俏正美BB露皙雪靚錠",
+      "drug_name_en": "Chocola BB Lucent C tablets",
+      "drug_category": "醫師藥師藥劑生指示藥品",
+      "display_category": "",
+      "version": "2",
+      "approved_at": "2026-12-18",
+      "characteristics": {
+        "html": "<p><span style=\"color:Black;\">添加L-Cysteine的維生素C主藥製劑</span></p><p><span style=\"color:Black;\">Chocola BB Lucent C Tablets中含有維生素C 600mg及L-Cysteine 240mg，緩和日曬、起疹所引起的色素沉澱，並減緩斑點、雀斑形成。</span></p><p><span style=\"color:Black;\">搭配維生素B2、B6，維持能量正常代謝，有助於肌膚及黏膜健康。</span></p>",
+        "text": "添加L-Cysteine的維生素C主藥製劑 Chocola BB Lucent C Tablets中含有維生素C 600mg及L-Cysteine 240mg，緩和日曬、起疹所引起的色素沉澱，並減緩斑點、雀斑形成。 搭配維生素B2、B6，維持能量正常代謝，有助於肌膚及黏膜健康。"
+      },
+      "warning": {
+        "html": "",
+        "text": ""
+      },
+      "sections": [
+        {
+          "id": "1",
+          "parent_id": null,
+          "level": 1,
+          "number": "1",
+          "title": "成分",
+          "title_html": "成分",
+          "path": [
+            "成分"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "1\n成分",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.1",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.1",
+          "title": "有效成分及含量",
+          "title_html": "有效成分及含量",
+          "path": [
+            "成分",
+            "有效成分及含量"
+          ],
+          "content_text": "成人1日量（6錠）中含有： 有效成分 含量 Ascorbic Acid (Vitamin C) 600mg L-Cysteine 240mg Riboflavin Sodium Phosphate 15mg Pyridoxine Hydrochloride 20mg Nicotinamide 25mg d-α-Tocopherol Succinate (Vitamin E) 100mg",
+          "content_html": "<p><br>成人1日量（6錠）中含有：</p><figure class=\"table\"><table style=\";\"><tbody><tr><th style=\"border: 1pt solid windowtext; height: 18pt; padding: 0cm 5.4pt; vertical-align: top; width: 8cm; font-weight: normal; text-align: left;\" scope=\"col\"><p style=\"text-align:center;\">有效成分</p></th><th style=\"border-style: solid solid solid none; border-color: windowtext; border-width: 1pt; height: 18pt; padding: 0cm 5.4pt; vertical-align: top; width: 262.25pt; font-weight: normal; text-align: left;\" scope=\"col\"><p style=\"text-align:center;\">含量</p></th></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;height:18.0pt;padding:0cm 5.4pt;vertical-align:top;width:8.0cm;\"><p style=\"text-align:center;\">Ascorbic Acid (Vitamin C)</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;height:18.0pt;padding:0cm 5.4pt;vertical-align:top;width:262.25pt;\"><p style=\"text-align:center;\">600mg</p></td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;height:18.0pt;padding:0cm 5.4pt;vertical-align:top;width:8.0cm;\"><p style=\"text-align:center;\">L-Cysteine</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;height:18.0pt;padding:0cm 5.4pt;vertical-align:top;width:262.25pt;\"><p style=\"text-align:center;\">240mg</p></td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;height:18.0pt;padding:0cm 5.4pt;vertical-align:top;width:8.0cm;\"><p style=\"text-align:center;\">Riboflavin Sodium Phosphate</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;height:18.0pt;padding:0cm 5.4pt;vertical-align:top;width:262.25pt;\"><p style=\"text-align:center;\">15mg</p></td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;height:18.0pt;padding:0cm 5.4pt;vertical-align:top;width:8.0cm;\"><p style=\"text-align:center;\">Pyridoxine Hydrochloride</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;height:18.0pt;padding:0cm 5.4pt;vertical-align:top;width:262.25pt;\"><p style=\"text-align:center;\">20mg</p></td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;height:18.0pt;padding:0cm 5.4pt;vertical-align:top;width:8.0cm;\"><p style=\"text-align:center;\">Nicotinamide</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;height:18.0pt;padding:0cm 5.4pt;vertical-align:top;width:262.25pt;\"><p style=\"text-align:center;\">25mg</p></td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;height:18.0pt;padding:0cm 5.4pt;vertical-align:top;width:8.0cm;\"><p style=\"text-align:center;\">d-α-Tocopherol Succinate (Vitamin E)</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;height:18.0pt;padding:0cm 5.4pt;vertical-align:top;width:262.25pt;\"><p style=\"text-align:center;\">100mg</p></td></tr></tbody></table></figure><p>&nbsp;<br></p>",
+          "search_text": "1.1\n有效成分及含量\n成人1日量（6錠）中含有： 有效成分 含量 Ascorbic Acid (Vitamin C) 600mg L-Cysteine 240mg Riboflavin Sodium Phosphate 15mg Pyridoxine Hydrochloride 20mg Nicotinamide 25mg d-α-Tocopherol Succinate (Vitamin E) 100mg",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.2",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.2",
+          "title": "其他成分(賦形劑)",
+          "title_html": "其他成分(賦形劑)",
+          "path": [
+            "成分",
+            "其他成分(賦形劑)"
+          ],
+          "content_text": "Talc, Hydroxypropylcellulose, Titanium Oxide, Magnesium Stearate, Microcrystalline Cellulose, Low Substituted Hydroxypropylcellulose, Macrogol 6000 (Polyethylene Glycol), Hypromellose",
+          "content_html": "<p>Talc, Hydroxypropylcellulose, Titanium Oxide, Magnesium Stearate, Microcrystalline Cellulose, Low Substituted Hydroxypropylcellulose, Macrogol 6000 (Polyethylene Glycol), Hypromellose</p>",
+          "search_text": "1.2\n其他成分(賦形劑)\nTalc, Hydroxypropylcellulose, Titanium Oxide, Magnesium Stearate, Microcrystalline Cellulose, Low Substituted Hydroxypropylcellulose, Macrogol 6000 (Polyethylene Glycol), Hypromellose",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "2",
+          "parent_id": null,
+          "level": 1,
+          "number": "2",
+          "title": "用途(適應症)",
+          "title_html": "用途(適應症)",
+          "path": [
+            "用途(適應症)"
+          ],
+          "content_text": "L-半胱胺酸、維生素C、B2、B6、E及菸鹼酸缺乏症。",
+          "content_html": "<p>L-半胱胺酸、維生素C、B2、B6、E及菸鹼酸缺乏症。</p>",
+          "search_text": "2\n用途(適應症)\nL-半胱胺酸、維生素C、B2、B6、E及菸鹼酸缺乏症。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3",
+          "parent_id": null,
+          "level": 1,
+          "number": "3",
+          "title": "使用上注意事項",
+          "title_html": "使用上注意事項",
+          "path": [
+            "使用上注意事項"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3\n使用上注意事項",
+          "images": [],
+          "style": {
+            "border": true,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.1",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.1",
+          "title": "有下列情形者，請勿使用",
+          "title_html": "有下列情形者，請勿使用",
+          "path": [
+            "使用上注意事項",
+            "有下列情形者，請勿使用"
+          ],
+          "content_text": "未滿7歲孩童",
+          "content_html": "<p>未滿7歲孩童</p>",
+          "search_text": "3.1\n有下列情形者，請勿使用\n未滿7歲孩童",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.2",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.2",
+          "title": "有下列情形者，使用前請洽醫師診治",
+          "title_html": "有下列情形者，使用前請洽醫師診治",
+          "path": [
+            "使用上注意事項",
+            "有下列情形者，使用前請洽醫師診治"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.2\n有下列情形者，使用前請洽醫師診治",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.3",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.3",
+          "title": "有下列情形者，使用前請先諮詢醫師藥師藥劑生",
+          "title_html": "有下列情形者，使用前請先諮詢醫師藥師藥劑生",
+          "path": [
+            "使用上注意事項",
+            "有下列情形者，使用前請先諮詢醫師藥師藥劑生"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.3\n有下列情形者，使用前請先諮詢醫師藥師藥劑生",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.4",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.4",
+          "title": "其他使用上注意事項",
+          "title_html": "其他使用上注意事項",
+          "path": [
+            "使用上注意事項",
+            "其他使用上注意事項"
+          ],
+          "content_text": "請在家長的指導與監督下，才得以讓孩童（7歲以上未滿15歲）服用。 ［成分相關注意事項］ 攝取維生素C可能會影響尿液及糞便檢測值，因此如有進行尿液及糞便檢查時，請告知醫師有服用本產品。 服用本產品可能出現尿液變黃的情況，那是因為人體吸收了本產品中含有的維生素B2，透過尿液排泄之自然現象，請勿過度擔心。 3.［保存相關注意事項］ 請保存於25℃以下無直接日曬，濕氣較低之陰涼處。 請保管於幼童無法取得的地方。 請勿將更換別的容器保存，也請勿放入別的藥劑於容器內保存。（可能導致誤用或改變其品質之原因。） 錠劑可能會因為濕氣而造成外觀顏色改變，因此手濕時請避免取用。 容器內充填物是為防止運輸時錠劑碰撞破損用的。請於開封後將其丟棄。 容器中放有乾燥劑，請勿食用。 超過本產品有效期限後，請勿服用。 若產品開封後，基於品質保持的觀點而言，請盡量於開封後6個月內服用完畢。外盒內標示有｢開封年月日｣，可自行記載開封日期，以便日後參照。",
+          "content_html": "<ol><li>請在家長的指導與監督下，才得以讓孩童（7歲以上未滿15歲）服用。</li><li>［成分相關注意事項］</li></ol><ul><li style=\"margin-left:40px;\">攝取維生素C可能會影響尿液及糞便檢測值，因此如有進行尿液及糞便檢查時，請告知醫師有服用本產品。</li><li style=\"margin-left:40px;\">服用本產品可能出現尿液變黃的情況，那是因為人體吸收了本產品中含有的維生素B2，透過尿液排泄之自然現象，請勿過度擔心。&nbsp;</li></ul><p>&nbsp; &nbsp; &nbsp;3.［保存相關注意事項］</p><ul><li style=\"margin-left:40px;\">請保存於25℃以下無直接日曬，濕氣較低之陰涼處。</li><li style=\"margin-left:40px;\">請保管於幼童無法取得的地方。</li><li style=\"margin-left:40px;\">請勿將更換別的容器保存，也請勿放入別的藥劑於容器內保存。（可能導致誤用或改變其品質之原因。）</li><li style=\"margin-left:40px;\">錠劑可能會因為濕氣而造成外觀顏色改變，因此手濕時請避免取用。</li><li style=\"margin-left:40px;\">容器內充填物是為防止運輸時錠劑碰撞破損用的。請於開封後將其丟棄。</li><li style=\"margin-left:40px;\">容器中放有乾燥劑，請勿食用。</li><li style=\"margin-left:40px;\">超過本產品有效期限後，請勿服用。</li><li style=\"margin-left:40px;\">若產品開封後，基於品質保持的觀點而言，請盡量於開封後6個月內服用完畢。外盒內標示有｢開封年月日｣，可自行記載開封日期，以便日後參照。</li></ul>",
+          "search_text": "3.4\n其他使用上注意事項\n請在家長的指導與監督下，才得以讓孩童（7歲以上未滿15歲）服用。 ［成分相關注意事項］ 攝取維生素C可能會影響尿液及糞便檢測值，因此如有進行尿液及糞便檢查時，請告知醫師有服用本產品。 服用本產品可能出現尿液變黃的情況，那是因為人體吸收了本產品中含有的維生素B2，透過尿液排泄之自然現象，請勿過度擔心。 3.［保存相關注意事項］ 請保存於25℃以下無直接日曬，濕氣較低之陰涼處。 請保管於幼童無法取得的地方。 請勿將更換別的容器保存，也請勿放入別的藥劑於容器內保存。（可能導致誤用或改變其品質之原因。） 錠劑可能會因為濕氣而造成外觀顏色改變，因此手濕時請避免取用。 容器內充填物是為防止運輸時錠劑碰撞破損用的。請於開封後將其丟棄。 容器中放有乾燥劑，請勿食用。 超過本產品有效期限後，請勿服用。 若產品開封後，基於品質保持的觀點而言，請盡量於開封後6個月內服用完畢。外盒內標示有｢開封年月日｣，可自行記載開封日期，以便日後參照。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "4",
+          "parent_id": null,
+          "level": 1,
+          "number": "4",
+          "title": "用法用量",
+          "title_html": "用法用量",
+          "path": [
+            "用法用量"
+          ],
+          "content_text": "請在飯前或飯後依照下列指示服用量，搭配水或溫水服用。 年齡 1次量 服用次數 成人（15歲以上） 2錠 1日3次 7歲以上未滿15歲 1錠",
+          "content_html": "<p>請在飯前或飯後依照下列指示服用量，搭配水或溫水服用。<br></p><figure class=\"table\"><table style=\";\"><tbody><tr><th style=\"border: 1pt solid windowtext; padding: 0cm 5.4pt; vertical-align: top; width: 139.35pt; font-weight: normal; text-align: left;\" scope=\"col\"><p style=\"text-align:center;\">年齡</p></th><th style=\"border-style: solid solid solid none; border-color: windowtext; border-width: 1pt; padding: 0cm 5.4pt; vertical-align: top; width: 139.35pt; font-weight: normal; text-align: left;\" scope=\"col\"><p style=\"text-align:center;\">1次量</p></th><th style=\"border-style: solid solid solid none; border-color: windowtext; border-width: 1pt; padding: 0cm 5.4pt; vertical-align: top; width: 139.4pt; font-weight: normal; text-align: left;\" scope=\"col\"><p style=\"text-align:center;\">服用次數</p></th></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:139.35pt;\"><p style=\"text-align:center;\">成人（15歲以上）</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:139.35pt;\"><p style=\"text-align:center;\">2錠</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;width:139.4pt;\" rowspan=\"2\"><p style=\"text-align:center;\">1日3次</p></td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:139.35pt;\"><p style=\"text-align:center;\">7歲以上未滿15歲</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:139.35pt;\"><p style=\"text-align:center;\">1錠</p></td></tr></tbody></table></figure><p>&nbsp;<br></p>",
+          "search_text": "4\n用法用量\n請在飯前或飯後依照下列指示服用量，搭配水或溫水服用。 年齡 1次量 服用次數 成人（15歲以上） 2錠 1日3次 7歲以上未滿15歲 1錠",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5",
+          "parent_id": null,
+          "level": 1,
+          "number": "5",
+          "title": "警語",
+          "title_html": "警語",
+          "path": [
+            "警語"
+          ],
+          "content_text": "服用後，若有發生以下副作用，請立即停止服用，並持此說明書諮詢醫師藥師藥劑生。 相關部位 症狀 皮膚 發疹‧發紅、搔癢 消化器 噁心‧嘔吐 2.服用後，如出現下列症狀，而這項症狀持續或有惡化情形產生時，請停止服用並持本說明書進而諮詢醫師藥師藥劑生。 下痢 3.本產品因含維生素E，服用後可能出現生理期提前、經血量增加等情形。若出現持續出血情形，請持本說明書進而諮詢醫師藥師藥劑生。 4.上述症狀若持續服用1個月以上，仍未見症狀改善的話，請持本說明書進而諮詢醫師藥師藥劑生。",
+          "content_html": "<ol><li>服用後，若有發生以下副作用，請立即停止服用，並持此說明書諮詢醫師藥師藥劑生。</li></ol><figure class=\"table\"><table style=\";\"><tbody><tr><th style=\"border: 1pt solid windowtext; padding: 0cm 5.4pt; vertical-align: top; width: 134.7pt; font-weight: normal; text-align: left;\" scope=\"col\"><p style=\"margin-left:0cm;text-align:center;\">相關部位</p></th><th style=\"border-style: solid solid solid none; border-color: windowtext; border-width: 1pt; padding: 0cm 5.4pt; vertical-align: top; width: 10cm; font-weight: normal; text-align: left;\" scope=\"col\"><p style=\"margin-left:0cm;text-align:center;\">症狀</p></th></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:134.7pt;\"><p style=\"margin-left:0cm;text-align:center;\">皮膚</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:10.0cm;\"><p style=\"margin-left:0cm;text-align:center;\">發疹‧發紅、搔癢</p></td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:134.7pt;\"><p style=\"margin-left:0cm;text-align:center;\">消化器</p></td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:10.0cm;\"><p style=\"margin-left:0cm;text-align:center;\">噁心‧嘔吐</p></td></tr></tbody></table></figure><p>&nbsp;<br></p><p>&nbsp; &nbsp; &nbsp; &nbsp; 2.服用後，如出現下列症狀，而這項症狀持續或有惡化情形產生時，請停止服用並持本說明書進而諮詢醫師藥師藥劑生。</p><p style=\"margin-left:24.0pt;\">下痢</p><p style=\"margin-left:24.0pt;\">3.本產品因含維生素E，服用後可能出現生理期提前、經血量增加等情形。若出現持續出血情形，請持本說明書進而諮詢醫師藥師藥劑生。</p><p style=\"margin-left:24.0pt;\">4.上述症狀若持續服用1個月以上，仍未見症狀改善的話，請持本說明書進而諮詢醫師藥師藥劑生。</p>",
+          "search_text": "5\n警語\n服用後，若有發生以下副作用，請立即停止服用，並持此說明書諮詢醫師藥師藥劑生。 相關部位 症狀 皮膚 發疹‧發紅、搔癢 消化器 噁心‧嘔吐 2.服用後，如出現下列症狀，而這項症狀持續或有惡化情形產生時，請停止服用並持本說明書進而諮詢醫師藥師藥劑生。 下痢 3.本產品因含維生素E，服用後可能出現生理期提前、經血量增加等情形。若出現持續出血情形，請持本說明書進而諮詢醫師藥師藥劑生。 4.上述症狀若持續服用1個月以上，仍未見症狀改善的話，請持本說明書進而諮詢醫師藥師藥劑生。",
+          "images": [],
+          "style": {
+            "border": true,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.1",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.1",
+          "title": "服用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生",
+          "title_html": "服用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生",
+          "path": [
+            "警語",
+            "服用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "5.1\n服用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.2",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.2",
+          "title": "服用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治",
+          "title_html": "服用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治",
+          "path": [
+            "警語",
+            "服用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "5.2\n服用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6",
+          "parent_id": null,
+          "level": 1,
+          "number": "6",
+          "title": "包裝",
+          "title_html": "包裝",
+          "path": [
+            "包裝"
+          ],
+          "content_text": "180錠瓶裝",
+          "content_html": "<p>180錠瓶裝</p>",
+          "search_text": "6\n包裝\n180錠瓶裝",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "7",
+          "parent_id": null,
+          "level": 1,
+          "number": "7",
+          "title": "儲存方式",
+          "title_html": "儲存方式",
+          "path": [
+            "儲存方式"
+          ],
+          "content_text": "請保存於25℃以下無直接日曬，濕氣較低之陰涼處。",
+          "content_html": "<p><span style=\"background-color:white;color:#424242;\">請保存於25℃以下無直接日曬，濕氣較低之陰涼處。</span></p>",
+          "search_text": "7\n儲存方式\n請保存於25℃以下無直接日曬，濕氣較低之陰涼處。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        }
+      ],
+      "full_text": "添加L-Cysteine的維生素C主藥製劑 Chocola BB Lucent C Tablets中含有維生素C 600mg及L-Cysteine 240mg，緩和日曬、起疹所引起的色素沉澱，並減緩斑點、雀斑形成。 搭配維生素B2、B6，維持能量正常代謝，有助於肌膚及黏膜健康。\n1\n成分\n1.1\n有效成分及含量\n成人1日量（6錠）中含有： 有效成分 含量 Ascorbic Acid (Vitamin C) 600mg L-Cysteine 240mg Riboflavin Sodium Phosphate 15mg Pyridoxine Hydrochloride 20mg Nicotinamide 25mg d-α-Tocopherol Succinate (Vitamin E) 100mg\n1.2\n其他成分(賦形劑)\nTalc, Hydroxypropylcellulose, Titanium Oxide, Magnesium Stearate, Microcrystalline Cellulose, Low Substituted Hydroxypropylcellulose, Macrogol 6000 (Polyethylene Glycol), Hypromellose\n2\n用途(適應症)\nL-半胱胺酸、維生素C、B2、B6、E及菸鹼酸缺乏症。\n3\n使用上注意事項\n3.1\n有下列情形者，請勿使用\n未滿7歲孩童\n3.2\n有下列情形者，使用前請洽醫師診治\n3.3\n有下列情形者，使用前請先諮詢醫師藥師藥劑生\n3.4\n其他使用上注意事項\n請在家長的指導與監督下，才得以讓孩童（7歲以上未滿15歲）服用。 ［成分相關注意事項］ 攝取維生素C可能會影響尿液及糞便檢測值，因此如有進行尿液及糞便檢查時，請告知醫師有服用本產品。 服用本產品可能出現尿液變黃的情況，那是因為人體吸收了本產品中含有的維生素B2，透過尿液排泄之自然現象，請勿過度擔心。 3.［保存相關注意事項］ 請保存於25℃以下無直接日曬，濕氣較低之陰涼處。 請保管於幼童無法取得的地方。 請勿將更換別的容器保存，也請勿放入別的藥劑於容器內保存。（可能導致誤用或改變其品質之原因。） 錠劑可能會因為濕氣而造成外觀顏色改變，因此手濕時請避免取用。 容器內充填物是為防止運輸時錠劑碰撞破損用的。請於開封後將其丟棄。 容器中放有乾燥劑，請勿食用。 超過本產品有效期限後，請勿服用。 若產品開封後，基於品質保持的觀點而言，請盡量於開封後6個月內服用完畢。外盒內標示有｢開封年月日｣，可自行記載開封日期，以便日後參照。\n4\n用法用量\n請在飯前或飯後依照下列指示服用量，搭配水或溫水服用。 年齡 1次量 服用次數 成人（15歲以上） 2錠 1日3次 7歲以上未滿15歲 1錠\n5\n警語\n服用後，若有發生以下副作用，請立即停止服用，並持此說明書諮詢醫師藥師藥劑生。 相關部位 症狀 皮膚 發疹‧發紅、搔癢 消化器 噁心‧嘔吐 2.服用後，如出現下列症狀，而這項症狀持續或有惡化情形產生時，請停止服用並持本說明書進而諮詢醫師藥師藥劑生。 下痢 3.本產品因含維生素E，服用後可能出現生理期提前、經血量增加等情形。若出現持續出血情形，請持本說明書進而諮詢醫師藥師藥劑生。 4.上述症狀若持續服用1個月以上，仍未見症狀改善的話，請持本說明書進而諮詢醫師藥師藥劑生。\n5.1\n服用本藥後，若有發生以下副作用，請立即停止使用，並持此說明書諮詢醫師藥師藥劑生\n5.2\n服用本藥後，若有發生以下症狀時，請立即停止使用，並接受醫師診治\n6\n包裝\n180錠瓶裝\n7\n儲存方式\n請保存於25℃以下無直接日曬，濕氣較低之陰涼處。",
+      "main_factories": [
+        {
+          "number": "1",
+          "name": "NITTO PHARMACEUTICAL INDUSTRIES, LTD.  AYABE PLANT",
+          "address": "6, TOYOSAKA-CHO, AYABE-CITY, KYOTO-PREFECTURE, JAPAN"
+        }
+      ],
+      "sub_factories": [],
+      "companies": [
+        {
+          "number": "1",
+          "name": "衛采製藥股份有限公司",
+          "address": "臺北市中山區松江路106號8樓"
+        }
+      ]
+    }
+  ]
+}
