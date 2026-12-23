@@ -16,6 +16,7 @@ import time
 import urllib.error
 import urllib.parse
 import urllib.request
+import xml.etree.ElementTree as ET
 import zipfile
 import zlib
 from typing import Callable
@@ -158,10 +159,36 @@ def normalize_version_match(match: tuple[str, str, str]) -> str:
     return f"{int(year)}.{int(month)}.{int(day)}"
 
 
-def detect_rules_version(pdf_path: Path, source_name: str = "") -> str:
+def header_version(headers: list[str], source: str) -> str:
+    versions = {
+        normalize_version_match(match)
+        for header in headers
+        for match in re.findall(
+            r"[(（]\s*(\d{3})\s*[.．]\s*(\d{1,2})\s*[.．]\s*(\d{1,2})\s*更新\s*[)）]", header
+        )
+    }
+    if len(versions) != 1:
+        raise RuntimeError(f"{source} 頁首更新日缺漏或不一致：{sorted(versions)}")
+    version = versions.pop()
+    version_key(version)
+    return version
+
+
+def docx_header_version(archive: zipfile.ZipFile) -> str:
+    # Word can split one date across several formatted runs.
+    tag = "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}t"
+    headers = []
+    for name in archive.namelist():
+        if re.fullmatch(r"word/header[0-9]+\.xml", name):
+            root = ET.fromstring(archive.read(name))
+            headers.append("".join(node.text or "" for node in root.iter(tag)))
+    return header_version(headers, "Word")
+
+
+def detect_rules_version(pdf_path: Path) -> str:
     try:
         result = subprocess.run(
-            ["pdftotext", "-f", "1", "-l", "60", "-layout", str(pdf_path), "-"],
+            ["pdftotext", "-layout", str(pdf_path), "-"],
             check=True,
             capture_output=True,
             timeout=120,
@@ -171,23 +198,9 @@ def detect_rules_version(pdf_path: Path, source_name: str = "") -> str:
     except subprocess.CalledProcessError as exc:
         raise RuntimeError("PDF 無法轉成文字") from exc
     text = result.stdout.decode("utf-8", "replace")
-    versions = re.findall(
-        r"[\(（]\s*(\d{3})\s*[.\uff0e]\s*(\d{1,2})\s*[.\uff0e]\s*(\d{1,2})\s*更新\s*[\)）]",
-        text,
-    )
-    if versions:
-        return normalize_version_match(versions[0])
-    decoded_name = urllib.parse.unquote(source_name)
-    compact = re.search(r"(?<!\d)(\d{3})(\d{2})(\d{2})(?!\d)", decoded_name)
-    if compact:
-        return normalize_version_match(compact.groups())
-    versions = re.findall(
-        r"(?<!\d)(\d{3})\s*[.\uff0e]\s*(\d{1,2})\s*[.\uff0e]\s*(\d{1,2})(?:\s*更新)?",
-        text,
-    )
-    if versions:
-        return normalize_version_match(versions[0])
-    raise RuntimeError("無法從給付規定 PDF 前 60 頁或官方下載檔名辨識版本日期")
+    # Never infer the edition from the file name or a date inside a rule.
+    headers = [page.strip().splitlines()[0] for page in text.split("\f") if page.strip()]
+    return header_version(headers, "PDF")
 
 
 def detect_pdf_metadata_version(info_text: str) -> str:
@@ -253,25 +266,27 @@ def inspect_rules_docx(docx_path: Path) -> dict[str, object]:
                 raise RuntimeError("給付規定 Word ZIP 完整性檢查失敗")
             if "word/document.xml" not in archive.namelist():
                 raise RuntimeError("給付規定 Word 缺少 document.xml")
-    except zipfile.BadZipFile as exc:
+            printed = docx_header_version(archive)
+    except (zipfile.BadZipFile, ET.ParseError) as exc:
         raise RuntimeError("給付規定 Word 不是有效 DOCX") from exc
     return {
         "bytes": size,
         "sha256": hashlib.sha256(docx_path.read_bytes()).hexdigest(),
-        "modifiedVersion": version,
+        "modifiedVersion": version, "printedVersion": printed,
     }
 
 
-def assess_source_versions(official_version: str, pdf_file_version: str, previous_version: str) -> str:
+def assess_source_versions(official_version: str, pdf_file_version: str, previous_version: str,
+                           *, word_file_version: str) -> str:
     official_key = version_key(official_version)
     previous_key = version_key(previous_version)
     if official_key < previous_key:
         raise RuntimeError(
             f"官方 Word 版本倒退：Word {official_version}，線上既有版本 {previous_version}"
         )
-    if pdf_file_version and version_key(pdf_file_version) > official_key:
+    if pdf_file_version and version_key(pdf_file_version) > version_key(word_file_version):
         raise RuntimeError(
-            f"PDF 檔案日期 {pdf_file_version} 新於官方 Word {official_version}，停止自動發布"
+            f"PDF 檔案日期 {pdf_file_version} 新於 Word 修改日 {word_file_version}，停止自動發布"
         )
     return "ready"
 
@@ -299,16 +314,21 @@ def update_rules(output: Path, source: dict, *, fetch=download, archive=False, e
         docx = temp / "rules.docx"
         pdf = temp / "rules.pdf"
         final_docx, _ = fetch(docx_url, docx, validator=inspect_rules_docx)
-        final_pdf, filename = fetch(pdf_url, pdf, validator=inspect_rules_pdf)
+        final_pdf, _ = fetch(pdf_url, pdf, validator=inspect_rules_pdf)
         word_facts = inspect_rules_docx(docx)
         pdf_facts = inspect_rules_pdf(pdf)
-        version = str(word_facts["modifiedVersion"])
-        printed_version = detect_rules_version(pdf, filename)
-        version_key(printed_version)
-        assess_source_versions(version, printed_version, previous["meta"]["version"] if previous else version)
-        assess_source_versions(version, str(pdf_facts["metadataVersion"]), version)
-        if date(version_key(version)[0] + 1911, *version_key(version)[1:]) > datetime.now(timezone.utc).date():
-            raise RuntimeError("健保 Word 版本日期晚於今天")
+        version = str(word_facts["printedVersion"])
+        printed_version = detect_rules_version(pdf)
+        if version_key(version) != version_key(printed_version):
+            raise RuntimeError(f"頁首更新日不一致：Word {version}，PDF {printed_version}")
+        modified = str(word_facts["modifiedVersion"])
+        previous_version = previous["meta"]["version"] if previous else version
+        assess_source_versions(version, str(pdf_facts["metadataVersion"]), previous_version,
+                               word_file_version=modified)
+        for label, stamp in (("頁首更新日", version), ("Word 修改日", modified)):
+            year, month, day = version_key(stamp)
+            if date(year + 1911, month, day) > datetime.now(timezone.utc).date():
+                raise RuntimeError(f"健保{label}晚於今天")
         if previous and version_key(version) == version_key(previous["meta"]["version"]):
             for field, digest in (("docx_sha256", word_facts["sha256"]), ("pdf_sha256", pdf_facts["sha256"])):
                 if previous["meta"][field] != digest:
@@ -329,6 +349,7 @@ def update_rules(output: Path, source: dict, *, fetch=download, archive=False, e
             "docx_sha256": word_facts["sha256"], "pdf_sha256": pdf_facts["sha256"],
             "docx_bytes": word_facts.get("bytes"), "pdf_bytes": pdf_facts.get("bytes"),
             "pdf_pages": pdf_facts.get("pages"),
+            "docx_printed_version": version, "docx_modified_version": modified,
             "pdf_printed_version": printed_version, "pdf_metadata_version": pdf_facts["metadataVersion"],
             "chapter_count": len(chapters), "text_chars": len(text),
             "expected_chapter_count": len(expected_chapters), "missing_chapters": missing,

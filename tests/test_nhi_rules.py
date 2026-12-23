@@ -63,11 +63,11 @@ class NhiRulesTests(unittest.TestCase):
         for invalid in ["115.2.30", "115.13.1", "2026-07-23", "", "115.0.1"]:
             with self.subTest(invalid=invalid), self.assertRaises((ValueError, RuntimeError)):
                 updater.version_key(invalid)
-        self.assertEqual(updater.assess_source_versions("115.7.23", "115.7.22", "115.7.20"), "ready")
+        self.assertEqual(updater.assess_source_versions("115.7.23", "115.7.22", "115.7.20", word_file_version="115.7.23"), "ready")
         with self.assertRaisesRegex(RuntimeError, "倒退"):
-            updater.assess_source_versions("115.7.23", "115.7.23", "115.7.24")
+            updater.assess_source_versions("115.7.23", "115.7.23", "115.7.24", word_file_version="115.7.23")
         with self.assertRaisesRegex(RuntimeError, "新於"):
-            updater.assess_source_versions("115.7.23", "115.7.24", "115.7.20")
+            updater.assess_source_versions("115.7.23", "115.7.24", "115.7.20", word_file_version="115.7.23")
 
     def test_fixed_source_and_redirect_allowlist(self):
         self.assertNotEqual(SOURCE["rulesDocx"], SOURCE["rulesPage"])
@@ -120,7 +120,8 @@ class NhiRulesTests(unittest.TestCase):
                 self.run_mock_update(path)
             self.assertEqual(path.read_bytes(), prior)
 
-    def run_mock_update(self, path, *, version="115.7.23", text=None, expected=None):
+    def run_mock_update(self, path, *, version="115.7.23", text=None, expected=None,
+                        modified=None, pdf_header=None, pdf_date=None):
         # Mock only transport/document inspectors; splitting/validation/atomic write are real.
         def fetch(url, target, **kwargs):
             self.assertIn(url, {SOURCE["rulesDocx"], SOURCE["rulesPdf"]})
@@ -128,11 +129,44 @@ class NhiRulesTests(unittest.TestCase):
             return url, ""
         if text is None:
             text = "\n".join(f"1.{i}. Title\n原文條文。" for i in range(1, 101))
-        with patch.object(updater, "inspect_rules_docx", return_value={"modifiedVersion": version, "sha256": "c" * 64}), \
-             patch.object(updater, "inspect_rules_pdf", return_value={"metadataVersion": version, "sha256": "d" * 64}), \
-             patch.object(updater, "detect_rules_version", return_value=version), \
+        with patch.object(updater, "inspect_rules_docx", return_value={"printedVersion": version, "modifiedVersion": modified or version, "sha256": "c" * 64}), \
+             patch.object(updater, "inspect_rules_pdf", return_value={"metadataVersion": pdf_date or modified or version, "sha256": "d" * 64}), \
+             patch.object(updater, "detect_rules_version", return_value=pdf_header or version), \
              patch.object(builder, "extract_docx_text", return_value=text):
             return updater.update_rules(path, SOURCE, fetch=fetch, expected_chapters=expected if expected is not None else {f"1.{i}" for i in range(1, 101)})
+
+    def test_word_header_split_runs_and_conflicting_versions(self):
+        with tempfile.TemporaryDirectory() as directory:
+            with zipfile.ZipFile(Path(directory) / "test.docx", "w") as archive:
+                header = ('<w:hdr xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main">'
+                          '<w:t>（115．07.</w:t><w:t>23 更新）</w:t></w:hdr>')
+                archive.writestr("word/header1.xml", header)
+                self.assertEqual(updater.docx_header_version(archive), "115.7.23")
+                archive.writestr("word/header2.xml", header.replace("23 更新", "22 更新"))
+                with self.assertRaisesRegex(RuntimeError, "不一致"):
+                    updater.docx_header_version(archive)
+
+    def test_pdf_header_does_not_use_body_dates(self):
+        with patch.object(updater.subprocess, "run") as run:
+            for text in ["第一頁\n(115.7.23更新)", "(115.7.23更新)\f(115.7.24更新)"]:
+                run.return_value.stdout = text.encode()
+                with self.assertRaisesRegex(RuntimeError, "頁首"):
+                    updater.detect_rules_version(Path("1150723.pdf"))
+
+    def test_publication_day_and_modification_day_are_separate(self):
+        with tempfile.TemporaryDirectory() as directory:
+            path = Path(directory) / "rules.json"
+            meta = self.run_mock_update(path, modified="115.7.22")
+            self.assertEqual(meta["version_date"], "2026-07-23")
+            self.assertEqual(meta["docx_modified_version"], "115.7.22")
+            self.assertEqual(meta["pdf_metadata_version"], "115.7.22")
+            saved = path.read_bytes()
+            for args in [dict(pdf_header="115.7.22"), dict(pdf_header="115.7.24"),
+                         dict(modified="115.7.22", pdf_date="115.7.23"),
+                         dict(version="199.7.23"), dict(modified="199.7.23")]:
+                with self.subTest(args=args), self.assertRaises(RuntimeError):
+                    self.run_mock_update(path, **args)
+                self.assertEqual(path.read_bytes(), saved)
 
     def test_fixed_download_uses_only_item_chapters_not_every_heading(self):
         with tempfile.TemporaryDirectory() as directory:
