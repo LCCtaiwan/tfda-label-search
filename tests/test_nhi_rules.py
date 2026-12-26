@@ -121,7 +121,8 @@ class NhiRulesTests(unittest.TestCase):
             self.assertEqual(path.read_bytes(), prior)
 
     def run_mock_update(self, path, *, version="115.7.23", text=None, expected=None,
-                        modified=None, pdf_header=None, pdf_date=None):
+                        modified=None, pdf_header=None, pdf_date=None,
+                        source=SOURCE, archive=False, docx_sha="c" * 64, pdf_sha="d" * 64):
         # Mock only transport/document inspectors; splitting/validation/atomic write are real.
         def fetch(url, target, **kwargs):
             self.assertIn(url, {SOURCE["rulesDocx"], SOURCE["rulesPdf"]})
@@ -129,11 +130,60 @@ class NhiRulesTests(unittest.TestCase):
             return url, ""
         if text is None:
             text = "\n".join(f"1.{i}. Title\n原文條文。" for i in range(1, 101))
-        with patch.object(updater, "inspect_rules_docx", return_value={"printedVersion": version, "modifiedVersion": modified or version, "sha256": "c" * 64}), \
-             patch.object(updater, "inspect_rules_pdf", return_value={"metadataVersion": pdf_date or modified or version, "sha256": "d" * 64}), \
+        with patch.object(updater, "inspect_rules_docx", return_value={"printedVersion": version, "modifiedVersion": modified or version, "sha256": docx_sha}), \
+             patch.object(updater, "inspect_rules_pdf", return_value={"metadataVersion": pdf_date or modified or version, "sha256": pdf_sha}), \
              patch.object(updater, "detect_rules_version", return_value=pdf_header or version), \
              patch.object(builder, "extract_docx_text", return_value=text):
-            return updater.update_rules(path, SOURCE, fetch=fetch, expected_chapters=expected if expected is not None else {f"1.{i}" for i in range(1, 101)})
+            return updater.update_rules(path, source, fetch=fetch, archive=archive, expected_chapters=expected if expected is not None else {f"1.{i}" for i in range(1, 101)})
+
+    def test_reviewed_same_version_exact_transition_and_rerun(self):
+        from tools.nhi import word_history as history
+        with tempfile.TemporaryDirectory() as directory, patch.object(history, "MIN_RULES_TEXT_CHARS", 1):
+            path = Path(directory) / "rules.json"
+            old = "通則\n" + "\n".join(f"1.{i}. Title\n原文 (113/2/1)。" for i in range(1, 101))
+            earlier = old.replace("1.2. Title", "1.2. Previous")
+            self.run_mock_update(path, version="115.7.22", text=earlier, archive=True, docx_sha="a"*64, pdf_sha="b"*64)
+            self.run_mock_update(path, text=old, archive=True)
+            new = old.replace("原文 (113/2/1)。", "原文 (113/2/1、116/1/1)。", 1)
+            review = dict(version_date="2026-07-23", reviewed_at="2026-07-24",
+                          previous_docx_sha256="c"*64, previous_pdf_sha256="d"*64,
+                          previous_text_sha256=history.sha(old), new_docx_sha256="e"*64,
+                          new_pdf_sha256="f"*64, new_text_sha256=history.sha(new),
+                          changes=[{"chapter":"1.1","kind":"修改"}], reason="fixture review")
+            source = {**SOURCE, "sameVersionReviews": [review]}
+            paths = [path, path.parent/"word-history.json", path.parent/"versions/2026-07-23.txt"]
+            before = [p.read_bytes() for p in paths]
+            # Unknown new Word/PDF, duplicate approval, wrong full-text hash,
+            # wrong scope, no archived prior text, or incomplete chapters all fail closed.
+            cases = [
+                dict(source=SOURCE), dict(docx_sha="0"*64), dict(pdf_sha="0"*64),
+                dict(source={**source,"sameVersionReviews":[review,review]}),
+                dict(text=new+"\n意外修改"), dict(archive=False),
+                dict(source={**source,"sameVersionReviews":[{**review,"previous_text_sha256":"0"*64}]}),
+                dict(source={**source,"sameVersionReviews":[{**review,"changes":[]}]}),
+                dict(expected={"8.999"}), dict(pdf_header="115.7.24"),
+            ]
+            for changes in cases:
+                kwargs = dict(source=source, text=new, archive=True, docx_sha="e"*64, pdf_sha="f"*64)
+                kwargs.update(changes)
+                with self.subTest(changes=changes), self.assertRaises((RuntimeError, ValueError)):
+                    self.run_mock_update(path, **kwargs)
+                self.assertEqual([p.read_bytes() for p in paths], before)
+            meta = self.run_mock_update(path, source=source, text=new, archive=True, docx_sha="e"*64, pdf_sha="f"*64)
+            self.assertEqual(meta["same_version_review"], review)
+            self.assertEqual(meta["version_date"], "2026-07-23")
+            versions, _ = history.read_history(path.parent, builder.read_rules(path))
+            self.assertEqual(len(versions), 2)
+            self.assertEqual(versions[-1]["changes"], [{"chapter":"1.1","kind":"修改"},{"chapter":"1.2","kind":"修改"}])
+            self.assertEqual((path.parent/"versions/2026-07-22.txt").read_text(), earlier)
+            self.assertEqual(paths[2].read_text(), new)
+            # Same approved bytes remain idempotent, but any later uncontrolled
+            # hash change or rollback to the old same-date files stays blocked.
+            repeat = self.run_mock_update(path, source=source, text=new, archive=True, docx_sha="e"*64, pdf_sha="f"*64)
+            self.assertEqual(repeat["same_version_review"], review)
+            self.assertEqual(len(history.read_history(path.parent, builder.read_rules(path))[0]), 2)
+            with self.assertRaisesRegex(RuntimeError, "同版內容"):
+                self.run_mock_update(path, source=source, text=old, archive=True)
 
     def test_word_header_split_runs_and_conflicting_versions(self):
         with tempfile.TemporaryDirectory() as directory:

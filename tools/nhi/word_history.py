@@ -111,16 +111,57 @@ def read_history(root, rules=None, *, publish=None):
     return versions, previous
 
 
-def record(root, text, meta, prior):
+def record(root, text, meta, prior, *, review=None):
     versions, previous = read_history(root, prior)
     stamp = meta["version_date"]
     check(date.fromisoformat(stamp).isoformat() == stamp and len(text) >= MIN_RULES_TEXT_CHARS
           and len(text) == meta["text_chars"] and re.fullmatch(r"[a-f0-9]{64}", meta["docx_sha256"]),
           "Word 資料不完整")
     if versions and versions[-1]["version"] == stamp:
-        check(versions[-1]["docx_sha256"] == meta["docx_sha256"]
-              and versions[-1]["text_sha256"] == sha(text), "同版 Word 或內文異動，請人工核對")
+        if review is None:
+            check(versions[-1]["docx_sha256"] == meta["docx_sha256"]
+                  and versions[-1]["text_sha256"] == sha(text), "同版 Word 或內文異動，請人工核對")
+            return
+        # Only a reviewed transition of the *current* edition is accepted.
+        # The Git data-state parent retains the original text and index; the
+        # public date-keyed history stays compatible and the new rules retain
+        # the reviewed old/new source and text fingerprints.
+        old = prior["meta"]
+        check(review["version_date"] == stamp
+              and review["previous_docx_sha256"] == versions[-1]["docx_sha256"] == old["docx_sha256"]
+              and review["previous_pdf_sha256"] == old["pdf_sha256"]
+              and review["previous_text_sha256"] == versions[-1]["text_sha256"]
+              and review["new_docx_sha256"] == meta["docx_sha256"]
+              and review["new_pdf_sha256"] == meta["pdf_sha256"]
+              and review["new_text_sha256"] == sha(text)
+              and date.fromisoformat(review["reviewed_at"]) >= date.fromisoformat(stamp)
+              and date.fromisoformat(review["reviewed_at"]) <= date.today()
+              and bool(review["reason"].strip()), "同版修訂核對紀錄不符")
+        current = sections(text)
+        check(len(current) >= 100 and len(previous.keys() & current.keys()) >= len(previous) * 0.9
+              and differences(previous, current) == review["changes"], "同版修訂原文差異超出核對範圍")
+        folder = root / "versions"
+        path = folder / (stamp + ".txt")
+        former = path.read_bytes()
+        before = sections((folder / (versions[-2]["version"] + ".txt")).read_bytes().decode()) if len(versions) > 1 else {}
+        versions[-1] = dict(version=stamp, docx_sha256=meta["docx_sha256"],
+                            text_sha256=sha(text), changes=differences(before, current) if before else [])
+        temp_text = root / "word-revision.tmp"
+        pending = root / "word-history.tmp"
+        try:
+            temp_text.write_bytes(text.encode())
+            pending.write_text(json.dumps(versions, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+            temp_text.replace(path)
+            try:
+                pending.replace(root / "word-history.json")
+            except BaseException:
+                path.write_bytes(former)
+                raise
+        finally:
+            temp_text.unlink(missing_ok=True)
+            pending.unlink(missing_ok=True)
         return
+    check(review is None, "同版修訂必須有已驗證的歷史原文")
     if not versions and prior:
         check(prior["meta"]["docx_sha256"] == meta["docx_sha256"], "請先從原版 Word 建立基準")
     current = sections(text)

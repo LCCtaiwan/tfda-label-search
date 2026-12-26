@@ -329,11 +329,25 @@ def update_rules(output: Path, source: dict, *, fetch=download, archive=False, e
             year, month, day = version_key(stamp)
             if date(year + 1911, month, day) > datetime.now(timezone.utc).date():
                 raise RuntimeError(f"健保{label}晚於今天")
+        review = None
         if previous and version_key(version) == version_key(previous["meta"]["version"]):
-            for field, digest in (("docx_sha256", word_facts["sha256"]), ("pdf_sha256", pdf_facts["sha256"])):
-                if previous["meta"][field] != digest:
-                    raise RuntimeError(f"健保規定同版內容雜湊改變：{field}，請人工核對")
+            old = previous["meta"]
+            changed = [field for field, digest in (("docx_sha256", word_facts["sha256"]),
+                                                  ("pdf_sha256", pdf_facts["sha256"]))
+                       if old[field] != digest]
+            if changed:
+                matches = [entry for entry in source.get("sameVersionReviews", [])
+                           if entry.get("version_date") == old["version_date"]
+                           and entry.get("previous_docx_sha256") == old["docx_sha256"]
+                           and entry.get("previous_pdf_sha256") == old["pdf_sha256"]
+                           and entry.get("new_docx_sha256") == word_facts["sha256"]
+                           and entry.get("new_pdf_sha256") == pdf_facts["sha256"]]
+                if not archive or len(matches) != 1:
+                    raise RuntimeError(f"健保規定同版內容雜湊改變：{changed[0]}，請人工核對")
+                review = matches[0]
         text = extract_docx_text(docx)
+        if review and hashlib.sha256(text.encode()).hexdigest() != review.get("new_text_sha256"):
+            raise RuntimeError("同版已核對修訂的完整文字指紋不符")
         chapters, missing = extract_chapters(text, expected_chapters)
         if missing or len(chapters) < 100:
             raise RuntimeError(f"健保條文章節不完整：{len(chapters)} 章；未找到：{missing}")
@@ -355,6 +369,11 @@ def update_rules(output: Path, source: dict, *, fetch=download, archive=False, e
             "expected_chapter_count": len(expected_chapters), "missing_chapters": missing,
             "parent_fallback_count": sum(bool(chapter["matchedChapter"]) for chapter in chapters.values()),
         }
+        # Preserve the exact reviewed transition in rules/manifest, including unchanged re-downloads.
+        if review:
+            meta["same_version_review"] = review
+        elif previous and version_key(version) == version_key(previous["meta"]["version"]) and previous["meta"].get("same_version_review"):
+            meta["same_version_review"] = previous["meta"]["same_version_review"]
         payload = validate_rules({"schema_version": 1, "meta": meta, "chapters": chapters})
         output.parent.mkdir(parents=True, exist_ok=True)
         # The data-state commit publishes the rule and history together after manifest validation.
@@ -369,7 +388,7 @@ def update_rules(output: Path, source: dict, *, fetch=download, archive=False, e
         try:
             if archive:
                 from tools.nhi.word_history import record
-                record(output.parent, text, meta, previous)
+                record(output.parent, text, meta, previous, review=review)
             pending.replace(output)
         finally:
             pending.unlink(missing_ok=True)

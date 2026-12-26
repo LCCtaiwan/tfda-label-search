@@ -72,7 +72,7 @@ python3 tools/nhi/prepare_revisions.py config/nhi-notices.json /path/to/pdfs --r
 
 健保區會醒目顯示「健保條文最近一次更新失敗，目前顯示 X 版本（日期）」、失敗原因與最近檢查時間；沒有舊版則顯示「健保條文尚未取得」。`nhi_rules_version_date` 是目前顯示的條文版本日期，`nhi_rules.retrieved_at` 是該版本最近成功擷取時間；`nhi_rules_last_checked_at` 才是最近一次嘗試時間。官方版本可以長期不變，不要用建置日期或單一版本日期判斷是否更新成功。
 
-`rulesPage` 只供頁面連到健保署，不參與程式下載。協調者已回報該網頁受 Cloudflare challenge 保護；程式不嘗試繞過。**健保署變更 Word／PDF 檔案網址時，維護者須更新 `tools/nhi/rules_source.json` 的 `rulesDocx`／`rulesPdf`**。同版雜湊變動與版本倒退仍會失敗，不能為了恢復日更而略過驗證。
+`rulesPage` 只供頁面連到健保署，不參與程式下載。協調者已回報該網頁受 Cloudflare challenge 保護；程式不嘗試繞過。**健保署變更 Word／PDF 檔案網址時，維護者須更新 `tools/nhi/rules_source.json` 的 `rulesDocx`／`rulesPdf`**。版本倒退與未知同版雜湊異動仍會失敗。若官方同版修訂，先取得兩份官方檔、驗證歷史完整原文指紋、比較全部區段（含通則與附表）及生效日，再經核對把舊／新 Word、PDF、全文 SHA-256 與差異章號列入 `sameVersionReviews`。只接受完全符合的指定修訂；新的未知差異停止。經核對的同版修訂保留舊 data-state Git 提交，現行日期索引及規則一次更新，規則 meta 保存核對紀錄。不能為了恢復日更而略過驗證。
 
 章號以既有品項檔 `benefit_chapter` 為準；Word 章號與 `.` 之間允許空白／tab，避免把劑量與年齡當成章節。重複章號採第一次；找不到時回退父章，保留 `matchedChapter` 並在畫面說明。仍找不到則失敗，保留舊版。
 
