@@ -2,5 +2,24 @@
   "rulesPage": "https://www.nhi.gov.tw/ch/np-2508-1.html",
   "rulesDocx": "https://www.nhi.gov.tw/ch/dl-100715-bf570bf75d5949b38d2370733a94f4d6-1.docx",
   "rulesPdf": "https://www.nhi.gov.tw/ch/dl-100717-e456d68a6e9d4085b4ab7a2c7e37296a-1.pdf",
-  "verification": "直接下載固定官方 Word／PDF，不抓規定頁；Word 條文與版本為主，PDF 日期與完整性交叉核對。官方變更檔案網址時須維護本設定，版本防倒退及同版雜湊檢查不變。"
+  "verification": "固定官方 Word/PDF；頁首、完整性與防倒退檢查不變。同版來源指紋異動預設停止，僅接受經完整原文與兩檔指紋核對、列於 sameVersionReviews 的指定修訂。",
+  "sameVersionReviews": [
+    {
+      "version_date": "2026-12-23",
+      "reviewed_at": "2026-12-26",
+      "previous_docx_sha256": "bc1a3be7e200118f676b7b653c2b3be5425c7e487526c3d661eea87e16506b95",
+      "previous_pdf_sha256": "b57a1d9a8ca0f2d5b4416c030b20e99093807ae46fa166bbf021d26f4c3f57a7",
+      "previous_text_sha256": "2f94ae9752cb31b863d91a7bcc2c693674f60dda09ddc5eea569b4c8328d8ade",
+      "new_docx_sha256": "02f19ea69c65b2d1a10cd6379074958cb1fa7ec1d4293268fbccc6ab958d6154",
+      "new_pdf_sha256": "037d0a2f48379e1a662518214bea087d030ee1e63bbdf76a9865a625266a00bb",
+      "new_text_sha256": "5be7e0cabfc157868304775e0d627ca4ce4482877529e281f2f37567668181dc",
+      "changes": [
+        {
+          "chapter": "9.20",
+          "kind": "修改"
+        }
+      ],
+      "reason": "官方 Word 完整原文 649 區段與 548 個品項對應章號比對；僅 9.20 第 2(3) 款補註「、116/1/1」，當次官方 PDF 同款一致；不變更給付條件文字或自行推斷資格。"
+    }
+  ]
 }
