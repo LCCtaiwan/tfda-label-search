@@ -80,6 +80,31 @@ test("查詢規則不變：藥證、藥名、全形、健保碼、ATC 都只有�
   expect(requests).toEqual([]);
 });
 
+test("代碼補查只顯示對應仿單，不能沿用同張藥證的其他給付章節", async ({ page }) => {
+  const number = "衛署菌疫輸字第000760號";
+  await page.route("**/data/catalog.json", async route => {
+    const catalog = await (await route.fetch()).json();
+    const row = catalog.rows.find(item => item[0] === license);
+    row[0] = number;
+    await route.fulfill({ json: catalog });
+  });
+  await page.route("**/data/nhi/index.json", async route => {
+    const index = await (await route.fetch()).json();
+    await route.fulfill({ json: { ...index, exact: {} } });
+  });
+  await page.goto("/?q=kc00760299&tab=label");
+  await expect(card(page, number)).toBeVisible();
+  await expect(card(page, number)).toContainText("查詢代碼：KC00760299");
+  await expect(card(page, number)).not.toContainText("A000000001");
+  await expect(page.locator("#status")).toContainText("僅供查詢仿單");
+  await selectTab(page, "nhi");
+  await expect(page.locator("#panel-nhi")).toContainText("無法確認給付規定");
+  await expect(page.locator(".group")).toHaveCount(0);
+  await page.goto("/?q=B024648100&tab=label");
+  await expect(page.locator("#status")).toContainText("查無此代碼對應的許可證");
+  await expect(page.locator(".label-row")).toHaveCount(0);
+});
+
 test("搜尋後預設去重章節分頁，品項折疊列出代碼與全部對應藥證", async ({ page }) => {
   await search(page, "TEST INGREDIENT");
   await expect(page.locator("#status")).toHaveText("本次對應健保碼 3 筆、給付章節 1 個；TFDA 藥證／仿單入口品項 2 張。");

@@ -1,9 +1,27 @@
 import assert from "node:assert/strict";
 import test from "node:test";
-import { lookup, normalized, suggestions, decodeCatalog, CATALOG_COLUMNS } from "../web/lookup.js";
+import { lookup, normalized, suggestions, decodeCatalog, CATALOG_COLUMNS, labelReference } from "../web/lookup.js";
 
 const drug = (license_no, drug_name_en, ingredients = [], nhi_codes = [], atc_codes = []) => ({
   license_no, drug_name_zh: "中文藥", drug_name_en, ingredients, nhi_codes, atc_codes, document_path: "",
+});
+
+test("僅用完整代碼補查指定藥證，官方紀錄及效期限制優先", () => {
+  const empty = { exact: {}, items: {} };
+  for (const [code, license] of [
+    ["A0386463EH", "衛署藥製字第038646號"], ["B024648100", "衛署藥輸字第024648號"],
+    ["B024649100", "衛署藥輸字第024649號"], ["B024740100", "衛署藥輸字第024740號"],
+    ["B024741100", "衛署藥輸字第024741號"], ["KC00760299", "衛署菌疫輸字第000760號"],
+  ]) {
+    assert.equal(labelReference(code, empty).license, license);
+    assert.equal(new URL(labelReference(code, empty).source).hostname, "www.fda.gov.tw");
+    assert.equal(labelReference(code, { exact: { [code]: { license: "" } }, items: {} }), null);
+    assert.equal(labelReference(code, { exact: {}, items: { [code]: [] } }), null);
+    assert.equal(labelReference(code, { items: {} }), null);
+  }
+  for (const code of ["KC00760209", "B02464810", "B024648101", "TPN0000000"]) {
+    assert.equal(labelReference(code, empty), null);
+  }
 });
 
 test("lookup ranks exact license/NHI, then name prefix, then contains, with stable ties", () => {

@@ -1,4 +1,4 @@
-import { decodeCatalog, lookup, normalized, officialUrl, suggestions } from "./lookup.js";
+import { decodeCatalog, lookup, normalized, officialUrl, suggestions, labelReference } from "./lookup.js";
 import { validateRules } from "./nhi-data.js";
 import { QUICK_CHAPTERS, sectionTitle, splitLabelText } from "./label-text.js";
 import { ruleBlocks } from "./rule-text.js";
@@ -526,16 +526,18 @@ function indicationCard(item, token) {
   return section;
 }
 
-function labelCard(item, token) {
+function labelCard(item, token, reference) {
   const card = element("article", undefined, "label-row");
   card.dataset.license = item.license_no;
   const info = element("div", undefined, "label-name");
   info.append(licenseLink(item.drug_name_zh || item.drug_name_en || "藥名未提供", item.license_no));
   info.append(element("span", item.drug_name_en || "英文品名未提供", "english-name"));
   info.append(element("div", item.license_no, "label-meta license-number"));
-  for (const [name, values] of [["成分", item.ingredients], ["健保碼", item.nhi_codes], ["ATC", item.atc_codes]]) {
+  const codes = reference ? ["查詢代碼", [reference.code]] : ["健保碼", item.nhi_codes];
+  for (const [name, values] of [["成分", item.ingredients], codes, ["ATC", item.atc_codes]]) {
     info.append(element("div", `${name}：${values.join("、") || "未提供"}`, "label-meta"));
   }
+  if (reference) info.append(externalLink("食藥署代碼對照依據（PDF）", reference.source, "label-meta"));
   info.append(element("p", item.document_path ? "有結構化仿單" : "尚無結構化仿單（連食藥署）", "badge"));
   card.append(info, externalLink("官方仿單入口", officialUrl(item.license_no), "insert-link"), indicationCard(item, token));
   if (item.document_path) {
@@ -578,7 +580,7 @@ function labelCard(item, token) {
   return card;
 }
 
-function licenseSection(matches, token) {
+function licenseSection(matches, token, reference) {
   const section = element("section", undefined, "labels");
   const head = element("div", undefined, "labels-head");
   const heading = element("div");
@@ -593,7 +595,7 @@ function licenseSection(matches, token) {
   let shown = 0;
   function showMore() {
     const end = Math.min(shown + 50, matches.length);
-    for (const item of matches.slice(shown, end)) list.append(labelCard(item, token));
+    for (const item of matches.slice(shown, end)) list.append(labelCard(item, token, reference));
     shown = end;
     note.textContent = `找到 ${matches.length} 張，已顯示 ${shown} 張。官方入口不代表已取得電子仿單全文，也不代表符合健保給付。`;
     more.hidden = shown >= matches.length;
@@ -636,6 +638,25 @@ async function renderRoute() {
     if (exact) matches = documents.filter(doc => doc.license_no === exact.license);
     else if (byCode?.exact && byCode.items[candidate]) {
       status.textContent = "資料日無此健保碼的有效品項，請至健保署確認給付效期。";
+      return;
+    }
+    const reference = labelReference(candidate, byCode);
+    if (reference) {
+      const drug = documents.find(item => item.license_no === reference.license);
+      if (!drug) {
+        status.textContent = "目前藥證清單查無此代碼對應的許可證，請至食藥署確認。";
+        return;
+      }
+      // 同張藥證可能另有不同計價單位。不要沿用其他代碼的給付或異動資料。
+      const nhi = element("section", undefined, "panel");
+      nhi.append(element("p", `健保品項檔未收錄 ${candidate}，無法確認給付規定。請切換到「仿單」查看藥品資料。`),
+        externalLink("健保署即時品項查詢", NHI_ITEMS));
+      const labels = licenseSection([drug], token, { ...reference, code: candidate });
+      resultTabs = createResultTabs(nhi, labels, 1);
+      resultTabs.setScope();
+      updateNhiMeta(byCode);
+      status.textContent = `${candidate} 對應 1 張藥證，僅供查詢仿單。給付情形請另行確認。`;
+      revealHash();
       return;
     }
     if (!matches.length && !exact) {

@@ -9,6 +9,24 @@ export function normalized(value) {
   return String(value ?? "").normalize("NFKC").toLowerCase().trim();
 }
 
+// TFDA 公立醫療院所藥品使用情形（115 年 6 月）；IU 計價另核對 113 年 6 月使用量。
+// 只供查找仿單，不增補藥證的 nhi_codes 或健保給付章節。
+const report = "https://www.fda.gov.tw/tc/includes/GetFile.ashx?id=f639292295393405458&type=1";
+const units = "https://www.fda.gov.tw/tc/includes/GetFile.ashx?id=f638626964027483801&type=1#page=28";
+const labelReferences = new Map([
+  ["A0386463EH", { license: "衛署藥製字第038646號", source: report }],
+  ["B024648100", { license: "衛署藥輸字第024648號", source: report }],
+  ["B024649100", { license: "衛署藥輸字第024649號", source: report }],
+  ["B024740100", { license: "衛署藥輸字第024740號", source: report }],
+  ["B024741100", { license: "衛署藥輸字第024741號", source: report }],
+  ["KC00760299", { license: "衛署菌疫輸字第000760號", source: units }],
+]);
+
+export function labelReference(code, index) {
+  if (!index?.exact || !index.items || Object.hasOwn(index.exact, code) || Object.hasOwn(index.items, code)) return null;
+  return labelReferences.get(code) ?? null;
+}
+
 export function decodeCatalog(payload) {
   const legacy = JSON.stringify(payload?.columns) === JSON.stringify(LEGACY_COLUMNS);
   if (payload?.schema_version !== 2 || !Array.isArray(payload.rows)
