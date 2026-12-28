@@ -1,0 +1,993 @@
+{
+  "schema_version": 1,
+  "retrieved_at": "2026-12-28T10:10:35.849282+00:00",
+  "source": {
+    "provider": "衛生福利部食品藥物管理署",
+    "endpoint": "https://mcp.fda.gov.tw/Serv/Query.asmx/GetDrugDoc",
+    "query": {
+      "license": "",
+      "s_code": "",
+      "startdate": "2026/12/23",
+      "enddate": "2026/12/23"
+    }
+  },
+  "document_count": 1,
+  "invalid_xml_chars_removed": 0,
+  "documents": [
+    {
+      "id": "衛部藥輸字第027668號:2",
+      "source_kind": "tfda_structured_insert",
+      "license_no": "衛部藥輸字第027668號",
+      "matched_license_code": "",
+      "matched_nhi_code": "",
+      "drug_name_zh": "達促朗膜衣錠500毫克",
+      "drug_name_en": "Daflon film-coated tablets 500mg",
+      "drug_category": "須由醫師處方使用",
+      "display_category": "",
+      "version": "2",
+      "approved_at": "2026-12-23",
+      "characteristics": {
+        "html": "",
+        "text": ""
+      },
+      "warning": {
+        "html": "",
+        "text": ""
+      },
+      "sections": [
+        {
+          "id": "1",
+          "parent_id": null,
+          "level": 1,
+          "number": "1",
+          "title": "性狀",
+          "title_html": "性狀",
+          "path": [
+            "性狀"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "1\n性狀",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.1",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.1",
+          "title": "有效成分及含量",
+          "title_html": "有效成分及含量",
+          "path": [
+            "性狀",
+            "有效成分及含量"
+          ],
+          "content_text": "每錠含 Micronized purified flavonoid fraction (MPFF)..................................... 500 mg 相當於 Diosmin (90%)................................................................................................... 450 mg Flavonoids expressed as hesperidin (10%)............................................. 50 mg 平均含水分約20 mg。其他成份為賦形劑。",
+          "content_html": "<p>每錠含</p><p>Micronized purified flavonoid fraction (MPFF).....................................&nbsp;500 mg</p><p>相當於</p><p>Diosmin (90%)...................................................................................................&nbsp;450 mg</p><p>Flavonoids expressed as hesperidin (10%).............................................&nbsp; 50 mg</p><p>平均含水分約20 mg。其他成份為賦形劑。</p>",
+          "search_text": "1.1\n有效成分及含量\n每錠含 Micronized purified flavonoid fraction (MPFF)..................................... 500 mg 相當於 Diosmin (90%)................................................................................................... 450 mg Flavonoids expressed as hesperidin (10%)............................................. 50 mg 平均含水分約20 mg。其他成份為賦形劑。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.2",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.2",
+          "title": "賦形劑",
+          "title_html": "賦形劑",
+          "path": [
+            "性狀",
+            "賦形劑"
+          ],
+          "content_text": "Sodium starch glycolate、microcrystalline cellulose、gelatine、magnesium stearate、talc。 膜衣：titanium dioxide (E171)、glycerol、sodium lauryl sulphate、macrogol 6000、hypromellose、yellow iron oxide (E172)、red iron oxide (E172)、magnesium stearate。",
+          "content_html": "<p>Sodium starch glycolate、microcrystalline cellulose、gelatine、magnesium stearate、talc。<br>膜衣：titanium dioxide (E171)、glycerol、sodium lauryl sulphate、macrogol 6000、hypromellose、yellow iron oxide (E172)、red iron oxide (E172)、magnesium stearate。</p>",
+          "search_text": "1.2\n賦形劑\nSodium starch glycolate、microcrystalline cellulose、gelatine、magnesium stearate、talc。 膜衣：titanium dioxide (E171)、glycerol、sodium lauryl sulphate、macrogol 6000、hypromellose、yellow iron oxide (E172)、red iron oxide (E172)、magnesium stearate。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.3",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.3",
+          "title": "劑型",
+          "title_html": "劑型",
+          "path": [
+            "性狀",
+            "劑型"
+          ],
+          "content_text": "膜衣錠",
+          "content_html": "<p>膜衣錠</p>",
+          "search_text": "1.3\n劑型\n膜衣錠",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "1.4",
+          "parent_id": "1",
+          "level": 2,
+          "number": "1.4",
+          "title": "藥品外觀",
+          "title_html": "藥品外觀",
+          "path": [
+            "性狀",
+            "藥品外觀"
+          ],
+          "content_text": "淺橙色、卵形膜衣錠。",
+          "content_html": "<p>淺橙色、卵形膜衣錠。</p>",
+          "search_text": "1.4\n藥品外觀\n淺橙色、卵形膜衣錠。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "2",
+          "parent_id": null,
+          "level": 1,
+          "number": "2",
+          "title": "適應症",
+          "title_html": "適應症",
+          "path": [
+            "適應症"
+          ],
+          "content_text": "改善慢性靜脈功能不全相關症狀 改善急性痔瘡發作相關症狀",
+          "content_html": "<ul><li>改善慢性靜脈功能不全相關症狀</li><li>改善急性痔瘡發作相關症狀</li></ul>",
+          "search_text": "2\n適應症\n改善慢性靜脈功能不全相關症狀 改善急性痔瘡發作相關症狀",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3",
+          "parent_id": null,
+          "level": 1,
+          "number": "3",
+          "title": "用法及用量",
+          "title_html": "用法及用量",
+          "path": [
+            "用法及用量"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3\n用法及用量",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.1",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.1",
+          "title": "用法用量",
+          "title_html": "用法用量",
+          "path": [
+            "用法及用量",
+            "用法用量"
+          ],
+          "content_text": "慢性靜脈功能不全相關症狀：每天早餐服用2錠、或早晚餐時各服用1錠。 急性痔瘡發作：前4天每天早晚餐時各服用3錠、接下來的3天每天早晚餐時各服用2錠。",
+          "content_html": "<ul><li>慢性靜脈功能不全相關症狀：每天早餐服用2錠、或早晚餐時各服用1錠。</li><li>急性痔瘡發作：前4天每天早晚餐時各服用3錠、接下來的3天每天早晚餐時各服用2錠。</li></ul>",
+          "search_text": "3.1\n用法用量\n慢性靜脈功能不全相關症狀：每天早餐服用2錠、或早晚餐時各服用1錠。 急性痔瘡發作：前4天每天早晚餐時各服用3錠、接下來的3天每天早晚餐時各服用2錠。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.2",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.2",
+          "title": "調製方式",
+          "title_html": "調製方式",
+          "path": [
+            "用法及用量",
+            "調製方式"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "3.2\n調製方式",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "3.3",
+          "parent_id": "3",
+          "level": 2,
+          "number": "3.3",
+          "title": "特殊族群用法用量",
+          "title_html": "特殊族群用法用量",
+          "path": [
+            "用法及用量",
+            "特殊族群用法用量"
+          ],
+          "content_text": "腎、肝功能不全病人：暫無相關研究顯示需調整劑量，請謹慎使用。 老人：無相關研究顯示需調整劑量，請謹慎使用。 兒童族群：因孩童及小於18歲之青少年使用Daflon 之安全性與有效性尚未確定，尚無資料，MPFF 僅適用於成人。",
+          "content_html": "<p>腎、肝功能不全病人：暫無相關研究顯示需調整劑量，請謹慎使用。</p><p>老人：無相關研究顯示需調整劑量，請謹慎使用。</p><p>兒童族群：因孩童及小於18歲之青少年使用Daflon&nbsp;之安全性與有效性尚未確定，尚無資料，MPFF&nbsp;僅適用於成人。</p>",
+          "search_text": "3.3\n特殊族群用法用量\n腎、肝功能不全病人：暫無相關研究顯示需調整劑量，請謹慎使用。 老人：無相關研究顯示需調整劑量，請謹慎使用。 兒童族群：因孩童及小於18歲之青少年使用Daflon 之安全性與有效性尚未確定，尚無資料，MPFF 僅適用於成人。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "4",
+          "parent_id": null,
+          "level": 1,
+          "number": "4",
+          "title": "禁忌",
+          "title_html": "禁忌",
+          "path": [
+            "禁忌"
+          ],
+          "content_text": "對於有效成分過敏或對任一賦形劑過敏 (請參考1.2 賦形劑)。",
+          "content_html": "<p>對於有效成分過敏或對任一賦形劑過敏 (請參考1.2&nbsp;賦形劑)。</p>",
+          "search_text": "4\n禁忌\n對於有效成分過敏或對任一賦形劑過敏 (請參考1.2 賦形劑)。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": true
+          }
+        },
+        {
+          "id": "5",
+          "parent_id": null,
+          "level": 1,
+          "number": "5",
+          "title": "警語及注意事項",
+          "title_html": "警語及注意事項",
+          "path": [
+            "警語及注意事項"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "5\n警語及注意事項",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": true
+          }
+        },
+        {
+          "id": "5.1",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.1",
+          "title": "警語/注意事項",
+          "title_html": "警語/注意事項",
+          "path": [
+            "警語及注意事項",
+            "警語/注意事項"
+          ],
+          "content_text": "服用本藥以治療急性痔瘡發作之症狀並不能排除其他對於肛門疾病的療法。本藥品於痔瘡急性發作症狀緩解僅為短期治療，若症狀並未迅速緩解，應做直腸檢查並評估療法。",
+          "content_html": "<p>服用本藥以治療急性痔瘡發作之症狀並不能排除其他對於肛門疾病的療法。本藥品於痔瘡急性發作症狀緩解僅為短期治療，若症狀並未迅速緩解，應做直腸檢查並評估療法。</p>",
+          "search_text": "5.1\n警語/注意事項\n服用本藥以治療急性痔瘡發作之症狀並不能排除其他對於肛門疾病的療法。本藥品於痔瘡急性發作症狀緩解僅為短期治療，若症狀並未迅速緩解，應做直腸檢查並評估療法。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.2",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.2",
+          "title": "藥物濫用及依賴性",
+          "title_html": "藥物濫用及依賴性",
+          "path": [
+            "警語及注意事項",
+            "藥物濫用及依賴性"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "5.2\n藥物濫用及依賴性",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.3",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.3",
+          "title": "操作機械能力",
+          "title_html": "操作機械能力",
+          "path": [
+            "警語及注意事項",
+            "操作機械能力"
+          ],
+          "content_text": "關於flavonoid fraction是否影響駕車及操作機器能力的試驗尚未執行。然而，基於flavonoid fraction 整體安全性資料，本藥對開車或操作機器的能力影響很小。",
+          "content_html": "<p>關於flavonoid fraction是否影響駕車及操作機器能力的試驗尚未執行。然而，基於flavonoid fraction&nbsp;整體安全性資料，本藥對開車或操作機器的能力影響很小。</p>",
+          "search_text": "5.3\n操作機械能力\n關於flavonoid fraction是否影響駕車及操作機器能力的試驗尚未執行。然而，基於flavonoid fraction 整體安全性資料，本藥對開車或操作機器的能力影響很小。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.4",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.4",
+          "title": "實驗室檢測",
+          "title_html": "實驗室檢測",
+          "path": [
+            "警語及注意事項",
+            "實驗室檢測"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "5.4\n實驗室檢測",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "5.5",
+          "parent_id": "5",
+          "level": 2,
+          "number": "5.5",
+          "title": "其他注意事項",
+          "title_html": "其他注意事項",
+          "path": [
+            "警語及注意事項",
+            "其他注意事項"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "5.5\n其他注意事項",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6",
+          "parent_id": null,
+          "level": 1,
+          "number": "6",
+          "title": "特殊族群注意事項",
+          "title_html": "特殊族群注意事項",
+          "path": [
+            "特殊族群注意事項"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "6\n特殊族群注意事項",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": true
+          }
+        },
+        {
+          "id": "6.1",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.1",
+          "title": "懷孕",
+          "title_html": "懷孕",
+          "path": [
+            "特殊族群注意事項",
+            "懷孕"
+          ],
+          "content_text": "因懷孕婦女使用MPFF的資料有限或沒有資料，動物試驗結果未顯示有繁殖性毒性，為求謹慎，最好避免懷孕期間服用Daflon。",
+          "content_html": "<p>因懷孕婦女使用MPFF的資料有限或沒有資料，動物試驗結果未顯示有繁殖性毒性，為求謹慎，最好避免懷孕期間服用Daflon。</p>",
+          "search_text": "6.1\n懷孕\n因懷孕婦女使用MPFF的資料有限或沒有資料，動物試驗結果未顯示有繁殖性毒性，為求謹慎，最好避免懷孕期間服用Daflon。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.2",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.2",
+          "title": "哺乳",
+          "title_html": "哺乳",
+          "path": [
+            "特殊族群注意事項",
+            "哺乳"
+          ],
+          "content_text": "因不知道主成分或其代謝產物是否會分泌至乳汁中，不排除它對新生兒或嬰兒的風險性。 應衡量授乳對嬰兒的好處與Daflon治療對母親的益處，決定停止授乳或停用Daflon。",
+          "content_html": "<p>因不知道主成分或其代謝產物是否會分泌至乳汁中，不排除它對新生兒或嬰兒的風險性。</p><p>應衡量授乳對嬰兒的好處與Daflon治療對母親的益處，決定停止授乳或停用Daflon。</p>",
+          "search_text": "6.2\n哺乳\n因不知道主成分或其代謝產物是否會分泌至乳汁中，不排除它對新生兒或嬰兒的風險性。 應衡量授乳對嬰兒的好處與Daflon治療對母親的益處，決定停止授乳或停用Daflon。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.3",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.3",
+          "title": "有生育能力的女性與男性",
+          "title_html": "有生育能力的女性與男性",
+          "path": [
+            "特殊族群注意事項",
+            "有生育能力的女性與男性"
+          ],
+          "content_text": "繁殖功能毒理試驗顯示對於雄鼠或雌鼠的生育力沒有影響 (請參考10.3 臨床前安全性資料)。",
+          "content_html": "<p>繁殖功能毒理試驗顯示對於雄鼠或雌鼠的生育力沒有影響 (請參考10.3&nbsp;臨床前安全性資料)。</p>",
+          "search_text": "6.3\n有生育能力的女性與男性\n繁殖功能毒理試驗顯示對於雄鼠或雌鼠的生育力沒有影響 (請參考10.3 臨床前安全性資料)。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.4",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.4",
+          "title": "小兒",
+          "title_html": "小兒",
+          "path": [
+            "特殊族群注意事項",
+            "小兒"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "6.4\n小兒",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.5",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.5",
+          "title": "老年人",
+          "title_html": "老年人",
+          "path": [
+            "特殊族群注意事項",
+            "老年人"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "6.5\n老年人",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.6",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.6",
+          "title": "肝功能不全",
+          "title_html": "肝功能不全",
+          "path": [
+            "特殊族群注意事項",
+            "肝功能不全"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "6.6\n肝功能不全",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.7",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.7",
+          "title": "腎功能不全",
+          "title_html": "腎功能不全",
+          "path": [
+            "特殊族群注意事項",
+            "腎功能不全"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "6.7\n腎功能不全",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "6.8",
+          "parent_id": "6",
+          "level": 2,
+          "number": "6.8",
+          "title": "其他族群",
+          "title_html": "其他族群",
+          "path": [
+            "特殊族群注意事項",
+            "其他族群"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "6.8\n其他族群",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "7",
+          "parent_id": null,
+          "level": 1,
+          "number": "7",
+          "title": "交互作用",
+          "title_html": "交互作用",
+          "path": [
+            "交互作用"
+          ],
+          "content_text": "尚未執行交互作用的試驗。於本藥上市後經驗中，目前為止未接獲與其他藥物發生交互作用的報告。",
+          "content_html": "<p>尚未執行交互作用的試驗。於本藥上市後經驗中，目前為止未接獲與其他藥物發生交互作用的報告。</p>",
+          "search_text": "7\n交互作用\n尚未執行交互作用的試驗。於本藥上市後經驗中，目前為止未接獲與其他藥物發生交互作用的報告。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": true
+          }
+        },
+        {
+          "id": "8",
+          "parent_id": null,
+          "level": 1,
+          "number": "8",
+          "title": "副作用/不良反應",
+          "title_html": "副作用/不良反應",
+          "path": [
+            "副作用/不良反應"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "8\n副作用/不良反應",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": true
+          }
+        },
+        {
+          "id": "8.1",
+          "parent_id": "8",
+          "level": 2,
+          "number": "8.1",
+          "title": "臨床重要副作用/不良反應",
+          "title_html": "臨床重要副作用/不良反應",
+          "path": [
+            "副作用/不良反應",
+            "臨床重要副作用/不良反應"
+          ],
+          "content_text": "安全性摘要 關於本藥臨床試驗中通報之不良反應程度為輕度，主要為胃腸道不適 (腹瀉、消化不良、噁心、嘔吐)。 不良反應列表 曾收到以下不良反應或不良事件之報告，並以下列分類依頻率列出。 極常見 (≥1/10)；常見 (≥1/100, <1/10)；少見 (≥1/1,000, <1/100)；罕見 (≥1/10,000, <1/1,000)；極罕見 (<1/10,000)；未知 (無法從可得的資料中估計)。 器官系統分類頻率Preferred Term 神經系統的異常罕見頭昏眼花 頭痛 倦怠 胃腸道的異常常見腹瀉 消化不良 噁心 嘔吐 少見結腸炎 未知*腹痛 皮膚與皮下組織的異常罕見搔癢 紅疹 蕁麻疹 未知*臉、眼瞼與嘴唇分別零星的水腫。特殊情況下，血管性水腫(Quincke's oedema)。 * 上市後經驗 疑似不良反應之通報 上市後藥品之疑似不良反應通報很重要，可以持續監測藥品的利益/風險。健康照護者應通報疑似不良反應。【請通知：新加坡商施維雅股份有限公司台灣分公司 (02-2568-1380) 及全國藥物不良反應通報系統 (adr.fda.gov.tw)】",
+          "content_html": "<p><u>安全性摘要</u></p><p>關於本藥臨床試驗中通報之不良反應程度為輕度，主要為胃腸道不適 (腹瀉、消化不良、噁心、嘔吐)。</p><p><u>不良反應列表</u></p><p>曾收到以下不良反應或不良事件之報告，並以下列分類依頻率列出。</p><p>極常見 (≥1/10)；常見 (≥1/100, &lt;1/10)；少見 (≥1/1,000, &lt;1/100)；罕見 (≥1/10,000, &lt;1/1,000)；極罕見 (&lt;1/10,000)；未知 (無法從可得的資料中估計)。</p><figure class=\"table\"><table><tbody><tr><td style=\"border:1.0pt solid windowtext;padding:0cm 5.4pt;vertical-align:top;width:129.8pt;\">器官系統分類</td><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:none;border-right-style:solid;border-top-style:solid;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:3.0cm;\">頻率</td><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:none;border-right-style:solid;border-top-style:solid;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:210.4pt;\">Preferred Term</td></tr><tr><td style=\"border-bottom-style:none;border-left:1.0pt solid windowtext;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:129.8pt;\">神經系統的異常</td><td style=\"border-bottom-style:none;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:3.0cm;\">罕見</td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:210.4pt;\">頭昏眼花</td></tr><tr><td style=\"border-bottom-style:none;border-left:1.0pt solid windowtext;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:129.8pt;\">&nbsp;</td><td style=\"border-bottom-style:none;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:3.0cm;\">&nbsp;</td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:210.4pt;\">頭痛</td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:129.8pt;\">&nbsp;</td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:3.0cm;\">&nbsp;</td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:210.4pt;\">倦怠</td></tr><tr><td style=\"border-bottom-style:none;border-left:1.0pt solid windowtext;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:129.8pt;\">胃腸道的異常</td><td style=\"border-bottom-style:none;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:3.0cm;\">常見</td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:210.4pt;\">腹瀉</td></tr><tr><td style=\"border-bottom-style:none;border-left:1.0pt solid windowtext;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:129.8pt;\">&nbsp;</td><td style=\"border-bottom-style:none;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:3.0cm;\">&nbsp;</td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:210.4pt;\">消化不良</td></tr><tr><td style=\"border-bottom-style:none;border-left:1.0pt solid windowtext;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:129.8pt;\">&nbsp;</td><td style=\"border-bottom-style:none;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:3.0cm;\">&nbsp;</td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:210.4pt;\">噁心</td></tr><tr><td style=\"border-bottom-style:none;border-left:1.0pt solid windowtext;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:129.8pt;\">&nbsp;</td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:3.0cm;\">&nbsp;</td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:210.4pt;\">嘔吐</td></tr><tr><td style=\"border-bottom-style:none;border-left:1.0pt solid windowtext;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:129.8pt;\">&nbsp;</td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:3.0cm;\">少見</td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:210.4pt;\">結腸炎</td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:129.8pt;\">&nbsp;</td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:3.0cm;\">未知*</td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:210.4pt;\">腹痛</td></tr><tr><td style=\"border-bottom-style:none;border-left:1.0pt solid windowtext;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:129.8pt;\">皮膚與皮下組織的異常</td><td style=\"border-bottom-style:none;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:3.0cm;\">罕見</td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:210.4pt;\">搔癢</td></tr><tr><td style=\"border-bottom-style:none;border-left:1.0pt solid windowtext;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:129.8pt;\">&nbsp;</td><td style=\"border-bottom-style:none;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:3.0cm;\">&nbsp;</td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:210.4pt;\">紅疹</td></tr><tr><td style=\"border-bottom-style:none;border-left:1.0pt solid windowtext;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:129.8pt;\">&nbsp;</td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:3.0cm;\">&nbsp;</td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:210.4pt;\">蕁麻疹</td></tr><tr><td style=\"border-bottom-style:solid;border-color:windowtext;border-left-style:solid;border-right-style:solid;border-top-style:none;border-width:1.0pt;padding:0cm 5.4pt;vertical-align:top;width:129.8pt;\">&nbsp;</td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:3.0cm;\">未知*</td><td style=\"border-bottom:1.0pt solid windowtext;border-left-style:none;border-right:1.0pt solid windowtext;border-top-style:none;padding:0cm 5.4pt;vertical-align:top;width:210.4pt;\">臉、眼瞼與嘴唇分別零星的水腫。特殊情況下，血管性水腫(Quincke's oedema)。</td></tr></tbody></table></figure><p>*&nbsp;上市後經驗</p><p><u>疑似不良反應之通報</u></p><p>上市後藥品之疑似不良反應通報很重要，可以持續監測藥品的利益/風險。健康照護者應通報疑似不良反應。【請通知：新加坡商施維雅股份有限公司台灣分公司 (02-2568-1380)&nbsp;及全國藥物不良反應通報系統 (adr.fda.gov.tw)】</p>",
+          "search_text": "8.1\n臨床重要副作用/不良反應\n安全性摘要 關於本藥臨床試驗中通報之不良反應程度為輕度，主要為胃腸道不適 (腹瀉、消化不良、噁心、嘔吐)。 不良反應列表 曾收到以下不良反應或不良事件之報告，並以下列分類依頻率列出。 極常見 (≥1/10)；常見 (≥1/100, <1/10)；少見 (≥1/1,000, <1/100)；罕見 (≥1/10,000, <1/1,000)；極罕見 (<1/10,000)；未知 (無法從可得的資料中估計)。 器官系統分類頻率Preferred Term 神經系統的異常罕見頭昏眼花 頭痛 倦怠 胃腸道的異常常見腹瀉 消化不良 噁心 嘔吐 少見結腸炎 未知*腹痛 皮膚與皮下組織的異常罕見搔癢 紅疹 蕁麻疹 未知*臉、眼瞼與嘴唇分別零星的水腫。特殊情況下，血管性水腫(Quincke's oedema)。 * 上市後經驗 疑似不良反應之通報 上市後藥品之疑似不良反應通報很重要，可以持續監測藥品的利益/風險。健康照護者應通報疑似不良反應。【請通知：新加坡商施維雅股份有限公司台灣分公司 (02-2568-1380) 及全國藥物不良反應通報系統 (adr.fda.gov.tw)】",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "8.2",
+          "parent_id": "8",
+          "level": 2,
+          "number": "8.2",
+          "title": "臨床試驗經驗",
+          "title_html": "臨床試驗經驗",
+          "path": [
+            "副作用/不良反應",
+            "臨床試驗經驗"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "8.2\n臨床試驗經驗",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "8.3",
+          "parent_id": "8",
+          "level": 2,
+          "number": "8.3",
+          "title": "上市後經驗",
+          "title_html": "上市後經驗",
+          "path": [
+            "副作用/不良反應",
+            "上市後經驗"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "8.3\n上市後經驗",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "9",
+          "parent_id": null,
+          "level": 1,
+          "number": "9",
+          "title": "過量",
+          "title_html": "過量",
+          "path": [
+            "過量"
+          ],
+          "content_text": "症狀 關於本藥使用過量的報告有限。於過量案例中最常通報的不良事件為胃腸道症狀 (例如腹瀉、噁心、腹痛) 與皮膚症狀 (例如搔癢與紅疹)。 處理 過量之處理為症狀治療。",
+          "content_html": "<p><u>症狀</u></p><p>關於本藥使用過量的報告有限。於過量案例中最常通報的不良事件為胃腸道症狀 (例如腹瀉、噁心、腹痛)&nbsp;與皮膚症狀 (例如搔癢與紅疹)。</p><p><u>處理</u></p><p>過量之處理為症狀治療。</p>",
+          "search_text": "9\n過量\n症狀 關於本藥使用過量的報告有限。於過量案例中最常通報的不良事件為胃腸道症狀 (例如腹瀉、噁心、腹痛) 與皮膚症狀 (例如搔癢與紅疹)。 處理 過量之處理為症狀治療。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": true
+          }
+        },
+        {
+          "id": "10",
+          "parent_id": null,
+          "level": 1,
+          "number": "10",
+          "title": "藥理特性",
+          "title_html": "藥理特性",
+          "path": [
+            "藥理特性"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "10\n藥理特性",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "10.1",
+          "parent_id": "10",
+          "level": 2,
+          "number": "10.1",
+          "title": "作用機轉",
+          "title_html": "作用機轉",
+          "path": [
+            "藥理特性",
+            "作用機轉"
+          ],
+          "content_text": "藥理作用 本藥經由下列兩種方式作用於血管回流系統： 作用於靜脈與小靜脈，增加血管張力而產生對抗血行停滯的作用。 在微循環系統部份，本藥加強微血管阻力並使微血管的通透性正常化。 臨床應用 於雙盲、安慰劑對照之試驗中顯示本藥可改善下肢慢性靜脈功能不全症之症狀；以及改善急性痔瘡發作之症狀。",
+          "content_html": "<p><strong><u>藥理作用</u></strong><br>本藥經由下列兩種方式作用於血管回流系統：</p><ul><li>作用於靜脈與小靜脈，增加血管張力而產生對抗血行停滯的作用。</li><li>在微循環系統部份，本藥加強微血管阻力並使微血管的通透性正常化。</li></ul><p>&nbsp;</p><p><strong><u>臨床應用</u></strong><br>於雙盲、安慰劑對照之試驗中顯示本藥可改善下肢慢性靜脈功能不全症之症狀；以及改善急性痔瘡發作之症狀。</p>",
+          "search_text": "10.1\n作用機轉\n藥理作用 本藥經由下列兩種方式作用於血管回流系統： 作用於靜脈與小靜脈，增加血管張力而產生對抗血行停滯的作用。 在微循環系統部份，本藥加強微血管阻力並使微血管的通透性正常化。 臨床應用 於雙盲、安慰劑對照之試驗中顯示本藥可改善下肢慢性靜脈功能不全症之症狀；以及改善急性痔瘡發作之症狀。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "10.2",
+          "parent_id": "10",
+          "level": 2,
+          "number": "10.2",
+          "title": "藥效藥理特性",
+          "title_html": "藥效藥理特性",
+          "path": [
+            "藥理特性",
+            "藥效藥理特性"
+          ],
+          "content_text": "藥理治療分類：血管保護劑 / 微血管穩定劑 / Bioflavonoids (C05CA53：心血管系統)",
+          "content_html": "<p>藥理治療分類：血管保護劑 /&nbsp;微血管穩定劑 / Bioflavonoids (C05CA53：心血管系統)</p>",
+          "search_text": "10.2\n藥效藥理特性\n藥理治療分類：血管保護劑 / 微血管穩定劑 / Bioflavonoids (C05CA53：心血管系統)",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "10.3",
+          "parent_id": "10",
+          "level": 2,
+          "number": "10.3",
+          "title": "臨床前安全性資料",
+          "title_html": "臨床前安全性資料",
+          "path": [
+            "藥理特性",
+            "臨床前安全性資料"
+          ],
+          "content_text": "傳統試驗如重複給藥毒性試驗、基因毒性試驗、及繁殖功能毒性試驗等等，所得到的臨床前安全性資料顯示對於人類無特殊風險。",
+          "content_html": "<p>傳統試驗如重複給藥毒性試驗、基因毒性試驗、及繁殖功能毒性試驗等等，所得到的臨床前安全性資料顯示對於人類無特殊風險。</p>",
+          "search_text": "10.3\n臨床前安全性資料\n傳統試驗如重複給藥毒性試驗、基因毒性試驗、及繁殖功能毒性試驗等等，所得到的臨床前安全性資料顯示對於人類無特殊風險。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "11",
+          "parent_id": null,
+          "level": 1,
+          "number": "11",
+          "title": "藥物動力學特性",
+          "title_html": "藥物動力學特性",
+          "path": [
+            "藥物動力學特性"
+          ],
+          "content_text": "人類口服含有14C-Diosmin的藥品後： 主要經由糞便排出，平均口服劑量的14% 由尿液排出。 排出半衰期為11小時。 本藥廣泛地被代謝，由尿液中出現各種不同的酚類可得到證實。",
+          "content_html": "<p>人類口服含有<sup>14</sup>C-Diosmin的藥品後：</p><ul><li>主要經由糞便排出，平均口服劑量的14%&nbsp;由尿液排出。</li><li>排出半衰期為11小時。</li><li>本藥廣泛地被代謝，由尿液中出現各種不同的酚類可得到證實。</li></ul>",
+          "search_text": "11\n藥物動力學特性\n人類口服含有14C-Diosmin的藥品後： 主要經由糞便排出，平均口服劑量的14% 由尿液排出。 排出半衰期為11小時。 本藥廣泛地被代謝，由尿液中出現各種不同的酚類可得到證實。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "12",
+          "parent_id": null,
+          "level": 1,
+          "number": "12",
+          "title": "臨床試驗資料",
+          "title_html": "臨床試驗資料",
+          "path": [
+            "臨床試驗資料"
+          ],
+          "content_text": "-",
+          "content_html": "<p>-</p>",
+          "search_text": "12\n臨床試驗資料\n-",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "13",
+          "parent_id": null,
+          "level": 1,
+          "number": "13",
+          "title": "包裝及儲存",
+          "title_html": "包裝及儲存",
+          "path": [
+            "包裝及儲存"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "13\n包裝及儲存",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "13.1",
+          "parent_id": "13",
+          "level": 2,
+          "number": "13.1",
+          "title": "包裝",
+          "title_html": "包裝",
+          "path": [
+            "包裝及儲存",
+            "包裝"
+          ],
+          "content_text": "鋁箔盒裝。",
+          "content_html": "<p>鋁箔盒裝。</p>",
+          "search_text": "13.1\n包裝\n鋁箔盒裝。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "13.2",
+          "parent_id": "13",
+          "level": 2,
+          "number": "13.2",
+          "title": "效期",
+          "title_html": "效期",
+          "path": [
+            "包裝及儲存",
+            "效期"
+          ],
+          "content_text": "4年。",
+          "content_html": "<p>&nbsp;4年。</p>",
+          "search_text": "13.2\n效期\n4年。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "13.3",
+          "parent_id": "13",
+          "level": 2,
+          "number": "13.3",
+          "title": "儲存條件",
+          "title_html": "儲存條件",
+          "path": [
+            "包裝及儲存",
+            "儲存條件"
+          ],
+          "content_text": "30℃以下。",
+          "content_html": "<p>30℃以下。</p>",
+          "search_text": "13.3\n儲存條件\n30℃以下。",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "13.4",
+          "parent_id": "13",
+          "level": 2,
+          "number": "13.4",
+          "title": "儲存注意事項",
+          "title_html": "儲存注意事項",
+          "path": [
+            "包裝及儲存",
+            "儲存注意事項"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "13.4\n儲存注意事項",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "14",
+          "parent_id": null,
+          "level": 1,
+          "number": "14",
+          "title": "病人使用須知",
+          "title_html": "病人使用須知",
+          "path": [
+            "病人使用須知"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "14\n病人使用須知",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        },
+        {
+          "id": "15",
+          "parent_id": null,
+          "level": 1,
+          "number": "15",
+          "title": "其他",
+          "title_html": "其他",
+          "path": [
+            "其他"
+          ],
+          "content_text": "",
+          "content_html": "",
+          "search_text": "15\n其他",
+          "images": [],
+          "style": {
+            "border": false,
+            "redfont": false,
+            "strong": false
+          }
+        }
+      ],
+      "full_text": "1\n性狀\n1.1\n有效成分及含量\n每錠含 Micronized purified flavonoid fraction (MPFF)..................................... 500 mg 相當於 Diosmin (90%)................................................................................................... 450 mg Flavonoids expressed as hesperidin (10%)............................................. 50 mg 平均含水分約20 mg。其他成份為賦形劑。\n1.2\n賦形劑\nSodium starch glycolate、microcrystalline cellulose、gelatine、magnesium stearate、talc。 膜衣：titanium dioxide (E171)、glycerol、sodium lauryl sulphate、macrogol 6000、hypromellose、yellow iron oxide (E172)、red iron oxide (E172)、magnesium stearate。\n1.3\n劑型\n膜衣錠\n1.4\n藥品外觀\n淺橙色、卵形膜衣錠。\n2\n適應症\n改善慢性靜脈功能不全相關症狀 改善急性痔瘡發作相關症狀\n3\n用法及用量\n3.1\n用法用量\n慢性靜脈功能不全相關症狀：每天早餐服用2錠、或早晚餐時各服用1錠。 急性痔瘡發作：前4天每天早晚餐時各服用3錠、接下來的3天每天早晚餐時各服用2錠。\n3.2\n調製方式\n3.3\n特殊族群用法用量\n腎、肝功能不全病人：暫無相關研究顯示需調整劑量，請謹慎使用。 老人：無相關研究顯示需調整劑量，請謹慎使用。 兒童族群：因孩童及小於18歲之青少年使用Daflon 之安全性與有效性尚未確定，尚無資料，MPFF 僅適用於成人。\n4\n禁忌\n對於有效成分過敏或對任一賦形劑過敏 (請參考1.2 賦形劑)。\n5\n警語及注意事項\n5.1\n警語/注意事項\n服用本藥以治療急性痔瘡發作之症狀並不能排除其他對於肛門疾病的療法。本藥品於痔瘡急性發作症狀緩解僅為短期治療，若症狀並未迅速緩解，應做直腸檢查並評估療法。\n5.2\n藥物濫用及依賴性\n5.3\n操作機械能力\n關於flavonoid fraction是否影響駕車及操作機器能力的試驗尚未執行。然而，基於flavonoid fraction 整體安全性資料，本藥對開車或操作機器的能力影響很小。\n5.4\n實驗室檢測\n5.5\n其他注意事項\n6\n特殊族群注意事項\n6.1\n懷孕\n因懷孕婦女使用MPFF的資料有限或沒有資料，動物試驗結果未顯示有繁殖性毒性，為求謹慎，最好避免懷孕期間服用Daflon。\n6.2\n哺乳\n因不知道主成分或其代謝產物是否會分泌至乳汁中，不排除它對新生兒或嬰兒的風險性。 應衡量授乳對嬰兒的好處與Daflon治療對母親的益處，決定停止授乳或停用Daflon。\n6.3\n有生育能力的女性與男性\n繁殖功能毒理試驗顯示對於雄鼠或雌鼠的生育力沒有影響 (請參考10.3 臨床前安全性資料)。\n6.4\n小兒\n6.5\n老年人\n6.6\n肝功能不全\n6.7\n腎功能不全\n6.8\n其他族群\n7\n交互作用\n尚未執行交互作用的試驗。於本藥上市後經驗中，目前為止未接獲與其他藥物發生交互作用的報告。\n8\n副作用/不良反應\n8.1\n臨床重要副作用/不良反應\n安全性摘要 關於本藥臨床試驗中通報之不良反應程度為輕度，主要為胃腸道不適 (腹瀉、消化不良、噁心、嘔吐)。 不良反應列表 曾收到以下不良反應或不良事件之報告，並以下列分類依頻率列出。 極常見 (≥1/10)；常見 (≥1/100, <1/10)；少見 (≥1/1,000, <1/100)；罕見 (≥1/10,000, <1/1,000)；極罕見 (<1/10,000)；未知 (無法從可得的資料中估計)。 器官系統分類頻率Preferred Term 神經系統的異常罕見頭昏眼花 頭痛 倦怠 胃腸道的異常常見腹瀉 消化不良 噁心 嘔吐 少見結腸炎 未知*腹痛 皮膚與皮下組織的異常罕見搔癢 紅疹 蕁麻疹 未知*臉、眼瞼與嘴唇分別零星的水腫。特殊情況下，血管性水腫(Quincke's oedema)。 * 上市後經驗 疑似不良反應之通報 上市後藥品之疑似不良反應通報很重要，可以持續監測藥品的利益/風險。健康照護者應通報疑似不良反應。【請通知：新加坡商施維雅股份有限公司台灣分公司 (02-2568-1380) 及全國藥物不良反應通報系統 (adr.fda.gov.tw)】\n8.2\n臨床試驗經驗\n8.3\n上市後經驗\n9\n過量\n症狀 關於本藥使用過量的報告有限。於過量案例中最常通報的不良事件為胃腸道症狀 (例如腹瀉、噁心、腹痛) 與皮膚症狀 (例如搔癢與紅疹)。 處理 過量之處理為症狀治療。\n10\n藥理特性\n10.1\n作用機轉\n藥理作用 本藥經由下列兩種方式作用於血管回流系統： 作用於靜脈與小靜脈，增加血管張力而產生對抗血行停滯的作用。 在微循環系統部份，本藥加強微血管阻力並使微血管的通透性正常化。 臨床應用 於雙盲、安慰劑對照之試驗中顯示本藥可改善下肢慢性靜脈功能不全症之症狀；以及改善急性痔瘡發作之症狀。\n10.2\n藥效藥理特性\n藥理治療分類：血管保護劑 / 微血管穩定劑 / Bioflavonoids (C05CA53：心血管系統)\n10.3\n臨床前安全性資料\n傳統試驗如重複給藥毒性試驗、基因毒性試驗、及繁殖功能毒性試驗等等，所得到的臨床前安全性資料顯示對於人類無特殊風險。\n11\n藥物動力學特性\n人類口服含有14C-Diosmin的藥品後： 主要經由糞便排出，平均口服劑量的14% 由尿液排出。 排出半衰期為11小時。 本藥廣泛地被代謝，由尿液中出現各種不同的酚類可得到證實。\n12\n臨床試驗資料\n-\n13\n包裝及儲存\n13.1\n包裝\n鋁箔盒裝。\n13.2\n效期\n4年。\n13.3\n儲存條件\n30℃以下。\n13.4\n儲存注意事項\n14\n病人使用須知\n15\n其他",
+      "main_factories": [
+        {
+          "number": "1",
+          "name": "LES LABORATOIRES SERVIER INDUSTRIE",
+          "address": "905 ROUTE DE SARAN 45520 GIDY-FRANCE"
+        }
+      ],
+      "sub_factories": [
+        {
+          "number": "1",
+          "name": "LES LABORATOIRES SERVIER.",
+          "address": "50 RUE CARNOT, 92284 SURESNES CEDEX, FRANCE."
+        }
+      ],
+      "companies": [
+        {
+          "number": "1",
+          "name": "新加坡商施維雅股份有限公司台灣分公司",
+          "address": "台北市中山區松江路169號17樓"
+        }
+      ]
+    }
+  ]
+}
