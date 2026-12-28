@@ -37,6 +37,8 @@ a:focus-visible, button:focus-visible, input:focus-visible, summary:focus-visibl
 .item-licenses a { color: var(--teal2); }
 .labels { margin-top: 18px; }
 .label-row { align-items: start; }
+.tfda-links { display: grid; justify-items: center; gap: 8px; }
+.tfda-links > a:not(.insert-link) { color: var(--teal2); font-size: 13px; }
 .label-row .badge { color: var(--muted); font-size: 12px; margin: 5px 0; }
 .label-row .label-name > a { color: var(--ink); text-decoration: none; font-weight: 750; }
 .label-row .label-name > a:hover { text-decoration: underline; }
@@ -63,6 +65,7 @@ a:focus-visible, button:focus-visible, input:focus-visible, summary:focus-visibl
 footer { margin-top: 20px; }
 @media(max-width:680px) {
   .label-row .insert-link { justify-self: start; white-space: normal; }
+  .tfda-links { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; }
   .rule-text { padding: 10px; }
   .rule-line.subsection { padding-left: 1.4em; text-indent: -0.9em; }
   .rule-line.detail { padding-left: 2.4em; text-indent: -1em; }

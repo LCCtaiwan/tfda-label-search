@@ -222,6 +222,33 @@ test("license 深連結只顯示該藥證及其章節，無結構化仿單者只
   expect(requests).toEqual([]);
 });
 
+test("已核對的 TFDA 外連保留仿單清單，擬稿不直連 PDF", async ({ page }) => {
+  const pdf = "衛署藥製字第044124號";
+  const draft = "衛署藥製字第057982號";
+  await page.route("**/data/catalog.json", async route => {
+    const response = await route.fetch();
+    const json = await response.json();
+    const row = json.rows.find(item => item[0] === noLabel);
+    json.rows.push(...[pdf, draft].map(number => [number, ...row.slice(1)]));
+    json.document_count = json.rows.length;
+    await route.fulfill({ response, json });
+  });
+  for (const number of [pdf, draft]) {
+    await page.goto(`/?license=${encodeURIComponent(number)}&tab=label`);
+    const result = card(page, number);
+    const list = result.getByRole("link", { name: "TFDA 仿單清單" });
+    await expect(list).toHaveAttribute("href", `https://mcp.fda.gov.tw/im_detail_1/${encodeURIComponent(number)}`);
+    const direct = result.getByRole("link", { name: "TFDA 仿單 PDF" });
+    if (number === draft) {
+      await expect(result).toContainText("擬稿");
+      await expect(direct).toHaveCount(0);
+    } else {
+      await expect(direct).toHaveAttribute("href", "https://mcp.fda.gov.tw/insert/pdfcasefile/i_38e7fa15-bb8b-4164-b0ed-494254dc6b20?c=2");
+      await expect(direct).toHaveAttribute("rel", "noopener noreferrer");
+    }
+  }
+});
+
 test("查詢、藥證深連結與其他查詢支援上一頁下一頁", async ({ page }) => {
   await search(page, "TEST INGREDIENT");
   await selectTab(page);
@@ -412,7 +439,8 @@ test("所有外連隔離新分頁，藥證內連結留在 iframe 且支援返回
     await expect(link).toHaveAttribute("target", "_blank");
     await expect(link).toHaveAttribute("rel", "noopener noreferrer");
   }
-  await expect(page.locator("footer a")).toHaveCount(4);
+  await expect(page.locator("footer a")).toHaveCount(5);
+  await expect(page.getByRole("link", { name: "藥品仿單或外盒資料集" })).toHaveAttribute("href", "https://data.gov.tw/dataset/9117");
   await page.goto("/");
   await page.evaluate(() => {
     const frame = document.createElement("iframe");

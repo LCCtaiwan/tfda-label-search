@@ -3,6 +3,7 @@ import { validateRules } from "./nhi-data.js";
 import { QUICK_CHAPTERS, sectionTitle, splitLabelText } from "./label-text.js";
 import { ruleBlocks } from "./rule-text.js";
 import { renderRevisions, taipeiTime } from "./revisions.js";
+import { tfdaFallback } from "./tfda-links.js";
 
 const form = document.querySelector("#search-form");
 const input = document.querySelector("#query");
@@ -538,8 +539,19 @@ function labelCard(item, token, reference) {
     info.append(element("div", `${name}：${values.join("、") || "未提供"}`, "label-meta"));
   }
   if (reference) info.append(externalLink("食藥署代碼對照依據（PDF）", reference.source, "label-meta"));
-  info.append(element("p", item.document_path ? "有結構化仿單" : "尚無結構化仿單（連食藥署）", "badge"));
-  card.append(info, externalLink("官方仿單入口", officialUrl(item.license_no), "insert-link"), indicationCard(item, token));
+  const fallback = tfdaFallback(item);
+  const official = officialUrl(item.license_no);
+  const badge = item.document_path ? "有結構化仿單" : "尚無結構化仿單（連食藥署）";
+  info.append(element("p", fallback?.note ?? badge, "badge"));
+  const link = externalLink(fallback?.label ?? "官方仿單入口", fallback?.href ?? official, "insert-link");
+  if (fallback?.href) {
+    const actions = element("div", undefined, "tfda-links");
+    actions.append(link, externalLink("TFDA 仿單清單", official));
+    card.append(info, actions);
+  } else {
+    card.append(info, link);
+  }
+  card.append(indicationCard(item, token));
   if (item.document_path) {
     const detail = element("details", undefined, "label-full");
     detail.append(element("summary", "仿單全文"));
