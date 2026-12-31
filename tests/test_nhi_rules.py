@@ -185,6 +185,29 @@ class NhiRulesTests(unittest.TestCase):
             with self.assertRaisesRegex(RuntimeError, "同版內容"):
                 self.run_mock_update(path, source=source, text=old, archive=True)
 
+            # A second, independently reviewed revision of the same printed
+            # edition must start from the CURRENT accepted fingerprints.
+            restored = new.replace("1.3. Title\n原文 (113/2/1)。", "1.3. Title\n原文 (113/2/1)。\n既有限制。")
+            second = dict(version_date="2026-07-23", reviewed_at="2026-07-25",
+                          previous_docx_sha256="e"*64, previous_pdf_sha256="f"*64,
+                          previous_text_sha256=history.sha(new), new_docx_sha256="1"*64,
+                          new_pdf_sha256="2"*64, new_text_sha256=history.sha(restored),
+                          changes=[{"chapter":"1.3","kind":"修改"}], reason="second fixture review")
+            chained = {**SOURCE, "sameVersionReviews": [review, second]}
+            updated = self.run_mock_update(path, source=chained, text=restored, archive=True,
+                                           docx_sha="1"*64, pdf_sha="2"*64)
+            self.assertEqual(updated["same_version_review"], second)
+            records, _ = history.read_history(path.parent, builder.read_rules(path))
+            self.assertEqual(len(records), 2)
+            self.assertEqual(records[-1]["changes"], [
+                {"chapter":"1.1","kind":"修改"}, {"chapter":"1.2","kind":"修改"},
+                {"chapter":"1.3","kind":"修改"}])
+            before = [p.read_bytes() for p in paths]
+            with self.assertRaisesRegex(RuntimeError, "同版內容"):
+                self.run_mock_update(path, source=chained, text=new, archive=True,
+                                     docx_sha="e"*64, pdf_sha="f"*64)
+            self.assertEqual([p.read_bytes() for p in paths], before)
+
     def test_word_header_split_runs_and_conflicting_versions(self):
         with tempfile.TemporaryDirectory() as directory:
             with zipfile.ZipFile(Path(directory) / "test.docx", "w") as archive:
